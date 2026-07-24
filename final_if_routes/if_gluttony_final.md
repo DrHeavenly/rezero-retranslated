@@ -662,7 +662,7 @@ Every one of those gathered frowned at the report Anastasia had carried back. Wh
 
 "…It sounds like such a far-fetched tale."
 
-The one who had lowered his eyes and answered so, standing before Anastasia — no, before Echidna — was a red-haired knight: Reinhardt van Astrea. They were in the Water Gate City of Priestella. Those gathered were the ones bound up in the Royal Selection. The battle for the city had ended some while ago, and each one present had been awaiting the report on the return of Subaru's party, who had set out east — east, to borrow the Sage's wisdom and find some means of undoing the calamitous harm the Witch Cult had worked when the Sin Archbishops descended on Priestella. Anxiety had them in its grip. But they had been waiting on good news. The grounds for that faith lay in one of the party gone east — none other than Natsuki Subaru himself. Which was exactly what now made the account of his madness what it was.
+The one who had lowered his eyes and answered so, standing before Anastasia — no, before Echidna — was a red-haired knight: Reinhard van Astrea. They were in the Water Gate City of Priestella. Those gathered were the ones bound up in the Royal Selection. The battle for the city had ended some while ago, and each one present had been awaiting the report on the return of Subaru's party, who had set out east — east, to borrow the Sage's wisdom and find some means of undoing the calamitous harm the Witch Cult had worked when the Sin Archbishops descended on Priestella. Anxiety had them in its grip. But they had been waiting on good news. The grounds for that faith lay in one of the party gone east — none other than Natsuki Subaru himself. Which was exactly what now made the account of his madness what it was.
 
 "If I had followed everything you said to the letter, I still could not simply nod along to this tale."
 
@@ -678,7 +678,7 @@ Further confusion followed on Echidna's reply, telling them of the strange power
 
 "Otto. You believe this?"
 
-Reinhardt's eyes widened as he turned toward the coldly resounding question Otto had let fall. With a glance at the Sword Saint's blue eyes, Otto nodded with an "Indeed."
+Reinhard's eyes widened as he turned toward the coldly resounding question Otto had let fall. With a glance at the Sword Saint's blue eyes, Otto nodded with an "Indeed."
 
 "Anastasia-sama… or is it Echidna-san, now. There's no reason for her to lie to us like this. It's too abnormal; it makes no sense. If anything, I can only think something beyond expectation must have happened, for her to come back alone this way."
 
@@ -686,7 +686,7 @@ Reinhardt's eyes widened as he turned toward the coldly resounding question Otto
 
 "I don't want to believe it either. I don't want to believe such a thing."
 
-Clenching his fist, Otto said it in a trembling voice to the unyielding Reinhardt. Anyone who heard that tremor would grasp how much feeling was surging up from the pit of Otto's stomach. Seeing the anguish written on the face of the man he looked to as an elder brother, Garfiel, standing beside him, said uneasily, "Brotto…"
+Clenching his fist, Otto said it in a trembling voice to the unyielding Reinhard. Anyone who heard that tremor would grasp how much feeling was surging up from the pit of Otto's stomach. Seeing the anguish written on the face of the man he looked to as an elder brother, Garfiel, standing beside him, said uneasily, "Brotto…"
 
 "…Otto-kun's guess is right. Even granting that losing his memories changed the way Natsuki Subaru behaves — had he been alone, Emilia and Julius and the rest ought to have been able to restrain him with ease. What got in the way of that was the one helping him. Shaula."
 
@@ -696,11 +696,11 @@ Clenching his fist, Otto said it in a trembling voice to the unyielding Reinhard
 
 "There's a great deal I'd like to ask, but — just to be sure. This Shaula is working together with Subaru?"
 
-Reinhardt put the question to be certain, and Echidna nodded. The place broke into an uproar at the confirmation. It was a betrayal none had looked for, from the hero who had tried to save the Water Gate City from the Sin Archbishops. And the one who had gone over at his side was the Sage — one of the three great heroes of old. Who would not lament the world, caught in so cruel a turn, a nightmare within a nightmare?
+Reinhard put the question to be certain, and Echidna nodded. The place broke into an uproar at the confirmation. It was a betrayal none had looked for, from the hero who had tried to save the Water Gate City from the Sin Archbishops. And the one who had gone over at his side was the Sage — one of the three great heroes of old. Who would not lament the world, caught in so cruel a turn, a nightmare within a nightmare?
 
 "…It isn't out of any wish for vengeance that I've brought the truth back here."
 
-All at once Echidna, her face turned down, murmured the words into the confusion her report had loosed. Catching the reply, Reinhardt raised his brows. "Echidna?" As the eyes of several gathered onto her, Echidna let out a short sigh.
+All at once Echidna, her face turned down, murmured the words into the confusion her report had loosed. Catching the reply, Reinhard raised his brows. "Echidna?" As the eyes of several gathered onto her, Echidna let out a short sigh.
 
 "Weighing Ana's feelings, and the time I myself spent with Julius, I suppose it would be fair enough for me to work myself into a rage at the Natsuki Subaru who killed him. But — I'm exhausted."
 
@@ -1044,11 +1044,11 @@ Breaking off there, Otto glared at Subaru, and, marking the strength of the reso
 
 "The thing I set out to do…"
 
-"You should have aimed straight for Reinhardt-san, and not let greed get the better of you."
+"You should have aimed straight for Reinhard-san, and not let greed get the better of you."
 
 Thrusting out a finger at him, Otto declared it firmly, and Subaru's eyes flew wide. Taking no note of the astonishment on his face, Otto pressed him for an answer.
 
-"Weren't you making use of the Books of the Dead, where the memories of others can be read? If you mean to use them to piece yourself back together, then Reinhardt-san becomes your greatest threat. And if you're to aim at him, it's impossible but by catching him unawares. From here on you'll have to keep your guard up. You'll never get a second chance."
+"Weren't you making use of the Books of the Dead, where the memories of others can be read? If you mean to use them to piece yourself back together, then Reinhard-san becomes your greatest threat. And if you're to aim at him, it's impossible but by catching him unawares. From here on you'll have to keep your guard up. You'll never get a second chance."
 
 "So — the moment I closed my fangs on my prey, I shouldn't have let go. That's what you're saying?"
 
@@ -1064,9 +1064,9 @@ Otto raised his brows at the rather abrupt, strange sound that came from Subaru'
 
 "That's—"
 
-"The one I was aiming for was never Reinhardt. Of course, no end of trouble would've been spared me if he'd gone and died in the chaos of this flood — but I'll not make pretenses of leaning on so happy an accident."
+"The one I was aiming for was never Reinhard. Of course, no end of trouble would've been spared me if he'd gone and died in the chaos of this flood — but I'll not make pretenses of leaning on so happy an accident."
 
-Reinhardt's out-of-the-ordinary nature was, by and large, fully known to everyone. He was the Sword Saint one forever heard of in rumor; to kill him would be a labor for a Hercules. In any case it would take building, and building, and building a plan to be rid of him. To die by some careless, lucky hit was not the death one could expect of a hero.
+Reinhard's out-of-the-ordinary nature was, by and large, fully known to everyone. He was the Sword Saint one forever heard of in rumor; to kill him would be a labor for a Hercules. In any case it would take building, and building, and building a plan to be rid of him. To die by some careless, lucky hit was not the death one could expect of a hero.
 
 "Which is why I'll have to keep hunting a way to it, if I'm to kill that man. Weaken him, take him by surprise, lay a trap, even take a hostage. And of course, if I must kill him, I will… But he's low on the list."
 
@@ -1196,7 +1196,7 @@ Natsuki Subaru slowly lifted his closed lids the instant those words reached his
 
 "…Subaru."
 
-Turning his head to look behind him, Subaru gazed at the Reinhardt standing at the roof's edge. He'd seen the man's figure in the memories of a great many people, but there was not a trace of disorder in that composed form — indeed, he'd managed not to get so much as his clothes wet. However on earth had he done it?
+Turning his head to look behind him, Subaru gazed at the Reinhard standing at the roof's edge. He'd seen the man's figure in the memories of a great many people, but there was not a trace of disorder in that composed form — indeed, he'd managed not to get so much as his clothes wet. However on earth had he done it?
 
 "I see. You're out of the common run."
 
@@ -1208,7 +1208,7 @@ Turning his head to look behind him, Subaru gazed at the Reinhardt standing at t
 
 "To the Watchtower, wasn't it? I know. I know it all too well. As ever, my experience of it is somewhat lacking — but I've a vague sense of it, like a man who's read the summary of a manga."
 
-Soaking in Reinhardt's blame, Subaru spread both arms toward the city. It stood in the turmoil of being drowned, but he knew it had had a hard road even before this flood. The scars left by the Witch Cult's violence and the like were warped, rather than deep. They had stolen away people's memories, changed people into inhuman shapes, used overwhelming strength to force under their will those who would not follow, pressed their own twisted thoughts onto others to make them feel with them. Needless to say, the things they did were of the worst kind, in that they trampled the very quintessence of a human being. But at the same time, it left him with a certain impression.
+Soaking in Reinhard's blame, Subaru spread both arms toward the city. It stood in the turmoil of being drowned, but he knew it had had a hard road even before this flood. The scars left by the Witch Cult's violence and the like were warped, rather than deep. They had stolen away people's memories, changed people into inhuman shapes, used overwhelming strength to force under their will those who would not follow, pressed their own twisted thoughts onto others to make them feel with them. Needless to say, the things they did were of the worst kind, in that they trampled the very quintessence of a human being. But at the same time, it left him with a certain impression.
 
 "—Their plans are full of holes. My guess is they go in sure they can't lose, and that's why they come charging in with such idiot schemes."
 
@@ -1230,7 +1230,7 @@ Piping up all of a sudden, the Shaula at Subaru's side went wide-eyed and pointe
 
 "The sleeping lion inside me is seeking the hour of its release, and running wild."
 
-Listening close to the reply, Reinhardt swiftly grasped that what he said was nonsense. Gazing at eyes clearly dyed with despair, Shaula nudged an elbow into Subaru's side with a "Master, Master."
+Listening close to the reply, Reinhard swiftly grasped that what he said was nonsense. Gazing at eyes clearly dyed with despair, Shaula nudged an elbow into Subaru's side with a "Master, Master."
 
 "Hey, um — that one's presence is remarkably Reid-ish. Isn't that frightening?"
 
@@ -1242,7 +1242,7 @@ Listening close to the reply, Reinhardt swiftly grasped that what he said was no
 
 "Urgh! He can't really be blood to Reid, can he! No one told me that!"
 
-Shaula protested her disadvantage to Subaru, her face like someone who'd been walked straight into a cruel, rigged trap. In fact, the memory of being pummeled by Reid was vivid enough, for Subaru and the others both. It was only natural he'd be unable to beat Reinhardt, Reid's own blood, in a fair and open fight either.
+Shaula protested her disadvantage to Subaru, her face like someone who'd been walked straight into a cruel, rigged trap. In fact, the memory of being pummeled by Reid was vivid enough, for Subaru and the others both. It was only natural he'd be unable to beat Reinhard, Reid's own blood, in a fair and open fight either.
 
 "—I'm sorry, but let's put an end to your barbarity here. That I'm able to do it is the proof of my friendship toward you."
 
@@ -1252,7 +1252,7 @@ Shaula protested her disadvantage to Subaru, her face like someone who'd been wa
 
 "—"
 
-Subaru held his tongue at the mournful echo of Reinhardt's plea. Reinhardt's face was warped into something quite pitiful, and from it Subaru took a sharp pang, as though his chest had been torn open. It was the same as with Otto and Garfiel — he bore Reinhardt no grudge. He knew the man was without fault. He knew him for a benefactor undeserving of blame. He knew, too, that he had been a good friend. And yet, in spite of that —
+Subaru held his tongue at the mournful echo of Reinhard's plea. Reinhard's face was warped into something quite pitiful, and from it Subaru took a sharp pang, as though his chest had been torn open. It was the same as with Otto and Garfiel — he bore Reinhard no grudge. He knew the man was without fault. He knew him for a benefactor undeserving of blame. He knew, too, that he had been a good friend. And yet, in spite of that —
 
 "—I need the piece inside you, too, to win back 'Natsuki Subaru.' Which is why I'll come to kill you, one day."
 
@@ -1260,13 +1260,13 @@ Subaru held his tongue at the mournful echo of Reinhardt's plea. Reinhardt's fac
 
 "But not now. Not today. It's a matter for the day after tomorrow's tomorrow."
 
-A trace of bewilderment clouded Reinhardt's eyes just after he heard the pronouncement. Reinhardt meant to settle things here and now; and in truth, had he wished it, Subaru stood where he could close the distance in a single step and cut him down in an instant — and even were Shaula to move to defend him, it would not much change the outcome. And yet, in spite of that, Subaru could still say it —
+A trace of bewilderment clouded Reinhard's eyes just after he heard the pronouncement. Reinhard meant to settle things here and now; and in truth, had he wished it, Subaru stood where he could close the distance in a single step and cut him down in an instant — and even were Shaula to move to defend him, it would not much change the outcome. And yet, in spite of that, Subaru could still say it —
 
 "Assuming Felt found some shelter in all this, I'd think she'd be somewhere at the city's edge."
 
-— and, turning toward the direction the bald-headed giant pointed out, Shaula loosed a flash of white light toward it. On the instant, Reinhardt caught his breath and flew backward, keeping exact pace with the streaking blow of light. He'd done it not to kill the Subaru before him, but to race for the far-off building where his own master — Felt — had hidden after surviving the flood, so as to strike that white flash down.
+— and, turning toward the direction the bald-headed giant pointed out, Shaula loosed a flash of white light toward it. On the instant, Reinhard caught his breath and flew backward, keeping exact pace with the streaking blow of light. He'd done it not to kill the Subaru before him, but to race for the far-off building where his own master — Felt — had hidden after surviving the flood, so as to strike that white flash down.
 
-"Keep something precious near, and of course it's the same as laying your weak point bare. And that holds just as true for the Sword Saint Reinhardt, dooesn't it?"
+"Keep something precious near, and of course it's the same as laying your weak point bare. And that holds just as true for the Sword Saint Reinhard, dooesn't it?"
 
 Roswaal, who had offered the suggestion, let a wicked grin cross his face and basked in the satisfaction of having outwitted the Sword Saint. Giving him a look from the side, Subaru drew a short breath and said,
 
@@ -1274,13 +1274,13 @@ Roswaal, who had offered the suggestion, let a wicked grin cross his face and ba
 
 "Ookay!"
 
-Cheerfully raising a hand, Shaula wound an arm around Subaru's back, hoisted him up with an unbelievable strength from those slender arms, and, with a light bend of the knees, made to spring clear of the city. But just before the first leap, Subaru turned to Reinhardt and said,
+Cheerfully raising a hand, Shaula wound an arm around Subaru's back, hoisted him up with an unbelievable strength from those slender arms, and, with a light bend of the knees, made to spring clear of the city. But just before the first leap, Subaru turned to Reinhard and said,
 
 "—You are not so all-powerful, nor so superhuman, as you believe yourself."
 
 Which was why —
 
-"—I will, without fail, kill you too, Reinhardt."
+"—I will, without fail, kill you too, Reinhard."
 
 ***
 
@@ -1302,15 +1302,15 @@ Patching together, patching together, patching together, going on bringing himse
 
 "Hghhgh…"
 
-The red-haired knight, who had gone down on one knee to be level with Amue, spoke the words to her; and the instant she heard them, the little girl's held-tight feelings came loose. Tears trickled slowly down Amue's face, and her body began to shake with the belated terror come back to her. Then, looking on at the sobbing child, the knight — Reinhardt — turned his eyes to his surroundings and bit his lip, a deep worry welling in his chest at the terrible sight he saw.
+The red-haired knight, who had gone down on one knee to be level with Amue, spoke the words to her; and the instant she heard them, the little girl's held-tight feelings came loose. Tears trickled slowly down Amue's face, and her body began to shake with the belated terror come back to her. Then, looking on at the sobbing child, the knight — Reinhard — turned his eyes to his surroundings and bit his lip, a deep worry welling in his chest at the terrible sight he saw.
 
 "—"
 
-Two days before, an incident had befallen a small village in the northern reaches of the Kingdom of Lugnica. It had taken a while for word to reach anyone, the village lying in the remote borderlands, far from both the Royal Capital and the five great cities; the dispatch of knights, Reinhardt among them, had ended up delayed by several days. And in that while, Amue — become the village's sole survivor — had simply sat there, hugging her knees, alone. She had sat there ringed about by the corpses of her family and everyone she'd known.
+Two days before, an incident had befallen a small village in the northern reaches of the Kingdom of Lugunica. It had taken a while for word to reach anyone, the village lying in the remote borderlands, far from both the Royal Capital and the five great cities; the dispatch of knights, Reinhard among them, had ended up delayed by several days. And in that while, Amue — become the village's sole survivor — had simply sat there, hugging her knees, alone. She had sat there ringed about by the corpses of her family and everyone she'd known.
 
 "Subaru…"
 
-Reinhardt murmured the name in thought as he touched the pommel of the Dragon Sword sheathed at his waist. Given the shape of such an incident, there was a fair chance the barbarity had been the work of a Witch Cultist. But Reinhardt's instinct saw straight through, naturally, to whose hand had wrought the horror here.
+Reinhard murmured the name in thought as he touched the pommel of the Dragon Sword sheathed at his waist. Given the shape of such an incident, there was a fair chance the barbarity had been the work of a Witch Cultist. But Reinhard's instinct saw straight through, naturally, to whose hand had wrought the horror here.
 
 "The ones who did this… if I'm not mistaken, it was a man and a woman, yes? Two young people."
 
@@ -1318,23 +1318,23 @@ Reinhardt murmured the name in thought as he touched the pommel of the Dragon Sw
 
 "But?"
 
-Heaving with sobs, Amue choked out her words in answer, and hesitated as Reinhardt waited on her, his shapely brows drawn into a frown.
+Heaving with sobs, Amue choked out her words in answer, and hesitated as Reinhard waited on her, his shapely brows drawn into a frown.
 
 "I don't know who the woman was, but — the man was…"
 
-"The man was?" Reinhardt pressed, gently.
+"The man was?" Reinhard pressed, gently.
 
 "I hadn't realized it, but — it was as though he were talking to someone…"
 
 "—"
 
-Was there a note of hesitation, as she gave over that vague scrap? Amue's account carried no conviction. But Reinhardt closed his eyes and let out a long breath at her words. Amue's reading was correct. That man and woman — no, Natsuki Subaru had certainly been speaking with someone other than the woman at his side, just as Amue had seen. Whether that someone was anyone he knew, Reinhardt could not say, but —
+Was there a note of hesitation, as she gave over that vague scrap? Amue's account carried no conviction. But Reinhard closed his eyes and let out a long breath at her words. Amue's reading was correct. That man and woman — no, Natsuki Subaru had certainly been speaking with someone other than the woman at his side, just as Amue had seen. Whether that someone was anyone he knew, Reinhard could not say, but —
 
 "You have my gratitude for this. The Knight Order should see to it at once. Do you have any kin, apart from your family…?"
 
 "—Ah."
 
-Amue's fingers gently caught at the cuff of Reinhardt's trousers as he spoke to her so kindly. As though afraid of his leaving, her own face turned to disbelief at what her hand had done. But given her state of mind, that too was only natural. She had lost her family, and her home besides. How much suffering waited for her from here? If he could be of any use in drawing her mind from her dread in the midst of it, then —
+Amue's fingers gently caught at the cuff of Reinhard's trousers as he spoke to her so kindly. As though afraid of his leaving, her own face turned to disbelief at what her hand had done. But given her state of mind, that too was only natural. She had lost her family, and her home besides. How much suffering waited for her from here? If he could be of any use in drawing her mind from her dread in the midst of it, then —
 
 "All right. I'll stay with you until your safety is assured. So — set your heart at ease. No one who wishes you harm will come near you again."
 
@@ -1342,17 +1342,17 @@ Amue's fingers gently caught at the cuff of Reinhardt's trousers as he spoke to 
 
 "You've no need to apologize. —You did nothing wrong."
 
-Taking her hand, Reinhardt thought back in silence to the one who had wrought this horror, watching as Amue burst once more into heavy tears.
+Taking her hand, Reinhard thought back in silence to the one who had wrought this horror, watching as Amue burst once more into heavy tears.
 
 "Are you… are you satisfied with this? Does it fill you? What on earth is it that shows in your eyes? I simply don't understand. —Subaru."
 
-Reinhardt murmured the name of the one who was not there, and closed his eyes. The figure mirrored behind his lids was a friend who would, in time, come to kill him — a friend who would go, most likely, to any length for it. A friend Reinhardt would, in the end, have to kill by his own hand.
+Reinhard murmured the name of the one who was not there, and closed his eyes. The figure mirrored behind his lids was a friend who would, in time, come to kill him — a friend who would go, most likely, to any length for it. A friend Reinhard would, in the end, have to kill by his own hand.
 
 ***
 
-"I suppose by now that child, Amue, has been found by Reinhardt-san?"
+"I suppose by now that child, Amue, has been found by Reinhard-san?"
 
-"She was the only one left alive in the village that burned, wasn't she. A child that age, seeing Reinhardt, will feel safe and likely won't bear to be parted from him. —With that, he'll have no time to come after us."
+"She was the only one left alive in the village that burned, wasn't she. A child that age, seeing Reinhard, will feel safe and likely won't bear to be parted from him. —With that, he'll have no time to come after us."
 
 "How cunning — or rather, how crafty, or… well, I'm hardly one to talk."
 
@@ -1432,9 +1432,9 @@ Roswaal, too, lost his composure at Frederica's sharp blow. On the other side, P
 
 A little apart from the Emilia camp chiding one another as they walked, Julius, coming along behind, spoke up. Closing one eye, mirroring Subaru in the yellow of the other, he said,
 
-"Though — do you take some pride in the fact that my counsel served you against Reinhardt?"
+"Though — do you take some pride in the fact that my counsel served you against Reinhard?"
 
-"I'm not saying it didn't help. But your read on Reinhardt makes him out a bit of a dream-hero, so its reliability can be shaky. Mustn't let yourself get too swept up in your hero worship."
+"I'm not saying it didn't help. But your read on Reinhard makes him out a bit of a dream-hero, so its reliability can be shaky. Mustn't let yourself get too swept up in your hero worship."
 
 "That's no sort of answer to help you borrow my strength. Perhaps I ought to change my manner a little, from here on?"
 
@@ -1530,7 +1530,7 @@ Until a moment before, he had thrust aside any thought that touched on how he'd 
 
 "I kill everyone who knows me, and I read their Books of the Dead. Wipe out every last one who knows me, and the final one would be you. After that, I'll end up reading your book, too — and yet…"
 
-Subaru wanted the most vital parts of himself by a mile, and could not fill that yawning hole with his own strength. He had no choice but to build "Natsuki Subaru" up little by little, gathering every scrap of "Natsuki Subaru" from every soul who had known "Natsuki Subaru," and patching them back into his original shape. In its finished form it would hold the memories of all who had been close to "Natsuki Subaru" — Emilia, Beatrice, and the rest; and Shaula was no exception. Which was why he had promised Reinhardt he would kill him someday as well. She went on smiling openly before his eyes. She went on helping him toward his end without a moment's hesitation. She went on meeting him with that carefree manner of hers. And he had to kill her.
+Subaru wanted the most vital parts of himself by a mile, and could not fill that yawning hole with his own strength. He had no choice but to build "Natsuki Subaru" up little by little, gathering every scrap of "Natsuki Subaru" from every soul who had known "Natsuki Subaru," and patching them back into his original shape. In its finished form it would hold the memories of all who had been close to "Natsuki Subaru" — Emilia, Beatrice, and the rest; and Shaula was no exception. Which was why he had promised Reinhard he would kill him someday as well. She went on smiling openly before his eyes. She went on helping him toward his end without a moment's hesitation. She went on meeting him with that carefree manner of hers. And he had to kill her.
 
 "And yet — you keep on at my side? Shaula."
 
@@ -1590,7 +1590,7 @@ In an instant Shaula's face lit up, and with a leap she wound Subaru's arm again
 
 "But?"
 
-"…After you've killed Reinhardt, I'll kill you last. I, who am not 'Natsuki Subaru,' will kill you last. That is the thing I'll do for you."
+"…After you've killed Reinhard, I'll kill you last. I, who am not 'Natsuki Subaru,' will kill you last. That is the thing I'll do for you."
 
 "—"
 

@@ -320,7 +320,7 @@ Subaru said it, scratching his head, as he walked into a scene where victory and
 
 “’Ello. Good morning, Subaru. You’re up early this morning.”
 
-“Not as early as you two. Even so, don’t you get bored, or fed up, doing this every day? You don’t have to keep being so obliging, Reinhardt.”
+“Not as early as you two. Even so, don’t you get bored, or fed up, doing this every day? You don’t have to keep being so obliging, Reinhard.”
 
 “There’s nothing wrong with his ambition burning strong. Besides, it’s true that he’s growing stronger day by day. Before long, won’t there come a time when he catches up with me?”
 
@@ -340,7 +340,7 @@ Garfiel did not take the offered hand; he bared his fangs instead. It was bravad
 
 “…’Ut yer trap. ’ know wi’out you tellin’ me.”
 
-Garfiel shook his head at the suggestion, knitted his eyebrows into a scowl, and stood. His knees were still trembling, though not so badly he could not walk. Recovered by that startling resilience of his, he glared at Reinhardt, who stood there as unperturbed as ever.
+Garfiel shook his head at the suggestion, knitted his eyebrows into a scowl, and stood. His knees were still trembling, though not so badly he could not walk. Recovered by that startling resilience of his, he glared at Reinhard, who stood there as unperturbed as ever.
 
 “Nex’ time, ’m gonna fuckin’ beat ya.”
 
@@ -356,27 +356,27 @@ He smacked his lips in irritation and went on out of the courtyard toward the ma
 
 “That’s right, it would be hard on him. Fortunately I didn’t move enough to break a sweat, so I’ll refrain. It would be a shame to put Garfiel in front of Ram-san caked in mud.”
 
-Reinhardt smiled at Subaru’s words, having watched Garfiel go. Just as Subaru had thought, the effects of a morning’s sparring were nowhere to be seen on the Sword Saint. He had been dealing with a child who came at him in a rage, a child he was perfectly capable of killing had he wished to; and to make it worse, he was making a nonchalant face while pressing his foot down on the part of the lawn where Garfiel had been driven into it. Somehow, the grass came back up clean and as it had been. Was this also one of the countless Divine Protections he possessed? More and more, the thought of him as an enemy brought a chill.
+Reinhard smiled at Subaru’s words, having watched Garfiel go. Just as Subaru had thought, the effects of a morning’s sparring were nowhere to be seen on the Sword Saint. He had been dealing with a child who came at him in a rage, a child he was perfectly capable of killing had he wished to; and to make it worse, he was making a nonchalant face while pressing his foot down on the part of the lawn where Garfiel had been driven into it. Somehow, the grass came back up clean and as it had been. Was this also one of the countless Divine Protections he possessed? More and more, the thought of him as an enemy brought a chill.
 
 Which meant that having got him out of his own camp was probably Subaru’s greatest achievement.
 
-The Sword Saint, Reinhardt van Astrea. Where he belonged now was the camp supporting Emilia as a royal candidate, backed by Roswaal. Shortly after the Royal Selection began, the Sword Saint had become Felt’s knight. He had been the greatest adversary Subaru would have had to contend with, and, given his prominence in the kingdom, the greatest threat. But—
+The Sword Saint, Reinhard van Astrea. Where he belonged now was the camp supporting Emilia as a royal candidate, backed by Roswaal. Shortly after the Royal Selection began, the Sword Saint had become Felt’s knight. He had been the greatest adversary Subaru would have had to contend with, and, given his prominence in the kingdom, the greatest threat. But—
 
 “All that said, if Felt came back, we’d be standing as friends who are enemies all over again. The thought of it gives me the shudders.”
 
-Reinhardt said nothing.
+Reinhard said nothing.
 
 “What’s the matter?”
 
 “No. Nothing. I understand your concern, but I dare say I would be unable to go back to being Felt-sama’s knight. That lady judged me unworthy. Were it otherwise, she would not have cast me aside and vanished to whereabouts unknown.”
 
-Reinhardt shook his head and turned away from the words. Subaru closed his eyes at the reply, concealed what was in him, and let out a long breath.
+Reinhard shook his head and turned away from the words. Subaru closed his eyes at the reply, concealed what was in him, and let out a long breath.
 
-Nearly a year had passed already since Reinhardt’s master—Felt, one of the candidates in the Royal Selection—had disappeared on her knight. The feline girl had left the Astrea house, taking with her only the old man she regarded as family, and run from the Selection, casting aside the Sword Saint who had pledged himself to her. Those were the rumors circulating in the country, and they were near enough the truth. Reinhardt had in fact heard nothing from Felt before he was driven out of the Selection. That the master he had sworn his loyalty to had vanished without a word had brought an immeasurable helplessness down on the Sword Saint.
+Nearly a year had passed already since Reinhard’s master—Felt, one of the candidates in the Royal Selection—had disappeared on her knight. The feline girl had left the Astrea house, taking with her only the old man she regarded as family, and run from the Selection, casting aside the Sword Saint who had pledged himself to her. Those were the rumors circulating in the country, and they were near enough the truth. Reinhard had in fact heard nothing from Felt before he was driven out of the Selection. That the master he had sworn his loyalty to had vanished without a word had brought an immeasurable helplessness down on the Sword Saint.
 
-Subaru had put his arm out into that and dragged him over to this new camp. With his conscience sullied and a great sense of responsibility on him, Reinhardt had taken Subaru’s desperate plea and offered his sword to Emilia as his new sovereign.
+Subaru had put his arm out into that and dragged him over to this new camp. With his conscience sullied and a great sense of responsibility on him, Reinhard had taken Subaru’s desperate plea and offered his sword to Emilia as his new sovereign.
 
-And since then the Sword Saint had been the sword of the Emilia camp, playing a large part in the Selection. That the descendant of the Sword Saint who had sealed away the Witch of Envy had joined to support the much-despised half-witch Emilia carried implications greater than Subaru had imagined. Besides, having Reinhardt around helped with a great deal more than the Selection. Belonging to the same camp, Reinhardt handled the rebellious Garfiel.
+And since then the Sword Saint had been the sword of the Emilia camp, playing a large part in the Selection. That the descendant of the Sword Saint who had sealed away the Witch of Envy had joined to support the much-despised half-witch Emilia carried implications greater than Subaru had imagined. Besides, having Reinhard around helped with a great deal more than the Selection. Belonging to the same camp, Reinhard handled the rebellious Garfiel.
 
 “I can’t hold my head up to you and Ram. I can’t imagine how many times Garfiel would have crushed me by now.”
 
@@ -384,7 +384,7 @@ And since then the Sword Saint had been the sword of the Emilia camp, playing a 
 
 “Well, nobody particularly enjoys being baffled by a lot of cheap conjuring tricks. Though there was no other way, so it’s not like I’ve dwelled on it or regretted it.”
 
-Shrugging at Reinhardt’s defense of him, Subaru remembered what had happened at the Sanctuary. Back there, escape had been impossible for the residents because of the barrier tied to the graveyard. Then there had been the threat of the Great Rabbit swarming the place. To break through both, Subaru had used a great many tricks.
+Shrugging at Reinhard’s defense of him, Subaru remembered what had happened at the Sanctuary. Back there, escape had been impossible for the residents because of the barrier tied to the graveyard. Then there had been the threat of the Great Rabbit swarming the place. To break through both, Subaru had used a great many tricks.
 
 It could be said that the one who feared the Sanctuary’s liberation most was Garfiel, and that he was the one who did his utmost to stop it. Emilia and the others, meanwhile, were the ones who picked up the fruits of Subaru’s Return by Death with all his soul in them. That was precisely what had originated the contract between Subaru and Echidna. Subaru had chosen to take the witch’s hand and repeated his Return by Death an unimaginable number of times, going through every trial and error there was at the Sanctuary.
 
@@ -392,7 +392,7 @@ And the result was that Subaru had been able to take control of the movements of
 
 After all, it was only once everything was over that Garfiel understood what had happened. Even knowing it was too late to help, even after the evacuation was complete, he had still tried to refuse to leave the Sanctuary. But the place was attacked by the Great Rabbit, and the young man would have been driven to the verge of death had Subaru and Roswaal not pulled him out.
 
-Lacking strength, misjudging, he had watched the problem that had weighed on his young heart for more than a decade solved by outsiders, with him excluded from it entirely. Garfiel’s will was badly wounded. His depression afterward turned to rage, and it was only natural that he should come to hate Subaru for it. Without the persuasions of Ram and his elder sister, Frederica, Garfiel might never have chosen to join the Emilia camp at all. Reinhardt, the newcomer, became the outlet for his anger.
+Lacking strength, misjudging, he had watched the problem that had weighed on his young heart for more than a decade solved by outsiders, with him excluded from it entirely. Garfiel’s will was badly wounded. His depression afterward turned to rage, and it was only natural that he should come to hate Subaru for it. Without the persuasions of Ram and his elder sister, Frederica, Garfiel might never have chosen to join the Emilia camp at all. Reinhard, the newcomer, became the outlet for his anger.
 
 In the end it was probably his own want of strength that Garfiel could not forgive. By taking the Sword Saint’s strength as his objective and working continuously to become stronger, signs of change were being born in him, little by little. Perhaps in this way he would arrive at the answer he had not been able to reach back at the Sanctuary.
 
@@ -400,7 +400,7 @@ In the end it was probably his own want of strength that Garfiel could not forgi
 
 “One day he’ll understand what you feel. There’s no need to be impatient.”
 
-Reinhardt shook his head in what looked like consolation at Subaru’s half-hearted conclusion. Then the red-haired knight turned his eyes toward the mansion.
+Reinhard shook his head in what looked like consolation at Subaru’s half-hearted conclusion. Then the red-haired knight turned his eyes toward the mansion.
 
 “I’d like you to leave Garfiel to me a while longer. …That is, if you still have any expectations of me—I, who could not even earn Felt-sama’s trust.”
 
@@ -408,11 +408,11 @@ Reinhardt shook his head in what looked like consolation at Subaru’s half-hear
 
 “Understood. Then you too should do what is expected of you. That is the duty of a best knight.”
 
-It was only in those last words that Reinhardt showed anything of what he felt. *Best knight*—a term permitted only in a master-servant bond tied by the strongest of ties. Reinhardt had not been able to become that for Felt. And he did not wish to become it for Subaru. That was what came off him.
+It was only in those last words that Reinhard showed anything of what he felt. *Best knight*—a term permitted only in a master-servant bond tied by the strongest of ties. Reinhard had not been able to become that for Felt. And he did not wish to become it for Subaru. That was what came off him.
 
 “Well. I’ll see you later.”
 
-Without letting any of it onto his face, Reinhardt clapped Subaru on the shoulder and left the garden. As he walked, there was no sign in the lawn beneath his feet of the fight that had torn it up a few moments before. Standing on grass that had gone back to normal, Subaru made sure Reinhardt was well out of the garden and let out a long breath.
+Without letting any of it onto his face, Reinhard clapped Subaru on the shoulder and left the garden. As he walked, there was no sign in the lawn beneath his feet of the fight that had torn it up a few moments before. Standing on grass that had gone back to normal, Subaru made sure Reinhard was well out of the garden and let out a long breath.
 
 “I left Garfiel to… you, huh.”
 
@@ -424,27 +424,27 @@ Once again he heard the voice of the witch who kept breaking her promise. Subaru
 
 “I know. That’s why I didn’t say anything.”
 
-“Reinhardt as well—absolve yourself of the guilt. Originally that girl, Felt, had no interest whatever in the Selection. So you pointed out an escape route for her, so that she needn’t trouble herself. And now she’s living peacefully with that old giant in Kararagi.”
+“Reinhard as well—absolve yourself of the guilt. Originally that girl, Felt, had no interest whatever in the Selection. So you pointed out an escape route for her, so that she needn’t trouble herself. And now she’s living peacefully with that old giant in Kararagi.”
 
-Echidna affirmed Natsuki Subaru’s choices carefully, as though running a hand over old wounds. Garfiel’s stagnation, Reinhardt’s anguish—all of it was the result of Subaru’s choices. Garfiel’s case had been all right; it had been the necessary process for resolving the Sanctuary without sacrificing anyone. Reinhardt’s case was different. It had been a scheme of Natsuki Subaru’s to separate a man from his master completely. He would not be able to escape blame and disdain if the facts were known. That was the kind of plan it had been. But even so—
+Echidna affirmed Natsuki Subaru’s choices carefully, as though running a hand over old wounds. Garfiel’s stagnation, Reinhard’s anguish—all of it was the result of Subaru’s choices. Garfiel’s case had been all right; it had been the necessary process for resolving the Sanctuary without sacrificing anyone. Reinhard’s case was different. It had been a scheme of Natsuki Subaru’s to separate a man from his master completely. He would not be able to escape blame and disdain if the facts were known. That was the kind of plan it had been. But even so—
 
 “To drive off the Witch Cult in its malice toward Emilia, you need real power. Charm alone is not enough. So in the end you made the right choice.”
 
 “Enough!”
 
-“Saving Priestella succeeded only because of that choice. Facing the disaster that swept the Water Gate City, what would your odds have been without Reinhardt?”
+“Saving Priestella succeeded only because of that choice. Facing the disaster that swept the Water Gate City, what would your odds have been without Reinhard?”
 
 Subaru said nothing.
 
-“Of course, had you concentrated your fighting strength there, you might have found some other way to repel them. But defeating Sin Archbishops in the plural without a single victim was possible precisely because you had Reinhardt to hand.”
+“Of course, had you concentrated your fighting strength there, you might have found some other way to repel them. But defeating Sin Archbishops in the plural without a single victim was possible precisely because you had Reinhard to hand.”
 
 Echidna’s words came repeated and relentless, and the attempt at consolation had the opposite effect. It was a blade called words, an attempt at justifying his deeds that had fallen on him hundreds and thousands of times. Cutting his heart into jagged pieces was not her goal, and it certainly felt like it. With a blade of language she recited the deeds and the deceits of Natsuki Subaru.
 
 No matter how many times, no matter how many dozens of times, no matter how often she repeated it, it was never enough. His strength was overwhelmingly insufficient, and it never made up for the experience of a Subaru who kept repeating Return by Death. Memories and experience of the future—in this world there was despair that could not be overcome with that alone. The difficulties might still have been got past if he had committed himself. But Subaru regretted that he could be neither strong enough for that nor weak enough to allow sacrifices.
 
-It would be meaningless if he shut his eyes to people falling victim. Meaningless if he accepted condolences. Meaningless if he allowed compromises. If he stopped putting his life on the line, he would lose the meaning of having taken the witch’s hand. And so he did everything he could to get the power and the fighting strength he needed. As a result he had caught hold of the strongest sword, Reinhardt van Astrea, and made him an ally.
+It would be meaningless if he shut his eyes to people falling victim. Meaningless if he accepted condolences. Meaningless if he allowed compromises. If he stopped putting his life on the line, he would lose the meaning of having taken the witch’s hand. And so he did everything he could to get the power and the fighting strength he needed. As a result he had caught hold of the strongest sword, Reinhard van Astrea, and made him an ally.
 
-As for Felt’s withdrawal from the Royal Selection—it was not possible to describe all the tries and all the errors he had repeated to bring it about. Under Reinhardt’s enmity, under that sword, falling ten or twenty times was not enough. And still, in the end, he had accomplished it quite peacefully, without sacrificing anyone. That outcome alone was salvation for Natsuki Subaru. It did not matter how many times his heart was wounded, so long as he could save their lives.
+As for Felt’s withdrawal from the Royal Selection—it was not possible to describe all the tries and all the errors he had repeated to bring it about. Under Reinhard’s enmity, under that sword, falling ten or twenty times was not enough. And still, in the end, he had accomplished it quite peacefully, without sacrificing anyone. That outcome alone was salvation for Natsuki Subaru. It did not matter how many times his heart was wounded, so long as he could save their lives.
 
 “There’s life. If there’s life there’s a future, if there’s a future there’s hope, if there’s hope then there are possibilities. And if there are possibilities, then—”
 
@@ -462,7 +462,7 @@ That was the salvation Subaru had decided to accept when he took the witch’s h
 
 ***
 
-Having received the witch’s cruel comfort, Subaru left the courtyard. Watching Reinhardt and Garfiel at their morning exercises had nothing to do with his routine; he had simply happened to pass by and had no choice but to call out to them. Subaru’s proper routine began in the mansion’s library.
+Having received the witch’s cruel comfort, Subaru left the courtyard. Watching Reinhard and Garfiel at their morning exercises had nothing to do with his routine; he had simply happened to pass by and had no choice but to call out to them. Subaru’s proper routine began in the mansion’s library.
 
 “—Heya, Beatrice. Sorry to intrude.”
 
@@ -714,7 +714,7 @@ He was denied once. He was denied twice. He was stuck. Help from the Sage was ou
 
 Echidna’s words were no more than conjecture. But it was convincing conjecture. Though she said them with an air of avoiding any claim of fact, the witch’s words were fairly encouraging, and so, for now, Subaru believed this was the way to save Rem.
 
-The blood of the dragon was reckoned one of the treasures the Divine Dragon Volcanica had granted the Kingdom of Lugnica. It brought plentiful harvests to the land, kept every disease away, and held the possibility of granting miracles. It could only be used by those of the highest standing in the kingdom. In other words, those who—
+The blood of the dragon was reckoned one of the treasures the Divine Dragon Volcanica had granted the Kingdom of Lugunica. It brought plentiful harvests to the land, kept every disease away, and held the possibility of granting miracles. It could only be used by those of the highest standing in the kingdom. In other words, those who—
 
 “You get it if you take the throne.”
 
@@ -832,7 +832,7 @@ He forced his arms out and put them around the girl’s trembling body, calling 
 
 In an instant the cold spreading through the mansion’s top floor vanished, and the pressure that had come with it vanished too, and everything went back to what it had been.
 
-“Th—that was dangerous. A little more of that and Reinhardt would have come running…”
+“Th—that was dangerous. A little more of that and Reinhard would have come running…”
 
 “I… I… n-now… eh…?”
 
@@ -964,7 +964,7 @@ Emilia psyched herself up with that, and Subaru left her room. Having had some o
 
 “You’re harboring unease over it—letting her sit on the throne in that state, knowing it will always be turbulent. And you have no other choice but to do it.”
 
-Echidna’s words dripped poison into his ears as he walked the mansion’s corridors away from Emilia’s room. It was true that Emilia’s soul had become unstable, and that the will she had held at the start of the Selection had been badly shaken. And still she would sit on the throne of the Kingdom of Lugnica. Natsuki Subaru would make sure of it. Returning by Death over and over and removing every hardship that came up in front of her, he would be able to clear away impediments of any kind and see her ambition fulfilled.
+Echidna’s words dripped poison into his ears as he walked the mansion’s corridors away from Emilia’s room. It was true that Emilia’s soul had become unstable, and that the will she had held at the start of the Selection had been badly shaken. And still she would sit on the throne of the Kingdom of Lugunica. Natsuki Subaru would make sure of it. Returning by Death over and over and removing every hardship that came up in front of her, he would be able to clear away impediments of any kind and see her ambition fulfilled.
 
 And doing that was tied not only to Emilia’s desire but to saving Rem. Supporting Emilia, saving Rem, keeping the people close to him out of pain. Was that not exactly the future Natsuki Subaru had wanted when he made the contract with the witch?
 
@@ -1040,7 +1040,7 @@ In any case—
 
 Elsa drew the kukri holstered at her waist and laughed, giving off a dark radiance. She was currently working behind the scenes to provide the camp with information.
 
-Emilia, who stood at the head of the camp, an incorruptible symbol. Reinhardt, the Sword Saint, subject to unwavering public opinion. And Natsuki Subaru, who had surmounted and stopped many difficult situations with zero damage. Unlike those three, who could not act freely without tarnishing a reputation, Elsa had ample opportunity to get her dirty hands dirty. Of course, though you could call it dirty work, what she did was not necessarily evil.
+Emilia, who stood at the head of the camp, an incorruptible symbol. Reinhard, the Sword Saint, subject to unwavering public opinion. And Natsuki Subaru, who had surmounted and stopped many difficult situations with zero damage. Unlike those three, who could not act freely without tarnishing a reputation, Elsa had ample opportunity to get her dirty hands dirty. Of course, though you could call it dirty work, what she did was not necessarily evil.
 
 “So. How did it go?”
 
@@ -1096,7 +1096,7 @@ Elsa narrowed her eyes all at once at Subaru repeating himself. Then, picking up
 
 Elsa said nothing.
 
-“Ah, also, after I die you can do what you like with my guts, but don’t lay a finger on anyone in the mansion. Well, that’s why I’ve got Reinhardt arou—”
+“Ah, also, after I die you can do what you like with my guts, but don’t lay a finger on anyone in the mansion. Well, that’s why I’ve got Reinhard arou—”
 
 Before he could finish, her arm cut the air. For a moment his field of vision toppled over. As the room went spinning around him he saw blood splashing across a familiar wall, and—
 

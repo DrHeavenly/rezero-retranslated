@@ -224,13 +224,13 @@ Having been advised to act, Roswaal grasped the wound, and an instant burst of f
 
 Cecilus said nothing.
 
-“The most powerful warrior of the Vollachian Empire, top-ranked among the Nine Divine Generals. Correct? Given the rank of First General, the name of the Blue Lightning is famous even in Lugnica.”
+“The most powerful warrior of the Vollachian Empire, top-ranked among the Nine Divine Generals. Correct? Given the rank of First General, the name of the Blue Lightning is famous even in Lugunica.”
 
 “Oh, that’s the biggest of honors.”
 
 At Roswaal’s low voice, the young man—Cecilus Segmunt—answered with an elegant bow. There was no reason to hide his identity. There was no reason to hide his name in the first place, so he might as well be coolly dignified and confident about it. Watching those mannerly ways with their dramatic productions, Roswaal sighed.
 
-“But that aside—what’s happening now, I wooonder? Ahh, it couldn’t be that, at the very time when the new monarch of the Kingdom of Lugnica is being decided, the Vollachian Empire is moving in violation of the treaty?”
+“But that aside—what’s happening now, I wooonder? Ahh, it couldn’t be that, at the very time when the new monarch of the Kingdom of Lugunica is being decided, the Vollachian Empire is moving in violation of the treaty?”
 
 “Oh, that’s a misunderstanding. Right now you could say I’m on a break from being one of the Nine Divine Generals, or you could say I’m unemployed. Anyway, this business has nothing to do with the Empire. I’m professing myself these days as the strongest ordinary… vagrant swordsman.”
 
@@ -256,7 +256,7 @@ Roswaal frowned his handsome brows at the reply. Cecilus, witnessing it, nodded 
 
 Cecilus shrugged, the feeling in his eyes returning to what it had been, and Roswaal simply nodded. Indeed—at the strength of the argument he gave up fighting it. *Might makes right* was the philosophy Cecilus had built over many victories, and to bend that notion by force was impossible for a Roswaal who had lived four hundred years for an obsession of his own. For Roswaal, who preferred stagnation, that philosophy seemed attractive too.
 
-“I don’t hate you. Rather, I quite like you. But because this is also my role… Head Magician of the Court of the Kingdom of Lugnica, Roswaal L. Mathers. I will be taking that head of yours.”
+“I don’t hate you. Rather, I quite like you. But because this is also my role… Head Magician of the Court of the Kingdom of Lugunica, Roswaal L. Mathers. I will be taking that head of yours.”
 
 Acting, it seemed, in his own breed of politeness, Cecilus returned the sword he held to its sheath. And with the sound of another blade being drawn, the blade of a beautiful sword was revealed to the world. The beauty of it was truly arcane—a magic sword imbued with uncanny power.
 
@@ -702,7 +702,7 @@ So Puck had assented to the secret offer to take Emilia out of Roswaal’s mansi
 
 “Because, in the end, I couldn’t do anything…”
 
-The Royal Selection, to determine the next monarch of the Kingdom of Lugnica—in that contest Emilia had clearly suffered a tragic defeat, and had had to content herself with a loss by default. The biggest cause of it was that she had refused to attend the Royal Candidate Meeting. As a result her participation in the Selection had not been recognized, and that meant that Emilia’s sponsor, Roswaal L. Mathers, and Emilia both had fallen in status; that was the meaning of the man’s unhinged state. In short, Emilia had not even displayed a will to take part in the Selection, and so her sponsor lost his qualifications.
+The Royal Selection, to determine the next monarch of the Kingdom of Lugunica—in that contest Emilia had clearly suffered a tragic defeat, and had had to content herself with a loss by default. The biggest cause of it was that she had refused to attend the Royal Candidate Meeting. As a result her participation in the Selection had not been recognized, and that meant that Emilia’s sponsor, Roswaal L. Mathers, and Emilia both had fallen in status; that was the meaning of the man’s unhinged state. In short, Emilia had not even displayed a will to take part in the Selection, and so her sponsor lost his qualifications.
 
 The Emilia camp collapsed before its first task. And so Emilia had the ladder pulled out from under her, and was defeated without being able to do anything.
 
@@ -850,7 +850,7 @@ Halibel, already with an awkward grin, smiled deeper still at Cecilus’s commen
 
 “Originally, working with the boss was as per His Excellency’s order. Of course, that I fell for the boss’s invitation and came to this side isn’t a lie.”
 
-“With the Empire’s collar ’round yer neck… Well, Su-san’s movements, used well, it’d be easy ta turn ’em into a profit for yer country. That knowledge from somewhere unknown’d be more readily accepted in Kararagi and Vollachia than in Lugnica and Gusteko.”
+“With the Empire’s collar ’round yer neck… Well, Su-san’s movements, used well, it’d be easy ta turn ’em into a profit for yer country. That knowledge from somewhere unknown’d be more readily accepted in Kararagi and Vollachia than in Lugunica and Gusteko.”
 
 “It would, yes.”
 
@@ -958,7 +958,7 @@ And there the Purge King cut off his words. The reason was that the youthful mes
 
 Having listened to the man’s words, the King answered so, and the tension relaxed slightly. There, in that atmosphere of lessened pressure, the young man gave a deep nod. And so—
 
-“—From the Kingdom of Lugnica. This could be called the response to the Purge King’s atrocities.”
+“—From the Kingdom of Lugunica. This could be called the response to the Purge King’s atrocities.”
 
 Immediately, an onslaught of white light swallowed the whole meeting room and shattered it.
 
@@ -968,7 +968,7 @@ The blow that vaporized them all had been brought about with a single slash.
 
 The organization’s headquarters was collapsing. The place where important things had been gathered had been blown away by that reigning brilliant existence. The Purge King had at last been acknowledged an enemy of the world, having committed a multitude of evil deeds. And the assassin sent by the Dragon Kingdom to subjugate that existence was none other than—
 
-“From the lineage of Sword Saints. Reinhardt van Astrea.”
+“From the lineage of Sword Saints. Reinhard van Astrea.”
 
 The one who rendered all effort ineffective, the absurd iron hammer of the divine, had manifested.
 
@@ -980,13 +980,13 @@ Fiery crimson hair, blue eyes that mimicked the sky itself, a white knight’s u
 
 “—You’re not a cute opponent at all, you know that, right?”
 
-Like a clap of thunder breaking through the smoke, a terrific sword stroke closed on Reinhardt. And with an impact like thunder indeed ringing out, the body of the one called the Sword Saint was thrown back. His body had not been slashed, though; the scabbard of his beloved sword had blocked it. Not with his hands, but by twisting his body to take the stroke on the sheath, with a movement akin to acrobatics, the young man Reinhardt then fired off a strike of his own. At which Cecilus let out a whistle.
+Like a clap of thunder breaking through the smoke, a terrific sword stroke closed on Reinhard. And with an impact like thunder indeed ringing out, the body of the one called the Sword Saint was thrown back. His body had not been slashed, though; the scabbard of his beloved sword had blocked it. Not with his hands, but by twisting his body to take the stroke on the sheath, with a movement akin to acrobatics, the young man Reinhard then fired off a strike of his own. At which Cecilus let out a whistle.
 
-“Oh, I see you’re still completely beyond the realm of humans. That makes me so happy, Reinhardt-san!”
+“Oh, I see you’re still completely beyond the realm of humans. That makes me so happy, Reinhard-san!”
 
 “I believe I am not feeling very pleased about our reunion, Cecilus-dono.”
 
-Carrying the Fiend Sword Murasame on his shoulder, Cecilus kicked at some dust on the floor with his zori. Having been greeted with that single blow in lieu of a proper greeting, Reinhardt furrowed his brow. Then, squinting toward the back of the room where the smoke was clearing—
+Carrying the Fiend Sword Murasame on his shoulder, Cecilus kicked at some dust on the floor with his zori. Having been greeted with that single blow in lieu of a proper greeting, Reinhard furrowed his brow. Then, squinting toward the back of the room where the smoke was clearing—
 
 “…It did not reach, then.”
 
@@ -1004,15 +1004,15 @@ Cecilus gazed down at his trembling hand, and Halibel shook his head. And then, 
 
 “—I saw your strike before at the Loot House. To prepare for that’s only natural.”
 
-Distorting his cheeks, he gave a very grim smile. This was none other than the Purge King’s—no, Natsuki Subaru’s—reunion with Reinhardt.
+Distorting his cheeks, he gave a very grim smile. This was none other than the Purge King’s—no, Natsuki Subaru’s—reunion with Reinhard.
 
 “Subaru…!”
 
-“You’ve really drawn a poor lot, Reinhardt. If you hadn’t helped me back at the Loot House, it wouldn’t have become the mess it is now. But in that case you’d never have been able to meet your precious master, so I guess it didn’t turn out so bad for you, did it?”
+“You’ve really drawn a poor lot, Reinhard. If you hadn’t helped me back at the Loot House, it wouldn’t have become the mess it is now. But in that case you’d never have been able to meet your precious master, so I guess it didn’t turn out so bad for you, did it?”
 
 “—Kh.”
 
-Peeping out from Halibel’s side, Subaru stuck his tongue out at him. At that wicked shape, Reinhardt’s cheeks stiffened as if in pain. Swaying sadly, those blue eyes gazed ahead at a Subaru whose face was wicked and hateful. And then, suddenly, that expression disappeared.
+Peeping out from Halibel’s side, Subaru stuck his tongue out at him. At that wicked shape, Reinhard’s cheeks stiffened as if in pain. Swaying sadly, those blue eyes gazed ahead at a Subaru whose face was wicked and hateful. And then, suddenly, that expression disappeared.
 
 “—What the hell. After all, you’re black and white as well?”
 
@@ -1020,7 +1020,7 @@ Peeping out from Halibel’s side, Subaru stuck his tongue out at him. At that w
 
 “Shut up, you lying bastard.—Then there’s no way I’ll let myself die to you.”
 
-With emotionless words Subaru turned his eyes away, having lost interest in Reinhardt. And like that, whacking Halibel on the shoulder, then staring at Cecilus as he faced Reinhardt—
+With emotionless words Subaru turned his eyes away, having lost interest in Reinhard. And like that, whacking Halibel on the shoulder, then staring at Cecilus as he faced Reinhard—
 
 “Cecilus, do what you want. I’ve already lost interest.”
 
@@ -1044,7 +1044,7 @@ At Cecilus’s cheeky assertion Subaru laughed as though he were pleased. Then h
 
 “Kuh… Kh.”
 
-Trying to chase after the vanished Subaru and Halibel, Reinhardt felt something brush underneath his feet. Sundering the floor in a straight line, that blow—without a moment of the blade being drawn visible—was an extraordinary flash made viable by overwhelming speed of the swing. No less than a sword that had reached the pinnacle of the sword.
+Trying to chase after the vanished Subaru and Halibel, Reinhard felt something brush underneath his feet. Sundering the floor in a straight line, that blow—without a moment of the blade being drawn visible—was an extraordinary flash made viable by overwhelming speed of the swing. No less than a sword that had reached the pinnacle of the sword.
 
 “Regrettably, it’s too early to be evaluated that way. I’m still in the middle of climbing that mountain. If I can overcome one more step, I think I can reach it.”
 
@@ -1066,13 +1066,13 @@ The second sword, the Fiend Sword Murasame, was unsheathed with a gleam of light
 
 Always beside the Sword Saint, but only ever drawn against opponents suitable for the Sword Saint, that sword shining white exposed its blade to the air. That the sound of the sword being drawn could be heard at all was undoubtedly because the Dragon Sword was ululating.
 
-“You must already know, Reinhardt-san. In front of us lies a wall.”
+“You must already know, Reinhard-san. In front of us lies a wall.”
 
 Each holding his holy sword, his enchanted sword, his dragon sword, these extraordinary existences faced one another. Shuffling their feet to narrow the distance between them, the world viewed their clash with horror, and the air distorted.
 
 “For those who arrive at a certain realm, the way in front’s gonna be blocked by a wall. That wall, which can’t be surpassed no matter what—some’ll never overcome it and give up. Something like that is impossible for me. Because if I don’t cross that wall, I won’t be able to be me.”
 
-Reinhardt said nothing.
+Reinhard said nothing.
 
 “That’s when the boss’s offer arrived. He offered me a way to get past the wall. Well, it ended up being a way to cross swords with you with our lives on the line, setting up a serious fight for one’s life. Just as he said it—it was to clutch at straws, that sorta thing.”
 
@@ -1082,9 +1082,9 @@ Reinhardt said nothing.
 
 That was the solution that had brought Cecilus Segmunt to this place. Or perhaps, with his desire as a swordsman having been guessed correctly, this had been made inevitable. At the wide-eyed Sword Saint, Cecilus curved his lips. And laughed. The Blue Lightning, who would cut down others with a laughing face, spoke.
 
-“I’m drowning, Mister Reinhardt van Astrea. Saying it the way my employer would: apparently, all of us who deeply desire something, every one of us, we’re all drowning. We’re all drowning in an ocyan, or whatever it’s called, that we haven’t even seen before.”
+“I’m drowning, Mister Reinhard van Astrea. Saying it the way my employer would: apparently, all of us who deeply desire something, every one of us, we’re all drowning. We’re all drowning in an ocyan, or whatever it’s called, that we haven’t even seen before.”
 
-Reinhardt swallowed his breath.
+Reinhard swallowed his breath.
 
 Lowering his body, wielding both swords by their hilts, Cecilus took off his zori.
 
@@ -1108,7 +1108,7 @@ To stay here—that was what had been said to her. Or perhaps it had been more o
 
 While that fierce battle’s shaking went on, Puck spoke to the Emilia lying in bed. Her amethyst eyes trembled as they gazed up. Puck gave a sniff with his tiny nose, his short arms crossed. Hearing that it was the end, Emilia gulped. Yet again she had been unable to do anything. Putting off making a choice, and then accepting the consequences of not making it. That it was a cowardly act she somewhat understood, and she, once again, had deferred her stance onto Subaru.
 
-“—Reinhardt’s here. It’s Subaru’s defeat.”
+“—Reinhard’s here. It’s Subaru’s defeat.”
 
 At the continuation of Puck’s words, Emilia’s thoughts froze.
 
@@ -1154,7 +1154,7 @@ Removed from the reception room, running through the castle alongside Halibel, t
 
 “Something like taking Felt as a hostage. I wonder if that might’ve been a good idea…”
 
-If so, would it have restrained Reinhardt’s movements? No; rather than that, gaining Reinhardt’s wrath and having to fight a Sword Saint powered up with feeling seemed more likely. That would be the flow of the simulation to its very end. In complete honesty, he had had a premonition that the moment of Pandemonium’s fall would turn out this way.
+If so, would it have restrained Reinhard’s movements? No; rather than that, gaining Reinhard’s wrath and having to fight a Sword Saint powered up with feeling seemed more likely. That would be the flow of the simulation to its very end. In complete honesty, he had had a premonition that the moment of Pandemonium’s fall would turn out this way.
 
 “Guess posing as a big boss in the underworld was kinda fun…”
 
@@ -1180,9 +1180,9 @@ Everything was monochrome. Black and white.
 
 In such a world, the things that looked colorful to Subaru amounted to very few. That only those were real, Subaru believed. That everything else was fake, Subaru believed. Beatrice had been so. Emilia was so. Beyond that there was only one. Subaru could not believe in anyone else. Everything other than them looked truly faded. The fakers could not, and only the real articles could. The qualification to decide whether Natsuki Subaru should live or die was held only by them. Only by those real articles.
 
-“…I had a tad of expectations from Reinhardt.”
+“…I had a tad of expectations from Reinhard.”
 
-Perhaps for those from before those days—in truth he had expected that the people he had been involved with before the event that triggered the loss of color would have kept their colors from fading. However, he had appeared to Subaru just as monochrome as someone met for the first time. Such expectations had been fleeting, and so Reinhardt, vivid as he had once seemed, now appeared an ashen mass. It looked dirty. In the end Reinhardt was also a child of man. There was no doubt that he too would go on lying while he lived. That was all there was to it.
+Perhaps for those from before those days—in truth he had expected that the people he had been involved with before the event that triggered the loss of color would have kept their colors from fading. However, he had appeared to Subaru just as monochrome as someone met for the first time. Such expectations had been fleeting, and so Reinhard, vivid as he had once seemed, now appeared an ashen mass. It looked dirty. In the end Reinhard was also a child of man. There was no doubt that he too would go on lying while he lived. That was all there was to it.
 
 “Master—!”
 
@@ -1258,7 +1258,7 @@ Perhaps Frederica did not understand the meaning of that odd sentence. To the ve
 
 Halibel had taken Frederica and, fading into the shadows, disappeared. Left behind, Natsuki Subaru was alone in the collapse of his dreams.
 
-Pandemonium shook constantly, perhaps evidence that Reinhardt and Cecilus’s battle raged on. However, the multiple voices he could hear from far off showed that the assault was not limited to Reinhardt; he judged that potential foes had taken advantage of the opportunity. Enemies, enemies, enemies. Nothing but enemies. Having lived the way he had, it could not be helped.
+Pandemonium shook constantly, perhaps evidence that Reinhard and Cecilus’s battle raged on. However, the multiple voices he could hear from far off showed that the assault was not limited to Reinhard; he judged that potential foes had taken advantage of the opportunity. Enemies, enemies, enemies. Nothing but enemies. Having lived the way he had, it could not be helped.
 
 Subaru reached a fork, and for not a moment did he hesitate over where to go. Going right would bring him to Emilia’s private quarters, to the girl who had supported his weak self. Going left would bring him to what his weak self had taken as a kind of support, that girl—
 
@@ -1276,17 +1276,17 @@ Though she had spent a year inside Pandemonium, what Emilia knew of the castle w
 
 Called by her name, Emilia stopped with a startled expression. Pandemonium had partially collapsed, losing its original shape. In a white corridor with its windows slanted and cracked, Emilia had been halted by a young man with sky-blue eyes and blazing red hair.
 
-“Reinhardt…”
+“Reinhard…”
 
 “Have you been well, Emilia-sama? I am glad to be able to meet you again.”
 
-Even in this place, adhering to a knight’s courtesy and posture, his manner was too brave and too elegant. That man had run to Emilia’s side on finding her. Reinhardt van Astrea bowed his head. And because of his appearance, Emilia’s amethyst eyes were shaking with bewilderment.
+Even in this place, adhering to a knight’s courtesy and posture, his manner was too brave and too elegant. That man had run to Emilia’s side on finding her. Reinhard van Astrea bowed his head. And because of his appearance, Emilia’s amethyst eyes were shaking with bewilderment.
 
-“Reinhardt, you’re gravely wounded. Are you all right?”
+“Reinhard, you’re gravely wounded. Are you all right?”
 
 “There is no need to worry. That it is a light wound cannot quite be said, however.”
 
-Saying it, Reinhardt relaxed his lips at her words. But his appearance, to her, was rife with injury. She had thought it unimaginable. Innumerable cuts produced by flashes of a blade covered his body, and with the bleeding not yet ceased, red drops were falling here and there in the white corridor. On those noble and fearless cheeks strands of crimson hair were scattered and stuck; on his face was a certain hue of fatigue, though she had never seen his breathing disturbed. That white knight’s uniform was dirtied and covered in blood, not only another’s but his own as well. And what was shocking above all—
+Saying it, Reinhard relaxed his lips at her words. But his appearance, to her, was rife with injury. She had thought it unimaginable. Innumerable cuts produced by flashes of a blade covered his body, and with the bleeding not yet ceased, red drops were falling here and there in the white corridor. On those noble and fearless cheeks strands of crimson hair were scattered and stuck; on his face was a certain hue of fatigue, though she had never seen his breathing disturbed. That white knight’s uniform was dirtied and covered in blood, not only another’s but his own as well. And what was shocking above all—
 
 “Your, sword.”
 
@@ -1294,31 +1294,31 @@ Saying it, Reinhardt relaxed his lips at her words. But his appearance, to her, 
 
 That never-drawn, never-needed holy sword passed down through the Astreas, the Dragon Sword Reid, shone with white light. That blade, in this castle, against whom had he wielded it? Against whom would he wield it in the future?
 
-“Anyway, that Emilia-sama is safe is fortunate. Depart from here alongside me. There is a dragon carriage waiting outside the castle. With it, to Lugnica—”
+“Anyway, that Emilia-sama is safe is fortunate. Depart from here alongside me. There is a dragon carriage waiting outside the castle. With it, to Lugunica—”
 
-“To Lugnica… Where is this?”
+“To Lugunica… Where is this?”
 
 “This is at the edge of the Kararagi City-States, a hidden castle in the Crimson Hills of Girall. Finding the organization took great effort, and through the efforts of a competent spy and an insider it was somehow discovered.”
 
-While answering her questions, Reinhardt was regarding his surroundings warily. That the shaking continued even now meant that somewhere in this castle a battle was going on. In Reinhardt’s case, he would wish to head toward his allies and support them. However covered in wounds he was, he was still the Kingdom’s strongest—no, the world’s strongest man. With him, Pandemonium’s fall was only a question of time. If he were not here—
+While answering her questions, Reinhard was regarding his surroundings warily. That the shaking continued even now meant that somewhere in this castle a battle was going on. In Reinhard’s case, he would wish to head toward his allies and support them. However covered in wounds he was, he was still the Kingdom’s strongest—no, the world’s strongest man. With him, Pandemonium’s fall was only a question of time. If he were not here—
 
 “Emilia-sama, right now, we must—”
 
-*Hurry from this place,* Reinhardt might have been trying to say. However, the words were suddenly interrupted by the action of an Emilia who had spun in place.
+*Hurry from this place,* Reinhard might have been trying to say. However, the words were suddenly interrupted by the action of an Emilia who had spun in place.
 
-It was an instant. From behind, through Reinhardt’s abdomen, a sword of ice pierced. Blood flowed over the blade of frost, his insides destroyed by the invading cold. The Sword Saint, at a shock he had never felt before, coughed up blood.
+It was an instant. From behind, through Reinhard’s abdomen, a sword of ice pierced. Blood flowed over the blade of frost, his insides destroyed by the invading cold. The Sword Saint, at a shock he had never felt before, coughed up blood.
 
 “Emilia, sama.”
 
 “Ah.”
 
-Still unable to understand what had happened, Reinhardt fell onto his knees. Watching it, Emilia stared blankly at her own white fingers. What she had done, she was realizing, really had been an unexpected act.
+Still unable to understand what had happened, Reinhard fell onto his knees. Watching it, Emilia stared blankly at her own white fingers. What she had done, she was realizing, really had been an unexpected act.
 
-Had this been a betrayal from Emilia’s true heart, Reinhardt could have blocked it. Were it an attack holding hostility and intent to kill, his intuition would not have been evaded. Or, in the case that his Divine Protections were working properly, his defense would surely not have been pierced either. But this place was Pandemonium, and Emilia herself could not make up her own mind—and that had left a fatal gap in Reinhardt.
+Had this been a betrayal from Emilia’s true heart, Reinhard could have blocked it. Were it an attack holding hostility and intent to kill, his intuition would not have been evaded. Or, in the case that his Divine Protections were working properly, his defense would surely not have been pierced either. But this place was Pandemonium, and Emilia herself could not make up her own mind—and that had left a fatal gap in Reinhard.
 
-“I, can’t… Not that. Subaru is, no. Reinhardt, no. Subaru, I won’t let him be hurt. Subaru needs me…”
+“I, can’t… Not that. Subaru is, no. Reinhard, no. Subaru, I won’t let him be hurt. Subaru needs me…”
 
-Shaking her head in refusal, Emilia’s own actions now corroborated her true intentions. The reason for that instantaneous act, for the instantaneous assault on Reinhardt, was that she had instinctively realized his existence would destroy Pandemonium and target Natsuki Subaru. And, knowing that, she instinctively had not stopped herself. That was what she was thinking. Unconsciously, Emilia, for the sake of protecting Subaru, had had no choice but to kill Reinhardt.
+Shaking her head in refusal, Emilia’s own actions now corroborated her true intentions. The reason for that instantaneous act, for the instantaneous assault on Reinhard, was that she had instinctively realized his existence would destroy Pandemonium and target Natsuki Subaru. And, knowing that, she instinctively had not stopped herself. That was what she was thinking. Unconsciously, Emilia, for the sake of protecting Subaru, had had no choice but to kill Reinhard.
 
 “Subaru is my…”
 
@@ -1330,15 +1330,15 @@ Only at this point did Emilia understand her own feelings. Again and again Subar
 
 “—Puck! Please!”
 
-A roar, and a cold wind blew, and her silver hair fluttered beautifully in the white hallway. His body bathed in an extremely frigid wind of sublimated killing intent, his flesh freezing as it took that severe wind, Reinhardt drew a line of blood in midair as he flew far back. And, coughing blood, he lifted his sword. Those blue eyes that reflected the sky regarded the Witch of Glaciation and the Beast of the End, standing side by side.
+A roar, and a cold wind blew, and her silver hair fluttered beautifully in the white hallway. His body bathed in an extremely frigid wind of sublimated killing intent, his flesh freezing as it took that severe wind, Reinhard drew a line of blood in midair as he flew far back. And, coughing blood, he lifted his sword. Those blue eyes that reflected the sky regarded the Witch of Glaciation and the Beast of the End, standing side by side.
 
-“Sorry, Reinhardt. Lia’s wishes are my own. If you’re that weakened, even I might win. You can think of it as catlike cruelty.”
+“Sorry, Reinhard. Lia’s wishes are my own. If you’re that weakened, even I might win. You can think of it as catlike cruelty.”
 
-“Please, Reinhardt. Go back like this. Leave me and Subaru alone.”
+“Please, Reinhard. Go back like this. Leave me and Subaru alone.”
 
 “—That is not possible.”
 
-With Emilia having caused this situation and still trying to find a satisfactory solution, Reinhardt shook his head. Negotiations had already broken down. He had been taken by surprise from behind—no; perhaps Reinhardt himself, even considering his wound, might have accepted an offer of reconciliation if the situation allowed. Reinhardt’s belief, however, was that this was already a situation that did not allow it.
+With Emilia having caused this situation and still trying to find a satisfactory solution, Reinhard shook his head. Negotiations had already broken down. He had been taken by surprise from behind—no; perhaps Reinhard himself, even considering his wound, might have accepted an offer of reconciliation if the situation allowed. Reinhard’s belief, however, was that this was already a situation that did not allow it.
 
 “As head of Pleiades, the Purge King, Natsuki Subaru, beginning with the murder of Margrave Roswaal L. Mathers, has had 126,702 people killed in total, among the people of the Kingdom and of the Vollachian Empire and the Kararagi City-States, and among the subjects of the Holy Kingdom of Gusteko.”
 
@@ -1346,19 +1346,19 @@ Emilia said nothing.
 
 “That number is for direct damage only. Including the indirect damage, the number of victims who have lost their lives increases further still. However you look at it, this is not an evil that can be left ignored.”
 
-Reinhardt’s words held a serious resonance, and held a plea. From listening to him and learning of Natsuki Subaru’s evil deeds, there was a feeling that he hoped a change of heart might be born in Emilia. In truth, she had received a shock. Shut in her private quarters, left only the role of watching over Subaru’s sleeping face, she had known nothing of his wrongdoing. That Roswaal had been killed when she was pulled out of that mansion, she had vaguely guessed.
+Reinhard’s words held a serious resonance, and held a plea. From listening to him and learning of Natsuki Subaru’s evil deeds, there was a feeling that he hoped a change of heart might be born in Emilia. In truth, she had received a shock. Shut in her private quarters, left only the role of watching over Subaru’s sleeping face, she had known nothing of his wrongdoing. That Roswaal had been killed when she was pulled out of that mansion, she had vaguely guessed.
 
 Struck by the shock, Emilia bowed her head. There was definitely a shock. But the shock Emilia felt to her core was not from disappointment about the weight and the number of the sins Subaru had committed.
 
-“—Sorry, Reinhardt. Still, Subaru is dear to me.”
+“—Sorry, Reinhard. Still, Subaru is dear to me.”
 
 Even having learned about those evil acts, her obsession with Natsuki Subaru had not wavered at all, and learning that had been the source of her shock. Emilia’s feelings, even knowing the truth, had not changed.
 
 “—Kh.”
 
-Faced with such a declaration from her, Reinhardt bit his lip. And soon, raising his face and directing the drawn Dragon Sword—
+Faced with such a declaration from her, Reinhard bit his lip. And soon, raising his face and directing the drawn Dragon Sword—
 
-“Reinhardt van Astrea, of the Sword Saint bloodline.”
+“Reinhard van Astrea, of the Sword Saint bloodline.”
 
 “I’m Emilia. Just Emilia.”
 
@@ -1442,13 +1442,13 @@ Her hand at her chest, Emilia briefly lowered the corners of her eyes and looked
 
 “…You putting it like that makes me happy, but…”
 
-Answering with a stutter, Subaru could not accept her confession yet. His heart was overwhelmed with shock, and, taking little notice of that, his mind reached a more realistic answer. What Emilia had said, running away with her, was not possible. Reinhardt was coming. Even if Cecilus was attempting to hold him at bay, outside the castle a massive crowd of enemies would be gathered to subjugate the Purge King. No longer did Subaru possess a single ally outside the castle. His numerous tricks for keeping potential enemies in check would not function in this situation. Those potential enemies had become concrete ones, blocking his path. Taking Emilia and running was not realistic at all.
+Answering with a stutter, Subaru could not accept her confession yet. His heart was overwhelmed with shock, and, taking little notice of that, his mind reached a more realistic answer. What Emilia had said, running away with her, was not possible. Reinhard was coming. Even if Cecilus was attempting to hold him at bay, outside the castle a massive crowd of enemies would be gathered to subjugate the Purge King. No longer did Subaru possess a single ally outside the castle. His numerous tricks for keeping potential enemies in check would not function in this situation. Those potential enemies had become concrete ones, blocking his path. Taking Emilia and running was not realistic at all.
 
 Natsuki Subaru was to meet his end here. Here he would come to an end—
 
 “—Then, I’ll die together with you.”
 
-At that moment Subaru was stunned. More so than when he was stabbed, or when Reinhardt first appeared, or when he realized this was the end. Smiling, Emilia gazed at him and spoke words containing love, and a definite affection. If Natsuki Subaru was to meet his end, then Emilia as well, in this place—
+At that moment Subaru was stunned. More so than when he was stabbed, or when Reinhard first appeared, or when he realized this was the end. Smiling, Emilia gazed at him and spoke words containing love, and a definite affection. If Natsuki Subaru was to meet his end, then Emilia as well, in this place—
 
 “We’ll meet the end together. I don’t want to stay in a place where you won’t need me.”
 

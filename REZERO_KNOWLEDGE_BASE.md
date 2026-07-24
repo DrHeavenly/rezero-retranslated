@@ -26,7 +26,7 @@
 ## 2. Other Royal Selection Candidates & Camps
 
 - **Felt** — A blonde teenage thief from the Capital's slums; the fifth candidate, of secret royal blood. Brash, feisty.
-- **Reinhard van Astrea** — Felt's knight; **the Sword Saint**, the Kingdom's strongest, blessed with countless Divine Protections. Red hair, blue eyes. *(WCT/var.: Reinhardt van Astrea.)*
+- **Reinhard van Astrea** — Felt's knight; **the Sword Saint**, the Kingdom's strongest, blessed with countless Divine Protections. Red hair, blue eyes. *(WCT/var.: Reinhardt van Astrea — normalize to Reinhard.)*
 - **Rom** — “Old Man Rom,” a giant who runs the slum loot house; Felt's guardian.
 - **Crusch Karsten** — Duchess of House Karsten; a serious, honorable candidate wielding wind blades. Her name/existence is later devoured by Gluttony.
 - **Felix Argyle** — “Ferris/Ferri,” Crusch's knight; the Kingdom's finest healer, a cat-eared young man who dresses as a girl. *(WCT often “Ferris Argyle.”)*
@@ -133,12 +133,12 @@ Quick map for the troubled renderings this project has encountered. Left = spell
 | Julius Euclius | **Julius Juukulius** |
 | Pristella | **Priestella** |
 | Lugnica | **Lugunica** |
-| Reinhardt van Astrea | **Reinhard van Astrea** *(WCT keeps “Reinhardt”; confirm via GLOSSARY.md before changing)* |
+| Reinhardt van Astrea | **Reinhard van Astrea** *(settled 2026-07-24: normalize; see GLOSSARY.md DL-0015)* |
 | Cardinal of Sin / Bishop of Pride | **Sin Archbishop … representing Pride** |
 | Ferris Argyle | **Felix Argyle** (“Ferris”) |
 | Arlam Village | **Earlham Village** *(WCT keeps “Arlam”)* |
 
-> Note: The pipeline's source of record is WCT. Some WCT spellings are deliberate house style (e.g., “Reinhardt,” “Arlam”). Treat this table as guidance for *fixing clearly-troubled* translations, not a blanket find-and-replace; when in doubt, follow `GLOSSARY.md` or flag for a human.
+> Note: The pipeline's source of record is WCT for *content*; for *spelling*, this table governs. Normalize source spellings to the canonical form on the right, including where WCT is merely consistent in a variant (“Reinhardt,” “Lugnica”) — see `GLOSSARY.md` DL-0015. The remaining judgment call is a WCT spelling with no canonical form here (e.g. “Arlam”): keep it, and log the call in `GLOSSARY.md`.
 
 ---
 

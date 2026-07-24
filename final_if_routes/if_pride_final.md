@@ -174,21 +174,21 @@ A pillar of fire was standing there. That was Subaru’s first, hallucinated imp
 
 A hundred people out of a hundred would have turned to look at him in the street. His face was handsome enough that this work of god would charm anyone who beheld it, and the chaos that comes of beauty transcending gender was somehow not what he produced—perhaps because of the calm he carried. One glance was enough for Subaru’s soul to inform him: this man was not of a kind with the usual riffraff.
 
-“Sir Reinhardt!”
+“Sir Reinhard!”
 
-The cry came from a surviving guardsman, and Reinhardt answered it with his eyes lowered.
+The cry came from a surviving guardsman, and Reinhard answered it with his eyes lowered.
 
 “Everyone, please withdraw. That woman is the Bowel Hunter. Far too many have been sacrificed already. I don’t want the count to rise.”
 
-It sounded like grief for lives butchered like rats, and like anger at the murderer who had done it. Even Subaru, watching from a distance, could perceive the nature of this young man. His reasoning was just, his conceptions were just, his mind was just, and so he was angry. Mourned death, detested murder, lamented failure, wrote his remorse over with his conviction. That was this Reinhardt’s way of being; that was the knight of him.
+It sounded like grief for lives butchered like rats, and like anger at the murderer who had done it. Even Subaru, watching from a distance, could perceive the nature of this young man. His reasoning was just, his conceptions were just, his mind was just, and so he was angry. Mourned death, detested murder, lamented failure, wrote his remorse over with his conviction. That was this Reinhard’s way of being; that was the knight of him.
 
-“Reinhardt van Astrea. Of the Sword Saint’s bloodline. Wonderful, excellent!” Elsa’s voice climbed with delight.
+“Reinhard van Astrea. Of the Sword Saint’s bloodline. Wonderful, excellent!” Elsa’s voice climbed with delight.
 
 “I often feel crushed by the expectation. And you are the Bowel Hunter?”
 
 “Yes, I certainly am. Oh, goodness. What am I to do? I have work I ought to be doing, and now I’ve come face to face with you.”
 
-She looked at him with a fevered, passionate breath. Reinhardt’s expression was the definition of serious, his eyes full of duty, without a speck of frivolity anywhere in him. The two faced each other from opposite positions entirely, and their hearts brought them to the same answer: they had to kill each other to get what they wanted.
+She looked at him with a fevered, passionate breath. Reinhard’s expression was the definition of serious, his eyes full of duty, without a speck of frivolity anywhere in him. The two faced each other from opposite positions entirely, and their hearts brought them to the same answer: they had to kill each other to get what they wanted.
 
 “Fundamentally, this is where I would advise you to surrender, but—”
 
@@ -196,11 +196,11 @@ She looked at him with a fevered, passionate breath. Reinhardt’s expression wa
 
 “—No, I am of your opinion. It would be impious toward their deaths for me to be lenient with you. I cannot ask you to surrender.”
 
-Elsa gave one of the fallen corpses a cheerful kick as Reinhardt slowly shook his head. He put his hand out to the guardsman beside him. “A sword, please.”
+Elsa gave one of the fallen corpses a cheerful kick as Reinhard slowly shook his head. He put his hand out to the guardsman beside him. “A sword, please.”
 
 “Please, take mine.”
 
-The guard offered up his blade and Reinhardt took it, testing the feel of it in his hands, while Elsa’s brows drew together in what looked like real objection.
+The guard offered up his blade and Reinhard took it, testing the feel of it in his hands, while Elsa’s brows drew together in what looked like real objection.
 
 “You won’t use the sword on your hip? And I so wanted to feel the edge of the fabled Dragonblade.”
 
@@ -212,7 +212,7 @@ Elsa’s displeasure lasted an instant. She changed gears at once, and, feeling 
 
 “Elsa Granhiert. The Bowel Hunter.”
 
-“Reinhardt van Astrea, of the Sword Saint’s bloodline.”
+“Reinhard van Astrea, of the Sword Saint’s bloodline.”
 
 They gave their names, and both became wind as they went at each other. The fight was concluded in that one exchange. A completely unremarkable slash gave birth to a maelstrom of light, and the shockwave demolished that whole section of the slums. The stroke of the man called the Sword Saint was the exact definition of *power*.
 
@@ -220,7 +220,7 @@ Natsuki Subaru watched the scene with his eyes wide, a tear on his cheek and his
 
 ***
 
-Things had gone a different way from what Subaru had arranged and expected, but it was safe to say the primary goal—the defeat of Elsa—had been accomplished. He had not predicted Reinhardt’s participation; since it had granted his wish, he was more than content with it.
+Things had gone a different way from what Subaru had arranged and expected, but it was safe to say the primary goal—the defeat of Elsa—had been accomplished. He had not predicted Reinhard’s participation; since it had granted his wish, he was more than content with it.
 
 The trouble around Satella’s insignia would now be safely resolved. And so long as Felt and Rom failed to make contact with the woman who had hired them, it was hardly asking the impossible that they keep the insignia in storage. Subaru doubted Satella would fly into a rage and kill them for it. This whole story that turned on the Loot House would be finished off with the barest minimum of cast, which was a desirable outcome for Subaru too. And so—
 
@@ -496,7 +496,7 @@ She said it furiously, and the beast growled as though set off by her temper. Sh
 
 ***
 
-A few days after the Royal Selection began, a fairly large change came to the territories of Lugnica. The biggest of them was that the front-runner for the throne, Duchess Crusch Karsten, dropped out of the running—although the only one who understood the whole truth of that was Subaru. Because every trace of this so-called Crusch had been erased from the world, eliminated along with the fact of her ever having existed, the world revised to say she had never been there at all.
+A few days after the Royal Selection began, a fairly large change came to the territories of Lugunica. The biggest of them was that the front-runner for the throne, Duchess Crusch Karsten, dropped out of the running—although the only one who understood the whole truth of that was Subaru. Because every trace of this so-called Crusch had been erased from the world, eliminated along with the fact of her ever having existed, the world revised to say she had never been there at all.
 
 Which meant that the Royal Selection had now always been four people, and that the memories of Duchess Karsten’s supporters had been twisted, and they had become the allies of other camps.
 
@@ -790,25 +790,25 @@ A meeting with death could not be a reason to give up. Had he not gotten here by
 
 The voice came down from above him, vicious. *Fire engulfs the Capital* had not been figurative. The figure that appeared at the top of the hill, as though gathering the furious blaze into itself, was dazzling.
 
-“Reinhardt, van, Astreaaaa…”
+“Reinhard, van, Astreaaaa…”
 
 “It seems I don’t need to introduce myself. And I don’t have much to say to you, either.”
 
-Reinhardt’s blue eyes ran the kneeling Subaru through. The gleam in them was not what Subaru had seen long ago; they were fraught with feeling now. This man, who had stayed calm facing a butcher, was glaring at Subaru with something so intense it was nearly indescribable. Hatred.
+Reinhard’s blue eyes ran the kneeling Subaru through. The gleam in them was not what Subaru had seen long ago; they were fraught with feeling now. This man, who had stayed calm facing a butcher, was glaring at Subaru with something so intense it was nearly indescribable. Hatred.
 
 “So you were capable of hating people after all, Sword Saint!”
 
 “It surprises me as well. I didn’t think these feelings were in me.”
 
-“So you found a new you. Congratulations. Happy birthday, Reinhardt.”
+“So you found a new you. Congratulations. Happy birthday, Reinhard.”
 
 “Unfortunately, today is not the day of my birth. But it will be the day of your death.”
 
-Subaru could prattle affected lines all he liked; a man of Reinhardt’s calibre would not be put off by them. Hit with Reinhardt’s own brand of death sentence, a smile came up on Subaru’s face. He had destroyed that unflappable face and drawn out the emotions buried under it. He knew it was utterly pointless. It was also the only thing he had to boast about.
+Subaru could prattle affected lines all he liked; a man of Reinhard’s calibre would not be put off by them. Hit with Reinhard’s own brand of death sentence, a smile came up on Subaru’s face. He had destroyed that unflappable face and drawn out the emotions buried under it. He knew it was utterly pointless. It was also the only thing he had to boast about.
 
-“Don’t make me laugh, Reinhardt! Sword Saint! Sword of the Kingdom! You’re a knight who protects the Kingdom of Lugnica?! Did you protect any kingdom at all?! How about telling me that!”
+“Don’t make me laugh, Reinhard! Sword Saint! Sword of the Kingdom! You’re a knight who protects the Kingdom of Lugunica?! Did you protect any kingdom at all?! How about telling me that!”
 
-Subaru shouted with his arms spread wide, spit flying. The two of them faced each other outside the palace gates. Everything of the Capital visible from that vantage was swallowed in flame—or rather, it was not only the Capital. The inferno was raging across the entire territory of the Kingdom of Lugnica. However strong Reinhardt was, however superb a knight, what could he do alone? He could do nothing. That was Subaru’s conclusion.
+Subaru shouted with his arms spread wide, spit flying. The two of them faced each other outside the palace gates. Everything of the Capital visible from that vantage was swallowed in flame—or rather, it was not only the Capital. The inferno was raging across the entire territory of the Kingdom of Lugunica. However strong Reinhard was, however superb a knight, what could he do alone? He could do nothing. That was Subaru’s conclusion.
 
 “This is my gift to you! A trap I set to kill you!”
 
@@ -816,9 +816,9 @@ Subaru shouted with his arms spread wide, spit flying. The two of them faced eac
 
 “How many times! Do you think I’ve tried to kill you?! How many times, tens and hundreds and thousands of times, do you think I’ve faced you?!”
 
-The incomprehensible yelling stiffened Reinhardt’s cheeks with confusion. He would not understand. Nobody but Subaru ever would. Subaru had already run through every conceivable form of trial and error to kill Reinhardt. He had studied Reinhardt van Astrea, researched him exhaustively, tested every idea he could raise, adjusted his plans, used every track he could imagine in the attempt. And whatever method Subaru used, Reinhardt bested it—as though Natsuki Subaru’s hideously weak brain, as though his very presence, could not touch the man in the slightest.
+The incomprehensible yelling stiffened Reinhard’s cheeks with confusion. He would not understand. Nobody but Subaru ever would. Subaru had already run through every conceivable form of trial and error to kill Reinhard. He had studied Reinhard van Astrea, researched him exhaustively, tested every idea he could raise, adjusted his plans, used every track he could imagine in the attempt. And whatever method Subaru used, Reinhard bested it—as though Natsuki Subaru’s hideously weak brain, as though his very presence, could not touch the man in the slightest.
 
-He had sacrificed Elsa, sacrificed Meili, sacrificed Blue, sacrificed the man who might have been his friend, sacrificed the clown who proclaimed himself a co-conspirator, sacrificed the Witch Cult, sacrificed the Sin Archbishops, committed every crime and injustice and iniquity there was, and still could not kill Reinhardt. And so, having no means to sever Reinhardt’s lifeline, Subaru had decided.
+He had sacrificed Elsa, sacrificed Meili, sacrificed Blue, sacrificed the man who might have been his friend, sacrificed the clown who proclaimed himself a co-conspirator, sacrificed the Witch Cult, sacrificed the Sin Archbishops, committed every crime and injustice and iniquity there was, and still could not kill Reinhard. And so, having no means to sever Reinhard’s lifeline, Subaru had decided.
 
 “I’m killing who you are as a knight. I’m dropping that ostentatious name of Sword Saint into the dirt, stomping all over it, spewing spit and mucus on it!”
 
@@ -826,11 +826,11 @@ He had sacrificed Elsa, sacrificed Meili, sacrificed Blue, sacrificed the man wh
 
 “Only for that! Yeah, that’s right, only for that! Only for that I used up the lives of everybody there was, to drop you in the dirt!”
 
-Subaru set Meili’s body down on the ground and jabbed his finger at Reinhardt, who could not hide that he was shaken. It felt good.
+Subaru set Meili’s body down on the ground and jabbed his finger at Reinhard, who could not hide that he was shaken. It felt good.
 
-“You’re a hero, Reinhardt. It’s not possible for me to kill you. But I can kill a hero. This is how to kill you, Reinhardt.”
+“You’re a hero, Reinhard. It’s not possible for me to kill you. But I can kill a hero. This is how to kill you, Reinhard.”
 
-Subaru boasted it, his voice unhinged, at the silenced Reinhardt. Worked his hardest, tried every plan, sacrificed people, shed blood, accumulated deaths, and finally—with Meili having shielded him and drawn his survival out this far—finally, Subaru had managed to face Reinhardt like this. After piling up so many sacrifices, he had finally managed to stand on the same stage as him.
+Subaru boasted it, his voice unhinged, at the silenced Reinhard. Worked his hardest, tried every plan, sacrificed people, shed blood, accumulated deaths, and finally—with Meili having shielded him and drawn his survival out this far—finally, Subaru had managed to face Reinhard like this. After piling up so many sacrifices, he had finally managed to stand on the same stage as him.
 
 “…Why?”
 
@@ -838,29 +838,29 @@ The hot wind blew Subaru’s momentum away, and the voice that came out of him w
 
 “Why are you so strong? Why are you so strong that I had to let them die, to match it?”
 
-The trembling voice, laced with sobs, stiffened Reinhardt’s face. He surely had no idea what Subaru was thinking. Of course he didn’t. Subaru did not have any idea anymore either. He did not know why he was crying. How long had it been since he last shed tears? Surely that day—the day he was brought to this world—was the last. The tears of the day that had brought Natsuki Subaru to this sight of flames were the last ones.
+The trembling voice, laced with sobs, stiffened Reinhard’s face. He surely had no idea what Subaru was thinking. Of course he didn’t. Subaru did not have any idea anymore either. He did not know why he was crying. How long had it been since he last shed tears? Surely that day—the day he was brought to this world—was the last. The tears of the day that had brought Natsuki Subaru to this sight of flames were the last ones.
 
 “I wish I’d been like you. I wish I’d been honest like you, been strong enough to save everyone like you. I think you’re enviable. I think you’re contemptible.”
 
 “You…”
 
-Natsuki Subaru’s true feelings came flowing out alongside the tears. Back in that very first loop in the Capital, when he had witnessed the man who freed him from an endless cycle—back then, Subaru had been jealous of Reinhardt. Disemboweled time after time, made to suffer death, and still unable to change anything, his heart had gone ragged fast, its outer skin peeled away; and then, practically by coincidence, as easily as a man kicks a pebble off the road, Reinhardt had altered that fate. Subaru had aspired to that strength, envied it, begrudged it, loathed it.
+Natsuki Subaru’s true feelings came flowing out alongside the tears. Back in that very first loop in the Capital, when he had witnessed the man who freed him from an endless cycle—back then, Subaru had been jealous of Reinhard. Disemboweled time after time, made to suffer death, and still unable to change anything, his heart had gone ragged fast, its outer skin peeled away; and then, practically by coincidence, as easily as a man kicks a pebble off the road, Reinhard had altered that fate. Subaru had aspired to that strength, envied it, begrudged it, loathed it.
 
-“—I wanted to be you, Reinhardt.”
+“—I wanted to be you, Reinhard.”
 
 “—I don’t understand you.”
 
-Reinhardt discarded Subaru’s honesty as worthless codswallop. And he was correct. Reinhardt, you hero, you are always, always correct.
+Reinhard discarded Subaru’s honesty as worthless codswallop. And he was correct. Reinhard, you hero, you are always, always correct.
 
 Where had the mistake happened? At what point had Natsuki Subaru gone wrong? He did not know. Though in fact he did. But nobody would be capable of understanding it. Which was why—which was exactly why—Natsuki Subaru had for a long time now been a madman nobody could sympathize with.
 
-Reinhardt narrowed his eyes and stooped. He was not reaching for a sword; even he did not think a weapon necessary to defeat Subaru. He was right. He was absolutely right. One strike from him would leave Subaru’s flimsy body in pieces. So at the very least, at the very absolute least—
+Reinhard narrowed his eyes and stooped. He was not reaching for a sword; even he did not think a weapon necessary to defeat Subaru. He was right. He was absolutely right. One strike from him would leave Subaru’s flimsy body in pieces. So at the very least, at the very absolute least—
 
 “—Don’t you think it’s a little soon to be giving up?”
 
 “You—!”
 
-The instant Reinhardt began his charge—Subaru’s cry still in the air—a black silhouette swooped in from the side. A discordant noise pealed out as he met her slash with his hand, held flat and open like a blade. It was stupid. How does a man meet a knife swung with that much momentum using his hand? The knife shrieked and shattered to bits. It was stupid. Why was the knife the one that broke?
+The instant Reinhard began his charge—Subaru’s cry still in the air—a black silhouette swooped in from the side. A discordant noise pealed out as he met her slash with his hand, held flat and open like a blade. It was stupid. How does a man meet a knife swung with that much momentum using his hand? The knife shrieked and shattered to bits. It was stupid. Why was the knife the one that broke?
 
 “You truly are outside the norm, aren’t you.”
 
@@ -872,7 +872,7 @@ Elsa, covered in blood, spun through the air and touched down on her hands and f
 
 “Then Meili is dead. My poor sister.”
 
-Noticing Meili lying on the ground, Elsa murmured it a shade sadly. Then she changed gears in the blink of an eye and turned to face Reinhardt properly.
+Noticing Meili lying on the ground, Elsa murmured it a shade sadly. Then she changed gears in the blink of an eye and turned to face Reinhard properly.
 
 “It seems you are my sister’s enemy as well. Shall we dance?”
 
@@ -880,7 +880,7 @@ Noticing Meili lying on the ground, Elsa murmured it a shade sadly. Then she cha
 
 “Difficult subjects aren’t my favorite. I do the things I want to do. This man behind me lets me do the things I want to do. That makes him a prized customer.”
 
-Elsa licked her lips as she gave a reply grounded in logic only murderers understand. Reinhardt swallowed his breath and set himself to take her as his opponent.
+Elsa licked her lips as she gave a reply grounded in logic only murderers understand. Reinhard swallowed his breath and set himself to take her as his opponent.
 
 “This will be the last chance for it. I had fun. It was wonderful.”
 
@@ -888,13 +888,13 @@ Elsa licked her lips as she gave a reply grounded in logic only murderers unders
 
 “Farewell.”
 
-Ever like her, the goodbye came smooth and with no consideration whatever for Subaru’s ideas. Immediately after, Elsa leapt with animal dexterity into a dance toward Reinhardt, hero and butcher joining in furious combat. It would be concluded in only a short time—Elsa Granhiert’s last blood meal.
+Ever like her, the goodbye came smooth and with no consideration whatever for Subaru’s ideas. Immediately after, Elsa leapt with animal dexterity into a dance toward Reinhard, hero and butcher joining in furious combat. It would be concluded in only a short time—Elsa Granhiert’s last blood meal.
 
 “—Fuck!”
 
 Subaru could not die here. Turning his eyes away from Elsa’s battle and from Meili’s corpse, he broke into a run down the hill, the spillover of the fight echoing behind him, growing distant.
 
-Buildings collapsed one after another throughout the blazing Capital, shrieks and wails going up through the hell of it. Children calling for parents, parents calling for children, men calling for women, women calling for men in the screeching pandemonium. Yes. This was the hell Subaru had created. Created this hell, destroyed the false image of Reinhardt, achieved his goal. All that was left was—
+Buildings collapsed one after another throughout the blazing Capital, shrieks and wails going up through the hell of it. Children calling for parents, parents calling for children, men calling for women, women calling for men in the screeching pandemonium. Yes. This was the hell Subaru had created. Created this hell, destroyed the false image of Reinhard, achieved his goal. All that was left was—
 
 “Y-you’re—”
 
@@ -962,7 +962,7 @@ Subaru unzipped his tracksuit jacket and spread his arms wide, displaying his no
 
 The choppy speech confused Emilia greatly. Puck looked lost as to whether to stop him talking, but seeing the state Emilia was in, he aborted his attack. Grateful for that, Subaru went on.
 
-“Reinhardt’s prestige as Sword Saint has fallen in the dirt. And since nobody knows what started the covenant that’s supposed to be protecting the Dragon’s Kingdom of Lugnica, the Dragon’s no rescue either. That’s something I tested a heap of times, so it’s definitely right. In the end, Reinhardt and the Dragon are equal.”
+“Reinhard’s prestige as Sword Saint has fallen in the dirt. And since nobody knows what started the covenant that’s supposed to be protecting the Dragon’s Kingdom of Lugunica, the Dragon’s no rescue either. That’s something I tested a heap of times, so it’s definitely right. In the end, Reinhard and the Dragon are equal.”
 
 “Burning the country? You’re burning the country? To try to destroy this nation?”
 
@@ -970,7 +970,7 @@ The choppy speech confused Emilia greatly. Puck looked lost as to whether to sto
 
 A smile came up on Subaru’s face; Emilia’s eyes shot wide, thoroughly shaken. There was no way anything he was saying could make sense to her. Since he had prefaced it as rambling, he did not mind if it failed to communicate. It came down to Subaru’s deepest wish, so long as it produced the result.
 
-“Flames of ruin driving the nation to its destruction—and the one who slays the culprit behind them won’t be Reinhardt, and won’t be the Dragon. It’ll be you. None of the candidates left in the Selection can achieve anything to top it. The hero who broke through four centuries of standstill and saved the world is you!”
+“Flames of ruin driving the nation to its destruction—and the one who slays the culprit behind them won’t be Reinhard, and won’t be the Dragon. It’ll be you. None of the candidates left in the Selection can achieve anything to top it. The hero who broke through four centuries of standstill and saved the world is you!”
 
 “That isn’t—what on earth are you saying?! Stop it, I don’t understand! I don’t understand anything you’re saying!!”
 
