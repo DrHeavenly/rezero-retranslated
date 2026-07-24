@@ -29,6 +29,8 @@ The single accumulating state document of the Re:Zero Web Novel Overhaul pipelin
 | Elsa | — | Arc 6 Ch 3 | Named only (deceased), does not appear on-page. |
 | Mimi | — | Arc 6 Ch 3 | Named only, does not appear on-page. |
 | Mathers | "the ancient Mathers bloodline" | Arc 6 Ch 3 | House/family name. |
+| Reid | Reid Astrea (surname not used in this chapter's text) | Arc 6 Ch 55 | First-gen Sword Saint; named only here (left on a lower floor), not on-page. KB spelling "Reid." |
+| Rem | — | Arc 6 Ch 55 | Named only (asleep, off-page); central to Ram's arc this chapter. First-person self-ref rule (DL-0005) recorded but no on-page speech yet. |
 
 ---
 
@@ -61,6 +63,9 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 | Insignia incident | Insignia incident | event name | Title Case ("Insignia") | No | Arc 6 Ch 3 |
 | Priestella | Priestella | place (Water Gate City) | Title Case | No | Arc 6 Ch 1 (canonical per DL-0003; source variant "Pristella") |
 | Darepanda | Darepanda | invented item/pun name | Capitalized | No | Arc 6 Ch 3 — attested spelling in WCT's own body text (source glosses it as a variant of "Tarepanda" in a deleted translator's note, but the body text itself reads "Darepanda"); ratified as the interim canonical form per §2.1, no external-knowledge substitution. |
+| Taygeta | Taygeta | place (Watchtower library floor) | Title Case | No | Arc 6 Ch 55 |
+| Green Room | Green Room | place (room in the Watchtower) | Title Case | No | Arc 6 Ch 55 |
+| the Trial | the Trial | event/test (Watchtower) | Capitalized ("Trial") | No | Arc 6 Ch 55 (consistent with KB "The Trials") |
 
 ---
 
@@ -109,7 +114,7 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 - Evidence: Arc 6 Ch 3 only — provisional.
 
 ### Meili
-- Register: childlike, playful, blunt; states dark subject matter matter-of-factly, without apparent affect.
+- Register: childlike, playful, blunt; states dark subject matter matter-of-factly, without apparent affect. (Corroborated Arc 6 Ch 55: same sing-song affect while probing Subaru about "yesterday.")
 - Signature constructions: elongated syllables for a sing-song childish affect ("pre~tty," "cu~te," "Oka~y," "lo~t"); simple declarative sentences even for menacing content.
 - Tics & catchphrases: "onii-san" for Subaru, "onee-san" for Emilia; "Mama" (always this word, never a name); "bad animal-sans" for Witchbeasts (the -san honorific attached to "animal" itself, not to a proper name).
 - Pronouns/address: onii-san/onee-san address forms; -san attached even to non-name nouns as her own idiosyncrasy.
@@ -138,6 +143,14 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 - Pronouns/address: "Betty" for herself; "Mother" for Echidna; addresses Subaru by name.
 - What NOT to "fix": the "…, I suppose / in fact" tics and the third-person "Betty" self-reference — both are voice, preserved verbatim every time.
 - Evidence: Arc 6 Ch 1–2 — provisional.
+
+### Shaula
+- Register: brash, flirtatious, ditzy; teasing devotion to Subaru; comic-relief cadence that turns unsettling when the mood is grave.
+- Signature constructions: playful complaints and mock-offense; blunt reported speech when quoting "Master-sama."
+- Tics & catchphrases: calls Subaru "Master-sama"; the self-satisfied interjection **"I'm Maicching~"** (rendered verbatim, elongated tilde kept); references her own figure for comic effect.
+- Pronouns/address: "Master-sama" for Subaru.
+- What NOT to "fix": her silliness and the "Maicching~" tic are voice; do not normalize even when the surrounding scene is serious (the tonal clash is noted in-text as deliberate).
+- Evidence: Arc 6 Ch 55 — provisional (first voice note; corroborate in later chapters).
 
 ---
 
