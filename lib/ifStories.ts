@@ -31,7 +31,10 @@ const IGNORE_DIRS = new Set(["node_modules", ".next", ".git", "public", "out"]);
 
 /** Known display labels; unknown slugs fall back to a derived label. */
 const STORY_LABELS: Record<string, string> = {
+  gluttony: "Gluttony IF",
+  greed: "Greed IF",
   pride: "Pride IF",
+  wrath: "Wrath IF",
 };
 
 function storyLabel(story: string): string {

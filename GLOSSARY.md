@@ -9,7 +9,7 @@ The single accumulating state document of the Re:Zero Web Novel Overhaul pipelin
 - Created: 2026-07-23
 - Pipeline version: CLAUDE.md v1.0
 - Chapters processed: Arc 6, Ch. 1 ("The Dragon Carriage's Way Back"), Ch. 2 ("His Way of Providing a Warm Welcome"), Ch. 3 ("The Little Girl's Cell") — all rendered 2026-07-23. Ch. 1–3 finals normalized to the standing typographic + spelling decisions below (DL-0003, DL-0004). Arc 6 Ch. 55 rendered 2026-07-23.
-- IF routes processed: Gluttony IF (2026-07-23); **Pride IF — re-rendered from raw 2026-07-24** under the current CLAUDE.md (speaker-clarity priority, empty-quote beats, dash pruning, junk removal). See DL-0006 through DL-0009.
+- IF routes processed: Gluttony IF (2026-07-23); **Pride IF — re-rendered from raw 2026-07-24** under the current CLAUDE.md (speaker-clarity priority, empty-quote beats, dash pruning, junk removal), see DL-0006 through DL-0009; **Greed IF and Wrath IF — rendered 2026-07-24**, see DL-0010 through DL-0014.
 - Last 25-chapter glossary audit: not yet due (fewer than 25 chapters approved)
 
 ---
@@ -48,6 +48,18 @@ The single accumulating state document of the Re:Zero Web Novel Overhaul pipelin
 | Blue | — | Pride IF | Subaru's designation for the broken knight-healer, identified in-text as **Felix Argyle**. **Kept verbatim as "Blue"** — the source never resolves it to "Ferris," and the un-named quality is doing work in this route. Do not normalize. |
 | Tom, Dick, and Larry | "Tom Dick and Larry" | Pride IF | The three alley thugs; WCT's own naming of otherwise-unnamed characters. Kept; serial comma added. |
 | Petra-chan | — | Pride IF | Named by Meili as one of her (murdered) friends. Almost certainly **not** the Arc 6 Petra Leyte; left exactly as the source has it, unglossed. |
+| Echidna | — | Greed IF | Witch of Greed; Subaru's contracting party. On-page throughout Greed IF (first substantial appearance in the project). |
+| Petra Leyte | — | Greed IF | Fourteen in Greed IF; Subaru's personal maid. |
+| Garfiel Tinsel | — | Greed IF | |
+| Otto Suwen | — | Greed IF | Leaves the camp in Greed IF (remembered speech only). In **Wrath IF** he appears unnamed as the black-suited messenger who addresses Subaru as "Natsuki-san" — **left unnamed**, see DL-0010's sibling note under Open Flags. |
+| Volcanica | the Divine Dragon | Greed IF | Named only. |
+| Lewes | — | Greed IF | Named only, in connection with the Sanctuary evacuation; a Ryuzu-line name WCT uses. Kept as the source has it. |
+| Cecilus Segmunt | — | Wrath IF | Vollachia's First General of the Nine Divine Generals; epithet **the Blue Lightning**. Note the collision: the KB gives "the Blue Lightning" as a Julius epithet too. Both are the source's own usage; neither is altered. |
+| Halibel | — | Wrath IF | Kararagi's strongest; epithet **the Admirer**. A beastman shinobi. |
+| Sigrum | — | Wrath IF | The elderly merchant killed on a coin toss. |
+| Russell Fellow | — | Wrath IF | Named only, as the sender of the offering. |
+| Reinhardt van Astrea | "Reinhard van Astrea" (Wrath IF source) | Wrath IF | Wrath IF's translator uses the KB-canonical "Reinhard"; normalized to the project's established **Reinhardt** per DL-0011. |
+| Frederica Baumann | — | Wrath IF | Collared and forced to serve as the Purge King's maid. |
 
 ---
 
@@ -94,6 +106,27 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 | Shopper's Lane | the Shopper's Lane | place (Capital street) | Title Case | No | Pride IF |
 | Dragonblade | the Dragonblade | weapon (Reinhardt's) | Title Case | No | Pride IF — source's own term; not substituted with any external canonical name |
 | Lugnica | Lugnica | place (the Kingdom) | Title Case | No | Pride IF — WCT house spelling **retained** per CLAUDE.md §Names ("leave established WCT house-style spellings … Lugnica"), notwithstanding the KB's canonical "Lugunica." Flagged: `final_chapters/arc_6/arc06_ch055_final.md` uses "Lugunica"; the two should be reconciled in a future pass. |
+| That Person | That Person | epithet (Beatrice's awaited one) | Title Case | No | Greed IF / Wrath IF — see DL-0010. Greed IF's source renders it 『They』, Wrath IF's "That Person"; unified to the latter. |
+| Great Rabbit | the Great Rabbit | Witchbeast | Title Case | No | Greed IF — source "Sizeable Hare" normalized to the KB canonical, see DL-0012. |
+| Forbidden Library | the Forbidden Library | place | Title Case | No | Greed IF / Wrath IF — the project's established rendering (used in `arc06_ch002_final.md` and `if_gluttony_final.md`, and dominant in the raws); the two stray "Forbidden Archive" instances in the Greed IF source were normalized to it. |
+| Royal Selection | the Royal Selection | event | Title Case | No | Greed IF — the source's stray "Royal Election" normalized to the project's established form. |
+| Return by Death | Return by Death | Authority/power | Title Case | No | Greed IF — 『Return by Death』 brackets stripped; roman, not italicized, per CLAUDE.md §Names. |
+| Door Crossing | Door Crossing | magic (Beatrice's) | Title Case | No | Wrath IF |
+| Magic Hour Crystal | Magic Hour Crystal | object (timekeeping) | Title Case | No | Greed IF — source also has "Magical Hour Crystal"; unified to the shorter form. |
+| Black Crystal | the Black Crystal | object (Subaru's pendant) | Title Case | No | Greed IF |
+| Divine Protection of Soul Language | Divine Protection of Soul Language | Divine Protection (Otto's) | Title Case | No | Greed IF — the source's own rendering; not substituted with the KB's descriptive phrasing. |
+| Pandemonium | Pandemonium | place (the organization's castle) | Title Case | No | Wrath IF |
+| Pleiades | Pleiades | organization (the Purge King's) | Title Case | No | Wrath IF — note the collision with the Pleiades Watchtower; the source names both, and neither is altered. |
+| Purge King | the Purge King | title/epithet (Subaru) | Title Case | No | Wrath IF |
+| Heavenly Sword | the Heavenly Sword | rank/goal (swordsmanship) | Title Case | No | Wrath IF |
+| Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid | as given | named swords | Title Case | No | Wrath IF |
+| Nine Divine Generals | the Nine Divine Generals | rank (Vollachia) | Title Case | No | Wrath IF |
+| Four Great Nations | the Four Great Nations | place-group | Title Case | No | Wrath IF |
+| Four Great Spirits | the Four Great Spirits | entities | Title Case | No | Wrath IF |
+| Witch of Glaciation | the Witch of Glaciation | epithet (Emilia) | Title Case | No | Wrath IF |
+| Beast of the End | the Beast of the End | epithet (Puck) | Title Case | No | Wrath IF |
+| Elior Forest | Elior Forest | place | Title Case | No | Wrath IF |
+| zori / kiseru / kunai / shinobi / kata | as given | romanized Japanese common nouns | lowercase | Yes — italicize on first appearance per story, as with *Hikikomori* | Wrath IF (*kata* in Wrath IF; *kimono* left roman as a naturalized English word) |
 
 ---
 
@@ -233,6 +266,63 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 - Naming: **unnamed on purpose** — he declines to give a name and declines to ask for one. Never invent one.
 - Evidence: Pride IF — provisional.
 
+### Echidna
+- Register: poised, playful, faintly pedantic; complete and balanced sentences, few contractions; an academic's precision wrapped in a hostess's charm.
+- Signature constructions: the softening tag "…, you know?" and the coy interrogative "…, mhm?"; mock-wounded protests ("How scathing of you"); the flat, clinical restatement of a cruelty as though it were a finding ("It would be more convenient for you if she were a doll who simply did as you said").
+- Tics & catchphrases: "My, my"; "Good grief"; "Truly a pity"; addressing Subaru as "contractor-dono" when she is being theatrical; the shared figure "like parallel lines."
+- What NOT to "fix": her cruelty is delivered in the same even, courteous tone as her kindness — never sharpen it into a sneer. The poison and the comfort must sound identical, because to her they are the same act.
+- Evidence: Greed IF — provisional (one story, but a large body of dialogue).
+
+### Petra Leyte
+- Register: bright, warm, dutifully formal with the edges of a fourteen-year-old showing through.
+- Signature constructions: elongated vowels when her guard drops ("sunnyyyyyy"); the tag "y'know"; the slip from maid's register into a girl's complaint and back ("Jeez, please stop treating me like a kid").
+- Pronouns/address: "Subaru-sama," even when she is scolding him.
+- What NOT to "fix": the wobble between the maid's shell and the child underneath is the character; do not smooth her into one or the other.
+- Evidence: Greed IF — provisional.
+
+### Garfiel Tinsel
+- Register: rough, clipped, heavily elided slang; aggression as a cover for a wounded pride.
+- Signature constructions: dropped initial syllables rendered with an apostrophe ("'Ut yer trap," "' don't need t' stand"); "yer," "wi'out," "ya," "'m gonna."
+- What NOT to "fix": every elision is voice. Do not regularize his speech even where it strains readability.
+- Evidence: Greed IF — provisional.
+
+### Roswaal L. Mathers
+- Register: courteous, arch, insinuating; long clauses delivered at leisure, with the drawl written into the spelling.
+- Signature constructions: elongated vowels on a stressed word, placed unpredictably ("quiiiiiite," "feeeeeel," "wooonder," "talkaaaaaative," "Iiiiiiiiiiiif," "thaaaaaaaaaat"); praise used as pressure; the clown's shrug deployed at the cruelest line.
+- What NOT to "fix": the elongations are the voice and must be reproduced letter for letter, not summarized as "he drawled." Do not regularize their vowel counts.
+- Evidence: Greed IF, Pride IF, Wrath IF — provisional.
+
+### Cecilus Segmunt
+- Register: chatty, theatrical, cheerfully rude; a swordsman with a performer's vocabulary and no political instincts at all.
+- Signature constructions: stage-and-script metaphors ("the world's star actor," "ad-lib"); breezy self-deprecation immediately after a display of lethal skill; questions asked of people he is about to kill.
+- Tics & catchphrases: "boss" for Subaru; "-san"/"-dono" attached liberally; the deliberate mispronunciation **"ocyan"** for *ocean* (a katakana joke — reproduce it, never correct it); "Mayonnaise is scary" as his stated weakness.
+- What NOT to "fix": his flippancy in grave scenes is the point, and so is the fact that he is not joking about the Heavenly Sword. Never make him sound sinister; the horror is that he does not.
+- Evidence: Wrath IF — provisional.
+
+### Halibel
+- Register: laconic, dry, worldly; a heavy elided dialect, slower and lazier than Garfiel's.
+- Signature constructions: "ya," "yer," "'round," "ain't," "prolly," "don't'cha," "haven't'cha," "ta" for *to*, "mah" for *my*.
+- Tics & catchphrases: "Su-san" for Subaru, "Ce-san" for Cecilus; the kiseru pipe as punctuation between lines.
+- What NOT to "fix": the dialect, and the unhurried tempo that survives even a crisis.
+- Evidence: Wrath IF — provisional.
+
+### Natsuki Subaru — Wrath IF variant (the Purge King)
+- Register: quiet, courteous, apologetic — and absolute. He asks rather than orders, thanks people he is about to kill, and apologizes for frightening them.
+- Signature constructions: polite address to subordinates and victims alike ("Sigrum-san," "Halibel-san," "Cecilus-san"); the flat interruption ("I'm talking"); a rambling digression offered as courtesy and functioning as threat; one-word verdicts ("Heads," "Tails," "Hmm").
+- What NOT to "fix": the politeness is not irony and not a mask he drops — it is how the fear expresses itself. Never write him as gloating, and never let the register break, except where the source itself breaks it (the screaming refusal at the end).
+- Distinct from the Pride IF variant, which is cold and mocking; do not blend them.
+- Evidence: Wrath IF — provisional, and expressly scoped to this IF route.
+
+---
+
+## Open Flags (Greed IF / Wrath IF)
+
+- **The unnamed messenger (Wrath IF)** — the black-suited young man who delivers Russell Fellow's offering, opens the Kingdom's assault, and later knifes Subaru while calling him "Natsuki-san." The source never names him and WCT labels his one recalled line only as an epithet of Subaru's. Every signal points one way, and the concealment is clearly deliberate: **left unnamed**, per the fidelity rule on preserved ambiguity. Do not resolve it in any later render.
+- **The opening strangling scene (Wrath IF)** — neither party is named; the woman is identified only by pink irises and the word "Barusu" at the story's close. Preserved. The source's pronouns for the victim alternate between "they" and "him"; rendered consistently as **he**, which the source itself uses, without resolving the identity.
+- **"Reinhard" / "Lugunica" (Wrath IF)** — the source uses the KB-canonical forms where every other file in the project uses "Reinhardt" / "Lugnica." Normalized to the project's forms; see DL-0011, which a human may wish to overrule in the other direction.
+- **Image captions in the raws** — `greed_if_route.md` contains a stray "Art Source" line and an inline "(TL Note: …)" gloss; `wrath_if_route.md` contains "Cecilus OBORERU / [Picture Source]" and a bare "Halibel" caption. All removed as tooling residue per §Strip leftover rendering junk.
+- **"Petra-chan" (Greed IF)** — the Greed IF Petra is the Arc 6 Petra Leyte and is unrelated to the dead friend Meili names in Pride IF. The collision is coincidental; neither was altered.
+
 ---
 
 ## Open Flags (Pride IF)
@@ -266,3 +356,13 @@ DL-0007 | 2026-07-24 | Pride IF | **Present-tense WCT narration is rendered in p
 DL-0008 | 2026-07-24 | Pride IF | **Em dashes are set closed** (`word—word`), per CLAUDE.md §Punctuation normalize ("set closed, no surrounding spaces"). The Pride IF re-render is conformed to this. Flagged: `final_if_routes/if_gluttony_final.md` and the Arc 6 chapter finals were rendered with spaced em dashes (` — `) and do **not** yet conform; they should be normalized in a later pass. Recorded so the two styles are not treated as a live choice. | The rule already exists in CLAUDE.md but was not applied in the first round of finals; this pins which way the drift gets resolved. | scope: global (all finals) | supersedes: —
 
 DL-0009 | 2026-07-24 | Pride IF | **Unattributed montage lines get light attribution.** Where the source runs a block of quoted lines from different speakers with no tags at all, identifying each only by voice (Pride IF's five-line accomplice montage: Meili, Elsa, Blue, the nameless death dealer, Roswaal), each line receives the lightest possible tag or beat. This is not treated as resolving a deliberate ambiguity under the fidelity rule, because every speaker is unambiguously determinable from their own voice-note tics inside the line; the TOP PRIORITY speaker-clarity rule governs. Genuinely withheld speakers (`???`, a not-yet-revealed voice) remain unattributed as always. | Draws the line between "the source withholds a speaker" (preserve) and "the source expects you to recognize a voice" (tag it), so the montage device is not used as a loophole against the clarity floor. | scope: global | supersedes: —
+
+DL-0010 | 2026-07-24 | Greed IF / Wrath IF | **Beatrice's awaited one is rendered "That Person" everywhere.** The two sources render 何あの人 differently: Greed IF uses 『They』, Wrath IF uses "That Person." Left as-is, 『They』 produces sentences that misparse in English ("you're not They!"), and the two finals would fork on a term central to Beatrice's whole arc. Both are normalized to **That Person** — roman, Title Case, treated as an invented proper noun per CLAUDE.md §Names — and the Greed IF render was conformed before shipping. | Settles a term that recurs across routes and would otherwise be re-decided per file, and removes a genuinely unreadable construction without resolving any ambiguity the source keeps. | scope: global | supersedes: —
+
+DL-0011 | 2026-07-24 | Wrath IF | **The project's established spellings win over a single source's canonical ones: "Reinhardt," not "Reinhard"; "Lugnica," not "Lugunica."** The Wrath IF translator uses the KB-canonical "Reinhard van Astrea" and "Lugunica," while Pride IF, Gluttony IF and the Arc 6 chapter finals use "Reinhardt" and "Lugnica" — the exact two spellings CLAUDE.md §Names names as established WCT house style to be left alone. Wrath IF is normalized to the project's forms so the reader app does not fork the kingdom's name and the Sword Saint's name between stories. **Flagged for a human:** the KB reconciliation table points the other way, and if the call is reversed, the fix belongs in the KB and in every final at once, not story by story. | Prevents a visible fork across the app, and records that this went against the KB table on purpose rather than by oversight. | scope: global (all finals) | supersedes: —
+
+DL-0012 | 2026-07-24 | Greed IF | **"Sizeable Hare" is normalized to "Great Rabbit."** The Greed IF source calls the third of the Three Great Mabeasts the "Sizeable Hare"; other raws in the project call it the "Great Rabbit," which is also the KB canonical. Since WCT itself forks here, this is not an established house-style spelling to preserve, and the KB governs. | Keeps one of the Three Great Mabeasts under a single name across the corpus. | scope: global | supersedes: —
+
+DL-0013 | 2026-07-24 | Wrath IF | **A translator's stated numeral convention does not override CLAUDE.md's.** Wrath IF's translator notes an intent to "write numbers by full" and spells out a death toll as "one-hundred-twenty-six-thousand-seven-hundred-and-two." CLAUDE.md §Numbers calls for numerals on precise larger values, so the final reads **126,702**. The quantity is untouched; only its typography changes. | Keeps number style uniform across the app when a source's own convention conflicts with the house rule. | scope: global | supersedes: —
+
+DL-0014 | 2026-07-24 | Greed IF | **A voice heard through a magical channel gets no special typography; it gets attribution.** Greed IF's source distinguishes Echidna's speech inside the dream world (`[Echidna: …]`) from her speech transmitted through Subaru's crystal pendant (`"Echidna: …"`). Rather than invent a typographic device for the second — which would collide with the italics reserved for first-person interior monologue — both are set as ordinary dialogue, and the channel is carried by tags and beats that also satisfy the speaker-clarity rule ("came the witch's voice through the stone"). | Resolves how to render telepathic/spirit speech without adding a fourth typographic convention to a house style that already assigns italics, blockquote and roman specific jobs. | scope: global | supersedes: —
