@@ -68,3 +68,4 @@ Destination = how the published Re:Zero LN reads. Toolkit for reaching it = the 
 - Finals (feed the reader app): `final_chapters/arc_N/arcNN_chNNN_final.md`, `final_if_routes/if_<story>_final.md`.
 - `GLOSSARY.md` and `REZERO_KNOWLEDGE_BASE.md` are shared state — consult both every run; propose additions whenever you settle a new name, term, or voice.
 - Finish every render with a final craft read purely for rhythm, word choice, and the dialogue-attribution balance — not just fidelity.
+- **Committing/pushing:** this sandbox has no GitHub credentials, so `git push` will always fail here. Do the local commits yourself, then give the user the exact terminal commands to run (`cd` into the project, then `git push origin HEAD`) rather than trying to push. If `.git` lock files block a commit, request file-delete permission to clear them.
