@@ -274,17 +274,17 @@ Petra, whose footsteps had been making light, hurried sounds, let out a shriek a
 
 It was Ram, no mistake, no doubt about it. Once Petra had gone as still as a stone statue under her glare, Ram slowly turned her gaze on Subaru’s party and their guests, and—
 
-“Just when I thought Petra had gotten better at her work—to see this, right on the verge of acknowledging her efforts… Ram is truly disappointed.”
+“Just when I thought Petra had gotten better at her work—to see this, right on the verge of acknowledging her efforts… I am truly disappointed.”
 
 “I-I’m sorry, Ram-neesama… my work—you were about to acknowledge it?”
 
-“Yes. Your cooking is better than Ram’s, your cleaning more sensible than Ram’s, you do the laundry better than Ram, and you rise earlier than Ram, so Ram was close to acknowledging you.”
+“Yes. Your cooking is better than mine, your cleaning more sensible than mine, you do the laundry better than I do, and you rise earlier than I do, so I was close to acknowledging you.”
 
 “You should have a little more self-doubt when you’re listing all that off!”
 
 Just how far behind did this veteran maid stand next to a girl with a single year of maid’s experience? Even allowing for how quickly Petra learned, the bar was set so low it wasn’t worth measuring. At his shout, Ram gave a snort—the “hah” Subaru knew far too well—and said,
 
-“How does one go about doubting oneself? Ram holds only expectation and confidence toward herself.”
+“How does one go about doubting oneself? I hold only expectation and confidence in myself.”
 
 “You know, that’s the one part of you I’ve always thought really deserves respect.”
 
@@ -320,7 +320,7 @@ If the details written in the letter sent ahead to the mansion before they’d l
 
 Ram broke off at the end and gently licked her lips. She wet them with the red tip of her tongue, a gesture with some trace of grace worked into it, and said,
 
-“Although neither of those was Ram’s doing. That was Frederica and Petra’s work.”
+“Although neither of those was my doing. That was Frederica and Petra’s work.”
 
 “Why’d you put on such a proud face for that part?”
 

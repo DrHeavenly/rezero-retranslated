@@ -116,6 +116,29 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 - What NOT to "fix": elongated/childish spelling and her flat affect toward violence and danger — both are characterization, not a tone mismatch to be smoothed over.
 - Evidence: Arc 6 Ch 3 only — provisional.
 
+### Ram
+- Register: cool, clipped, imperious; blunt declaratives; dry contempt (esp. toward Subaru).
+- Signature constructions: flat matter-of-fact judgments; the snort "hah" as punctuation.
+- Tics & catchphrases: calls Subaru "Barusu"; **self-reference is rendered in the FIRST person**, per DL-0005 — WCT's third-person self-naming ("Ram is disappointed," "better than Ram's") is converted to "I am disappointed," "better than mine," etc., to match the anime English sub's voice. Her imperious register is otherwise untouched.
+- Pronouns/address: "Barusu" for Subaru; addresses others plainly/by title.
+- What NOT to "fix": her coldness, self-confidence, and contempt are voice, not noise. The ONLY licensed change to her self-reference is third→first person (DL-0005); do not soften the attitude the first-person form now carries.
+- Evidence: Arc 6 Ch 1 (self-reference conversions applied there) — provisional.
+
+### Rem
+- Register: gentle, earnest, devoted (asleep for most of Arc 6; rarely on-page speaking).
+- Tics & catchphrases: **self-reference rendered in the FIRST person**, per DL-0005 — WCT third-person self-naming ("Rem thinks…") becomes "I think…", matching the anime English sub. (Same rule as Ram.)
+- Pronouns/address: attaches honorifics as WCT gives them.
+- What NOT to "fix": only the third→first self-reference conversion is licensed (DL-0005); nothing else about her register.
+- Evidence: none on-page yet in rendered chapters — provisional, rule recorded ahead of her first speaking scene.
+
+### Beatrice
+- Register: archaic, haughty, affectionate-beneath-the-prickliness; inverted, sentence-final tics.
+- Signature constructions: line-final "…, I suppose" / "…, in fact" (WCT "kashira" rendering — repetition is the point, never varied away).
+- Tics & catchphrases: **refers to herself in the THIRD person as "Betty" — always "Betty," never "Beatrice" and never converted to first person** (DL-0005). This is the inverse of the Ram/Rem rule and matches the anime English sub, where "Betty" is her iconic self-name. Others may call her "Beatrice"/"Beatrice-chan"/"Beako"; only *her own* self-reference is fixed to "Betty."
+- Pronouns/address: "Betty" for herself; "Mother" for Echidna; addresses Subaru by name.
+- What NOT to "fix": the "…, I suppose / in fact" tics and the third-person "Betty" self-reference — both are voice, preserved verbatim every time.
+- Evidence: Arc 6 Ch 1–2 — provisional.
+
 ---
 
 ## Decision Log
@@ -127,3 +150,5 @@ DL-0002 | 2026-07-23 | Arc 6 Ch. 3 | Some raw source files render all dialogue i
 DL-0003 | 2026-07-23 | Arc 6 Ch. 1 | Canonical spelling of the Water Gate City is **Priestella**; the WCT source variant **Pristella** is normalized to it in every final. Per the ruling that `REZERO_KNOWLEDGE_BASE.md` / `GLOSSARY.md` decisions carry more authority than any already-finalized chapter (finals may contain mistakes), this supersedes the earlier informal use of "Pristella" in the first-approved Ch. 3 final; that final was re-normalized to "Priestella" on this date. | Locks a single canonical spelling matching the KB so the name never forks across the arc. | scope: global (all chapters, all arcs) | supersedes: —
 
 DL-0004 | 2026-07-23 | Arc 6 Ch. 1 | Typographic house style for all finals is **American literary convention with curly (typographic) quotation marks**: `"…"` for speech, `'…'` for quotes-within-quotes, `'` for apostrophes/elisions (incl. dialect: `'bout`, `fightin'`). Straight ASCII quotes/apostrophes in a final are normalized to their curly forms; line-initial dialogue takes an opening `"`. This supersedes the straight-ASCII-quote rendering used in the first-approved Ch. 3 final, which was re-normalized to curly quotes on this date; Ch. 1–2 were rendered curly from the outset. | KB/CLAUDE.md authority over prior finals; makes the quote convention enforceable and uniform rather than per-chapter drift. | scope: global (all chapters, all arcs) | supersedes: —
+
+DL-0005 | 2026-07-24 | Arc 6 Ch. 1 | **Character self-reference is aligned to the anime English sub** (owner-directed voice convention). Specifically: (a) **Rem and Ram** — where WCT has them refer to themselves in the third person by name ("Ram is disappointed," "better than Ram's"), convert to the first person ("I am disappointed," "better than mine"); (b) **Beatrice** — keep her third-person self-reference but always as **"Betty"** (never "Beatrice," never first person). This applies to a character's *own* self-reference only; how others address them is unchanged, and no plot content, lines, or imagery are imported from the anime — this governs English voice/register alone. Applied retroactively to Arc 6 Ch. 1 (four Ram lines converted); Beatrice already conformed. | Aligns the finals' character voices with the established, widely-recognized anime-sub English register these characters "sound like," while staying within a voice/register choice rather than a content import; recorded so future renders don't re-litigate it or drift. | scope: global (all chapters, all arcs; Rem, Ram, Beatrice) | supersedes: —
