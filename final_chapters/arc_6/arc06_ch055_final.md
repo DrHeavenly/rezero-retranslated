@@ -184,7 +184,7 @@ Ram’s voice, sharp as a blade, dragged Subaru back to reality from the depths 
 
 Beatrice answered Ram in Subaru’s stead while he groped for words. Having heard the situation back in the Green Room, she sat beside him now, wholly on his side.
 
-“Beatrice-sama…”
+“Beatrice-sama…” Ram’s eyes narrowed.
 
 “What Emilia said isn’t entirely false either, in fact. Having lost his memories, the one who’s most worried of all is Subaru, I suppose. That’s why he was even crying like a little child, in fact.”
 
@@ -200,7 +200,7 @@ Just what had *Natsuki Subaru* done for Beatrice? He felt guilty, leaning on her
 
 “To be honest, it’d be a bit much to expect you to swallow the ‘I’ve got no reason to lie about losing my memories’ line just like that, but I want you to try and digest it anyway.”
 
-“Digest it, you say…”
+“Digest it, you say…” Ram repeated, flatly.
 
 “And on top of that, let’s talk about something constructive. Lucky for us, the me here and now is facing forward. I’d be glad, more than glad, to talk about how we move ahead. But if you’ve got something to say, then I’ll listen to it properly.”
 
@@ -250,13 +250,13 @@ Thrusting out her ample chest, Shaula said it with a sour look. Her silly remark
 
 It was only a guess, but if Subaru grew closer to Shaula and settled into ordinary life with her from here on, that kind of frivolous exchange seemed entirely possible. Still, Subaru was aware that there had existed a self of his who had lost his memories and hidden it from Emilia and the others, and he had chosen not to conceal his own memory loss. Passing his amnesia off as a bad joke, to deceive them into thinking he had lost his memories, was a move that also existed. Though from his own vantage, it would be lethally difficult, and since he had, in fact, died four times over, that was no laughing matter either.
 
-“The amnesia is understood. I won’t say it’s a thing that takes no time at all to fully accept… but if there are traps and the like capable of triggering this phenomenon, it would seem wiser to act with that kept in mind.”
+Echidna was the one to open the discussion, her expression serious. “The amnesia is understood. I won’t say it’s a thing that takes no time at all to fully accept… but if there are traps and the like capable of triggering this phenomenon, it would seem wiser to act with that kept in mind.”
 
 “The likeliest place for the scene of the crime is the library of Taygeta, where Emilia-chan found me collapsed. Seems like the spot with the most history behind it, too.”
 
 “…-chan…”
 
-Echidna had opened the discussion with a serious expression, and Subaru nodded along, yet in the midst of it, Emilia’s lonely little mutter left a strong impression. She had shown reactions with that same look several times before, in the middle of talking with him. In the end, the reason for it remained unclear. Was he overlooking something fatal? That thought was frightening.
+Subaru nodded along, yet in the midst of it, Emilia’s lonely little mutter left a strong impression. She had shown reactions with that same look several times before, in the middle of talking with him. In the end, the reason for it remained unclear. Was he overlooking something fatal? That thought was frightening.
 
 “Anyway, everyone, sorry for the shock. I don’t think it does any good to ask you to just accept it out of nowhere and carry on at the same pace. Let’s take a break for now. I’ll go draw some water with Ram or something in the meantime.”
 
@@ -366,9 +366,11 @@ Ram’s eyes went wide, and the flame of rage in them guttered low. What surface
 
 “…Why go so far? If Barusu has truly forgotten, then you have no business thinking this hard about getting Rem back.”
 
+Ram’s quiet tone was papered over by her cold manner.
+
 “Once you forget, it all becomes a void. It turns into a yawning emptiness, and the feelings for whatever used to be there all disappear. All of it vanishes. Love, hatred, warmth, loneliness, everything.”
 
-Ram’s quiet tone was papered over by her cold manner. Those words, so terribly lived-in, perhaps spoke of a void she had known herself. That was why she found Subaru’s resolve so hard to trust. She believed it impossible to hold a desire that strong while wrapped in such an emptiness.
+Those words, so terribly lived-in, perhaps spoke of a void she had known herself. That was why she found Subaru’s resolve so hard to trust. She believed it impossible to hold a desire that strong while wrapped in such an emptiness.
 
 “The truth is, you’re right. My memories are blank, and the feelings the me from yesterday held for Rem have all slipped out of my hands. But…”
 
