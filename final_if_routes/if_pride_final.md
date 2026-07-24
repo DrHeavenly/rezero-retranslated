@@ -1,1028 +1,1033 @@
 # Pride IF
 
-Heat — a violent heat low in his stomach — took up the whole of his mind.
+Heat. A violent heat low in his stomach, and it took up the whole of his mind.
 
-"Ghhgg — hot!"
+“Ghhgg—hot!”
 
-His cheek lay against the hard floor. He understood, dimly, that he had fallen and now sprawled face-down; but his limbs would not lift him, and lay where they had dropped, as though the body were no longer his, as though it had been stolen out from under him. And still the fire went on burning him, patient and thorough, so that there could be nothing false in any of it.
+His face was pressed against the hard floor, so Subaru knew that he had fallen forward. But his limbs would not lift him. They lay where they had come to rest, motionless, as though he were no longer himself, as though his body had been taken away from him. And still the fire went on burning him, patiently, without any let-up. So there was nothing false about the situation at all.
 
-*Hot. Hot, hot, hothothothothot.*
+*Hot, hot hot hothothothothothot.*
 
-He opened his mouth, and what came out in place of a scream was a slow welling of blood. Half drowning in it, he was given over to the very summit of pain.
+He opened his mouth, and what came out instead of a scream were runnels of blood. In pain and in anguish, all but drowning in his own blood, he was made to endure the very summit of agony.
 
-*What in the world had he done?*
+*What on earth did I do?*
 
-He begged — that small, whining, cowardly plea a man makes to be let out of his suffering — and it went round and round inside his head. What had he done? He had never pretended his was a life worth open praise. But then, that was true of more than him alone. No one lives so clean a life that he can boast of it to the whole of mankind; men feel guilt, men feel remorse, men look the other way, men strike their small bargains. So why was it he, and he alone, who had to bear this? Why should the fate that every other soul was allowed to ignore come and fasten itself upon him only?
+He pleaded escapist pleas as a means of fleeing the suffering, the whining complaint going round and round in his head.
 
-"Ah — damn…"
+*What on earth did I do?*
 
-The whisper spilled out between the streams of blood, carrying his remorse, and his contempt for his own helplessness, and his hatred of fate —
+He knew his life had not been one to be praised without reservation. But that was true of more than Subaru alone. Nobody lived a life so clean that they could boast of it to all mankind. People felt guilt, people felt remorse, people looked the other way, people made their compromises. So why did he alone have to suffer this? Why did the fate that every other person got to ignore force itself onto him and no one else?
 
-*— and, under all of it, his exasperation with himself.*
+“Ahh, fuck…”
 
-"—"
+The whisper spilled out between the streams of blood. It carried his remorse, his loathing for his own powerlessness, his hatred of fate—and his disgust with himself. After that, nothing came.
 
-And yet. Even with all this ruin in him, all this agony, all this dying — even if the fire burned him down to nothing, even if the pain broke him, even if it took his life — the girl fixed in his mind would go on smiling, and go on meeting the same wretched death, again and again without end. And so —
+Even with all this injury, even with all this agony, even with all this dying. Even if the fire scorched him, even if the pain broke him, even if it took his life. The girl burned into his mind would go on smiling, and go on meeting one wretched death after another, without end. So.
 
-"I—"
+“I,”
 
-Once more he gave the words: his resolve, his resolution, his rue, his regret — reaching, still, for a future that no number of attempts, no number of desperate scrambles, no number of wishes would ever be enough to bring within his grasp.
+Once again he gave his resolve a voice. Gave his resolution a voice. Gave his rue and his regret a voice. All while reaching for a future that, for all his innumerable attempts, innumerable scrambles, innumerable wishes, he would never once reach.
 
-The pain and the heat and the whole of the world drew away from him, and, like the whipped dog he was, he lifted his head and howled.
+The pain and the heat and the whole of it drew away from him, and he howled, the simpering dog he was.
 
-"—No matter what—"
+“No matter what,”
 
-The blade came down, indifferent, upon the last dying ember of his life. He never even saw it. He had already reached his decision.
+The sweep of a blade came down without mercy on the last guttering ember of his life. He never even saw it. He had already made his decision.
 
-*— I will save you.*
+*—will save you.*
 
-And in the instant he renewed that wish, Natsuki Subaru lost his life.
+The instant he renewed that wish, Natsuki Subaru lost his life.
 
 ***
 
-The scene that met him was a familiar one, and the sight of it left him strangely relieved, and strangely tired.
+Seeing the familiar scene again left Subaru strangely relieved, and strangely exhausted.
 
-"So. Made it back in one piece, and nothing left to be afraid of — I suppose."
+“You’ve made it back safe and sound. Nothing to be afraid of, I guess.”
 
-He said it to himself, watching the traffic of the Royal Capital while he scratched a row of tally marks — four uprights and a slash — into the dirt with a stick. He kept at it until the count satisfied him, then scuffed the marks away with his foot and let out a breath.
+He said it to no one in particular, gazing out at the traffic of the Royal Capital, and drew a row of tally marks in the dirt with a stick. He kept at it until he was satisfied, rubbed them out with his foot, and sighed.
 
-Natsuki Subaru hailed from the third planet out from the sun, namely Earth; his rank in life, a perfectly unremarkable third-year of high school who never went to class. Anyone taking in the casual getup — the tracksuit, the sneakers, the plastic convenience-store bag swinging from one hand — would not have doubted it for a moment. Provided, of course, that the observer came from some corner of the world where "tracksuits" and "sneakers" and "convenience stores" meant anything at all. Which brought him to the point he was really trying to make.
+Natsuki Subaru hailed from the third planet from the sun, the one called Earth, his station in life that of a run-of-the-mill third-year high school truant. Anyone who took in his casual getup of tracksuit and sneakers, and the plastic convenience-store bag in his hand, would surely not have doubted the fact. That principle, however, only held for people from parts of the world familiar with such concepts as “tracksuits” and “sneakers” and “convenience stores.” Which brought him to what he was actually trying to say.
 
-"…This whole 'spirited away to another world' business is a lot rougher than I figured it'd be."
+“—This whole ‘summoned to a parallel world’ thing’s rougher than I thought it’d be.”
 
-A carriage drawn by a lizard the size of a horse went past in a spray of dust. Such a thing had of course been impossible in the world he came from. One might have argued it was only a horse dressed up in elaborate costume, some mascot out of a theme park — but Subaru would not have agreed, because the lizards were not one but many, teeming along every street of the city, and the people who drove them were themselves got up in a great deal of costume: beast-folk, demihumans, men and women wearing the shapes of animals. Twenty or thirty of them stood within his field of view alone. There were ordinary-looking people too, of his own make, plenty of them; but the sheer riot of the others swallowed them up and pushed them clean out of his notice.
+A carriage drawn by a horse-sized lizard kicked up dust as it went tearing past him. Such a sight was of course impossible in the world Subaru knew. You might therefore propose that it had been a horse done up in elaborate cosmetics, some sort of theme-park creature. Subaru would not agree. Because the lizards were not one but many—the city’s streets teemed with them—and the people driving those lizards also presented a considerable demographic of elaborate cosmetics.
 
-He could not stand here forever, though, running from what was in front of him. The beastmen and the lizards were no part of any film set or stage production. This scene was the plain, ordinary truth of the place, and the thing out of place in it was not them — it was Subaru. After ten-odd days of living inside that fact, he had come to understand it to a painful degree.
+Anthropomorphic animals. People wearing the trappings of so-called beastmen or demihumans. Perhaps twenty or thirty of them were in his field of view at that moment. Naturally there were plenty of others around built the same as Subaru, but the havoc worked on the *individual* half of *individual appearance* drowned them out and, on the whole, kept them from his notice.
 
-"…Time to move."
+He could not stay here running from reality forever, though. Neither the beastmen nor the lizards were any part of a film shoot or a stage production. This scene was an ordinary one in this place, and the alien thing here was not them, it was Subaru. After some ten days of living it, he understood that to a painful degree.
 
-Done with the useless brooding, he slapped the dust off the seat of his pants and got to his feet. Keeping the stick in his right hand, he wandered down off the main road — not into the crowd where he could vanish, but the other way, into the back lanes. The backstreet, unlike the thoroughfare, was deserted, crammed between tall buildings, silent: a single narrow lane sealed off from the world outside. Which was to say, a place where something could happen and the screams would never reach the main road. So that when an obvious outsider like him strayed into it, the men who preyed on such outsiders were bound, sooner or later, to appear.
+“…Time to go.”
 
-"Hey. Buddy. Come play with us a minute."
+Done with his useless brooding, Subaru brushed off his rear and stood. He kept the stick in his right hand as he wandered down toward the street—not the main road, where he could disappear into the crowd, but into the backstreets.
 
-He turned toward the voice and found three shapes filling the mouth of the alley: a big one, a middling one, and a little one, a tidy general-issue set of them. He could feel them sizing him up — what exactly they thought they were measuring, he had no idea.
+Unlike the bustling thoroughfare, the backstreet was empty, crammed between tall buildings. Back alley was a fair name for it, a single lane cut off from the outside world by its own silence. Put plainly: something could happen here, and the screams would not carry to the main road. So when a blatant outsider like Subaru wandered into it, villains with an eye on him naturally turned up.
 
-"—"
+“Hey, buddy. Come play with us a second.”
 
-Subaru tipped his head and looked past them, back the way he'd come. The alley ended in a dead wall behind him; the only way out was to have the three of them let him by. And as to whether the three had the slightest intention of letting him back onto the main street —
+Subaru turned toward the voice and found three silhouettes blocking the alley. They came as a neat, all-purpose set—a big one, a middling one, and a little one—and Subaru could feel them sizing him up. What exactly they were sizing up, he had no idea.
 
-"The hell you spacing out for?"
+He tilted his head to look past them, down the way they had come. The alley dead-ended behind him, so the only exit from this backstreet ran straight through the trio. And as to whether the three had any intention of letting Subaru back onto the main street—
 
-"He don't get what's going on yet. Let's help him find out."
+“Hell’re you looking so spaced out for?”
 
-His slackness set them grinning, obscenely, the ideas for what to do with him falling into place behind their eyes. From where they stood he was a rookie, plain as day; no one could blame a man for licking his lips at easy pickings like that.
+“He don’t get what’s goin’ on. Say we make ’im find out.”
 
-And they were wrong. Utterly, completely wrong. It was true that Subaru had no real experience of fighting, no hidden past in which he'd studied some martial art; rookie was the one part of their reckoning that held. But where fighting these three particular men was concerned — Subaru was already a veteran.
+Subaru’s slack, unbothered manner set the three of them smiling obscenely, ideas for what to do with him clicking into place behind their eyes. From where they stood, he was an obvious rookie, and you could hardly fault a man for licking his lips over such easy pickings. But they were absolutely and utterly wrong. True, Subaru had no real experience of fighting, and no secret history in which he had learned any martial art. *Rookie* was the part of their estimate they had gotten right. But where the fighting of these three specific people was concerned, Subaru was already a veteran.
 
-"—Huh?"
+“Huh—?”
 
-At the big one, the inattentive giant — Tom, of the Tom, Dick, and Larry he'd privately named them — Subaru's arm shot out. The stick was still in his grip, blunt as it was, and it drove into the soft of the man's throat and, with only a little resistance, sank into his neck.
+The big one—Tom, of the Tom, Dick, and Larry set—was still gaping when Subaru thrust his arm out. In his grasp was the stick he had picked up earlier, and though it had no point to speak of, it found the soft part of Tom’s throat and, with very little resistance, went into his neck.
 
-"Wha—"
+“Wha?”
 
-Tom's eyes flew wide at the suddenness of it; Dick and Larry went rigid. Tom was finished. While the other two stood frozen, Subaru's free hand darted for the middle one — Dick — caught him by the hair and the ear, and swung. He allowed no resistance. Riding the momentum, he smashed Dick's skull into the wall. Something hard crunched and split, and Dick left a long smear of blood down the stone as he folded to the ground. In the same motion Subaru drove his knee into the impaled Tom, whose eyes bulged as he pitched over — badly, forward, so that the stick only buried itself the deeper.
+Tom’s eyes flew open at the instantaneousness of it, and Dick and Larry froze rigid. Tom could no longer fight. While the others were still petrified, Subaru’s free hand shot out for the middling one, Dick—took him by the hair and the ear, swung him, allowed him no chance to resist, and, riding the momentum, smashed his head into the wall. Something solid crunched and cracked, and Dick drew a trail of blood down the stone as he crumpled.
 
-Two of them down, then. One left.
+At the same moment Subaru drove his knee into the impaled Tom, whose eyes bulged as he toppled. The direction he fell was a poor one. He went forward, and so the stick went deeper into him. Two of them could no longer fight. That left one.
 
-"Eep."
+“Eep.”
 
-The little one, Larry, went white watching the pair of them fall in an instant. Had he cut and run for the street then and there, it would have come down to his legs against Subaru's, and he might have lived. Instead he looked at his fallen friends and dithered over whether to bolt — not knowing it was already far too late for them — and so he squandered the single second he had.
+The little one, Larry, went pale watching his two companions go down in an instant. Had he abandoned them then and sprinted for the street, it would have come down to a contest of his legs against Subaru’s, and he might have stood some chance of living. Instead he looked at the fallen pair and hesitated over whether to run. Unaware that it was already far too late for them, he squandered the single second he had. Idiot. Imbecile. He would get his reward for that moronic decision.
 
-*Fool. Idiot. He'd have his reward for a decision that stupid.*
+“Ghau, ghhg…”
 
-"Ghau — ghhg—"
+Subaru closed both hands around Larry’s skinny neck and bore him back against the wall, squeezing. Larry thrashed as he was lifted, the pressure on his throat compounding, until he hung level with Subaru’s eyes. His eyes bulged, his mouth flapped open and shut after air. But his windpipe had been shut by force, and Larry was not going to be saved.
 
-Subaru closed both hands around the thin neck and bore Larry back against the wall, squeezing, lifting, until the man hung level with his own eyes. Larry's face swelled, his mouth working open and shut after air that would not come; but the windpipe was crushed shut, and there would be no saving him.
+“Any idea how many times I’ve met you guys, all told?”
 
-"So — do you get it yet? How many times, all told, I've run into you three?"
+“Khhg, hgh…”
 
-"Khhg… hgh…"
+“Eighty-eight. Nice how your share of it keeps going up. That’s the part you laugh at.”
 
-"Eighty-eight. Aren't you lucky, the way your tally only ever goes up. That was a joke. You're supposed to laugh."
+Subaru said it while glaring into Larry’s face, which was going blood-dark and running with spit and tears. Larry had no leeway to answer, of course. Forget leeway—every capacity to resist had gone out of him, his body went slack, and Subaru dumped him on the ground.
 
-He said it glaring into the face below him, running now with spit and tears and a rising darkness of blood. Larry, naturally, had no room left to answer — no room, in fact, for anything; the strength went out of him all at once, and Subaru let the limp body drop to the ground.
+After looking down at the three of them a moment, Subaru set about stomping their necks, just to be sure. Once he felt something break under the heel of his sneaker, he could relax. Tom’s neck was thick enough that it took five good stomps. Subaru could never get the trick of it with this one, though every so often his luck was in and he got them all on the first try.
 
-He looked the three of them over where they lay, and then, to be sure, began stamping on their necks. Once he felt something give beneath his heel, he could rest easy. Tom's neck was so thick it took five good stamps to manage — Subaru had simply never gotten the knack of that one, though every so often his luck was in and he got them all with a single blow apiece.
+“Strangling wasn’t smart. …Feels gross too. Won’t do it again.”
 
-"Strangling was a mistake. …Feels foul, too. Won't do it that way again."
+Having had that moment of reflection, Subaru looted two knives off Dick, dragged the corpses down to the dead end, left them there, and walked out of the backstreets as though nothing had happened. Entering the alley and meeting Tom, Dick, and Larry had both gone quickly. Dealing with the trio had taken a little time, but even so, the whole business had come in under a minute.
 
-The moment of reflection past, he stripped a pair of knives off Dick, then dragged the bodies to the blind end of the alley, left them heaped there, and walked back out of the lane as though nothing at all had happened. Coming into the alley and meeting Tom, Dick, and Larry had taken hardly any time; dealing with them had taken a little more, but in the end less than a minute all told. And then Subaru was hurrying down the main road again, in pursuit of where he needed to be.
+He hurried down the main street toward his destination. One look at the road, and he put a hand to his chest in relief. He had made it.
 
-"—"
+This was one of the primary streets, called the Shopper’s Lane, chaotic and thronged like all the rest, charged with the job of demonstrating the Capital’s health and prosperity. You could stand on it doing nothing at all and it would be more than enough to fill your ears with noise. But into that bustle came a shift.
 
-He scanned the street and, with a hand pressed to his chest, let his relief out. In time. This was a great artery of the city called Shopper's Lane, thronged and clamorous like all the rest, charged with the duty of showing off the Capital's health and prosperity. You could stand on it doing nothing and your ears alone would be filled to overflowing with the din. But into that clamor, now, came a change.
+“—Wait! Ah! Please wait!!”
 
-"—Wait! Ah — please, wait!"
+The voice that cut through the market’s din was an enchanting one, a silver bell. Desperate as it was, it could not hide the kindness of its owner. Its object was a small silhouette darting out of the crowd.
 
-A voice like a silver bell cut clean through the noise of the market. For all the desperation crowded into it, it could not hide the kindness of the one it belonged to; and the one it was calling to was a small figure that came bursting out of the crowd.
+“Hehehee.”
 
-"Heh, heh, hee."
+The blonde girl laughed as she wove through the mob, grinning like a cat. In her hand she clutched something that sparkled, and her whole bearing declared that the job was done. Aimed at that girl, a shimmering blue light—a spear of ice—came soaring down the street. Startled by the attack, the girl leapt and bounded aside, and the icicle passed her by.
 
-The blonde girl laughed as she threaded through the press of bodies, grinning like a cat. Something sparkled in her fist, and everything in her bearing announced that the job was done. Down the length of the street, aimed at that girl, came a shimmering blue light — a spear of ice.
+That magic had been cast in a street packed with people. The suddenness of it threw the crowd into chaos; the citizens of the Capital opened a path in an instant, raising their arms to show they wanted no part of the fight. It was the standard response. *Getting caught up in scuffles is an everyday thing in the Capital*—that would be one hell of a statement, but perhaps it was not so far from the truth.
 
-"—!"
+Regardless. Sprinting down the path the crowd had opened was the person Subaru had been waiting for. The instant he laid eyes on *her*, he felt the whole world stop. The wind, the voices of the people, even time itself fell out of his perception as every scrap of his attention was pulled onto her.
 
-Caught off guard, the girl sprang and twisted aside from the icicle. The spell had been loosed in a street packed with people; the suddenness of it threw the crowd into confusion, and in an instant they cleared a path, arms raised to show they wanted no part of the fight. It was the natural response. To say that being swept up in a brawl was an everyday affair in the Capital would be putting it strongly — and yet perhaps not so far from the truth. In any case, sprinting down the path the crowd had opened came the very person Subaru had been searching for.
+Her long silver hair streamed behind her; her amethyst eyes gleamed with a hard will. Her slender, pale arms and legs came clad in white so mythic it might have been cut for a pixie. In this world stopped of time, she alone was permitted to move—and she went past Subaru without a glance.
 
-"—"
+Her object was the blonde girl who had just run by. Felt. Felt had stolen something from her, and now she was chasing it through the Capital to get it back. Which would put her on a road toward a doom she could hardly avoid. But Subaru would not let that happen. He would never let a fate of *death* close around her.
 
-The instant his eyes fell on her, the whole world seemed to freeze. The wind, the voices, time itself dropped out of his awareness, everything in him drawn to a single point and that point her. Her long silver hair streamed out behind her; her amethyst eyes burned with a fierce will. Her slender pale arms and legs were dressed in white so otherworldly the garment might have been sewn for a fairy — and in this world stopped dead of time, she alone was granted motion, and she swept past him without a glance.
+“I, no matter what, will save you.”
 
-Her aim was the blonde girl who had just run by — Felt, who had stolen something from her and was now racing across the Capital to be rid of it. Which was precisely the road that led her toward a doom she could hardly escape.
+Watching her grow small in the distance, Subaru swore his pledge for the eighty-eighth time. Given how many times he had already broken it, exactly how persuasive it remained was an open question. Unclear. But if he went on without surrender, if he went on fighting, if he went on wishing to save her—
 
-But Subaru would not let it come to that. He would never let a death like that close its jaws on her.
-
-"I will save you. No matter what."
-
-Watching her draw away from him, he swore the vow for the eighty-eighth time. For a man who had broken it so many times over, there was no telling how much the words were worth. No telling. But if he kept on without surrender, if he kept fighting, if he kept on wishing to save her —
-
-"Wait for me. —Satella."
+“Be waiting for me—Satella.”
 
 ***
 
-Return by Death: the power to turn time back to the moment of one's dying. Eighty-eight times, now, Subaru had used it to redo the world.
+Return by Death. The power to turn time back upon one’s own death.
 
-He was closing in on a hundred attempts, and every one of them had been spent on one thing — dragging the silver-haired girl, Satella, back from the dead end of her fate.
+Subaru had used that power to redo the world eighty-eight times now. He was coming up on a hundred attempts, and every one of them had been spent trying to pull the silver-haired girl, Satella, off the dead end of her fate.
 
-"I've run the trial and error on this, believe me… but it isn't going to go the way it does with Tom, Dick, and Larry."
+“I’ve done some trial and error on this one, sure… but it’s not gonna work the way it does with Tom, Dick, and Larry.”
 
-That was the conclusion he had reached about the single greatest enemy standing in this fate of his: Elsa Granhiert. It was Elsa — this woman of shadows — who had put Felt up to stealing Satella's insignia; Elsa who had brought Satella to her death more times than he could count. Across these past eighty-seven attempts Subaru had tried in every way he knew to remove her and make Satella safe, and every time he had come apart against her impossible skill at killing, his belly laid open on better than fifty of those deaths. A sadist who took her pleasure in spilling people open was not an opponent he could beat in a straight fight. Men like Tom, Dick, and Larry he could read, could find the pattern in and plan a certain victory around; but against something as strong as Elsa it was only reasonable that his head should leave his shoulders the moment he tried anything at all. And though it was not, in fact, his head — he had been opened from gut to spine, instantly, more times than he cared to remember. He could not fight her and win. Neither could Felt, nor Rom, nor Satella.
+That was Subaru’s conclusion regarding the greatest adversary in this fate: Elsa Granhiert. The one who had commissioned Felt to steal Satella’s insignia was that shadowy woman, and she was a hazard who had brought Satella to her death countless times. Across these eighty-seven attempts Subaru had tried more ways than he could number to remove Elsa and secure Satella’s safety, and every time he had come off worst against her transcendent skill in a fight. He had died with his belly opened up more than fifty times. This sadist who took her pleasure in disemboweling people was not someone Subaru could beat.
 
-Having come to that conclusion, the course Subaru chose was —
+With opponents like Tom, Dick, and Larry, he could work out a certain pattern in their movements and build a plan for absolute victory. With someone as strong as Elsa, it was frankly reasonable that his head should come off the second he tried anything. And though it was not his head, he had genuinely been gutted in an instant, many times over. Subaru could not fight her and win. Neither could Felt, or Rom, or Satella. Having reached that conclusion, the strategy Subaru settled on was—
 
-"Wonderful! Beautiful! Though I'd be happier still if you'd let me enjoy myself a little longer!"
+“Wonderful! Beautiful! Though I’d be happier if you’d let me enjoy myself a little longer!”
 
-"GhhhaaaaAAH—!"
+Every time Elsa’s blades cut the air, blood went up with them.
 
-Each time the blades combed the air, blood leapt after them. More bodies lay strewn across the ground than a man could count on his fingers, while Elsa, drenched in it, rose past mere ecstasy and seemed to be sipping her rapture in slow, steady draughts. Ghastly as the scene was, her sensuality only deepened with every fresh layer of blood she bathed in. There are old tales of women who bathed in the blood of virgins to keep their youth, and were called vampires for it; and just now Elsa looked the very image of one.
+“GhhhaaaaAAH!!”
 
-"…Another failure, then."
+The guardsman’s scream broke off wet in his throat. There were too many bodies down in the street to count on your fingers, and Elsa, drenched in blood, had gone past ecstasy into something steadier, a rapture taken in careful doses. Gruesome as the scene was, her sensuality only compounded the more blood she bathed in. There are stories of women who bathed in the blood of virgins to keep their youth, and were called vampires; Elsa at that moment looked exactly like such a *vampire*.
 
-Subaru sighed, narrowing his eyes at the grisly scene from a rooftop. He had picked a ward of the slums that was especially run-down and abandoned; the stage for the fight was a space one might loosely call a square, in which the slaughter mounted all in one direction. Those crossing blades with Elsa, and being cut down by them without pause, were the Capital's own guardsmen. A tip from an upstanding citizen had put them onto the dangerous Elsa Granhiert; they had gone to make the arrest, and now their lives lay scattered and butchered across the stones — and since he was that upstanding citizen, the sight put a real ache in Subaru's chest.
+“…Another failure, huh.”
 
-"Didn't reckon on the gap between ordinary guards and Elsa being this wide…"
+Subaru sighed and narrowed his eyes at the grisly scene from a rooftop. He was in a ward of the slums that was particularly run-down and abandoned. The stage for the conflict was a space you might charitably call a square, and the massacre there was escalating in one direction only. The men trading blades with Elsa, and being felled by her knives with perfect consistency, were the Capital’s guardsmen. Information from a public-spirited citizen had led them to the dangerous Elsa Granhiert, and their attempts to arrest her had left their lives scattered across the ground. Being himself that public-spirited citizen, the sight did pain Subaru’s heart.
 
-All he had done was set lambs before her to be gladly slaughtered. He had assumed that men charged with guarding the Capital would first arm themselves with some magic or other and then meet Elsa on something like even ground. His hopes, it seemed, had been pitched far too high. So — yes. Even measured against the standards of this world, Elsa was overwhelming. His hatred of her banked higher. And however furious he grew, Subaru would never be strong enough to stop this wicked woman; nor did he believe, for a single instant, that the guards would land some lucky blow and fell her themselves.
+“Didn’t think the gap between regular guards and Elsa was gonna be this big…”
 
-"No sense watching any longer."
+This had amounted to handing Elsa lambs to slaughter at her leisure. Subaru had expected that guardsmen charged with protecting the Capital would fortify themselves with some kind of magic and then fight her on even terms. It seemed his hopes had run high. So, yes. Elsa was overwhelmingly strong even by this world’s standards. Subaru’s resentment of her compounded—but however furious he became, he would never be strong enough to stop the woman, and he did not believe for an instant that the guards would land a lucky blow and finish her.
 
-He was sorry for the guards being sacrificed, but here was where he would put an end to the experiment. He meant to hold nothing back this time; and if in the end he failed and lost his life, then all who had died here would rise again in the reset world. For now he would swallow his tears and let the sacrifices lie. Next time he would ask nothing whatever of them, and they could go back to keeping the Capital's peace with no idea of any of it. Having settled it, he turned to leave the scene — when.
+“No point watching any longer.”
 
-"—Oh, my."
+He did feel sorry for the guards he had spent, but Subaru was ending the experiment here. He had no intention of holding back; still, if he ultimately failed and lost his life, everyone who had died here would come back in the reset world. For now he would swallow his tears and let the sacrifices lie. Next time he would expect nothing whatsoever from them, so they could go back to keeping the Capital’s peace with no worries at all. Having settled that, Subaru moved to leave the scene—when.
 
-Kukri lifted high, Elsa went still, and licked the blood from her lips. The delirium and bloodlust pouring off her told the story plainly enough: bored, now, with butchering guardsmen, she had found herself new game. And the identity of that luckless quarry was —
+“—Oh my.”
 
-"—Come no further."
+Elsa froze with her kukri raised high and licked the blood off her lips. The crazed delight and bloodlust pouring off her were the best possible proof that she had grown bored of butchering guardsmen and found new prey. The identity of that hapless victim was—
 
-*A pillar of fire had risen in the square,* was Subaru's first, hallucinating thought.
+“—Go no further.”
 
-"—"
+A pillar of fire was standing there. That was Subaru’s first, hallucinated impression. Swallowing his breath, straining his eyes, looking harder, he finally made out that it was not flame but a person: a young man with fiery red hair and eyes as blue as a clean sky. He looked lean, but beneath the white of his regalia the frame was muscled and supple. At his waist hung a sword larger than the custom.
 
-He caught his breath, strained his eyes, looked harder — and saw at last that it was no flame but a man standing there. A young man, with hair like fire and eyes as blue as a clear sky. Lean he might have looked, but beneath the white regalia the frame was corded and supple, and at his hip rode a sword larger than any ordinary make. A hundred people out of a hundred would have turned to look as he passed; the beauty of him was such that this handiwork of God would have charmed any eye that fell on it — yet it stirred none of the confusion that beauty beyond either sex can stir, perhaps because of the calm he carried. One glance was all it took for Subaru's soul to tell him: this man was cut from other cloth than the usual riffraff.
+A hundred people out of a hundred would have turned to look at him in the street. His face was handsome enough that this work of god would charm anyone who beheld it, and the chaos that comes of beauty transcending gender was somehow not what he produced—perhaps because of the calm he carried. One glance was enough for Subaru’s soul to inform him: this man was not of a kind with the usual riffraff.
 
-"Sir Reinhardt!"
+“Sir Reinhardt!”
 
-"Everyone, fall back. That woman is the Bowel Hunter." His eyes lowered as he answered the trembling guardsman. "The dead already number far too many. I've no wish to see that count rise."
+The cry came from a surviving guardsman, and Reinhardt answered it with his eyes lowered.
 
-It sounded as though he grieved for lives that had been butchered like so much vermin, and as though he burned at the murderer, Elsa, who had done it. Even Subaru, watching from a distance, could make out the shape of this young man Reinhardt. His reasoning was just, his ideals were just, the very cast of his mind was just — and so he was angry. He mourned the dead, he loathed the killing, he grieved the failure, and he wrote his remorse over with his conviction. That was the way of this man, this knight.
+“Everyone, please withdraw. That woman is the Bowel Hunter. Far too many have been sacrificed already. I don’t want the count to rise.”
 
-"Reinhardt van Astrea. Of the Sword Saint's line. Wonderful — excellent!"
+It sounded like grief for lives butchered like rats, and like anger at the murderer who had done it. Even Subaru, watching from a distance, could perceive the nature of this young man. His reasoning was just, his conceptions were just, his mind was just, and so he was angry. Mourned death, detested murder, lamented failure, wrote his remorse over with his conviction. That was this Reinhardt’s way of being; that was the knight of him.
 
-"I often feel crushed under the weight of what people expect." He returned her gaze levelly. "And you are the Bowel Hunter?"
+“Reinhardt van Astrea. Of the Sword Saint’s bloodline. Wonderful, excellent!” Elsa’s voice climbed with delight.
 
-"Yes, so I am." Elsa breathed the words out warm and slow. "Oh, goodness — whatever am I to do? I've my work to be getting on with, and here I've gone and come face to face with you."
+“I often feel crushed by the expectation. And you are the Bowel Hunter?”
 
-She looked at him with a fevered ardor; his own face was gravity itself, his eyes full of duty and not a mote of frivolity in them. Two people set against each other from wholly opposite grounds — and yet their hearts arrived at one and the same answer. Each must cut the other down, and so reach what they came for.
+“Yes, I certainly am. Oh, goodness. What am I to do? I have work I ought to be doing, and now I’ve come face to face with you.”
 
-"By rights, this is the point at which I would counsel you to surrender," Reinhardt said. "But—"
+She looked at him with a fevered, passionate breath. Reinhardt’s expression was the definition of serious, his eyes full of duty, without a speck of frivolity anywhere in him. The two faced each other from opposite positions entirely, and their hearts brought them to the same answer: they had to kill each other to get what they wanted.
 
-"With all this slaughter laid out in front of you, and you say that to me? How kind of you. So kind it's cruel — to me, and to them both."
+“Fundamentally, this is where I would advise you to surrender, but—”
 
-"—No. I am of your mind." He shook his head slowly. "It would be an offense against their deaths to go gently with you. I cannot ask you to surrender."
+“You look at this slaughter and say that to me? How kind of you. So kind it’s cruel—to me, and to them.”
 
-Elsa gave one of the corpses a cheerful little kick. Reinhardt turned to the guardsman beside him and said, simply, "A sword, if you would."
+“—No, I am of your opinion. It would be impious toward their deaths for me to be lenient with you. I cannot ask you to surrender.”
 
-"Please — take it."
+Elsa gave one of the fallen corpses a cheerful kick as Reinhardt slowly shook his head. He put his hand out to the guardsman beside him. “A sword, please.”
 
-The man held one out, and Reinhardt took it and tested the balance of it in his hands, while Elsa knit her brows, plainly finding something to object to.
+“Please, take mine.”
 
-"You won't use the one on your hip? And here I'd hoped to feel the bite of the fabled Dragon Sword."
+The guard offered up his blade and Reinhardt took it, testing the feel of it in his hands, while Elsa’s brows drew together in what looked like real objection.
 
-"Unfortunately, this blade decides for itself which opponents it will consent to be drawn against. A troublesome habit — and it seems you haven't earned its favor. I'll meet you with this instead."
+“You won’t use the sword on your hip? And I so wanted to feel the edge of the fabled Dragonblade.”
 
-"Hmph."
+“Unfortunately, this sword decides for itself which opponents it ought to be drawn for. It is a rather troublesome trait, and it doesn’t appear that you have earned its favor. I will meet you with this one instead.”
 
-Elsa let out a sigh at him, at the man who had readied not the sword at his waist but the borrowed one. Her displeasure lasted only an instant, though; she shifted at once, and, scenting the battle and the blood to come, licked her lips.
+“Hrmpf.”
 
-"Elsa Granhiert. The Bowel Hunter."
+Elsa’s displeasure lasted an instant. She changed gears at once, and, feeling the premonitions of battle and blood, licked her lips.
 
-"Reinhardt van Astrea, of the Sword Saint's line."
+“Elsa Granhiert. The Bowel Hunter.”
 
-They gave each other their names, and both became wind, and hurled themselves forward. The fight was settled in that single exchange. One utterly plain stroke of the sword gave birth to a maelstrom of light, and the shock of it tore that whole quarter of the slums apart. The stroke of the man they called the Sword Saint was the very definition of the word power. Natsuki Subaru watched it with his eyes wide open — a tear on his cheek, his knees trembling under him, and no idea in the world why.
+“Reinhardt van Astrea, of the Sword Saint’s bloodline.”
 
-***
+They gave their names, and both became wind as they went at each other. The fight was concluded in that one exchange. A completely unremarkable slash gave birth to a maelstrom of light, and the shockwave demolished that whole section of the slums. The stroke of the man called the Sword Saint was the exact definition of *power*.
 
-It had gone otherwise than Subaru had arranged and foreseen, but it was fair to say the chief aim — Elsa's defeat — had been met. He had not counted on Reinhardt stepping in; still, since it granted his wish, he was more than content. The whole trouble around Satella's insignia would now be safely laid to rest. And so long as Felt and Rom never rejoined the woman who had hired them, it should be no great feat for them to keep the insignia stowed away, and Subaru doubted Satella would fly into a rage and kill the pair of them. The little story that turned upon the Loot House would resolve itself with the barest handful of players — which suited Subaru as well as anyone. And so —
-
-"—Why would you go and help me, of all things?"
-
-"You don't have to trust me. If you'd rather be ringed in by guards and lose every last chance at revenge, then kill me and run — be my guest."
-
-He spat the words from where he leaned against the wall, speaking down at the crouching Elsa. She was painted in blood, her black garment torn open in places to bare the white skin beneath; but that skin was so overlaid with terrible wounds that it left him not the smallest room for embarrassment. And in any case he felt nothing of that sort for Elsa. He had merely judged that she might prove useful, and meant to make what he could of the chance.
-
-"The guards are half mad hunting for you. I've sent them off looking the wrong way, so it'll be a little while before anyone notices us. Your wounds?"
-
-"They hurt. Terribly — terribly, so much I could die of it. Huhu. It's wonderful."
-
-"There's a sentiment I'll never share. It'll be a problem if you die on me — I've a mind to do something with you yet."
-
-Subaru had gone out of his way, into real danger, misdirecting the search so that Elsa might live. Were he cut down here, or swept up in the hunt for her, this stray path on which Satella had survived would crumble to nothing. Though even if it did, it only meant more casts of the dice to bring these events round again.
-
-"Can you open me a road to the southeastern quarter of the slums? If you do, I'll be able to reach my little sister. She'll see to my wounds and ready us a way out."
-
-"A sister! Hah — you've got a sister. That's fitting, and an absolute tragedy."
-
-Perhaps she did not trust him; and if she did, that was more repellent still — but either way, what Elsa told him let Subaru reckon a way through the fix he was in. Their flight had already carried them a fair distance south; it would not take long to move to the place she meant. With the holy gold coins Elsa carried, Subaru bought the slum's residents into fouling the guards' search and sending them down the wrong roads. No trouble at all.
-
-"What I don't understand is what you're after in this."
-
-"Only to put you in my debt. Might come in handy, having you around one day."
-
-"A debt. How strange — when you want so badly to kill me."
-
-That was what Subaru had to hear while he lent Elsa his shoulder and helped her flee. Her dark eyes turned up at him, feeling for the thing behind his own — though she had already struck it dead center, and had no need to feel at all. The answer she read in his dark eyes was exactly the one she had spoken aloud.
-
-Subaru would have killed Elsa there and then, had it been in his power. But he could not best even a dying Elsa without first weighing every branching outcome, and besides, it was a rash thought. He felt he had been set down on a board tilted hideously against him — a game that assumed he would consider every possible method, work through his trial and error, and play each move for the best. Think of it as shogi: no amount of shoving pieces about at random buys you a single victory. Trade enemies for allies where you can; where an opening shows itself, do not hesitate to remake your own circumstances. For that, he would use even those he loathed and would sooner have killed.
-
-"I do want to kill you. And I will kill you, one day. Just not now."
-
-"I see."
-
-It was not even worth concealing, and so he laid the truth of his heart bare before her. A more careful Elsa would have killed him on the spot, to spend one future worry now. But Subaru was certain she would not — a certainty steeped in blood, bought with better than eighty deaths at her hands.
-
-"Wonderful. You and I are bound together by loathing. One day — yes. You'll prove yourself right. And that is very, very lovely."
-
-"—"
-
-Her blood-wet lips loosened into a smile, the smile of a girl in the grip of a first crush. With that smile close at his side, Subaru thought, from the very floor of his heart: *repulsive.*
+Natsuki Subaru watched the scene with his eyes wide, a tear on his cheek and his knees shaking, and no idea in the world why.
 
 ***
 
-"Let's meet again, shall we?"
+Things had gone a different way from what Subaru had arranged and expected, but it was safe to say the primary goal—the defeat of Elsa—had been accomplished. He had not predicted Reinhardt’s participation; since it had granted his wish, he was more than content with it.
 
-"Bye, mister. Thanks for helping Elsa out."
+The trouble around Satella’s insignia would now be safely resolved. And so long as Felt and Rom failed to make contact with the woman who had hired them, it was hardly asking the impossible that they keep the insignia in storage. Subaru doubted Satella would fly into a rage and kill them for it. This whole story that turned on the Loot House would be finished off with the barest minimum of cast, which was a desirable outcome for Subaru too. And so—
 
-The blue-haired girl they met up with took Elsa off his hands, and Subaru let out a long breath. The child waiting in the hovel Elsa had named was very young — no more than her early tweens. Her age startled him at first, but she dressed Elsa's wounds with a practiced hand, made their arrangements to slip out of the Capital without delay, and emptied the shack in short order. He managed, only just, to secure a means of reaching Elsa again, which stood as his payment — though whether that payment truly answered for the danger he'd run was another matter.
+“—Why would you be helping me?”
 
-"Guess what comes of all this depends on how I play it from here."
+Elsa asked it from where she crouched against the wall, and Subaru, leaning on the wall above her, spat his answer down at her.
 
-Subaru peeled off the bloodstained jersey, knotted it around his waist, and set off — away from the slums, toward the Loot House. Elsa had never once reached the place; but had Satella managed to take back her insignia safely? The question gnawed at him.
+“You don’t have to trust me. If you’re good with getting ringed in by guards and losing every chance you’ll ever have at payback, go ahead and kill me and run.”
 
-"—"
+She was covered in blood, her black outfit torn open in places and her white skin showing through. That said, her flesh was coated with such horrible wounds that Subaru had no room left in him to feel the slightest bit bashful about it. And Subaru had no sexual interest in Elsa to begin with. He had simply thought she might be useful, and wanted to make the most of the opportunity.
 
-After a time he came to the Loot House, and his eyes went wide at the sight of it.
+“The guards’ eyes’re bloodshot looking for you. I pointed them somewhere else, so it’ll be a while before they notice us. Your wounds?”
 
-"Well. Didn't see that coming."
+“They hurt very much. Very, very much. I could die of it. Huhu, it’s wonderful.”
 
-What stood before him was a Loot House frozen solid — or rather, sealed inside ice, which came nearer the truth than frozen. What on earth had happened here? Subaru caught hold of a passing resident and pressed him.
+“There’s a sentiment I don’t get. Gonna be a problem if you die on me. I’m kinda looking to do something here.”
 
-"Old boss of that loot house and his granddaughter, the guards hauled 'em both off. Something about crossing some frightening magician… me, I don't want a thing to do with it."
+Subaru had gone out of his way and courted real danger to misdirect them so that Elsa might live. If he were cut down here, or swept up in the guards’ search for her, this improvised route in which Satella had survived would turn to dust. Though if that happened, it only meant more rolls of the dice to make these events come around again.
 
-"The old man and the granddaughter — are they alive? And the magician?"
+“Can you make me a path to the southeastern quarter of the slums? If you do, I’ll be able to reunite with my younger sister. She’ll treat my wounds and prepare an escape route.”
 
-"Word is nobody got hurt, but I didn't get a proper look at either of 'em. Look — that's enough, all right?"
+“A sister! Hah. You’ve got a sister. That’s both perfectly on the nose and a complete tragedy.”
 
-Unnerved, perhaps, by the eerie intensity in Subaru, the man pushed his arms away and made off briskly into the dark of an alley. Subaru turned the words over as he watched him go, then laid a hand to his chest and let his relief out. There was no telling how true any of it was; but at the least the account could not be mistaken for the kind in which people had died. That the guards had taken Felt and Rom was only to be expected, given the trade they were in. Let them enjoy a stretch of prison, and think a while on their line of work. And now that he knew Satella was safe, as he'd hoped —
+It was probably not that she trusted him—and if she did trust him that was disgusting in its own right—but either way her information let Subaru calculate a way through this. Their flight had already carried them a good distance south. It would not take long to move to the place she was talking about. Using the holy golden coins in Elsa’s possession, Subaru bribed residents of the slums to obstruct the search and set the guards on a wrong course. No problems.
 
-"—Right. So what do I do now?"
+“What I don’t understand is what you get out of this.”
 
-Subaru scratched his head, aware that he had run clean out of goals. Summoned to another world, handed Return by Death, he had used it, and saved an adorable, kindhearted, silver-haired half-elf — though it had cost him eighty-seven deaths to do it.
+“Just wanted to put you in my debt. Might be handy to have you around one day.”
 
-"Ah, hell. Maybe I should've just died, reset, and gotten Elsa to tell me why she wanted Satella's insignia in the first place…?"
+“A debt. How strange—when you are so eager to kill me.”
 
-He really ought to have asked while he was carrying the wounded Elsa, but he'd let it slip. Then again, had he asked questions that reached too deep into Elsa's business, and had that led her to see that his heart lay on Satella's side, there was no guessing how she would have taken it. In the end, both he and Satella were alive. Call it the correct answer and be done.
+That was what Subaru had to listen to while he lent Elsa his shoulder and helped her flee. Her dark eyes turned up at him, trying to see into what he felt. But she had already named it, and there was nothing left to see. The answer she got out of Subaru’s dark eyes was exactly what she had said.
 
-"Still — I'd give a lot to know more about Satella, if I could…"
+Subaru would like to kill Elsa now if it were possible. But he would not manage to beat even a dying Elsa if he failed to think through the branches, and beyond that it was a hasty idea. Subaru felt he had been set down on a hideously lopsided side of the board. It was a game that presupposed he consider every method available, work through the errors, and make the optimum move each time. Think of shogi, where no amount of pushing pieces around at random will procure you a victory. If it was possible, swap out foes and allies. If the opportunity came, do not hesitate to alter your circumstances. For that, he would use even those he abhorred and would rather murder.
 
-Where had Satella come from? Where was she going? Would he see her again? He did not know. He could always repeat things until he did know, of course. But supposing there were some other way —
+“I do want to kill you. And I will kill you, one day. Just not now.”
 
-"—So. Would you all mind teaching me?"
+“I see.”
 
-Standing before the frozen Loot House, Subaru pushed his hands into his pockets and turned around. Not a soul felt present. And yet his eyes made out several figures standing there — perfectly ordinary-looking people, a scattering of ages and sexes, a group with no coherence to it whatever. If anything about them did cohere, it was the eyes. Every last pair of them was dead. Well suited to being steeped in madness, and to the chase after some crazed ecstasy. And Subaru suspected that, were he to find a mirror, his own eyes would look no different. His cheeks eased at the thought, and he lifted his face to the sky, where a moon of eerie luster looked down — on the frozen Loot House, and on the madmen.
+It was not even worth hiding, so Subaru gave her his true feelings. If Elsa had been a more prudent woman she would have killed him on the spot to quiet a future worry. Subaru was confident she would not. It was a blood-soaked confidence, earned across more than eighty deaths at her hands.
+
+“Wonderful. You and I are bound by loathing. One day, yes. You’ll prove yourself right. And that is very, very lovely.”
+
+Elsa’s bloodied lips relaxed into a smile like a girl’s with a crush. With that smile right beside him, from the very bottom of his heart, Subaru thought: repulsive.
 
 ***
 
-It was very nearly two months later that Subaru learned more of Satella.
+“Let us meet again, yes?” Elsa said.
 
-"In the Royal Selection — a silver-haired half-elf — backed by Margrave Roswaal L. Mathers — not Satella. *Emilia!*"
+“See you, mister. Thanks for helping Elsa,” said the blue-haired girl.
 
-Falling upon this sudden flood of particulars after so long a silence, Subaru clapped his hands, the picture of joy. The windfall had come of an official proclamation out of the Royal Palace, carrying word not only through the Capital but across the whole country of the contest for the throne. When he'd first seen the bulletins going up around town he had sneered at them as some idiot country election — and then his eyes had flown open. The candidates were five women. And one of them was the girl he had been searching for.
+She took charge of Elsa, and Subaru let out a breath. The girl waiting in the hovel Elsa had named was very young, still in her tweens. Her age startled him at first, but she tended Elsa’s wounds with a practiced hand, completed the arrangements for their flight from the Capital without delay, and cleared out of the shack at speed. Subaru just barely managed to secure a means of contacting Elsa, which served as his payment. Whether that payment truly covered the danger he had run was another question.
 
-"The Royal Selection, the Royal Selection… if she stands as a candidate for ruler, she's pedigree. Of course she is — think how graceful she is only walking down a street. Emilia. She's Emiliaaa…"
+“Guess what happens from here depends on how I move.”
 
-To learn her true name set his heart light, as though it had grown wings. He had worked out long ago that Satella was a borrowed name, and worked out, too, why she — Emilia — had given him a false one. For if a silver-haired half-elf named herself Satella —
+Subaru pulled off his bloodstained tracksuit jacket, tied it around his waist, and started walking. His course led him out of the slums and toward the Loot House. Elsa had never reached the place—but had Satella managed to get her insignia back safely? The question nagged at him the whole way.
 
-"People would take her for one of us and keep their distance. It was a last, desperate stroke to hold me clear of danger. That adorable face of hers, those adorable thoughts of hers."
+After a time he reached the Loot House, and his eyes went wide.
 
-Speaking so sadly of being a half-elf, looking every moment as if she feared to be turned away, she had still thought first of others, and turned even her own bloodline into a tool for keeping harm at arm's length from them. What a noble, pitiable girl. It wrung his chest to the point of pain.
+“Didn’t expect that.”
 
-When —
+What stood in front of him was a frozen Loot House. Or rather, *sealed in ice* was a more accurate description than *frozen*. What on earth had happened here? Subaru caught hold of a passing resident and pressed him.
 
-"—Natsuki Subaru! Beloved of the disciples! Are you *present!*"
+“Loot house’s old-guy boss and his granddaughter got nicked by the guards. Something about making enemies with a scary magician… don’t wanna stick my nose in it.”
 
-"—"
+“Are the old man and the granddaughter all right? What about the magician?”
 
-A shrill voice, like a fowl throttled mid-cry, went grating through the room, calling his name. Subaru grimaced, set the bulletin he'd filched from the Capital down on his bed, and went, with no enthusiasm at all, to open the door and step out. He leaned back against it once it was shut, waiting — and down the ill-lit hallway there came into view a man of a sickly, bloodless pallor.
+“They’re saying nobody got hurt, but I didn’t get a good look at either of ’em. Look—enough, all right?”
 
-"I had been *seeking you!* Why — why — why should you be here, indulging yourself in *sloth?* When we must follow the Witch's auspices, and answer her love with *diligenceeeeeeeee!*"
+Unnerved, perhaps, by the eerie intensity of him, the man pushed Subaru’s arms away and slipped off briskly into the dark of an alley. Subaru chewed over what he had said as he watched him go, then put a hand to his chest in relief. He did not know how accurate the account was, but at the very least it could not be mistaken for a description of a world in which people had died.
 
-"Lay off the false charges, Pete-san. I'm only doing what the gospel tells me. The gospel says to spend my time here."
+That the guards had arrested Felt and Rom was inevitable, considering their line of work. They could enjoy prison a while and reflect on their occupations. And now that he knew Satella was safe, exactly as he had hoped—
 
-"*What!* The gospel instructed you thus? At this hour, at this opening, in these very straits — what conceptions must the Witch hold, to bid a disciple as devout as you sit idle — the barest guess at it lies beyond *my faculties!*"
+“—All right. What do I do now?”
 
-It was not only the screaming that grated; the man's every movement was an offense in itself. A madman through and through, this Petelgeuse Romanée-Conti. It took real effort not to sigh in his face. An unlovable lunatic he was — but, for Subaru's purposes, a serviceable one. Everyone in the fellowship Subaru had attached himself to was a portrait of self-serving ego, and it was an open question whether the rank-and-file disciples possessed any self-awareness at all. Subaru's own idle guess was that the dullness of their feeling might be the work of something laid over their minds, so that their allegiance would not leak out of them while they went about ordinary life. But guesswork could keep. What mattered was what Petelgeuse — who stood in an authority quite unlike the rank and file — meant to get from this visit. Two months Subaru had belonged to the group now, and on the whole the living had been tolerable.
+Subaru scratched his head, aware that he had run himself completely out of goals. He had been summoned to a parallel world, been given Return by Death, made use of it, and saved an adorable, kindhearted silver-haired half-elf. It had only taken him eighty-seven deaths to manage it.
 
-Tolerable to live, that was; for the nerves and the sanity it was a nightmare. Steady dealings with madmen and religious fanatics were, for a man whose own humanity could not rise above the commonplace, simply agony. His lodging was a cave hidden in the mountains — surprisingly habitable, hospitable enough that he could carve out a corner and call it "his room," but the distance from any town, the hard floors, the cold walls, were things this thoroughly modern boy had to grit his teeth and bear. He was not, however, actor enough to keep his ties to the group hidden; so, as a compromise, he lived here, and made himself useful learning and hoarding away everything he could of this world.
+“Ah, crap. Maybe I should’ve died, reset, and gotten Elsa to tell me why she was after Satella’s insignia…?”
 
-"So — you've got some business with a hermit like me?"
+He really ought to have asked while he was carrying the wounded woman, and had let it slip. Then again, if he had put questions to her about matters that deep in her business, and it had led her to work out that Subaru’s sentiments lay with Satella, he had no idea how she would have reacted. In the end both he and Satella were alive. He would assume it was the correct solution.
 
-"Are you *not aware* — of the foolish affair now being conducted in this country!"
+“Though really, I’d like to know more about Satella if I could…”
 
-"Something happening in this country'd be… you mean the Royal Selection?"
+Where had Satella come from? Where was she going? Would he meet her again? He did not know. Though he could always repeat things until he did know. But supposing there were some other method—
 
-"*Indeed!* The Selection! And yet — the trouble does not lie *there!* The Selection itself is of no account; it is the one who takes part in it! The silver-haired half-witch!"
+“—So. Could you guys teach me?”
 
-The better to instruct the ignorant Subaru, Petelgeuse produced the official notice of the Selection — the very same sheet Subaru had pinned up about his room — and stabbed a finger at it. On the flyer, of course, was the face of the girl Subaru had all but bored holes through with staring; and Petelgeuse's bony finger, just as one would expect, came to rest on her.
+Standing before the frozen Loot House, Subaru shoved his hands in his pockets and turned around. There was no sense of anyone’s presence. But Subaru’s eyes found the several silhouettes standing there.
 
-"*Behold!* This visage! This stock! Twin blasphemies against the Witch! This creature is not one we may suffer to overlook! The hour of the Trial is *upon us!*"
-
-"The Trial."
-
-"*Precisely!*"
-
-Screeching it, Petelgeuse slapped the flyer flat to the cave wall and drove his fist into the little printed description of Emilia, spraying blood across the stone. The self-savaging madman, drunk on his own pain and his own blood, had defiled her paper likeness.
-
-"If she coheres — take her! If she does not — cast her aside! Should she be proven a fitting vessel for the Witch, we shall gather her into *our fold!* The Trial must begin!"
-
-"And you're asking me to help."
-
-"Yes — *just so!* I have reached out to others, though I doubt those faithless ones will answer. *Wrath* alone might hold some promise — yet she is far from this land at present. And so! We two shall set out alone!"
-
-Duty in his heart and a torrent of tears down his face, Petelgeuse crammed the bloody fist into his mouth and sucked at the wounds; the corners of his mouth split where his teeth bore down, tearing at his own skin and flesh in a display gruesome past enduring. But Subaru ordered himself to weather the sight with iron will, and kept his cool.
-
-"Mind if I come with you, then? I don't know the particulars, Sin Archbishop."
-
-"So you are *kindly accompanying!* Aaah — *aaAaAa!* How very, how very, how very, how very, veryveryveryveryveryvery… *joyous!*"
-
-"That's a bit much to work yourself into when all I said was that I'd tag along."
-
-The wry smile Subaru gave was an honest one. After nodding until his head all but came loose, Petelgeuse snapped his legs back into a proper stance and spun about, his back to Subaru.
-
-"We *depart at once!* I gave my Fingers their instructions along the road here… we shall rejoin with them, and make for the Mathers Domain. And there — we follow where the *gospel leads!*"
-
-"Got it. …And, hey — what is the Trial, exactly?"
-
-"A *sound question!* It is a rite to determine the fitness of the Witch's vessel — whether the receptacle holds the strength, the quality, and above all the qualifications to house the *Witch's soul!*"
-
-Subaru answered the unhelpful account with a knowing nod. He grasped none of the specifics. But set beside the agony of those days when he had known nothing at all of Satella-who-was-Emilia, it was beyond all measure preferable. And it seemed this meant he would come near Emilia once again. Though it also meant —
-
-"—Now — now, now! Now, now, now! We *depart!* We *put her to the test!* Should the vessel prove fit, then upon us comes the Witch's *advent!* A chance, after all these centuries, to fill every one of our empty seats!"
-
-"If the Witch Satella comes down into her — then the vessel…?"
-
-"*Martyred!* And yet — how *venerable!* So venerable that I would take the office myself, were it only possible! Could this body of mine but suit Satella's spirit, I would endure every iteration of unmeasurable suffering, for the wish to *see her again!*"
-
-"So she gets erased. Does she, now."
-
-Subaru murmured it, trailing after Petelgeuse, who had already begun to walk. It never reached the ears of the cackling madman, sealed off as he was in a world of his own — that faint, quiet murmur —
-
-"Oh. Does she, now."
-
-— nor did the madman mark the dark smile on Natsuki Subaru's face.
+All of them ordinary-looking people, with a moderate jumble of ages and sexes, a group with no coherence to it. If there was anything about them that did cohere, it was their eyes. Every one of those eyes was dead. Good for nothing but steeping in madness and pursuing a crazed ecstasy. And Subaru suspected that if he were to look in a mirror, his own eyes would be the same. His cheeks relaxed at the thought, and he looked up at the sky, where an eerily lustrous moon gazed down at the frozen Loot House, and at the madmen.
 
 ***
 
-He drove the sword into the thin body and gave it a twist. The tremor coming back up the blade told him he had cut through something vital. And, on a faint rasp of breath —
+It was almost two months later that Subaru learned more about Satella.
 
-"You won't believe me when I say this, but—"
+“In the Royal Selection! A silver-haired half-elf! Backed by Margrave Roswaal L. Mathers! Not Satella—*Emilia*—!”
 
-"Wh… y…?"
+Pouncing on this sudden rush of detail after so long a radio silence, Subaru clapped his hands, overjoyed. The windfall had come out of an official announcement from the Royal Palace, which had spread news of the contest for the throne not only through the Capital but through the whole country. When Subaru had first seen the bulletins going up around town he had scoffed at them as some stupid country election—and then his eyes had shot open. The candidates numbered five women, and one of them was the girl he had been looking for.
 
-"I thought you were one of the better ones, Pete-san. Out of a whole crowd of unlikable people."
+“Royal Selection, the Royal Selection… if she’s a candidate for the throne then she’s got pedigree. Course she does, look how graceful she is just walking down a street. Emilia. She’s *Emiliaaa*…”
 
-The wide eyes looked down into Subaru's own, despairing. The surprise stayed fixed in them as Petelgeuse tipped slowly backward and Subaru drew the sword out of his chest, the pull of it making him stagger a pace. He breathed in deep. At his feet lay Petelgeuse Romanée-Conti in a spreading pool of blood — Petelgeuse, dying, his heart ruined by Subaru's own hand.
+Learning her real name made his heart feel light, as though it had sprouted wings. He had worked out ages ago that Satella was an alias, and had worked out too why she—Emilia—had introduced herself to him under a false name. After all, if a silver-haired half-elf gave her name as Satella—
 
-"It was real work, setting this whole thing up. For all the raving you do, you're a little too meticulous. Honestly — I got stuck more times than I can count."
+“People’d think she was mixed up with us and keep away from her. It was a desperate measure to keep me out of danger. Her face’s so adorable and her thoughts are so adorable.”
 
-"What… are… *you… saying?*"
+She had spoken sadly about being a half-elf and looked frightened of being rejected, and even so she had thought of others and used her own lineage to try to hold them clear of harm. What a noble, pitiable girl. It was so much feeling it squeezed his chest. When—
 
-"All the trial and error it took to get here. Planning the strategy was part of it, sure, but getting my trump card into place — that was touch and go the whole way. You've no idea how relieved I am right now."
+“—Natsuki Subaru! Beloved of disciples! Are you *present?!*”
 
-Petelgeuse crawled, forcing strength into limbs that had none left, unable to rise, only creeping backward as though he might retreat out of death's reach. Subaru had nothing left to do. The man would not last long.
+A shrill voice like a fowl throttled mid-cry went grating through the room, calling his name. Subaru grimaced, set the bulletin he had filched from the Capital down on his bed, and, with no enthusiasm at all, opened the door and stepped out. He leaned back against it once it was shut, waiting—and down the ill-lit hallway there came into view a man of a sickly, bloodless pallor.
 
-"Couldn't even see the Unseen Hand, at first — I was in a real panic over what the hell was happening. Your Fingers gave me no end of grief, either. Right now… I feel like I've actually done something."
+“I had been *seeking you!* Why, why, why should you be here—*indulging in sloth?!* When! We! Must! follow the Witch’s auspices, and answer her love with *diligenceeeeeeeeeeeee!*”
 
-"Ghh — auhh…"
+“Lay off the false charges, Pete-san. I’m just doing what the gospel says. The gospel’s telling me to spend my time here.”
 
-The blood running out of Petelgeuse was the last of his life, and rather than slacken it only came the harder, while Subaru stood over him and laid the whole thing bare, the way a mastermind does. The black, invisible Unseen Hand. The Fingers — his confidants, his reserve stock of bodies. And the Possession that let him migrate into them and stretch out his life. With all three worked to their fullest, Petelgeuse had been the very portrait of his beloved diligence in hounding Emilia toward her end. Bringing him down had been a back-breaking labor — better than four hundred rounds of trial and error, in fact, to reach this point.
+“*What!* The gospel so instructed you?! At this juncture, at this opportunity, in these very circumstances—what cogitations must the Witch hold, to instruct a disciple as devout as you to idle? The barest conjecture at it lies beyond! My! *Faculties!*”
 
-"Which makes you the person I've talked to most in all the world. I know how insanely lopsided that is — but I feel like you're something close to a friend. Watching you throw down every card you had to reach what you were after… I'll admit it moved me."
+It was not only that the screaming was loud; the man’s movements were an offense in themselves. A madman through and through, this Petelgeuse Romanée-Conti. It took genuine effort not to sigh in his face. An unlikable lunatic, and yet a serviceable one for Subaru’s purposes. Everyone in the fellowship Subaru had attached himself to was a self-serving portrait of ego, and it was an open question whether the ordinary disciples possessed any self-awareness at all.
 
-"What are you saying — what are you saying, what are you saying, areyousaying, areyousaying—!"
+Subaru’s own arbitrary guess was that the dullness of the rank and file’s feeling might be the work of something laid over their minds, so their allegiance would not leak out of them while they went about everyday business. But guesswork could keep. What mattered was what Petelgeuse—who stood in an authority quite unlike theirs—meant to get out of this visit.
 
-At the very last of the last, a livid strength flooded the moribund body. Pouring all of it into himself, Petelgeuse hauled his dying frame upright. He spat blood — literally, it came welling out of his mouth — his bloodshot eyes flying wide as he wheeled on Subaru.
+Subaru had been part of the group two months now, and life had been broadly tolerable. Tolerable to live, that was; where movement and sanity were concerned it was a nightmare. Frequent dealings with madmen and religious fanatics were, for a man whose humanity could not depart the realm of the commonplace, simply agony.
 
-"Betrayer! Traitor, who spurns the Witch's love! You cannot be — you cannot be — *forgiven!*"
+His dwelling was a cave hidden in the mountains. It was a surprisingly livable spot, hospitable enough that he could fashion a corner of it into “his room,” but the distance from any town, the hard floors, the cold walls, were things a Gen-Z boy like Subaru had to grit his teeth and bear. Even so, he was not actor enough to keep his ties to the group hidden. As a compromise he lived here, making himself productive by learning and stockpiling everything he could about this world.
 
-He flung out a blood-drowned hand. Not to call up the Unseen Hand; there was no use to an invisible arm once it could be seen. What Petelgeuse was reaching for was the one condition under which an evil spirit — Petelgeuse Romanée-Conti — could seize hold of another's body: he could possess those with the grounding of a spiritualist, and there was only one person present who answered to that —
+“So. You’ve got business with a hermit like me?”
 
-"Your body — is—!"
+“Are you *not aware?* Of the foolish affair now being conducted in this country!”
 
-*Mine.* So Petelgeuse meant to finish; but Subaru only sighed. He walked over at his leisure and drove a kick into the dying face, the force of it knocking teeth loose, and Petelgeuse reeled back, stunned. He had not been able to cross into the body he'd thought his for the taking. Subaru's answer came not in words but on his raised left hand — where, above his fingers, there floated a dim red light. A minor spirit: a creature that had entered into a contract with Natsuki Subaru, who had the grounding of a spiritualist, a small dear tool for lighting dim paths. The evil spirit Petelgeuse could take only the bodies of spiritualists who had no such contract. How many deaths it had cost Subaru to work that one out, there was no saying.
+“Stuff happening in this country’d be… the Royal Selection, you mean?”
 
-"Longest three days of my life, these. Though from where you're standing, I suppose we hardly knew each other at all…"
+“*Indeed!* The Selection! However, the problem does not lie *there!* The Selection itself offers no importance—it is the one participating! That being, the silver-haired half-witch!”
 
-"*Natsuki Subaruuuuuu!*"
+So that he might lecture the ignorant Subaru, Petelgeuse produced the official notice of the Selection—the exact same sheet Subaru had decorated his room with—and jabbed a finger at it. Naturally, on that flyer was the face of a girl so cute that Subaru’s staring had burned holes through the paper. Petelgeuse’s bony finger pointed, quite as expected, at her.
 
-"You went after Emilia. —Regret it."
+“*Witness!* This visage! This stock! Twin blasphemies against the Witch! This being is not one we may overlook! The time of the Trial is *upon us!*”
 
-Petelgeuse spat out a shriek of pure hatred, and Subaru kicked him in the chest and brought the sword down across his face. The blade sank into the skull, wrecking the brain and the life inside it, and the grating death-wail cut off. Subaru leaned his weight down onto the sword where it stood in the man, and sighed. Very short in fact, and yet endless by his own reckoning, the fight with Petelgeuse was over. Something like accomplishment and something like desolation came flooding into him together.
+“The Trial.”
 
-"Mm-hm? Looks like you're finished too."
+“*Exactly!*”
 
-After a stretch of silence a voice spoke to him. He turned to find a huge shape slinking through the brush — a black-pelted beast with a lion's head and four dreadful limbs, coming toward him. The one who had spoken was not the beast, of course, but the girl astride its back, throwing him a coy little glance.
+Screeching it, Petelgeuse slapped the flyer flat against the cave wall and then slammed his fist into Emilia’s description, sending blood flying everywhere. This self-harming madman, drunk on pain and blood, had desecrated Emilia’s paper image.
 
-"Yeah. All done. Thanks, Meili."
+“If she coheres, take her! If not, forsake her! Should she be verified a suitable vessel for the Witch, we shall receive her into *our fold!* The Trial must commence!”
 
-"Don't mention it. You're paying us, and you looked after Elsa. But — are you sure about this? I thought that lot were your friends."
+“And you’re asking me to help.”
 
-"Good question. If he hadn't tried to kill me right there at the end, maybe I'd have called us friends with a bit of an age gap. But he did try, so… disqualified from friendship, I'm afraid."
+“Yes, *correct!* I have contacted the others, but I doubt those nonbelievers will answer! Wrath alone may present a possibility, and yet she is at present far from this nation… thusly! We alone shall depart!”
 
-Wiping the spattered blood off with his sleeve, Subaru shrugged at the girl, and Meili set a finger to her chin.
+With duty in his heart and tears pouring down his face, Petelgeuse shoved his bloody fist into his mouth and sucked at the wounds. The corners of his mouth tore as his teeth came down on his own hand, opening skin and flesh in a display both gruesome and repellent. Subaru instructed himself to withstand the sight with ironclad will and kept a cool face on.
 
-"Hmmm. I'm not trying to kill you — so does that mean we're friends?"
+“Mind if I tag along, then? I don’t exactly know the details, though, Archbishop.”
 
-"By that logic, yeah. You and me are friends, Meili."
+“So you kindly accompany me! Aaah! *AaAaAa!* How so very so very so very so very very veryveryveryveryveryveryveryveryveryveryveryvery… *joyous!*”
 
-"Yay! And if I count Petra-chan and everyone too, then I've got lots of friends!"
+“That’s way too enthused for me just saying I’m coming with you.”
 
-She clasped her hands and rocked her shoulders happily where she sat on the beast. The childishness of it made Subaru lift a brow — and the claim to friends left him openly startled.
+The wry smile Subaru gave was a legitimate one. After nodding so many times his head might have come off, Petelgeuse snapped his legs back into a proper posture and whipped around, putting his back to Subaru.
 
-"Huh. Color me surprised. It's a hell of a thing for me of all people to say, but — you've actually got friends."
+“We depart *immediately!* I have already given my fingers their instructions on the journey here. We will reunify with them, and travel to the Mathers domain. Thereafter we shall follow the *gospel’s lead!*”
 
-"I doo. I killed them all, though."
+“Roger. …Also, what’s the Trial?”
 
-"—"
+“A *sound question.* It is a test to ascertain the suitability of the Witch’s vessel—namely, a trial to determine whether the receptacle possesses the strength, the quality, and moreover the qualifications to house the *Witch’s soul!*”
 
-Meili said it with a small smile and not the least trace of guilt. Killed them. People she'd been thrown together with through the work, then, most likely. He'd been thinking there was something childlike about her — but there it was, her sense of right and wrong bent all out of true. Well. She was Elsa's sister. What else was there to expect.
+Subaru answered the unhelpful explanation with a knowing nod. He knew none of the specifics. But compared to the time he had spent in agony knowing nothing at all about Satella-equals-Emilia, it was inestimably preferable. And it sounded as though it meant he would be involved with Emilia again. Though it also involved—
 
-"Anyway — it was a serious help, you filling in where I couldn't. Without you I'd never have managed to kill every last one of the Fingers on my own."
+“—Now, now now! Now now now! We depart! We test! Should the vessel prove suitable, then upon us now is the *Witch’s advent!* A chance, after these many centuries, that we may fill every one of our seats!”
 
-"Aw, it's nothing. But — did you really have to go to the trouble of hiring us? You could've asked someone more proper. The Knights, say."
+“If the Witch Satella descends here, then the vessel…?”
 
-"Couldn't have pulled off part of what I'm after, that way."
+“*Martyred!* However, that is *venerable!* So venerable that I would take the role were it possible! Were my person capable of befitting Satella’s spirit, I would endure all iterations of inestimable suffering for my desire to *see her again!*”
 
-"After?"
+“So she gets erased. Does she now.”
 
-Meili tipped her head, feeling for what lay behind the word. But Subaru gave nothing more away — only shaped a smile and said, "The rest of this is grown-up talk. A child like you has no need to hear it, Meili."
+Subaru murmured it as he fell in behind Petelgeuse, who had already started walking. It did not reach the cackling man’s ears, sealed in his own world as he was—that faint, quiet murmur.
 
-"Ahh — geez, there you go treating me like a kid! I don't care about you anymore, mister. I'm done. I don't caaare!"
+“Oh. Does she now?”
 
-She flung it at him in a temper, and the beast growled as though her mood had lit a fuse in it. Setting her pet on him. After all the pains he'd gone to at last to kill Petelgeuse, he'd really rather this attempt didn't end in failure now. So Subaru set himself to patching up Meili's mood, and toiled away, for all he was worth, as her flatterer.
+Neither did the madman notice Natsuki Subaru’s dark smile.
 
 ***
 
-A few days into the Royal Selection, a considerable change came over the territories of Lugnica. The largest of them was that the front-runner for the throne, Duchess Crusch Karsten, fell out of the running — though the only one who understood the whole truth of it was Subaru. For every trace of this "Crusch" had been wiped out of the world, struck away together with the very fact that she had ever existed, the world revised so that she had never been there at all. Which meant the Selection had now always been a contest of four; the memories of Duchess Karsten's own supporters had been reworked, and they had drifted into the service of other camps.
+Subaru drove the sword into the skinny body and twisted. What came back up the blade told him that he had just severed something vital. And on a thin rasp of breath, he spoke.
 
-"God, the White Whale's fog is a terror. Going around erasing the record of a whole person like that."
+“Figure you’re not gonna believe me when I say this, but.”
 
-Why it had no hold on Subaru alone was a mystery. But since he felt nothing of it himself, it amounted to little more than a nuisance — the strange little contradictions that kept surfacing whenever he talked with people. He rather wished he could just forget this wretched Crusch Karsten entirely. A person who had died throwing themselves at an enemy they could never have matched would never be given the chance to come back; the one soul in the world granted that chance was Natsuki Subaru. And so the defeated served no purpose now but as markers: do not do the foolish thing they did.
+“Wh, y…?”
 
-But there had also been a change that was not, like that one, of concern to no one but Subaru. Namely —
+“I thought you were one of the better ones out of a whole crowd of unlikable people, Pete-san.”
 
-"The Royal Selection candidate Emilia — she who has subjugated the world's long-standing scourge, the Witch Cult's Sin Archbishop of Sloth!"
+The eyes above him were wide with shock, staring down into Subaru’s in despair. The surprise stayed on him as he slowly toppled backward and Subaru pulled the sword out of his chest; the momentum made Subaru stagger, and he breathed deep. At his feet, in a pool of blood, lay Petelgeuse Romanée-Conti—dying, his heart destroyed by Subaru’s own hand.
 
-The Kingdom rang with it; even foreign nations, it seemed, had heard of the feat. Even Subaru was taken aback at how effective a piece of propaganda it made. A victory drawn out of four hundred years of death, claimed by Natsuki Subaru — and handed over, whole and entire, to the shady clown of a man who backed Emilia. How the Margrave would take a proposal to make Emilia the achiever of it had honestly been a gamble on the order of subjugating Petelgeuse itself, but —
+“Took a real effort setting this whole thing up. For how crazy you act, you’re just a little too meticulous. Seriously, I got stuck so many times.”
 
-"He was so easy about it it turned my stomach."
+“What, are… *you*… saying?”
 
-Margrave Roswaal L. Mathers had heard Subaru's proposal out, agreed to it without the least fuss, and announced at once that the felling of Petelgeuse was Emilia's doing. Subaru felt there was something not quite right about the man — yet he had no quarrel with what Roswaal did. This world reviled Emilia for stupid, baseless reasons. And still Roswaal had declared himself her backer, taken her under his patronage, and pressed her forward into the Selection. Perhaps it was mere caprice; more likely he was angling to profit should the one-in-a-million chance come off and Emilia take the throne. The way he had swooped in, all but drooling, at Subaru's report on Petelgeuse, made proof enough of that.
+“I’m talking about all the trial and error it took to get here. Goes for the strategy too, but getting my trump card and all the rest of it was seriously dicey. You have no idea how relieved I am.”
 
-"No objection here. Do as you please, Mister Margrave. So long as you stand on Emilia's side, I'll throw myself down on your side too. Just as you're counting on — the ruler will be Emilia."
+Petelgeuse crawled, forcing strength into his powerless limbs. He had nothing left to get to his feet with, and only crept backward, as though retreating from death itself. Subaru did not have to do anything. Petelgeuse did not have long.
 
-Subaru would spend everything, and his deathless power besides, to see it done. But should it turn out that Roswaal harbored some foul appetite, some unfit thought, where Emilia was concerned — then —
+“Couldn’t see the Unseen Hand at first, freaked out about what the hell was going on. Your fingers were a whole pile of trouble too. …Right now I really feel like I accomplished something.”
 
-"Then it just means one more gravestone raised for Emilia's sake."
+“Ghh, auhhh…”
 
-If he was to go on working from the shadows, unknown to Emilia, he had no choice but to leave the public business to Roswaal. In exchange, Subaru would bring every last scheme to fruition from behind the curtain. And to that end —
+The blood coming out of him was the last of his life. It showed no sign of slowing; it only compounded, and Subaru watched him bleed out while he laid the whole thing bare, mastermind fashion. The black, invisible Unseen Hand. Petelgeuse’s confidants and reserve stock of bodies, the Fingers. And the ability to migrate into those bodies, his life-extending Possession. Making full use of all three, Petelgeuse had been the very picture of his beloved *diligence* as he worked to corner Emilia, and bringing him down had been a back-breaking labor. It had taken Subaru over four hundred runs of trial and error to arrive here.
 
-"Went out of my way to salvage you. I'll be needing your help, Blue."
+“Which makes you the person I’ve talked to most in this world. I know how insanely lopsided that is, but I kinda feel like you’re a friend. Watching you do every single thing you could to get where you wanted, playing every card you had—I have to say, I was touched.”
 
-"—"
+“What are you saying—what are you saying what are you saying are you saying areyousayingareyousaying!!”
 
-At the back of the cave stood a cell of iron bars. Chained within that cold space was someone in filthy clothes: a dainty figure in a knight's uniform, cat's ears rising from the head — a girl, or a young man got up as one, it seemed. While Subaru had been rushing about setting things in order after Petelgeuse's death and the White Whale's rampage, he had come upon this spoil and carried the tool home. As yet, though, he had had precious few chances to witness the healing gifts of the fabled Blue. The man was not even mending his own hurts — only staring at the floor of the cell and weeping without end.
+At the very end of the end, a livid strength came into the dying body. Focusing every scrap of it on himself, Petelgeuse hauled his ruined frame upright. He spat blood—literally, it came spilling out of his mouth—and his bloodshot eyes flew open as he turned on Subaru.
 
-"…Someone, tell me. Tell me. Why am I— where is His Highness? What was I for? There was someone. There had to have been someone. It all makes no sense if there wasn't. But…"
+“Betrayer! Traitor who spurns the Witch’s love! You cannot be, you cannot be—*forgiven!!*”
 
-"Yeah. I'm stuck on this one. It's going to take some time."
+He put out his blood-soaked hand. Not to work the Unseen Hand; there is no point to an invisible arm once it can be seen. What Petelgeuse was reaching for were the terms by which the evil spirit Petelgeuse Romanée-Conti might hijack another body—the process by which he took the bodies of those with the grounding of a spiritualist. There was only one person present who met the qualification.
 
-Subaru scratched his head and drew from his breast pocket a slip of paper — the notice that had announced the opening of the Royal Selection, which he had kept faithfully, unfailingly, on his person. It no longer looked like the thing he knew. Five candidates ought to have been listed there; now there were four, and the descriptions had thinned. The change wrought by the striking-out of Crusch Karsten had reached even this sheet. But Subaru remembered. He might have ignored her utterly, but he had read this thing over more times than he could number, and Crusch Karsten's knight was named Felix Argyle — which ought to be one and the same as this healer here, Blue.
+“Your body is—!!”
 
-"My guess is that when the Whale's fog erases someone, your memory patches over the hole by changing itself in a way that never feels wrong. But… just look at this."
+*Mine.* That was what Petelgeuse intended, and Subaru only sighed. He walked over at his leisure and drove a kick into the dying face. The blow knocked teeth loose, and Petelgeuse recoiled, stunned. He had not been able to transfer into that supposedly pilferable body.
 
-"Someone, someone tell me… His Highness — His Highness? His Highness, and — someone else…?"
+Subaru’s answer came not in words but on his raised left hand, where a dim red light floated above his fingers. It was an entity called a minor spirit, which had entered into a contract with Natsuki Subaru, who had the grounding of a spiritualist—a cute little tool for lighting dim passages. The evil spirit Petelgeuse could only possess the bodies of spiritualists who held no contract. How many deaths it had taken Subaru to work that one out, nobody could guess.
 
-"When the person's so huge you can't patch the hole — I suppose this is what becomes of you."
+“It’s been the longest three days of my life. Though from where you’re standing, we barely knew each other at all…”
 
-When the one who has vanished made up so vast a part of who you are, of course you come apart when they drop out of the world. Which was why Blue had ended up murmuring the same broken phrases over and over, like a doll with something snapped inside it. And not even Subaru knew how to mend a mind broken that way. He had never once met the person who had held Blue's heart together; and even were he to go back in time, there was no telling where he would return to, so he did not know the story that had been spun between the two of them.
+“*NATSUKI SUBARUUUUUU!!*”
 
-"Still — I've found myself a fine little pawn here. It's all right. I'll fill in the cracks in your heart, don't you worry."
+“You went after Emilia. Regret it.”
 
-"Someone — please… tell me. I — why am I…"
+Petelgeuse spat his shriek of enmity, and Subaru kicked him in the chest and brought the sword down on his face. The blade went into the skull, demolishing his brain and his life. The grating death-wail stopped. Subaru leaned his weight on the sword standing in him and sighed. In reality very short, and by Subaru’s reckoning incredibly long, the battle with Petelgeuse was over. Accomplishment and despondency flooded into him together.
 
-Blue gave no sign whatever of hearing him. It might have looked hopeless, but Subaru went on without alarm, prepared to take all the time it wanted. A knight-healer stripped of the one he served — you did not come by so pliable a pawn very often. And so Subaru told him, in deep and honest earnest:
+“Hmmhmm? Looks like you’re already done too.”
 
-"This time, I'll figure out for certain how to keep you from killing yourself."
+After a stretch of silence, a voice addressed him. He turned to find a massive silhouette skulking through the scrub—a black-pelted beast with a lion’s head and four horrible limbs, coming toward him. Naturally, the one who had spoken was not the beast but the girl seated on its back, giving Subaru a flirty look.
 
-*I'm ready to die however many times it takes, matching myself against you,* he swore.
+“Yeah, I’m all done. Thanks, Meili.”
+
+“No worries. You’re paying us, and you looked after Elsa. But are you sure about this? I thought they were your pals.”
+
+“Have to wonder. If he hadn’t tried to kill me at the end, maybe you could’ve called us friends with an age gap. But he did, so… unfortunately disqualified from friendship, I guess?”
+
+Subaru wiped the blood that had come back on him with his sleeve and shrugged at her. Meili put a finger to her chin.
+
+“Hrmmm. I’m not trying to kill you, so does that mean we’re friends?”
+
+“Following the logic, it does. You and me are friends, Meili.”
+
+“Ahh, yay! Now when you count Petra-chan and the others too, I have lots of friends!”
+
+She clasped her hands and rocked her shoulders happily where she sat on the beast. Her childish manner made Subaru raise a brow, and the claim of friends astonished him.
+
+“Huh. I’m surprised. Hell of a thing for me to say, but you actually have friends.”
+
+“I doo. I killed them all, though.”
+
+Meili said it with a small smile and not a shred of guilt anywhere on her. Killed them. So they had probably been people she was mixed up with through work. He had been thinking that she had some childlike sides to her, but her morals were as twisted as ever. Well—she was Elsa’s sister. What else would you expect.
+
+“Either way, you filling in where I couldn’t was a serious help. If you weren’t here I’d never have managed to kill all the fingers by myself.”
+
+“Don’t worry ’bout it. But did you really need to go out of your way to hire us? You could’ve asked someone more proper, like the Knights.”
+
+“Wouldn’t be able to pull off part of my goal that way.”
+
+“Goal?”
+
+Meili tilted her head, trying to probe at what he was thinking. Subaru offered no further explanation, only put a smile together and said,
+
+“Rest of this talk’s for the adults. A child such as yourself has no need to hear it, Meili.”
+
+“Ahh! Geez, you’re treating me like a kid! I don’t care ’bout you anymore, mister, I’m done, I don’t caaaareeee!”
+
+She said it furiously, and the beast growled as though set off by her temper. She was siccing her pet on him. After all the effort it had taken to finally kill Petelgeuse, he would really rather this attempt did not end in failure. Laboring to repair Meili’s mood, Subaru toiled at his very best as her bootlicker.
 
 ***
 
-Every way into the mansion was boarded up. The doors had been nailed shut from the inside, and planks lay across every window. Had he been sharp enough to find something strange in a house shuttered up so tight, perhaps he might have noticed. Though of course, Subaru had laid the whole thing out in the confidence that he would not.
+A few days after the Royal Selection began, a fairly large change came to the territories of Lugnica. The biggest of them was that the front-runner for the throne, Duchess Crusch Karsten, dropped out of the running—although the only one who understood the whole truth of that was Subaru. Because every trace of this so-called Crusch had been erased from the world, eliminated along with the fact of her ever having existed, the world revised to say she had never been there at all.
 
-A raging inferno swallowed the mansion whole, gnawing it steadily down to ash. The fire that started it knew no pause, blazing fiercer and fiercer as it devoured the house, shrieking its frenzied demand that all of it be given back to dust. And it was not the furniture and finery of the burning manor alone that charred. The many women who had passed so long an agony inside these walls lost their lives too, in the embrace of flame and smoke, their shapes crumbling into soot until nothing marked them as ever having been people. A ghastly deed. Anyone would call such savagery by that name. But this was the very thing the burning women had wished for — so one might insist, and who on earth would believe it?
+Which meant that the Royal Selection had now always been four people, and that the memories of Duchess Karsten’s supporters had been twisted, and they had become the allies of other camps.
 
-"Damn it, damn it, damn this idiocy—!"
+“Man, the White Whale’s fog is terrifying. Just goes around erasing the records of people.”
 
-The tongues of flame swelled, driven higher by the wind, and through the burning house rang the sound of a man cursing. His voice was strained to the point of pathos as he screamed inside the collapsing, blazing building — screeched in a perfect frenzy, unable to credit what was happening, with no notion of what in the world had gone wrong.
+Why it was ineffective on Subaru alone was a mystery. Since he felt nothing of it himself, though, the whole business was mostly a nuisance—weird inconsistencies kept surfacing whenever he talked to anybody. He wished he could simply forget about this stupid Crusch Karsten. Someone who died because they picked a fight with an enemy they could not hope to rival would never be given the chance to come back. The only person in the world who got that chance was Natsuki Subaru. And so the defeated served as nothing but reminders: do not do the idiotic things they did.
 
-"Number ninety-nine! Number one-fourteen! Even one-twenty-three would do! Where are you? Where have you run off to? Who do you take me for? Leaving me behind to go off and die on your own — what selfish, faithless women you are!"
+But another change had occurred too, and this one was not confined to Subaru. Which was this.
 
-His voice cracked as he screamed like a child in the throes of a tantrum, this white-haired young man in white clothing, his ordinary face turned as ghoulish as a demon's in his raving. He made for a very strange sight indeed inside the disaster of the fire. A man in his senses would be doing everything he could to escape the blaze. This one showed not the faintest sign of it — as though the thought that he might die had never once crossed his mind, as though he moved by some creed that stood above mortality itself. He was mad; or rather, he was not. No — it would be wrong to say he was not mad; but the truth was that he was serenely, soundly sure of himself. This fire could not kill him, so he believed. And so all his screaming and cursing had nothing whatever to do with fear for his own life. It came of the boundless rage he bore his wives, who had, in all likelihood, set the fire themselves.
+“Royal Selection candidate Emilia—she who subjugated that perennial tormentor of the world, the Witch Cult’s Sin Archbishop of Sloth!”
 
-"Every last one of these wretches — taking my finite estate and belittling—"
+The Kingdom was alive with the news, and apparently even foreign nations knew of the achievement. Even Subaru was surprised at how effective the propaganda proved. A victory dovetailing out of four hundred years of death, claimed by Natsuki Subaru—and handed over in its entirety to the shady clown of a man who backed Emilia. How the Margrave would respond to a negotiation that gave Emilia the credit had honestly been a bet on par with subjugating Petelgeuse, but—
 
-"—I'd be obliged if you'd close that unpleasant mouth of yours."
+“He was so cool about it, it was gross.”
 
-"Ngh—"
+Margrave Roswaal L. Mathers had received Subaru’s proposal, consented to it easily, and announced at once that the subjugation of Petelgeuse was Emilia’s achievement. Subaru found something fishy in the man, but he had no quarrel with what he did. This world disparaged Emilia for stupid bullshit reasons, and Roswaal had still declared himself her supporter, become her patron, and pushed her into the Selection. Perhaps it was simple whimsy; more likely he hoped to profit should the one-in-a-million chance come off and Emilia take the throne. The way he had swooped in with spit trailing everywhere at Subaru’s report on Petelgeuse made fair proof of that.
 
-A foot came crashing in through a blazing wall and caught the frantic man full in the face. Reeling from the angle of the blow no less than from the fact of it, he sailed easily down the corridor; even a burning wall turned brittle, unable to bear the collision, and burst apart against him. He tumbled to a stop sprawled across the floor and stared up at the burning ceiling in blank astonishment.
+“No issues. Do whatever you want, Mister Margrave. Long as you’re on Emilia’s side, I’ll dump myself on your side too. And just like you’re expecting, the ruler is going to be Emilia.”
 
-"What — is—"
+Subaru would do everything his death-defying power allowed to bring that about. But if it turned out that Roswaal harbored foul desires or unbecoming thoughts where Emilia was concerned, then—
 
-"This fire is a parting letter from those many wives of yours. To put it plainly — it seems this is the end of these fetters of love that fear built."
+“All it means is one more gravestone raised for Emilia’s sake.”
 
-The voice answering the stunned man was the same he'd heard as the kick landed. He jerked himself upright, dragged himself through the shattered wall — and a woman robed in black came stepping into the burning room, her smile resplendent, her long black braid unmistakable. But what spoke her identity plainest of all was the kukri held in her right hand.
+If he was going to go on operating in the shadows, unknown to her, he had no choice but to entrust the public work to Roswaal. In exchange, Subaru would bring every plan there was to fruition from behind closed doors. And for that purpose—
 
-"Burglar! Who do you imagine I am? This foolery of yours is what you'll—"
+“Went out of my way to salvage you. I’ll be needing your help, Blue.”
 
-*Regret,* the man was prattling, swinging his arms up to strike at the woman — when a light impact, and the sight of those arms severed at the elbows and spinning through the air, put an end to it. He looked down. Observed that his arms were gone. Impossible. What in the world was happening?
+At the back of the cave stood a cell of iron bars. Chained inside that cold space was someone in filthy clothes, cat’s ears rising out of the head—a dainty girl in a knight’s uniform, or a young man, apparently. While Subaru had been running around putting things in order after Petelgeuse’s death and the White Whale’s rampage, he had found this spoil and carried the tool home. As of now, though, he had had very few chances to behold the healing gifts of the fabled Blue. The man was not even mending his own injuries—only staring at the floor of the cell and weeping without end.
 
-"Immortal? Invincible? I forget which it was — but I know the trick to how it works. All you are now is a very unpleasant little insect of a man."
+“…Someone, tell me. Tell me. Why am I… where is His Highness? What was I for? There was somebody. There had to be somebody. It’s all strange if there wasn’t. But…”
 
-"—! A slattern like you—"
+“Man, I’m stuck. This one’s gonna take a while.”
 
-"—"
+Subaru scratched his head and drew a slip of paper out of his breast pocket: the notice that had announced the opening of the Royal Selection, which he kept zealously, unfailingly, on his person. It no longer looked like the thing he knew. Five candidates were supposed to be listed on it. Now there were four, and the descriptions had thinned. The change wrought by the abolition of Crusch Karsten’s existence had reached the notice as well. But Subaru remembered. He might have been ignoring her utterly, but he had read this thing over more times than he could count, and Crusch Karsten’s knight was named Felix Argyle—which ought to be one and the same as this healer here, Blue.
 
-Forgetting his lost arms, the man went to curse her; she did not grant him a single word of it. Sweeping her leg up between his own where he sat on the floor, she kicked him square in the crotch, hard enough to launch him into the air, and set her killing blade dancing. She took his arms off at the shoulders, then carved neat rounds of flesh from his legs, from the feet up to the thighs — his toes, his ankles, his shins, his knees, his thighs, all given to the blade, the blood coming in floods as the man's body was swiftly rendered into something past describing.
+“My guess was that when the Whale’s fog erases somebody, your memories compensate by changing in a way that doesn’t feel off. But then… look at this.”
 
-"—My—"
+“Someone, someone tell me… His Highness, His Highness? His Highness, and—somebody else…?”
 
-"It's remarkable that you're still trying to speak, in that state."
+“When they’re so huge you can’t compensate for what’s missing, guess this is what happens to you.”
 
-She sank her foot into what was left of his torso — a much smaller mark now — and blasted him out through the supposedly boarded window and into the open air. Amid a rain of shattered glass he fell, unable to break the fall with the limbs he no longer had, to the ground. It was his good fortune that it was only the second floor, which spared him a fatal hurt from the drop. Though the lack of limbs and the sheer loss of blood were fatal enough already.
+When the one who has vanished made up so vast a part of a person’s character, of course that person came apart when they dropped out of the world. Which was why Blue had ended up murmuring the same thing over and over like a doll with something broken inside it. Not even Subaru knew how to mend a mind broken that way. He had never once met the one who had safeguarded Blue’s heart, and even supposing he did go back in time, there was no telling where he would return to; so he did not know what story had been spun between the two of them.
 
-"As if I could bear such abject stupidity. …I am the most perfected being in all the world. Wanting for little, content in my sufficiency, humble and free of avarice — that is how I live my life. So why must I, of all men, suffer the jeering of human failures such as—"
+“Still, I found a nice pawn here. Everything’s fine. I’ll fill in the cracks in your heart for you, no question.”
 
-"When you insult people like that, day in and day out, of course you're going to get served the divorce papers, Regulus-san."
+“Someone, please… tell me. I—why am I…”
 
-"Hauh—!"
+Blue showed no reaction to him whatsoever. It might have looked hopeless, but Subaru went on without alarm, prepared to take all the time it wanted. A knight-healer stripped of the one who held him up. You did not come by so easily handled a pawn very often. And so Subaru told him, in deep and wholehearted earnest,
 
-Even rolling onto his side was hard labor for the man now, when a new figure cut into his view: a boy of dark hair and dark eyes in a dark robe — Natsuki Subaru. It was pitiful how little the man had grasped of any of it. Subaru sighed down at him.
+“This time I’ll figure out how to keep you from killing yourself. Definitely.”
 
-"I'd never have guessed everyone would pull together so beautifully to bring it off, Regulus-san."
-
-"Why are you — here… no. Then — this was your design?"
-
-"Who else's could it be?"
-
-The man, Regulus, caught up at last with what was happening, as Subaru shrugged, his mouth twisting into a grin. Made small, Regulus's eyes filled with fury.
-
-"Curse you, you scum! Do you comprehend what it is you have done? You took my wives — my beloved wives — and before my very eyes burned them to death along with my house! Do you comprehend the immorality, the wickedness of it? You wife-murdering wretch!"
-
-"That angle's so out of left field I'm honestly lost for words. …Just so you know — your wives gave up their own lives, freely, for the sake of the anti-heart plan."
-
-"—Im… possible."
-
-Subaru dug at his ear, looking genuinely amazed as he delivered the news, and Regulus fell dumb. That Regulus should find it so wholly beyond belief was itself a thing Subaru could not fathom. Regulus had kept a great many women he styled "wives" in his mansion, forever singing the glory of married life while threatening to slaughter any of them who ever crossed him. Had that been the whole of it, it would only have looked like a monstrously cruel sort of harem — but the Sin Archbishop's foulness did not end there. The villain had lodged his own heart inside his wives, and by that made his own body stopped in time, immortal, invincible. The one and only way to kill the Sin Archbishop of Greed, Regulus Corneas, was to give him back his heart — which meant killing every one of the vessels he had chosen to house it, his wives, until it had nowhere left to hide. Even Subaru had agonized over the choice. But it was Regulus's imprisoned wives — no — the imprisoned women who had settled the matter for him.
-
-"They were fine with dying, so long as it paid you back. Even I've never heard of a man's mouth being vile enough to drive people that far."
-
-"Who could possibly believe such nonsense… I — I loved my wives! And so they ought to love me in return! Yes? You don't find it strange to think otherwise? And yet! Why should those damnable women visit such suffering upon me — unfit as wives, the lot of them!"
-
-"…You mean it. That's the terrifying thing about you people."
-
-Subaru muttered it, looking put out, and turned his eyes away from Regulus — and what they came to rest on was a black shape springing from the burning mansion to land in the garden. Elsa. She brushed the soot from herself, then caught his look.
-
-"My, were you worried for me? Set your mind at ease. I wasn't hurt anywhere at all."
-
-"I'm not worried about you. Anyway — what's all this? I never told you to do anything this tasteless to him."
-
-Subaru's mouth bent into a frown as he pointed at the limbless Regulus. Regulus had still had his limbs the last time Subaru happened to see him, so it was Elsa's doing beyond a doubt. She shrugged.
-
-"It seemed to me he'd only be tiresome if he kept them… And wouldn't you rather he was told what they had to say?"
-
-"…Yeah. You've got a point."
-
-It was a surprise to find that Elsa could, after all, show a person some consideration. It would be wrong to let Regulus die without his ever being made to hear how the sacrificed women had steeled themselves as they sprang this trap on him. And now that he had been made to hear it —
-
-"Gghaaaa—AH!"
-
-Elsa ran her kukri into Regulus's chest and used it to lift his light body slowly into the air — for all the world like a morsel skewered on a stick, blood pouring off him as he thirsted, ceaselessly, after life.
-
-"All at once?"
-
-"No…"
-
-Subaru set a hand to his chin and answered her question, thinking. He might be no Elsa, but he had a heart that felt sympathy and felt outrage as much as anyone's did — and that heart was demanding he make some return to the women who had wept and longed for death. And so Subaru gave Elsa her order.
-
-"Throw him into a weaker part of the fire. We'll watch him burn."
-
-"Very well. As you wish."
-
-Elsa nodded at the cruel instruction without a flicker of misgiving, and tossed the cursing Regulus onto a heap of smoldering timber at the edge of the blazing mansion. His body caught, and as he was roasted toward death the man's shriek went ringing up into the night sky. Without the slightest change passing over either of their faces, Subaru and Elsa watched him die.
-
-"An insect, at least, has the grace to soothe you with its noise. He is a good deal worse than that."
-
-When the long, long death-wail had run itself out at last, Elsa offered her verdict. And Subaru, for his part, agreed.
+*I’m ready to die however many times it takes, challenging you.*
 
 ***
 
-To Subaru, the breaking of the glass carried in it the sound of a trust breaking.
+Every entrance to the mansion was boarded. The doors were nailed shut from the inside, and planks covered every window. Had he been attentive enough to find the shut-up state of the house strange, perhaps he would have noticed. Naturally, Subaru had arranged the operation in the confidence that he would not.
 
-"This — is—"
+A raging inferno swallowed the whole mansion, burning it steadily down to cinders. The fire that had started it knew no pause; it blazed hotter and hotter as it ate the building, screaming its frenzied demand that everything return to dust. The furniture and ornament of the burning manor were not the only things being charred. The many women who had spent long years of misery in this house lost their lives too, in the embrace of flame and smoke, their forms breaking down into soot until nothing marked them as having been people. A gruesome deed. Anyone would call such barbarity that. But this was in fact what the burning women had wanted—you could say so, and who would believe you?
 
-"I'm sorry. I'm so sorry. I never wanted to do this. I truly, truly didn't."
+“Fuck. Fuck. Fuck this inanity!!”
 
-The man's voice shook with shock as he braced an elbow against the counter; but the arm would not hold him, and his upper body slid off the counter's edge, tipping his chair over as he crumpled to the floor of the shop. The glass and bottle came down with him, shattering against the boards and soaking his white uniform with the reek of liquor. His limbs would not answer, and his life ran slowly out of him; his lips faded to purple, his sight swam as he blinked and blinked and blinked, trying to beat back the death coming for him. From his seat at the table, Subaru watched the man's frantic scrabble after life. It was a refined face. The body was lithe, and both his carriage as he'd entered the shop and his choice of words in greeting his friend had brimmed with grace. The knightliest of knights, in truth.
+The tongues of flame compounded, driven on by the wind, and through the blazing mansion echoed the sound of a man cursing. His voice was strained to the point of pathos as he shouted inside the burning, collapsing building, screeching in utter frenzy, the situation beyond his belief, with no comprehension of what the hell had happened.
 
-"I can see why they call you the Impeccable, Julius Juukulius-san."
+“Ninety-nine! One hundred fourteen! Even one hundred twenty-three would suffice! Where are you?! Where have you run off to?! Who do you think I am?! Leaving me behind while you go off and expire—what sort of irresponsible, selfish women are you?!”
 
-"You… cur…"
+His voice broke as he screamed like a child in a tantrum, this white-haired young man. White clothes garbed him, and his utterly banal face was grisly as a demon’s as he raved. He made a very strange sight in the middle of a disastrous house fire. A sane man would have been doing everything he could to escape the blaze. This one gave no indication of it whatsoever. It was as though the possibility of dying had not crossed his mind for an instant—as though he operated off some dogma that transcended mortality.
 
-"But if you'd given a little more thought to your position, you'd have done well to be a bit more mindful of the people around you. You're the knight of a Selection candidate riding the very crest of her popularity. You have to reckon that it isn't only your master who becomes a target — it's you. Though…"
+He was insane. Or rather, he was not. It was wrong to deny his madness, but in truth he was soundly confident: this fire could not kill him, he believed. And so his screaming and cursing had nothing at all to do with fear for his own life. It came of the inestimable rage he held toward his wives, who had presumably committed the arson.
 
-Subaru stood, holding forth over the gasping, agonized Julius, and reached out — not for him, but for the one seated in the chair beside the fallen knight. Flax-brown cat's ears, and features made to be doted on. Subaru drew the dainty shoulders gently in against himself and, condescending to it, patted the head. And by that alone, Blue's eyes softened into a drunken sort of bliss.
+“All of these accursed people, taking my limited assets and disparag—”
 
-"Fer… is that… you…"
+“—I’d appreciate it if you would close that unpleasant mouth.”
 
-"You've no idea what it took to turn his grief to account, you know? I never thought I'd go to such lengths over anyone's life but hers. It paid off, though."
+“Nuh—”
 
-"What… are you… scheming…"
+A foot came crashing through a blazing wall and into the frenzied man’s face. Dizzied by the unforeseen angle of it and, more than that, by the fact of an attack at all, he flew easily down the hallway. Even the burning wall proved too brittle to withstand the collision, and shattered. He tumbled to a stop spread out on the floor and stared up at the burning ceiling in dumbfounded shock.
 
-"Nothing to do with you anymore. Set your mind at rest. My reckoning is that with you gone, your master takes no harm, and things go the way she'd want. What happens if she pulls herself together, that I can't say."
+“What, is—”
 
-Julius's yellow eyes raced through a headlong tangle of it — confusion and rage, sorrow and turmoil, grief and suspicion. Not one of those breakneck feelings meant a thing.
+“This fire is the parting letter from your many wives. Put plainly, it seems this is the end of those terror-born fetters of love.”
 
-"An old friend calls you out for a drink, and on the first swallow, this. Trust is a sweet poison, Mister Impeccable. You drank yourself under on it, and you miscalculated."
+The voice answering him was the one he had heard as he was kicked. The man jerked himself upright and crawled through the broken wall, and a woman garbed in black came in through it into the burning room. Her smile was resplendent, her long black braid characteristic. But what spoke most plainly of who she was hung in her right hand: her kukri.
 
-"…oi. Son."
+“Burglar! Who do you think I am?! Your tomfoolery is what you shall—”
 
-"Must be nice, being someone the whole world's proud of. A life that easy — I could almost envy it. You're dead, though."
+*Regret,* the man prattled on, swinging his arms up to attack her. A light impact, and the sight of his own arms severed at the elbows and turning through the air, foiled him. He looked down. Observed that his arms were gone. Impossible. What on earth was happening?
 
-Subaru crouched and looked into Julius's face. The man was not even looking at him. He wasted no last thought on the one who had ordered his death. What lay in his eyes was his fear for his friend, made to do murder against his will — and his contrition toward the master who was not there to see it.
+“Immortal? Invincible? I forget which it was, but I know the trick of it. All you are now is a very unpleasant insect of a person.”
 
-"—"
+“—! A strumpet like you—”
 
-"A knight to the very last. I despise it."
+Elsa did not let him finish. Forgetting his missing arms, the man tried to swear at her, and she swung her leg up between his as he sat on the floor and kicked him in the crotch. The blow was strong enough to shunt him into the air, and there she went to work with her blade of death. She took his arms off again at the shoulders and butchered round cuts of meat out of his legs, from the feet up to the thighs. His toes, his ankles, his shins, his knees, his thighs, all of it laid open, blood everywhere, the man’s body turning swiftly into something atrocious.
 
-Subaru spat the words down at Julius's dead face, silent now forever. The sickness rising in his chest came, most likely, of the fact that he had had no need whatever to kill the Knight Impeccable. This was very nearly the first time Subaru had ordered a death without a reason for it. It had not pained him to see cultists or Sin Archbishops die; but this killing came purely of Subaru's having chosen the easier of two prey to torment. Julius was less guarded than Anastasia Hoshin, who was forever ringed round with knights — and, more to the point, the Blue whom Subaru had coaxed into dependence could be used against him.
+“—My—”
 
-"Did I do well, Subaru-sama?"
+“It’s incredible that you’re still trying to speak in that condition.”
 
-"You did wonderfully. I'm sorry I forced it on you."
+Elsa planted her foot in his torso, a considerably smaller target now, and blasted him through the supposedly boarded window and out of the burning mansion. He fell amid the shards of broken glass, unable to catch himself without limbs, down onto the earth. It was fortunate that he only fell from the second floor, which spared him fatal injury from the drop. Though the lack of limbs and the blood pouring out of him were already plenty fatal.
 
-Blue asked it quietly, standing at his side as Subaru saw Julius's death through, and Subaru shrugged and gave him another pat. If this much was enough to settle that unmoored mind, then he would pat him as many times as it took.
+“As if I could stand such abject idiocy. …I. I am the most perfected being in the world. Wanting for little, conscious of sufficiency, humble and without avarice—that is how I live my life. And so why must I, of all people, be heckled by human failures of your—”
 
-"It's all right, so long as it's of use to you, Subaru-sama. This was needed to shape the future you and His Highness are wishing for. Wasn't it? Wasn't it?"
+“You insult people like that on the regular, course you’re gonna get hit with the divorce papers, Regulus-san.”
 
-"Yeah. It was. That's why we couldn't let your friend go on living."
+“Hauh?!”
 
-"Yes…"
+Even rolling onto his side was an arduous task for the man, and as he managed it, someone new cut into his vision: a boy with dark hair and dark eyes in a dark robe. Natsuki Subaru. It was pitiful how little of the situation he had grasped, and Subaru sighed at him.
 
-Blue's face was drained of feeling, and yet his friend's death seemed to crack something in his mind; he caught at Subaru's sleeve as though to fill the hollow it had opened in his heart. The smell of death hung heavy on the air. When —
+“I never wouldda thought everyone’d pull it off together this well, Regulus-san.”
 
-"—Oh. Am I intruding?"
+“Why are you—no. Then you devised this?”
 
-The door of a place no one had any business entering swung open, and a delicate-looking man stepped into the shop. For an instant Subaru did think of silencing the witness; but there was no need to silence this one. He was an insider.
+“Could anyone else?”
 
-"Right on time."
+Regulus finally caught up with what was happening as Subaru shrugged, mouth twisted into a grin. Belittled, his eyes filled with fury.
 
-"I am. Time is a finite thing, and we merchants hold that time is money."
+“Curse you, bastard scum! Do you comprehend what it is you have done?! Took my wives, my beloved wives! And burned them dead in my presence along with my mansion! Do you comprehend the immorality and the wickedness of your deeds! Wife-murdering prat!”
 
-"Still calling yourself a merchant — the nerve. You're more of a death-dealer."
+“Man, that angle’s so unexpected I’m too stunned to talk. …Just saying, your wives offered their own lives for the anti-heart strategy.”
 
-"To that, I confess, I have no answer at all."
+“—Im. Possible.”
 
-It was a thin, grey-haired man who scratched at his head in reply. In his sleek black suit and black tie he might have passed for someone come from a funeral; but a closer look turned up on him the scent of death that could not be got rid of. His features were gentle, and so were his eyes — yet the way he ran his gaze around the room betrayed a plain wariness of others, and told that he had come through slaughters and lived. Most of all, though, Subaru liked those dreary eyes: the eyes of a man who had found no profit in staying alive, who had lost the whole point of living and had gone on living anyway, an animate corpse. Eyes of a kind with Blue's.
+Subaru picked at his ear, looking astonished as he delivered the information, and Regulus fell speechless. That was the thing about Regulus that Subaru found incomprehensible: what he found so utterly unexpected. Regulus had kept many women in his mansion under the name of wives, extolling the greatness of married life while threatening to murder them violently if they ever disobeyed him. If that had been all of it, it would have looked like a horrendously malicious sort of harem, but the Sin Archbishop’s repulsiveness did not end there.
 
-"Your name — don't believe I ever caught it."
+The scoundrel had entrusted his own heart to his wives, rendering his body stopped in time, immortal, invincible. The only way to kill the Sin Archbishop of Greed, Regulus Corneas, was to return his heart to him—which meant killing every one of the vessels that housed it, his wives, and robbing it of anywhere to hide.
 
-"I have never given it, and I don't intend to. Nor, naturally, have I any wish to ask yours, esteemed client. This way, the two of us can both breathe easy."
+Even Subaru had agonized over the call. It was Regulus’s imprisoned wives—no, the imprisoned women—who had resolved the conflict for him.
 
-"Fair enough. It's not as if we could ever be friends."
+“They were content to die so long as it got them payback on you. Even I’ve never heard of verbal abuse bad enough to drive people to that.”
 
-"Just so. We'd become enemies the very instant anything went wrong. And is this before us not exactly what comes of calling such people friends?"
+“Who would possibly believe such nonsense… I. I loved my wives! And so they ought to have loved me back! Yes?! Don’t you find it strange otherwise?! And still—why have those damn women inflicted such suffering on me, suffering that would disqualify them as wives!”
 
-The man said it lightly, his eye going to Julius's sprawled corpse, and to the Blue who clung so close against Subaru. Both the getting of the poison and the cleaning-up afterward were things Subaru had arranged hand in hand with this man — for just now, Subaru was walking some very perilous tightropes.
+“…You’re being serious. That’s the terrifying thing about you guys.”
 
-"Give Russell my thanks. I'll be counting on you again. You are his right hand, after all."
+Subaru muttered it, irked, and turned his eyes away. What they landed on was a black silhouette leaping clear of the burning mansion to land in the garden. Elsa brushed the soot off herself and noticed him looking.
 
-"That man's right hand is at the end of his own arm. What I am is a slave."
+“Goodness. You were worried about me? Rest easy. I wasn’t injured anywhere at all.”
 
-*He reasons in clean, tidy lines,* Subaru thought of the realist's reply, with something like fondness — and with something like regret. If only they could have been friends. They would surely have made good ones.
+“I’m not worrying about you. Anyway—the heck’s up with this? I didn’t tell you to do that tasteless crap to him.”
+
+Subaru’s lips twisted as he pointed at the limbless Regulus. He had had limbs the last time Subaru happened to see him, so this was definitely Elsa’s work. She shrugged.
+
+“It felt as though he would be obnoxious with them. …And wouldn’t you want to convey what they said?”
+
+“…Yeah. You’re right.”
+
+Surprisingly, it seemed Elsa could be considerate. It would be wrong to let Regulus die without communicating to him how the sacrificed women had resolved themselves as they set this trap around him. And now that it had been communicated—
+
+“GghaaaaAH!”
+
+Elsa put her kukri through Regulus’s chest and used it to raise his light body slowly into the air. He might have been food on a skewer, blood streaming off him as he thirsted on, unremitting, for life.
+
+“Instantaneous?”
+
+“No…”
+
+Subaru put a hand to his chin at Elsa’s question, thinking. He was no Elsa, but he had a heart that felt sympathy and indignation as anyone’s would, and that heart was demanding he repay the women who had wept and yearned for death.
+
+“Throw him into a weaker part of the fire. We’ll watch him burn.”
+
+“Very well. Understood.”
+
+Elsa nodded at the cruel instruction without looking conflicted in the least, and pitched the cursing Regulus onto a pile of smoldering woodscraps at the edge of the blazing mansion. His body caught, and he was roasted in the flames until he died, his shrieks going up into the night sky. Subaru and Elsa watched him die without their expressions changing in the slightest.
+
+“An insect would be preferable to him, for how calming their noise is.”
+
+Once the long, long death-wail came to its end, Elsa gave her verdict. And Subaru did agree.
 
 ***
 
-Again and again Subaru ran his secret operations, whittling away at the candidates and at the Sin Archbishops who stood in his path. A strange fellowship, a nest of dangerous people — and, more valuable than any of that, a place where no one troubled overmuch to interfere with anyone else. The Witch Cult had made a very convenient masquerade for Subaru. A masquerade he would, in the end, have to snuff out, yes; but to use them with that end already fixed in mind meant he could cast them off, when the time came, with a lack of guilt that was almost refreshing. He felt not the faintest kinship even for the Sin Archbishops. He watched them, always, for openings; he turned over the ways of killing them, tested them, and where a plan felt promising, laid the groundwork for it. And even if he failed, Subaru had the power to reset the world and try again.
+To Subaru, the shattering of glass carried the sound of shattering trust.
 
-Even Subaru, placed where he was, had come to form ties that might, perhaps, be called partnerships — though he knew there was not one cultist among them who ought to be trusted, and that he had no business drawing more people in.
+“This, is…”
 
-"But haven't we been in this together the whole way, ever since the start? It makes me happy, you know, when you let me lend a hand with all the fun things, mister."
+The man’s voice trembled with shock as he pressed his elbow to the countertop. Beside him, his friend hunched into himself.
 
-"I've no particular intention of supporting you without condition; and even now, you're thinking that you'll kill me the moment the chance comes. For some reason, I find that truly delightful."
+“I’m sorry. I’m so sorry. I didn’t want to do this. I really, really didn’t.”
 
-"His Highness's dream comes true so long as you're here, Subaru-sama. And so I'll stay beside you, always. …But — hm? Subaru-sama, when — where was it that you and His Highness first became…"
+The elbow failed to hold. The man’s upper body slid off the counter, his chair going over with him as he collapsed onto the shop floor. The glass and the bottle came down in the fall, shattering against the boards, fouling his white uniform with the reek of alcohol. His limbs would not work properly. His life was slipping slowly out of him; his lips faded to purple, his sight blurred as he blinked and blinked and blinked, trying to drive off the demise coming for him.
 
-"What lies between us is surely nothing but jobs of dirty work. Partners? What an idiotic notion. The pair of us are unfilial bankrupts who can't show our faces to our own families. It'd be pleasanter to die, if only I could."
+Subaru watched the frantic scramble for life from his seat at the table. The man’s face was a refined one, his body lithe, and both his bearing when he came into the store and his speech when he greeted his friend had abounded in elegance. The knightliest of knights, indeed.
 
-"I've come far enough that one step — just one step more — stands between me and the granting of the wish. And iiiiif that is what I do it for, then I'll sell my soul to a demon. A demon by the name of you — thaaat is what I mean."
+“I can see why they call you the Impeccable, Julius Juukulius-san.”
 
-—Subaru did not, for a moment, think what he did was worthy of praise. And yet, before he could so much as notice it, there had come to be people who stood by his deeds and gave them their blessing. Perhaps that fact was his one consolation. Using the power of Return by Death, Natsuki Subaru struggled onward, wishing to save Emilia. He had believed the fight would be a lonely one — that he would always, only ever, be fighting on his own. And that at some point he could not name it had stopped being lonely was, perhaps —
+“You, cur…”
+
+“But if you’d thought a little harder about your position, it would’ve paid you to be more careful with people. You’re the knight of a Royal Selection candidate sitting at peak popularity. You gotta factor in that it’s not just your master—you’re gonna be targeted too. Though…”
+
+Subaru stood, holding forth over the panting, agonized Julius, and reached out—his hand’s course heading not for the fallen knight but for the person in the chair beside him. Flax-brown cat’s ears, and features made for doting on. Subaru drew the dainty shoulders gently against himself and deigned to pat the head, and by that alone Blue’s eyes softened into a drunken sort of bliss.
+
+“Fel… is that… you…” Julius managed.
+
+“You know it took me some real effort to capitalize on his grieving? Never thought I’d wind up putting in that much trouble over anybody’s life but hers. It did pay off, though.”
+
+“What, scheme are you…”
+
+“Nothing to do with you anymore. Relax. My guess is, with you gone your master takes no damage and things go well for her. Dunno what happens if she rallies herself, though.”
+
+Julius’s yellow eyes raced through a chaotic medley of confusion and rage, sorrow and turmoil, grief and suspicion. Not a single one of those breakneck emotions meant anything now.
+
+“An old friend calls you out for a drink, and on the first sip you get this. Trust is a sweet poison, Mister Impeccable. You drowned in it, and you miscalculated.”
+
+“…Poi. Son.”
+
+“Sure is nice, being someone anybody can be proud of. Life that easy is enviable. You’re dead, though.”
+
+Subaru squatted down and peered into his face. Julius was not even looking at him. He was not hung up on the man who had ordered his death. What rested in his eyes was concern for his friend, made to commit murder against his will, and penitence toward his absent master. Then the eyes stopped moving.
+
+“A knight to the end. Abhor it.”
+
+Subaru spat it down at Julius’s dead face, silent forevermore. The nausea in his chest probably came from the fact that he had had no need whatsoever to kill the Knight Impeccable. This was about the first time Subaru had ordered a death without justification. It had not pained him to have cultists or Sin Archbishops die. This killing came purely of Subaru choosing the easier one to torment: Julius was less guarded than Anastasia Hoshin, who was forever ringed round with knights, and more to the point, the Blue whom Subaru had wheedled into dependence could be used on him.
+
+“Did I do well, Subaru-sama?”
+
+“You did great. Sorry for forcing you into it.”
+
+Blue asked it quietly, standing at his side as Subaru saw the death through, and Subaru shrugged and gave him another pat. If this much was enough to settle that unstable mind, he would pat him as many times as it took.
+
+“It’s fine, so long as it helps you, Subaru-sama. After all, doing this was necessary for crafting the future that you and His Highness desire. Right? Right?”
+
+“Yeah, it is. That’s why we couldn’t have your friend stay alive.”
+
+“Yes…”
+
+Blue’s face was dull of feeling, and still his friend’s death seemed to fracture something in his mind; he caught at Subaru’s sleeve as though to fill the hollow it had opened. The smell of death hung thick in the air. When—
+
+“—Oh. Are you occupied?”
+
+The entrance to a place nobody should have been entering opened, and a delicate-looking man came into the store. For a moment Subaru did consider silencing the witness. Fortunately there was no need. The man was an insider.
+
+“You’re right on time.”
+
+“I am. Time is finite, and we merchants hold that time is money.”
+
+“Look at you, still calling yourself a merchant. Audacious. More of a death dealer.”
+
+“I truly have no reply to that.”
+
+He was a thin, grey-haired man, and he scratched his head as he said it. In his sleek black suit and black tie he might have been someone coming home from a funeral, but a closer look turned up the unobfuscable scent of death on him. His features were gentle and so were his eyes, and yet the way he ran his gaze around the room revealed a clear wariness of other people, and signaled that he had come through slaughters.
+
+Most of all, though, Subaru liked those dreary eyes—the eyes of a man who had found no benefit in staying alive, who had lost sight of every purpose for living and had nevertheless chosen to go on living, an animate corpse. Eyes of a kind with Blue’s.
+
+“Your name’s… don’t think I ever caught it.”
+
+“I have never introduced myself, and I do not intend to. Naturally I have no inclination to ask for yours either, esteemed client. This way we can both relax.”
+
+“Well, you’re right. It’s not like we could ever be friends.”
+
+“Exactly. We would become enemies the instant something happened. And isn’t what we see here the result of calling such people friends?”
+
+The man bantered it out while his eyes went to Julius’s sprawled corpse, and to Blue latched close against Subaru. Both the acquiring of the poison and the cleanup afterward were things Subaru had arranged in collaboration with him. Because just now, Subaru was walking some very dangerous tightropes.
+
+“Tell Russell thanks for me. Counting on you again for it. I mean, you are his right hand.”
+
+“That man’s right hand is at the end of his arm. What I am is a slave.”
+
+*He sure thinks in clean rationalizations,* Subaru thought, fond of the man’s realistic reply. And felt some regret alongside it. If they could be friends, they would surely be good ones.
 
 ***
 
-An inferno swallowed the Capital. Subaru gasped with pain, staring up at the sky. He felt very much awake. The pain stung — but it drove his mind toward clarity rather than away from it, and everything, from what had happened to the reason he was here, stood vivid before him. In his arms Subaru cradled a motionless Meili. Her open eyes were empty of life, fixed on some point that was nowhere in this world. That cheeky manner of hers, that sugary voice so ill-matched to it, the way she'd thrown a child's tantrum whenever she was treated like a child — none of it would he ever see again.
+Subaru repeated his secret operations, whittling away at the candidates and at the Sin Archbishops who stood in his way. A mysterious organization, a hive of dangerous people, and—more to the point—not a place where anyone interfered much with anyone else. The Witch Cult made a very convenient masquerade. A masquerade he would eventually have to extinguish, yes; but using them with that precondition already in place meant he could throw them away with so little guilt it was refreshing.
 
-For this, after all, was where Subaru had arrived on Returning by Death. The point to which Return by Death carried him could shift, but never once had it sent him back further than his last such point. This was where the spawn had moved to; and since the Meili in his arms was already a corpse, her life lay past all saving. Knowing full well that he was only soothing his own heart, Subaru gently closed Meili's eyes. He had no right to pray for any peace beyond death for her. These hands of his were far too fouled with blood for that. And it was the same for Meili herself: she had done so much wrong that she could not hope for rest on the other side. Sin heaped upon sin, the chains that bound Subaru and his people to hell would never come loose.
+He felt not the slightest trace of camaraderie for the Sin Archbishops either. He watched them constantly for openings, meditated on ways to kill them, tested, and if a plan felt fruitful he would lay the groundwork for it. Even if he failed, Subaru had the power to reset the world and try again. And even Subaru, situated as he was, managed to form relations that might perhaps be called accomplice to accomplice. Even knowing that not a single cultist should be trusted, and that he ought not to be drawing more people into it.
 
-"But — even so…"
+“But haven’t we been working together the whole way, ever since the start?” Meili said. “It makes me happy when you let me help you out with all this fun stuff, mister.”
 
-A meeting with death was no cause to give it up. Had he not come this far by dying, over and over? A thousand times, ten thousand times, he had already cheapened life and defiled lives, greedy to see his own wish granted, and so reached this place. Times without number he had come near to breaking under the agony of dying. But each time he did, a fire scorched his heart — that very first inferno, the touch of those fingers, was the thing that had carried Subaru this far. He stood one step, only one, from the desire at his very core. He had made victims, made sacrifices, to arrive here at last. And still —
+“I don’t particularly intend to support you unconditionally, but even now you are thinking to kill me the moment you get the chance. For some reason, I truly find it pleasant.” That was Elsa.
 
-"—Come no further."
+Blue said, “His Highness’s dream will come true if you’re here, Subaru-sama. And so I’ll always stay with you. …But—huh? Subaru-sama, when, where did you and His Highness become—”
 
-The voice came down, savage, from above. *An inferno swallows the Capital* had been no figure of speech. The figure that appeared atop the hill, as though it were gathering the raging blaze into itself, was a dazzling thing to see.
+“Our relationship is surely nothing but requests for dirty work. Accomplices? An asinine idea. The two of us are filial bankrupts who cannot show our faces to our families. It would be nicer to die, if I could.” So said the nameless man in black.
 
-"Reinhardt. Van. Astreaaa…"
+And Roswaal, drawing it out: “I’ve come far enough that one more step—just one more step—remains before the wish might be granted. Iiiiiiiiiiiif that’s what I’m doing it for, then I’ll sell my soul to a demon. A demon called you, thaaaaaaaaaat is.”
 
-"It seems I've no need to introduce myself. Nor have I much to say to you."
-
-Reinhardt's blue eyes ran the kneeling Subaru clean through. The light in them was nothing like what Subaru had seen so long ago — they were fraught now with feeling. This man, who had kept his calm in the very face of a butcher, looked upon Subaru with an emotion so fierce it all but beggared description: he glared at him with hatred.
-
-"So you could hate people after all, Sword Saint!"
-
-"It surprises me as well. I hadn't thought such feelings were in me."
-
-"So you've found a new self. Congratulations. Many happy returns, Reinhardt."
-
-"Unfortunately, today is not the day of my birth. But it will be the day of your death."
-
-Let Subaru rattle off all the affected lines he liked; a man of Reinhardt's caliber would not be thrown by them. Struck with Reinhardt's own brand of death sentence, a smile rose to Subaru's face. He had ruined that unshakeable face, and drawn out the feeling buried under it. It was, Subaru knew, utterly without point — and it was the one victory he could claim.
-
-"Don't make me laugh, Reinhardt! Sword Saint! Sword of the Kingdom! A knight who guards the Kingdom of Lugnica, are you? Have you guarded any kingdom at all? Suppose you tell me that!"
-
-"—"
-
-Subaru shouted it with his arms flung wide, spit flying. The two of them faced each other outside the palace gates, and everything of the Capital that could be seen from that height was wrapped in fire — no, and not the Capital alone. This inferno was raging across the whole territory of the Kingdom of Lugnica. However strong Reinhardt was, however peerless a knight, what could one man do against it? Nothing. So Subaru had concluded.
-
-"This is my gift to you! A trap I laid to kill you!"
-
-"To kill me…?"
-
-"How many times — how many times do you think I've tried to kill you? Tens, hundreds, thousands of times — how many times do you think I've stood against you?"
-
-"—"
-
-Subaru's incoherent shouting stiffened Reinhardt's cheeks with confusion. He wouldn't understand. No one but Subaru ever would. Subaru had already worked through every conceivable form of trial and error to kill Reinhardt. He had studied Reinhardt van Astrea, researched him to exhaustion, tried out every idea he could raise, adjusted his plans, run down every avenue his mind could reach in the attempt to end him. And no matter what method Subaru used, Reinhardt overcame it — as though Natsuki Subaru's hideously feeble brain, as though his very existence, could not touch the man in the slightest. He had sacrificed Elsa, sacrificed Meili, sacrificed Blue, sacrificed the man who might have been his friend, sacrificed the clown who called himself his co-conspirator, sacrificed the Witch Cult, sacrificed the Sin Archbishops, committed every crime and wrong and iniquity a person could conceive — and still could not kill Reinhardt. And so, having no way to cut Reinhardt's lifeline, Subaru had made his decision.
-
-"I'm killing the *you* that is a knight. I'm dragging that showy name of yours, Sword Saint, down into the dirt — and stamping all over it, and spitting on it, and worse!"
-
-"All of this. Only for that."
-
-"Only for that! Yes, I did it — only for that! For that alone I spent every life there was, to drag you down into the mud!"
-
-Subaru laid Meili's body down on the ground. Leveled a finger at Reinhardt. And Reinhardt could not hide that he was shaken. It felt good.
-
-"You're a hero, Reinhardt. It isn't possible for me to kill you. But a hero — a hero I can kill. This is how one kills you, Reinhardt."
-
-"—"
-
-Subaru declared it, his voice come unhinged, at the silenced Reinhardt. He had labored with everything in him, tried plan upon plan, sacrificed people, spilled blood, stacked death upon death, and at last — with Meili having shielded him and stretched out his survival — at last, Subaru had managed to stand before Reinhardt like this. After so great a pile of sacrifices, he had managed, finally, to stand upon the same stage as the man.
-
-"…Why?"
-
-The hot wind blew the momentum out of him, and when he spoke again his voice was frail. "Why are you so strong? Why so strong that I had to let them all die, only to match you?"
-
-His voice shook, threaded through with sobs, and hearing it stiffened Reinhardt's face. The man could have no idea in the world what Subaru was thinking. Of course he couldn't. Subaru no longer had any idea himself. He did not know why he was weeping. How long had it even been since the last time he'd shed a tear? Surely — surely that day, the day he was brought to this world, had been the last. The tears he had wept on the day that led Natsuki Subaru to this sea of flame had been his last.
-
-"I wish I'd been like you. I wish I'd been honest, like you — strong enough to save everyone, like you. I think you're to be envied. I think you're to be despised."
-
-"You—"
-
-Out with his tears came the truth of Natsuki Subaru's heart. Back in that very first loop through the Capital, when Natsuki Subaru had watched the man who freed him from a cycle without end — back then, Subaru had been jealous of Reinhardt. Cut open times beyond counting, made to die and die, and still unable to change a single thing, Subaru's heart had frayed fast, the skin of it peeling raw; and then, all but by accident, as easily as flicking a pebble off the road, the man had turned that fate aside. Subaru had longed for such strength, had envied it, resented it, hated it.
-
-"—I wanted to be you, Reinhardt."
-
-"—I don't understand you."
-
-Reinhardt cast Subaru's honesty aside as worthless drivel. And he was right. Reinhardt — you hero — you are always, always right.
-
-Where had the wrong turn been? At what point had Natsuki Subaru gone astray? He didn't know. Though in truth — he did. But no one alive would be able to understand it. Which was why — which was precisely why — Natsuki Subaru had long since become a madman no one could feel with.
-
-"—"
-
-Reinhardt narrowed his eyes and lowered himself. He did not reach for a sword. Which meant that not even he believed a weapon was needed to put Subaru down. And he was right — entirely right. One blow from him would leave Subaru's flimsy body scattered to nothing. So at the very least — at the absolute, uttermost least —
-
-"—Isn't it a little soon to be giving up?"
-
-"You—!"
-
-The instant Reinhardt broke into his charge, a black shape swept in from the side. A jarring clangor rang out as Reinhardt met the shape's slash with his hand, held flat and open like a blade. It was absurd. How could a man take a knife swung with such force on his bare hand? The knife shrieked and burst to pieces. It was absurd. Why was it the knife that broke?
-
-"You really are something outside the ordinary run of things, aren't you."
-
-Elsa, drenched in blood, spun through the air and came down on her hands and feet. Subaru had thought her dead. He had believed he'd spent her as a piece on the board to make this moment, believed her life burned away to nothing, and had been acting on that belief. And yet.
-
-"It seems I didn't die after all. Though, in a place like this, it feels rather as though I've come to call on death a second time."
-
-"Elsa…"
-
-"Then Meili is dead. My poor little sister."
-
-Marking Meili where she lay on the ground, Elsa murmured it with a shade of sorrow. But she changed her gears in the space of a blink and turned to face Reinhardt squarely.
-
-"It appears you're my sister's enemy as well. Shall we dance?"
-
-"You've already lost your weapon. And do you understand just whom it is you're protecting?"
-
-"Difficult subjects were never to my taste. I do the things I want to do; and the man behind me lets me do the things I want to do. That makes him a prized customer of mine."
-
-Licking her lips, Elsa gave an answer grounded in the sort of logic only murderers would follow. Reinhardt drew a breath, and set himself to take her for his opponent.
-
-"This will be the last chance I get for it. I've had fun. It was wonderful."
-
-"Elsa — I—!"
-
-"Farewell."
-
-True to herself to the end, the parting came smooth and easy, with no regard whatever for anything Subaru might have wished. And on its heels Elsa sprang, in a dance of animal grace, at Reinhardt, hero and butcher closing in furious combat — Elsa Granhiert's last meal of blood, to be finished in the briefest of times.
-
-"—Damn it!"
-
-Subaru could not die here. Wrenching his eyes from Elsa's fight and from Meili's corpse, he broke into a run down the hill, the overspill of the battle ringing out behind him, growing distant.
-
-Buildings folded one after another throughout the blazing Capital, screams and wails going up through this hell. Children crying for parents, parents crying for children, men crying for women and women for men, in the shrieking bedlam of it. Yes. This was the hell that Subaru had made. He had made this hell, shattered the false image of Reinhardt, and reached his goal. All that remained now was —
-
-"Y-you—"
-
-*"—ssssss."*
-
-Subaru stumbled, all but pitched forward onto his face — when a huge beast caught him up in its jaws and flung him onto its back. He clung on for dear life as the black pelt filled his sight, and with it the ferocious, lion-like visage of the thing as it ran.
-
-"You're… but Meili's already—dead…"
-
-It was one of the Witchbeasts Meili had commanded, carrying Subaru at a dead run through the burning Capital. The ferocious Guiltylowe sprinted on with Natsuki Subaru upon his back. He had no master now, and no obligation to obey the man — and still Guiltylowe bore Natsuki Subaru along, with all his heart.
-
-"Please — find her. She has to be somewhere…"
-
-Subaru prayed, wishing for Guiltylowe to work some miracle. What was he to call this thing in his heart? Relief? Resignation? Bound about by feelings he could not name, Natsuki Subaru's mind swung between waking and the dark. But what truly brought him to his limit was what came next.
-
-"—That's enough of that."
-
-The sharp lance of ice ran sprinting Guiltylowe through the flank. The beast shrieked, tripped over his own feet, and went crashing to the ground; caught in the fall, Subaru too was slammed against the stone of the road.
-
-"Ghau… what — was—"
-
-His sight blurred with pain as he forced his eyes open and looked round to see what had happened. Guiltylowe had hauled himself upright, a countless press of icicles buried in his left side, facing off against a figure wrapped in dim light who stood on the very edge of a charge. Guiltylowe lifted a savage paw and roared — his dignity, perhaps, as a Witchbeast, or his pride as the last animal that had obeyed young Meili to the end. His blow was more than strong enough to tear a human being to shreds, should it land. But before it could, a single sharp icicle came plunging down — into Guiltylowe's open maw, driving down his throat, then out through his chest and clean through his hindquarters, turning him too into a beast run through on a spit. Hard on the heels of that ruinous but not-quite-mortal blow, the air rang and crackled as white frost spread over the whole of Guiltylowe's body, and made of him a statue of ice.
-
-Having watched Guiltylowe's end, Subaru rose slowly to his feet. He could not lift his left arm — dislocated, perhaps, in the fall. It ought to have hurt enough to break him into tears; but his brain would not register it. For if Subaru began to bawl now, here, it would ruin everything.
-
-"—That's enough, villain."
-
-The two of them faced each other, the burning townscape of the city to either side and a frozen Witchbeast between. Amethyst eyes ablaze with duty and outrage met dark eyes brimming with a joy that would not be held down. Silver hair the hue of the moon, eyes of finest-cut amethyst; her heavenly face set Subaru's heart racing without end, and the silver chime of her voice reached him like the aria of a fairy. What he had chased, sought, craved, never once stopped loving — her face — was here.
-
-"—Emilia."
-
-"You know me?"
-
-Emilia's brows shot up in surprise, and seeing it made Subaru laugh. Exactly as he had pictured her — no. Exactly as she had been in his impression of her, the day they first met and wandered the Capital together. She hadn't the faintest notion how much of the nation's attention was fixed on her, a candidate in the Royal Selection. It was not that she lacked self-awareness; it was that she thought too little of herself — this, though she was known the world over as the hero who had taken down the Witch Cult's Sloth, Greed, Gluttony, Wrath, and Lust, the evils that had tormented people through the ages, and wiped them from the earth. And her record would, this day, this instant, be brought to its completion.
-
-"Is something funny?"
-
-"No — forgive me. It's just, how to put it, I'm happy. It's that feeling, where you — well. You haven't changed in the slightest, so it's as though I've been repaid for everything."
-
-"What do you mean by that? When did you and I ever—?"
-
-Emilia went searching frantically through her memory. But Natsuki Subaru was nowhere to be found in it. Of course not. Their fleeting encounter lived on only in Subaru. And that fleeting encounter alone — that final vow of penitence alone — was what had carried Natsuki Subaru here.
-
-"You're—"
-
-"Lia, it's no use. Don't take a single word he says to heart."
-
-"—Puck, huh."
-
-Emilia was hunting for some thread in her memory when she was cut off by the grey cat that appeared on her shoulder — a spirit, one Subaru remembered well. His memories of that day were far off now. But that was the very reason he had spent still more time turning that day over, endlessly, than he had spent simply recalling it. That he should ever forget one who held a place in that memory was not to be imagined.
-
-"How good of you to call my name so familiarly. With crimes as flamboyant as yours, how do you propose to pay the price enough to settle them?"
-
-"I'll pay it. Exactly the price you want. —There's no way out left for me in any case."
-
-"—? That's rather sporting of you. Suspicious."
-
-Subaru drew down the zip of his tracksuit jacket and spread his arms wide, showing he would not resist. The tracksuit. Yes — the tracksuit. He had taken out the tracksuit he'd kept sealed away until this very day, and put it on. He had settled it in his mind that if he was to have his reunion with Emilia, this was how it ought to be — all the while yearning for the day he would wear this and stand before her again.
-
-"Everything I'm about to tell you is the raving of a madman. Please — don't remember it."
-
-"—Huh?"
-
-"I'm the one who set the Capital alight. And not the Capital only; this fire is meant to burn the whole country down. No one could have guarded against it. Which means the nation, and the knights who guard the nation, have failed to handle the thing."
-
-Subaru's broken, jolting speech threw Emilia into deep confusion. Puck looked torn over whether to cut the talk short, but seeing how it stood with Emilia, he held off his attack. Grateful for it, Subaru went on.
-
-"Reinhardt's standing as Sword Saint has fallen to the earth. And since no one knows what founded the covenant that's supposed to protect the Dragon's Kingdom of Lugnica, the Dragon's no rescue either — I tested that more times than I can count, so it's certainly true. In the end, Reinhardt and the Dragon are one and the same."
-
-"Burning the country? You're — burning the country? To try to destroy this nation?"
-
-"No — wrong. I'm doing this to make you the ruler. It's the one and only way there is."
-
-"—"
-
-A smile rose to Subaru's face, while Emilia's eyes flew open, shaken to the core. There was no possible way anything he said could make sense to her. And since he had told her at the outset it was raving, he did not mind if it failed to reach her. It came to Subaru's deepest wish, provided only that it bore fruit.
-
-"Flames of ruin drive the nation to its end — and the one who cuts down the culprit behind them will be no Reinhardt, no Dragon, but you. Not one candidate left in the Selection can put up anything to outshine it. The hero who broke a four-hundred-year deadlock and saved the world is you!"
-
-"That — that isn't — what on earth are you saying? Stop it — I don't understand! I don't understand a word of what you're saying!"
-
-Emilia clutched her head and stopped her ears, trying to shut Subaru's words out. Tears welled in her eyes, and as he watched one spill down her pale cheek, a sweet shock struck him in the chest. Part of it was guilt at making her cry. Part of it was the sight of his own doing having shaken her heart — and the dark gladness that came of it.
-
-"You don't have to understand. It's fine if you don't. Everything after this settles itself, once others lift you up of their own accord. Then all you have to do is have your wish granted. That is the only reason I set the country on fire. Every bit of it was for you."
-
-"Liar — liar, liar! I mean — I — you, why would you—"
-
-Emilia wailed at a devotion she had never looked for, at offerings she had never wanted. Of course she was grieved. Of course she could not understand. Subaru knew that he was in the wrong. Subaru knew that he was mistaken. Subaru knew that these methods of his would bring Emilia no joy. But it was the only method he had. Grant Emilia's wish, make Emilia the ruler, and show Emilia what he felt for her. With these things in mind, and knowing from the very first that he was wrong, Subaru had come here. And so Natsuki Subaru laughed. Snickered. Smirked.
-
-"—Watch me, Emilia. See me, loathe me, remember me."
-
-"Who — who are you? Who in the world are you…?"
-
-Emilia asked it, her voice trembling, as Subaru came slowly toward her with his arms spread wide. Subaru closed his eyes. It felt as though he had been yearning for this forever. Yearning to answer that question, in Emilia's presence, forever —
-
-"—My name is Natsuki Subaru."
-
-"Su… baru…"
-
-Only to hear that faint calling of his name was enough to send a flood of feeling surging through him. Feeling so great that, by that alone, Subaru was wholly content to have come here. With that in his heart, and praying he would get to the end of the sentence without his voice breaking under it —
-
-"—Sin Archbishop of the Witch Cult, representing *Pride* — Natsuki Subaru!"
-
-"A Sin Archbishop—!"
-
-Giving the grandest introduction he could, Subaru drove all his strength into his legs and kicked off from the ground. Natsuki Subaru gathered every last scattered scrap of his strength into a single point of his body for the final sprint of his life. He had sacrificed a great many people, ill-used those who might have been his accomplices, taken his comfort in those with whom he might have shared a bond — and now, at long last, come to this darling girl.
-
-"I'm the man who burned the world, shook the country, killed the hero — and—"
-
-"—"
-
-"—whom you will kill."
-
-Feeling the impact spear through his chest, Subaru smiled. He dropped to his knees, unable to hold himself up, and pitched down, tumbling; he never reached Emilia, his body sprawling gracelessly across the stone.
-
-"Why?"
-
-Subaru shut his eyes, ready to take the end — when something made him lift his lids. Emilia was standing right at his side, looking down at him. One of the tears streaming from her eyes fell to his cheek, and made him open them.
-
-"Why?"
-
-The same question, over and over, laid one upon another. What on earth could that "why" mean, Subaru wondered. Why did you do this? Why did it have to be this way? Why did you come here to die by my hand? There were, without doubt, a great many whys folded into that single word. And he would have liked to answer all of them — but Subaru had only the barest scrap of time left. And so he let his last breath carry his answer.
-
-"—I love you."
+Subaru did not think his actions praiseworthy in the least. Regardless, before he could even realize it, there had come to be people who endorsed his deeds. And perhaps that fact was his solace. Using the power of Return by Death, Natsuki Subaru struggled on, wishing to save Emilia. He had thought the battle would be a solitary one, that he would only ever be fighting alone. And perhaps the fact that at some unmarked juncture it had stopped being solitary was—
 
 ***
 
-Death drew near. Old, familiar death. Every time Subaru met death, he was carried off to a dark, lonely, unknown place — and it was a lonely place indeed, truly, a place no one could bear to be alone in. Every time Subaru met death, he was sent back out of it: out into that world of blood and anguish, of tears and grief, and of the very faintest presence of love. But it was all right now. He was satisfied.
+Inferno engulfed the Capital. Subaru gasped in pain, staring up at the sky.
 
-"—"
+He felt very awake. The pain stung, but it sobered his mind rather than blurring it, and everything—what had happened, why he was here—stood vivid in him. In his arms Subaru cradled a motionless Meili. Her open eyes were empty of life, fixed on somewhere not in this world. Her cheeky manner, her unfittingly sugary voice, the tantrums she threw at being treated like a child: none of it would Subaru see again.
 
-Subaru had the sense that someone, in this dark world, had whispered something to him. It was comfort, it was encouragement, it was affirmation, it was confession. But why? This was not the lover Subaru had sought. His lover was somewhere else — somewhere he was not — her dream coming true, her efforts finding their reward. Subaru had sacrificed many people, and in the end himself, for that. And so it was all right. He had no need to be saved. Solace and salvation were what he had already been given, at the very beginning.
+After all, this was where Subaru had arrived after Returning by Death. Return by Death’s spawn point could change, but he had never once gone back further than a previous spawn. This was where the point had shifted to, and since the Meili in his arms was already a corpse, her life was beyond saving. Aware that he was only comforting his own heart, Subaru gently closed her eyes.
 
-"—"
+He had no right to pray for the dead’s happiness in the hereafter; these hands of his were far too filthy with blood. And it was the same for Meili. She had committed so many wrongs that she could not possibly hope for peace after death. Sin piled on sin, and the chains linking Subaru’s little band to hell would never come undone.
 
-Calling him, without a doubt. Calling his name with kindness, with mercy, with love. And so Subaru drew himself out of the spiral of death, taking that distant presence to him — and, taking it to him, he answered the words of that ▒▒▒▒.
+“But, still—”
 
-"—"
+A meeting with death could not be a reason to give up. Had he not gotten here by dying, over and over? A thousand times, ten thousand times, he had disparaged life and desecrated lives, greedy to grant his own wish, and so arrived here. He had come near to breaking under the agony of death many times, and every time he did, a fire scorched his heart. That very first inferno, the touch of those fingers, was what had let Subaru come this far. He was one step from realizing his deepest desire. He had made victims, made sacrifices, to finally stand here. And still—
+
+“—Go no further.”
+
+The voice came down from above him, vicious. *Fire engulfs the Capital* had not been figurative. The figure that appeared at the top of the hill, as though gathering the furious blaze into itself, was dazzling.
+
+“Reinhardt, van, Astreaaaa…”
+
+“It seems I don’t need to introduce myself. And I don’t have much to say to you, either.”
+
+Reinhardt’s blue eyes ran the kneeling Subaru through. The gleam in them was not what Subaru had seen long ago; they were fraught with feeling now. This man, who had stayed calm facing a butcher, was glaring at Subaru with something so intense it was nearly indescribable. Hatred.
+
+“So you were capable of hating people after all, Sword Saint!”
+
+“It surprises me as well. I didn’t think these feelings were in me.”
+
+“So you found a new you. Congratulations. Happy birthday, Reinhardt.”
+
+“Unfortunately, today is not the day of my birth. But it will be the day of your death.”
+
+Subaru could prattle affected lines all he liked; a man of Reinhardt’s calibre would not be put off by them. Hit with Reinhardt’s own brand of death sentence, a smile came up on Subaru’s face. He had destroyed that unflappable face and drawn out the emotions buried under it. He knew it was utterly pointless. It was also the only thing he had to boast about.
+
+“Don’t make me laugh, Reinhardt! Sword Saint! Sword of the Kingdom! You’re a knight who protects the Kingdom of Lugnica?! Did you protect any kingdom at all?! How about telling me that!”
+
+Subaru shouted with his arms spread wide, spit flying. The two of them faced each other outside the palace gates. Everything of the Capital visible from that vantage was swallowed in flame—or rather, it was not only the Capital. The inferno was raging across the entire territory of the Kingdom of Lugnica. However strong Reinhardt was, however superb a knight, what could he do alone? He could do nothing. That was Subaru’s conclusion.
+
+“This is my gift to you! A trap I set to kill you!”
+
+“To kill me…?”
+
+“How many times! Do you think I’ve tried to kill you?! How many times, tens and hundreds and thousands of times, do you think I’ve faced you?!”
+
+The incomprehensible yelling stiffened Reinhardt’s cheeks with confusion. He would not understand. Nobody but Subaru ever would. Subaru had already run through every conceivable form of trial and error to kill Reinhardt. He had studied Reinhardt van Astrea, researched him exhaustively, tested every idea he could raise, adjusted his plans, used every track he could imagine in the attempt. And whatever method Subaru used, Reinhardt bested it—as though Natsuki Subaru’s hideously weak brain, as though his very presence, could not touch the man in the slightest.
+
+He had sacrificed Elsa, sacrificed Meili, sacrificed Blue, sacrificed the man who might have been his friend, sacrificed the clown who proclaimed himself a co-conspirator, sacrificed the Witch Cult, sacrificed the Sin Archbishops, committed every crime and injustice and iniquity there was, and still could not kill Reinhardt. And so, having no means to sever Reinhardt’s lifeline, Subaru had decided.
+
+“I’m killing who you are as a knight. I’m dropping that ostentatious name of Sword Saint into the dirt, stomping all over it, spewing spit and mucus on it!”
+
+“All of this. Only for that.”
+
+“Only for that! Yeah, that’s right, only for that! Only for that I used up the lives of everybody there was, to drop you in the dirt!”
+
+Subaru set Meili’s body down on the ground and jabbed his finger at Reinhardt, who could not hide that he was shaken. It felt good.
+
+“You’re a hero, Reinhardt. It’s not possible for me to kill you. But I can kill a hero. This is how to kill you, Reinhardt.”
+
+Subaru boasted it, his voice unhinged, at the silenced Reinhardt. Worked his hardest, tried every plan, sacrificed people, shed blood, accumulated deaths, and finally—with Meili having shielded him and drawn his survival out this far—finally, Subaru had managed to face Reinhardt like this. After piling up so many sacrifices, he had finally managed to stand on the same stage as him.
+
+“…Why?”
+
+The hot wind blew Subaru’s momentum away, and the voice that came out of him was frail.
+
+“Why are you so strong? Why are you so strong that I had to let them die, to match it?”
+
+The trembling voice, laced with sobs, stiffened Reinhardt’s face. He surely had no idea what Subaru was thinking. Of course he didn’t. Subaru did not have any idea anymore either. He did not know why he was crying. How long had it been since he last shed tears? Surely that day—the day he was brought to this world—was the last. The tears of the day that had brought Natsuki Subaru to this sight of flames were the last ones.
+
+“I wish I’d been like you. I wish I’d been honest like you, been strong enough to save everyone like you. I think you’re enviable. I think you’re contemptible.”
+
+“You…”
+
+Natsuki Subaru’s true feelings came flowing out alongside the tears. Back in that very first loop in the Capital, when he had witnessed the man who freed him from an endless cycle—back then, Subaru had been jealous of Reinhardt. Disemboweled time after time, made to suffer death, and still unable to change anything, his heart had gone ragged fast, its outer skin peeled away; and then, practically by coincidence, as easily as a man kicks a pebble off the road, Reinhardt had altered that fate. Subaru had aspired to that strength, envied it, begrudged it, loathed it.
+
+“—I wanted to be you, Reinhardt.”
+
+“—I don’t understand you.”
+
+Reinhardt discarded Subaru’s honesty as worthless codswallop. And he was correct. Reinhardt, you hero, you are always, always correct.
+
+Where had the mistake happened? At what point had Natsuki Subaru gone wrong? He did not know. Though in fact he did. But nobody would be capable of understanding it. Which was why—which was exactly why—Natsuki Subaru had for a long time now been a madman nobody could sympathize with.
+
+Reinhardt narrowed his eyes and stooped. He was not reaching for a sword; even he did not think a weapon necessary to defeat Subaru. He was right. He was absolutely right. One strike from him would leave Subaru’s flimsy body in pieces. So at the very least, at the very absolute least—
+
+“—Don’t you think it’s a little soon to be giving up?”
+
+“You—!”
+
+The instant Reinhardt began his charge—Subaru’s cry still in the air—a black silhouette swooped in from the side. A discordant noise pealed out as he met her slash with his hand, held flat and open like a blade. It was stupid. How does a man meet a knife swung with that much momentum using his hand? The knife shrieked and shattered to bits. It was stupid. Why was the knife the one that broke?
+
+“You truly are outside the norm, aren’t you.”
+
+Elsa, covered in blood, spun through the air and touched down on her hands and feet. Subaru had thought she was dead. He had thought he used her as a chess piece to create this situation, believed her life had burned away to nothing, and had been acting on that basis. And yet.
+
+“Apparently I didn’t die. Though in this situation, it feels as though I’ve come to visit death again.”
+
+“Elsa…”
+
+“Then Meili is dead. My poor sister.”
+
+Noticing Meili lying on the ground, Elsa murmured it a shade sadly. Then she changed gears in the blink of an eye and turned to face Reinhardt properly.
+
+“It seems you are my sister’s enemy as well. Shall we dance?”
+
+“You’ve already lost your weapon. And do you understand exactly who it is you are protecting?”
+
+“Difficult subjects aren’t my favorite. I do the things I want to do. This man behind me lets me do the things I want to do. That makes him a prized customer.”
+
+Elsa licked her lips as she gave a reply grounded in logic only murderers understand. Reinhardt swallowed his breath and set himself to take her as his opponent.
+
+“This will be the last chance for it. I had fun. It was wonderful.”
+
+“Elsa! I—!”
+
+“Farewell.”
+
+Ever like her, the goodbye came smooth and with no consideration whatever for Subaru’s ideas. Immediately after, Elsa leapt with animal dexterity into a dance toward Reinhardt, hero and butcher joining in furious combat. It would be concluded in only a short time—Elsa Granhiert’s last blood meal.
+
+“—Fuck!”
+
+Subaru could not die here. Turning his eyes away from Elsa’s battle and from Meili’s corpse, he broke into a run down the hill, the spillover of the fight echoing behind him, growing distant.
+
+Buildings collapsed one after another throughout the blazing Capital, shrieks and wails going up through the hell of it. Children calling for parents, parents calling for children, men calling for women, women calling for men in the screeching pandemonium. Yes. This was the hell Subaru had created. Created this hell, destroyed the false image of Reinhardt, achieved his goal. All that was left was—
+
+“Y-you’re—”
+
+A low growl was the only answer. Subaru had stumbled, had nearly gone down, when a massive beast caught him up in its mouth and flung him onto its back. He clung on desperately as the black pelt filled his vision, the ferocious lion’s face of it turning ahead of him as it ran.
+
+“You’re… but Meili’s already dead…”
+
+It was one of the witchbeasts Meili had commanded, carrying Subaru at a dash through the burning Capital. Ferocious Guiltylowe sprinted with Natsuki Subaru on his back. He no longer had a master, and no obligation to obey this man—and still Guiltylowe carried Natsuki Subaru, wholeheartedly.
+
+“Please. Find her. She has to be somewhere…”
+
+Subaru prayed, wishing for Guiltylowe to pull off a miracle. What was this feeling in his chest to be called? Relief? Resignation? Constricted by emotions he could not read, Natsuki Subaru’s mind wavered between consciousness and its absence. But what truly took him to his limit was what came next.
+
+“—That’s enough.”
+
+A sharp projectile of ice skewered the sprinting Guiltylowe through the side. He shrieked, tripped over his own feet, and crashed down. Caught in the beast’s fall, Subaru went hard into the stone roadway.
+
+“Ghau… what, was…”
+
+His vision blurred with pain as he forced his eyes open and looked around for what had happened. Guiltylowe had already righted himself, countless icicles speared into his left flank, and stood facing off against a silhouette wrapped in a dim light, just gathering itself to charge. He raised a vicious paw and roared—his dignity as a witchbeast, perhaps, or his pride as the last animal to obey young Meili to the end. The blow was more than strong enough to shred a human being to pieces if it landed.
+
+Before it could, a single sharp icicle came plummeting down, into Guiltylowe’s open maw, spearing down his throat, entering his chest and coming out behind him and making of him a witchbeast on a stick. Immediately after the ruinous but nonlethal strike, the air rang and crackled as white frost spread over his whole body and turned him to a sculpture of ice.
+
+Having watched Guiltylowe’s death through, Subaru slowly got to his feet. He could not raise his left arm; he had dislocated it in the fall, maybe. He ought to have been in enough pain to break into tears, and his brain was not feeling it. After all, if Subaru started bawling here and now, it would ruin everything.
+
+“—That’s enough, villain.”
+
+The two of them faced each other with the burning townscape on either side and a frozen witchbeast between them. Amethyst eyes blazing with duty and indignation met dark eyes fraught with an irrepressible joy. Silver hair of a lunar hue, eyes of finest-cut amethyst; her celestial countenance electrified Subaru’s heart without end, and the silver chime of her voice reached him as a pixie’s aria. What he had pursued, sought, craved, never once stopped loving—her face—was here.
+
+“—Emilia.”
+
+“You know me?”
+
+Emilia’s brows went up in surprise, and seeing it made Subaru laugh. Exactly in line with how he had imagined her—no. Exactly in line with his impression of her when they first met, and went around the Capital together. She had not a single clue how much of the nation’s attention was fixed on her as a Royal Selection candidate. It was not that she lacked self-awareness. It was that she thought little of herself. Despite being known the world over as the hero who had taken the Witch Cult’s Sloth, Greed, Gluttony, Wrath, and Lust—evils that had tormented people for whole ages—and exterminated them. And her record would, on this day, in this instant, be completed.
+
+“Is something funny?”
+
+“No, I’m sorry. Just—how do I say it. I’m happy. It’s that thing where you’re, well. You haven’t changed a bit, so it feels like I’ve been rewarded.”
+
+“What do you mean? When did you and I ever—?”
+
+Emilia made a frantic search of her memory. But Natsuki Subaru did not exist anywhere in her recollections. Of course he didn’t. Their momentary tryst remained only in Subaru—and that momentary tryst alone, that final pledge of penitence alone, had brought Natsuki Subaru here.
+
+“You’re—”
+
+“Lia, it’s no good. Don’t take anything he says seriously.”
+
+“—Puck, huh.”
+
+Emilia was searching her memory for some clue, and was interrupted by the grey cat that appeared on her shoulder—a spirit Subaru remembered well. His memories of that day were distant. That was exactly why he had spent more time thinking about that day, endlessly, than he had spent recollecting any part of it separately. It was inconceivable that he would forget anyone who occupied a piece of that memory.
+
+“How nice of you to call my name so casually. With crimes as flamboyant as yours, how do you propose to pay compensation enough to settle them?”
+
+“I’ll be paying compensation. Exactly what you want. There’s no way out for me anyway.”
+
+“—? That’s rather sporting of you. Suspicious.”
+
+Subaru unzipped his tracksuit jacket and spread his arms wide, displaying his non-resistance. The tracksuit. Yes, the tracksuit. He had taken out the tracksuit he had kept sealed away until this very day, and put it on. He had had it in his head that if he was going to have a reunion with Emilia, this would be the best way—all the while yearning for the day he would wear this outfit and stand in front of her again.
+
+“Everything I’m about to tell you is a crazy person rambling. Please don’t remember it.”
+
+“—Huh?” said Emilia.
+
+“I’m the one who set the Capital on fire. And not just the Capital; this fire’s meant to burn the whole country down. Nobody could safeguard against it. That’s the nation, and the knights who protect the nation, mishandling the situation.”
+
+The choppy speech confused Emilia greatly. Puck looked lost as to whether to stop him talking, but seeing the state Emilia was in, he aborted his attack. Grateful for that, Subaru went on.
+
+“Reinhardt’s prestige as Sword Saint has fallen in the dirt. And since nobody knows what started the covenant that’s supposed to be protecting the Dragon’s Kingdom of Lugnica, the Dragon’s no rescue either. That’s something I tested a heap of times, so it’s definitely right. In the end, Reinhardt and the Dragon are equal.”
+
+“Burning the country? You’re burning the country? To try to destroy this nation?”
+
+“No. Wrong. I’m doing this to make you the ruler. It’s the only single way how.”
+
+A smile came up on Subaru’s face; Emilia’s eyes shot wide, thoroughly shaken. There was no way anything he was saying could make sense to her. Since he had prefaced it as rambling, he did not mind if it failed to communicate. It came down to Subaru’s deepest wish, so long as it produced the result.
+
+“Flames of ruin driving the nation to its destruction—and the one who slays the culprit behind them won’t be Reinhardt, and won’t be the Dragon. It’ll be you. None of the candidates left in the Selection can achieve anything to top it. The hero who broke through four centuries of standstill and saved the world is you!”
+
+“That isn’t—what on earth are you saying?! Stop it, I don’t understand! I don’t understand anything you’re saying!!”
+
+Emilia clutched her head and blocked her ears, trying to keep his words out. Tears welled in her eyes, and as he watched one trail down her pale cheek, a sweet shock struck Subaru in the chest. Part of it was guilt at having made her cry. Part of it was the sight of his actions shaking her heart, and the dark cheer that followed.
+
+“You don’t have to understand. It’s fine that you don’t understand. Everything that comes after this gets settled when other people boost you up of their own accord. Then all you have to do is grant your own wish. That’s the only reason I set the country on fire. All of it was for you.”
+
+“Liar. Liar, liar! I mean, I—you, how come, you—”
+
+Emilia wailed at the devotion she had never asked for and the offerings she had never wanted. It was inevitable that she should be sad. It was inevitable that she could not understand. Subaru knew that he was erring. Subaru knew that he was incorrect. Subaru knew that these methods would bring Emilia no joy. But this was the only method he had. Grant Emilia’s wish, make Emilia the ruler, and demonstrate what he felt for Emilia. With those things in mind, and knowing from the very beginning that he was wrong, Subaru had gotten here.
+
+And so Natsuki Subaru laughed. Snickered. Smirked.
+
+“—Watch me, Emilia. See me, detest me, remember me.”
+
+“Who are you? Who in the world are you…?”
+
+Emilia asked it with her voice shaking as Subaru came slowly toward her, arms open wide. He closed his eyes. It felt as though he had been yearning for this forever. Yearning to answer that question in Emilia’s presence, forever.
+
+“—My name is Natsuki Subaru.”
+
+“Su, baru…”
+
+Just that weak call of his name was enough to send a flood of feeling through him—feeling so great that by it alone Subaru was completely satisfied with having come here. With that in his heart, and praying he could finish the sentence without his voice shaking from it—
+
+“—Sin Archbishop of the Witch Cult, representing Pride! Natsuki Subaru!”
+
+“Sin Archbishop—!”
+
+Having given the greatest introduction he could, Subaru put all his strength into his legs and kicked off the ground. Natsuki Subaru gathered every scattered scrap of it into one point in his body for the final sprint of his life. Sacrificed many people, maltreated those who might have been his accomplices, found solace in those he might have had bonds with, and now, at last, arriving at this darling girl—
+
+“I’m the man who burned the world, rocked the country, killed the hero, and—”
+
+No answer came.
+
+“—the man you will kill.”
+
+Feeling the impact spear through his chest, Subaru smiled. He went to his knees, could not hold himself there, collapsed, and tumbled. He never reached Emilia; his body pitched gracelessly across the stone.
+
+“Why?”
+
+Subaru closed his eyes, ready to accept the end, and something made him raise the lids again. Emilia was standing right beside him, looking down. One of the tears streaming from her eyes landed on his cheek.
+
+“Why?”
+
+The question came again, and again over itself. What on earth could that *why* signify, Subaru wondered. Why did you do this? Why did it have to be like this? Why did you come here to die by my hand? There were certainly many whys inside that question. He would have liked to answer all of them, but he had only the scarcest time left. So he let his final breath carry his answer.
+
+“—I love you.”
+
+***
+
+Death drew near. Old, familiar death.
+
+Every time Subaru met death, he was taken to a dark, lonely, unknown place. And it truly, truly was a lonely place, somewhere unbearable to be on your own. Every time Subaru met death, he was sent back out of it. Out into that world of blood and anguish, of tears and woe, and of a very slight presence of love. But it was all right now. He was satisfied.
+
+Subaru had the sense that someone in this dark world had whispered something to him. It was comfort, it was encouragement, it was affirmation, it was confession. But why? This was not the lover Subaru had sought. His lover was somewhere else, somewhere he was not, her dream coming true and her efforts finding their reward. Subaru had sacrificed many people, and in the end himself, for that purpose. And so it was all right. He did not need to be saved. Solace and salvation were what he had already been given, at the very beginning.
+
+Calling him, without a doubt. Calling his name with kindness, with mercy, with love. And so Subaru separated himself from the spiral of death, while accepting that distant presence. And, accepting it, he answered the words of that ▒▒▒▒.
 
 *—Even if you reject me, I will never forget you.*
-
-
-
