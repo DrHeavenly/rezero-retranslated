@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getIfStories } from "@/lib/ifStories";
+import { TranslationNotice } from "@/components/TranslationNotice";
 
 export const metadata: Metadata = { title: "IF Stories" };
 
@@ -13,9 +14,11 @@ export default function IfLibraryPage() {
         ← Library
       </Link>
       <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">IF Stories</h1>
-      <p className="mb-10 text-sm text-stone-500">
+      <p className="mb-6 text-sm text-stone-500">
         Alternate-timeline side stories, kept separate from the main arcs.
       </p>
+
+      <TranslationNotice />
 
       {stories.length === 0 ? (
         <p className="rounded-lg border border-white/10 bg-white/[0.03] px-5 py-6 text-stone-400">

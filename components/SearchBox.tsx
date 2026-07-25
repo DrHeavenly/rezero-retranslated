@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { SearchItem } from "@/lib/chapters";
 
@@ -54,6 +54,30 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
       .map((r) => r.item);
   }, [index, query]);
 
+  // "/" and ⌘K/Ctrl-K jump to the search field from anywhere, so a reader deep
+  // in a chapter can look one up without reaching for the mouse.
+  useEffect(() => {
+    function onKeyDown(e: KeyboardEvent) {
+      const slash = e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey;
+      const cmdK = e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey);
+      if (!slash && !cmdK) return;
+
+      const el = document.activeElement as HTMLElement | null;
+      const typing =
+        el instanceof HTMLInputElement ||
+        el instanceof HTMLTextAreaElement ||
+        el?.isContentEditable === true;
+      if (slash && typing) return;
+
+      e.preventDefault();
+      inputRef.current?.focus();
+      inputRef.current?.select();
+    }
+
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, []);
+
   function goTo(item: SearchItem) {
     setQuery("");
     setOpen(false);
@@ -61,10 +85,13 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
     router.push(item.href);
   }
 
+  const expanded = open && results.length > 0;
+
   return (
-    <div className="relative w-full max-w-xs">
+    <div className="relative ml-auto w-full max-w-xs">
       <input
         ref={inputRef}
+        id="chapter-search"
         type="search"
         value={query}
         onChange={(e) => {
@@ -85,18 +112,42 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
             goTo(results[activeIdx]);
           } else if (e.key === "Escape") {
             setOpen(false);
+            inputRef.current?.blur();
           }
         }}
         placeholder="Search chapters…"
         aria-label="Search chapters"
-        className="w-full rounded-md border border-white/15 bg-black/30 px-3 py-1.5 text-sm text-stone-200 placeholder:text-stone-500 focus:border-stone-500 focus:outline-none"
+        role="combobox"
+        aria-expanded={expanded}
+        aria-controls="chapter-search-results"
+        aria-autocomplete="list"
+        aria-activedescendant={expanded ? `chapter-search-option-${activeIdx}` : undefined}
+        autoComplete="off"
+        className="w-full rounded-md border border-white/15 bg-black/30 py-1.5 pl-3 pr-9 text-sm text-stone-200 transition placeholder:text-stone-500 hover:border-white/25 focus:border-stone-500 focus:outline-none"
       />
-      {open && results.length > 0 && (
-        <ul className="absolute right-0 z-30 mt-1 max-h-80 w-80 overflow-y-auto rounded-md border border-white/15 bg-[#1c1b1a] shadow-2xl">
+      {/* Shortcut hint, hidden once the field is in use so it never overlaps text. */}
+      {!query && (
+        <kbd
+          aria-hidden="true"
+          className="pointer-events-none absolute right-2 top-1/2 hidden -translate-y-1/2 rounded border border-white/15 px-1.5 py-0.5 font-sans text-[0.625rem] text-stone-500 sm:block"
+        >
+          /
+        </kbd>
+      )}
+      {expanded && (
+        <ul
+          id="chapter-search-results"
+          role="listbox"
+          aria-label="Search results"
+          className="absolute right-0 z-30 mt-1 max-h-80 w-[min(20rem,calc(100vw-2rem))] overflow-y-auto rounded-md border border-white/15 bg-[#1c1b1a] shadow-2xl"
+        >
           {results.map((item, i) => (
             <li key={item.href}>
               <button
                 type="button"
+                id={`chapter-search-option-${i}`}
+                role="option"
+                aria-selected={i === activeIdx}
                 onMouseDown={(e) => e.preventDefault()}
                 onMouseEnter={() => setActiveIdx(i)}
                 onClick={() => goTo(item)}

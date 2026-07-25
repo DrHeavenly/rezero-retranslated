@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import ChapterProse from "@/components/ChapterProse";
+import ReadingProgress from "@/components/ReadingProgress";
+import { TranslationNoticeLine } from "@/components/TranslationNotice";
+import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -28,10 +31,16 @@ export default async function ChapterPage({
   if (!entry) notFound();
 
   const { prev, next } = getAdjacentChapters(entry);
+  const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
 
   return (
     <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
-      <nav className="mb-12 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500">
+      <ReadingProgress />
+
+      <nav
+        aria-label="Breadcrumb"
+        className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
+      >
         <Link href="/" className="hover:text-stone-300">
           Library
         </Link>
@@ -39,6 +48,8 @@ export default async function ChapterPage({
           Arc {entry.arc}
         </Link>
       </nav>
+
+      <TranslationNoticeLine sourceUrl={sourceUrl} />
 
       <h1 className="mb-12 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
         {entry.heading}

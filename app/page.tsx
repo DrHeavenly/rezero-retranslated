@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getArcs } from "@/lib/chapters";
 import { getIfStories } from "@/lib/ifStories";
+import { TranslationNotice } from "@/components/TranslationNotice";
 
 export default function LibraryPage() {
   const arcs = getArcs();
@@ -9,7 +10,9 @@ export default function LibraryPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="mb-2 font-serif text-3xl text-stone-100">Re:Zero − Starting Life in Another World</h1>
-      <p className="mb-10 text-sm text-stone-500">The reformatted, novel-typeset edition.</p>
+      <p className="mb-6 text-sm text-stone-500">The reformatted, novel-typeset edition.</p>
+
+      <TranslationNotice />
 
       {ifStories.length > 0 && (
         <Link
@@ -32,19 +35,29 @@ export default function LibraryPage() {
         </p>
       ) : (
         <ul className="space-y-3">
-          {arcs.map((arc) => (
-            <li key={arc.arcSlug}>
-              <Link
-                href={`/arc/${arc.arcSlug}`}
-                className="flex items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
-              >
-                <span className="font-serif text-lg text-stone-100">{arc.title}</span>
-                <span className="font-sans text-sm text-stone-500">
-                  {arc.chapterCount} {arc.chapterCount === 1 ? "chapter" : "chapters"}
-                </span>
-              </Link>
-            </li>
-          ))}
+          {arcs.map((arc) => {
+            // Only part of an arc is rendered at any given time, so show which
+            // chapters are actually here rather than a bare count.
+            const numbers = arc.entries.map((e) => e.number);
+            const first = Math.min(...numbers);
+            const last = Math.max(...numbers);
+            const range = first === last ? `Ch. ${first}` : `Ch. ${first}–${last}`;
+
+            return (
+              <li key={arc.arcSlug}>
+                <Link
+                  href={`/arc/${arc.arcSlug}`}
+                  className="flex items-center justify-between gap-4 rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
+                >
+                  <span className="font-serif text-lg text-stone-100">{arc.title}</span>
+                  <span className="text-right font-sans text-sm text-stone-500">
+                    {arc.chapterCount} {arc.chapterCount === 1 ? "chapter" : "chapters"}
+                    <span className="ml-2 text-stone-600">{range}</span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       )}
     </main>

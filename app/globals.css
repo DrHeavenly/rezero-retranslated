@@ -9,8 +9,15 @@
     ui-serif, serif;
 }
 
+:root {
+  /* Height of the sticky header; the reading-progress bar pins itself here. */
+  --header-h: 3.25rem;
+}
+
 html {
   color-scheme: dark;
+  /* Keep in-page anchors clear of the sticky header. */
+  scroll-padding-top: calc(var(--header-h) + 1rem);
 }
 
 body {
@@ -20,4 +27,30 @@ body {
 
 ::selection {
   background: rgba(212, 175, 130, 0.25);
+}
+
+/* One visible focus treatment for every interactive element, in place of the
+   browser default that all but disappears against this background. */
+:focus-visible {
+  outline: 2px solid rgba(252, 211, 77, 0.75);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Display strings read better without a one-word last line. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

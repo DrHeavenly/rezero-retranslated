@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getIfStories, getIfStory } from "@/lib/ifStories";
 import ChapterProse from "@/components/ChapterProse";
+import ReadingProgress from "@/components/ReadingProgress";
+import { TranslationNoticeLine } from "@/components/TranslationNotice";
+import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -23,9 +26,16 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
   const story = getIfStory(storyParam);
   if (!story) notFound();
 
+  const sourceUrl = ifSourceUrl(story.story) ?? SOURCE_WORK_URL;
+
   return (
     <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
-      <nav className="mb-12 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500">
+      <ReadingProgress />
+
+      <nav
+        aria-label="Breadcrumb"
+        className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
+      >
         <Link href="/" className="hover:text-stone-300">
           Library
         </Link>
@@ -33,6 +43,8 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           IF Stories
         </Link>
       </nav>
+
+      <TranslationNoticeLine sourceUrl={sourceUrl} />
 
       <h1 className="mb-12 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
         {story.heading}
