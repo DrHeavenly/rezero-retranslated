@@ -4,7 +4,8 @@ import { getIfSearchIndex } from "@/lib/ifStories";
 import SearchBox from "@/components/SearchBox";
 
 export default function Header() {
-  const index = [...getSearchIndex(), ...getIfSearchIndex()];
+  const ifIndex = getIfSearchIndex();
+  const index = [...getSearchIndex(), ...ifIndex];
 
   return (
     <header className="sticky top-0 z-20 border-b border-white/10 bg-[#161514]/90 backdrop-blur">
@@ -16,12 +17,14 @@ export default function Header() {
           >
             Re:Zero Reader
           </Link>
-          <Link
-            href="/if"
-            className="font-sans text-xs uppercase tracking-wide text-stone-500 hover:text-stone-300"
-          >
-            IF Stories
-          </Link>
+          {ifIndex.length > 0 && (
+            <Link
+              href="/if"
+              className="font-sans text-xs uppercase tracking-wide text-stone-500 hover:text-stone-300"
+            >
+              IF Stories
+            </Link>
+          )}
         </div>
         <SearchBox index={index} />
       </div>

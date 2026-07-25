@@ -50,7 +50,8 @@ export interface SearchItem {
 
 const REPO_ROOT = process.cwd();
 const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+)_final\.md$/i;
-const IGNORE_DIRS = new Set(["node_modules", ".next", ".git", "public", "out"]);
+/** `legacy_wct` holds the retired WCT-derived renders; they are kept for reference, never served. */
+const IGNORE_DIRS = new Set(["node_modules", ".next", ".git", "public", "out", "legacy_wct"]);
 
 function walk(dir: string, out: string[]): void {
   let dirents: fs.Dirent[];
