@@ -9,7 +9,7 @@ The single accumulating state document of the Re:Zero Web Novel Overhaul pipelin
 - Created: 2026-07-23
 - Pipeline version: CLAUDE.md v2.0 — **source is the Japanese raw** (`raws_jp/`), translate then render (DL-0017)
 - Chapters processed: Arc 6, Ch. 1 ("The Dragon Carriage's Way Back"), Ch. 2 ("His Way of Providing a Warm Welcome"), Ch. 3 ("The Little Girl's Cell") — all rendered 2026-07-23. Ch. 1–3 finals normalized to the standing typographic + spelling decisions below (DL-0003, DL-0004). Arc 6 Ch. 55 rendered 2026-07-23 from WCT, then **re-translated and re-rendered from the Japanese raw 2026-07-24** (DL-0017/0018) — the current final.
-- IF routes processed: Gluttony IF (2026-07-23, from WCT — retired); Pride IF, Greed IF, Wrath IF (2026-07-24, from WCT — retired; see DL-0006 through DL-0014, which remain in force as rendering rules). **Pride IF was re-translated and re-rendered from the Japanese raw 2026-07-25** under CLAUDE.md v2.0 — see DL-0022 through DL-0027 — and is the current final. Greed, Wrath and Gluttony still await their Japanese pass.
+- IF routes processed: Gluttony IF (2026-07-23, from WCT — retired); Pride IF, Greed IF, Wrath IF (2026-07-24, from WCT — retired; see DL-0006 through DL-0014, which remain in force as rendering rules). **Pride IF was re-translated and re-rendered from the Japanese raw 2026-07-25** under CLAUDE.md v2.0 — see DL-0022 through DL-0027 — and is the current final. **Azamuku IF, Sasageru IF and Gluttony IF were translated and rendered from the Japanese raw 2026-07-27** (DL-0029 through DL-0036). **Greed IF and Wrath IF still await their Japanese pass** — the 2026-07-27 session ran out of budget before them; their raws (`if_greed_jp.md`, 2001 lines; `if_wrath_jp.md`, 2783 lines) are on hand and untouched, and the retired WCT renders stay in `legacy_wct/`, unserved.
 - Japanese raws on hand: Arc 6 ch 55–90 (36 files) + all six IF stories, in `raws_jp/` (DL-0020/0021). Arc 6 ch 1–54 have no Japanese raw yet.
 - Last 25-chapter glossary audit: not yet due (fewer than 25 chapters approved)
 
@@ -30,7 +30,9 @@ Everything produced under the old pipeline has been moved to `legacy_wct/` and i
 
 These are **not** re-renders waiting to happen in the old sense — each needs a fresh translate-then-render pass once a Japanese raw exists for it. None currently has one. The WCT English raws in `chapters/` and `if_routes/`, and these retired finals, are reference only: permitted solely as a post-translation comprehension cross-check (CLAUDE.md § Translating), never for phrasing.
 
-Two finals are served, both produced under the new pipeline: `final_chapters/arc_6/arc06_ch055_final.md` and `final_if_routes/if_pride_final.md`.
+Served finals, all produced under the new pipeline: `final_chapters/arc_6/arc06_ch055_final.md`, `arc06_ch056`–`ch060_final.md`, and `final_if_routes/if_pride_final.md`, `if_azamuku_final.md`, `if_sasageru_final.md`, `if_gluttony_final.md`.
+
+`legacy_wct/final_if_routes/if_gluttony_final.md` is superseded as of 2026-07-27 by the Japanese-sourced render; it is kept, not deleted. `if_greed_final.md` and `if_wrath_final.md` there remain the only record of those two routes, and are still not served — the reader app shows four IF stories, not six.
 
 ---
 
@@ -79,6 +81,30 @@ Two finals are served, both produced under the new pipeline: `final_chapters/arc
 | Sigrum | — | Wrath IF | The elderly merchant killed on a coin toss. |
 | Russell Fellow | — | Wrath IF | Named only, as the sender of the offering. |
 | Frederica Baumann | — | Wrath IF | Collared and forced to serve as the Purge King's maid. |
+| Vincent Vollachia | — | Azamuku IF | Seventy-seventh Emperor of the Sacred Vollachia Empire; also appears masked as **Abel**. KB canonical. Imperial first person 余 → "I" in markedly formal, archaic diction (DL-0034). |
+| Chisha Gold | "Chesha Trim" (his original name, given at the end) | Azamuku IF | The Fourth of the Nine Divine Generals; epithet **the White Spider** (『白蜘蛛』). Self-reference 当方 → **"this one"**; ～次第 → **"such is the case"**; ～なぁ → **"I should say"** (DL-0034). |
+| Arakiya | — | Azamuku IF | The Two; epithet **the Spirit Eater** (『精霊喰らい』). Four hundred years on, in Sasageru IF, **the Diamond Princess** (『金剛姫』). Terse, fragmentary speech. |
+| Madelline Eschart | — | Azamuku IF | The Nine; epithets **the Cloud Dragon** (『雲龍』) and **the Flying Dragon General** (『飛竜将』). Dialect ender っちゃ → **"…, mind"** (DL-0034). |
+| Berstetz Fondalfon | — | Azamuku IF | Chancellor of the Empire. Humble self-reference 私奴 → "this servant." |
+| Cufman Iluluks | — | Azamuku IF | Second General; of the Insect Cage clan. Sister **Katya Iluluks** (カチュア) named in passing. |
+| Goz Ralphon | — | Azamuku IF | The Five; epithet **the Lion Knight** (『獅子騎士』). Framed as a traitor; never on-page. |
+| Olbart Dunkelken | — | Azamuku IF | The Three; epithet **the Wicked Elder** (『悪辣翁』). Old-man register; laugh "Ka-ka-kakka!" |
+| Yorna Mishigure | — | Azamuku IF | The Seven; epithet **the Polychrome** (『極彩色』). Archaic courtesan register (ありんす/しんしょう) rendered as elevated, old-fashioned diction. |
+| Moguro Hagane | — | Azamuku IF | The Eight; appears once as the shifting stone statue of the garden. |
+| Groovy Gamlet | — | Azamuku IF | The Six. Named only. |
+| Ubilluk | — | Azamuku IF | The Crystal Palace's **Stargazer** (『星詠み』). Drawled 「ぼかぁ」 → the fixed tic **"Myself, I…"** |
+| Gustav Morello | — | Azamuku IF | Governor of Ginunhive, the Gladiator Island; of the Multi-Armed. Self-reference 本職 → "this officer." |
+| Priska Benedict | — | Azamuku IF | The name Priscilla Barielle went by then; appears only as a mask Chisha wears. |
+| The bandana man / the twin-sword man | — | Azamuku IF | Two of Abel's people. **Left unnamed** — the raw withholds both, and the bandana man refuses to let even his partner say his name. (Named in Gluttony IF as **Todd Fang**, a different story's raw; see DL-0035.) |
+| ■■■ | ■■■ | Sasageru IF | The Witch of Melancholy, and the name the world's rules will not let anyone say, write or remember. **Reproduced as the raw's own black blocks, verbatim**, including the partial 「ペ■■」 → "Pe■■" — see DL-0032. |
+| Veig Adgard | — | Sasageru IF | **the Mad Prince** (『狂皇子』) of the Holy Kingdom of Gusteko; the world's only **spiritkin** (精霊人). Pompous 我輩 → **"we"** (DL-0034); his doubling of his own verbs is preserved verbatim. |
+| Nicola Suwen | — | Sasageru IF | Otto Suwen's descendant four hundred years on; merchant. |
+| Lumela Ia Juukulius | "Ia" (her quasi-spirit name) | Sasageru IF | One of Julius's six spirits, now a Great Spirit and a spirit princess of the Juukulius domain. Sisters **Rapicha, Soyone, Dolena, Kiara, Cinica**, all killed by the Mad Prince. |
+| Rosalind Vollachia | — | Sasageru IF | The **Unified Emperor** four hundred years on; descendant of Abel and Medium. Archaic child-emperor register; catchphrase 「不敬じゃぞ、不敬」 → **"Impertinence. Impertinence."** |
+| Clind | — | Sasageru IF | Revealed as a dragonkin; alive four hundred years on. Tic: a one-word summarizing noun appended to each utterance ("Request." "Great debt." "Bitter regret." "Well said."). |
+| Amyu Sears | — | Gluttony IF | Fourteen; the only survivor of a village Subaru destroys. Opens and re-enters the story. |
+| Regin Suwen | — | Gluttony IF | Otto's younger brother; a livestock doctor. Killed on-page, then read via his Tome of the Dead. |
+| Chuden | — | Greed IF (unrendered) | Vice-chairman of the Hoshin Company. Logged from the raw for the future pass. |
 
 ---
 
@@ -145,6 +171,35 @@ Default policy per CLAUDE.md §5.3: follow WCT's own established Manual of Style
 | Witch of Glaciation | the Witch of Glaciation | epithet (Emilia) | Title Case | No | Wrath IF |
 | Beast of the End | the Beast of the End | epithet (Puck) | Title Case | No | Wrath IF |
 | Elior Forest | Elior Forest | place | Title Case | No | Wrath IF |
+| the Nine Divine Generals; the One–the Nine | as given | rank + seats (Vollachia) | Title Case | No | Azamuku IF — 一将/二将 → "First General"/"Second General"; the seats 『壱』–『玖』 → the One, the Two … the Nine |
+| the Sacred Vollachia Empire | the Sacred Vollachia Empire | place | Title Case | No | Azamuku IF (神聖ヴォラキア帝国); "the Unified Vollachian Empire" four hundred years on, Sasageru IF |
+| Lupugana | Lupugana | place (imperial capital) | Title Case | No | Azamuku IF |
+| the Crystal Palace | the Crystal Palace | place | Title Case | No | Azamuku IF (水晶宮) |
+| Chaos Flame | Chaos Flame, the demon city | place | Title Case | No | Azamuku IF (魔都カオスフレーム) |
+| Ginunhive, the Gladiator Island | Ginunhive | place | Title Case | No | Azamuku IF (『剣奴孤島』); 剣奴 → "gladiator"; 『呪則』 → **the Curse Rule** |
+| the Great Disaster | the Great Disaster | event | Title Case | No | Azamuku IF (『大災』) |
+| the Art / mask | the Art; a mask | power (Chisha's) | "the Art" Title Case; "mask" lowercase | No | Azamuku IF — see DL-0030 |
+| sword wolf | sword wolf | epithet (Vollachian) | lowercase | No | Azamuku IF (剣狼) |
+| the Wise Emperor | the Wise Emperor | epithet (Vincent) | Title Case | No | Azamuku IF (『賢帝』) |
+| the Magritza Guillotine | the Magritza Guillotine | event/place | Title Case | No | Azamuku IF |
+| Invisible Providence | Invisible Providence (short form "Invi-Pro") | Authority | Title Case | No | Azamuku IF — the raw uses the katakana インビジブル・プロヴィデンス, Subaru's own coinage, not 見えざる手; the KB lists both, so the katakana form is kept where the katakana is what the raw has. Contrast the **Unseen Hand** row (Pride IF), which renders 見えざる手. |
+| Beatromin | Beatromin | invented noun (Subaru) | Capitalized | No | Azamuku IF |
+| the Agzad Frozen Glacier | the Agzad Frozen Glacier (the Agzad Canyon) | place | Title Case | No | Sasageru IF (アグザッド絶氷河/渓谷) |
+| the Mogorade Great Vent | the Mogorade Great Vent | place | Title Case | No | Sasageru IF (モゴレード大噴口) |
+| the Witch of Melancholy | the Witch of Melancholy | epithet | Title Case | No | Sasageru IF (『憂鬱の魔女』). Note the collision with the KB's Hector, Witch of Melancholy/Gloom: this is a different, later Witch, and neither is altered. |
+| Compress Agony / Compression | Compress Agony; Compression | Authority (the Witch of Melancholy's) | Title Case | No | Sasageru IF (『コンプレス・アゴニー』/『圧縮』) |
+| the Cursed Blade Aion | the Cursed Blade Aion | demon sword | Title Case | No | Sasageru IF (『呪剣』アイオーン) |
+| Divine Protection of Adaptation / Solitude / Repetition / Indomitability | as given | Divine Protections (the Mad Prince's) | Title Case | No | Sasageru IF |
+| spiritkin | spiritkin | species | lowercase | No | Sasageru IF (精霊人), formed on the established "dragonkin" (竜人) |
+| the Boulder / the Spirit Beast / the Slasher | Muspel the Boulder; Odglass the Spirit Beast; the Slasher | Four Great Spirits | Title Case | No | Sasageru IF (『石塊』/『霊獣』/『通り魔』) |
+| E.M.M. / E.M.T. | E.M.M.; E.M.T. | magic (Subaru & Beatrice) | as given | No | Sasageru IF (Ｅ・Ｍ・Ｍ / Ｅ・Ｍ・Ｔ) |
+| Ol Shamak / Al Shamak | as given | shadow magic | Title Case | No | Sasageru IF / Azamuku IF |
+| Nii-cha | Nii-cha | Beatrice's name for Puck | Capitalized | No | Sasageru IF (にーちゃ) — kept, per the honorifics rule, as her own address form |
+| Earlham Village | Earlham Village | place | Title Case | No | Sasageru IF — the raw's アーラム romanizes as "Arlam"; the KB canonical **Earlham** wins per DL-0015. |
+| Kostuul | Kostuul | place | Title Case | No | Sasageru IF (コスツール) |
+| the Tome of the Dead | the Tome of the Dead (pl. Tomes) | item (Taygeta) | Title Case | No | Gluttony IF (『死者の書』) |
+| patchwork | patchwork | refrain | lowercase | No | Gluttony IF (ツギハギ) — the 32-repetition run is reproduced at exactly 32 |
+| the Hoshin Sayings | the Hoshin Sayings | corpus of aphorisms | Title Case | No | Sasageru IF (ホーシン語録) |
 | zori / kiseru / kunai / shinobi / kata | as given | romanized Japanese common nouns | lowercase | Yes — italicize on first appearance per story, as with *Hikikomori* | Wrath IF (*kata* in Wrath IF; *kimono* left roman as a naturalized English word) |
 
 ---
