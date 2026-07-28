@@ -1,0 +1,71 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { SOURCE_SITE_LABEL, SOURCE_WORK_URL } from "@/lib/source";
+
+export const metadata: Metadata = {
+  title: "About This Project",
+  description:
+    "Why this translation exists, how it is produced, and what is and is not changed from the original Japanese.",
+};
+
+export default function AboutPage() {
+  return (
+    <main className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
+      <Link href="/" className="text-sm text-stone-500 hover:text-stone-300">
+        ← Library
+      </Link>
+
+      <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">About This Project</h1>
+      <p className="mb-10 font-sans text-sm text-stone-500">A note from the creator.</p>
+
+      <div className="space-y-6 font-serif text-[1.0625rem] leading-[1.75] text-stone-300">
+        <p>
+          The purpose of this site is to create an English translation of the Re:Zero web novel that
+          reads more like the light novel, or an actual novel, rather than a rough draft or a
+          screenplay.
+        </p>
+        <p>
+          AI is trained with a list of objective rules to convert the original Japanese into
+          novel-standard English structure. Absolutely none of the plot, character&rsquo;s
+          intentions, author&rsquo;s original meaning, etc, are changed. Sentences are simply meant
+          to read better for English readers.
+        </p>
+        <p>
+          Originally, this project was going to be a reformatting of the Witch Cult Translations,
+          however after experimenting with rules and restraints, I found that under the correct
+          pretenses, AI can translate the japanese source excellently.
+        </p>
+        <p>Translations are done using Claude Code.</p>
+      </div>
+
+      <div className="mt-12 space-y-4 border-t border-white/10 pt-8 font-sans text-sm leading-relaxed text-stone-400">
+        <p>
+          This is an unofficial, independent fan project. It has no affiliation with the author, the
+          publishers, or any official English release, and it is not a professional human
+          translation.
+        </p>
+        <p>
+          The source text is the original Japanese web novel, read on {SOURCE_SITE_LABEL}:{" "}
+          <a
+            href={SOURCE_WORK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-baseline gap-1 font-medium text-amber-300/90 underline decoration-amber-300/30 underline-offset-2 transition hover:text-amber-200 hover:decoration-amber-300/70"
+          >
+            Re:ゼロから始める異世界生活
+            <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          . Every chapter and IF route on this site links back to the exact episode it was rendered
+          from, where that episode is known. Please support the official releases.
+        </p>
+      </div>
+
+      <div className="mt-12 border-t border-white/10 pt-8 text-center font-sans text-sm">
+        <Link href="/" className="text-stone-400 hover:text-stone-200">
+          ← Back to the library
+        </Link>
+      </div>
+    </main>
+  );
+}

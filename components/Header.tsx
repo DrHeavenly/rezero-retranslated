@@ -28,6 +28,12 @@ export default function Header() {
             IF Stories
           </Link>
         )}
+        <Link
+          href="/about"
+          className="hidden shrink-0 font-sans text-xs uppercase tracking-wide text-stone-500 hover:text-stone-300 sm:inline"
+        >
+          About
+        </Link>
         {/* The Japanese web novel this whole project is translated from. */}
         <a
           href={SOURCE_WORK_URL}

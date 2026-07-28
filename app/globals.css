@@ -10,7 +10,7 @@
 }
 
 :root {
-  /* Height of the sticky header; the reading-progress bar pins itself here. */
+  /* Height of the sticky header; in-page anchors offset themselves by it. */
   --header-h: 3.25rem;
 }
 

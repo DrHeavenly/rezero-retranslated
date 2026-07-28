@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import { arcFullTitle, arcName, arcShortTitle } from "@/lib/arcs";
+import { countWords } from "@/lib/readingStats";
 
 /**
  * Static data layer: reads the repo's *_final.md files at build time only.
@@ -23,13 +25,20 @@ export interface ChapterEntry {
   kindLabel: string;
   /** Markdown body, with the H1 heading line removed */
   body: string;
+  /** Prose word count, for the length figures on the reading page */
+  wordCount: number;
   filePath: string;
 }
 
 export interface ArcSummary {
   arc: number;
   arcSlug: string;
+  /** "Arc 6: The Pleiades Watchtower", or "Arc 6" where no name is recorded */
   title: string;
+  /** "Arc 6" — for breadcrumbs and back-links */
+  shortTitle: string;
+  /** The arc's name alone, e.g. "The Pleiades Watchtower" */
+  name?: string;
   chapterCount: number;
   entries: ChapterEntry[];
 }
@@ -114,6 +123,7 @@ function parseFile(filePath: string): ChapterEntry {
   while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
 
   const { kindLabel, title } = splitHeading(heading);
+  const body = bodyLines.join("\n");
 
   return {
     arc,
@@ -124,7 +134,8 @@ function parseFile(filePath: string): ChapterEntry {
     heading,
     title,
     kindLabel,
-    body: bodyLines.join("\n"),
+    body,
+    wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
   };
 }
@@ -162,7 +173,9 @@ export function getArcs(): ArcSummary[] {
     .map(([arc, entries]) => ({
       arc,
       arcSlug: entries[0].arcSlug,
-      title: `Arc ${arc}`,
+      title: arcFullTitle(arc),
+      shortTitle: arcShortTitle(arc),
+      name: arcName(arc),
       chapterCount: entries.length,
       entries,
     }));

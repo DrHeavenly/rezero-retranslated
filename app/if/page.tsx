@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getIfStories } from "@/lib/ifStories";
+import { formatReadingTime } from "@/lib/readingStats";
 import { TranslationNotice } from "@/components/TranslationNotice";
 
 export const metadata: Metadata = { title: "IF Stories" };
@@ -15,7 +16,8 @@ export default function IfLibraryPage() {
       </Link>
       <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">IF Stories</h1>
       <p className="mb-6 text-sm text-stone-500">
-        Alternate-timeline side stories, kept separate from the main arcs.
+        Self-contained alternate-timeline side stories, kept separate from the main arcs. Each one
+        asks what the story becomes if a single choice goes the other way.
       </p>
 
       <TranslationNotice />
@@ -31,10 +33,20 @@ export default function IfLibraryPage() {
             <li key={story.story}>
               <Link
                 href={`/if/${story.story}`}
-                className="flex items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
+                className="block rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
               >
-                <span className="font-serif text-lg text-stone-100">{story.label}</span>
-                <span className="font-sans text-sm text-stone-500">Read →</span>
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="font-serif text-lg text-stone-100">{story.label}</span>
+                  <span className="shrink-0 font-sans text-xs uppercase tracking-wide text-stone-500">
+                    {formatReadingTime(story.wordCount)}
+                  </span>
+                </div>
+                <p className="mt-0.5 font-serif text-sm text-stone-400">{story.title}</p>
+                {story.blurb && (
+                  <p className="mt-3 font-sans text-sm leading-relaxed text-stone-400">
+                    {story.blurb}
+                  </p>
+                )}
               </Link>
             </li>
           ))}

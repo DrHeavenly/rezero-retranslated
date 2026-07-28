@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getIfStories, getIfStory } from "@/lib/ifStories";
 import ChapterProse from "@/components/ChapterProse";
-import ReadingProgress from "@/components/ReadingProgress";
+import StoryMeta from "@/components/StoryMeta";
 import { TranslationNoticeLine } from "@/components/TranslationNotice";
 import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 
@@ -30,8 +30,6 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
   return (
     <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
-      <ReadingProgress />
-
       <nav
         aria-label="Breadcrumb"
         className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
@@ -46,9 +44,15 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
       <TranslationNoticeLine sourceUrl={sourceUrl} />
 
-      <h1 className="mb-12 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
+      <h1 className="mb-6 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
         {story.heading}
       </h1>
+
+      <StoryMeta
+        context="Alternate-timeline IF route"
+        blurb={story.blurb}
+        wordCount={story.wordCount}
+      />
 
       <ChapterProse markdown={story.body} />
 

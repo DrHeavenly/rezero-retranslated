@@ -32,7 +32,18 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
       <Link href="/" className="text-sm text-stone-500 hover:text-stone-300">
         ← Library
       </Link>
-      <h1 className="mb-8 mt-4 font-serif text-3xl text-stone-100">{arc.title}</h1>
+      <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">
+        {arc.shortTitle}
+        {arc.name && (
+          <>
+            <span className="text-stone-500">: </span>
+            <span>{arc.name}</span>
+          </>
+        )}
+      </h1>
+      <p className="mb-8 font-sans text-sm text-stone-500">
+        {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} rendered so far.
+      </p>
 
       <ul className="space-y-2">
         {arc.entries.map((entry) => (
@@ -53,14 +64,14 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
       <div className="mt-12 flex items-center justify-between border-t border-white/10 pt-6 font-sans text-sm">
         {prevArc ? (
           <Link href={`/arc/${prevArc.arcSlug}`} className="text-stone-400 hover:text-stone-200">
-            ← {prevArc.title}
+            ← {prevArc.shortTitle}
           </Link>
         ) : (
           <span />
         )}
         {nextArc ? (
           <Link href={`/arc/${nextArc.arcSlug}`} className="text-stone-400 hover:text-stone-200">
-            {nextArc.title} →
+            {nextArc.shortTitle} →
           </Link>
         ) : (
           <span />

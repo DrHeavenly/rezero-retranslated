@@ -10,7 +10,9 @@ export default function LibraryPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="mb-2 font-serif text-3xl text-stone-100">Re:Zero − Starting Life in Another World</h1>
-      <p className="mb-6 text-sm text-stone-500">The reformatted, novel-typeset edition.</p>
+      <p className="mb-6 text-sm text-stone-500">
+        A new English translation of the web novel, rendered from the Japanese to read like a novel.
+      </p>
 
       <TranslationNotice />
 
@@ -47,10 +49,18 @@ export default function LibraryPage() {
               <li key={arc.arcSlug}>
                 <Link
                   href={`/arc/${arc.arcSlug}`}
-                  className="flex items-center justify-between gap-4 rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
+                  className="flex items-baseline justify-between gap-4 rounded-lg border border-white/10 bg-white/[0.03] px-5 py-4 transition hover:border-white/25 hover:bg-white/[0.06]"
                 >
-                  <span className="font-serif text-lg text-stone-100">{arc.title}</span>
-                  <span className="text-right font-sans text-sm text-stone-500">
+                  <span className="min-w-0 font-serif text-lg text-stone-100">
+                    {arc.shortTitle}
+                    {arc.name && (
+                      <>
+                        <span className="text-stone-500">: </span>
+                        <span className="text-stone-200">{arc.name}</span>
+                      </>
+                    )}
+                  </span>
+                  <span className="shrink-0 text-right font-sans text-sm text-stone-500">
                     {arc.chapterCount} {arc.chapterCount === 1 ? "chapter" : "chapters"}
                     <span className="ml-2 text-stone-600">{range}</span>
                   </span>

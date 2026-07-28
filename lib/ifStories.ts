@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { SearchItem } from "@/lib/chapters";
+import { countWords } from "@/lib/readingStats";
 
 /**
  * Static data layer for IF-route stories (alternate-timeline side stories),
@@ -21,7 +22,11 @@ export interface IfStory {
   heading: string;
   /** Portion of the heading after the dash (falls back to the whole heading) */
   title: string;
+  /** One- or two-sentence premise, shown on the index before the reader commits to a story */
+  blurb?: string;
   body: string;
+  /** Prose word count, for the length figures on the index and reading page */
+  wordCount: number;
   filePath: string;
 }
 
@@ -36,6 +41,27 @@ const STORY_LABELS: Record<string, string> = {
   greed: "Greed IF",
   pride: "Pride IF",
   wrath: "Wrath IF",
+};
+
+/**
+ * Premise lines for the index, so a reader can choose a route without opening
+ * it first. Each is drawn from the opening movement of the rendered story
+ * only — enough to say what the divergence *is*, and no further into the plot
+ * than the story itself gets in its first few scenes.
+ */
+const STORY_BLURBS: Record<string, string> = {
+  azamuku:
+    "Dropped alone into the Vollachian Empire, beside a Rem who has never met him, Subaru finds that Return by Death buys him almost nothing — every restart ends against some champion he has no hope of touching. What is left to him is a lie, and the question of how long one man can hold one.",
+  gluttony:
+    "A Subaru with no name and no past of his own, assembling a person out of borrowed fragments in the Pleiades Watchtower. Elsewhere, a fourteen-year-old girl is asked whether she knows his name, and cannot make herself answer.",
+  greed:
+    "Subaru took the witch's hand in the Sanctuary, and now Echidna shares his waking hours. Everyone he loves has been saved, exactly and completely, at a price he has arranged so that he never has to look at it directly.",
+  pride:
+    "The loops have burned everything soft out of him. This Subaru has stopped counting his own deaths, and has worked out that the fastest road to saving one person runs straight through everybody else — far enough that he claims the Witch Cult's vacant seat of Pride for himself.",
+  sasageru:
+    "Emilia has frozen the Agzad Canyon solid and shut out the world, the Kingdom of Lugunica has fallen, and the Witch of Melancholy holds the glacier against all comers. Subaru and Beatrice go north regardless, under a vow never to speak anyone's name aloud.",
+  wrath:
+    "Subaru fled the manor and came back two years later at the head of a criminal society, holding the weaknesses of half the world. He is courteous, apologetic and absolute, and he can no longer see any colour in a person he does not trust.",
 };
 
 function storyLabel(story: string): string {
@@ -94,13 +120,16 @@ function parseFile(filePath: string): IfStory {
   while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
 
   const { title } = splitHeading(heading);
+  const body = bodyLines.join("\n");
 
   return {
     story,
     label: storyLabel(story),
     heading,
     title,
-    body: bodyLines.join("\n"),
+    blurb: STORY_BLURBS[story],
+    body,
+    wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
   };
 }

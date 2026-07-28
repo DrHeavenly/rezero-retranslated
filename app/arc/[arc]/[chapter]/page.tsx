@@ -2,8 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
+import { arcFullTitle } from "@/lib/arcs";
 import ChapterProse from "@/components/ChapterProse";
-import ReadingProgress from "@/components/ReadingProgress";
+import StoryMeta from "@/components/StoryMeta";
 import { TranslationNoticeLine } from "@/components/TranslationNotice";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 
@@ -35,8 +36,6 @@ export default async function ChapterPage({
 
   return (
     <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
-      <ReadingProgress />
-
       <nav
         aria-label="Breadcrumb"
         className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
@@ -51,9 +50,11 @@ export default async function ChapterPage({
 
       <TranslationNoticeLine sourceUrl={sourceUrl} />
 
-      <h1 className="mb-12 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
+      <h1 className="mb-6 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
         {entry.heading}
       </h1>
+
+      <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
 
       <ChapterProse markdown={entry.body} />
 
