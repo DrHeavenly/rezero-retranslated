@@ -73,16 +73,27 @@ Each character keeps a distinct register; edit dialogue and focalized narration 
 Destination = how the published Re:Zero LN reads. Toolkit = the English of the great translated realist novels (*Crime and Punishment* — Garnett / McDuff / Pevear & Volokhonsky): elastic sentence length as the engine of pace; free indirect discourse where the content is already the character's perception; expressive but sparing punctuation; deliberate repetition over elegant variation; concrete detail anchoring feeling; individuated speech; ragged interruptions left ragged. Both are bars to *emulate*, never texts to quote or fetch.
 
 ## Files & workflow
-- **Raws (never modify):** `raws_jp/arc_N/arcNN_chNNN_jp.md`, `raws_jp/if/if_<story>_jp.md`. On hand: Arc 6 ch 55–90 + all six IF stories. Ch 1–54 have no raw; a chapter with no raw cannot be rendered — say so, never fall back to WCT English.
-- **Fetching:** `python3 scrape_syosetu_raws.py` (Syosetu ncode `n2267be`); `--list` prints the chapter→episode map, `56-90` limits a range, `if` fetches IF stories only. Episode numbers ≠ chapter numbers (リゼロＥＸ side stories interleave), so the script maps by subtitle and verifies each fetch. `scrape_wct_chapters.py` is retired; do not run it.
+- **Raws (never modify):** the whole WN is on hand — Arcs 1–10 complete, plus the IF routes.
+  - **Chapters:** `raws_jp/arc_N/arcNN_chNNN_jp.md`. A few chapter numbers have parallel-perspective A/B variants (Arc 4 ch 123a/123b, 124b–127b; Arc 7 ch 54b–59b) and each variant is its own file: `arc04_ch123a_jp.md`.
+  - **IF routes:** `raws_jp/if/if_<story>_jp.md`. Sloth = `if_sloth` (Rem IF), Lust = `if_lust` (Butterfly Dream). `mimagau` is a two-parter: `if_mimagau_jp.md` + `if_mimagau_2_jp.md`.
+  - **Arc extras — NOT chapters:** `raws_jp/arc_N/extras/arcNN_extMM_<kind>_jp.md` holds the 幕間 interludes, 断章, 蛇足, 終幕 and the Arc 1 プロローグ. They are deliberately kept out of the chapter folders and **are not part of the numbered run** — never treat one as a chapter or number it into the arc. Render only if asked; heading is `# Interlude — Title`, and the final is named `arcNN_intMM_final.md` (the app's `int` kind), keeping MM from the raw's `extMM`.
+  - **Side stories:** `raws_jp/side_stories/side_epNNN_jp.md` — standalone 番外編/特別編/学園リゼロ！ shorts that sit outside the arc numbering, named by episode so they keep publication order.
+  - **`raws_jp/READING_ORDER.md`** is the generated map of episode → file → Japanese subtitle. It is the only place the extras' position relative to the chapters is recorded; consult it whenever order matters.
+  - A chapter with no raw cannot be rendered — say so, never fall back to WCT English.
+- **Fetching:** `python3 scrape_syosetu_raws.py` (Syosetu ncode `n2267be`) fetches everything missing. `--list` prints the whole map, `6` limits to an arc, `6:56-90` to a chapter range, `if` / `extras` / `side` to one kind; `--index` refreshes the cached TOC (`raws_jp/.episode_index.tsv`), `--force` refetches existing files. Episode numbers ≠ chapter numbers (リゼロＥＸ and 幕間 episodes interleave), so the script classifies by subtitle and verifies each fetch against the index. `scrape_wct_chapters.py` is retired; do not run it.
 - **Finals:** `final_chapters/arc_N/arcNN_chNNN_final.md`, `final_if_routes/if_<story>_final.md`.
 - **`legacy_wct/`, `chapters/`, `if_routes/` — retired WCT material.** Reference only, never served. `lib/chapters.ts` and `lib/ifStories.ts` walk the repo by filename, so **any new folder holding `*_final.md` you don't want published must be added to `IGNORE_DIRS` in both.**
 - `GLOSSARY.md` and `REZERO_KNOWLEDGE_BASE.md` are shared state — consult both every run; propose additions whenever you settle a name, term, voice, or translation call.
 - **House-style exemplar:** `final_chapters/arc_6/arc06_ch055_final.md`, translated from `raws_jp/arc_6/arc06_ch055_jp.md`. Read it beside its raw before your first render. Nothing in `legacy_wct/` is a style reference.
 
+## Batches
+More than ~2 chapters at once → **use the `render-batch` skill** (`.claude/skills/render-batch/`). It exists because rendering in the session's own context runs out of tokens after a few chapters: the orchestrator plans and verifies, subagents read the raws and write the finals. Its one hard rule is that the orchestrating session never reads a raw or a final.
+- `python3 batch_status.py [arc|if]` — what still needs rendering; finished chapters are skipped, so a batch is always resumable.
+- `python3 check_render.py [paths]` — the mechanical half of the checklist below, calibrated against the shipped finals. Run it on every final before shipping; exit 0 means clean.
+
 ## Before shipping
 1. **Speaker-clarity audit** (§ TOP PRIORITY) — every run of 3+ consecutive dialogue paragraphs, every point a third voice enters.
-2. **Coverage check** (DL-0022 method): scene-break counts match the raw's dividers; every real quoted line accounted for, wordless beat-lines rendered as narration; English-to-Japanese character ratio ~2.2–3.0 per scene with no outlier.
-3. **Mechanical checks:** no empty quote pairs; no straight quotes/apostrophes; no `……`/`...`/`――`/`※`/CJK residue; no paragraph over ~120 words; no double blank lines; em dashes no denser than ~1 per 90 words.
+2. **Coverage check** (DL-0022 method): scene-break counts match the raw's dividers; every real quoted line accounted for, wordless beat-lines rendered as narration; English-to-Japanese character ratio ~2.2–3.0 per scene with no outlier. **Ratio is measured English-with-spaces against Japanese-without** — the shipped finals sit at 2.42–2.63 that way, and at 1.97–2.15 if English spaces are stripped too, so the method has to match or the band looks wrong.
+3. **Mechanical checks:** no empty quote pairs; no straight quotes/apostrophes; no `……`/`...`/`――`/`※`/CJK residue; no paragraph over ~120 words; no double blank lines; em dashes no denser than ~1 per 90 words. `check_render.py` does 2 and 3 — run it rather than eyeballing, but note it can't see speaker clarity or craft, which is what 1 and 4 are for.
 4. **Final craft read** for rhythm, word choice, and attribution balance.
 5. Log new names, terms, voices, and translation calls to `GLOSSARY.md`.

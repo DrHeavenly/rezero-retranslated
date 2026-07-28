@@ -18,7 +18,7 @@ export default function Header() {
           href="/"
           className="shrink-0 font-sans text-sm font-semibold tracking-wide text-stone-200 hover:text-white"
         >
-          Re:Zero Reader
+          Re:Zero Re:Translated
         </Link>
         {ifIndex.length > 0 && (
           <Link

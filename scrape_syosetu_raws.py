@@ -6,19 +6,36 @@ This is the source-of-truth scraper for the current pipeline (CLAUDE.md v2.0): c
 translated from these files and then rendered. It replaces scrape_wct_chapters.py, which
 pulled Witch Cult Translations' English and now only feeds the retired legacy_wct/ material.
 
-Two kinds of content, both under ncode n2267be:
+Everything lives under one ncode, n2267be. Episode numbers are NOT chapter numbers and no
+offset is constant -- リゼロＥＸ episodes, 幕間 interludes and 番外編 side stories are
+interleaved throughout -- so every classification is read from the SUBTITLE, never computed.
+The live table of contents is the source of truth; it is cached to raws_jp/.episode_index.tsv
+so repeat runs cost no requests (--index refreshes it).
 
-  Main story   subtitles read "第六章５５　『雪解けを待つあなた』" -> raws_jp/arc_6/arc06_ch055_jp.md
-               Episode numbers are NOT chapter numbers and the offset is not constant --
-               リゼロＥＸ side stories are interleaved (eps 427, 434, 443, 473, 486 sit
-               inside the Arc 6 run), so chapter numbers are always read from the SUBTITLE,
-               never computed. Arc 6 ch 1 is ep 403; ch 90 is ep 497.
+Four kinds of content, split by what the subtitle looks like:
 
-  IF stories   the sin-IF routes are published as リゼロＥＸ episodes titled
-               『ゼロカラ◯◯イセカイセイカツ』 -> raws_jp/if/<name>_jp.md
-               They are NOT in the 外典 work (n9525ii), which holds unrelated EX shorts.
-               IF_NAMES below maps the confirmed ones onto this project's route names;
-               anything unmapped is written under its romanized Japanese slug.
+  Chapters     "第六章５５　『雪解けを待つあなた』" -> raws_jp/arc_6/arc06_ch055_jp.md
+               Arcs 1-10. A handful of chapters are published as parallel-perspective
+               variants sharing one number -- 第四章１２３Ａ/Ｂ, 第七章５４Ｂ.. -- and the
+               A/B suffix is part of the identity, so it is kept: arc04_ch123a_jp.md.
+
+  Arc extras   幕間 (interlude), 断章, 蛇足, 終幕, 番外編 carrying an arc prefix, plus the
+               プロローグ. These are NOT numbered chapters and may never be rendered, so
+               they are kept apart in raws_jp/arc_N/extras/ rather than mixed in with the
+               chapter files: arc03_ext01_makuai_jp.md. The number is that extra's position
+               within its arc; READING_ORDER.md records where each one actually falls.
+
+  IF stories   the sin-IF routes -> raws_jp/if/if_<name>_jp.md
+               Most are リゼロＥＸ episodes titled 『ゼロカラ◯◯イセカイセイカツ』, but two
+               are not and are pinned by episode number in IF_EP_OVERRIDES: the Sloth IF is
+               第三章断章 『ナツキ・レム』 (ep 163) and the Lust IF is リゼロＥＸ 『胡蝶之夢』
+               (ep 269). They are NOT in the 外典 work (n9525ii), which holds unrelated EX
+               shorts. IF_NAMES maps the confirmed routes onto this project's names; anything
+               unmapped keeps its romanized Japanese slug.
+
+  Side stories 番外編 / 特別編 / 学園リゼロ！ / 『アイリスと茨の王』 with no arc prefix, i.e.
+               standalone shorts that sit outside the arc numbering -> raws_jp/side_stories/
+               side_ep075_jp.md, named by episode so they keep publication order.
 
 Output is clean: first line is the Japanese subtitle, then the body, one paragraph per block.
 No "# My Book / ## Chapter One" envelope -- that was a QuickDraft artifact of the old manual
@@ -27,14 +44,21 @@ route (DL-0001) and there is no reason to reproduce it here.
 Ruby is preserved as 漢字《よみ》 rather than discarded: in this series the reading is often
 load-bearing, and the translator needs it.
 
+Some episodes exist in the index but have had their body deleted at source (ep 269, the Lust
+IF, is an April Fools' entry the author emptied out). Those are reported as "gone" and no
+stub file is written.
+
 For personal / project use only. Standard library only (Python 3.8+), no pip needed.
 
-Run:  python3 scrape_syosetu_raws.py              # every missing Arc 6 chapter + every IF story
-      python3 scrape_syosetu_raws.py 56 57 58     # only these Arc 6 chapter numbers
-      python3 scrape_syosetu_raws.py 56-90        # an inclusive range
-      python3 scrape_syosetu_raws.py if           # only the IF stories
-      python3 scrape_syosetu_raws.py --list       # print the episode map, fetch nothing
-      python3 scrape_syosetu_raws.py --force 56   # refetch even if the file exists
+Run:  python3 scrape_syosetu_raws.py               # everything missing, all arcs + IF + extras
+      python3 scrape_syosetu_raws.py 6             # all of Arc 6 (chapters only)
+      python3 scrape_syosetu_raws.py 6:56-90       # Arc 6 chapters 56-90
+      python3 scrape_syosetu_raws.py 4:123 7:54    # single chapters, including their A/B parts
+      python3 scrape_syosetu_raws.py if            # only the IF stories
+      python3 scrape_syosetu_raws.py extras side   # only arc extras / only side stories
+      python3 scrape_syosetu_raws.py --list        # print the whole map, fetch nothing
+      python3 scrape_syosetu_raws.py --index       # refetch the TOC before doing anything
+      python3 scrape_syosetu_raws.py --force 6:56  # refetch even if the file exists
 """
 
 import html
@@ -48,12 +72,26 @@ import urllib.request
 
 NCODE = "n2267be"
 BASE = f"https://ncode.syosetu.com/{NCODE}"
-ARC = 6
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CH_DIR = os.path.join(ROOT, "raws_jp", f"arc_{ARC}")
-IF_DIR = os.path.join(ROOT, "raws_jp", "if")
+RAWS = os.path.join(ROOT, "raws_jp")
+IF_DIR = os.path.join(RAWS, "if")
+SIDE_DIR = os.path.join(RAWS, "side_stories")
+INDEX_CACHE = os.path.join(RAWS, ".episode_index.tsv")
+ORDER_FILE = os.path.join(RAWS, "READING_ORDER.md")
+
+# Bare numeric args used to mean "Arc 6 chapter N" back when this script only knew Arc 6.
+# Kept so the invocations documented in CLAUDE.md still work.
+DEFAULT_ARC = 6
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+# Syosetu answers a request with no Accept header with a bogus 404 -- not a 403, not a 429 --
+# so every header below is load-bearing. Dropping Accept makes the whole site look deleted.
+HEADERS = {
+    "User-Agent": UA,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ja,en;q=0.8",
+    "Connection": "keep-alive",
+}
 REQUEST_DELAY = 2.5   # be polite; Syosetu throttles aggressive clients
 MAX_TOC_PAGES = 40
 RETRIES = 5
@@ -62,22 +100,14 @@ RETRIES = 5
 BACKOFF_BASE = 5.0
 RETRY_STATUS = {403, 404, 429, 500, 502, 503, 504}
 
-# Arc 6 is 90 chapters; the scraper is scoped to that arc's subtitle prefix.
-ARC_PREFIX = "第六章"
+# ------------------------------------------------------------------- classification
+# Arc prefixes are kanji numerals: 第一章 .. 第十章. Arcs 1-10 are what exists so far.
+KANJI_ARC = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+             "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
 
-# ---------------------------------------------------------------- baked episode map
-# Syosetu answers bursts with a bogus 404, and the paginated index costs 8 extra requests
-# before any content is fetched -- the most throttle-prone part of the run. So the verified
-# Arc 6 mapping is baked in and the live index is only a cross-check (--index forces it).
-# Arc 6 runs from ep 403 (ch 1) to ep 497 (ch 90); the five リゼロＥＸ episodes interleaved
-# in that range are skipped, which leaves exactly 90 chapters.
-ARC6_FIRST_EP, ARC6_LAST_EP = 403, 497
-ARC6_EX_EPS = {427, 434, 443, 473, 486}
-
-# The sin-IF routes, published as リゼロＥＸ 『ゼロカラ◯◯イセカイセイカツ』.
-# (486 is 『学園リゼロ！　３時間目！』, a school-setting parody, not an IF -- excluded.)
-IF_EPISODES = {427: "カサネル", 434: "アヤマツ", 443: "オボレル",
-               473: "ツギハグ", 719: "アザムク", 771: "ササゲル"}
+# Non-chapter episodes that still belong to an arc. Order here is only for readable slugs.
+EXTRA_KINDS = {"幕間": "makuai", "断章": "danshou", "蛇足": "dasoku",
+               "終幕": "shuumaku", "番外編": "bangaihen"}
 
 # リゼロＥＸ 『ゼロカラ◯◯イセカイセイカツ』 -> this project's route filename.
 # All four routes the project already had in English were identified by matching the Japanese
@@ -98,7 +128,30 @@ IF_NAMES = {
 KATA_ROMAJI = {
     "カサネル": "kasaneru", "アヤマツ": "ayamatsu", "オボレル": "oboreru",
     "ツギハグ": "tsugihagu", "アザムク": "azamuku", "ササゲル": "sasageru",
+    "ミマガウ": "mimagau",
 }
+
+# Two IF routes are not published as 『ゼロカラ◯◯イセカイセイカツ』 and cannot be matched by
+# pattern, so they are pinned by episode number:
+#   ep 163  第三章断章 『ナツキ・レム』  the Sloth IF, a.k.a. "Rem IF" -- filed under the arc 3
+#           prefix in the index, but it is an IF route, not an arc 3 extra.
+#   ep 269  リゼロＥＸ 『胡蝶之夢』      the Lust IF, a.k.a. "Butterfly Dream". NOTE: the body
+#           of this episode was DELETED at source. The author's afterword on the now-empty
+#           page says the April Fools' entry was emptied rather than removed outright
+#           ("作品の削除はサイトに負担をかける行いなので、本文だけ消えました"). The scrape
+#           will report it as gone until it reappears; there is no raw to translate from.
+IF_EP_OVERRIDES = {163: "sloth", 269: "lust"}
+
+# Episodes still listed in the index whose story text the author has removed. What the page
+# serves in place of the story is NOT a shorter version of it -- ep 269 now carries a short
+# framing monologue in Echidna's voice, wrapped in a preface reading 「エイプリルフール企画
+# 番外編跡地」 ("the former site of the April Fools' bonus chapter") and an afterword reading
+# 「作品の削除はサイトに負担をかける行いなので、本文だけ消えました。まさに夢のように」.
+# Writing that out as `if_lust_jp.md` would put a file where the pipeline expects a raw and
+# invite a render of 900 characters of author's note as if it were the Lust IF. So these are
+# refused outright: no file, reported as "gone". Drop an episode from this set if the text
+# ever comes back.
+DELETED_AT_SOURCE = {269}
 
 
 # --------------------------------------------------------------------------- fetch
@@ -107,10 +160,7 @@ def fetch(url: str) -> str:
     last = None
     for attempt in range(RETRIES):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": UA,
-                "Accept-Language": "ja,en;q=0.8",
-            })
+            req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=30) as resp:
                 charset = resp.headers.get_content_charset() or "utf-8"
                 return resp.read().decode(charset, errors="replace")
@@ -155,7 +205,14 @@ def collect_episodes() -> dict:
     episodes = {}
     for page in range(1, MAX_TOC_PAGES + 1):
         url = f"{BASE}/?p={page}"
-        page_html = fetch(url)
+        try:
+            page_html = fetch(url)
+        except urllib.error.HTTPError as exc:
+            # Past the last index page Syosetu 404s rather than repeating the final page.
+            # Only trust that as "the end" once we already have episodes in hand.
+            if exc.code == 404 and episodes:
+                break
+            raise
         found = EP_LINK_RE.findall(page_html) or EP_LINK_FALLBACK.findall(page_html)
         new = 0
         for num, label in found:
@@ -173,31 +230,142 @@ def if_slug(key: str, ep: int) -> str:
     return IF_NAMES.get(key) or KATA_ROMAJI.get(key) or f"ex{ep}"
 
 
+def load_index(refresh: bool) -> dict:
+    """{episode: subtitle} for the whole work, from the cache unless told to refresh."""
+    if not refresh and os.path.exists(INDEX_CACHE):
+        episodes = {}
+        with open(INDEX_CACHE, encoding="utf-8") as fh:
+            for line in fh:
+                ep, _, subtitle = line.rstrip("\n").partition("\t")
+                if ep.isdigit():
+                    episodes[int(ep)] = subtitle
+        if episodes:
+            print(f"Episode index: {len(episodes)} episodes from cache "
+                  f"({os.path.relpath(INDEX_CACHE, ROOT)}; --index to refresh)")
+            return episodes
+
+    print(f"Reading the live index for {NCODE} ...")
+    episodes = collect_episodes()
+    if episodes:
+        os.makedirs(os.path.dirname(INDEX_CACHE), exist_ok=True)
+        with open(INDEX_CACHE, "w", encoding="utf-8") as fh:
+            for ep in sorted(episodes):
+                fh.write(f"{ep}\t{episodes[ep]}\n")
+        print(f"Episode index: {len(episodes)} episodes (cached)")
+    return episodes
+
+
+# 第四章１２３Ａ -- an optional trailing A/B marks a parallel-perspective variant of one
+# chapter number. Full-width Ａ/Ｂ normalize to ASCII via to_ascii_digits (NFKC).
+CH_RE = re.compile(r"^第([一二三四五六七八九十])章(\d+)([A-Za-z]?)")
+EXTRA_RE = re.compile(r"^第([一二三四五六七八九十])章(" + "|".join(EXTRA_KINDS) + r")")
+IF_RE = re.compile(r"ゼロカラ(.+?)イセカイセイカツ")
+
+
+def classify(ep: int, subtitle: str):
+    """-> (kind, key) where kind is 'chapter' | 'extra' | 'if' | 'side'.
+
+    Keys: chapter -> (arc, number, suffix); extra -> (arc, kind_slug);
+          if -> slug; side -> None. Returns None for anything unrecognized.
+    """
+    if ep in IF_EP_OVERRIDES:            # pinned routes win over their subtitle prefix
+        return "if", IF_EP_OVERRIDES[ep]
+
+    norm = to_ascii_digits(subtitle)
+
+    m = CH_RE.match(norm)
+    if m:
+        return "chapter", (KANJI_ARC[m.group(1)], int(m.group(2)), m.group(3).lower())
+
+    m = EXTRA_RE.match(norm)
+    if m:
+        return "extra", (KANJI_ARC[m.group(1)], EXTRA_KINDS[m.group(2)])
+
+    if subtitle.startswith("プロローグ"):
+        return "extra", (1, "prologue")
+
+    m = IF_RE.search(subtitle)
+    if m:
+        return "if", if_slug(m.group(1), ep)
+
+    return "side", None
+
+
 def build_map(episodes: dict):
-    """Split a fetched index into {arc6_chapter: ep} and {if_slug: (ep, subtitle)}."""
-    chapters, ifs = {}, {}
-    ch_re = re.compile(re.escape(ARC_PREFIX) + r"(\d+)")
-    if_re = re.compile(r"ゼロカラ(.+?)イセカイセイカツ")
+    """Split the index into ordered work items.
 
-    for ep, subtitle in episodes.items():
-        norm = to_ascii_digits(subtitle)
-        m = ch_re.search(norm)
-        if m and "幕間" not in subtitle:
-            chapters.setdefault(int(m.group(1)), ep)
-            continue
-        m = if_re.search(subtitle)
-        if m:
-            ifs.setdefault(if_slug(m.group(1), ep), (ep, subtitle))
-    return chapters, ifs
+    -> (chapters, extras, ifs, sides), each {key: (ep, subtitle)}, plus a flat reading
+    order. Multi-part IF routes (ミマガウ has two) get _2, _3 ... appended to the slug.
+    """
+    chapters, extras, ifs, sides = {}, {}, {}, {}
+    extra_seq = {}
+    if_parts = {}
+    order = []
+
+    for ep in sorted(episodes):
+        subtitle = episodes[ep]
+        kind, key = classify(ep, subtitle)
+
+        if kind == "chapter":
+            chapters.setdefault(key, (ep, subtitle))
+        elif kind == "extra":
+            arc, slug = key
+            extra_seq[arc] = extra_seq.get(arc, 0) + 1
+            key = (arc, extra_seq[arc], slug)
+            extras[key] = (ep, subtitle)
+        elif kind == "if":
+            if_parts[key] = if_parts.get(key, 0) + 1
+            slug = key if if_parts[key] == 1 else f"{key}_{if_parts[key]}"
+            ifs[slug] = (ep, subtitle)
+            key = slug
+        else:
+            sides[ep] = (ep, subtitle)
+            key = ep
+
+        order.append((ep, kind, key, subtitle))
+
+    return chapters, extras, ifs, sides, order
 
 
-def baked_map():
-    """The verified mapping, no network required. Subtitles are checked at fetch time."""
-    eps = [e for e in range(ARC6_FIRST_EP, ARC6_LAST_EP + 1) if e not in ARC6_EX_EPS]
-    chapters = {n: ep for n, ep in enumerate(eps, start=1)}
-    ifs = {if_slug(k, ep): (ep, f"リゼロＥＸ　『ゼロカラ{k}イセカイセイカツ』")
-           for ep, k in IF_EPISODES.items()}
-    return chapters, ifs
+# ------------------------------------------------------------------------ file paths
+
+def chapter_path(key) -> str:
+    arc, num, suffix = key
+    return os.path.join(RAWS, f"arc_{arc}", f"arc{arc:02d}_ch{num:03d}{suffix}_jp.md")
+
+
+def extra_path(key) -> str:
+    arc, seq, slug = key
+    return os.path.join(RAWS, f"arc_{arc}", "extras", f"arc{arc:02d}_ext{seq:02d}_{slug}_jp.md")
+
+
+def if_path(slug: str) -> str:
+    return os.path.join(IF_DIR, f"if_{slug}_jp.md")
+
+
+def side_path(ep: int) -> str:
+    return os.path.join(SIDE_DIR, f"side_ep{ep:03d}_jp.md")
+
+
+def write_reading_order(order) -> None:
+    """A single flat map of publication order -> file, so the extras' position isn't lost."""
+    lines = [
+        "# Reading order (Japanese raws)",
+        "",
+        "Generated by `scrape_syosetu_raws.py`. Publication order on Syosetu, which is the",
+        "intended reading order. Extras (幕間, 断章, 蛇足, 終幕, プロローグ) are **not**",
+        "numbered chapters and live in `arc_N/extras/`; this table is where their position",
+        "relative to the chapters is recorded.",
+        "",
+        "| Ep | Kind | File | Japanese subtitle |",
+        "| --- | --- | --- | --- |",
+    ]
+    path_for = {"chapter": chapter_path, "extra": extra_path, "if": if_path, "side": side_path}
+    for ep, kind, key, subtitle in order:
+        rel = os.path.relpath(path_for[kind](key), RAWS)
+        lines.append(f"| {ep} | {kind} | `{rel}` | {subtitle} |")
+    with open(ORDER_FILE, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 # --------------------------------------------------------------------- the episode
@@ -223,9 +391,9 @@ def main_text_div(page_html: str) -> str:
         r'<div class="[^"]*p-novel__text[^"]*"[^>]*>(.*?)</div>',
     ):
         for m in re.finditer(pattern, page_html, re.S | re.I):
-            head = page_html[max(0, m.start() - 200):m.start()]
-            if "preface" in head or "afterword" in head:
-                continue
+            # The class marker is the only reliable signal. An earlier version also rejected
+            # any div with "preface" in the preceding 200 chars, which silently dropped the
+            # body of every episode whose preface was shorter than that window (eps 269, 616).
             if "--preface" in m.group(0) or "--afterword" in m.group(0):
                 continue
             return m.group(1)
@@ -256,13 +424,16 @@ def write(path: str, subtitle: str, body: str) -> None:
         fh.write(f"{subtitle}\n\n{body}\n")
 
 
-def grab(ep: int, path: str, label: str, force: bool, expect_ch=None) -> str:
-    """Returns 'done' | 'skip' | 'fail'.
+def grab(ep: int, path: str, label: str, force: bool, expect_subtitle=None) -> str:
+    """Returns 'done' | 'skip' | 'fail' | 'gone'.
 
-    `expect_ch` guards the baked map: if the fetched subtitle is not the chapter we asked
-    for, the author has inserted an episode and the offsets have shifted. Refuse to write
-    rather than silently filing the wrong chapter under the right name.
+    `expect_subtitle` guards against a stale cached index: if the page we land on is not the
+    episode the index promised, refuse to write rather than silently filing the wrong text
+    under the right name.
     """
+    if ep in DELETED_AT_SOURCE:
+        print(f"{label}: ep {ep} -- story text deleted at source, nothing to fetch")
+        return "gone"
     if os.path.exists(path) and not force:
         return "skip"
     url = f"{BASE}/{ep}/"
@@ -270,17 +441,19 @@ def grab(ep: int, path: str, label: str, force: bool, expect_ch=None) -> str:
         print(f"{label}: ep {ep} -> {url}")
         subtitle, body = extract(fetch(url))
 
-        if expect_ch is not None:
-            m = re.search(re.escape(ARC_PREFIX) + r"(\d+)", to_ascii_digits(subtitle))
-            if not m or int(m.group(1)) != expect_ch:
-                print(f"        MISMATCH: expected {ARC_PREFIX}{expect_ch}, got {subtitle!r}")
-                print(f"        Episode numbering has shifted -- re-run with --index.")
-                return "fail"
+        if expect_subtitle is not None and subtitle.strip() != expect_subtitle.strip():
+            print(f"        MISMATCH: index says {expect_subtitle!r}, page says {subtitle!r}")
+            print("        The cached index is stale -- re-run with --index.")
+            return "fail"
 
+        if not body:
+            # Not a failure to retry: the episode is in the index but its body is gone
+            # at source (see IF_EP_OVERRIDES on ep 269).
+            print("        body is EMPTY at source -- deleted episode, nothing written")
+            time.sleep(REQUEST_DELAY)
+            return "gone"
         if len(body) < 500:
             print(f"        ! only {len(body)} chars extracted -- check this one by hand")
-            if not body:
-                return "fail"
         write(path, subtitle, body)
         print(f"        wrote {os.path.relpath(path, ROOT)}  ({len(body):,} chars)  {subtitle}")
         time.sleep(REQUEST_DELAY)
@@ -292,87 +465,132 @@ def grab(ep: int, path: str, label: str, force: bool, expect_ch=None) -> str:
 
 # --------------------------------------------------------------------------- main
 
+SELECTORS = {"if", "extras", "side", "chapters"}
+
+
 def parse_args(argv):
-    """-> (want_chapters:set|None, want_ifs:bool, list_only:bool, force:bool, use_index:bool)"""
+    """-> (want:dict, list_only, force, refresh_index)
+
+    want maps each selector to True, or for 'chapters' to a set of (arc, num) pairs --
+    None meaning "every chapter". An empty want means "everything".
+    """
     force = "--force" in argv
     list_only = "--list" in argv
-    use_index = "--index" in argv
+    refresh_index = "--index" in argv
     argv = [a for a in argv if not a.startswith("--")]
 
-    only_if = any(a.lower() == "if" for a in argv)
-    argv = [a for a in argv if a.lower() != "if"]
+    want = {}
+    picked = set()
 
-    nums = set()
     for a in argv:
-        m = re.fullmatch(r"(\d+)-(\d+)", a)
-        if m:
-            nums.update(range(int(m.group(1)), int(m.group(2)) + 1))
-        elif a.isdigit():
-            nums.add(int(a))
+        low = a.lower()
+        if low in SELECTORS:
+            want[low] = want.get(low) or True
+            continue
 
-    if only_if and not nums:
-        return set(), True, list_only, force, use_index
-    if nums:
-        return nums, False, list_only, force, use_index
-    return None, True, list_only, force, use_index
+        # arc-qualified forms: "6", "6:56-90", "4:123"; bare numbers/ranges stay Arc 6.
+        m = re.fullmatch(r"(?:(\d+):)?(\d+)(?:-(\d+))?", low)
+        if not m:
+            print(f"! ignoring unrecognized argument {a!r}")
+            continue
+        arc, first, last = m.group(1), int(m.group(2)), m.group(3)
+        if arc is None and last is None and 1 <= first <= 10:
+            picked.add((first, None))            # a lone small number is a whole arc
+            continue
+        arc = int(arc) if arc is not None else DEFAULT_ARC
+        for n in range(first, int(last) + 1 if last else first + 1):
+            picked.add((arc, n))
+
+    if picked:
+        want["chapters"] = picked
+    if not want:
+        want = {"chapters": None, "extras": True, "if": True, "side": True}
+    elif "chapters" in want and want["chapters"] is True:
+        want["chapters"] = None
+    return want, list_only, force, refresh_index
+
+
+def wanted_chapter(key, picked) -> bool:
+    if picked is None:
+        return True
+    arc, num, _suffix = key
+    return (arc, num) in picked or (arc, None) in picked
 
 
 def main():
-    want_ch, want_if, list_only, force, use_index = parse_args(sys.argv[1:])
+    want, list_only, force, refresh_index = parse_args(sys.argv[1:])
 
-    verify = True
-    if use_index:
-        print(f"Reading the live index for {NCODE} ...")
-        episodes = collect_episodes()
-        if not episodes:
-            print("No episodes found -- Syosetu's index markup may have changed.")
-            return 1
-        chapters, ifs = build_map(episodes)
-        verify = False   # the index is authoritative; nothing to cross-check against
-        print(f"  {len(episodes)} episodes, {len(chapters)} Arc {ARC} chapters, "
-              f"{len(ifs)} IF stories\n")
-    else:
-        chapters, ifs = baked_map()
-        print(f"Using the baked episode map: Arc {ARC} ch1-{max(chapters)} = eps "
-              f"{ARC6_FIRST_EP}-{ARC6_LAST_EP} minus {sorted(ARC6_EX_EPS)}, "
-              f"{len(ifs)} IF stories.")
-        print("  (subtitles are verified per chapter; pass --index to use the live TOC)\n")
+    episodes = load_index(refresh_index)
+    if not episodes:
+        print("No episodes found -- Syosetu's index markup may have changed.")
+        return 1
+    chapters, extras, ifs, sides, order = build_map(episodes)
+
+    by_arc = {}
+    for arc, num, _s in chapters:
+        by_arc.setdefault(arc, []).append(num)
+    print(f"  {len(chapters)} chapters across {len(by_arc)} arcs, {len(extras)} arc extras, "
+          f"{len(ifs)} IF stories, {len(sides)} side stories")
+    for arc in sorted(by_arc):
+        nums = by_arc[arc]
+        n_extra = sum(1 for a, _, _ in extras if a == arc)
+        print(f"    arc {arc:2}: ch 1-{max(nums)} ({len(nums)} files)"
+              + (f" + {n_extra} extras" if n_extra else ""))
 
     if list_only:
-        for n in sorted(chapters):
-            print(f"  Arc {ARC} ch{n:03d}  <- ep {chapters[n]}")
-        for slug in sorted(ifs):
-            ep, sub = ifs[slug]
-            print(f"  IF {slug:12} <- ep {ep}   {sub}")
+        print()
+        for ep, kind, key, subtitle in order:
+            path_for = {"chapter": chapter_path, "extra": extra_path,
+                        "if": if_path, "side": side_path}
+            print(f"  ep {ep:3}  {kind:8} {os.path.relpath(path_for[kind](key), RAWS):44} {subtitle}")
         return 0
 
-    tally = {"done": 0, "skip": 0, "fail": 0}
+    write_reading_order(order)
+    print(f"  reading order -> {os.path.relpath(ORDER_FILE, ROOT)}\n")
 
-    todo = sorted(n for n in chapters if want_ch is None or n in want_ch)
-    if want_ch:
-        missing = sorted(want_ch - set(chapters))
-        if missing:
-            print(f"! not in the index (Arc {ARC} has {max(chapters)} chapters): "
-                  f"{', '.join(map(str, missing))}\n")
-    for n in todo:
-        path = os.path.join(CH_DIR, f"arc{ARC:02d}_ch{n:03d}_jp.md")
-        tally[grab(chapters[n], path, f"ch{n:03d}", force, n if verify else None)] += 1
+    tally = {"done": 0, "skip": 0, "fail": 0, "gone": 0}
+    gone = []
 
-    if want_if:
+    def run(ep, path, label, subtitle):
+        result = grab(ep, path, label, force, subtitle)
+        tally[result] += 1
+        if result == "gone":
+            gone.append(f"ep {ep}  {subtitle}")
+
+    if "chapters" in want:
+        picked = want["chapters"]
+        for key in sorted(chapters):
+            if not wanted_chapter(key, picked):
+                continue
+            ep, subtitle = chapters[key]
+            arc, num, suffix = key
+            run(ep, chapter_path(key), f"arc{arc}/ch{num:03d}{suffix}", subtitle)
+
+    if want.get("extras"):
+        for key in sorted(extras):
+            ep, subtitle = extras[key]
+            run(ep, extra_path(key), f"arc{key[0]}/extra{key[1]:02d}", subtitle)
+
+    if want.get("if"):
         for slug in sorted(ifs):
-            ep, _ = ifs[slug]
-            path = os.path.join(IF_DIR, f"if_{slug}_jp.md")
-            tally[grab(ep, path, f"if/{slug}", force)] += 1
+            ep, subtitle = ifs[slug]
+            run(ep, if_path(slug), f"if/{slug}", subtitle)
+
+    if want.get("side"):
+        for ep in sorted(sides):
+            _, subtitle = sides[ep]
+            run(ep, side_path(ep), f"side/ep{ep:03d}", subtitle)
 
     print(f"\nDone. wrote {tally['done']}, skipped {tally['skip']} (already present), "
-          f"failed {tally['fail']}.")
-    if tally["fail"]:
-        return 1
-    unnamed = sorted(s for s in ifs if s not in IF_NAMES.values())
+          f"failed {tally['fail']}, deleted at source {tally['gone']}.")
+    for line in gone:
+        print(f"  gone: {line}")
+    unnamed = sorted(s for s in ifs if s.split("_")[0] not in IF_NAMES.values()
+                     and s.split("_")[0] not in IF_EP_OVERRIDES.values())
     if unnamed:
         print(f"Note: {', '.join(unnamed)} are IF stories with no English render in this project;")
         print("      they keep their romanized Japanese slug until they are named.")
-    return 0
+    return 1 if tally["fail"] else 0
 
 
 if __name__ == "__main__":

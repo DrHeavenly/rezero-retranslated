@@ -1,4 +1,4 @@
-# Re:Zero Reader
+# Re:Zero Re:Translated
 
 A static Next.js (App Router) reading app for the reformatted Re:Zero web novel. It is
 a **viewer only** — it renders the pipeline's approved `*_final.md` chapter files

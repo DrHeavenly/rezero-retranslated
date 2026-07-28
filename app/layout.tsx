@@ -4,8 +4,8 @@ import Header from "@/components/Header";
 
 export const metadata: Metadata = {
   title: {
-    default: "Re:Zero Reader",
-    template: "%s · Re:Zero Reader",
+    default: "Re:Zero Re:Translated",
+    template: "%s · Re:Zero Re:Translated",
   },
   description:
     "An independent, unofficial fan project: the Re:Zero web novel AI-translated from the original Japanese and restructured into natural English prose.",
