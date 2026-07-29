@@ -35,9 +35,16 @@ export default function AboutPage() {
           to read better for English readers.
         </p>
         <p>
-          Originally, this project was going to be a reformatting of the Witch Cult Translations,
-          however after experimenting with rules and restraints, I found that under the correct
-          pretenses, AI can translate the japanese source excellently.
+          Originally, this project was going to be a complete reformatting of the Witch Cult
+          Translations, as I felt the way it read on their website was rough and more of a raw,
+          word-by-word translation to English without an extensive editing process (of course, I do
+          not know how much work they put in, this is just based on my observations of what they
+          have). However, after experimenting with rules and restraints, I found that AI can do a
+          lot better than just reformatting when given the actual Japanese source. Similar to how
+          full-length novels are translated with editing that specifically considers literary
+          English and English sentence structure, AI follows the same rules when translating the
+          Japanese web novel. The main differences you&apos;ll notice in this rendition are [insert
+          the advantages of AI translation here].
         </p>
         <p>Translations are prepared by AI agents, including Claude Code and Codex.</p>
       </div>
