@@ -44,9 +44,12 @@ const IGNORE_DIRS = new Set([
 
 /** Known display labels; unknown slugs fall back to a derived label. */
 const STORY_LABELS: Record<string, string> = {
+  azamuku: "Azamuku IF",
   gluttony: "Gluttony IF",
   greed: "Greed IF",
   pride: "Pride IF",
+  sasageru: "Sasageru IF",
+  sloth: "Sloth IF",
   wrath: "Wrath IF",
 };
 
@@ -58,17 +61,19 @@ const STORY_LABELS: Record<string, string> = {
  */
 const STORY_BLURBS: Record<string, string> = {
   azamuku:
-    "Dropped alone into the Vollachian Empire, beside a Rem who has never met him, Subaru finds that Return by Death buys him almost nothing — every restart ends against some champion he has no hope of touching. What is left to him is a lie, and the question of how long one man can hold one.",
+    "Stranded in Vollachia with danger closing in, Subaru discovers that strength is not the only way to survive. Azamuku IF follows the path that opens when his sharpest weapon is a convincing lie.",
   gluttony:
-    "A Subaru with no name and no past of his own, assembling a person out of borrowed fragments in the Pleiades Watchtower. Elsewhere, a fourteen-year-old girl is asked whether she knows his name, and cannot make herself answer.",
+    "After losing his memories in the Pleiades Watchtower, Subaru is left with a question no one else can answer for him: who is Natsuki Subaru? Gluttony IF follows his desperate search for a self he can believe in.",
   greed:
-    "Subaru took the witch's hand in the Sanctuary, and now Echidna shares his waking hours. Everyone he loves has been saved, exactly and completely, at a price he has arranged so that he never has to look at it directly.",
+    "At the Sanctuary, Echidna offers Subaru her hand and a way forward. Greed IF asks what kind of future begins if he accepts—and whether reaching the best possible result can ever be enough.",
   pride:
-    "The loops have burned everything soft out of him. This Subaru has stopped counting his own deaths, and has worked out that the fastest road to saving one person runs straight through everybody else — far enough that he claims the Witch Cult's vacant seat of Pride for himself.",
+    "Pride IF begins with Subaru refusing the help that could have changed his first days in Lugunica. It follows the road opened by stubbornness, obsession, and a promise he will not abandon.",
   sasageru:
-    "Emilia has frozen the Agzad Canyon solid and shut out the world, the Kingdom of Lugunica has fallen, and the Witch of Melancholy holds the glacier against all comers. Subaru and Beatrice go north regardless, under a vow never to speak anyone's name aloud.",
+    "In a world gripped by unnatural winter, Subaru and Beatrice travel north under a strange rule: no names spoken aloud. Sasageru IF is a cold, dreamlike journey about promises, memory, and what people offer for one another.",
+  sloth:
+    "When staying in Lugunica feels impossible, Subaru asks Rem to leave it all behind with him. Sloth IF follows the quiet, uncertain life that might begin when two people choose escape over the battle waiting for them.",
   wrath:
-    "Subaru fled the manor and came back two years later at the head of a criminal society, holding the weaknesses of half the world. He is courteous, apologetic and absolute, and he can no longer see any colour in a person he does not trust.",
+    "A choice to flee rather than reach out sets Subaru on a path ruled by mistrust. Wrath IF asks what remains of a person when safety means keeping everyone else at arm's length.",
 };
 
 function storyLabel(story: string): string {

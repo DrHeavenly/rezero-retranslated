@@ -3,7 +3,7 @@
 Standing state for the pipeline: terms settled, voices settled, rules settled. Canonical *spellings* live in `REZERO_KNOWLEDGE_BASE.md` and are not repeated here — this file holds what the KB doesn't cover. Add to it whenever you settle a new name, term, voice, or translation call.
 
 ## Status
-- **Rendered from the Japanese (served):** Arc 6 ch. 1–33 and 55–60; **seven IF stories** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed. The app shows seven IF stories.
+- **Rendered from the Japanese (served):** Arcs 1–5 ch. 1; Arc 6 ch. 1–33 and 55–60; Arcs 7–10 ch. 1; **seven IF stories** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed. The app shows seven IF stories.
 - **Retired:** everything in `legacy_wct/`, `chapters/`, `if_routes/` — WCT-derived, reference only.
 - **Raws on hand (2026-07-28):** the complete WN — Arcs 1–10 (735 chapter files), 22 arc extras, 17 side stories, 9 IF routes. Nothing is blocked on a missing raw except the Lust IF (see DL-0034). `raws_jp/READING_ORDER.md` is the generated episode → file map.
 - Exemplar to read before rendering: `final_chapters/arc_6/arc06_ch055_final.md` beside its raw.
@@ -28,15 +28,22 @@ Standing state for the pipeline: terms settled, voices settled, rules settled. C
 - **Balroy Temeglyph / Noa Libertas / Libre Fuelmi / Palma Eure** — names encountered in the Taygeta library.
 - **Trisha** (トリーシャ) — settled spelling.
 - **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+- **Pikhtatt / Flanders** (ピックタット／フランダース) — names introduced in Arc 7 ch. 1.
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+- **Eugard Vollachia / Iris-Yorna / Zikr Osman / Serina Dracroy / Garkla / Glarasia** — names introduced or settled in Arc 9 ch. 1.
+- **Annerose / Lachins / Grassis** — names introduced in Arc 10 ch. 1.
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
 
 ## Terminology
 All roman, Title Case, not italicized, unless noted.
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
 - **Watchtower/Arc 6:** Green Room, the Trial, Sage's Eye, Desert Labyrinth, Confinement Room, Witchbeast, Witchbeast Master, Witchbeast Den, Eight Arms, Insignia incident, Lolimancer, Darepanda, the Tome of the Dead (pl. Tomes), **Great Library Pleiades**, **Dimension Gate**, **Sand Palace**, **Monolith** (モノリス; Taygeta's floating black slab).
 - **Second Trial:** “Win the approval of the fool who reached the Heavenly Sword”; **sword of selection** (選定の剣); Reid's contemptuous 棒振り → italic lowercase *stick-swinger*. Chapter 24 title へそ曲がりの試験官 → **The Contrary Examiner**.
 - **Watchtower floors:** **Maia** (One), **Electra** (Two), **Taygeta** (Three), **Alcyone** (Four), **Celaeno** (Five), **Asterope** (Six), **Merope** (Zero).
 - **Watchtower titles:** **Star Keeper** (星番), Shaula's title as guardian of the Pleiades Watchtower; **Great Sage** (大賢人), Shaula's title for Flugel.
 - **Arc 6 magic:** **Fura** (フーラ), Ram's wind spell; **El Fura** (エル・フーラ), Ram's stronger wind spell; **Jiwald** (ジワルド), Scarfdna's white heat-ray spell; **Murak** (ムラク), gravity-reducing magic; **Ice Brand Arts: Icicle Line**; **E.M.M.**, Absolute Defense Spell; **E.M.T.**, Absolute Nullification Spell.
 - **Arc 6 expressions:** **Great Waterfall** (大瀑布), the waterfall at the world's edge; **Professor Bucket** (バケツ先生), Emilia's affectionate personification of the bucket used for singing practice; **E.M.S.** (Ｅ・Ｍ・Ｓ / エミリアたん・マジ・食の女神) → “Emilia-tan, Major Sustenance Goddess,” preserving the supplied acronym.
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
 - **lagmite ore** (ラグマイト鉱石) — worked into lanternlike lighting devices; lowercase.
 - **Arc 6 journey:** **Liphas Plains** (リーファウス平原); **Mirula** (ミルーラ), the town nearest the Augria Sand Dunes and the expedition's staging point; **Five Great Cities** (五大都市), the Kingdom's collective designation for its five major cities; **Water Feather Inn** (水の羽衣亭), an inn in Priestella; **Sand Time** (砂時間), the thrice-daily period of intensified sand wind in the Augria Sand Dunes (pl. **Sand Times**).
 - **Arc 6 earth dragons:** **Gairas breed** (ガイラス種), large, mild-tempered earth dragons native to the Mirula region and adapted to sand, aridity, and sand-laden winds; **Diana breed** (ダイアナ種), Patrasche's breed, regarded as the ancestor of all earth dragons and broadly adaptable to different environments.
@@ -49,6 +56,9 @@ All roman, Title Case, not italicized, unless noted.
 - **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
 - **Sasageru IF:** the Agzad Frozen Glacier/Canyon, the Mogorade Great Vent, the Witch of Melancholy (a later, different Witch from the KB's Hector; neither altered), Compress Agony / Compression, the Cursed Blade Aion, Divine Protection of Adaptation / Solitude / Repetition / Indomitability, spiritkin (lowercase, formed on "dragonkin"), Kostuul, the Hoshin Sayings.
 - **Gluttony IF:** patchwork (lowercase; the 32-repetition run reproduced at exactly 32).
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+- **Arc 10:** **Zodda bug** is a lowercase common noun.
 - **Romanized Japanese common nouns** — *hikikomori, zori, kiseru, kunai, shinobi, kata*: italicize on first appearance per chapter/story. *Kimono* stays roman (naturalized).
 
 ## Voice notes
@@ -57,17 +67,19 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **Emilia** — earnest, simple, warm; elongated vowels ("reaaally"), doubled emphatic lines ("I'm against it! I am against it!"), trailing ellipses when uncertain. The repetition is emphasis, not noise.
 - **Beatrice** — archaic, haughty, affectionate under the prickliness; line-final "…, I suppose" / "…, in fact" every time. **Refers to herself in the third person as "Betty"** — never "Beatrice," never first person (DL-0005). Others may call her Beatrice/Beako.
 - **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. **Self-reference converted third → first person** (DL-0005); nothing else softened.
-- **Rem** — gentle, earnest, devoted. Same third → first self-reference conversion as Ram.
+- **Rem** — gentle, earnest, devoted. Same third → first self-reference conversion as Ram. **Amnesiac Rem** is formal, guarded, and hostile when the Witch's Lingering Scent triggers suspicion.
 - **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
 - **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
 - **Anastasia** — merchant dialect, dropped g's and contractions rendered phonetically ("floatin'," "ain't," "didn'tcha," "ya"); "-chan"/"-kun" for everyone regardless of age.
 - **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
 - **Meili** — childlike, playful, blunt; dark content stated flatly. Elongated syllables ("pre~tty," "Oka~y"); "onii-san"/"onee-san," "Mama," "bad animal-sans" (the -san attached to the noun itself).
 - **Garfiel** — rough, clipped, heavily elided slang with apostrophes ("'Ut yer trap," "wi'out," "'m gonna"); aggression covering wounded pride. Never regularize.
-- **Petra** — bright, warm, dutifully formal with a fourteen-year-old showing through; elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding.
+- **Petra** — bright, warm, dutifully formal with a fourteen-year-old showing through; elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
 - **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
 - **Reid** — abrasive contractions and repeated terminal “you”; blunt, jeering, and contemptuous without added sophistication.
 - **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+- **Felix** — playful feline substitutions (“nyot,” “knyow,” “nyo”) and third-person self-reference as “Ferri-chan”; Subaru addresses him as Felix.
+- **Mimi** — exuberant and childlike, with elongated syllables and third-person self-reference; “Onii-san,” “Captain,” and “the Lady.”
 - **Echidna** — poised, playful, faintly pedantic; balanced sentences, "…, you know?", "…, mhm?", "My, my," "Good grief," "contractor-dono." Poison and comfort sound identical — never sharpen into a sneer.
 - **Elsa** — unhurried, courteous, faintly caressing; complete sentences mid-slaughter, almost no contractions; "Goodness," "Oh my," "Wonderful"; announces "Elsa Granhiert. The Bowel Hunter." Her courtesy is appetite; never make her snarl or contract her speech.
 - **Petelgeuse** — shrieking, archaic, over-Latinate; clause-chains breaking into hammered single words; near-synonym triads; "*Indeed!*"; degenerating repetition under stress; *diligence*, *sloth*, "the Witch's love," "gospel," "vessel." Shouting set in italics at the peaks, never ALL-CAPS.
@@ -104,8 +116,10 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **DL-0030** Where a raw runs a token to a fixed count, reproduce the count exactly and preserve its internal punctuation shape: Wrath IF's terror passage is **172** "fear" — four comma-separated, then 168 run together, closing on an em dash. Generate it, don't type it.
 - **DL-0031** Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
 - **DL-0032** A subjectless prologue that the story's own narration is third-person past stays third person (Greed IF). A prologue whose Japanese carries an explicit first-person politeness register (Wrath IF's 「……のです」) stays first person. Decide from the register, not from the pronoun's absence.
-- **DL-0033** Where a raw contradicts the KB on a fact, the raw wins for that story and the discrepancy is logged, not fixed. Greed IF has Subaru say 『賢者』シャウラ — the raw calls **Shaula** the Sage, where the KB assigns that title to Flugel. Rendered as the raw has it.
+- **DL-0033** Where a raw contradicts the KB on a fact, the raw wins for that story and the discrepancy is logged, not fixed. Greed IF and Arc 6 ch. 1 call **Shaula** the Sage, where the KB assigns that title to Flugel. Rendered as each raw has it.
+- **DL-0037** Arc 4 ch. 1's subjectless title 帰り着いた → **They Made It Back**, with plural “they” supplied from Subaru and Emilia's shared return.
 - **DL-0034** The seven sin-IF routes are not published under one naming pattern, so two are identified by episode, not by title. **Sloth IF = "Rem IF"**, published as 第三章断章 『ナツキ・レム』 (ep 163) — filed under an Arc 3 prefix in Syosetu's index but an IF route, not an Arc 3 extra; `raws_jp/if/if_sloth_jp.md`. **Lust IF = "Butterfly Dream"**, リゼロＥＸ 『胡蝶之夢』 (ep 269) — **the story text has been deleted at source.** What the page serves now is a ~900-character framing monologue in Echidna's voice between a preface reading 「エイプリルフール企画番外編跡地」 and an afterword reading 「作品の削除はサイトに負担をかける行いなので、本文だけ消えました。まさに夢のように」. That note is *not* the story: there is no raw, so the Lust IF cannot be rendered, and the scraper refuses to write a file for it rather than leave something raw-shaped in `raws_jp/if/`. Never reconstruct it from WCT, wiki, or memory.
 - **DL-0035** A few chapter numbers carry parallel-perspective A/B variants — Arc 4 ch 123A/123B and 124B–127B, Arc 7 ch 54B–59B. The suffix is part of the chapter's identity, not a version marker: both sides are real chapters covering the same span from different viewpoints, and each gets its own file (`arc04_ch123a_jp.md`). Never collapse a pair or treat B as a revision of A.
 - **DL-0036** 幕間 / 断章 / 蛇足 / 終幕 and the Arc 1 プロローグ are **not numbered chapters**. They live apart in `raws_jp/arc_N/extras/` and are excluded from every arc's chapter count; a render is `# Interlude — Title` filed as `arcNN_intMM_final.md`. Their position in the reading order is recorded only in `raws_jp/READING_ORDER.md` — consult it rather than inferring order from filenames.
+- **DL-0038** Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
 - **Tooling residue** (DL-0001/0002/0006, and any raw whose tail carries another story's text) is removed, never rendered; the raw itself is never modified.

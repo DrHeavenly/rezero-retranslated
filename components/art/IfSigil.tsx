@@ -6,7 +6,7 @@ import { Sigil, polar, polygonPoints } from "@/components/art/Sigil";
  * The generic `Sigil` picks an inner figure by hash, which is fine for arcs but
  * made the routes read as variations on one another. Each route instead gets a
  * device drawn for it here, keyed to its own premise, inside a shared frame so
- * the six still read as one set.
+ * the seven still read as one set.
  *
  * All of it is original geometry — heraldic primitives (a split disc, a crown,
  * a chain, an ice crystal), nothing traced from or derived from existing art.
@@ -115,6 +115,18 @@ const sasageru = (
   </g>
 );
 
+/** Sloth — two people leave the main road and make one home together. */
+const sloth = (
+  <g opacity={0.9}>
+    <path d="M27 40c9 0 13 8 23 17 10-9 14-17 23-17" strokeWidth={1.35} />
+    <path d="M34 51 50 36l16 15v20H34Z" strokeWidth={1.4} />
+    <path d="M45 71V58h10v13" strokeWidth={1.2} />
+    <circle cx={42} cy={52} r={2.2} fill="currentColor" stroke="none" opacity={0.75} />
+    <circle cx={58} cy={52} r={2.2} fill="currentColor" stroke="none" opacity={0.75} />
+    <path d="M30 75h40" strokeWidth={0.8} opacity={0.55} />
+  </g>
+);
+
 /** Wrath — courteous, absolute, and holding everyone by something. */
 const wrath = (
   <g opacity={0.9}>
@@ -139,6 +151,7 @@ const EMBLEMS: Record<string, EmblemSpec> = {
   greed: { spokes: 10, sides: 5, rot: 180, dash: "88 16", figure: greed },
   pride: { spokes: 9, sides: 3, rot: 0, dash: "104 14", figure: pride },
   sasageru: { spokes: 6, sides: 6, rot: 30, dash: "46 14", figure: sasageru },
+  sloth: { spokes: 8, sides: 4, rot: 45, dash: "82 18", figure: sloth },
   wrath: { spokes: 11, sides: 4, rot: 0, dash: "58 20", figure: wrath },
 };
 

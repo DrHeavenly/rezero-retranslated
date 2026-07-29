@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
-import { Sigil } from "@/components/art/Sigil";
+import { ArcSigil } from "@/components/art/Sigil";
 import ArtCredit from "@/components/ArtCredit";
 import { arcAccent } from "@/lib/palette";
 
@@ -44,11 +44,11 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
 
       {/* Arc plate: the arc's own seal above its name. */}
       <header className="pb-6 pt-8 text-center">
-        <Sigil
-          seed={`arc-${arc.arc}`}
+        <ArcSigil
+          arc={arc.arc}
           size={84}
           className="mx-auto opacity-70"
-          style={{ color: accent }}
+          label={`${arc.title} sigil`}
         />
         <p className="eyebrow mt-6" style={{ color: accent, opacity: 0.85 }}>
           {arc.shortTitle}

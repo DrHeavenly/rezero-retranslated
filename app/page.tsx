@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getArcs } from "@/lib/chapters";
 import { getIfStories } from "@/lib/ifStories";
 import { TranslationNotice } from "@/components/TranslationNotice";
-import { Crest, Sigil } from "@/components/art/Sigil";
+import { ArcSigil, Crest } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { arcAccent, ifAccent } from "@/lib/palette";
@@ -67,8 +67,8 @@ export default function LibraryPage() {
                     className="row group flex items-center gap-4 py-5 pl-4 pr-1 sm:gap-5 sm:pl-5"
                     style={{ "--accent": accent } as React.CSSProperties}
                   >
-                    <Sigil
-                      seed={`arc-${arc.arc}`}
+                    <ArcSigil
+                      arc={arc.arc}
                       size={44}
                       className="shrink-0 opacity-55 transition-opacity duration-200 group-hover:opacity-95"
                     />

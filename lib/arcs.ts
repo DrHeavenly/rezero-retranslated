@@ -8,9 +8,7 @@
  * Memories" and Arc 4 as "Everlasting Contract"; neither is used here.
  *
  * Only arcs with rendered chapters ever surface, but the map is kept ahead of
- * the pipeline on purpose. Arcs 8+ are deliberately absent rather than
- * guessed — add them once the name is verified, the same way these were. An
- * arc with no entry falls back to a plain "Arc N".
+ * the pipeline on purpose. An arc with no entry falls back to a plain "Arc N".
  */
 const ARC_NAMES: Record<number, string> = {
   1: "The Tumultuous First Day", // 怒涛の一日目
@@ -20,6 +18,9 @@ const ARC_NAMES: Record<number, string> = {
   5: "The Stars That Engrave History", // 歴史を刻む星々
   6: "The Corridor of Memories", // 記憶の回廊
   7: "The Land of Wolves", // 狼の国
+  8: "Vincent Vollachia", // ヴィンセント・ヴォラキア
+  9: "The Light of the Nameless Star", // 名も無き星の光
+  10: "The Land of the Lion King", // 獅子王の国
 };
 
 /** The arc's name on its own, or `undefined` where none is recorded yet. */

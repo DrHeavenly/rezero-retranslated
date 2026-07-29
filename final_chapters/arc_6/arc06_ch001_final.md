@@ -1,385 +1,401 @@
-# Chapter 1 — The Dragon Carriage Road Home
+# Chapter 1 — The Road Home by Dragon Carriage
 
-Out of the city of Priestella, Natsuki Subaru’s party went on eastward, straight along the one road.
+After leaving the city of Priestella, Natsuki Subaru and his companions continued steadily east.
 
-Their destination lay at the eastern edge of the world map: the Augria Sand Dunes, a place with a history to it, refusing passage to every living thing, standing for hundreds of years as a den of Witchbeasts.
+Their destination lay at the easternmost edge of the world map: the Augria Sand Dunes, a place of ill repute that rejected every attempt to cross it and had remained a Witchbeast den for centuries.
 
-Miasma that threw a traveler’s sense of direction out of true and ate away at an explorer’s heart. Packs of Witchbeasts, the vanguard of all that was evil, toying with human lives and devouring them. And the Sage Shaula, who wished for the peace of the world and dealt out punishment to everything that came near the watchtower, one after another.
+There was miasma that destroyed all sense of direction and ate away at an explorer’s mind.
 
-“Just from what we already know, that’s a lineup that sounds like going out to kill yourself…”
+There were hordes of Witchbeasts, the wicked vanguard that toyed with human lives and devoured them.
 
-Merely picturing the obstacles waiting for them was enough to bring on the gloom. By the accounts of those who knew the place, in fact, the only ones who headed there were suicide hopefuls or Witch Cultists, and either way the sort whose brains had stopped functioning normally.
+And there was Shaula, the Sage who desired peace for the world and summarily struck down anything that approached her watchtower.
 
-But they were neither, and they had not the slightest intention of dying. The opposite, rather. To people whose road had been taken away, they meant to give a road that would let them live. They had set out to get hold of that seed of hope.
+“Just the obstacles we know about make it sound like we’re going there to kill ourselves…” Subaru muttered.
 
-“…Still, it’s a strange thing.”
+Merely imagining what awaited them was enough to leave Subaru thoroughly dejected.
 
-Feeling the phantom sway of a carriage that did not sway, Subaru murmured it at the faces seated across from him. They caught it, and every eye in the passenger cabin turned his way. Four gazes in all—there were five people here counting Subaru, so that was all of them.
+According to those familiar with the place, anyone who went there was either bent on suicide or a member of the Witch Cult. One way or another, only people whose brains had ceased functioning normally made the journey.
 
-“Strange? Did something happen?”
+But Subaru’s party belonged to neither group, and they had no intention of dying. Quite the opposite.
 
-“Nah, nothing big, Emilia-tan. Just that as a set of faces to be riding along all friendly in one dragon carriage, it’s pretty unexpected, is all.”
+They would give a path to life to those whose roads had run out.
 
-Subaru shrugged as he answered Emilia’s question.
+They had set forth to obtain the seed of that hope.
 
-To his left and right, flanking him, sat Emilia and Beatrice, which was to say family. That those two were with him went without saying. The problem was the two across from him.
+“…Still, this is pretty strange.”
 
-“Well, I don’t suppose it’s odd ya’d feel that way. Truth be told, I find it a touch unexpected myself. Only natural Natsuki-kun’d feel somethin’ was off.”
+Imagining the sway of a dragon carriage that did not sway, Subaru murmured to the faces seated across from him. Everyone in the passenger compartment turned his way.
 
-“…Yeah, tha’s so.”
+There were four gazes in all. Five people occupied the compartment, Subaru included, so every last one of them was looking at him.
 
-That was Anastasia, laughing brightly, in what was not Kansai dialect but Kararagi dialect. When Subaru answered feebly in his counterfeit Kansai, she touched a hand to her own hair and turned a meaningful look on the man beside her.
+“What’s strange?” Emilia asked.
 
-“Mind you, if it’s only a question of bein’ uncomfortable, maybe Julius-san has ya beaten there?”
+“Nothing important, Emilia-tan.” Subaru shrugged. “I was just thinking this is a pretty unexpected group to find sharing one dragon carriage all nice and friendly.”
 
-“That is severe. But set your mind at ease. I am a knight as well. One night is more than enough to put my heart in order, and this time I have had several days already… I promise you I will not disgrace myself as I did the other day.”
+Emilia and Beatrice sat on either side of him—family, in other words. There was nothing unusual about those two being with Subaru. The issue was the pair opposite them.
 
-“Graceful, aren’t ya. Then I’ll look forward to it.”
+“Well, I suppose it ain’t so strange that ya feel that way,” Anastasia said with a bright laugh, speaking in the dialect of Kararagi. “Truth is, I’m a mite surprised myself. It’s only natural that Natsuki-kun would find it odd.”
 
-Julius bowed as he answered Anastasia’s needling, and his manner was exactly the man he had been before.
+“…Yeah, s’pose so,” Subaru answered weakly in a poor imitation of her dialect.
 
-Natural enough, when you thought about it. He was the one who had suffered under Gluttony’s Authority, but the ones affected by it were not so much him as everyone around him. If that was so, then it was not he who changed but the people around him. He had not been able to hide his own agitation under their reactions, but on that count, as he said, he seemed to have taken it all and come through.
+Anastasia touched her hair and cast a meaningful look at the man beside her.
 
-“…Jeez, unbelievable.”
+“Though, if we’re talkin’ discomfort alone, Julius-san might have us beat, don’tcha think?”
 
-The man was something, Subaru thought, praising him without saying it aloud.
+“That is rather severe. But please, be at ease.” Julius bowed to answer her teasing. “I, too, am a knight. One night would be enough to put my heart in order, and this time several days have already passed. I promise I shall never again display the disgraceful conduct you saw the other day.”
 
-The strength of that heart was, frankly, hat-off material. The sensation of being left behind alone, of the memory of you being lost from everyone around you—Subaru was not without experience of that.
+“How elegant. Then I’ll look forward to seein’ ya keep your word.”
 
-Natsuki Subaru, who went back through time with Return by Death, carried memories of a world that no one in this world remembered.
+Julius’s behavior was exactly as it had once been.
 
-If it was a matter of being forgotten by people he had already built a relationship with, then the nearest thing in Subaru’s case was that first stretch at Roswaal Manor. The repetition of those days would qualify.
+That was only natural. Though he had fallen victim to Gluttony’s Authority, the one affected was not Julius so much as every person around him.
 
-Summoned to another world, running himself ragged in the capital to save Emilia, and invited to Roswaal Manor as a result, Subaru had crossed the fifth world after four repetitions.
+It was those around him who would change, not Julius himself. Their reactions had shaken him badly, but just as he had said, he appeared to have come safely to terms with it.
 
-The memories of the four worlds before it now remained nowhere but inside Subaru.
+“…Unbelievable.”
 
-And through those days, the shock of being treated as a stranger by the people of the manor, with whom he had built relationships, was hard to forget even now.
+Subaru did not voice the rest of his admiration, though he found Julius’s achievement remarkable.
 
-That pain and that grief would never thin away.
+The strength of heart it required was enough to make Subaru take off his hat. To be the only one left behind, to feel the memory of oneself vanish from everyone else—Subaru was not entirely unfamiliar with the experience.
 
-“…Whatever is this, I suppose? Subaru, why have you suddenly begun petting Betty’s head?”
+Natsuki Subaru, who traveled back through time by Return by Death, possessed memories of worlds no one else remembered.
 
-“Don’t worry about it. Just got sentimental thinking about how much you saved me back then. Thanks, thanks.”
+If he had to name a time when people with whom he had built relationships forgot him, the first days at Roswaal Manor would fit: the days he had lived over and over.
 
-“That makes no sense at all, I suppose. And my hair will get mussed, so st… well, you need not stop, but be a little more careful how you pet, in fact.”
+Summoned to another world, he had struggled to save Emilia in the Royal Capital and had been invited to Roswaal Manor as a result. After four repetitions, Subaru had cleared the fifth world.
 
-Beatrice closed the gap by half a bottom’s width on the seat and rested her head against him. As instructed, Subaru stroked it, and was made to confirm all over again what he had felt when she saved him.
+The memories of those first four worlds remained nowhere but inside him.
 
-Through the repeating days at the manor, Beatrice was the only one whose attitude toward Subaru never changed. He had met her before the starting point of Return by Death, and afterward she alone treated him the same as ever.
+Even now he could not forget the shock of being treated like a stranger by people in the manor with whom he had already formed bonds.
 
-That this had saved him would stay a secret from her forever, too.
+That pain and sorrow would never fade.
 
-“After that it was Emilia-tan who saved me, though.”
+“…What has gotten into you, I suppose? Why did you suddenly start stroking Betty’s head?”
 
-A small, questioning sound.
+“Don’t worry about it. I was just thinking back on how much you saved me then. Thanks and more thanks.”
 
-Emilia looked puzzled at Subaru’s musing.
+“Betty has no idea what you mean, in fact. And stop it, you will muss Betty’s hair… Or you need not stop, but stroke it with a little more care, I suppose.”
 
-Saved by her kindness, by her voice and her manner, by the warmth of the lap she had lent him, Subaru was here now.
+Beatrice shifted half a backside closer and rested her head against him. Obeying her august command, Subaru stroked it and found himself reliving how it had felt to be saved.
 
-Nothing came out of him at all.
+Throughout the repeated days at the manor, Beatrice alone had not changed the way she treated him. He had met her before the point to which Return by Death returned him, and in every loop she alone had remained the same.
 
-And that was exactly why he could understand from lived experience how extraordinary Julius was, having gotten through it alone. Subaru had borrowed this many hands and taken enough time to do it over four times to accomplish what he had gotten past.
+He would probably keep secret forever just how much that had saved him.
 
-Or perhaps there had been someone lending him a hand as well.
+“After that, Emilia-tan saved me.”
 
-Forgotten by Anastasia, unable to borrow the hand of anyone in his camp, cut off even from his link to the quasi-spirits he was contracted to, unable to recall his own blood brother—someone, for him.
+Emilia looked puzzled.
 
-If so, then that was good, he thought.
+Her kindness had saved him, her voice and her manner, the warmth of the lap she had offered him, and that was why Subaru was here now.
 
-“You have been staring hard at a man’s face for some while now… is something the matter, Subaru?”
+He fell silent.
 
-“Nothing’s the matter. I was just thinking how much I dislike a guy who gets called graceful and then smiles in this elegant way.”
+Because of that experience, Subaru understood just how extraordinary it was for Julius to have accomplished the same thing alone. Subaru had needed so many hands and enough time to try four times over before he overcame it. Julius had done it by himself.
 
-“Graceful, elegant. A fine ring to them both. I never expected praise from you. I find myself unexpectedly pleased… no, that was going too far. Ordinary, shall we say?”
+Or had there been someone who offered Julius a hand as well?
 
-“I wasn’t praising you, and being told it like that pisses me off!”
+Forgotten by Anastasia, unable to rely on anyone in his camp, cut off from the lesser spirits bound to him, and unable even to remember the younger brother who shared his blood—had someone still been there for him?
 
-Answered in his old style—no, with a tongue running even more smoothly than before—it was Subaru who came off worse.
+If so, Subaru was glad.
 
-The weakness that had hung on that profile in Priestella, in his brother’s sickroom, might as well have been a lie. Subaru remembered getting carried away then and picking at that face over all sorts of things. Complete black history.
+“You have been staring rather fixedly at my face for some time,” Julius said. “Is something the matter, Subaru?”
 
-“Subaru and Julius are good friends, aren’t you. Um, were you like this before he got the way he is now?”
+“Nothing. I was just thinking I don’t like that refined smile you make when someone calls you elegant.”
 
-“Emilia-tan, that’s a misunderstanding. Me and this guy, good friends? Not a chance. Did you see my face just now? I say it myself, but my eyes were meaner than they’ve ever been.”
+“Elegant and refined. What splendid words. I never expected praise from you. I find myself unexpectedly pleased… No, that overstates it. I suppose I feel ordinarily pleased.”
 
-“Really? I don’t think that’s true… oh, I didn’t mean your eyes just now, I meant the two of you. I think Subaru’s eyes are exactly as reaaally mean as they always are.”
+“I wasn’t praising you, but the way you said that still pisses me off!”
 
-“Exactly as reaaally mean as always?!”
+Julius answered in his old manner—no, with an even nimbler tongue than before—and it was Subaru who found himself outdone.
 
-“But I like Subaru’s eyes. Really, really.”
+The frailty Subaru had seen in his profile at his brother’s bedside in Priestella now seemed like a lie. Subaru remembered getting carried away at the time and taking issue with all sorts of things about the look on Julius’s face. The whole thing was now firmly lodged in his dark past.
 
-“Ah, damn it, I wanted that recorded so I could cut out just the part about my eyes afterward!”
+“You and Julius really are close, Subaru,” Emilia said. “Um, were you like this before things became the way they are now?”
 
-Emilia smiled wryly at Subaru’s chagrin, and then she turned a checking sort of look on Julius. Julius took the look, glanced Subaru’s way for a moment, and said:
+“That’s a misunderstanding, Emilia-tan. There’s no way this guy and I are close. Did you see my face just now? Not to toot my own horn, but my eyes looked meaner than they ever have.”
 
-“There is no room on my side to deny what he says. To call him and me close would in fact be misleading. As matters stand, I consider even this a concession on my part.”
+“Really? I don’t think so… Oh, I meant that about how close you are, not your eyes. Your eyes look the same as always. Reaaally mean.”
 
-“Yield, meet halfway—the words themselves already sound like you’re doing me a favor. Grovel lower. …Though that’d probably tick me off more.”
+“The same as always, and reaaally mean?!”
 
-“A difficult demand. What would he have me do, do you suppose?”
+“But I like your eyes, Subaru. I really, really do.”
 
-Julius appealed to Emilia for agreement, but at that exchange between the two of them she pushed up her own silver hair.
+“Damn it, I wish I’d recorded that so I could cut out the part about my eyes later!”
 
-“You really are reaaally good friends, aren’t you…?”
+Emilia smiled wryly at his frustration, then looked to Julius as if seeking confirmation. Julius glanced toward Subaru before answering her.
 
-“Like I keep telling you, it’s exactly what it looks like.”
+“There is no room for me to deny his assertion. In truth, saying that he and I are close… would be somewhat misleading. Though for my part, I believe I have made considerable concessions.”
 
-“Huh? Then you are good friends after all…”
+“The words *concede* and *meet me halfway* already sound patronizing coming from you. Show more humility… Actually, that’d probably annoy me even more.”
 
-There was a mismatch of sensibility with Emilia, but Subaru and Julius were unbothered by it. Emilia grew more confused still, and Anastasia pressed a hand over her mouth and giggled. At that reaction of hers, Julius let his lips soften in something like relief.
+“A difficult position. What do you imagine he expects me to do, Emilia-sama?”
 
-That provisional relationship of master and knight smelled distinctly off to Subaru, who knew what lay behind it. Because the Anastasia here was not Anastasia Hoshin in any true sense, but a fake with only the shell the same.
+Julius appealed to Emilia for agreement, but she swept back her silver hair as she watched the two of them.
 
-At present, the inside of Anastasia had been taken over by the artificial spirit Echidna, otherwise known as Eri-dna. Eri-dna herself claimed to have no intention of seizing the body, but how far that could be trusted was a doubtful matter. Subaru, who knew the situation, took care that Emilia and Julius, who knew nothing, should not catch on, and kept his guard up all the same.
+“It still seems like you’re reaaally close…”
 
-“…Subaru, that is quite enough, I suppose.”
+“It’s exactly like you can see.”
 
-Beatrice called to him as he sat there thinking quietly. Through the whole silence the girl’s head had gone on being stroked, and her hair was a mess, her pretty face sullen.
+“What? Then you really are close…”
 
-“Whoa?! Sorry, Beako! I’ve ruined how cute you looked… into this busted-up mess.”
+Subaru and Emilia’s sensibilities failed to align, though Subaru and Julius remained perfectly unruffled. Emilia only grew more confused, and Anastasia hid her mouth behind one hand and giggled.
 
-“Betty’s cuteness is not disturbed by one hairstyle, I suppose! Never mind that. You were making a frightening face, in fact.”
+At her reaction, Julius’s lips softened in apparent relief. But knowing what lay behind this temporary relationship between master and retainer, Subaru could not shake a bad feeling.
 
-Beatrice moved half a bottom’s width away from Subaru and said it while desperately putting her hair back with her hands. Subaru made a strangled sound, and Beatrice put on a look of resignation.
+The Anastasia here was not Anastasia Hoshin in the truest sense. She was a counterfeit wearing the same exterior.
 
-“There is no meaning in wearing a face that worried for no reason, I suppose. …Betty will keep watch on it. If anything happens, Betty will notice far sooner than Subaru, in fact.”
+At present, Anastasia’s body had been taken over by the artificial spirit Echidna, otherwise known as Scarfdna. Scarfdna claimed she had no intention of stealing the body, but how far that claim could be trusted was dubious. Subaru knew the truth, and while careful not to let Emilia or Julius suspect anything, he remained on his guard.
+
+“…Enough, Subaru, I suppose,” Beatrice said while he brooded in silence.
+
+He had continued stroking her head the entire time. Now her hair was disordered, and her cute face had settled into a scowl.
+
+“Whoa! Sorry, Beako! I ruined your adorable look and made you all ugly—”
+
+“Betty’s beauty cannot be disturbed by a mere hairstyle, in fact! More importantly, you have a frightening look on your face, I suppose.”
+
+Beatrice shifted half a backside away from him and desperately set about fixing her hair with both hands. Subaru choked on an “Urk,” and she looked at him as though he could not be helped.
+
+“There is no point making such an unbearably worried face, I suppose. Betty will keep watch. If anything happens, Betty will notice far sooner than Subaru, in fact.”
 
 “…Yeah.”
 
-Beatrice laid those words over Subaru’s inward unease. Besides Subaru, she was the one who knew about Eri-dna’s substitution for Anastasia.
+Beatrice added those words to answer the anxiety in his heart. She alone besides Subaru knew that Scarfdna had taken Anastasia’s place.
 
-Originally Subaru had promised to keep the fact hidden, on two arguments: that needless confusion should be avoided, and that Eri-dna had no intention of taking Anastasia’s body. But since it would be too late once something happened, he had told Beatrice alone.
+Subaru had originally promised to keep the truth secret for two reasons: to avoid needless confusion and because Scarfdna insisted she had no intention of taking Anastasia’s body. But waiting until something happened would be too late, so he had told Beatrice alone.
 
-The two of them were both artificial spirits, and both connected to the Witch Echidna. If Eri-dna were plotting anything, Beatrice would sense it.
+The two were both artificial spirits, and both had ties to the same Witch, Echidna. If Scarfdna attempted anything, Beatrice would surely sense it.
 
-Though when he considered how Beatrice herself felt, involving her with Echidna hardly seemed like a good plan.
+Given Beatrice’s feelings, Subaru did not think it wise to involve her too deeply with Echidna, but—
 
-“Rather than fussing over things that are none of your concern, Subaru should be Subaru and go on asking anyone and everyone for help as usual, I suppose. But telling Betty first—Betty will praise you for that this once, in fact.”
+“Instead of troubling yourself with useless worries, Subaru ought to act like Subaru and ask absolutely everyone for help as usual, I suppose. But Betty must be the first one you tell, in fact. This time, Betty will praise you.”
 
-That was the answer he got back, so that was that.
+That had been her answer, and so the matter was settled.
 
-“I can see it.”
+“It’s coming into view,” Emilia murmured as a sudden silence descended over the carriage.
 
-Silence had come down in the carriage, and then Emilia murmured it.
+She gazed ahead through the window, and the destination must have appeared in the distance. Even Subaru could tell that the scenery outside was becoming familiar.
 
-Emilia was looking ahead through the carriage window, and her eyes must have caught the destination in the distance. Subaru could tell as well that the scenery outside was turning into something he knew.
+“Now that’s a road I remember. We’re almost at Roswaal Manor.”
 
-“The old familiar road. Roswaal Manor, coming right up.”
+He straightened himself as their first checkpoint drew near.
 
-He let that fall, and braced himself with the first checkpoint in sight.
+As established, the party’s destination was the Augria Sand Dunes, where they hoped to speak with the Sage Shaula. But they had agreed to stop at Roswaal Manor along the way, both to prepare for the journey and to use it as a staging point before the long road ahead.
 
-This party’s destination was as stated at the outset, the Augria Sand Dunes, in search of a talk with the Sage Shaula. But for the preparations that road required, and as a waypoint on a long journey, it had been settled that they would stop at Roswaal Manor along the way.
+They had countless matters to discuss with the members of their camp who ought to be at the manor, concerning both the events in Priestella and their intended meeting with the Sage.
 
-About what had happened in the city of Priestella, and about the coming talk with the Sage, there were mountains of things to discuss with the companions of the camp who would be at the manor.
+And there was more. More than that.
 
-And besides that. Besides that.
+“This isn’t just a detour.”
 
-“Because it’s not just a detour.”
+Stopping at Roswaal Manor had meaning before they set out to meet the Sage.
 
-There was a meaning in stopping at Roswaal Manor before the road to the Sage.
+In the eyes of the wider world, it was a small meaning in a small world. But to the small person named Natsuki Subaru, it held an enormous possibility.
 
-Seen at large, the modest meaning of a small world. But seen through the eyes of a small human being called Natsuki Subaru, a meaning that held an enormous possibility.
+He narrowed his eyes as though envisioning Roswaal Manor, still too far away to see.
 
-Nothing more came out of him.
-
-Subaru narrowed his eyes at the distance as though seeing a vision of the manor that had not yet come into view.
-
-The other four in the carriage each had their eyes on that figure of his. The color of the looks and the feeling in them varied, but Subaru had no room to notice any of them.
+The other four people in the dragon carriage each looked toward Subaru. Their gazes held different colors, different emotions, but he had no attention to spare for any of them.
 
 ***
 
-The dragon carriage arrived at Roswaal Manor an hour after that, a little past noon.
+The dragon carriage arrived at Roswaal Manor an hour later, shortly after noon.
 
-Ten days or so of long travel since leaving the city of Priestella came to an end, for the time being.
+Their long journey of roughly ten days from Priestella had come to an end, for now.
 
-“Subaru!”
+“Subaru!” Petra cried.
 
-“Oh, Petra— whoa?!”
+“Oh, Petra—whoa?!”
 
-They drew up at the manor with the earth dragons, and Subaru thanked the driver and stepped down out of the cabin. A small maid came pattering out from the manor and flung herself at him with all that momentum still in her. Taking the girl’s speed and force in the chest, Subaru staggered back and somehow caught her. Then, with her in his arms, he stroked the head of the girl who had jumped into them.
+The carriage pulled into the manor grounds behind its earth dragons. Subaru thanked the driver and climbed down, just as a small maid came pattering from the manor and flung herself at him without slowing.
 
-“Doing that out of nowhere gives a guy a shock, Petra. I’ve been away close to a month—you been doing okay?”
+He took the girl’s momentum and force squarely in the chest and staggered back, but somehow caught her. Then he stroked the head of the girl in his arms.
 
-“I’ve been fine, just like you can see? But Subaru… -sama, you had a hard time of it, didn’t you? The letter came the day before yesterday and I’ve been worried this whole time. You got hurt all over again, didn’t you? You aren’t putting up with the pain, are you?”
+“You’ll scare me jumping me out of nowhere, Petra. I’ve been gone almost a month. You been doing well?”
+
+“I’m as well as I look. But Subaru—sama, you had an awful time, didn’t you? We got the letter the day before yesterday, and I haven’t stopped worrying. You were hurt all over again, weren’t you? You aren’t hiding the pain, are you?”
 
 “That tickles, that tickles.”
 
-Reddish-brown hair swinging, Petra patted at Subaru’s body all over to check it. Subaru was smiling wryly at her hands when the rest of them came down from the carriage.
+Petra’s reddish-brown hair swayed as she patted all over Subaru’s body, checking him. While he smiled wryly at her hands, the others climbed out of the dragon carriage.
 
-“There, Petra. Do your job properly as a maid of the house. Otherwise Ram and Frederica and the rest’ll be angry with you.”
+“All right, Petra. Do your duty as a maid of the manor. Otherwise Ram and Frederica are gonna be mad at you.”
 
-“…Yes. Tell me all about it later.”
+“…Yes. Tell me everything later, okay?”
 
-He had barely gotten back, and it seemed he had already thoroughly damaged Petra’s trust in him.
+He had only just returned, and already he appeared to have lost Petra’s trust entirely.
 
-Going off to talk about being given a crystal and getting swept into an uproar that engulfed an entire city, there was no helping her worry. That the Witch Cult business was not an uproar Subaru had deliberately caused was an excuse with no meaning in it. Most of the Cult’s aims had in fact been connected to the Emilia camp.
+They had left for a discussion about obtaining a crystal stone and wound up caught in an uproar that engulfed the entire city. Petra could hardly be blamed for worrying. Admittedly, Subaru had not deliberately caused the trouble involving the Witch Cult, but that excuse would accomplish nothing.
 
-“Honored guests, thank you for your long journey. I am Petra Leyte, and I serve as a maid of this house. Allow me to show you into the manor from here.”
+It was true that most of the Witch Cult’s objectives had concerned Emilia’s camp.
 
-Subaru’s musings aside, Petra delivered the address with a thoroughly practiced manner.
+“Honored guests, you must be weary after your long journey. My name is Petra Leyte, and I serve as a maid in this household. I shall now conduct you into the manor.”
 
-Julius, and Anastasia, who had taken his hand getting down from the carriage, both looked impressed. Emilia and Beatrice, if anything, looked proud of her.
+Unaware of Subaru’s reflections, Petra delivered the formal greeting with practiced grace.
 
-“She’s small but she’s got herself together, hasn’t she. Someone’s given her a proper education.”
+Julius and Anastasia, whom he had helped down from the carriage, looked impressed. Emilia and Beatrice even seemed faintly proud.
 
-“Indeed. She might have been a different person from the girl who was flinging herself at Subaru.”
+“Such a proper young lady, small as ya are,” Anastasia said. “They’ve taught ya well.”
 
-“—You saw me at my most embarrassing.”
+“Indeed,” Julius agreed. “Your bearing makes you seem a different person from the girl who leapt into Subaru’s arms.”
 
-When Julius agreed with the smiling Anastasia, the content of it turned Petra’s cheeks red. Julius looked down at the girl, then looked at Subaru.
+“Forgive my shameful conduct.”
 
-“I see… I am made to feel all the more keenly why you are celebrated as the Lolimancer.”
+Petra blushed at the substance of their praise. Julius looked down at her, then over at Subaru.
 
-“For the record, Petra isn’t small enough to count as a little girl, and even stretching the point, the only little girl I handle is Beako. Don’t get the wrong idea.”
+“I see. I understand more fully why you are hailed as the Lolimancer.”
 
-“Betty has no intention of working so conveniently for Subaru as to be handled, either, I suppose. Subaru had better not get the wrong idea there, in fact.”
+“For the record, Petra’s not little enough to be a loli. And even if I give you a hundred miles, the only loli I use is Beako. Don’t get the wrong idea.”
 
-He answered Julius’s light joke with a dry one, and was chided with a drier one still by Beatrice.
+“Betty does not believe she works nearly so conveniently for Subaru that he may claim to use her, I suppose,” Beatrice said. “You must not misunderstand that either, Subaru, in fact.”
 
-Subaru bent his mouth into a crooked line and shut up, and Beatrice sighed and went over to Petra. Standing beside the Petra in question, she took a small pinch of the hem of her maid’s uniform.
+Subaru answered Julius’s joke acidly, only for Beatrice to rebuke him with even greater force.
 
-“And look, there is hardly any difference between Betty and Petra, I supp… wait, I suppose. Petra, Betty has the feeling you have grown a little. Your hair is a little longer too, in fact…!”
+He pursed his lips and fell silent. Beatrice sighed, went over to Petra, and stood beside her. Pinching a tiny fold of Petra’s maid skirt, she began to compare them.
 
-“Well, it’s been a month, and I’m in a growth spurt right now. I get taller, and hair grows if you don’t cut it. Beatrice-chan is still small, though.”
+“Besides, look. There is hardly so much difference between Petra and Betty, I supp— Wait, I suppose. Petra, Betty believes you have grown a little taller. Your hair seems a little longer too, in fact…!”
 
-“Th-this is dreadful, I suppose…!”
+“It’s been a month, and I’m growing right now. I’ll get taller, and my hair will grow if I don’t cut it. You’re still just as little as ever, Beatrice-chan.”
 
-Petra laughed and squeezed the thunderstruck Beatrice in a tight hug. Having embraced the sulking Beatrice to her satisfaction, Petra said, “Now then, allow me to show you in,” and set off walking.
+“H-how can this be, I suppose…!”
 
-“All right, into the manor at la— urk.”
+Beatrice stood stunned, and Petra laughed and squeezed her tight. After enjoying a thorough embrace with the sulking Beatrice, Petra said, “Now, allow me to show you inside,” and started walking.
 
-As he moved to follow her back, someone’s hand caught the back of Subaru’s collar. He made a choked sound and turned, and the one holding it was, of all people, Emilia.
+“Well, finally time to go in—ngh.”
 
-Keeping her grip on his collar, Emilia jerked her chin toward the carriage behind them.
+Subaru moved to follow her, only for a hand to seize the back of his collar. He turned at the choking sound that escaped him and found, of all people, Emilia holding him.
+
+Keeping her grip on his collar, Emilia motioned with her chin toward the dragon carriage.
 
 “Subaru, Patrasche looks unhappy.”
 
-“Ngh… what a selfish girl.”
+“Hmph… What a demanding girl.”
 
-Subaru looked at the earth dragons where Emilia indicated. Of the two that had run with the carriage behind them, the beautiful jet-black one was glaring at him with an exceptionally prickly eye.
+He looked at the earth dragons at her warning. Two had pulled the carriage, and the beautiful jet-black one among them glared at Subaru with unusually prickly eyes.
 
-It was Patrasche, Subaru’s beloved dragon. When Subaru tried to meet her gaze, the earth dragon looked pointedly away and gave a small, dissatisfied cry.
+She was Patrasche, Subaru’s beloved dragon. When he tried to meet her gaze, she turned her eyes away conspicuously and gave a quiet, dissatisfied cry.
 
-“You really couldn’t make up with her, and you had ten whole days.”
+“You had ten whole days, and you still couldn’t make up,” Emilia said.
 
-“I hear you, but this time I honestly don’t think it’s my fault…”
+“I know, but this time I seriously don’t think it’s my fault…”
 
-Scratching his head, Subaru labored over how to handle a sulking Patrasche.
+Scratching his head, Subaru struggled with how to handle the sulking Patrasche.
 
-Patrasche’s cold treatment of him went back, if he traced it, as far as their departure from the city of Priestella. No, a little before that. Because when he had gone to collect her from the dragon stables after the defensive battle against the Witch Cult ended, she was already in a bad mood.
+Her cold treatment had begun when they left Priestella—no, a little before that. When Subaru went to collect her from the earth-dragon stables after the battle against the Witch Cult ended, she had already been angry.
 
-Otto had withdrawn wounded and was not there, so Subaru had not been able to exchange words with Patrasche. Still, he and Patrasche went back a long way. He was about ready to work out what it was about him that had his beloved dragon angry.
+With Otto injured and absent, Subaru had been unable to speak to Patrasche. But they had been together for quite some time now. Surely by this point he could work out what had angered his beloved dragon.
 
-“Look, I get that I left you to yourself in the middle of all that mess and you felt lonely, but— gofah?!”
+“I get that we left you all alone during the commotion, and that you must’ve felt worried, but—gwof?!”
 
-“Subaru?!”
+Her tail swung as if to say *wrong*, struck Subaru head-on, and left him covered in dirt. As ever, Patrasche’s aggressive responses showed no mercy. Whenever his answer missed the intent behind her behavior, she struck him without the slightest hesitation.
 
-The tail swung as though to say wrong answer, and Subaru took it head-on and came out of it covered in dirt. There was no kindness in Patrasche’s combative handling of him, as ever. Give an answer other than the one she intended and she put a blow into him without a moment’s hesitation.
+“Subaru?!” Emilia cried.
 
-“N-no way… I dodged everything Regulus threw at me, and this I can’t dodge…”
+“T-to think… even after I dodged Regulus’s attacks, I couldn’t dodge that…”
 
-“Are you all right? Patrasche started swinging her tail around again all of a sudden. Doesn’t that mean she’s planning to do the same thing again if you can’t say the right answer?”
+“Are you all right? Patrasche started swinging her tail again. Do you think she means to do the same thing if you can’t give her the right answer?”
 
-He got a knee under him and stood, and the hand Emilia lent him came with that dreadful remark. Looking at Patrasche at her words, the earth dragon was indeed swinging that long tail around, its tip cutting the wind as though threatening him. As if to say the force would double with every miss.
+Subaru rose to his knees with Emilia’s help, then froze at her terrifying suggestion. He looked at Patrasche and found the earth dragon whirling her long tail, the tip slicing through the air as though to threaten him. It seemed to declare that the force would double with every mistake.
 
-Subaru went cold in spite of himself, and his throat tightened at the impossibility of a careless answer.
+A chill ran through Subaru, and his throat tightened as he realized he could not risk a careless answer.
 
-“You need not agonize so. Your earth dragon is overflowing with consideration for you.”
+“You need not agonize so,” Julius put in, apparently losing patience after Petra’s tour was halted before it began. “Your earth dragon is overflowing with consideration for you.”
 
-Julius, whose guided tour had been derailed at the outset, had run out of patience and cut in. Subaru pointed at himself and at Patrasche.
+Subaru pointed between Patrasche and himself.
 
-“Really? I’m this covered in dirt, though? This is consideration?”
+“Seriously? I’m covered in dirt. This is consideration?”
 
-“The proof of her affection is plain if you look at her eyes, is it not? She is a deeply feeling earth dragon. In all likelihood she is angry that she could not be of help to you in the middle of that uproar, that you did not ask her for help. And that anger may be aimed more at herself than at you.”
+“Surely you can see the proof of her affection in her eyes. She is a deeply devoted earth dragon. I imagine she is angry that she could not aid you during the crisis, and that you did not call upon her for help. Her anger may be directed more strongly at herself than at you.”
 
-“What is that, how much are you gonna crank up her heroine stat, quit it.”
+“What the hell is that? Why does she keep raising her heroine points? Stop it.”
 
-How correct Julius’s reading was, there was no telling, but at least it was true that Patrasche’s tail practice stopped at those words. Subaru looked at Patrasche again, and the earth dragon still turned her face aside, but—
+Subaru did not know how close Julius’s explanation came to the truth, but at the very least, Patrasche stopped practicing with her tail when she heard it.
 
-“Somehow, now that I’ve heard that, she does look bashful, doesn’t she.”
+He looked at her again. The earth dragon still turned her face away, but—
 
-“You too, Emilia-tan? Me too. It makes my heart flutter, so go easy on it, Patrasche.”
+“Now that he’s said it, she does look embarrassed,” Emilia observed.
 
-He spoke to her and put out a nervous hand, and Patrasche finally lowered her head and let him touch the hard scales of her body. A full ten days of cold war looked as though it had somehow come to an end with that.
+“You see it too, Emilia-tan? So do I. My heart can’t handle this too often, Patrasche.”
 
-“Is it all right now? Are you all right now?”
+He called to her and timidly extended a hand. At last Patrasche lowered her head and allowed him to touch her hard, scale-covered body.
 
-Unable however long she waited to get them moving out of the manor’s front garden, Petra was fretting.
+It seemed safe to say their ten-day cold war had finally ended.
 
-She had been given the job of showing them in and come out to do it, and this much time had been eaten up.
+“Are you finished? Is everything all right now?” Petra asked, fidgeting after waiting all this time without moving from the manor’s front garden.
 
-“If I don’t get back soon, Ram-neesama will be angry with me again…”
+She had been sent to guide them in and had now lost an extraordinary amount of time.
 
-“—If you have room to worry about that, then your effort fell a little short.”
+“If we don’t hurry back, Ram-nee-sama will be angry with me again…”
 
-“Pyah—?!”
+“If you knew enough to worry about that, then your efforts fell just short.”
 
-Petra, who had been stamping her feet, shrieked at the voice and straightened her spine. Turning to look, the one coming from the direction of the manor was a pink-haired maid.
+“Pyaah?!”
 
-There was no doubting it and no mistaking it. It was Ram. She glared at Petra until the girl might have been a stone statue, then looked slowly over the guests and Subaru’s group.
+Petra, who had been pattering her feet against the ground, yelped at the voice and snapped her back straight.
 
-“And here I was thinking Petra’s work had improved lately, and just when I was about to acknowledge her at last, this sorry display… I am truly disappointed.”
+Approaching from the manor was a maid with pink hair.
 
-“I-I’m sorry, Ram-neesama… um, were you really going to acknowledge my work?”
+There was no mistaking her and no room for doubt. It was Ram. After glaring Petra into a statue, she slowly surveyed their guests and Subaru’s group.
 
-“Yes. Your cooking is better than mine, and your cleaning is more attentive than mine, and your laundry has gotten better than mine, and you go to bed and rise earlier than me, so I was on the verge of it.”
+“I thought Petra’s work had improved lately, and I was finally ready to acknowledge her. Then, just as I reached that point, this disgrace… I truly am disappointed,” Ram said.
 
-“That’s the part where you’re supposed to have some doubts about yourself!”
+“I-I’m sorry, Ram-nee-sama… Um, you were almost ready to acknowledge my work?”
 
-How badly can a veteran maid lose to a girl with barely a year of maid experience? Even allowing for how quickly Petra picked things up, the bar was too low to discuss.
+“Yes. Your food tastes better than mine, your cleaning is more thoughtful than mine, you have become better at laundry than me, and you go to sleep and wake up earlier than me. I had very nearly acknowledged you.”
 
-At Subaru’s shout, Ram snorted, “Hah,” in a way he was thoroughly used to by now.
+“You’re the one who should be questioning yourself!”
 
-“And what would having doubts about myself accomplish? The only things I hold toward myself are expectation and confidence.”
+How thoroughly could a veteran maid lose to a girl with barely more than a year’s experience? Even allowing for how quickly Petra learned, the bar was too low to be taken seriously.
 
-“That one part of you, Ram, I’ve always thought was genuinely worthy of respect.”
+At Subaru’s shout, Ram gave the snort he knew so well.
 
-Subaru answered Ram’s stately declaration in exasperation.
+“What would be the point of doubting myself? The only things I hold for myself are expectation and confidence.”
 
-Her forward-facing quality, her unshakability, really did have points worth learning from. Though he did wish the woman herself would look back at herself a little more.
+“That part of you, at least, has always deserved my deepest respect.”
 
-“Guess if she did that, it’d feel like Ram wasn’t Ram.”
+Subaru answered Ram’s majestic declaration with exasperated admiration.
 
-“A chilling thought. And we can hardly leave the guests standing out here forever. Into the manor, quickly.”
+Her positive attitude—or perhaps her absolute certainty—was worth learning from. Though he also thought she ought to reflect on herself a little more.
 
-Subaru agreed with Ram as she shrugged.
+“But then I guess you wouldn’t feel like Ram anymore.”
 
-They had eaten far too much time at the entrance. Stay here any longer and Frederica, or even Roswaal, might well show his face.
+“A horrifying thought. In any case, we cannot leave our guests standing out here forever. Hurry and come inside.”
 
-A Royal Selection candidate and a margrave all lined up together, and what exactly would they be doing?
+Subaru agreed with Ram’s shrug.
 
-“Is Roswaal properly at the manor for us?”
+They had wasted far too long at the entrance. If they remained any longer, Frederica or even Roswaal might come out as well.
 
-Ram set off walking to lead the way, tapping Petra on the shoulder to release her from her rigidity. Emilia called to her back, and Ram answered, “Yes,” without turning around.
+What were Royal Selection candidates and a margrave doing gathered around outside?
 
-“Fortunately he was staying at the manor when the letter arrived, so he has remained there. The outline of the Priestella business was in the letter… no doubt a great deal more has piled up to tell.”
+Ram started ahead and tapped Petra’s shoulder, breaking her rigid spell.
 
-“That’s right, a lot did happen…”
+“Roswaal is here at the manor, right?” Emilia asked after her.
 
-“The personnel have changed considerably since you left, haven’t they. —Did Garf and Otto die?”
+“Yes,” Ram answered without looking back. “Fortunately, he was staying at the manor when the letter arrived, so he remained here. The letter gave us an outline of what happened in Priestella… but I expect you have many details to discuss.”
 
-“Don’t kill them off! They’re not dead! They’re just late getting back because they withdrew wounded!”
+“We do. Quite a lot happened…”
 
-What was with the little pause and the nice delivery, Subaru’s retort demanded, going up an octave. Ram shrugged without a trace of remorse.
+“Your company has changed dramatically since you left. Garf and Otto are dead, then?”
 
-“A man with no room to spare shows you his bottom soon enough. Barusu’s bottom in particular has a hole in it and the contents are spilling out, so be careful. Bottom plumbed and nothing inside is about the worst there is.”
+“Don’t kill them! They’re not dead! Their injuries delayed them, that’s all!”
 
-“That cuts clean through me, stop it! And more to the point…”
+Why Ram had paused before announcing it in such a fine voice, Subaru could not imagine. His shout cracked, and she merely shrugged without the slightest remorse.
 
-The letter sent from Priestella to the manor ahead of their departure—if its contents had been shared, then they would know that Subaru and the rest coming back was not merely coming back.
+“A man without composure reveals how shallow he is. Barusu especially should take care, since the bottom has dropped out of you and your contents are spilling away. Nothing could be worse than having your shallowness exposed and finding you empty.”
 
-So as Subaru chose his words to check on the letter’s second half, Ram raised a finger ahead of him. And then:
+“Stop cutting me straight to the bone! And more importantly…”
 
-“I told you, set your mind at ease. Roswaal-sama is at home… and the Sleeping Princess and the Confinement Room are both prepared. Though.”
+The letter they had sent from Priestella before Subaru’s party departed—if its contents had been shared, then everyone here should understand that this was no ordinary homecoming.
 
-Ram cut her words off there, in front of the silent Subaru, and wet her lips softly with her tongue.
+Subaru searched for the words to ask about the latter portion of the letter, but Ram raised a finger before he could.
 
-The red tip of it moistened the pink of her lips in a somehow bewitching way, and she said:
+“I told you to be at ease. Roswaal-sama is here. And both the Sleeping Princess and the Confinement Room are ready. Though—”
 
-“Both of those preparations were Frederica and Petra’s work, not mine.”
+Subaru fell silent. Ram broke off and lightly wet her lips with her tongue.
 
-“Why do you look so smug about it, then?”
+The tip, red against her pink lips, lent the gesture an almost bewitching air.
 
-At any rate, reunion after a month apart or not, well, that was how she was.
+“Neither preparation was my work. Frederica and Petra took care of both.”
+
+“Then why do you look so proud?”
+
+In any case, even after a month apart, Ram was much the same as ever.
