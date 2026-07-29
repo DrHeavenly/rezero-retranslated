@@ -44,9 +44,9 @@ export function TranslationNotice({ sourceUrl = SOURCE_WORK_URL }: { sourceUrl?:
   return (
     <section
       aria-label="About these translations"
-      className="mb-10 rounded-lg border border-amber-400/25 bg-amber-400/[0.06] px-5 py-4"
+      className="mb-10 border-l-2 border-amber-400/40 bg-amber-400/[0.035] py-4 pl-5 pr-4"
     >
-      <p className="mb-2 font-sans text-xs font-semibold uppercase tracking-wide text-amber-300/90">
+      <p className="mb-2 font-sans text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-amber-300/90">
         AI-translated · independent fan project
       </p>
       <p className="font-sans text-sm leading-relaxed text-stone-300">

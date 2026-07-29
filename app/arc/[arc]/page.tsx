@@ -2,6 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
+import { Sigil } from "@/components/art/Sigil";
+import ArtCredit from "@/components/ArtCredit";
+import { arcAccent } from "@/lib/palette";
 
 export function generateStaticParams() {
   return getArcs().map((arc) => ({ arc: arc.arcSlug }));
@@ -26,51 +29,71 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
   const idx = arcs.findIndex((a) => a.arcSlug === arc.arcSlug);
   const prevArc = idx > 0 ? arcs[idx - 1] : undefined;
   const nextArc = idx < arcs.length - 1 ? arcs[idx + 1] : undefined;
+  const accent = arcAccent(arc.arc);
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-      <Link href="/" className="text-sm text-stone-500 hover:text-stone-300">
-        ← Library
-      </Link>
-      <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">
-        {arc.shortTitle}
-        {arc.name && (
-          <>
-            <span className="text-stone-500">: </span>
-            <span>{arc.name}</span>
-          </>
-        )}
-      </h1>
-      <p className="mb-8 font-sans text-sm text-stone-500">
-        {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} rendered so far.
-      </p>
+    <main
+      className="mx-auto max-w-3xl px-5 pb-20 sm:px-6"
+      style={{ "--accent": accent } as React.CSSProperties}
+    >
+      <nav aria-label="Breadcrumb" className="pt-8">
+        <Link href="/" className="eyebrow transition-colors hover:text-stone-300">
+          ← Library
+        </Link>
+      </nav>
 
-      <ul className="space-y-2">
+      {/* Arc plate: the arc's own seal above its name. */}
+      <header className="pb-6 pt-8 text-center">
+        <Sigil
+          seed={`arc-${arc.arc}`}
+          size={84}
+          className="mx-auto opacity-70"
+          style={{ color: accent }}
+        />
+        <p className="eyebrow mt-6" style={{ color: accent, opacity: 0.85 }}>
+          {arc.shortTitle}
+        </p>
+        <h1 className="mt-2 font-serif text-3xl text-stone-100 sm:text-4xl">
+          {arc.name ?? arc.shortTitle}
+        </h1>
+        <p className="mt-4 font-sans text-sm text-stone-500">
+          {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} rendered so far.
+        </p>
+        <ArtCredit artKey="arc-sigil" className="mt-8" />
+      </header>
+
+      <ul className="mt-10">
         {arc.entries.map((entry) => (
           <li key={entry.slug}>
             <Link
               href={`/arc/${arc.arcSlug}/${entry.slug}`}
-              className="flex items-baseline gap-3 rounded-md px-3 py-2 transition hover:bg-white/[0.06]"
+              className="row flex items-baseline gap-4 py-3.5 pl-4 pr-1 sm:gap-5 sm:pl-5"
             >
-              <span className="shrink-0 font-sans text-xs uppercase tracking-wide text-stone-500">
+              <span className="w-24 shrink-0 whitespace-nowrap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
                 {entry.kindLabel}
               </span>
-              <span className="font-serif text-stone-200">{entry.title}</span>
+              <span className="min-w-0 flex-1 font-serif text-stone-200">{entry.title}</span>
             </Link>
           </li>
         ))}
       </ul>
 
-      <div className="mt-12 flex items-center justify-between border-t border-white/10 pt-6 font-sans text-sm">
+      <div className="mt-14 flex items-center justify-between gap-4 border-t border-[var(--rule)] pt-6 font-sans text-sm">
         {prevArc ? (
-          <Link href={`/arc/${prevArc.arcSlug}`} className="text-stone-400 hover:text-stone-200">
+          <Link
+            href={`/arc/${prevArc.arcSlug}`}
+            className="text-stone-500 transition-colors hover:text-stone-200"
+          >
             ← {prevArc.shortTitle}
           </Link>
         ) : (
           <span />
         )}
         {nextArc ? (
-          <Link href={`/arc/${nextArc.arcSlug}`} className="text-stone-400 hover:text-stone-200">
+          <Link
+            href={`/arc/${nextArc.arcSlug}`}
+            className="text-stone-500 transition-colors hover:text-stone-200"
+          >
             {nextArc.shortTitle} →
           </Link>
         ) : (

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical pre-ship checks for rendered finals (CLAUDE.md "Before shipping" 2-3).
+"""Mechanical pre-ship checks for rendered finals (AGENTS.md "Before shipping" 2-3).
 
 Every check here is one a machine can settle, so the session never has to spend context
 re-reading a chapter to confirm it. Craft and speaker clarity are NOT checkable and stay

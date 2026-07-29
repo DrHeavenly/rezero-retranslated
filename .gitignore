@@ -28,8 +28,8 @@ next-env.d.ts
 .vercel
 
 # session / editor cruft -- but the project's skills are shared state, not cruft
-.claude/*
-!.claude/skills/
+.agents/*
+!.agents/skills/
 __pycache__/
 *.pyc
 .env*

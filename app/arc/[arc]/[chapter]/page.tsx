@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import { arcFullTitle } from "@/lib/arcs";
+import { arcAccent } from "@/lib/palette";
 import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { TranslationNoticeLine } from "@/components/TranslationNotice";
@@ -34,38 +35,58 @@ export default async function ChapterPage({
   const { prev, next } = getAdjacentChapters(entry);
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
 
+  const accent = arcAccent(entry.arc);
+
   return (
-    <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
+    <main
+      className="mx-auto max-w-[70ch] px-6 pb-20 sm:px-8"
+      style={{ "--accent": accent } as React.CSSProperties}
+    >
       <nav
         aria-label="Breadcrumb"
-        className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
+        className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500"
       >
-        <Link href="/" className="hover:text-stone-300">
+        <Link href="/" className="transition-colors hover:text-stone-300">
           Library
         </Link>
-        <Link href={`/arc/${entry.arcSlug}`} className="hover:text-stone-300">
+        <Link
+          href={`/arc/${entry.arcSlug}`}
+          className="transition-colors hover:text-stone-300"
+        >
           Arc {entry.arc}
         </Link>
       </nav>
 
-      <TranslationNoticeLine sourceUrl={sourceUrl} />
+      <div className="mt-6">
+        <TranslationNoticeLine sourceUrl={sourceUrl} />
+      </div>
 
-      <h1 className="mb-6 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
-        {entry.heading}
-      </h1>
+      {/* Chapter plate. The rule carries the arc's accent, which is the only
+          place colour identifies where you are while reading. */}
+      <header className="pb-2 pt-8 text-center">
+        <p className="eyebrow" style={{ color: accent, opacity: 0.8 }}>
+          {entry.kindLabel}
+        </p>
+        <h1 className="mt-2.5 font-serif text-2xl text-stone-100 sm:text-3xl">{entry.title}</h1>
+        <hr className="rule-accent mx-auto mt-6 w-24" />
+      </header>
 
       <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
 
       <ChapterProse markdown={entry.body} />
 
-      <div className="mt-16 flex items-start justify-between gap-4 border-t border-white/10 pt-8 font-sans text-sm">
+      <div className="mt-20 flex items-start justify-between gap-6 border-t border-[var(--rule)] pt-8 font-sans text-sm">
         {prev ? (
           <Link
             href={`/arc/${prev.arcSlug}/${prev.slug}`}
-            className="max-w-[45%] text-stone-400 hover:text-stone-200"
+            className="group max-w-[45%] text-stone-500 transition-colors hover:text-stone-200"
           >
-            ← {prev.kindLabel}
-            <span className="block truncate text-xs text-stone-500">{prev.title}</span>
+            <span className="text-[0.6875rem] uppercase tracking-[0.14em]">
+              ← {prev.kindLabel}
+            </span>
+            <span className="mt-1 block truncate font-serif text-stone-400 transition-colors group-hover:text-stone-200">
+              {prev.title}
+            </span>
           </Link>
         ) : (
           <span />
@@ -73,10 +94,14 @@ export default async function ChapterPage({
         {next ? (
           <Link
             href={`/arc/${next.arcSlug}/${next.slug}`}
-            className="max-w-[45%] text-right text-stone-400 hover:text-stone-200"
+            className="group max-w-[45%] text-right text-stone-500 transition-colors hover:text-stone-200"
           >
-            {next.kindLabel} →
-            <span className="block truncate text-xs text-stone-500">{next.title}</span>
+            <span className="text-[0.6875rem] uppercase tracking-[0.14em]">
+              {next.kindLabel} →
+            </span>
+            <span className="mt-1 block truncate font-serif text-stone-400 transition-colors group-hover:text-stone-200">
+              {next.title}
+            </span>
           </Link>
         ) : (
           <span />

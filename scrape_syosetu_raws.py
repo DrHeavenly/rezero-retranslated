@@ -2,7 +2,7 @@
 """
 Fetch the ORIGINAL JAPANESE Re:Zero raws from Syosetu (小説家になろう) into raws_jp/.
 
-This is the source-of-truth scraper for the current pipeline (CLAUDE.md v2.0): chapters are
+This is the source-of-truth scraper for the current pipeline (AGENTS.md v2.0): chapters are
 translated from these files and then rendered. It replaces scrape_wct_chapters.py, which
 pulled Witch Cult Translations' English and now only feeds the retired legacy_wct/ material.
 
@@ -80,7 +80,7 @@ INDEX_CACHE = os.path.join(RAWS, ".episode_index.tsv")
 ORDER_FILE = os.path.join(RAWS, "READING_ORDER.md")
 
 # Bare numeric args used to mean "Arc 6 chapter N" back when this script only knew Arc 6.
-# Kept so the invocations documented in CLAUDE.md still work.
+# Kept so the invocations documented in AGENTS.md still work.
 DEFAULT_ARC = 6
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"

@@ -1,4 +1,4 @@
-# Re:Zero WN → Novel Overhaul — Rules for Claude
+# Re:Zero WN → Novel Overhaul — Rules for Agents
 
 ## Mission
 Input: a Re:Zero WN chapter or IF story **in Japanese**, from `raws_jp/`. Output: the same story in English, rendered so it reads like the **official Re:Zero light novel**. Finals go to `final_chapters/` and `final_if_routes/`.
@@ -87,7 +87,7 @@ Destination = how the published Re:Zero LN reads. Toolkit = the English of the g
 - **House-style exemplar:** `final_chapters/arc_6/arc06_ch055_final.md`, translated from `raws_jp/arc_6/arc06_ch055_jp.md`. Read it beside its raw before your first render. Nothing in `legacy_wct/` is a style reference.
 
 ## Batches
-More than ~2 chapters at once → **use the `render-batch` skill** (`.claude/skills/render-batch/`). It exists because rendering in the session's own context runs out of tokens after a few chapters: the orchestrator plans and verifies, subagents read the raws and write the finals. Its one hard rule is that the orchestrating session never reads a raw or a final.
+More than ~2 chapters at once → **use the `render-batch` skill** (`.agents/skills/render-batch/`). It exists because rendering in the session's own context runs out of tokens after a few chapters: the orchestrator plans and verifies, subagents read the raws and write the finals. Its one hard rule is that the orchestrating session never reads a raw or a final.
 - `python3 batch_status.py [arc|if]` — what still needs rendering; finished chapters are skipped, so a batch is always resumable.
 - `python3 check_render.py [paths]` — the mechanical half of the checklist below, calibrated against the shipped finals. Run it on every final before shipping; exit 0 means clean.
 

@@ -10,15 +10,19 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
-      <Link href="/" className="text-sm text-stone-500 hover:text-stone-300">
-        ← Library
-      </Link>
+    <main className="mx-auto max-w-2xl px-5 pb-20 sm:px-6">
+      <nav aria-label="Breadcrumb" className="pt-8">
+        <Link href="/" className="eyebrow transition-colors hover:text-stone-300">
+          ← Library
+        </Link>
+      </nav>
 
-      <h1 className="mb-2 mt-4 font-serif text-3xl text-stone-100">About This Project</h1>
-      <p className="mb-10 font-sans text-sm text-stone-500">A note from the creator.</p>
+      <header className="border-b border-[var(--rule)] pb-8 pt-6">
+        <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">About This Project</h1>
+        <p className="mt-3 font-sans text-sm text-stone-500">A note from the creator.</p>
+      </header>
 
-      <div className="space-y-6 font-serif text-[1.0625rem] leading-[1.75] text-stone-300">
+      <div className="mt-10 space-y-6 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel that
           reads more like the light novel, or an actual novel, rather than a rough draft or a
@@ -35,10 +39,10 @@ export default function AboutPage() {
           however after experimenting with rules and restraints, I found that under the correct
           pretenses, AI can translate the japanese source excellently.
         </p>
-        <p>Translations are done using Claude Code.</p>
+        <p>Translations are prepared by AI agents, including Claude Code and Codex.</p>
       </div>
 
-      <div className="mt-12 space-y-4 border-t border-white/10 pt-8 font-sans text-sm leading-relaxed text-stone-400">
+      <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-stone-400">
         <p>
           This is an unofficial, independent fan project. It has no affiliation with the author, the
           publishers, or any official English release, and it is not a professional human
@@ -61,8 +65,8 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="mt-12 border-t border-white/10 pt-8 text-center font-sans text-sm">
-        <Link href="/" className="text-stone-400 hover:text-stone-200">
+      <div className="mt-14 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
+        <Link href="/" className="text-stone-500 transition-colors hover:text-stone-200">
           ← Back to the library
         </Link>
       </div>

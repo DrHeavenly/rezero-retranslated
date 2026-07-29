@@ -6,6 +6,9 @@ import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { TranslationNoticeLine } from "@/components/TranslationNotice";
 import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
+import IfSigil from "@/components/art/IfSigil";
+import ArtCredit from "@/components/ArtCredit";
+import { ifAccent } from "@/lib/palette";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -27,26 +30,40 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
   if (!story) notFound();
 
   const sourceUrl = ifSourceUrl(story.story) ?? SOURCE_WORK_URL;
+  const accent = ifAccent(story.story);
 
   return (
-    <main className="mx-auto max-w-[70ch] px-6 py-12 sm:px-8">
+    <main
+      className="mx-auto max-w-[70ch] px-6 pb-20 sm:px-8"
+      style={{ "--accent": accent } as React.CSSProperties}
+    >
       <nav
         aria-label="Breadcrumb"
-        className="mb-6 flex items-center justify-between font-sans text-xs uppercase tracking-wide text-stone-500"
+        className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500"
       >
-        <Link href="/" className="hover:text-stone-300">
+        <Link href="/" className="transition-colors hover:text-stone-300">
           Library
         </Link>
-        <Link href="/if" className="hover:text-stone-300">
-          IF Stories
+        <Link href="/if" className="transition-colors hover:text-stone-300">
+          IF Routes
         </Link>
       </nav>
 
-      <TranslationNoticeLine sourceUrl={sourceUrl} />
+      <div className="mt-6">
+        <TranslationNoticeLine sourceUrl={sourceUrl} />
+      </div>
 
-      <h1 className="mb-6 text-center font-serif text-2xl text-stone-100 sm:text-3xl">
-        {story.heading}
-      </h1>
+      {/* Title plate, with the route's own broken seal. */}
+      <header className="pb-2 pt-6 text-center">
+        <IfSigil
+          story={story.story}
+          size={78}
+          className="mx-auto opacity-70"
+          style={{ color: accent }}
+        />
+        <h1 className="mt-6 font-serif text-2xl text-stone-100 sm:text-3xl">{story.heading}</h1>
+        <ArtCredit artKey="if-sigil" className="mt-6" />
+      </header>
 
       <StoryMeta
         context="Alternate-timeline IF route"
@@ -56,9 +73,9 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
       <ChapterProse markdown={story.body} />
 
-      <div className="mt-16 border-t border-white/10 pt-8 text-center font-sans text-sm">
-        <Link href="/if" className="text-stone-400 hover:text-stone-200">
-          ← All IF Stories
+      <div className="mt-20 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
+        <Link href="/if" className="text-stone-500 transition-colors hover:text-stone-200">
+          ← All IF Routes
         </Link>
       </div>
     </main>

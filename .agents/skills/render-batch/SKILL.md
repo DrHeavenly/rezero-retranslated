@@ -24,7 +24,7 @@ python3 batch_status.py 6        # -> per-chapter todo/done for an arc, plus the
 **2. Dispatch in waves of 4.** One subagent per chapter, `general-purpose`, all four in a single
 message so they run in parallel. Four is the balance point: enough to keep the wall clock sane,
 few enough that a bad instruction is caught after 4 chapters and not 40. Use the prompt below
-verbatim — it is short on purpose, because the subagent reads the real rules from CLAUDE.md
+verbatim — it is short on purpose, because the subagent reads the real rules from AGENTS.md
 itself rather than having them re-explained.
 
 **3. Check the wave** (cheap, mechanical, no context):
@@ -49,7 +49,7 @@ Fill in the two paths, change nothing else.
 > Raw: `raws_jp/arc_6/arc06_ch012_jp.md`
 > Write to: `final_chapters/arc_6/arc06_ch012_final.md`
 >
-> Read first, in this order: `CLAUDE.md` (the rules — follow all of them, especially SPEAKER
+> Read first, in this order: `AGENTS.md` (the rules — follow all of them, especially SPEAKER
 > CLARITY), `GLOSSARY.md` (settled names, voices, and DL- decisions — these are binding),
 > `REZERO_KNOWLEDGE_BASE.md` (canonical spellings, wins by default), and
 > `final_chapters/arc_6/arc06_ch055_final.md` (the house-style exemplar).

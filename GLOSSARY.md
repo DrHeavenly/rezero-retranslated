@@ -3,8 +3,8 @@
 Standing state for the pipeline: terms settled, voices settled, rules settled. Canonical *spellings* live in `REZERO_KNOWLEDGE_BASE.md` and are not repeated here — this file holds what the KB doesn't cover. Add to it whenever you settle a new name, term, voice, or translation call.
 
 ## Status
-- **Rendered from the Japanese (served):** Arc 6 ch. 55–60; **all six IF stories** — Pride, Azamuku, Sasageru, Gluttony, **Wrath**, **Greed**. The app shows six IF stories.
-- **Retired:** everything in `legacy_wct/`, `chapters/`, `if_routes/` — WCT-derived, reference only. Arc 6 ch. 1–3 and all four WCT IF finals live there and each needs a fresh translate-then-render pass.
+- **Rendered from the Japanese (served):** Arc 6 ch. 1–10 and 55–60; **all six IF stories** — Pride, Azamuku, Sasageru, Gluttony, **Wrath**, **Greed**. The app shows six IF stories.
+- **Retired:** everything in `legacy_wct/`, `chapters/`, `if_routes/` — WCT-derived, reference only.
 - **Raws on hand (2026-07-28):** the complete WN — Arcs 1–10 (735 chapter files), 22 arc extras, 17 side stories, 9 IF routes. Nothing is blocked on a missing raw except the Lust IF (see DL-0034). `raws_jp/READING_ORDER.md` is the generated episode → file map.
 - Exemplar to read before rendering: `final_chapters/arc_6/arc06_ch055_final.md` beside its raw.
 
@@ -20,10 +20,18 @@ Standing state for the pipeline: terms settled, voices settled, rules settled. C
 - **Other IF names:** Amyu Sears, Regin Suwen (Gluttony IF); Sigrum, the sixty-year-old merchant beheaded on a coin flip (Wrath IF — **collides with the Vollachian Sigrum above; the raw names both, neither altered**).
 - **Chuden, vice-chairman of the Hoshin Company** — a WCT-only name. It appears **nowhere** in `if_greed_jp.md`; the entry that had it filed under Greed IF was wrong. Never render it.
 - **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+- **Scarfdna** (襟ドナ) — Subaru's nickname for Echidna in her scarf form. Use this exact closed spelling throughout Arc 6, never "Scarfdona."
+- **Albiero Juukulius / Klein Juukulius** (アルビエロ／クライン・ユークリウス) — the current head of House Juukulius / his late younger brother and Julius's biological father.
+- **Shakunar** (シャクナール) — Julius Juukulius's beloved blue-hided earth dragon.
+- **Gian** (ジャイアン) — the Gairas ground dragon pulling the party's dragon carriage, named by Subaru during the Augria Sand Dunes crossing. Keep **Gian**, never "Giant"; the raw supplies no gender.
 
 ## Terminology
 All roman, Title Case, not italicized, unless noted.
 - **Watchtower/Arc 6:** Taygeta, Green Room, the Trial, Sage's Eye, Desert Labyrinth, Confinement Room, Witchbeast, Witchbeast Master, Witchbeast Den, Eight Arms, Insignia incident, Lolimancer, Darepanda, the Tome of the Dead (pl. Tomes).
+- **Arc 6 journey:** **Liphas Plains** (リーファウス平原); **Mirula** (ミルーラ), the town nearest the Augria Sand Dunes and the expedition's staging point; **Five Great Cities** (五大都市), the Kingdom's collective designation for its five major cities; **Water Feather Inn** (水の羽衣亭), an inn in Priestella; **Sand Time** (砂時間), the thrice-daily period of intensified sand wind in the Augria Sand Dunes (pl. **Sand Times**).
+- **Arc 6 earth dragons:** **Gairas breed** (ガイラス種), large, mild-tempered earth dragons native to the Mirula region and adapted to sand, aridity, and sand-laden winds; **Diana breed** (ダイアナ種), Patrasche's breed, regarded as the ancestor of all earth dragons and broadly adaptable to different environments.
+- **Augria dune witchbeasts:** **Mottled King Hound** (斑王犬), **Black-Winged Rat** (黒翼鼠), **Unicorn** (一角獣; endemic), **Sand Worm** (砂蚯蚓; endemic), **Courtesan Bear** (花魁熊; flower-covered Kararagi species whose flower fields are its hunting grounds). Pluralize normally.
+- **Divine Protection of Wind Warding** (『風除けの加護』) — keeps wind and a mount's ordinary shaking from affecting its bearer.
 - **Witch Cult:** the Fingers (lowercase inside dialogue where the raw has it), Possession, the gospel (lowercase, as the source has it).
 - **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one — unified across routes, DL-0010), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), E.M.M. / E.M.T., Ol Shamak / Al Shamak.
 - **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
