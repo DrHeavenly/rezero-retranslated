@@ -43,8 +43,10 @@ export default function AboutPage() {
           lot better than just reformatting when given the actual Japanese source. Similar to how
           full-length novels are translated with editing that specifically considers literary
           English and English sentence structure, AI follows the same rules when translating the
-          Japanese web novel. The main differences you&apos;ll notice in this rendition are [insert
-          the advantages of AI translation here].
+          Japanese web novel. The main differences you&apos;ll notice in this rendition are more
+          natural literary English, clearer dialogue attribution, distinct character voices,
+          novel-style paragraphing, and consistent terminology, all while preserving the
+          source&apos;s plot beats, repetitions, and deliberate ambiguities.
         </p>
         <p>Translations are prepared by AI agents, including Claude Code and Codex.</p>
       </div>
