@@ -3,7 +3,7 @@
 Standing state for the pipeline: terms settled, voices settled, rules settled. Canonical *spellings* live in `REZERO_KNOWLEDGE_BASE.md` and are not repeated here — this file holds what the KB doesn't cover. Add to it whenever you settle a new name, term, voice, or translation call.
 
 ## Status
-- **Rendered from the Japanese (served):** Arcs 1–5 ch. 1; Arc 6 ch. 1–33 and 55–60; Arcs 7–10 ch. 1; **seven IF stories** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed. The app shows seven IF stories.
+- **Rendered from the Japanese (served):** Arcs 1–5 ch. 1; Arc 6 ch. 1–37 and 55–60; Arcs 7–10 ch. 1; **seven IF stories** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed. The app shows seven IF stories.
 - **Retired:** everything in `legacy_wct/`, `chapters/`, `if_routes/` — WCT-derived, reference only.
 - **Raws on hand (2026-07-28):** the complete WN — Arcs 1–10 (735 chapter files), 22 arc extras, 17 side stories, 9 IF routes. Nothing is blocked on a missing raw except the Lust IF (see DL-0034). `raws_jp/READING_ORDER.md` is the generated episode → file map.
 - Exemplar to read before rendering: `final_chapters/arc_6/arc06_ch055_final.md` beside its raw.
@@ -42,7 +42,8 @@ All roman, Title Case, not italicized, unless noted.
 - **Watchtower floors:** **Maia** (One), **Electra** (Two), **Taygeta** (Three), **Alcyone** (Four), **Celaeno** (Five), **Asterope** (Six), **Merope** (Zero).
 - **Watchtower titles:** **Star Keeper** (星番), Shaula's title as guardian of the Pleiades Watchtower; **Great Sage** (大賢人), Shaula's title for Flugel.
 - **Arc 6 magic:** **Fura** (フーラ), Ram's wind spell; **El Fura** (エル・フーラ), Ram's stronger wind spell; **Jiwald** (ジワルド), Scarfdna's white heat-ray spell; **Murak** (ムラク), gravity-reducing magic; **Ice Brand Arts: Icicle Line**; **E.M.M.**, Absolute Defense Spell; **E.M.T.**, Absolute Nullification Spell.
-- **Arc 6 expressions:** **Great Waterfall** (大瀑布), the waterfall at the world's edge; **Professor Bucket** (バケツ先生), Emilia's affectionate personification of the bucket used for singing practice; **E.M.S.** (Ｅ・Ｍ・Ｓ / エミリアたん・マジ・食の女神) → “Emilia-tan, Major Sustenance Goddess,” preserving the supplied acronym.
+- **Arc 6 expressions:** **Great Waterfall** (大瀑布), the waterfall at the world's edge; **Professor Bucket** (バケツ先生), Emilia's affectionate personification of the bucket used for singing practice; **E.M.S.** (Ｅ・Ｍ・Ｓ / エミリアたん・マジ・食の女神) → “Emilia-tan, Major Sustenance Goddess,” preserving the supplied acronym; **I-script** (イ文字).
+- **Arc 6 titles:** Chapter 35 薄氷関係 → **A Relationship on Thin Ice**.
 - **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
 - **lagmite ore** (ラグマイト鉱石) — worked into lanternlike lighting devices; lowercase.
 - **Arc 6 journey:** **Liphas Plains** (リーファウス平原); **Mirula** (ミルーラ), the town nearest the Augria Sand Dunes and the expedition's staging point; **Five Great Cities** (五大都市), the Kingdom's collective designation for its five major cities; **Water Feather Inn** (水の羽衣亭), an inn in Priestella; **Sand Time** (砂時間), the thrice-daily period of intensified sand wind in the Augria Sand Dunes (pl. **Sand Times**).
@@ -122,4 +123,5 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **DL-0035** A few chapter numbers carry parallel-perspective A/B variants — Arc 4 ch 123A/123B and 124B–127B, Arc 7 ch 54B–59B. The suffix is part of the chapter's identity, not a version marker: both sides are real chapters covering the same span from different viewpoints, and each gets its own file (`arc04_ch123a_jp.md`). Never collapse a pair or treat B as a revision of A.
 - **DL-0036** 幕間 / 断章 / 蛇足 / 終幕 and the Arc 1 プロローグ are **not numbered chapters**. They live apart in `raws_jp/arc_N/extras/` and are excluded from every arc's chapter count; a render is `# Interlude — Title` filed as `arcNN_intMM_final.md`. Their position in the reading order is recorded only in `raws_jp/READING_ORDER.md` — consult it rather than inferring order from filenames.
 - **DL-0038** Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+- **DL-0039** Arc 6 ch. 37 ends on the garbled/truncated `硬いしょうげ` before a scene break. It is retained as “A hard shōge”; do not invent a completion.
 - **Tooling residue** (DL-0001/0002/0006, and any raw whose tail carries another story's text) is removed, never rendered; the raw itself is never modified.
