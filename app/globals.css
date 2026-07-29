@@ -143,27 +143,6 @@ li:last-child > .row {
   opacity: 0.8;
 }
 
-/* Drop cap on the first paragraph of a chapter.
-   Opt-in: ChapterProse adds `--dropcap` only where the opening paragraph is
-   long enough to hold the initial and actually begins on a letter. */
-.prose-body--dropcap > p:first-child::first-letter {
-  float: left;
-  font-family: var(--font-serif);
-  font-size: 3.1em;
-  line-height: 0.82;
-  padding-right: 0.08em;
-  padding-top: 0.08em;
-  color: var(--gold);
-}
-
-/* Contain the float, so the initial can never hang past its own paragraph and
-   collide with the one after it. */
-.prose-body--dropcap > p:first-child::after {
-  content: "";
-  display: block;
-  clear: both;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

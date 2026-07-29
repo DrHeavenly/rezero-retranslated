@@ -33,7 +33,14 @@ export interface IfStory {
 const REPO_ROOT = process.cwd();
 const FILENAME_RE = /^if_([a-z0-9]+)_final\.md$/i;
 /** `legacy_wct` holds the retired WCT-derived renders; they are kept for reference, never served. */
-const IGNORE_DIRS = new Set(["node_modules", ".next", ".git", "public", "out", "legacy_wct"]);
+const IGNORE_DIRS = new Set([
+  "node_modules",
+  ".next",
+  ".git",
+  "public",
+  "out",
+  "legacy_wct",
+]);
 
 /** Known display labels; unknown slugs fall back to a derived label. */
 const STORY_LABELS: Record<string, string> = {
