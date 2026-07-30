@@ -125,3 +125,11 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **DL-0038** Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
 - **DL-0039** Arc 6 ch. 37 ends on the garbled/truncated `硬いしょうげ` before a scene break. It is retained as “A hard shōge”; do not invent a completion.
 - **Tooling residue** (DL-0001/0002/0006, and any raw whose tail carries another story's text) is removed, never rendered; the raw itself is never modified.
+- **Arc 6 ch. 38:** 予知夢 → **precognitive dream**, Subaru’s provisional name for the apparent future-seeing ability; lowercase unless quoted as a concept.
+- **Arc 6 ch. 48:** エルキュール・ポアロ → **Hercule Poirot**; the recurring phrase/title is **“Murder becomes a habit.”**
+- **Arc 6 ch. 51:** 火酒 → **Granhilte**, Reid’s name for fire liquor.
+- **Arc 6 ch. 61:** コル・レオニス → **Cor Leonis**, Subaru’s Authority; retain the Roman proper name.
+- **Arc 6 ch. 63:** インフィニティッド・ヘルズ・スナイプ → **Infinity Hell Snipe**, Shaula’s attack.
+- **Arc 6 ch. 64:** アイスブランド・アーツ → **Ice Brand Arts**, Emilia’s technique.
+- **Arc 6 ch. 65:** **Hauroy Lariol** — Reid’s deliberately false self-introduction, the supposed neighbor from his home village.
+- **Arc 6 ch. 69:** **Nect** — sensation-sharing magic, used as a comparison point for Cor Leonis.

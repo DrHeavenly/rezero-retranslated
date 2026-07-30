@@ -1,4 +1,4 @@
-# Chapter 32 — Who Are You?
+# Chapter 32 — What Are You?
 
 Faced with a sight he had never anticipated, Subaru could only stare, dumbfounded.
 
