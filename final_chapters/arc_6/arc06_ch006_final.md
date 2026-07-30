@@ -74,7 +74,7 @@ At Subaru’s question, Julius raised his arm and made the quasi-spirits visible
 
 “Emilia-sama and the Great Spirit. As with you and Beatrice-sama.”
 
-A hard business. Standing where Julius stood, as a spirit user himself, Subaru could hardly be the one to tell him to go and find another spirit. Bond severed or not, it came to the same thing as asking whether he could let Beatrice go. Naturally, that proposal got the middle finger.
+A hard business. Standing where Julius stood, as a spirit user himself, Subaru could hardly be the one to tell him to go and find another spirit. It came to the same thing as asking whether he could let Beatrice go if their bond were severed. Naturally, that proposal got the middle finger.
 
 For Julius, the relationship with the six quasi-spirits was exactly the same problem.
 
@@ -84,7 +84,7 @@ For Julius, the relationship with the six quasi-spirits was exactly the same pro
 
 The shortfall Julius spoke of: his ability without the spirit arts.
 
-A year ago, at the training grounds in the Capital, that was precisely the ability that had wrung Subaru out like a filthy rag. Subaru had improved since then, but he did not think the gap had closed. Julius could have handled the Subaru of that day as easily as twisting a baby’s arm. The Subaru of now was more like facing a five-year-old. About that much difference.
+A year ago, at the training grounds in the Capital, that was precisely the ability that had wrung Subaru out like a filthy rag. Subaru had improved since then, but he did not think the gap had closed. To Julius, handling the Subaru of that day had been like taking candy from a baby. Handling the Subaru of now was more like facing a five-year-old. About that much difference.
 
 “Reinhard’s the same, but you guys have got a bad habit of underrating yourselves. Modesty in excess is poison! I figure that’s a line that works anywhere.”
 
@@ -206,7 +206,7 @@ Subaru could not answer.
 
 Perhaps because Subaru had taken more of a shock than expected, Julius had said it as though making a joke of it. His mouth dry and his stomach clenching, Subaru ground his teeth at himself. Making the Julius of now handle *his* feelings for him was stupidity past all measure.
 
-“With a background like that behind me, I was unsteady at the time. My adoptive father took me up to the royal castle, and I had just finished displaying the clumsy manners I had been taught and was about to go home. There I saw Reinhard, who was still only eight. That is the whole of the story.”
+“With a background like that behind me, I was unsteady at the time. My adoptive father took me up to the royal castle, and I had just finished displaying the rudimentary etiquette I had been taught and was about to go home. There I saw Reinhard, who was still only eight. That is the whole of the story.”
 
 A little forcibly, Julius chose to bring the conversation to an end.
 

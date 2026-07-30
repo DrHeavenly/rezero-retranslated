@@ -1,0 +1,1 @@
+Fidelity-review artifacts. `ledger.tsv` is the gate record (final -> content hash at review time); `notes/` holds one note file per reviewed final. Written by `review_status.py` and the review-batch skill.

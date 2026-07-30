@@ -30,7 +30,7 @@ Incidentally, the *onee-san* Meili had named was Emilia and the *little missy* w
 
 “…Huh.”
 
-Head turning, curious, Meili was looking around a corner of the west wing of Roswaal Manor where the servants’ private rooms stood in a row. One room among them.
+Meili looked around with open curiosity. She was standing in one of the private servants’ rooms lining a corner of Roswaal Manor’s west wing.
 
 Meili was to be released from the Confinement Room, but her position was complicated in the extreme.
 
@@ -74,7 +74,7 @@ It was, as Meili said, a room she might not stay in long and might never come ba
 
 “Sure looks like she’s enjoying herself.”
 
-Given a room of her own, the girl walked around inside it with a step that seemed, if he was not imagining it, to bounce. And in the way she went about setting out her favorite stuffed animals, that bounce showed and hid itself again, more than enough of it for a girl her age given her own room for the first time, and it was a heartwarming thing to watch.
+Given a room of her own, the girl walked around inside it with a step that seemed, if he was not imagining it, to bounce. As she went around setting out her favorite stuffed animals, that same bounce kept peeking through—the excitement of a girl her age receiving her own room for the first time—and it was heartwarming to watch.
 
 ***
 
@@ -102,7 +102,7 @@ And in fact Petra was the manor’s representative girl, boasting one of the hig
 
 In any case,
 
-“Sure, a whole month stuck in the manor with Roz-chi would suffocate anybody, but this counts as work too, so being picky about it… gweh!”
+“Sure, a whole month stuck in the manor with Ros-cchi would suffocate anybody, but this counts as work too, so being picky about it… gweh!”
 
 “I’m not angry about anything like that! I’m not a child! Frederica-neesama and Ram-neesama are here too, so don’t say weird things.”
 
@@ -152,7 +152,7 @@ He felt Petra’s mood souring in his arms and sighed, wondering what to do abou
 
 “There were the witchbeasts, and the Witch Cult, and the earth spider and the goddess statue, and Elior Forest and cleaning the graves, all of it was awful, and then you ran into the Witch Cult again in Priestella, and even Otto-san and the others were kil… nearly killed.”
 
-“Otto very nearly got himself killed again, yeah.”
+“Otto very nearly got killed again, yeah.”
 
 Otto died too much.
 
@@ -452,7 +452,7 @@ Even with the memories lost, other things take shape. Had that grown into someth
 
 “Capable, no argument. Dignified I don’t much remember. She was surprisingly scatterbrained, she flustered pretty easily, and she had a tendency to go off the rails that gave me plenty of trouble.”
 
-The matter of her other half having been taken from her could keep for now.
+The time she had taken off half his body could keep for now.
 
 Ram answered that with a disinterested “I see.”
 
@@ -460,7 +460,7 @@ Ram answered that with a disinterested “I see.”
 
 “Is that… so? If you say so, I’ll drop it.”
 
-“…Once she wakes, if she remembers then, we can talk as much as we like. And even if she doesn’t remember, so long as she wakes, as much as we like.”
+“…Once she wakes, if I remember then, we can talk as much as we like. And even if I don’t remember, so long as she wakes, as much as we like.”
 
 Looking down into her sleeping sister’s face, her expression unchanged, Ram teased the girl’s bangs with a finger. Rem’s hair slid smoothly across the white forehead, and Ram let out a small breath.
 
@@ -484,7 +484,7 @@ But Ram turned around at the remark with a strangely puzzled look.
 
 Then her eyes took on a faintly contemptuous cast, and she said:
 
-“I’m coming along on this trip, so putting it that way is far too self-congratulating. If there’s to be an emotional reunion, I’ll handle it myself.”
+“I’m coming along on this trip, so putting it that way makes it sound far too much like you’re doing me a favor. If there’s to be an emotional reunion, I’ll handle it myself.”
 
 “This is the first I’m hearing of it!”
 

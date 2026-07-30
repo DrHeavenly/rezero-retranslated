@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Which rendered finals still need a fidelity review — and recording the ones that got one.
+
+The review gate is bookkept by content hash, not by a flag: a final that is re-rendered or
+edited after its review goes back to `stale` automatically, so a render can never smuggle
+itself past the gate. Only rendered files appear here; what still needs *rendering* is
+`batch_status.py`.
+
+Run:  python3 review_status.py              # every arc + the IF routes, totals only
+      python3 review_status.py 6            # arc 6, listing the finals still to review
+      python3 review_status.py --paths 6    # just the paths, one per line, for dispatch
+      python3 review_status.py --record final_chapters/arc_6/arc06_ch012_final.md ...
+      python3 review_status.py --stale-only 6
+
+Exit 0 always, except `--record` on a missing file.
+"""
+
+import datetime
+import glob
+import hashlib
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+LEDGER = os.path.join(ROOT, "reviews", "ledger.tsv")
+NOTES = os.path.join(ROOT, "reviews", "notes")
+HEADER = "# final\tsha256-16\tdate\tnote\n"
+
+TODO, STALE, DONE = "todo", "stale", "reviewed"
+
+
+def digest(path: str) -> str:
+    """Short content hash of a final. Changes if anything at all in the file changes."""
+    with open(path, "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()[:16]
+
+
+def load_ledger() -> dict:
+    """-> {relpath: (hash, date, note)}. Later rows win, so re-recording is just an append."""
+    rows = {}
+    if not os.path.exists(LEDGER):
+        return rows
+    with open(LEDGER, encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#") or not line.strip():
+                continue
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) >= 3:
+                rows[parts[0]] = (parts[1], parts[2], parts[3] if len(parts) > 3 else "")
+    return rows
+
+
+def group_of(rel: str) -> str:
+    """arc06_ch012_final.md -> 'arc 6'; if_pride_final.md -> 'if'."""
+    name = os.path.basename(rel)
+    m = re.match(r"arc(\d+)_", name)
+    return f"arc {int(m.group(1))}" if m else "if"
+
+
+def sort_key(rel: str):
+    name = os.path.basename(rel)
+    m = re.match(r"arc(\d+)_(ch|int)(\d+)([a-z]?)", name)
+    if m:
+        return (int(m.group(1)), 0 if m.group(2) == "ch" else 1, int(m.group(3)), m.group(4))
+    return (99, 0, 0, name)
+
+
+def label(rel: str) -> str:
+    """Short id for listings: arc06_ch012_final.md -> ch012; if_pride_final.md -> pride."""
+    name = os.path.basename(rel).replace("_final.md", "")
+    return re.sub(r"^(arc\d+_|if_)", "", name)
+
+
+def all_finals() -> list:
+    paths = glob.glob(os.path.join(ROOT, "final_chapters", "**", "*_final.md"), recursive=True)
+    paths += glob.glob(os.path.join(ROOT, "final_if_routes", "**", "*_final.md"), recursive=True)
+    return sorted((os.path.relpath(p, ROOT) for p in paths), key=sort_key)
+
+
+def status_of(rel: str, ledger: dict) -> str:
+    row = ledger.get(rel)
+    if not row:
+        return TODO
+    return DONE if row[0] == digest(os.path.join(ROOT, rel)) else STALE
+
+
+def selected(args: list) -> list:
+    """Filter all finals by the arc numbers / 'if' given on the command line."""
+    arcs = {f"arc {int(a)}" for a in args if a.isdigit()}
+    want_if = "if" in args
+    if not arcs and not want_if:
+        return all_finals()
+    return [r for r in all_finals()
+            if group_of(r) in arcs or (want_if and group_of(r) == "if")]
+
+
+def record(paths: list) -> int:
+    os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
+    os.makedirs(NOTES, exist_ok=True)
+    today = datetime.date.today().isoformat()
+    new = []
+    for p in paths:
+        rel = os.path.relpath(os.path.abspath(p), ROOT)
+        full = os.path.join(ROOT, rel)
+        if not os.path.exists(full):
+            print(f"error: no such final: {rel}")
+            return 1
+        note = os.path.join(NOTES, os.path.basename(rel).replace("_final.md", ".md"))
+        if not os.path.exists(note):
+            print(f"warn  {rel}: no note file at reviews/notes/ - recording anyway")
+        new.append(f"{rel}\t{digest(full)}\t{today}\t{os.path.relpath(note, ROOT)}")
+    fresh = not os.path.exists(LEDGER)
+    with open(LEDGER, "a", encoding="utf-8") as fh:
+        if fresh:
+            fh.write(HEADER)
+        fh.write("\n".join(new) + "\n")
+    print(f"recorded {len(new)} review(s) in {os.path.relpath(LEDGER, ROOT)}")
+    return 0
+
+
+def main() -> int:
+    argv = sys.argv[1:]
+    if "--record" in argv:
+        return record([a for a in argv if a != "--record"])
+
+    paths_only = "--paths" in argv
+    stale_only = "--stale-only" in argv
+    args = [a.lower() for a in argv if not a.startswith("--")]
+    rows = selected(args)
+    detail = bool(args)
+
+    ledger = load_ledger()
+    states = {rel: status_of(rel, ledger) for rel in rows}
+    wanted = [STALE] if stale_only else [TODO, STALE]
+    pending = [rel for rel in rows if states[rel] in wanted]
+
+    if paths_only:
+        print("\n".join(pending))
+        return 0
+
+    groups = {}
+    for rel in rows:
+        groups.setdefault(group_of(rel), []).append(rel)
+
+    for group in sorted(groups, key=lambda g: (g == "if", g)):
+        members = groups[group]
+        todo = [r for r in members if states[r] == TODO]
+        stale = [r for r in members if states[r] == STALE]
+        done = len(members) - len(todo) - len(stale)
+        extra = f", {len(stale)} stale" if stale else ""
+        print(f"{group:6}: {done:3}/{len(members):3} reviewed, {len(todo):3} to go{extra}")
+        if detail:
+            for tag, group_rows in (("todo ", todo), ("stale", stale)):
+                ids = [label(r) for r in group_rows]
+                for i in range(0, len(ids), 12):
+                    print(f"  {tag if i == 0 else '     '}  " + " ".join(ids[i:i + 12]))
+
+    n = len(pending)
+    print(f"\n{n} final(s) still to review{'' if n else ' - nothing to do'}.")
+    if n:
+        print(f"~{-(-n // 6)} wave(s) of 6.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

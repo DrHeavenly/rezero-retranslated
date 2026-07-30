@@ -108,7 +108,7 @@ If so, Subaru was glad.
 
 Julius answered in his old manner—no, with an even nimbler tongue than before—and it was Subaru who found himself outdone.
 
-The frailty Subaru had seen in his profile at his brother’s bedside in Priestella now seemed like a lie. Subaru remembered getting carried away at the time and taking issue with all sorts of things about the look on Julius’s face. The whole thing was now firmly lodged in his dark past.
+The frailty Subaru had seen in Julius’s profile, back in his brother’s hospital room in Priestella, now seemed like a lie. Subaru remembered getting carried away at the time and taking issue with all sorts of things about the look on Julius’s face. The whole thing was now firmly lodged in his dark past.
 
 “You and Julius really are close, Subaru,” Emilia said. “Um, were you like this before things became the way they are now?”
 
@@ -134,13 +134,13 @@ Julius appealed to Emilia for agreement, but she swept back her silver hair as s
 
 “It still seems like you’re reaaally close…”
 
-“It’s exactly like you can see.”
+“I’m telling you, just look at us.”
 
 “What? Then you really are close…”
 
 Subaru and Emilia’s sensibilities failed to align, though Subaru and Julius remained perfectly unruffled. Emilia only grew more confused, and Anastasia hid her mouth behind one hand and giggled.
 
-At her reaction, Julius’s lips softened in apparent relief. But knowing what lay behind this temporary relationship between master and retainer, Subaru could not shake a bad feeling.
+At her reaction, Julius’s lips softened in apparent relief. But knowing what lay behind this sham relationship between master and retainer, Subaru could not shake a bad feeling.
 
 The Anastasia here was not Anastasia Hoshin in the truest sense. She was a counterfeit wearing the same exterior.
 
@@ -178,7 +178,7 @@ She gazed ahead through the window, and the destination must have appeared in th
 
 “Now that’s a road I remember. We’re almost at Roswaal Manor.”
 
-He straightened himself as their first checkpoint drew near.
+He steeled himself as their first checkpoint drew near.
 
 As established, the party’s destination was the Augria Sand Dunes, where they hoped to speak with the Sage Shaula. But they had agreed to stop at Roswaal Manor along the way, both to prepare for the journey and to use it as a staging point before the long road ahead.
 
@@ -206,11 +206,11 @@ Their long journey of roughly ten days from Priestella had come to an end, for n
 
 “Oh, Petra—whoa?!”
 
-The carriage pulled into the manor grounds behind its earth dragons. Subaru thanked the driver and climbed down, just as a small maid came pattering from the manor and flung herself at him without slowing.
+The carriage pulled into the manor grounds behind its earth dragons. Subaru thanked the coachman and climbed down, just as a small maid came pattering from the manor and flung herself at him without slowing.
 
 He took the girl’s momentum and force squarely in the chest and staggered back, but somehow caught her. Then he stroked the head of the girl in his arms.
 
-“You’ll scare me jumping me out of nowhere, Petra. I’ve been gone almost a month. You been doing well?”
+“You’ll scare me if you jump at me out of nowhere, Petra. I’ve been gone almost a month. You been doing well?”
 
 “I’m as well as I look. But Subaru—sama, you had an awful time, didn’t you? We got the letter the day before yesterday, and I haven’t stopped worrying. You were hurt all over again, weren’t you? You aren’t hiding the pain, are you?”
 
@@ -232,7 +232,7 @@ It was true that most of the Witch Cult’s objectives had concerned Emilia’s 
 
 Unaware of Subaru’s reflections, Petra delivered the formal greeting with practiced grace.
 
-Julius and Anastasia, whom he had helped down from the carriage, looked impressed. Emilia and Beatrice even seemed faintly proud.
+Julius looked impressed, as did Anastasia after taking his hand to descend from the carriage. Emilia and Beatrice even seemed faintly proud.
 
 “Such a proper young lady, small as ya are,” Anastasia said. “They’ve taught ya well.”
 
@@ -294,7 +294,7 @@ Her tail swung as if to say *wrong*, struck Subaru head-on, and left him covered
 
 “Are you all right? Patrasche started swinging her tail again. Do you think she means to do the same thing if you can’t give her the right answer?”
 
-Subaru rose to his knees with Emilia’s help, then froze at her terrifying suggestion. He looked at Patrasche and found the earth dragon whirling her long tail, the tip slicing through the air as though to threaten him. It seemed to declare that the force would double with every mistake.
+Subaru got to his feet with Emilia’s help, then froze at her terrifying suggestion. He looked at Patrasche and found the earth dragon whirling her long tail, the tip slicing through the air as though to threaten him. It seemed to declare that the force would double with every mistake.
 
 A chill ran through Subaru, and his throat tightened as he realized he could not risk a careless answer.
 

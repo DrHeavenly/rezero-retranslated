@@ -42,17 +42,17 @@ Subaru let out an exasperated breath and stepped in between the two of them.
 
 “You’ve got a grand title like Witchbeast Master and you can’t even get along with an earth dragon?”
 
-“No~, onii-san,” Meili said. “Don’t get the wrong idea~? The only animal-chans I can train are the bad ones with horns, a~ll of them. Every other animal-chan smells those ones on me, so they never like me at a~ll.”
+“No~, Onii-san,” Meili said. “Don’t get the wrong idea~? The only animal-chans I can train are the bad ones with horns, a~ll of them. Every other animal-chan smells those ones on me, so they never like me at a~ll.”
 
 “That’s how it works, huh… kind of a hard deal in its own way, isn’t it?”
 
-Subaru shrugged at Meili’s explanation and stroked the nose of the Patrasche who was glaring her down. At his touch, the proud female earth dragon made an open show of sniffing his hand.
+Subaru shrugged at Meili’s explanation and stroked the nose of Patrasche, who was glaring her down. At his touch, the proud female earth dragon made an open show of sniffing his hand.
 
 As though she meant to cover the girl’s smell with Subaru’s own.
 
 “Patrasche is considerate and big-hearted, so it’s way too rare for her to put it on display like this… guess you two really don’t suit each other.”
 
-“The other ones I can handle well enough, but that earth dragon’s a~wfully attached to onii-san. Looks like she’d bite me the moment I dropped my guard~. Onii-san, if you don’t train her pro~perly I’ll end up as her feed, so be careful~.”
+“The other ones I can handle well enough, but that earth dragon’s a~wfully attached to Onii-san. Looks like she’d bite me the moment I dropped my guard~. Onii-san, if you don’t train her pro~perly I’ll end up as her feed, so be careful~.”
 
 “Don’t say something that scary like it’s the most normal thing in the world… come on, Patrasche, easy now.”
 
@@ -74,7 +74,7 @@ Over the twenty-odd days on the road from Priestella to the manor, most of the d
 
 Subaru only looked at her.
 
-“So don’t go glarin’ at me like that, I said. Honestly, yer scary.”
+“So don’t get so mad at me, I said. Honestly, yer scary.”
 
 Scarfdna had slipped back into her own manner partway through, and under that stare she pouted and slipped back into Anastasia’s guise. With that she passed by him and stepped into the carriage as well.
 
@@ -100,7 +100,7 @@ Roswaal had dropped his voice, and each of their faces changed. Emilia’s long 
 
 “It is not as though I bring this uuup to just anyone. Julius Juukulius-dono. Watching how you have conducted yourself in this house, and how Subaru-kun and the rest deal with you, I judged you a man who can be trusted. A request made on that footing. I would like you to take it that way.”
 
-Subaru raised a hand. “That’s the shadiest thing I’ve heard out of you in ages, Rozzy.”
+Subaru raised a hand. “That’s the shadiest thing I’ve heard out of you in ages, Ros-cchi.”
 
 Emilia put hers up beside it. “I’m sorry, I thought so a little bit too…”
 
@@ -168,13 +168,13 @@ Subaru shared the shock Emilia felt. He had known Ram had no horn. He had known 
 
 But it had never occurred to him that the penalty for having no horn ran to anything beyond diminished ability, or that it was eating at her still.
 
-“I see. I understand what Lord Mathers has in mind,” Julius said with a nod, at a stage where he had heard no more than that. Roswaal raised his brows with a “Hoh,” and Subaru and Emilia looked at each other.
+“I see. I understand what Lord Mathers has in mind,” Julius said with a nod, even though he had heard no more than that. Roswaal raised his brows with a “Hoh,” and Subaru and Emilia looked at each other.
 
 All that had happened was a confirmation of Ram’s constitution. What about Roswaal’s request could he have grasped from it? While they stared, Julius smoothed down his own fringe.
 
 “The racial characteristics of the oni are the power to command enormous quantities of mana and the fighting strength of a resilient body. The framework supporting both is the horn, which no other race possesses. If the horn can no longer fulfill its role and she suffers for it, then something must fulfill the role of the *horn* in its place.”
 
-“Sharp enough to make me regret not having remembered your name. To have so much seen through on so little is almost a pleasuuure.”
+“Sharp enough to make me regret not having remembered your name. For you to see through so much from that alone is almost a pleasuuure.”
 
 “Oh, so that’s what it is…” Emilia said.
 
@@ -236,7 +236,7 @@ Roswaal’s tone fell at Julius’s pained look, and it was Emilia who threw out
 
 “They’re a little different from the quasi-spirit children Julius has with him, but with the minor spirit children I can borrow strength too. My own magic leans too far toward fire, but if I borrow the minor spirits’ power I can use the other attributes as well. How’s that?”
 
-“Naturally I meant to ask Emilia-sama and not him alone, so if Emilia-sama is willing there is no problem at all. Ooonly, I expect that at first you will have a great deal of trouble keeping the magic stable. For assistance with that, please borrow Beatrice’s strength.”
+“Naturally I meant to ask Emilia-sama and not him alone, so if Emilia-sama is willing there is no problem at all. Ooonly, I expect that at first you will have a great deal of trouble keeping the mana stable. For assistance with that, please borrow Beatrice’s strength.”
 
 “Beako’s?”
 

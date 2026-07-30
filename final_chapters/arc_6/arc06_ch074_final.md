@@ -1,537 +1,613 @@
 # Chapter 74 — Natsuki Subaru
 
-Short black hair. A long torso and short legs. Sanpaku eyes that looked as though they had killed someone.
+Short black hair. A long torso and short legs. Eyes with white showing on three sides, as though he might have killed someone.
 
-Every one of those unbearably familiar features looked down at Natsuki Subaru, seated on the white ground.
+Every feature was so painfully familiar that it made him sick, and they all belonged to the figure looking down at Natsuki Subaru, who sat on the white ground.
 
-He stared blankly at the other’s face. It was a face he knew from every angle—no, it looked a little different. That was probably because this was not the form he was truly accustomed to seeing.
+Subaru stared blankly into the other man’s face.
 
-Usually he saw it in mirrors or reflected on water. Human faces were not perfectly symmetrical, and that created a subtle difference.
+No matter how he looked at it, it was a face he knew. No, it looked just a little different. That was probably because he was not truly accustomed to seeing it this way. What he normally saw was overwhelmingly likely to be an image reflected in a mirror or on the surface of water. Human faces were not perfectly symmetrical, and that created subtle differences.
 
-“Oh, right. It feels weird because it is not a mirror image. In that sense, it is probably closer to looking at a photograph or a recording.”
+“Oh, right. It’s not a mirror image, so it feels a little off. In that sense, I guess this is more like looking at a photo or a recording.”
 
-Subaru’s cheek stiffened at the voice that seemed to read his mind, as though the thought in his heart had been spoken aloud before he could say it.
+Subaru stiffened.
 
-“Huh? Were you thinking the same thing?”
+“Hm? Oh, were you thinking the same thing?”
 
-That, too, made something inside Subaru stir, but arguing would do no good. The recent exchange was not important. There was a larger problem, one great enough to shake everything.
+When Subaru’s cheeks tightened at the remark that seemed to read his mind, the other man correctly grasped what it meant. That made his ■ stir too, but answering back would do neither harm nor good. In the first place, their latest exchange was hardly what mattered to Subaru.
 
-“Anyway… hey, brother.”
+There was a much larger problem here, one that shook everything—
 
-“No, brother is not quite right. More accurately… hey, other me.”
+“So, let’s try this again. Yo, brother.”
 
-The person raised a hand and greeted him lightly. No—person was too distant a word. Even close was too mild for their relationship.
+Subaru said nothing.
 
-Because there stood, beyond any doubt, Natsuki Subaru with the same face as Natsuki Subaru: *Natsuki Subaru*.
+“No, I guess ‘brother’ gives the wrong idea. Let’s be precise. Yo, other me.”
+
+The person raised one hand and greeted him casually. No, *person* was far too distant a word for him. Even calling them close would not begin to describe the relationship.
+
+Because standing there, unmistakably, was *Natsuki Subaru*, with the same face as Natsuki Subaru.
 
 “*Natsuki Subaru*.”
 
-“That has a slightly strange nuance, does it not? And calling yourself by your full name…though I do not know what the right thing to call you is. This happens in manga fairly often, but in reality it is pretty hard.”
+“…Did you just put some weird nuance into that? And calling yourself by your full name is… Still, I dunno what else would be right. This comes up pretty often in manga, but when it actually happens, it’s a real head-scratcher.”
 
-“*Natsuki Subaru*!”
+“*Natsuki Subaru*…!”
 
-Anger rose at the carefree remarks. Subaru stood and reached for the other’s collar, but his legs tangled at once. Strength fled his knees and his balance broke.
+Anger rose in Subaru at the carefree remarks *Subaru* kept making, and he stood. He tried to seize the other man by the collar, only for his feet to tangle beneath him. His knees would not hold, and his balance gave way.
 
-“Whoa. Careful.”
+“Whoa, careful.”
 
-“Do not touch me!”
+“Don’t touch me!”
 
-The Subaru in front caught him as he pitched forward. The instant their arms touched, an unbearable disgust seized Subaru, and he shook the arm away. He stumbled one step, then two, back from Subaru and glared.
+As he pitched forward, *Subaru* caught him from the front. The instant their arms touched, unbearable disgust surged through Subaru, and he slapped the other man’s arm away. He staggered back a step, then another, putting distance between them as he glared.
 
-“Why are you here? Where is this?!”
+“Why are you here…? What is this place to begin with?!”
 
-Keeping Subaru in sight, he gestured at the white world around them. The white space, the empty place, looked exactly like Od Laguna’s Cradle, where he had faced Louis Arneb, the Sin Archbishop of Gluttony.
+Keeping *Subaru* in sight, he swept a hand at the white world around them. A white space, an empty place. It looked exactly like the cradle of Od Laguna where he had confronted the Sin Archbishop of Gluttony, Louis Arneb.
 
-“Damn it…”
+“Damn it…!”
 
-His thoughts were a wreck. Only hours had passed in the tower’s real time since he encountered Louis. But to Subaru, who had repeated attempt after attempt against five obstacles, it even felt like a distant event from long ago.
+His thoughts were a hopeless tangle.
 
-On top of that, he had relived more than twenty of *Natsuki Subaru*’s lives and deaths in the Tome of the Dead. Some had raced from life to death in under five minutes; others had contained more than a year in which nothing happened.
+In the real time flowing through the tower, only a few hours had passed since his encounter with Louis. But to Subaru, who had spent attempt after attempt facing the five obstacles, it felt like something from the distant past. On top of that, through the Tomes of the Dead, he had relived *Natsuki Subaru*’s life and death more than twenty times. Some Tomes had sent him racing through life and death in less than five minutes. Others had contained more than a year in which nothing happened.
 
-He had consumed them one after another, greedily tasting each of those lives. His sense of time could not possibly be normal. The distance between things had grown obscure, and events that were only hours away in the tower’s true time could feel like far-off memories. Now, with the passage of time vague and this unimagined person before him, Subaru threw his arms about wildly.
+He had devoured those lives one after another. Of course his sense of things had gone awry. His grasp of elapsed time was hazy, and now he had come face-to-face with someone he had never expected to meet.
 
-“Why am I in a place like this?!”
+Eyes wide, Subaru flung his arms about.
 
-“Because you caught up with me.”
+“Why the hell am I in a place like this?!”
 
-“You read the Tome of the Dead and caught up with me. You must have experienced everything you did not know, in that form. My life in another world.”
+“That’s proof you caught up to me.”
 
-“Hah.”
+Subaru fell silent.
 
-The other Subaru answered his furious cry in an even tone. Subaru ground his back teeth at that composed face, that manner that said he understood everything. He hated all of it.
+“You read the Tomes of the Dead and caught up to me. You should’ve seen everything you didn’t know by living through it for yourself. My life in another world.”
 
-Above all, what had this hateful face just said?
+“What?”
 
-“I caught up with you?”
+*Subaru* answered his breathless shout in an even tone. At the sight of that composure, Subaru clenched his back teeth. He hated that collected face, that attitude like the man understood everything. He hated all of it.
 
-“Right. There is not one thing about me you do not know now. So—”
+More importantly, what had that man just said with that infuriating look?
 
-“Do not screw with me!”
+“I caught up to you?”
 
-“I caught up with you? Do not joke. Do not lie! I have not! I still do not understand the most important thing, the thing that matters more than anything!”
+“That’s right. There isn’t a single thing about me you don’t know anymore. So—”
 
-His eyes wide, Subaru finally seized the other Subaru by the collar. The other did not resist. Subaru pulled him close until their breaths touched and glared into his black eyes.
+“Don’t screw with me!”
 
-His identical face was reflected in those black eyes. The instant he saw it, self-loathing rose like vomit. He did not know whether it was loathing for himself or for the self before him, and he did not want to think about it.
+The other man said nothing.
 
-He only bared his teeth at that close distance, refusing to let his eyes leave the eyes that mirrored his own.
+“I caught up to you? Like hell I did! Don’t lie to me! Not yet! I still don’t understand the most important thing! I don’t know anything about what matters even more!”
 
-“Tell me! If you are here, that is perfect! Tell me! There had to be some reason you became you! I did not see it. I could not find it. That—”
+Eyes bulging as he roared, Subaru finally grabbed *Subaru* by the collar. The other man offered no resistance. Subaru hauled him close and glared into his black eyes from near enough for their breath to mingle.
 
-“The reason I became me?”
+His own identical face showed in the black eyes of a face just like his, and the sight filled him with nauseating self-loathing. He did not know whether it was directed at himself or at the *Self* before him, and he had no desire to think about the answer.
 
-“Yes! There must have been something that set you off. You, you…”
+He merely glared from point-blank range and bared his teeth.
 
-“You saw it too, did you not?”
+“Tell me! If you’re here, that’s perfect, so tell me! There has to be a reason you became who you are! I didn’t see it. I couldn’t find it. That—”
 
-Still held by the collar, Subaru looked at him without resistance. He did not even try to free himself from the arms shaking him. It made Subaru feel as though he was not being taken seriously—as though he was being looked down on from one level higher.
+“A reason I became me?”
+
+“Yes! There had to be something that made you who you are. You, you—”
+
+“You should’ve seen that too.”
+
+Still held by the collar, *Subaru* looked at him without resistance. He did not even try to pry away the arm shaking him. It gave Subaru the illusion that the other man was not taking him seriously, that he was looking down at him from one level higher.
 
 “Stop looking at me like that!”
 
 “Gah!”
 
-Subaru struck him in the cheek. The impact was hard against his fist, and the other Subaru flew back. No equal pain returned to Subaru. The pain and the injury Subaru had taken belonged to *Natsuki Subaru*, not to Natsuki Subaru.
+Subaru drove a fist into that composed face. The hard impact ran through his knuckles, and *Subaru* went flying as if knocked loose. No matching pain rebounded into Subaru. The pain *Subaru* suffered was *Subaru*’s pain, *Subaru*’s wound.
 
-“You keep talking as though you know everything… I get it now.”
+It was different from anything Natsuki Subaru suffered.
 
-The other Subaru knelt on one knee and rubbed his struck cheek with the back of his hand. Subaru understood. The one in front of him, speaking with that mouth as though he knew everything, was surely—
+“Spouting off like you know everything… Oh. Now I get it.”
 
-If this was Od Laguna’s Cradle, the Corridor of Memories, he should have been the first person Subaru suspected.
+*Subaru* dropped to one knee after the blow. Watching him rub the struck cheek with the back of his hand, Subaru arrived at an answer.
 
-“Are you Louis? The Sin Archbishop of Gluttony? It is you again, is it not?!”
+There could be no mistaking the identity of the man speaking as though he knew everything. If this was the cradle of Od Laguna, the Corridor of Memories, then this was the very first opponent Subaru needed to suspect.
 
-“…Me?”
+“You’re Louis, aren’t you? The Sin Archbishop of Gluttony! It’s you again!”
 
-“Do not play dumb!”
+“…I am?”
 
-The Louis he had met in the Corridor of Memories had tried every possible way to separate Subaru from *Natsuki Subaru* and eat that existence from the beginning. He had escaped her teeth by a hair. But if she gave up politely after that, she would not be a Sin Archbishop. He had now seen in full how grotesque and hopeless such people were, and nothing about Louis suggested that she would relinquish what she wanted.
+“Don’t play dumb!”
 
-He had seen all of them: how vile and beyond saving Sin Archbishops were. Petelgeuse, Regulus, Sirius, Capella—people broken in the worst possible ways. Lye, Roy, and Louis were no exception.
+The last time they met in the Corridor of Memories, Louis had used every trick she could to push Subaru and *Natsuki Subaru* apart, hoping to devour his entire existence from the head down. He had escaped their fangs by the narrowest margin, but if something like that made them give up obediently, they would never have been called Sin Archbishops.
 
-If Louis, waiting in Reid’s Tome of the Dead, had somehow hidden herself this time in the Tome of the Dead of Natsuki Subaru, then it made sense that she was openly waiting for him.
+He had seen everything now. He knew how hideous and hopeless Sin Archbishops were. Petelgeuse, Regulus, Sirius, Capella—they were the worst of the worst, every one of them monstrous failures of character. Lye and Roy were no exceptions, and neither was Louis.
 
-“That is the truth, Gluttony! Louis Arneb! You can change your appearance. Confusing me like this would be nothing to you!”
+Louis had lain in wait inside Reid’s Tome of the Dead. If she had now used some method to hide inside the Tome of the Dead belonging to Natsuki Subaru, then her brazen wait for him made perfect sense.
 
-Louis Arneb used Names and memories stolen from others to steal not only their skill but even their form, chewing it down as her own. She had displayed that cruelty completely in the tower. There was nothing strange about displaying it in the Corridor of Memories instead.
+“That’s the truth, isn’t it, Gluttony? Louis Arneb! If you can change your appearance, confusing me like this would be nothing!”
 
-“Are you trying to eat me up and take me over for real this time? You got rejected once and you are still this persistent? Do you want Return by Death that badly?!”
+By relying on the Memories and Names stolen from others, Louis Arneb’s Authority could rob them not only of their skills but even of their form, chew it up, and make it her own. Its viciousness had been on full display inside the tower. There was nothing strange about her displaying it here in the Corridor of Memories instead.
 
-He said Return by Death without hesitation. He had relived the hell it caused when spoken: the penalty that felt as though a hand crushed his heart. But pain to himself alone would have been one thing. Compared to when it reached Emilia or those around him—
+“You plan to devour me and take me over for good this time? Persistent little creep, coming back after I turned you down once… Do you wanna Return by Death that badly?!”
 
-Yet no penalty came. The Subaru before him did not clutch his heart either. For an instant, he seemed to have been braced for it too, then relieved that no hand appeared. That irritated Subaru.
+He spoke the words Return by Death without hesitation.
 
-The same face. The same reaction. As though it were insisting they were the same thing.
+Reliving the memories had also made him relive the hellish suffering those words had brought time after time: the punishment’s savage agony, like his heart being crushed in a fist. If the pain fell only on him, that was still preferable to what happened when it reached Emilia or someone else nearby.
 
-“Understand already! Is that such an amazing power? Is it something to admire? It only lets you die and start over. Die and start over—that is nothing more or less than it is! If the person using it is shit, the result is shit too! So…”
+But Subaru crushed the small fear in him and shouted, and no punishment came. Nor did the *Subaru* before him show any sign of having his heart crushed. For an instant, *Subaru* seemed to have feared the same thing, and his relief when the unseen hand failed to appear was plain. That infuriated Subaru.
 
-“So I could not save anyone. I let everyone die. Because I am weak, I make everyone sad. Just like now, when it looks like I cannot save anyone!”
+The same face, the same feelings. It was as though the other man insisted that he and Subaru were the same thing.
 
-Return by Death was nothing worthwhile. It was exactly the kind of awful, worthless power it sounded like. A power that made him watch the people he loved die, then demanded he throw himself into death in order to reach them again, was not something anyone should envy.
+“Come on, get it through your head already! Is this really such an amazing power? Is it something to dream of?! All it does is let me die and try again. Die and try again. Nothing more, nothing less. If the one using it is worthless, the results are worthless too! So…”
 
-He would be far better off without it. There was a Witch who seemed to want to say it was wonderful, the best thing in the world, but Subaru could not agree at all. Giving a cannon to an ant did not mean it could use it. It was beyond his station.
+*Subaru* remained silent.
 
-He was weak and small, a child all alone who cried and threw tantrums. The Witches had been right at that dream tea party. It was hopeless. He was weak. He could not pick things up or make use of them. Gluttony and the Witch of Greed, who did not understand that, were shit.
+“So I couldn’t save anyone. I get everyone killed. Because I’m weak, I make everyone sad. Just like I can’t save anyone now…!”
 
-How many times did he have to be deceived, have hope trampled, have his heart broken before he learned?
+Return by Death was no decent thing.
 
-Why could he be deceived again and again, have hope trampled again and again, have his heart broken again and again, and still want to go on?
+It was a wretched, rotten power. Far better never to have needed it. There had been a witch who seemed eager to call this power wonderful, the finest thing in the world, but Subaru could not agree at all.
 
-Return by Death showed him only the ugly parts of the world. It showed him injustice, absurdity, fates he wanted to turn his eyes from.
+Give an ant a cannon and it still could not use it. The power was more than he deserved. He was weak and tiny, a child who cried and threw tantrums all alone.
 
-And still—
+The witches at that dreamlike tea party had been right. Nothing could be done. He was weak. He could pick nothing up. No one would make use of him. Gluttony and the Witch of Greed were both worthless if they could not understand that.
 
-“I love everyone.”
+How many times did he have to be deceived, have his hopes trampled, have his ■ broken before he learned?
 
-Somewhere along the way Subaru had slumped down and fallen to his knees, shouting it like a curse. At that ugly plea, almost a sob, the other Subaru shook his head and said it again.
+Why could he be deceived again and again, have his hopes trampled again and again, have his ■ broken again and again, and still think he could keep going?
 
-“I love everyone. That is why I cannot stop.”
+Return by Death showed him nothing but the ugly parts of the world. It showed him injustice, absurdity, and a fate that made him want to turn his eyes away.
 
-The other Subaru rose, wiping the red from his struck cheek with a finger. Same clothes, same build, same face and name. Yet *Natsuki Subaru* looked decisively different from Natsuki Subaru as he looked down at him. It was not only that he was a year older; he had lived through that year, made bonds, endured deaths, and earned the place he had now.
+And yet, why—
 
-“Honestly, just imagining the position you are in makes me sick. You are returned to a completely blank, starting-level state, then thrown into stage six. I understand every complaint you made. I have felt those wounds many times.”
+“Because I love them all.”
 
-It was the face of someone who had repeatedly known a lack of strength and a lack of knowledge. No—he had experienced them repeatedly.
+At some point, Subaru had bowed his head and fallen to his knees, crying it out like a curse. At that disgraceful, sobbing appeal, *Subaru* shook his head. Shaking it, he repeated the words one more time.
 
-Subaru knew all of *Subaru*’s defeats, pain, and cries of death. He had seen them all, felt them all in this body and this heart. He knew every failure born of lacking strength, every failure born of lacking knowledge, and every cry at the moment of death. Because he knew they were not lies, he could not accept the words. He did not want to.
+“I love them all. That’s why I can’t stop.”
 
-“If I were strong, if I were smart, if I had more, more… It is frustrating, right?”
+Subaru could not answer.
 
-“Do not talk as though you understand! What do you know about me?”
+Wiping the red from his struck cheek with his fingers, *Subaru* stood in Subaru’s place. Same clothes, same features, same face and name, yet *Natsuki Subaru* looked decisively different from him. He watched Natsuki Subaru.
 
-“I know. You have to understand that I know, too. It is a pointless argument, for both of us.”
+“Honestly, just imagining how hard your position is makes me sick. Everything got wiped clean and you were sent back to the starting-level state, but you had to begin at Stage Six. I understand every complaint you’ve made. They’re wounds I’ve suffered plenty of times myself.”
 
-Subaru’s rebuttal had no strength. Naturally. A rebuttal needed the will to reject the other’s view, to say it was unacceptable, to crush it as wrong. Subaru could not turn that will on this Subaru.
+That was the face of someone who had felt his lack of strength and his lack of knowledge over and over. No—he really had felt them, over and over.
 
-Because he knew. He knew it was not a lie or deception, but everything that made up *Natsuki Subaru*.
+Subaru knew every defeat *Subaru* had suffered, every pain, every grief of *death*. He had seen it all with his own eyes. He had experienced all of it with this body and this ■.
 
-“I should not have looked at your memories…”
+And precisely because he had experienced it, because he knew it was no lie, he could not accept *Subaru*’s words. He did not want to.
 
-“You went and read someone’s diary, then say that?”
+“If I were stronger, if I were smarter, if I were more, more… It’s so damn frustrating, isn’t it?”
 
-“I should not have looked at your memories!”
+“Talking like you understand… What could you know about me?”
 
-The other Subaru’s sulky voice reached him. Subaru clenched his fist. He had struck him, shouted at him, and still he had not abandoned the attempt to talk or meet Subaru’s words. He seemed far more grown-up than Subaru. Perhaps that was natural.
+“I know. And you should know that I know. It’s a pointless argument, really. For me and for you.”
 
-After all, he was one year older than Subaru. A year full of dense experiences in another world, repeated deaths, and many bonds, after which he had earned his present place.
+Subaru’s breath caught.
+
+His rebuttal had no force. Of course it did not.
+
+To rebut someone, you needed the will to reject their claim, to cast it aside as unacceptable, to crush it beneath the declaration that they were wrong. Subaru could not direct that will at *Subaru* now.
+
+Because he knew.
+
+He knew this was neither a lie nor a deception, but everything that made up *Natsuki Subaru*.
+
+“I shouldn’t have looked at your memories…”
+
+“That’s rich, coming from the guy who read someone else’s diary without asking.”
+
+“I shouldn’t have looked at your memories!”
+
+At *Subaru*’s sulky answer, Subaru clenched his fist tight. He had punched him and screamed abuse at him, yet *Subaru* still refused to abandon the conversation. He seemed so much more mature than Subaru. Perhaps that too was only natural.
+
+After all, *Subaru* was supposed to be one year older than Subaru.
+
+He had also spent that year accumulating intense experiences in another world, dying countless times, forging countless bonds, and earning the place he now occupied.
 
 Even so—
 
-“I should not have looked at your memories…”
+“I shouldn’t have looked at your memories…”
 
-Subaru repeated the same words. The other said nothing. Subaru did not want an answer and continued as though delirious.
+Again, Subaru used the same words. As he layered the same regret upon itself once more, *Subaru* said nothing. Subaru had not asked for an answer. He continued as though delirious.
 
-“I wanted to see hope in you. I wanted you to be amazing, and if I learned what supported that amazingness, I thought I could do the same. But…”
+“I wanted to keep seeing hope in you. If you were an amazing guy, and if I figured out the something that supported everything amazing about you, then I thought I could do the same. But…”
 
-But he had understood. He had seen it all.
+But now he understood. He had seen it all.
 
-*Natsuki Subaru* was no different from the Natsuki Subaru here: a weak, small man. He had only met people Subaru did not know, run through stories Subaru did not know, and seen sights Subaru did not know in time Subaru did not know.
+*Natsuki Subaru* was no different from the Natsuki Subaru standing here. He was only a weak, insignificant man. An ordinary person who, in a time Subaru did not know, had met people Subaru did not know, raced through stories Subaru did not know, and seen sights Subaru did not know.
 
-“I wanted to deny you and say something convincing.”
+“I wanted to deny you and give you a convincing lecture.”
 
 But he could not.
 
-“Because I understand your feelings. You are me.”
+“Because I understand how you feel. You’re me.”
 
-He had seen the world *Natsuki Subaru* had seen, experienced the world he had experienced. He had seen every wound Natsuki Subaru had taken in order to love this world, the people in it, Emilia and the others, and keep loving them.
+He had seen the world *Natsuki Subaru* had seen, experienced the world he had experienced. He had seen every wound *Natsuki Subaru* had suffered so that he could fall in love with this world and the people living in it, so he could love Emilia and the others and go on loving them.
 
-He had been mistaken. Since this was himself, perhaps arrogant was the more fitting word. The fantasy that *Natsuki Subaru* was superhuman had been smashed and discarded. The person who had run through unseen stories and reached unseen sights was still only a person, still the same weak and small man Subaru was.
+Subaru had been mistaken. He had understood it all wrong. Since it concerned himself, perhaps *conceited* was the better word.
 
-“I know! I knew it! You kept standing up, you never gave up no matter how many times you died, because you could not do anything else!”
+His fantasy of *Natsuki Subaru* as a superman had been shattered and cast away.
 
-Like Subaru, the other Subaru had struck the same impossible walls again and again. Each time, he died and died, piled up death, changed the situation, changed how he met people and connected with them, and overcame the difficulty.
+“Yeah, I understand! I understood all along! The reason you get up over and over, the reason you never give up no matter how many times you die, is just that you can’t do anything else!”
+
+Just like Subaru, *Subaru* had run into walls he could do nothing about, over and over. Each time he died again and again, piled up *deaths*, changed the circumstances, changed the way he met people and the way he formed bonds with them, and overcame the hardship.
 
 That was all.
 
-“After Rem said all that, how could anyone not stand up? After Otto punched me, I realized how full of myself I had been! I always knew Father and Mother felt that way about me! They are my father and mother!”
+“After Rem said all that, who could stay down?! Otto punched me and made me realize I was full of myself! I always knew Dad and Mom felt that way about me! Of course I did! They’re my dad and mom!”
 
-The sights *Natsuki Subaru* had passed through, the triggers he needed to overcome them, were not the something Subaru had sought. They were only wishes he had piled up.
+The sights *Natsuki Subaru* had passed through, the impetus he had needed to overcome them—none was the something Subaru had sought. There had only been wishes piled one upon another.
 
-“I love Emilia. I want to protect her. I want to be with her. She wanted me to be her knight. I was happy. I want to boast that the girl who fears everyone will hate her can walk around without worry and be someone everyone loves! I finally brought Beatrice out. I want to make her happy for all the time she suffered. She has the right to be happy!”
+“I love Emilia. I want to protect her. I want to be with her. She came to want me as her knight. That made me happy. She’s afraid people will hate her, and I want her to be able to go anywhere without worrying and boast that she’s a girl everyone can come to love! I finally got Beatrice out. I want to make her happy for as long as she suffered. She has the right to be happy!”
 
-So—
+And so—
 
-“You cannot give up because you just love everyone, you bastard! Why are you not superhuman?! Why are you still a stupid kid?!”
+“The reason you can’t give up is only that you love everyone! You bastard! Why aren’t you a superman?! Why are you still a stupid kid?!”
 
-“Be strong like Reinhard! Become someone who can do anything like Julius! If you cannot, be useful like Felix! Why do you not master even one thing like Wilhelm?! If you had even one—”
+*Subaru* said nothing.
 
-After so much time and pain, that was all Subaru had learned. *Natsuki Subaru* was ordinary. He had no cards different from Subaru’s own. He was bad even at playing them and had no luck in a contest. He had not found some hidden superhuman quality, some incomparable strength that would explain every miracle. There was only the same feeble hand Subaru already held.
+“Be strong like Reinhard! Become a guy who can do anything, like Julius! If you can’t do that, be useful like Felix! Why not master even one thing, like Wilhelm-san?! If you had even one of those things…”
 
-If he had even one—
+He had spent so long and suffered so much only to learn this:
+
+*Natsuki Subaru* was an ordinary person. He held no cards different from the ones Subaru had now, was just as poor at playing them, and had no luck at the game.
+
+If he had even one of those things—
 
 “Even one…”
 
-His voice lost all force. Clutching hands that could gain none of them, not even one, he muttered.
+The force had gone out of his voice. Subaru clenched a hand incapable of obtaining any one of them.
 
-“You are not Louis, are you?”
+“…You aren’t Louis, are you?”
 
-The unrelated question came out in a hoarse voice. The long-silent Subaru nodded.
+The hoarse question bore no connection to what had come before.
 
-“No. I am not Louis. I will not say unfortunately. I do not want her butting in. You need no explanation for what an awful personality she has, right?”
+After a long silence, *Subaru* nodded. “Yeah.”
 
-“Yeah… right.”
+“I’m not Louis. And I won’t say that’s unfortunate. I want nothing to do with her butting in. I don’t need to explain that her personality is rotten, do I?”
 
-Subaru answered weakly and covered his face with an arm. His former throat-tearing cries were gone. The fist that had struck Subaru throbbed dully now.
+“Yeah… That’s right.”
 
-If this was the Corridor of Memories, the body here should not even be real, yet it was unfair that it hurt. Pain, and death, were always unfair and unbearable.
+Subaru answered softly, weakly, and covered his face with his arm. His throat-rending cries from moments ago had subsided, and only now did the fist that had struck *Subaru* begin to throb with pain.
 
-That was why Louis Arneb was wrong. Wanting that for herself was unquestionably wrong.
+If this was the Corridor of Memories, then Subaru’s body here should not have been physical, yet it felt pain. That was absurd.
 
-“Why did you disappear?”
+But pain and *death* were always absurd and unbearable.
+
+That was exactly why Louis Arneb, Sin Archbishop of Gluttony, was wrong. The desire to seek such a thing for herself was unquestionably wrong.
+
+“…Why did you disappear?”
 
 “Hm?”
 
-“Why did you go away? Do you know how much trouble it caused when you disappeared?”
+“Why did you go away? Do you have any idea how hard it was after you disappeared…?”
 
-The incomprehension that would not go away, and the trigger that began everything. Why *Natsuki Subaru* disappeared and Natsuki Subaru was born. What had happened to Natsuki Subaru, who vanished with his memories?
+The incomprehension that would not leave him, and the cause that had begun everything. Why *Natsuki Subaru* had disappeared and Natsuki Subaru had been born. What in the world had happened to *Natsuki Subaru* when he vanished along with his memories?
 
-“You disappeared because…”
+“The reason you disappeared…”
 
-“That was my stupid mistake. I entered Taygeta looking for a way to beat Reid. I found Reid’s book, which was fine, but…”
+“…That was my stupid mistake. I went into Taygeta to look for a way to beat Reid. I managed to find Reid’s Tome, which was all well and good, but…”
 
-“It was empty then.”
+“…At the time, Reid’s Tome was empty.”
 
-“And I ran into Gluttony. You know the rest.”
+“And that’s where I ran into Gluttony. You know the rest.”
 
-The other scratched his head, looking back on his shame. Natsuki Subaru met Louis Arneb in the Corridor of Memories, had his memories taken, forgot all of his life in another world, and became Natsuki Subaru, unable to understand himself or the feelings of the people around him.
+*Subaru* scratched his head as he looked back on his own shame.
 
-“Do not put yourself down like that. Though it is hard to say that to you. You are me.”
+Louis Arneb had encountered *Natsuki Subaru* in the Corridor of Memories and stolen his Memories. He had forgotten his entire life in the other world, and Natsuki Subaru had been born: a boy who could understand neither himself nor the feelings of the people around him.
 
-“*Natsuki Subaru* is weak, small, and an utterly hopeless fool.”
+“Don’t put yourself down so much. Though I guess that’s hard. You’re me.”
 
-“No argument.”
+“*Natsuki Subaru* is weak and insignificant and a hopeless idiot.”
 
-“But.”
+“Can’t argue with that.”
 
-“?”
+“But—”
 
-The other Subaru had started to agree with a bitter laugh, then raised his brow at Subaru’s weak voice. Subaru said what came next. It was the unembellished truth earned by seeing more than twenty of that man’s Returns by Death.
+*Subaru*, about to agree with a wry smile, raised his eyebrows.
 
-“You are amazing, *Natsuki Subaru*.”
+Subaru looked at him and finished the thought he had broken off.
 
-It was his unvarnished truth after seeing more than twenty Returns by Death.
+“You’re an amazing guy, *Natsuki Subaru*.”
+
+That was his honest opinion, without the slightest qualification, after witnessing more than twenty Returns by Death.
 
 ***
 
-Subaru narrowed his eyes as he slowly looked at the man before him. A familiar face, an overfamiliar face, a miserable face. It was himself. Himself and not himself, himself yet not someone he could think of as himself.
+Subaru slowly narrowed his eyes as he studied the man standing in front of him.
 
-For the first time, that face reacted as though caught off guard. Subaru found it satisfying.
+The face was familiar, tiresomely so, and ugly too. It was himself. It was him and it was not; it was him, yet he could not think of it as himself.
 
-“The closest stranger, huh.”
+For the first time, that face looked genuinely caught off guard. The sight was gratifying.
 
-Not many people could love themselves from the bottom of their heart. Subaru was especially not one of them. Subaru hated himself. *Natsuki Subaru* probably was no different. Subaru—*Subaru*—hated himself.
+“…The closest stranger.”
 
-But as the closest stranger, when Natsuki Subaru looked at *Natsuki Subaru*, he thought it was embarrassing to say, but he thought he was cool.
+Not many people could love themselves from the bottom of their hearts. Subaru especially was not one of them. He hated himself. *Natsuki Subaru* was probably no different. Subaru and *Subaru* both hated themselves.
 
-“You are weak, hopeless, unable to do anything, and still you struggle because you love them so much. I respect you. So—”
+But when Natsuki Subaru looked at *Natsuki Subaru* as the stranger closest to him, embarrassing as it was to say, he thought the man was cool.
 
-“That was why I read your Tome of the Dead.”
+“You’re weak, hopeless, unable to do anything, and still you struggle because you love them so much. I respect you. So—”
 
-The Tome had not opened simply so he could gnaw at helplessness, regret the loss of a clue, and throw resentment at a self with his own face. Nor had it opened to fulfill the grandiose delusion of tracing the roots of superhuman Natsuki Subaru and gaining incomparable power.
+*Subaru* waited.
 
-He had learned *Natsuki Subaru* was only human, and acknowledged his actions and his path.
+“That’s what it meant for me to read your Tomes of the Dead.”
 
-“You are suddenly embarrassing,” the other Subaru said.
+The Tomes had not opened simply so Subaru could chew on his helplessness, lament the loss of every lead, and hurl resentment at a man who shared his face. Nor had they opened to fulfill the grandiose fantasy that he might trace superhuman Natsuki Subaru to his roots and claim incomparable power.
 
-The Subaru who had frozen at his words suddenly moved. Narrowing his eyes, he glared at Subaru with an irritated—no, embarrassed—look, then slowly pointed at himself.
+They had opened so he could learn that *Natsuki Subaru* was only human, and acknowledge the things he had done and the path he had taken.
 
-“Saying it myself, but you looked back over my life and can still say that? If you put it that way, it is *Natsuki Subaru’s Starting Life in Another World from Zero*.”
+“…You sure got embarrassing all of a sudden.”
 
-“Yeah. Having the protagonist share your name feels weird.”
+*Subaru*, who had frozen at the declaration, abruptly moved again. His eyes narrowed, and he glared at Subaru with displeasure—no, with an air of awkward embarrassment. He slowly pointed at himself.
 
-“It is better than having the heroine share your mother’s name. No, that is not the point.”
+“I know it’s weird for me to say this, but after looking back at everything I’ve done, how can you say that? Put it one way and what you read was ‘Natsuki Subaru’s Starting Life in Another World from Zero.’”
 
-They exchanged light jokes and met each other’s eyes. The other Subaru seemed oddly deflated and gestured at himself.
+“It feels weird when the main character has the same name as you, huh?”
 
-“I said that, but are you really sure? The possibility that I am Louis’s fake has not completely disappeared.”
+“Still better than the heroine having your mom’s name. Wait, that’s not the point.”
 
-“It disappeared. I hit you seriously and you did not change back.”
+They traded quips at an easy pace and met each other’s eyes. *Subaru* looked somewhat deflated. Gesturing to himself, he went on.
 
-“Only Yanagisawa’s copying ability works that way…”
+“I said what I did before, but are you really okay with this? You haven’t ruled out the possibility that I’m a fake made by Louis.”
 
-That was not truly the basis for Subaru’s belief. But he had let go of his doubts at this point, probably because of what the other Subaru had said.
+“I ruled it out. I punched you for real and you didn’t change back.”
 
-Even if Louis Arneb could eat another person’s life from beginning to end without leaving anything, Subaru did not think she could reproduce that face or that voice. She could not understand happiness, blessing, or being happy.
+“That only works on Yanagisawa’s copy ability…”
 
-“Someone who cannot love anyone would not understand returning by death because you love someone.”
+Despite what *Subaru* said, that was not Subaru’s true basis for believing him. By now, he had already let go of his suspicions.
 
-The Subaru before him fell silent. Subaru let out a long, painful breath. Said aloud, it sounded cheap, only a pretty sentiment. Still, he had no other answer.
+The reason was probably something *Subaru* had said earlier.
 
-The Subaru in front of him was, without question, *Natsuki Subaru*.
+Even if Louis Arneb could devour another person’s life from beginning to end without leaving a scrap, Subaru did not think she could recreate that face or that voice.
+
+She could not understand happiness, good fortune, or joy.
+
+And so—
+
+“Someone who can’t love anyone could never understand Returning by Death because you love someone.”
+
+*Subaru* fell silent, and Subaru let out a long, painful breath.
+
+Said aloud, it was painfully trite, no more than a pretty platitude pleasing to the ear. Yet he could find no other answer. The *Subaru* before him was unmistakably *Natsuki Subaru*.
 
 “Why are you here? Were you waiting for me?”
 
-He acknowledged the other as someone with the same roots as himself. Then the question became why two Subarus had met here.
+Subaru had accepted the man before him as someone who shared his origins. That raised a new question: why had the two Subarus met here?
 
-The other Subaru pressed a foot into the perfectly white floor. The place where their lives crossed had to be this one, he said, because it was the single point at which the Subaru who still had his memories and the Subaru who had lost them could meet.
+At Subaru’s question, *Subaru* planted his foot firmly on the pure-white floor.
 
-“We met here because this is our only point of contact.”
+“You and I met here because this is the only point of contact between us.”
 
 “Our point of contact…”
 
-“In the tower, the Subaru with memories and the Subaru without memories cross only in the Tome of the Dead from this loop. We could not meet before here or after here.”
+“Inside the tower, the only place the me with Memories and the you without them intersect is the Tome of the Dead from this loop. We couldn’t have met after this point or before it.”
 
-“Then I will return to my first question. Why are you here?”
+Subaru paused. “Then I’m going back to my first question. Why are you here?”
 
-The explanation did not settle in Subaru, and he asked again. Strictly speaking, it made no sense for the two of them to meet. A Subaru with memories and one without would be existing at once.
+The explanation did not sit right, and Subaru asked the same question again.
 
-He did not know the precise rules by which Tomes of the Dead were made. For that matter, it was strange enough that the book for Natsuki Subaru had been piled up for every death so far. That required the world to observe and record Natsuki Subaru’s deaths from outside.
+Strictly speaking, it made no sense for the two Subarus to meet here. It meant that the Subaru with Memories and the Subaru without them existed at the same time.
 
-Was Od Laguna filling the role of that observer?
+They did not know the exact rules by which a Tome of the Dead was created. For that matter, the very fact that Tomes of the Dead bearing Natsuki Subaru’s name had been piled up for every time he died was strange. It could not have happened unless the world had observed Natsuki Subaru’s *deaths* from outside and recorded them.
 
-“But then I do not understand why Louis, in the Corridor of Memories, was so excited to observe Return by Death. If it can be recognized from outside—”
+Had Od Laguna served as that observer?
 
-“She only sits in the Corridor of Memories. She is not its ruler. The ruler there is probably someone with an even worse personality, given this situation.”
+“But then I don’t understand why Louis, sitting in the Corridor of Memories, got so excited when she witnessed Return by Death. If it can be recognized from outside…”
 
-“I understand the bad personality part. The leading suspect is…”
+“She just lives in the Corridor of Memories. She doesn’t rule it. Whoever rules that place is probably somebody with an even nastier personality, judging from this situation.”
 
-They broke off together, then spoke in unison.
+“I buy the nasty personality. The likeliest candidate is…”
 
-““Flugel the Sage.””
+Subaru broke off once. Then Subaru and *Subaru* spoke together.
 
-He was the leading candidate for a terrible person: involved in building Pleiades Watchtower, installing a Trial that kept Reid there, and making Shaula endure four hundred years of suffering without knowing when it would end. Honestly, Subaru felt sorry for Shaula. If he could, he wanted to take her away from that master.
+“The Sage, Flugel.”
 
-“Then why are the version of me with memories and without them here at the same time?”
+He was the likeliest candidate for the title of rotten bastard. He had helped build the Pleiades Watchtower, established Trials that included putting Reid in place, and burdened Shaula with four hundred years of hardship, with no end in sight.
 
-“That is the kind of question without an answer. You are here and I am here.”
+Honestly, Subaru felt sorry for Shaula. If he could, he wanted to take her away from this so-called master.
 
-“Is that really how it is?”
+“So the reason the me with Memories and the one without them can exist at the same time is…”
 
-It caught in Subaru, but he accepted the words and lowered his chin. It was certainly a problem without a questioner. Even if they reached some logic, they would not obtain an answer.
+*Subaru* paused. “It’s the kind of question with no answer. Given that I’m here and you’re here.”
 
-If he had to pursue this question and get one, then—
+“Is that… really how it works?”
 
-“As long as you really are not Louis Arneb, it is not a problem.”
+Something caught in Subaru, but he accepted *Subaru*’s words and lowered his chin. It was indeed the kind of problem with no question setter. Even if they arrived at some kind of logic, they would never receive the answer.
 
-“You are persistent. Do you really believe me?”
+And if they had to pursue the question to an answer, then—
 
-“I do, I do. I will believe you more if you let me hit the other cheek too.”
+“It isn’t a problem unless you really are Louis Arneb.”
 
-“That does not make it a bargain.”
+“You keep checking. Do you actually believe me?”
 
-They traded casual jokes, and Subaru shrugged. That cowardly talk that shifted the center of the matter was obvious when it came from himself, even if it might work on someone else. He could see too clearly the instinct to slide the conversation away from the one thing that hurt most, and he refused to let it happen.
+“I believe you, I believe you. I’d believe you even more if you let me punch the other cheek.”
 
-So Subaru deliberately asked the same question a third time.
+“Oh, sure. What a bargain—like hell it is.”
 
-“Hey, other me. What are you here for?”
+They exchanged easy quips, and Subaru shrugged at *Subaru*’s answer. The cowardly technique of trying to steer a conversation away from its core might work when someone else used it. When it was his own technique, it was far too transparent.
 
-The other Subaru chose silence.
+So Subaru deliberately asked the same question for a third time.
 
-“You are not asking whether I understand?”
+“Hey, other me. Why are you here?”
 
-His black eyes narrowed. No joke came back. Instead, the other’s eyes held the brightness that had been there from the beginning: probably something called guilt.
+*Subaru* chose silence.
 
-So Subaru asked in an especially bright tone.
+“You’re not asking if I can figure it out myself.”
 
-“What do you think happens when memories merge?”
+Subaru narrowed his black eyes as he murmured at *Subaru*’s response. This time, none of the light answers from before came back.
+
+Instead, *Subaru*’s black eyes held the gleam that had been there from the start.
+
+It was probably what people called guilt.
+
+“Hey, what do you think happens when our memories are integrated?”
+
+That was why Subaru asked in an especially bright voice.
 
 ***
 
-“Is there an answer in this kind of story for which one is what?”
+“Does this sort of story have an answer for which one of us ends up how?”
 
-“I do not know. I do not think there is a clear answer.”
+“Dunno. I get the feeling there isn’t one clear answer.”
 
-“You know more about this place than I do. Do you know any rules that give you an advantage over me?”
+“You seem like you know this place better than me. Any useful rules you know that I don’t?”
 
-“You read my anatomy book. It is fifty-fifty.”
+“You’ve read my complete anatomy cover to cover. We’re even.”
 
-“Fifty-fifty.”
+“Even, huh?”
 
-“Fifty-fifty.”
+“Even.”
 
-“What if we run into each other and accidentally annihilate each other?”
+“…What if we bump into each other and annihilate by accident?”
 
-“Do not say that. Whatever worries you worries me too.”
+“Don’t say that. Most things that scare you scare me too…”
 
-“Right. Then no hard feelings no matter who wins?”
+“Fair point. Then no hard feelings, whichever one wins?”
 
-“No, I will hold a massive grudge. And if I do, you do too.”
+“No, I’ll resent the hell out of you. And if I’ll resent you, that means you’ll resent me too.”
 
-“That is true. Probably. Hmm, my heart is narrow.”
+“Well, yeah. Probably. Yeah. Man, the ■ is narrow.”
 
 “What?”
 
-“My heart is narrow. Wait, did that sound strange?”
+“The ■ is narrow… Wait, did that sound weird?”
 
-“…No. I probably misheard.”
+“…No, I probably misheard you.”
 
-They were silent for a moment.
+Neither spoke.
 
-“Oh, right. There is a possibility, so I want to tell you some things. Can I?”
+Neither spoke.
 
-“After this much, say whatever you want.”
+“Oh, right. There are a few things I want to say, just in case. Is that okay?”
 
-“You know this world better than I do. The advantage mostly vanished after reading the Tome, but some things changed, right?”
+“We’ve come this far. Say whatever you’ve got.”
 
-“Changed things?”
+“Basically, you know more about this world than I do… Reading the Tomes of the Dead wiped out most of that advantage, but there are still a few differences, right?”
 
-“After my memories disappeared, I spoke with everyone and learned about them. The story of *Natsuki Subaru’s Starting Life in Another World from Zero* that you do not know.”
+“Differences?”
 
-The other said nothing.
+“After I lost my Memories, I talked to everyone and learned things about them. It’s the part of ‘Natsuki Subaru’s Starting Life in Another World from Zero’ that you don’t know.”
 
-“First, Meili. She has a lot of baggage and she is difficult, but if you talk to her, she understands. Talk with her properly. Meili-senpai is hot in my mind right now.”
+*Subaru* said nothing.
 
-“Okay.”
+“First, Meili. She’s carrying a bunch of ticking bombs and she’s a handful, but she’s someone you can understand if you talk to her, so make sure you do. Meili-senpai is really hot in my rankings right now.”
 
-“There is also a huge scorpion wandering around the tower. That is Shaula. She is in a seriously dangerous state, but she is not doing it because she wants to. Save her too.”
+“Yeah. Got it.”
 
-“Okay.”
+“Also, there’s this huge scorpion prowling the tower. That’s Shaula. She’s wound up in a pretty dangerous state, but… she didn’t choose to do it. Save her too.”
 
-“Oh, I forgot to say: when I met Louis, Rem kicked me in the back. I did not remember Rem then, so I only remembered what kind of girl she was after reading the book…but yeah. She was my Rem, as expected.”
+“Yeah. Got it.”
 
-“No, she is my Rem.”
+“Oh, almost forgot. When I met Louis, Rem kicked me in the back. I didn’t remember her then, so I only recalled what kind of girl she was after I read the Tomes, but… Yeah, that was my Rem, all right.”
+
+“No, she’s my Rem.”
 
 “No, mine.”
 
 “Mine.”
 
-They fell silent.
+They stared at each other.
 
-“Ram said that when the season of snowmelt comes, what vanished will show itself again. As expected of her.”
+They stared at each other.
 
-“Yeah.”
+“Ram said that when the season of the thaw came, whatever had disappeared from sight would show itself again. That it would raise its face. She really is something.”
 
-“As for Julius, we do not need to say anything. He is not so unreliable that you or I have to say something.”
+“Yeah, she is.”
 
-“I agree.”
+“As for Julius… Well, there’s probably no need to say anything. He isn’t so unreliable that either you or I need to tell the other what to do about him.”
 
-“Thank you for apologizing to Father and Mother.”
+“Yeah. Agreed.”
 
-“Yeah.”
+“Thanks for apologizing to Dad and Mom.”
 
-“Thank you for saving Otto and Garfiel.”
+“Yeah. Sure.”
 
-“Yeah.”
-
-“Thank you for saving Petra and Frederica and everyone in Earlham Village.”
+“Thanks for saving Otto and Garfiel.”
 
 “Yeah.”
 
-“Thank you for bringing Beatrice out and holding hands with her.”
+“Thanks for saving Petra, Frederica, and everyone in Earlham Village.”
 
-The other Subaru said nothing.
+“Yeah.”
 
-“Emilia…”
+“Thanks for getting Beatrice out and taking her hand.”
 
-Silence.
+*Subaru* did not answer.
 
-“Thank you for loving Emilia. I love her too. I love her so much.”
+“And Emilia…”
+
+Still no answer.
+
+“Thank you for falling in love with Emilia. I love her too. I love her so much.”
 
 “…Yeah. I know.”
 
-“Natsuki Subaru. I know properly that you are amazing, and because you are, I know you will be all right.”
+“*Natsuki Subaru*. I understand how amazing you are. I really do. So I know you’ll be all right.”
 
 “Yeah.”
 
-“Yeah. You are right.”
-
 Silence.
 
-“Yeah. We will be all right.”
+Then *Subaru* answered, “Yeah… That’s right.”
+
+Silence again.
+
+Then *Subaru* said, “Yeah. We’ll be all right.”
 
 ***
 
-“All right, huh.”
+“All right, huh,” *Subaru* said.
 
-“Yeah. We will be all right.”
+“Yeah. We’ll be all right,” Subaru assured him.
 
-“Because I properly know you are amazing.”
+“I understand how amazing you are.”
 
-“…Yeah, but. Yeah. I have to say this.”
+“…Yeah. But, right. There is one thing I’ve gotta say.”
 
-“My summer vacation is over.”
+*Subaru* waited without a word.
+
+Subaru continued, “My summer vacation is over, huh.”
 
 ***
 
-Their final exchange was the cliché of placing hand against hand.
+Their last exchange was the corny business of pressing hand to hand.
 
-Subaru inhaled and exhaled. The merging had probably occurred in an irregular form. No, a merging was probably not meant to occur here at all. Subaru himself was an irregularity, and so was everything that had happened to bring them into this blank place in the Corridor of Memories.
+Subaru drew in a breath and released it.
 
-Subaru’s existence, the event itself, everything was irregular.
+Integration had probably taken place in an irregular fashion. No—originally, integration was never supposed to be a process carried out in this place.
 
-Tears ran down the cheek of the self standing there. Subaru only noticed when drops fell from his chin. Somehow he could not bring himself to wipe them away, because the tears did not seem to belong to Subaru.
+Subaru’s very existence, and everything that had happened, had been irregular.
 
-They belonged to the person slowly melting into him now.
+He stood in silence.
 
-He breathed deeply again and again and turned his awareness through his mind. Burned into his own memories were—
+Only when the drop fell from his chin did Subaru realize that a tear had run down his cheek. He somehow did not feel like wiping it away, perhaps because the falling tear did not seem to be one Subaru himself had shed.
 
-“Ngh.”
+It was a tear shed by someone inside Subaru who was now slowly merging with him.
 
-Twenty unknowing Returns by Death flashed back through Natsuki Subaru. Each was a death that had come while he struggled and writhed in the tower. The part he had feared might not carry over had connected.
+Subaru took breath after deep breath and sent his awareness through his mind. Burned into his own memories there—
 
-It had connected, but—
+His breath caught.
 
-“You crossed more than enough dangerous bridges too…!”
+Without warning, the twenty *deaths* of Natsuki Subaru—deaths of which the restored Natsuki Subaru had been unaware until now—flashed through his mind.
 
-The other him had praised Subaru so much. Taking in his solitary struggle and his painful fight after trusting his companions, Subaru understood: as he had said, he could respect him.
+Each had come as he struggled and fought inside the tower. The *deaths* he had suffered in the process, the part he had feared might not carry over, had connected.
 
-He took a deep breath to suppress that feeling and his strangely rapid heartbeat, then nodded. Subaru raised his face and looked forward.
+They had connected, but—
 
-The white space had not changed. It was a blank area in the Corridor of Memories, a place made by an irregular situation and left empty in the middle of that white world.
+“You took more than your share of insane risks too…!”
 
-At the spot where the other Subaru had placed hands with him only moments ago, a small figure sat collapsed. Subaru narrowed his black eyes as he looked down at it.
+The other self had heaped praise on Subaru, and now Subaru took in the sight of that man’s solitary struggle, followed by the desperate fight after he chose to trust his companions, and understood.
 
-Then he asked quietly.
+It was just as Subaru had said. He was someone Subaru could respect.
 
-“Did you see what you wanted to see? Louis Arneb.”
+Subaru took a deep breath, holding down that feeling and the unnaturally rapid beat of his heart, and nodded. Then he raised his face and looked ahead.
 
-He addressed Natsuki Subaru—no, Louis Arneb—who had read through the Tome of the Dead, reached this place, and disappeared from it.
+The white space was unchanged.
+
+It was a blank region in the Corridor of Memories, created by an irregular event.
+
+Until a few moments ago, another Subaru had stood there, pressing his hand to Subaru’s. Now a small figure sat collapsed in that place. Subaru looked down at the figure and narrowed his black eyes.
+
+Then he asked quietly, “Well? Did you get to see what you wanted to see, Louis Arneb?”
+
+The reader of the Tomes of the Dead who had reached this place and vanished had been Natsuki Subaru—no, Louis Arneb.

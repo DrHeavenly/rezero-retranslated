@@ -15,7 +15,8 @@ Everything else here follows from that.
 ## Loop
 
 **1. Plan (no file reads).** Resolve the request to a list of chapters with `ls`. Skip any that
-already have a final — the batch is resumable, and re-rendering is pure waste.
+already have a final unless review rejected it **and** the retry has a stated information delta.
+The batch is resumable; re-rendering with unchanged inputs is pure waste.
 
 ```bash
 python3 batch_status.py 6        # -> per-chapter todo/done for an arc, plus the total
@@ -37,8 +38,14 @@ Exit 0 → wave is done, start the next. Failures → send the failing file back
 subagent** with the checker output; never fix a final in the session, since that means reading it.
 
 **4. After the last wave**, append the collected glossary proposals (step 5 of the report) to
-`GLOSSARY.md` in one edit, and report to the user: chapters rendered, checker state, anything
-flagged.
+`GLOSSARY.md` in one edit.
+
+**5. Review the batch.** A render is not finished until it has passed the accuracy gate — switch
+to the **`review-batch` skill** and run it over exactly the chapters this batch rendered
+(`python3 review_status.py --paths 6` lists what is outstanding). Then report to the user:
+chapters rendered, checker state, review edits applied, anything flagged. If the batch is too
+large to review in the same prompt, say so and leave the ledger to resume from — never report a
+batch as done while it is unreviewed.
 
 ## The subagent prompt
 
@@ -66,6 +73,26 @@ Fill in the two paths, change nothing else.
 > 3. any name/term/voice you had to decide, as a glossary line to append (or "none")
 > 4. anything the raw itself gets wrong — typo, continuity error, garbled text (or "none")
 > 5. any ambiguity you resolved and how (or "none")
+
+## Re-rendering a chapter the review rejected
+
+A chapter can arrive here from `review-batch` rather than from `batch_status.py`: its previous
+render failed the gate badly enough that editing it was the wrong move. Dispatch it with the
+prompt above **plus these lines**:
+
+> A previous render of this chapter was rejected at review. Read `reviews/notes/arc06_ch012.md` —
+> its `## Re-render brief` lists what that render got wrong and what the Japanese actually says at
+> each point. Treat it as binding: do not repeat those misreads. It is a list of errors to avoid,
+> **not** prose to copy, and it does not replace translating the raw yourself from scratch.
+>
+> Retry information delta: `<state the new/revised brief, corrected interpretation, rule,
+> glossary/KB decision, or tooling change that makes this attempt meaningfully different>`.
+
+The brief is the only case where a renderer reads English about the chapter before translating
+it, and it is deliberately a list of *errors*, never phrasing — a brief that supplied sentences
+would anchor the new render exactly the way reading WCT would. Overwrite the old final in place
+and send the result back through `review-batch` with a fresh subagent. Do not dispatch a retry
+when the information-delta line is empty or merely says that the final will be rewritten.
 
 ## Why the pieces are what they are
 

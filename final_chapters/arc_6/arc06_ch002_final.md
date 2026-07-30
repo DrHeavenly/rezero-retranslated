@@ -124,7 +124,7 @@ Put to him as ordinary common sense, it was an argument with some push behind it
 
 “I’m a merchant, an’ ’course money matters to me. But there’s things ya can’t trade for money, an’ this here’s one of ’em.”
 
-With a hand laid to her flat chest, Anastasia—Scarfidna—made that boast without a flicker. For all that she was playing Anastasia, there was a strange force in the one remark. Force enough to push even Subaru back on his heels, and he knew she was not, at present, the real her.
+With a hand laid to her flat chest, Anastasia—Scarfdna—made that boast without a flicker. For all that she was playing Anastasia, there was a strange force in the one remark. Force enough to push even Subaru back on his heels, and he knew she was not, at present, the real her.
 
 Looked at straight on by that Anastasia, Roswaal closed one eye. He glared down at her a while with nothing but the yellow gaze.
 
@@ -292,7 +292,7 @@ Roswaal let that slip, leaning his weight into the back of the sofa, sinking dee
 
 “Does this make me another member of the party favorably disposed toward him? What do you think?”
 
-“Betty thinks you are about to say something revolting, I suppose,” Beatrice said. “And in your case it is not as though you could not actually go through with it, so there is nothing to call it but frightening, in fact.”
+“Betty thinks you should not start saying such revolting things, I suppose,” Beatrice said. “And in your case it is not as though you could not actually go through with it, so there is nothing to call it but frightening, in fact.”
 
 “I am not so lacking in discretion as to make advances in this body, I assure yooou.”
 
@@ -312,13 +312,13 @@ Beatrice pulled a sour face at the faintly lewd smile on him and told him so out
 
 “You and I do not stand in the same position. Unlike you, who are so easily swayed, I am constant.”
 
-“And since being constant has not brought you so much as a graze against Mother, Betty, who can hold Subaru’s hand, is several hundred times better off, so it does not even annoy her, I suppose.”
+“And seeing how that constancy has not brought you anywhere near Mother, Betty, who can hold Subaru’s hand, is several hundred times better off. So it does not even annoy her, I suppose.”
 
 “How you have leeearned to talk. You, playing at librarian of the Forbidden Library. Do be as happy as you possibly caaan.”
 
 “Of course, in fact. And so Betty will take the liberty of moving to protect that happiness, I suppose.”
 
-Roswaal, still sitting, and Beatrice, standing in front of him, struck sparks off each other at exactly the same eye level. Then, as though to look into the chest of the round-eyed girl, he narrowed his eyes.
+Roswaal, still sitting, and Beatrice, standing in front of him, struck sparks off each other at exactly the same eye level. Then, as though trying to peer into the round-eyed girl’s thoughts, he narrowed his eyes.
 
 “One Sin Archbishop struck down. That should make the second one to have gone inside Subaru-kun.”
 
@@ -326,7 +326,7 @@ Roswaal, still sitting, and Beatrice, standing in front of him, struck sparks of
 
 “But none of them is as near to it as he is, and none of them overlaps it. Which gets chosen, the one that only grazes or the one that overlaps, is self-evident. Do stop the tiresome show of concern.”
 
-“Betty will not let you do any more, I suppose.”
+“Betty will not let this go any further, I suppose.”
 
 Beatrice answered him in a voice with resolve hidden inside it. The girl gripped the sleeve of her own arm tight and glared at him.
 

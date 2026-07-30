@@ -40,6 +40,7 @@ const IGNORE_DIRS = new Set([
   "public",
   "out",
   "legacy_wct",
+  "reviews",
 ]);
 
 /** Known display labels; unknown slugs fall back to a derived label. */
