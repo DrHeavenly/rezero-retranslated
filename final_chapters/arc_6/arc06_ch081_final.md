@@ -100,7 +100,7 @@ Volcanica said nothing.
 
 Volcanica looked as though he had forgotten what he was supposed to do. Even so, that the Divine Dragon went on sitting here was proof of how firm his will was to keep the promise he had exchanged before his mind met its *death*.
 
-The Sage, the Sword Saint, and the Divine Dragon, each of them setting a trial to test wisdom, strength, and resolve respectively.
+The Sage, the Sword Saint, and the Divine Dragon, each of them to test wisdom, strength, and resolve respectively.
 
 In that case—
 
