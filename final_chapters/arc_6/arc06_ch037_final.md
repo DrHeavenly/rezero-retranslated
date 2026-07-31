@@ -10,7 +10,7 @@ Subaru received the apology with a flustered little shake of his head. In truth,
 
 “Nah. Nothing.”
 
-Her long black braid swayed. There was no hidden meaning in her, no malice, no deep thought. In other words, she did not think at all. Somehow, that was a comfort to Subaru now. It was better than having everyone watching his face, worrying too much, and looking at every move he made with unease.
+Her long black braid swayed. Subaru shrugged, faintly self-conscious. There was no hidden meaning in her, no malice, no deep thought. In other words, she did not think at all. Somehow, that was a comfort to Subaru now. It was better than having everyone watching his face, worrying too much, and looking at every move he made with unease.
 
 “As far as I can tell, there seems to be no system to the arrangement of the books,” Julius said, surveying the archive. “They are not in title order, nor does the chronology appear to be in order. Even books I distinctly recall finding yesterday are no longer on the same shelves.”
 
@@ -20,7 +20,7 @@ Subaru wrinkled his nose. An archive with an overwhelming number of books was ba
 
 “What if we pulled books out one by one and stacked them on the floor? Pick a shelf as the starting point—there’s no edge when the shelves go all the way around the room, but still. If we just searched everything, wouldn’t something turn up?”
 
-“I imagine it would be wiser not to,” Echidna said, shaking her head. “It would likely violate one of the tower’s prohibitions. It could be judged disrespect toward the archive.”
+“I imagine it would be wiser not to,” Echidna said. “It would likely violate one of the tower’s prohibitions. It could be judged disrespect toward the archive.”
 
 “Could it?” Beatrice folded her short arms. “Even Betty, who has experience as a librarian, cannot overlook books being left on the floor, I suppose. One must not treat books with such disrespect.”
 
@@ -68,7 +68,7 @@ Subaru caught his breath. Noticing, Emilia hurriedly waved her hands.
 
 She made a forced smile as if she were telling herself so.
 
-“Uh, Emilia-tan. Listen, I…” Subaru put a hand to his head, unable to find anything to say.
+“Uh, Emilia-chan. Listen, I…” Subaru put a hand to his head, unable to find anything to say.
 
 Whatever he said now felt as though it would be wrong. The right answer in this place existed only in memories that had vanished far away. Every choice offered to him was the wrong one. What could he say to a girl trying to bear her grief in such a nightmarish situation?
 
@@ -136,7 +136,7 @@ In any case, whether Echidna and Julius’s reasoning was fact or not, it was a 
 
 “Honestly, whether you two are right or not, I’m against flailing around at random here too. I just don’t feel like my dropped memories are gonna turn up if I keep desperately kicking and thrashing.”
 
-“Is there any basis for that statement?” Echidna asked.
+“Is there any basis for that statement?” Ram asked.
 
 “It’s a feeling. And if this really is part of the Trial, maybe clearing the tower’s Trial from top to bottom will make my memories pop back up.”
 
@@ -264,7 +264,7 @@ It was too embarrassing to try pose after pose in front of someone. Naturally, B
 
 “When Subaru is left alone, he loses his memories or gets up to no good! Betty will not move an inch, I suppose!”
 
-“I’m happy and grateful you feel that way, but I’m about to do things nobody can see!”
+“I’m happy and grateful you feel that way, but I’m about to do stuff I can’t let anybody see!”
 
 “There is no need for such distant consideration between Subaru and Betty, in fact!”
 
@@ -280,7 +280,7 @@ Twisting his lips, Subaru drew the whip fastened at the back of his waist and id
 
 He had hit his shin hard and rubbed his leg with tears in his eyes. To begin with, what did it say about him that he had chosen a whip as his favorite weapon? Rather than a sword or a gun, he had picked a whip. It suggested the kind of person who mistook being different for being cool.
 
-“If I could use it before, then I didn’t only lose what was in my head.”
+“If I could use it before, then the only thing I lost was what was in my head.”
 
 Kneeling as he rubbed his leg, Subaru thought that. Then his face twisted at the hopeless possibility.
 
@@ -290,7 +290,7 @@ Wasn’t he a hollow shell?
 
 “Hah.”
 
-Subaru stood with a short exhale. The four words that had appeared in his mind were so stupid that he wanted to laugh like an idiot.
+Subaru stood with a short exhale. The word that had appeared in his mind was so stupid that he wanted to laugh like an idiot.
 
 A hollow shell? What was new about that? When had Natsuki Subaru ever not been a hollow shell?
 
@@ -390,7 +390,7 @@ The first thing he heard upon waking was a voice like a silver bell. Thin finger
 
 Right in front of him stood a moon fairy of terrifying beauty.
 
-“No, Emilia-tan…?”
+“No, Emilia-chan…?”
 
 “Ah, Subaru, thank goodness. You’re awake. I was reaaally worried.”
 

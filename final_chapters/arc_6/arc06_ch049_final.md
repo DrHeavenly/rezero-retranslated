@@ -1,6 +1,6 @@
 # Chapter 49 — To You, the Failed Imitation
 
-Little by little, the numb feeling was leaving Subaru’s arm.
+Little by little, little by little, the numb feeling was leaving Subaru’s arm.
 
 He felt it beneath his sleeve without looking: Meili’s dying claw marks were slowly, steadily healing away.
 
@@ -14,11 +14,11 @@ Now that he could feel his wounds actually healing, he had to regret the mean su
 
 Subaru said nothing.
 
-*But it’s good that Beatrice-chan was so unobservant. The wounds on your hand were proof that couldn’t move, and now they’ll disappear.*
+*But it’s good that Beatrice-chan was so unobservant. The wounds on your hand were undeniable proof, and now they’ll disappear for you.*
 
 The phantom girl who went on and on inside his head was unbearable.
 
-What made it bitter was that Subaru could not deny how accurately her words gouged out his own heart. He did not know whether the phantom was a runaway part of himself, or a literal ghost that had possessed him because he read a Tome of the Dead.
+What made it bitter was that the girl’s words gouged his heart so accurately that he could not swear they did not reflect his own true feelings. He did not know whether the phantom was a runaway part of himself, or a literal ghost that had possessed him because he read a Tome of the Dead.
 
 Whatever the truth, he knew he could not listen to her. He should not. That urgent fact was all he had.
 
@@ -42,7 +42,7 @@ Beatrice, who had brought him here, had gone to tell Emilia and the others that 
 
 Even speaking the unconscious girl’s name stirred nothing inside him.
 
-She was a girl whose name he knew, nothing more; he did not even remember exchanging words with her. He knew only that she was Ram’s twin sister, that she was one of Emilia’s companions, and that they had come to this tower to seek a way to wake her from her long sleep.
+She was a girl whose name he knew, nothing more; he did not even remember exchanging words with her. He knew only that she was Ram’s younger twin sister, that she was one of Emilia’s companions, and that they had come to this tower to seek a way to wake her from her long sleep.
 
 He wanted to know more than that.
 
@@ -90,7 +90,7 @@ As long as Patrasche’s eyes shone on him, no matter how impatience drove him, 
 
 But after seeing the Tomes of the Dead, Subaru was losing the ability to trust even Patrasche with an open heart, though he had felt such singular affection for her.
 
-“…Was that your aim too, Natsuki Subaru?”
+“…Was that your aim too, *Natsuki Subaru*?”
 
 The more he wanted to believe, the more he wondered where their true intentions lay, the more Natsuki Subaru became isolated in this other world with no support.
 
@@ -126,7 +126,7 @@ Subaru was a ridiculous clown, struggling to balance on top of a clockwork tower
 
 But no one interrupted that ridiculous clown’s performance before the curtain call.
 
-Because, fortunately, Meili Portroute’s corpse was not found anywhere.
+Because, fortunately, Meili Portroute’s corpse *was not found* anywhere.
 
 ***
 
@@ -152,7 +152,7 @@ It was not only Ram. Everyone in the tower was the same.
 
 Emilia and Beatrice spoke of the red-haired, eyepatched man who guarded the Second Floor. Subaru remembered only being hurt by him, but Emilia, who had gone to question him, had apparently come back safely without injury.
 
-He felt relieved, then shook his head. He had no reason to feel relief about such a thing, and no right to. He did not even know whether Emilia had a right to be relieved by Subaru’s relief at her safety.
+He felt relieved, then shook his head. He had no reason to feel relief about such a thing, and no right to. He did not even know whether Emilia herself had any right to have Subaru feel relief at her safety.
 
 “May I say one thing?” Echidna asked at the end of dinner, after finishing the tasteless soup that had barely taken the edge off her hunger. “I would like to make a suggestion, prepared to be called cruel.”
 
@@ -366,7 +366,7 @@ Stunned, Subaru stiffened at the voice from behind and turned around slowly.
 
 In Subaru’s pale-faced sight, a single shadow stood at the entrance of the not especially large room.
 
-Long pink hair, pale-red eyes sharp and rational, a dignified yet lovely face fixed coldly on him. The girl held herself in her arms, and there was something almost spectacularly beautiful about her stance.
+Pink hair worn short, pale-red eyes sharp and rational, a dignified yet lovely face fixed coldly on him. The girl held herself in her arms, and there was something almost spectacularly beautiful about her stance.
 
 With that out-of-place thought in his chest, Subaru stared rigidly at the girl. Ram narrowed her eyes and spoke in a voice without the slightest warmth.
 

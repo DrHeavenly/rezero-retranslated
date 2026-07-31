@@ -1,497 +1,489 @@
 # Chapter 85 — Good Loser
 
-Calling himself the Finest of Knights had taken courage.
+To name himself the Finest of Knights had taken courage.
 
-There was pride in being called that by others, in receiving their praise. But he had never once called himself the finest, or the most excellent. He had worked without stint and spent his days honing himself; of that, he was proud. Yet he was a man of little talent and much immaturity, always surrounded by predecessors finer than himself, comrades worthy of respect, juniors deserving astonishment. It had seemed regrettable, and it had seemed a happiness.
+There was pride in being called that by others, in being praised for it. But not once had he applied the words *most* and *excellent* to himself. He had the pride of a man who had piled up unsparing effort and spent his days in refinement, and yet, being of poor talent and unripe, he had only to look upward to find no end of it: predecessors more excellent than he, comrades to be honored, juniors to be marveled at, and nothing else all around him. He thought that galling. He thought it a blessing too.
 
-To be acknowledged by another ought to be a reward at the end of striving and devoted effort. And if one meant to be acknowledged by everyone, that striving had to be immense—training so formidable that it would make anyone bow their head in awe merely to behold it.
+To be recognized by someone ought to be the return earned at the end of exertion and devotion. All the more so if a man meant to be recognized by everyone: that exertion and that devotion would have to be prodigious, refinement of a kind that would humble anyone by the fact of it alone.
 
-Had he made an effort worthy of that?
+Had he truly made an effort worthy of that?
 
-Julius had worked without stint and spent his days honing himself. But had he surpassed his limits? Had he polished himself until he collapsed, every day? Had others’ efforts stirred him to vow an even greater effort of his own?
+He did have the pride, certainly, of a man who had piled up unsparing effort and spent his days in refinement. But had he gone past his limit? Had he, day in and day out, honed himself until his strength gave out? Had he, spurred by the exertion of others, sworn to his ideal a still greater effort?
 
-He would answer those questions himself.
+To that questioning of himself, he would give his own answer.
 
-Julius Juukulius had done those things. He had gone beyond his limits, honed himself to exhaustion, and taken others’ striving as an example to swear himself to further effort.
+Julius Juukulius had done all of it. He had gone past his limit, honed himself until his strength gave out, and, taking the exertion of others for his model, sworn to a still greater effort. That was why he could stand before the being at the summit of the *sword* and throw out his chest without shame.
 
-That was why he could stand before the pinnacle of the sword with his chest held high.
+“I am the Finest of Knights, Julius Juukulius. The sword of the Kingdom, and I will cut you down.”
 
-“I am the Finest of Knights, Julius Juukulius,” Julius declared. “I am the Kingdom’s sword, and I will cut you down.”
+Julius gripped the hem of his mantle and bowed, and there in front of him the Sword Saint kept silent. The eye not covered by the eyepatch he had closed as well, and he did not look at Julius. He only folded his thick, powerful arms and turned something over quietly in his mind.
 
-The Sword Saint stood before him in silence. His uncovered eye was shut as well; he did not look at Julius. He merely folded his thick, powerful arms and considered something.
+The thinking did not last long. That he was by nature unsuited to thought was plain enough even from so short an acquaintance as theirs. And so—
 
-The consideration did not last. Even through their short acquaintance, Julius had learned that thinking was not Reid’s forte.
+“Aah, aah, aaaah, aaaaaaaaaaaaaaah—an’ there ya have it!!”
 
-“Ah, ah, ahhhh, ahhhhhhhhhhh—damn it!”
+Scrubbing at his own head, the Sword Saint, Reid, stamped his foot once, hard. That single blow set the white floor of the second level rocking as though it had burst. Echidna, watching the two of them face off, flinched; Julius, standing straight, did not waver in the slightest. Reid took that in and clicked his tongue.
 
-Reid raked at his own head, then stamped hard. The white floor of the second level shuddered as though it had cracked. Echidna flinched as she watched them, but Julius did not sway even a little. Reid clicked his tongue at that.
+“Show, show, show… yeah, it’s all show. Knew it. You go spoutin’ the same stuff as my underling. Right down to the bone, you’re a guy I can’t stand, you.”
 
-“Showing off, showing off, showing off… Ah, so that’s it. You really do talk like one of my underlings. God, you’re a pain in the ass.”
+“Regrettably, I have no notion of whom you mean. Still, I cannot help feeling sympathy for that gentleman, your underling.”
 
-“I regret that I have no idea what you mean, but I cannot help sympathizing with this underling.”
+“Hah? Who said my underling was a man? For starters, there’s no fun in draggin’ a guy around with ya, is there. The underling I’m talkin’ about is a woman. Good face on her, but her logic won’t shut up.”
 
-“Huh? When did I say my underling was a guy? Taking men around ain’t any fun. I mean a woman. Pretty face, but she never shuts up with the logic.”
+“A woman… Then what is it that this woman and I have in common?”
 
-“A woman… Then what do she and I have in common?”
+“Hah? Don’t make me say it over and over.”
 
-“How many times do I gotta say it?” Reid wrinkled his nose in a shark’s grin and slapped his cheek. “You both stink of logic, and you’re both easy on the eyes.”
+Wrinkling his nose, Reid put on a savage, sharklike smile. Then he unfolded his arms and patted himself lightly on the cheek with one hand.
 
-Julius gave him no more than a moment’s silence.
+“The stink of logic, an’ the good face.”
 
-“Tch. Not even pissed? No charm to you. …Well, whatever.”
+Julius said nothing.
 
-Reid cracked his neck loudly and studied not Julius but the space around him. The pale lights moving about Julius shone more brightly than before. This was the first time Reid had seen the spirits in this form.
+“Keh. Doesn’t even rile ya. No charm in you at all. …Well, that suits me fine.”
 
-“Do you have something to say to my buds? No—my lovely maidens?” Julius asked.
+Reid snorted at how little he got back, and cracked the bones of his neck loudly. Then his blue eyes studied Julius—no, not Julius, but what surrounded him. The pale lights swaying around him had grown brighter than before. More than that, this was the first time he had presented them to Reid like this.
 
-“Ha. Nothing. A good woman’s a good woman, no matter the species. Ain’t interested if I can’t hold ’em, though. You’d have gotten stronger if you broke your shell.”
+“My buds… no. Is there something you wish to say about my lovely maidens?”
 
-“If you say so, perhaps there was such a path.”
+“Hah, nothin’. A good woman’s a good woman, whatever the race. Shame I got no interest in women I can’t bed. You’d have got stronger breakin’ out of that shell, you know?”
 
-Advice to a junior was not something Julius would have expected from Reid. Perhaps it came from the man’s caprice. Or perhaps Reid had found Julius’s desperate clinging to the sword wasteful. If he was to cling to the sword, then he ought to throw dignity away and show it. That was the attitude and resolve Reid had wanted of him.
+“If you say so, then perhaps such a path existed as well.”
+
+Advice offered to a junior was a caprice unthinkable from a man of Reid’s character. What had brought it on was that Reid was a creature of moods, and that he had thought it a waste: the desperate figure of a Julius who had nothing to cling to but the sword. If you were going to cling to the sword regardless, then show a posture that cared nothing for how it looked. That was the attitude and the resolve he had wanted from Julius, and that, too, was a path that could have been.
 
 But—
 
-“I have decided to walk this path. As you say, perhaps I would grow stronger if I broke my shell and laid bare the thing called my true self. I know that, if I do not hold fast to myself, that is what will happen in a moment of crisis, in a desperate exchange, when the narrowest margin divides life and death. But I shall not waver any longer.”
+“I have decided to walk this path. Perhaps, as you say, I would grow stronger by breaking the shell and laying bare the thing one might call my true self.”
 
-Julius raised his chin.
+Julius was aware that, unless he held to himself strongly, that was what he would become of his own accord. That in the sudden instant, in the closest exchange, at the moment where a hair’s breadth divided life from death, the true face of Julius would show itself. But that was only a matter of not holding to himself strongly. He would not waver again.
 
-“I will take myself as a knight to its utmost conclusion. And I shall become a man superior in every way to the one you sought to guide me toward.”
+“Let me state it plainly. I shall pursue myself as a knight to the very end, and upon that ground I shall become a self more excellent, in every respect, than the one down the path you sought to lead me.”
 
-“Heh. What kind of logic gets you there?”
+“Hah. An’ by what logic d’you figure on managin’ that, you?”
 
-“A simple kind. The knight I believe in is the embodiment of an ideal. He is pure, he is upright, and above all else, he is strong. If I call myself a knight, I must be so as well.”
+“That much is obvious. The knight I believe in is the embodiment of an ideal. Pure, upright, and stronger than anything else. If I am to call myself a knight, then unless I am the same, there is no discussion to be had.”
 
-“—Ha.”
+“Ha,” said Reid.
 
-It was an unreasonable argument, a high-handed declaration that deserved laughter. Yet Reid did not grow angry, nor did he show contempt. He only bared his sharp teeth.
+Even Julius thought it a preposterous line of reasoning: an argument without a spine, bluster and abuse, high-handed tyranny that deserved to be laughed at. And yet Reid, hearing it, showed no anger, turned neither exasperation nor contempt upon him, and only laughed, baring his sharp teeth. And then—
 
-“I’ll make you cry.”
+“I’ll make ya cry.”
 
-Reid tossed away the chopsticks in his hand and sprang far back. Then he extended an arm. His huge palm seized the sword of selection embedded in the white floor.
+As he said it, Reid flung away the chopsticks in his hand and, before the eyes of a wide-eyed Julius, sprang a great distance backward. Then he stretched his hand slowly out to the side. What that great palm seized was the sword of selection, standing driven into the floor of the white level.
 
-Reid Astrea should have existed only as an examiner in the Watchtower’s trial. By some twist of fate, his violent sense of self had torn free of the tower’s workings, and he had even gained a false resurrection by overwriting the body of the Sin Archbishop of Gluttony who had come to the tower. Now that he no longer needed to obey the trial, Reid drew the sword for the purpose it had originally been made to serve.
+By rights, Reid Astrea should have done nothing but lend his existence to the tower as its examiner. By some working of fate he had torn himself free of the tower’s mechanism with the sheer force of his self-awareness, and had at last achieved something like a resurrection by overwriting the body of the Sin Archbishop of Gluttony who came to attack. Having reached that state, having reached a position where he no longer needed to obey the tower’s Trial at all, only then did Reid draw the sword of selection in accordance with its proper role. Which was to say—
 
 “Win the approval of the fool who reached the Heavenly Sword.”
 
-“That’s my line. …Guess it slipped my mind ’cause I got knocked out.”
+“That’s my line, ain’t it. …Well, it slipped clean out of my head, so I’d forgotten it.”
 
-“I presumed as much, so I said it for you. Permit me to challenge you.”
+“I thought as much, and so I said it in your stead. Allow me to challenge you.”
 
-“Like hell I will, idiot. I’ll have you crying your eyes out.”
+“Like hell I’ll allow it, halfwit. I’ll have ya squealin’.”
 
-Before Julius, holding his knight’s sword before him, Reid carelessly pointed the drawn sword his way. There was not a single opening. Natural and yet perfected: the ultimate swordsman.
+Julius set his knight’s sword before him, and Reid brought the drawn sword around to point at him carelessly. There was no opening at all. Wholly at ease, and a swordsman perfected to the utmost—the summit of all who take up a sword, the Sword Saint, Reid Astrea.
 
-The summit of all who held a sword, the Sword Saint, Reid Astrea.
+“Then—”
 
-“Come on—”
+“Whenever ya like.”
 
-“Whenever.”
+“—I come!!”
 
-“—I come!”
-
-Believing in the chivalry that shaped him, Julius Juukulius challenged the Sword Saint with all he had.
+Trusting the knighthood that had shaped him, Julius Juukulius threw himself at the Sword Saint with everything he had.
 
 ***
 
-His body was light. His heart was light. This was no metaphor; exhilaration wrapped every part of Julius as he swung his knight’s sword.
+Body and heart alike were light.
 
-Mental equilibrium mattered enormously in a fight. Thinking back, ever since coming to Pleiades Watchtower—no, since his Name had been taken in the Water Gate City—Julius had remained unsteady. He had disciplined himself, kept control, and refused to show it. It was a restraint people might have called a mind of steel. But it was nothing to praise. By concealing his disorder from his companions and even from himself, he had led himself through defeat after defeat in this tower, to that ugly loss.
+That was no metaphor: it was the force of the exhilaration wrapping the whole of Julius’s body as he swung his knight’s sword. It goes without saying that in a fight, stability of mind counts for a great deal. Come to think of it, ever since arriving at the Pleiades Watchtower—no, ever since his *Name* had been stolen in the Water Gate City, Julius had been in an unstable state the whole time.
 
-He should first have trusted others.
+Of course he had disciplined himself as far as he could, held himself in check, and kept it from showing. Self-control that others, hearing of it, might well have called reason of steel. But it was nothing to be praised for. Hiding his poor condition, deceiving his companions and even deceiving himself, had produced the string of defeats that ran from his arrival at the tower to that unsightly loss.
 
-Shaken that everyone had forgotten him and grieving for the self that had fallen out of their world, he had overlooked what he ought to have trusted most. Were those dear people, those to whom Julius had entrusted his back and sworn loyalty, the sort to neglect Julius Juukulius merely because they did not know they had lost him?
+What Julius should have done first was to believe in others.
 
-Never. He could say it without reservation.
+Shaken by the shock of having his existence forgotten, doing nothing but pity the self that had dropped out of other people’s worlds, he had overlooked the thing he most needed to believe. The people dear to him, the people he had believed in, sworn loyalty to, entrusted his back to—were they the sort who would slight a Julius Juukulius who had fallen out of the world without their knowing? He could say flatly that they were not. Then there had only ever been one thing for Julius to do. He had only to appeal to them sincerely, to show them his affection first. As he had been able to do with his buds.
 
-Then there had been only one thing for Julius to do. He should have appealed to them sincerely, and shown them his love—as he had been able to do with his buds.
+“A severed bond need only be tied anew. One who is no one can become anyone. I myself, no other, was the living proof of it!”
 
-“A severed bond could have been tied again! Someone who is nobody can become anything… I myself was proof of that!”
+A commoner’s child who had been no one at all had become the most dashing knight in the world. The Julius who had ceased to be anyone should likewise have been able to become anything. And—
 
-The son of a commoner, a nobody, had become the coolest knight in the world. Julius, who had become nobody again, could have become anything again. And—
+“However many chances I were given, on that day I would still admire a boy who burned like fire, still see an ideal in the back of one who professed to be a knight, still challenge you, the summit of the *sword*—!”
 
-“No matter how many chances I am given, I will admire that blazing boy on that day, see an ideal in the back of the knight he aspired to become, and challenge you, the pinnacle of the sword!”
+“Yammerin’ on an’ on. The nerve of ya, you!!”
 
-“Quit yapping, you goddamn pain!” Reid roared, meeting Julius’s resolute slash with his own.
+Reid roared, matching a stroke of his own to the slash in which Julius had set his resolve upon the point of his sword. Struck all over by the wind and the pressure of that sword, Julius narrowed his yellow eyes in admiration.
 
-The wind and pressure of that blow battered Julius’s whole body, but he narrowed his yellow eyes in awe. Counting the restart, this was the fourth time he had fought Reid: his first challenge and immediate defeat, the time they had delayed him when the whole Watchtower was in danger, and now, after he had contracted with his buds again.
+Counting the fresh start, this was the fourth time he had fought Reid like this. The first challenge. The defeat that came immediately after. The holding action once the whole watchtower stood in danger. And this, now that he had renewed his contracts with his buds. Four in all. Of those four, this was the first time Reid had wielded a weapon other than his chopsticks—whether chopsticks may be called a weapon leaves considerable room for doubt, but at any rate, the first time he had swung anything else. And now that the Sword Saint, the summit of the *sword*, had at last taken a sword in hand, Julius thought:
 
-This was the first time Reid had used anything but chopsticks. Whether chopsticks could even be called a weapon was open to question, but still. And now that the Sword Saint held a sword at last, Julius understood.
+“Your sword power has not changed from when you held the chopsticks…!”
 
-“Your sword power has not changed from when you had chopsticks!”
+“I toldja already, didn’t I. I ain’t strong ’cause I can swing a sword. I’m strong for one reason an’ one reason only, an’ that’s that I’m strong.”
 
-“I told you already. I ain’t strong ’cause I can swing a sword. I’m strong ’cause I’m strong. That’s all.”
+He took the carelessly falling blow above his head, and the instant his knees creaked the follow-up came from directly below. Julius turned it aside at the guard of his sword by the barest margin and leapt back from the impact. Reid came after him not by lunging but merely by walking in long strides. One wanted to suspect some special footwork, and there was nothing special about it. He thought, *I will catch up with the man who has fallen back*, and stepped forward; and Reid was simply the sort who thereby achieved with ease the footwork a school might spend generations devising. It was as Reid himself had said. Nothing more than an off-the-scale *existence*.
 
-Julius caught a careless downward swing over his head, his knees groaning, only to meet a follow-up from below. He barely stopped it at the guard and flew backward from the impact. Reid did not rush after him. He merely took great strides and kept pace.
+“Feel like cryin’ yet?”
 
-There was no special footwork. Reid simply decided to step forward to catch a retreating opponent, and in doing so performed the kind of movement a school might take generations to devise. He was, exactly as he had said, simply an existence beyond all measure.
+“…No. My chest leaps at the sense of challenging a legend!”
 
-“Starting to feel like crying?”
+It was no bluff. Julius answered driven by the truth of it.
 
-“No. My heart is racing because I know I am challenging a legend!”
-
-It was no bluff. Julius was driven by the truth of it. This was Reid Astrea before him. How many times had Julius thrilled to the man’s tales, eyes shining with admiration? The real man’s character had surprised him, but his strength was the ideal he had admired.
-
-How wasteful he had been. He had been given the chance to speak with Reid, cross swords with him, trade thoughts and convictions with him—and then an entirely ill-timed thought passed through him, yet one that made his heart leap.
-
-“What are you grinning about?”
-
-“Nothing. I merely thought that, when we have achieved our purpose here and returned, I shall challenge my friend Reinhard.”
-
-Julius said it aloud. He had never once competed with Reinhard in swordsmanship. Until their camps divided for the Royal Selection, he had never even thought to compete with him. Regretting that he had never stood beside him had been one reason Julius served Anastasia and entered the Royal Selection.
-
-Yet even without that thought, Anastasia’s greatness would have drawn him; he would have wanted to share her dream and stand in the same place. So he never needed dull excuses or roundabout pretexts. He should simply have taken two wooden swords and gone to Reinhard from the beginning.
-
-Once, Reinhard had crossed swords with Vollachia’s greatest swordsman. That day, when everyone in the training ground had been swept up in their sword auras, Julius’s heart too had burned. That had been the answer.
-
-“Hah. Never heard that name. Who the hell’s that nobody?”
-
-“Your descendant. The present Sword Saint, and my friend.”
-
-“Pfft! A kid’s kid is a stranger. I wouldn’t know him if I met him in the street.”
-
-Reid mixed kicks among his swordplay as he dismissed it. Julius was about to object, but Reid cut him off.
-
-“I’m getting sick of hearing about strangers. You wanna chat with me or what?”
-
-“I cannot deny it, though I shall try. Given the time, I would speak with you for two or three nights. But time is precious now, and I am urged to hurry. Therefore—”
-
-The distance opened. Reid watched Julius with his mouth lifting at one side as the six colors circling Julius mixed and slowly became an aurora, a rainbow.
-
-“Al Clauseria!”
-
-The rainbow radiance surged across the white world toward Reid.
-
-***
-
-Even Julius stared at the might and range of the released aurora. It had grown into an immense Spirit Art so far beyond its former self that it was discourteous to call them the same thing.
-
-His buds—no. Those whose closed talents had literally blossomed could no longer be called buds. Beautiful, lovely, valiant, dignified, splendid, almost divine: they had become maidens. To keep all six of them to himself might make Julius a greater sinner than any Sin Archbishop.
-
-“Even if you forget me, I love you.”
-
-He stepped forward as if chasing the aurora he had released. Rainbow light bearing the six attributes shattered every defense and struck its target. Against it, Reid had only two choices: meet it, or evade it.
-
-Reid did not evade it.
+Yes. That was exactly it. Before him stood Reid Astrea. How many times had Julius’s own chest raced at the tales of him, his eyes shone, his admiration risen? Meeting the man himself, he had been startled by his character, but his ability was the very ideal Julius had admired. Which was precisely why—how great a waste had he been making of all this? To have had the chance to exchange words, to exchange swords, to exchange thought and conviction, and yet—
 
 “Ha.”
 
-He raised his sturdy arm and swept the sword of selection through the leading edge of the oncoming light. No special magic. No Divine Protection. Pure violence called swordsmanship erased Julius’s all-out grand magic in one swing.
+Crossing swords with the *genuine article*, Julius let out a breath at a notion that had suddenly grazed him. It was hopelessly out of place, and it set his chest racing with anticipation, and it was thoroughly gratifying.
 
-But Julius had expected it. He burst from behind the vanishing aurora and called on his sword and the maidens’ strength.
+“What’re ya grinnin’ about?”
+
+“Nothing. Only a thought that came to me. That when I have accomplished my purpose here and returned, I shall challenge my friend Reinhard.”
+
+At Reid’s question, Julius spoke the idea aloud.
+
+Not once until now had he matched swords with Reinhard. Far from it: until the Royal Selection put them in different camps, he had never thought to compete with him in anything at all. His regret at never having tried to stand beside him—that, too, had been one of the reasons Julius served Anastasia and entered the Royal Selection. But even without any such feeling, Julius would have been captivated by the largeness of Anastasia’s vessel, would have wished to dream the dream she dreamed, and would have stood in the same place regardless.
+
+In which case, dull excuses and roundabout pretexts had never been necessary at all. He had only to take up two wooden swords and go to Reinhard, from the very start. Once, in the past, Reinhard and the strongest swordsman of the Vollachian Empire had crossed swords. On that day, when everyone at the drill grounds was thrown into a fervor by the spirit of those blades, Julius’s chest had burned too. That had been the answer.
+
+“Hah. Never heard the name. Who the hell is he, this nobody?”
+
+“Your descendant. The Sword Saint of the present age, and my friend.”
+
+“Kah! A kid’s kid is a stranger already, ain’t he. I wouldn’t know him if I passed him in the road.”
+
+Weaving kicks in among his sword techniques, Reid snorted and preached his irresponsibility. Julius had a certain objection to that thesis, and was opening his mouth to make it as their swords met—
+
+“I’m gettin’ good an’ sick of talkin’ about other people. You, now. You wanna chat with me, is that it?”
+
+“…I shall not deny it. Nevertheless, I deny it.”
+
+Reid gave no answer.
+
+“Were the time right, I would gladly exchange words with you for two nights, or three. But at present that time is too precious to spend, and I am being pushed forward, told to hurry. Therefore—”
+
+As the distance opened between them, Reid watched Julius and hooked his cheek up into a grin. In those blue eyes of his stood the figure of Julius, growing brighter and brighter. The six swirling colors mingled, and slowly began to draw an aurora, a rainbow. And then—
+
+“Al Clauseria!!”
+
+The rainbow brilliance that broke loose swept the white world toward Reid.
+
+***
+
+Julius himself widened his eyes at the power and the reach of the aurora he had loosed. It had become a Spirit Art of the greatest magnitude, magic on a scale so far apart that to treat it as the same thing it had been before would have been a discourtesy.
+
+Something answered him, and there were no words in it.
+
+Buds—no. Now that their closed talent had literally blossomed, they could no longer be called buds. Beautiful, lovely, valiant, gallant, resplendent, grown until they seemed almost divine, they were maidens and not buds. Six of them, each displaying her own charm; to keep them all to himself, one man alone, perhaps made him a greater criminal than a Sin Archbishop. But—
+
+“Even should you forget me, I love you.”
+
+Julius stepped forward as though to catch up with the aurora he had released. Rainbow light clothed in all six attributes breaks through any defense and shatters what it strikes. Against that brilliance, then, an opponent had two moves. Take it head-on, or dodge.
+
+“Ha.”
+
+And, being what he was, Reid Astrea did not dodge the rainbow light.
+
+Against the light bearing down on him from the front, Reid swung up that powerful arm and swept the leading edge of it aside with the sword of selection in his grip. A *sword technique* by the name of pure violence, leaning on no special magic and no Divine Protection. It erased the greatest magic Julius could muster, in one swing.
+
+But Julius, stepping forward, had allowed for that as well. He burst out from behind the aurora as it was scattered, and borrowed the strength of his sword and of his maidens.
 
 “Ia! Aro!”
 
-The red and green spirits answered, heightening one another’s strength. Wind took in raging flame and whirled into a searing tornado beneath Reid’s feet. Feeling the heat under his zori, Reid fled upward before the fire could consume him.
+In that instant the red and green spirits answered the call, each raising the other’s power, and wind that had taken blazing flame into itself whirled up in a searing tornado from beneath Reid’s feet. Feeling that heat wave through the soles of his *zori*, Reid escaped upward before it could burn him. But the coordination of the Spirit Knight, of the Finest of Knights, came into its own from here.
 
-But the Finest of Knights, a Spirit Knight, was only beginning his combination.
+“Kua! Iku!”
 
-“Qua! Iku!”
-
-The yellow spirit raised the white floor and drove Julius’s body upward. At once, the blue spirit froze the moisture in the air, obstructing Reid’s ascent. Reid clicked his tongue, kicked the empty air, and turned himself over with inhuman ease. He planted his feet upside down on a ceiling of ice that had formed overhead and glared down at Julius.
-
-His knees bent. His counterattack on the rising Julius came—
+The yellow spirit raised a swell in the white floor and pushed Julius’s body upward. At the same moment the blue spirit’s light froze the moisture in the air and blocked the ascent of the Reid who had leapt above. Clicking his tongue, Reid reversed his posture with the inhuman feat of kicking off empty air, planted his feet upside down on the ceiling of ice that had formed in the middle of the air, and glared down at Julius. Strength gathered in his knees, and the counter against the rising Julius was coming—
 
 “In! Nes!”
 
-At the instant the Sword Saint struck, the white and black spirits each interfered with the world. White light strengthened Julius’s whole body; black light diminished his enemy’s power, if only a little. The tiny difference born in that moment decided what followed.
+In the instant the Sword Saint’s counter closed in, the white and the black spirit each interfered with the world by its own power. White light gave strength to the whole of Julius’s body; black light shaved away, however slightly, the strength of his enemy. The modest difference born in that moment was what decided what followed.
 
-The ice ceiling beneath Reid shattered. His launched body blurred with speed. The careless stance of the sword of selection admitted no reading of a vertical cut, a horizontal cut, or a thrust. It was a kind of ultimate form. Julius did not fear it. He confronted it with his heart settled.
+Neither of them spoke.
 
-If blade met blade, the greater strength would naturally throw the weaker aside. So Julius opened his eyes—the eyes that had always looked upward, always watched those ahead of him.
+The ceiling of ice he had used for footing shattered, and Reid’s figure, launched from it, blurred with speed. The careless way he held the sword of selection was a kind of ultimate stance, one that let no one read a vertical cut, a horizontal cut, or a thrust, and Julius met it with a settled heart rather than a sense of threat. Match a stroke to a stroke, and reason says the stronger force turns the other aside. So Julius opened his eyes. The eyes that had always kept watching what stood above him and ahead of him.
 
-Reid’s flash killed even the concept of sound and light as it tore open space. Whether it was the sword of selection or chopsticks, everything along the path of that strike would be cut down. It was the manifestation of the concept of a sword itself.
+Silence.
 
-A sword existed to cut things. Swordsmanship was the name for the techniques that used a sword to cut things. Then a strike that cut everything in the world was the sword and swordsmanship’s ultimate achievement. Nothing cut by it would ever forget that it had been cut.
+Killing the very concepts of sound and light, Reid’s flash split the space in two.
 
-The scar beneath Julius’s left eye would never vanish. It was the price of evading the Sword Saint’s strike by the narrowest margin.
+Let it be said plainly. Whether the thing in his hand was the sword of selection or a pair of chopsticks, everything in the path of that flash was cut down, without exception. For it was the manifestation itself of the concept called the *sword*. A *sword* is a thing made in order to cut. Sword technique is the general name for the skills of cutting with that sword. Then a flash that cuts every thing in this world is the utmost of the *sword* and of *sword technique*, and their long-cherished purpose.
 
-He abandoned any posture of defense and read his opponent’s sword in that instant. Blood burst from beneath his slashed eye, but he did not close it. Keeping Reid in sight, he swung his arm.
+Whatever it cuts will never, for all eternity, be able to forget that it was cut. And so the scar Julius Juukulius took beneath his left eye would never fade either, for all eternity. That was the price of dodging the Sword Saint’s flash at a distance close enough to graze.
 
-Having abandoned defense, he poured a hundred into attack.
+He made no sound.
+
+He had abandoned any posture of receiving, and in that instant’s exchange he had read his opponent’s sword. The cut below his eye spurted blood. But he did not close the eye. Keeping his gaze fixed on the man in front of him, he swung his arm. A flash that gave up defense and poured all hundred parts of him into the attack—
 
 “Al Clarista.”
 
-Julius Juukulius’s greatest sword stroke drew a rainbow. It caught Reid Astrea’s sharklike grin—and the knight’s strike pierced the eyepatch over the Sword Saint’s left eye, sending it flying.
+The finest sword stroke of Julius Juukulius’s life drew a rainbow through the air. It caught Reid Astrea’s savage, sharklike smile, and the eyepatch that covered the Sword Saint’s left eye, pierced by the knight’s blow, was spinning through the air.
 
 ***
 
-When he landed on the white floor with the tips of his toes, the sound of his shoes rang intolerably loud. At the realization, the heart he had forgotten was beating in his chest began to race, and he released a deep breath.
+For a moment there was no sound at all.
 
-He turned and saw a broad back facing him. Long red hair stirred. Reid stood still, the sword of selection in his right hand, his left hand pressed to his face. That hand searched where the eyepatch ought to have been. It was gone.
+When he came down toe-first onto the white floor, the ring of his boots struck him as absurdly loud. The moment he noticed it, the heart deep in his chest, which had forgotten to beat, hurried into motion. Pushed on by the rush of blood, he let out a long, deep breath. Then he turned and looked at the powerful back that stood facing away from him.
 
-The eyepatch that had covered the Sword Saint’s left eye lay at Julius’s feet.
+Nothing was said.
 
-“Did it… reach him?”
+Long red hair swayed, and the back stood there, motionless. The great man held the sword of selection in his right hand and had laid his left against his own face. The place his left hand searched was where the eyepatch belonged, and there was nothing there now. The eyepatch that had covered the Sword Saint’s left eye lay at Julius’s feet.
 
-His voice shook as he looked down at the eyepatch on the white floor and at the knight’s sword in his own hand. It did not feel real. It seemed like a bubble dream that might slip through his fingers and disappear anywhere.
+“…So it reached him.”
 
-Six lights spoke without words, praising what Julius had done. Warm flowers called affection sought to fill the blank space in his heart. And together with the praise of those blossomed maidens—
+His voice shook as he looked down at the eyepatch on the white floor and at the knight’s sword in his own hand. He murmured it as if to confirm the thing that had happened, and it had far too little reality to it. Like a dream made of foam, it seemed ready to slip between his fingers and vanish wherever such things go. But—
+
+There was no such concept as words, and yet the six lights praised the feat Julius had accomplished. A warm flower by the name of affection tried to fill the blank that had opened in his heart. And along with the praise of those blossomed maidens—
 
 “Julius.”
 
-He turned toward the faint voice. It had not come from the broad back before him, nor from the maidens praising him. The woman with pale violet hair had watched the battle from apart. She wore the same face as the precious master to whom Julius had vowed his sword, and she was the ancient artificial spirit with whom he had unwittingly entered a relationship that wounded them both.
+A faint voice reached him, and Julius turned his eyes toward it. From a place that was none of the others, neither the great man with his back turned nor the maidens conveying their praise, looking down on the battle from above, the one who had called him was a woman with pale violet hair. An artificial spirit who had lived through the ages, wearing the same face as the precious mistress to whom he had sworn this sword, and bound to him in a relationship in which each had wounded the other without knowing it.
 
-Whether she had cared for Julius because Anastasia mattered to her, or because the Divine Protection of Gathering Spirits had done its work, he would not seek to uncover. He was only grateful that someone had watched the resolve of Julius Juukulius, and that it made his heart so light.
+Whether she had shown him that consideration because Anastasia was precious to her, or as a result of his Divine Protection of Gathering Spirits, he would not uncover the answer. He was simply grateful that the presence of someone to see the resolve of Julius Juukulius through had lightened his heart this much, and he raised his knight’s sword.
 
-Without a word, he lifted his knight’s sword toward the sky. The remnants of aurora glittered over it, and the sword’s path literally drew a rainbow, as if it blessed the knight Julius Juukulius.
+In silence, he lifted the knight’s sword toward the heavens. The residue of the aurora still clinging to it glittered, and the sword’s track drew, literally, a rainbow. It was exactly as though it were blessing the knight named Julius Juukulius—
 
-“If this were that shitty trial, you’d have won here.”
+“If this were that damn Trial, this’d be your win right here, you.”
 
-Reid slowly turned, his zori scraping the floor. His face was unmarked. Julius’s blade had reached only the eyepatch. But Reid was not shameless enough to claim it had not reached him. More than that, it was true: if this had still been the trial of Electra, the Watchtower’s second level, Julius would have qualified to challenge the upper floors at the moment his strike landed.
+As he said it, the great man planted his zori firmly on the floor. There was no wound on the face Reid turned toward him. What the point of Julius’s sword had reached was precisely and only his eyepatch. But Reid was not shameless enough to pretend it had failed to reach him. Above all, the remark he had just made was not sour grapes. It was the truth.
 
-But this was no longer the tower’s trial. It was a fight to settle matters between one knight and one swordsman, between one man and another.
+If this were a continuation of the Trial of the second level, Electra, of the Pleiades Watchtower, then the moment a blow landed Julius would have passed and earned the right to challenge the levels above. But the fight between Julius and Reid was no longer a matter of the tower’s Trial. A knight and a swordsman, man against man, were fighting to settle it between them.
 
-Reid, both eyes open after losing his eyepatch, gripped the sword of selection in both hands. He clasped the hilt in an orthodox grip and held it in the middle stance.
+Not a word passed between them.
 
-The Sword Saint took a stance.
+Having lost the eyepatch, Reid opened both eyes and took the sword of selection in both hands. He gripped the hilt in a forward grip and set the sword in the middle guard. Yes, the Sword Saint had taken a stance. Not swinging a stick about carelessly, but setting his sword properly, in order to cut down an enemy.
 
-Not swinging a stick carelessly: holding a sword correctly, to cut his enemy.
+“Don’t go complainin’ when there’s nothin’ left of ya.”
 
-“Don’t complain if you disappear for good.”
+“Even should I wish to complain, with no mouth left to do it, there would be little to be done.”
 
-“Even if I wished to complain, I would be unable to do so without a mouth.”
+“Hah! A guy who can’t laugh at a joke. What was your name again, you?”
 
-“Ha! You’re the kind of guy who can’t laugh at a joke. What was your name again?”
+Asked his name by a legend, Julius raised an eyebrow. He must have given his name in front of the man any number of times, and it had not been remembered. But not being remembered did not matter. Because that question was the first sign that Reid had properly recognized him.
 
-Julius raised his brows. He had named himself before Reid many times, and Reid had not remembered. It did not matter. For the first time in that question, Julius knew Reid had truly recognized him.
+“Julius Juukulius. It is a name easily forgotten, so I would ask you to remember it.”
 
-“Julius Juukulius. It is a name easily forgotten, so I ask you to remember it.”
+Speaking a joke he could not have laughed at a little while ago, Julius aimed the point of his knight’s sword at Reid in turn. And then he asked once more for the aid of the six spirits who had just done a piece of work for him. He and they, as they were now, could reach a still greater height of the rainbow aurora.
 
-Julius made a joke that he could not have laughed at moments before, and leveled his knight’s sword at Reid. Then he asked the six spirits, who had just given him their strength, for help again.
+Al Clauseria and Al Clarista. A rainbow aurora binding the power of the six attributes, borrowing the strength of six spirits: Clauseria to loose that greatest magic, Clarista to lodge it in the knight’s sword. And beyond them lay a secret art that his own immaturity had never once let him bring off—
 
-With them and his present self, they might reach a still greater height of rainbow aurora.
-
-Al Clauseria and Al Clarista: the grand magic that released the rainbow aurora of six attributes, and the art that lodged it in his knight’s sword. Beyond them lay the secret technique he had never once succeeded in using, because he had been too immature.
-
-“I come.”
+“I go.”
 
 “Come.”
 
-Aurora filled the white space in an instant, and the rainbow band charged at the red-haired giant. Julius Juukulius’s own rainbow Spirit Art: its deepest secret. Not releasing the rainbow light of six attributes, nor lodging it in his sword, but wearing it himself and becoming the aurora in order to strike down his enemy.
+In that instant the aurora filled the white space, and a band of rainbow flung itself at the crimson giant of a man. The rainbow Spirit Art Julius Juukulius had devised entirely for himself, the innermost secret of his secrets. Not loosing the six-attribute rainbow light, nor lodging it in his sword, but wearing it, becoming the aurora itself and striking his opponent down—
 
-“Al Clavel.”
+“Al Clanvel.”
 
-The Spirit Knight’s ultimate attack met a white flash head-on.
+That ultimate blow of the Spirit Knight’s was met head-on by a white flash.
 
 ***
 
-From beginning to end, the clash was too high a thing for an untrained eye to follow. Echidna could not make out the swords themselves, the dizzyingly shifting positions and footwork, or even which man held the advantage. That had nothing to do with this body not originally being hers. There were simply people who fought life and death on such a plane, and her own world was of a plane far lower.
+From beginning to end, the exchange was pitched too high for Echidna’s amateur eye to follow. Never mind the colliding strokes: the dizzying trade of positions, the footwork, even which of them held the advantage and which was pressed, none of it could her pale blue eyes catch. That this body was not properly her own had nothing to do with it. There simply existed beings who contested life and death at that altitude, and set against them the world she lived in was of far too low an order.
 
-If a creature’s worth lay in strength as a creature, she was weak enough to be without worth. It was also proof that she had spent centuries idly, refusing the path of improving herself.
+If the worth of a living thing lay in its strength or weakness as a living thing, she was weak to the point of worthlessness. And that was proof, too, that she had spent several hundred years to no purpose, turning her back on the path of bettering herself.
 
-From the first moment she became conscious, she had sensed it: the purpose of her unnatural existence had ended the moment she was born. If she had to put it into words, being born itself had been her purpose, and it had been fulfilled then. So she had been abandoned, forced to wander the world without aim through centuries of blankness.
+From the first time she was conscious of a self, she had had a premonition: that the purpose of the unnatural existence she was had been used up in the moment she was born. If she had to put it into words, being born was itself the purpose, and at that point the purpose was fulfilled. So she was left where she lay, wandered the world without aim, and was forced into several hundred years of blankness. She would not have minded dying. But there was no reason to die. So she put off her own final curtain, sluggishly, and gorged on sloth for a long, long while.
 
-She would not have minded dying. She simply had no reason to die. So she had put off her ending, indolently, for a long, long time.
+And in that drawn-out life, she met a girl. Captivated by the way that girl carried herself, by a life lived in such vivid strokes, her frozen life took on heat. She burned to see what the girl who had spoken impossible boasts out of so small a body would become, or whether she would fail to become anything at all. And at some point that interest of hers stopped mattering—
 
-Then, in that drawn-out life, she had met a girl. The girl’s vivid way of living had captivated her, and her cold life had gained warmth. Echidna had longed to watch what became of that small girl who made impossible boasts, whether she would become someone or fail to become anyone at all.
+“I don’t want you lost, and I don’t want the ones you hold dear lost either.”
 
-At some point, that curiosity had stopped mattering.
+She knew that time, in passing, was both kind and cruel. Time heals wounds, and it can also make feelings old-fashioned. Having lived a long, long while, she thought it for the first time: that she did not want this to become the past.
 
-“I do not want to lose you, or the children you hold dear.”
+“Which is an impossible wish too, of course.”
 
-Time passing could be gentle and cruel. It healed wounds, but it could also make feelings old-fashioned. For the first time in a long, long life, Echidna had thought: she did not want this to become the past.
+Beg it to stop, and time does not stop; it shifts and moves on. And mortal lives, tiny and feeble as they are supposed to be, show every kind of change inside that time. As the nameless knight whose *Name* had been stolen, the man left out of everyone’s memory, was proving himself to be one human being called Julius Juukulius.
 
-“That is an impossible wish, though.”
+The knight clothed in rainbow light flew straight into the white light.
 
-Time would pass even if she begged it to stop. Mortal lives, meant to be tiny and fragile, showed every kind of change within it. Like the nameless knight, robbed of his Name and left out of everyone’s memory, proving that he was a human being named Julius Juukulius.
+Against the Julius who had unveiled his secret art, Reid Astrea’s action was terribly simple. He raised his sword and brought it down, the motion of a stroke that has surely been repeated more often than any other in this world, and it cut the world in two on the diagonal and became a light that destroyed everything in its path. Not a special magic. Not a special technique. He had merely swung a sword, and the world was burning away with the light. It made no sense. Was Reid Astrea off the scale, or was every last Sword Saint like this?
 
-The knight clothed in rainbow light flew straight into white light.
-
-Against the secret art Julius had opened, Reid Astrea’s act was terribly simple. He raised his sword and brought it down: surely the most repeated motion of swordplay in the world. It split the world diagonally and became light that destroyed everything in its path.
-
-It was neither special magic nor a special technique. He had merely swung a sword, and the world burned with light. It made no sense. Was Reid beyond all measure, or were all Sword Saints like this?
-
-One thing was certain.
+What was certain was—
 
 “Julius.”
 
-Echidna wanted to give everything she had to keep the aurora from losing to that unreasonable white light. It was an honest wish. Yet to interfere in this battle would be beyond suicide; she could not complain if the sin of bad taste shattered her soul. She already knew she could do nothing.
+—that she wished to give all her strength so the aurora would not be pushed under by that unreasonable white light. That was her honest feeling, beyond question. And yet to put an oar directly into this fight would be suicide, and worse than suicide, a crime of tastelessness for which she could not complain if her soul were shattered. And Echidna had already understood that there was nothing she could do.
 
-If there was anything she could do for Julius Juukulius as he became aurora—
+There was nothing she could do.
 
-She put a hand against her slight chest and thought of the being asleep within. Echidna had come to this tower in the sea of sand seeking the reason the true owner of this body would not wake from a deep sleep. But that had been a lie. She already knew why.
+If there were anything at all she could do here, for a Julius Juukulius who had become the aurora itself.
 
-The girl had claimed greed and boasted that she wanted everything. Once she took something into her arms, she would never let it go. Nothing sickened her more than losing something or allowing it to be lost. There could be only one reason.
+She said nothing aloud.
 
-“You yielded this body to me and hid yourself temporarily in your own Od, so no interference from outside can touch you. Od is, in a sense, a world all its own.”
+She laid a hand on her slight chest and turned her attention to the presence sleeping inside it. Echidna had come to this tower in the sea of sand seeking the reason that the true owner of this body would not wake from her deep sleep. But that was a deception. Echidna already knew why she would not wake.
 
-She had shut herself in there. The reason was clear. If she came outside her Od, the loathsome Authority of Gluttony would affect her. It would make her forget what she did not want to forget, make her let go of what she did not want to release.
+A girl who claimed for herself the name of Greed and boasted that she wanted every last thing in the world. She never let go of anything once she had taken it in, and hated losing, and hated causing loss, more than anything else; so only one reason was conceivable.
 
-Anastasia Hoshin would forget Julius Juukulius.
+“Having handed your body over to me and hidden yourself for a time inside your own Od, you’re in a state where no interference from outside can reach you. Od is a kind of self-contained world, after all.”
 
-That was why she had done it. But—
+And the girl was shutting herself into that place of her own will. The reason was plain. Step outside the Od, and she would be affected. The loathsome Authority of the Sin Archbishop of Gluttony—she would be affected by that. She would be made to forget what she did not want to forget, made to let go of what she did not want to let go of. Anastasia Hoshin would forget Julius Juukulius. And so she… But—
 
-“It seems everyone who came to this tower is stubborn to the bone. None of them is cute enough to stay lost forever.”
+“It seems everyone who came to this tower is a dyed-in-the-wool stubborn sort. Not one of them, apparently, is sweet enough to end up staying lost.”
 
-For nearly two months, Echidna had tried imitating the girl’s way of doing things. It was about time to stop. She had watched Julius bustle about as a nameless knight, seen his good parts and his bad. Even if the girl forgot him, Echidna could tell her about him.
+For nearly two months she had tried, in her own way, to imitate the girl’s methods, but it was about time to stop. Besides, she had watched him from close by, the good in him and the bad, hurrying about as the nameless knight; so even if the girl forgot him, she could teach her.
 
 “Ah. I see.”
 
-An artificial spirit made without purpose, whose role had ended at her creation: that was what she had thought herself. But perhaps it did not end there. She could bridge the precious girl and the precious knight, the two who had been parted. Was that not a role of enormous responsibility? So great that she could laugh and say she had been born for it.
+An artificial spirit with no purpose, whose role had ended the moment she was made. That was the part she had believed was hers, and unexpectedly it was not a thing that ended there. A bridge between a precious girl and a precious knight, the two of them each gone missing from the other. What a weighty responsibility of a role that was. Weighty enough that she could laugh and say she had been born for it. And so—
 
-“Not seeing the coolest moment of your knight’s life would be a dreadful waste. It does not suit a miser like you.”
+“To miss the finest, most dashing moment your knight will ever have—what a waste. Not like you at all, stingy as you are.”
 
 ***
 
-White light came to paint over the aurora.
+The white light came on, meaning to paint the aurora out.
 
-Even borrowing the strength of the six spirits with whom he had contracted again, Julius was being forced back. He had opened his deepest secret, while his opponent had only swung his sword seriously, in earnest. The absurdity of it was enough to leave him utterly dumbfounded. Yet he was also thrilled that it had to be so. He was beyond saving himself.
+With his whole soul and the strength of the six spirits he had contracted anew, he was still being pushed back. He had unveiled the innermost secret of his secrets; his opponent had merely swung a sword in earnest, and seriously. Truly, that absurd, off-the-scale quality of his left a man thoroughly astounded. And at the same time his chest seethed with the thought that it had to be so, which made him beyond saving in his own right.
 
-When a sword was swung, the world split. It was the Sword Saint’s art, the same thing that happened when Reinhard swung his sword. In the middle of this struggle of life against life, Julius wondered which of Reinhard and Reid would be stronger if they fought. Legend against legend, Sword Saint against Sword Saint: who would win a battle that could never happen?
+Swing a sword and the world splits. That was the Sword Saint’s supreme art, and it happened when Reinhard swung a sword as well. In the middle of that contest of life against life, the thought came to Julius: which of them, Reinhard or Reid, would be the stronger if they fought? Legend against legend, Sword Saint against Sword Saint, which way would a fight that will never happen be decided? Regrettably, no chance to determine it would ever come.
 
-He would not have the chance to find out.
+“Then I have no choice but to find out with this body of mine.”
 
-“Then I have no choice but to find out with this body.”
+If anyone could ever gain the chance to cross swords with both Reinhard van Astrea and Reid Astrea, it was only those who had reached this tower. And of them, only Julius and the woman named Emilia, who had gone to the upper levels, could actually do it. He had no intention of yielding that role to anyone else.
 
-Only those who had reached this tower could cross swords with both Reinhard van Astrea and Reid Astrea. Of them, only Julius and the woman Emilia, who had gone to the upper floors, could do it. He would not yield that role to another.
-
-All that remained was victory. To drive away the white light and defeat Reid Astrea with rainbow light. To give everything, and one last step of sword power—if the Finest of Knights’ blade were given the slightest pride and strength—
+So all that remained was to win. Push aside this white light and strike Reid Astrea down with rainbow light. His whole soul for that, and one more step of sword power. If a little more pride and strength would only lodge in the sword point of the Finest of Knights—
 
 “Julius.”
 
-That call could not have reached him. In a battle where impacts made time itself indistinct, a single clash of swords still took less than a second. This was a struggle in such an instant. No one’s voice could reach him there, much less in a fight for his life.
+It was a call that could not possibly have reached him. The impact blurred the passage of time, and yet the time required for sword to meet sword once is less than a second. This was an exchange in a world of such instants. Into such a place, and in the middle of a fight staked on his life, no one’s voice could possibly reach.
 
-But the voice struck Julius surely. Perhaps it did not reach his eardrums, but something deeper, the deepest place in his chest. Having decided to keep wearing the shell called knight, he could never fail to answer it.
+But the voice struck Julius all the same.
 
-He turned toward someone he could not possibly see and met pale blue-green eyes. The light in those great round eyes had changed clearly from a moment before.
+Perhaps it had reached not his eardrums but somewhere far deeper, the innermost part of his chest. Having settled it in his heart that he would go on wearing the shell of a knight, there was no possibility of his failing to answer it. So Julius, having heard a voice he could not have heard, turned toward a person he could not have seen and met those pale blue eyes. The light in those large, round eyes was plainly different from what it had been a moment before—
 
 “Go get ’em, my knight.”
 
-Those words gave him the final push of sword power he needed.
+In that one line lodged the last push of sword power he had needed.
 
-“Ia! Qua! Aro! Iku! In! Nes!”
+“Ia! Kua! Aro! Iku! In! Nes!”
 
-He called to the spirits who had become part of the aurora with him, demanding that final push itself. His enemy was ahead, beyond the white light. To reach the tip of his sword through that light—
+Seeking that final push itself, he called to the spirits who had become part of the aurora along with him. Ahead of him the enemy he had to strike down stood beyond the white light, and to get past it, to make his sword point reach beyond the light—
 
-“O-o-ooooooh!”
+“O-oooooooohh—!!”
 
-He opened his mouth in a way that did not suit him and cried out until he might spit blood. With a deathly face, throwing away all elegance, Julius stepped in while giving his all to keep the conviction that supported him from cracking.
+He opened his mouth in a way that was nothing like him and raised his voice until it might have brought up blood. With the face of a man ready to die, flinging elegance aside, holding as fully as he could to the conviction that formed his backbone so it would not crack, Julius stepped in.
 
-The rainbow aurora brightened, and the white light that met it gained force as well. Stronger, stronger, the rainbow and white lights crashed—and what seemed as if it might go on forever ended without warning.
+There were no words left between them.
 
-***
+Meeting the rainbow aurora as it brightened, the white light rose in force as well. On and on the two of them swelled, and the rainbow light and the white light crashed violently together—
 
-“Ah.”
+“…ah.”
 
-Julius heard the weak sound escape his own throat in stupefaction. Their greatest powers had collided, and it had ended suddenly. Yet the force of his charge continued. His sword, clad in aurora, had pierced straight through his opponent’s vital point.
-
-“Why…?”
-
-“Tch. Ah, hell. That was a boring ending.”
-
-Julius, who had pierced him, was shaken. Reid, who had been pierced, was calm. Though stabbed through the chest, he did not even grimace from pain. Either it was the work of an iron spirit, or the change overtaking his powerful body was the reason.
-
-There was a wound on Reid Astrea’s broad chest other than the one Julius had made. No: a crack. It was not limited to his chest. Cracks like breaking glass spread across his arms and legs, neck and cheeks.
-
-Julius understood it at once. An impossible distortion was being corrected. This was the phenomenon of that correction.
-
-“Bottom line, I’m too much man to fit in any body but mine.”
-
-Reid looked at his cracking palm, and his eyes spoke true. Reid Astrea had been devoured by Gluttony’s Authority and seized control of a body to gain physical form. But that body still belonged to Roy Alphard, the Sin Archbishop of Gluttony. Roy Alphard’s vessel could not withstand the work of a soul as exceptional as Reid Astrea. It had failed at the final stage of his battle with Julius.
-
-“Then you should have—”
-
-“Well, if I hadn’t let this guy eat me, I might’ve done it right to the end. Then again, once you knocked my eyepatch off, it’d have been over anyway.”
-
-“Ngh…”
-
-“Kakaka. Nothing ever goes how it ought to for weaklings. Feeling like crying?”
-
-Reid threw away the sword of selection and smiled nastily, teeth showing. Why could he smile so? His disappearance was now certain. If he had defeated Julius, perhaps he might have begun to walk a life that had ended once. That possibility had slipped away.
-
-“Idiot. Who the hell wants the hassle of living again? What happens if I run into myself somewhere?”
-
-“Unfortunately, you died of old age several centuries ago. Even if you walked about now, your original self—”
-
-“Hah! So I should look at the face of some stranger’s kid’s kid? Stupid.”
-
-Calling his descendants strangers had apparently been the honest truth. Reid cracked his neck, showing no interest at all in a second life.
-
-“What would I even do if I came back? Hang around with that hot babe who passed through earlier, or the babe over there. And that woman in the sexy clothes…”
-
-“D-do you truly have no regrets?”
-
-“Nope. My way is to do what I want when I want to do it. You’d have had it a lot easier if you did the same.”
-
-“I thank you for the advice. But that way would be far more thorny for me.”
-
-Julius had chosen to wear a shell willingly. One could call it falsifying himself, or performing his most basic nature as something else. He had learned that choosing it let him be himself, as he wished to be. So he could admire Reid’s freedom, but he could not choose it.
-
-Reid snorted, displeased. Then he pointed to the one wound in his chest that was not a crack born from exceeding his limit.
-
-“Don’t get it twisted. Your sword only got through by luck. If this was my body, you couldn’t stick so much as a booger on me.”
-
-“I would not have done such a thing in the first place.”
-
-“Hah! No fun.”
-
-Reid spat the words and used the hand pointing at his chest to slap Julius’s shoulder. Julius stiffened at the impact, then exhaled slowly. He had not accepted everything. He had not made peace with it all. But to lose this moment by being dismayed and shaken would be more unbearable.
-
-The cracks were widening. The end was already in sight. Julius lifted his drawn knight’s sword before his face.
-
-“I respect your sword power from the bottom of my heart.”
-
-“Don’t want a guy’s admiration. I’m getting away with the win, Julius.”
-
-Julius’s eyes widened when Reid called his name. Yet as he had decided not to be shaken, he hid the surprise behind a smile and bowed. As the finest knight, just as he had declared himself before this legendary existence. So that Julius Juukulius’s ideal might not shame his admiration.
-
-“Yes, to the end. Your victory, Reid Astrea.”
-
-“Hah. You make a good face for a loser.”
-
-With those words, the cracks in Reid Astrea widened.
+What had seemed as though it might go on forever came to a sudden curtain.
 
 ***
 
-Despite their appearance, the cracks made no sound as they spread to the end. There was no noise like shattering glass. The red-haired giant disappeared as though light had unraveled, and in his place a small boy lay on the white floor, his eyes rolled back.
+“…ah.”
 
-The blasphemer and glutton who devoured others’ Memories and Names and made them his own: Roy Alphard, the Sin Archbishop of Gluttony, had fallen utterly.
+Julius listened, dumbfounded, to the thin sound leaking out of his own throat. The clash of their greatest firepower, and its abrupt ending. But the momentum did not stop, and the sword clothed in the aurora had run straight through a vital point of the man in front of him.
 
-Whether alive or dead, Gluttony did not twitch. There was only a deep wound in the same left side of his chest as Reid’s, plainly fatal.
+“Why…”
 
-After making sure of that alone, Julius lowered the knight’s sword he had held up in respect, returned it to its sheath, and turned around. The aurora had unraveled. The six spirits around him shone more brightly than before. Without the strength of those maidens who had blossomed from buds, he, not his opponent, would have been the one lying on the white floor.
+“Tch. Ah, hell. Turned into a boring way to bring the curtain down, didn’t it.”
 
-He had to thank and praise them. But he was sorry; that would have to wait.
+Julius, the one who had run the sword through, was shaken; Reid, the one run through, was perfectly composed. Though his chest had been pierced in a single thrust, he did not so much as grimace at the pain. Was that the work of his formidable will, or was the cause rather the change that had come over the great man’s body?
 
-Julius walked slowly forward. Ahead, a slender, small woman watched him with pale blue-green eyes. Her long pale-violet hair waved around a white outfit unsuited to the dunes. At her feet, a white fox’s dark eyes shook uneasily.
+On Reid Astrea’s powerful chest there had appeared a wound different from the one Julius’s sword had made. No, a crack. And it was not confined to his chest. Over his arms and legs, his neck and his cheeks, wounds like fissures spreading through glass were opening wider. Julius understood at once what it was. A distortion that should never have existed was being corrected, and this was a phenomenon of that process.
 
-The meaning of her being there in the form that had pretended to be a scarf all this time came back to him. Julius shut his eyes.
+“Bottom line, it’s like this. I’m too much man to fit in any body but mine.”
 
-“It is a pleasure to meet you.”
+Reid let that fall while looking at his own cracking palm, and his judgment was correct. Reid Astrea had been taken in by the Authority of Gluttony and had gained substance by seizing control of that body, but the fact remained that the body belonged, in the end, to the Sin Archbishop of Gluttony it had come from, Roy Alphard. Which was to say, the vessel called Roy Alphard could not endure the working of an off-the-scale soul called Reid Astrea. And that had broken down in the final phase of the fight with Julius.
 
-He gave again the greeting he had delivered to the Sword Saint as a challenger only a short while before. The sensation deep in his chest was not the elation of taking on a battle. Still, something had not changed: the adventurous spirit of a boy who admired knights, as if he were opening a new page of an adventure tale.
+“Then, rather, it is you who—!”
 
-“I…”
+“Well, if I hadn’t let this guy eat me, maybe I coulda seen it through proper to the end. In which case it was over the second you knocked my eyepatch off, wasn’t it?”
 
-The other answered Julius, who had knelt and spoken first. Remaining low, he waited for the rest. He felt that he could wait however long it took. What a blessing, to believe that if he waited, he would hear the other person’s words.
+“Nngh…”
 
-“I am Anastasia Hoshin.”
+“Ka-ka-ka. Nothin’ ever goes your way, does it, for a weak guy. Feel like cryin’ now?”
 
-Julius could not speak.
+Reid flung the sword of selection away and smiled nastily, showing his teeth. How could he laugh like that? That he would vanish at this rate was already a settled future. Had he defeated Julius, he might have begun to walk again a life that had ended once before, and that possibility had slipped away from him.
 
-“I want everything in this world. …So, handsome big brother, what’s your name?”
+“Are you stupid, you? Live a second time. Who’d go to that kind of trouble? An’ anyway, what happens if I run into me somewhere, hah?”
 
-He could tell exactly how she had smiled demurely and tilted her head. Still kneeling with his face lowered, Julius answered with a short breath.
+“…Regrettably, you died of old age several hundred years ago. Even were you to walk about as you are now, the original you—”
+
+“Hah! So then what, I’m supposed to gawk at the face of my kid’s kid, who’d be a stranger to me? Worthless.”
+
+Calling his own descendants strangers. His earlier remark had evidently been exactly what he meant. With every sign of genuinely having no interest in a second life, Reid cracked the bones of his neck.
+
+“An’ anyway, what am I supposed to do if I come back to life, you? Play around with that stunner who came through here before, or the looker over there’d do. An’ then a woman in somethin’ racy…”
+
+“Y-you truly have no regrets…?”
+
+“None. My way is, whatever I feel like doin’, I do it the moment I feel like doin’ it. It’d have been a whole lot easier on you, doin’ the same.”
+
+“…I am grateful for the advice. But for me, that path is by far the thornier one.”
+
+He was a man who had chosen to put the shell on of his own accord. Call it deceiving himself, or acting as though the root of him were something else. He had come to know that choosing that was how he could be himself and be as he wished to be; so however dazzling he found Reid’s freedom, he could not choose it.
+
+Hearing that answer of his, Reid snorted in irritation. Then he pointed at the wound on his own chest, the single wound that was not one of the cracks born of being pushed past his limit.
+
+“Don’t get the wrong idea, you. Your sword reachin’ me was a fluke. If this were my own body, you couldn’t’ve got so much as a booger on me.”
+
+“I would not have attempted such a thing in the first place…”
+
+“Hah! No fun at all!”
+
+He spat it out and clapped Julius on the shoulder with the hand that had been pointing at his own chest. Julius stiffened at the impact and let out a long breath. He had not come to terms with all of it yet, nor taken it all in. But to be flustered and shaken by what stood in front of him and let this moment slip would be harder to bear. The cracks were spreading, and the end was already in sight. So Julius raised the knight’s sword he had drawn in front of his face.
+
+“Your sword power. I respect it from the bottom of my heart.”
+
+“I got no use for a guy’s admiration. I’m takin’ my win an’ runnin’, Julius.”
+
+At that last word, at being called by name, Julius’s eyes went wide. But as he had settled it in his heart that he would not be shaken, he hid the surprise behind a faint smile and bowed. As the most excellent of knights, exactly as he had proudly named himself to this legend. So that the ideal of Julius Juukulius might take a shape that did not shame what he admired.
+
+“Yes. To the very end. The victory is yours, Reid Astrea.”
+
+“Hah. Good face on ya, loser.”
+
+With that word as his last, the cracks in Reid Astrea spread wide—
+
+***
+
+Contrary to the look of the thing, no sound accompanied the cracks as they spread to the end. With nothing like the shattering of glass, the red-haired giant of a man vanished as though a light were unravelling, and in his place, fallen on the white floor, lay a small-bodied boy with his eyes rolled back in his head. The Bizarre Eater and blasphemer, who devoured the *Memories* and the *Names* of others and bent them to his will. The Sin Archbishop of Gluttony, Roy Alphard, lay there, sunk without a trace.
+
+Alive or dead, Gluttony did not so much as twitch. There was only the deep wound in the left of his chest, in the same place as Reid’s, and no doubting that it was mortal.
+
+Having seen that much and no more, Julius lowered the knight’s sword he had raised in salute, returned it to its sheath, and turned around. The aurora had come undone, and around him were six spirits, their light increased. Without the strength of the maidens they had blossomed into from buds, the one lying on the white floor would have been himself and not his opponent. He had to convey his gratitude to them, and his thanks for their labor. But much as he owed them an apology, that expression of thanks would have to wait.
+
+Slowly, Julius walked forward.
+
+Ahead of him, gazing at him, stood a slight, small woman with pale blue eyes: long pale violet hair falling in waves, dressed in a white that had no business in the dunes. At her feet was a white fox, its dark eyes wavering uneasily. The form she had been disguising all this while as a scarf was there beside her, and there was a meaning in that. Conscious of it anew, Julius closed his eyes. And then—
+
+“It is a pleasure to make your acquaintance.”
+
+He delivered again the address he had given the Sword Saint a little while before, as a challenger. But the feeling deep in his chest this time was not the exhilaration of going into battle. Something in it was unchanged all the same: the adventuring heart of a boy who admired knights, as though a new tale of adventure were being opened at its first page.
+
+“I’m—”
+
+He had knelt where he stood and spoken first, and she answered him. Still low to the floor, Julius waited for the words that would follow. He felt he could wait as long as it took. To be able to believe that if he waited he would hear her speak, what happiness there was in that.
+
+“I’m Anastasia Hoshin.”
+
+He did not answer.
+
+“I want everythin’ in this world. …So, big brother, awful good-lookin’ as y’are, what’s your name?”
+
+He could tell exactly, in all her elegance, how she had smiled and how she had tilted her head. Kneeling with his face still lowered, Julius answered with a short breath, “Ha,” and spoke.
 
 “I am Julius Juukulius. Your First Knight.”
 
-“You may have forgotten. But I am the man who offered you my sword. I shall devote every strength I possess to you and support your aspirations.”
+Anastasia gave no answer.
 
-He laid his knight’s sword on the floor in his deepest salute, and only then raised his face. Whatever gaze his master gave him, he would not regret it. To panic, hesitate, or look down was unknightly. The thing Julius admired was one that showed off and kept looking good more than anyone else.
+“You may have forgotten. But I am one who has offered you his sword. One who will spend every power he has for your sake, and uphold your ambition.”
 
-Anastasia looked down at him and narrowed her round eyes.
+He laid the knight’s sword on the floor in the deepest bow he had, and then at last Julius raised his face. Whatever look might be waiting in his mistress’s eyes, he would not regret it. To be flustered, to falter, to look down, none of that was like a knight. Because what Julius admired was the one who put on more of a show than anyone else and never stopped cutting a dashing figure.
 
-“Is that so? I don’t remember it well… but.”
+And looking down at him, she narrowed her round eyes.
 
-Julius waited.
+“That so? I don’t rightly remember… but.”
 
-“The moment I saw you, I thought it. I’ve got to make this big brother mine.”
+Silence hung between them.
 
-Before him shone the eyes of the master he had sought, bright with the refusal to let anything at all go. Julius Juukulius offered his sword once again to the Greed that sought everything.
+“One look, an’ I thought it. This big brother here, I’ve got to make him mine.”
 
-Like a king and knight from a tale, it was a sacred scene.
+There, close in front of him, were the eyes of the mistress he had gone on seeking, blazing with the refusal to let go of anything at all. To Greed, who would have everything, Julius Juukulius offered up his sword once again. Like a king and a knight out of a story, it was a scene with something divine in it.
 
-The bond of master and retainer that had been taken from them was restored on Electra, the second level. It marked the removal of one of the five obstacles Natsuki Subaru had laid out.
+The bond of *master and servant* that had been stolen was reborn, there on the second level, Electra. It was the removal, accomplished, of one of the five obstacles Natsuki Subaru had laid out.
 
-The Great Library Pleiades’ second Trial had reached its conclusion.
+The Great Library Pleiades, the second Trial—curtain.

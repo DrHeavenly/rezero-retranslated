@@ -8,7 +8,7 @@ At Echidna’s question, Subaru held his breath and fell silent. Every eye in th
 
 “I remember hearing it,” Ram said. “Given your usual nonsense, I never saw fit to dwell on it.”
 
-“Setting Emilia-tan aside, Ram, your lack of interest in me is something else…”
+“Setting Emilia-chan aside, Ram, your lack of interest in me is something else…”
 
 Ram merely gave a chilly snort. Still, that little exchange took some of the edge off the first surprise. Subaru had not told even Emilia and Ram, the girls with whom he had apparently been traveling, about another world. He did not know what that meant for certain, but—
 
@@ -38,7 +38,7 @@ At the same time, he patted himself all over. “…Nothing seems to be happenin
 
 Having said it aloud, he checked that nothing had happened to him. As far as he could tell, there was no change. No pain, no numbness. No strange voice sadly telling him he had broken its command, and nobody around him turning into cranes while saying it had warned him not to.
 
-The fear he had been nursing had cleared without incident. “That’s unexpected in its own way…” He had been sure there was some reason he had not talked about another worlds, but nothing came to mind now.
+The fear he had been nursing had cleared without incident. “That’s unexpected in its own way…” He had been sure there was some reason he had not talked about another world, but nothing came to mind now.
 
 As Subaru tilted his head at that anticlimax, Julius raised a hand. “May I? I understand the meaning of *isekai*. It may be a coinage typical of you, but its implication concerns me somewhat. Why do you so often invoke this other world?”
 
@@ -56,7 +56,7 @@ He stated his position and circumstances plainly.
 
 To put it roughly, Subaru had just announced: *I’m a human being who came to this world from another one. Pleased to meet you.*
 
-It was not hard to imagine Emilia and the others being shaken by such a bold confession. He had dropped a bomb on people who did not even know another worlds existed. Their common sense had been overturned; it would be no surprise if they felt as though their world had been flipped over.
+It was not hard to imagine Emilia and the others being shaken by such a bold confession. He had dropped a bomb on people who did not even know another world existed. Their common sense had been overturned; it would be no surprise if they felt as though their world had been flipped over.
 
 Only after confessing did Subaru realize that concern and curse his carelessness. If Emilia and Beatrice were swallowed by confusion and broke down weeping, he would have a duty to take responsibility as the one who had caused it. But how was he supposed to comfort crying beautiful girls? He had no experience.
 
@@ -66,7 +66,7 @@ Over a few seconds, Subaru entertained precisely that anxiety and glanced at the
 
 “Huh? The Great Waterfall?”
 
-Subaru’s eyes widened. A waterfall was, presumably, some kind of fall. A *Great* Waterfall would mean an oversized one—a gigantic waterfall. But what did a large waterfall have to do with another worlds?
+Subaru’s eyes widened. It was a name he had never heard. A waterfall he could picture, and a *Great* Waterfall would presumably be an oversized one—a gigantic waterfall. But what did a large waterfall have to do with another world?
 
 “No, not at all. It has nothing to do with a waterfall. I mean a world completely different from this one, even in its common sense…”
 
@@ -82,7 +82,7 @@ Not only Emilia but even Ram and Echidna, who seemed so rational, accepted the c
 
 “The water’s edge at the end of the world… I don’t hate the sound of that.”
 
-“The Great Waterfall is said to be a boundary between this side and the far side that none but the Dragon can cross. No one knows what lies beyond. So if someone rarely crossed that border, no one would have grounds to call the things they said lies or falsehoods, I suppose.”
+“The Great Waterfall is said to be a boundary between this side and the far side that none but dragons can cross. No one knows what lies beyond. So if someone did cross that border on rare occasion, no one would have grounds to call the things they said lies or falsehoods, I suppose.”
 
 Beatrice explained the foundation beneath their ready acceptance. Subaru was still not versed in this world’s circumstances, but from the name Great Waterfall and her explanation, he could only imagine—
 
@@ -100,7 +100,7 @@ Her eyes held immense disappointment, and the others seemed to share it to some 
 
 “Oh, right. That black earth dragon is mine, apparently. I’ll have it give me a ride later.”
 
-“Me too! Me too, I’m gonna get sulky, too! Master-sama oughta cherish and love me more, I think! Now that you lost your memories is exactly when we restart our relationship! From zero!” Shaula chimed in.
+“Me too! Me too, I’m gonna get sulky, too! Master-sama oughta treasure and adore and love me more, I think! Now that you lost your memories is exactly when we restart our relationship! From zero!” Shaula chimed in.
 
 “You’re loud, and quit clinging to me. And just because it’s somebody else’s problem doesn’t mean you get to poke so casually at my lost memories.”
 
@@ -108,7 +108,7 @@ Shaula noisily joined the exchange Subaru had been having with the knee-hugging 
 
 Subaru looked over the atmosphere around him. Back in his old world, he had a reputation for failing to read the room, but that depended on the time and place. Even someone with no talent for it could read and see the air if its flavor and color were strong enough.
 
-Emilia and Beatrice went without saying, but even Ram, Julius, and Anastasia=Echidna showed concern for him in their manner. For better or worse, the Subaru who had lost his memories must have gotten along well with them. He envied him. He almost wanted someone to teach him what magic that Subaru had used. Not that he thought the Subaru of now could put it into practice.
+Emilia and Beatrice went without saying, but even Ram, Julius, and Anastasia=Echidna showed concern for him in their manner. For better or worse, the Subaru from before he lost his memories must have gotten along well with them. He envied him. He almost wanted someone to teach him what magic that Subaru had used. Not that he thought the Subaru of now could put it into practice.
 
 “Anyway, to sum it up: the edge of this world is a waterfall called the Great Waterfall, and once in a while people come from the other side. I’m one of them.”
 
@@ -116,31 +116,31 @@ Emilia and Beatrice went without saying, but even Ram, Julius, and Anastasia=Ech
 
 “Mmm.”
 
-At her thoughtful glance, Subaru folded his arms and groaned. Their understanding differed greatly from what he had meant. But even if he lectured them at length on the difference between another worlds and the Great Waterfall, it was unlikely to improve anything.
+At her thoughtful glance, Subaru folded his arms and groaned. Their understanding differed greatly from what he had meant. But even if he lectured them at length on the difference between another world and the Great Waterfall, it was unlikely to improve anything.
 
-In short, this world had no concept of another worlds. He did not know whether the land beyond the Great Waterfall as Emilia and the others imagined it truly pointed to Subaru’s old world or to another world at all. There might really be another continent beyond that waterfall, and records of Columbus-like people who came from there might have remained as tales of eccentrics. That left the correct understanding of *isekai* entirely out of reach.
+In short, this world had no concept of another world. He did not know whether the land beyond the Great Waterfall as Emilia and the others imagined it truly pointed to Subaru’s old world or to another world at all. There might really be another continent beyond that waterfall, and records of Columbus-like people who came from there might have remained as tales of eccentrics. That left the correct understanding of *isekai* entirely out of reach.
 
-“By the way, I never talked about another worlds before losing my memory, right?”
+“By the way, I never talked about another world before losing my memory, right?”
 
 “Thinking back, you did say *isekai* now and then,” Emilia said. “But this is the first time you’ve properly explained it.”
 
-“Betty is the same, I suppose.”
+“Betty is the same as Emilia, I suppose.”
 
-Emilia and Beatrice answered aloud; the rest affirmed it by gesture. The Subaru from before had not told them about another worlds. Perhaps he had judged that, as with the Subaru now, talking would not earn understanding. Or else—
+Emilia and Beatrice answered aloud; the rest affirmed it by gesture. The Subaru from before had not told them about another world. Perhaps he had judged that, as with the Subaru now, talking would not earn understanding. Or else—
 
 “Maybe I locked it in my heart because I wasn’t supposed to talk about it.”
 
 “Subaru?”
 
-“Nah, nothing. Say, if there are other people from another worlds besides me, might I know any? Call ’em people from beyond the Great Waterfall, or drifters, whatever.”
+“Nah, nothing. Say, if there are other people from another world besides me, do any of you know one? Call ’em people from beyond the Great Waterfall, or drifters, whatever.”
 
-Maybe there were many drifters from another worlds, perhaps even a community made up of nothing but them. But Julius slowly shook his head.
+Maybe there were many drifters from another world, perhaps even a community made up of nothing but them. But Julius slowly shook his head.
 
 “Regrettably, the drifters of whom you speak are exceptionally rare. Indeed, most who advertise themselves as having come from beyond the Great Waterfall are liars or people given to fantasy. People who invent dream stories for attention or money.”
 
 “Ah, yeah. Well, makes sense…”
 
-There was no way to verify such claims, so fabricated stories could grow tails and fins as much as their teller liked. If dreams and melancholy tales could be imagined or created freely, it was fertile ground for fancy. Even if genuine people from another worlds existed like Subaru, their words, deeds, and belongings would be buried in countless lies and impossible to find.
+There was no way to verify such claims, so fabricated stories could grow tails and fins as much as their teller liked. If dreams and melancholy tales could be imagined or created freely, it was fertile ground for fancy. Even if genuine people from another world existed like Subaru, their words, deeds, and belongings would be buried in countless lies and impossible to find.
 
 “Frankly, my interest in what lies beyond the Great Waterfall is inexhaustible,” Echidna said. “But it seems unrelated to our present situation. We would be wise to conclude this discussion with the point that it explains Natsuki-kun’s knowledge and unknown origins.”
 
@@ -158,7 +158,7 @@ Subaru nodded deeply to her as she took up his words.
 
 And so the party set out for the archive called Taygeta. Subaru was tense about what might await them, but even before reaching their destination, the journey proved one hardship after another.
 
-“Um, Emilia-tan? Why are you holding my hand so tight?”
+“Um, Emilia-chan? Why are you holding my hand so tight?”
 
 “Huh? I’m worried if I let Subaru out of my reach. So I thought it would be better to hold hands from the beginning.”
 
@@ -176,7 +176,7 @@ He piled up panicked excuses, but Emilia was not lenient with someone who had lo
 
 “I cannot let that remark pass,” Beatrice said. “But Emilia is right. Subaru should submit quietly to Betty and Emilia’s thorough protection, I suppose.”
 
-“I mean, I’d welcome it if Beatrice were in the middle and Emilia-tan and I were on either side like a young married couple, but doesn’t this look uncool?”
+“I mean, I’d welcome it if Beatrice were in the middle and Emilia-chan and I were on either side like a young married couple, but doesn’t this look uncool?”
 
 “Subaru would not be Subaru if he were not uncool, I suppose.”
 
@@ -230,7 +230,7 @@ The wormlike writing that seemed to be a title was impossible for him to deciphe
 
 Startled at her sudden call, Subaru turned. In the next moment, the book was snatched from his hands, and Emilia clutched it to her chest as she leaped backward.
 
-“Um, Emilia-tan?”
+“Um, Emilia-chan?”
 
 “Don’t be careless! Subaru, do you understand? You might have lost your memories here!”
 
@@ -256,7 +256,7 @@ She smoothed her scarf gently. “Natsuki-kun, you could no longer read a book�
 
 “Huh? Yeah, that’s right.”
 
-“What we can infer is that someone who loses memories as he has may suffer an impairment in literacy—or in recognition. His mention of another worlds may have arisen from such a cause…”
+“What we can infer is that someone who loses memories as he has may suffer an impairment in literacy—or in recognition. His mention of another world may have arisen from such a cause…”
 
 “Unfortunately, Subaru only began studying this world’s writing after he came to Roswaal’s mansion,” Beatrice cut in.
 
@@ -286,13 +286,13 @@ Beatrice nodded. Emilia looked at Subaru with serious eyes.
 
 “Subaru, please wait quietly. I’ll… We’ll find the memories you lost for you.”
 
-“O-okay. It sucks not being able to do anything, but I’ll trust Emilia-tan and the others and wait quietly.”
+“O-okay. It sucks not being able to do anything, but I’ll trust Emilia-chan and the others and wait quietly.”
 
 “Can you really wait quietly? You won’t wander off on your own?”
 
 “You’re really making sure! It’s okay! I’m not five years old. I can wait quietly. I’ll promise.”
 
-“Then doesn’t that mean you don’t think you usually wait quietly…?”
+“Then you really aren’t planning to stay put after all…?”
 
 “What does that mean!?”
 

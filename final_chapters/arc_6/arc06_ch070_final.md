@@ -1,40 +1,42 @@
 # Chapter 70 — A Single-Minded Star
 
-Inside the collapsing tower, Reid’s slash struck Natsuki Subaru, and his life burned out.
+Inside the collapsing tower, caught by Reid’s blade, the life of Natsuki Subaru burned away.
 
-To say that he had literally burned out would be the proper account of his end.
+Burned away was, quite literally, the correct way to describe that end.
 
-There were many things he wanted to say and confirm: how he had kept his footing in a collapsing tower, how he had opposed the density of the approaching shadow, what he had meant to do after that. But he set all of it aside.
+How he had managed to keep his footing inside a tower that was coming apart, how he had held out against the density of the shadows bearing down on him, what he had meant to do afterward—there were any number of things to say and things to check, and all of them got thrown out. The one certain thing was that Reid’s final flash had swallowed Subaru up and evaporated him.
 
-The one certainty was that Reid’s final flash had swallowed Subaru and evaporated him.
+There had been no pain, he thought. Probably.
 
-He thought it had not hurt.
+Of course, he did not for an instant imagine that was mercy on Reid’s part, but that the moment of *death* had come with neither pain nor fear was a rare event even for Subaru, who had died so many times in so short a span.
 
-Of course, he did not for an instant think that was mercy from Reid. But to feel neither pain nor fear at the moment of *death* was rare even for Subaru, who had died repeatedly in a short period of time.
+Yes, there had been no pain and no fear. There had been only *anger*.
 
-Yes. There had been no pain and no fear. Only anger, left in him with nowhere to go.
+“I—”
 
-“I…”
+How many more times was he going to go on piling up meaningless *deaths*?
 
-How many meaningless *deaths* was he going to keep piling up?
+So long as there was something he could carry back, a hint toward a way through, so long as those existed, Subaru’s *death* was not meaningless, and the *deaths* he kept piling up were not wasted.
 
-So long as he had something to bring back, a hint for breaking through, Subaru’s *death* was not meaningless and the *deaths* he kept piling up would not be wasted.
+That was an outrageous piece of self-deception.
 
-That was a complete lie.
+That was nothing but an excuse from a man who did not want to open his eyes to his own powerlessness.
 
-It was only an excuse, because he did not want to look at his own helplessness. He only did not want to think he had died meaninglessly, helplessly, at random, mercilessly, to no purpose. So he wanted a reason for his *death*, proof that he had not merely died.
+He simply did not want to think that he had died meaninglessly, helplessly, at random, without pity, to no purpose. And so he wanted his own *death* to have a reason, wanted it to be more than merely having died.
 
-It would have been better if he had not been weak.
+If only he had not been weak.
 
-It would have been better if he had been smarter.
+If only he had been cleverer.
 
-It would have been better if he had not been this Subaru, but strong, wise, and sturdy.
+If only, instead of this self, he had been strong and clever and hardy.
 
 “But…”
 
-Only weak, stupid, pathetic Natsuki Subaru was here.
+Because there was no one here except a weak, stupid, pathetic Natsuki Subaru.
 
-And no one had ever let that Subaru be alone. That simple fact was what pushed forward the resolve he had now, battered, wounded, and still refusing to break.
+Because no one, ever, had been willing to leave a Subaru like that on his own.
+
+Because that was what was pushing his present, wound-covered resolve forward.
 
 “So I—”
 
@@ -42,323 +44,365 @@ So Natsuki Subaru—
 
 ***
 
-“If I told you to die, would you die for me?”
+“You. If I told you to die, would you die for me?”
 
-It was not as though Subaru had felt no hesitation when he said it. That was because he could not predict how the person receiving that question would react. No, he could predict it, if only in a few possible patterns. He had thought it would be one of them.
+It was not that he felt no hesitation in the moment he threw the words out.
 
-Then what had the hesitation in the moment of asking been for?
+That was because he could not predict how she would react the instant she received the question. No—prediction alone he could manage. He had pictured several patterns, and thought it would be one of them.
 
-In any case—
+Then what, precisely, had that hesitation in the moment of asking been hesitation about?
 
-“Hm? If Master-sama told me to die, I’d die, of course?”
+At any rate—
 
-Shaula raised a finger to her cheek and answered airily. Pain seized Subaru’s chest.
+“Huh? If Master-sama says die, then I’ll die, y’know?”
 
-It was as though he had been stabbed. It hurt until he felt he might crack, and a painful cry rose from the depths of his chest. The sensation came so sharply and so clearly that, for a moment, he could not mistake it for anything else.
+Shaula stood a finger against her own cheek and answered him blithely, and Subaru’s chest hurt. Like being stabbed, like something cracking apart, a scream went up deep inside his chest.
 
-He clutched at the chest that seemed to ache, wetly, and let out a deep breath. He had gone looking to hurt himself, yet acted hurt afterward. The sight of himself seemed absurdly comical, ridiculous in a way that would have invited laughter anywhere else. Shaula watched him with puzzled, widened eyes.
+He made no sound.
 
-There was no malice in her, no more than if someone had asked what was for dinner and she had answered. Among the responses Subaru had expected, it was the second worst.
+Clutching the front of his chest, where a dull, festering illusion of a wound sat, Subaru let out a long breath. He had gone and got himself hurt on purpose, and now he was making a full production of the pain; it struck him as intensely ridiculous. Watching him like that, Shaula rounded her eyes, puzzled.
 
-Shaula had accepted without a trace of hesitation the choice to order her own life thrown away. Looking at her direct eyes made it obvious that it was neither a lie nor a joke, but her unvarnished truth.
+There was no malice in her manner. She might have been asked what was on the menu for dinner tonight and answered.
 
-Perhaps Subaru’s heart would have been saved if he could have glimpsed dark calculation or intent in her. Reality did not offer him that escape. Whether that was mercy or cruelty, he could not yet tell.
+Her reaction was the second-worst of the patterns Subaru had predicted.
 
-“I see.”
+Without a trace of affectation, Shaula had accepted a choice that ordered her to throw her own life away. That it was neither a lie nor a joke but her unmistakable honest feeling was something you understood at a glance from those straight eyes.
 
-“Master-sama, do you want me to die? Mmm, I wanna grant anything Master-sama asks, so I’m totally game, but that’s a pretty bold decision at a weird time, isn’t it? The tower’s all a mess right now…”
+If anything, if he had caught a glimpse of some black calculation, some ulterior motive, Subaru’s heart might have been spared. But reality had prepared no such escape route for him. Whether that was mercy or the absence of it, at this stage he could not even tell the two apart—
+
+“…I see.”
+
+“Master-sama, do you want me dead? Hmm, I want to grant Master-sama anything he asks for, so as far as I’m concerned it’s totally bring-it-on, but that’s a pretty weird moment to go all decisive, isn’t it? Right now the inside of the tower’s all in a shambles…”
 
 “I know. I know.”
 
-Shaula tilted her head, finger still at her cheek, at Subaru’s hoarse response. Her long braid—her scorpion tail—swayed with the movement.
+Hearing Subaru’s rasped reply, Shaula cocked her head, her finger still on her cheek. Her long braid swung with the motion of it—the scorpion tail.
 
-Scorpion tail. Thinking about it now, that name was ironic too.
+A scorpion tail. Now that he thought about it, that too had been an ironic bit of naming.
 
-Like Shaula, which meant Scorpius, her name fit her body perfectly. It surely showed not only in her name, but boldly in many parts of her. That had to be because she had no intention of hiding it.
+Like Shaula, the name that means the constellation of the scorpion, she was a living proof of the saying that a name expresses the substance. And surely that showed not only in her name but boldly, in all sorts of parts of her.
 
-So—
+Surely that was because she had no intention of hiding anything.
 
-“Shaula, can you turn into a huge scorpion?”
+And so—
 
-Without a roundabout phrasing, Subaru drove straight into the heart of it.
+“Shaula. You can’t turn into a giant scorpion or anything, can you?”
 
-One of the five obstacles attacking Pleiades Watchtower was the jet-black giant scorpion. Subaru was half certain that it was Shaula. But that was only an intuitive answer obtained through Cor Leonis, an Authority Subaru himself did not understand.
+With no roundabout phrasing at all, Subaru cut straight in past her guard.
 
-The fastest way to turn that intuitive answer into certainty was to ask her directly.
+Of the five obstacles descending on the Pleiades Watchtower, one was the jet-black great scorpion. Subaru was half convinced that it was Shaula. But that, in the end, was only a sensory answer he had gotten out of Cor Leonis, an Authority whose workings were unknown even to him. If he wanted to bind that sensory answer to certainty, asking her outright was fastest.
 
-With time, he might have chosen a different way. If he could not trust her answer, he would have needed another method. But Shaula, head still tilted, answered without hesitation.
+Of course, with time to spare he might have chosen some other method, and if her answer could not be trusted he would have had to search out another means anyway.
 
-“Turn into is a little different in nuance, but I can. Ah, but it isn’t pretty, so I don’t like it much. I think this form, the one Mama and Master-sama designed, is the best.”
+But to that question of Subaru’s, Shaula, head still tilted, said:
 
-Subaru had no answer for her.
+“‘Turn into’ is a slightly different nuance, but I can do it~. Ah, but it’s short on prettiness, so I don’t like it much. I think this body Mother-sama and Master-sama designed for me is the best one.”
 
-She had no intention of concealing anything. That quality of Shaula’s had been proven enough by this. At the same time, Subaru gained certainty that the giant scorpion which had appeared inside the tower was her.
+The question had come out of nowhere, and again she answered it lightly, without hesitation.
 
-When Cor Leonis let him sense the positions of his companions inside the tower, one of those sensed presences had pointed to the giant scorpion. That was the trick behind it.
+Subaru said nothing.
 
-“Master-sama? Are you okay? Your face doesn’t look good. Do you need a lap pillow, an arm pillow, a chest pillow, a body pillow, something like that to refresh yourself?”
+She had no intention of hiding anything. That quality of Shaula’s own could be considered proven by this. At the same time, he could be certain, after all, that the great scorpion which had appeared inside the tower was her.
 
-“Don’t start saying things that take the edge off. You said yourself there isn’t time for that.”
+When the effect of Cor Leonis let him perceive the positions of his companions inside the tower, one of those perceptions had pointed to that great scorpion. So that was the trick of it.
 
-“It’s true the tower’s all a mess, but for me Master-sama’s priority goes way, way up, so everything else can wait. So if Master-sama wants to take advantage of the confusion to roll around with me, I’m totally welcoming. It’s hot.”
+“Master-sama? Are you all right? You don’t look well, y’know? Want to refresh yourself with my lap pillow, or my arm pillow, or my chest pillow, or my hug pillow, something around there?”
 
-“It’s not hot. Throw water on it.”
+“…Don’t start saying things that take the wind out of me. Besides, you’re the one who said there’s no time for that.”
 
-“Master-sama is so mean~.”
+“It’s true the tower’s in a shambles, but for me Master-sama’s priority is way, way higher, so everything else, e~verything else, goes to the back of the line. So if Master-sama wants to take advantage of the confusion and get all tangled up with me, that’s very welcome. I’m fired up.”
 
-Shaula pursed her lips and put on a sulky expression. Taken alone, that exchange and her expression could make someone mistake Subaru and Shaula’s situation for a peaceful one.
+“I’m not fired up. Pour some water on it.”
 
-But reality was not kind to them at all. It was far from peaceful.
+“Master-sama, you’re so mean~”
 
-Even while Subaru and Shaula leisurely spoke, Emilia and Ram were running about to hold Gluttony back, and Beatrice had joined them as reinforcements. Julius had collided with Reid, now Roy, on the second floor. Echidna should have joined Patrasche and evacuated Rem to Taygeta. Meili was holding off the Witchbeast horde. They had made their current best moves against the five obstacles.
+Shaula pushed her lips out and put on a sulky face. If you cut out only the exchange with her and that expression, you could almost mistake the situation Subaru and the others were in for a peaceful one.
 
-But even that was only a deception in order to speak with Shaula.
+Silence.
 
-Because this loop, Natsuki Subaru—
+Reality was not being remotely kind to Subaru and the others. It was a long way from peaceful.
 
-“M-Master-sama? Isn’t something really wrong with you now? If you stare at me with such gallant eyes, I can’t take it after four hundred years of being made to wait…”
+Even while Subaru and Shaula stood here talking at their leisure, Emilia and Ram were running themselves ragged to hold Gluttony back, with Beatrice joining them as reinforcement. Julius was clashing on the second floor with Reid in Roy’s body. Echidna had linked up with Patrasche and should by now be evacuating to Taygeta with Rem. And Meili was holding off the pack of witchbeasts. Against the five obstacles, the best available hand had been played.
 
-Under Subaru’s fixed gaze, Shaula held her slender body in her arms. She tried to seem as she always was, but she was not. She was plainly uneasy about Subaru’s conduct.
+Except that even that was no more than a deception, arranged for the sake of this conversation with Shaula.
 
-Not like her—no, that was wrong. This was probably her true feeling.
+Because in this loop, Natsuki Subaru—
 
-Being told to die did not shake her. Yet a change in Subaru unsettled her heart with astonishing fragility, like a fledgling who innocently adored its parent.
+“M-Master-sama? Something’s seriously off with you, isn’t it? If you stare at me with such gallant eyes, a girl who’s been made to wait four hundred years isn’t going to be able to hold herself back…?”
 
-When Subaru asked his first question, he had considered several possibilities. The worst was that, the moment Subaru threw heartless words at her, Shaula would change and reveal her true nature, killing him on that impulse. That would mean all of Shaula’s conduct until now had been performance, every part of it a lie.
+Under the gaze Subaru kept fixed on her, Shaula wrapped her arms around her own slim body. It looked, vaguely, like an attempt to act as she always did, but that was not what it was. She was in fact showing signs of unease at Subaru’s manner. Not like her—no, wrong. That was probably her true self.
 
-It had not been impossible. Before asking, he had not been certain, but she had changed into the giant scorpion and killed Subaru, Echidna, and Beatrice. It was also highly possible that she, as the giant scorpion, had taken part in the tragedy of the loop where Subaru had found no living person.
+The woman who was not shaken in the slightest at being told to die by Subaru was, the moment something went wrong with Subaru, astonishingly fragile, her heart rocked by it. Like a chick with an innocent attachment to its parent.
 
-His first question had been a gamble. It was a gamble where Subaru’s head could have evaporated the moment after Shaula accepted the question. He could say he had won that gamble.
+He did not answer her.
 
-But a gamble did not end with one turn.
+When he had thrown that first question at Shaula, several possibilities had been in Subaru’s mind.
 
-To make up the debt Subaru had unconsciously piled up, the stakes set by Gluttony and Pleiades Watchtower, all the losses so far, small wins would not be enough. To win big, he had to gamble big.
+The worst of them was that the instant Subaru flung heartless words at her, Shaula would transform, reveal her true nature, and murder him on that impulse. The case where her attitude up to now had been performance from beginning to end, all of it false.
 
-Which was why—
+It was not an impossible possibility.
 
-“Shaula, sorry for all the questions, but there’s something I want to ask. From what I heard, the Trials of Pleiades Watchtower have several rules, right?”
+Before the question it had not been a certainty, but she had a record behind her: she had turned into the great scorpion and killed Subaru, Echidna, and Beatrice. And in the loop where Subaru had been unable to find a single living person, there was a high chance she, as the great scorpion, had had a hand in that slaughter too.
 
-“You ask that while I’m all heated up!? …There are, yeah. I told you before Master-sama bonked his head on the toilet…”
+So the first question had been a gamble for Subaru as well. He said it, and in the next instant, as Shaula swallowed the question down, it would not have been strange for Subaru’s head to evaporate. That was the kind of gamble it had been—and that gamble, he could say, he had won.
 
-“Tell me.”
+But the gambling did not end at one throw.
 
-Without hiding her sulky attitude at Subaru’s demand, Shaula softly touched her fingers together in front of her chest. Then she raised those fingers with an “Um,” and said:
+The debt Subaru had unconsciously run up, the stakes laid out by Gluttony and by the Pleiades Watchtower, everything he had lost so far—stacking up small wins was not enough to take it back.
 
-“One: leaving without completing the Trials is forbidden. Two: violating the Trials’ rules is forbidden. Three: disrespect toward the archive is forbidden. Four: acts of destruction against the tower itself are forbidden. That’s it.”
+To win big, he had to bet big.
 
-Counting on her fingers, Shaula explained with unusual fluency. She was quick enough with a smart remark that her smooth explanation was not strange in itself. Yet it caught on Subaru.
+Therefore—
 
-She had taken on a serious tone unlike herself, and at the end of the count, she had touched the last finger, then stopped there.
+“Shaula, sorry it’s nothing but questions, but there’s something I want to ask. From what I’ve heard, this Pleiades Watchtower’s Trial has a few rules to it. Right?”
 
-“What about the fifth?”
+“You’re asking me that when I’m all flushed?! …Well, sure there are. I told you before Master-sama went and cracked his head on the toilet, but…”
 
-“There isn’t one. Master-sama, weren’t you listening? I only said up to four. Can’t Master-sama count anymore? That won’t do~. I’m not good with numbers either, but even I can count that much…”
+“Let me hear them.”
+
+Not troubling to hide how sulky Subaru’s demand had left her, Shaula pressed her fingertips softly together in front of her chest. But she straightened those fingers at once, murmured, “Let’s see,” and began.
+
+“One. Leaving without finishing the Trial is forbidden. Two. Acting against the rules of the Trial is forbidden. Three. Disrespect toward the archive is forbidden. Four. Acts of destruction against the tower itself are forbidden. That’s the lot.”
+
+Folding down her fingers as she went, Shaula gave the explanation in an oddly fluent voice.
+
+Of course, when it came to backchat she had a nimble enough tongue, so there was nothing strange about her delivering an explanation that smooth. Nothing strange, but it did snag on him. Partly it was that her tone was serious in a way that was not like her, and partly it was the end of the counting: she laid her hand on the very last finger, and stopped there.
+
+“And the fifth?”
+
+“…There isn’t one. Master-sama, weren’t you listening? I only said four. Master-sama, can’t you even count anymore? That’s no good~. I’m not great with numbers myself, but even I can count that far…”
 
 “Shaula.”
 
-Subaru stepped closer with an audible scrape. They had been facing each other directly from the start, but now the distance was close enough for either to seize the other with an outstretched hand. That was a gamble for Subaru too.
+She did not answer.
 
-Of course, whether that single step existed or not, the difference in their strength was not shallow enough for it to decide anything.
+With a scrape of his foot, Subaru took one step and closed the distance between them.
 
-“Master-sama… are you playing with my heart? It’s one thing for me to do it, but Master-sama comes this close, and if you want me to spill it, well, if you hugged me with this momentum…”
+The two of them had been squarely facing each other to begin with, but now the gap narrowed until either could have seized the other by reaching out. This act, too, was a gamble for Subaru. Of course, the difference in strength between them was not so shallow a thing that one step nearer or farther would decide anything.
 
-“If that would truly make you spill it, I’d do it. You could call it a fringe benefit. But betting on my unreliable gut, I don’t think that’s it.”
+“Master-sama… don’t tell me you’re toying with my heart? Coming this close from your side, not mine—if you’re trying to make me talk, well, here’s the thing. If you kept up this momentum and, like, held me…”
 
-Shaula fell silent.
+“If that’d really make you talk, I’d do it. Call it a perk of the job. …But going by my unreliable gut, which I’m relying on anyway, that’s not it.”
 
-“Shaula, I’m asking again. What is the tower’s fifth rule?”
+Shaula had nothing to say to that.
 
-Shaula made a gentle rejection, but Subaru asked again. It was not a matter of physical distance, but of stepping into her heart. Even if the answer came back painfully, he had to ask.
+“Shaula, I’ll ask you again. What’s the fifth rule of the tower?”
 
-With that resolve, his fist tight, Subaru waited. Shaula let out a small breath.
+Taking her gentle refusal, Subaru asked once more.
 
-“It’s… N.G.”
+It was an act of stepping in, not across physical distance, but into her heart. Even if what came back for it was savage, he had to ask. Holding that resolve, fists clenched, Subaru waited, and Shaula let out a small breath.
 
-“N.G.?”
+“N.G.”
 
-Shaula shook her head and crossed her arms in front of her ample chest, making an X. The gesture itself was childlike. Her eyes were anything but.
+“…N.G.?”
 
-She stared at Subaru standing at a dangerous edge. Passion filled Shaula’s eyes, quiet but bottomless: something fragile and fleeting that could only be called a plea.
+Shaking her head, Shaula crossed her arms in front of her ample chest to make an X. The gesture itself was childish, but her eyes were far past anything you could call serious.
 
-She shook her head again, refusing.
+Neither of them spoke.
 
-“N.G. I don’t wanna tell you. The fifth rule? Who cares about that? It has nothing to do with the honeymoon between me and Master-sama…”
+Gazing steadily at Subaru where he stood in that dangerous place, Shaula’s eyes filled with violent feeling. Quiet, and yet bottomlessly deep, that violence of feeling was a fragile, fleeting thing, and the word for it was supplication.
 
-“How could it have nothing to do with us? Me and everyone else are challenging this tower’s Trials. We can’t be optimistic enough to think it’s okay not to know the rules. So, Shaula.”
+No, no. She shook her head again.
 
-“I… don’t want to.”
+“N.G. I don’t want to, I don’t want to talk about it. The fifth rule? Who cares about a thing like that. It’s got nothing to do with my honeymoon with Master-sama—”
+
+“Like hell it’s got nothing to do with it. Me, all of us, we’re taking on this tower’s Trial. I can’t be optimistic and say it’s fine not to know the rules of the Trial. So, Shaula.”
+
+“…I don’t want to.”
 
 “Shaula!”
 
-Like an unreasonable child, Shaula covered her ears and turned her face away. Subaru spoke sharply.
+Like a child refusing to listen, Shaula clapped her hands over her ears and turned her face aside. Subaru let his voice go hard at that.
 
-“You have a role here too, don’t you? The Star Keeper of this tower? You’ve been doing that all this time. I don’t know whether it’s true, but for four hundred years! Then—”
+“You’ve got a role of your own in this tower. Star Keeper of the tower…? You’ve been doing that the whole time, haven’t you. I don’t know whether it’s true, but four hundred years! In that case—”
 
-“Four days.”
+“Four days, y’know.”
 
-The whispered words halted Subaru’s thoughts. It was an incomparably shorter time than the number he had pressed her with. It could not mean Shaula had been lying and had spent far less time in the Watchtower.
+“…Huh?”
 
-With a plea still in her eyes, Shaula’s lips trembled as she continued.
+The voice, spilling out of her like a whisper, brought Subaru’s thoughts to a short stop.
 
-“It’s only the fourth day since Master-sama and the others came to the tower. And Master-sama was sick in bed the first two days, so I only got to meet Master-sama, talk to Master-sama, and snuggle Master-sama for two days… I waited four hundred years! Only two days…”
+A span of time incomparably shorter than the years he had been pressing her about. Surely it could not be that her whole account was a lie and the time Shaula had spent in the Watchtower was far shorter than that. No, of course not.
+
+Supplication still lodged in her eyes, Shaula’s lips trembled, and she went on.
+
+“It’s only the fourth day since Master-sama and everyone came to the tower. And the first two of those, Master-sama was laid up, so me and Master-sama meeting and talking and cuddling up, that’s two days. I waited four hundred years! And it’s only two days…”
 
 “Shaula…”
 
-“I thought one instant, one look would be enough.”
+“An instant would do. One look and I’d be satisfied, I thought.”
 
-Shaula almost lowered her eyes, then immediately stopped herself, as though it were a waste to take Subaru out of her sight for even an instant. And thinking about it, it had always been that way. Whenever she and Subaru were in the same place, the same space, she always watched him. Not for the dry purpose of monitoring each movement he made, but surely—
+Shaula started to lower her eyes and stopped herself at once, as though it were a waste to let Subaru out of her sight even for a moment. No—come to think of it, that was how it had always been. As far as Subaru could recall, whenever Shaula was in the same place, the same space as he was, she had been looking at him. And not for some parched purpose like keeping watch on his every movement, but surely—
 
-“I waited for Master-sama in this tower for four hundred years. I thought I’d be satisfied if I could see you once. But that was a lie.”
+“Four hundred years, the whole time, in this tower, I waited for Master-sama. I thought one look at you and I’d be satisfied. But that was a lie.”
 
-Subaru could only listen.
+Subaru had no words for her.
 
-“Because Master-sama is my everything. I’m made from every bit of Master-sama and every bit of me that thinks about Master-sama. Even using every bit of four hundred years, I can’t tell you all of it. And for it to only be two days… I don’t want that.”
+“Because Master-sama is everything to me. All of Master-sama, and all of my feelings for Master-sama, that’s what I’m made out of. Even if I used up the whole four hundred years I couldn’t get all of it across to Master-sama. And it’s only two days… I don’t want that.”
 
-“Is that why you can’t tell me the fifth rule?”
+“…So that’s why you can’t tell me the fifth rule?”
 
-Shaula’s aching feelings wrapped her whole body and shaped the existence called her. At last, Subaru felt the weight of the words four hundred years as something real.
+A piercing feeling wrapped Shaula’s whole body and gave shape to the thing that she was.
 
-Until now, she had spoken of four hundred years too lightly. He had wondered whether she had no organ capable of feeling hardship, suffering, or sadness. Whether even her heart and spirit were inorganic like that scorpion.
+Four hundred years. That was a phrase Subaru had grasped only as letters on a page, and its weight, at last, he felt he could feel as something real. Because her manner had been far too light for someone speaking of four hundred years. He had wondered whether she simply lacked the organ for holding feelings like pain, or suffering, or sorrow—whether down to her heart, down to her spirit, she was as inorganic as that scorpion.
 
-“I don’t want to tell you the rule. It’s N.G. Because if I tell you…”
+“I don’t want to tell you the rule. It’s N.G. Because if I tell you this…”
 
-Subaru held his silence.
+She could not finish it at once.
 
-“If I tell you, Master-sama will notice how to clear the Trials. So if I tell you, if I tell you… my time with Master-sama will end.”
+“If I tell you this, Master-sama will work out how to clear the Trial. So if I tell you this, if I go and tell you… my time with Master-sama ends.”
 
-Shaula held herself and confessed her feelings to Subaru, desperately. Her voice was as if spitting blood—no, as if holding back sobs. It pierced his heart.
+Desperately, holding her own body, Shaula laid her heart bare in front of him. Her voice, like something coughed up with blood—no, like something held down under sobs—stabbed into Subaru’s heart.
 
-It was not an answer Subaru had expected. As with his first question, he had considered several answers to this one.
+It was an answer he had not predicted.
 
-Why Shaula concealed Pleiades Watchtower’s rules. If she was an accomplice of the person who had made this nasty tower’s rules, perhaps she had some motive of her own. Or, with no dark motive at all, perhaps she had not spoken of the rule from mere whim or forgetfulness, with no special meaning.
+As with the first question, Subaru had thought through several patterns for the answer to this one.
+
+Shaula’s true reason for hiding the rules of the Pleiades Watchtower. If she were an accomplice of whoever had made the rules of this ill-natured tower, then she might have some design of her own in it. Or, with no connection to any such black design, her silence about the rules might have been mere whim or forgetfulness, without any particular meaning to it.
 
 But the truth was neither.
 
-Shaula had a reason not to speak the tower’s rule. That reason had nothing to do with the intentions of the so-called Sage who had built the tower. It was a more desperate wish.
+Shaula had a reason for not wanting to speak about the tower’s rules. And that reason had nothing to do with the thinking of the so-called Sage who had built the tower. It was a far more earnest wish.
 
-For four hundred years Shaula had spent lonely time, waiting to be reunited with the person she awaited. That wish had come true, and she was happy. She wanted the time to last as long as it could.
+Four hundred years spent in solitude, Shaula waiting on and on for a reunion with the one she awaited.
 
-To grant that small desire—
+It had come true, and she was happy, and so she wanted that time to go on even a little longer.
 
-“Master-sama, will you hate me for lying?”
+And if it would grant that small desire—
 
-Subaru did not answer at once.
+“Master-sama. Will you hate me for lying?”
 
-“Will you hate me and think you never want to see my face again?”
+He did not answer.
 
-Why did she look more pained than when he asked whether she would die? Why did she value whether someone would hate her over a question of life and death? Why, after waiting four hundred years, did she think that this was the whole goal?
+“Will you hate me, and not even want to look at my face… will you think that?”
 
-“I won’t hate you.”
+Why did she make a more anguished face over that than she had when she was asked *would you die for me*? Why did she treat whether she was disliked as more important than whether she lived or died? Why, after waiting four hundred years, did she take that point as if it were the goal, as if it were everything?
 
-Shaula waited without a word.
+“…I’m not going to hate you.”
 
-“Because you kept quiet, I probably went through some awful things. Honestly, sometimes I think I wouldn’t have been cornered like this if you hadn’t.”
+Shaula did not speak.
 
-Subaru told the silent Shaula his honest feelings. There was no lie in it. By intentionally hiding information, she had likely kept him from making necessary considerations and reaching the answer. As a result, Subaru had met cruel death time and again.
+“Because you kept quiet, I’ve probably been through some seriously rough stuff, and honestly, there are times I think I’d never have been cornered like this.”
 
-Not Subaru alone. Emilia, Beatrice, the others too.
+To the silenced Shaula, Subaru spoke his honest mind.
 
-He could never forget the despair, disappointment, and helplessness of those moments. If there were someone like the root of all evil who had brought those moments about, he had thought he could never forgive them.
+There was no lie in it. It was the truth. Because Shaula had deliberately hidden information, he had surely been unable to reason the way he needed to, unable to arrive at the answer, and as a result Subaru had met one cruel death after another. And not only Subaru. Emilia, Beatrice, all of them besides him.
 
-Could he think the same of Shaula, standing before him now?
+The despair of those moments, the disappointment, the helplessness—he could not forget them.
+
+So he had thought that if there existed some being that was the root of all evil, the one that had brought those moments about, he would surely never be able to forgive it.
+
+Well, then. Now, could he think the same of the Shaula standing in front of him?
 
 “No.”
 
-He could not call the root of all evil a girl who had spent four hundred years alone, who had enjoyed two days so much that she felt happy to have fulfilled the meaning of being born.
+Shaula, who had spent four hundred years alone, who had savored a mere two days so thoroughly that she thought herself happy, thought the meaning of her birth fulfilled—he could not think of her as the root of all evil.
 
-If there was a root of all evil, it was the injustice of this world itself, someone who had made the circumstances that left her no choice—and the Master-sama who had ordered Shaula to spend four hundred years there.
+If a root of all evil existed, it was the unreasonableness of this world itself, and whoever had created a situation in which there was no other way, and the *Master-sama* who had sentenced Shaula to those four hundred years—
 
 “Ah.”
 
-A ragged breath escaped Shaula’s lips.
+Abruptly, a rasping breath leaked from Shaula’s lips.
 
 “Shaula?”
 
-“Ah, ah… ahhh, ah…”
+“A, ah… aah, ah…”
 
-Sensing something wrong in her, Subaru called her name. Shaula did not react, only covered her face with both hands. A pained, trembling voice unlike her leaked through her throat.
+Sensing the change in her right in front of him, Subaru called her name. But Shaula did not respond to his call, and covered her face with her palm. From her throat came a painfully trembling voice, nothing like her own.
 
-“N-no… N.G.… Master-sama! Master-sama, Master-sama, Master-sama, Master-sama, Master-sama!”
+“N-no… No good… Master-sama! Master-sama, Master-sama Master-sama Master-sama Master-sama…!”
 
-“Shaula!? What’s wrong? All of a sudden—”
+“Shaula?! Shaula, what’s wrong?! All of a sudden—”
 
-“Someone broke a rule.”
+“Somebody broke a rule.”
 
-When Subaru rushed forward to shake her white shoulders, Shaula caught his arm instead. Her slender arm gripped his wrist painfully as she said it.
+He could not speak.
 
-Subaru drew in a breath as he stared straight into the eyes of the girl who said it.
+Subaru ran to her, and the arm he reached out to shake her white shoulder was seized instead. Shaula gripped his wrist in that slender arm hard enough to hurt, and said it.
 
-An odd change had come over Shaula’s dark eyes. In each round eye, the dark pupil split into three and began to throb red. The transformation in both eyes meant six split pupils in all.
+Subaru looked straight into the eyes of the Shaula who had said it, and caught his breath.
 
-Three on each side. Six compound eyes.
+A strange change was taking place in her dark, wide eyes. Inside those round eyes, the black of the eyeball had split into three and begun to pulse redly. The transformation had happened in both eyes at once, which meant the black had split into six.
 
-“Master-sama… it’s not too late yet.”
+Three each on the left and the right. Six compound eyes.
 
-“Not too late?”
+“Master-sama…! There’s still time, if it’s now…”
 
-“If Master-sama orders me now, I can… I can kill myself.”
+“Time?”
 
-White steam began to rise slowly from Shaula’s entire body, her pupils pulsing red. Her white skin gradually reddened, and even Subaru, standing near her, could feel the abnormal increase in her body heat.
+“If it’s now, if Master-sama gives the order, I can… I can kill myself.”
 
-He did not know the principle. But Shaula’s body was heating and changing. This was likely the first stage of transforming into the giant scorpion.
+Her eyes pulsing red, white steam began to rise slowly from Shaula’s whole body. The white skin gradually took on a flush of red, and even Subaru, standing right beside her, could feel the abnormal climb of her body heat.
 
-“If I change, it’ll be too late. I’ll become a killing machine with no blood or tears, and I’ll kill Master-sama. Because I want Master-sama this much… because I want you and want you so much… so—”
+The principle behind it was unknown. But Shaula’s body was generating heat, and undergoing change.
 
-“Before that happens.”
+Presumably it was the first stage of transforming into the great scorpion.
 
-“Tell me to die. If you do, I… I won’t kill Master-sama.”
+“Once I change, it’ll be too late. I’ll turn into a killing machine with no blood and no tears, and I’ll kill Master-sama. Because I want Master-sama this much… I want you so badly I can’t stand it… so—”
 
-Shaula did not say the last part, but her eyes, shaking voice, and her entire soul said it for her.
+“Before that happens—”
 
-A nameless chill rose all over Subaru’s body. It was surely the instinctive reaction of a human facing a terror that did not seem of this world. Natsuki Subaru the human feared the monster called Shaula before him.
+“Please, tell me to die. …Then I, Master-sama, I—”
 
-So Subaru—
+She did not go on to say that then she would not have to kill him.
+
+But in place of the words, her eyes, her trembling voice, her whole soul were saying the same thing.
+
+Subaru’s throat closed.
+
+A crawling dread beyond any comparison welled up through his whole body as well. It was the instinctive human reaction to something that could not be believed to belong to this world.
+
+The *human* called Natsuki Subaru was afraid of the *monster* called Shaula standing in front of him.
+
+And so Subaru—
 
 “Shaula, tell me the fifth rule.”
 
-“Master-sama, this isn’t the time…”
+“Master-sama, this isn’t the time for—”
 
-“If you tell me that—!”
+“If I can hear it—!”
 
-Subaru cut across Shaula’s plea in a loud voice. Her shoulders shook at his force. He seized those shaking shoulders. Hot. Shaula’s body heat had risen to fire, enough to burn his palms.
+Subaru cut off her pleading in a loud voice. Her shoulders shook at the force of it, and he took hold of those shaking shoulders. Hot. Her body heat had risen until it was like a flame, hot enough to scorch his palms. But he did not let go. Whatever it was that was burning her body and her mind to cinders, he was not letting go of it.
 
-But he did not let go. He would not release the thing burning her heart and body now.
+“If I can hear it, I’ll give you the order. Don’t worry. Before you turn into a monster, I’ll give you the order.”
 
-“If you tell me, I’ll order you. Don’t worry. Before you become a monster, I’ll give you an order.”
+Hearing Subaru say it straight out, Shaula’s eyes went wide.
 
-Shaula opened her eyes wide at Subaru’s straight answer. Then she called him Master-sama.
+Then she called him. “Master-sama,” she said, and:
 
-“Master-sama, you womanizer.”
+“Master-sama, you lady-killer.”
 
-“I have no idea what you mean.”
+“No idea what you’re talking about…”
 
-“Then Master-sama is a Shaula-izer. A man who specializes in getting Shaula…”
+“Then Master-sama’s a Shaula-killer. A killer who specializes in me…”
 
-With a thin smile, Shaula gently put her own hand over Subaru’s hand gripping her shoulder.
+Smiling faintly, Shaula gently laid her own hand over the hand gripping her shoulder.
 
-Then—
+And then—
 
-“Five: destruction of the Trials is not forbidden.”
+“Five. Destroying the Trial is not forbidden.”
 
-Understanding struck Subaru silent.
+Subaru had nothing to say.
 
-“See? Your eyes changed color. Into the Master-sama I love.”
+“See, the color of your eyes changed. Into the Master-sama I love.”
 
-Saying that, Shaula shoved Subaru in the chest. The force was greater than expected. Unable to hold her shoulders, Subaru staggered back. Coughing lightly, he looked ahead to find Shaula holding herself and crouching there.
+With that, Shaula shoved Subaru in the chest.
 
-“Ah, ah… ahh, ahhh!”
+The force behind it was more than he had expected, and Subaru lost his grip on her shoulders and staggered back. Coughing lightly, he looked ahead and saw Shaula holding her own body, crouching there.
 
-Steam red as blood rose from her whole body. The steam shifted color, an omen of danger. Shaula’s eyes had lost their dark pupils, becoming entirely red.
+“A, ah… aah, aaah…!”
 
-“M-Master-sama… hurry. Before I stop being me…”
+Steam as red as blood rose from her whole body. It had changed color: a dangerous sign. Shaula’s eyes lost their black as well, and before he knew it they had turned entirely, deeply red.
 
-Subaru could not answer her plea.
+“Ma-ster-sama… hurry. Before I stop being me…”
 
-“Say it… tell me to die! If Master-sama tells me, I…”
+He did not give her the order.
 
-With the mouth that had pleaded against ending the Trials and having Subaru’s group leave the tower, Shaula now offered to end her own life. She offered the way to keep from killing Subaru—no, to keep from killing Subaru.
+“Say it, please… tell me to die! If Master-sama says it, then I…”
 
-Listening to Shaula’s desperate voice, Subaru breathed out.
+With the same mouth that had begged him because she could not bear the Trial ending and Subaru and the others leaving the tower, Shaula was showing him the road that would put out her own life and spare Subaru and the others—no, spare Subaru—from being killed by her.
+
+Hearing that desperate voice of hers, Subaru let out a breath.
 
 Then:
 
@@ -366,76 +410,82 @@ Then:
 
 “Master-sama…”
 
-“Sorry. What I said earlier was a lie.”
+“Sorry. That, just now, was a lie.”
 
 “Huh?”
 
-Shaula’s eyes opened wide at Subaru’s words. Watching that reaction, Subaru held his breath, then leapt hard backward.
+At Subaru’s words Shaula’s eyes went wide. Having seen her reaction through to the end, Subaru held his breath and threw himself backward, hard.
 
-Being shoved by Shaula had been a blessing amid misfortune. If Shaula had still had his wrist, he could never have done this.
+Being shoved by Shaula had been the stroke of luck inside the misfortune. If she had still had his wrist in her grip, he could never have managed a stunt like this.
 
-Subaru’s body cleared the balcony’s edge and flew out into empty air.
+Namely, Subaru’s body going over the rail of the balcony and out into open air.
 
 “Ma—”
 
-Shaula’s instinctive voice was swallowed at once by the raging sand wind. Subaru fell without support, without stopping, hundreds of meters below.
+Shaula’s reflexive cry was swallowed by the raging Sand Wind and gone in an instant. And Subaru’s body, with nothing at all to hold it, fell hundreds of meters nonstop.
 
-There was no means for him to survive the fall.
+No sound came out of him.
 
-He had not prepared one. Subaru had simply thrown himself off. He never wanted to do such a thing and never wanted to say it, but he had meant to do this from the beginning.
+It was not that he had some way of surviving the fall.
 
-If this loop allowed it, he had absolutely meant to do this.
+He had prepared no way of surviving. What Subaru had done was throw himself off, purely and simply. It was something he had absolutely not wanted to do, and had not wanted to say either—but he had intended it from the start. This loop, if this action were permitted him, he had absolutely meant to take it.
 
-Because now he could believe in his choice without hesitation.
+Because with this, Subaru could believe in his own choice without hesitating.
 
 Because—
 
-“Master-samaa!”
+“Master-sama!!”
 
-Shaula leapt from the balcony after him. Her eyes wide, arms desperately stretched out, she chased the falling Subaru—not to kill him with her own hands, but to save his life.
+Throwing herself off the balcony in the same way, Shaula came after him.
 
-The giant scorpion was Shaula.
+Eyes wide, hand stretched out with everything she had, Shaula chased the falling Subaru—not to kill him with her own hand, but to save his life, diving after him.
 
-Shaula had intentionally concealed the tower’s rule.
+The true identity of the great scorpion was Shaula.
 
-Shaula had killed Subaru and his companions again and again, standing in their path as one of the five obstacles.
+Shaula had deliberately hidden the rules of the tower.
+
+Shaula had killed Subaru and his companions again and again, and stood in their way as one of the five obstacles.
+
+And yet—
+
+“So I’m allowed to save you, then.”
+
+Nothing came back to him.
+
+To the very last, undergoing a transformation she had never wanted, she had pleaded to be given the order that would kill her, so that she would not kill Subaru. He would not forget the sight of her. It was an ill-natured thing to have done, but that was what he had wanted to make certain of.
+
+Whom to save, whom not to save, whom to defeat, whom to protect, whom to love.
+
+Because he had thought that without making certain of it, Natsuki Subaru could go no further.
+
+Whom he was allowed to love—he would not hesitate anymore.
+
+“Master-samaaaaaaaa!!”
+
+Hand outstretched, trying to catch up to Subaru, Shaula’s shape changed in midair.
+
+The outstretched arm swelled and became a great pincer clad in jet-black carapace. The white skin was nowhere to be seen, covered over by that same rough shell, the body bloating as though bursting from the inside. For an instant it was a painful transformation of flesh, blood and meat seeming to burst apart, and then it drew together like tape being run backward, until at last the ominous alien shape was complete: the great scorpion.
+
+And then the great scorpion’s tail took swift aim at Subaru.
+
+Presumably that stinger like white light would be loosed from it, and Subaru’s life would be burned away in an instant. In midair, Subaru had no means of dodging it.
 
 But—
 
-“I can save you.”
+“Shaula would cry, so I’m not letting you kill me.”
 
-Shaula said nothing.
+Nothing answered him.
 
-He would not forget her, changing against her will until the end, pleading for an order to die so she would not kill Subaru.
+The stinger would fire—but sooner than that, the end of the fall arrived.
 
-It was a cruel thing to say, but he had wanted to confirm it. Whom to save and whom not to save, whom to defeat and whom to protect, whom to love.
+Down onto the pack of witchbeasts that had been surging violently toward the tower of sand came Subaru and the great scorpion together. Subaru would not see the result of it.
 
-He had thought Natsuki Subaru could go no farther without knowing that.
+The thing called Natsuki Subaru could not withstand an impact from hundreds of meters up.
 
-He would no longer hesitate over whom he could love.
+He burst, and his life scattered.
 
-“Master-samaa!”
+But an instant before it scattered, there was one line, only one—
 
-As she stretched for him and tried to catch up, Shaula changed in midair. Her outstretched arms swelled and transformed into massive pincers covered in jet-black carapace. Her white skin vanished beneath rough carapace, and her body expanded as though bursting from within.
+“I’ll save you. Without fail.”
 
-For an instant it was a painful transformation, as though flesh and blood were exploding. Then it gathered itself, like a tape played in reverse, until the ominous aberration was complete: the giant scorpion.
-
-Its tail swiftly took aim at Subaru.
-
-That white, lightlike stinger would probably shoot from there and burn out Subaru’s life in an instant. In midair, he had no means to evade it.
-
-But—
-
-“You’ll cry, Shaula. So I won’t let you kill me.”
-
-Before the stinger fired, the end of his fall came.
-
-Subaru and the giant scorpion plunged down over the Witchbeast horde rushing toward the tower of sand. Subaru could not see the result.
-
-Natsuki Subaru could not endure impact from hundreds of meters. He burst apart, and his life scattered.
-
-But just before that life scattered, he had time for one word alone.
-
-“I’ll save you. I promise.”
-
-For a brief moment, the sand wind carried a message that could not reach the giant scorpion.
+There was just barely time enough for the Sand Wind to sweep away a message that would never reach the great scorpion.

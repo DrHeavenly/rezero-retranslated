@@ -30,7 +30,7 @@ She devoured all the food in the castle, vomited up the contents of her stomach,
 
 At this rate, she would starve to death. She would starve to death in a body that could not die.
 
-“Round and round, grrrr. Round and round, grrrr…”
+“Grrr-grrr, grrrrr. Grrr-grrr, grrrrr…”
 
 At the very limit of a hunger that brought oblivion, the woman finally saw a vision.
 
@@ -40,7 +40,7 @@ Driven by that single thought, the woman crawled after the beasts and sank her t
 
 She was full. A moment later, she vomited. She licked up the vomit. Chewed. Vomited, devoured.
 
-The visions, the mistakes, the delusions, the wishes had flavor. They had shape. They rolled across her tongue.
+The visions, the things misseen, the delusions, the wishes had flavor. They had shape. They rolled across her tongue.
 
 By the time she realized it, the castle had become a den of hideous beasts.
 
@@ -74,7 +74,7 @@ The man offered no answer.
 
 Leaning forward, Julius took a step and charged. From his hand he gently tossed a sword toward the man, the sword of selection that had originally stood embedded in the floor of Electra. It turned end over end in an arc and struck the floor precisely at the man’s feet, as though placed there for him to draw with ease.
 
-“What’s this, you bastard?” the man said. “Throwin’ me a sword? You wanna die?”
+“What’s this, you?” the man said. “Throwin’ me a sword—what’s the idea? You wanna die?”
 
 “As a knight, I would be ashamed to commit the discourtesy of cutting down an unarmed opponent!”
 
@@ -180,9 +180,9 @@ Echidna continued her assault upon the laughing man as he raced away. No matter 
 
 The rays came at him from every direction, but the man cut some aside, ducked beneath others, and spun atop Julius to evade the rest with ease.
 
-His overwhelming skill and fighting strength made Echidna’s lack of technique all the more glaring.
+His overwhelming skill and fighting strength made Anastasia’s lack of technique all the more glaring.
 
-Perhaps it was more accurate to call it Echidna’s lack of technique than Anastasia’s. Echidna wrung mana from the body she inhabited in her desperation to save Julius, but her efforts spun utterly out of control. Not one attack so much as grazed the man.
+Perhaps it was more accurate to call it Echidna’s lack of technique than Anastasia’s. Echidna wrung mana from the body she inhabited in her desperation to save Julius, but for all her fervor her efforts came to nothing. Not one attack so much as grazed the man.
 
 At length—
 
@@ -390,7 +390,7 @@ And yet—
 
 “Once I’ve shown off, let me show off till the end, you. Ain’t ya got any manners? If a man can’t stand his ground on the edge of death, where’s he ever supposed to stand, you?”
 
-The *stick-swinger* had heard Subaru’s groan and answered while deflecting the magic almost casually. For all that his upper body whipped about like a man in the throes of a furious dance, both feet remained planted heavily upon the floor, as immovable as a mountain.
+The *stick-swinger* had heard Subaru’s groan and answered while deflecting the magic, humming to himself. For all that his upper body whipped about like a man in the throes of a furious dance, both feet remained planted heavily upon the floor, as immovable as a mountain.
 
 Raining magic upon him without end would never resolve the deadlock. Subaru felt the urgency as he looked over the battlefield, and Emilia, the one fighting, surely felt it too.
 

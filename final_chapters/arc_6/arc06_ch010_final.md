@@ -60,13 +60,13 @@ With the first tension broken, they gathered close and traded impressions. Juliu
 
 One glance at the flower field froze the astonishment in Emilia’s throat. She had heard the tavern keeper’s story as well. Naturally, she had recalled the same warning.
 
-When Emilia’s violet eyes widened, Anastasia and Ram appeared beside her. They too surveyed the flowers, scowling at the sheer spitefulness of the Trial barring their way to the Watchtower.
+When Emilia’s violet eyes widened, Anastasia and Ram appeared beside her. They too surveyed the flowers, scowling at the sheer spitefulness of the trials barring their way to the Watchtower.
 
 “We made it through the sandstorm and the Sand Time, and now there’s a flower field in the way. Anastasia, don’t you know anything about the Courtesan Bears’ territory?”
 
 “Guidin’ ya was my part in this, so don’t go expectin’ much beyond that. Still, this one’s a real problem. What’re we gonna do?”
 
-Subaru’s question implicitly sought the opinion of the Echidna around Anastasia’s neck, but her shrug suggested she had no solution either. He exhaled slowly through his nose and looked at Meili.
+Subaru’s question implicitly sought Scarfdna’s opinion, but her shrug suggested she had no solution either. He exhaled slowly through his nose and looked at Meili.
 
 “With your ability, you can make Witchbeasts back off, right? Can’t you get the Courtesan Bears to clear out of that field?”
 
@@ -104,7 +104,7 @@ Subaru shook his head.
 
 Having talked Julius around, Subaru handed the decision to Meili. The girl had remained silent, staring intently at the flower field. At his question she answered with a weak “Mm…” and lowered her head.
 
-“The numbers are rough, but if you tell me to do it, I’ll try~. It’s not like I have to make every animal we can see listen to me~.”
+“The numbers are rough, but if you tell me to do it, I’ll try~. It’s not like I have to make every animal-san we can see listen to me~.”
 
 “You don’t need all of them…?”
 
@@ -134,7 +134,7 @@ She had said something similar in the Witchbeast forest, or perhaps on the morni
 
 “Let’s go get them back. I don’t want to lose another second going backward.”
 
-“Yes,” Emilia agreed, her expression resolute. “I think you’re right, Subaru.”
+“Yes,” Emilia agreed, her expression resolute as she answered the determination in Subaru’s clenched fist. “I think you’re right, Subaru.”
 
 She touched the pendant at her throat, her fingers brushing over her feelings for the spirit sleeping within its great magic stone. Then her violet eyes fixed straight ahead on the flowers.
 
@@ -146,9 +146,9 @@ He wanted to tell her to shut up. Since he suspected events would end exactly as
 
 ***
 
-The distance to the Pleiades Watchtower had closed to an estimated few miles.
+The distance to the Pleiades Watchtower had closed to an estimated few kilometers.
 
-Before crossing the Sand Time, when they had wandered blindly through the Augria Sand Dunes, the tower had always appeared a dozen or more miles away. Not once had that distance seemed to change.
+Before crossing the Sand Time, when they had wandered blindly through the Augria Sand Dunes, the tower had always appeared a dozen or more kilometers away. Not once had that distance seemed to change.
 
 Compared with that, the difference was overwhelming. They could almost call the tower close at hand.
 
@@ -164,7 +164,7 @@ According to her, the Courtesan Bears were dormant. It would take a great deal t
 
 “Bad animal-sans are most vicious right after they become active~. Apparently the White Whale they killed was angriest and most troublesome right after it came out with the mist~.”
 
-That had been Meili’s aside on the White Whale. If her explanation was correct, Subaru and the others had confronted it on the Lifaus Plain at the exact moment it appeared—the worst possible time, just after it woke.
+That had been Meili’s aside on the White Whale. If her explanation was correct, Subaru and the others had confronted it on the Liphas Plains at the exact moment it appeared—the worst possible time, just after it woke.
 
 The memory of their struggle returned to him. Belatedly, Subaru found himself impressed that they had won at all.
 
@@ -186,11 +186,13 @@ Depending on others for strength, especially on someone he ought to protect, was
 
 If he had possessed that strength, if that dependence had not been necessary, then perhaps Rem—
 
+The weakness that made him think that way was always there inside Subaru.
+
 A stifled sound caught in his throat when the back of Beatrice’s head knocked his chin upward. Subaru startled, and Beatrice gave a small snort.
 
 She was telling him to focus on what lay ahead. When he looked above them again, Emilia was pointing at him, giving the same warning.
 
-Unable to voice either agreement or complaint, Subaru turned both into a long breath.
+Unable to voice either agreement or assent, Subaru turned both into a long breath.
 
 Ordinarily, he would have slapped his cheeks to reset his thoughts. Since even that gesture might cost them their lives, restraint was mandatory.
 
@@ -212,7 +214,7 @@ The sight of the Witchbeast climbing to its feet made Subaru’s throat tighten 
 
 As its name suggested, a Courtesan Bear resembled a bear. Yet it was fundamentally unlike any bear Subaru knew. Far too unlike one.
 
-The creature stood somewhere between six and ten feet tall. Its legs were short, while its arms were grotesquely long, nearly dragging along the ground. Those thick arms appeared covered in black fur, and their ends bristled with claws like densely packed hooks.
+The creature stood somewhere between two and three meters tall. Its legs were short, while its arms were grotesquely long, nearly dragging along the ground. Those thick arms appeared covered in black fur, and their ends bristled with claws like densely packed hooks.
 
 Bright petals swayed from its back and sides. Striking as they were, however, the front of the creature drew Subaru’s eyes once he saw it up close.
 
@@ -258,7 +260,7 @@ When that one behaved strangely, the surrounding Courtesan Bears also changed. T
 
 *This is bad.*
 
-Subaru understood it instinctively. They had already come several hundred yards from the point where they entered the field. The path behind had closed, leaving Courtesan Bears on every side. There might be hundreds of them, perhaps a thousand. The difference in numbers was overwhelming.
+Subaru understood it instinctively. They had already come several hundred meters from the point where they entered the field. The path behind had closed, leaving Courtesan Bears on every side. There might be hundreds of them, perhaps a thousand. The difference in numbers was overwhelming.
 
 Then Subaru’s eyes met Emilia’s atop the carriage.
 
@@ -274,7 +276,7 @@ The small clicking sounds escaped Meili’s lips. It was the kind of sound a per
 
 Still, Meili’s finger swayed in time with the clicking. Little by little, the Courtesan Bear’s focus shifted from the two figures on the driver’s bench to Meili alone, and then to the tip of her finger.
 
-“Tch, tch, tch… Thiiis way~.”
+“Tch, tch, tch… tchiii~.”
 
 Certain she held its attention, Meili slowly moved her entire arm to the right of the carriage. The Courtesan Bear turned its head after the motion and lumbered one step in that direction.
 
@@ -284,13 +286,13 @@ The march through the flower field should have continued.
 
 The next instant, the thread of tension snapped. No one could have blamed the one who made a sound.
 
-The heart was not strong enough to endure such an extreme stalemate without breaking. That held true for human beings and ground dragons alike.
+The heart was not strong enough to endure such an extreme stalemate without breaking. That held true for human beings and earth dragons alike.
 
 Gian, subjected at close range to the oppressive presence of the Courtesan Bears, gave a low growl and stamped the ground as though throwing a fit.
 
 “No—”
 
-His roar tore through the silence. Every dormant Courtesan Bear reacted at once. The one leaving the carriage wheeled around, and the reaction spread to the beasts nearby. The Witchbeast opened its maw, bared its fangs, and sprang for the carriage.
+Gian’s roar tore through the silence. Every dormant Courtesan Bear reacted at once. The one leaving the carriage wheeled around, and the reaction spread to the beasts nearby. The Witchbeast opened its maw, bared its fangs, and sprang for the carriage.
 
 Just before it struck—
 
@@ -336,9 +338,9 @@ In sudden combat, Emilia responded with startling composure. Looking back, Subar
 
 “Yeah, obviously— Wait, Ram?!”
 
-Pale blue light swept the entire space ahead of the carriage as Emilia fought on. The pack of Courtesan Bears attempting to circle around froze together, and Gian shattered their frozen bodies beneath his charge.
+Pale blue light swept the entire space ahead of the carriage as Emilia fought on. The pack of Courtesan Bears attempting to circle around froze together, and Gian shattered their frozen bodies beneath its charge.
 
-Somewhere along the way, Ram had moved from inside the carriage to the driver’s bench and taken the reins. Subaru gaped at the sight of her deftly handling the enraged ground dragon.
+Somewhere along the way, Ram had moved from inside the carriage to the driver’s bench and taken the reins. Subaru gaped at the sight of her deftly handling the enraged earth dragon.
 
 “Where’s Julius?!”
 
@@ -376,7 +378,7 @@ The stagnant sensation carried heat. It flowed slowly from Subaru’s body into 
 
 “Minya!”
 
-A violet crystal formed at the incantation and fixed upon the Witchbeast blocking the black ground dragon’s path. It found its mark, accelerated in an instant, and struck immediately after.
+A violet crystal formed at the incantation and fixed upon the Witchbeast blocking the black earth dragon’s path. It found its mark, accelerated in an instant, and struck immediately after.
 
 There came a sound like shattering glass. The Witchbeast arched backward as the crystal broke apart against it. In the next moment, the creature’s body shattered just like the crystal.
 
@@ -412,7 +414,7 @@ The Sand Worm burst from the desert and ravaged the horrible flower field. Reeki
 
 “Seriously?! Seriously, seriously, seriously? No way, no way, no way!”
 
-Its immense weight writhed across the sea of sand with enough force to shake the ground, while the screams of Courtesan Bears crushed beneath it rang out. The beasts were by no means small, but they were nothing beside a Sand Worm more than thirty feet long.
+Its immense weight writhed across the sea of sand with enough force to shake the ground, while the screams of Courtesan Bears crushed beneath it rang out. The beasts were by no means small, but they were nothing beside a Sand Worm more than ten meters long.
 
 The overwhelming difference in mass decided every collision. One Courtesan Bear after another became a corpse.
 
@@ -472,7 +474,7 @@ No one present cried out at the sight of that instant’s tragedy.
 
 There was no one left to see it, nor anyone left to scream.
 
-The headless ground dragon fell with a heavy crash.
+The headless earth dragon fell with a heavy crash.
 
 The carriage overturned at full speed. Headless bodies caught beneath it were crushed and broken, reduced to scraps of flesh.
 

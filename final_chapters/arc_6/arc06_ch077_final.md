@@ -40,7 +40,7 @@ He had made her worry, troubled her, and kept her waiting. With all of that in h
 
 He pointed his right hand toward the sky and put his other hand on his waist. He struck a pose. It was not necessary, but doing it set his resolve. That was why—
 
-“My name is Natsuki Subaru. Emilia-tan’s number-one knight!”
+“My name is Natsuki Subaru. Emilia-tan’s First Knight!”
 
 “Subaru!”
 
@@ -250,7 +250,7 @@ So Subaru would carry Ram’s burden without permission. He would not let her re
 
 When they turned a corridor corner and Emilia saw ahead, she called to him. Subaru, with the Lion’s Heart beating inside him, understood what the call meant. There were the companions who had left the battlefield and made distance while Emilia took on Lye.
 
-A black ground dragon. A blue-haired girl laid on its back. The reins were in the hands of the sister with the identical face, and a young girl in a dress stood at her side.
+A black earth dragon. A blue-haired girl laid on its back. The reins were in the hands of the sister with the identical face, and a young girl in a dress stood at her side.
 
 “Beako!”
 
@@ -300,7 +300,7 @@ Subaru glanced sideways. Ram stood there with a sullen face. Her pale-pink eyes 
 
 “Uh, big sis?”
 
-“The snow has melted remarkably quickly. In the end, it seems this was nothing more than Barusu’s usual pointless commotion.”
+“A remarkably quick thaw. In the end, it seems this was nothing more than Barusu’s usual pointless commotion.”
 
 “…Well, in reality, it was only about one day.”
 
@@ -308,13 +308,13 @@ Subaru could only smile bitterly at the accusation. He had felt nearly twenty de
 
 “But I’m back after the wait. Please welcome Natsuki Subaru, the man who can give one hundred and fifty percent for everyone.”
 
-“Hah! Say whatever you wish. Even if merciful Ram overlooks it…”
+“Hah! Fine. Say whatever you wish. But even if merciful Ram overlooks it…”
 
-“Overlooks it? …Bangedra—?!”
+“Overlooks it? …Bangladesh?!”
 
 “Wah, I suppose!”
 
-Ram paused meaningfully. As Subaru tilted his head at it, the ground dragon’s tail struck from his blind side, cutting the wind. Subaru and Beatrice were sent flying together.
+Ram paused meaningfully. As Subaru tilted his head at it, the earth dragon’s tail struck from his blind side, cutting the wind. Subaru and Beatrice were sent flying together.
 
 They spun through the air before a soft sensation caught them. Emilia had moved around to where they would land. Supporting Subaru’s body from behind, she smiled.
 
@@ -324,7 +324,7 @@ Before Emilia’s eyes stood the black dragon’s imposing form, letting out a s
 
 “That was like an old-fashioned tsundere… No, sorry. I made you worry terribly too. To begin with…”
 
-Subaru faced Patrasche’s sharp gaze, supported by Emilia. He remembered the unwavering devotion of his beloved ground dragon while he had no memories.
+Subaru faced Patrasche’s sharp gaze, supported by Emilia. He remembered the unwavering devotion of his beloved earth dragon while he had no memories.
 
 “You really saved me. I love you.”
 
@@ -334,7 +334,7 @@ Patrasche said nothing.
 
 Normally, a light declaration of love earned Subaru a rebuke from the lady Patrasche. It had not this time. Perhaps—
 
-“This ground dragon can tell a joke from sincerity, I suppose,” Beatrice said.
+“This earth dragon can tell a joke from sincerity, I suppose,” Beatrice said.
 
 “Yeah. I guess so.”
 
@@ -356,7 +356,7 @@ Ram snorted at Subaru’s lowered voice, then turned her gaze toward Emilia.
 
 “Ah. Me?”
 
-Her eyes held the usual insolence, and just as much discomfort. Beatrice’s reaction made it clear as well.
+Ram’s eyes held the usual insolence, and just as much discomfort. Beatrice’s reaction made it clear as well.
 
 “It’s Emilia. You don’t remember her, apparently.”
 
@@ -378,13 +378,13 @@ Emilia flexed her white arm and smiled bravely—no, not bravely. She smiled as 
 
 “No. Not strange. It was incredibly cool,” Subaru said, scratching his cheek.
 
-Ram let out a deep breath a moment after Subaru did. She examined Emilia carefully.
+“I see,” Ram said, letting out a deep breath a moment after Subaru spoke. She examined Emilia carefully.
 
 “You said your name was Emilia. Strangely, when Ram looks at you, a corner of her head feels exceedingly itchy. The same thing happened with Rem.”
 
 “That means…”
 
-“Erasing you from my mind must leave a hole that is hard to fill. It is difficult to imagine that Ram would have someone other than Rem like that.”
+“It must mean you have vanished from Ram’s head, and filling that hole is hard work. Though it is difficult to imagine Ram having anyone like that besides Rem.”
 
 Ram narrowed her eyes, as though tracing the missing Emilia inside herself with a finger. Subaru felt an out-of-place emotion at the words she spilled. Ram said it like that, but Subaru had watched the two of them and had no doubt Ram cared for Emilia. Of course Ram had no conscious clue about time that had accumulated and been lost.
 
@@ -410,7 +410,7 @@ Still, Subaru was grateful that Ram showed a willingness to cooperate without ne
 
 That was why—
 
-“We’ll smash that eating contest the worst three siblings ever started to pieces with our bonds.”
+“That eating contest the worst three siblings started—we’ll smash it to pieces with our bonds.”
 
 “Yes!” Emilia answered.
 

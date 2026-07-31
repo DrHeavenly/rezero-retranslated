@@ -238,9 +238,9 @@ Smiling, Anastasia touched her scarf and stroked its white fur.
 
 At the words *my knights*, Emilia pinched Subaru’s sleeve and proudly drew herself up. His chest filled at the sight of her profile, and he breathed out long through his nose.
 
-“We might be a bit pathetic, but we won’t lose.”
+“We might be a little namby-pamby, but we won’t lose.”
 
-“You don’t hear *pathetic* used like that much these da—ow! Ow!”
+“You don’t hear *namby-pamby* these da—ow! Ow!”
 
 The instant he made fun of her, Emilia pinched his arm. Subaru hopped away from her punishment, leaving Julius and Anastasia looking as though all the venom had been drawn out of them.
 
@@ -342,7 +342,7 @@ Her faintly stubborn attitude left Subaru feeling shut out, but before he could 
 
 “Well, Master-sama being mean isn’t anything new. No point letting it get me down. Bouncing back fast is one of my best features.”
 
-“That particular trait is enormously helpful,” Julius said. “Incidentally, Shaula, might I ask you a question?”
+“In that respect you are remarkably cooperative, and it helps us,” Julius said. “Incidentally, Lady Shaula, might I ask you a question?”
 
 “What is it? Somebody who isn’t Master-sama can’t seduce me so easy, y’know.”
 
@@ -420,7 +420,7 @@ Perhaps she was the same kind of being as Beatrice.
 
 “Because eighty percent of the people here have some connection to spirits!”
 
-After all, there were three Spirit Arts users, including one still in training. There was also one little girl who was herself a spirit, and another person whose body was tentatively possessed by a spirit. The only ones with no connection were the oni sisters waiting on the floor below, and, for some reason, Meili, who watched Shaula with mischief in her eyes.
+After all, there were three Spirit Arts users, including one still in training. There was also one little girl who was herself a spirit, and another person whose body had been taken over by a provisional spirit. About the only ones with no connection were the oni sisters waiting on the floor below, and Meili, who for some reason was watching Shaula with mischief in her eyes.
 
 Shaula’s remarks were not pleasant for the group to hear.
 
@@ -440,7 +440,7 @@ Scolded by Emilia from an unexpected quarter, Subaru repeated it three times to 
 
 In any case, setting aside the ridiculous exchange between them, Shaula’s stubborn stance made no sense at all. It could not simply be that she took her obligations to a preposterous extreme.
 
-“What matters now,” Julius said, “is what Shaula has been commanded to do. This tendency to let the discussion wander far from its course is a bad habit of yours. You should make an effort to correct it.”
+“What matters now,” Julius said, “is what Lady Shaula has been commanded to do. This tendency to let the discussion wander far from its course is a bad habit of yours. You should make an effort to correct it.”
 
 “You make it sound like this is all my fault… Fine! It was my fault! I admit it was my fault, so with that settled, hurry up and spit it out, dammit!”
 
@@ -470,7 +470,7 @@ After their sharp exchange, Shaula raised a second finger and waved the two upri
 
 “Moving right along! I’m bored already, so I’ll make it snappy. One: leaving before the Trials are completed is forbidden. Two: violating the rules of the Trials is forbidden. Three: showing disrespect to the archive is forbidden. Four: damaging the tower itself is forbidden. Five… Uh, five is… Oh, there isn’t one.”
 
-“Four rules in all… but…” Emilia let the evasive words trail off and turned to the others, concern on her face.
+“Four rules in all… but…” Emilia picked up where Shaula’s evasive mumbling had trailed off and turned to the others, concern on her face.
 
 Subaru nodded, sharing her unease. Most of Shaula’s conditions were manageable, but several points concerned him. The most pressing was—
 
@@ -530,7 +530,7 @@ There was a power capable of making Shaula, a being of such tremendous strength,
 
 Subaru sighed. “It was trouble already. Now more trouble’s been piled on top. Bit late to care.”
 
-“At times I envy your ability to say such things with conviction,” Julius said as Subaru sighed.
+“At times I envy your ability to say such things with conviction,” Julius said.
 
 Subaru glanced at the handsome man’s profile. Julius shrugged.
 

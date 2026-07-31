@@ -28,7 +28,7 @@ But without it, he could not protect himself, Beatrice, or Meili.
 
 Meili, her eyes shut in Subaru’s arms, let out a breath like a delirious murmur. Her expression was pained, but pain meant she was still breathing. The damage flowing into him from her seemed to be gradually easing under Beatrice’s healing magic. It was probably only within the margin of error, but it had to be improving. Surely. Probably.
 
-“Healing magic and E.M.M. at once are hard enough! If Betty were not Betty, all three of us would have been dead ages ago, I suppose!”
+“Healing magic and E.M.M. at once are hard enough! If Betty were not Betty, all three of us would have been dead ages and ages ago, I suppose!”
 
 “I know! It’s just…”
 
@@ -54,7 +54,7 @@ At worst, if that situation did not change…
 
 He could confess his Return by Death and release the miasma, drawing the Witchbeasts to himself. It was hardly inventive, but it was one of Subaru’s usual methods. The situation was already more dangerous than dangerous enough, but if the red scorpion was fixated on him, provoking the Witchbeasts into killing one another might be worth it.
 
-The price of wagering on it, however, was too great. If Beatrice, Meili, and Subaru fell, Ram—already carrying no small share of their burden—would collapse as well, and the whole group would be destroyed in a chain reaction.
+The price of wagering on it, however, was too great. If Beatrice, Meili, and Subaru fell, Ram—who had entrusted no small share of her burden to him—would collapse as well, and the whole group would be destroyed in a chain reaction.
 
 Cor Leonis had made them too much like a community of shared fate. Subaru truly could not understand how Regulus had managed to be so lonely with that Authority.
 
@@ -78,7 +78,7 @@ He could admit that Natsuki Subaru was no ordinary man. That did not mean he bli
 
 “This isn’t the time to fall back on my losing habit. The odds are bad, but…”
 
-“You mean to manage it with stubbornness and pride? That is, indeed, a decision very like you.”
+“You mean to manage it with stubbornness and vanity? That is, indeed, a decision very like you.”
 
 Just as Subaru was about to decide that he had to try, a voice fell from above. A figure cut in between them and the attacks of death. It was so dazzling that Subaru shut his eyes.
 
@@ -98,9 +98,9 @@ It was Julius Juukulius, the Finest of Knights. Blood and dust stained his white
 
 “I heard. That is why I came here. Forgive me, but compared with everyone else, I judged this place the most dangerous.”
 
-“Shut up! What happened to your face? And Reid?”
+“Shut up! What happened to that scar on your face? And Reid?”
 
-“A complete defeat. He gave me a satisfying loss and departed with the victory.”
+“A complete defeat. He made off with the victory in fine style.”
 
 “Lame! If you were gonna do it, you should’ve won! I would’ve died if you hadn’t come, and I’ll only say this once: thanks.”
 
@@ -114,7 +114,7 @@ Six quasi-spirits—no, spirits—circled Julius, their faint light grown bright
 
 Now the gulf between them had closed, and a stronger bond had grown. To smoothly form contracts anew with all six spirits—what a shameless lady-killer.
 
-“I can barely manage to woo Beako, and this guy does that.”
+“I can barely manage to woo Beako. You’re one guy nobody could eat alive.”
 
 “Regrettably, I was the one who was eaten,” Julius said.
 
@@ -124,11 +124,11 @@ Subaru stared at Julius, who could turn even the harm done by an Authority into 
 
 And since Julius said nothing of danger, Subaru could safely conclude that Alphard had been neutralized.
 
-“Julius! You came at just the right time, I suppose! Let Betty borrow Qua!”
+“Julius! You came at just the right time, I suppose! Let Betty borrow Kua!”
 
 “Understood.”
 
-Beatrice called from Subaru’s head, and Julius nodded at once. He, too, understood that Meili’s condition was a matter of moments. Blue Qua, who governed water, flew out from among the six spirits, and its gentle power poured healing mana into Meili alongside Beatrice’s magic.
+Beatrice called from Subaru’s head, and Julius nodded at once. He, too, understood that Meili’s condition was a matter of moments. Blue Kua, who governed water, flew out from among the six spirits, and its gentle power poured healing mana into Meili alongside Beatrice’s magic.
 
 “So we must concentrate on buying time,” Julius said.
 
@@ -154,7 +154,7 @@ Honestly, even seventy percent was an inflated number. Eighty or ninety percent 
 
 With that brief exchange, Subaru and Julius focused on their respective roles. Julius advanced, exposing himself to a forest of blades and rain of projectiles to reduce the damage reaching Subaru’s group. Subaru was about to concentrate on keeping dying Meili away from the Witchbeasts and buying time until their victory condition was met.
 
-Then a sensation of shock came over him, and Subaru snapped his face upward.
+Then a sensation of shock came over him, and Subaru snapped his face upward. The reason was the Pleiades Watchtower, and the change that had happened there.
 
 “Ram’s presence… vanished?”
 
@@ -376,9 +376,9 @@ In Subaru’s sight, the red scorpion lay overturned in the sand, its many legs 
 
 “Did you do something?” Subaru asked Julius.
 
-“No, nothing special. I was concentrating on withstanding her attacks. When that wind of sand blew…”
+“No, nothing special. I was concentrating on withstanding her attacks. When that sand wind blew…”
 
-“Wind of sand… Right, that wind…”
+“Sand wind… Right, that wind…”
 
 The powerful wind that swallowed Subaru’s group was called a sand wind, and the name made him notice the incongruity. Sand winds mercilessly swallowed those crossing the Augria Sand Dunes, but since breaking through the barrier, no strong wind had blown around the Watchtower.
 
@@ -448,7 +448,7 @@ Subaru gritted his teeth and said it all without releasing Julius’s arm. Juliu
 
 “Julius?”
 
-“No, I am only impressed all over again. I put on a display once. I must see it through to the end.”
+“No, I am only impressed all over again. Once one has put on a show of vanity, one must carry it through to the end.”
 
 Julius answered with a thin smile, tracing the scar on his left cheek with a finger. Subaru narrowed his eyes at the answer, then noticed that a soft hand had taken his free left hand.
 

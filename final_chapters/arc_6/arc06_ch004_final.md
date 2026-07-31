@@ -2,7 +2,7 @@
 
 Getting through the Augria Sand Dunes, that deathly stretch of desert, in order to reach the Pleiades Watchtower.
 
-To cross the sand labyrinth, which was also a Witchbeast Den, Meili the Witchbeast Master had joined Subaru’s party as a formidable ally.
+To cross the sand labyrinth, which was also a Witchbeast Den, Meili the Witchbeast Master had joined Subaru’s party as a reassuring ally.
 
 That said, deciding to take her along was one thing. It was Roswaal’s cooperation that had kept her confined in the manor’s Confinement Room for an entire year.
 
@@ -16,7 +16,7 @@ And so Meili was safely released, for the first time in a year.
 
 “Mmn~! The air outside really is different after aaall,” Meili exclaimed. “Being shut up in that room the whole time was so stifling, I thought I might suffocate.”
 
-“Y’know, I did all sorts of stuff so you wouldn’t feel that way,” Subaru said. “It wasn’t as bad a life as you’re making out, was it?”
+“Y’know, I did all sorts of stuff so you wouldn’t feel that way too much,” Subaru said. “It wasn’t as bad a life as you’re making out, was it?”
 
 “Waaas it~? I’m glad you were thoughtful, but it’s still nothing at all like being free to walk wherever I want. Onii-san, if you can’t notice little things like that, one of these days onee-san and the little missy are going to stop liking you~.”
 
@@ -62,7 +62,7 @@ Scratching his head, Subaru finished helping with the move and headed for the do
 
 Better to withdraw quickly, before he meddled and got himself disliked.
 
-“Well, I’ll take what onii-san says with half an ear~. Besides, you’re all going off to throw your lives away in the Augria Sand Dunes soon enough anywa~y.”
+“Well, I’ll take what onii-san says with half an ear~. Besides, we’re all going off to throw our lives away in the Augria Sand Dunes soon enough anywa~y.”
 
 “Not throwing them away, picking them up. And that part rides pretty hard on your power, so I’m counting on you.”
 
@@ -82,7 +82,7 @@ With Meili’s coming along settled, the Heart-Pounding Ask-the-Sage Tour had se
 
 Those seven made up the party that would face the Augria Sand Dunes, at the eastern edge of the world map.
 
-The Augria Sand Dunes lay at the very edge of the edge of the world, a straight line east from the True Roswaal Manor. But the journey was longer than the road to Priestella, the Water Gate City, and would take nearly twenty days each way.
+The Augria Sand Dunes lay at the very edge of the edge of the world, a straight line east from the True Roswaal Manor. But the journey was longer than the road to Priestella, the Water Gate City, and was certain to take nearly twenty days each way.
 
 Which meant this adventure ran forty days for the round trip alone. Counting the days they would spend at the Watchtower once they arrived safely, it was a grand expedition that might stretch past two months.
 
@@ -172,9 +172,9 @@ A perfunctory dodge, a stopgap phrase, was not going to satisfy the girl. Above 
 
 To slip in one more unnecessary joke here would be a discourtesy to that feeling.
 
-“Look, I get what you’re saying, Petra. I really do. Sure, there are supposed to be witchbeasts on the way to the Sage’s tower, and the Desert Labyrinth is supposed to be no joke, and on top of all that, get close to the tower and a Sage in a temper comes after you, which is a ridiculous thing to have to say out loud. But even so, I can’t bring myself to hand it off to somebody else.”
+“Look, I get what you’re saying, Petra. I really do. Sure, there are supposed to be witchbeasts on the way to the Sage’s tower, and the Desert Labyrinth is supposed to be no joke, and on top of all that, get close to the tower and a Sage in a temper comes after you, which is outrageous. But even so, I can’t bring myself to hand it off to somebody else.”
 
-“…Why? Subaru-sama, don’t tell me you’re under the misapprehension that you’re strong? One Garf-san is plenty for an embarrassing mistake like that.”
+“…Why? Subaru-sama, don’t tell me you’re under the misapprehension that you’re strong? One Garf-san is plenty for an embarrassing misapprehension like that.”
 
 “Petra, your grading is seriously brutal! I can’t let Garfiel hear this!”
 
@@ -212,7 +212,7 @@ There might be someone better suited, someone other than him with better odds of
 
 “…Mm.”
 
-“But throw the feelings back in, and I want the process in my hands too. I want to be the one who saves her. I want to be the one who wakes her. With everything I’ve got, I want to save all of it.”
+“But throw the feelings back in, and I want the process in my hands too. I want to be the one who saves her. I want to be the one who wakes her. With everything I’ve got, I want to save all of her.”
 
 So Natsuki Subaru was the one who would go.
 
@@ -346,7 +346,7 @@ But—
 
 No answer came.
 
-“Course, there’s a chance all this does is stir up hope and then comes to nothing. There’s a chance the Sage is a hollow thing who can’t live up to the name, and it’s sorry, the knowledge turned out to be worthless. That’s possible too.”
+“Course, there’s a chance all this does is stir up hope and then comes to nothing. There’s a chance the Sage is a hollow thing who can’t live up to the name, and it’s ‘sorry, the knowledge turned out to be worthless.’ That’s possible too.”
 
 Silence.
 

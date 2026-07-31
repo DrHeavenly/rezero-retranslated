@@ -106,7 +106,7 @@ Unable to endure the force and damage, the scorpion thrashed its stinger and lef
 
 “Jiwald! Jiwald! Jiwald!”
 
-“Stop! Calm down, Echidna! It ran! It ran, so stop!”
+“Wait! Calm down, Echidna! It ran! That thing ran! It ran away!”
 
 Subaru grabbed Echidna from behind as she continued attacking the smoke where the scorpion had vanished. For a while she struggled, desperately glaring beyond the dust. At last she went limp and let her weight fall against Subaru.
 
@@ -166,7 +166,7 @@ He did not know why he had moved that way.
 
 Prepared to disappoint her, Subaru clumsily laid out the feelings within him. He expected a cold answer from Echidna.
 
-“That may be the essence of who you are.”
+“That may be the essence of the person you are.”
 
 “What…?”
 
@@ -206,13 +206,13 @@ The sensation of being saved made Subaru catch his breath. Something surged behi
 
 Beatrice said nothing to his struggle. She only held his hand and supported him.
 
-Only by holding his hand, she became support.
+Only by holding his hand, she became his support.
 
 “The Witchbeast’s attack likely made the path Natsuki-kun came through impassable. It is dangerous, but we must use the intact passage on the side the Witchbeast fled,” Echidna said.
 
 “Echidna, you too…”
 
-“Forgiveness and doubt are not appropriate questions here. My doubts have not been cleared. But the situation does not permit them. Setting priorities is an essential skill in business. I watched Ana do it close at hand.”
+“Forgive, do not forgive. Doubt, do not doubt. That talk does not suit this place. Whatever the case, the doubt within me will never clear. But the situation does not permit it. Setting priorities is an essential skill in business. I watched Ana do it close at hand.”
 
 That was Echidna’s conclusion: they would not continue this argument now. Subaru did not want to throw water on the judgment of someone who had compromised despite her revulsion, so he decided to follow them.
 
@@ -230,7 +230,7 @@ It was the Witchbeast’s tail, apparently fallen nearly from the root.
 
 “That explains why it did not counterattack. Removing its means of attack is a small piece of good news,” Echidna said.
 
-“That seems so. Do not let the floor fall. Jump over it, I suppose,” Beatrice replied.
+“That seems so. The floor—do not fall through it. Jump over it, I suppose,” Beatrice replied.
 
 Echidna and Beatrice nodded at each other as they looked at the fallen tail with its stinger. Its grotesque appearance overwhelmed Subaru, but the Witchbeast had indeed lost its means of long-range attack.
 
@@ -298,7 +298,7 @@ He had let his guard down. He had completely let it down. His head had soaked in
 
 Beatrice’s words had reached him. Echidna’s attitude had softened a little. That opened a gap in his heart, and this was the result.
 
-It was pathetic. So pathetic that tears came. Why, after being driven into this much hardship, did he still not grow? Not change? Were hardships, trials, and difficulties not things God sent as opportunities to grow?
+It was pathetic. Pathetic. He was so utterly pathetic that tears came. Why, after being driven into this much hardship, did he still not grow? Not change? Were hardships, trials, and difficulties not things God sent as opportunities to grow?
 
 If all they brought was being beaten, bleeding, breaking bones, having one’s soul broken and life taken, then what did people suffer for?
 
@@ -334,7 +334,7 @@ Could a look so convenient for Subaru be Beatrice’s last expression? If so, th
 
 With Beatrice gone, Subaru dragged the breathing Echidna away, by the logic of elimination. Like atonement, like recompense, perhaps like a criminal seeking punishment.
 
-Echidna, with breath nearly gone, stopped him. She, who had raved about returning the body to Anastasia.
+Echidna, with breath nearly gone, stopped him, telling him it was useless. She, who had raved about returning the body to Anastasia.
 
 It was natural. Both of her legs had been blown off at the roots.
 
@@ -356,7 +356,7 @@ For a while, the passage held only the two of them groaning as if they cursed th
 
 “Repayment…?”
 
-Subaru crawled toward Echidna, who lay unable to move. His eyes shook at words he did not understand. At his questioning face, Echidna loosened the corner of her mouth.
+Subaru crawled toward Echidna, who lay unable to move. His eyes shook at words he did not understand. At his questioning face, Echidna said, “Because it is, is it not?” and loosened the corner of her mouth.
 
 “Because if I return the body to Ana now… Ana will experience pain as though the world has ended, and the terror of death. …That would be hell. It is all right for me to experience it.”
 
@@ -374,7 +374,7 @@ Regretting that, Echidna was going to die. Leaving Subaru and dying.
 
 “Do not think… of making it easier for me. I am—yes, this is fine…”
 
-Echidna preempted Subaru’s cry, frightened by her fading life. But the words gave the helpless Subaru a new choice.
+Subaru cried out, frightened by her fading life, but Echidna spoke first. Still, her words gave the helpless Subaru a new choice.
 
 Make it easier. It was nearly too late even to call it euthanasia, yet Subaru could still shorten her suffering and help hasten death.
 
@@ -450,7 +450,7 @@ He had proved it. Natsuki Subaru had proved his own incompetence—no, incompete
 
 When despair nested in his chest and killed his heart, it corroded the soul before life itself.
 
-Then he could not rise. No one could resist. Once he understood, without even managing to take refuge in it, that he was truly an evil, the conclusion was inevitable.
+Then he could not rise. He could defy no one. Once he understood, without even managing to take refuge in it, that he was truly an evil, the conclusion was inevitable.
 
 He wanted to vanish. To disappear completely.
 
@@ -480,7 +480,15 @@ Be quiet. Do not speak to me. Do not interfere with my disappearing. I want to d
 
 I want to die. I want to vanish. I want to shatter. I do not want to leave even a trace. I want to become someone who was never here. I want to erase my existence. I want to erase myself from history. I want to erase myself from memory. I want to erase myself from recollection. I want to erase myself even from the girl who said she would not forget. I have no value. No meaning. I cannot leave anything. I should not leave anything. Everything, all of it, disappear from this world.
 
-*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
+*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
+
+*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
+
+*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
+
+*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
+
+*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
 
 *I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
 
@@ -489,20 +497,12 @@ I want to die. I want to vanish. I want to shatter. I do not want to leave even 
 *I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
 
 *I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
-
-*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
-
-*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
-
-*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
-
-*I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you, I love you.*
 
 Despair ruled his heart. The world around him, everything, was covered by black shadow. The hollow declaration of love poured without end, demanding the disposal of the human-shaped trash crouching there.
 
 If he was swallowed into that, could he disappear? Could it sink him into a void farther away than death? Could it throw him into some convenient place of nothingness, a black space no eye could reach?
 
-If he could die there, I—
+If I could die there, I—
 
 I—
 

@@ -50,11 +50,11 @@ So long as he did not let go of those things, at least he would not make the sam
 
 “Natsuki-kun, have you returned?”
 
-A voice slid into Subaru’s ears as he verified that no portion of his heart had gone missing. He looked up. Echidna, smoothing down her pale-purple hair, was approaching Subaru with Beatrice beside him.
+A voice slid into Subaru’s ears as he searched inside himself and verified that no memories were missing. He looked up. Echidna, smoothing down her pale-purple hair, was approaching Subaru with Beatrice beside him.
 
-Only belatedly did he notice what was absent.
+Only belatedly did he notice her walking toward him.
 
-“Where are Emilia-tan and the others?”
+“Where are Emilia-chan and the others?”
 
 “Good. It seems you have not lost the ability to look around you. Do you remember what you were trying to do just before this?”
 
@@ -82,7 +82,7 @@ He had encountered Louis. She had toyed with his heart, licked him, and when he 
 
 It was not bad to know that time had not been a convenient dream Subaru had seen. But he could not overlook the fact that a finite amount of time had truly been spent.
 
-“Why aren’t Emilia-tan and the others with you?”
+“Why aren’t Emilia-chan and the others with you?”
 
 “While you were, quite literally, absorbed in that book, several abnormalities occurred here as well,” Echidna told him. “The four absent from this room are running about to deal with them.”
 
@@ -122,7 +122,7 @@ Her eyes held suspicion, and beyond that, anxiety. Her anxiety was directed at S
 
 “I told Beatrice already, I don’t think anything is missing. I still remember all our companions, and my love for Patrasche is real.”
 
-“I don’t get why you had to bring up the ground dragon-chan there…” Meili said, puffing her cheeks at Subaru’s way of putting it.
+“I don’t get why you had to bring up the earth dragon-chan there…” Meili said, puffing her cheeks at Subaru’s way of putting it.
 
 Her irritation was fair. Subaru had already lost his memories once. Whether one had memories was an uncertain matter, and no one could prove the absence of a memory loss with no symptoms.
 
@@ -172,7 +172,7 @@ Beatrice shook her head as she spoke. She twined a finger in one of her drill cu
 
 Echidna had taken up Beatrice’s words, and Subaru accepted what she said. It had come up as a casual aside, but it seemed true that Beatrice and Echidna had lived for hundreds of years. The explanation of that longevity was likely their very origin as spirits.
 
-“Personally, Beatrice feels less like a spirit and more like a fairy kind of cute.”
+“Personally, I think Beatrice’s cuteness is more fairy than spirit.”
 
 “Subaru said that to Betty before, I suppose,” Beatrice said. “You would not know, being ignorant, but fairy is not a compliment here. So Betty cannot simply be pleased, and cannot be angry at being insulted either. It leaves Betty unsettled, I suppose.”
 
@@ -264,7 +264,7 @@ Meili shoved at the pressing Subaru with one hand and sought Beatrice’s confir
 
 “Uh, meaning?”
 
-“We could not look into Reid’s past through the Tome of the Dead because the book does not now contain Reid Astrea’s record. His record is currently being used in another form. To reproduce Reid Astrea in this tower as an examiner, I suppose.”
+“We could not look into Reid’s past through the Tome of the Dead,” Echidna said, “because the book does not now contain Reid Astrea’s record. His record is currently being used in another form. To reproduce Reid Astrea in this tower as an examiner.”
 
 “Oh!”
 
@@ -312,7 +312,7 @@ Julius came toward them as he answered Echidna. The handsome knight’s cheeks h
 
 “I’m kidding! I’m kidding! You’re Julius Juukulius! What’s with the serious face and ‘I thought as much’? I’m totally back!”
 
-“Hm. I was joking as well. Consider it payback for your incurable childishness,” Julius said. “There is a matter I would rather not laugh about shortly.”
+“Hm. I was joking as well. Consider it payback for your incurable childishness,” Julius said. “What I must tell you shortly is not entirely a laughing matter.”
 
 Subaru had been beaten at his own game and made a difficult face. Julius gave a quiet laugh through his nose at that reaction, then immediately tightened his expression. Just as he said, he had a report that was no joke.
 

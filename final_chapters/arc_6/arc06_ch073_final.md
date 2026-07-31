@@ -1,18 +1,18 @@
 # Chapter 73 — *Natsuki Subaru*
 
-Holding the Book of the Dead inscribed *Natsuki Subaru*, Subaru stood stock-still.
+Holding the Tome of the Dead inscribed *Natsuki Subaru*, Subaru stood stock-still.
 
 His black eyes opened wide in shock, and he felt his throat rapidly dry out.
 
 Shock and stupefaction were nowhere near enough for what struck him then. What had assailed Subaru was something greater, more narrowly targeted: a virulent poison that worked on no one but him, yet was lethal to him alone.
 
-The Book of the Dead of *Natsuki Subaru* pierced him with that kind of overwhelming meaning.
+The Tome of the Dead of *Natsuki Subaru* pierced him with that kind of overwhelming meaning.
 
 “Why…?”
 
-Why was a Book of the Dead that could not possibly be here, here?
+Why was a Tome of the Dead that could not possibly be here, here?
 
-On the third floor of Pleiades Watchtower, Taygeta held Books of the Dead: records of the lives of things that had died. A living person’s book being here was a contradiction.
+On the third floor of Pleiades Watchtower, Taygeta held Tomes of the Dead: records of the lives of things that had died. A living person’s book being here was a contradiction.
 
 Or had he merely happened to find the book of somebody with precisely the same name?
 
@@ -26,13 +26,13 @@ The title of this book of *Natsuki Subaru* was written in kanji.
 
 Everything Subaru had seen told him that this other world formed its writing differently. To anyone here who did not know the script of Subaru’s other world, the title would surely look no more meaningful than a row of pictographs.
 
-The more he considered it, the more finding *Natsuki Subaru*’s Book of the Dead here seemed either like luck so absurd it could have no equal—
+The more he considered it, the more finding *Natsuki Subaru*’s Tome of the Dead here seemed either like luck so absurd it could have no equal—
 
 “—or somebody’s predetermined course.”
 
 That was the only way he could think of it.
 
-Still holding the Book of the Dead, Subaru fell silent again and considered. He had discovered it by following the faint response of Cor Leonis. He had searched this archive for a desired book before, more than once, and he knew how near-impossible that was amid this overwhelming number of volumes.
+Still holding the Tome of the Dead, Subaru fell silent again and considered. He had discovered it by following the faint response of Cor Leonis. He had searched this archive for a desired book before, more than once, and he knew how near-impossible that was amid this overwhelming number of volumes.
 
 It was the sort of thing that could not be done without the invisible hand of a god.
 
@@ -40,21 +40,21 @@ It was the sort of thing that could not be done without the invisible hand of a 
 
 Somebody’s design. Subaru was certain of it.
 
-What remained was the truth of this Book of the Dead: whether what it contained really was the life of *Natsuki Subaru*, and, if it was, what mechanism could make that possible. As an undeniable fact, Subaru was alive, standing here now.
+What remained was the truth of this Tome of the Dead: whether what it contained really was the life of *Natsuki Subaru*, and, if it was, what mechanism could make that possible. As an undeniable fact, Subaru was alive, standing here now.
 
-If his Book of the Dead existed here—
+If his Tome of the Dead existed here—
 
-“Does losing my memories mean I’ve been treated as one of the dead? Or do Taygeta’s Books of the Dead—this corridor of memories—observe the worlds where I died too…?”
+“Does losing my memories mean I’ve been treated as one of the dead? Or do Taygeta’s Tomes of the Dead—this corridor of memories—observe the worlds where I died too…?”
 
-If so, it was not impossible that it copied Subaru’s deaths in some form and gave them shape as Books of the Dead. But what did that make Return by Death?
+If so, it was not impossible that it copied Subaru’s deaths in some form and gave them shape as Tomes of the Dead. But what did that make Return by Death?
 
 “I’ve wondered whether it turns time back or remakes the whole world, but…”
 
-If he assumed the Books of the Dead had a way to produce a book for *Natsuki Subaru*, the latter seemed by far the likelier answer. In that case, what surrounded this Natsuki Subaru was not the rather cute thing called Return by Death at all—
+If he assumed the Tomes of the Dead had a way to produce a book for *Natsuki Subaru*, the latter seemed by far the likelier answer. In that case, what surrounded this Natsuki Subaru was not the rather cute thing called Return by Death at all—
 
 “Idiot. I’m an idiot. …You coward.”
 
-He felt his thoughts flying off at an angle and cursed himself. He immediately understood why they had wandered: cowardice. He was simply afraid of the Book of the Dead.
+He felt his thoughts flying off at an angle and cursed himself. He immediately understood why they had wandered: cowardice. He was simply afraid of the Tome of the Dead.
 
 What would happen if he read the book of *Natsuki Subaru*?
 
@@ -62,27 +62,27 @@ He was afraid of that utterly unknown event. That was why he was chasing hypothe
 
 Trying to put off opening the first page of the book in his hands.
 
-It was not quite the five-minute hypothesis, but the existence of *Natsuki Subaru*’s Book of the Dead here was, strange as it was, a relief to Subaru. It seemed proof that he had not simply sprung into being this instant.
+It was not quite the five-minute hypothesis, but the existence of *Natsuki Subaru*’s Tome of the Dead here was, strange as it was, a relief to Subaru. It seemed proof that he had not simply sprung into being this instant.
 
 At the same time, it meant another *Natsuki Subaru* had truly existed, had walked his own path in this other world—and Subaru was trampling over those footprints, painting them out with his own.
 
 All that remained was to find out.
 
-“Even assuming this really is *Natsuki Subaru*’s Book of the Dead… where does it start, and where does it end?”
+“Even assuming this really is *Natsuki Subaru*’s Tome of the Dead… where does it start, and where does it end?”
 
 With Meili, he had been able to follow her life from childhood, from around the time she became aware of things and memories took root as memories.
 
-But what would it be for Subaru? If he could read the Book of the Dead, would it start with the birth of self-awareness as it had for Meili, move through his growth, and then end where?
+But what would it be for Subaru? If he could read the Tome of the Dead, would it start with the birth of self-awareness as it had for Meili, move through his growth, and then end where?
 
 The Natsuki Subaru before him had not died when he lost his memories; perhaps *Natsuki Subaru* was what had been counted as dead. If so, would it not be natural for the book to lead him through the memories of *Natsuki Subaru* just before they were lost?
 
 Or would it follow the memories of the Subaru who had lost them and awakened inside the tower? In that case, which death would be selected as its end?
 
-Or perhaps, as with Reid’s Book of the Dead, it would contain only the remnants of memories reduced to blanks. Reid’s recorded memories had been removed from his book, apparently because they were being used to reproduce him as the tower’s examiner. Perhaps *Natsuki Subaru*’s memories had been removed as well.
+Or perhaps, as with Reid’s Tome of the Dead, it would contain only the remnants of memories reduced to blanks. Reid’s recorded memories had been removed from his book, apparently because they were being used to reproduce him as the tower’s examiner. Perhaps *Natsuki Subaru*’s memories had been removed as well.
 
 Perhaps what waited inside was not *Natsuki Subaru*’s memories at all—
 
-“What do you want, coward?”
+“So what do you want in the end, you gutless bastard?”
 
 Did he want to see, or did he not? He despised himself for being unable even to answer that readily. He urged on his shrinking heart and breathed out.
 
@@ -94,7 +94,7 @@ And then. And then, and then, and then, and then—
 
 “—Hah!”
 
-He expelled his breath hard and opened the Book of the Dead.
+He expelled his breath hard and opened the Tome of the Dead.
 
 And the journey of *Natsuki Subaru*, whose beginning and end he did not know—
 
@@ -150,7 +150,7 @@ He heard a scream, and with a violent sound, someone collapsed onto the floor. T
 
 Trembling fingers gently clasped the hand they had fallen over. Subaru clasped back at those clinging fingers, and breathed out, deeply and deeply, with a mass of blood.
 
-“Stay… away.”
+“Wait… for me.”
 
 The blood kept spilling. The life kept flowing out. He could not stop it.
 
@@ -220,7 +220,7 @@ It went beyond a pointless death. Even calling it a dog’s death would have bee
 
 It had not yielded absolutely nothing.
 
-“This is *Natsuki Subaru*’s Book of the Dead.”
+“This is *Natsuki Subaru*’s Tome of the Dead.”
 
 That much, that much was a fact there was no possibility of mistaking.
 
@@ -228,7 +228,7 @@ That much, that much was a fact there was no possibility of mistaking.
 
 The tragedy in that loot house had followed from that stupidity.
 
-What a shallow, shortsighted, foolish failure it had been. How could he stay defenseless in a place that dangerous? What had given such a fool such groundless confidence? Even outside his world, abroad rather than in another world, that level of carelessness could have gotten him killed. It was carelessness he ought to have been blamed for. And that was its result?
+What a shallow, shortsighted, foolish failure it had been. How could he stay defenseless in a place that dangerous? What had given such a fool such groundless confidence? That was carelessness enough to get him killed not in another world but simply abroad, and it deserved every bit of blame. And that was its result?
 
 If he had not died, he would have wanted to kill himself for how pathetic he was.
 
@@ -236,13 +236,13 @@ If he had not died, he would have wanted to kill himself for how pathetic he was
 
 It had been a fatally foolish act, but confirming it was still a stroke of good fortune. He restrained his anger, endured it, and calmly examined the fact.
 
-The Book of the Dead had unquestionably worked. That book had recorded *Natsuki Subaru*’s death. And it had forced facts on Subaru that were obvious to *Natsuki Subaru* but which Natsuki Subaru had had no means of knowing.
+The Tome of the Dead had unquestionably worked. That book had recorded *Natsuki Subaru*’s death. And it had forced facts on Subaru that were obvious to *Natsuki Subaru* but which Natsuki Subaru had had no means of knowing.
 
 For instance, how he had acquired Return by Death.
 
 If this had been the usual sort of trip to another world, a god or some supernatural being with similar power ought to have summoned Subaru here. But that *Natsuki Subaru* had no memory of meeting anything supernatural, nor any sign that someone had given him a power or that he knew he possessed one.
 
-Subaru could say that for certain because he had watched *Natsuki Subaru*’s last moments. He had blurted out something stubbornly unwilling to give up at the end, but in that instant he could not have had any certainty that he would cross over death and turn back time.
+Subaru could say that for certain because he had watched *Natsuki Subaru*’s last moments. *Natsuki Subaru* had blurted out something stubbornly unwilling to give up at the end, but in that instant he could not have had any certainty that he would cross over death and turn back time.
 
 At least, Subaru himself had not. Thinking that, he suddenly noticed that he had not been able to look objectively at himself and *Natsuki Subaru*.
 
@@ -250,11 +250,11 @@ The reason was plain.
 
 “I’m sinking deeper than I did with Meili…”
 
-When he had read Meili’s Book of the Dead and relived her life, he had already felt his mind dragged in fiercely. His personality had half melted together with the girl’s, and a hallucinatory Meili had appeared in his head, saying whatever she pleased and throwing Subaru around.
+When he had read Meili’s Tome of the Dead and relived her life, he had already felt his mind dragged in fiercely. His personality had half melted together with the girl’s, and a hallucinatory Meili had appeared in his head, saying whatever she pleased and throwing Subaru around.
 
 Of course, he understood now that she had ultimately been a false Meili produced by his own consciousness, an illusion born from discord and wholly unrelated to the real Meili.
 
-But this Book of the Dead stood apart from his experience with Meili.
+But this Tome of the Dead stood apart from his experience with Meili.
 
 However confused he had been after reading her book, he had still had clues to distinguish himself from her: their difference in sex, age, values, any number of things. With those clues, he had gradually been able to peel himself away from her and arrive at the understanding that they were separate beings.
 
@@ -270,7 +270,7 @@ To overlap with himself was close to painting himself out. He was being stained 
 
 “Emilia. Emilia, Emilia, Emilia, Emilia, Emilia.”
 
-With the feeling of himself being painted out, Subaru said Emilia’s name like a spell. The reason he repeated it was simple. The *Natsuki Subaru* in the Book of the Dead did not recognize her as Emilia. He had believed the false name he was told and played the fool until the very end.
+With the feeling of himself being painted out, Subaru said Emilia’s name like a spell. The reason he repeated it was simple. The *Natsuki Subaru* in the Tome of the Dead did not recognize her as Emilia. He had believed the false name he was told and played the fool until the very end.
 
 That was the difference between Subaru now and *Natsuki Subaru*.
 
@@ -278,17 +278,17 @@ His teeth trembled at their roots. Afraid of the sense that he was being scraped
 
 He had watched as far as *Natsuki Subaru*’s first death.
 
-Now that he thought of it, strangely enough, the Book of the Dead had begun at the instant he came to this other world, shouting about the change in the world with a face that advertised what an idiot he was. Meili’s book had properly started from the point at which she became aware of things. No—none of that mattered now.
+Now that he thought of it, strangely enough, the Tome of the Dead had begun at the instant he came to this other world, shouting about the change in the world with a face that advertised what an idiot he was. Meili’s book had properly started from the point at which she became aware of things. No—none of that mattered now.
 
-What mattered was the continuation of this Book of the Dead.
+What mattered was the continuation of this Tome of the Dead.
 
 “You’re like that too, aren’t you, *Natsuki Subaru*…?”
 
-Thanks to the Book of the Dead, he had probably been able to witness the death of the first *Natsuki Subaru* summoned into another world. But that had only been the beginning.
+Thanks to the Tome of the Dead, he had probably been able to witness the death of the first *Natsuki Subaru* summoned into another world. But that had only been the beginning.
 
 This *Natsuki Subaru* had to have used Return by Death too. Or perhaps it had not been Return by Death, but a power that had manifested in some other way. No, that was more natural. Freely turning time back was far more convincing.
 
-If this was *Natsuki Subaru*, the one Emilia, Beatrice, Ram, Echidna, Julius, Meili, Shaula, Patrasche, Giant, and surely many other people he had met expected to accomplish great things, then something on that scale had to be possible for him.
+If this was *Natsuki Subaru*, the one Emilia, Beatrice, Ram, Echidna, Julius, Meili, Shaula, Patrasche, Gian, and surely many other people he had met expected to accomplish great things, then something on that scale had to be possible for him.
 
 If so—
 
@@ -354,7 +354,7 @@ Death had meaning as death.
 
 The end of a life, its final curtain, needed an ending that could be known as an ending.
 
-In confusion and disappointment, shock and longing, Subaru sought the next Book of the Dead. He had to know what had happened. He had to know what had killed him—
+In confusion and disappointment, shock and longing, Subaru sought the next Tome of the Dead. He had to know what had happened. He had to know what had killed him—
 
 ***
 
@@ -390,7 +390,7 @@ It felt like being struck constantly from every direction, one blow after the ne
 
 “That makes eight volumes.”
 
-That many books had accumulated since he found and began reading the Book of the Dead of *Natsuki Subaru*.
+That many books had accumulated since he found and began reading the Tome of the Dead of *Natsuki Subaru*.
 
 Even calling them volumes was strange. They were not numbered. There was no reason books stored in this archive ought to have a ‘next volume in the same series.’
 
@@ -398,9 +398,9 @@ Yet the books of *Natsuki Subaru* had steadily become a series and continued. St
 
 He was following *Natsuki Subaru*’s footsteps without skipping the deaths in between.
 
-And as he followed them, he thought what a straightforward, unbearable greenhorn *Natsuki Subaru* was.
+And as he followed them, he thought what a foolishly earnest, incorrigible greenhorn *Natsuki Subaru* was.
 
-He could not help thinking so, especially after seeing the end of the latest book, the eighth Book of the Dead.
+He could not help thinking so, especially after seeing the end of the latest book, the eighth Tome of the Dead.
 
 After the beginning of the Royal Selection was declared, *Natsuki Subaru* quarreled with Emilia at the castle. In the end, he did nothing but hurt her heart, and died amid confusion without apologizing or regretting it.
 
@@ -422,7 +422,7 @@ So breathe now. Escape the shock for a moment. Forget. Forget who killed Emilia 
 
 Otherwise, his heart would break.
 
-If Subaru’s heart broke here and he could not stand again, then what? Who would do what for him, and why? *Natsuki Subaru* was not here. Subaru was the only one who could do something.
+If Subaru’s heart broke here and he could not stand again, then what? Who would do what about it? *Natsuki Subaru* was not here. Subaru was the only one who could do something.
 
 “Not… yet.”
 
@@ -430,11 +430,11 @@ He still had not found it.
 
 There had to be something decisive, something given to *Natsuki Subaru* alone.
 
-That would be the key that clearly separated Natsuki Subaru from *Natsuki Subaru*. At least until he gained that key, this journey through the Books of the Dead would not end.
+That would be the key that clearly separated Natsuki Subaru from *Natsuki Subaru*. At least until he gained that key, this journey through the Tomes of the Dead would not end.
 
 The decisive key that would let Natsuki Subaru emerge as *Natsuki Subaru*.
 
-A key that could make him a savior able to accept Emilia, Beatrice, Rem, Ram, Echidna, Julius, Meili, Shaula, Patrasche, Giant.
+A key that could make him a savior able to accept Emilia, Beatrice, Rem, Ram, Echidna, Julius, Meili, Shaula, Patrasche, Gian.
 
 There was no sign of it yet.
 
@@ -454,7 +454,7 @@ Once more he challenged the cycle of death where confusion and chaos, betrayal a
 
 Please, *Natsuki Subaru*. Become yourself soon.
 
-Before his heart could no longer endure your footsteps, your wounds, your deaths.
+Before my heart can no longer endure your footsteps, your wounds, your deaths.
 
 ***
 
@@ -486,7 +486,7 @@ There had to be something. It made no sense if there was not. Without it, the st
 
 With that something, helpless, hopeless Natsuki Subaru was supposed to emerge as *Natsuki Subaru*, who could save everyone, someone, Emilia and the others.
 
-That was why he sought it desperately, with bloodshot eyes, as though his life depended on it. Each time he read a Book of the Dead, he was tossed about by the changed circumstances, reliving the shock, terror, and painful deaths that *Natsuki Subaru* had suffered, searching with all he had.
+That was why he sought it desperately, with bloodshot eyes, as though his life depended on it. Each time he read a Tome of the Dead, he was tossed about by the changed circumstances, reliving the shock, terror, and painful deaths that *Natsuki Subaru* had suffered, searching with all he had.
 
 Yet he could not find even one clue—
 
@@ -512,7 +512,7 @@ Don’t forgive me. Curse me. He wanted them to condemn him as an unfilial son.
 
 But they did not.
 
-His father and mother would not become the little people he wanted merely to comfort himself. He had wanted them to say things like small, miserable people for his benefit. They could not.
+Neither his father nor his mother would go the way Subaru wanted. To comfort himself, he had wanted them to say things like small, petty people. It was impossible.
 
 Subaru’s father, Kenichi. Subaru’s mother, Naoko. They were the best parents in the world.
 
@@ -534,13 +534,13 @@ Just as Subaru had succeeded in manifesting Cor Leonis, there had to be a specia
 
 He murmured while touching the wound in his abdomen that had been the cause of the last death, the wound that ought to have been there.
 
-The memories were beginning to overlap with those he had seen in Meili’s Book of the Dead: the attack on the manor, Elsa, Meili’s dear and troublesome big sister, the natural enemy of *Natsuki Subaru*.
+The memories were beginning to overlap with those he had seen in Meili’s Tome of the Dead: the attack on the manor, Elsa, Meili’s dear and troublesome big sister, the natural enemy of *Natsuki Subaru*.
 
 But all of it belonged to worlds that had ended. Worlds *Natsuki Subaru* had already overcome.
 
-What mattered was not sympathizing with *Natsuki Subaru*. It was exposing and taking for himself the trick that only *Natsuki Subaru* must possess.
+What mattered was not sympathizing with *Natsuki Subaru*. It was exposing and taking for himself the trick that only *Natsuki Subaru* must possess, that only he must be pulling.
 
-For that. For that alone, he read the Books of the Dead.
+For that. For that alone, he read the Tomes of the Dead.
 
 For that alone, Natsuki Subaru was dying again.
 
@@ -582,7 +582,7 @@ Because losing his final hope hurt much more than pain and suffering did.
 
 As if seeking agreement, he spoke to someone who was not here. It could not be helped that his voice had lost all force. This was not a man worth working himself up over. He was not that kind of man.
 
-Even while wishing that were not true, his fingertips pulled another Book of the Dead free.
+Even while wishing that were not true, his fingertips pulled another Tome of the Dead free.
 
 And now, surely with a heart seeking the finishing blow—
 
@@ -600,4 +600,4 @@ Subaru had no answer.
 
 “Because you’re me, after all.”
 
-In the white world, familiar sanpaku eyes stood waiting for Natsuki Subaru.
+Standing there in the white world, the familiar eyes with white showing on three sides waited for Natsuki Subaru.

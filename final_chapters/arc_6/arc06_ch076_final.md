@@ -20,7 +20,7 @@ The memories and the feeling that had observed the being named Natsuki Subaru so
 
 “What do you know? I’m more impressive than I thought.”
 
-And that went for the *Natsuki Subaru* who had lost his memories, returned to the beginning of his summons to another world, and made it this far by deciphering the Books of the Dead.
+And that went for the *Natsuki Subaru* who had lost his memories, returned to the beginning of his summons to another world, and made it this far by deciphering the Tome of the Dead.
 
 Starting with no knowledge of this world, he had piled up an amount of experience with death that nearly equaled Subaru’s year. Yet he had come back without letting his heart shatter.
 
@@ -122,9 +122,9 @@ Louis fell silent.
 
 Subaru repeated her defeat so that she could hear it. Then he laid another demand on the girl who remained silent.
 
-His own memories had returned when the Natsuki Subaru who lost his memories met the Natsuki Subaru from just before those memories were stolen. The Books of the Dead had replayed Subaru’s path through this other world, restoring his memories by tracing them anew.
+His own memories had returned when the Natsuki Subaru who lost his memories met the Natsuki Subaru from just before those memories were stolen. The Tome of the Dead had replayed Subaru’s path through this other world, restoring his memories by tracing them anew.
 
-He had experienced the stolen memories again through the Books of the Dead.
+He had experienced the stolen memories again through the Tome of the Dead.
 
 Thus the Natsuki Subaru before and after his lost memories had been integrated, and Natsuki Subaru had, in the end, returned.
 
@@ -190,7 +190,7 @@ It did not matter whether the beginning was happiness, anger, or sadness. If eve
 
 Even if she trusted, that ending also led to fear.
 
-Subaru understood more than enough how deep Louis’s rejection went. It was like being cursed by the entire world, beaten into a storm of doubt, and left unable to move.
+Subaru understood more than enough how deep Louis’s rejection went. It was like cursing the whole world, being beaten into a storm of doubt, and left unable to move.
 
 That was the hell called the self that Natsuki Subaru had also experienced.
 
@@ -200,7 +200,7 @@ The silver-haired girl who had saved Subaru’s life and heart in his first othe
 
 The girl in a dress who had tried to protect Subaru when he had been betrayed by everything.
 
-The blue-haired girl who had gently hurt each other with Subaru when he had been ready to throw everything away.
+The blue-haired girl who had gently traded wounds with Subaru when he had been ready to throw everything away.
 
 They were why Natsuki Subaru had not been trapped in hell.
 
@@ -222,7 +222,7 @@ Subaru would not extend his hand to Louis Arneb.
 
 “I won’t save you. I don’t think you’re pitiable, either.”
 
-Louis Arneb. Sin Archbishop of Gluttony. A blasphemer of souls, standing in a white world as a soul.
+Louis Arneb. Sin Archbishop of Gluttony. A blasphemer of souls, standing in a white world.
 
 No matter how pretty she looked, how pitiful or fleeting an air she put on, how much she acted to awaken an adult’s desire to protect her, Subaru would not forgive her.
 
@@ -248,7 +248,7 @@ Slowly, Subaru’s sight warped white as the Corridor of Memories changed. It de
 
 As a result, Subaru’s existence was being extracted—
 
-“I don’t want to be in the same place as you for one second more! It makes me sick! My life rejects it! Fate rejects it! So get out! Let big brother and Brother-sama eat you, whichever one of them you like! I’m done with it!”
+“I don’t want to be in the same place as you for one second more! It makes me sick! My life rejects it! Fate rejects it! So get out! Let Onii-chan and Brother-sama eat you, whichever one of them you like! I’m done with it!”
 
 Louis’s decision was, infuriatingly, the best move for her.
 
@@ -262,9 +262,9 @@ It was difficult to hold his ground. He had nothing to catch on to, not even a d
 
 “If you don’t like me… then settle this yourself…”
 
-“I won’t fall for that! You’re trying to make us kill you! You’ll use Return by Death to get us! I won’t let you! Big brother and Brother-sama will eat you to the last bite! That’s our victory condition!”
+“I won’t fall for that! You’re trying to make us kill you! You’ll use Return by Death to get us! I won’t let you! Onii-chan and Brother-sama will eat you to the last bite! That’s our victory condition!”
 
-Bar­ing her fangs, Louis glared at Subaru as he tried to resist. He could no longer seem able to stand against her will. Understanding that, he breathed deeply.
+Baring her fangs, Louis glared at Subaru as he tried to resist. He no longer seemed able to stand against her will. Understanding that, he breathed deeply.
 
 Then Subaru’s black eyes pierced Louis straight through.
 
@@ -330,7 +330,7 @@ Perhaps the chief reason such an act was possible was that Louis did not fear he
 
 This other ‘Louis’ did not share the experience Louis had undergone. That was why the sight of ‘Louis’ laughing so openly seemed strangely distant to her.
 
-“? What’s wrong with us? Why are you making that face? First of all, where’s big brother? Since you’re here, didn’t you go in again through a Book of the Dead?”
+“? What’s wrong with us? Why are you making that face? First of all, where’s big brother? Since you’re here, he must have come in through the Tome of the Dead again, right?”
 
 Louis said nothing.
 
@@ -338,7 +338,7 @@ Louis said nothing.
 
 Clapping her hands in excited little beats, ‘Louis’ remembered their forbidden rendezvous.
 
-Louis knew the incident without being told. They had connected to the Corridor of Memories through Reid Astrea’s Book of the Dead, intending to find a way to conquer that savage swordsman. There, ‘Louis’ had again contacted the thing that had forgotten everything, and intended, if she could, to eat the thing together with Louis, the Witch Factor.
+Louis knew the incident without being told. They had connected to the Corridor of Memories through Reid Astrea’s Tome of the Dead, intending to find a way to conquer that savage swordsman. There, ‘Louis’ had again contacted the thing that had forgotten everything, and intended, if she could, to eat the thing together with Louis, the Witch Factor.
 
 It had been an attempt to seize the thing’s Authority along with the reunited Witch Factor. But unexpected interference had made it fail.
 
@@ -368,7 +368,7 @@ She was stunned by what she herself was recognizing.
 
 But it was her own feeling. Like the hell called the self, it could not betray her.
 
-She understood it. ‘Louis’ had her own face and had accumulated the same experiences. She was supposed to understand Louis’s soul.
+She understood it. ‘Louis’ had her own face and had accumulated the same experiences. She was the being who was supposed to have shared Louis’s very soul.
 
 But now she was a stranger to Louis.
 
@@ -454,7 +454,7 @@ What she had experienced herself, the road she had walked herself, could not be 
 
 She had wanted to be happy. She had wanted a happy life of her own.
 
-But the life of her own that she had acquired in an unexpected form had crushed Louis’s heart into fragments and wounded it beyond repair.
+But the life of her own that she had acquired in an unexpected form had crushed Louis’s ■—her heart—into fragments and wounded it beyond repair.
 
 ‘Louis’ could not understand the Louis who feared wounds and erosion of the heart.
 
@@ -464,7 +464,7 @@ But the life of her own that she had acquired in an unexpected form had crushed 
 
 “As if I can believe you! I never thought we’d be betrayed by us! Just like us, isn’t it? That’s right. I get it, I get it. Yeah, yeah, I get it!”
 
-“No! I don’t get it! I don’t get it! I don’t understand how we feel!”
+“No! You don’t get it! You don’t get it! You don’t understand how we feel!”
 
 “No, I do get it! We’re us, after all. Right? For happiness, we don’t choose our means, and we mustn’t choose them! Happiness is something that shrinks and shrinks at the smallest thing!”
 
@@ -618,6 +618,6 @@ That was all it took for the anxiety, the sadness, the feelings she had been str
 
 Because—
 
-“My name is Natsuki Subaru. Emilia-tan’s number-one knight!”
+“My name is Natsuki Subaru. Emilia-tan’s First Knight!”
 
 At that moment, Emilia’s heart beat hot, hot in her chest.

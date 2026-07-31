@@ -1,6 +1,6 @@
 # Chapter 20 — Shaula ≠ Sage = Flugel
 
-The great Wise Man, Flugel.
+The mighty Great Sage, Flugel.
 
 Shaula thrust out her ample chest and announced the name with an open smile. Subaru and the others exchanged looks, and an awkward air settled over them.
 
@@ -10,7 +10,7 @@ Shaula thrust out her ample chest and announced the name with an open smile. Sub
 
 Shaula stared in blank surprise at their less-than-enthusiastic response. She seemed thoroughly confident there was nothing strange about what she had said, and Subaru felt bad for her, but the name *Flugel* inspired complicated feelings in all of them.
 
-The great Wise Man, Flugel.
+The Great Sage, Flugel.
 
 The title preceding the name was, regrettably, a different one from what Subaru had heard, but the name itself was familiar. Flugel was a person whose fate had intersected with his just once since Subaru was summoned into this other world. Not that they had ever met. Subaru simply owed him a one-sided debt.
 
@@ -18,7 +18,7 @@ After all, he had once survived thanks to that man’s achievement.
 
 “You mean Flugel as in Flugel’s Great Tree, right?” Subaru asked.
 
-Everyone but Shaula nodded at the key phrase. Meili, apparently unfamiliar with it, tilted her head and asked, “Wha~at’s that? A Great Tree is still a tree, right?”
+Everyone but Shaula nodded at the key phrase. Meili, apparently unfamiliar with it, tilted her head and asked, “Wha~at’s that? I’ve never heard of it~. A Great Tree just means a tree, right?”
 
 “Right. There was this ridiculously huge tree growing on the Liphas Plains in the Kingdom of Lugunica, and they called it Flugel’s Great Tree. The thing looked tall enough to touch the clouds. Really stirred the heart of a man.”
 
@@ -112,7 +112,7 @@ Julius seemed deeply moved to learn the truth behind several centuries of histor
 
 Now that they had reached a shared understanding of Flugel, Subaru nodded. Emilia was right. Learning that Flugel had been the true author of the great deeds of the past held little significance for their present situation.
 
-Or rather, there was no chance it held none.
+Or rather, there was no chance that was true.
 
 “No, Emilia-tan. Actually, we’ve got a huge problem.”
 
@@ -186,7 +186,7 @@ They probably had not actually attempted to destroy the tower, but Julius’s su
 
 Subaru fixed her with a grave stare.
 
-“Master, your eyes just got real serious. Scary. A-anyway, I normally watch the dunes from there. Anybody who gets close to the tower gets shot, shot, shot!”
+“Master, your eyes just got real serious. Scary. A-anyway, I normally watch the dunes from there. Anybody who gets close to the tower, shoot ’em, shoot ’em!”
 
 “So that really was you.”
 
@@ -324,13 +324,15 @@ The thought had occurred to him, but this was not an issue he could safely set a
 
 And Subaru’s group knew beyond any doubt that the connection was mistaken. They had denied it aloud time after time, but Shaula only laughed and refused to engage with them. Or perhaps it was more accurate to say that hearing their denials caused her not the slightest pain. Either way, the words did not reach her.
 
-One could take that as a guarantee her attitude would not change. But it also meant there was no knowing what might cause her certainty to collapse.
+One could take that as a guarantee her attitude would not change. And yet—
+
+“Meaning there’s no telling what might make it collapse,” Subaru said.
 
 “If she turns against us, we are certain to have a difficult fight, I suppose. It would take Emilia, that knight—Julius as well—and Betty and Subaru, all of us together, in fact.”
 
 “So that’s how strong Shaula is.”
 
-Subaru glanced back at Shaula playing with Meili. Her appearance was inviting and defenseless, completely at odds with what lay beneath. Their first encounter and every exchange since had been so peculiar that he found her difficult to judge.
+Subaru glanced back at Shaula playing with Meili. She looked friendly and defenseless in a way that did not suit her appearance at all. Their first encounter and every exchange since had been so peculiar that he found her difficult to judge.
 
 The truth was, although Subaru had yet to decide how he felt about Shaula, he bore her no conspicuous ill will. She might be treating him warmly because she had mistaken him for someone else, but when she approached him with such openness, disliking her was harder than merely feeling bewildered.
 
@@ -522,7 +524,7 @@ At any rate, Subaru’s request seemed to have been accepted with surprising eas
 
 “That’s one hell of a rating, and I’m grateful, but isn’t the expectation I’m not allowed to betray awfully vague here? What am I supposed to do about Flugel? Grow wings? The German kind?”
 
-In Subaru’s language, *Flugel* meant *wing* in German. He could not imagine the name had actually been drawn from there, but even that was questionable. Flugel, Shaula’s name—everything about them smelled far too suspicious.
+As far as Subaru was concerned, *Flugel* meant *wing* in German. He could not imagine the name had actually been drawn from there, but even that was questionable. Flugel, Shaula’s name—everything about them smelled far too suspicious.
 
 “Oh, right. Shaula, I’ve got just one last question.”
 
@@ -612,4 +614,4 @@ Shaula called to him with her usual ease. Without stopping, Subaru merely glance
 
 Her smile was one of genuine joy.
 
-“Once again, welcome home, Master. Shaula has awaited the return of the Wise Man Flugel with all her heart… yeah.”
+“Once again, welcome home, Master. Shaula has awaited the return of the Great Sage Flugel with all her heart… yeah.”

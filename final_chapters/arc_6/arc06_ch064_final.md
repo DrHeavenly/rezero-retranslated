@@ -1,401 +1,385 @@
 # Chapter 64 — The Second Obstacle
 
-A silver-haired stranger.
+—A silver-haired person she did not know.
 
 “Huh?”
 
-Ram’s unexpected description made a small gap open in Subaru’s thoughts.
+That unexpected way Ram had of putting it opened a small gap in Subaru’s awareness.
 
-If she had merely said “a silver-haired person,” it would have been a roundabout way to put it, but Subaru would not have felt this strange.
+Had it only been “a silver-haired person,” roundabout as the phrasing was, Subaru would never have taken anything so strange from it.
 
-There was no doubting that Emilia possessed beautiful silver hair. Her deep violet eyes were beautiful too. Her facial features, every part composing her whole body, were cute like works of art made by God.
+That Emilia possessed beautiful silver hair was past all doubt. Her violet eyes were beautiful too. The parts of her face, and every part that made up the rest of her, were as cute as artwork made by a god.
 
-But adding the unnecessary words *a stranger* changed the meaning completely.
+But add the one extra word to that, the word saying she did not know her, and the meaning changed enormously.
 
-“A silver-haired stranger…”
+“A silver-haired person you don’t know…”
 
-“Yes. Someone we have never seen in this tower. At least, they did not seem hostile toward us. I judged the situation and withdrew once. But…”
+“Yes, that’s right. Someone I have never once laid eyes on inside this tower. At the very least, she should have had no hostility toward us. …I looked at the situation and pulled back, for the moment. But—”
 
-“No matter who joined us as reinforcements, Gluttony changes matters.”
+“—Whoever it may be that has come to our aid, if the opponent is Gluttony, that is another matter entirely,” Julius said, taking up her words.
 
-Ram nodded toward the direction she had come from. Julius took up her words, his expression hardening at the sound of Gluttony. He touched the knight’s sword at his waist and pressed his lips into a firm line.
+Ram had nodded at Subaru’s murmur and turned her eyes toward the way she had come. It was the sound of *Gluttony* that put the severity into Julius’s face. He touched the knight’s sword fitted at his waist and pressed his lips into a hard line.
 
-“It is an unexpected encounter, but since they have appeared as an enemy, we must not let them escape. We came seeking a means to undo the damage caused by the Sin Archbishops of Gluttony and Lust. If one has appeared, we must make them tell us directly.”
+“It is an unlooked-for encounter, but now that we have faced one another here as enemies, there is no letting him go. Our purpose from the beginning was to seek a way to undo the harm the Sin Archbishops of Gluttony and Lust have caused. If they have shown themselves, we need only wring it out of their own mouths.”
 
-“I agree,” Ram said. “Ram has no intention of letting that one return alive. They must regret showing themselves here so brazenly.”
+“Agreed. I have no intention of letting him get home alive either. I have to make him regret ever strolling out here so pleased with himself.”
 
-“W-wait! Hold on! I get where you’re both coming from! I do, but…”
+“W-wait! Wait a second! I get how fired up you two are! I get it, but—”
 
-Subaru stopped the two of them as they showed their fierce hatred for Gluttony.
+The two of them were letting a strong hostility toward Gluttony show, and Subaru could not help calling a halt to it.
 
-Julius had been cut away from the world by the loss of his name. Ram had had the memory of her beloved little sister thoroughly devoured from within. Subaru understood how strongly both of them wanted to defeat Gluttony. In truth, he felt as if good fortune and bad fortune had arrived at once.
+Julius, whose very existence had been cut away from the world, and Ram, who had had her beloved sister devoured out of her by the roots—he understood that the motivation of both of them to bring Gluttony down was high. In fact, Subaru himself felt that the best of chances and the worst of them had arrived together.
 
-But there was a problem.
+But the problem here was—
 
-“Emilia’s name is missing from your story. What happened to her?”
+“Emilia’s name is missing from what you two are saying. What happened with that?”
 
-With a bad feeling, Subaru went straight to the question.
+Nobody answered him.
 
-Ram’s unnatural wording, and Julius and Beatrice’s lack of response to it. When he looked around, Beatrice and Echidna wore no expression of discomfort either.
+An unpleasant premonition was already on him, and Subaru had cut straight to the question. Ram’s unnatural way of speaking, and the total lack of reaction from Julius and Beatrice and the rest to what she had said. When he sent his gaze around, neither Beatrice nor Echidna wore the face of someone who had felt anything out of place. They were taking Ram’s remark about “a silver-haired person she didn’t know” exactly as it stood.
 
-They had accepted Ram’s words, *a silver-haired stranger*, exactly as they were.
+“Emilia—who is that?”
 
-“Who is Emilia?”
+His breath stopped.
 
-Subaru’s throat caught at Ram’s puzzled question.
+Subaru’s throat clogged with shock at those words, at the way Ram tilted her head, hiding none of her doubt. And when he looked, Julius and Beatrice, and even Echidna, were all gazing at him with incomprehension in their eyes. He could not hide what that struck out of him.
 
-Julius, Beatrice, even Echidna looked at him with incomprehension in their eyes. He could not hide his shock.
+“But—”
 
-It had not even been a minute.
+It was a matter of one minute, if that much had even passed.
 
-Until just before that moment, Subaru had been talking to Julius and the others about Emilia. They had run from the balcony into the tower because they were anxious that Emilia and Ram had not joined them and wanted to know the two were safe.
+Right up until that level of a moment ago, Subaru had been talking with Julius and the others about Emilia. The whole reason they had come running from the balcony into the tower was his impatience at Emilia and Ram not rejoining them, and his wish that the two of them were safe.
 
-How could it all vanish in an instant?
+And now, how, in a single instant—
 
-“Subaru, could it be…”
+“—Subaru, don’t tell me.”
 
-Beatrice, holding Subaru’s hand, was the first to notice something in his changing expression. The others were quick-witted too. They immediately understood that the name Subaru had spoken—a name absent from their memories—was one that mattered greatly to them.
+Beatrice, holding Subaru’s hand, suddenly made the face of someone who had noticed something in the change in his expression. Beatrice noticed first, but the rest of them were a sharp-witted lineup as well. Immediately they understood that the name Subaru had spoken, a name not in their own memories, was a name that carried a great meaning for them.
 
-“Emilia… Is that the silver-haired woman’s name?”
+“Emilia… that is the name of the silver-haired woman?” Ram asked.
 
-“Yes. If there was a silver-haired girl, her name is Emilia, and she’s our companion. She told Ram to run, stayed behind herself, and she’s still fighting.”
+“…Yeah. If there was a silver-haired girl there, that’s the girl named Emilia, and she’s one of us. That’s why she told Ram to run and stayed behind herself. She’s still fighting.”
 
-“Such a thing can happen, then,” Julius said, touching his bangs as if he had heard something impossible. “I have experienced it myself.”
+“Such a thing can happen, then. It is a feeling I of all people have tasted.”
 
-Subaru was shaken too. He felt anew the reach, immediacy, and viciousness of Gluttony’s power.
+Nobody spoke.
 
-Even after realizing his own memories had been stolen, the reality of it had not felt strong to him. The misunderstandings, suspicion, and ugly feelings he had aimed at Emilia and the others because of it were unforgettable—an episode of black history he would rather forget forever. Yet those things had not let him truly feel the weight of the memories that were gone.
+At Subaru’s strengthless answer, Julius touched his own bangs like a man who had heard something impossible to believe. Julius could not hide his surprise, but Subaru, too, felt afresh the reach of Gluttony’s power, its immediacy, the viciousness of it, and at last knew the horror of it in his body.
 
-But it still had not felt real. Searching for something absent as if it had been there was an uncertain battle, like fishing in a night sea where nothing could be seen, casting a line toward something he could neither see nor know was there.
+Honestly, even after realizing that his own memories had been taken, the reality of it had been weak in Subaru. Of course, the misunderstandings and the mutual suspicion that losing his memories had produced, all the ugly feelings he had turned on Emilia and the others, were hard to forget: a chapter of dark history he would like to forget forever if he could.
 
-This was different.
+But even so, the reality of it had been thin. The work of feeling around for something that was not there as if it had been there was an uncertain sort of battle, like fishing on a night sea where nothing can be seen.
 
-To forget Emilia, a companion they had remembered only moments ago, a companion they had overcome hardships with, in an instant. Could there be anything more abominable?
+So the reality had been thin. This, though, was not that.
 
-Thieves of memory. Ravagers of recollection. Habitual offenders who devoured the bonds between people under the name of Gluttony.
+Emilia—someone he had remembered until a moment before, a companion who had come through hardship at his side—forgotten in an instant. Was there anything more hideous than that?
 
-Facing it at last, Subaru understood.
+Usurper of memories, trampler of the past, habitual offender in the act of Gluttony that eats bonds away.
 
-Gluttony were evil people who, in pursuit of their own happiness, had stepped into a realm they must never violate.
+Seeing it at last with his own eyes, Subaru understood as well.
 
-“Ugh…”
+Gluttony was a villain of the worst kind, one who out of sheer hunger for his own happiness had violated a domain that must not be violated.
+
+“—Ugh, kh.”
 
 “Ram?!”
 
-As Subaru somehow digested the shock, Ram suddenly dropped to her knees. Beside Patrasche, she leaned against the black ground dragon’s leg and breathed roughly.
+Subaru was still chewing the shock down inside himself somehow. And in front of him, among the group who had likewise been shaken by having a companion’s memory stolen from them, Ram suddenly dropped to one knee. Beside Patrasche, leaning on the black earth dragon’s leg, she drew rough breaths.
 
-“What’s wrong? Are you all right?”
+“What’s wrong? You okay?”
 
-“It is only a little headache. Thinking about that stranger…”
+“…My head aches a little, that’s all. When I try to think about that person I don’t know.”
 
-“About Emilia?”
+“About Emilia…?”
 
-Subaru furrowed his brow as Ram held her head and shook it in pain. If Gluttony had taken Emilia’s name, Ram must have witnessed it while traveling with her. Perhaps that was affecting her, he thought.
+Ram put a hand to her head and shook it with a pained face, and Subaru’s brows drew together. Most likely, if Gluttony had taken Emilia’s memory, then Ram, who had been with her, would have watched it happen right in front of her. Subaru wondered whether that was what was working on her now.
 
-But Beatrice touched his shoulder.
+But Beatrice said, “Subaru,” and tapped his shoulder, and shook her head slowly from side to side.
 
-“You should not make her remember any more, I suppose. Too much is missing.”
+“It would be better to stop making her remember any further, I suppose. Too much of it is missing, in fact.”
 
-“Too much is missing?”
+“Too much missing…?”
 
-“It is the sloppy part of Gluttony’s Authority. There are too many things in her memory that cannot exist without the person who was taken from it. It leaves contradictions, I suppose.”
+“The slipshod part of Gluttony’s Authority is showing, I suppose. There are too many pieces that will not stand up without the one taken out of her memory, so the contradictions come out, in fact.”
 
-Subaru was speechless for a moment. Then he understood.
+Subaru said nothing.
 
-Gluttony’s Authority had stolen Emilia from Ram and the others’ memories.
+For an instant Beatrice’s words left him with nothing to answer, but he swallowed the meaning of them soon enough and understood: so that was it. Gluttony’s Authority had worked, and the memory of Emilia had been lost from Ram and the others.
 
-Ram had been Emilia’s attendant, in what amounted to a relationship of master and servant. Their care for one another was difficult to read, but it had certainly held warmth.
+Ram’s position was Emilia’s caretaker—a relationship of mistress and servant, as such things were called. What lay between the two of them, each thinking of the other, had been a real warmth, however hard it was to see. That had been gouged out wholesale, and in Ram a blank had opened where the existence called Emilia had been.
 
-Now that had been taken away wholesale, leaving a blank space inside Ram where Emilia had been.
+Memory is like a keepsake stored away in a drawer. Ordinarily you are not conscious it is in there, but when you go to remember and pull the drawer open, you lift it out and it shows you any number of faces. Without that, a life does not hold together. Which meant that for Ram, searching inside herself for Emilia’s name here and now was the same as repeating the labor of opening countless drawers that held nothing, no matter how many she opened.
 
-Memories were like keepsakes stored in drawers. Usually, people did not notice them. But when they opened a drawer to recall something, they could take them out and see their many faces. Without them, a life could not hold together.
+“I will keep watch over her,” Echidna said.
 
-For Ram, searching herself for Emilia’s name now meant opening countless drawers and finding nothing in any of them, repeating that fruitless action until the missing space itself hurt her.
+“Echidna…?”
 
-“I will look after her.”
+Ram’s face was twisting with the pain of it, and Echidna raised a hand and stepped up to stand beside her. Subaru was startled to see her come forward, and Echidna shrugged her slim shoulders.
 
-“Echidna?”
+“There is no leisure to debate it here and now. All the more so if Gluttony is here and one of our companions is fighting with her name taken from her. Our feet must not stop.”
 
-Echidna raised a hand and stood alongside the pained Ram. Subaru looked at her in surprise, but she shrugged her slender shoulders.
+“Echidna, I leave Lady Ram and her younger sister to you. Stay clear of the fighting, together with Patrasche.”
 
-“There is no time to debate this. Gluttony is here, and one of our companions is fighting while their name has been taken. We cannot stop moving.”
+“Ah, leave it to me. —Julius, this is the deciding moment, but don’t let yourself run hot.”
 
-“Echidna, take care of Lady Ram and her sister,” Julius said. “Stay out of the fight with Patrasche.”
+“I am aware. My fighting spirit is chilled through. Like this sword.”
 
-“Leave it to me. Julius, this is the crucial moment. Do not let your blood run hot.”
-
-“I know. My fighting spirit is cold. Like this sword.”
-
-Julius immediately accepted Echidna’s suggestion and turned his dignified face forward. A sharp fighting spirit filled him, one Subaru hesitated to interrupt.
+Julius accepted Echidna’s proposal at once and turned his handsome face to the front. So sharp a will to fight filled him that Subaru hesitated to put a word in.
 
 “Ram.”
 
-“It is vexing, but if Ram goes now, she will only be a burden. Leave me behind. But leave Gluttony alive. Barusu may have every part but their life.”
+“It’s galling, but if I went now I would only be baggage. Leave me. Only, leave Gluttony’s life for me. Every other part of him I’ll hand over to Barusu.”
 
-“You’re talking like they’re a cow or a pig. Anyway, get some rest. We’re going!”
+“That’s a way of putting it that makes him sound like a cow or a pig, but anyway, keep still and rest. We’re going!”
 
-“Yes. Go.”
+“—Yes. Go and do it.”
 
-Leaving the frustrated Ram, Subaru nodded to her and Echidna. Before running, he stroked Patrasche’s neck and looked at the sleeping princess’s profile on her back.
+Leaving the chagrined Ram behind, Subaru nodded to her and to Echidna, who was staying. Then, before he ran, he stroked Patrasche’s neck and looked in at the profile of the sleeping princess riding on her back.
 
-Rem still slept with such faint, quiet breaths that she seemed not to be breathing at all, her eyes closed in an unending dream.
+There was no answer.
 
-That was all right for now. He had already received the words he needed from her.
+Unchanged, quiet, her sleeping breath so thin you might think she was not breathing at all, Rem kept her eyes closed and went on dreaming the dream she would not wake from.
 
-What remained was—
+For now that was fine. The words he needed from her, he had already been given.
 
-“Wait for us, Gluttony! I’m sick of letting you eat any more!”
+After that—
+
+“Wait for me, Gluttony…! I’m sick to death of feeding you another bite!”
 
 ***
 
-Honestly, the questions kept coming without end.
+—Honestly, once he started listing them, the questions welled up without end.
 
-Why did Gluttony’s Authority not affect Subaru?
+Why had the effects of Gluttony’s Authority not shown up in Subaru?
 
-Even now that Emilia’s name had been taken and she had vanished from Beatrice, Ram, and the others’ memories, her name, face, and voice remained clear in Subaru’s head.
+Even now, with Emilia’s name taken and Emilia gone from the memories of Beatrice and Ram and the rest, Emilia’s name, her figure, her voice, went on remaining clearly inside Subaru’s head. His faint feelings for her, too, unforgotten, firmly in his chest.
 
-So did his faint feelings for her, unmistakably held in his chest.
+“Because I came here from another world…?”
 
-“Because I came from another world…?”
+Maybe that was why the rules of this world did not apply to Subaru. If the memories of this world were the records of lives scraped off the souls of the dead in the Corridor of Memories, then it might just be possible for Gluttony’s power, which took those records for itself, to fail to reach Subaru, as a peculiarity of his being an existence from another world.
 
-Perhaps this world’s rules did not apply to him.
+If that was so, then would the memories of Natsuki Subaru ever be carved into this world’s Corridor of Memories, supposing he died? Or else—
 
-If this world’s memories were the records of lives shaved from dead souls in the Corridor of Memories, then perhaps Gluttony’s power to steal them could not reach Subaru because he was a being from another world. His existence might stand outside the system that governed the memories and lives of everyone born here.
+“—Is it because that can’t happen that I keep Returning by Death?”
 
-If so, would the memories of Natsuki Subaru be inscribed in this world’s Corridor of Memories if he died? Or—
+It was a conclusion cold enough to chill him once he had thought it.
 
-“Is that why I Return by Death?”
+Supposing that was the answer to the mechanism behind Subaru’s Return by Death, then Subaru’s life would go on existing forever without ever being drawn into this world’s spiral. To put it plainly, he could spend decades in this world and not even manage to die of old age.
 
-The conclusion chilled him once he thought it.
+If Subaru, who did not fit this rule, meant to live a life out to its end, then perhaps it would have to be in a world where Natsuki Subaru himself could truly leave his memories in trust—
 
-If that was the answer to how Return by Death worked, then Subaru’s life would persist without ever being taken into this world’s spiral. Put simply, even if he spent decades here, he might not be able to die of old age.
+“—Ice Brand Arts!”
 
-If he wanted to live out his life despite not fitting this world’s rules, then perhaps Natsuki Subaru needed a world where he could truly entrust his memories, where the record of his life could be accepted at last—
+His breath stopped.
 
-“Ice Brand Arts!”
+In that instant, the awareness that had been turning all this over was cut apart by a sharp voice like a silver bell. Subaru raised his face and looked ahead, and felt on his skin that the place he had run into—the passage leading to the Green Room—was frozen white, and that a wind of terrible cold had come out to meet him.
 
-“What?!”
+And the source of that wind was not a snow fairy turning her body as though dancing amid a scattering of diamond dust. It was Emilia, dancing with her silver hair streaming behind her.
 
-The clear voice, sharp as a silver bell, tore through Subaru’s thoughts.
+“—Eryah! Soryah! Ei, ei! Yaaah!”
 
-He looked up. The passage leading to the Green Room beyond where they had run was white with frost, and a terrible wind of cold struck his skin.
+Swinging the twin ice swords in her hands, Emilia raised her battle cries and loosed a furious assault. There was something deflating about the cries, but there was nothing cute at all about the speed with which the ice swords ran through the air. Her strokes drove true at the enemy standing against her, meaning to cut him down in a single blow.
 
-The source of that wind was not a snow fairy dancing amid diamond dust. It was Emilia, her silver hair streaming as she moved.
+“That’s…”
 
-“Hya! There! Take that! Hah!”
-
-Emilia launched a fierce assault, swinging the two ice swords in her hands and calling out as she fought. Her cries sounded almost loose, but there was nothing cute about the speed with which the ice swords raced through the air.
-
-Their slashes flashed accurately toward the enemy, intending to cut them down in a single blow.
-
-The passage that had become Emilia’s battleground was frozen white and blue around her. It had the aspect of another world, impossible to believe it stood in a tower amid the sand. The corridor looked less like a passage within the desert tower than a landscape transformed into winter.
-
-It was likely the effect of Emilia’s ice magic. The power was so strong it seemed foreign even in this world, and Beatrice and Julius drew in breaths at the sight.
+Around Emilia as she danced with the ice swords, the passage she had made her battlefield was frozen white and blue, wearing the aspect of another world entirely, nothing you would ever take for a tower standing in sand. It was likely the effect Emilia’s ice magic had on everything around it. Perhaps it was a power strong enough to be strange even in this world, because Beatrice and Julius caught their breath at the sight of it.
 
 But more than that—
 
-“Ahahaha! Nice, nice, isn’t it? You can do it, you did it, and because you can do it, you will do it! That’s what gives us something worth eating!”
+“Ahahaa! You do it! You really do it! You can do it, can’t you! You do it for us! You did it for us! Because you can do it! Because you do it for us! That means there’s eating in you for *bokutachi* too!”
 
-The thing opposing Emilia, laughing as it easily brushed aside her ice swords, stood out more strongly.
+The presence that stood against Emilia, laughing while it turned aside the ice swords she loosed as though they were nothing, was of a far deeper color.
 
-It was a boy with long, ragged dark-brown hair, a gloomy madness seeping through his smile.
+Subaru had no words.
 
-He looked in his mid-teens, dressed shabbily, even filthily. His appearance was far from clean, but more repellent than that was his gaze: eyes that mocked and preyed on others without hesitation, holding despair and hunger for life.
+It was a boy, dark brown hair grown long and shaggy, wearing a smile with a dim madness seeping out of it somewhere. Mid-teens in age, shabbily dressed, filthy even. His figure could not be called sanitary by any standard, but what stirred more disgust than that in anyone looking at him was the light in his eyes, endlessly mocking others, unhesitating about making food of them, letting a despair and a craving for *life* show through.
 
-Subaru knew at a glance. He did not need to be told.
+He knew at a glance. Nobody had to tell him.
 
-The fact that something besides Louis Arneb bore those eyes was unbearable.
+That a being with eyes like those existed besides Louis Arneb was unbearable.
 
-“A Sin Archbishop of Gluttony!”
+“—The Sin Archbishop of Gluttony!”
 
-“Ahaha! A guest! No, the main dish, onii-san! We’d been looking forward to meeting you too. Seems you took good care of our little sister!”
+“Ahaa! A customer! No, that’s not it! The main dish, onii-san! *Oretachi* have been longing to meet you too. Seems my sister was in your care!”
 
-At Subaru’s shout, Gluttony knocked aside Emilia’s blade and deepened his sinister smile. Emilia noticed Subaru and the others behind her at the same time and gave a startled cry.
+Hearing Subaru’s shout, Gluttony beat Emilia’s sword stroke aside and deepened his vicious grin. Subaru shuddered at that ominous smile, and at the same moment Emilia noticed the group behind her, and let out a startled “Eh!”
 
-“Oh, everyone! Um, you might not know who I am, but that one’s the enemy! A bad person! Leave this to me… You might not know who I am, but!”
+“Ah, everyone! Um, you might not know who I am, but that one’s the enemy! A bad person! Leave this to me… even if you don’t know who I am!”
 
-Emilia understood her situation. Of course, having everyone’s memory of her disappear must have shocked her. Subaru, who had never been forgotten, could not measure it.
+He could not answer her.
 
-But she had not only sent Ram away bravely. She had kept fighting Gluttony and was worrying about Subaru and the others who had come to her. Even while bearing the shock of being forgotten, she was still putting the people who had forgotten her first.
+With her companions behind her, Emilia had grasped the situation she was in correctly. Naturally, her memory had been lost from other people and she must have taken a shock from it. That shock was beyond the reckoning of Subaru, who only forgot and had never once been forgotten. But she had not simply been brave enough to let Ram escape; she was carrying on this fight with Gluttony and still finding room to worry about Subaru and the others who had come running.
 
-His feelings surged, and Subaru shouted.
+Feeling of every kind rose up in him, and Subaru shouted.
 
-“It’s okay, Emilia-chan! I haven’t forgotten!”
+“It’s all right, Emilia-chan! I haven’t forgotten!”
 
-Emilia fell silent.
+She said nothing.
 
-“I’ll never forget you again! No matter what happens, I won’t forget you!”
+“And I’ll never forget! Whatever happens, I won’t forget you!”
 
-Subaru raised his fist and said it to Emilia’s back.
+Subaru thrust up a fist and threw the words at Emilia’s back. The moment she heard them, Emilia’s eyes went wide, and an instant later they narrowed.
 
-Her eyes opened wide, then narrowed a moment later. Subaru could not know what feeling passed through her heart. But the smile she wore afterward made one thing certain: it had not led to an unhappy feeling.
+She was silent.
 
-Emilia faced Gluttony squarely again, hurled both ice swords, then pulled an ice spear up from the floor and rushed the enemy amid a dance of ice.
+What feeling crossed her heart at that moment, Subaru could not say for certain. But seeing the smile that came to her face directly afterward, it was certain that it had not led to any bad feeling. Just as she was, Emilia turned squarely back to Gluttony, flung the twin ice swords at him, then pulled an ice spear up out of the floor and went at the enemy, dancing an ice dance as she came.
 
-“You do not realize how much your words have affected her, do you?”
+“You have no idea, do you, how much that one remark of yours just did to her.”
 
 “Huh?”
 
-Julius, watching beside him, let the remark fall with a smile. It sounded meaningful, but when Subaru turned, Julius did not answer. He only drew his sword, raised it in a beautiful line, and readied himself.
+Right beside him, Julius, who had been watching the same scene, let that fall with a small smile. It sounded loaded with meaning, and Subaru turned to look at him, but Julius gave him nothing. He only drew the sword from his waist and set it, tracing a beautiful arc with the motion.
 
-“There is no need to ask, but she is our ally, Subaru?”
+And then—
 
-“Yeah. No way somebody that cute is our enemy!”
+“It hardly needs asking, but she is on our side, is she not, Subaru.”
 
-“Understood.”
+“Yeah, she is. That cute, there’s no way she’s our enemy!”
 
-Julius blurred at the edge of Subaru’s vision. No, it was not an illusion.
+“—Then I understand.”
 
-In the next moment, one step carried him forward at speed. His thrust entered the ice-bound melee, struck Gluttony’s crossed arms before his chest, and sent him flying backward.
+Julius answered, nodded, and his figure grew thin at the edge of Subaru’s vision. No—that was an illusion. The next instant, accelerating on a single step, Julius threw himself into the ice melee, and his thrust caught Gluttony with both arms crossed in front of his chest and sent him flying far backward.
 
-“Oh? Onii-san is—”
+“Whoa there, onii-san is—”
 
-“I have waited for this moment, Gluttony!”
+“I have waited for this moment, Gluttony—!”
 
-Julius’s sharp sword blow pierced toward the faintly smiling Gluttony. Gluttony leaped back himself to kill the force, planted his feet against the frozen wall, and gave a grim laugh.
+Julius’s sharp sword stroke drove powerfully into Gluttony and his thin smile. But Gluttony killed the impact by throwing himself backward, planted his feet on the ice-sheathed wall, and made a grim sound in his throat. Then he let his long tongue show, provokingly.
 
-Then he showed a long tongue in provocation.
+“Hey, hey, don’t come charging at me like that. Sorry, but it isn’t as though *bokutachi* and *oretachi* share every single thing we’ve eaten. I don’t have any recollection of onii-san at all. Doesn’t that mean it wasn’t *bokutachi*, it was Roy who did it?”
 
-“Hey, hey, don’t come at us so hard. Sorry, but it’s not like all the things we and us eat are shared among us. I don’t recognize onii-san. Doesn’t that mean Roy is the one who messed up?”
+A caught breath.
 
-“—”
+“Well, there’s a way of thinking that says it hardly makes a difference. Even so, Roy aside, *oretachi* aren’t all that interested in onii-san. He doesn’t meet the standard for eating, sort of thing?”
 
-“Well, you could say it makes no difference. But whatever Roy thinks, we aren’t that interested in onii-san. He doesn’t meet our standards for eating.”
+“The standard for eating, you say?”
 
-“Standards for eating?”
+“Ah, right, right. That would be…”
 
-“Yeah, yeah. That would be…”
-
-Gluttony let both hands hang loose, the blades fixed near his wrists visible as he looked at Julius and prepared to explain his sinister style.
-
-“Take this!”
-
-Emilia slammed a mass of ice into him without a moment’s hesitation.
-
-Her blow was merciless, easily filling the passage, which was not wide enough for a fight to begin with. It was a strike made to leave no escape. Caught in mid-sentence, Gluttony turned pale and slipped beneath the ice mass, barely saving his life.
-
-“Tch! We knew because we ate you, but you never hesitate, Emilia! If you keep attacking like that and people think you’re scary—”
-
-“Be quiet! You should know I’m used to people thinking I’m scary! What matters is what I think of everyone! And besides…”
-
-Emilia drove her white knee into Gluttony’s face. He caught it on an arm but the impact hurled him backward.
-
-She looked back at Subaru at the end of her courageous cry.
-
-“The person I most wanted to remember me did. I’m feeling so much better now!”
-
-“That’s why I’m not good with people who act on feeling. They’re the type I dislike most.”
-
-“I see. But I agree with her.”
-
-Julius slipped in behind the displeased Gluttony. His descending slash was caught by an arm thrown behind, but the imperfect guard could not stop it. The blade cut deeply from the elbow down, blood spraying out.
-
-“Tch! Ugh, gyaah!”
-
-“Once the whole world forgot me, and I felt life itself had denied me by taking away the ground beneath my feet. But there was never any need to wonder where my feet belonged.”
-
-As Julius spoke his quiet resolve, his sword strikes grew steadily sharper. Gluttony could not fully withstand them. Wounds accumulated until one solid blow struck his chest and drew a scream from him.
-
-“Subaru.”
-
-“I know. I can’t jump into that.”
-
-“Good, if you understand.”
-
-Julius pressed the attack, and Emilia’s relentless assaults continued as well. Gluttony was entirely on the defensive.
-
-Subaru wanted to join in and help corner Gluttony if he could, but he knew perfectly well he lacked the skill. For now, he could only trust Emilia and Julius’s combination and watch for the moment they defeated him.
+Gluttony let both hands hang loose, blades fixed around the wrists of them. He looked Julius over, on the point of laying out that horribly ill-omened style of his.
 
 But—
 
-“A hastily made team is doing pretty well! But how about this?”
+“Soryaa—!!”
+
+Gluttony’s breath caught.
+
+Straight into it, with no hesitation whatsoever, went a mass of ice, driven down by Emilia with both hands. Her single shot was merciless, filling with ease a passage that could hardly be called broad enough to fight in, specialized in landing a blow with no room to escape. He had been in the middle of talking, and even Gluttony had evidently not seen a stroke that bold coming; he changed color, slipped under the mass of ice, and barely succeeded in keeping his life.
+
+“Tch! *Bokutachi* knew that already from what we ate, but you really don’t hesitate, Emilia! Attacking like that, if people decide you’re a frightening person…”
+
+“Just be quiet! I’m used to people thinking I’m frightening, you know that perfectly well! What matters is how *I* think about everyone! And besides…”
+
+Gluttony ducked out from under the ice with his breathing ragged, and Emilia’s white knee drove into his face. He took it on his arm and was blown backward by the impact. Roaring bravely on, Emilia glanced back at Subaru on her last words.
+
+“The one person I most wanted to remember me remembered me. Right now I feel reaaally wonderful!”
+
+“This is exactly why I’m no good with the ones who move on instinct. Worst type there is.”
+
+“—Is that so. But I am of the same opinion as she is.”
+
+Gluttony twisted his cheek in vexation, and Julius’s tall figure had already slid in behind him. The stroke came down, and Gluttony caught it on an arm swung hurriedly around at his back. But the block was incomplete and could not stop the stroke entirely; he was cut deep from the elbow down, and blood sprayed. Gluttony cried out in pain, and still the blows kept coming—
+
+“—Once, I was forgotten by all and lost sight of my own footing, and I came to feel that my life itself had been denied. But the place where my feet stand was never something I needed to be lost about.”
+
+“Tch! Gu, gi, gyaah!”
+
+Quiet resolve put into words, and the sharpness of the strokes Julius loosed climbed higher by degrees. Gluttony could not take them all; his wounds increased little by little, until at last he took a clean blow to the chest and screamed.
+
+“Subaru,” Beatrice said.
+
+“I know. I can’t cut into a fight like that.”
+
+“…So long as you understand it, that is fine, I suppose.”
+
+Julius kept up his assault, and Emilia drove attacks just as merciless into Gluttony. Taking both of them at once, Gluttony was purely on the defensive. Of course, if he could, Subaru wanted to join in there and be some help in running Gluttony down, but that he had no skill for it was a thing he had known perfectly well from the start. For now all he could do was stand here believing in the moment when Emilia and Julius as a pair would beat Gluttony, and see it through. But—
+
+“You do well for a pair thrown together on the spot! But how about this?”
 
 “What?”
 
-“Ice Brand Arts.”
+“—Ice Brand Arts.”
 
-Bleeding, Gluttony did not lose his easy smile. He looked down and muttered. Subaru and Emilia lifted their brows in surprise at the words. Julius and Beatrice frowned without understanding. Then all four were startled by what followed.
+Blood was spilling out of him, but Gluttony had not lost his easy smile, and he murmured the words with his head down. The ones who caught that murmur and raised their brows in surprise were Subaru and Emilia. The ones who frowned without understanding were Julius and Beatrice. But what came directly after surprised all four of them.
 
-Ice spears thrust upward under Gluttony’s feet. Julius cartwheeled clear, while Emilia changed the spear in her hand into an ice hammer and smashed them apart by force.
+An ice spear thrust up out of the floor under Gluttony’s feet, and Julius cartwheeled clear of it while Emilia turned the spear in her hand into an ice mallet and defended herself by smashing the thing apart. But dodging one blow did not mean the shock of it, or the exchange, had never happened.
 
-Avoiding one attack did not erase the surprise or the exchange.
+“Hahaa! How does it feel to get your own special technique served up to you! How’s that, how is it, how about it, how do you like it, how would that be, how might that be, how would you say, however you take it, just how does it feel—Guzzle! Gluttony!”
 
-“Haha! How does it feel to get hit by your own specialty? How is it? How about it? What’s it like? What could it be? How could it feel? How does it feel? Gluttony! Gluttony!”
+“—Kh! All at once—” Emilia said.
 
-“All at once—”
+“—his movements have changed?!” said Julius.
 
-“His movements changed?!”
+The two of them put their surprise into words, and in front of them Gluttony pulled an ice weapon up out of the floor. Subaru caught his breath at the sight of that finely worked armament of ice.
 
-Before the astonished Emilia and Julius, Gluttony pulled ice weapons from the floor. Subaru caught his breath at the detailed ice armaments.
+Because what it was—
 
-Because they were—
+“Th-that’s Excalibur?!”
 
-“E-Excalibur?!”
+“The Ice Brand Arts may be Emilia’s technique, but the ones reproducing it are *bokutachi*, who ate onii-san! Knowledge is a weapon! *Oretachi* are intellectual Sin Archbishops!”
 
-“Ice Brand Arts may be Emilia’s technique, but we’re the ones who ate onii-san, so we can reproduce it! Knowledge is a weapon! We’re the intellectual Sin Archbishops!”
+A sharp breath.
 
-Gluttony swept his recreated ice holy sword and unleashed a brilliant slash at Emilia and Julius. Naturally, it was only a weapon reproduced in ice. It did not fire any energy of light.
+Saying it, Gluttony swept the ice holy sword he had reproduced through the air and drove a brilliant slash at Emilia and Julius. Of course, it was a weapon that reproduced only the appearance in ice, and no energy of light came out of it. All the same, Gluttony went on in that vein, turning out one weapon after another that could not exist in this other world, driving Emilia and Julius into trouble in ways they never saw coming.
 
-But one after another, Gluttony made weapons that could not exist in this world, using them in unexpected ways to catch Emilia and Julius off guard and force them into a disadvantage.
+Emilia and the rest recovered their stance quickly enough, threw off that first shock, and tried to counterattack, but every time, Gluttony changed the way he fought as though he had turned into a different person, and while they were made to respond to that, the situation kept pushing them back into trouble again.
 
-They quickly recovered and attacked again after setting aside their first shock. Each time, Gluttony changed his way of fighting as if he had become another person. As they had to adapt to each abrupt change, they were forced back into disadvantage again, and the unfavorable exchange kept repeating.
+Subaru had no words.
 
-Watching, Subaru understood the threat of taking many other people’s memories into oneself.
+Watching Gluttony’s attack and defense, Subaru learned the threat contained in taking in the memories of many other people.
 
-The ability to make Emilia’s ice weapons was powerful enough on its own. But with a user’s imagination added, it could become a technique with a completely different face. Especially troublesome was Subaru’s knowledge from another world, and the weapons Gluttony reproduced from it.
+The technique of turning out Emilia’s ice weapons one after another was strong enough on its own, but add the imagination of the one wielding it and it changed into a technique with a wholly different face. The knowledge from another world that Subaru had carried in, and the weapons reproduced out of it, were especially troublesome. There were mountains of armaments that did not exist in this world and yet had a fair amount of practical use. The cause of that was the dark history of Subaru in middle school, buried in books about weapons from every age and country.
 
-There were mountains of weapons not found in this world that still had their own practical use. That was because of Subaru’s black history of devouring books on weapons from every age and country in middle school.
+On top of that, Gluttony had probably taken a great many warriors into himself over the course of his life, and had ended up in a state of having installed the fighting ability of any number of martial men, without limit. So merely by drawing the most suitable memory out of stock, he transformed instantly into an expert with that weapon and piled attack on defense at will.
 
-On top of that, Gluttony had likely absorbed many warriors over the course of his life and now possessed the fighting ability of many martial artists, installed indiscriminately within himself.
-
-He only needed to pull the optimal memory from his stock to become an expert with a weapon at once and fight freely with it, changing his offense and defense as he pleased without pause.
-
-There was another reason Emilia and Julius were faring badly.
+And the reason the tide was running against Emilia and the others was not only that.
 
 “Julius! Not there!”
 
-“Damn…”
+“Kh…”
 
-Emilia’s almost-screamed warning overlapped Julius’s pained step. Their cooperation, meant to defeat a single enemy, was far too clumsy.
+Emilia’s call came out like a scream, and Julius’s pained footwork overlapped it. What was there was a cooperation far too clumsy for two people trying to strike down a single enemy together.
 
-Emilia and Julius did not work well together.
+Emilia and Julius simply did not coordinate well with each other.
 
-Part of it came from Emilia fighting by instinct, a person of feeling, while Julius was a technician polished by relentless training. But at their strength, such a problem could be easily corrected if they knew each other’s habits.
+That Emilia was an *instinct type* who left her way of fighting to her senses, and that Julius was a *technique type* at the far end of training upon training, had a great deal to do with it. But a problem of that sort, once you had come as far as the strength those two had, was easily corrected by knowing each other’s habits.
 
-If they had enough of a relationship to know those habits.
+Yes—provided there was enough of a relationship between them to know each other’s habits.
 
-“It’s sad, right? Did you really think you could coordinate? Knowing the other person and deciding to trust them might end up pointing the same way, but they’re completely different. You can’t match them because you don’t understand their thoughts. You can’t correct because you don’t know their habits. In the end you collide and get in each other’s way… Ahaha, hopeless, the two of you!”
+“Sad, isn’t it. Did you really think you could work together? Knowing someone and just trusting them for the time being, even if you both end up facing the same way in the end, are completely different things, right? You can’t match them because you don’t know what they’re thinking, you can’t correct because you don’t know their habits. And on top of that you collide and get in each other’s way… hahaa, hopeless, absolutely hopeless, you two!”
 
-“Damn…”
+“Kh…”
 
-“Knowledge is power! Memory is a bond! Offering memories as sacrifices makes us greater! Makes us stronger! We’ll fly higher and higher, forever and ever!”
+“Knowledge is power! Memory is bonds! With the past for an offering, *bokutachi* go higher! *Oretachi* grow stronger! On and on, however far it takes, we spread our wings!”
 
-Gluttony leaped and kicked, striking both of them at once. His legs were small and not especially long, but the soles of his shoes hit both their shoulders perfectly and knocked them back with groans.
+Gluttony sprang up, and the kick he loosed caught both of them at once. He was still small of build, his legs not especially long, but the soles of his shoes struck both their shoulders squarely and blew the two of them, crying out in pain, backward in one motion. In that time Gluttony flipped nimbly through the air and landed on the ice-covered ground on all fours.
 
-Gluttony turned lightly in the air and landed on all fours on the ice-covered floor.
+“Troublesome! Impudent! A hard fight! How about it, the handiwork of *bokutachi*! Are you satisfied just standing there watching, onii-san, tasting how much it galls you?”
 
-“Troublesome! Petty! A hard fight! How about our skill? Are you satisfied just standing there and feeling frustrated, onii-san?”
+“You bastard…”
 
-“You…”
+“You were making a lot of noise about not forgetting and so on, but how much salvation does something on that level actually buy? In the end, experience is what talks. The piling up of superior insight is exactly the thing that makes a life rich and turns a person into a winner. Which means the greatest of all is *oretachi*!”
 
-“You said you won’t forget her and all that, but how much salvation can something that small bring? In the end, experience is what matters. A great accumulation of wisdom is what enriches life and makes people winners. Which means we’re the best!”
+Gluttony spread both arms, showed his sharp fangs, and laughed, saying whatever he pleased.
 
-Gluttony spread his arms and bared sharp fangs as he laughed and said whatever he pleased.
+The words Gluttony had spoken were, then, his philosophy. It was a little different from the *philosophy for obtaining happiness* that Louis, who was supposedly his sister, had talked about, but in the end it was the same worst of all thinking, scheming to use the lives of others as a stepping-stone and fatten itself.
 
-So that was his philosophy. It differed a little from Louis’s philosophy of finding happiness, but in the end it was the worst way of thinking: making himself fat by using other people’s lives as stepping stones.
+Subaru judged it a philosophy to be spat on from the bottom of his heart—
 
-Subaru thought it a belief worthy of disgust from the bottom of his heart.
+“—Oi, you. The hell’re you gettin’ so full of yerself for?”
 
-“Who the hell do you think you are, getting so full of yourself?”
+“Wha—”
 
-“What?”
+Nobody moved.
 
-Gluttony’s eyes widened the moment he heard that voice. Subaru and the others were equally shocked.
+Gluttony, who until then had been laughing high and loud as though the world were his own springtime, opened his eyes wide the moment he heard that voice. And the shock of it was shared by Subaru and the others.
 
-It was a demon who had intruded into this place suddenly, naturally, and grandly.
+It was a fighting demon who had burst in on the place all too suddenly, as though it were the most natural thing, and utterly without shame.
 
-A tall, red-haired man in zori, one shoulder of his loose kimono exposed, slowly pressed his feet through the icy corridor. He wore a vicious smile as he appeared from the passage beyond Gluttony, opposite Subaru and the others.
+Slowly, treading the frozen passage in *zori*, a tall red-haired figure with one shoulder of his loose kimono hanging bare. He wore a vicious grin, and he came into sight from the far end of the corridor, from the direction opposite Subaru and the others, with Gluttony between them.
 
-“Some twisted little brat like you can’t be the best. The best, the strongest, the supreme, the finest—every one of those words exists for me.”
+And then—
 
-Reid Astrea stood there laughing viciously, having descended from the second floor he was not supposed to be able to leave.
+“No way the greatest is some crooked-hearted brat like you. Greatest, strongest, highest, finest, every one of those words is a word that exists for me.”
+
+Saying that, having come down from the second floor that nobody was supposed to be able to come down from, Reid Astrea stood there with a vicious grin on his face.

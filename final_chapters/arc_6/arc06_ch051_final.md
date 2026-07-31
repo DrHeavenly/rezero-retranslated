@@ -1,247 +1,235 @@
-# Chapter 51 — Tower of the Living, Part Two
+# Chapter 51 — The Tower of the Living, Part Two
 
-At the familiar man’s voice from behind him, Subaru shuddered so violently that he forgot to breathe.
+At the voice of a man reaching him from behind, a voice he knew, Subaru shuddered hard enough to forget how to breathe.
 
-For that one instant, he even forgot the pain screaming from his dislocated left shoulder. Fear and cowardice, a parade of every negative feeling, swept over his mind, and with them came the despairing sensation of a single word painting over every thought: *Why?*
+He made no sound at all.
 
-Why? The questions had no end. Why was his left shoulder dislocated? Why were the words *Natsuki Subaru was here* carved all over the room? Why were Emilia and Ram, who had captured him, nowhere here? Why was Meili’s body, which he had hidden, nowhere to be found? Why had Natsuki Subaru’s memories been lost? Why had Natsuki Subaru been summoned to another world? Why had he never been able to tell his father and mother the truth? Why—
+For that one moment he even forgot the pain his dislocated left shoulder was complaining of. What ruled his mind was fear and cowardice, a parade marching out of every negative feeling he had, and a storm of hopeless sensation in which the one word *why* painted over all thought.
 
-“Why’re you cowering, you? Don’t clam up. Bad manners, you.”
+Why. The questions did not run out.
 
-Why was the man, who should not have been able to come down from above, standing here?
+Why was his own left shoulder out of joint? Why were the words *Natsuki Subaru Was Here* carved through the room to this extent? Why were Emilia and Ram, who were supposed to have captured him, not in this place? Why was Meili’s corpse, which he was supposed to have hidden, nowhere to be found? Why had Natsuki Subaru’s memories been lost? Why had Natsuki Subaru been called to another world? Why had he been unable to tell his father, to tell his mother, the truth? Why—
 
-Irritation entered that voice, and Subaru hurriedly turned around. He was afraid to look directly at the person behind him. Usually, fear of this sort arose from not knowing what someone might do. But with this man, Subaru was more afraid of not laying eyes on him.
+“What’re you cringing for, you. Don’t clam up on me. What an unpleasant bastard you are, you.”
 
-This man did not act to frighten Subaru. His purpose, far more simply, seemed to be hurting people and taking their lives. That was why the uncertainty of seeing him was worse than the risk of looking him in the face.
+—Why was a man who was supposed to be unable to come down to this floor standing here?
 
-“Hah. What’s with that face, you? Scared, you? About to cry, you? Creepy room, nasty guy, you.”
+A sound caught in his throat.
 
-The man in the loose kimono laughed at Subaru’s determination and bared white teeth. Long red hair, an eyepatch over his right eye, a white wrap wound around his exposed torso. His honed, massive body of steel looked down at pathetic Subaru.
+Then, abruptly, something like irritation crept into the voice behind him, and Subaru turned around in a hurry. There was fear in looking directly at the one standing there. In most cases, with the kind of presence that stirs up this sort of fear, the root of the fear lies in how unknown a quantity its actions are.
 
-He was Reid, the keeper of the second floor of the Pleiades Watchtower. Subaru could not find a word.
+But the fear Subaru held toward this one was different: the unease of not having the real thing in sight won out over the risk of looking straight at him. In this man’s case, the purpose of his actions was not to stir up Subaru’s fear. It lay, far more plainly, in wounding the other person or taking his life. That was how it seemed.
 
-“Can’t talk, you? Can’t hear me? Or are you telling me with that attitude that you’ve got no intention of talking? Fine either way. But if that’s it, stand up straight about it.”
+“Hah. What’s that mug of yours supposed to be, you. Scared, are you. Look about ready to cry, you. Standing in a creepy room like this, what a sickening guy you are, you.”
 
-Reid spoke in a mocking tone and glared at Subaru as if ready to bite him. Crushed by that pressure, Subaru worked his lips.
+Jeering at the Subaru who had steeled himself, baring white teeth boldly, was a man in a loose kimono. Long red hair, an eyepatch covering his right eye, white bandages wound around his bared torso, and with a tempered, powerful body of steel he was looking down at the wretched Subaru. He was Reid, the keeper of the Second Floor of the Pleiades Watchtower.
 
-“R-right eye…”
+Subaru could not find a word.
 
-“Huh?”
+“…What, can’t you talk, you? Can’t you hear me? Or is that attitude your way of showing me you’ve no intention of talking to me? Either way’s fine by me, but if that’s how it is, you could at least carry yourself with some pride about it.”
 
-“The eyepatch was over your left eye. Why is it on the right?”
+Reid flung it out in a tone of small contempt and glared at Subaru with a face fit to bite him. Cowed by the pressure of it, Subaru mumbled his lips into motion.
 
-It was completely the wrong thing to ask now. Reid’s blue eye flickered faintly. Then the man clicked his teeth.
+“R-right… eye…”
 
-“Mood. It’s the mood, you. Don’t matter which eye I cover. This thing’s nothing but something I wear for fun. Without it, I see too much. That’s all it is.”
+“Haah?”
 
-He lifted the eyepatch over his right eye with one finger. The eye beneath it was uninjured, just as he had said. His bare left eye was unharmed too. There had not been one lie in what he said: the eyepatch was only there because he wanted it there.
+“The eyepatch, it was, on your left eye, wasn’t it. Why’s it, on the right…?”
 
-Even that was a game he needed to narrow the gap between himself and other people—
+It was nowhere near what he ought to have been asking at a moment like this. At Subaru putting it into words, Reid’s blue eye wavered faintly. Then the man clacked his teeth.
 
-“What’s this, you? Your shoulder’s out. I was wondering why you looked so crooked.”
+“Mood. It’s a mood! I don’t care one way or the other about the eyepatch, you. Thing’s no different from something a man puts on for fun. Without it I see too much. That’s all it is.”
 
-“Gah?!”
+Reid lifted the eyepatch off his right eye with a finger as he said it. Under the patch was an eye with no particular injury, sound and whole exactly as his words had promised. The bared left eye, naturally enough, had nothing wrong with it either. In short, there was not a single lie in what he said: the eyepatch really was a thing he wore because he wanted to wear it. And even that, for him, was play he needed in order to close the gap in strength between himself and everyone else—
 
-In the next instant, blazing agony seared the back of Subaru’s brain. The pain choked off his throat and made his vision flash.
+“What’s this, you. Shoulder’s out of joint, isn’t it. Thought you looked lopsided, hey.”
 
-Reid’s right hand had seized Subaru’s dislocated left shoulder without care or hesitation. With a casual twist of his wrist, he forced the displaced joint back into place. The bone clicked, dull and horribly real, and freedom returned to Subaru’s left shoulder.
+Before he could finish the thought, a sudden shock burned the back of Subaru’s brain with white heat. No sound came out of him.
 
-But pain he had managed to ignore came roaring back. Tears ran down Subaru’s cheeks at pain fierce enough to make him want to curse the world.
+“Gh, gah…!”
 
-“Don’t make such a show of it, you. Makes it look like I’m bullying you. Truth is, that gorgeous babe did the bullying, not me.”
+His throat closed on the agony, and his vision flickered with the pain lancing through him. He looked, and found Reid’s right hand gripping his dislocated left shoulder without the least consideration or hesitation. Casually, with nothing more than a twist of the wrist, the man forced the bone of the unseated joint back into place. The displaced bone was set straight, a dull, raw sound rang out, and freedom returned to Subaru’s left shoulder. Only, the pain he had managed to start ignoring came back, and at a pain that made him want to curse the world, tears ran down Subaru’s cheeks.
 
-“Gorgeous… babe?”
+“Don’t make a production of it, you. Makes it look like I’m the one bullying you. Fact is, the one who bullied you wasn’t me, it was that gorgeous babe.”
 
-“The silver-haired gorgeous babe, obviously. Take one look at the ice cage behind you and that dislocated shoulder, and I get most of it. You had a falling-out with your friends? Funny.”
+“Gorgeous… babe…?”
 
-Holding his left shoulder and groaning, Subaru understood that Reid meant Emilia. At the same time, the ease with which Reid had read his break with Emilia and the others from the room’s condition frightened him.
+“The silver-haired gorgeous babe, obviously, you. One look at the ice cage behind you and that shoulder of yours out of joint tells me most of it. You lot fall out with each other? Now that’s interesting.”
 
-“How can you tell all that?”
+Reid snorted as he answered the Subaru who clutched his left shoulder and groaned with the pain. Hearing him, Subaru worked out that the gorgeous babe meant Emilia. And at the same time he felt a kind of dread toward Reid’s eye for observation, which had taken the state of the room alone and grasped his position from it: the break between Subaru and Emilia’s group.
 
-“Living in this dreary tower, men and women only do one of two things: get too friendly or get too unfriendly. Figured you could only manage to piss ’em off. Ain’t anything grand.”
+“How do you know something like that…?”
 
-It was too awful a conclusion to call sound reasoning. Subaru could offer no answer. The conclusion had simply been too close to the truth. Reid turned away from him and looked at the ice cage Emilia had left behind.
+“Stuck in a stingy little tower like this, what a man and a woman get up to is one of two things. Get closer than they need to, or get worse with each other than they need to. Just figured that with you it was about all you could manage to make her sick of you. Nothing much to it.”
 
-Tilting his head, Reid passed Subaru with a bored air. He examined the cage, set his foot on one of the ice bars, and pressed down.
+A conclusion far too crude to be called sound reasoning. Taking his eyes off the Subaru who could throw nothing back at it, Reid looked at the cage of ice Emilia had left in the room.
 
-The bar cracked. In the next moment, destruction rushed through the entire sturdy cage, and the ice bars burst into fragments. It was not only the bars Subaru could not budge—the whole cage shattered that easily.
+Silence.
 
-Magic, physical strength: the difference between them was absolute. Subaru could only fall silent. Reid lightly moved his limbs, as though checking their condition.
+Reid cocked his head and passed by Subaru’s side, looking bored. Then, after studying the ice cage closely, he set a foot against its icy bars and put his weight into it. At once came the sound of the bars cracking, and the next moment the destruction rippled out through the whole of that tough cage of ice in a rush, and the bars burst into powder. Bars that had not budged an inch when Subaru threw his strength at them, and not only the bars: the entire cage had gone that way.
 
-“Yeah, looks like I can move well enough. Good. Good.”
+Magic or physical ability, the difference was plain, and it left Subaru with nothing to say. Paying no attention to Subaru’s reaction, Reid worked his own arms and legs lightly.
 
-Then he walked slowly out of the room.
+“Well, seems it moves well enough. Good enough. Good enough.”
 
-Subaru panicked at the way he acted as though the man standing there no longer existed. He was still lost in confusion and had no idea what was happening, but he knew enough to know that losing sight of Reid here could not lead to anything good. More fundamentally, Reid was supposed to have been unable to leave the second floor at all.
+He muttered it as though checking the feel of something, then walked slowly out of the room.
 
-“Wait! You… weren’t you supposed to be unable to leave the upper floor? So why are you walking around this floor like it’s normal?!”
+The man’s manner said that Subaru, standing there, was no longer even in his field of vision, and Subaru panicked. His confusion had still not settled, and he had no grasp at all of what had happened, but even he understood this much: taking his eyes off Reid here would never lead anywhere good. And there was the basic point.
 
-He ran out of the room after Reid, who was walking down the fourth-floor corridor. He glared at the back that crossed the floor without a shred of restraint and hurled out one of the questions that had filled his head first.
+“Wait! You… weren’t you supposed to be unable to come down from the upper floors? Then why are you wandering this floor like it’s nothing?!”
 
-Without looking back, Reid waved a hand.
+Subaru bolted out of the room after Reid, who was walking the Fourth Floor corridor with flat indifference. He glared at the back that trod the floor boldly, without a trace of self-consciousness, and threw at it one of the questions that had first filled his head. Reid took it and waved a hand back and forth without so much as turning around.
 
-“When’d I say I couldn’t walk out of the second floor? …Nah, that’d be a little unfair to say. Don’t worry. It ain’t wrong that I couldn’t walk around. I just can now.”
+“When did I ever say I couldn’t walk out of the Second Floor? …Nah, that’d be a bit cheap of me. Relax. The premise that I can’t walk around isn’t wrong. It’s just that now I can.”
 
-“‘Just’? I’m asking why that condition changed!”
+“It’s just that, he says… I’m asking you why the premise fell apart.”
 
-“I ain’t planning to give you a thorough lesson. I can walk around. You piss yourself in fear. That’s it. Done. No—ain’t done.”
+“I don’t intend to instruct you that kindly or that thoroughly, you. I can walk around. You get scared and piss yourself. That’s the lot, we’re done. —No. Not done.”
 
-When Subaru caught up beside him, Reid changed his tone and narrowed his eyes. He cut Subaru with a sharp gaze. Subaru’s face twisted as he shrank back, taking a deep breath before the unarmed red-haired swordsman.
+When Subaru, chasing after him, drew level, Reid changed the pitch of his voice and narrowed his eye. He cut at Subaru with that sharp gaze, and while Subaru shrank from it, the man twisted his cheek into a grin. Empty-handed, a red-haired swordsman carrying no weapon, a man whose glare alone would be enough to cut another person dead. Under that stare, Subaru drew a deep, sharp breath.
 
-That man could have killed someone with his eyes alone.
+“Wh-what…”
 
-“W-what?”
-
-“Fine, keep bluffing, you. Once a man can’t even do that, he’s finished. So I’ll ask you, man who’s a breath from failing: I’m planning to get the hell out of this dreary tower. Where’d your friends go after your falling-out?”
+“Go on, put up a front, you. Once a man can’t manage even that, he’s finished as a man. So let me ask you, you who’re one step from failing at it. I’m planning to say goodbye to this stingy little tower, so where have those companions of yours you fell out with gone?”
 
 “What?”
 
-“I’m leaving, but I need food, water, booze. A woman too would make it perfect. Out of your lot, the gorgeous babe and the woman dressed all sexy are candidates. I’d feel bad hitting on the gorgeous babe, so sexy woman’s in the lead.”
+With the pressure at close range squeezing his heart, Subaru’s eyes went round at the feeling that he had been told something astonishing. To that poor reaction of his Reid said, “You,” as though it were the most obvious thing in the world, and went straight on.
 
-“Leave? This tower? But then what about the Trial, or—there’s more than that! What about all this? What are you going to do?!”
+“I’m getting out of here, but I’ll need food, and I’ll need water, and I’ll need booze. Throw a woman in and there’s nothing left to ask for. Out of your companions, the gorgeous babe and the woman dressed all sexy are the candidates. Putting the moves on the gorgeous babe would come with a guilty conscience, so the sexy one’s got the edge.”
 
-“I don’t know all your business. Clean up your own mess. Got nothing to do with me. Ah, wait. There’s one creepy thing I can’t leave alone.”
+“Getting… out? Out of this tower? But then, you… what about the Trial, no, there’s a whole lot more than that, isn’t there? This situation, all of it, what are you going to do about it?!”
 
-“One creepy thing—guh?!”
+“Nah, I don’t know anything about your ‘all of it.’ Settle your own people’s business yourself, you. It’s got nothing to do with me. Ah, hold on. There is one thing it’d turn my stomach to leave lying around.”
 
-His expression changing at Reid’s words, Subaru furrowed his brows. Reid flicked a finger into Subaru’s forehead. The blow sent Subaru’s body into the corridor wall behind him. He crouched with pain, and Reid looked down at him with a snort.
+“Turn your stomach to leave… gwah?!”
 
-“Told you. Don’t think you get answers to everything, hatchling. Fry or hatchling, get your feet under you, you.”
+Reid’s expression changed, and Subaru, frowning at the remark, took a finger flicked hard against his forehead. The force behind it slammed Subaru’s body back-first into the corridor wall. Looking down at Subaru as he crouched there in pain, Reid snorted through his nose.
+
+“I told you already. Don’t go thinking you get an answer to everything, you. What are you, a chick out of the egg? Fry or chick, whichever it is, put your feet under you a little, you.”
 
 “That’s a problem with your definitions…”
 
-“Don’t use me conveniently appearing as a cover for your anxiety, your questions, your regrets. Deal with yourself yourself. Don’t use me to comfort you.”
+“Don’t go using me, who happened to turn up at a convenient moment, as a cloak to hide your worries and your questions and your regrets behind. Deal with your own business yourself. Don’t use me to comfort yourself.”
 
-It was not a voice that could be called irritated. Irritation required feeling, and Reid did not care about Subaru’s existence. He had no feeling to spare for someone he did not care about. There was not even irritation in his voice.
+Subaru said nothing.
 
-Yet the casually discarded words stabbed a blade deep into Subaru’s heart. He groaned under the pain, and questions he had left unresolved threatened to fill him again. Then, just before they could—
+They were not words you could call irritated. Irritation requires feeling, and Reid did not care in the least that Subaru existed. Feeling does not stir on behalf of someone you do not care about. So there was not even irritation in his voice. And yet, with nothing but words flung away and abandoned, a blade sank more than deep enough into Subaru’s heart.
 
-“Ah. Here they come.”
+He groaned at that pain, and the questions he had left behind in his chest tried once more to fill it entirely. But an instant before they could—
 
-Reid turned his head toward the far end of the corridor and murmured as if something had satisfied him. Subaru lifted his face and looked that way as well, but he saw no change.
+“Ah. So it’s come.”
 
-Then he noticed. Because he was crouched with his backside against the ground, he felt the faint tremor. The tower was shaking—not an earthquake, but a weak rumbling through the ground.
+Reid turned his head toward the far end of the corridor and muttered it, like a man satisfied about something. Subaru raised his face and, drawn along, looked the same way, but no change was to be found there. He only noticed late. He noticed because he was crouched with his backside on the bare ground.
 
-Reid clicked his teeth, grinned with shining eyes, planted his zori on the floor, and started walking. Subaru saw that unhesitating movement from the corner of his eye and hurried after him.
+A faint vibration. The tower was shaking. Faintly, less than an earthquake, he felt a rumbling in the ground.
 
-Reid had told him not to use him as a cover for Subaru’s own anguish. Without doubt, that had cut into Subaru’s weak heart. Subaru would not solve his problems by appealing to Reid.
+“Kah.”
 
-But separate from that, Subaru had an obligation to learn why Reid could walk around the fourth floor and what was happening to the tower.
+Reid laughed with a clack of his teeth, his eye alight, planted his *zori* on the floor, and started walking. Catching that unhesitating movement at the edge of his sight, Subaru hurried after his back.
+
+Don’t use me as a cloak to hide your anguish behind, Reid had said. Unmistakably, that was a remark that had cut into the weak part of Subaru’s heart, and there could be no doubt of it. Subaru’s problems would not be solved by appealing to Reid. But that aside, Subaru had a duty to make out why Reid was walking the Fourth Floor now, and what was happening to the tower as a whole.
 
 “Reid!”
 
-Reid did not answer.
+No answer came.
 
 “Hey, wait! Wait! At least tell me what you’re planning to do…”
 
-The broad-shouldered back moving quickly and boldly onward, without reason to stop, did not answer him. His shoulder hurt. His heart was uncertain. Pushed by not an active will but a passive sense of duty, Subaru could only chase it desperately.
+The back moving on in long strides, at a quick pace, boldly, with no reason to stop, gave Subaru nothing. There was pain in his shoulder and hesitation in his heart, and pushed along by a sense of duty that was passive rather than active, Subaru could do nothing but chase desperately after the back ahead of him. And then that back, long red hair swaying as it went, checked its step and came to a halt.
 
-Then the back beneath the waving red hair suddenly stopped.
+Neither of them said a word.
 
-Reid had halted at the open spiral staircase beyond the corridor. It was where Natsuki Subaru, without his memories, had been pushed to his death twice.
+Where Reid had stopped was the open spiral staircase at the end of the corridor, the place where the memoryless Natsuki Subaru had twice been thrown down and died. Desperate to keep up with Reid, Subaru had been slow to notice where he was standing, and his breath caught. But the wish to break the shut-in state he was in overcame his aversion to the place that had brought him *death*, and gave Subaru the strength to go forward.
 
-Subaru had been too absorbed in pursuing Reid to notice where he stood until now. He drew a breath. But the desire to break through his present confinement overcame his aversion to the place that had brought *death*, and gave him strength to move forward.
+It was not the place that had killed Subaru. Malice had killed Subaru. What deserved his aversion was not the place, but the cause that had made it happen and the culprit who had done it.
 
-The place had not killed Subaru. Malice had killed Subaru. It was not the place he should fear, but what had caused it, and who had done it.
+He said nothing.
 
-The pounding of his heart and the blood running through him seemed terribly loud. Subaru stamped them down, wiped away his clammy sweat, and pushed to Reid’s side.
+The beat of his heart and the sound of his blood running felt unbearably loud. Trampling them down, Subaru wiped away a clammy sweat and pushed on to stand beside the halted Reid. Only then did he notice that Reid was standing at the brink of the drop, looking down at the scene below. A man whom the posture of looking down suited wherever he was, Subaru thought, letting that useless notion surface inwardly, and followed the line of his gaze. Followed it, and finally noticed. That a sound he had not been hearing, lost under the loudness of his own heart, could be heard.
 
-Only then did he see that Reid stood at the edge of the height, looking down. Even here, Subaru thought uselessly, he looked like a man made to look down on things. Subaru followed his gaze.
+No sound came from him.
 
-Then he noticed the sound that had been buried beneath the noise of his heart.
-
-Below them, on the fifth floor at the end of the great stairway, a swarm of loathsome fire-wreathed Witchbeasts had appeared from nowhere and transformed the place into hell.
+Below, the Fifth Floor, the terminus of the great staircase, was buried under a swarm of hideous flame Witchbeasts that had welled up from somewhere, and had taken on the aspect of hell.
 
 ***
 
-The sight below was so far beyond anything Subaru had imagined that his mind went entirely white.
+At the sight below him, one he had not even imagined, Subaru’s mind was dyed completely white.
 
-“What…?”
+“What?”
 
-Crimson flames writhed, and countless screams rang through the tower like crying infants. Those phenomena joined into one answer: the violent flood of a herd of grotesque Witchbeasts, wrapped in flaming manes.
+Red flame writhing, and screaming that rang through the tower like countless infants wailing. The two were connected, and they tied into a single answer: a violent overflow of hideously shaped Witchbeasts wearing manes of fire, gathered into a swarm. Four legs and a torso like a horse’s, and out of that grew a human-like upper body and arms. In the human upper body was a mouth lined with fangs, and flame of terrible force was burning the oxygen inside the tower away.
 
-They had the four legs and bodies of horses, with human arms and upper bodies growing from them. In each human torso was a mouth packed with fangs, and terrible flames were burning the air within the tower away.
+Roughly twenty or more of those Witchbeasts could be seen wheeling about on the Fifth Floor below.
 
-More than twenty of the Witchbeasts were racing around the fifth floor below. The immense heat reached Subaru and Reid dozens of meters above them. The blast made Subaru recoil, hot enough to feel as though it would dry out his eyes in a moment.
+A tremendous heat came climbing the dozens of meters to reach Subaru and Reid above, and the wave of it drove them back, hot enough that the eyes looking down felt they might dry out in an instant.
 
-What was happening? What, truly, was happening?
+*What. Really, what was happening?*
 
-“Creepy Witchbeasts. You know what they are, you?”
+“Nasty-looking Witchbeasts, those. You know what they are, you?”
 
-“…No. The giant worms are the only Witchbeasts I’ve ever seen… Ah?!”
+“…I don’t. Only Witchbeast I’ve ever seen is a giant earthworm, so this is the first… ah?!”
 
-Reid asked while watching the same sight. Subaru shook his head, unable to look away, then his throat shook at a change in what he saw.
+Beside a Subaru who could not take his eyes off the scene below, Reid, watching the same thing, put the question. Subaru shook his head at it, and then a change in his field of view shook a sound out of his throat. The Witchbeasts clad in flame, wheeling about inside the tower—for convenience he called the horse-and-man shape a centaur, and one of those centaurs let out a shrill roar. What rose out of the misshapen mouth running from its chest down to its belly was a violent cry born of fierce emotion, a scream, a bellow of rage.
 
-The burning Witchbeasts flying around the tower had the forms of merged humans and horses. Subaru could only call them centaurs for convenience. One of the centaurs let out a deafening roar.
-
-The distorted mouth from its chest to belly produced not merely a roar, but a violent cry born of emotion—a scream, a howl. And the reason the centaurs screamed was one knight, rushing between the herd and fighting back with a thin sword.
+And the reason the centaur screamed that way lay in the presence of a single knight, running through the gaps in the swarm of Witchbeasts and fighting back with a slender sword.
 
 “Hah!”
 
-Graceful sword strokes slid through gaps in the crowd of Witchbeasts raising flaming swords. Blood scattered. Arms and legs were severed. A beat later, the screams thundered around the knight.
-
-Hearing them behind him, the knight, pressed by overwhelming numbers, twisted away and leaped at the next enemy.
+Breath held, an elegant sword stroke slid through the openings between Witchbeasts as they raised their swords of flame. Blood scattered, Witchbeast arms and legs were severed, and a beat later the screaming thundered out all around. Hearing it at his back, the knight, pressed by overwhelming numbers, turned his body aside and sprang at the next enemy. And that was—
 
 “Julius!”
 
-Subaru’s lips called his name because he was overwhelmed at finding a survivor. Whether joy or sorrow was stronger in that feeling, Subaru himself could not tell. Relief and grief were mixed too closely for him to separate them.
+Subaru’s lips called his name before he could stop them, out of the emotion of having found a survivor. Which shade in that feeling was the stronger, joy or sorrow, he could not tell himself. It was only that, right after his awareness had cut out and he had acted in ways even he did not know about, he had once had to stand face to face with Meili’s corpse. There was no saying for certain that his next reunion with someone would not be a reunion with that person’s corpse. That anxiety was always in him. So the breaking of it was good news.
 
-His awareness had just failed, and then he had faced Meili’s body. The next person he met might have been another body. That fear had always been with him, and seeing it disproved was good news.
+Subaru had no words.
 
-Unaware of the astonishment above, Julius kept fighting the Witchbeasts below. He was outnumbered, but each one appeared weaker than Julius. Even so, a pack of enemies freely making fire would eventually push a swordsman with only a blade past his limits.
+Paying no attention to the astonishment overhead, the Julius below went on swinging his sword and fighting the Witchbeasts. He was at a disadvantage in numbers, but one on one none of them matched Julius in ability, it seemed. Even so, with Witchbeasts that produced flame at will gathered in a swarm, a limit would come sooner or later to a Julius whose only means of attack was a sword.
 
-If Julius burned to death, then his Tome of the Dead should be added to the library.
+And if he burned to death that way, his Tome of the Dead would presumably be added to the archive.
 
-“Wonder where the others ran off to. Well, that works out nicely enough.”
+“Rest of ’em are off who knows where. Well, you could call that convenient, I suppose.”
 
-Just as a black thought wishing for someone he knew to die raised its head in Subaru’s heart, Reid’s murmur beside him pulled his awareness back to reality.
+Subaru’s breath hitched.
 
-Reid bared his teeth and stepped farther forward, already standing at the very brink of the fall.
+The moment a black thought wishing for an acquaintance’s *death* raised its head in Subaru’s chest, the muttering of Reid, watching the same scene, dragged his mind back to reality. But Reid himself bared his teeth as though he had no notion Subaru was struggling with anything, and took a step, pushing the foot that already stood at the very brink of the fall further forward.
 
-“H-hey. What are you going to do?”
+“H-hey, what are you planning to do?”
 
-“You ask too many questions, you. Quit asking me and do something unexpected yourself once in a while. Talking to you ain’t fun. You’re not a woman who’s fun to look at, and you ain’t fun to talk to. What do you even want, coming to me?”
+“Nothing but questions out of you, you. Instead of always asking me, try doing something unexpected yourself for once. Talking to you isn’t any fun. You’re no woman who’s a pleasure to look at, and you’re not interesting to talk to either. What exactly do you think you’re talking to me for, you?”
 
-Subaru could only swallow his answer.
+Subaru had nothing to say to that.
 
-“From where I’m standing, what do *you* want? Your people are down there, surrounded by creepy Witchbeasts, and you’re just standing still? Weak people have so few choices. They only get better at making excuses.”
+“If you ask me, it’s you who ought to say what you want to do. Your own people are down there surrounded by sickening Witchbeasts and you’re standing here like a post? Weak guys have few choices. All they get good at is excuses.”
 
-Reid’s words were built on the logic of a predator tormenting prey. Subaru could not deny them, because there was an absolute divide of strong and weak between them. The logic belonged only to the strong, and it did not apply to Subaru at all.
+The way a carnivore toys with a grazing animal, Reid’s words were made of the logic of the strong. What made them impossible to deny was that his logic did not apply to Subaru at all, that the gulf between the strong and the weak lay there exactly.
 
 “Hah.”
 
-Without ever looking at Subaru again, Reid leaned forward. Subaru had no time to stop him. Reid’s body tipped out into open air, falling along the same path Subaru had followed to his death.
+Without once, in the end, having looked at the Subaru who threw nothing back at him, Reid tipped his body forward. There was no time to stop him. His body toppled slowly toward the space below, and once it was flung out into the air with nothing to hold it, it traced through the sky the same course as the fall that had killed Subaru. Straight, straight, straight down, Reid’s body fell.
 
-Straight down, straight down, straight down, Reid fell.
+For Natsuki Subaru it had been a situation in which his consciousness was lost before he struck the ground, so that he could not so much as look at the moment he met his *death*. The red-haired swordsman Reid went through the same thing, falling, and falling, and falling—
 
-If it were Natsuki Subaru, he would have lost consciousness before the ground struck him. He would not even have been able to look directly at the moment he met *death*. Yet the red-haired swordsman fell the same way, fell, fell—
+A wordless shock.
 
-“Ghh!”
+Taking a zori’s blow to the back from directly overhead, from that enormous height, a centaur’s horse body crumpled and snapped. Its four limbs shattered under a shock they could not absorb, and the Witchbeast’s huge frame was crushed flat as though it were a joke, spilling blackish blood as it turned into a stain on the Fifth Floor’s stone. What had accomplished it was the outrage of Reid Astrea, who had leapt from a height that would have killed Subaru, ground a Witchbeast under the sole of his zori, and stood there entirely unharmed.
 
-The sole of a zori crashed down from the vast height above into a centaur’s back. Its horse body buckled and broke. Its limbs shattered under the force it could not take, and the enormous Witchbeast was crushed as though it had never been anything, spraying dark blood across the fifth-floor stone and becoming a stain.
+Silence fell.
 
-Reid Astrea had leaped from a height that would have killed Subaru, crushed a Witchbeast beneath his sandal, and remained perfectly unharmed.
+The Witchbeasts, which by their appearance likely possessed no intelligence, stopped moving, and at the presence of the red-haired man who had suddenly burst in among them the infant crying vanished all at once. Looking closely, one could guess that the headless Witchbeasts were confirming another’s presence not by sight but with the rest of their five senses. With those remaining organs alone, sight excluded, Reid’s abnormality got through to them more than well enough.
 
-The movements of the apparently mindless Witchbeasts stopped. The crying of infants vanished all at once as they sensed the sudden red-haired intruder. Looking closer, Subaru guessed that the headless creatures did not use sight, but their other five senses to find an enemy. Even without eyes, those other senses had detected the abnormality that had entered among them.
+And it was the same for the knight who had been putting on a grand melee against the Witchbeasts, for Julius, whose five senses were all firmly in place.
 
-Those remaining senses alone were more than enough to tell them what Reid was. And the same was true for the knight fighting the Witchbeasts, Julius, who possessed all five senses intact.
+“You are… why are you here?”
 
-“You are… Why are you here?” Julius asked.
+“Why, why, why. You lot all ask the same thing. There’s got to be something else. The secret to being popular with women, or the label of a good drink, or how come you’re so strong.”
 
-“Why, why, why. Same thing you lot ask. Ain’t there anything else? How to get women, what booze tastes good, why are you so strong?”
+In front of a dumbfounded Julius, whose eyes had gone wide, Reid flicked the scraps of flesh off the sole of his zori with a finger. Then he pointed his hand at another centaur standing nearby. And in that hand, by what joke Subaru could not say, thin wooden sticks could be seen gripped: chopsticks.
 
-Julius stood stunned, eyes wide. Reid brushed scraps of flesh from his sandal with a finger. Then he turned toward another centaur at his side.
+“The secret to being popular with women is the face. The good drink is Granhilte. And why I’m the strongest in the world, that’s because I’m me.”
 
-In his hand was a slender wooden stick. Chopsticks.
+Breaking off there, Reid gave the chopsticks a couple of twitches with his fingertips. The next moment cracks ran across the whole body of the centaur that had stopped moving, and blood spurted out. The Witchbeast noticed the collapse of its own flesh late, and screamed at the pain that brought it *death*. That the sound of it carried like the crying of an infant clinging to this world was in the worst possible taste.
 
-“Getting women’s easy: your face. Good booze is fire liquor, Granhilte. And why I’m the strongest in the world? ’Cause I’m me.”
+But the man who had brought it about kept his smile intact and turned his murder weapon, the chopsticks, without a drop of blood on them, this time not toward a Witchbeast but toward Julius. And perhaps it was that he sensed in those chopsticks a dread beyond their appearance, for Julius’s yellow eyes went wide, and watching that, Reid bared his teeth.
 
-Separating the words, Reid waggled the chopsticks with his fingertips.
-
-In the next instant, cracks ran through the stopped centaur’s entire body. Blood spurted. The Witchbeast only belatedly realized its body was coming apart and screamed at the pain delivering its death.
-
-The fact that it sounded like an infant crying and clinging to this world was disgusting beyond measure.
-
-But the man who caused it did not lose his smile. He turned the bloodless weapon from the Witchbeast toward Julius instead. Julius’s yellow eyes widened at the greater terror he sensed in those chopsticks, and Reid bared his teeth.
-
-“All right. We’re continuing the Trial. Take it from me before I get bored, you.”
+“There. The Trial continues. Try and wrest it off me before I get bored, you.”

@@ -36,7 +36,7 @@ Meili Portroute.
 
 By reading her Tome of the Dead, Subaru had relived her life. He understood what moved her, what she had been thinking, and whom she had hated in the end.
 
-Of course, that very brief reliving had not been all of the girl called Meili. The concept of time was too vast to accept all of it in a single instant. Even a young girl’s half-life could not fit whole into a living vessel.
+Of course, that very brief reliving had not been all of the girl called Meili. The concept of time was too vast to accept all of it in a single instant. Even a young girl’s life so far could not be taken whole into the vessel.
 
 He had picked at its important points, chewed them however he pleased, and come to think he understood Meili. Subaru understood painfully that this was his present state of mind.
 
@@ -48,7 +48,7 @@ She had treasured someone. That person had been taken from her, and her heart, s
 
 All of it was Meili Subaru had never known.
 
-And, against his will, learning the feelings hidden deep in her heart made Subaru realize something.
+And, without meaning to, learning the feelings hidden deep in her heart made Subaru realize something.
 
 Was this Tome of the Dead not the true means of learning another person’s honest feelings, without falsehood or pretense?
 
@@ -146,7 +146,7 @@ Put plainly, Beatrice’s life was held in place only by the thin skin of Subaru
 
 With Beatrice, there was only the choice of doing it or not. He could ignore all the countless branches before that choice.
 
-*Then what about the half-elf onee-san?*
+*Then what about the half-devil onee-san?*
 
 Emilia would be even easier. A time had already come when she showed no resistance as the newly awakened Subaru held her thin neck. If he had put all his strength into his arms then, he could have snapped that slender neck easily.
 
@@ -154,7 +154,7 @@ True, she had strength fit for a professional wrestler. But it would mean nothin
 
 *Hehe. You’re good at that, aren’t you?*
 
-Ram spoke sharply, but in truth she too was only a frail girl. He remembered her pressing her forehead down with tears in her eyes, pleading with Subaru about his memories. Her arms as she clung desperately to him had been thin and weak. She had been one fragile girl.
+Ram’s words were sharp, but in truth she too was only a frail girl. He remembered her pressing her forehead down with tears in her eyes, pleading with Subaru about his memories. Her arms as she clung desperately to him had been thin and weak. She had been one fragile girl.
 
 Echidna met the same condition. Thinking about it, there were nothing but frail girls. It was painfully clear that this was bad personnel selection for an expedition to the end of the desert. There had to be plenty of more suitable people, but perhaps their shortage of personnel was serious.
 
@@ -182,13 +182,13 @@ For that reason too, he had to be certain. He could not end at having killed som
 
 “The spirit’s room…”
 
-Beatrice returned, took his hand, and drew his light body to its feet. Hearing her name the room where the spirit was, Subaru thought of where he had restarted.
+Beatrice returned and took his hand, and her slight weight pulled Subaru to his feet. Hearing her name the room where the spirit was, Subaru thought of where he had restarted.
 
 That was the spirit’s room, and in that place—
 
 “Patrasche…”
 
-“…That earth dragon again. Honestly, you are an unworthy partner to worry over, I suppose. Betty is worried about you too, yet you do not even notice.”
+“…That earth dragon again. Honestly, you are an unworthy partner to worry over, I suppose. Betty is the one who worries about you, and Betty cannot accept that, in fact.”
 
 “…S-sorry. It’s not, well, I didn’t mean anything by it.”
 
@@ -212,7 +212,7 @@ Even Patrasche’s kindness, which threw everything away for him, was directed a
 
 “Y-yeah…”
 
-Tormented by the girl’s voice in his mind, Subaru bit down on the unacceptable feeling at the back of his teeth. So his focus had slipped completely from what stood before him. He held out his hand at Beatrice’s bidding to take hers, and she suddenly made a face of realization.
+Tormented by the girl’s voice in his mind, Subaru clenched his back teeth against a feeling he could not accept. So his focus had slipped completely from what stood before him. He held out his hand at Beatrice’s bidding to take hers, and she suddenly made a face of realization.
 
 Her eyes had settled near Subaru’s wrist. He realized.
 
@@ -238,7 +238,7 @@ Depending on what Beatrice said next, he could—
 
 “…What?”
 
-“This place is not good. If Emilia finds it, who knows how worried she will be? Betty cannot overlook it if it gets too bad, either.”
+“This spot is not good, in fact. If Emilia finds it, who knows how worried she will be? Betty cannot overlook it if it gets too bad, either.”
 
 Beatrice traced the wounds on Subaru’s wrist with a finger and lowered her eyes painfully. Her words struck Subaru with unexpected force, leaving him unable to move.
 

@@ -27,6 +27,8 @@ RATIO_HARD_LO, RATIO_HARD_HI = 2.0, 3.2
 MAX_WORDS = 120          # per paragraph; a warning, since a deliberate repetition run can
                          # legitimately blow past it (DL-0030's 172 "fear")
 DASH_WORDS = 90          # one em dash per this many words, at most
+DUP_MAX_WORDS = 12       # a repeated paragraph this short is a duplication defect; longer
+                         # stacked repeats are the DL-0030 device and are left alone
 
 BANNED = {
     "……": "double ellipsis (use a single …)",
@@ -104,6 +106,18 @@ def check(final_path: str):
         if words > MAX_WORDS:
             warn(text[:text.index(p[:40])].count("\n") + 1,
                  f"paragraph is {words} words (max {MAX_WORDS}) - deliberate run, or split it?")
+
+    # Two identical short paragraphs in a row read as an editing duplication, even where the
+    # raw really does stack two wordless beats -- those are one turn per speaker and have to
+    # be told apart in English. Long stacked paragraphs are the DL-0030 repetition device and
+    # are left alone.
+    prev = None
+    for p in paras:
+        s = p.strip()
+        if s and s != "***" and s == prev and len(s.split()) <= DUP_MAX_WORDS:
+            fail(text[:text.index(p[:40])].count("\n") + 1,
+                 f"paragraph repeats the one before it verbatim: {s[:60]!r}")
+        prev = s
 
     words = len(body.split())
     dashes = body.count("—")

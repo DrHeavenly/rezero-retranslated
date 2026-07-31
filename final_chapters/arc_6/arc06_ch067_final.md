@@ -6,7 +6,7 @@ His manner of appearing had been unnatural beyond belief, but the name he had gi
 
 “I have heard there are Sin Archbishops who can change their appearance,” Ram said. “It seems you are one of that sort. Though I question your choice of form. Do you think that face will throw us off?”
 
-“Changing appearances? Ah, that loudmouthed woman?” The provisional Louis twisted that powerful frame. “Being lumped in with her hurts our feelings, you know. Besides, her trick and our Eclipse work on completely different principles. Hers is imitation. Ours is reproduction.”
+“Changing appearances? Ah, that loudmouthed woman?” The provisional Louis twisted that powerful frame. “Being lumped in with her hurts our feelings, you know. Besides, her trick and our Solar Eclipse work on completely different principles. Hers is imitation. Ours is reproduction.”
 
 “Imitation and reproduction…?”
 
@@ -14,7 +14,7 @@ Scowling at the answer, Subaru was also sickened by Ram’s mention of another S
 
 “Even so, this body you treated like a total stranger was actually pretty famous. Sadly, you girls have no memories of the person we ate.”
 
-“So you borrow the form of someone you have eaten.” Ram’s eyes narrowed. “I see. A vile method worthy of the lowest creatures imaginable. It turns my stomach.”
+“A celebrity… so you borrow the form of someone you have eaten?” Ram’s eyes narrowed. “I see. The lowest sort of method, exactly what to expect from creatures who have perfected bad taste. It turns my stomach.”
 
 “Wow, Sister, your language is filthy. It embarrasses us, your little sisters, who still have memories of you…”
 
@@ -34,15 +34,15 @@ Emilia reshaped the ice hammer in her hand into twin swords and brought them dow
 
 He flung Emilia aside as though she weighed nothing. She twisted before her back could hit the ground, caught herself on one arm, and avoided falling—but Louis’s toe came stabbing toward her face. A direct hit would shatter the cutest face in the world.
 
-“Stop carrying on as though Ram does not exist,” Ram said.
+“Stop carrying on as though I do not exist,” Ram said.
 
 “Ram!”
 
 She stamped down on the foot aimed at Emilia’s face from above, locking Louis’s movement in place, and leveled her wand at him. A tiny wind sprang up, became a blade, and flew with the intent of shredding his face.
 
-“Fist King’s Palm!”
+“Fist King’s Palm!” Louis called.
 
-Louis barely avoided Ram’s attack, which embodied the greatest possible cruelty with the smallest possible force, by throwing a palm strike upward from below. The rising palm met the wind blade, and the wind scattered into mist in the shock wave.
+He barely avoided Ram’s attack, which embodied the greatest possible cruelty with the smallest possible force, by throwing a palm strike upward from below. The rising palm met the wind blade, and the wind scattered into mist in the shock wave.
 
 Having crushed the wind with his right hand, Louis reached for Ram with his open left. Before it could reach her, Ram had pulled Emilia away and retreated beyond his grasp, back to a position where they could reset the fight.
 
@@ -62,11 +62,11 @@ Subaru completely agreed with Ram’s nod. It had been only a brief exchange, bu
 
 “That was Fist King’s Palm,” Louis explained. “The finishing move of Fist King Neiji Rockheart, who owned this body and its memories. The strongest palm, capable of repelling anything. He was unbeaten on Gladiator Island.”
 
-“You reveal your strengths with remarkable ease,” Ram replied. “It only works to your disadvantage. Ram has no hesitation about exploiting that sort of thing.”
+“…Rattling off your own strengths that way shows you are not practiced at this,” Ram replied. “It only works to your disadvantage. I have no hesitation about exploiting that sort of thing.”
 
 “That is totally fine, Sister! We would love you to try and corner us. You know, memories of losing can feel sweet when you look back on them, right?”
 
-“I would not know. Ram has known nothing but victory.”
+“I would not know. I have known nothing but victory.”
 
 “Is that so? Then you are missing out on life’s bitterness.”
 
@@ -90,7 +90,7 @@ The bald man vanished into thin air and appeared from it again, launching a chai
 
 “It’s obvious! I’m guessing!”
 
-“Not just that, Emilia-sama. Ram is supporting you. Emilia-sama!”
+“Not just that, Emilia-sama. I am supporting you. Emilia-sama!”
 
 “Right!”
 
@@ -106,37 +106,37 @@ Keeping her heel planted in his face, Emilia turned halfway around and slammed h
 
 “What?!”
 
-“The skin of Verri Heinelga the Carnivore cannot be pierced even by the Holy Sword.”
+“The skin of Beli Heinelga, the Carnivorous Beast, cannot be pierced even by the Holy Sword.”
 
-The speaker who broke the ice spike with his back and formed a savage smile was now a round, bearded, middle-aged man. He swung an arm as thick as a log from where he lay and began attacking. Emilia knocked the blows aside and sprang back, back, back.
+The speaker who broke the ice spike with his back and formed a savage smile was now a round, bearded, middle-aged man. He swung arms like logs, as thick as Emilia’s waist, from where he lay and began attacking. Emilia knocked the blows aside and sprang back, back, back.
 
 “Uh! Ah! Uh! At this rate…”
 
-“Emilia-sama, release Ram.”
+“Emilia-sama, release me.”
 
 “No! I would never abandon you—mmph.”
 
-“That is not what Ram means.”
+“That is not what I mean.”
 
-Ram pressed a finger to Emilia’s lips, cutting her off. Shaking her head in exasperation, she said, “Ram means it is time you let me counterattack.”
+Ram pressed a finger to Emilia’s lips, cutting her off. Shaking her head in exasperation, she said, “I mean it is time you let me counterattack.”
 
 She shook free of Emilia’s arms and stood boldly before the huge man. His lips, thick as stone, quivered as he brought his palm down on the girl.
 
 “Buh! Get crushed!”
 
-“If Ram may be so presumptuous, say ‘please get crushed.’”
+“Making every allowance, that would be ‘please get crushed, Ram-sama.’”
 
 Ram stepped toward the falling palm. Without exaggeration, it was large enough to crush her whole body flat. To Subaru, a frontal collision with it looked as reckless and unreasonable as stepping in front of a speeding carriage.
 
 But Ram watched until the fingertips nearly grazed her, slipped aside with the minimum movement, and smiled cruelly.
 
-“Do not think this much is enough to catch Ram.”
+“Do not think this much is enough to catch me.”
 
-Her pale, slender elbow buried itself in his face with a sharpness impossible to imagine from its appearance. The Carnivore reeled back, and Ram’s left hand chopped down on the exposed Adam’s apple.
+Her pale, slender elbow buried itself in his face with a sharpness impossible to imagine from its appearance. The Carnivorous Beast reeled back, and Ram’s left hand chopped down on the exposed Adam’s apple.
 
 “Ghk!”
 
-“One incomprehensible thing after another. Ram is thoroughly sick of it. Let Ram tear you to pieces, you vile man.”
+“One incomprehensible thing after another. I am thoroughly sick of it. Let me tear you to pieces, you vile man.”
 
 Louis groaned as she struck one untrainable weak point of the human body after another. Ram rushed in without hesitation, jabbed the thick belly protected by layers of fat with her wand, and released wind magic the instant its sharp tip sank in. The huge body flew lightly backward.
 
@@ -158,7 +158,7 @@ It had only been moments. Of course, measuring a fight for one’s life by time 
 
 “A time limit?! Damn it, Ram—”
 
-He had not known her weakness and had sent her into danger. Subaru shouted in agitation at the same instant Louis changed back into the muscular giant. He charged the halted Ram, thrusting out the palm that repelled everything.
+He had not known her weakness and had sent her into danger. Subaru shouted in agitation at the same instant Louis changed back into the muscular giant. He charged the halted Ram, thrusting out the palm that repelled everything. If it struck her directly, there was no telling how Ram would burst.
 
 “Ram!”
 
@@ -166,7 +166,7 @@ He had not known her weakness and had sent her into danger. Subaru shouted in ag
 
 Ram’s reply to Subaru’s desperate call was cold. Even as she spoke, Louis’s blow bore down on her face.
 
-“Ram knows her own weakness better than anyone. That is why—”
+“I know my own weakness better than anyone. That is why—”
 
 “Because I’m fighting alongside Ram!” Emilia said.
 
@@ -176,7 +176,7 @@ Emilia vaulted over the kneeling Ram, silver hair flying, and placed herself bef
 
 Louis raised his bare hands and beat away the tremendous storm of ice. He defended, swept aside, struck down, and broke through the endless hail with unnatural dexterity. That skill, too, was plainly that of an extraordinary master. The victim of Gluttony called the Fist King had probably been a genuine martial artist of that caliber. Now his strength was being misused.
 
-Every strength honed, every weapon learned—Gluttony seized it all from the side, used it as though it were theirs, and mocked the road that had led there. Maybe they could even reach heights higher than those the memories’ original owner had never achieved.
+Every strength honed, every weapon learned—Gluttony seized it all from the side, used it as though it were theirs, and mocked the road that had led there. Maybe they could even reach a realm the memories’ original owner had never attained, a still greater height.
 
 “Hah!”
 
@@ -192,7 +192,7 @@ Watching Gluttony repel all of Emilia’s attacks and exhale sharply in satisfac
 
 “No, it isn’t!”
 
-Ram shrugged at Louis’s vicious smile as she let the fragments of ice fall from her palm. Emilia took up an ice axe and an ice spear that had grown from the frozen ground.
+Ram shrugged at the vicious laugh of the provisional—no, of Louis Arneb, who let the fragments of ice fall from his palm. Emilia took up an ice axe and an ice spear that had grown from the frozen ground.
 
 “Even if we are different from other people in all sorts of ways, we can still feel happy and sad over the same things! I was alone for a long time, but I enjoyed stacking stones by the river.”
 
@@ -246,17 +246,17 @@ The second astonishment equaled it.
 
 “Damn you…”
 
-Emilia gritted her teeth and deflected the attacking fists with her twin swords while Ram sent wind blades for Louis’s feet. But as the Fist King, Louis knocked Emilia’s swords aside with his palms; as the Leaper, he avoided Ram’s attacks; as the Carnivore, he threw himself into the ice corridor.
+Emilia gritted her teeth and deflected the attacking fists with her twin swords while Ram sent wind blades for Louis’s feet. But as the Fist King, Louis knocked Emilia’s swords aside with his palms; as the Leaper, he avoided Ram’s attacks; as the Carnivorous Beast, he threw himself into the ice corridor.
 
 The shock wave struck Emilia and Ram, flinging them far backward as they gasped for breath.
 
-Emilia and Ram’s coordination was unquestionably highly practiced, disciplined and in perfect rhythm. Astonishingly, Louis’s mastery of the memories she had made her own was faster still. By changing bodies, she was likely imprinting the memories she had acquired onto those bodies with perfect fidelity, fitting them perfectly into each physical form, and using them freely.
+Emilia and Ram’s coordination was unquestionably highly practiced, disciplined and in perfect rhythm. Astonishingly, Louis’s mastery of the memories he had made his own was faster still. By changing bodies, he was likely imprinting the memories he had acquired onto those bodies with perfect fidelity, fitting them perfectly into each physical form, and using them freely.
 
-She had definitely called it Eclipse. Before his body had been taken, Batenkaitos—Louis’s brother—had copied Emilia’s cool-sounding technique, Ice Brand Arts, in the previous loop. But he had only reproduced it with his own body. Louis had attained a completeness beyond that.
+Louis had definitely called it Solar Eclipse. Before his body had been taken, Batenkaitos—Louis’s brother—had copied Emilia’s cool-sounding technique, Ice Brand Arts, in the previous loop. But he had only reproduced it with his own body. Louis had attained a completeness beyond that.
 
-An eclipse was when the moon’s shadow hid the sun from sight. Louis herself was probably the sun, and the moon hiding it was the reproduced Name and memories. In other words, Eclipse transformed her body into someone else from a memory and let her wield that person’s power in full. The Louis before them was its result.
+A solar eclipse was when the moon’s shadow hid the sun from sight. Louis, the true body, was probably the sun, and the moon hiding it was the reproduced Name and memories. In other words, Solar Eclipse transformed his body into someone else from a memory and let him wield that person’s power in full. The Louis before them was its result.
 
-“If there is an Eclipse, it is natural to assume there is a Lunar Eclipse too. What power hides the moon…? No, before that, can we even beat this?”
+“If there is a Solar Eclipse, it is natural to assume there is a Lunar Eclipse too. What power hides the moon…? No, before that, can we even beat this?”
 
 The usual pattern for a copycat’s defeat was that they did not fully understand their ability and fell short of the original. But the copying ability of Louis and the rest of Gluttony completely compensated for that weakness by using their victim’s body and memories. It was a perfect copy ability that ignored the standard route to beating one.
 
@@ -314,7 +314,7 @@ In exchange—
 
 “Huh?”
 
-Louis’s dry voice rose in surprise when her attack cut through empty air. She was still in the form of the Fist King, displaying that ferocious martial art and driving Emilia and Ram back, toying with them. Then her arm was caught and her joint locked.
+Louis’s dry voice rose in surprise when his attack cut through empty air. He was still in the form of the Fist King, displaying that ferocious martial art and driving Emilia and Ram back, toying with them. Then his arm was caught and his joint locked.
 
 “Hah!”
 

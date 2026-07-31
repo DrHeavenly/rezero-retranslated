@@ -1,719 +1,915 @@
 # Chapter 75 — Louis Arneb
 
-*I want to be happy.*
+*I want to be… happy.*
 
 ***
 
-Whether a life turns out good or bad is a colossal gamble, decided by birth and circumstance.
+Whether a life came out well or badly was a great gamble settled by birth and circumstance.
 
-That was the philosophy Louis Arneb had reached after devouring the lives of countless people as a Sin Archbishop representing Gluttony.
+That was the philosophy Louis Arneb had arrived at after devouring the lives of countless human beings as a Sin Archbishop representing Gluttony.
 
-Louis Arneb was the youngest of the three Gluttony siblings, the Sin Archbishops who bore that name.
+Louis Arneb was the youngest of the three siblings who bore the name of Gluttony.
 
-Despite the scale of its operations and the carelessness of its organization, the Witch Cult had always concealed its inner workings with astonishing success. The Sin Archbishops in particular were wrapped in mystery.
+For all the scale of its activity and the slovenliness of its control, the Witch Cult was an organization whose inner workings were astonishingly little known to anyone, and the Sin Archbishops in particular were wrapped in mystery. The chief cause of that was that most of the people who met them lost their lives. Even so, the names among the Sin Archbishops that have spread widely—no, the tense is past, so *had* spread widely—were surely Sloth and Greed.
 
-That was chiefly because most people who met them lost their lives. Even so, the Archbishops whose names were widely known—no, whose names *had been* widely known, since they were gone—were Sloth and Greed.
+Beyond them it was known, at least, that there were Sin Archbishops representing Wrath and Lust and Gluttony, but what sort of creatures they might be had stayed wrapped in mystery for long years. Much less the existence of Louis Arneb, youngest sister of Gluttony’s three siblings: even her fellow Sin Archbishops, a few exceptions aside, did not know of her.
 
-People knew that there were Archbishops representing Wrath, Lust, and Gluttony as well, but what sort of people they were had remained a mystery for years. And with few exceptions, even the other Sin Archbishops knew nothing of Louis Arneb, the youngest of Gluttony’s three siblings.
+A concealed Sin Archbishop. That was where Louis Arneb stood.
 
-Louis was the hidden Sin Archbishop.
+“Well, it’s not as if it’s what we asked for, see.”
 
-“Not that it’s what we wanted or anything.”
+In the white space where she had been ever since she was born, Louis stretched out her legs and murmured it.
 
-Louis muttered as she stretched out her legs in the white space where she had been ever since her birth. Circumstances kept her from leaving this place, and she could meet no one. Even Gluttony’s Authority could only be exercised in an extremely limited place. A treasure left to rot.
+As matters had fallen out, Louis could not leave this space, and could meet no one. The Authority of Gluttony, too, could be wielded only in a very few places—a treasure left to rot.
 
-Still, thanks to her two brothers, she had never gone hungry. She could fill herself by picking at the Memories and Names they consumed—at other people’s lives.
+Thanks to her two brothers, though, the one thing she had never gone short of was food. She could fill her belly by picking, from the side, at the *Memories* and the *Names* her brothers ate—which was to say, at other people’s lives.
 
-“Why are we like this?”
+“So why are we like this, anyway?”
 
-Living on her brothers’ scraps, devouring other lives and gradually forming a self, Louis soon learned that her circumstances were wholly unlike anyone else’s. She had no body she could freely move. Only her consciousness could move.
+Filling her hunger on her brothers’ leavings, devouring the lives of others, Louis had put a self together little by little, and she had known at once that her circumstances were nothing at all like other people’s. She had no body free to do as she liked with; the only thing she could move was her own consciousness. She held *Memories* of walking, and had no experience of walking. That was the defective article called herself.
 
-She possessed memories of walking, but no experience of having walked. That was the defective product called herself.
+“Aah… what an unhappy lot ours is.”
 
-“Ah… what an unhappy lot we are.”
+Louis was aware that her circumstances were *unhappy*. And she understood as well that no amount of lamenting would change them.
 
-Louis understood that she had been placed in an unhappy situation. She also understood that no amount of grieving could change it.
+As if to comfort a sister sunk in such grief, her brothers ate in competition with one another, and served their sister the same dishes they had eaten themselves. The plates the two of them carried in overflowed with the character of each.
 
-As though to comfort their despondent little sister, her brothers competed in their meals, then served her plates of the same fare they had eaten. The dishes those brothers brought were each overflowing with their own personality.
+Lye, who styled himself a Gourmet, loved lives with strong seasoning, for better or worse.
 
-Lye, who called himself a Gourmand, loved lives with strong seasoning, for better or worse. Roy, a Bizarre Eater, put sheer number above all else and obsessed over filling his hunger with muddled flavors.
+Roy, the Bizarre Eater, put sheer number first of all, and threw himself into filling his hunger on muddy flavours.
 
-Louis more often enjoyed the dishes Lye chose, but she found much to take from the dishes selected by Roy, who devoured without restraint. After chewing through countless lives, comparing their flavors, and rolling them over on her tongue and in her mind, she discovered one thing: the difference in the absolute amount of happiness.
+For Louis’s part, the plates Lye chose were more often the ones she could enjoy, but there was a great deal to be had from the plates unprincipled Roy scavenged as well.
 
-Louis had the power to compare other people’s lives by her own standards. She assigned points and rankings one after another, adding and subtracting for wealth or poverty, the presence or absence of love, upbringing, family, friends, lovers, and every other criterion.
+Chewing many lives, comparing their flavours, rolling them over her tongue and through her head, she had learned one thing. It was the difference in the absolute quantity of *happiness*.
 
-Because they had been born rich. Because their parents and siblings loved them. Because their lives proceeded without trials or setbacks. Because they had many friends who would extend a hand in trouble. Because they overflowed with talent and could surpass others at what they did best.
+Louis, who had the power to compare other people’s lives against her own scale of values, scored them item by item, adding and subtracting—the gap between rich and poor, the presence or absence of affection, the circumstances they were raised in, family, friends, lovers—and awarded a mark to one life after another, and ranked them.
 
-This and that, this and that. Happy or unhappy, there were reasons without end—enough to throw away.
+Because they were born wealthy. Because they were loved by parents and by brothers and sisters. Because they could sail through a life with no trials in it. Because they had many friends who would put out a hand when they were in difficulty. Because they overflowed with talent and could beat other people at the thing they were good at.
 
-It was a terribly arrogant, presumptuous way to think, but Louis possessed an Authority that made it possible. It was like peering over someone’s shoulder at the game they were playing, pointing and sneering all the while: You should have done this. You should have done that.
+This and that and this and that: happiness or unhappiness, the reasons ran to any number you liked, more than you could throw away.
 
-From beyond the screen, she could hurl contempt and mockery, judge another’s life however she pleased as a spectator. She could shower them with abuse or give them naked impressions without distinguishing between what she liked and what she hated.
+It was a hideously arrogant, presumptuous way to think, but Louis had the Authority that made it possible. Put another way, what she did was the equivalent of leaning over someone’s shoulder to peer at the screen of the game they were playing and jeering at them, jabbing a finger and grumbling that they should have done this, should have done that. Flinging contempt and mockery through the screen, criticizing another person’s life however she pleased as a bystander. Heaping abuse on them, throwing bare opinions at them with no distinction between liking and loathing, exactly as she wished.
 
-That was what Louis did: self-centered rankings and selfish slander.
+That was what Louis did. Ranking to suit herself, and slander to suit herself.
 
-At first she enjoyed it. Soon enough, though, it bored her.
+But even that, which she had enjoyed at first, soon began to pall. Naturally so. What Louis could do was criticize *Memories* that were already over, and nothing beyond that; she had no way to say a word to a present or a future. She could sneer at another’s play, she could try to correct it, and the other never inclined an ear to a single thing she pointed out, which spoiled the fun. To watch an incompetent play on and on is less boredom than something close to torture.
 
-Naturally. Louis could only criticize Memories that had already passed; she could not interfere beyond that. She could say nothing to the present or the future. There was no pleasure in disparaging another person’s play or trying to correct it when the player would never hear a word of the advice.
+“If they’d just let us do it, we’d do it better, much better, muuuch better. Every last one of them’s hopeless, see.”
 
-Watching someone play badly forever was not merely boring. It was close to torture.
+Though they had legs to walk their own lives with, though they had arms to cut open a difficulty with, though they had heads to picture a future with, every last one of them was good for nothing.
 
-“If they’d let us do it, we’d do it better, better, sooo much better. Every last one of them is terrible at it.”
+Her own brothers, Lye and Roy, were no exception. If anything, they were incompetence made flesh.
 
-They had feet to walk through their own lives, arms to break open hardship, heads to imagine the future, and yet every one of them was useless. Her brothers Lye and Roy were no exception. If anything, they were uselessness incarnate.
+Look into a *Memory* and it was perfectly clear what in that life had been the failure, and where it had passed the point of recovery. All of them, every one, a heap of hideously simple, trivial mistakes. Why anyone should stumble at a place like that, Louis could not understand in the least.
 
-Look into a Memory and it became perfectly clear what had failed in that life, where it had become impossible to take things back. Every case was a piling-up of simple, trivial mistakes. Louis could not understand why anyone stumbled over such things.
+“Hopeless, hopeless, hopeless. If you’re going to live any old way, hand it over to us, that life. We’d do it much, much, muuuch better. All of them, all of them, all of them—too useless for words.”
 
-“Terrible, terrible, terrible. If you’re going to live carelessly, give us that life. We’d do it much, much, muuuch better. Everyone, everyone, everyone is too useless.”
+One after another, despicable *lives* were laid out as plates. Louis chewed her way through them by the dozen, and grew so angry she felt sick.
 
-One loathsome life after another was laid before her as a dish. Louis chewed through them again and again until anger made her feel sick enough to vomit.
+Understanding nothing of what she felt, her brothers went on with the meals that satisfied their own appetites, and that made her angry too. Without a thought to spare for a sister with sickness in her face, they kept supplying full plates without pause, and if that idiocy was not to be hated, what was?
 
-She was angry at her brothers as well. They could not understand her feelings, and went on eating to satisfy their own desires. They did not spare a thought for their sister’s sickened face, merely kept supplying brimming plates without pause. What was there to hate, if not that stupidity?
+“Ahh, you eat like it’s so good, onii-chan.”
 
-“Ahh, don’t eat so deliciously, big brother.”
+“Ahh, you eat like you’re having such fun, nii-sama.”
 
-“Ahh, don’t look like you’re having such fun, elder brother.”
+“—Ahh, and we, and we, are about to be sick, any moment, any moment now, see.”
 
-“Ahh, we, we are about to throw up. Any moment now.”
+That was the reason Louis Arneb called herself Satiety.
 
-That was why Louis Arneb called herself Fullness.
+A starvation that eating and eating would not satisfy.
 
-The hunger that would not be filled, no matter how much she ate. What hungered in her was not her body, but her heart.
+Because what starved in her was not the body but the heart.
 
 ***
 
-*I want to be happy.*
+*I want to be… happy.*
 
 *I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
 
 ***
 
-“Ahahahaha! So this is what it feels like to walk outside! Big brother and elder brother have been doing this all along… ahh, unfair, unfair, unfair!”
+“—Ahahahaha! So this, this is what it feels like to walk outside! Onii-chan and nii-sama have been doing this the whole time… aah, no fair, no fair, no fair!”
 
-Within the freedom forced upon her, the self-consciousness trapped inside her expanded without end. Just as nourishment advances the healthy growth of a human being, Louis grew smoothly and soundly despite being given dishes she had never wanted.
+Inside the unfreedom forced upon her, a bound self-awareness could only go on expanding.
 
-The same was true of her brothers, Lye and Roy. They too freely swelled their egos and became more absorbed in eating. Louis was endlessly irritated by their insensitive choice of food.
+Just as eating promotes the healthy growth of a human being, Louis, though the plates set before her were never the ones she wanted, grew up steadily and well. It was the same for her two brothers, Lye and Roy. They ran wild in their own way, swelling their egos, growing more and more fervent about their meals, and their insensitive choice of food irritated Louis beyond bearing.
 
-The change had been a by-product of Louis’s growth and that irritation.
+The change was a byproduct of that growth of hers, and of that irritation.
 
-“This is outside air! This is outside water! This is outside dirt! This is outside blood! Ahh, amazing, amazing, amazing! It’s real! It’s reaaal!”
+“This is the air outside! This is the water outside! This is the earth outside! This is the blood outside! Aah, amazing, amazing, amazing! It’s real! It’s reeeal!”
 
-A boy sprawled on the ground, lovingly licking dirt and savoring the world with his whole body. No—the body was that of the man called Lye Batenkaitos, but what was inside it was someone else.
+Sprawled on the bare ground, licking the soil lovingly, savouring the world with his whole body, was a boy—no. The flesh belonged to the person who called himself Lye Batenkaitos, but its contents were something else. The one who held command of that body and moved it freely was not Lye.
 
-It was not Lye who held the body’s reins and moved it freely. It was Louis Arneb, the tragic Sin Archbishop thought fated never to leave the white world, breaking free of her white cage for the first time.
+Louis Arneb, thought to have been born under a fate that would never let her leave the white world—the tragic Sin Archbishop had broken out of her white cage for the first time.
 
-It had been an accident. She had never imagined the Authority possessed such a power. Perhaps Louis’s yearning had awakened it; the answer was uncertain, and it did not matter.
+It had happened by chance.
 
-What mattered was that it had happened. She had walked outside.
+That the Authority held a power of that kind was more than she had imagined. Or perhaps it was Louis’s craving mind that had made the Authority bloom; the answer was not clear. Nor did it matter. What mattered was that it had been done. That she had walked outside.
 
-“Ahahahaha! Ahahahahahaha!”
+“Ahahahaha! Ahahahahaha!”
 
-Louis laughed loudly at the fulfillment of that limited intervention in reality. She could borrow her brothers’ bodies and freely wield both those bodies and their Authorities.
+At the fruit of that limited interference with reality, Louis let out a great jeering laugh.
 
-Then—
+Borrowing her brothers’ bodies, it was now possible to work that flesh, and their Authority, freely.
 
-“Huh? Lye, what exactly do you think you’re doing? Did pretending to be a Gourmand and picking your food make you so hungry you went strange?”
+And—
 
-“Ahahaha! Wrong, wrong, completely wrong! It’s wrong, and because it’s wrong, it’s different, different because it’s wrong, so it’s different! That’s why!”
+“Haaah? Lye, what’s this supposed to be?” said Roy Alphard. “While you were giving yourself airs as a Gourmet and picking and choosing, did you go so hungry you went strange in the head?”
 
-Roy fell silent.
+“Ah-hahaha! Wrong, wrong, completely wrong. It’s wrong, and since it’s wrong, you’ve got it wrong, and since you’ve got it wrong, you’ve got it wrong, and it’s precisely because you’ve got it wrong!”
 
-“We are Louis Arneb, Sin Archbishop of the Witch Cult representing Gluttony.”
+Roy said something back, at a loss.
 
-Using Lye Batenkaitos’s body, Louis greeted the visibly confused Roy Alphard. It was the first time in her life that she had even spoken with her brothers.
+“We are the Witch Cult’s Sin Archbishop representing Gluttony, Louis Arneb.”
 
-“We’re big brother’s and elder brother’s sweet, sweet triplet little sister. Love us, cherish us, celebrate us, and please take care of us, all right?”
+So saying, Louis greeted the bewildered Roy Alphard through the body of Lye Batenkaitos. Because even speaking with her brothers was, for her, the first time since she had been born.
+
+“Onii-chan and nii-sama’s sweet, sweet triplet little sister. Love me nicely, cherish me nicely, bless me nicely, and be nice to me, all right?”
 
 ***
 
-*I want to be happy.*
+*I want to be… happy.*
 
 *I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
 
-*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
-
-*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
-
-*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
+*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
 
 ***
 
-Borrowing her brothers’ bodies had given Louis a way to reach into the outside world. Their supply of meals did not stop, and she still did not suffer hunger.
+She had gained a means of interfering with the outside world by borrowing her brothers’ bodies. Their supply of meals did not stop, and she suffered no hunger, as before. And yet, having leapt out into the opportunity she had waited for and the outside world she had yearned after, Louis Arneb tired of it at once. She had tired of it completely.
 
-Yet, given that longed-for opportunity and finally sent out into the world she had craved, Louis was bored at once. She had grown bored.
+“The outside’s more boring than we thought.”
 
-“Outside is more boring than I thought.”
+A borrowed body was, in the end, a borrowed body.
 
-In the end, a borrowed body was a borrowed body. Her true self remained imprisoned in the white world, unable to act freely. Worse, seeing that distinction clearly had tightened the noose around her own neck.
+Nothing changed the fact that her own true body, which would not do as she wished, stayed shut up in the white world.
 
-“In the end, life isn’t about what you eat, or how much you eat. It’s about who you eat with.”
+If anything, having now made out the shadows of it clearly, she had drawn the noose around her own throat with her own hands.
 
-Her brothers lived their own lives. That was why they did not seek it, perhaps. Louis alone had been robbed of her own life. That was why she could not stop seeking it.
+“In the end, life isn’t… about what you eat, or how much you eat. It’s who you eat it with. And yet, see.”
 
-“I want to be happy.”
+Her brothers were living lives of their own. That was surely why they did not crave it.
 
-In the white world, surrounded by scattered innumerable Memories, she desired it with single-minded devotion. It might have been Louis Arneb’s greatest wish—or her only one.
-
-“I want to be happy.”
-
-It was a desire that could not be fulfilled. Borrowing her brothers’ bodies and kicking other people around to her heart’s content did not ease it at all. Savoring rich lives and intoxicating herself on brief pleasures only left emptiness behind at once.
+Louis alone had had her own life taken from her. That was surely why she could not stop wanting.
 
 “I want to be happy.”
 
-She got bored. She had gotten bored. She wanted a life for herself, hers alone. She wanted a body, a soul, a destiny.
+In the white world, scattering countless *Memories* about her, she wished it with a single-minded heart.
+
+It was Louis Arneb’s foremost—or perhaps her only—desire.
 
 “I want to be happy.”
 
-Louis was unhappy. The beginning of her unhappiness was that her own life existed nowhere.
+A desire that went unsatisfied.
+
+Borrowing her brothers’ bodies and trampling other people underfoot to her heart’s content never cleared it away in the slightest.
+
+She would savour a mellow *life*, drown a while in the pleasure of it, and be empty again at once.
 
 “I want to be happy.”
 
-But Louis also knew herself. Even if a life suddenly came to her, someone as fickle and quick to abandon things as she was could never be satisfied with it. She knew too much.
+She tired of it. She had tired of it.
 
-There were countless lives in this world; their absolute amounts of happiness differed; and at heart they were decided by the impossible gamble of birth and circumstances.
+She wanted a life for her own use, a life that was hers alone. She wanted a body, a *soul*, a fate.
 
-What became of a person born poor in the harsh Holy Kingdom of Gusteko? What became of someone born weak in the Vollachian Empire, where strength was revered? What became of a slow-footed fool born in the Kararagi City States, where constant progress was expected? What became of a mixed-blood, a silver-haired half-devil, born in the Kingdom of Lugunica, eaten through by old customs?
+“I want to be happy.”
 
-Louis knew through other people’s lives that none of them met a good end. But it was also utterly wrong to say that fortune meant happiness.
+Louis was unhappy.
 
-Even if you were born to a family of high priests in Gusteko, a general’s family in Vollachia, a great merchant’s family in Kararagi, or any great noble house in Lugunica, there was always someone higher to look toward.
+The beginning of Louis’s unhappiness was that her own life was nowhere at all.
 
-Louis did not want to be inferior. She wanted to be blessed. She did not want to be looked down on.
+“I want to be happy.”
 
-She had graded the lives of others. Naturally, the lives she had judged poorly did not meet every category of the highest score. But neither did even the lives she had judged best. Those highest-rated lives were not enough for her either.
+But at the same time, Louis knew herself.
 
-“Ahh, I want to be happy.”
+Fickle as she was, quick to throw a thing aside, there was no chance she would be satisfied even if a life sprang up out of nowhere and was handed to her. Because she had come to know it. That this world holds countless lives; that between them lie differences in the absolute quantity of happiness; and that they are settled, at bottom, at the end of a great gamble nobody can do anything about.
 
-It was around then that Lye and Roy discovered a new variation of their Authority: Eclipse.
+What becomes of a man born to a poor house in the harsh Sacred Kingdom of Gusteko?
 
-Gluttony’s Authority took Memories and Names from others, then chewed them up. Its applications were Lunar Eclipse and Solar Eclipse, which reproduced those it had taken.
+What becomes of one born weak by nature in the Vollachian Empire, where the strong are honoured?
 
-Lunar Eclipse drew techniques and knowledge from another’s Memories and used them as one’s own. It only drew out skill, however, giving no benefit to physical ability and making it likely that the power could not be used to its fullest.
+What becomes of a slow-footed fool born in the Kararagi City-States, where constant progress is demanded?
 
-Solar Eclipse, on the other hand, used an absorbed Name to reproduce the other person’s existence in its entirety. It could reproduce the techniques polished in that body perfectly and display their maximum strength.
+What becomes of a mixed-blood, of a silver-haired half-demon, born in the Kingdom of Lugunica, eaten away by old custom?
 
-As a technique, Solar Eclipse was incomparably superior. Yet her brothers preferred Lunar Eclipse—or more accurately, they feared and loathed using Solar Eclipse.
+That no good came to any of them, Louis knew through the bodies of others.
 
-Lye and Roy believed that their thoughts were pulled along by the bodies they changed into. They could not bear the feeling that it damaged their selves. Louis thought that reasoning profoundly ridiculous.
+And if that meant the well-favoured were happy, that was a great mistake as well.
 
-They had bodies of their own and selves that ought to have been established, yet they could not maintain those firm selves. What weak, thin self-awareness. They dared to act more unfortunate than Louis, who had no body of her own, whose existence had gone unknown even to her siblings for more than ten years, and who had finally become sick of all life’s sweetness and bitterness. What a joke.
+Be born into the house of a high priest of the Sacred Kingdom of Gusteko, into the house of a general of the Vollachian Empire, into the house of a great merchant of the Kararagi City-States, into the house of any great noble of the Kingdom of Lugunica you please—look upward and there is no end to it.
 
-Solar Eclipse was entirely welcome. For Louis, it was better than welcome. It was the power she had waited for.
+Louis did not want to be the lesser. She wanted to be favoured. She did not want to be looked down on.
 
-Louis Arneb wanted a life of her own—and the best life of all. That was not the self-indulgence of her brothers, devouring lives and swallowing Memories to satisfy themselves. It was a higher, universal right.
+She had ranked other people’s lives.
 
-Louis wanted to live.
+The poorly rated lives went without saying, but even the highest-rated life did not score highest on every item of the marking. Even the highest-rated life left her unsatisfied.
 
-No one could choose their birth. That was the cause of every unhappy person in the world. But Louis was different.
+“Aah, I want to be happy.”
 
-She had gained the power and the chance to choose her birth, to choose her life. She only had to steal someone else’s Memories, reproduce them through Solar Eclipse, and make them hers.
+It was around then that Lye and Roy discovered a new change in the Authority: the Eclipse.
 
-She could choose a life. She only had to choose everything again.
+The power the Authority of Gluttony held was the power to take *Memories* and *Names* from others and chew them. Applied further, it produced the Authorities of Solar Eclipse and Lunar Eclipse, which reproduced the one it had taken.
 
-She would be selective, seeking the best Memories and Names she had never seen. Some of the things Lye and Roy had devoured came close, but none were perfect. They lacked novelty and originality.
+Lunar Eclipse drew technique and knowledge out of another’s *Memory* and used them as though they were its own. Since it drew out nothing but the technique, it brought no benefit to physical ability, and there was a strong likelihood the power could not be used to the full.
 
-A happy family, kind parents, a prosperous life, a blessed environment, splendid friends, a fated partner—every one of them was only a happiness she had seen somewhere before.
+Solar Eclipse, on the other hand, worked from the *Name* it had taken in, reproducing the other’s existence entire, so that the techniques honed in that body were perfectly reproduced and their power drawn out to its utmost.
 
-She sought the best life, not that. Being able to pick anything she wanted and never growing bored with what she could choose were not the same thing. If she had tired of every countless dish spread before her, what could still entertain her?
+It goes without saying that as a skill Solar Eclipse was overwhelmingly the better, and yet her two brothers preferred to use Lunar Eclipse rather than Solar Eclipse. No—it would be more accurate to say they feared using Solar Eclipse and loathed it.
 
-Louis Arneb was looking for the best life. She had been looking for it.
+As Lye and Roy understood it, with Solar Eclipse the mind was dragged along by the transformed flesh. The sensation was as though one’s self were being spoiled away, and unbearable: that was the two of them’s reasoning. Hearing her brothers talk that way, Louis thought it ridiculous from the bottom of her heart.
+
+To possess a body of one’s own, to have a self established, and still be unable to hold on to that firm self—what thin, feeble self-awareness was that? For them to make a show of being more unhappy than she was, who had no flesh at all, whose existence had gone unknown even to her own brothers for more than ten years, and who had at last grown sick to death of the sweet and the sour of life alike, was no joke.
+
+The Authority of Solar Eclipse: splendid. For Louis it was, if anything, convenient.
+
+It would be no exaggeration to call it the very power Louis Arneb had been longing for.
+
+Louis Arneb wanted a life of her own, and the finest life at that.
+
+That was not the same as the self-gratification of her brothers, gorging on the lives of others and satisfying themselves by taking *Memories* in. Hers was a loftier and more universal right—Louis wanted to live.
+
+Birth cannot be chosen.
+
+That is the cause of every unhappy person there is. But Louis was different.
+
+Louis had got hold of the power, and the opportunity, to choose her birth and her life. Take another’s *Memory*, reproduce it with Solar Eclipse, make it her own, and that was that.
+
+Life could be chosen. All of it could simply be chosen again.
+
+She grew picky, searching for the finest *Memory*, the finest *Name*, that she had never yet seen. Among the things Lye and Roy had eaten there had been some that came close, but they were not perfect. They were short on novelty and on originality. Happy homes, gentle parents, comfortable livings and favoured circumstances, splendid friends and fated partners—every one of them was no more than *happiness she had seen somewhere before*.
+
+That was not it. She was looking for the finest life.
+
+Being free to choose, having your pick of everything, is not the same as never tiring of what there is to choose. When you have tired of every one of the countless plates set out before you, what is there left to enjoy?
+
+Louis Arneb was looking for the finest life. She had been looking for it.
 
 And so—
 
 ***
 
-And so, when Louis met Natsuki Subaru, her heart began to race.
+And so, when she met Natsuki Subaru, Louis’s heart leapt.
 
-“Hm? You’re… let’s see, that’s right. Natsuki Subaru, wasn’t it?” Louis asked.
+“Huh? Onii-san, you’re… um, that’s right, Natsuki Subaru, wasn’t it?”
 
-Strictly speaking, she had not been struck by him the instant they met. Natsuki Subaru’s appearance was not to Louis’s taste—not that she had much of a personal preference. By the values she had cultivated, the face she sought was the sort most people would call beautiful.
+To be precise, it was not that she was struck at the instant they met. For that, Natsuki Subaru’s looks were not to Louis’s taste.
 
-In that sense, Natsuki Subaru’s appearance held not one fragment that could make her heart race. He was someone Louis knew, certainly, but only because he appeared in others’ Memories. She had never paid him close attention.
+A face to her taste was a thing that both did and did not exist to begin with, but by the values Louis had cultivated, the beauty that the great majority of people picture was the face Louis wanted. In that sense there was not a scrap of anything in Natsuki Subaru’s appearance to set her heart beating.
 
-Louis held an enormous number of Memories. Pulling out the one she wanted was no simple task, all the more so for someone who did not interest her.
+On top of which, Natsuki Subaru was certainly a figure known to Louis, but only in the sense that he had been inside other people’s *Memories*; he was not someone she had watched with any care. It hardly needs thinking about, but the *Memories* inside Louis ran to an enormous number, and drawing the one she wanted out of them was not easy. All the more so when the person did not interest her.
 
-She remembered his name at a glance only because it was a name that one of her brothers, Lye Batenkaitos, had become somewhat fixated on. Somewhere in one of the dishes Lye had devoured, there was someone intensely attached to Natsuki Subaru.
+That she could still call up his name at a glance was because it was a name that one of her brothers—Lye Batenkaitos—had fixed on with no small obsession. Among the plates Lye had devoured, if she remembered rightly, there had been one fiercely attached to Natsuki Subaru.
 
-Subaru said nothing.
+Natsuki Subaru’s voice came at her, demanding.
 
-“Here? This is the cradle of Od Lagna, the Corridor of Memories. It’s where dead people’s souls are filtered. It’s rare for anyone to come here with their ego still intact, so we’ll welcome you, mister. We’re dying of boredom.”
+“Here? Here is Od Lagna’s cradle… the Corridor of Memories. The place where the souls of the dead are filtered. It’s rare for anyone to come here with their ego still intact, so we’ll give you a proper welcome, onii-san. We’ve got more boredom on our hands than we know what to do with, see.”
 
-With an ominous smile, Louis welcomed the unusual guest. Her welcome was sincere, too. Louis’s loneliness was no minor thing.
+Smiling ominously, Louis made her rare guest welcome. There was no lie in the welcome, in fact. Louis’s hunger for company was no small thing.
 
-The Corridor of Memories was Louis Arneb’s birthplace, the white world she could not leave. She only knew it by that name, and knew it was the vast worksite of some enormous, unknowable existence, because Lye and Roy had devoured Memories and supplied her with the knowledge.
+The Corridor of Memories: Louis Arneb’s birthplace, the white world she could not leave. That it was called by such a name, and that it was the vast workshop of some huge and unknowable existence, Louis had learned by mobilizing the whole of the knowledge held in the *Memories* Lye and Roy had scavenged for her.
 
-Among Gluttony’s victims had been many wise people whose great researches and historic discoveries should have endured into later ages. Those achievements had never seen the light of day, ending up instead inside the three Gluttony siblings. They had been of great service to Louis.
+Among those who had fallen prey to the Authority of Gluttony were a great many wise heads who had done great research and made historic discoveries that ought properly to have been left to later ages. None of it ever saw the light of day; it went instead into the bellies of Gluttony’s three siblings—but it had contributed a great deal to Louis.
 
-Honestly, she had no interest in why she had been born here or why she was bound here. There was no way to solve it, and she saw no point in doing so. She had accepted it as simply the way things were. Being abruptly put out into the outside world now would only trouble her in another way.
+Honestly, Louis had no interest in the reason she had been born here or the reason she was bound here. There would be no means of uncovering it, and she felt no meaning in it. That was simply how things were, and she was satisfied with that. To be popped out into the outside world at this stage would only be a nuisance.
 
-When Louis left here, it would be only after finding the best life.
+When she left this place, it would have to be when Louis had found the finest life.
 
-Subaru said nothing.
+He flung something at her before she could go further.
 
-“Ahaha! Sorry, sorry, we haven’t introduced ourselves yet, have we? Forgive us! We hardly ever get to introduce ourselves sober like this, you see!”
+“Aha! Sorry, sorry, we hadn’t introduced ourselves yet, had we! But forgive us, all right! It’s just, we hardly ever get to introduce ourselves properly and soberly like this, see!”
 
-Subaru again gave no answer.
+He spoke again, insistent.
 
-“All right, let’s introduce ourselves properly. We are Louis Arneb, Sin Archbishop of the Witch Cult representing Gluttony.”
+“Then let’s introduce ourselves again, shall we! We are the Witch Cult’s Sin Archbishop representing Gluttony, Louis Arneb.”
 
-He remained wordless.
+Whatever he said in answer, he said it loudly.
 
-“I don’t know whether it’ll be long or short, but it’s nice to meet you, mister.”
+“We don’t know whether it’ll be long or short, but it’s nice to meet you, onii-san?”
 
-The boy was visibly surprised and unsettled by Louis’s introduction. That was only natural. People who came to this place generally had no intention of doing so. Occasionally someone wandered in like this, and Louis thought of them as lost souls—in other words, the result of a near-death experience.
+Faced with that introduction, the other party looked greatly surprised, and shaken.
 
-Perhaps their soul had become easy to separate from their body, or had actually been peeled away. To them, it would feel rather like an abrupt summons from Od Lagna.
+Which was natural enough, as things went. As a rule the people who set foot in this place have no intention of coming to it. Now and then one strayed in like this, and Louis thought of them as something like lost souls—which is to say, as the result of a near-death experience.
 
-If so, perhaps Louis’s role was that of a guide, calming the near-dead and explaining what this place was. The thought that she might be dancing in Od Lagna’s invisible palm irritated her anew. Louis hated not only being looked down on, but being told what to do.
+A state in which the *soul* comes away from the body easily, or has already been peeled off it. From their side, such a state must feel close to being summoned before Od Lagna without warning.
 
-It made no difference that Od Lagna was some supernatural being. Louis did not want anyone but Louis interfering with and warping her life, which had not even begun yet.
+Put that way, Louis’s role was something like a guide, calming the agitation of the near-dead and explaining what this place was. And to think that this too sat on Od Lagna’s invisible palm was infuriating in its turn.
 
-Subaru demanded an answer without a voice.
+Louis hated being looked down on, and hated being ordered about just as much. Even by a transcendent existence like Od Lagna, it was the same. Louis’s life, which had not so much as begun, was not to be bent out of shape by the interference of anyone but Louis.
 
-“Hm? Of course we know them. Lye and Roy… big brother and elder brother, right? Ah, ah, don’t get so worked up, mister! The two of them only care about their little sister.”
+He asked her something, the words coming fast.
+
+“Huh? Of course we know them. Lye and Roy… onii-chan and nii-sama, right? Aah, aah, don’t get so worked up, onii-san! The two of them only care about their little sister, see.”
 
 Subaru pressed her again.
 
-“Part of why they ravage places everywhere is for our sake. They aren’t bright enough, and they don’t understand our tastes at all, but they do care about us. Probably. It can’t be helped, though. The three of us have never all been together.”
+“Part of the reason those two go about eating everything in sight is for us, you know. They haven’t the brains for it, and they don’t grasp our tastes at all, but they do think of us. Probably. It can’t be helped, though. The three of us have never once been together.”
 
-He questioned her once more.
+He kept talking, refusing to leave it there.
 
-“We can borrow big brother’s or elder brother’s body and go outside for a little while. But then the one whose body we borrow falls asleep, so we can’t meet! That’s why the three of us have never been together. Ahaha, I said it.”
+“We borrow onii-chan’s body, or nii-sama’s, and get out a little bit, you see? But when we do, the one whose body we’ve borrowed falls asleep, so we can’t meet! That’s why the three of us have never been together. Aha, we said it.”
 
-As she rattled the words off in excitement, Louis watched his reactions closely. A little fear, a little confusion. Rather more anger, and a great deal of duty. He had initially been entirely bewildered, but now he had settled down, trying to remain calm.
+Rattling all of it off at speed in her excitement, Louis watched her partner’s reactions closely.
 
-“Huh…”
+A little fear, a touch of bewilderment. Rather a lot of anger, and a very strong sense of duty. At first he had been thoroughly confused; now he had settled, with the air of a man determined to keep his head.
 
-Not bad, Louis thought, licking her lips inwardly. Perhaps he was accustomed to passing through desperate situations. His adaptation to the circumstances was suitably quick. Compared to her first impression, though, it was an awfully mismatched quality.
+“Well now…”
 
-It was a trait far removed from his original nature, honed later—and forcibly. Louis’s curiosity and hunger stirred at the thought of what lay at its root.
+Not bad, Louis thought, licking her lips inwardly.
 
-“Ah, there it is. This one, right, mister?”
+Used to coming through hells, one might say. His adaptation to the situation was quick enough. Set against the first impression he had given, it was a badly mismatched quality. Far removed from his natural character, it was a quality acquired later, and drilled into him by force.
 
-As she spoke, Louis drew out a certain Memory. It was one of the dishes Lye had devoured, the greatest reason for Lye’s fixation on the boy before her. Louis pulled close the Memory that cried out so strongly for his existence and synchronized with it.
+What lay at the root of that? Louis’s appetite was roused by the curiosity, and—
 
-“Ah.”
+“—Aah, there it is, there it is. This is it, isn’t it, onii-san.”
 
-At once, the affection overflowing from deep in her chest caught her breath. Affection for the boy before her swelled without limit. He was dear, dear, unbearably dear. Louis’s small chest grew hot, and a sweet foreboding made her whole body ache.
+What Louis pulled out as she talked was a certain *Memory*.
 
-Her eyes moistened, her breath turned warm and sweet, and her lips softened.
+One of the plates Lye had devoured, and the greatest reason for Lye’s obsession with the boy in front of her. Drawing in the *Memory* that pressed its existence on her so strongly, so very strongly, Louis synchronized with it.
 
-Then—
+“—Aha.”
 
-“Please don’t look so anxious. Subaru-kun.”
+At once the affection welling up from deep in her chest choked off her breath.
 
-In that instant, a powerful rejection struck her.
+Affection for the boy before her, rising without limit. He was dear to her, dear, dear past all bearing. Louis’s small chest grew hot, and a sweet foreboding ached through her whole body.
 
-Subaru lunged at her, eyes sharp with anger.
+Her eyes grew moist, her breath turned sweet and hot, and her lips softened.
 
-The urge to welcome his outburst with open arms rose in Louis, but she somehow restrained it. Following the Memory, she slipped sharply inside his reach, caught his arm, pulled him close, and wrenched it up behind his back in one motion.
+And then—
 
-Her body was not real, yet she imagined the creak of bone. The boy gave a pained cry as she pinned him to the white floor.
+“Please don’t make such a worried face. —Subaru-kun.”
 
-“Please stop. If you rush at us so bravely, you’ll make us blush. Just kidding.”
+In that instant there came a strong, strong refusal.
 
-Using the Memory that found the boy dear, Louis forced him down. The satisfaction of sadism loosened the corners of her mouth. And Subaru’s voice as he struggled and kept shouting desperately gave still greater satisfaction to that cruelty.
+Natsuki Subaru’s shout tore out of him.
 
-He was earnestly protesting in anger for someone’s sake. Louis tilted her head at the sight.
+With his eyes sharpened in fury, Natsuki Subaru sprang at her.
 
-“Mister, why do you remember the Memories we took?”
+The urge rose to open both arms and receive him in his eruption, but she held it down somehow and slipped sharply inside his guard, following the *Memory*. In one smooth movement she took the boy’s arm, drew him in, and twisted it up all at once. In a body that was not substance she fancied she heard bone creak, and she pinned the boy, crying out in pain, to the white floor.
 
-It was an unnatural response. Realizing it only after pinning him down, Louis furrowed her brow deeply.
+He was still shouting, face pressed to the floor.
 
-The Memories Gluttony devoured did not remain within their owner; the Names it devoured did not remain within others. The Authority stripped them from the soul that established a person’s existence in the world.
+“Please stop. If you leap on me so manfully, you’ll make me blush. —Or so we say.”
 
-Ordinarily, Od Lagna washed souls in the Corridor of Memories. Gluttony’s Authority carried out that work without permission and secretly stole the results. Thus, no one retained the Memories or Names Gluttony took. There were cases where only a Memory or only a Name had been stolen, but each effect still applied.
+Using a *Memory* that held the boy dear, she forced the boy down by main strength.
 
-If a Memory was taken, the person themselves could not remember. If a Name was taken, no one else could remember the person. That was the nature of souls, unchangeable while they remained under Od Lagna’s protection.
+Her taste for cruelty was satisfied, and the corner of her mouth loosened. What satisfied that sadistic streak of hers still further was the voice of Natsuki Subaru, twisting his body, desperately going on shouting.
 
-Yet Natsuki Subaru remembered. He remembered the meal whose Memories and Name had both been taken, leaving its soul bare.
+The sight of him, protesting in anger with all his strength for somebody else’s sake—at that, Louis tilted her head.
 
-He should not have been able to. Why? Why? Why?
+“—Onii-san, why do you remember the *Memory* we took?”
 
-“We might be getting a little interested in you, mister. Big brother might resent us, though.”
+It was an unnatural reaction.
 
-Louis licked her lips, her cheeks flushing with rising desire. This was the person Lye had fixated on. If she snacked on him from the side, even Lye would surely be very angry. He was quite indulgent with his little sister, but only so long as neither of their appetites was at stake.
+Noticing it only after she had him pinned, Louis cocked her head hard in puzzlement.
 
-Appetite—Gluttony—was the meaning of life to Louis, Lye, and Roy alike. No one could calmly endure having it spoiled without permission.
+A *Memory* Gluttony had eaten did not remain in the person concerned; a *Name* it had eaten did not remain in others. That was because the Authority tore those things away from the *soul* that fixes an existence in the world.
 
-“If somebody steals a dish you were looking forward to, it can’t be helped if you kill them, even if they’re family. Ahh, but this is unbearable, mister.”
+The washing of *souls* by Od Lagna, which ought properly to be carried out in the Corridor of Memories—the Authority of Gluttony performed it without leave, on its own account, and quietly skimmed off the results.
 
-She brought her lips close to the nape of the boy pressed to the floor, his arm twisted behind him. He was only something like a bodiless spirit; as a soul alone, he had no sweat for her to taste. Pain itself was only something like an illusion here, but she had no intention of telling him that.
+Hence a *Memory* or a *Name* that Gluttony took remained in no one. There were those from whom only the *Memory*, or only the *Name*, was taken, but each of the corresponding harms applied.
 
-All that mattered was the affection that exploded in her, the desire to touch him. The owner of this Memory must have been more than deeply attached to the boy. Louis could feel it keenly.
+When a *Memory* was taken, the person themselves could no longer remember; when a *Name* was taken, others could no longer remember the person concerned. That was the nature of the *soul*, unchangeable so long as one lay under Od Lagna’s protection.
 
-“Though that means it belongs to us now.”
+And yet Natsuki Subaru remembered.
 
-Even if the Memory had come to her secondhand, it was hers now that she had stored it. Louis could understand a little of why Lye and Roy feared Eclipse. Not that she feared it, but their foreboding was right. At this rate—
+An ingredient stripped of both *Memory* and *Name*, its *soul* laid bare.
 
-“We’re surely going to fall in love with you, mister.”
+He should not have been able to remember. Why, why, why—
 
-Subaru’s answer was vehement.
+Whatever answer he gave came out as a snarl.
 
-“…Ehh? You say it makes you sick? That’s awful. We’re girls too, you know. We worked up the courage to confess, and you’re awful. Ah, struggling again. Don’t do that, mister. We won’t hurt you, so settle down, all right?”
+“We might be getting a little interested in onii-san. Onii-chan will hold it against us, though, see.”
 
-Subaru rejected her again.
+Licking her lips, Louis coloured her cheeks with the lust rising in her.
 
-“We couldn’t hurt you. You’re this dear to us. So don’t worry.”
+Lye was the one who had fixed on him. To find his sister had picked at that plate from the side would put even Lye considerably out of temper. Lye was indulgent enough with his sister for all that, but the great premise of his listening to her selfishness was that neither of their appetites was at stake.
 
-Even when Louis spoke to soothe him, he resisted with desperate movements. He called the name from the Memory again and again, and exquisite rapture made Louis’s entire body tremble. She could only experience that rapture from someone who remembered a person whose Name had been taken.
+Appetite—Gluttony—was the meaning of life for Louis, for Lye, and for Roy alike.
 
-It was a taste Louis had never known.
+To have it plundered without leave was not a thing that left the heart calm.
 
-An unknown, sweet, sweet fruit.
+“If someone snatches away a plate you’ve been looking forward to, then even a brother can hardly complain about being killed for it. —Aah, but you really are too much, onii-san.”
 
-“Natsuki Subaru.”
+Twisting his arms up behind him, she brought her lips to the nape of the boy pressed against the floor.
 
-*What will you taste like?*
+He was something like a spirit body without substance. In a state of nothing but *soul* there was no taste of sweat on him. Pain, too, was properly a kind of illusion, though she had no intention of going out of her way to tell him so.
 
-“Itadakimasu.”
+Only, the affection that wanted to go on touching him exploded. The owner of this *Memory* had been fixed on this boy to a considerable degree and beyond. She could feel it, throbbing.
 
-Seeking the answer to that tender curiosity, Louis gently licked the boy’s nape with her red tongue. She called his name, felt the downy hair against her tongue, and licked him softly, softly.
+“Well, that’s us ourselves now, though, see.”
 
-In the sense that both seek satisfaction, hunger resembled sexual desire. With this much affection for the person before her and an unending appetite that could now be satisfied, it was like an act of muddied mating, two people craving each other with all they had.
+Even a *Memory* got at second hand was her own now that she had it stored away.
 
-Those who treasured one another would mingle within the being called Louis. How sweet that taste would be—
+She understood a little of what Lye and Roy felt in fearing the Eclipse. Not the fear itself, but she could see that the two of them’s presentiment was correct. Probably, if this went on—
 
-“Gochisousama deshita.”
+“We’re going to end up loving you, onii-san.”
 
-Having savored him completely, to her heart’s content, Louis put gratitude for the meal into words.
+He spat something back at her without hesitating.
 
-That was Gluttony’s procedure for eating: call the name of the person whose Memories it wished to take, peel away a part of that person’s soul from their body, and consume it.
+“…Ehh? It makes you sick? That’s an awfully cruel thing to say. We’re a girl too, you know, and we worked up the courage to confess, and that’s horrible of you. Aah, he’s thrashing again. No, onii-san. We won’t hurt you, so settle down, all right?”
 
-Memory was like sediment accumulated on a soul. It could be prettified as a feast arranged upon a white dish and adorned in beautiful words. But when all was laid bare in primitive form, the uselessness of that lovely dressing spread before the eye.
+He was struggling, and shouting while he struggled.
 
-That was Louis’s understanding of Gluttony’s Authority. The power to devour souls was her privilege.
+“There’s no way we’d hurt you, onii-san. Not when we love you this much. So set your heart at rest, see.”
 
-Now every detail concerning the soul of the boy before her would become clear. Then she only needed to blend it with the Memories of the girl already inside Louis and enjoy the chemical reaction that followed—
+Gently as she spoke to calm him, he resisted with desperate writhing.
 
-“What did you just do to me?” Subaru demanded.
+The name belonging to the *Memory* was called again and again, and Louis shivered from head to foot with a sensation of intense rapture. This rapture could be tasted only from someone who remembered the person whose *Name* had been taken.
 
-At the sound of a voice she should not have been able to hear, Louis faced Natsuki Subaru himself for the first time. Until then, they had seemed to converse without conversing, to face each other without facing each other. Their meeting had been no more than something vague, like a drowning dream.
+Which was to say, this was a flavour Louis had never tasted before.
 
-Before this first occurrence even for Louis, it abruptly took on color.
+An unknown fruit, and sweet, so sweet.
 
-What had he said?
+“—Natsuki Subaru.”
 
-“…Mister, don’t tell us you remember us?”
+What sort of flavour do you have?
 
-The intensely hostile stare he gave her was the answer to Louis’s question.
+“*Itadakimasu.*”
 
-“Ah.”
+Seeking the answer to that sweet curiosity, Louis licked the boy’s nape softly with her red tongue. Speaking his name, tasting the down of his skin on the tip of her tongue, she licked, gently, gently.
 
-Louis’s thin little chest beat a sure, high rhythm.
+In the sense that both desire to be filled, appetite resembles lust.
+
+With this much affection for the one in front of her mounting up, and this inexhaustible appetite to be satisfied along with it, the thing was surely something like a sticky, mutual mating.
+
+Two who thought dearly of each other, mingling together inside the existence called Louis.
+
+How sweet must the flavour of that be—
+
+“—*Gochisousama deshita.*”
+
+Having tasted enough, and to the full, Louis set her thanks for the meal into words.
+
+That was Gluttony’s procedure for a meal. Call the name of the one whose *Memory* you want to take, peel a part of the *soul* away from their body, and receive it.
+
+A *Memory* is something like a sediment that gathers on a *soul*.
+
+You can dress it up in beautiful words as a feast laid out on a white plate. But strip it back to the primitive and lay the whole of it bare, and what spreads out there is the meaninglessness of any beautiful dressing. That was Louis’s understanding of the Authority of Gluttony, and that power to devour a *soul* was Louis’s privilege.
+
+With this, everything to do with the *soul* of the boy in front of her would be laid open.
+
+All that was left was to mix it up with the girl’s *Memory* already inside Louis, and to enjoy whatever chemical reaction came of it—
+
+“—You. What did you just do to me?”
+
+A voice she should not have been able to hear reached her, and for the first time Louis stood face to face with Natsuki Subaru himself.
+
+Until then they had seemed to be talking and had not been talking. Had seemed to face each other and had not faced each other at all. It had been no more than a vague meeting, like a dream one drowns in.
+
+Faced with a situation that was a first for Louis as well, that meeting abruptly took on colour.
+
+What had he just said?
+
+“…Onii-san, don’t tell me you remember us?”
+
+A stare charged with strong, strong hostility was the answer to Louis’s question.
+
+“—Ah.”
+
+It was the moment Louis’s thin, small chest struck one clear, high beat.
 
 ***
 
-Why could he remain himself after his Memories had been devoured? Why was he still glaring at Louis with those eyes? Why was Louis so astonished, and why was her heart pounding so hard?
+Why, when her *Memory* had been eaten, could he stay so composed? Why was he glaring at Louis even now with eyes like that? Why was Louis, so badly taken aback, feeling her heart race? Why, why, why, why, why—
 
-Why, why, why, why, why?
+Perhaps it was an impulse that ought to be called a premonition.
 
-Perhaps it was an impulse that could only be called a premonition.
+“Why do you remember us, onii-san?”
 
-“Why do you remember us, mister?”
+Glaring down at the back of the pinned Natsuki Subaru’s head, what Louis first suspected was that the meal had failed.
 
-Staring at the back of Natsuki Subaru’s head where she had pinned him down, the first possibility Louis considered was that the meal had failed.
+For the Authority of Gluttony that Louis and her brothers held, there were several steps that were absolutely required.
 
-Gluttony’s Authority had several indispensable steps. Foremost among them was knowing the name of the person it would eat; that was essential to interfering with the person’s soul. If a false name was given, the Authority failed. There had been several such failures before.
+The chief of them was knowing the name of the one you ate, an element indispensable to interfering with the other’s *soul*.
 
-Whenever it happened, Lye or Roy had always paid painfully for it. Louis herself had never suffered the consequences, but—
+Hence, if you were handed a false name, the Authority was nullified.
 
-“Big brother and elder brother retched like they were dying…”
+There had been several cases before this of a meal failing that way.
 
-Louis stiffened, wondering whether the same backlash would come for her. Yet no matter how long she waited, there was no sign of it. More importantly, a new Memory was undeniably flowing into her.
+In those cases the one who suffered for it had always been either Lye or Roy; Louis herself had never once suffered for it—
 
-“There’s the Sage’s Watchtower, and companions, and a Trial…”
+“Onii-chan and nii-sama looked like it hurt, retching the way they did…”
 
-Like someone reading a newly formed book in her mind, Louis eagerly excavated the Memory. There had been no backlash, and she had succeeded in stealing it. From it, she understood what Natsuki Subaru and his companions had been doing, and how he had wandered into the Corridor of Memories.
+Wondering whether such a recoil might come to her too, Louis stiffened.
 
-All that remained was to understand Natsuki Subaru’s exceptional nature—
+But wait as she might, there was no sign of any recoil coming for Louis.
 
-“What?”
+In fact a new *Memory* was certainly flowing into her.
 
-How could the shock that struck Louis in that instant be described?
+“There’s the Sage’s watchtower, and companions, and a Trial…”
 
-She went blank. The strength left her arms; her eyes widened. Taking the opening, Subaru wrenched himself free and put distance between them, assuming a fighting stance that did not suit him at all.
+Mm-hm, mm-hm—as though deciphering a book that had been born inside her head, Louis threw herself into digging up the new *Memory*.
 
-It would have been comical enough to laugh at, but Louis could not laugh. She had no room for that. The shock of seeing something impossible pierced her small body.
+Not only had there been no recoil; the theft of the *Memory* had succeeded.
 
-“Why do you have Memories of when you died?”
+Consulting that *Memory*, she could understand what Natsuki Subaru and his companions had been doing, and by what course they had strayed into this Corridor of Memories.
 
-Subaru was silent.
+What remained was what made Natsuki Subaru special—
 
-“No, that isn’t all. It isn’t only that, mister. Memories of dying are strange, of course. Strange enough. But it’s strange. Because…”
+“—Huh.”
 
-He said nothing.
+In that instant, how is one to describe the size of the shock that struck Louis down?
 
-“Because there isn’t a single Memory we ate where someone killed you, mister, but you have Memories of being killed!”
+No sound came out of her.
 
-It was an abnormality. An impossible, inexplicable paradox had appeared.
+Stunned by the enormity of it, the strength went out of her arms and her eyes flew open.
 
-Ah, perhaps Natsuki Subaru’s Memory had increased her vocabulary with words she would otherwise not have known. A paradox. A paradoxical emergency. Schrödinger, Maxwell, Einstein, Nikola Tesla—!
+Seizing the opening, the pinned Natsuki Subaru slipped out of her grip. He put distance between them and took up a fighting stance that did not amount to much of anything.
 
-“What is this?! What does this mean?! Memories aren’t delusions! The sediment clinging to a soul can’t be twisted any way it pleases! So this is a world you saw! This is a history you experienced! This is your story, mister, one that only you know!”
+It was a resistance she might have laughed at as downright comical, but Louis could not laugh at it.
 
-Louis ran her fingers into her long golden hair and let her burning impulse burst free. She could not keep it inside for even a second. The moment she did, Louis Arneb would explode—scatter in an explosion and have her mind smashed to pieces.
+She had no room to spare for laughing at such a thing.
 
-“New… new, new, new, new, new, new, new, new! A new set of values!”
+The shock of having seen an impossible thing ran clean through Louis’s small body.
 
-She had encountered it: something she did not know, had not seen, had not imagined or even considered. Lightning pierced her from head to toe, leaving her unable to think of anything else. If this was not destiny, what was it? What name could this emotion have?
+It was—
 
-“Mister, are you like us? Aren’t you a Sin Archbishop?”
+“Why do you have a *Memory* of dying?”
 
-Subaru did not answer.
+He gave her something in reply, short and harsh.
 
-“We’ve never met him directly, but Petelgeuse told us! He said the Factors should have arrived. He said all the seats of sin were filled, so eventually everyone would come together! That empty seat was yours—my seat, wasn’t it?”
+“No, that’s not all. That’s not all, onii-san. Having a *Memory* of dying is strange, of course. That’s plenty weird, see. But it’s strange. Because…”
 
-Subaru’s reaction was fierce.
+He said something else, sharper than before.
 
-“Ahahahahahaha! Don’t be angry, mister! Don’t confuse us any more than this! Our head is already full, and this tiny chest feels like it’ll burst—it hurts! Ah, ah, ah! Amazing, amazing, amazing!”
+“Because there’s no *Memory* of killing you in the *Memories* we ate, and yet you have a *Memory* of being killed!”
 
-Tapping her temples again and again, Louis sucked the Memory down to the bone. It was unbelievable. It could not be believed. Nothing but Gluttony could ever encounter something believable like this.
+That was an abnormal thing.
 
-Louis could share the same Memory, so she could believe Natsuki Subaru’s path. No—not believe it. She knew it as fact. This too had been a path Louis Arneb walked.
+An impossible, uncanny paradox was occurring.
 
-“Ah, what Pride! Unfair… unfair, unfair! Unfair, unfair, unfair, unfair, unfair, unfair, unfair, unfair, unfair, unfair! No, wonderful! Mister, you really can die again and again and again and again!”
+Aah, under the influence of Natsuki Subaru’s *Memory*, her repertoire of words she should never have known was expanding. A paradox. An emergency by paradox, and Schrödinger’s Maxwell’s Einstein is Nikola Tesla—!
 
-Subaru remained silent.
+“What is this?! What does it mean?! A *Memory* isn’t the same as a delusion, you know! The sediment stuck to a *soul* can’t be bent about however you please! So! This is a world onii-san saw! This is a history onii-san tasted! This is onii-san’s story, that only onii-san knows!”
 
-“Wow, amazing! You really die! You die horribly, mister! Again and again, helplessly, you die! Something like this exists, mister!”
+Pushing her fingers into her own long, long golden hair, Louis let the blazing impulse explode.
 
-Applause, cheers, a standing ovation, congratulations on having been born. Gratitude for the miracle of meeting you; a train for the future we will travel together.
+Not for one second could she store the impulse up without letting it out. The moment she did, Louis Arneb would explode. Explode and scatter, her mind smashed to fragments.
 
-“Inspiration bubbling up! Innovation through stimulation! Mister, did you come from somewhere that isn’t here, somewhere that isn’t anywhere?! Ah, I can’t think any—more…”
+“New… new new new new new new new new! A new set of values!”
 
-The emotion that had been gushing on without restraint suddenly made Louis notice a possibility. No—she listened to the voice inside her.
+That was the encounter she had had.
 
-Knowing unfamiliar sights, being born in an unknown world: those were a supreme full-course meal for the hunger of Louis’s curiosity. But the characteristic of Natsuki Subaru that deserved the most attention was—
+An encounter with an article beyond imagining, one Louis did not know, had never seen and never thought of.
 
-“Memories of death.”
+Lightning ran through her whole body, and she could think of nothing else. If this was not fate, what should it be called? What name should be put to this feeling?
 
-He possessed Memories beyond death, which could not exist and must never exist. This was fundamentally unlike a cheap trial tour called a near-death experience. It was something made possible because the soul had truly scattered, life had been severed, and the breath had stopped.
+“Onii-san, are you maybe the same as us? Aren’t you a Sin Archbishop?”
 
-Beyond the boundary between this world and the next, where one could never return, he had redone a life that should have been taken from him.
+He answered that at once, and loudly.
 
-“Return by Death.”
+“We’ve never met him directly, see, but Petelgeuse said so! That the Factor should have reached its mark. That the seats of sin are filled, so eventually all of them will be together! That empty seat—wasn’t it onii-san’s… wasn’t it *my* seat?”
 
-Louis gave that name to the greatest spectacle among the Memories born inside her. Experience of death had accumulated as Memories, and things that could never be carved into a Memory even once were surely handed down to his next self.
+Natsuki Subaru’s voice broke into a roar.
 
-That was how Natsuki Subaru had overcome every hardship.
+“Ahahahahahahaha! Don’t be angry, don’t be angry, onii-san! Don’t confuse us any more than this, onii-san! Our head’s already full to bursting, and this tiny little chest of ours feels like it’s going to split, it’s so hard. Aah, aah, aah! Amazing, amazing, amazing!”
 
-“Amazing, amazing, mister! You’re truly amazing! I’m moved. I’m moved! You can really do something like that. You conquer death and use it freely!”
+Tap, tap, tap, tap—tapping her own temple with a finger, Louis sucked the *Memory* down to the bone.
 
-Subaru resisted the praise.
+Hard to believe. Unbelievable. Nothing but Gluttony could ever come upon room to believe such a thing.
 
-“No, no, don’t be modest. We mean it. We really envy you. No one, absolutely no one, has Memories of death!”
+Because Louis could share the same *Memory*, she could believe in the road Natsuki Subaru had walked. No—not believe it: she knew it as fact.
 
-He objected again.
+Because this was a road Louis Arneb had walked as well.
 
-“And besides, why? Why are you fine even when we steal your Memories? How special are you? A soul save? A backup? Invariance? It makes no sense, it makes no sense!”
+“Aah, what Pride!! No fair… no fair, no fair! No fair no fair no fair no fair no fair no fair no fair no fair no fair no fair!! —No, wonderful! Onii-san, you really can die over and over, over and over and over!”
 
-Inside the struggling Natsuki Subaru were death after death after death. It was an emotion Louis could never have obtained. More than that, the power to keep dying without end, to pile death upon death, was an object of envy.
+He shouted back at her.
 
-“I want it.”
+“Wow, amazing! You really are dying! Dying horribly, onii-san! Over and over, dying with nothing you can do about it, onii-san! So things like this do happen, onii-san!”
 
-She wanted the power of Return by Death. Not because it allowed repeated death. That fresh sensation drew Louis powerfully, of course, but more important was that it allowed one to start over.
+Applause and acclaim, a standing ovation, congratulations on getting yourself born.
 
-Louis Arneb sought the best life. The conclusion she had reached after devouring many lives was that the best life was not a wealthy one, not one loved by many, not one blessed with high status.
+Thanks for the miracle of meeting you, a train to the future that runs on with me.
 
-The best life was a life that went as one wished.
+“Inspiration welling up! Innovation from the stimulation! Onii-san, you came from somewhere that isn’t here, from nowhere at all?! Aah, honestly, it’s beyond anything we can th…ink.”
 
-Everything occurred just as she believed, expected, and desired. A perfect world, without defects, incompleteness, or absurdity. Louis had always sought a way to realize it. The answer had been a darkness that never emerged inside her, but now she understood.
+Soaking in the emotion that gushed up without check, offering it no resistance, Louis suddenly noticed the possibility. No—she listened to the voice inside herself.
 
-“Return by Death.”
+That he knew scenery he had no way of knowing, and that he was born of an unknown world, were certainly a superb full course to fill the hunger of Louis’s curiosity.
 
-With it, unpleasant things and mistakes could be taken back. If one knew what happened in the future, one could deal with it. If one knew what mistake would be made, what absurdity awaited, what incompleteness one would meet—if only one knew.
+But the characteristic of Natsuki Subaru that deserved most attention was—
 
-“We can live the best life!”
+“—the memory of *death*.”
 
-Subaru objected.
+A memory that could not exist, that absolutely must not exist: a memory of what lay beyond *death*.
 
-“How? How can we take it? If your Return by Death is an Authority, we can’t steal it just by eating. It isn’t something attached to a Memory or a Name. Witch Factors are Od Lagna’s opposite! They won’t be surrendered so easily! So…”
+It differed at the root from a near-death experience, that cheap little trial tour. It was a phenomenon that held only because, as a matter of fact, the *soul* had been smashed apart, life torn through, the breath stopped.
 
-To take an Authority, she would have to take the Witch Factor itself. Louis did not know how. She had never wanted another Sin Archbishop’s Authority before. Just touching those people was revolting.
+The far side of the Sanzu River, the boundary between this life and the next, from which there is no coming back. Neither swimming it nor stepping over it—a *Memory* of redoing a life that ought to have been taken away.
 
-But—
+“—Return by Death.”
 
-“Mister, can you use Petelgeuse’s Authority after killing him?”
+That was what Louis called the *Memory* that had sprouted inside her, its greatest attraction of all.
 
-The Unseen Hand in the Memory had fewer limbs and a shorter range than the original, but it was certainly the power that madman had used. That could mean nothing but multiple Witch Factors stored inside Natsuki Subaru.
+Experiences of *death*, over and over, accumulating as memory; a thing that ought never once to be engraved into *Memory*, carried over to the next self as something certain. That was how Natsuki Subaru had overcome every hardship.
 
-If Witch Factors could be stored—
+“Amazing, amazing, onii-san! Truly amazing! We’re moved. We’re impressed. You really can do such a thing. Conquering *death*, and free to do as you like!”
 
-“Absolutely, whatever it takes, we’ll obtain Return by Death. Your Authority is our hope, mister. If we obtain it, we…”
+He said something to that, sharply.
 
-Subaru tried to stop her.
+“No, no, don’t be modest. We’re serious, you know? We seriously think onii-san is enviable. Because a memory of *death* is something absolutely nobody has!”
 
-“We can live our own life!”
+He was still talking, still refusing her.
 
-*I want to be happy.*
+“And besides, besides, why is it? Why are we fine even after taking your *Memory*? How are you so special? A save of the *soul*? A backup? Invariance? It makes no sense, no sense at all!”
 
-*I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
+Inside the struggling Natsuki Subaru there existed *Memories* of dying, any number of them.
 
-*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
+That was an emotion Louis could never have obtained. And beyond that, the ability to go on dying without end, the power to pile *death* on *death*, was the object of her envy.
 
-“The way is right in front of us… the way…”
+“—I want it.”
 
-Subaru spoke with force.
+She wanted the power of Return by Death.
 
-“Shut up! Return by Death isn’t something good? Someone who has it can’t understand someone who doesn’t!”
+Not because it let one repeat *death*. That fresh emotion was certainly an element that drew Louis endlessly, but more important than that was that it let one *do things over*.
 
-She was sick of ready-made persuasion she had heard somewhere before. It was absurd for a person who had freely used such a power to hate using it. She would obtain it. Absolutely, absolutely, absolutely.
+Louis Arneb was looking for the finest life.
 
-How?
+And the conclusion Louis had drawn after devouring lives of every kind was that the finest life is not being wealthy, nor being loved by great numbers, nor being favoured with high station.
 
-“How can we take the Authority… no. No, that’s wrong. Wrong, and because it’s wrong, it’s different, it’s too different, so it’s wrong, because it’s different! Excessive drinking! Gluttony!”
+The finest life is a life that *goes as you wish*.
 
-Louis clapped her hands sharply and opened her eyes wide. Baring sharp teeth, she applauded her own brilliance. Somewhere along the way, she had exchanged means and end.
+Everything happening as you believed it would, as you expected, as you hoped.
 
-But no. That was not it.
+A perfect world with no defect in it, no incompleteness, no absurdity.
 
-Louis wanted to Return by Death. She wanted to obtain that Authority and live the best life amusingly, as she pleased. Taking it was not the goal.
+She had been searching all along for a way to bring that about. The answer had been a darkness that went on refusing to be born inside Louis, but at last she knew it.
 
-Being Gluttony’s Sin Archbishop for so long had made her habitually think of everything in violent terms. That was no good. It trapped her in fixed ideas, and that was the cause of defeat.
+“—Return by Death.”
 
-It was simple. If she did not have to take it, only obtain it—
+If she got hold of that, she could take back the things she hated, and the failures.
 
-“We only have to become you, mister.”
+If she knew what would happen in the future, she could deal with it. What failures she would make, what absurdity waited, what incompleteness she would run up against—so long as she knew.
 
-Subaru gave no answer.
+“We can live the finest life—!”
 
-“We become you. If we become you and have Gluttony’s Authority eat us… then we can integrate the Witch Factors. You can store them, because you’re you.”
+Natsuki Subaru’s voice cut across hers.
 
-Louis seized her cheeks with both hands and pulled them hard. It was not a cute gesture. She did it painfully, intending to hurt herself. She meant to tear flesh and blood apart, to divide herself.
+“What do we do? How can we take it? If onii-san’s Return by Death is an Authority, we can’t take it just by eating. It isn’t like the things that come attached to a *Memory* and a *Name*. A Witch Factor is Od Lagna’s counterpart! It won’t be let go of easily! So…”
 
-“Do you know the Three Great Demon Beasts? The Witch Factor’s holders before us made those monsters. We can do something similar. We never did because there was no reason, but…”
+So, if she meant to take the Authority, she would have to take it together with the Witch Factor.
 
-Subaru was silent.
+But Louis did not know a way to take a Witch Factor either. Until now she had never once wanted another Sin Archbishop’s Authority. Creatures like that were revolting even to touch.
 
-“We can do anything, if we decide to.”
+And yet—
 
-*We can do anything, if we decide to.*
+“Onii-san, the Authority of the Petelgeuse you killed—can you use it…?”
 
-That was the potential of a monster. The potential of a pure being not yet born. The potential of one fated to live the best life from this day onward. That was the fate of Louis Arneb, the happiest being of all.
+The Unseen Hand inside his *Memory* was weakened in both number and reach compared with the original, but it was beyond question the power that madman had wielded. Which was to say it was nothing less than proof that several Witch Factors were stocked inside Natsuki Subaru.
 
-““That is what we are.””
+A stock of Witch Factors—if that was possible—
 
-Louis’s words came slowly, overlapping as they were spoken. It was no hallucination or mistake of hearing. The same voice, the same manner of speaking, the same person had doubled.
+“We’ll get Return by Death, absolutely, whatever it takes. Onii-san’s Authority is our hope. If we get it, we’ll…”
 
-“Mister, your Memories said Arneb is the constellation Lepus, didn’t they? And we’re surprised to learn that you and your friends destroyed the Great Rabbit.”
+He raised his voice again.
 
-“But if so, is it not much of a surprise? Why did we multiply? Or are you overjoyed to have another adorable Louis-chan? No? No, right. You’re not the type who lusts after little girls, mister. Hmm, is that so?”
+“We’ll be able to live our own life!!”
 
-Louis put an arm around the identical Louis beside her. Here in the Corridor of Memories, isolated from reality, Louis had no body; she was only a Witch Factor bound to a soul. Apparently the three siblings’ names corresponded to the Three Great Demon Beasts, but that did not matter.
+*I want to be… happy.*
 
-What mattered was that Louis Arneb had split her Witch Factor in two and increased to two. Lye and Roy, who feared losing themselves through Solar Eclipse, probably could not do such a thing. Learning that the self could be copied led to the loss of one’s essence.
+*I want to be happy. I want to be happy. I want to be happy.*
 
-But that did not apply to Louis, whose self had been vague from the beginning. One Louis and two Louis: now it could be done. Now Louis Arneb could gain Natsuki Subaru’s Authority.
+*I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy. I want to be happy—*
 
-Subaru said something.
+“The way to do it is right in front of us… the way, right there…!”
 
-“Hm? What?”
+He said something then, flatly.
 
-Looking at the boy who contained the Witch Factor filled Louis with affection unrelated to Return by Death. Annoyed by it, Louis abandoned the Memory she had brought to the surface, peeling it from her soul and throwing it away as though it had become useless.
+“—Kh! You have no right! Return by Death isn’t such a good thing, you say? Someone who has it hasn’t the least idea how someone who doesn’t feels!”
 
-No, it *was* useless now. Every Memory had been only a stopgap, a snack before finding the best life. At last, Louis Arneb had reached her own full course.
+Ready-made persuasion, the sort you have heard somewhere before, was tiresome.
 
-““We can do anything, if we decide to.””
+For a man who had used that power to his heart’s content to say he was loath to use it was absurd.
 
-So she would do exactly that. She would consume Natsuki Subaru from within; then consume him from without, leaving nothing. Louis Arneb would obtain Natsuki Subaru.
+So she would get it. Absolutely. Absolutely, absolutely, absolutely.
 
-The vessel said something until the very end. Yet what it said did not matter anymore. Louis licked away the sediment clinging to his soul and inherited his Memories.
+How—
 
-Then, inside the vessel that had forgotten everything, Louis herself joined the Witch Factor.
+“How can we take the Authority… no. No, it’s wrong, and since it’s wrong, you’ve got it wrong, and you’re too wrong for words, so you’ve got it wrong, I tell you, and precisely because you’ve got it wrong! Intemperance! Gluttony!”
 
-All that remained was—
+Clapping her hands together hard, Louis opened her eyes wide.
 
-“All that remains is to wait for it to be finished.”
+Baring sharp fangs, she gave herself an ovation for how brilliant she was.
 
-Louis was used to waiting in the Corridor of Memories. The problem was handling the Memories. To take Memories from someone she had already eaten once required ingenuity. For the gourmand Authority, a menu with the same name and the same flavor could not be recognized as a different dish.
+Before she had noticed it, means and end had traded places.
 
-She would have to change the seasoning of the soul until it had become something else—something different enough to forget that it had once rested on Louis’s tongue. She waited in anticipation, hoping it would become the supreme taste Louis Arneb had sought, the best, highest, finest dish.
+But that was not it. That was not it at all.
 
-She waited longingly, licking her lips and counting down to that moment—
+Louis wanted to Return by Death; she wanted to get hold of the Authority of Return by Death and live the finest life amusingly and well. Taking it away was not the object.
+
+Do the work of Sin Archbishop representing Gluttony long enough and you pick up the habit of thinking about things in dangerous terms, which is no good. Troublesome. You get caught in fixed ideas, and that is what loses you the fight.
+
+It was simple. If instead of taking it she was to obtain it—
+
+“—we only have to become it.”
+
+He demanded to know what she meant.
+
+“We only have to become onii-san. If we become onii-san and let the Authority of Gluttony eat us… the Witch Factors can be integrated. They can be stocked, if it’s onii-san.”
+
+So saying, Louis pinched her own cheeks with both hands and pulled at them, roughly, hard.
+
+It was not a cute gesture. She did it painfully, meaning to injure. To what end? To tear flesh and blood apart, and divide herself in two.
+
+“Do you know about the Three Great Witchbeasts? Those were made, apparently, by a holder of the Witch Factor a long, long way before us. We can do something like it too. There was never any point in doing it, so we didn’t… but, you see.”
+
+He spoke, and did not stop at one word.
+
+“—We can do anything, if we set our minds to it.”
+
+We can do anything, if we set our minds to it.
+
+That is what a monster of possibility is.
+
+That is what the possibility of an innocent being not yet born into the world is.
+
+That is the one fated, from here on, to live the finest life.
+
+That is the fate of Louis Arneb, the most fortunate being of all.
+
+“—That’s what we are, the two of us.”
+
+The words Louis spun out slowly overlapped one another, and were voiced.
+
+The phenomenon of the same voice sounding doubled was no auditory hallucination, nor any kind of mishearing. It was exactly what had happened: the same voice, the same manner of speech, the same person, doubled.
+
+“We got a shock out of onii-san’s *Memory*—Arneb is in the constellation of the hare, isn’t it? And that it was you people who destroyed the Great Rabbit was a surprise too.”
+
+“But then maybe it doesn’t come as much of a surprise? Which is it—why we’ve increased, or is it that cute little Louis has increased and onii-san is overjoyed? No? No. Onii-san isn’t the type to lust after little girls. Hmm, is that so?”
+
+Watching him stare, rigid with astonishment, Louis put an arm around the existence standing right beside her—which is to say, around the same Louis. That this was the Corridor of Memories, a place cut off from reality; that Louis was an existence in which a bodiless Witch Factor and a *soul* were merely bound together; and that the three siblings’ names, it seemed, each corresponded to one of the Three Great Witchbeasts—well, none of that mattered.
+
+At any rate, by splitting the Witch Factor in two, Louis Arneb increased to two.
+
+It was probably a trick beyond Lye and Roy, those two who feared losing their egos by using Solar Eclipse. To know that the self can be copied leads on to the loss of the essential self as well.
+
+But Louis, whose self had been vaguely established to begin with, was not touched by that.
+
+One Louis and two Louises: this much she could do.
+
+And with this, Louis Arneb could obtain Natsuki Subaru’s Authority.
+
+The boy said something.
+
+“Huh? What?”
+
+Whatever it was, the boy who was the vessel of the Witch Factor flung it at her.
+
+Looking at that boy, quite apart from the attraction of Return by Death, a simple affection welled up in her. That was hateful, and Louis abandoned the *Memory* she had let float up to the surface.
+
+Tearing it off her own *soul*, she flung it away as though it had no further use.
+
+No—not as though. In fact it had no further use.
+
+Every *Memory* had been a stopgap, a bit of nibbling on the way to finding the finest life. But Louis Arneb had reached her own full course at last.
+
+“—We can do anything, if we set our minds to it.”
+
+So she would let herself do exactly that.
+
+From the inside she would eat away at Natsuki Subaru. And the Natsuki Subaru eaten away at, she would suck clean from the outside, leaving nothing—Louis Arneb would obtain Natsuki Subaru.
+
+Words came out of him, low and certain.
+
+Right to the very last, the vessel was saying something.
+
+But what it was saying no longer mattered in the least. Licking up the sediment crusted onto the *soul* with her tongue, Louis inherited the *Memory*.
+
+And then, inside the vessel that had forgotten everything, Louis joined herself to the Witch Factor.
+
+After that—
+
+“After that, all we have to do is wait for it to be finished.”
+
+In the Corridor of Memories, she was used to waiting.
+
+The problem was the handling of the *Memory*. To take a *Memory* a second time from someone she had eaten once required some contrivance. The same name, the same flavour on the menu—a Gourmet Authority would not accept it as a different thing.
+
+So it was necessary to change the seasoning from the *soul* upward.
+
+Different enough that it would forget it had ever once been on Louis’s tongue, on Gluttony’s tongue.
+
+Different enough, she hoped, to become the finest of flavours, the one Louis Arneb had waited for.
+
+Different enough to be finished as the greatest, the highest, the very best of dishes.
+
+Counting the moments off on her fingers, licking her lips, longing for it—
 
 ***
 
-“Well? Did you see what you wanted to see, Louis Arneb?”
+“Well? Did you get to see what you wanted to see? —Louis Arneb.”
 
-“Huh?”
+“Eh?”
 
-The sudden address woke Louis’s awareness, and her eyes went round. After blinking several times, she checked where she was. She stood in a white world, white floor and white sky all around, wearing a vacant expression.
+At the sudden address, Louis woke to consciousness and opened her eyes wide.
 
-She touched her own face, patting it over and over. There was no mirror here, so she could not see it, but the feel was unquestionably her own face. This place offered no suitable amusement; the only things she could touch were her own face and body.
+Blinking several times, she checked where she was. White surroundings, a white floor and a white sky; standing in the middle of a world white all over, Louis wore a blank face.
 
-She had touched her face until she was sick of it. So touching that overfamiliar face told her at once what had become of it and her body.
+No sound came out of her.
 
-It was back to normal. Yes, back to normal. This was Louis’s own body.
+Touching her own face with her hand, she patted at it, checking the feel.
 
-“Did you see what you wanted to see?”
+There was no mirror here, so she could not see, but this feel was unmistakably her own face. This place had no proper entertainment in it, and there was nothing to touch except her own face and body. So she had touched her own face until she was sick of touching it. And so, touching a face she was sick of touching, she knew at once what had become of her face and her body.
 
-Louis checked herself slowly and blankly. Once she had finished, the question came again. She raised her face and looked at the person who had stood before her all along.
+Back as it was. Yes, back as it was. This was Louis’s own body.
 
-A boy with short black hair, sharp triangular eyes, a long torso and short legs, dressed shabbily.
+“Did you get to see what you wanted to see?”
 
-His name was Natsuki Subaru. Until moments before, he had been the being Louis herself had joined as a Witch Factor. And—
+Slowly, blankly, Louis went on checking herself over.
 
-“Ah.”
+When that had reached a pause, the question was suddenly put to her once again. Raising her face, Louis looked ahead, at the person who had been standing in front of her all along.
 
-He was the unimaginable madman with the Authority to Return by Death.
+A boy with shortish black hair and sharp eyes showing white beneath the irises, long in the body and short in the leg, shabbily dressed.
 
-“Noooooooooooooooooooo!”
+His name was Natsuki Subaru. The existence with which Louis herself had been unified as a Witch Factor until moments ago, and—
 
-Louis screamed. She opened her mouth and screamed with every ounce of strength she could command.
+“—Ah.”
 
-If she did not, she would be crushed by fear, menace, despair. The madness of the madman who continued onward, dying again and again, had caught her.
+—and an existence of unimaginable madness, holding the Authority to Return by Death.
 
-“I don’t want to die! We don’t want to die! No, no, no, no, no, no, no, no, no, no, no! No! No!”
+“Ih, yaaaaaaaaaaaaaaaaaaaaaah—!!”
 
-Shaking her head, collapsing onto the ground and scrambling backward, Louis pleaded desperately.
+Louis opened her mouth and screamed.
 
-Joining with that being, Louis had experienced death. She had tasted it. By being taken into the soul that Returned by Death, she had felt Return by Death itself, which turned even time back.
+With all her strength, as loudly as she could, with her whole being, she screamed.
 
-The Memories of death in Natsuki Subaru’s Memory had been incomplete. A Memory was only a Memory. It could not contain the fresh, sensational shock of that instant, that moment, that time—the impact that, once missed, could never return.
+If she did not, she would be crushed. By fear, by menace, by despair. She would be caught by the madness of a madman who repeated *death* over and over and went on forward.
 
-That was why Louis had craved it. She had craved knowing what death tasted like. Even if death had been less vivid than she expected, the right to live a life where she could start over through Return by Death would have repaid her more than enough.
+“We don’t want to die! We don’t want to die! No, no, no, no, no, no, no, no, no, no, no! No! Nooo!!”
 
-That was what she had thought—until she actually tasted death.
+Shaking her head, collapsing onto the bare ground, scrabbling backwards, Louis pleaded desperately.
 
-“Something like that… there’s no way anyone can endure it! That pain! That loss! There’s no way anyone can stand it! Impossible! Impossible, impossible! Absolutely impossible! No!”
+By being unified with that existence, Louis had experienced *death*. Tasted it. By being taken into a *soul* that returned by death, she had felt Return by Death, which runs back even through time.
 
-Not once had there been an easy death. Not once had death felt sweet. Not once had Subaru wanted to die himself. Yet Natsuki Subaru had tasted it more than twenty times, and reenacted it.
+The memory of *death* had been incomplete with Natsuki Subaru’s *Memory* alone.
 
-“Only something that isn’t human could endure that! A monster! You’re a monster!”
+Memory, in the end, is nothing but memory. The sensational shock of that instant, that split second, that particular moment—fresh, and never to be had again once missed—cannot be got from it.
 
-She could not do it. There was no way she could.
+So she had craved it. She had craved to know what flavour *death* had.
 
-Louis had devoured many lives, violated every kind of soul, and sought her own life. She had believed she possessed the right, the privilege, to do so. That was why she had reached out for Natsuki Subaru’s soul—and in return, her sweet dream had been shattered.
+Even if *death* proved less vivid than Louis had expected, the right to walk a life that could be done over, using the Authority called Return by Death, would leave change to spare.
+
+That was what she had thought. Until she tasted *death* for herself.
+
+“That… there’s no way anyone could bear that! That suffering! That loss! There’s no way to bear it! Impossible! Impossible, impossible! Absolutely impossible! No!”
+
+Not once had there been an easy way to die.
+
+Not once had *death* felt sweet.
+
+Not once had it been possible to want to die.
+
+And Natsuki Subaru had tasted it more than twenty times over, and performed it again.
+
+“Nobody who could bear a thing like that is human! A monster! A monsterrr!”
+
+She could not. There was no way she could.
+
+Louis had devoured the lives of many people, violated every kind of *soul*, and searched for a life of her own.
+
+She had believed the right to do so, the privilege of it, was hers.
+
+And so she had put her hand out to Natsuki Subaru’s *soul* as well—and in the end her sweet heart was smashed.
 
 Because—
 
-“A human heart can’t endure its own death!”
+“—the human heart can’t bear the thought of dying!!”
 
-*I want to be happy.*
+*I want to be… happy.*
 
 *I want to be happy. I want to be happy. I want to be happy. I want to be happy.*
 
-*I wanted to be happy.*
+*I want to be happy. I want to be happy. I want to be happy. I want to be ha—I wanted to be happy.*
 
-Louis Arneb had always, always dreamed of that wish. She had believed without a shred of guilt that she had the right to trample all things and use her power to win the best life.
+*I wanted to be… happy.*
 
-That premise crumbled. She had wanted to be happy. But now, what she wished for was different.
+That was the wish Louis Arneb had gone on picturing all that long, long while.
+
+She had the right to trample everything there was underfoot and use her power to win the finest life. Because she could believe that without a scruple, Louis had been able to live until today.
+
+And that, that, that, that premise, was collapsing.
+
+*I wanted to be… happy.* But now, now her wish was different.
 
 “I don’t want to die.”
 
 *I don’t want to die.*
 
-*I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die.*
+*I don’t want to die. I don’t want to die. I don’t want to die.*
 
-“That’s why I told you when you tried to eat me,” Subaru said.
+*I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die. I don’t want to die—*
 
-Louis held her head and crouched, desperately trying to protect herself. From immediately beside her, from over the Louis who could not raise her face, his voice fell.
+“—So back when you tried to eat me, I told you.”
 
-She did not even want to hear it. Hearing it was terrifying. But whatever might happen if she did not hear it was terrifying too. She was afraid of dying.
+Holding her head, crouching down, shaking it in refusal, Louis tried desperately to protect herself.
 
-So she had no choice but to listen.
+Right beside that Louis, from right above the Louis who could not raise her face, a voice came down.
 
-Looking down at the shrunken, trembling Louis, the voice continued. It began by saying that he had warned her.
+She did not want to hear even that. To hear was terrifying. But whatever might come down on her because she had not heard was terrifying too. She was afraid to die.
 
-“You’ll definitely regret it.”
+So there was nothing for it but to listen.
+
+And so, looking down at the Louis huddled in her fear, the voice went on. Prefacing it with the fact that he had given her fair warning—
+
+“—that you were absolutely going to regret it.”

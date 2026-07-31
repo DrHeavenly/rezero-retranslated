@@ -40,9 +40,9 @@ Emilia clenched her fist as though power were welling up inside her, then prompt
 
 Even so, the image of Shaula defeating her was carved into Subaru’s mind. He could not take it as grounds for optimism.
 
-“But the conditions were different. You were able to attack one-sidedly from the tower then. If you were close enough to see each other’s faces, Emilia-tan wouldn’t necessarily lose.”
+“But the conditions were different. Shaula could attack one-sidedly from the tower then. At a distance where they could see each other’s faces, Emilia-tan wouldn’t necessarily lose.”
 
-“What’re you talkin’ about? What is it?” Shaula asked.
+“What is it? What is it?” Shaula asked.
 
 “I was saying you’ve got crazy-good eyesight. You fired on us accurately from the tower when we were way off in the distance, right? How does that work?”
 
@@ -232,7 +232,7 @@ At his gentle words, Patrasche curled up, closed her yellow eyes, and went to sl
 
 That was enough. Patrasche had done more than enough.
 
-“Any change in Rem? If healing is this room’s reason for existing, can it do anything for her condition?”
+“Any change in Rem? If healing is this room’s raison d’être, can it do anything for her condition?”
 
 “Unfortunately, there is little hope of that. For better or worse, there has been no progress. It cannot heal what is neither injury nor illness. That seems to be its judgment.”
 
@@ -280,7 +280,7 @@ Ram understood the words were not meant for her and did not intrude. Satisfied b
 
 Then, just as he was leaving, he stopped.
 
-“Come to think of it, you said you couldn’t leave Rem alone, but the room was empty when we came down. Why’d you go out of your way to come downstairs?”
+“Come to think of it, you said you couldn’t leave Rem alone, but you left it empty just now, didn’t you? Why’d you go out of your way to come downstairs?”
 
 Ram said nothing.
 
@@ -454,7 +454,7 @@ But Subaru had no urge to laugh at the mistake. This room had clearly been creat
 
 “So how do we get to this all-important riddle?”
 
-“Touch that slab and it will begin, I suppose,” Beatrice told him.
+“Um, you just touch that slab,” Emilia said. “I think that’s what starts it.”
 
 “So I just touch the monolith.”
 
@@ -486,7 +486,7 @@ Its surface shining, the monolith fired copies of itself from its rear one after
 
 Countless monoliths took their places throughout the white space. Subaru stared, dumbstruck by the transformation. Then a voice passed through his eardrums and rang directly inside his brain.
 
-“Of the hero destroyed by Shaula, touch upon the brightest.”
+> Touch the brightest of the hero destroyed by Shaula.
 
 Subaru’s breath caught.
 

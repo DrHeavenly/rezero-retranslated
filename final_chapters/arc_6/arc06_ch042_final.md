@@ -62,7 +62,7 @@ And there was the wound to her head, likely the final blow that had taken her li
 
 It was as though someone had swung a huge hammer down upon the head of a person lying there.
 
-No other method could explain a head crushed and scattered, its contents sprayed all around in such a savage way. Something terribly huge had pulverized her head.
+No other method could explain a head crushed and scattered, its contents sprayed all around in such a savage way. Some terribly huge impact had pulverized her head.
 
 Shaula’s head had been crushed out of existence.
 
@@ -104,7 +104,7 @@ Subaru murmured it, lowered the arm that covered his face, and sat up. He wiped 
 
 Someone had shoved him in the back and sent him crashing far below.
 
-His own corpse must have become an unrecognizable lump of ruined flesh. He felt a little relief that he could not have the experience of seeing his own dead body.
+His own corpse must have become a lump of flesh too ruined to look at twice. He felt a little relief that he could not have the experience of seeing his own dead body.
 
 If he ever saw himself dead with his own eyes, he would never keep his sanity.
 
@@ -246,7 +246,7 @@ There were corpses. There were only corpses. Corpses lay everywhere.
 
 He could not understand what was happening.
 
-He could not be sure reality was happening.
+He could not tell what was happening. Reality itself felt unsteady.
 
 In an ideal world, everyone but Subaru dying would have been the condition for peace.
 
@@ -490,9 +490,9 @@ Then it gained astounding speed. Escaping the torrent closing from behind, it le
 
 No matter how much momentum the leap had, it would eventually fail. Gravity would catch it, and it would fall freely into the shadows below.
 
-But the lizard overcame that desperate situation with a startling change in circumstances.
+But the lizard overcame that desperate situation with a change in the circumstances and an astonishing method.
 
-The sharp ends of its two feet drove into the tower wall. Of course, clinging to a wall would not spare it from falling forever—if that wall was vertical.
+The sharp ends of its two feet drove into the tower wall. Of course, clinging to a wall would not save it from falling in the end—if that wall was vertical.
 
 With a surge from its throat, the lizard ran along the wall.
 
@@ -592,7 +592,7 @@ He woke upon a vine bed, its feel supple, to the bell-clear voice and its owner 
 
 “Emi… lia…”
 
-“Oh, Subaru, thank goodness. You’re awake. I was sooooo worried.”
+“Oh, Subaru, thank goodness. You’re awake. I was reaaally worried.”
 
 Before Subaru’s barely opened eyes was the relieved face of the girl, Emilia. Seeing him awake, she eased her worry and smiled.
 
@@ -612,7 +612,7 @@ Her life was in his hands, and her reaction was strangely slow. It almost—
 
 At the voice from close by, Subaru immediately took his hands from Emilia’s neck.
 
-He looked and met Beatrice’s eyes. She stood at the bedside with her short arms folded, snorting in exasperation. Emilia gave a wry smile at her words.
+He looked and met Beatrice’s eyes. She stood at the bedside with her short arms folded, snorting in exasperation. “That’s true,” Emilia said, smiling wryly at her words.
 
 “But if he’s only half asleep, that’s totally fine. I was afraid something much worse had happened… When we found Subaru collapsed, Beatrice looked like she was going to cry too.”
 

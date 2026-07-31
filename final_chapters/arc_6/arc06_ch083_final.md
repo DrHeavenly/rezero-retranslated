@@ -1,547 +1,421 @@
 # Chapter 83 — Ram
 
-She remembered it red, red, everything swallowed by flames.
+Red, red—she remembered it, everything wrapped in flames that burned.
 
-The quiet, stagnant, decaying days had ended without warning. Before that insane violence, the title of strongest demi-human race, the office of village headman feared by everyone in the village, even the universal love of parents protecting their children—none of it meant anything.
+The calm, stagnant, decadent days came to an abrupt end. Before that mad violence, the title of strongest of the demihuman races, the office of a village chief who was the most feared man in the village, the universal love of parents guarding their children, none of it carried any meaning at all.
 
-Realizing the slaughter had spread too late was a bitter failure. No. In this case, perhaps she ought to praise the enemy’s efficiency instead.
+That they were slow to notice the slaughter spreading was a bitter thing. No, in this case it might be the enemy’s efficiency that deserved the praise instead. They were things the world loathed, shunned, drove out, persecuted, and so they knew how to lurk in the dark, to kill their presence, to keep sound at a distance, to creep close. You could say the outcome had already been decided at the point of the first surprise attack. A faint stagnation mixed into the mana in the air, and by the time the horns caught the change, it was too late.
 
-They were things the world hated, shunned, rejected, persecuted. So they knew how to lurk in darkness, kill their presence, keep sound at a distance, and creep close. By the time the first surprise attack came, the outcome had already been decided.
+First, the opening move shaved away half of the village’s people, leaving fewer than half of those who could fight. On top of that, half again of those who did feel the change took it for some mistake and failed to see the urgency. To put it simply, peace and quiet had rotted their hearts.
 
-A faint stagnation had mixed into the mana in the air. By the time the horns felt the disturbance, it was too late. The opening blow had cut the village population in half, leaving less than half of those remaining capable of fighting. Of those who sensed something wrong, another half could not grasp the urgency, thinking it must be some mistake.
+The oni had once been called the strongest of the demihuman races, and it was even said that if they had taken part in the Demihuman War the situation of the Kingdom of Lugunica would have turned out differently. Even if that historical *what if* had come to pass, the oni surely could not have achieved much of anything.
 
-Put simply, their hearts had been rotten with peace and security. The oni had once been called the strongest demi-human race; it was even said that Lugunica’s fortunes would have changed had they joined the Demi-Human War. Yet even if that historical ‘if’ had come true, the oni could not have achieved much.
+In any case, the half thinned out by the first strike was thinned by half again with the second. By this point fires were rising all over the village, and by the time death cries were carrying into a night sky lit red, every oni in the village had sensed that something was wrong. Yet only two of them realized, at that moment, that the oni were being destroyed—
 
-In any event, the half lost in the first strike was halved again by the second. By the time flames rose from every part of the village and death cries rang into the red-lit sky, every oni there had realized something was wrong.
+“Ram! Break out of the ring! It is enough if you live!!”
 
-Only two had realized that the oni were about to perish.
+The elder roared it, his two great horns swollen huge, the muscles of his whole body bulging. He had come leaping out of his house with his own weapon, a great blade, on his shoulder, and he flung the words at Ram as she cut foot soldiers open with wind. Live: he did not say it out of concern for Ram. He said it because the elder, of them all, was the one who believed most doggedly that Ram was the shining future of the oni.
 
-“Ram! Break through the encirclement! So long as you live, that is enough!” the elder roared.
+The glory of the oni of old, the return of the Oni God who had held mastery in the age of the Witch. That was the role wanted of the prodigy called Ram, and it must have been the heartfelt wish of the last chief of a people who had forgotten how to fight.
 
-His two enormous horns had swollen larger, and the muscles all over his body had bulged. Carrying the great sword that was his weapon, he burst from his house and shouted at Ram as she sliced through lesser soldiers with the wind. He told her to live, not because he was concerned for her.
+“Hah!”
 
-The elder was the one who most doggedly believed Ram was the oni’s glorious future. The return of the Oni God, who had ruled in the age of the Witches: that was the role expected of the prodigy named Ram, and surely the desperate wish of the last chieftain of an oni people that had forgotten how to fight.
+Ram felt like snorting it away with a laugh: ridiculous. At this late hour, the wish of the oni who stood for the whole village was to entrust the fulfillment of an impossible dream to the future? Gather their people quickly, attempt a counterattack against the enemy, there was any number of things that could be done. But Ram had no intention of putting any of it to the chief. This night was not the cause. Long ago, long since, Ram had given up on her own kind.
 
-“Hah.”
+“The glory of the oni…”
 
-She wanted to snort and laugh at him. At a time like this, the oni representative’s wish was to entrust the fulfillment of an impossible dream to the future? He could gather the others quickly and attempt a counterattack. There was any number of things he could do.
+Worthless. Worthless. Worthless.
 
-But Ram had no intention of offering that advice to the chieftain. It was not because of this night. Long ago, she had given up on her own people.
+That the purest blood of that people ran in her own body was a hideous fact as well. True, when she wished for power her blood boiled, exhilaration took hold of her whole body, and she was filled with a sense of omnipotence, as though every last thing that existed were there for her sake. In fact, had Ram grown up sound, that omnipotence might have become real.
 
-“The oni’s glory…”
+But Ram did not want it. Rather than give herself the airs of a god’s child in a narrow little world, Ram had a future she wanted to choose. It was worth far more than being fêted as the return of the Oni God, far more than a life spent as the portable shrine of a bloodline that clung to a glory already perished.
 
-Ridiculous. Ridiculous. Ridiculous.
+To live as ■■’s ■.
 
-The fact that the purest blood of those oni ran through her was itself abhorrent. Certainly, if she wished for power, her blood would boil, elation would take hold of her body, and she would be filled with an omnipotence that made every last thing seem to exist for her sake.
+Silence.
 
-Had Ram grown up soundly, that omnipotence might have become real. But she did not want it. More than posing as a child of god in this narrow world, Ram had a future she wanted to choose.
+She gathered her awareness at her brow and drew the hotly glowing mana in through her white horn and on through her whole body. When she willed it strongly, Ram’s perception widened, greatly, greatly, hijacking the sight of every living thing around her, until she had a perfect grasp of what was happening in the small village.
 
-It was worth far more than being celebrated as the Oni God’s return. Worth far more than living as the ceremonial standard of blood relatives clinging to a glory already dead and gone.
+The enemy were many, and a cordon had been drawn so that no one would escape the village. The response had lagged at the outset, and those who managed any resistance worth the name were half of a half. Even their number had already dwindled to what one hand could count, and the oni’s stubborn pride seemed to be out of stock. The elder alone appeared to be fighting hard, but the enemies gathered on him were quite seasoned hands, and the presence of the elder, sinking into the losing side of it, was clad in a dense *death*.
 
-To live as ■ to ■■.
+“■■.”
 
-Ram focused her awareness upon her forehead and drew the hotly illumined mana from her white horn into her entire body. If she willed it strongly, her perception expanded, and expanded, until it commandeered the sight of every living thing around her and let her perfectly grasp all that happened in the small village.
+Ram wrapped her small body in wind and tore through the village like a gale. What her lips spun and what filled her mind was one beloved ■ and nothing else. It was not that Ram was cold-hearted. She was only switching where her awareness went. Her parents had been among that first half, and there was no longer any saving them.
 
-There were many enemies, and they had laid an encirclement to prevent anyone from escaping. Their response had been slow from the start. Half of half had been able to mount anything like resistance, and now even they had dwindled to a number one could count on one hand. The oni’s pride was nearly out of stock.
+She had never disliked her parents. Only, both of them, for better and for worse, had been oni who were born in this village, raised in this village, and chose to die in this village, and she did think they had accepted a slow extinction without knowing it. And so their lives being scattered on this night was, in a sense, inevitable as well.
 
-The elder alone seemed to be fighting valiantly, but the enemies gathered around him were highly skilled. The elder’s presence, losing ground, wore a dense mantle of *death*.
+However—
 
-Ram wrapped her small body in wind and raced through the village like a gale. The only one her lips spoke of, the only one occupying her thoughts, was her beloved ■. That did not make Ram coldhearted. She was only changing the focus of her mind.
+“That does not mean I will not repay it.”
 
-Her parents had been among the first half. They could no longer be saved.
+A black shadow stood in her way, an enemy in a robe that wrapped the whole body from the crown of the head down. At the ridiculous creature swinging a sword shaped like a cross, Ram loosed wind with nothing held back.
 
-Ram had never disliked them. But both of them were oni who had been born in this village, raised in this village, and chosen to die in this village. For better or worse, they had unconsciously accepted a gentle ruin. Thus, their lives scattering tonight was, in one sense, inevitable.
+Had they taken her lightly for a child, or were they simply not strong enough? Unable to take Ram’s wind blades, the black shadows were cut down one after another, and wretched corpses were mass-produced. Ram went on clad in wind after that, continuing the slaughter through the fire as though she were dancing. It might, at a glance, have looked like a scene out of a beautiful dance. But in fact a life scattered with every swing of Ram’s arm, and every time she made a thing with a shape lose it, a dark delight cheered in her young breast.
 
-That did not mean she would not repay it.
+Kill more, it howled and raged. Take the blood, the flesh, the bones, the soul, the life, the self within her pressed her. Tonight was not the first time she had heard that appeal. For a long time already, from the day she was born in fact, this voice had come tempting her wherever it found an opening. Give it over to the blood, to the flesh, to the bones, to the soul, give your life over, it demanded, seeking the awakening of the self within. You can kill more and more, you can break more and more, so it appealed.
 
-“It does not mean there will be no retribution.”
+What in the world was wonderful about this, Ram could not understand at all. Neither the elder nor her parents, not one of them could understand it. To those who wanted of Ram a role other than being Ram, she had no wish even to explain.
 
-Before her stood black shadows, enemies in robes that covered them from head to toe. Ram sent merciless wind against the fools who wielded cross-shaped swords. Perhaps they despised her as a child. Or perhaps they simply lacked the strength.
+It was as though the horn had mastery over her. Without a firm thing to call a self, a child’s personality would have been swallowed easily, destroyed, and turned into exactly the return of the Oni God that everyone around her wanted. But it did not come to that. Because—
 
-Unable to withstand her blades of wind, the black shadows fell one after another, producing miserable corpses. Ram kept the wind about herself and continued her slaughter amid the flames as though dancing.
+“O■-chan!!”
 
-It might, at a glance, have looked like a scene from a beautiful dance. But each time Ram swung an arm, a life scattered. Each time she deprived something of its shape, a dark delight inside her young breast cried out in triumph.
-
-*Kill more,* it bellowed. *Take blood, flesh, bone, soul, life.*
-
-It was not the first time she had heard that plea. It had tempted her ever since she was born, whenever it found an opening. Yield blood, flesh, bone, soul, life to it; awaken the self inside. It insisted that she could kill more, destroy more.
-
-Ram could not understand what was wonderful about any of that. Neither the elder nor her parents understood it. She had not even wanted to explain it to people who demanded a role of her other than being Ram.
-
-It was as though her horn ruled her. Without a firm self of her own, her young personality would easily have been swallowed and destroyed, turned into the return of the Oni God everyone around her desired.
-
-But it had not happened. Because—
-
-“O■-chan!”
-
-At the high voice, Ram turned. ■■ stood lit by the flames.
-
-Wind burst out in an instant, blowing away the mass of black shadows surging in and scattering them in one sweep. Ram hurried toward ■.
+Called by a high voice, she turned, and ■■ stood lit by the flames. In that instant a gust of wind blew away the swarm of black shadows pressing in and scattered them in a single breath. Then Ram hurried to ■’s side.
 
 “■■…”
 
-■■ looked frightened and had collapsed where she stood, her legs apparently unable to support her. Ram extended her hand to her beloved ■, intending to help her up. She had to survive, as the elder wished—but not alone. Together with ■■.
+A frightened gaze. Perhaps her legs had no strength in them, for ■■ had sunk down where she was. Ram reached a hand to that beloved ■ and tried to raise her to her feet. As the elder wished, she would have to survive. Not Ram alone, though. Together with ■■—
 
-Then, at that moment, having confirmed ■■ was safe, she let her guard down for a single instant.
+That was the moment.
 
-By the time she noticed their presence, they had surrounded her. It would be hard to make a way out. Alone, it would not have been impossible. But escaping alone was no different from dying.
+Making sure ■■ was unhurt, an instant’s slackening slipped in. By the time she noticed the presences they were surrounded, and even carving out an escape route would be hard. Alone, it was not impossible. But to be saved alone was no different from dying. Somehow, she had to break the situation open. And so she took off every fetter on the power she had sealed and turned a raging wind on the enemy—
 
-She had to break this situation. To do it, she released every shackle on the power she had sealed away and turned the raging wind upon the enemy—
+No sound came.
 
-That must have been the opening in her heart brought about by the omnipotence she loathed.
+It must have been a gap in her heart, brought on by the very omnipotence she loathed. A black shadow slipped through the wind blades, and the flash it loosed struck her brow hard, and her vision burst.
 
-A black shadow slipped through the wind blades. Its slash struck her forehead hard, and her vision burst apart. Reeling from the enormous shock, seized by a violent sense of loss, Ram saw it.
+Bent backward by the great impact, tasting a fierce sense of loss, Ram saw it. Round and round, round and round, into a red night lit by the flames burning the village away, the white horn went flying, turning round and round.
 
-Round and round, round and round, round and round, her white horn spun into the red night illuminated by the flames consuming the village.
+Understanding that it was her own horn, her slender throat screamed with the pain and the loss. She screamed, and at the same time she noticed. The voice that had gnawed at Ram ever since her birth could no longer be heard. Ah, so it had been as simple as that, and her own foolishness struck her as funny. Watching the horn draw its arc across the red night—
 
-The instant she understood it was her horn, pain and loss tore a scream from her thin throat. Yet even as she screamed, Ram realized the voice that had gnawed at her ever since she was born had gone silent.
+*Ah, it has broken at last.*
 
-So it had been that easy. Her own foolishness struck her as funny. Watching her horn trace an arc through the red night, she thought—
-
-*Ah. It finally broke.*
+That was what she thought.
 
 ***
 
-The black earth dragon fled desperately, desperately through the sight shared by Clairvoyance.
-
-Carried on its back was the girl who ought to have been Ram’s precious other half. Her missing other wing, the one she could not remember and that left only a hollow sense of loss—
+In the field of vision shared through Clairvoyance, a black earth dragon was fleeing, desperately, desperately. Carried on her back was the girl who ought to have been Ram’s precious other half. The one wing she could not remember, missing, leaving nothing behind but a gaping loss—
 
 “Rem.”
 
-Understanding what that meant made anger shake Ram to her depths. It irked her to admit it, but with Subaru’s help Ram had recovered a fragment of her strength at its peak. That power had overwhelmed Lye Batenkaitos, Sin Archbishop of Gluttony, and driven him into an inferior position.
+Understanding what it meant, Ram’s heart shook with anger.
 
-Ram could state with certainty that she had had countless chances to kill him if killing was all she wanted. But his troublesome Authority—the power to eat another’s *Memories* and *Name*—had made her hesitate to take that blasphemer’s life thoughtlessly.
+It galled her to admit it, but with Subaru’s help Ram had taken back a portion of the power of her prime, and that power had overwhelmed Lye Batenkaitos, the Sin Archbishop representing Gluttony, and driven him into a losing fight. Ram could say flatly that if killing had been all she wanted, the chances to do it had been beyond counting. But the troublesome Authority he possessed, the power to devour other people’s *Memories* and *Names*, made her hesitate to take the blasphemer’s life carelessly. It had not been mercy but a judgment forced on her by necessity. Still, results were results.
 
-It was not mercy; it was a judgment forced by necessity. But the result was the result. Using his Authority, Batenkaitos escaped Ram and went straight for Rem, Ram’s other half.
+As a result, Batenkaitos had used his Authority to the full, escaped from in front of Ram, and gone straight on to secure the person of Rem, Ram’s other half. His aim was obvious. He was certain he could not beat Ram in a straight fight. Fight from the front, and once he saw the disadvantage, withdraw and change his methods. Sin Archbishops were not warriors or anything of the kind. They were beings who went on acting greedily for the sole purpose of granting their own desires, and they had not one reason to care how they won.
 
-His aim was obvious. He had become convinced he could not defeat Ram in a straight fight. Fight head-on; if the disadvantage becomes clear, retreat and change tactics. Sin Archbishops were not warriors. They were beings who acted greedily to fulfill only their own desires and had no reason to insist on a particular way of winning.
+So he had schemed at revenge on the Ram who had made him taste humiliation, and, on the grounds of the *Memories* he had taken from Rem, at whittling down the time limit of the hornless Ram. Infuriatingly, that plan was the optimal answer. If Rem’s person were seized, Ram would be neutralized easily. Even failing that, the longer it took, the more the fighting strength of her own camp would dwindle. With every moment that passed, the odds of victory fell.
 
-So, seeking revenge upon Ram for humiliating him, he had used the *Memories* he stole from Rem to whittle away the time limit of hornless Ram. Infuriatingly, it was the optimal move.
+So—
 
-With Rem in his hands, he could easily neutralize Ram. Even aside from that, if more time passed, their side’s strength would fall sharply. With every passing moment, their chance of victory diminished.
+“I will catch up to Patrasche as fast as I possibly can.”
 
-“I will catch Patrasche as quickly as possible.”
+Fortunately, the Patrasche who had Rem in her keeping was a clever earth dragon, clever enough that one might say she was the most dependable of the party come to this tower after Julius. Subaru and Beatrice were uneven, and with Echidna and Meili there were too many unknowns. Emilia, whose whole air made one hesitate greatly to rely on her, was out of the question.
 
-Fortunately, Patrasche, entrusted with Rem, was an earth dragon wise enough to rank second only to Julius among those who had come to this tower. Subaru and Beatrice were uneven; Echidna and Meili had too many unknowns. Emilia, who had an air about her that made relying on her a grave hesitation, was out of the question.
+And this part was complicated, but Batenkaitos was plainly toying with Patrasche. He could have cornered her in an instant had he wanted to, and instead he slackened his attacks on purpose, left gaps in the chase, and enjoyed the hunt of wearing his prey down. All of it so that, sharing his sight, he could burn the spectacle into Ram.
 
-And though it complicated matters, Batenkaitos was plainly tormenting Patrasche. He could have cornered her at once, yet he deliberately eased his attacks, left openings in the pursuit, and enjoyed a hunt that weakened its prey. All so that he could share his sight and burn this scene into Ram.
+She could not let him go on doing as he pleased any longer—
 
-She could not let him do as he pleased any longer—
+“…Ah.”
 
-“Ah.”
+It happened the moment she tried to break into a run, hurriedly clad in wind. Her vision, aimed up the spiral staircase toward the floor above, wavered, and for an instant Clairvoyance came undone. She kept Batenkaitos’s view in her right eye and held her own in the left, and still the scene blurred.
 
-The instant she was about to run, wrapping herself in wind, the view ahead of her as she aimed for the upper floor by the spiral stairs wavered. Clairvoyance unraveled for a moment. Batenkaitos’s sight remained in her right eye, her own in the left, and still the scenery blurred.
+Nor was that all. A heavy fatigue she had not felt until moments before, and a discomfort and pain like invisible hands stirring her insides, had come down on Ram herself. This was unmistakably the languor Ram tasted every ordinary day. The price that ought to gnaw forever at Ram the *Hornless*, which Subaru had boasted he would take on with some Authority of his, was rebounding onto Ram.
 
-That was not all. A heavy fatigue she had not felt moments ago came over her, along with discomfort and pain like invisible hands stirring her organs. It was unmistakably the weariness Ram experienced every day.
+What came to mind at once was the possibility that Subaru had died a wretched dog’s death. But from how light the load rebounding onto Ram was, she could judge otherwise. It had been only a few minutes, yet given the power Ram had drawn out, the price would not be anything so mild. It ought to be suffering enough that vomiting blood and writhing on the floor, literally, would be no surprise. That it had not come to that meant that while something unforeseen had happened, it was not that Subaru had left the front entirely.
 
-The price that was meant to gnaw endlessly at hornless Ram—the burden Subaru had boasted he would take through some Authority—was rebounding upon her.
+Or else the events allowed her to imagine the exact opposite development. Namely, the case where a misfortune Subaru had to take on, heavier than the burden on Ram’s body, had befallen someone else.
 
-The first possibility that occurred to her was that Subaru had died a pitiful dog’s death. But the lightness of the burden returning to Ram told her otherwise. She had drawn out her power for only a few minutes, but considering that power, the cost should not have been this small. It ought to have left her vomiting blood and writhing on the ground.
+“Beatrice-sama, or Meili, or the knight Julius…”
 
-If it had not, some unforeseen event had happened, but it had not removed Subaru completely from the battle. Or she could infer the opposite from what had occurred: that someone had suffered a misfortune Subaru had to bear in excess of Ram’s own burden.
+Those were the possibilities, but there was no meaning in fixing on the answer. What mattered was that at this moment it had become difficult for Ram to bring out the sort of power with which she had overwhelmed Batenkaitos a little earlier. In terms of fetters, she could remove only one. If she forced it, a second might come off as well, but even that came down to a rough guess at how many tens of seconds she could make it last.
 
-“Beatrice-sama, Meili, Knight Julius…”
+And with that, could she beat Lye Batenkaitos—
 
-Those were the likely candidates, but pinning down the answer had no point. What mattered was that at this moment Ram would struggle to display the strength with which she had just overwhelmed Batenkaitos. In terms of shackles, she could remove only one.
+“What am I being so faint-hearted for? There is nothing to do but take the measures that win.”
 
-If she forced it, she might be able to remove a second. But that only raised the question of whether she could sustain it for even a few dozen seconds. Could she defeat Lye Batenkaitos with that?
-
-“Why am I losing heart? I have no choice but to devise a way to win.”
-
-Even as she stood there, her side’s chance of victory was diminishing. Ram stepped onto the stair she had almost missed and ran up the spiral staircase again, feeling the missing part of her ache as though, once before, she had also run breathlessly to reach a sister being chased.
+Even while she stood here, the camp’s chances of victory dwindled. Ram set her foot once more on the step she had almost missed and ran up the spiral staircase. Feeling the missing place ache, as though at some time before she had panted like this, hurrying to reach a little sister who was being hunted.
 
 ***
 
-“Ghh!”
+“Grrhh!!”
 
-“Hah! You really are splendid! Working so hard for an earth dragon!” Lye Batenkaitos called after Patrasche.
+“Hahaa! You really are something! Working so hard, and you only an earth dragon!”
 
-The black earth dragon sped through the narrow corridor, scales scarred by the knives he had thrown. Blood poured painfully from the gouges, yet she carried out her escape with all the wisdom she had, refusing to shake off the condition of her victory.
+Batenkaitos praised the black earth dragon sprinting down the narrow corridor, her scales gouged by the short blades he had thrown. Blood ran pitifully from the torn wounds, and still the earth dragon carried out a sensible flight, thorough in her refusal to let her own victory condition be shaken off her back.
 
-The Divine Protection of Wind Warding was a trait possessed by every earth dragon. So long as an earth dragon kept running, it could ignore most external factors—wind, bad footing—and affirm the act of running toward its purpose. The benefit reached a dragon carriage tied to the earth dragon and the rider on its back.
+The Divine Protection of Wind Warding was a trait every member of the earth dragon race possessed. So long as that dragon kept running, it ignored the greater part of external factors such as wind and poor footing, and affirmed the act of *running* for a purpose. Its benefit extended to a dragon carriage hitched to the dragon and to the rider on the dragon’s back. Which meant that the Sleeping Princess, tied to the saddle with no consciousness in her, had escaped being thrown largely because she was under that Divine Protection of Wind Warding. Without it, the Sleeping Princess would long since have fallen into Batenkaitos’s hands.
 
-That was why the Sleeping Princess, unconscious and tied to the saddle, had not been thrown off. Without the Divine Protection of Wind Warding, she would have fallen into Batenkaitos’s hands long ago.
+“Amazing, amazing, gallant, gallant! With all this thrown in the way of your running, you still never stop those legs, and what an effort! Well, stop your legs and the Divine Protection of Wind Warding comes off, so I do understand why you are so desperate!”
 
-“Wonderful, wonderful! So devoted! They’ve done everything they can to keep you from running, and still you keep those feet moving. Well, when you stop, the Divine Protection of Wind Warding comes off, so I know why you’re trying so hard!”
+“Grrhh!!”
 
-“Ghh!”
+“Earth dragons are good, hard workers, loyal to their masters. If you had been human, I am sure you would have become the dish we Gourmets drool over! But, but but, but but but but but but but! Sad to say, an earth dragon will not fill our bellies!”
 
-“Earth dragons are wonderful. Hard workers, loyal to their masters. If you were human, I’m sure you would have made our Gourmet selves drool over a single dish! But, but but, butbutbutbutbutbutbut! Sadly, an earth dragon cannot fill our bellies!”
+There was a will, there was a soul, there were *Memories*, there was a *Name*. And even so, the Authority of Gluttony could not devour *those* in anything that was not human. So Batenkaitos could not cherish this earth dragon, so desperate, so devoted, standing squarely against an enemy she could hardly hope to resist, in the way that was best for him. So delicious that his drool ran, and he could not eat her. It was as though the meal had been painted into a picture with a supreme brush. There was a saying, apparently, that a rice cake in a painting cannot be eaten.
 
-She had a will, a soul, *Memories*, a *Name*. Yet Gluttony’s Authority could not eat those things from anything but humans. Thus Batenkaitos could not love this earth dragon—so desperate, so earnest, so fearlessly standing against an irresistible enemy—in the way he loved best.
+“Ahh, that is it, that! That is exactly it! When you are starving and starving and starving and starving and starving and there is nothing to be done about it! A picture of food this delicious is slow torture. Is this not completely what they call child abuse?!”
 
-She looked so delicious that drool gathered in his mouth, and he could not eat her. It was like a meal painted on a canvas by a supreme artist. There was some saying about how you could not eat the rice cake in a picture.
+Chasing the sprinting earth dragon, he blew out the clot of blood packed up the back of his nose. In the fight just before, his face had been crushed, and perhaps the floor of the socket had broken, because his left eyeball rolled about loose. His fangs were snapped and his tongue split, and blood ran without stop and wet his lower jaw, and none of it mattered in the least. To think that Ram was watching this sight now sent a thrill right through him.
 
-“Ah, that’s it! Exactly! When you’re starving, starving, starving, starving, starving beyond all endurance, a picture of food this delicious is torture! Isn’t this completely child abuse?!”
+“Nee-sama is—”
 
-As he chased the earth dragon, he blew a clot of blood from his nose. His face had been crushed in the battle just before. Perhaps the bottom of his eye socket was broken; his left eyeball rolled loose. His fangs had broken, his tongue was torn, and blood ran without end over his lower jaw. None of it mattered.
+Pure, noble, perfect, a finished being with no fault to be found in her. That was the appeal of the *Memories* sleeping inside Batenkaitos, and he considered it a fair assessment, arrived at after being beaten half to death without laying a hand or a foot on her. Against a serious Ram, Batenkaitos could not compete. No, whichever of the Sin Archbishops it might be, a serious Ram would twist the life out of them with ease. Regulus, perhaps, might have made a contest of it with the absoluteness of his Authority, but—
 
-The thought that Ram was watching this scene made him thrill from the bottom of his heart.
+“Well, there is no way a fool like that could kill Nee-sama. And if he could not kill her, then he could not, and she would only have ended up dropped into the Great Waterfall or somewhere, and that would be that.”
 
-“Big Sister is…”
+Even where you could not kill a thing, there were any number of ways to seal it away. Just as the Witch of Envy could not be killed even by the hands of the Three Great Heroes and was shut away, even now, in a shrine of magic-sealing stone. Which meant that, whatever happened—
 
-Pure, noble, perfect, a finished being without one flaw. That was what the *Memory* sleeping in Batenkaitos told him, and what he took as a proper assessment after being beaten half to death without laying a hand on her.
+“To entertain the finest and most perfect Nee-sama, it would be rude of us not to get ourselves ready to match her!”
 
-Against Ram at full strength, Batenkaitos was no match. No, probably none of the Sin Archbishops could do more than be casually twisted to death by her. Perhaps Regulus, with the absoluteness of his Authority, could have made a contest of it—but.
+Opening his unsteady left eye wide, Batenkaitos wore a grim smile that dripped blood. The earth dragon’s speed was considerable, but indoors that mobility was a treasure gone to waste. All the more so because Batenkaitos, in the gaps between, crossed space with footwork applied out of *Memories*, and could make whatever distance she opened as though it had never been.
 
-“Well, Big Sister could never kill a fool like that. If she could not kill him, she would just have dropped him into the Great Waterfall and finished him there.”
+“As Nee-sama’s little sister, I have to grow in a way that would not shame her.”
 
-Even if she could not kill an enemy, there were plenty of ways to seal one away. The Witch of Envy, after all, could not be killed even by the Three Great Heroes and was still imprisoned in a shrine of magic-sealing stones.
+With a rising sense of mission in his breast, Batenkaitos hauled out the *Memories* within him.
 
-In other words—
+Among the Authority of Gluttony there was an ability called Eclipse. Put simply, it divided in two, into Solar Eclipse and Lunar Eclipse, and it was extremely hard to find the right place to use it. Lunar Eclipse was the phenomenon of the moon appearing to wane. By extension, it meant drawing out the *Memories* of one he had devoured and reproducing them in Batenkaitos’s own body. Ordinarily Batenkaitos read through a wide variety of *Memories* and combined them, operating them as a composite martial art of the highest class, and that could be called the true worth of Lunar Eclipse.
 
-“To entertain the greatest and most perfect Big Sister, we have to make preparations worthy of her! It would be rude otherwise!”
+Solar Eclipse, meanwhile, was the phenomenon of the sun appearing to be hidden. By extension, it was a method of laying over himself not only the *Memories* of one he had devoured but that being’s very existence, and operating it at its original specifications. Naturally, the body of the technique’s original owner could use that technique better, and was stronger for it. However, when he changed his body into another’s, there was a danger of being affected too strongly by that person’s mind, with the possibility of large consequences afterward. For that reason, barring something extraordinary, Batenkaitos and Alphard did not use these often.
 
-Batenkaitos opened his unsteady left eye and smiled a ghastly smile dripping blood. The earth dragon’s speed was remarkable, but indoors such mobility was wasted. Besides, between strides he crossed space with footwork adapted from *Memories*, even erasing the distance she had opened.
+What Lye Batenkaitos and Roy Alphard mainly used was Lunar Eclipse. What Louis Arneb mainly used was Solar Eclipse, a last resort Louis could reach for lightly precisely because she had no body of her own and no firm ego. But in the fight with Ram, beaten half to death, in the instant he reproduced Dolkel the Leaper through Solar Eclipse in order to survive, Batenkaitos broke out of his shell. He had mastered the Solar Eclipse he had avoided using for fear of losing himself, and found the means to hold a firm self together. With this he could savor the main course that was another’s *Life* more perfectly, with nothing wasted.
 
-“I have to grow up into a little sister Big Sister can be proud of.”
+“To grow in the middle of a battle, when that is a thing that could never happen to an old codger like meself. Haha! This one is a masterpiece! Is it not, Nee-sama!”
 
-His rising sense of mission made Batenkaitos draw up a *Memory* from within himself. One type of Gluttony’s Authority was called Eclipse, and it divided simply into Lunar Eclipse and Solar Eclipse, though either was difficult to use.
+Thanks to establishing a tough ego, he felt wonderfully clear. He wanted his splendid Nee-sama to see this awakened self of his properly. And for that he would have to choose methods that drove her hatred higher still. The smell of anger, the taste of anger, the feel of anger on the tongue, a full course of anger. What sort of Gourmet failed to savor with all his strength everything he could experience from the person he loved? And to that end, the *self* on the back of the earth dragon in front of him—
 
-Lunar Eclipse was the phenomenon of the moon seeming to be missing. Put another way, it was drawing out the *Memories* of those he had eaten and reproducing them in Batenkaitos’s own body. His usual practice of reading all kinds of *Memories*, combining them, and applying them as supreme composite martial arts was the true strength of Lunar Eclipse.
+“Come to think of it, I have never actually done it. Killing myself with my own hands. Perhaps that will be a discovery of new values too, eh?”
 
-Solar Eclipse was the phenomenon of the sun being hidden. Put another way, it was layering not only the eaten person’s *Memories* but their very existence over himself, and using it with the original’s exact specifications. Naturally, the original user’s body was stronger at wielding their own skills.
+“Grrhh!!”
 
-But changing his body into another’s risked being too strongly influenced by that person’s mind, with consequences that could echo later. Thus Batenkaitos and Alphard did not use it often except in the direst circumstances. Lye Batenkaitos and Roy Alphard chiefly used Lunar Eclipse. Louis Arneb chiefly used Solar Eclipse—the trump card she could use lightly because Louis had neither a body of her own nor a fixed self.
+The instant he winked, a short-range spatial jump switched the world over. The earth dragon, a groan exploding at the back of her throat, was shocked at the appearance of Batenkaitos, who should have been behind her, and tried to run straight past his side without stopping her legs. Gallant, truly gallant. But gallantry only ever served as spice for the tragedy that came after.
 
-But when Ram had beaten him half to death and he recreated the Jumper Dorkell with Solar Eclipse to survive, Batenkaitos broke out of his shell. He mastered the Solar Eclipse he had feared to use because he feared losing himself, and found a way to maintain a firm self.
+“Fist King’s Palm.”
 
-Now he could savor the main dish of another’s life more perfectly, with no waste.
+A fist swung all the way through drove magnificently into the earth dragon’s flank. Ordinarily that would have been a blow loosed from Batenkaitos’s stunted frame, but the Batenkaitos who had awakened by looking into the brink of death, broken his shell and gained a new power, was not that. Neiji Rockheart’s own body bored the impact through the earth dragon’s torso. It was the Fist King’s iron fist, which in countless death matches on Gladiator Island had felled even a giant in full armor with one blow.
 
-“Growing in the middle of battle should never happen to an old fool like me. Hah! This is a masterpiece, isn’t it, Big Sister?”
+Taking it, the earth dragon let out a mortal cry and was slammed hard into the corridor wall. Yet even as she went down, the earth dragon went on shielding the girl on her back from the fist, from the wall, from the floor, and from her own huge body. She caught the falling girl softly on her outstretched tail and set her down on the corridor floor. She was supposed to be female, but the handling was smart enough that one would want every gentleman alive to learn from it. In spite of himself, Batenkaitos applauded.
 
-Having established a powerful ego, he felt remarkably refreshed. He wanted his wonderful Big Sister to see this awakened self properly. To do that, he had to choose a way to drive her hatred further.
+“Ho-o-owever! You went to all that trouble laying her gently on the floor, but I am about to lop her head off nice and politely and make her a little gift for Nee-sama.”
 
-The scent of anger, its flavor, its texture, a full course of anger. Unless he savored everything he could experience from the one he loved with all his strength, what kind of Gourmet was he?
+“Grrhh!!”
 
-For that, the one on the earth dragon’s back—himself—
+“Yes, yes, no thrashing, no thrashing. Here is your prize for trying so hard.”
 
-“Come to think of it, I haven’t actually done this. Killing yourself with yourself. Maybe it will show me a new value, too.”
+He kicked up into the lower jaw of the earth dragon, who kept trying to bite even toppled on her side. Her wholeheartedness nearly brought tears to his eyes, but unfortunately Batenkaitos and the earth dragon were enemies. They could praise each other’s good fight, and they could not look up at the same sky of victory. If one won, the other lost. Sad to say, that was what reality was.
 
-“Ghh!”
+“So! Let us! Get that! Straight! Shall we!”
 
-The moment he winked, the world changed through a short-range leap through space. The earth dragon exploded with a groan from deep in her throat, startled by Batenkaitos appearing where he had been behind her. She tried to run straight past him without stopping.
+Word by word, break by break, voice by voice, he hammered it thoroughly into the black earth dragon. Cheekbone and foreleg shattered, the crouching earth dragon had surely had the lesson carved into her along with the pain. Fortunately, Batenkaitos did not devour an earth dragon’s *Memories*. So there was no reason to take her life, either. He wanted the two of them to remember today together. That left—
 
-Devoted. So devoted. But devotion would only become seasoning for later tragedy.
+“For Nee-sama’s sake, Nee-sama’s precious Rem, by Rem’s own hand…”
 
-“Palm of the Fist King.”
+“Do stop saying such creepy things.”
 
-His swinging fist drove magnificently into the earth dragon’s flank. Ordinarily, it would have been a blow from Batenkaitos’s small body. But after glimpsing death, awakening and gaining new power, that was no longer so.
+Ram’s crisp, clear voice sounded, and immediately after it the face bending down over Rem was violently knocked away. He had lifted that face at the voice he heard, and taken the direct hit of two shoe soles bearing down on him head-on. Flung far backward, Batenkaitos went sliding along the floor on his back. And—
 
-Neiji Rockheart’s original body punched through the earth dragon’s torso with sheer force. It was the iron fist of the Fist King, who had felled even huge fighters in full armor with one blow in countless duels on the gladiator island.
+“Ahhahahahahaa… so you finally caught up with us, Nee-sama. *Bokutachi*… eh? *Atashitachi*… *orecchitachi*…? It was *Remtachi* who were waiting for you.”
 
-The earth dragon gave a mortally wounded cry and smashed hard into the corridor wall. Even while falling, she protected the girl on her back from the fist, the wall, the floor, and her own enormous body. Her tail reached out and gently caught the falling girl, laying her down on the corridor floor.
+Slowly, from where he lay sprawled, he rose using the strength of his legs alone. And when he fixed his eyes on his beloved other half from the front, Ram was wearing a face he had never seen before.
 
-She was female, yet the handling was so graceful that every gentleman ought to learn from it. Batenkaitos found himself applauding.
-
-“Buuuut! Even if you were kind enough to lay her down gently, I’ll carefully chop off her head and make her a gift for Big Sister!”
-
-“Ghh!”
-
-“There, there. No struggling. You get the Worked-So-Hard Award.”
-
-He kicked up beneath the jaw of the earth dragon as she tried to bite him, still lying on her side. Her earnestness almost brought tears to his eyes, but Batenkaitos and an earth dragon were enemies. They could honor each other’s efforts, but they could not gaze upon the same sky of victory.
-
-One won; one lost. Sadly, that was reality.
-
-“Learn! That! Properly! Won’t! You!”
-
-With every word, every break, every cry, he hammered the lesson into the black earth dragon. Her cheekbone and foreleg broken, she crumpled. At least pain had engraved the lesson in her. Fortunately, Batenkaitos would not eat an earth dragon’s *Memories*.
-
-So he had no reason to take her life. He wanted them both to remember today.
-
-All that remained was—
-
-“For Big Sister, I’ll use Big Sister’s precious Rem, with Rem’s own hands—”
-
-“Do not say such disgusting things.”
-
-The clear, dignified voice came, and then his face, about to bend over Rem, was violently knocked away. He raised his face toward the voice just in time for two shoe soles to strike him head-on. Batenkaitos flew far backward and slid across the floor on his back.
-
-“Ahahahahaha… You finally caught up, Big Sister. We… ah? Us girls… us guys…? Rem has been waiting for you.”
-
-He rose slowly from where he lay using only the strength in his legs, then looked squarely at his beloved other half. Ram wore an expression he had never seen before.
-
-“You have become remarkably ugly in a short time.”
+“…You have grown remarkably ugly in a very short time.”
 
 ***
 
-That was Ram’s candid impression upon catching up with that grotesquely tasteless game of chase. Still holding Batenkaitos’s sight, she had dragged her body in an incomplete state of release and trusted Patrasche’s desperate fight to bring her there.
+“…You have grown remarkably ugly in a very short time.”
 
-In a corridor on the fourth floor, some distance from the spiral staircase, she found the earth dragon beaten until she was in ruins, and Rem laid beside her. And the thing that had been leaning over Rem—
+That was the honest impression of Ram, who had caught up at last with an appallingly tasteless game of tag. Still holding Batenkaitos’s field of vision, Ram had dragged her incompletely released body along and rushed to the scene, trusting in Patrasche’s hard fight. In that corridor on the fourth floor, some way from the spiral staircase, she found the earth dragon beaten to tatters and Rem laid down at her side. And bending over that Rem was—
 
-“Ugly is so cruel, Big Sister… We care for you so much, so much, so much that-that-that-that…”
+“Ugly, Nee-sama, how cruel of you… We think this much, this much, this much of Nee-sama, thinkkk, kkk, kkk, kkkkk”
 
-His speech would not settle, his words would not form, his thoughts scattered in a thousand directions. Ram—no, anyone—could see at a glance that he had suffered some aberration of mind.
+A tone that would not settle, a tongue that would not turn, thinking scattered into a thousand pieces. That the cause of it was a derangement of the mind, Ram, no, anyone at all would have seen at a single glance. Because Batenkaitos’s figure was warped to that degree.
 
-For Batenkaitos’s form was that distorted. His trump card had just been to reproduce drawn-out *Memories* in his body and copy the other person’s appearance exactly. But it seemed to have been forbidden even to Batenkaitos. The Gluttony before Ram was every *Memory* he had drawn out, and none of them.
+No words came.
 
-They had mingled into a writhing mess. There were parts of the bald old man who leaped through space; parts of the enormous fat man Ram’s wind blades had not harmed; parts of the martial artist whose fighting skill reached divine territory. Countless other people’s physical features composed the dreadful body.
+Reproducing drawn-out *Memories* in his body and copying the shape and form of that person exactly was supposed to have been the hidden card Batenkaitos had shown most recently. But it seemed that even for Batenkaitos it was a forbidden move, because the Gluttony in front of Ram’s eyes was every one of the *Memories* he had drawn out, and none of them. They had run together, soft and shapeless.
 
-His right and left hands differed in length and size. At a glance, even different parts of his face seemed to have been taken from different people. Little remained of Batenkaitos’s original features apart from his eyes, and perhaps even those were borrowed now.
+There were parts of the bald old man who leaped through space, parts of the obese giant whose body had refused Ram’s wind blades, parts of the martial artist whose fighting skill had reached the realm of the divine, and beyond those the physical features of assorted other human beings made up that eerie body.
 
-He was becoming something that was no longer anyone. A being that had specialized in stealing other people’s *Memories* might have lacked the solid foundation of a self from the beginning. That was why he had broken.
+The lengths of his right and left arms differed, the sizes of his hands differed, and at worst even his face looked to be drawing on a different someone part by part. If pressed, the only feature of the original Batenkaitos still left was the look in his eyes, and even that might be borrowed by now. And of that warped state Batenkaitos himself was apparently unaware.
 
-And what had taken his place was—
+A wordless, questioning sound came out of him.
 
-“A monster pretending to be Rem. Frankly, I have never been this angry.”
+Batenkaitos was turning into something that was no longer anyone at all. Perhaps a being that had gone on specializing in taking other people’s *Memories* had a thin foundation of self to begin with. That was the cause, and he broke. And what was born in his place was—
 
-Looking down at the face of her sister, the piece that filled the gap where she belonged, Ram felt revulsion at Batenkaitos for making those features part of himself. It was impressive how accurately he found ways to grate on another person’s nerves. He and Subaru would make a good contest of who was better at irritating people.
+“A monster playing at being Rem. Honestly, this is the first time I have been this angry.”
+
+Looking down at the face of the sister she knew to be the fragment that would fill her missing place, Ram felt revulsion at the Batenkaitos who had added even those features to part of his face. How anyone could rub another person’s nerves the wrong way this precisely. Which of him and Subaru was better at irritating people would be a close contest.
 
 “You did well, Patrasche. Take Rem and fall back.”
 
-“Ghh…”
+“Nnghh!!”
 
-Ram shielded the blood-spitting Patrasche behind her. The earth dragon dragged her giant body along and took Rem by the collar in her teeth, retreating. Ram wanted her away from this battlefield, but—
+Her answering cry was weak as well, and Ram put herself in front of the blood-spitting Patrasche. Dragging her huge body along, Patrasche took Rem by the scruff of the neck and withdrew. Ram meant to have her taken clear of the battlefield, but—
 
-“No, no, Big Sister. That is an important hors d’oeuvre… Do you need a garnish before you enjoy the main dish—”
+“Now, now, Nee-sama, you cannot. That is a precious hors d’oeuvre… before you savor the main course the garnish is essential, you see—”
 
 “Die.”
 
-Ram stepped forward on feet as large as a human head and held out her palm toward the face trying to make that absurd statement. The blades of wind swirling there formed a small storm, strong enough to shred everything above his neck.
+A foot the size of a human head stepped forward, and a palm was turned on the face about to voice its outrageous argument. The wind blades swirling there were a small storm holding power enough to tear everything above the opponent’s neck to shreds. Matters having come this far, Ram had stopped holding back.
 
-At last, Ram stopped holding back. She had not killed him, instead injuring him while trying to find a way to restore *Memories*. The consequence had endangered Rem and left Patrasche badly hurt. Ram took that heavily. She would have to apologize deeply to Subaru.
+The result of hurting him without killing him, of trying to search out a way to give back the *Memories*, had been to put Rem in danger and, in plain fact, to bring about grave injuries to Patrasche. Ram took that heavily. She would have to apologize deeply to Subaru. And so that she would never pile this mistake on again, she carried her killing intent out.
 
-To never repeat the mistake, she acted on her intent to kill. Given the deranged things Batenkaitos had said, it was unlikely she could obtain a proper answer from him. Looking at everything together, this was the right choice.
+Even allowing for that deranged utterance a moment ago, the chance of getting a proper answer out of Batenkaitos was low. Taken all together, this choice was the right one. Destroy Batenkaitos, take back from Subaru the burden on her body. Then return Patrasche and Rem to the Green Room, and go to support one of the others.
 
-Defeat Batenkaitos, take the burden on her body back from Subaru. Then return Patrasche and Rem to the Green Room, and go lend aid to someone else.
+That was as far as her thinking had gone.
 
-She had thought that far when—
+Her breath caught.
 
-Just before the storm tore apart his face, Ram’s eyes widened at a change.
+An instant before the storm tore the face apart, Ram’s eyes went wide at the change that had occurred. It was nothing much. Once again, only a change in Batenkaitos’s appearance. But for Ram of all people it was a change hard to overlook. On the brow of that face gathered out of several people’s features, a single white horn had appeared.
 
-There was nothing to it. Batenkaitos’s appearance had changed again. But this was a change Ram could not overlook.
+“That is…”
 
-A single white horn had appeared on the forehead of that face made from many people’s features.
+If he truly was moving from the very bottom of his instincts, she took her hat off to him. Every last one of Batenkaitos’s actions was an outrage that rubbed Ram the wrong way.
 
-“That…”
+“Nee-sama.”
 
-If he was truly acting from the bottom of his instincts, she had to take her hat off to him. Every one of Batenkaitos’s actions was an outrage calculated to grate on Ram’s nerves.
-
-“Big Sister.”
-
-For one instant, a face exactly like Rem’s and a voice that seemed as though Rem herself might speak it called to her. Batenkaitos’s huge arm struck Ram squarely in the face as she froze.
+For an instant she was called, by a face that was truly the twin of Rem’s, in a voice one would think Rem might make. Into the frozen Ram’s face, a blow from Batenkaitos’s huge arm was driven home.
 
 ***
 
-It was not fatal. But neither was it light enough to be optimistic about. Her brain shook, and blood dripped from her nose. The unsteadiness of her feet had nothing to do with the burden. It was proof of the tremendous damage she had suffered.
+Not fatal. But it was not a light enough blow to be optimistic about, either. Her brain was shaken, and blood dripped from her nose. That her footing had become unsteady, with no relation to the load on her body, was proof of enormous damage. And the one who had delivered it was a lovely girl with blue hair and a gentle face. By what joke she could not say, three faces of the same cast had been gathered in this place.
 
-And what had dealt it was a lovely girl with blue hair and a gentle expression. What kind of joke was this? Three faces with the same air stood gathered here.
+“Please cry, Nee-sama.”
 
-“Please cry, Big Sister,” the girl begged, tears filling her pale blue eyes as she swung her fists.
+With an air of entreaty about him, tears standing in those pale blue eyes, the fist was swung. With every blow the shock reached the marrow of her bones, or the soul that lay behind them.
 
-Every strike carried its shock into the marrow of Ram’s bones, or into the soul beyond it.
+“Please be angry, Nee-sama.”
 
-“Please get angry, Big Sister.”
+Struck in the belly, her face came down, and her jaw was punched through from directly beneath. She managed not to bite her tongue, but she was struck in the belly again, driven backward, and fell prey to a combination that put an elbow into her head.
 
-Her stomach was struck, driving her face down; then her chin was punched straight up from beneath. She did not bite her tongue, but another blow to the stomach forced her back, and an elbow to her head caught her in the combination.
+“Please laugh, Nee-sama.”
 
-“Please laugh, Big Sister.”
+The affection packed into the voice tore at Ram’s heart with every word.
 
-The affection in that voice raked at Ram’s heart with every word. Rem had, as far as Ram knew, slept on. The sister whose *Memories* had been erased, who should have stood at her side throughout her life and yet was nowhere; the stolen sister.
+All this time, as Ram understood it, Rem had gone on sleeping. Her stolen sister, whose *Memories* had been wiped away, who should have been beside her all her life and was nowhere at all. Ram had looked forward to the day her sister woke and called out to her for the first time. Whether Ram would have her memory of her sister back by then, she did not know. Whether it had come back or whether it had not, that first word at that moment was surely to have been something special, like a newborn’s first cry.
 
-Ram had looked forward to the first thing she would hear when Rem awoke one day. She did not know whether Ram would have her sister’s *Memories* back then. Whether they had returned or not, the first words would surely have been as special as a first cry.
+And instead—
 
-And now—
+“Cry.” “Be angry.” “Laugh.” “Suffer.” “Smile.” “Be in pain.” “Sulk.” “Be roused.” “Be bashful.” “Drowse.” “Blush.” “Fret.” “Be surprised.” “Give a blessing.”
 
-“Cry.”
+“Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.” “Nee-sama.”—
 
-“Get angry.”
+“Stop calling me—”
 
-“Laugh.”
+That, she tried to howl, and the mouth that would have said it was stopped by a palm heel, and no voice came out.
 
-“Suffer.”
+The monster Ram had cornered and thereby created, its ability was overwhelming. No hesitation. No limit on what it could pull out. No awareness that it was losing itself. And even so, it would not pull its shape and form away from Ram’s precious other half. Though both the moon and the sun were darkened, the dark coated Gluttony perfectly.
 
-“Smile.”
+Of course, Ram did not simply go on taking it. She fought back. She took the fetters off to the very limit of what Subaru would carry for her, vaulted over the restriction she had set herself of using it for no more than a few dozen seconds, and spent all her strength to stop his breath for good this time. And it did not touch him at all.
 
-“Feel pain.”
+“Nee-sama, Nee-sama, a face like that is not like Nee-sama at all, I think.”
 
-“Sulking.”
+A pained breath escaped her.
 
-“Exulting.”
+Lips pursed, wearing the expression of a little sister wheedling to be spoiled, the monster corrected Ram’s error with its fist. Her face bored through, slammed into the wall behind her, Ram held onto the pride of somehow not falling in front of the blasphemer. But that was as much as Ram could manage now.
 
-“Be ashamed.”
+Just how long had passed since this fight with the monster began? Ten seconds, twenty, there was no doubt she had long since gone past the time limit she had set at the outset. Her sense of elapsed time was not to be trusted, and she had no room to count the real thing. Only whether they had gotten away, whether she had got them away, mattered most. She had made herself a doll that did nothing but take blows, supporting the retreat of Patrasche and Rem. That had probably been the purpose, but her head had been hit too often for even that to be steady.
 
-“Doze.”
+Her body was heavy. Her breath ran short. Her head ached, her throat was parched, her hands and feet were numb, and blood ran from the old wound on her brow. From the white scar where the horn had been lost, blood ran down and cut her face in two.
 
-“Blush.”
+“Something that dirty is no good.”
 
-“Fret.”
+That face traced over with blood was struck by a palm again. Taking the blow, her body slid, and at last her knees could not hold her weight. As she began to topple sideways, a small voice cut in with “That will not do,” and a kick was loosed. She took it defenseless in the chest and crashed into the wall with her breastbone creaking.
 
-“Be surprised.”
+At some point the Pleiades Watchtower, which should have been built of a solid material, had lost its sturdiness and become a thing with no more strength than its material warranted. Which is to say, having taken the persistent violence done to Ram along with her, the wall finally shattered.
 
-“Celebrate.”
+Ram was driven through the stone wall and rolled into the corridor beyond. Dust hung thick around her, and she coughed at the taste of blood and powder. At once her broken bones and crushed flesh began a great chorus of screaming, each trying to be first. She turned her head, trying to make out where exactly she had been driven.
 
-“Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister—”
+“…Ah.”
 
-“Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister, Big Sister—”
+A small, hoarse breath escaped her. It might have been disappointment, or it might have had a fleeting sentiment mixed into it. Down the corridor she had fallen into, Patrasche and Rem were in Ram’s field of vision. The distance was ten-odd meters at the most. The time Ram had bought had been stretched on and on by the pain Ram had tasted, ten-odd seconds that had only felt long.
 
-“Do not call me th—”
+“Nee-sama, Nee-sama, are you all right?”
 
-Her mouth, trying to roar at him not to use that name, was stopped by the heel of his palm. She could not speak.
+Asking after her safety with barefaced falseness, Batenkaitos did not climb over the wall he had broken but came around by the corridor toward her. In the meantime Ram, holding one of her arms to herself, somehow got to her feet where she was. Leaning her body against the wall, she traded a look with the battered Patrasche.
 
-The monster Ram had driven into a corner and created was overwhelmingly strong. It did not hesitate. It had no limits on its stock of techniques. It did not recognize that it was losing itself. And even so, it refused to separate its form from Ram’s precious other half.
+“Grrhh!!”
 
-Though both moon and sun were eclipsed, darkness had painted Gluttony perfectly.
+“…Yes, I know. When it is all over, the two of us will give Barusu a thrashing.”
 
-Ram did not merely endure. She fought back. She removed shackles to the limit Subaru could bear, crossed the time limit of a few dozen seconds she had imposed on herself, and spent all her strength to take his breath at last.
+In truth she had no idea what Patrasche had said. But that Ram’s answer was roughly not wrong was proved for her by the absence of any correction from the black earth dragon.
 
-It did not work at all.
+Silence.
 
-“Big Sister, Big Sister, I do not think that face suits Big Sister.”
+Ram’s judgment had backfired, and she could not but admit it. Not killing Batenkaitos at once had been the trigger for all of it. To correct that error she had gone in next intending to take his life on the spot, but the Batenkaitos who had survived from the brink of death had cultivated an eye for the optimal answer. As a result the living likeness of the sister who should have been asleep was taken from her, and Ram, shaken, was struck.
 
-“Tch.”
+The cards in her hand were used up, and every card she drew betrayed her. Ram knew herself to be superior in every respect, but there was one thing she knew, hopelessly, that she did not have.
 
-The sister with pouted lips and a clingingly sweet face corrected her mistake with a fist. Ram’s face was punched through, and she slammed into the wall behind her. Before the blasphemer, she somehow held onto the pride of not falling. That was all she could do now.
+Luck of the draw.
 
-How long had this battle with the monster lasted? Ten seconds? Twenty? It had certainly exceeded the limit she had first set. Her sense of time was unreliable, and she had no room to count the actual seconds.
+Since the day her horn was broken and her way of being as an oni was spoiled, that had not changed. Not that she was much attached to a way of being. The one who had found the white horn growing from her brow the most irksome thing in this world was Ram herself. And yet, conveniently, now she caught herself thinking that if only she had the horn she had lost. No, that was not accurate. Accurately, the horn itself existed.
 
-The only thing that mattered was whether they had escaped, whether she had let them escape. She had become a doll that was beaten without end, supporting Patrasche and Rem’s retreat. That had been her purpose, she thought, though she had taken too many blows to the head to be sure.
+The horn itself was still at Ram’s hand. The beloved staff she carried always on her person, the staff whose core was made from Ram’s broken horn. The horn was an important organ for gathering, efficiently, the mana an oni’s tough body required. As a catalyst for working magic, therefore, nothing existed that suited Ram better. Which was why Roswaal had gone to the trouble of recovering the horn and having this staff made to order. The horn was in the staff instead of at her brow, only a difference in where it sat, and yet so much—
 
-Her body was heavy. Her breath came short. Her head hurt, her throat was dry, her hands and feet were numb, and blood ran from the old scar on her forehead. It ran down her face from the white scar where she had lost her horn.
+So much—
 
-“That is no good. You are so dirty.”
+No sound came.
 
-Her face, traced in blood, was struck again by his palm. Her body slid from the blow. At last, her knees could not bear her weight. As she started to topple sideways, a small voice said, “That will not do,” and a kick came.
+Thinking of the horn, an idea crossed Ram’s mind. It came from the presence or absence of the horn, and from the fact that Ram had once overwhelmed Batenkaitos, and from mobilizing all her knowledge to break this situation open and keep a possibility alive.
 
-It struck her defenseless chest. Her breastbone groaned as she crashed into the wall.
+Ram with her horn broken, and Rem who went on sleeping. The latter was a matter of consequence, but the former. Why had Roswaal picked Ram up?
 
-At some point, the Pleiades Watchtower, which ought to have been made of stout material, had lost its sturdiness and become no stronger than its materials themselves. In other words, sharing the relentless beating Ram had taken, the wall finally shattered.
+Ram knew the role Roswaal wanted of her. She knew as well the plan Roswaal meant to carry out in the course of it. She had been told that Ram was necessary for it, and that when the time came she would understand the method of herself. So Ram had intended not to pry until the time she was needed came.
 
-Ram smashed through the stone wall and rolled into the corridor beyond. Thick smoke filled the area. She coughed at the taste of blood and powder on her tongue, and at once broken bones and crushed flesh began a chorus of screams, each clamoring to be heard first.
+But in this moment the thought came to her, the thought needed for Ram herself, for the sleeping Rem, and for Patrasche, who had fought for the two sisters, to survive. It was a wildly far-fetched possibility. And at the same time she could hold her head up and call it a reasonable inference. If it was the Roswaal L. Mathers whom Ram loved—
 
-She turned her neck, trying to see where she had been thrown.
+“He would do it, prepared to be reviled as inhuman.”
 
-“Ah.”
-
-A small, hoarse breath escaped. It might have been disappointment, or a cheap sentiment mixed with it.
-
-At the end of the corridor where she had fallen, Ram saw Patrasche and Rem. The distance was only a dozen meters or so. The time Ram had bought had merely felt long because the pain she endured had stretched it, stretched it, stretched it. It had been only a few dozen seconds.
-
-“Big Sister, Big Sister, are you unharmed?”
-
-Batenkaitos asked the false question while, instead of climbing over the wall he had shattered, he made for her by going around through the corridor. During that time, Ram clutched one arm and somehow stood.
-
-Leaning against the wall, she exchanged a look with the battered Patrasche.
-
-“Ghh…”
-
-“…Yes, I understand. When this is over, the two of us will discipline Barusu.”
-
-Ram did not know what Patrasche had actually said. But the black earth dragon did not correct her, which proved Ram’s reply was more or less right.
-
-Ram had to admit her judgment had backfired. Not killing Batenkaitos first had set all of this in motion. When she tried to correct that error by attacking next with the immediate intention of taking his life, Batenkaitos had survived from near death and learned to see the optimal answer.
-
-The result was that he had taken on the form of her sleeping sister, and Ram had been struck while shaken. She had exhausted every card in her hand, and every card she drew betrayed her.
-
-Ram knew she excelled in every respect. But she knew of one thing she did not have, one thing she could do nothing about.
-
-Luck.
-
-That had not changed since the day her horn broke and her way of being as an oni was damaged. Not that she cared much for that way of being. Ram herself had hated the white horn on her forehead more than anything in the world.
-
-Yet conveniently, she now found herself wishing she had even that lost horn.
-
-No. That was not exactly right. The horn itself still existed.
-
-It was still in Ram’s possession. The foundation of the beloved wand she always carried—the wand she had used for ten years—was made from Ram’s broken horn.
-
-The horn was an important organ that gathered mana efficiently, mana needed by the oni’s robust body. Thus, as a catalyst for using magic, nothing was more familiar to Ram. That was why Roswaal had recovered her horn and had this wand specially made.
-
-That horn, merely because it was inside a wand instead of on her forehead, changed so much. So much—
-
-A thought suddenly passed through Ram’s mind.
-
-It came from the presence or absence of the horn, from the fact that Ram had once overwhelmed Batenkaitos, and from mobilizing all her knowledge to break this situation and link their chance of survival.
-
-Ram with her broken horn, and Rem who slept on. The latter was a problem of the result, but the former—why had Roswaal taken Ram in?
-
-Ram knew the role Roswaal wanted of her. She knew the plan he intended to carry out along the way. She had been told that Ram was needed for it, and that when the time came, she would naturally understand the method.
-
-Thus, Ram had meant not to pry until the time came. But now, a thought necessary for Ram, for sleeping Rem, and for Patrasche, who had fought for the sisters, to live entered her mind.
-
-It was a wildly implausible possibility. Yet it was also an inference she could confidently call convincing. If it was Roswaal L. Mathers, whom Ram loved—
-
-“He might do it, prepared to be cursed as inhuman.”
-
-Muttering that, Ram drew the wand fastened to her thigh with trembling hands. She stared at the wand she had used for ten years, then swung it hard against the wall.
-
-From inside the shattered wand flew what she had not seen in a long time.
-
-Just like then, spinning round and round, irritatingly.
+Letting that slip, Ram drew the staff fitted at her thigh with a trembling hand. She looked hard at the staff she had used for ten years, and then slammed it against the wall with force. Out of the shattered staff sprang the thing she had not seen in a long time. Spinning, as it had that time, round and round, enough to be an eyesore.
 
 ***
 
-Slowly, Batenkaitos brushed aside the white dust hanging in the corridor and stepped forward. His movements were demure, his gait graceful. Not making more noise than necessary was the etiquette of a maid, the minimum consideration needed to avoid embarrassing one’s master.
+Slowly, brushing at the white dust hanging in the corridor with one hand, Batenkaitos came forward. Graceful in gesture, delicate in tread. Not making more noise than necessary was a maid’s discipline, the least consideration owed to keeping one’s master from shame.
 
-Beyond the smoke, his beloved Big Sister ought to be fallen. He wanted to see all her different faces. He wanted to stare back into those pale red eyes, blazing brightly with strong emotion. It was a pure desire that nearly seemed like love.
+Beyond the dust, his beloved elder sister ought to be lying there. He wanted to see all sorts of her faces. Pale pink eyes housing a strong feeling, burning bright, he wanted to look straight back into them. It was by now a desire so innocent that it seemed almost like love.
 
 “Oh?”
 
-“Ghh…”
+“Grrhh!!”
 
-The first thing he saw beyond the smoke was the black earth dragon, dragging herself along. The earth dragon had somehow disappeared from sight while he spoke and touched with Big Sister. It did not interest him in itself, but he had business with what it had taken away.
+Beyond the smoke, the first thing Batenkaitos saw was a black earth dragon dragging one leg. The earth dragon had slipped out of sight at some point during his talk and contact with Nee-sama. Not an object of any particular interest, but he had business with the one the dragon had carried off. Anything that carelessly drew Nee-sama’s attention he wanted erased. He alone should be the one to call Nee-sama ‘Nee-sama’ and adore her. Nee-sama was his alone.
 
-He wanted to erase anything that carelessly drew Big Sister’s attention. He alone should be able to call her Big Sister and adore her. Big Sister belonged to him alone.
+“Ahh, found her.”
 
-“Ah. There you are.”
+Beyond the writhing earth dragon was the Sleeping Princess, leaning against the wall. She had been propped upright as though to order, which made the throat or the heart easy to aim for. Stop her breath quickly, and get on to Nee-sama, the main course. And as he moved to close the distance to the Sleeping Princess, Batenkaitos noticed.
 
-Beyond the writhing earth dragon was the Sleeping Princess, leaning against the wall. She had been raised into a convenient position, making her neck or heart easy to aim for. He only had to end her life quickly before moving on to the main dish, Big Sister.
+That the head of the girl, crowned with blue hair and bowed forward, was giving off a faint, dim light.
 
-As he drew close to the Sleeping Princess, Batenkaitos noticed it. The top of the bowed girl’s blue-haired head glowed dimly and faintly.
+For one instant he wondered what that light was. But his own self-awareness made him deny the answer that had come. It could not be. There was no way a girl who went on sleeping could carry that out—
 
-For a moment he wondered what the light could be. But his sense of self denied the answer that came to him. There was no way a sleeping girl could do that—
+“I take that back.”
 
-“I take it back.”
+“Kh, Nee-sa—”
 
-“B-Big Sis—”
+“I thought I had no luck of the draw. But that was not so.”
 
-“I thought I had no luck. But that was not it.”
+He tried to call the one whose voice he had heard, and he could not. A blow at a speed beyond it punched through Batenkaitos’s face. There was shock, and in the next instant a shock wave tore through him, and he was blown back down the corridor he had walked along, the other way.
 
-He tried to call to the owner of the voice, but he could not. A blow faster than that struck through Batenkaitos’s face. Shock followed in the next instant, and he was hurled back down the corridor he had come through.
+“Nnngh?!”
 
-“Gah?!”
+Unable to kill the momentum of such force, Batenkaitos smashed through two walls before he stopped. Surprise ran ahead of pain and suffering, and he stood up and then went down on a knee at the weight of the damage. It had been a heavy blow, one that felt as though the core of his body had been broken. What in the world had happened, Batenkaitos wondered, his lovely face dyed with shock—
 
-The force was too much to kill his momentum. Batenkaitos crashed through two walls before stopping. Surprise came before pain or suffering. Only after he stood did the weight of the damage bring him to his knees. It was a blow that seemed to crush him through to the center of his body.
+“It seems even heaven is head over heels for how adorable Ram and Rem are.”
 
-What had happened? Astonishment colored his lovely face—
+Smoke hung in the hole of the wall he had smashed, and the instant after he tried to strain his eyes through it, a palm had taken hold of his face at a speed that left even sound behind. And he saw, close up, the one whose grip was making his cheekbone and jaw creak. It was—
 
-“It seems even heaven is enamored of Ram and Rem’s cuteness.”
+“Nee… sama…”
 
-Before he could focus his eyes on the smoke in the hole he had made, his face had been seized in a palm moving faster than sound. He saw the opponent close at hand, whose grip made the bones of his cheek and jaw creak.
+“Sorry to disappoint you, but my sister is asleep further in. I can tell perfectly well through Synesthesia.”
 
-It was—
+“Syn… es…?”
 
-“Big… Sister…”
+“Synesthesia. It seems Rem and I were sisters who got along. Joy and anger, sorrow and pain, we can share such things. Including the burden of a broken horn made active again.”
 
-“Unfortunately, Ram’s sister is sleeping in the back. Synesthesia makes that perfectly clear.”
+The meaning was not clear to him. But what Batenkaitos had seen with his own eyes was confirmed. Before he was knocked flying, what he had seen on the brow of the Sleeping Princess leaning against the wall was a white horn, the one inborn asset that oni girl had possessed which surpassed her sister’s. Because it was there, because it glowed, because it connected. What of it?
 
-“Syna… sthesia?”
+“It galls me that Barusu’s plan was the hint, but very well.”
 
-“Synesthesia. Ram and Rem were close sisters, apparently. We can share joy and anger, sorrow and pain. The burden of reactivating a broken horn as well.”
+“What did Subaru-kun…”
 
-He did not clearly understand the meaning. But what Batenkaitos had seen with his own eyes was affirmed. Before he had been punched away, he had seen a white horn on the Sleeping Princess’s forehead—the one asset the oni girl had possessed from birth which surpassed even her sister.
+“Do not say Barusu’s name with that face and that voice.”
 
-It was there. It shone. It connected them. So what did that mean?
+“Ghk—!!”
 
-“It irks me that Barusu’s plan gave me the hint, but fine.”
+In that instant, lifted bodily by the face she held, Batenkaitos was slammed magnificently into the ground. He twitched, his arms and legs shaking. In front of that Batenkaitos, Ram opened and closed her palm as though checking it, and from the old scar on her brow a great quantity of blood was running. Yet far from finding the bleeding a nuisance, Ram let her lips soften as if to welcome it. As though the blood and the pain were proof that a lost bond had been connected all along.
 
-“What did Subaru-kun—”
+“What was born in a dark place, go back to the dark place. If you were born giving a cry, then die together with a cry.”
 
-“Do not call Barusu’s name with that face and voice.”
+She wiped the blood from her brow gently with her palm, and the pale pink eyes looked down at Batenkaitos. Batenkaitos, who had assembled so much of all this in the hope that a violent feeling would dwell in those eyes. And Ram looked down on that Sin Archbishop of Gluttony with eyes as cold as frost.
 
-“Ghh!”
-
-In an instant, Batenkaitos was lifted bodily by the face she held and smashed magnificently into the ground.
-
-His hands and feet trembled. Before him, Ram opened and closed her palm as though testing it, an abundance of blood pouring from the old scar on her forehead. But rather than find the bleeding troublesome, Ram let her lips relax as if welcoming it.
-
-It was as though blood and pain proved the lost bond remained connected.
-
-“Things born in dark places should return to dark places. If you were born with a cry, die with a cry.”
-
-She gently wiped the blood from her forehead with her palm, pale red eyes looking down at Batenkaitos. He had arranged so much in the hope of putting strong emotion into those eyes.
-
-Ram looked down upon Gluttony’s Sin Archbishop with eyes cold enough to freeze.
-
-“The return of the Oni God. I never liked it, but just today, I will play the part. You fake of Ram’s adorable little sister, this time I will tear you into eight pieces.”
+“The return of the Oni God. I never cared for it, but today alone I will play the part. Fake of my sweet little sister, this time I will tear you to pieces.”

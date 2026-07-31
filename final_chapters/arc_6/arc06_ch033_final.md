@@ -20,7 +20,7 @@ How much had he heard?
 
 Faced with Julius’s question, Subaru forcibly restarted his stalling thoughts and arrived at that problem. How much of the conversation had he heard? It mattered.
 
-What Subaru and Anastasia—Echidna—had been discussing until moments ago was not something that should ever be heard without preparation. To begin with, the secrets Subaru and Echidna shared in connection with their attempt to conquer the Watchtower ran far too deep. They touched on a whole tangle of factors: *artificial spirits*, the *Witch of Greed*, the *Authority of Gluttony*.
+What Subaru and Anastasia—Echidna—had been discussing until moments ago was not something that should ever be heard without preparation. To begin with, the secrets Subaru and Echidna shared in connection with their attempt to conquer the Watchtower ran far too deep. They touched on a whole tangle of factors: artificial spirits, the Witch of Greed, the Authority of Gluttony.
 
 Subaru had decided to conceal the particulars of the resulting situation from Julius. Telling him would only confuse him and cause him pain. Foremost among those particulars was the fact that Anastasia’s mind slept deep within her body, while the one who now inhabited it was the artificial spirit Echidna.
 
@@ -40,9 +40,9 @@ Julius said nothing.
 
 Echidna clasped her hands before her chest and tilted her head. “Forgive me?”
 
-The gesture was charming and seemed exactly like something Anastasia might do. Her attempt to cover up the conversation, however, was so feeble that it could never have come from Anastasia. They were superficial words, a facade thrown together for form’s sake after she had been caught in a compromising situation.
+The gesture was charming and seemed exactly like something Anastasia might do. Her attempt to cover up the conversation, however, was so feeble that it could never have come from Anastasia. They were superficial words, as though she had thrown together a facade for form’s sake after being caught in a compromising situation.
 
-In truth, perhaps *seemed* had nothing to do with it. Echidna had no more wanted this situation than Subaru had, and she too had been caught by surprise. She had merely managed to act a fraction of a moment sooner than he had.
+In truth, perhaps there was no *as though* about it. Echidna had no more wanted this situation than Subaru had, and she too had been caught by surprise. She had merely managed to act a fraction of a moment sooner than he had.
 
 And that—
 
@@ -62,7 +62,7 @@ But Subaru could think of no way to recover from this.
 
 “Julius, how much did you hear?” Subaru asked.
 
-“…From the discussion of Anastasia-sama’s body,” Julius answered.
+“…From the discussion of Anastasia-sama’s body.”
 
 Julius answered Subaru in a stifled voice.
 
@@ -238,7 +238,7 @@ At the sound of that voice, at the stubborn set of his bearing, Subaru finally r
 
 Julius had never been calm at all.
 
-Never mind the turmoil within him—even the surface was beyond his power to smooth over. The world had lost all memory of him, and the one loyalty he should have had left had proven hollow. On top of that, a promise made supposedly out of concern for him had been broken.
+Never mind the turmoil within him—even the surface was beyond his power to smooth over. He had been made to lose sight of his own existence, and the one loyalty he should have had left had proven hollow. On top of that, a promise made supposedly out of concern for him had been broken.
 
 And yet the kind of man Julius was still would not permit him to surrender to emotion.
 
@@ -406,7 +406,7 @@ Ram did not reply.
 
 Subaru twisted his lips at the ugly thought. Ram almost snorted as she dismissed his suspicions.
 
-In the process, she made a reference she could not quite conceal to Julius’s unilateral decision, but touching that subject now would only drive Subaru’s thorn in deeper.
+In the process, she let slip a barely concealed reference to Julius’s unilateral decision, but touching that subject now would only drive Subaru’s thorn in deeper.
 
 “I see. Something happened with Sir Julius. A quarrel?”
 
@@ -570,7 +570,7 @@ Apparently Subaru had been lying in the middle of the room on a bed woven from t
 
 “Emilia, if you say it that way, Subaru will not reflect on his actions, I suppose. You must be sterner with him, or he will never understand how worried Betty and the others were, in fact.”
 
-“You’re right. See, Beatrice agrees. When we couldn’t find you, we were frantic, and when we found you collapsed, she looked ready to cry…”
+“You’re right. See, Beatrice agrees. When we couldn’t find you, she was frantic, and when we found you collapsed, she looked ready to cry…”
 
 “There is no need to tell him every last thing, I suppose!”
 

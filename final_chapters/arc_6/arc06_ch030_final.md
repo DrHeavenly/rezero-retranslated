@@ -10,7 +10,7 @@ And so the woman’s solitary struggle began. The trial and error that followed 
 
 For the first time, the woman cursed her own inadequacy.
 
-Even when she saw danger coming, she did not have enough hands. Even when someone fell into peril, she could not save them. She cursed that insufficiency. She could reach what lay before her, but could not close the distance to what lay beyond her reach. She could see through everything, but could not change what had already happened. She did not have enough lives to answer disasters in places far away.
+Even when she saw danger coming, she did not have enough hands. Even when someone fell into peril, she could not save them. She cursed that insufficiency. She could reach what lay before her, but could not close the distance to what lay beyond her reach. She could see through everything, but could not change what had already happened. She did not have the lifespan to answer a disaster far in the future.
 
 She had believed herself powerful. Her power fell far short of her wish.
 
@@ -36,7 +36,7 @@ One day the final result of her solemn vow would come.
 
 One day, sooner or later, without fail, her great aspiration would be fulfilled.
 
-“I’ll save them. I will save them. I can see the path to salvation. I *know* the path that will save them.”
+“I’ll save them. I will save them. I can see the path that will save them. I *know* the path that will save them.”
 
 No matter how deeply she was wounded along the way, no matter what she lost, the one thing she forsook was giving up.
 
@@ -90,7 +90,7 @@ The best option was therefore for one of the patients inside to watch over the o
 
 Patrasche rumbled in her throat, accepting Subaru and Emilia’s request—or so they assumed.
 
-Patrasche, the woman who understood better than anyone in Emilia’s camp, had looked responsible for allowing Julius to go off alone earlier. Her bearing now burned with the determination that it would never happen again. Subaru could only bow his head to such dedication.
+Patrasche, the woman who understood better than anyone in Emilia’s camp, had the look of someone who felt responsible for letting Julius go off alone earlier. Her bearing now burned with the determination that it would never happen again. Subaru could only bow his head to such dedication.
 
 “See? Patrasche says, ‘Next time, I shall never permit thee to escape.’”
 
@@ -156,7 +156,7 @@ Given both her abilities and her position, Emilia was the best choice to stop hi
 
 Subaru scratched his head as he agreed with Emilia’s conclusion.
 
-That Reid used a wooden stick as his weapon was the height of mockery, but for him to toy with a fighter of Julius’s caliber using it showed just how far his combat ability stood above everyone else’s.
+That Reid used a wooden stick as his weapon was the height of mockery, but for him to use it to treat a fighter of Julius’s caliber like an infant showed just how far his combat ability stood above everyone else’s.
 
 The first Sword Saint, a legendary hero who had worked with the Sage and the Dragon and played a leading role in defeating the Witch of Envy. With titles like those, they had no choice but to accept his prowess.
 
@@ -164,7 +164,7 @@ Whether his character was worthy of worship as a legendary hero was another matt
 
 “For now, our discussion should—”
 
-“You must discover a way through this second Trial before Knight Julius’s wounds heal. Isn’t that right?”
+“We must discover a way through this so-called second Trial before Knight Julius’s wounds heal. Isn’t that right?”
 
 A cold voice cut into Subaru and Emilia’s conversation. Ram was leaning against the corridor wall, waiting for them to return. The Green Room’s occupancy limit had kept her outside.
 
@@ -175,6 +175,8 @@ With his thoughts precisely exposed, Subaru kneaded his own cheek.
 “Your worries were simply pasted all over it. Right now, the only person and reason Barusu has to worry about are both inside that room. That is all.”
 
 “Not true. I don’t just worry about the people in there. I worry about everyone I’m traveling with. Emilia-tan and Beako, obviously, but you too, nee-sama.”
+
+“Hah!”
 
 Subaru gave her a thumbs-up. Ram snorted at him in derision.
 
@@ -246,7 +248,7 @@ Even allowing for the fact that he had not properly understood the nature of the
 
 “Chicken pox works too.”
 
-Neither disease existed in this world, but he was trying to convey that it was something everyone suffered once.
+Either way, he had loaded the words with the nuance of a sickness everyone catches once.
 
 Calling Julius’s unilateral action a case of that might make it sound trivial, but measles and chicken pox could do serious damage when contracted as an adult. If the symptoms emerged at a critical moment, all the more so.
 
@@ -280,7 +282,7 @@ Nestled against Shaula and playing with one of her own braids, Meili swept a lis
 
 At Subaru’s gratitude, Meili smiled with the innocence of a young girl. But there was something almost seductive in the smile, a faint indication of the danger in her nature.
 
-Even so, Subaru meant every word about the value of her remark. Looking back, their retreat from the earlier Trial had also come at Meili’s suggestion. If every one of them had been in danger, it was thanks to the contribution of a companion who remained one step removed that they had escaped the crisis.
+Even so, Subaru meant every word about the value of her remark. Looking back, their retreat from the earlier Trial had also come at Meili’s suggestion. They had escaped a crisis that could easily have endangered every one of them, and they owed it to the contribution of a companion who traveled with them and yet kept her gaze one step removed.
 
 “Keep it up. Having somebody coolheaded watching things matters.”
 

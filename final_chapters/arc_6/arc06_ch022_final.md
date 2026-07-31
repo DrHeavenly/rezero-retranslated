@@ -122,9 +122,9 @@ Even with Shaula’s tongue unsealed, however, Subaru had one concern.
 
 “Might as well ask. Hey, Shaula. If any heroes you destroyed come to mind, start listing every single one.”
 
-“Leave it to me! Remembering the name of every guy ya kill is second-rate work. A first-rate girl like me stopped counting after the first hundred.”
+“Leave it to me! Remembering the name of every guy ya kill is second-rate work. A first-rate girl like me doesn’t remember past the first hundred.”
 
-“Of course you did!”
+“Of course you don’t!”
 
 Shaula winked and thrust up her thumb with immense confidence, and Subaru slapped his knee.
 
@@ -168,7 +168,7 @@ Memory was a sensitive subject among a party carrying more than one complicated 
 
 Since touching the wrong monolith made it disappear and apparently resulted in failure, the final method of answering was likely to touch the correct one. The problem was how to identify that monolith. Digging through Shaula’s memory did not seem likely to provide the answer.
 
-“But we won’t get anywhere if we keep thinking forever, riiight?” Meili cut in. While the adults stumbled at the problem’s very beginning, she still clung to Shaula’s bare shoulder. Toying with Shaula’s scorpion-tail braid, she gazed over the monoliths with a bored expression. “There aren’t any Witchbeast-chans, and the story isn’t going anywhere, so I’m not having much fun here. I want to hurry up and go back to the mansion~.”
+“But we won’t get anywhere if we keep thinking forever, riiight? The naked onee-san is finally being cooperative, so I think you should ask her about anything she miiight know,” Meili cut in. While the adults stumbled at the problem’s very beginning, she still clung to Shaula’s bare shoulder. Toying with Shaula’s scorpion-tail braid, she gazed over the monoliths with a bored expression. “There aren’t any Witchbeast-chans, and the story isn’t going anywhere, so I’m not having much fun here. I want to hurry up and go back to the mansion~.”
 
 Everyone fell silent at Meili’s words, which in a sense spoiled the entire endeavor. She turned back to them and asked, “What’s wrooong?” Subaru stroked her head.
 
@@ -194,7 +194,7 @@ Prompted by Meili, Julius and Anastasia reached an agreement.
 
 Then it was time to make Shaula remember the hero she had destroyed and forgotten.
 
-“For starters, someone I know… Oh, how about Reid?” Subaru asked. “The first Sword Saint. You didn’t kill him, did you?”
+“For starters, someone I know… Oh, how about Reid?” Subaru asked. “The first Sword Saint. You killed him, didn’t you?”
 
 “Eeeeeeeeeek!”
 
@@ -216,7 +216,7 @@ And there could be only one object of that fear.
 
 “What, was the first Sword Saint that scary?”
 
-“Absurd,” Julius replied in a rush. “The man was the ancestor of Reinhard, Wilhelm-sama, and the House of Astrea. His skill with the sword aside, there can be no question that he was a man of character. Granted, the anecdotes handed down to us depict an exceedingly bold, uninhibited disposition, and there are numerous aspects in which he differs from Reinhard and his descendants… but otherwise the history of the House of Astrea down to the present day would be built on a distortion.”
+“Absurd,” Julius replied in a rush. “The man was the ancestor of Reinhard, Wilhelm-sama, and the House of Astrea. His skill with the sword aside, there can be no question that he was a man of character. Granted, the anecdotes handed down to us depict an exceedingly bold, uninhibited disposition, and there are numerous aspects in which he differs from Reinhard and the others… but otherwise the history of the House of Astrea down to the present day would be built on a distortion.”
 
 “Yeah, but history’s full of great rulers who look pretty awful once you change your perspective. Japanese history too. Compared to that, this isn’t much of a suspicion…”
 
@@ -272,7 +272,7 @@ Julius went silent. Then remained silent.
 
 At last he said, “That is correct. There are other matters we must prioritize.”
 
-“Didn’t take you a while to prioritize them just now?”
+“Took you a while to prioritize them just now, didn’t it?”
 
 Whether this was academic interest or ordinary curiosity, Subaru judged that Julius would probably be useless for some time.
 
@@ -286,7 +286,7 @@ Subaru felt sorry that the knight’s illusions had been shattered, but he had n
 
 “Understood, I suppose.”
 
-Putting the motivated man to work was a stroke of inspired leadership. Assigning Beatrice, who possessed four hundred years of knowledge, to support him made the arrangement flawless.
+Putting the motivated man to work was a stroke of inspired leadership. Assigning Beatrice, who had four hundred years’ worth of knowledge if nothing else, to support him made the arrangement flawless.
 
 “Then what will we do?” Emilia asked.
 
@@ -548,7 +548,7 @@ A challenger first had to overcome the obstacle called Shaula, then understand t
 
 “The hero destroyed by Shaula was named Orion.”
 
-“Orion…?” Julius repeated.
+“Orion…?”
 
 Everyone looked puzzled and turned to Shaula. Shaula shook her head furiously beneath their gazes.
 

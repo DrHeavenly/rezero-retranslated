@@ -156,7 +156,7 @@ In exchange for learning that fact, Subaru had to spit the sand from his mouth. 
 
 “It’s not natural. It’s collateral damage from the miasma.”
 
-“Well, we can settle whether that’s true later,” Anastasia said, steering them back to the point. “If Witchbeasts actually hate Witches, wouldn’t that explain why Witch Cultists and Witchbeasts don’t get along?”
+“Well, we can settle whether that’s true later,” Anastasia said, tilting her head as she steered them back to the point. “If Witchbeasts actually hate Witches, wouldn’t that explain why Witch Cultists and Witchbeasts don’t get along?”
 
 Subaru could not bring himself to agree. Ram nodded instead.
 
@@ -316,7 +316,9 @@ Sand erupted in a spectacular plume, and tongues of flame scattered through the 
 
 Thrashed about by its fury, the centaur sprang wildly around, grinding the fangs in its enormous open mouth and loosing a ceaseless, grating roar like countless wailing infants.
 
-It trampled the flame-crumpled water container again and again until no trace of its shape remained, then poured still more fire from its mane across the sand. Only after everything but the dry sand had burned away did the Witchbeast stop, apparently satisfied.
+It trampled the flame-crumpled water container again and again until no trace of its shape remained, then poured still more fire from its mane across the sand. Only after everything but the dry sand had burned away did the Witchbeast stop, with an air of satisfaction.
+
+Apparently, it was satisfied.
 
 Watching from the corner of his eye, Subaru tugged the cord at his waist, signaling the others to move. The Witchbeast’s shrill cries filled the cavern, breaking the careful sounds of footsteps on sand into scraps.
 
@@ -416,7 +418,7 @@ That alone should carry them through, but—
 
 Another fireball passed directly beside Subaru as he walked.
 
-It came closer than the last, accurate enough to graze his skin. He caught his breath, and the blast’s hot wind buffeted him.
+It came closer than the last, so accurate it all but grazed his skin. He caught his breath, and the blast’s hot wind buffeted him.
 
 Lit by the new orange glow ahead, Subaru stared at the distant Witchbeast. It had no eyes to meet; calling it a stare was inaccurate.
 
@@ -610,7 +612,7 @@ The headache defied words, and the centaur’s kick had battered his body.
 
 Pain assaulted him from within and without until he could no longer keep hold of consciousness. As he lay sprawled there, the presence of *death* drew thickly nearer.
 
-Rout. Annihilation. A pointless death in battle.
+Rout. Annihilation. A wasted death, a death in battle.
 
 The merciless words raced through his mind. And yet—
 
@@ -650,7 +652,7 @@ With *death* looming before him, Subaru reached through the pain into its depths
 
 He went against the agony, diving below it, an act much like sinking deeper and deeper into himself. Seeking help outside himself—from Ram, Patrasche, or Anastasia—was not realistic.
 
-Even if this was a dream or fantasy, looking within himself was still the more realistic option.
+Even if it would be jeered at as a dream or a delusion, looking within himself was still the more realistic option.
 
 He plunged inward, reaching into the murk of his body, parting the writhing black thoughts, searching himself for a way through. Not the Unseen Hand, already used beyond its limit. Something else. Some new means to overcome this place.
 
@@ -710,7 +712,7 @@ The centaur raised its four forelegs and gave a thunderous roar. It clashed thei
 
 Its enormous form resembled a train armored in steel. Weight and acceleration would readily turn anyone it struck into ground meat and deliver a hideous death. A final baptism of flame would erase entirely the being that had shamed the Witchbeast.
 
-Sand scattered—*white light struck*—and the Witchbeast charged, trailing waves of flame—*white light struck*—as it plunged furiously ahead. *White light struck.* The heat of the flames—*white light struck*—grew incomparably fiercer—*white light struck*—than before, as though it sought to rival—*white light struck*—the infernos of hell itself. *White light struck.* Any being whatsoever—*white light struck*—would tremble—*white light struck*—at a single glimpse—*white light struck*—of that monstrous, misshapen form—*white light struck*—the very King of the Sand Sea—*white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struc, white light struc, white light struc, white light stru, white light stru, white light stru, white light str, white light str, white light str, white light st, white light st, white light s, white light s, white light—white light—white light—white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light*—
+Sand scattered—*white light struck*—and the Witchbeast charged, trailing waves of flame—*white light struck*—as it plunged furiously ahead. *White light struck.* The heat of the flames—*white light struck*—grew incomparably fiercer—*white light struck*—than before, as though it sought to rival—*white light struck*—the infernos of hell itself. *White light struck.* Any being whatsoever—*white light struck*—would tremble—*white light struck*—at a single glimpse—*white light struck*—of that monstrous, misshapen form—*white light struck*—the very King of the Sand Sea—*white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struck, white light struc, white light struc, white light struc, white light stru, white light stru, white light stru, white light str, white light str, white light str, white light st, white light st, white light s, white light s, white light s, white light—white light—white light—white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light, white light*—
 
 Nothing.
 
@@ -748,7 +750,7 @@ A woman.
 
 There was something strange about her.
 
-Her legs were boldly bare up to the thighs where she stood on the sand, and only an abbreviated pair of shorts with the hem cut to its limit guarded her lower body. Above them, her waist and navel were bare, and a strip of cloth wrapped her narrow torso like a breastplate.
+Her legs were boldly bare up to the thighs where she stood on the sand, and only an abbreviated pair of shorts with the hem cut to its limit guarded her lower body. Above them, her waist and navel were bare, and a strip of cloth wrapped her narrow torso like a breastplate, hiding her breasts.
 
 A mantle hung from her shoulders, barely protecting those white shoulders and much of her exposed body from the wind.
 
@@ -758,7 +760,7 @@ And the eyes fixed on Subaru and the others were wet with an extraordinarily int
 
 Her thin lips split sideways. With a bestial smile, the woman said:
 
-“Found you,” the woman said.
+“Found you.”
 
 *At least we speak the same language,* Subaru thought.
 

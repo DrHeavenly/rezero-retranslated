@@ -32,7 +32,7 @@ In the sand wind, sight was one thing, but breathing took real effort as well. T
 
 “…Mm. That’s right.”
 
-It was not a rehearsal, exactly. The reason for deliberately walking out in the Sand Time was to prepare themselves. Ringed by sand on four sides, with the wind blowing outside the Sand Time as well, the route through the dunes would not be on this scale. And here, at a distance from the dunes, in a town packed tight with buildings, the visibility was already this bad. How harsh that route would be was something they needed to steel themselves for now.
+It was not a rehearsal, exactly. The reason for deliberately walking out in the Sand Time was to prepare themselves. Ringed by sand on four sides, with the wind blowing outside the Sand Time as well, the route through the dunes would be nothing so mild as this. And here, at a distance from the dunes, in a town packed tight with buildings, the visibility was already this bad. How harsh that route would be was something they needed to steel themselves for now.
 
 “For now, why don’t we go into a shop somewhere? At this rate both of us are going to end up lumps of sand.”
 
@@ -52,7 +52,7 @@ Silence.
 
 The two of them took stools at the counter, and the barkeep narrowed his eyes at the order but said nothing. The cold one was Subaru’s, the warm one Emilia’s.
 
-“Doesn’t exactly feel like business is booming in here… trade dead during sand hours?” Subaru asked.
+“Doesn’t exactly feel like business is booming in here… trade dead during the Sand Time?” Subaru asked.
 
 Subaru pulled off his hood and put his lips to the milk as it arrived. There was no friendliness in the man. He answered with a short “Yeah,” and went on.
 
@@ -234,7 +234,7 @@ Subaru understood what she meant by that troubled remark. The barkeep had presse
 
 Back at the inn, Subaru and Emilia knocked off the sand and came up to the room, and the one who greeted them was Anastasia, who was supposed to have been out just as they had. Changed out of her outdoor clothes, seated on the edge of the bed, she was smiling a soft, elegant smile.
 
-The inn the party was staying at was the most respectable one in Mirula. It still fell short of a place like the Water Feather Inn in Priestella, but there was nothing to do but accept the difference in scale.
+The inn the party was staying at was the most respectable one in Mirula. It still fell short of a place like the Water Feather Inn in Priestella, but that was the gap between the cities themselves, and there was nothing to do but accept it.
 
 “Where’s Julius?” Subaru asked.
 

@@ -18,7 +18,7 @@ The Memories and Names stolen by the Authority of Gluttony fell away from the wo
 
 “And that’s natural. That’s only obvious. So I never really thought about it, you knooow.”
 
-As a member of the hated Witch Cult, he had met people who hated the organization many times. But no one who knew Lye Batenkaitos’s deeds had hated Lye Batenkaitos himself, or sought to kill him.
+As a member of the hated Witch Cult, he had met people who hated the organization many times. But no one who knew Lye Batenkaitos’s deeds had hated Lye Batenkaitos himself, or sought to kill Lye Batenkaitos.
 
 That natural law, that unspoken rule produced by the Authority of Gluttony, had been overturned. A third party immune to its effects had appeared.
 
@@ -112,15 +112,15 @@ And yet—
 
 “Big sister, this is…”
 
-“If you were judging Ram by relying on Memories, then your assessment is still far too shallow.”
+“If you were judging me by relying on Memories, then your assessment is still far too shallow.”
 
 Ram looked at Batenkaitos, his cheek smeared thickly with blood, and stroked her pink hair. Giving him a terrible, ice-cold sidelong glance, she said:
 
-“You thought you had exposed Ram’s true nature? Then that is laughable. Ram’s potential is limitless. Because—”
+“You thought you had exposed my true nature? Then that is laughable. My potential is limitless. Because—”
 
 Batenkaitos fell silent.
 
-“—Ram is Rem’s elder sister.”
+“—I am Rem’s elder sister.”
 
 It was an assertion with no basis, yet it rang with extraordinary persuasive force because the Memory within Batenkaitos itself regarded its elder sister that way.
 
@@ -130,7 +130,7 @@ It was not fun. It was not interesting. She did not understand.
 
 “Anger and hatred are spices for a finer meal. But if the spice is too strong or asserts itself too much, it ruins the whole dish. Was that an example too hard for a big sister who never cooks to understand?”
 
-“Not at all. As it happens, Ram’s specialty is steamed potatoes.”
+“Not at all. As it happens, my specialty is steamed potatoes.”
 
 A Memory that vividly recalled it rose up, and his stomach growled. Deliberately ignoring the complaint of his hunger, Batenkaitos cast away his playful mood.
 
@@ -146,7 +146,7 @@ Rejecting Batenkaitos’s view of food, Ram narrowed her pink eyes. Then, caress
 
 “Do your best, Barusu.”
 
-“A community of fate is revolting, though.”
+“A community of shared fate gives me chills, though,” Ram added.
 
 ***
 
@@ -170,7 +170,7 @@ Natsuki Subaru’s battles were always a succession of tightrope walks at the ed
 
 Even with Return by Death telling him what lay ahead, he could hardly breathe, because his own abilities were so wildly mismatched with the might of his enemies. Being short on cards was normal. He trusted everyone to fight flexibly, and fought desperately himself to live up to their expectations.
 
-“This isn’t my battle so much as a battle between me and my merry friends!”
+“This isn’t my battle so much as the battle of me and my merry friends!”
 
 “Is this the time to say that?! Geez! Do your best, Starving Horse King-chan!”
 
@@ -210,7 +210,7 @@ It frightened him to think he might no longer be able to confirm where everyone 
 
 That applied to people fighting difficult battles, like Emilia and Julius, of course. But the one who gripped Subaru’s heart most tightly was Ram, facing an enemy to avenge someone.
 
-Ram said nothing.
+Subaru said nothing.
 
 He was confident he had placed everyone in the best possible location, yet from the beginning he had known Ram’s battle would be harsh. Her opponent was Lye Batenkaitos, the very man who had made Rem a Sleeping Beauty, and Ram’s condition was a factor as well.
 
@@ -224,7 +224,7 @@ That was why—
 
 Meili pursed her lips, her face red, and shouted from the Starving Horse King’s back. Then she glared into the sky and clapped toward the things circling the high, high blue heavens.
 
-“Winged Ground Dragons! It’s your turn!”
+“Winged Mole-chans! It’s your turn!”
 
 At the shrill command, small shadows wheeling in the sky plunged toward the sand sea. Seeing them aim for the giant scorpion, Subaru immediately cried, “Beako!”
 
@@ -232,19 +232,19 @@ At the shrill command, small shadows wheeling in the sky plunged toward the sand
 
 “—Hk, I understand, I suppose! ‘Vita’!”
 
-Understanding his aim, Beatrice raised a small palm to the sky. The spell took effect, but its target was not the giant scorpion. It was the Winged Ground Dragons falling toward it.
+Understanding his aim, Beatrice raised a small palm to the sky. The spell took effect, but its target was not the giant scorpion. It was the Winged Moles falling toward it.
 
 A pale ring of light formed in their descent path. The instant they passed through it, the small Witchbeasts were wrapped in light and accelerated.
 
-The impact that pierced the giant scorpion’s shell rang out with a violent sound. Until then, it had received the Winged Ground Dragons’ charges like a breeze, but the direct hits it could not ignore made its many legs stop.
+The impact that pierced the giant scorpion’s shell rang out with a violent sound. Until then, it had received the Winged Moles’ charges like a breeze, but the direct hits it could not ignore made its many legs stop.
 
 “What was that…? What did Beatrice-chan do?”
 
 “I made the Witchbeasts you control heavier before they struck, I suppose. Their speed and hardness do not change, but merely making them heavier changes the result.”
 
-That was Beatrice’s answer to Meili’s surprise. The sudden enhancement of the Winged Ground Dragons came from that—the force was the product of mass and speed.
+That was Beatrice’s answer to Meili’s surprise. The sudden enhancement of the Winged Moles came from that—the force was the product of mass and speed.
 
-The Winged Ground Dragons could burrow through earth with their tough horns. Their desperate charges, darting freely through sky and underground, checked the giant scorpion with unbelievable destructive power.
+The Winged Moles could burrow through earth with their tough horns. Their desperate charges, darting freely through sky and underground, checked the giant scorpion with unbelievable destructive power.
 
 The giant scorpion’s responsiveness was impressive, but it could not respond perfectly even to an attack it had never seen. And to exceed that reflexive responsiveness, Subaru set his brain whirling at full speed.
 
@@ -266,7 +266,7 @@ The disappearance of Emilia’s reaction threw him into terrible confusion. Coul
 
 “—Get a grip, idiot.”
 
-He stopped himself from going dark before his eyes, rebuking himself. It was too early to despair of reality. He needed to believe more in Cor Leonis’s ability. Even if it had sprung from the worst man, even if it was a newborn power, the Authority was on his side.
+His vision had begun to go dark, and he rebuked himself to stop it. It was too early to despair of reality. He needed to believe more in Cor Leonis’s ability. Even if it had sprung from the worst man, even if it was a newborn power, the Authority was on his side.
 
 From Cor Leonis’s responses so far, the strength of a companion’s faint light and warmth seemed to indicate their condition. If they were highly stirred up, the color and force of the light changed; the reverse was true as well.
 
@@ -314,7 +314,7 @@ Holding her breath, Emilia looked once again over Volcanica’s entire body. His
 
 His thick forelegs and hindlegs bore black claws like rock. His face resembled an earth dragon’s, but his golden eyes spoke of a life that had watched unbelievable ages. Two great, thick horns sprouted from his head, white as freshly drawn milk.
 
-The Divine Dragon’s body was perhaps fifty feet long. Because he crouched there without standing, wings and tail folded, Emilia could not judge precisely. But he was this large even like that, so it was only natural he could not fit inside the tower. The first floor must have been made in an open space for Volcanica’s sake.
+The Divine Dragon’s body was perhaps fifteen or sixteen meters long. Because he crouched there without standing, wings and tail folded, Emilia could not judge precisely. But he was this large even like that, so it was only natural he could not fit inside the tower. The first floor must have been made in an open space for Volcanica’s sake.
 
 “…The Sage is on the third floor, Reid is on the second, and Volcanica is on the first. Does that mean all three great heroes of long ago are involved in the Watchtower’s trials?”
 
@@ -339,6 +339,8 @@ What would she do if Beatrice started copying him?
 Emilia did not want to scold both Subaru and Beatrice for breaking promises.
 
 “Oh, no. This isn’t the time to be thinking about that. Um, Volcanica! I came to take the trial! The first floor’s trial! I’m going to challenge it!”
+
+Volcanica said nothing.
 
 “I do not know what sort of difficult trial it will be, but… please make it quick! If I don’t do my best, Subaru and the others will be in trouble. Bring on anything you’ve got!”
 

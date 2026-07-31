@@ -1,1171 +1,1217 @@
 # Chapter 90 — Hero
 
-Holding the little scorpion that had emerged from the dust in his palm, Subaru’s shoulders shook quietly.
+With the small scorpion that had come out of the dust resting on his hand, Subaru’s shoulders shook quietly.
 
-He had wanted to save her. He had wanted to take her away from this lonely tower of sand. He had promised he would save her.
+He had wanted to save her. He had wanted to take her out of this lonely tower of sand. He had promised he would help her, and he had not kept the promise. Natsuki Subaru was forever making promises he could not keep.
 
-And yet he had not kept that promise.
+Silence.
 
-Natsuki Subaru was always making promises he could not keep.
+Crouched on the sand, Subaru said nothing, and nobody could bring themselves to speak to him. Beatrice at his side, Julius and Meili behind him, none of them could find the words. Only the scorpion on his hand moved, as though to comfort a Subaru who wept having forgotten even to sob: it crawled up his arm, climbed his shoulder, and pressed its body against his neck.
 
-No one could find anything to say to him as he crouched in the sand. Not Beatrice beside him, nor Julius and Meili behind him. As though to comfort Subaru, who wept without even remembering to sob, the scorpion crawled up his arm, climbed his shoulder, and pressed itself against his neck.
+What this small scorpion was, Subaru did not know. It had come out of the collapsed dust of the Red Scorpion’s huge body—so what relation did it bear to Shaula? Or was this scorpion Shaula herself?
 
-Subaru did not know what this little scorpion was. It had appeared from the collapsing dust of the enormous Red Scorpion. What connection did it have to Shaula? Could it be Shaula herself?
+“…No. It isn’t that.”
 
-“That isn’t it.”
+At the very last of the last, there had been words Subaru exchanged with Shaula. Whether that exchange was something he had really shared with her, or a daydream Subaru saw at the moment of parting, was not certain. But it had happened, and Subaru held that sad conviction.
 
-At the very end, Subaru and Shaula had exchanged words. Whether they had really spoken to one another, or whether it had been a waking dream Subaru saw at parting, he could not say. It was not certain. But Subaru held the sorrowful certainty that it had happened, that those were words they had truly exchanged.
+Shaula was lost.
 
-Shaula was gone.
+Her existence was bound up with the rules of the Pleiades Watchtower itself, and ultimately, like Reid, or like the Monolith on the third floor, she was a stage device for carrying the Trial forward. So once the Watchtower had finished the role it had held until then, she too had to leave the stage. To the very end she had died in the service of that role as a *stage device*. Leaving behind in Subaru’s chest a hole that no mere *stage device* could ever have opened.
 
-Her existence was bound to the rules of the Pleiades Watchtower itself. In the end, like Reid and the Monolith on the third floor, she had been a device for carrying the Trial forward, a piece of stage machinery. Once the Watchtower had fulfilled its role up to then, she had to leave the stage.
+He could not speak.
 
-Until the very end, she had given herself to that role. Yet she had left a hole in Subaru’s chest that no mere device for a stage could ever make. She could not have been only a device for a stage, not after leaving such an opening in him.
+That artless grin of hers, the clinging that always wanted contact, the voice calling him Master-sama, Master-sama, filled with an affection he could find no cause for—all of it, every part, was lost.
 
-Her open smile, the irritating way she always sought touch, the voice full of unearned affection whenever she called him Master-sama—every bit of it was gone.
+If Shaula had wept and screamed and cried that she did not want to disappear, Subaru would have searched with everything in him for a way to prevent it, would have thrown his life away however many times it took and gone to save her. But she had not wished for that. Smiling, she had left behind only the words asking him to meet her again, and vanished.
 
-If Shaula had wept and screamed that she did not want to disappear, Subaru would have searched with all his strength for a way to prevent it. He would have thrown away his life any number of times to save her.
+How that was to be done, and whether it was truly possible at all, he did not know. He did not know, but—
 
-But she had not wanted that. Laughing, she had only asked him to meet her again. Leaving only that request behind, she had vanished.
+“I understand. …Someday, for certain, I’ll meet you again. So.”
 
-He did not know how. He did not know whether it was really possible. But—
-
-“All right. …Someday, I’ll meet you again. I swear it.”
-
-He would grant the wish of the girl who had told him, with a clear smile, that she loved him.
+He would grant the wish of the girl who had told him, with a clear and shining smile, that she loved him. And for that—
 
 “So for now, goodbye, Shaula.”
 
-The sand wind carried away the remnants of her feelings, the red dust she had become. Subaru watched it go and let out a breath. The scorpion at his neck pinched his ear with its claws, as if telling him to cheer up.
+The sand wind carried away her feelings turned to red dust, and the wreckage of them.
+
+Subaru watched it go and let out a breath. Looking down, he found that the scorpion nestled at his neck had taken his ear in its pincers, as if telling him to buck up. A sharp pain, and he felt himself shoved in the back for being so downcast.
 
 “Ow!”
 
-The sharp pain felt like a push at his back, telling him not to lose heart. Eyes watering, Subaru nodded. “Okay, okay,” he said, grabbing the scorpion to pull it off his ear.
+His eyes watering from that pain, Subaru nodded, said, “All right, all right,” and took hold of the scorpion at his neck to pry it off his ear. But—
 
-“Ow! I get it, so you can let go now—ow! Hey, my ear’s bleeding! This thing—this thing is serious about—!”
+“Ouch! No, I get it, you can let go now… that huuurts! Hey, my ear’s bleeding… this thing! This thing means it…!”
 
-“What are you doing, onii-san?” Meili asked wearily.
+“…Honestly, onii-san, what are you doi~ng?”
 
-Alarmed by the little Red Scorpion that would not release his ear, Subaru was nearly certain it would tear through the soft cartilage before Meili came to his aid. Looking exasperated, she plucked it from him with one small hand.
+He felt real danger from the little Red Scorpion, which had his ear clamped and would not come off no matter what. Subaru was in serious peril of having the soft cartilage of his ear taken clean through, and the one who threw him a lifeline was Meili. Looking thoroughly exasperated, she reached in place of Subaru and plucked the little Red Scorpion up in her small hand.
 
-“It’s still a Witchbeast, even if it’s tiny. If you carelessly bring it close to your face, don’t blame me if it eats your eyes or nose.”
+“It’s little, but it’s still a Witchbeast-chan, so~. If you go putting it near your face without thinking, don’t come to me when it eats your eyes or your nose~.”
 
-“My eyes or nose?! But this thing wouldn’t do that—”
+“My eyes or my nose?! But this thing wouldn’t do that…”
 
-“It’s a Witchbeast, onii-san. It isn’t that naked onee-san.”
+“It’s a Witchbeast-chan, onii-san. —Not that naked onee-san.”
 
-Subaru had no answer. Meili set the little scorpion atop her head. Unlike its violence toward Subaru, it made no trouble there. Under the influence of Meili’s Divine Protection of Witchbeast Master, it seemed to have concealed its ferocity.
+Subaru had no answer to that.
 
-That proved it was a Witchbeast subject to Meili’s Divine Protection. It also proved that it had no self left as Shaula.
+With those words Meili plopped the little Red Scorpion onto the top of her own head. Unlike the outrage it had committed against Subaru a moment before, the little Red Scorpion made no mischief on Meili’s head. Having come under the influence of Meili’s Divine Protection of Beast Mastery, it seemed to have tucked its ferocity away. Without anyone saying so, that was proof that the little Red Scorpion was a Witchbeast Meili’s Divine Protection worked on—and proof, too, that it had no self as Shaula.
 
-“Subaru, we have to treat that wound, I suppose,” Beatrice said, gently tugging his sleeve as he started to look down again.
+“Subaru, your wounds need treating, I suppose.”
 
-He bit his lip and nodded deeply. They could not remain in the sea of sand forever.
+Beatrice tugged the sleeve of a Subaru who had started to look down again, worrying gently over his body. Subaru bit his lip at the consideration and nodded deeply. They could not stay out in the sea of sand forever.
 
-“Subaru! Everyone!”
+“—Subaru! Everyone!”
 
-Emilia came running toward them from the Watchtower’s great entrance doors. She too looked as though she had been swept up in terrible turmoil, and Subaru could tell the way had not been easy for her. They all needed to speak. There were too many things they had to discuss, and too many farewells they had to settle.
-
-***
-
-“…Shaula was such a hard worker.”
-
-After hearing what had happened and why Shaula was not there, Emilia looked out at the sea of sand where even the dust had scattered, mourning the loss in her own way. Her white finger gently touched the little Red Scorpion on Meili’s head. Though Meili had ordered it not to struggle, it appeared to enjoy Emilia’s touch, as much as a scorpion’s expression and gestures could tell.
-
-“Emilia-sama, how did matters go on the first floor?” Julius asked. “You were able to complete the Trial safely?”
-
-Emilia had been looking at Subaru with worried eyes after hearing about Shaula. Julius deliberately moved the conversation forward, and Emilia nodded.
-
-“It was hard because I didn’t understand much of it, but I think I managed to finish it. …And Julius, can you remember me properly too?”
-
-“Yes. I can remember clearly,” Julius said, startled by her hesitant question.
-
-With a hand to his mouth, he repeated, “Emilia-sama,” testing the presence of Emilia within himself, where she should have vanished. Then he nodded.
-
-“Beatrice! Do you remember me? What about Meili?” Emilia asked.
-
-“Of course Betty remembers, I suppose. In fact, Betty nearly forgot that she had forgotten until you told her. It is an unpleasant feeling, I suppose.”
-
-“I remember you perfectly too, onee-san,” Meili said. “You remember me and the promise we made, riiight?”
-
-“Of course I do. I would never forget. I knew Ram and Patrasche-chan remembered me, so I thought it would be all right, but…”
-
-Emilia pressed a hand to her chest in relief. Subaru stopped them.
-
-“This is incredible news, but I wanna get it straight. So everyone remembers Emilia-tan again? That means, uh…”
-
-“Lady Ram defeated Lye Batenkaitos,” Julius said.
-
-Subaru’s eyes widened. Lye Batenkaitos, one of the three Sin Archbishops representing Gluttony, was a bitter enemy of both Subaru and Ram. In this tower, he had devoured Emilia’s name, run wild besides, and made them swallow bitter defeat again and again.
-
-The news that he had been defeated left Subaru’s throat painfully dry. Because if Lye Batenkaitos was dead—
-
-“The things he stole are coming back…? Then…”
-
-If Emilia’s name had returned, the other effects of Gluttony’s Authority should have been undone too. Batenkaitos, who styled himself a Gourmet, had gone on stealing far too much. If what he had taken was being released, then the people of Priestella—
-
-Subaru shook his head. No more deception. He would not close a lid over his heart and lie to himself.
-
-At that moment, Natsuki Subaru held a terribly selfish, egotistical hope. If Batenkaitos’s defeat had undone the effects of his Authority—
-
-“Do you remember Rem?”
-
-She was the girl everyone had forgotten, the girl whose absence had torn a great hole through Subaru’s chest. This journey had been a journey to reclaim what had been stolen, and for Subaru, it had been a journey to save Rem. They had come to this Watchtower seeking the wisdom to make that happen. It was bitter irony that Gluttony had attacked that very Watchtower, but if the result they brought home was the same, it did not matter.
-
-Driven by impatient hope, Subaru searched every face.
-
-“I’m sorry, Subaru,” Emilia said. “I still don’t remember Rem.”
-
-“Why?!”
-
-“Betty doesn’t either, I suppose. Betty still cannot remember Ram’s sister. And…”
-
-“And what? What else is there?”
-
-Emilia denied it, and Beatrice followed. Hope had been denied him, and Subaru pressed the speechless Beatrice. With her white chin, she indicated Julius behind her.
-
-“No one remembers Julius either, I suppose. Not all the harm Gluttony did has been undone.”
-
-“Julius…”
-
-Emilia nodded as well. Meili, who had not known Julius before his name was taken, shrugged, but there was no reason for Emilia and Beatrice to lie. So neither Rem’s nor Julius’s name had returned.
-
-“As to that, I can guess why my name has not returned,” Julius said. He looked back at them through his narrow eyes. “Roy Alphard, the Sin Archbishop representing Gluttony, has been captured alive. Strictly speaking, he is the one who took my name. That is why I believe it has not returned.”
+Far off, the great doors at the Watchtower’s entrance opened, and Emilia came running toward them. She too was turned out in a way that spoke of considerable upheaval, and it was plain her road had not been an easy one. That included, they would all speak together. There was too much that had to be said, and too many farewells that had to be finished.
 
 ***
 
-When they returned through the great gate into the Pleiades Watchtower, the dragon carriage that had brought them to the tower of sand stood on the fifth floor. A figure beside it waved at them.
+“…Shaula was a reaaally hard worker, wasn’t she.”
 
-“Emilia-chan, and Natsuki-kun too. It’s been quite a while, hasn’t it?”
+Having heard the account of what had happened, and the explanation for Shaula being nowhere in sight, Emilia gazed out at the sea of sand where even the dust had scattered and mourned that loss in the way that was hers.
 
-“…Anastasia-san?” Subaru asked.
+Softly, a white finger touched the little Red Scorpion on top of Meili’s head. Commanded by Meili not to thrash about it might be, but the manner in which the little Red Scorpion accepted Emilia’s finger looked—for all that its expression and its gestures could not be read—as though it were enjoying itself.
 
-The woman smiled softly and waved her hand lazily. Subaru stared. Her gestures, manner, even her expression were natural. This was not Echidna, the artificial spirit, perfectly reproducing a humanity she had failed to imitate. It was not a reproduction at all. It was Anastasia herself.
+“Emilia-sama, how did matters go on the first floor?” Julius asked. “You brought the Trial safely to an end, did you not?”
 
-“Anastasia-san! You woke up?” Emilia cried.
+Her explanation about Shaula finished, Emilia had turned troubled eyes on the downcast Subaru. But the one who chose to carry the conversation forward anyway was Julius. To his prompting, Emilia nodded, “Yes.”
 
-“That’s right. Looks like I’d been taking a long nap. Sorry for worrying everyone. Echidna told me what’s happened these past few months.”
+“I didn’t understand much of it, so it was hard, but it seems like I somehow managed to finish it. …And, Julius, do you properly know who I am?”
 
-“Echidna is all right too?”
+“—Yes. That is so. I remember you quite clearly.”
 
-“More or less. Other than my guilt, it does not seem I am in danger of dying for the moment.”
+She had asked timidly, and Julius answered with a look of sudden realization on his face. Putting a hand to his own mouth, he repeated “Emilia-sama” once more, confirmed that the existence of Emilia, which should have vanished from inside him, was there, and nodded.
 
-At Anastasia’s answer, the white fox around her neck moved and drooped its head apologetically. Anastasia stroked Echidna’s head and scolded her lightly.
+“Beatrice! Do you know me? What about Meili?”
 
-“There you go blaming yourself again. I told you, didn’t I? This was a choice I made myself, so Echidna doesn’t need to feel down about it. You agree, don’tcha, Julius?”
+“…There is no need to fret, Betty remembered, I suppose. Or rather, Betty had all but forgotten she had forgotten until it was pointed out to her. A distinctly eerie sensation, in fact.”
 
-“Me?” Julius said. “Well. To be honest, Anastasia-sama’s decision caused me a great deal of anxiety, so it is difficult to answer simply that I agree.”
+“I remember properly to~o. What about you, onee-san—do you properly remember me, and the promise we made~?”
 
-“Difficult, but?”
+“Of course. I’d absolutely never forget. Thank goodness. Ram and Patrasche-chan remembered too, so I thought it would be all right, but…”
 
-“After hearing why you shut yourself away within, I can only say it makes me proud to be your knight.”
+Hearing Beatrice’s and Meili’s answers, Emilia let out a relieved breath.
 
-Julius smiled beautifully. Anastasia put a hand to her mouth and laughed. “Well, aren’t you saying nice things?”
+At the way they were reacting, Subaru said, “Hold on.” And once he had gathered everyone’s attention on himself, he cleared his throat.
 
-They fit together remarkably well. It was like this master and servant, yet—
+“This is amazing news, but I want it straight. So? Everybody remembered Emilia-tan, safe and sound? Which means, uh…”
 
-“Anastasia-san really forgot Julius, right?” Subaru asked. “You two seem awfully in sync for that…”
+“—It means that Lady Ram struck down Lye Batenkaitos,” Julius said.
 
-“Forgetting what sort of relationship we used to have is enough to make me boil from the inside. It’s unbearable! But still!”
+Subaru’s breath caught.
 
-“She has swallowed it and carries on this way,” Echidna said. “Fortunately, I can tell her about the Julius I have known these last two months. It seems that is why I was born.”
+His eyes went wide at Julius, who had taken the conclusion out of his mouth and stated it flatly. Lye Batenkaitos, Sin Archbishop of Gluttony, one of the three of them, and for Subaru and for Ram the enemy with whom their fates were most deeply and bitterly tangled. In this tower too he had devoured Emilia’s Name, and had otherwise run wild and made them swallow bitterness again and again.
 
-“You too have gone in a strange direction, I suppose,” Beatrice told her gently.
+Told that he had fallen, Subaru’s throat knew a terribly powerful thirst. Because if Lye Batenkaitos had fallen, that meant—
 
-Anastasia’s lips trembled. Echidna sniffed her fox nose and nodded. The artificial spirit had no past, and had come to the Watchtower as Anastasia’s substitute. But she seemed to have found her own reasons and reached a forward-looking conclusion. Anastasia reclaiming her body safely was likely part of it.
+“That the stuff he took is coming back…? Then—”
 
-Her regret over using Anastasia’s Od, and the problem Anastasia had borne from birth, had not been resolved. Still—
+If Emilia’s Name had returned, the other effects of Gluttony’s Authority ought to be coming undone as well. Playing the Gourmet, Batenkaitos had gone on stealing far too much from far too many. And if what he had stolen was being released, then the people of the Water Gate City Priestella too—
 
-“It would be rude for us to pry into it,” Subaru said.
+He stopped there.
 
-The matter between Anastasia and Echidna was theirs to discuss. Of course, he would worry with them and help find a solution if they asked. The two months through the sand had surely built that much of a bond.
+Enough deception. Enough of putting a lid on his own heart and trying to lie. In this moment Natsuki Subaru held a terribly selfish, egoistic hope. If Lye Batenkaitos had been struck down and the workings of his Authority were unravelling, then—
 
-“Anastasia-san,” Emilia began, “I’m reaaally happy you’re back, and there’s lots I want to talk about, but…”
+“—Did you remember Rem?”
 
-“I know. You mean the Sin Archbishop Julius beat, right? Julius did this and that and threw him into the dragon carriage.”
+The girl everyone had forgotten, who by the size of her existence had opened a great hole in Subaru’s chest. This journey was a journey to take back what had been stolen—and for Subaru it was the road for saving Rem, and nothing else. That they had come to the Watchtower seeking the wisdom for it and Gluttony had come attacking was an ironic shape for things to take, but if the result delivered was the same, it made no difference.
 
-“Julius did this and that…”
+Driven on by that racing hope, Subaru looked around at every face. To that question of his, however—
 
-Anastasia shrugged and pointed behind her. Beside Emilia, Subaru drew breath as he looked at the carriage. Roy Alphard, the Sin Archbishop representing Gluttony, was captive inside.
+“…I’m sorry, Subaru. I still can’t remember Rem.”
 
-Before going around to the back, Subaru stroked the neck of the harnessed ground dragon, Gian. The Gairas-breed ground dragon with its thick four legs had unexpectedly played a starring part in securing their victory in the final battle with Shaula.
+“—?! Why!”
 
-They had not gained the best outcome. But that did not make Gian’s thoughtfulness worthless. Meili surviving, above all, was the result of Gian’s spirit. Gian had been an unexpected contributor in the final battle with Shaula, and that contribution could not be erased merely because the best outcome had slipped away.
+“Betty as well, in fact. Betty still cannot remember Ram’s little sister, I suppose. And besides…”
 
-“You saved us. …Help us again if something happens after this.”
+“Besides? Besides what. What else is there?”
 
-Gian snorted as if the burden was too much. Subaru smiled faintly, then tightened his expression at once. He went to the carriage’s passenger compartment and, after exchanging nods with the others, looked inside.
+Denied by Emilia and then by Beatrice after her, Subaru stared. His budding hope refused, he pressed in on the Beatrice who had faltered over her words. At his desperate eyes, Beatrice tipped her white chin backward, indicating Julius.
 
-The Sin Archbishop was there.
+“Betty still cannot remember Julius either, I suppose. Not all of the damage Gluttony did has come back, in fact.”
 
-“What is this?”
+“Julius’s…”
 
-Subaru had looked in braced for danger, but the sight took the wind out of him. Alphard was certainly inside. Yet the manner of his restraint was different from what Subaru had imagined, different in a way he had not expected at all.
+Taking up what Beatrice said, Emilia nodded the same way after all. Meili, who had never known Julius before his Name was stolen to begin with, only shrugged, but Emilia and the rest had no reason to lie. Which meant that neither Rem’s Name nor Julius’s had returned—
 
-Roy Alphard was covered head to toe in something like black crystal, eyes rolled white. No—he was not merely restrained. He was sealed.
+“On that point, I can guess why my own Name has not come back.”
 
-“He is a Sin Archbishop,” Julius said. “It would not be enough merely to prevent him from moving. So I secured him as thoroughly as possible.”
+Amid the confusion of Subaru and the others, it was Julius, of all people, who said it. Then, meeting their eyes with his own narrow ones, he went on. It was—
 
-“Secured him? What’s the principle behind this?”
+“—The Sin Archbishop of Gluttony, Roy Alphard, has been taken alive. Strictly speaking, my Name is a thing he stole. That is why I believe it has not yet returned.”
 
-“It is an application of yin magic, I suppose,” Beatrice explained. “His consciousness has been severed with Shamak and then fixed in place. …It is a cruel method, I suppose.”
+***
 
-“So that black stuff is a mass of Shamak…”
+They passed through the great main gate and back into the Pleiades Watchtower, and on the fifth floor stood the dragon carriage that had carried them to the tower of sand, with a figure beside it waving a hand in welcome.
 
-Subaru stared at the seal anew. Before he contracted with Beatrice, Shamak had been the magic he relied on most in this world. He could only marvel at its effects and at Julius’s use of them.
+“Emilia-san, and Natsuki-kun and the rest of you as well. It’s been a real long while, hasn’t it.”
 
-“Do not misunderstand,” Julius said. “This is not a method I devised. The most famous seal in the world uses the same formula, though on an utterly different scale.”
+“…Don’t tell me. Anastasia-san?”
 
-“The world’s most famous seal? You don’t mean—”
+Seeing the person who smiled that soft, refined smile and waved a slow hand at them, Subaru’s eyes went wide and fixed. He checked that everything down to the gestures, the bearing, the expression was unforced. That was the complete reproduction of the humanity that Echidna, the artificial spirit, had not been able to trace when she played her—no, not a reproduction. It was the original person’s own nature. Nobody would call that a reproduction. Which meant—
 
-“The Witch of Envy,” Emilia said.
+“Anastasia-san! You’re awake?” said Emilia.
 
-Julius bowed deeply in confirmation. Alphard’s seal used the same method as the four-hundred-year sleep of the Witch of Envy, sealed farther east from the Watchtower. It was a method with proven results, and with Julius having performed it, all the more trustworthy.
+“That’s right, that’s right. Seems I went and had myself a real long nap. Sorry for makin’ you all worry. Echidna told me what’s been happenin’ these past few months.”
 
-But that was not the problem.
+“Echidna’s all right too, then,” said Subaru.
 
-“The question is why he’s alive,” Subaru said.
+“Somehow,” Echidna answered. “Setting aside self-reproach, it doesn’t look as though anything is likely to kill me for the time being.”
 
-“Subaru…” Emilia’s brows fell as she looked at the sealed Alphard.
+As Anastasia answered Emilia’s question, the scarf at her throat moved, and a white fox hung its head apologetically. Anastasia stroked that Echidna’s head and scolded her, “Now, none of that.”
 
-His chest hurt under her gaze, but Subaru turned to her. “Because isn’t it obvious? Batenkaitos, Gluttony’s other half, died, and everybody remembered Emilia-tan. If this guy dies too, then the rest of the memories… the rest of what they stole…”
+“There you go blamin’ yourself again. I told ya. It was somethin’ I chose myself, so there’s no call for Echidna to get low over it. Don’t you think so, Julius?”
 
-“There is no certainty they will return,” Julius said. “That is the principal reason I did not execute him. There is no doubt Lady Ram defeated Batenkaitos. But did Emilia-sama’s name truly return simply because he was defeated? We cannot dismiss the possibility that something else caused him actively to return it. If we act rashly, we may lose everything.”
+“Me? …Well. Honestly, Anastasia-sama’s decision put me through no small amount of anxiety, so I find it difficult to answer that you are correct.”
 
-Every word Julius used to restrain Subaru was reasonable. Reasonable enough that Subaru could not answer. But—
+“Difficult, but what?”
 
-“Then… what about the Tome of the Dead?”
+“But having heard the reason you shut yourself away inside yourself, I could ask for no greater honor as a knight.”
 
-The alternative Subaru offered existed only in this Watchtower. There could be no more honest means of exposing another person’s thoughts than a Tome of the Dead. It let someone relive that person’s entire life.
+Julius softened his lips and answered gracefully. Hearing it, Anastasia put a hand to her mouth and laughed, “Well, listen to him talk.”
 
-“Even if we interrogate him, there’s no guarantee he’ll tell the truth. If we use a Tome of the Dead to expose what he really thinks—”
+A thoroughly well-matched exchange. Very like this master and servant, if you cared to call it that, but—
 
-“Subaru, I don’t think that would be right,” Emilia said. “That way of doing it…”
+“Anastasia-san really has forgotten Julius, right?” Subaru said. “For that, the two of you seem to get along awfully well…”
 
-“But it would be sure. This way…”
+“Forgettin’ what we were to each other to start with… that in itself churns me up from the pit of my stomach and I can’t bear it, y’know…! I can’t bear it…!”
 
-“Mind if I say something?” Anastasia put in.
+“She is gritting her teeth and holding this posture, is what it is,” said Echidna. “Fortunately, I can tell her about the Julius I have come to know over these two months. It seems that is what I was born for.”
 
-Emilia had been reluctant about his proposal, and Subaru had nearly snapped back. Anastasia raised her hand instead. She looked at him, brought her white hands together before her chest, and said, “Echidna told me about it, so I may be missing bits and pieces. But this Tome of the Dead thing? Isn’t it dangerous to put too much trust in it?”
+“…You have gone off in a strange direction yourself, I suppose.”
 
-“Dangerous? Why?”
+To the Echidna who had defined herself so at the throat of an Anastasia whose lips were trembling with the effort, Beatrice spoke with a faint gentleness. Hearing it, Echidna gave a sniff of her fox nose and nodded, “Yes.”
 
-“Why? Natsuki-kun, you’re the one who felt that firsthand, aren’t you? I heard you lost yourself too while I was asleep.”
+Echidna, the artificial spirit with no past, who had come to the Watchtower as Anastasia’s proxy, seemed to have had thoughts of her own and reached a forward-facing conclusion. That Anastasia had safely regained her own body was probably part of the same thing. The regret over having worn down Anastasia’s Od to keep going, the resolution of the problem she carried from birth—none of that had been cleared away, but—
 
-Anastasia had spoken with Echidna enough in a short time to strike at the sore point. Subaru’s amnesia and the Tome of the Dead’s danger were not exactly the same. Subaru had not lost his memories because of a Tome of the Dead.
+“Guess it’d be tactless of us to go poking at that,” Subaru said.
 
-But that did not mean the Tome held no danger. Reading Meili’s Tome of the Dead had nearly let her personality overwrite some of Subaru’s thoughts and feelings. Subaru did not believe his mind or self especially strong. What would happen to someone more susceptible, he did not know.
+Whatever lay between Anastasia and Echidna was for the two of them to talk out. Of course, if they asked for help, he would worry alongside them and cooperate in solving it. That much of a bond, he was surely entitled to think, had been fostered by two months of the road through the sand.
 
-It was even possible that someone who inherited Roy Alphard’s mind would become a new Roy Alphard.
+“—Anastasia-san. I’m reaaally glad you came back safely, and there’s lots I want to talk about, but…”
 
-“Then you think keeping him alive is right too?” Subaru asked Anastasia. “After everything he’s done?”
+“I know, I know. It’s the Sin Archbishop Julius took down, isn’t it? Julius did all sorts to him and he’s still lying tossed in the dragon carriage.”
 
-“If we’re talking right and wrong, I don’t think letting a Sin Archbishop live is right either. If killing him brought Julius’s memories back to me, I would think that was fine too. But I have my own belief.”
+“Julius did all sorts…”
 
-“A belief?”
+Anastasia shrugged and indicated the dragon carriage behind her. Beside the Emilia repeating those words, Subaru caught his breath and looked at the carriage. Inside it the Sin Archbishop of Gluttony, Roy Alphard, was being held.
 
-“Life and death, taking and stealing lives—those are the last resort. People who let others die easily never come to a good end. That’s not from the Hoshin Sayings. Those are my words.”
+For a moment he only looked.
 
-Subaru’s eyes opened wide. In this fantasy world of swords and magic, part of him wanted to reject such sweet words. At the same time, his own ethics told him they were right. Subaru too thought fewer deaths were better. Allies, of course, but enemies too.
+Before going around to the back of the carriage, he stroked the neck of the earth dragon harnessed to it—of Gian. The Agares-breed earth dragon with its four thick legs had been the unlikely leading player who had staged their victory in the last battle against Shaula. They had not obtained the best of results. But that did not make Gian’s thoughtfulness count for nothing, still less when Meili’s survival was the fruit of Gian’s spirit.
 
-Yet that reasoning only applied when the other person was worthy of mercy.
+“You saved us. …If anything else comes up after this, help us out again.”
 
-“He’s made countless people unhappy, and he’s still making everyone suffer,” Subaru said. “Even then, you say we shouldn’t kill him?”
+The earth dragon gave no answer.
 
-“When we have to kill, we kill. We make that choice, and when it comes to it, we get our hands dirty. But doing it on impulse is different. I think you’re that kind of person too, Natsuki-kun.”
+Gian only let out a snort as his thick neck was stroked, as though to say that was too heavy a load to take on.
 
-“I’m not…”
+Smiling faintly at that, Subaru tightened his cheeks again at once and went to the carriage’s passenger compartment. He and Emilia and the others nodded to each other, and he peered inside. And there, the Sin Archbishop of Gluttony—
 
-“That’s why you can cry for someone who is gone. …I would rather keep company with that Natsuki-kun than one who has neither blood nor tears.”
+“—What is this?”
 
-She ran a finger along her own cheek, pointing out the tracks of Subaru’s tears. At once, the wound of losing Shaula throbbed, and Subaru lowered his head. Anastasia’s way of putting it was unfair. She had pointed at the tears that remained on his face. But it was also undeniably effective.
+Subaru had looked into the dragon carriage brimming with tension, and the sight inside let him down. Alphard was certainly there, inside the carriage. Only, the manner of his restraint was a different flavour from what Subaru had imagined. Roy Alphard had his whole body enclosed in something like black crystal, the whites of his eyes showing, restrained—no, sealed.
 
-“I agree with Anastasia-san too,” Emilia said. “I want to hurry and solve things for Julius and sleeping Rem, but…”
+“Our opponent is a Sin Archbishop,” said Julius. “Merely sealing his movements would not be sufficient. And so I have set him as thoroughly as I possibly could.”
 
-“Please do not concern yourselves with me,” Julius said. “At this point, certainty should take precedence over haste. …My younger brother’s fate is involved as well.”
+“Set him, you say… what’s the principle behind this?”
 
-Joshua, left in Priestella, stood at the brink of recovering his memories. Julius’s position was as cautious as it could be, and as stated before, it was the reasonable one. Subaru was rushing toward results because he wanted to fill the pain of loss.
+“In principle it is an application of yin magic, I suppose,” Beatrice said. “His consciousness was cut away with Shamak, and then he was set like that. …This is a vicious way of going about it, in fact.”
 
-“Let us put it together,” Echidna said. “Anastasia and Julius believe we should transport Roy Alphard to the Royal Capital and learn from him how to save the victims of his Authority. After that, he will surely receive no pardon. He cannot escape the ultimate penalty.”
+“Then this black stuff is a lump of Shamak…”
 
-“There’s a limit to what being a child can excuse,” Anastasia said. “That’s probably how it’ll end.”
+Hearing Beatrice’s explanation, Subaru gave a start and looked at the seal again. It would be no exaggeration to call Shamak the magic Subaru had relied on most in this world before he contracted with Beatrice, but faced with the effect it produced and Julius’s trick of applying that effect to a sealing, all he could do was marvel.
 
-Subaru loosened his fist as Echidna and Anastasia laid it out. Emilia did not object. Alphard would be carried to the Royal Capital sealed up, in much the same position as Sirius, who had been taken away before him.
+Seeing Subaru’s reaction, Julius prefaced it with, “I would not have you misunderstand.”
 
-“Are you all all right with that?” Anastasia asked Emilia’s group.
+“This is by no means a technique of my own devising. The most famous seal in the world employs this very same formula. Even if the scale of it is of another order entirely.”
 
-“Yes,” Emilia replied, lifting her face. “I want to remember the people I forgot too.”
+“The most famous in the world… don’t tell me that’s—”
 
-Her words admitted no dissent. Subaru felt both bitterness and reassurance, looked away from the Sin Archbishop in the carriage, and abruptly sank to his knees.
+“—The Witch of Envy, isn’t it,” said Emilia.
+
+She had been observing the hardened Alphard, and at her words Julius nodded deeply and affirmed it with a “Yes.” Alphard’s seal used the same method as the four-hundred-year sleep of the Witch of Envy, sealed in that land far to the east of this Watchtower. Which was to say, a method of proven trust and record, and with Julius as the one who had applied it, the degree of trust should be called higher still. Only, the problem was not there.
+
+“The problem is why we’re keeping this guy alive.”
+
+“Subaru…”
+
+Emilia’s brows dropped at Subaru, who said that while gazing at the sealed Alphard. Pained in the chest by that look, he turned back with, “But it’s true, isn’t it?”
+
+“The other half of Gluttony… Batenkaitos died, and everybody remembered Emilia-tan. So the rest of the Memories, if this guy dies…”
+
+“There is no guarantee they will come back. That is the greatest reason I did not execute him.”
+
+Subaru said nothing.
+
+“There is no doubt that Lady Ram struck Batenkaitos down. But was Emilia-sama’s Name released purely by his being struck down? Some other possibility—that he was made, actively, to give it back—cannot be wiped away. If we move too quickly, there is a chance we lose everything.”
+
+Julius went on as though admonishing the impatient Subaru, and every word of it was sound. Sound enough that Subaru could not so much as grunt at it. But—
+
+“Then… then what about the Tome of the Dead?”
+
+What Subaru offered as an alternative was a method that existed only in this Watchtower. As a means of laying bare another person’s thoughts, there was surely nothing less duplicitous than the Tome of the Dead. It was, after all, an article that let a man live that person’s whole life over.
+
+“Say we interrogate him. There’s no guarantee he’d spit out the truth. In that case, even if we have to use the Tome of the Dead, dragging out what’s inside him would be…”
+
+“Subaru, that’s… I don’t think that’s a good idea. That way of doing it…”
+
+“But it’s supposed to be certain. If we do this…”
+
+“Say now. Mind if I stick my oar in?”
+
+Emilia showed reluctance at Subaru’s proposal to use the Tome of the Dead, and as he went to snap at her over it, the one who raised a hand was Anastasia. She glanced at the deflated Subaru, put her white hands together in front of her chest, and said:
+
+“This is all secondhand from Echidna too, so there might be holes here and there, but… that Tome of the Dead, was it? Isn’t it dangerous to put too much faith in it?”
+
+“Dangerous? How?”
+
+“How, he says. That’s the thing Natsuki-kun himself has felt the most, isn’t it? While I was sleepin’, didn’t I hear that Natsuki-kun went and lost himself, too?”
+
+He had no answer for a moment.
+
+How much could she have got out of Echidna in so short a time? Anastasia poked at a sore spot. But Subaru’s memory loss and the danger of the Tome of the Dead did not strictly match. Subaru’s memories had not gone missing because of the Tome of the Dead’s influence.
+
+Only, that did not make the Tome of the Dead’s danger disappear altogether. In fact, by reading Meili’s Tome of the Dead, Subaru had come close to having part of his thoughts and feelings painted over by the personality that was hers. He did not think his mind was especially strong or his sense of self especially firm, but even so, what might happen to someone easily influenced could not be known. Or perhaps, as a result of it, one could not say for certain that a new Roy Alphard, inheriting Roy Alphard’s mind, would not be born.
+
+“Then… then, Anastasia-san, are you saying it’s right to keep this guy alive too? After everything he’s done!”
+
+“If we’re talkin’ right and wrong, I don’t think keepin’ a Sin Archbishop alive is right either. If killin’ this fella would bring back the Memories of Julius inside me, I’d think that was fine as well. But I’ve got a theory of my own, see?”
+
+“A theory…?”
+
+“Life and death, taking and stealing, are the last resort. —A person who lets people die easily doesn’t meet a decent end. That’s not from the Hoshin Sayings. Those are my own words.”
+
+At Anastasia’s words, Subaru’s eyes went wide. In this fantasy world with swords and magic in it, a rebellious feeling rose in him at how soft that was. But at the same time the sense of ethics inside Subaru felt it to be right. Subaru too believed that fewer deaths was obviously better. Allies of course, but enemies as well: better that fewer of them die. That logic held, however, only where the other party was worth the mercy.
+
+“He’s made a huge number of people miserable, and he’s making everybody suffer right now. …Even a guy like that, Anastasia-san says don’t kill?”
+
+“When you have to kill, you kill. I’d make that call, and if it came to it I’d dirty my own hands. But leavin’ it to impulse is a different matter. —I think Natsuki-kun’s on this side too.”
+
+“That’s not…”
+
+“That’s why you can shed tears for someone who’s gone. …I’d sooner have a long association with that Natsuki-kun than with one who’s got no blood and no tears in him.”
+
+Anastasia traced her own cheek with a finger, pointing out where Subaru’s tears had run.
+
+In that instant the wound of having lost Shaula throbbed, and Subaru quietly looked down. That way of putting it, of hers, was unfair. But it was, without question, effective.
+
+“…Subaru, I think the same as Anastasia-san,” said Emilia. “When I think about Julius, and about Rem sleeping, I want to solve it quickly for them, but…”
+
+“At the least, do not trouble yourself over me. Having come this far, certainty should take precedence over haste. …My brother’s fate hangs on it as well.”
+
+Joshua, left behind in Priestella, stood on the brink of having his memories restored, and Julius’s opinion was caution in the extreme—but as had been said, it was sound. Wanting to fill in the pain of loss, he was demanding results too quickly. That was precisely the state of Subaru’s heart now.
+
+“Let us summarize,” said Echidna. “Ana and Julius’s view is that Roy Alphard—the Sin Archbishop of Gluttony—be transported to the Royal Capital, and that the method of saving the Authority’s victims be got out of him. After that no pardon will come down. He will not escape the maximum penalty.”
+
+“There’s a limit to how far you can make allowances on account of age. That’s where it’ll end up, I’d say,” said Anastasia.
+
+Seeing Subaru let the strength go out of his clenched fist, Echidna and Anastasia put the discussion in order. Emilia had no objection either to Alphard’s disposition. His person would be carried to the Royal Capital in its sealed state, and in a sense he would end up in the same position as Sirius, taken in ahead of him.
+
+“That all right with you too, Emilia-san, and the rest of you?”
+
+“Yes. I want to properly remember the people I’ve forgotten, too.”
+
+To Anastasia’s confirmation, Emilia lifted her face and answered with dignity. At words that permitted no objection, Subaru felt something to lean on and something bitter at once, and he turned his eyes away from the Sin Archbishop in the dragon carriage—and there, abruptly, dropped to his knees.
 
 “Huh…”
 
-“Subaru! Oh, honestly, you pushed yourself too hard, I suppose! You carried that awful thing for so long. Of course you’d end up like this!” Beatrice cried, catching his shoulders as his head grew heavy and his vision wavered.
+“Subaru! Oh, honestly, you did overdo it after all, I suppose! Carrying that revolting thing around all that time, it is only natural you would end up like this, in fact!”
 
-Her adorable voice rang in his head, and Subaru realized he had worn himself out more than he thought. It was only natural. He had lost his memories, died again and again during that time, died more times afterward, faced himself to regain his memories, awakened to collide with five calamities attacking the tower, fought while taking on his companions’ burdens with his Authority, and at the end lost Shaula.
+Beatrice shouted that as she took the shoulder of a Subaru whose head had gone heavy and whose vision was tilting. That cute voice yapping and ringing through his skull made Subaru aware that he had worn himself down more than he had realized.
 
-Mind and body had been worn away dramatically. Though only days had passed, it felt as if he had spent more than five years in this tower.
+Natural, if you cared to call it natural. He had lost his memories, died many times in the interval, died many more times afterward, faced himself in order to take his memories back, and on waking had collided with the five obstacles assaulting the tower, fighting while taking his companions’ burdens on himself with an Authority, and at the end of it he had lost Shaula. There had been a dramatic wearing away of both mind and body. So much so that though it had been a matter of days, it felt as though he had spent more than five years in this tower.
 
-“I…”
+“—Ah, I…”
 
-“It’s all right, Subaru. You’re okay,” Emilia said. “Just rest a little now. When you wake up, we’ll talk properly. I have lots I want to tell you too.”
+“Subaru, it’s okay, you’re all right. For now just rest a little bit, all right? When you wake up let’s talk properly. I have lots I want to talk about too.”
 
-His strength gave out, and Emilia caught him from the front as he slumped down. The soft sensation and sweet scent would ordinarily have made him tense. Now they worked like a powerful medicine, and his consciousness slipped gently into darkness.
-
-If he died in that darkness, could he return once more to the tumult surrounding the Watchtower and search for a way to save Shaula? Half understanding there was no such way, he still could not stop wishing for one.
+Slack, the strength gone out of him, Subaru sank down where he stood, and Emilia caught him from the front. The soft warmth and the sweet scent of her, which ordinarily would have made him go stiff all over, worked on the Subaru of that moment like a powerful drug, and his consciousness slipped away into the dark. If he lost his life at the bottom of this darkness as he was, would he go back to the place of all that scrambling around the tower, and be able to search there for a way to save Shaula? Half understanding that there was no such thing, and unable all the same to stop wishing for it.
 
 Slowly, Subaru’s consciousness was swallowed by the dark.
 
 ***
 
-“Hup.”
+“Up we go.”
 
-Emilia lifted Subaru’s unconscious body and let out a breath. The deep sleep that made him look almost dead was proof of how hard he had fought to resolve the Watchtower’s troubles. He had been desperate to save Emilia and the others.
+Lifting the body of the unconscious Subaru, Emilia let out that breath.
 
-Even though he had lost his own memories and suffered so much, he had come to Emilia when Batenkaitos took her name and everyone forgot her. She wanted to tell him how happy that had made her. She wanted the hard-working Subaru not to blame himself too much.
+Subaru, eyelids shut and body gone limp, breathed in his sleep so deeply he seemed as though he might die, and that was proof of how hard he had worked to solve this Watchtower’s problems. How desperate Subaru had been to save Emilia and the others. He had been in trouble enough himself, having lost his memories, and yet when Batenkaitos stole her Name and everyone forgot her, he had come rushing to where Emilia was, and how glad that had made her. She wanted to tell him those things properly. So that Subaru, who tried so hard, would not blame himself too much.
 
-Shaula was not Subaru’s responsibility. It was everyone’s responsibility, and more than that—
+Shaula was not Subaru’s responsibility. It was the responsibility of Emilia and all of them, and if she were to go further—
 
-“I think Master-sama’s Flugel was a bad person.”
+“—I think Flugel, her Master-sama, was a bad person.”
 
-As the Sage, he had laid his achievements on Shaula and made her sleep once the Pleiades Watchtower’s role changed. Even if he had been one of the Three Great Heroes who saved the world, Emilia counted him among the worst people after he had made Shaula lonely and made Subaru cry.
+The one who had pushed the achievements of the Sage onto Shaula, and who, along with the renewal of the Pleiades Watchtower’s role, had put her to sleep. Even supposing he was one of the Three Great Heroes who had saved the world, the moment he made Shaula lonely and made Subaru cry he joined the ranks of the utterly wicked in Emilia’s book. Naturally, since there was no chance of meeting and speaking with him, nobody could clear this murkiness away.
 
-There was no chance to meet him and tell him that, so the unsettled feeling could not be relieved.
+“From the look of him the exhaustion is severe, but there is nothing serious,” Julius said. “Rest should restore him. Shall we take him to that Green Room as he is?”
 
-“He appears severely exhausted, but there is no grave danger,” Julius said. “If he rests, he should recover. Shall we take him to the Green Room?”
+“Yes. Ram and the others are there too, and… while everyone was coming to help me, Anastasia-san was watching over Rem, wasn’t she?”
 
-“Yes. Ram and the others are there. …Anastasia-san, you were watching over Rem while Ram went to help us and Julius went to help Subaru, right?”
-
-“It wasn’t anything so grand,” Anastasia said. “Once I got myself back, I just saw Julius off to save Natsuki-kun and Ram-san off to save you all. …Sadly, there was no change in Rem-san.”
+“It’s nothin’ so grand as that. All I did, once I had myself back, was see off Julius headin’ out to help Natsuki-kun and Ram-san headin’ out to help Emilia-san and the rest. …Unfortunately, there was no change with Rem-san.”
 
 “I see…”
 
-Emilia thought of Ram, Rem, and Patrasche waiting in the Green Room, and her lovely brows drew together. Defeating Batenkaitos could be called avenging Rem, whose memories and name he had taken. But what mattered was that Rem wake up. Until that happened, whether they had avenged her was a trivial matter. Ram would surely say so without hesitation.
+Thinking of Ram and Rem waiting in the Green Room, and of Patrasche and the others, Emilia knit her shapely brows. Batenkaitos’s defeat was in a sense the fulfilment of vengeance for Rem, whose Memories and Name had been stolen. But what mattered was that she wake, and while that had not been achieved, the success or failure of the vengeance was a trivial thing. At the very least, Ram would say so without reserve. What mattered was Rem’s return.
 
-“Let us hope we can draw more out of Roy Alphard,” Julius said. “There is still far too much we do not understand about this Watchtower—no, the Great Library Pleiades.”
+“On that too, let us pin our hopes on what can be got out of Roy Alphard. There is still far too much about this Watchtower… no, about the Great Library Pleiades, that remains unclear.”
 
-“Shaula said it was a Great Library that knew everything, I suppose,” Beatrice said. “She was careless, but that is why she would not twist what she had been told. There is no doubt she was made to believe this place was the Great Library, I suppose.”
+“A great library where anything can be learned—that was Shaula’s claim, in fact. She was a slapdash girl, but for that very reason she is hardly one to twist what she was told. There is no mistaking that she had been told this place is a great library and made to believe it, I suppose.”
 
-Whether its function as a Great Library meant the Tomes of the Dead alone, or something else as well, they had to find out. And Emilia had something she needed to tell Beatrice and the others.
+Whether that function as a great library meant the Tome of the Dead, or whether there were other possibilities, was something they would have to make certain of. And on top of that, Emilia had something she had to tell Beatrice and the others.
 
-“After we let Subaru rest in the Green Room, I want all of you to come somewhere with me. …There’s someone I want you to meet.”
+“Um, so, after we let Subaru rest in the Green Room, there’s somewhere I’d like all of you to come with me. …There’s somebody I want you to meet.”
 
-“Does that have something to do with the first floor, I suppose?” Beatrice asked.
+“…Would that have anything to do with the first floor, I suppose?”
 
-Emilia had ascended to the first floor and passed the final Trial. They knew that much. What she had not told them was what lay beyond it: what existed there, whom she had met, and what she had done. It was so sudden and beyond ordinary understanding that it was difficult to explain.
+Emilia had gone up to the first floor and broken through the last Trial. That much Beatrice and the others knew. The problem was what came after, which she had not told them yet. Specifically, what was on the first floor, whom she had met there, and what Emilia had done. It was outlandish and transcendent, an event awfully hard to put into words, and so—
 
-“It won’t take long to tell, but it’s complicated. Will you meet them directly?” Emilia asked, pointing far above her head, to the peak of the tower.
+“It doesn’t take long to tell, but it’s complicated, so would you come and meet him for yourselves?”
+
+And pointing above her own head, far up to the tower’s very top, Emilia said that.
 
 ***
 
-> “You who have reached the summit of the tower. Omnipotent petitioner who has set foot upon the first floor.”
+“Thou who hast reached the summit of the tower. Thou who settest foot upon the first floor, petitioner of omnipotence.”
 
-Emilia led the others to the highest floor of the Pleiades Watchtower. They were struck speechless by the enormous dragon that greeted them.
+Not one of them could speak.
 
-Seeing them, Emilia tilted her head. “Surprising, isn’t it? When I went up to the first floor, Volcanica was waiting for me. I was reaaally surprised…”
+Guided by Emilia, the party had come to the topmost level of the Pleiades Watchtower—the first floor—and the welcome of that enormous dragon overwhelmed them and took their words away. Seeing them like that, Emilia tilted her head and said, “It’s a shock, isn’t it?”
 
-“W-wait, wait a moment, I suppose!” Beatrice cried, her voice turning over before the blue-scaled Divine Dragon. “This is not something you can call merely surprising!”
+“When I came up to the first floor, Volcanica was waiting. I was reaaally surprised…”
 
-She waved her hands up and down in agitation, but she was not the only one upset.
+“W-w-wait, wait, I suppose. S-surprised is not a word that settles this problem, in fact!”
 
-“This is…” Julius began.
+Faced with the Divine Dragon in his covering of blue scales, Beatrice was in a fluster and her voice cracked. She flapped her hands up and down, thoroughly unsettled. But she was not the only one thrown.
 
-“Even I didn’t expect this,” Anastasia said. “What’s going on? Wasn’t the Divine Dragon supposed to be beyond the Great Waterfall?”
+“This is…” said Julius.
 
-“That is what I believed,” Echidna said. “According to the prophecy of the Dragon History Stone, he was to appear in the year the Royal Selection ended, to renew the covenant with Ana after she became the next King of Lugunica.”
+“Haaah. Even I have to say this one was outside my expectations. What’s this about? Wasn’t the story that Divine Dragon-san was off on the far side of the Great Waterfall?”
 
-Julius recovered after the women had reacted. “Forgive my discourtesy,” he said, straightening his posture.
+“That was how it was supposed to be,” said Echidna. “By the prophecy of the Dragon Stone, in the year the Royal Selection is decided he would appear before Ana, newly made monarch of Lugunica, to renew the covenant. That is what I had heard.”
 
-“Great Dragon, guardian of our Kingdom, the Divine Dragon who has honored the covenant for so long and granted us so much—Volcanica-sama, bearer of salvation, please pardon my rudeness.”
+Beside the speechless Julius, even the imperturbable Anastasia could not hide a cold sweat. And the Echidna at her throat had her voice pitched slightly high.
 
-Julius knelt, removed his sword, and laid it on the floor in deepest respect. As a knight serving the Dragon Kingdom, he offered the sacred dragon every courtesy he could. Volcanica narrowed his golden eyes.
+Coming later than the reactions of the women, Julius said, “Forgive me,” and straightened his posture.
 
-> “I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
+“Great dragon, and Divine Dragon who guards our Kingdom. Bearer of our salvation, who has kept the covenant through long ages and granted us much: Volcanica-sama, I have been discourteous to you.”
 
-“Yes! I devote my body, my faith, all that I am to Anastasia Hoshin-sama, who stands here. The next King, the next covenant, must surely be Anastasia-sama’s—”
+The dragon gave no reply.
 
-“Julius, are you crying?” Anastasia asked.
+“Though it be in such a form as this, I am honored to meet you. I belong to the Royal Guard of the Kingdom of Lugunica; my name is Julius Juukulius. The many tales of your person are graven deep in this breast.”
 
-“My apologies.” He wiped at his tears with the back of his hand. “I have not only exchanged words with Reid Astrea, one of the Three Great Heroes; at last I have stood before Volcanica, the Divine Dragon. Could there be greater honor for a knight of Lugunica? …What sort of tower is this?”
+Julius knelt where he stood, unfastened the sword at his waist and laid it on the floor: the deepest salute there was. And as a knight in the service of the Dragonfriend Kingdom he paid the sacred dragon a wholehearted courtesy. Receiving it, Volcanica narrowed his golden eyes.
 
-His voice shook at touching something so awe-inspiring. Feeling terrible for throwing water on his joy, Emilia began awkwardly, “Um, Julius, you’re so happy, so it’s hard to say, but…”
+“I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
 
-“Forgive me, Emilia-sama. I attempted to speak with the Divine Dragon on my own, placing Anastasia-sama and Emilia-sama aside—”
+“Sir! My person and the whole of my faith are dedicated to Anastasia Hoshin-sama, who stands here. The monarch of the next age, the next covenant, shall without fail be Anastasia-sama’s… nngh.”
 
-“No, that’s okay. It’s just, about Volcanica…”
+“J-Julius, are you cryin’?”
 
-Emilia struggled to choose words that would not hurt Julius. Then Volcanica spoke over her.
+Still on one knee, Julius could not hold back tears of feeling, and Anastasia was thrown. At his master’s words he said, “My apologies,” and wiped his eyes with the back of his hand.
 
-> “You who have reached the summit of the tower. Omnipotent petitioner who has set foot upon the first floor.”
+“Not only was I permitted to exchange words with Reid Astrea, one corner of the Three Great Heroes; at the last I have come face to face with the Divine Dragon Volcanica. As a knight of the Kingdom of Lugunica, what honor could exceed this? …What manner of tower is this place.”
 
-“Hold on,” Anastasia said. “Didn’t I just hear that line?”
+Having touched something awe-inspiring, Julius’s voice shook. Feeling wretched at what she was about to do, as though pouring water on his emotion, Emilia began with a reluctant, “So, um…”
 
-She was first to distrust the repeated speech, but the same doubt spread to everyone. Naturally, they all quickly noticed the oddity of Volcanica repeating the same words.
+“Julius, you’re reaaally happy, so it’s hard for me to say, but…”
 
-“Volcanica’s been waiting here so long that I think he got senile,” Emilia said. “His body is healthy, so he gets reaaally violent sometimes, but…”
+“—. My apologies, Emilia-sama. To have set Anastasia-sama and Emilia-sama aside and attempted to converse with the Divine Dragon on my own initiative…”
 
-Volcanica’s mind had decayed. His draconic strength was real, but so too was the truth that long years had damaged his mind. During the first-floor Trial, he had used tremendous power to hinder Emilia’s challenge to the pillar. When she reached the Monolith and he judged the Trial complete, he returned to his vague state.
+“No, no, that part’s fine. It’s just, about Volcanica…”
 
-Even though the Trial was over, he kept talking about it.
+How was she to explain it? Emilia labored to choose words that would not wound Julius. And then, leaping clean over Emilia’s head—
 
-“The great Divine Dragon has become senile?” Julius asked.
+“Thou who hast reached the summit of the tower. Thou who settest foot upon the first floor, petitioner of omnipotence.”
 
-“J-Julius, calm down, okay? You’re tired, right? Maybe you ought to sit down?” Anastasia said.
+“…Hold on a moment. That line just now. I’ve a feelin’ I heard it before.”
 
-Julius had taken a tremendous shock. After Reid, the second legend he had encountered was not what he had heard, and his knees shook. Emilia had not wanted to disappoint the Julius whose eyes had shone so brightly. Somehow, it made her chest ache.
+Hearing the repeated words, Anastasia was the first to feel a suspicion. But the same doubt spread to the others as well. Obvious, if you called it obvious: every one of them noticed at once that something was wrong with a Volcanica who repeated the same address. And so—
 
-“Emilia, I do not think that is it, I suppose,” Beatrice said. “He is not senile.”
+“About Volcanica—it looks like he waited here so long that he’s gone senile. His body’s fine, so he can go reaaally wild, but…”
 
-“What?”
+The dementia in Volcanica had advanced. The dragon’s strength was the genuine article, but that his head had been done in by the long passage of time was true as well. Perhaps because of the first floor’s Trial, the Divine Dragon had shown tremendous power in obstructing Emilia as she went for the pillar; but once he judged that Emilia had reached the Monolith and overcome the Trial, he reverted to his former vague state. On top of which, though the Trial was over, he was still going on about the Trial.
 
-“Echidna, you can feel it too, I suppose. This is not senility, it is…”
+“The great Divine Dragon has gone senile…?”
 
-“Yes,” Echidna said. “At first I did not understand, but I feel it now. This is not the wearing down of a mind. His soul is empty.”
+“J-Julius, settle down, would ya? Look, you’re a bit tired, aren’t ya? Why not sit yourself down?”
 
-“His soul is empty?”
+The one taking a great shock from Emilia’s account was Julius. Following Reid, the second legend he had encountered was also different from the stories, and his knees were shaking. Emilia had not wanted to disappoint a Julius whose eyes had been shining, either, and her own chest felt as though it were smarting.
 
-Emilia tilted her head at the exchange between the two artificial spirits. Julius and Anastasia looked doubtful too. Beatrice raised a finger.
+However—
 
-“It is simple, I suppose. An empty soul means there is nothing inside. That is why he can only make predetermined statements and limited responses. Think of him as ninety percent asleep.”
+“Emilia, Betty rather thinks not, I suppose. This is not senility, in fact.”
 
-“Ninety percent? But he was reaaally strong!”
+“Huh?”
 
-“If his soul were present, it would not have been on that level,” Echidna said.
+“Echidna, you ought to feel it too, I suppose. This is not senility, but—”
 
-Emilia shivered at the implication that they had escaped with their lives. With the ice soldiers’ help, she had barely survived their desperate struggle against Volcanica. To him, he had been scarcely more awake than someone half-dreaming. Senility and drowsiness might sound alike, but their nature was entirely different.
+“Ah, yes. I did not understand it at first, but I feel it now. This is not a wearing away of the mind. The soul is hollow.”
 
-“Even with an empty soul, that is still the body of the Divine Dragon,” Beatrice said. “Then there may be a way to save the people of Priestella, I suppose.”
+“The soul is… hollow?”
 
-“A way to save them? How?” Emilia asked.
+Beatrice and Echidna: at this exchange between two artificial spirits who understood one another, Emilia tilted her head. Julius and Anastasia both made dubious faces, and Beatrice raised a finger and prefaced it with, “It is a simple matter, in fact.”
 
-“I see,” Anastasia said, snapping her fingers. “We get the Divine Dragon’s blood.”
+“The soul is hollow—which is to say, there is nothing inside him. So he can manage only set utterances and a limited set of responses. You may think of him as nine-tenths asleep, I suppose.”
 
-Beatrice nodded, and Emilia’s eyes widened. The blood of the Divine Dragon Volcanica was the source of many stories in Lugunica. It was said to revive barren land, promise abundance, and immediately ward off illness and bloodshed from injuries. Its incredible effects filled the records.
+“Nine-tenths… but he was reaaally strong, you know?”
 
-And the dragon’s blood was something Emilia could not ignore.
+“Had the soul been in him, it would have been nothing to compare.”
+
+At Echidna’s words, with their flavour of a narrow escape, Emilia went cold. It was Emilia who had barely lived through that razor-edged exchange, and only with the ice soldiers’ help at that. And her confrontation with Volcanica had been, from his side, no different from being half asleep. Between having gone senile and being half asleep, similar as they were, the quality was entirely different.
+
+“Still, hollow soul or not, this is the Divine Dragon’s flesh, I suppose. In that case there may be a way to save the people of Priestella.”
+
+“—! A way to save everyone?” said Emilia. “What do we have to do?”
+
+“—I see. You get hold of the Divine Dragon’s blood, the dragon’s blood.”
+
+Anastasia snapped her fingers, and Beatrice nodded at her words. Hearing them, Emilia’s eyes went round with an “Ah.”
+
+The blood of the Divine Dragon Volcanica was the source of the various tales handed down in the Kingdom of Lugunica. Dragon’s blood restored parched land, promised abundance, and was a wondrous medicine that instantly drove off the blood of sickness and injury: all sorts of tremendous effects were on record. And there was this, above all—the dragon’s blood was, for Emilia, something she could not let pass.
 
 “If we could get blood from Volcanica…”
 
-Emilia had entered the Royal Selection to obtain the dragon’s blood held by the Kingdom of Lugunica and use it to thaw the frozen earth of the Elior Forest. Her people had been sealed in ice there when Emilia’s power ran out of control. Freeing them was why she had chosen to enter the Royal Selection.
+Emilia’s purpose in taking part in the Royal Selection was to obtain the dragon’s blood the Kingdom of Lugunica kept, and with that blood to undo the freezing of the frozen ground of Elior Forest. In that forest her kin had been sealed in ice by the runaway of Emilia’s power, and it was to free them that Emilia had resolved to enter the Royal Selection.
 
-The possibility that her greatest purpose might be fulfilled at this moment rose before her. Emilia held her breath. If she could get Volcanica’s blood here, the reason she sought the throne would disappear.
+The greatest purpose of Emilia’s entry had, in this moment, raised the possibility of being fulfilled.
+
+It threw Emilia into confusion, and she held her breath. If she could receive blood from Volcanica here, the reason for Emilia to strive for the throne would be lost—
 
 “I…”
 
-“I am sorry to confuse you, Emilia,” Beatrice said. “But the blood you mean and this Volcanica’s blood are different things, I suppose. So that wish will not come true.”
+“…Emilia, forgive Betty for confusing you, I suppose. Only, the blood Emilia is thinking of and this Volcanica’s blood are different things. So that will not be fulfilled, in fact.”
 
-“What do you mean? I studied reaaally hard. To melt the ice around everyone in that forest, I need the dragon’s blood at the castle. That’s why…”
+That was what Beatrice said to an Emilia on the verge of losing the meaning of her participation in the Royal Selection. At those words, Emilia’s eyes went round with an “Eh?”
 
-“Your understanding is not wrong. But as Betty said, the dragon’s blood in Lugunica Castle and Volcanica’s blood are strictly different. …The castle’s dragon’s blood is blood that flowed from the final beating heart of a dead dragon, I suppose.”
+“Not fulfilled? What do you mean? I studied it reaaally properly. That to melt everyone’s ice in that forest we need the dragon’s blood at the castle. And…”
 
-“Blood from its final heartbeat?”
+“That thinking is not mistaken, I suppose. Only, as Betty said a moment ago, the dragon’s blood in the royal castle of Lugunica and this Volcanica’s blood are strictly speaking different things. …The castle’s dragon’s blood is blood that spilled from the last beating heart of a dragon that died, I suppose.”
 
-Emilia frowned at the unfamiliar account. Julius raised his hand to the quietly nodding Beatrice. He had barely recovered from the earlier shock after hearing about the soul, and he looked up at the unchanging Divine Dragon.
+“The last… heart’s blood?”
 
-“If I may, Beatrice-sama, where did you hear that? I am a knight of Lugunica’s Royal Guard. Much concerning the Kingdom reaches my ears. But this…”
+Made to hear a thing she had never heard before, Emilia knit her shapely brows. To Beatrice, who nodded quietly at that, Julius raised a hand and said, “If I may.”
 
-> “When the heart’s final beat resounds, let the dragon’s heartblood be poured into a vessel. Entrust that blood to the Royal Castle as true dragon’s blood, a token of the covenant between dragon and man.”
+He seemed to have barely got back on his feet after the earlier shock, having heard about the presence or absence of a soul. Looking up at the Divine Dragon, whose responses did not change, he said:
 
-Julius caught his breath.
+“With respect, Beatrice-sama, where did you hear what you have just told us? I too am a knight belonging to the Royal Guard of the Kingdom of Lugunica. Most of the Kingdom’s great matters come to my ears. Yet what you have said…”
 
-“It is an account sealed in the Forbidden Library,” Beatrice said. “A line left by the Witch of Greed, Echidna, whose name no longer remains in the outside world, I suppose. It is no wonder you do not know it.”
+“—The sound of the last heart, poured into a vessel as the dragon’s heart’s blood. That blood entrusted to the royal castle as the true dragon’s blood, that it may be the token of the covenant between man and dragon.”
 
-The Royal Guard knight did not know it, but he could not imagine Beatrice lying. If it was true—
+Julius said nothing.
 
-“Then whose blood is the dragon’s blood held at Lugunica Castle?” Julius asked. “If it is from a final heartbeat…”
+“It is no wonder you do not know it. What Betty just said is a record sealed away in the Forbidden Library. A line from the writings left by Echidna, the Witch of Greed, whose name no longer remains in the outside world, I suppose.”
 
-“The dragon that left it would have to be dead,” Anastasia said. “And that doesn’t fit with this Divine Dragon here, alive even if he’s empty in the head.”
+At Beatrice’s answer, Julius stared and held his breath. Content a knight of the Kingdom did not know, and yet content he could hardly believe to be a lie of Beatrice’s. And if it were fact—
 
-Their question was natural. If dragon’s blood was from a final heartbeat, it was not Volcanica’s. And if it had overwhelming power nonetheless—
+“Then the dragon’s blood stored in the royal castle of Lugunica is the blood of which dragon? If it is the last beat of a heart…”
 
-“Sadly, the book did not say that much,” Beatrice replied.
+“The dragon that left that blood would have to be dead, and that doesn’t square with our Divine Dragon-san over there, alive with an empty head.”
 
-“What an incomplete thing,” Echidna said. “I gather that Witch of Greed is the largest reason Natsuki-kun treats me coldly. I did not have a good impression of her because of that, but I have an even worse one now.”
+Julius’s doubt and Anastasia’s were both reasonable. If the dragon’s blood was the last beat of a heart, it was not Volcanica’s. And if it were blood of such immense power nonetheless—
 
-“Do not insult Betty’s mother, I suppose. Watch your mouth.”
+“Regrettably, the book did not go so far as that, I suppose.”
 
-“You two, stop fighting like that!” Emilia said. Then she lowered her eyes. “But… I see.”
+“…What a half-finished job. I gather this Witch of Greed is the greatest reason Natsuki-kun treats me coldly? I had no very good impression of her because of it, and that has strengthened it.”
 
-It was news to her that the castle’s dragon’s blood and Volcanica’s were different, and she was surprised. At the same time, a small part of her was relieved.
+“Betty will not permit ill words about Mother, I suppose. Mind your tongue.”
 
-“It’s reaaally strange.”
+“You two, don’t fight like that! But, um, yes, so that’s how it is…”
 
-Saving everyone in the forest was Emilia’s foremost purpose. That had never changed. If getting Volcanica’s blood here would solve it, then she ought to free the Elior Forest that way.
+Scolding the two who had fallen out over the difference in their Echidna-ness, Emilia quietly lowered her eyes. That the castle’s dragon’s blood and Volcanica’s blood were different things was news to her, and a surprise. But at the same time there was a part of her that was a little relieved.
 
-Yet she hesitated. If she could thaw the eternal ice by another means, would she withdraw from the Royal Selection and leave that stage?
+“…That’s reaaally strange of me.”
 
-“Putting Emilia-san’s feelings aside, if Beatrice-san is right, can this Volcanica-san’s blood really solve anything?” Anastasia asked. “Isn’t it likely to disappoint us?”
+Saving everyone in the forest was Emilia’s first purpose. That was unchanged now, and always had been. So if she could receive Volcanica’s blood here and it would be the solution, then she ought to free Elior Forest with it. But even wanting to do that, Emilia had hesitated.
 
-“Senile or empty-souled, he is still the Divine Dragon, I suppose,” Beatrice said. “There is no doubt his blood has great power. It simply…”
+—If she could melt the permafrost of Elior Forest by some other means, would she then withdraw from the Royal Selection and step down off the stage?
 
-“Isn’t enough to melt the ice around everyone,” Emilia finished.
+She had no answer for herself.
 
-Beatrice nodded apologetically. She looked almost more disappointed than Emilia. Emilia softened her lips and lifted her face, showing that she was not beaten.
+“…Emilia-san’s concerns aside, if Beatrice-san’s story is true, will this Volcanica-san’s blood do the job? Isn’t there a good chance it falls short?”
 
-“It’s true I’m reaaally disappointed. But it happened so suddenly that I was more surprised than anything, and it didn’t feel real. I’m fine.”
+“Rotten or senile or with the soul gone out of him, he is the Divine Dragon still, I suppose. There is no doubt that his blood holds great power. Only…”
 
-“Forgive Betty. Perhaps Betty should have told you. …Betty never expected the Divine Dragon to be in a place like this. It was a terrible oversight, I suppose.”
+“It isn’t enough to melt everyone’s ice, is it.”
 
-“Yes. You’re such a troublemaker.”
+To Emilia’s question, Beatrice nodded apologetically. Seeing Beatrice looking, if anything, more downcast than Emilia herself, Emilia softened her lips and said, “It’s all right,” and lifted her face to show that she was not beaten.
 
-Beatrice did not suit a downcast face, so Emilia stood proudly. She was honestly disappointed. But what she had told Beatrice was true. It was almost like being told there would be no shortcuts or cheating.
+“It’s true I’m reaaally disappointed. But it came out of nowhere, so being surprised is the bigger part of it, and it hasn’t sunk in yet… so I’m perfectly fine.”
 
-“Then let us return to the point,” Echidna said. “With this Divine Dragon’s blood, it may be possible to return the people whose forms were changed by Lust’s Authority in Priestella. As Beatrice says, his soul may be gone, but the extraordinary power dwelling in his blood should remain.”
+“Forgive Betty, I suppose. Perhaps Betty should have told you. …Betty never imagined a Divine Dragon would be in a place like this. It was a bitter blunder, in fact.”
 
-“They say one drop of the castle’s dragon’s blood revived wasteland,” Anastasia said. “Wouldn’t this be too strong?”
+“Yes, that’s right. He’s such a troublemaker.”
 
-“Then it must be diluted thousands of times,” Echidna replied.
+Deciding that a downcast face did not suit Beatrice, Emilia squared her shoulders. The disappointment was there, honestly. But what she had said to Beatrice was true too. If anything, she could take it as being told that there were no shortcuts and no cheating.
 
-“Still, compared to having no method at all, it is tremendous progress,” Julius said. “If it truly is a panacea for every ill, it is worth trying.”
+“Then let us return to the subject,” said Echidna. “If we have this Divine Dragon’s blood, there is a chance of restoring the people in Priestella whose forms the Authority of Lust changed. As Beatrice says, even with no soul, the immense power dwelling in the blood should remain.”
 
-Listening to them, Emilia felt hope rise again. They had crossed the Augria Sand Dunes to save the people who had endured such terrible things. Bringing back methods to solve both Gluttony and Lust would be best of all. Otherwise, it would not repay Subaru for being hurt so badly.
+“They say one drop of the castle’s dragon’s blood brought back a wasteland. Won’t it be too strong a medicine?”
 
-“That’s so selfish of me…”
+“That is why it would need diluting several thousand times over.”
 
-It was terribly selfish to try to give Shaula’s sacrifice meaning. Shaula had her own wishes and will, and had remained in the tower across long years. Giving that meaning was Shaula’s task, not Emilia’s.
+“Even so, set against having no method at all, it is great progress,” said Julius. “If the story that it is an elixir effective against all ills is true, it is worth the attempt.”
 
-“Okay. Let’s ask Volcanica. Maybe he won’t understand us at all, and maybe he’ll get reaaally violent if we ask for blood, but…”
+Listening to the discussion between Echidna, Anastasia and Julius, Emilia felt hope well up out of it again. They had crossed the Augria Sand Dunes to save those people who had been through so terrible an ordeal. Gluttony and Lust alike: if they could carry home a way of solving them, that was best of all. Otherwise there would be no repaying the fact that Subaru had been hurt so badly.
 
-“That makes Betty feel weary already, I suppose. Emilia, you should have gained the authority of this Watchtower’s new keeper. Cannot you do something with that?”
+“Goodness, I’m being reaaally selfish…”
 
-“The authority of a keeper… I don’t feel like I have it at all.”
+To try to give Shaula’s sacrifice a meaning was a very self-serving idea. She had had a will and a wish of her own, and had gone on spending long ages in this tower. The one to give that meaning was Shaula herself, and not Emilia.
 
-Emilia had solved the third floor’s mystery, passed Reid on the second floor, and shown Volcanica her will on the first. By those conditions, she had surely conquered the Watchtower. But no obvious change had come to her.
+“Mm, all right. Let’s try asking Volcanica. Though he might not understand a word, and he might go on a rampage if we try to get blood from him.”
 
-The one thing she vaguely understood was this.
+“Hearing that makes Betty weary, I suppose. Emilia, you should have obtained the authority of the Pleiades Watchtower’s new administrator. Can that not do something about it?”
 
-“Maybe nobody will be refused by the dunes when they come to this Watchtower anymore.”
+“Administrator’s authority… honestly, I don’t feel it at all…”
 
-“That’s what you chose?” Anastasia asked. “The Tomes of the Dead seem awfully troublesome too. Isn’t that a pretty big gamble?”
+She had unravelled the third floor’s riddle, broken through Reid on the second, and shown her will to Volcanica on the first. Judging by those conditions alone, Emilia could certainly be called the one who had conquered the Watchtower. But as to whether that had brought her any change she could readily understand, the answer was no. What she vaguely grasped was—
 
-“There might be dangerous things, but I think we should use them carefully, properly, with everyone. I’m sure there are lots of things we can’t decide with just us.”
+“That the dunes you cross to get to this Watchtower won’t turn anyone away anymore… I think?”
 
-What the Watchtower held was too great for Emilia’s small group to decide alone. For good or ill, they had no right to decide its future. They should bring together more people’s wisdom and seek the best way.
+“And that’s what Emilia-san chose? This Tome of the Dead sounds a real troublesome article as well. Isn’t that a fair-sized gamble too?”
 
-“That’s what I think. Is it wrong?” Emilia asked.
+“There might be dangerous parts, but I think that’s exactly why everyone should be careful and use it properly together. I think there are lots of things we can’t decide on our own.”
 
-“You may expect too much from others,” Echidna said, “but it is a conclusion like you. I will not oppose it if Ana and Julius do not.”
+For Emilia and her party to reach conclusions with so few people, what the Watchtower held was too large. For better or worse, the right to do anything about this place did not belong to them. So more people should bring their wisdom together and look for the best way.
+
+“That’s what I think. Is it no good?”
+
+“…It strikes me as expecting rather too much of other people, but it is a conclusion that suits you. If Ana and Julius do not object, I shall not object.”
 
 “Thank you, Echidna.”
 
-“All right, all right,” Anastasia said, waving a hand. “I won’t oppose it either. Even if we hide it, managing this will be difficult. Better to share the credit for finding and developing it. And we might be able to take home something for Gluttony, and the dragon’s blood too.”
+Emilia said her thanks to the Echidna who had been first to agree. Then Anastasia too waved a hand and said, “All right, all right.”
 
-“One must not desire greatly, still less desire basely,” Julius said. “Above all, Emilia-sama is the one who reached the top of this tower. We should honor her will.”
+“I won’t object either. In fact, even if we went to the trouble of keepin’ it hidden, this’d be more than we could handle. In that case it’s far better to split the credit for the discovery and the opening up. We may be able to carry home the Gluttony business and the dragon’s blood besides.”
 
-“Thank you, Anastasia-san. Julius too!”
+“One must not desire much, and still less desire it stained with baseness. Above all, the one who reached the top of this tower is Emilia-sama. Let us respect her will.”
 
-Emilia thanked them with a smile, then turned to Beatrice, who had not yet stated her view.
+“Anastasia-san, Julius, thank you!”
 
-“What about you, Beatrice? Do you think I’m being irresponsible?”
+Having the agreement of the two of them, Emilia laughed and thanked them. Then she turned at last to Beatrice, who had not yet declared herself.
 
-“If we speak of responsibility, abandoning this place without even investigating it would be far more irresponsible, I suppose. Betty does not object. Personally, Betty finds it interesting.”
+“What about Beatrice? Do you think it’s irresponsible?”
 
-“I’m glad!”
+“If we are talking of responsibility, abandoning this place without so much as investigating it would be far worse, I suppose. Betty does not object. Personally, Betty finds it interesting as well.”
 
-Emilia felt the anxious pressure in her chest ease. If they brought everyone’s wisdom together, they would surely find a good way to use the Watchtower.
+“Oh, good!”
 
-“All right, then all that’s left is blood. …It would be easiest if Volcanica could come with us.”
+She stroked the chest that had been fluttering at the thought of her nearest and dearest objecting. Surely, if everyone brought their wisdom together, a good way of using this Watchtower would be found too.
 
-“I feel like that would cause its own host of problems,” Anastasia said.
+“Right, then all that’s left is the blood. …If Volcanica would come along with us, that’d be the easiest way for it to go.”
 
-Volcanica’s body was enormous, so taking him around would mean him bumping into things everywhere. But he could fly, so perhaps he could remain in the air when they entered a town and avoid that worry.
+“I’ve a feelin’ that’d cause plenty of trouble in its own right.”
 
-“Volcanica,” Emilia said. “Can you come with us? Or if you absolutely have to stay here, could you share a little of your blood with us?”
+Certainly Volcanica had a very large body, so taking him around might mean bumping into things everywhere and be difficult. But Volcanica could fly, so if they had him stay in the air whenever they entered a town there would be no need to worry about bumping into anything.
 
-Volcanica did not answer.
+“Say, Volcanica. Can you come with us? Or if you absolutely have to stay here, I’d like you to share a little of your blood…”
+
+No answer came.
 
 “Volcanica?”
 
-Half hopeful and half resigned, Emilia had expected another mutter about the Trial. Instead, Volcanica slowly lifted his neck from where he leaned against the pillar and looked outside the tower.
+Half in expectation and half in resignation, thinking there would be more of the Trial refrain out of Volcanica, Emilia had spoken to him, and at his reaction she raised her eyebrows. Volcanica had gone back to his first posture on the first floor, leaning against the pillar, and now that Divine Dragon slowly lifted his neck and turned his gaze outside the tower. An attitude neither of speaking to the arriving Emilia and the others, nor of mounting an attack on them. That it was clearly a strange attitude, at least Emilia sensed.
 
-He neither spoke to the people who had come nor attacked them. At least Emilia understood at once that this was clearly strange.
+And at the same time—
 
-Then—
+“—What is it?”
 
-“What?”
+A chill, as if cold fingers had traced down her back, and Emilia hurriedly turned her eyes toward the cause of it: the direction Volcanica was gazing, the tower’s eastern side. To the east lay the far end of the sea of sand, the Great Waterfall at the end of the land—no, the Great Waterfall and a place set apart.
 
-A chill ran along Emilia’s back as though cold fingers had traced it. She hurriedly turned toward the cause, to the east side of the tower where Volcanica was looking.
-
-Beyond the sea of sand lay the Great Waterfall at the end of the earth. No—the Great Waterfall, and a special place.
-
-That place was—
+It was—
 
 ***
 
-“Ugh…”
+“Ngh…”
 
-Something rough stroked Subaru’s face. He groaned and opened his eyes. His blurred vision took proper shape after a few blinks, and he saw the cause: Patrasche’s face, licking him with her red tongue.
+His face stroked by a rough sensation, Subaru groaned and opened his eyelids.
 
-“…Patrasche.”
+His blurred vision took on proper outlines after a few blinks, and what leapt into it was the cause of that rough sensation: the face of Patrasche, licking Subaru with her red tongue.
 
-He gently reached for his beloved ground dragon’s worried face and stroked her sharp features. “Sorry for making you worry. …You did your best again, right? I’m always making things hard on you.”
+“…Patrasche, huh.”
 
-This black ground dragon always saved him when he was in danger. She had helped Subaru who lost his memories, of course, but even in this last loop her role had been huge. After all—
+She made no sound.
 
-“If Patrasche had not been there, Rem would have been in danger,” Ram said. “Bringing this child home will be Barusu’s greatest achievement in his life.”
+“Sorry for worrying you. …You worked hard again, didn’t you? I’m always putting you out.”
 
-“Don’t say stuff I can’t completely deny. I took Beako out and got Emilia-tan’s insignia back too. Roswaal was involved in both, though.”
+Reaching a hand gently toward his beloved dragon’s anxious face, stroking that sharp muzzle, Subaru softened his lips. This jet-black earth dragon was always saving him at the dangerous moments. There was the debt of her having rescued a Subaru who had lost his memories, of course, but in this last loop too the role entrusted to Patrasche had been a very large one. After all—
 
-Strictly speaking, Roswaal had nothing to do with Beatrice’s matter. But saying it made for a better counterattack, so Subaru did. As expected, Ram clicked her tongue in disgust.
+“If Patrasche had not been here, Rem would have been in danger. Bringing this girl back is probably the greatest achievement of Barusu’s life.”
 
-She leaned against the wall of the Green Room with her arms around herself. Seeing how battered she was, Subaru’s eyes narrowed in pain. Her battle with Lye Batenkaitos must naturally have been fierce. Meili had been injured partway through, and Subaru’s ability to take on their burdens had been greatly reduced. That too must have contributed to Ram’s hard fight.
+“Quit it, I can’t argue with that. I also got Beako out of there, and got the Insignia back for Emilia-tan. Roswaal was mixed up in both of those, though.”
 
-Subaru opened his mouth to apologize.
+Strictly speaking Roswaal had nothing to do with the business over Beatrice, but putting it this way made a better counterattack, so he said it on purpose. Sure enough, Ram clicked her tongue in vexation when she heard it.
 
-“Hey, Ram. Because of me, you got hurt so badly—mmph!”
+Seeing her there, her back against the wall of the Green Room, her arms folded around herself, Subaru narrowed his eyes painfully at how battered she was. The fight with Lye Batenkaitos had, naturally, been a fierce one. Even granting Meili’s injury partway through, the fact that the burden Subaru could take on had dropped away so sharply was surely one part of the reason she had struggled.
 
-“Do not say something stupid.” Ram shoved a clump of vine into his mouth. “Ram being hurt is Barusu’s fault? There is not a fragment of a chance Barusu could be a factor in anything in Ram’s life. Revolting.”
+Subaru opened his mouth to apologize for having been all talk and no substance—
 
-“Revolting is too much! You’re the scary one, stuffing a clump of grass in somebody’s mouth!”
+“Hey, Ram. Because of me you got hurt like— mmff!”
 
-Subaru pulled out the clump of vine and protested through watering eyes. Ram answered with an unapologetic “Hah.” Then someone giggled.
+“Don’t be absurd. I was hurt and that is Barusu’s responsibility? In the whole of my life there is not one fragment of anything Barusu is a factor in. Revolting.”
 
-“Onii-san and onee-san are really close. You’re like brother and sister,” Meili said.
+“Revolting is going too far! You’re the scary one, shoving a clump of grass in a guy’s mouth!”
 
-She sat on the floor with a grass mattress beneath her, the little Red Scorpion on her head. Ram plainly frowned.
+A clump of vine stripped off the wall had been forced into his mouth, and Subaru, eyes watering at the raw green taste of it, made that protest. Hearing it, Ram was entirely unrepentant: “Hah.”
 
-“Barusu, my younger brother? Even allowing for a useless younger brother not related by blood, a creature that helpless would be culled in the oni village.”
+And at that exchange between Subaru and Ram there came the sense of someone laughing, a soft giggle.
 
-“The oni village is that harsh? I’m glad I’m not an oni…”
+“Onii-san and onee-san are reaaally close, aren’t you. It’s like watching a big sister and her little brother~.”
 
-“That is a lie. Ram would only have culled him because she could not endure his revolting nature.”
+Saying that, her legs thrown out on the floor where a grass mattress was laid, was Meili, the little Red Scorpion on top of her head. At the words of the smirking girl, Ram’s face plainly soured.
 
-“Don’t stack hypotheticals on hypotheticals and make it complicated!”
+“Barusu, a little brother…? Even granting, at a hundred paces, a poorly made little brother with no blood tie, a useless thing like that would be culled in the oni village.”
 
-Subaru shouted back at Ram in her usual fashion. Still, he understood it was her roundabout concern. She was telling him her injuries were not the result of his judgment.
+“The oni village is that harsh? I’m relieved I’m not an oni…”
 
-It hurt to accept that care. But if he kept stubbornly calling it his fault, he would probably only make Ram angrier.
+“That was a lie. It is only that I would have culled him myself, unable to bear the revoltingness.”
 
-“You’re really a troublesome woman, big sister…”
+“Don’t stack a hypothetical on a hypothetical and make it complicated!”
 
-“Do not call Ram big sister after Meili’s nonsense. What if someone who just met us misunderstands?”
+At Ram in her usual manner, Subaru shouted back, spraying spit. Even so, Subaru understood that what she had just done was Ram’s roundabout consideration. She was telling him that her injuries had nothing to do with Subaru’s judgment. Leaning on that consideration was hard. But if he dug his heels in and kept insisting it was his responsibility, that would more likely earn Ram’s anger instead.
 
-Subaru felt the familiar Ramness in her curt answer and looked around the Green Room. There were Subaru and Patrasche, Ram, Meili with the little Red Scorpion, and on the bed at the back, the sleeping princess.
+“You really are a troublesome woman, nee-sama…”
 
-“Rem still hasn’t woken up.”
+“After Meili’s nonsense just now, stop calling me nee-sama. Enough of it. It would be inconvenient to be misunderstood by someone meeting us for the first time.”
 
-“Sadly, no. Ram tore off the head of that hateful rude creature. It seems Emilia-sama returned, but…”
+The same curt reply as ever, and feeling the Ram-ness of it, Subaru looked around the room, at the faces gathered in the Green Room. There were Subaru and Patrasche, and Ram and Meili with little Red Scorpion. And on the bed at the back of the room, laid out, the Sleeping Princess.
 
-“Julius and Rem haven’t returned. …Something’s missing.”
+“—Rem isn’t awake, huh.”
 
-Subaru pressed his fist hard into his palm, swallowing bitter emotion. They had confirmed it just before he lost consciousness. To completely eradicate the harm Gluttony had done, they had to learn directly from its remaining members.
+“Unfortunately not. I twisted the head off that hateful, ill-mannered creature. And Emilia-sama’s business seems to have come back, but…”
 
-“Are the people here in order of how badly they were hurt? Where are Emilia-tan and the others?”
+“Julius’s hasn’t come back, and neither has Rem’s. …Is something missing?”
 
-“Onee-san and Beatrice-chan went up to meet someone they wanted us to meet. The first floor is waaaay up there… Ram-onee-san knows who it is, right?”
+Pressing his fist hard into his palm, Subaru chewed on the bitterness of it. A reconfirmation of what he had discussed with Emilia and the others just before he lost consciousness. In the end, to root out the damage Gluttony had done, there was nothing for it but to get the story out of them directly.
 
-“It is nothing much,” Ram said. “There is only a senile old man with a large body.”
+“The ones in here are in order of how bad their injuries were? Where’s Emilia-tan and the rest?”
 
-“A senile old man at the top of the Watchtower is definitely an important key character…”
+“Onee-san and Beatrice-chan went up, saying there was somebody they wanted us to meet~. It’s the first floor, so way, waaay up… Ram-onee-san knows who’s up there, doesn’t she~?”
 
-Hearing there was a new person at this point, Subaru furrowed his brow. Who was the senile old man Ram described? If he was an examiner like Reid on the second floor—
+“It is nothing of consequence. Merely a senile old man with a large body.”
 
-“It isn’t Flugel, is it?”
+“A senile old man at the top of the Watchtower is absolutely a key character…”
+
+Told at this stage that there was a new figure on the scene, Subaru knit his brow. The person Ram had summed up as a senile old man—what was he? Or if he were an examiner, the way Reid had been on the second floor—
+
+“—It’s not Flugel, is it.”
 
 “Barusu.”
 
-“If Flugel is up there, I’ll never forgive him. I’ve got a mountain of things to tell him. Otherwise Shaula…”
+“If Flugel’s up there, I’m not letting it go, no chance. There’s a mountain of things I want to say to that guy. If it weren’t for him, Shaula would—”
 
 “Barusu, calm down.”
 
-“Calm down? Ram, you—Shaula…”
+“Calm down? You— Ram, that kind of thing, Shaula was—”
 
-Subaru braced his knees, ready to learn the identity of the old man at the tower’s peak. Ram stepped forward and slapped him across the cheek.
+Putting strength into his knees, hot-blooded and hurrying to identify the old man on the tower’s top floor, Subaru had his cheek struck. The cause was the palm of Ram, who had walked over to him. Cheek slapped, Subaru’s eyes went wide in astonishment as he looked at her.
 
-He stared at her, stunned.
+“Stop using Shaula to take out the spite of your own powerlessness.”
 
-“Do not use Shaula to take out your anger at your own helplessness.”
+Subaru could not answer.
 
-Subaru said nothing.
+“I heard about Shaula. She was loud and she had no refinement and her eyes must have been rotted through to adore Barusu… but she was not so far gone that she had to disappear.”
 
-“Ram heard about Shaula. She was loud, she had no grace, and her eyes had completely rotted to adore Barusu. But she did not deserve to disappear.”
+Saying it, Ram laid a hand gently on the cheek she had struck. The struck cheek held its heat, but the palm touching him was cool and cold. Feeling that heat, to a Subaru who caught his breath, Ram went on.
 
-Ram gently laid a hand on the cheek she had struck. It burned, but her palm was cool. Subaru held his breath as she continued.
-
-“If you mourn her, cry, not in anger. Shaula would be happier to have someone cry because they are lonely than to become the reason for Barusu’s tantrum. Ram would too.”
+“If you regret her, then weep instead of raging. Shaula would be gladder to be wept over as someone missed than to be made the excuse for Barusu’s tantrum. —Because I would be.”
 
 “Ram…”
 
-“Ram still thinks she chose the wrong person to care so strongly about.”
+“Though I still think she was mistaken about the one person she held dear.”
 
-Adding that last remark, Ram flicked his forehead. The blow was not painful, but it sent him back onto his rear. He rubbed his forehead and muttered, “Sorry…”
+Adding that last remark, Ram flicked his forehead with a finger. Knocked onto his backside by a force that did not even hurt, Subaru said, “Sorry…” and put a hand to his flicked forehead.
 
-Calmly considered, the thought that Flugel was on the first floor was Subaru’s own wish, and even a kind of persecution complex. If Flugel really were there—
+Once he was calm, Flugel being on the first floor was Subaru’s own wish, and beyond that something like a persecution complex.
 
-“Before Barusu did anything, Ram and Emilia-sama would have beaten him half to death.”
+Supposing Flugel really were there—
 
-“I can believe that from you, Ram. Emilia-tan too, I guess.”
+“Before Barusu could do anything, Emilia-sama or I would have beaten him half to death.”
 
-Thinking of Shaula, everyone in the tower naturally held some anger toward Flugel. Ram’s acknowledgment of that let Subaru release a long breath. But it left him greatly curious about the senile old man on the first floor.
+“…Emilia-tan aside, I can believe that of you, Ram.”
 
-“Set it aside for now. Even if the senile old man can be useful, that would be for the victims of the Sin Archbishop representing Lust, not Gluttony’s victims.”
+Thinking of Shaula, anger toward Flugel was a natural feeling that every person in this tower shared to no small degree. Having Ram affirm it, Subaru let out a long breath. Which still left him very curious about who the senile old man on the first floor was.
 
-“That’s a huge deal too, but… yeah.”
+“Set it aside for now. Even if the senile old man is of use for something, it will be for the victims of this Sin Archbishop of Lust we have heard about, not for Gluttony.”
 
-Ram had clear priorities and could state them boldly, without hesitation. That was part of her strength. Subaru understood her feeling to a degree. Having a prospect of saving Lust’s victims was a very great thing. But—
+“That’s a pretty big deal in itself, but… yeah. Right.”
 
-“Ram-onee-san has a different idea, right?” Meili asked, touching the little Red Scorpion atop her head. “You said Gluttony’s effect has something to do with time, or something.”
+On that point a clear order of priority was settled inside Ram. That she could assert it openly, without reserve, was another of Ram’s strengths. And Subaru could sympathize with her feeling no little himself. That there was a prospect of saving Lust’s victims was very significant. And yet—
 
-“A loose-tongued girl,” Ram said. “At this rate, you will need strict discipline once we return to the mansion.”
+“But Ram-onee-san had another idea, didn’t she, from what she was saying earlier~?”
 
-“Eek, scaaary.”
+To the side of Subaru’s face as he chastised himself, Meili threw those words. Poking the little Red Scorpion on her head with a finger, she went on.
 
-Meili stuck out her tongue and held her head. The little Red Scorpion brandished claws and tail toward Ram as if protecting Meili, but curled up at once under Ram’s cold stare. The hurried movement reminded Subaru of the girl it had once been, but—
+“You said it, didn’t you~? That Gluttony’s effects have something to do with time, or something~.”
 
-“Ram, that hypothesis? What do you mean?” he asked.
+“—. A loose-lipped girl. At that rate, once we return to the manor, strict discipline seems to be in order.”
 
-“Nothing complicated. Gluttony said it eats other people’s memories. If it truly treats them as food, I thought digestion might be affected by time.”
+“Eek, sca~ry.”
 
-“Digestion…”
+Meili stuck out her tongue a little and held her head, and above her the little Red Scorpion thrust out its pincers and its tail at Ram, as if to protect her. Bathed in Ram’s cold gaze, though, the scorpion promptly curled up. In those flustered movements he felt a trace of the woman it had come from, but—
 
-“Emilia-sama’s name returned after only a few hours. Then what of Knight Julius, Priestella’s victims, and Rem?”
+“Ram, that hypothesis? What’s it about?”
 
-Subaru’s eyes widened at the simple idea. The Sin Archbishop representing Gluttony had compared taking memories and names to eating. If that was more than metaphor, Ram’s theory made sense. Stolen memories and names might take time to digest. Emilia’s name alone returning might be because it had been taken only a few hours before.
+“It is nothing much. Gluttony spoke of eating other people’s memories, did it not. If that is truly handled like food, I thought the time it takes to digest would matter.”
 
-And the reason Emilia’s name alone returned while the rest had not—
+“Digest…”
 
-“You think they’ve already been completely digested?”
+“Emilia-sama had hers back within hours of losing it. Then what of the knight Julius, and the victims in Priestella, and Rem?”
 
-“I do not know. It may simply take corresponding time for them to return. If so, there is hope. Hope that Julius’s and the other victims’ memories… that Rem’s will return.”
+“—Ah.”
 
-Ram offered no further explanation. It could be taken for good or ill. Subaru understood. It was not a question that could be answered now.
+Hearing the hypothesis Ram put forward with a raised finger, Subaru’s eyes went wide at how simple it was. As she said, the Sin Archbishops of Gluttony had likened their usurping of Memories and Names to a meal. If that carried a meaning beyond figure of speech, Ram’s hypothesis was one you could nod at. The Memories and Names taken had a span of time before they were digested. And the reason only Emilia’s Name had come back and the rest had not—
 
-But with Batenkaitos defeated and Alphard captured, a great concern arose again in Subaru. No, it was not entirely new. It was something he had feared before, now returning with force.
+“…Don’t tell me they’ve been digested all the way?”
+
+“—I don’t know. It may simply take a corresponding time for them to come back. If so, there is hope. For Julius’s, for the other victims’ Memories… for Rem’s, there is hope.”
+
+Subaru had nothing to say to that.
+
+It could be taken for the worse or for the better, and Ram gave no further explanation. Subaru understood her thinking. This was a problem no answer was coming to right away.
+
+However, with Batenkaitos defeated and Alphard captured, a great concern was newly—no, freshly—born in Subaru.
 
 “Louis Arneb…”
 
-The last member of Gluttony was the girl he had met in the Corridor of Memories and left there. She had no body of her own, and had done evil by parasitizing her brothers’ bodies and Natsuki Subaru’s. Was she a vessel for the Witch Factor? Her ability was no less than Gluttony’s Authority.
+The last Gluttony, whom he had met in the Corridor of Memories and left behind there. That girl who had no body of her own, and had worked her evil by parasitizing the bodies of her two brothers and of Natsuki Subaru, was she after all a subject of the Witch Factor? The ability she held was in no way inferior to Gluttony’s. But if what was needed to take back every part of the Authority’s damage was the life of a Sin Archbishop of Gluttony, then how was he to defeat the Louis Arneb who was in that place?
 
-But if reclaiming all the Authority’s victims required a Sin Archbishop representing Gluttony to die, how could he defeat Louis Arneb in that place? Did concepts such as death and not dying even exist there?
+And to begin with—
 
-That place existed without physical bodies, as a place of minds. By the logic of manga and games, perhaps mental death applied, but would the death of a mind release the Witch Factor? Everything about the place and Louis remaining there was unclear.
+“Does the idea of dying or not dying even exist in that place?”
 
-And even if he found the answer—
+That place existed without physical bodies, as a thing of the mind. Going by the ideas in manga and games, perhaps a death of the mind applied; but did a death of the mind amount to releasing the Witch Factor? That place, and the Louis who remained in that place, were entirely unclear. And even supposing he could produce an answer to that—
 
-“Julius defeated Reid, and Reid’s role as the Trial ended. Does that mean the blank Tome of the Dead for Reid has returned to normal?”
+“Julius beat Reid, so his role as the Trial is over. Doesn’t that mean the blank pages in Reid’s Tome of the Dead have gone back to the way they were?”
 
-Subaru had reached the Corridor of Memories, the cradle of Od Laguna, because the empty Tome of the Dead that led there existed. Reid Astrea’s soul had been used in the Trial, leaving a blank in his Tome that connected to the Corridor. If that was gone, Natsuki Subaru might have missed his chance to defeat Louis Arneb.
+The reason Subaru had been able to go to the Corridor of Memories, the place they called the cradle of Od Laguna, was precisely that an emptied Tome of the Dead leading to it existed. Reid Astrea’s soul had been used for the Trial, and because of that a blank had opened in his Tome of the Dead, and that had connected to the Corridor of Memories. If it were gone, Natsuki Subaru might even have lost his chance to bring Louis Arneb down.
 
-Perhaps it was merely Subaru worrying too much, and Reid’s Tome was still blank. Besides, Subaru had the option of challenging his own Tome of the Dead. That too was a trump card connecting him to the Corridor of Memories.
+He said nothing for a while.
 
-He would have to experience the hell of seeing his own deaths again. But that had to be better than every possibility being cut off. It had to be better than giving up, believing he had piled up mistake after irreparable mistake.
+Whether this was Subaru overthinking it and Reid’s Tome of the Dead was blank still could not be known without checking. And beyond that, Subaru had the option of challenging Subaru’s own Tome of the Dead. That too was a trump card connecting Subaru and the Corridor of Memories. He would have to taste the hell of watching his own deaths over again, but that was far better than every possibility being cut off. Far better, it had to be. Better than giving up and deciding he had piled up any number of failures beyond mending.
 
-“Idiot.”
+“—Fool.”
 
-“Big sister?”
+“Nee-sama?”
 
-“If you have time to brood over nonsense, resting your body and mind would be wiser. Barusu was not the only one who failed to choose the best answer in this tower.”
+“If you have time to fret over worthless things, resting your body and your head is far cleverer. —Barusu is not the only one who failed to choose the best answer in this tower.”
 
-Ram shook her head and softly touched her forehead, where the delicate scar from the horn she once had remained. Then she reached to the bed and lovingly stroked Rem’s forehead.
+Shaking her head, Ram touched her own forehead gently. The place where a delicate scar remained was where Ram’s horn should once have grown. Stroking that old wound softly, she then reached those same fingers toward Rem on the bed. And stroking her sister’s forehead lovingly, she said:
 
-“To defeat the Sin Archbishop representing Gluttony, Ram borrowed Rem’s strength. We won in the end, but the price was great. …This child must have paid a terrible burden.”
+“I borrowed Rem’s power to bring down the Sin Archbishop of Gluttony. We won in the end, but the price is a large one. …This girl will have been made to pay a considerable burden.”
 
-“A burden…”
+“Burden…”
 
-“She performed as Ram did when Ram still had her horn. If it had been Barusu, he would have burst apart from within.”
+“I did the work I could do when I had my horn. If it were Barusu, he would have burst from the inside.”
 
-Subaru had taken on Ram’s usual suffering. He knew it was no exaggeration. Just breathing and acting normally made Ram endure hell. When she became serious, how immense had the backlash been? If Subaru received it, some part of his body surely would have broken beyond recovery.
+That this was no exaggeration was conveyed clearly enough to Subaru, who had taken Ram’s everyday suffering onto himself. Merely breathing, merely behaving as though nothing were wrong, Ram tasted hell. And that woman had gone all out. What would the feedback of that be? Without any exaggeration, if Subaru had taken it, some part of his body would surely have broken past all recovery.
 
-Ram closed eyes fringed with long lashes, believing she had made Rem bear that burden. But she continued.
+That she had laid that burden on Rem: Ram closed the eyes framed by her long lashes. But she took up her words again with, “Listen.”
 
-“Listen. When Rem wakes, she may resent Ram for it. But Ram will not regret it. Ram is Rem’s big sister. Whether this child hates or resents Ram, that does not change. …Then Ram only has to reach out to make what comes next better.”
+“Rem may resent me for it when she wakes. But I will not regret it. I am Rem’s big sister. Whether this girl loathes me or resents me, that is the same. …So all I will do is reach out to her, to make what comes after better.”
 
-“Rem won’t hate you.”
+“—. Rem wouldn’t resent you.”
 
-“No, she will not. …She is a good girl. Ram’s proud little sister.”
+“I should think not. —She is a well-made child. A sister to be proud of.”
 
-Ram smiled with complete confidence and looked at Subaru with pale pink eyes. She knew of her sister only through Subaru, since she had no memory of her, yet she had no doubt she would love her completely. Rather than regret the past, she would work to improve the future.
+Laughing with complete confidence, Ram looked at Subaru with her pale pink eyes. A sister she should have no memory of, whom she should know only through Subaru, and yet there was no hesitation in the sentiment that she would love her sister through to the end. Not regretting the past, but taking on the work of making the future better.
 
-“That’s gotta be the most painful thing you could say to me,” Subaru said.
+“…Hearing that from you really makes my ears burn.”
 
-He had run again and again to twist the past. To Ram, who held the ultimate forward-looking thought, Return by Death might be the ultimate backward-looking thought. It changed what had happened, and was always born from regret over the past.
+In a place entirely apart from Ram’s intentions, Subaru had run himself ragged again and again in order to bend the past. From the standpoint of a Ram who thought forward in the ultimate sense, it would be no exaggeration to call Subaru’s Return by Death the ultimate backward thinking. Return by Death, which changed events that had happened, was always the product of regretting the past.
 
-“It’s better not to use it at all…”
+“In the end, better not to use it at all…”
 
-Subaru opened his clenched fist again and smiled bitterly. He accepted his own resolve to use Return by Death and fight for a future where everyone could laugh. But he warned himself not to drown in it. He had heard so many tears and voices mourning Subaru in this tower.
+Unclenching the fist he had tightened again, Subaru smiled wryly. He accepted his own stance of using Return by Death and working to seize a future where he could laugh with everyone. On top of that he warned himself not to drown in Return by Death itself. Because in this tower, too, he had heard that many tears and that many voices grieving over him.
 
-“I don’t really get it, but onii-san looks a little better,” Meili said.
+“I don’t really get it~, but onii-san seems to have cheered up a little.”
 
-She sat with her knees drawn up, stroking one of her braids. “Onee-san and Ram-onee-san can do it, but I can’t cheer onii-san up. So don’t get too down, okay? You promised you’d show me a proper back, riiight?”
+Seeing the change in Subaru’s expression, Meili, drawing her knees up on the floor, murmured that. Sitting with her arms around her knees, stroking her own braid with one hand, she went on.
 
-“Yeah. I made that promise too. I’ll keep it this time.”
+“Onee-san and Ram-onee-san will do it, I’m sure, but cheering up onii-san isn’t something I can do, so don’t get too down~. You promised you’d show me a proper back, didn’t you~?”
 
-Subaru nodded strongly to Meili and the little Red Scorpion on her head. Patrasche rubbed her cheek against his as if to support his resolve. Her scales had once hurt his skin, but he had grown used to them enough to touch cheeks without pain.
+“Yeah, there was that promise too. Right. This time I’ll keep it.”
 
-He returned her affection with all his heart and stood. He had been exhausted enough to collapse before, but some of his lost strength had returned. Bless the spirit in the Green Room and its healing.
+Looking at Meili and at the little Red Scorpion on her head, Subaru nodded strongly. Then, as if to give his resolve a push, Patrasche beside him rubbed her cheek against his. Her scales were harsh on the skin, but once he was used to it he could put his cheek to hers without feeling any pain. To that expression of affection Subaru returned affection of his own, from the heart, and got to his feet where he was.
 
-“Thinking about it, that was an all-out fight with Gian included. I can’t thank the spirit in this room enough…”
+Earlier he had been worn down enough to collapse without being able to bear it, but the strength he had lost seemed to have come back a little. All thanks to the Green Room’s spirit and its treatment.
 
-They used the Green Room to recover, but Shaula had explained that a strange spirit here healed any living creature that entered. It had no body and no will to speak, but its intent to heal was clear. The group had relied on this room again and again while conquering the Watchtower, where injuries were never absent. Rem in particular had been here constantly since they arrived.
+“Come to think of it, that was an all-out battle right down to Gian, but the amount this room’s spirit has helped us out… no amount of gratitude covers it, honestly…”
 
-“Not because I want her stuck here, though.”
+They used the Green Room as a recovery room, but by Shaula’s account there was originally an eccentric spirit here that treated the injuries of any living thing that came inside. A spirit with no body and no will to converse, but with a clear intent to heal wounds; Subaru’s party, never free of fresh wounds during their assault on the tower, had been in this room’s care many times over. Rem, indeed, had all but lived in this room ever since they arrived at the Watchtower.
 
-“A spirit,” Ram said. “Barusu’s—no, it is pointless to say it. Why not use Julius’s Divine Protection of Gathering Spirits to force it to manifest?”
+“Well, it’s not like we keep her in here because we want to.”
 
-“I know what you mean, but my charm is Beako-exclusive, so I’m not hurt. But yeah, with Julius’s Divine Protection, could we talk to it…?”
+“A spirit, is it. Barusu’s… no, it was a waste of breath to say it. Why not force it into a body with the effect of Julius’s Divine Protection of Gathering Spirits?”
 
-If Julius’s Divine Protection, which made spirits like him, could let them speak with the Green Room’s spirit, that would expand their possibilities. It had spent as long in the Watchtower as Shaula, perhaps longer. The nameless being might help unravel the tower’s mysteries.
+“I know what you wanted to say, but my charm is Beako-specific, so it doesn’t sting. Actually, if Julius’s Divine Protection could manage it, could we talk to it, I wonder…”
 
-“?”
+Julius’s Divine Protection of Gathering Spirits was, simply put, a Divine Protection that made him easily liked by spirits. It was by its effect that he had contracted with six quasi-spirits—no, with Ia and the others, now promoted to spirits—and if that same effect let them speak with the Green Room’s spirit, that too was a method that widened the possibilities. A spirit that had spent as long in this Watchtower as Shaula, or longer. If that nameless existence could help unravel the Watchtower’s mysteries—
 
-A faint sigh leaked into the room. Ram frowned and looked slowly around the room with narrowed pale pink eyes.
+“—?”
 
-“Ram? What is it?”
+Just as Subaru was thinking it, a faint breath slipped out somewhere in the room. The one who had let it out, knitting her shapely brows, was Ram. Keeping her pale pink eyes narrowed, she swept her gaze around the room.
 
-“I feel something strange in the air. This is…”
+“Ram? What’s wrong?”
 
-At that very moment, Ram voiced her sense of a change.
+“…I feel something strange in the air. This is—”
 
-“What?!”
+—It was in the very moment Ram put her premonition of a change into words.
 
-“What is that?!”
+“—?!”
 
-Light suddenly flooded the center of the Green Room. Subaru and Ram tensed, then sprang toward Rem. Meili and Patrasche drew back from the light, openly on guard.
+“What the hell is that?!”
 
-“What, what, what is it? What is going ooon?”
+Abruptly, a phenomenon arose in the center of the Green Room: light came pouring out of it, and Subaru and the others were astonished. Stiffening at the suddenness of it, Subaru and Ram bolted to Rem’s side. Meili and Patrasche too showed open wariness and drew back from the light.
 
-“I dunno! Stay away from us! No matter what happens—whoa?!”
+“What, what, what, what is this?!”
 
-Subaru shielded the flustered Meili behind him, but the light swelled brilliantly, burning his eyes and cutting off his warning. He covered his face with an arm and cautiously peered toward it.
+“I don’t know! Just don’t get away from us! Whatever happens— whoa?!”
 
-The powerful glow faded little by little. Not knowing whether to feel relief or caution, Subaru saw what had appeared where the light vanished.
+Sheltering the panicking Meili behind him, his warning broke off. The reason was that the room’s light had grown fiercer still and burned Subaru’s eyes. Covering his face with his arm, Subaru fearfully strained his eyes toward it. Having given off that strong glow, the light was gradually weakening and going out. Not knowing whether to feel relief or wariness at that, Subaru laid eyes on *it*.
 
-“Huh?”
+“—Huh?”
 
-He did not understand. He went speechless, was stunned, then went speechless all over again.
+Seeing *it*, which had appeared before him where the light had died, Subaru could make no sense of anything. He was struck dumb, astonished, and struck dumb again.
 
-“…A girl?” Ram murmured beside him.
+“…A girl?”
 
-Her recognition was correct. Subaru saw the same thing she did. But he knew something about that girl Ram did not. He knew her name.
+Beside Subaru, Ram, who had seen the same thing, murmured that dubiously. The recognition was correct. Subaru was seeing what she was seeing. Only, between her and Subaru, the knowledge concerning that *girl* was plainly different. Subaru knew that *girl*’s name.
 
-The girl lying on the Green Room floor was—
+Because the name of the girl lying on the Green Room’s floor was—
 
-“Louis Arneb.”
+“—Louis Arneb.”
 
 ***
 
-Louis Arneb had appeared in light on the floor at the center of the Green Room. The youngest sister of the three siblings who were Sin Archbishops representing Gluttony, the Satiety who should have had no body—her appearing in reality left Subaru speechless.
+The girl who had appeared with the light on the floor at the center of the Green Room, Louis Arneb.
 
-But Ram did not miss his words.
+The youngest sister of the three siblings who were the Sin Archbishops of Gluttony, the Satiety, who was supposed to have no body at all—that she had shown herself in reality like this left Subaru speechless. Only, Ram, beside him, did not let the words he had spoken slip past.
 
-“Louis Arneb. The name of Gluttony’s last one.”
+“Louis Arneb… the name of the last one of Gluttony.”
 
-In this loop, Subaru had not fully told Ram and the others about the Louis he met through the Tome of the Dead. He had only mentioned the outline, but Ram’s memory was sure.
+In this loop Subaru had not been able to tell Ram and the others the details of the Louis he had met through the Tome of the Dead. He had touched on it and no more, but Ram’s memory was reliable. At her question, agitation still in him, Subaru answered.
 
-“Y-yeah. She’s Gluttony’s last one. Batenkaitos and Alphard’s little sister, apparently…”
+“Y-yeah, that’s right. She’s the last of Gluttony… Louis Arneb. The younger sister of Batenkaitos and Alphard, going by the story…”
 
-“She does not appear conscious,” Ram said, calmly observing Louis.
+“—. From the look of her, she is unconscious.”
 
-Subaru confirmed that she was asleep. If that was the right word, he had no idea. Why had Louis, who should not have had a body, appeared here at all? It seemed unlikely that the girl who had feared Subaru and Return by Death so deeply had recovered in a few hours and come to challenge him again.
+Observing Louis calmly, Ram said that, and at her words Subaru confirmed for himself that the girl was asleep. Whether asleep was the word for it, the actual circumstances were entirely unknown. Why had Louis, who should have had no body, appeared in this place at all? That a girl who had feared Subaru so badly, been so terrified of him, been driven to despair by Return by Death, should recover in a few hours and come at him again was hard to imagine.
 
-Death left that deep a wound in a person’s heart.
+—Because *death* was a thing that left a wound that deep in a person’s heart.
 
-“Thinking won’t get us anywhere. Meili, go get Emilia-tan and the others! Ram and I will watch this one!”
+“Standing here thinking gets us nowhere… Meili! Go call Emilia-tan and the others! Ram and I will keep watch on this one!”
 
-“You really work people hard. …Don’t go dying on your own, okay?”
+“Honestly, you work people so hard~. …Don’t go and die on your own, all right~?”
 
-Meili edged toward the Green Room’s entrance. Subaru gave her a thumbs-up. The little Red Scorpion on her head raised a claw as if copying him. Then Meili turned and darted off to the first floor for Emilia and the others.
+Backing away step by step, Meili made for the Green Room’s entrance. Before she slipped out, she pressed that point on him, and Subaru stuck his thumb up at her. She saw the little Red Scorpion on her head raise its pincers in imitation, then whirled around and went off to the first floor to call Emilia and the others.
 
-Subaru and Ram were left behind.
+And Subaru and Ram, left behind in the room in her place—
 
-“I don’t want to provoke her, but should we tie her up with some vines?” Subaru asked.
+“I’d like to think nothing’s going to happen, but for now, should we tie her up with some vine or something?”
 
-“We do not want to stimulate her carelessly. …And Barusu, have you noticed?”
+“I would rather not provoke her clumsily. …And, Barusu. Have you noticed?”
 
-“Noticed what?”
+“—? Noticed what?”
 
-Ram stopped him with a hand on his shoulder, then jerked her chin at the ceiling—no, at the room itself.
+Ram put that question to Subaru as he consulted her about Louis’s handling, holding him back by the shoulder. Not understanding the intent of it, Subaru tilted his head. At which Ram jerked her chin, indicating the Green Room’s ceiling—no, the room itself.
 
-“The room’s healing effect is gone. The spirit has disappeared.”
+“—The room’s healing effect has stopped. The spirit is gone.”
 
-“What? No way!”
+“Huh… n-no way!”
 
-“It is no lie. Even Barusu should feel it if he concentrates. This place is empty.”
+“It is not a lie. Even Barusu should feel it if he concentrates. That this place has emptied out.”
 
-Subaru looked wildly about the room. He did not know how to sense a spirit by concentrating. The ways he sensed them generally involved picking them up, rubbing his cheek against them, or sleeping beside them; he had no idea how to do it any other way. But as Ram said, he no longer felt the gentle wave that had lightly wrapped around his whole body.
+Thrown by Ram’s words, Subaru looked around the room. Concentrate, she said, but Subaru’s methods of feeling a spirit’s presence ran mainly to picking one up, rubbing cheeks, and sleeping beside one, so he had no idea how. Only, as she said, he could not feel the gentle wave that had faintly wrapped his whole body. The Green Room’s spirit had vanished, and that did seem to be a thing that had actually happened—
 
-The spirit of the Green Room had indeed disappeared. The gentle healing that had filled the room was gone as well.
+“In that case, it will hardly be unrelated to that Sin Archbishop.”
 
-“Then it cannot be unrelated to that Sin Archbishop,” Ram said.
+Subaru could not deny it.
 
-Subaru could not deny it. He had thought the same. The Green Room’s spirit vanished, and Louis Arneb appeared in its place. Perhaps—
+He could not deny Ram’s guess, because Subaru had thought the same thing. The Green Room’s spirit had gone, and in its place Louis Arneb had appeared like this. Which meant, perhaps—
 
-“Let us not rush to a conclusion,” Ram said. “We should wait for Emilia-sama and Beatrice-sama. Once they return, we can discuss what to do about Louis—”
+“—. In any case, let us stop rushing to conclusions. We should wait for Emilia-sama and Beatrice-sama to come back. Once Emilia-sama and the others are here—”
 
-That was likely what Ram had intended to say: that they should decide what to do about Louis only after Emilia and Beatrice had returned.
+They would discuss again what to do about Louis. That, he thought, was probably what Ram had been about to say. But Ram’s words were never continued.
 
-But she could not finish it.
+Because faster than that, a black ending fell upon the Pleiades Watchtower.
 
-Before she could, black ruin attacked the Pleiades Watchtower.
+“—?!”
 
-“What?!”
+With a heavy sound, as if a great explosion had gone off beneath their feet, Subaru and the others’ bodies lifted off the floor. An instant later he was slammed hard, all over, into the ceiling and the wall, and Subaru let out a scream. Then he shook his head, wondering what had happened, and noticed.
 
-As though a great explosion had gone off under their feet, Subaru and the others rose into the air. A moment later, Subaru slammed into the ceiling and wall with his whole body and screamed. He shook his head, trying to understand what had happened, and realized.
+—The approach of a hideous presence that stood every hair on his body on end.
 
-An abominable presence that raised every hair on his body was approaching.
+“No… way…”
 
-“No way…”
-
-He stood, trying to shake away the premonition. But the chill only grew stronger, stamping his suspicion into certainty. This was an obstacle he had believed would not come. It should not have been able to happen until this moment, yet it came as enormous destruction.
+Telling himself it could not be, shaking off the premonition he had felt, he got up. But the chill only grew stronger, working to carve his suspicion into something more certain. It was the obstacle he had thought could not come. In fact, up to this moment it should not have been able to occur, and in spite of that it had arrived in this place as an enormous destruction.
 
 “Patrasche! Take Ram—!”
 
-Ram lay unable to stand. Subaru lifted her and threw her to Patrasche. Though covered in countless wounds, Patrasche caught her, understood Subaru’s intent, and charged for the room’s entrance.
+“—!”
 
-“Barusu, you fool!” Ram shouted, angry at his acting on his own. Subaru had no time to listen.
+Lifting the body of Ram, who was sprawled on the floor and could not get up, Subaru instantly threw her across to Patrasche. Catching her despite the terrible wounds over her whole body, Patrasche read Subaru’s intent and rushed fiercely for the room’s entrance.
 
-He planted his feet on the shaking floor and ran to Rem on the bed of vines. Scooping up her body, he went after Patrasche toward the entrance—
+“Barusu, you fool—!”
 
-Then, just before he escaped, Louis’s body rolling across the grass caught the edge of his sight.
+That was Ram’s resentment at being moved without her say, but there was no time to listen to it. Subaru planted his feet hard on the shaking floor and rushed at once to Rem on the bed of vines. Lifting her body, he made after Patrasche for the room’s entrance—
 
-“Damn it! Goddamn it!”
+And there he stopped.
 
-Cursing in furious rage, Subaru drew on desperate strength from his battered body. He held Rem in his right arm and seized Louis’s arm with his free left hand. Both girls were light. In an emergency like this, he could carry them both without thinking of the weight.
+Just before that, the sight of Louis rolling on the grass crossed the edge of his vision.
 
-He was about to leap from the Green Room with them.
+“—! Ah, damn it! Damn it all!!”
 
-Then black shadow burst through the Green Room’s floor and poured inside, cutting off the entrance from Subaru and the others.
+Spitting curses in his fury, Subaru dragged a crisis-born, impossible strength out of his battered body. Holding Rem’s body in his right arm, he grabbed Louis’s arm roughly with his free left hand. Both of them were light. In an emergency like this he could carry them out with their weight left out of the reckoning.
 
-Black shadow. The last of the five calamities he had wanted to believe would not come: the Witch’s black shadow, obsessed with Subaru, had attacked the Watchtower at this final moment. The obstacle that should not have been able to happen had come after all.
+Yes—he was carrying the two of them, and about to fly out of the Green Room.
 
-“Ram!” Subaru roared, trying to force Rem alone through a gap in the shadow.
+And then there was nothing.
 
-But black shadow filled his vision and left no opening. It did not stop pouring in. It swallowed the front, both sides, even behind him.
+As if to cut the entrance off from Subaru and the others, a black shadow broke up through the Green Room’s floor and flooded into the room. Yes—a black shadow. The last of the five obstacles, the one he had wanted to believe would not come: the Witch’s black shadow, fixated on Subaru, had come to assault the Watchtower at this late hour.
 
-“Damn it… after we came this far…”
+“Ram—!”
 
-As he searched for a way out, regret ruled his heart. If the shadow swallowed him, he would die and Return by Death. If he returned by death in this Watchtower without the restart point changing, he would begin again with Louis Arneb within him. Then the white girl shaped like a Sin Archbishop would control him once more.
+Subaru roared, trying to get at least Rem out through some gap in the shadow. But the black shadow covered the whole front of his vision and gave him no opening at all. On top of that its inflow did not stop, and not only ahead of him but to left and right and behind, the shadow was swallowing everything.
 
-He had feared that. That was why he had done everything he could in this loop, believing it might be his last chance.
+“Damn it… after coming this far…!”
 
-“Barusu! Get a hold of yourself! Rem will cry!”
+Watching the shadow bear down, searching for a way out, Subaru’s chest was ruled by chagrin. If the shadow swallowed him, Subaru would lose his life and be forced into Return by Death. And if he did Return by Death in this Watchtower, then unless the restart point had been updated, Subaru would be starting over with Louis Arneb still held inside himself. And then he would be dominated all over again by this Sin Archbishop in the shape of a white girl. It was that he had feared, and it was why he had given everything to this loop, believing it his last chance—
 
-“!”
+“—Barusu! Pull yourself together! Rem will cry!!”
 
-Ram’s and Patrasche’s desperate voices came through the shadow. Subaru drew breath to answer them, but he could not force out the words.
+“—!!”
 
-Before he could, the black shadow swallowed Natsuki Subaru whole.
+From beyond the black shadow came the desperate voices of Ram and Patrasche. He drew breath to answer them, and could not push the words out.
+
+—Because faster than that, the black shadow had swallowed Natsuki Subaru whole.
 
 ***
 
-Swallowed by the vast black shadow, Subaru’s consciousness drifted slowly through darkness.
+Swallowed by the vast black shadow, Subaru’s consciousness drifted slowly through the dark.
 
-His hands, feet, blood, flesh—his very existence as himself seemed to come apart and become a concept. Some emotion of impossible size engulfed him, painting over who he was.
+There was nothing to hold on to.
 
-> “I love you.”
+Hands, feet, blood and flesh, the existence that was himself: the sensation of being taken apart and turned into a concept. Swallowed by something, some outrageously enormous emotion, and painted over.
 
-Someone whispered in the empty, pitch-black dark. The voice sounded oddly familiar, and Natsuki Subaru’s consciousness laughed at itself.
+“I love you.”
 
-Being used to someone telling him they loved him made him sound like a certain elegant knight beloved by six spirits. Sadly, Subaru did not have that kind of charm. Even the love he could give was all his two hands and back could manage, and that took considerable strain.
+He heard someone whisper it in the empty, pitch-black dark. It seemed a very familiar voice, one out of an old memory, and Natsuki Subaru’s consciousness mocked itself. To be used to being told *I love you* was to be like some graceful knight loved by six spirits. Unfortunately, Subaru had no such capacity in him. The love he could give filled both hands and his back and no more. And even that was pushing himself, but—
 
-“I want to make that strain.”
+“That’s the thing. Pushing myself is what I want to do…”
 
-> “I love you. I love you. I love you. I love you. I love you.”
+“I love you. I love you. I love you. I love you. I love you.”
 
-“Sorry, but I can’t answer that. …Right now, those words are a land mine for me. I just failed to take the hand of someone who told me that.”
+“Sorry, but I can’t answer that. …Right now that word is a landmine for me. I only just failed to catch the hand of somebody who said it to me.”
 
-> “I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
+“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
 
-“You don’t listen either, huh? Then hurry up and swallow me.”
+“…Neither of us is listening, then. Fine. Drink me down and be quick about it.”
 
-There was no hope of getting out alive at this point. Natsuki Subaru would die in this empty space. He accepted it, not as grief, but by turning it into anger and the will to rise. He refused to receive the end in this merciless darkness simply by lamenting it.
+In this empty space, at this point, the hope of getting out alive was zero. Then Natsuki Subaru would lose his life in this dark, and there would be no mercy in it. That, he turned not into grief but into anger and rousing, and accepted.
 
-“When I go back, the worst situation might be waiting. Louis might have a clear head now and try to steal Return by Death for real.”
+“When I get back, maybe the worst is waiting for me. Maybe Louis’ll have cleared her head and come to take Return by Death off me this time.”
 
-> “I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
+“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
 
-“But I won’t lose. I won’t lose. I’ll fight again and again. Again and again, I’ll fight. This time I’ll keep my promise.”
+“But I won’t lose. I don’t lose. However many times, I’ll fight. However many times, however many times, I’ll fight. This time I’ll keep my promise.”
 
-> “I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
+“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
 
-“For tomorrow, and the tomorrow after tomorrow, I’ll fight as many times as it takes.”
+“—For the sake of tomorrow’s tomorrow, I’ll fight as many times as it takes.”
 
-He would not be crushed by the endlessly repeated words of love. His heart had already been hurt through by those words only a little while ago. Love like this could not bind Natsuki Subaru now.
+He would not be crushed by that word, repeated over and over. Sorry, but if it was a heart that could be hurt by that word, it had been hurt through and through only a little while ago. Natsuki Subaru could not be bound now by affection of that kind. And yet the words of love, piled one on another, took no notice even of Subaru’s refusal. Truly, the words of a blind love pressed in as though to paint over the world itself, and the existence of Natsuki Subaru was swallowed into the dark—
 
-But the piled-up declarations did not care about his refusal. Blind love surged in to paint over the world itself, and Natsuki Subaru’s existence was swallowed by the dark—
+“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I lo—”
 
-> “I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I lo—”
+“I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
 
-> “I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
-
-The next instant, tremendous blue light poured down from directly above and struck the darkness that covered the world.
-
-The violent light devoured the darkness. The world changed color at once.
-
-It changed—
+The next instant, a tremendous blue light pouring down from directly above struck the darkness that wrapped the world. And the fierce light devoured the darkness whole, and the world changed color all at once—
 
 Changed—
 
-It changed—
+Chang—ed.
 
 ***
 
-“Ugh…”
+“Ngh…”
 
-Something rough stroked Subaru’s face. He groaned and opened his eyes. His consciousness rose slowly. Beyond his opening lids, the blurred vision gradually took proper shape.
+His face stroked by a rough sensation, Subaru groaned and opened his eyelids.
 
-All the while, the rough sensation kept touching his cheek.
+His consciousness floated slowly up. In time with it, beyond his opened eyelids, his blurred vision gradually took on proper outlines. And all the while the rough sensation went on and on against Subaru’s cheek.
 
-“Patrasche… I get it. I get it, okay? I’m up. I’m already up…”
+“Patra… sche… all right. All right, I get it. I’m up. I’m already up…”
 
-The thing on him pressed down and licked his face, and Subaru forced out the words. He was so exhausted that his voice was impossibly faint. Perhaps it did not understand him, because the affectionate contact did not stop.
+Bearing down on him insistently, licking his face: at that sensation Subaru squeezed out his voice. How exhausted was he? The voice leaking from his throat was unbelievably thin, and perhaps because his meaning was not getting across, the affection showed no sign of ending.
 
-“Come on, how needy are you? You show me that cute side and are you trying to jump to the top of the next heroine race—”
+“Seriously, how spoiled are you… showing me a cute side like that, are you planning to jump to the top of the next heroine race…”
 
-“Aa-oo?”
+“Ah-uu?”
 
-“Aa… oo?”
+“Ah, uu…?”
 
-Subaru swallowed in his dry mouth and somehow formed words. An answer came, but it was not the one he expected. His cheeks stiffened. The blur finally cleared from his licked face, revealing—
+Swallowing in his parched mouth, he had somehow assembled the words when an answer came. But the answer was not what he had expected, and Subaru’s cheek stiffened. Over that thoroughly licked cheek his vision slowly cleared, and what surfaced there was—
 
-“Aa-oo?”
+“U, aah?”
 
-Louis Arneb, straddling Subaru and licking his face.
+—Louis Arneb, straddling Subaru and licking his face.
 
-“Whaaaat?!”
+“Wh-whoaaaa—?!”
 
-“Aahn!”
+“Waah!”
 
-Stunned by the impossible sight, Subaru shoved Louis away at once. She cried out and rolled across the ground. Subaru desperately scooted backward on his rear.
+Astonished at the impossible sight, Subaru instantly shoved the Louis in front of him away. Pushed by the motion, Louis gave a cry and rolled over and over. Watching her, Subaru desperately slid backward on his backside.
 
-“W-what, what, what are you doing?! What are you trying to pull?! Messing with me again…”
+“Wh-wh-wh-what the hell, you?! What are you playing at?! Are you making a fool of me again—”
 
-“Ooh? Aah.”
+“Uu, uu? Uaah.”
 
-“Don’t give me ‘aah’! What happened? I died…”
+“Don’t ‘uaah’ me! What, what happened… did I die…?”
 
-He glared at Louis, his voice shaking. She lay on her back in the grass, flailing her arms and legs like a child and making wordless sounds.
+Aghast, glaring at Louis, Subaru desperately forced his voice to work. In front of him Louis lay on her back in the grass, flailing her arms and legs like a child and groaning.
 
-He did not understand her intent, or her aim. No—before any of that, there was something more basic that he did not understand: why a girl who should have had no physical body was lying here in front of him.
+He could not understand her intent. Nor her aim—no, before any of that,
 
-“Where is this?”
+“Where… is this?”
 
-Without taking his eyes from Louis, Subaru looked cautiously around. A vivid green plain stretched before him, dotted with grass and flowers swaying in the wind. A forest stood some distance away.
+Without taking his eyes off Louis, Subaru heightened his guard and checked his surroundings. What leapt into his eyes was a vivid green plain: grass and flowers swaying here and there in the wind, a place like a broad meadow.
 
-It was impossible in the Augria Sand Dunes. More exactly, the Courtesan Bears’ breeding ground had something like a flower field, but this was not a product of that unnatural place. It was a real, natural landscape.
+He looked at it a long moment.
 
-This was not the Augria Sand Dunes. Yet it did not seem to be the Corridor of Memories where he had faced Louis either. It was neither the place surrounding the Watchtower nor the place called the cradle of Od Laguna.
+A sight that could not exist in the Augria Sand Dunes. To be precise, there had been something like a field of flowers where the Courtesan Bears made their home, but this was not the product of that kind of unnaturalness; it was here as genuine natural growth. Far off, some way from him, he could see a forest as well, and it threw his thinking into confusion. This was not the Augria Sand Dunes. Nor did it seem to be the Corridor of Memories, where he had faced Louis.
 
-“The grass is solid. The taste too… ptoo, ptoo! It tastes like grass!”
+“The grass has substance too. And the taste… pff, pff! It’s grass!”
 
-Subaru plucked a blade, checked its smell and taste, and confirmed it was real. Then he checked his wounds and the tears in his clothes. The traces of the battle surrounding the Pleiades Watchtower remained.
+Checking the smell and the taste of the grass he had torn up, Subaru confirmed that it was real. Then, from his own injuries and the state of his torn clothes, he confirmed that the traces of the battle just before—the fighting around the Pleiades Watchtower—were still on him. Which meant that fight had certainly happened, and Subaru was not dead yet. He had been swallowed by the vast black shadow that struck the Green Room, and survived it—
 
-That battle had really happened, and Subaru was still alive. He had been swallowed by the immense black shadow that attacked the Green Room, yet lived. The wounds and ruined clothes on his body were clear proof that the fight around the Pleiades Watchtower had not been a dream.
+“—That’s right! Rem! Rem is…”
 
-“Rem! What about Rem?”
+If Louis was in front of him, then Rem, whom he had been carrying the same way in that moment, had to be here too. With that thought he left Louis where she was and searched the meadow for Rem. And before long, in the low grass, he found her lying quietly.
 
-If Louis was before him, then Rem, whom he had held at the same moment, must be here too. Leaving Louis alone, Subaru searched the plain with that thought driving him. Before long, he found Rem lying quietly among the short grass.
+“Rem! Ah, thank god… she’s safe, she’s really safe…”
 
-“Rem! Thank God… You’re all right. You’re really all right…”
+Running to her, Subaru confirmed that she was unharmed and sank down on the spot in relief. As far as he could see, Rem had no external injuries. The warmth of her body and her quiet breathing were as he had always watched them be. Relieved from the bottom of his heart, Subaru wiped the sweat from his forehead.
 
-He ran to her, confirmed she was unharmed, and sank down beside her in relief. She had no outward injuries. Her warmth and quiet breathing were the same as they had always been. Subaru wiped sweat from his brow from the depths of his heart.
+“Haah, what a relief. If anything had happened to Rem, nee-sama would kill me…”
 
-“Haah, what a relief. If anything happened to Rem, big sister would kill me…”
+And even without that, Subaru would be unable to forgive himself and would want to take his own life. Thinking such things, Subaru raised his face with an “Even so…”
 
-Even without that, Subaru would want to kill himself for failing her. He raised his face.
+“Where is this… and where did the tower go? Emilia and Beako and the rest…”
 
-“But where are we? Where did the tower go? Emilia and Beako and the others…”
+He looked all around him, but the Watchtower, which ought to have been visible even at a distance, was nowhere to be confirmed. Look in any of the four directions and it was the same.
 
-He looked all around, but could not see the Watchtower that should have been visible from afar. It was the same in every direction.
+“Emilia—!! Beako!! Ram—!!”
 
-“Emilia! Beako! Ram!”
+“Uu, aah!”
 
-“Oooh, aaah!”
+Even without seeing them, Subaru called for Emilia and the others in the hope of an answer. But his voice rang out for nothing, and the only one who answered was Louis, sprawled in the grass. That fact made him angry too, though the honest truth was that he could not ignore her presence either. What she was scheming, and a situation he plainly could not handle—but since he was the only one who could protect Rem, Subaru got up to deal with Louis—
 
-Subaru called in hope of an answer. His voice rang uselessly through the air, and only Louis, sprawled in the grass, replied. That angered him, but he could not truly ignore her. He did not know what she was plotting, but in this situation he was certainly at a loss. Still, only he could protect Rem. Subaru rose to deal with Louis.
+And there he stopped.
 
-Then someone gently pulled his arm.
+—The arm he was raising himself on was gently pulled by someone.
 
-“Huh?”
+“—Eh.”
 
-Subaru, half kneeling as he tried to stand, breathed out raggedly. The force on his arm, on his sleeve, was not strong. Yet he could not move.
+On one knee, in the act of standing, Subaru let a hoarse breath escape him. The strength pulling at his arm, at the sleeve of his clothes, was not much. But he could not move.
 
-His knees shook violently. Meaningless sweat poured over his whole body. It was a truly incomprehensible impulse. His organs all began to move at once. Every part of the person called Natsuki Subaru had been struck by this event and begun to thrash.
+He could not move at all.
 
-It was shock beyond words. It was passion beyond comparison. Of every astonishment he had known in this world, it was an extraordinary wave.
+His knees shook, and a sweat he could make no sense of began to break out over his whole body. Truly, it was an impulse he could make no sense of. His organs all began to move at once, and every part of the human being called Natsuki Subaru was struck by the phenomenon and thrown into an uproar.
 
-“Ah…”
+It was a shock that would not go into words.
 
-Slowly, eyelids trembled and began to open thinly. Behind them were pale blue eyes, clear as a lake.
+It was a passion beyond all comparison.
 
-He loved those eyes when they sparkled cheerfully. He loved them when they shone with mischief. He loved them when they pleaded so hard his chest tightened. He had loved every way those pale blue eyes could shine.
+It was, of all the astonishments he had tasted in this world, by far the strongest wave of them.
 
-For so long, so long, so long, he had yearned for that light.
+“—Ah.”
+
+Slowly, the eyelids trembled and began to open a little.
+
+What had been shut away beyond them were pale blue eyes, clear as a lake.
+
+The way they brightened cheerfully, he had loved.
+
+The way they shone mischievously at times, he had loved.
+
+The way they pleaded until they squeezed his chest tight, he had loved.
+
+—Always, always, always, he had ached for that light.
 
 “Re…”
 
-His heart leaped, his throat trembled, and his voice would not come out, as if he had something caught there. He did. He did. How many feelings were stopped up in this chest?
+His heart leapt, his throat shook, and no voice would come, as though something had stuck fast in it. Stuck. Yes. Yes, indeed. How much feeling had been stuffed into this chest. Words he wanted to tell her, subjects he wanted to talk over, wishes he wanted to exchange: they had piled up that high. Reaching for them, Natsuki Subaru—
 
-There were words he wanted to tell her, things he wanted to talk about, wishes he wanted to share. Natsuki Subaru had sought all of them.
+“—Rem.”
 
-“Rem.”
+His lips shaking, he called her name.
 
-His lips trembled as he called her name. Pathetic as it was, he had failed over and over just to do that. Had he spoken clearly enough for her to hear? Perhaps only Subaru believed he had, and the important thing had not reached her.
+Pathetically enough, to do only that much he had failed over and over. Had he said it clearly, in a way that reached her? Perhaps thinking he had said it was no more than Subaru’s own fantasy, and the important thing had not got through at all. That was frightening, and gasping for breath, Subaru said it again and again.
 
-Fearing that, gasping for breath, he repeated it again and again.
+“Rem, Rem… Rem, Remmm… Re, m… remmm…!”
 
-“Rem. Rem… Rem! Rem… Re… Rem…”
+Tears came pouring out of him each time he called her name once. And each time the tears spilled, her figure blurred. And if her figure grew vague, it felt as though she would slip through these hands again, and that frightened him. So Subaru, his face a mess of tears and snot, desperately scrubbed at his own face with his sleeve, fighting not to lose sight of hers.
 
-Every time he called her name, tears spilled in torrents. They blurred her form, and when her form became vague, he feared she would slip from his hands once more. His face was a mess of tears and snot as he desperately wiped it with his sleeve, fighting not to lose sight of her. He was terrified that if he lost sight of her face, she would again slide through his hands.
+She blinked, quietly.
 
-She blinked quietly. A certain light entered the hazy eyes. By now Subaru knew this was not a delusion born from his wish. Without question, she was here. Rem was here.
+A certain light came to rest in eyes that had been faintly hazed over. By this point he knew that this was no trick shown him by his own wishing. Beyond any doubt she was here—Rem was here.
 
-“Ah…”
+“—Ah.”
 
-Rem moved her lips weakly, trying to say something. Hearing even that hoarse first sound nearly burst Subaru’s heart. He had spoken to her sleeping face, confirming that the life making that sleeping breath was still connected. He had sworn to take her back and welcomed morning and night again and again.
+Moving her lips weakly, Rem tried to say something.
 
-But not once in all that time had he heard her voice. All he had ever had were the words she had given him in the past.
+Merely hearing one hoarse note of that voice made Subaru feel his chest would burst. All that time he had spoken to her sleeping face and confirmed that the life breathing there was still connected. He had sworn in his heart to take her back without fail, and had met morning and night over and over. But in all that time, not once had he been able to hear her voice. When he closed his eyes, the words she had given him, the times she had called his name, scenes of every kind came back to him. But all of it was the past. He wanted to hear her new voice, in the now, in the tomorrow.
 
-If he closed his eyes, he could remember her words, how she called his name, all the times they shared. But all of it was past. He wanted to hear her new voice, in the present, tomorrow, and beyond.
+And now, at last, it was granted. Fulfilled.
 
-At last, that wish was about to be granted. At last, it was going to be fulfilled. He had listened to her breathing through morning and night, and now he would hear a new voice that belonged not to the past but to this moment, to tomorrow.
+“Re, m… it’s all right. Take your time…”
 
-“Rem… It’s okay. Take your time…”
+“—Uh.”
 
-“Uu…”
+Mumbling, impatient, she worked her lips. By rights he ought to fetch her a cup of water. But there was no water anywhere nearby, and he could not take his eyes off her. One word would do. If she would call for Subaru just once more. If he could hear that one word, Subaru—
 
-Her lips moved in frustration. Really, he should fetch her even a cup of water. But he saw no water nearby, and he could not take his eyes from her. One word would be enough. If she called Subaru once more, then he—
+“—Ta ha—”
 
-“Ta…”
+“…Rem?”
 
-“Rem?”
+Quietly, Rem gathered the movement of her lips, seeking a faint moisture in her dry mouth. Wetting her tongue with the saliva that came, recovering some slight strength at last, Rem opened her mouth. And with Subaru reflected large in those blue eyes—
 
-She paused, seeking a little moisture in her dry mouth. Wetting her tongue with what saliva she could produce, gathering the smallest strength, Rem opened her mouth. Her blue eyes held Subaru large within them.
+“—Who, are you?”
 
-“Who… are you?”
+He could not move.
 
-The voice from her lips became sound and meaning, sinking into Subaru’s mind.
+The voice spun out from her lips joined into certain sound and meaning and soaked into Subaru’s brain.
 
-Who are you?
+—*Who are you*.
 
-Subaru, kneeling and looking into Rem’s face, held his breath. Then he released the bitter breath gathered deep in his lungs and struck his own chest hard.
+He could not speak.
 
-Hard. Again, and again, two or three times, appealing to himself.
+On his knees, peering into Rem’s face, Subaru held his breath. Then he let out the breath that had gathered bitterly in the depths of his lungs and struck his own chest, hard. Hard, hard, twice and three times he struck it, appealing to himself.
 
-He should have expected this possibility. He had considered that Rem might wake without remembering Subaru. Given Gluttony’s Authority, it was a natural outcome. She might have lost either her memories or her name and then awakened. It was sufficiently possible that he had never failed to consider it. He had not been able to avoid thinking of it, no matter how much he wanted a different answer.
+—This possibility, he should have anticipated.
 
-It had been entirely possible. So it was not as if Subaru had never thought of it.
+He had considered the possibility that a Rem who woke would not remember Subaru. Thinking of Gluttony’s Authority, it was a natural course of events. That she might lose her Memories or her Name and wake was entirely possible. Yes, it was entirely possible. So it was not as if he had never thought of it.
 
-That did not make the shock or pain he received zero. But it kept him from cursing fate in despair, from hurling anger at absurdity and pitying himself as the hero of a tragedy. It kept him from grieving for himself as though he were the only victim of an unreasonable fate. He had prepared for this answer, so he could bear the pain without surrendering to it.
+Of course, that did not make the shock, or the pain Subaru took, zero. Even so, he was spared cursing fate and despairing, or flinging his anger at the absurdity of it and pitying himself enough to play the hero of a tragedy.
 
-More than anything, Natsuki Subaru had already been told:
+More than that, Natsuki Subaru had already been told.
 
-> “Please show me something cool, Subaru-kun.”
+“Please, show me how cool you can be. Subaru-kun.”
 
-“My name is Natsuki Subaru.”
+“—My name is Natsuki Subaru.”
 
-He clenched his back teeth, lowered the face that was about to mourn, and twisted his cheeks. He scrubbed at his face and forced himself to smile at Rem. It was the bright, entirely groundless smile of Natsuki Subaru.
+Biting hard on his back teeth, Subaru put down the face that had started to grieve and twisted his cheek. Scrubbing at his face, bluffing with everything he had, Subaru smiled at Rem. A smile as groundless and bright as only Natsuki Subaru’s could be.
 
-“You might not remember yet. But I…”
+“You might not be able to remember yet. But I—”
 
-“You…”
+“You, are…”
 
-At Rem’s hoarse question, Subaru broke off once and squeezed his eyes shut. Then he met those blue eyes with his black ones and continued.
+At Rem’s hoarse question Subaru cut his words off once and shut his eyes tight. Then, looking back into those blue eyes with his black ones, he went on.
 
-“I’m your hero. Rem, I missed you.”
+“I’m your hero. —Rem, I wanted to see you.”
 
-For the girl he had made a vow to, Natsuki Subaru called himself a hero once again. Carrying the wounded image of that hero, the boy claimed the name again for the girl. He did not know what memories she had lost, or whether the girl before him would ever know the person she had been. Even so, the girl he had crossed the sand to save was awake, looking at him with those clear blue eyes.
+Saying that, for the sake of the girl who had made a vow, Natsuki Subaru named himself a hero once again.
 
-There were still too many things he had to tell her. There were words he had wanted to give her, things they had yet to speak of, and wishes he had wanted to share. They had piled up inside him over all this time, after all the mornings and nights spent beside her sleeping face. None of that had vanished simply because she did not know his name. The pain of that answer remained, but so did the fact that she was here, alive, and able to speak. That fact alone was something Subaru had prayed to see with his own eyes.
+Shouldering the image of a hero covered in wounds, the boy named himself so again, for the girl’s sake.
 
-One more vow, here. From zero, he would begin their story again. With the wounded image of a hero on his back, he would stand before this girl and call himself her hero once more. That was the promise he could make to the girl whose hand had reached out and pulled at his sleeve. He would show her the hero she had once asked him to be, no matter how many times he had to begin again.
+—Here, a vow, once more. To begin the story with her, from zero.

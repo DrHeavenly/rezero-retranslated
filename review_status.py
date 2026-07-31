@@ -30,6 +30,16 @@ HEADER = "# final\tsha256-16\tdate\tnote\n"
 TODO, STALE, DONE = "todo", "stale", "reviewed"
 
 
+def note_for(rel: str) -> str:
+    """Note path for a final. Notes are filed per arc: a chapter under
+    final_chapters/arc_6/ gets reviews/notes/arc_6/, and the IF routes get
+    reviews/notes/if/."""
+    name = os.path.basename(rel).replace("_final.md", ".md")
+    parent = os.path.basename(os.path.dirname(rel))
+    section = parent if parent.startswith("arc_") else "if"
+    return os.path.join(NOTES, section, name)
+
+
 def digest(path: str) -> str:
     """Short content hash of a final. Changes if anything at all in the file changes."""
     with open(path, "rb") as fh:
@@ -106,9 +116,10 @@ def record(paths: list) -> int:
         if not os.path.exists(full):
             print(f"error: no such final: {rel}")
             return 1
-        note = os.path.join(NOTES, os.path.basename(rel).replace("_final.md", ".md"))
+        note = note_for(rel)
+        os.makedirs(os.path.dirname(note), exist_ok=True)
         if not os.path.exists(note):
-            print(f"warn  {rel}: no note file at reviews/notes/ - recording anyway")
+            print(f"warn  {rel}: no note file at {os.path.relpath(note, ROOT)} - recording anyway")
         new.append(f"{rel}\t{digest(full)}\t{today}\t{os.path.relpath(note, ROOT)}")
     fresh = not os.path.exists(LEDGER)
     with open(LEDGER, "a", encoding="utf-8") as fh:

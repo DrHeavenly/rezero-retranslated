@@ -16,7 +16,7 @@ It was a punishment. Regret. The painful continuation of a vow that could not re
 
 “Ram…”
 
-“It is pointless nonsense. Forget you heard it. What happened earlier would only worry Emilia-sama and the others. For Ram’s honor, you will say nothing. If you do…”
+“It is pointless nonsense. Forget you heard it. What happened earlier would only worry Emilia-sama and the others. For my honor, you will say nothing. If you do…”
 
 Subaru said nothing.
 
@@ -64,7 +64,7 @@ Then again, Julius’s perfectly knightly manner, paired with that earlier remar
 
 “You do not need to worry about that,” Emilia said, hands on her hips. “Subaru and Julius are suuuper close. We were there with you both, so we can promise you that.”
 
-“That is right,” Meili put in, her eyes gleaming with mischief. “The knight onii-san has biiigger problems than that, doesn’t hee~?”
+“That is right,” Meili put in, her eyes gleaming with mischief. “There’s no need to worry about that anyway, is theere~? The knight onii-san has biiigger problems than that, doesn’t hee~?”
 
 Emilia’s words came from pure concern for Subaru and Julius’s renewed first meeting. Meili’s were not so innocent. Subaru frowned at her, and Julius seemed to understand why.
 
@@ -174,7 +174,7 @@ His thinking caused a change in the others’ troubled faces.
 
 “Mm, that’s right,” Emilia said. “Subaru has always gotten us past all sorts of terrible things. So I’m sure we will get past this too.”
 
-“That’s the spirit! Though that does put the work on me, so I’ll do my best as long as everyone’s expecting it. Especially with cute girls cheering me on.”
+“That’s the spirit! Though that does put the work on me, so I’ll do my best as long as everyone’s expecting it. Especially with a cute girl cheering me on.”
 
 “Thank you, Subaru. Mm, I’m glad. You really are Subaru.”
 
@@ -192,7 +192,7 @@ This would work. He could slowly close the gap between himself and the Natsuki S
 
 The one who spoke suddenly to Subaru, just as he relaxed at Emilia’s words, was Julius. The knight shrugged and softened his lips when Subaru looked at him.
 
-“I was only thinking that, memories or no memories, you have not changed in your inability to distinguish bravery from recklessness. Perhaps it is an idea available only to one who has forgotten how mighty the obstacles before us truly are.”
+“I was only thinking that, memories or no memories, you have not changed in raising a cry in which bravery and recklessness cannot be told apart. Perhaps it is an idea available only to one who has forgotten how mighty the obstacles before us truly are.”
 
 “You’re pretty practiced at being sarcastic yourself. So that’s the real you, huh? Mister Julius… no. Julius.”
 
@@ -214,7 +214,7 @@ Julius nodded quietly, and their conversation reached its end. Subaru had lost h
 
 “There’s a storm inside my chest; it’s just not on the outside. I’ll have Emilia-chan comfort me gently when we’re alone later.”
 
-“Huh? A lap pillow?”
+“Huh? Do you want a lap pillow?”
 
 “Ah, no, sorry. That might be a little early.”
 
@@ -280,9 +280,9 @@ Subaru let out a long breath at their joint explanation.
 
 Julius supplied the details he had lacked, but Subaru found the account hard to believe.
 
-“It really is true,” Emilia assured him. “We had no idea what to do, but Subaru solved it all by himself right away. It was suuuper cool.”
+“It really is true,” Emilia assured him. “We were all completely flummoxed, but Subaru solved it all by himself right away. It was suuuper cool.”
 
-“Ha ha, thanks. …You don’t hear ‘no idea what to do’ much these days.”
+“Ha ha, thanks. …You don’t hear ‘flummoxed’ much these days.”
 
 Emilia fell silent. Subaru had only been trying to hide his embarrassment at the praise. For an instant, deep emotion trembled in her eyes, but he did not understand it.
 
@@ -320,7 +320,7 @@ Subaru remembered the earth dragon that had pressed close to him when he woke. S
 
 Remembering it, Emilia squeezed her own wrist.
 
-“I rushed you to that room and was going to call everyone, but…”
+“I rushed you to the Green Room and was going to call everyone, but…”
 
 “You woke while we were calling for them,” Beatrice continued. “And you were like this, I suppose. So the timing makes it difficult to believe the Green Room did this. It really may have been that library.”
 
@@ -356,7 +356,7 @@ Echidna nodded at Subaru’s speculation, then gave Shaula a meaningful look. Bu
 
 “I still have no clue why Shaula calls me Master-sama…”
 
-“Rest easy,” Ram said. “Her answer has not changed since before you lost your memories. You say nothing because it is convenient and use her without objection. …How awful.”
+“Rest easy,” Ram said. “Your own answer has not changed since before you lost your memories. You say nothing because it is convenient and use her without objection. …How awful.”
 
 “You can’t just reach a conclusion on your own!”
 

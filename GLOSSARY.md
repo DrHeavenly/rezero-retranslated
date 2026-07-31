@@ -25,7 +25,7 @@ Standing state for the pipeline: terms settled, voices settled, rules settled. C
 - **Ros-cchi** — Subaru's nickname for Roswaal.
 - **Albiero Juukulius / Klein Juukulius** (アルビエロ／クライン・ユークリウス) — the current head of House Juukulius / his late younger brother and Julius's biological father.
 - **Shakunar** (シャクナール) — Julius Juukulius's beloved blue-hided earth dragon.
-- **Gian** (ジャイアン) — the Gairas ground dragon pulling the party's dragon carriage, named by Subaru during the Augria Sand Dunes crossing. Keep **Gian**, never "Giant"; the raw supplies no gender.
+- **Gian** (ジャイアン) — the Gairas earth dragon pulling the party's dragon carriage, named by Subaru during the Augria Sand Dunes crossing. Keep **Gian**, never "Giant"; the raw supplies no gender.
 - **Balroy Temeglyph / Noa Libertas / Libre Fuelmi / Palma Eure** — names encountered in the Taygeta library.
 - **Trisha** (トリーシャ) — settled spelling.
 - **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
@@ -68,8 +68,8 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
 - **Emilia** — earnest, simple, warm; elongated vowels ("reaaally"), doubled emphatic lines ("I'm against it! I am against it!"), trailing ellipses when uncertain. The repetition is emphasis, not noise.
 - **Beatrice** — archaic, haughty, affectionate under the prickliness; line-final "…, I suppose" / "…, in fact" every time. **Refers to herself in the third person as "Betty"** — never "Beatrice," never first person (DL-0005). Others may call her Beatrice/Beako.
-- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. **Self-reference converted third → first person** (DL-0005); nothing else softened.
-- **Rem** — gentle, earnest, devoted. Same third → first self-reference conversion as Ram. **Amnesiac Rem** is formal, guarded, and hostile when the Witch's Lingering Scent triggers suspicion.
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. **Her own self-reference converts third → first person** (DL-0005); nothing else softened, and other characters still call her "Ram."
+- **Rem** — gentle, earnest, devoted. **Refers to herself in the third person as "Rem"** (DL-0005) — unlike Ram, who converts to first person. **Amnesiac Rem** is formal, guarded, and hostile when the Witch's Lingering Scent triggers suspicion.
 - **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
 - **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
 - **Anastasia** — merchant dialect, dropped g's and contractions rendered phonetically ("floatin'," "ain't," "didn'tcha," "ya"); "-chan"/"-kun" for everyone regardless of age.
@@ -100,7 +100,7 @@ Read the relevant note before translating a character's lines. All provisional; 
 
 ## Standing rules (Decision Log, distilled)
 - **DL-0004** Typography is American literary convention: curly quotes throughout, `'` for apostrophes and dialect elisions.
-- **DL-0005** Self-reference aligned to the anime English sub: Ram/Rem third → first person; Beatrice stays third person as "Betty." Governs self-reference only.
+- **DL-0005** Self-reference aligned to the anime English sub, and the three are **not** the same: **Ram** converts third → **first person**; **Rem keeps her third person as "Rem"**; **Beatrice** keeps hers as "Betty." Governs self-reference only — how others address them is untouched, so another character saying "Ram" stays "Ram."
 - **DL-0007** Narration is **past tense** everywhere, even where a source runs present.
 - **DL-0008** Em dashes are **set closed** (`word—word`).
 - **DL-0009** Where a montage runs untagged lines whose speakers are each unmistakable from their own voice tics, tag them lightly. Genuinely withheld speakers stay unattributed.
@@ -129,9 +129,37 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **DL-0042** Re-render retries are gated by **information change**, not a fixed attempt count. A failed render is productive when it yields new actionable knowledge or improves the pipeline: a new/revised review brief, corrected raw interpretation, changed review/render rule, glossary/KB decision, or tooling improvement. State that delta before dispatch. Never repeat a render with the same effective raw, rules, glossary/KB, tooling, and brief; changing only the English output is not an information delta.
 - **DL-0039** Arc 6 ch. 37 ends on the garbled/truncated `硬いしょうげ` before a scene break. It is retained as “A hard shōge”; do not invent a completion.
 - **Tooling residue** (DL-0001/0002/0006, and any raw whose tail carries another story's text) is removed, never rendered; the raw itself is never modified.
+- **Arc 6 ch. 2:** 『叡智の書』 → **Book of Wisdom**, Roswaal’s lost gospel.
+- **Arc 6 ch. 3:** 真・ロズワール邸 → **True Roswaal Manor**; Subaru’s playful 真・ prefix carried as “True.”
+- **Arc 6 ch. 6:** 『誘精の加護』 → **Divine Protection of Gathering Spirits**, Julius’s Divine Protection, which attracts spirits.
+- **Arc 6 ch. 12:** Ｅ・Ｍ・Ｍ doubles as エミリアたん・マジ・女神 → “Emilia-tan truly was a goddess”; Beatrice’s かしら completes the chant as “I suppose!”
+- **Arc 6 ch. 14:** ケンタウロス → **centaur**, Subaru’s provisional name for the fire-spouting horse-bodied Witchbeast; lowercase.
+- **Arc 6 ch. 16:** 『魔女の祠』 → **Witch’s Shrine**, the site deep in the Augria Sand Dunes.
+- **Arc 6 ch. 18:** 『砂風』 → **Sand Wind**, the dunes’ sand-laden wind phenomenon whose 割れ目 swallowed the party (recurs ch. 20). Distinct from 砂時間 → **Sand Time**.
+- **Arc 6 ch. 23:** コヨーテ → **Coyote**, a Taygeta book title alongside Noa Libertas / Libre Fuelmi / Palma Eure.
+- **Arc 6 ch. 24:** へなちょこ → **namby-pamby**; dated slang is required by 「きょうび聞かねぇな」, the same device as オタンコナス → numbskull.
+- **Arc 6 ch. 34:** ボクっ子 → **boku-girl** (italic *boku*-girl on first appearance, roman after), for Anastasia’s masculine first person and the narrator’s deadpan confirmation.
+- **Arc 6 ch. 34 on:** 「エミリアちゃん」 → **Emilia-chan**, amnesiac Subaru’s address form — deliberately distinct from the pre-amnesia tic **Emilia-tan**. The shift is plot; never normalize one to the other.
+- **Arc 6 ch. 43:** かか様 → **Mother-sama**, Shaula’s archaic word for mother in her dream; 密通 → **secret liaison**, one term at all five occurrences; 『生者たちの塔』 → **The Tower of the Living**; ニードナットゥノウ → “need-not-know”; シークレットメイクスウーマンウーマン → “Secret makes woman woman.”
+- **Arc 6 ch. 46:** Meili’s 「わたし」 overwritten by Subaru’s 「俺」 → carry the pronouns themselves as italic romaji, *watashi* and *ore*, identically in both lines; Beatrice’s 「喋り方が混ざっているかしら」 carries the explanation for the reader. 『らしく』 → italic *like yourself* / *like herself*; 『母』 and 『母親』 both → italic *Mother*.
+- **Arc 6 ch. 47:** チビッ子１号／２号 → **Shorty Number One / Shorty Number Two**; 菜月・賢一 / 菜月・菜穂子 → **Natsuki Kenichi / Natsuki Naoko**.
 - **Arc 6 ch. 38:** 予知夢 → **precognitive dream**, Subaru’s provisional name for the apparent future-seeing ability; lowercase unless quoted as a concept.
 - **Arc 6 ch. 48:** エルキュール・ポアロ → **Hercule Poirot**; the recurring phrase/title is **“Murder becomes a habit.”**
-- **Arc 6 ch. 51:** 火酒 → **Granhilte**, Reid’s name for fire liquor.
+- **Arc 6 ch. 51:** the raw is 火酒『グランヒルテ』, so the settled item is 『グランヒルテ』 → **Granhilte**; 火酒 renders freely as “fire liquor.” Also 激マブ → **hot babe**, Reid’s term for Emilia; 着流し → “loose kimono”; サラシ → “white bandages.”
+- **Arc 6 — Gluttony trio, settled arc-wide:** 『美食家』のライ → **Lye the Gourmet**; 『悪食』のロイ → **Roy the Bizarre Eater**; 『飽食』 → **Satiety** (Louis’s self-applied title, deliberately distinct from her actual 『暴食』/Gluttony); 人生の飽食者 → “a satiate of lives”; 偏食家 → “picky eater.” Never “Gourmand” or “Foul Eater.”
+- **Arc 6 — 姉様 → Nee-sama**, the Gluttony trio and Subaru to Ram; never “Big Sister” or “Sister.” Distinct from Rem’s **Nee-sama** usage elsewhere only by speaker, not by form.
+- **Arc 6 — address forms, settled:** ラム女史 → **Lady Ram**; シャウラ女史 → **Lady Shaula** (女史 is a title, not a `-dono` honorific). お兄さん → **Onii-san**, お兄ちゃん → **Onii-chan**, 兄様 → **nii-sama**, each tracked to the raw rather than normalized.
+- **Arc 6 — creature and place terms, settled:** 羽土竜 → **Winged Mole** (土竜 is *mole*, never “earth dragon”), with Meili’s suffix as “Winged Mole-chan”; 餓馬王 → **Starving Horse King**; 『紅蠍』 → **Red Scorpion** (Title Case); 剣奴孤島 → **Gladiator Island**; 地下砂宮 → **Underground Sand Palace**; 大砲門 → **great gun ports**.
+- **Arc 6 — epithets:** 『跳躍者』ドルケル → **Dolkel the Leaper**; 『拳王』 → **the Fist King**, whose attack is **Fist King’s Palm**; ネイジ・ロックハート → **Neiji Rockheart**. 『棒振り』 used *of* someone contemptuously stays italic lowercase *stick-swinger*; used by Reid *of himself* it is the roman Title Case epithet-as-name **Reid the Stick-Swinger**.
+- **Arc 6 — 稚魚 → small fry**, Reid’s fish-diminutive for Subaru, kept distinct from the オメエ tic’s “you.”
+- **Arc 6 — 『試験』 → the Trial**, singular and capitalized (project norm runs 97 to 24); 層 → **floor**, not “layer”; 陰魔法 → **yin magic**; **Monolith** Title Case.
+- **Arc 6 — 眠り姫 → the Sleeping Princess**; 『千里眼』 → **Clairvoyance**; 『共感覚』 → **Synesthesia**, the Ram/Rem sense-sharing link; オド → **Od**; 『日食』 → **Solar Eclipse** (and 『月食』 → Lunar Eclipse); 『魔操の加護』 → **Divine Protection of Beast Mastery**; 三大魔獣 → **Three Great Witchbeasts**.
+- **Arc 6 — Julius’s three rainbow Spirit Arts:** **Al Clauseria** (rainbow wall), **Al Clarista** (aurora-clad magic sword), **Al Clanvel** (worn rather than released). Also ウル・シャマク → **Ul Shamak**, alongside Ol/Al Shamak.
+- **Arc 6 ch. 78:** 『ツノナシ』 → the italic *Hornless*; 運命様 → **Fate-sama**, Subaru’s mock-honorific (otherwise italic *fate*); 監視塔の番人 → **guardian of the watchtower**, distinct from Shaula’s title Star Keeper (星番).
+- **Arc 6 ch. 81:** 青びょうたン → **pasty-face**, Reid’s recurring insult for Julius; 見栄 → **appearances**, one word at all seven occurrences of Julius’s thesis speech; ハリボテ → **papier-mâché**; Emilia’s さん-on-a-thing keeps the suffix (**Sleepyhead-san**, **Ice Soldier-san**).
+- **Arc 6 ch. 90:** 竜歴石 → **Dragon Stone**; 親竜王国 → **the Dragonfriend Kingdom** (matches Wrath IF); 舞台装置 → **stage device**.
+- **Arc 6 — pronoun devices carried as italic romaji**, following the ch. 46 precedent: Meili's 「わたし」 overwritten by Subaru's 「俺」 → *watashi* / *ore*; Batenkaitos's shifting first-person plurals 僕たち／俺たち → *bokutachi* / *oretachi*. 暴飲ッ！暴食ッ！ → **“Guzzling! Gluttony!”** — two distinct words, never merged into “Gluttony! Gluttony!”
+- **Arc 6 ch. 16:** 『魔女の祠』 → **Witch’s Shrine**, the site deep in the Augria Sand Dunes.
 - **Arc 6 ch. 61:** コル・レオニス → **Cor Leonis**, Subaru’s Authority; retain the Roman proper name.
 - **Arc 6 ch. 63:** インフィニティッド・ヘルズ・スナイプ → **Infinity Hell Snipe**, Shaula’s attack.
 - **Arc 6 ch. 64:** アイスブランド・アーツ → **Ice Brand Arts**, Emilia’s technique.

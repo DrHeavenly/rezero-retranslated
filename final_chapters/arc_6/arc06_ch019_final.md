@@ -22,7 +22,7 @@ Julius shrugged, taking his hand from the hilt of his sword as he watched Shaula
 
 “Don’t just watch. Help me get her off…! She’s crazy strong…”
 
-“You’re looking rather pleased with yourself, Baruske-be,” Ram observed.
+“You are making a very lecherous face, Barusukebe,” Ram observed.
 
 “I’m not, and quit combining things! Don’t build on it! Emilia-tan, that hurts! Pulling my hair isn’t really helping!”
 
@@ -64,7 +64,7 @@ Julius’s face tightened, as though he were looking back on what had happened i
 
 “Once space split apart, those of us other than you, Anastasia-sama, and Miss Ram fell beyond that Witchbeast’s flower field. After several twists and turns, we were given shelter here in the Watchtower.”
 
-“But onii-san and the others weren’t he~re, and we knew you couldn’t fight, so we were worried,” Meili added with puffed cheeks.
+“But onii-san and the others weren’t he~re, and I knew I couldn’t fight, so I was worried,” Meili added with puffed cheeks.
 
 Their concern was perfectly understandable. Subaru’s party had been terribly worried about the missing group after falling beneath the sea of sand. The feeling had been mutual.
 
@@ -78,7 +78,7 @@ It might be inappropriate, but Subaru was honestly delighted she had worried so 
 
 “Honestly, Subaru, you always turn everything into a joke…” Emilia paused. “And Beatrice didn’t cry her eyes out. She only cried about half that much. Right?”
 
-“If you are going to be considerate, then be considerate all the way through, you natural-born menace, in fact!”
+“If you are going to be considerate, then be considerate all the way through, you airhead, in fact!”
 
 With the fact that her eyes had filled with tears exposed, Beatrice sulked, but Emilia did not notice. Smiling at their heartwarming exchange, Subaru looked up at Julius.
 
@@ -108,7 +108,7 @@ White skin and pale pink eyes. Features so fine they went without saying, with a
 
 “No, I was just thinking, yeah, that’s Ram.”
 
-“He’s beyond saving.”
+“Hopeless.”
 
 “Don’t pass judgment without even naming the subject! That’s not what I meant…”
 
@@ -190,7 +190,7 @@ Anastasia shrugged, Shaula pouted, and Subaru sagged.
 
 Judging by the situation alone, Anastasia and the others had every right to object. But Subaru had his own side of the story. Everything about this was beyond his expectations too.
 
-“When somebody suddenly comes cozying up at affection level one hundred, even if she’s beautiful, you’re too busy being confused because your affection for her is still zero…”
+“When somebody suddenly comes cozying up at affection level one hundred, even if she’s beautiful, my own affection level is still zero, so ‘confused’ doesn’t even begin to cover it…”
 
 “Oh!” Shaula’s eyes lit up. “Did Master-sama just call me beautiful?!”
 
@@ -372,7 +372,7 @@ Shaula begged, “Lemme see!” so Subaru handed it over. She examined the silve
 
 “What part of that does?! Wait, no. If the Sage engraved on that coin is your master, you mean it resembles the master you remember?”
 
-“Oh, come on. Master-sama is Master-sama, right there.”
+“Oh, come on. I’ve only ever had the one Master-sama.”
 
 “Then let me ask again. What part of that does?!”
 
@@ -462,7 +462,7 @@ Shaula thrust out her ample chest, all but proudly declaring her own ignorance. 
 
 Shaula stuck out her tongue as though she had bitten something bitter. The reaction made her acquaintance with both unmistakable. Ram silently pressed her to elaborate. Still sitting cross-legged, Shaula rocked from side to side.
 
-“Course I know them. Reid the stick-swinger and Volcanica the smart-ass are old friends. Haven’t seen either since we went our separate ways, but they’re probably doing fine, aren’t they?”
+“Course I know them. Reid the *stick-swinger* and Volcanica the smart-ass are old friends. Haven’t seen either since we went our separate ways, but they’re probably doing fine, aren’t they?”
 
 “One of them—Reid—has long been dead.”
 
@@ -512,7 +512,7 @@ His prayer was granted—in a far stranger form than he had imagined.
 
 Shaula gave him a sympathetic look, subjecting Subaru to humiliation that was not his to bear. Apparently satisfied with the explanation, she sprang to her feet.
 
-“Then I’ll make the announcement myself! Master-sama’s name—the great sage whose renown reaches the heavens! If anyone deserves to be called the Sage, it’s Master-sama!”
+“Then I’ll make the announcement myself! Master-sama’s name—the Great Sage whose renown reaches the heavens! If anyone deserves to be called the Sage, it’s Master-sama!”
 
 “Skip the introduction!”
 

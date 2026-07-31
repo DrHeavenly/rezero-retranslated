@@ -116,7 +116,7 @@ There could be no mistaking the identity of the man speaking as though he knew e
 
 “Don’t play dumb!”
 
-The last time they met in the Corridor of Memories, Louis had used every trick she could to push Subaru and *Natsuki Subaru* apart, hoping to devour his entire existence from the head down. He had escaped their fangs by the narrowest margin, but if something like that made them give up obediently, they would never have been called Sin Archbishops.
+The last time they met in the Corridor of Memories, Louis had used every trick she could to push Subaru and *Natsuki Subaru* apart, hoping to devour his entire existence from the head down. He had escaped those fangs by the narrowest margin, but if something like that made them give up obediently, they would never have been called Sin Archbishops.
 
 He had seen everything now. He knew how hideous and hopeless Sin Archbishops were. Petelgeuse, Regulus, Sirius, Capella—they were the worst of the worst, every one of them monstrous failures of character. Lye and Roy were no exceptions, and neither was Louis.
 
@@ -130,9 +130,9 @@ By relying on the Memories and Names stolen from others, Louis Arneb’s Authori
 
 He spoke the words Return by Death without hesitation.
 
-Reliving the memories had also made him relive the hellish suffering those words had brought time after time: the punishment’s savage agony, like his heart being crushed in a fist. If the pain fell only on him, that was still preferable to what happened when it reached Emilia or someone else nearby.
+Saying them aloud made him relive memories of the hellish suffering they had brought time after time: the punishment’s savage agony, like his heart being crushed in a fist. If the pain fell only on him, that was still preferable to what happened when it reached Emilia or someone else nearby.
 
-But Subaru crushed the small fear in him and shouted, and no punishment came. Nor did the *Subaru* before him show any sign of having his heart crushed. For an instant, *Subaru* seemed to have feared the same thing, and his relief when the unseen hand failed to appear was plain. That infuriated Subaru.
+But Subaru crushed the small fear in him and shouted, and no punishment came. Nor did the *Subaru* before him show any sign of having his heart crushed. For an instant, *Subaru* seemed to have feared the same thing, and his relief when no such hand appeared was plain. That infuriated Subaru.
 
 The same face, the same feelings. It was as though the other man insisted that he and Subaru were the same thing.
 
@@ -148,7 +148,7 @@ It was a wretched, rotten power. Far better never to have needed it. There had b
 
 Give an ant a cannon and it still could not use it. The power was more than he deserved. He was weak and tiny, a child who cried and threw tantrums all alone.
 
-The witches at that dreamlike tea party had been right. Nothing could be done. He was weak. He could pick nothing up. No one would make use of him. Gluttony and the Witch of Greed were both worthless if they could not understand that.
+The witches at that tea party in the dream had been right. Nothing could be done. He was weak. He could pick nothing up. No one would make use of him. Gluttony and the Witch of Greed were both worthless if they could not understand that.
 
 How many times did he have to be deceived, have his hopes trampled, have his ■ broken before he learned?
 
@@ -238,7 +238,7 @@ That was all.
 
 The sights *Natsuki Subaru* had passed through, the impetus he had needed to overcome them—none was the something Subaru had sought. There had only been wishes piled one upon another.
 
-“I love Emilia. I want to protect her. I want to be with her. She came to want me as her knight. That made me happy. She’s afraid people will hate her, and I want her to be able to go anywhere without worrying and boast that she’s a girl everyone can come to love! I finally got Beatrice out. I want to make her happy for as long as she suffered. She has the right to be happy!”
+“I love Emilia. I want to protect her. I want to be with her. She came to want me as her knight. That made me happy. She’s afraid people will hate her, and I want to brag that she’s a girl who can go anywhere without worrying, a girl everyone can come to love! I finally got Beatrice out. I want to make her happy for as long as she suffered. She has the right to be happy!”
 
 And so—
 
@@ -354,7 +354,7 @@ They traded quips at an easy pace and met each other’s eyes. *Subaru* looked s
 
 “That only works on Yanagisawa’s copy ability…”
 
-Despite what *Subaru* said, that was not Subaru’s true basis for believing him. By now, he had already let go of his suspicions.
+Just as *Subaru* protested, that was not Subaru’s true basis for believing him. By now, he had already let go of his suspicions.
 
 The reason was probably something *Subaru* had said earlier.
 
@@ -474,9 +474,9 @@ That was why Subaru asked in an especially bright voice.
 
 “…No, I probably misheard you.”
 
-Neither spoke.
+Subaru said nothing.
 
-Neither spoke.
+Neither did *Subaru*.
 
 “Oh, right. There are a few things I want to say, just in case. Is that okay?”
 
@@ -506,9 +506,9 @@ Neither spoke.
 
 “Mine.”
 
-They stared at each other.
+Subaru was silent.
 
-They stared at each other.
+So was *Subaru*.
 
 “Ram said that when the season of the thaw came, whatever had disappeared from sight would show itself again. That it would raise its face. She really is something.”
 
@@ -542,7 +542,7 @@ Still no answer.
 
 “…Yeah. I know.”
 
-“*Natsuki Subaru*. I understand how amazing you are. I really do. So I know you’ll be all right.”
+“Natsuki Subaru. I understand how amazing you are. I really do. So I know you’ll be all right.”
 
 “Yeah.”
 

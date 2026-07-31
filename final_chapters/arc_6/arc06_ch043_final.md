@@ -1,625 +1,637 @@
-# Chapter 43 — A Tower of the Living
+# Chapter 43 — The Tower of the Living
 
 *Think.*
 
-*Think, think, think, think. I have to think.*
+*Think, and think, and think, and think—he had to think.*
 
-Clinging to the hard, rough feel of scales with his whole body, Natsuki Subaru thought.
+No sound came out of him.
 
-What was happening to him? What was about to happen inside the tower? Who wanted to kill him? Who wanted to kill someone besides him? Which were enemies, and which were allies?
+Clinging with his whole body to the hard, grainy feel of scales, Natsuki Subaru thought.
 
-“Subaru, that’s enough now, I suppose. Have you calmed down?”
+What was happening to him, what was about to happen inside the tower, the person trying to kill him, the person trying to kill someone other than him, the line between enemy and ally.
 
-The voice came from behind the tangled mass of his thoughts. Subaru turned slowly. Beatrice sat on a vine bed, holding hands with Emilia beside her. The girl wore an unhappy expression, swinging her legs as she glared at Subaru.
+“Subaru, that is quite enough now, I suppose. Have you calmed down by this point?”
 
-His cheek stiffened under that gaze. Even the faintest hint of a negative emotion directed at him felt—
+He did not answer.
 
-“Hey, Beatrice. Don’t put it like that,” Emilia said with a smile, correcting Subaru’s mistaken thought. “Subaru was surprised after waking up, that’s all. I think it’s understandable that he hugged Patrasche.”
+A voice reached the back of his tangled thoughts, and Subaru turned slowly around. The one who had spoken was Beatrice, sitting on the edge of the bed of vines. The girl wore a sullen face; she held hands with Emilia, seated beside her, swung her legs, and glared in Subaru’s direction. At that look, his cheeks stiffened faintly. It was the sense of having even the smallest amount of something negative aimed at him.
 
-Beatrice turned her face away with a huff. “Betty is not angry. Betty simply does not find it satisfactory, I suppose. Betty and Emilia worried about Subaru too, and that ground dragon is not the only special one.”
+“Now, Beatrice, don’t say it that way. Subaru had only just woken up, so of course he was startled, and I think hugging Patrasche can’t really be helped.”
 
-“Hehe, that’s true. You really did worry us,” Emilia said, stroking Beatrice’s head. Her brows drooped as she looked at Subaru.
+Smiling, Emilia denied that misapprehension of his. Taking the point, Beatrice turned her face away with a huff.
 
-The shine in her violet eyes made him catch his breath. It was a deep, affectionate look that made his chest hurt—and, at the same time, filled him with a strange impatience.
+“It isn’t that Betty is angry, I suppose. Betty simply doesn’t find it satisfactory. Betty and Emilia were worried about Subaru just as much, and it isn’t as though that earth dragon alone is special, in fact.”
 
-He remembered. Here, they wanted *Natsuki Subaru*.
+“Hehe, that’s true. It’s really true that you had us worried.”
 
-And he remembered being anxious that he could not bear that weight.
+Emilia stroked the head of the turned-away Beatrice and looked at Subaru with her brows drawn down at the corners. Seeing the shine of those violet eyes, Subaru’s breath caught. The deep affection showing in her gaze made his chest hurt, and at the same time a strange restlessness gathered in him. He had remembered. That here, what was wanted of him was *Natsuki Subaru*. And that he had been driven by the fear that he could not carry that weight.
 
-But—
+But even so—
 
-“Uh, sorry for worrying you. I’m really sorry. Hugging a girl in my sleep isn’t really my character either, so let’s call it embarrassment.”
+“Uh, sorry for making you worry. Sorry. I super apologize. I mean, hugging a girl half-asleep isn’t really my character either, so let’s call it me hiding my embarrassment.”
 
-Relaxing his stiff cheek, Subaru gave them a loose smile. Emilia and Beatrice looked at one another.
+Softening his stiffened cheeks, Subaru answered with a slack smile. Emilia and Beatrice looked at each other over the reply.
 
-“But Patrasche is a girl too,” Emilia said.
+“But Patrasche is a girl too, you know?”
 
-“Wah?! No, look, Patrasche is in a special category. She’s someone I have a different bond with. Like a seeded player who advances automatically to the second round.”
+“Ueh?! No, look, Patrasche is a special category, or rather she’s a party I’ve got a completely different kind of bond with, or rather she’s a seed who advances to the second round unconditionally.”
 
-“Hm. Betty cannot let that pass, I suppose. Betty cannot accept that the ground dragon alone receives special treatment. Explain yourself.”
+“Mm, that is something Betty cannot let pass, I suppose. Betty will not accept that earth dragon alone being treated as special like that. Betty demands an explanation, in fact.”
 
-“Don’t try to stand on the same field as a ground dragon!”
+“Don’t go climbing into the same ring! With, uh… that earth dragon!”
 
-Beatrice’s face became still more dissatisfied. Subaru answered while cautiously watching the two girls’ reactions, but neither seemed to sense anything strange in his manner.
+Beatrice’s face grew steadily more discontented, and Subaru returned his answers while watching the pair’s reactions carefully. Neither of them appeared to find anything odd in the exchange. Relieved by that, Subaru turned back to the lizard whose neck he had gone on stroking—no, to Patrasche.
 
-Relieved, he turned back to the lizard—no, Patrasche—whose neck he had been stroking.
+“…You really are the only special category around here, Patrasche.”
 
-“…You really are in a special category, Patrasche.”
-
-The black ground dragon closed her eyes with a small rumble in her throat. Subaru pressed his forehead against her head.
+The black earth dragon made a small sound in her throat and shut her eyes, and Subaru laid his forehead against her head.
 
 ***
 
-“So, Subaru, are you sure you’re all right?” Emilia asked.
+“So, Subaru, are you really all right?”
 
-“Yeah, yeah, no problem. Sorry for worrying you. I think I was just tired. Falling asleep is pretty normal.”
+“Yeah, fine, fine, no prob. Sorry for worrying you. I figure the tiredness just piled up. Nodding off is a pretty common story.”
 
-As Subaru lightly rotated his arms and legs, Emilia pressed the point. “All right. But tell us if you’re tired, okay? You mustn’t overdo it.”
+“I see. …But if you’re tired, tell me, all right? Don’t push yourself.”
 
-“Roger, Captain.”
+Rolling his arms and legs lightly, Subaru answered in good spirits, and Emilia pressed the point home. He gave her a clowning “Roger, Captain” back, and all the while his thoughts were running at full tilt.
 
-He answered playfully, while his mind raced at full speed.
+Right now Subaru was walking the tower’s fourth floor with Emilia and Beatrice in tow. The destination was the fourth floor’s great hall and the purpose was a meal—in short, the three of them walked as though carrying no urgent business at all.
 
-He was walking through the Watchtower’s fourth floor with Emilia and Beatrice. They were headed for the great room to eat. In other words, the three of them were moving as though there were no urgent matter at hand.
+This time, Subaru was deliberately taking care to act differently from the previous rounds. Which was to say: he had not told Emilia and the others that he had lost his memory.
 
-This time, Subaru was consciously trying to act differently from before.
+He said nothing at all.
 
-He had not told Emilia and the others that he had amnesia.
+Put another way, it was a situation equivalent to impersonating another person.
 
-Put another way, he was in a situation nearly equivalent to impersonating another person. His lips dried with mounting tension, and he wet them with his tongue while carefully observing Emilia and Beatrice.
+Wetting lips gone dry with mounting tension, Subaru watched Emilia and Beatrice closely.
 
-He still had not fully determined what kind of person *Natsuki Subaru* was to them. Tracing another person under those conditions should have been impossible. But the impossible condition here was impersonating himself.
+He still had not managed to establish with any certainty what sort of person *Natsuki Subaru* was to them. To trace another person from that position ought to be impossible—but if the condition was one that could not normally exist, *impersonating himself*, then that was another matter entirely.
 
-No matter what, *Natsuki Subaru* was still only Natsuki Subaru.
+However far you went with it, *Natsuki Subaru* was nothing other than Natsuki Subaru.
 
-Even after a year spent in another world, the foundation of a person’s nature did not change. So if he only paid attention to their relationships, he should be able to trace the same person well enough.
+A year spent in another world was not going to change the root of a man’s character. So if he simply took care over relationships, he ought to be able to trace the same person well enough. And while tracing *Natsuki Subaru*, he would determine in reverse what happened. What occurred in this tower, who killed Subaru, and who was killed by whom.
 
-And while he traced *Natsuki Subaru*, he would determine in turn what happened. What was happening in this tower, who killed Subaru, and who killed whom.
+For a start, by keeping the fact of the *amnesia* hidden, Subaru would test one possible trigger for what drove him to *death*. Namely: did the other party kill Subaru because he had lost his memory, or did that have nothing to do with it?
 
-For now, by concealing the fact that he had amnesia, Subaru was testing one possible trigger that led to his death. Did someone kill him because he had lost his memories, or was that unrelated?
+That said, honestly he did not have much hope for it. Whether Subaru had his memories or not—it was easy enough to picture someone being troubled by his having them, but a situation where someone was troubled by his losing them was hard to imagine.
 
-Honestly, he did not expect much from the test. It was difficult to imagine a situation in which someone would be troubled by Subaru having memories, but not troubled by him losing them.
+There was one partial exception, though.
 
-There was one exception.
+“Like if the culprit’s somebody who’d be in trouble if my memories came back.”
 
-“If the culprit is someone who’d be in trouble if my memories came back.”
+He remembered seeing it in a movie once. A witness who has seen a murder loses his memory from the shock of it. The culprit, who was seen at the scene, cannot afford to have that memory return, and so he tries to kill the witness. That sort of movie.
 
-He remembered seeing a movie like that once. A witness saw a murder, then lost their memory from the shock. The culprit, unable to let the witness recover those memories, tried to kill them.
+It was entirely conceivable that the same kind of situation was happening to Subaru now. The circumstances of how he had lost his memory were vague to begin with—
 
-It was entirely possible that Subaru was in a similar situation. The circumstances in which he had lost his memories were vague to begin with.
+“Emilia, you found me collapsed in the third-floor archive, right?”
 
-“Emilia, you found me collapsed in the library on the third floor, right?”
+“Mm-hm, that’s right. You were lying on the archive floor, and Beatrice and I carried you to the Green Room in a terrible rush.”
 
-“Yes. You were lying on the library floor… Beatrice and I hurried and carried you to the Green Room.”
+“Well, Emilia hoisted Subaru up as though he weighed nothing, so Betty was only cheering from behind, I suppose.”
 
-“Well, Emilia picked Subaru up easily, so Betty only cheered from behind, I suppose,” Beatrice added with a sigh.
+At Beatrice’s footnote, delivered with a sigh in it, Subaru glanced at Emilia’s slender arms. Considered calmly, how the two of them had moved him from that archive to the Green Room was a mystery. There was not the faintest sign that Beatrice would be any use at heavy labor, and taking that line at face value—swallowing the tall tale that this Emilia had carried Subaru without effort—was hardly reasonable either.
 
-Subaru looked at Emilia’s slender arms. Thinking about it calmly, he had wondered how those two had carried him from the library to the Green Room. Beatrice did not seem useful for manual labor in the slightest, and it was hard to swallow that Emilia had carried Subaru effortlessly.
+“…? Is something wrong?”
 
-“…? What’s wrong?” Emilia asked.
+“No, it’s nothing. Anyway, you saved me. I’ve said it a bunch of times already, but—sorry.”
 
-“Nothing. Anyway, you saved me. I’ve said it a bunch, but thank you.”
+“Not sorry. Thank you makes me happier, I keep telling you.”
 
-“I like that better than sorry.”
+He bowed his head in apology, and Emilia caught the forehead he was lowering with her palm. Subaru’s eyes went round at the feel of those smooth fingers, and he somehow managed to answer, “Maybe so.”
 
-As he dipped his head, Emilia placed her palm against his forehead before he could lower it. Subaru’s eyes widened at the smooth feel of her fingers. He managed, “Maybe so.”
+He had thought it before, but Emilia’s sense of distance was a little strong for Subaru to take. She came close without much reserve, and she touched him. Come to think of it, the moment he woke he had put both hands around her neck, and even then she had gone on looking at him blankly, with a perfectly untroubled face.
 
-Emilia’s sense of distance was a little intense for him. She came close and touched him without much reserve. When he woke, Subaru had even placed both hands around her neck. Yet she had only looked at him blankly, entirely at ease.
+“What kind of life do you have to live in this place to end up at that distance with this girl…”
 
-“What kind of life would you have to live here to get that close to this girl…?”
+Or else Emilia, in spite of a frighteningly well-composed face, was simply abnormally over-familiar. Surely she was kind to everyone and had been raised loved, and so felt no walls anywhere. A sheltered daughter who had never known hardship—take that impression, and this sense of distance made sense. Someone who has never had a hard time of it, never carried so much as a single regret, can go on believing in nothing but the goodwill of others and keep her eyes clean. Or was even that a pose?
 
-Or perhaps Emilia was simply frighteningly familiar despite her exceptionally refined appearance. Maybe she was kind to everyone and had been raised beloved enough to feel no wall between herself and others.
+He held his tongue.
 
-A sheltered young lady who had never known hardship. If he thought of her that way, her closeness made sense.
+Watching Emilia and Beatrice side by side, Subaru thought hard.
 
-If she had never suffered or carried even one regret, she could trust the goodness of others and keep those beautiful eyes. Or perhaps even that was a pose.
+Simply, if you thought about it that simply, in the tower’s slaughter last time and in Subaru’s own end, the suspects who most deserved his wariness were these two, Emilia and Beatrice.
 
-Subaru fell into deep thought as he watched Emilia and Beatrice beside him.
+He had seen Shaula’s corpse, Echidna’s corpse, and the corpses of Ram, Julius, and Meili. Rescued by Patrasche and carried out of the tilting tower, Subaru had had his head struck from his shoulders by someone standing at his back, and lost his life. He had not seen those two die.
 
-If he considered it simply—too simply—these two were the most suspicious possible culprits in the disaster at the tower and Subaru’s last moments. He had seen Shaula’s corpse, Echidna’s corpse, and the corpses of Ram, Julius, and Meili.
+Of course, even if the pair had conspired, whether they could have managed to kill the remaining five was another question. Subaru’s own read was that it would be difficult. But suppose one more—a third person—were added. Would the story not change?
 
-Patrasche had saved him and carried him out of the leaning tower. There, someone standing behind him had cut off his head. He had died without seeing Emilia and Beatrice’s bodies.
+“Next, take a guess, hero.”
 
-Of course, even if the two were working together, Subaru did not know whether they could have killed the remaining five. His judgment was that it would be difficult. But what if there were one more person? A third?
+He remembered a voice he did not know saying that to him at the very end. A voice heard in the thick of the upheaval, in the whirl of confusion, in the despair of wanting it all to be over already.
 
-*‘Try to guess the next one, hero.’*
+Wasn’t that the third party working with Emilia and Beatrice? The invisible third person who had carried Subaru from the archive to the Green Room? Which was why the two of them had told such a preposterous lie—
 
-He remembered that unknown voice saying it to him at the end. In the middle of upheaval, in the swirl of confusion, when he had despaired and wanted it all to end.
+“Ah, Subaru, you’ve gone too far.”
 
-Could that be the third party cooperating with Emilia and Beatrice? The unseen third person who had carried Subaru from the library to the Green Room? That was why the two of them had told such an absurd lie—
+“Uh, oh?”
 
-“Oh, Subaru, you went too far.”
+Walking while thinking had apparently carried him past the room they wanted. Emilia stopped in front of the doorway and caught the shoulder of Subaru, who was still going, to hold him back. In that instant Subaru felt a strange wrongness and looked at the hand on his shoulder. Then he took that hand in his and shook it.
 
-“Uh?”
+“Subaru? What on earth are you doing, I suppose.”
 
-Lost in thought, he had apparently passed the room they were heading for. Emilia stopped at its entrance and caught Subaru by the shoulder. At that instant, a strange sense of incongruity came over him. He looked at her hand on his shoulder, then took it and shook it.
+“Nothing, just a little experiment… Emilia, want to have a contest of strength?”
 
-“Subaru? What are you doing, I suppose?” Beatrice asked.
+“Eh, that’s dangerous, so I think we shouldn’t…”
 
-“Just a little experiment… Emilia, want to test our strength?”
+The handshake itself she had no objection to at all, but Emilia showed reluctance at a contest of strength. Her attitude gave Subaru more conviction still, and he said, forcefully, “Please.”
 
-“Eh? I think you shouldn’t, because it could be dangerous…”
+If Emilia’s slender arms lacked the strength to haul Subaru anywhere, his earlier reasoning was guaranteed on very solid ground. And right now, Emilia could not possibly think she was under suspicion. If he was going to use that advantage, this moment was the only chance he would get.
 
-Emilia showed no resistance to the handshake, only to the strength contest. That response strengthened Subaru’s certainty, and he firmly said, “Please.”
+“Please. It’s something I need.”
 
-If Emilia’s slender arms lacked the strength to carry Subaru, his deduction would be strongly confirmed. And she surely did not realize he suspected her. This was his only chance to make use of that advantage.
+“…Subaru’s being this serious, so I’m sure it must be really important.”
 
-“Please. It’s necessary.”
+Taking in his plea, Emilia, who had been wavering, pressed her lips together and nodded with resolve in her face.
 
-“…You’re so serious, Subaru. It must be important.”
+Seeing it, Subaru clenched his fist inwardly and thought, *Got her.* All that remained was to prove she had no strength, and his reasoning would advance a long way.
 
-Emilia pressed her lips together, then nodded with a determined expression. Subaru clenched an inward fist. All he needed now was to prove her weakness, and his deduction would take a great step forward.
+“Then, so that it isn’t dangerous, we shall make it a pulling contest, I suppose. Is that acceptable?”
 
-“Then we’ll pull each other, so it isn’t dangerous, I suppose,” Beatrice instructed. “Is that acceptable?”
+“Yeah, OK.”
 
-“Yeah. Okay.”
+“Mm, understood.”
 
-“Mm, all right.”
+Following Beatrice’s instructions, Subaru and Emilia opened up some distance while keeping hold of each other’s hands. Right arms gripped, the two of them looked straight into each other’s eyes.
 
-Following Beatrice’s instructions, Subaru and Emilia stepped apart while keeping their right hands clasped. They stared straight into each other’s eyes.
+And then—
 
 “Ready, go, I suppose!”
 
-At Beatrice’s call, Subaru pulled Emilia’s arm with all his strength.
+At Beatrice’s call, Subaru hauled on Emilia’s arm with everything he had.
 
-“Uooooooh!”
+“Uoooooooh—!!”
 
-The grip strength that could crush apples. The strength built from endlessly swinging a bamboo sword with no particular goal. The arm strength from push-ups he had kept doing more or less out of habit. The difference in physical ability between man and woman—he put it all into the struggle.
+The grip strength that crushes an apple, the grip strength built by swinging a shinai to no particular end, the arm strength from the push-ups he had somehow never once skipped, the difference in physical ability between a man and a woman—he put all of it into the fight.
 
-Emilia’s arm did not move a fraction.
+Emilia’s arm did not budge.
 
 ***
 
-Subaru’s reasoning that Emilia and Beatrice were suspicious returned to square one.
+Subaru’s reasoning, the one that suspected Emilia and Beatrice, had gone back to square one.
 
-It only established that they could have carried Subaru to the Green Room without the aid of a third person. It did not clear them of suspicion. He still had not seen their corpses. It was not yet decided that someone else had committed the massacre in the tower.
+Still, all that had been backed up was that Emilia and the others could have carried him to the Green Room without borrowing the strength of any third party; it did not mean the suspicion on them was cleared. He still had not seen their corpses.
 
-“So, in the end, is the culprit just the one who showed up at the end?”
+That slaughter in the tower—it was not yet settled that the culprit behind it was someone else.
 
-There was no question that person had killed Subaru. But had they also caused the shadow that swallowed the tower and the massacre before it? Everyone had died differently. How could that be explained?
+“In the end, is it just plain and simple that the guy who turned up last is the culprit?”
 
-The most obvious deaths had been Echidna, cleanly cut by something sharp; Julius, covered in wounds; and Meili, who had bled to death. The ways each one had been killed were plainly different. Surely they had all died fighting someone. At the very least, there could be no doubt that every one of them had met an enemy before dying.
+That one had killed Subaru, no question about it. But was he also the culprit behind the shadow that swallowed the tower, and the massacre of everyone that came before it? Everyone who had been killed had been killed in a different way. How was that to be explained?
 
-“What exactly was that stupid business about?” Ram asked.
+The deaths that were easy to read at a glance were Echidna, cut clean through by something sharp, and Julius, with his wounds overlapping one another, and Meili, dead of blood loss.
 
-She was preparing breakfast. Having joined them in the great room, she set out preserved food and water as she demanded an explanation of Subaru’s experiment with Emilia.
+There was no doubting that all of them had died fighting someone. Or there should not have been.
 
-The strength contest intended to prove his deduction had ended with Subaru narrowly losing to Emilia. Ram, arriving before the great room, had put an end to it when she saw Subaru struggling with a red face.
+“So what exactly was that idiotic performance about?”
 
-“Idiot, aren’t you?” was all she had said.
+The question came at the brooding Subaru in a voice full of exasperation. It was Ram, preparing breakfast. Having joined them, she was laying out preserved rations and water while asking for an explanation of Subaru’s experiment—the contest of strength with Emilia.
 
-“Subaru asked me to do it,” Emilia said in his defense. “I don’t understand it, but it must have had a reaaally important meaning. Right, Subaru?”
+That contest, meant to prove his reasoning, had ended with Subaru narrowly losing to Emilia, and the one who had given him the chance to end it was Ram, who had met them in front of the hall. Looking at Subaru’s red-faced struggling, she had finished the whole thing with a single “Are you an idiot?”
 
-“Is that so? To Ram, it looked only as if he had made an excuse to hold Emilia-sama’s hand.”
+“Subaru asked me to do it. I don’t really understand it myself, but I’m sure it had a reaaally important meaning. Right, Subaru?”
 
-“That’s way too cynical! If you want, you can test strength with me next!”
+“Is that so. To me it only looked as if he had made up a reason because he wanted to hold Emilia-sama’s hand.”
 
-“Lewd.”
+“That’s way too cynical a reading! Fine, then you can have the next contest of strength with me!”
 
-“Why?!”
+“How lewd.”
 
-Ram’s vulgar insinuation toward Emilia’s attempt to defend him made Subaru snap back. That only worsened his position. A perfect vicious circle.
+“Why!”
 
-“Hah.”
+Emilia had tried to cover for Subaru, and Ram had put things in a thoroughly sordid light. Snapping back at her to clear it away only made his position worse. A textbook vicious circle.
 
-Ram laughed through her nose and returned her attention to serving the food. Watching her back, Subaru secretly felt relieved that his current attitude did not seem to give her any sense of wrongness.
+“Hah!”
 
-Apparently, he had not yet acted too far from the *Natsuki Subaru* they knew. That was a relief, but it also made him sick of himself.
-
-Unless he kept tipping his attention somewhere else—
+Snorting that, Ram turned her attention back to the serving. Watching her from behind, Subaru was quietly relieved that his present conduct did not seem to be striking anyone as strange. It appeared he had not yet taken any attitude that diverged from the *Natsuki Subaru* they knew. Relief at that came with a certain amount of dismay too. Because unless he kept tipping his attention in some other direction, even a little—
 
 “Urp.”
 
-Nausea surged up for an instant, and Subaru put a hand over his mouth.
+He swallowed a surge of nausea for an instant and put a hand over his mouth.
 
-The cause was Ram working busily with her back to him. Every time he blinked, her back overlapped with the way she had died, seared into his eyelids.
+The cause was Ram, working busily away with her back to him. Every time he blinked, that back overlapped with the way she had died, burned into the insides of his eyelids.
 
-Ram had taken a blow from behind that blew away half her side and killed her. Rage and regret had hardened into her death mask, twisting her lovely features into a curse and carving a wail into his soul that seemed ready to tear apart everyone who saw it. The grief in it had been so strong it felt as if her soul itself had cried out, trying to rend apart every eye that witnessed her.
+Ram, struck from behind by a blow that tore away one side of her belly, dead where she fell. Her death-face, plastered over with fury and bitterness, twisted her lovely features with a curse and carved into the soul a wailing that would have torn to pieces everything it laid eyes on.
 
-The owner of that death mask was moving before him now, plainly alive.
+And the owner of that face was moving here in front of him, holding an unmistakable life in her.
 
-Honestly, when he first met her in the great room, he had struggled to accept the disconnect between that sight and reality. He had even been relieved that the exertion of his contest with Emilia gave him an excuse to crumple down and claim he was dizzy.
+Honestly, in the moment he had first run into her in the hall, he had been frantic just to accept the gap between that wrongness and reality. He had strained himself in the contest of strength with Emilia only moments earlier, and had been relieved to have that as an excuse for collapsing into a heap—light-headedness, he said. But he had missed the thing he most needed to see, which was Ram’s expression.
 
-But he had failed to see it: Ram’s expression.
+He kept his mouth shut.
 
-Grinding his back teeth, Subaru forced himself to exercise restraint. From here, the people involved in the tower would gather in the great room one by one. He could not miss a single expression. It might become the key to breaking the situation open.
+Biting down on his back teeth, Subaru made himself conscious of strong self-restraint. From here on, the tower’s people would gather into the hall one after another, and he must not miss a single one of their faces. Any one of them could be the key to breaking the situation open.
 
-“Woooow, it smells great! A luxurious meal on a fresh morning! This is what makes me feel alive!”
+“Whoa, that smells good! A luxury breakfast on a nice fresh morning! Makes me realize I’m alive for exactly this!”
 
-The first person entered loudly, swaying a long black braid and displaying her voluptuous body with no restraint. Shaula came into the great room with the upper half of her body certainly still connected to its torso.
+Making that racket, the first of them appeared in the hall. A long black braid swinging, a beautiful woman with her voluptuous body bared without the least reserve—with everything above her neck still firmly joined to her torso, Shaula came into the hall. She was looking over the food Ram was setting out, and then she noticed Subaru at the back of the room.
 
-She looked over Ram’s preparations, then noticed Subaru in the back of the room.
+“Master-sama! Morning! Did you sleep well last night?”
 
-“Master-sama! Good morning! Did you sleep well last night?”
+Her face lit up in an instant, and she came running over with the energy of a puppy. She caught Subaru’s arm and squeezed it tight against her chest.
 
-Her face brightened at once. With the energy of a puppy, she ran over and took Subaru’s arm, pressing it tight against her chest.
+“Ugh…”
 
-“Uh…”
+“For the record, I slept amazingly well! First time in ages I dreamed about the old days, too. Me and Master-sama, and Mother-sama, and then, and then—”
 
-“By the way, I slept super, super well! I even dreamed about the old days for the first time in ages. Me and Master-sama and Mama, and then and then…”
+“Ah— okay, hold up. I’ll listen to the dream properly some other time. …You. Looking at me this morning. Anything strike you?”
 
-“Okay, wait. I’ll listen to that dream properly sometime. …When you look at me this morning, does anything strike you?”
+“Ehh, that’s another awfully fuzzy question. Totally Master-sama!”
 
-“Ehh, that’s a super vague question, Master-sama. Totally Master-sama!”
+Somehow prying the trapped arm loose, Subaru put the question while fleeing her. Shaula took it and gave him a loose, grinning smile with no malice anywhere in it.
 
-Subaru somehow pulled his arm free and retreated from Shaula. She smiled without a hint of malice.
+“Honestly, I look at Master-sama and there’s nothing different at all! Same as always, same as back then, and as far as I’m concerned you’re the handsomest man alive! Four hundred years on the proposal waiting list!”
 
-“Honestly, looking at Master-sama, there’s nothing in particular! Same as always, same as back then. In my opinion, you’re the handsomest man ever! I’ve been waiting for a proposal for four hundred years!”
+“That is one long fuse. …Jokes aside, if there’s nothing, that’s fine.”
 
-“That’s a long wait. …Jokes aside, if nothing comes to mind, that’s fine.”
+“…? Really? Then I won’t worry about it either.”
 
-“…? Is that so? Then I won’t worry about it, either~.”
+The reaction he had hoped for did not come, and Subaru, feeling some disappointment and rather more relief, withdrew his suspicion of Shaula.
 
-She gave him none of the reaction he wanted. Subaru set aside his suspicion of Shaula with a little disappointment and much greater relief.
+While he was at it, the next suspect, Meili, came into the room.
 
-Then the next suspect, Meili, came into the room.
+“Fwaaah… morning. I’m sleepy again toda~y…”
 
-“Yaaawn… Morning. I’m sleepy again this morning…”
+The girl coming through the entrance put a hand to her mouth and yawned prettily. Even so, she had properly finished all the tiresome business of grooming, and Subaru had to take his hat off to a girl’s sense of appearance. A world away from Subaru, who needed only to wash his face and rumple his hair.
 
-The girl came through the entrance, covering a cute yawn with her hand. She had still taken care of all the troublesome grooming, though. Subaru could only admire her sense of beauty. He, in contrast, only had to wash his face and mess up his hair.
+That aside—
 
-“Good morning, Meili. You’re sleeping in this morning,” Emilia said.
+“Good morning, Meili. You slept in this morning, didn’t you.”
 
-“Thinking about it calmly, I don’t think I have any reason to wake up on the same schedule as the onee-sans. This tower doesn’t have anything to do with me.”
+“When I think about it calmly, I don’t really see any reason for me to get up and go to sleep to match all you onee-sans~. It’s not like this tower has anything to do with me anywa~y.”
 
-“What a nasty thing to say, I suppose. If Betty and the others do not finish the trial to leave this tower, you cannot leave it either.”
+“This girl says such ill-natured things, I suppose. Besides, unless Betty and the others finish the Trial for getting out of this tower, you cannot get out of it either, in fact.”
 
-“Well, that’s true, but… Oh.”
+“Well, that’s true, I gue~ss… ah.”
 
-Meili pouted at Beatrice’s rebuke, then noticed Subaru and Shaula by the wall. Smiling, she waved at them. Subaru raised his brows and waved back.
+Her excuse for the yawn caught out, Meili pushed her lips forward at Beatrice’s opinion. Then, in the middle of it, she noticed Subaru and Shaula by the wall and waved with a smile. Subaru raised his eyebrows at that, then waved back.
 
-“Am I overthinking it if I suspect even a dead kid…?”
+“Suspecting even a kid who got killed is overthinking it, huh…?”
 
-“Master-sama, when you’re in trouble, return to basics. First, work on your jab.”
+“Master-sama, when you’re in trouble you go back to basics. Starting with how to throw a jab.”
 
-“…What kind of lesson is that?”
+“…And whose teaching is that?”
 
-“Master-sama’s lesson.”
+“Master-sama’s teaching.”
 
 “No wonder it’s useless.”
 
-Shaula had caught his mutter. Subaru evaded her banter with a private chill, but in any event, Meili gave him no response he was looking for. That left only two people with whom this approach might bear fruit—
+His muttering had been overheard, and Subaru fielded Shaula’s banter while his insides went cold. In any case, Meili had not given him the reaction he wanted either. Which left only two people on whom he could still test whether this approach bore fruit—
 
 “Good morning.”
 
-The last two entered the great room together: Echidna and Julius. Wearing a white fox-fur scarf, Echidna stepped in with Julius at her side. Emilia and Ram greeted her in turn and traded their morning words.
+And there the party’s last two came into the hall together. Echidna and Julius. Echidna, with the white fox scarf around her neck, led Julius in and stepped boldly into the room. In turn, Emilia, Ram, and the others greeted her and traded a word of the morning with her.
 
-Then—
-
-Julius, following behind Echidna, saw Subaru standing in the back of the room. His cheek hardened. Then he looked away, deliberately pushing Subaru out of his awareness.
-
-“You.”
-
-That reaction was far closer to what Subaru had wanted. Since none of the others had shown such a reaction, he had to conclude that the man who reacted so openly was the most likely possibility.
-
-“Shaula,” Subaru murmured, the words barely leaking out. “I have a favor to ask.”
-
-There was an unending flame of anger there, and the remnant of a hatred boiled down thick.
-
-***
-
-Breakfast in the great room was occupied entirely by Echidna—Anastasia’s—explanation.
-
-As he watched Emilia and the others react in surprise, Subaru wore a face as though it were new to him and marvelled at how the world moved when his story of amnesia did not exist.
-
-The piling unreality and mistaken facts had kept him from fully grasping the nature of his ability to Return by Death. But he understood this much, like the time leaps often found in stories: problems unrelated to Subaru proceeded in much the same way, while the problems he touched changed.
-
-Previously, since he had been involved at the core of the discussion as an amnesiac, the revelation that the being named Echidna inhabited the girl Anastasia’s body had not been explored deeply. This time, too, nothing happened that revealed a solution or new fact. Change could only arise through Subaru’s actions.
-
-If he wanted to move the situation dramatically, he had no choice but to act and involve himself.
-
-“Julius. I want to talk to you.”
-
-When breakfast ended and everyone was about to leave the great room, Subaru called to him. Julius stopped and turned around.
-
-Julius was a little taller, so at close range Subaru had to look up at him. But Subaru stood with his chest out and glared back, refusing to yield to the other man’s pressure.
-
-Recognizing his spirit, Julius let out a weary breath from thin lips. “What is it? By Emilia-sama’s proposal, we are meant to rest until midday.”
-
-At breakfast, Emilia had proposed that. Apparently, she had taken seriously the idea that Subaru had fallen asleep in the library from exhaustion, and worried about the fatigue everyone had accumulated without realizing it.
-
-Subaru did not remember it, but the party had only crossed the desert days ago. The crossing that had defeated Subaru after just a few steps must have cost them dearly. No one had objected to Emilia’s proposal.
-
-This, too, was a change caused by Subaru’s words. One small remark could disrupt the day’s schedule. He needed to be careful what he said and did.
-
-Holding that reflection in his heart, Subaru faced Julius directly and tucked in his chin.
-
-“I want to talk about last night.”
-
-The effect was dramatic. Vast, complicated emotions passed through Julius’s yellow eyes.
-
-Seeing that decisive reaction, Subaru’s certainty in his deduction deepened.
-
-“Come on. Let’s change rooms.”
-
-“…All right.”
-
-Julius followed Subaru with the manner of a man resigned to it. Subaru led him to a suitable room on the fourth floor. Naturally, he allowed no one else to interrupt. This was a private conversation.
-
-“Now, where do I begin…”
-
-In the not especially large room, Subaru turned and faced Julius. There was a faint tension between them, but he could not afford to make the mistake of showing it. The thought that he held some mental advantage gave Subaru courage.
-
-Julius’s expression, meanwhile, was complicated and hard to read. But he had appeared to be in an unquiet state of mind since breakfast.
-
-“For starters, last night.”
-
-Making a gesture as though to preface it, Subaru went directly to the main point. He might have the mental advantage, but Julius overwhelmingly held the informational one. Subaru knew far too little about the previous night.
-
-Still, Subaru was certain that something must have happened between him and Julius in the library. He had thought that the result of that something might be Subaru’s lost memories.
-
-“Last night,” Julius repeated, closing eyes framed by long lashes. Facing the beautiful man with his eyes shut, Subaru deliberately drew long, deep breaths. He could not let himself be swallowed. At least in spirit, he could not lose.
-
-“I believed that discussion ended there, at least,” Julius said. “Do you disagree?”
-
-“…Yeah. I disagree. Completely, totally. I’m not satisfied at all.”
-
-Julius took up the conversation, and Subaru matched it. Julius’s voice was flat, carefully controlled not to reveal more feeling than necessary. Naturally, Subaru chose to bite at it.
-
-“Satisfied. I see. That is like you. In other words, you would put our feelings aside to resolve your own problem? Is that not rather selfish?”
-
-“You’ve got it a little twisted. That’s not what I’m saying. Sure, I’m not satisfied, but do you look like you’re satisfied? We’re both carrying something irritating in our guts. Are we supposed to make a calm face and pretend there’s nothing there? Like hell we can.”
-
-“Then what other choice is there?”
-
-Julius spoke quietly, suppressing his feelings. But feeling began to overflow into his voice. Subaru, though he knew none of the details, sensed in Julius’s expression and tone a passion he could not conceal toward Subaru, its aftershock setting a fire in Subaru’s own gut.
-
-What other choice was there? Subaru wanted to ask the same. What choice had Julius made while carrying that passion toward Subaru? How had Subaru made him choose it?
-
-“I said last night what I feel. I have no intention of telling you more than that. I did not notice your liaison with Anastasia-sama… Echidna at all.”
-
-“My liaison with Echidna…?”
-
-The unexpected fact caught Subaru off guard. From what he knew, Subaru belonged to the group centered on Emilia. Julius and Echidna—or Anastasia, the original owner of Echidna’s body—were lord and knight, and in the larger sense, he had heard their groups were opposed.
-
-Yet Subaru had been secretly colluding with Echidna?
-
-“I understand that you bore no ill will. I have spoken with Echidna as well, though not enough. She is trustworthy… No, there is no way for me to do anything but trust her.”
+And in the middle of all that.
 
 Subaru said nothing.
 
-“To save Anastasia-sama, I have no choice but to seek that possibility. Even if I retrieve her and she does not remember me.”
+Julius, following behind Echidna, saw Subaru standing at the back of the room, and his cheeks went hard. Then he turned his eyes away and pushed Subaru outside his awareness.
 
-Julius spoke in a voice that was terribly lonely. Subaru knew his circumstances: like Ram’s sleeping sister and many people in another town, Julius had suffered something like a curse that made others forget him.
+“So it’s you,” Subaru murmured.
 
-Even if Echidna returned control of the body to its owner, Anastasia might well not remember Julius, her knight.
+The reaction was quite close to the one he had been after. And since not one other person had shown anything of the kind, there was no way around saying that the likeliest of them was this man, the one who had reacted so plainly.
+
+“…Shaula. I’ve got a favor to ask you.”
+
+Subaru said it faintly, as though grinding the words out. In them was an unbroken flame of anger and the residue of a hatred boiled down thick.
+
+***
+
+Breakfast in the hall turned out to be given over entirely to Echidna-slash-Anastasia’s explanations.
+
+Watching the astonished reactions of Emilia and the others from the corner of his eye, wearing a face that said he was hearing it for the first time, Subaru was struck by how the world proceeded when there was no talk of his *amnesia* in it.
+
+Up to now, the unreality of it and his own misreadings of the facts had piled up, and Subaru had barely grasped the nature of his own Return by Death. Still, he understood that, as in the time-leaps stories often use, problems he had nothing to do with proceeded the same way, while problems he involved himself in were where changes were born.
+
+Which meant that up through the last round, because his *amnesia* had put him at the heart of the discussion, he had never quite been able to get into the topic that dug deep into the fact that a being called Echidna was lodged in the body of the girl Anastasia.
+
+Even this time, though, nothing occurred that turned up a solution to that problem or brought new facts to light. Change, it seemed, could only be produced by Subaru’s own actions. If he wanted the situation to move dramatically, there was nothing for it but to act and involve himself actively.
+
+So—
+
+“Julius. I’ve got something to talk to you about.”
+
+Breakfast was over and everyone was making to leave the hall when Subaru called out to stop him. Julius halted at the call and turned back toward him.
+
+Since Julius was somewhat the taller, facing him at close range put Subaru in the position of looking up. Refusing to lose to that pressure, Subaru threw his chest out all the further and held his glare. Reading that spirit in him, Julius let a weary breath escape his thin lips.
+
+“What is it? By Emilia-sama’s proposal, we were to rest until noon, were we not?”
+
+Julius’s words followed from Emilia’s suggestion at the breakfast table. She had apparently taken the business of Subaru sleeping in the archive out of exhaustion exceptionally seriously, and had extended her concern to the invisible fatigue accumulated in everybody.
+
+In fact, though it was not in Subaru’s memory, this party had completed a crossing of the desert only a few days before. Subaru had been reduced to giving up on that crossing after a handful of steps, and getting through it must have cost them dearly. Nobody had raised any objection to Emilia’s opinion.
+
+This too could be counted as a change brought about by something Subaru had said. A trivial remark could throw the day’s schedule out of true. He had to be careful with his words and his conduct.
+
+Carrying that reflection in his chest, Subaru squared up to Julius head-on. He drew his chin in against the man’s question and spoke.
+
+“I want to talk about last night.”
+
+The effect of that one line was dramatic.
+
+Julius said nothing at all.
+
+Complicated, enormous emotions passed through his yellow eyes at Subaru’s words, and seeing a reaction that hit that squarely, Subaru’s conviction in his reasoning deepened.
+
+“Come on. Let’s take this somewhere else.”
+
+“Very well.”
+
+Subaru jerked his chin, and Julius followed the invitation with the air of a man giving in. Just like that, Subaru led him away and picked out a suitable room on the fourth floor as the place for their talk. Naturally, it was a private discussion, with no one else allowed to intrude.
+
+“Now. Where to start…”
+
+In that not especially large room, Subaru turned and faced Julius.
+
+There was a faint tension to it, and he did not want to make the blunder of letting it show. The thought that he ought to hold some degree of psychological advantage was what put courage into him.
+
+Julius’s expression, on the other hand, was complicated, and reading what lay behind it was difficult. But it was plain that the unquiet state of his mind had been running unbroken since the breakfast table.
+
+“For starters, last night.”
+
+With the manner of a man saying *first things first*, Subaru cut straight to the heart of it.
+
+As things stood the psychological advantage was his, but the advantage in information lay overwhelmingly with the other man. Last night’s events had far too much in them that was unknown to Subaru. Still, something must have happened between Subaru and Julius in the archive last night. As a result of that *something*, Subaru had lost his memory—that was what he believed.
+
+“Last night, is it.”
+
+Repeating Subaru’s words, Julius closed eyes framed by long lashes. Standing before that handsome man with his eyes shut, Subaru deliberately took slow, deep breaths, over and over. He must not be swallowed. In spirit, at least, he could not afford to lose.
+
+“I consider that that conversation ended in that place—at least, I do. Is it otherwise for you?”
+
+“…Yeah, it’s otherwise. Not at all, not one bit, I’m not satisfied.”
+
+Julius had taken up the thread, and Subaru matched him. Julius’s voice had its inflection killed out of it; he was taking care, in other words, not to show any more feeling than he had to. Naturally, the man on the receiving end chose to bite.
+
+“Satisfied, is it. I see. A very characteristic way for you to put it. So you would set my feelings aside and resolve your own problem first? Is that not a little too self-serving?”
+
+“That’s subtly off. That’s not what I’m talking about. Sure, I’m not satisfied, but is that the face of a guy who is? We’ve both got something irritating sitting in our guts, and you want us to keep straight faces and say there’s nothing the matter at all? Like hell I can.”
+
+“Then what other option is there?”
+
+Quietly, Julius held his feelings down. But feeling began to spill into his voice by degrees. Subaru, still without knowing the details, caught in Julius’s face and in his tone the aftershock of a passion aimed at him that the man could not hide, and the pit of Subaru’s stomach began to burn.
+
+What other option—Subaru was the one who wanted to ask that. What option had Julius taken toward Subaru while carrying that passion? And how had Subaru made him choose it?
+
+“My feelings are as I told you last night. And I have no intention of conveying anything beyond that. For I never noticed your secret liaison with Anastasia-sama… with Echidna.”
+
+“My secret liaison with Echidna…?”
+
+An unexpected fact had come flying out, and now it was Subaru who was caught off balance.
+
+By the information he had, Subaru was a member of a group with Emilia at its head. Julius and Echidna—in this case Anastasia, the rightful owner of the body Echidna occupied—were knight and mistress, and taken at a broad view he had heard that his side stood in opposition to theirs. And yet Subaru, of all people, had been carrying on a secret liaison with that Echidna.
+
+“I know that you had no ill intent in it. I have exchanged words with Echidna as well, if not enough of them. She can be trusted… no. There is no course but to believe in her.”
+
+Subaru did not answer.
+
+“If Anastasia-sama is to be saved, there is nothing to do but pursue that possibility. …Even if, once she is recovered, that person does not remember me.”
+
+Julius said it in a tone that came out somehow terribly lonely.
+
+Subaru had heard Julius’s circumstances. Like Ram’s sister, who went on sleeping, and like a great many people in another town, Julius too had met with a curse-like misfortune, forgotten by others. Even if Echidna could return control of the body to its owner, there was every likelihood that Anastasia would not remember Julius, her own knight.
 
 Even so—
 
-“What I must do does not change. I do not know what you intend to draw from me, but I will tell you this first.”
+“What I must do does not change. I do not know what it is you are trying to drag out of me, but let me say this much to you in advance.”
 
-“…What?”
+“…What.”
 
-“I beg you. Please do not make me more miserable before you.”
+“I beg you. Don’t make me any more wretched than this in front of you.”
 
-The weakness in his voice left Subaru unable to respond immediately. A restless feeling churned deep in his chest, and he fell silent.
+At that feeble voice, Subaru could not find words fast enough.
 
-Julius looked at him, and his lips loosened with a small exhale. “It appears that any more of this will only be fruitless.”
+He said nothing.
 
-He turned his back on Subaru and started to leave. Just before exiting the room, Julius stopped once. Without looking back, he said, “When you said you wished to talk of last night, I was a little afraid. I wondered what I ought to do if you apologized.”
+There was only a terrible unsettled churning deep in his chest, and Subaru fell silent. Julius looked at Subaru in that state, and let his lips loosen faintly, like a breath going out of him.
+
+“It seems this will do nothing but turn into a fruitless exchange.”
+
+With that, Julius turned his back and moved to leave. Just before he went through the door, he stopped once. And without turning his face back:
+
+“When you said talk of last night, I was a little afraid. Of what I ought to do if you spoke an apology.”
 
 “If I apologized…”
 
-“What would I have answered you then? That too is something I will never know.”
+“What would I have answered you then, I wonder. That, too, is something no longer possible to know.”
 
-Leaving behind a murmur with a note of self-mockery, Julius departed. Subaru watched his back disappear and released a long breath. Weariness dropped onto his shoulders like a weight, and sweat burst from him.
+Leaving behind a murmur with something self-mocking in the sound of it, Julius went out of the room.
 
-He felt like he had become an intensely unpleasant person.
+Subaru watched until that back was out of sight, then let out a long breath. A fatigue like a stone laid on his shoulders came down all at once, and sweat sprang up on him. He felt as though he had turned into a fiercely unpleasant human being.
 
 “Master-sama, was that all right?”
 
-Shaula poked her head into the room, passing Julius in the doorway. Subaru gave a hollow little laugh at her breezy manner. Then he put a hand to his forehead and shook his head.
+Passing Julius on the way, Shaula leaned in through the doorway and showed her face. At her breeziness Subaru let a “Ha” escape him, then put a hand to his forehead and shook his head. “It’s fine.”
 
-“It’s fine. Judging by that, Julius probably has nothing to do with the library. …I just have a little more distrust for myself now.”
+“Going by that, Julius probably has nothing to do with the archive. …Though my distrust of myself just went up another notch.”
 
-“I don’t really get it, but was I useful to you, Master-sama?”
+“I don’t really get it, but was I any use to Master-sama?”
 
-“…Yeah. You were. Thanks to you, I could face Julius without worrying.”
+“…Yeah. You were. Thanks to you I could face him without worrying.”
 
-“Ehehehe, then I’m glad! Then, then, then, Master-sama, Master-sama…”
+“Ehehehe, then that’s good. So, so, so, Master-sama, Master-sama…”
 
-Blushing and wriggling with delight, Shaula walked toward him. She hesitantly spread both arms.
+Her cheeks dyed red, wriggling with pleasure, Shaula came over toward him. Then she spread both arms out, timidly.
 
-“As my reward, I want you to hug me tight.”
+“For my reward, I want Master-sama to hug me tight.”
 
-“No.”
+“That’s a no.”
 
-“Ehhhh?! That’s awful! Master-sama, you said you’d grant what I asked if it didn’t go past the level of a reward!”
+“Eeeh?! That’s awful! Master-sama, you said if it didn’t go past reward level you’d do what I asked!”
 
-“That wish goes beyond my pure heart…”
+“That request goes beyond my pure and innocent heart…”
 
-Subaru coldly rejected the over-affectionate Shaula’s request. Still, it was true that having Shaula wait nearby had given him composure during the confrontation with Julius.
+Subaru bluntly refused the wish of the excessively physical Shaula. That said, it was a fact that having her waiting in reserve had given him some room in his heart during the confrontation with Julius.
 
-When he called Julius out, Subaru had stationed Shaula in the next room as support. He had chosen her because, among the other girls, she looked the most athletic; because her affection for him made her likely to accept a request; and because he calculated that she would help without asking detailed questions.
+In calling Julius out, Subaru had stationed Shaula in the next room as backup. His reasons for choosing her were that among the women here she looked to have the highest physical ability, that her regard for him meant she would probably take the request, and that she would probably help without needing the fine details explained—a calculation, in short. On top of that, since she was the one who had found the corpses first, he judged her the least dangerous of the suspects.
 
-Also, she had been the first corpse he found, making her, in Subaru’s estimation, the least dangerous of his suspects.
+In any case—
 
-In any event—
+“So the idea that Julius took my memories in the archive was off the mark…”
 
-“So the idea that Julius took my memories in the library was off the mark…”
+From the way he had reacted to the sight of Subaru this morning, he had thought it nearly certain, and the thought had missed. Whatever had happened in the archive, for an event that stripped a man of his memories, the Julius of a moment ago had not touched on the matter at all—and if it was acting, the feeling in it had been far too natural.
 
-Julius’s reaction when he saw Subaru that morning had made it seem nearly certain. But that had been wrong. Whatever had happened in the library, Julius had not mentioned an event that could have caused Subaru to lose his memories, and his emotions had been too natural to be an act.
+The secret liaison with Echidna. What thinking on *Natsuki Subaru*’s part lay behind it was unclear, but at the very least it was reason enough for the present Subaru to distrust the man he had been last night. Including the fact that, before the memories vanished, there had apparently been some far from peaceful exchanges with Julius and with Echidna.
 
-Subaru did not know what *Natsuki Subaru* had intended by colluding with Echidna, but it gave the present Subaru sufficient reason to distrust the man he had been the night before. That included the fact that, before the memories vanished, Subaru apparently had some troubled exchange with Julius and Echidna.
+“What the hell were you doing, and who’s got their sights on you, *Natsuki Subaru*…”
 
-“What the hell were you doing, and who’s after you, Natsuki Subaru…?”
+“Master-sama~, then how about you dive into my chest instead? I’ll hug Master-sama with this nice big body of mine.”
 
-“Master-sama, how about you jump into *my* chest instead? I’ll hug you with this bouncy, bouncy body!”
+“That request is beyond pure and innocent!”
 
-“That wish goes beyond my pure heart.”
+“Master-sama, you’re so mean!”
 
-“Master-sama is so mean~!”
+Speaking of things he did not understand, Shaula’s abnormal regard for Subaru was another one. Why she liked him and looked up to him this much, Emilia and the rest of them apparently did not understand either, and the story went that they were making convenient use of it—but was that really so?
 
-Another thing he did not understand was Shaula’s abnormal affection for Subaru. Why did she like and admire him so much? Emilia and the others apparently did not understand it either, and they said they were conveniently making use of it. But was that truly all there was to it?
+The secret liaison with Echidna, the murk over last night’s actions, the nature of his relations with these people in the first place. Including the fact that he could not talk with him now, the being most unknown to Subaru was *Natsuki Subaru*.
 
-The liaison with Echidna, the unclear behavior the previous night, his relationships with the girls to begin with—along with the fact that he could not now speak to him, the most unknown presence to Subaru was *Natsuki Subaru*.
+With what thinking had that man faced all of them, the women and the men?
 
-What intentions had he held as he faced these people? Was *Natsuki Subaru* really their companion?
+Had *Natsuki Subaru* really been one of their number?
 
-“This is bad. I’m thinking myself in circles. …Maybe I’ll go see Patrasche.”
+“This is bad, my thinking’s boiling down. …Guess I’ll go see Patrasche.”
 
-He wanted, for the moment, to go somewhere he could think calmly. The greatest ally to rise in Subaru’s mind was the jet-black ground dragon. After she had protected him at the risk of her life, he had no choice but to trust her whether he remembered or not.
+For now he wanted to get somewhere he could think in peace, and when he thought that, the one who rose in his mind as his greatest ally was that jet-black earth dragon. When you have been protected like that, with a life laid on the line, there is nothing to do but believe, memories or no memories.
 
-“Ehh, the ground dragon? She glares at me, so I don’t like her much.”
+“Ehh, that earth dragon’s place? I don’t much like that earth dragon, she glares daggers at me.”
 
-“Don’t talk bad about Patrasche. Even if this became a world where talking bad about everyone else was allowed, I would never allow anyone to talk bad about Patrasche.”
+“Hey. I won’t have you badmouthing Patrasche. Even if this became a world where badmouthing anybody at all was allowed, badmouthing Patrasche is the one thing I wouldn’t allow.”
 
-“Master-sama, how much has that ground dragon turned you to mush?!”
+“Master-sama, how completely has that earth dragon got you wrapped around her claw?!”
 
-Shaula cried out, but Subaru did not give her a glance. He wanted peace and contemplation beside Patrasche. In any case, the actual purpose of their visit—conquering the tower—would begin after lunch. Since he was hiding that he had lost his memories, he had no way to stop it.
+Shaula raised something close to a scream, and Subaru paid it not the slightest attention. In any case, what he wanted now was peace and thought at Patrasche’s side. Either way, after lunch the tower’s conquest, the whole point of their being here, would begin. As long as he was hiding that he had no memories, he had no means of stopping it either.
 
-“So that means we’re splitting up here too. See you later.”
+“So that’s that. You and I part ways here. See you later.”
 
-“Ehh, you even glossed over my reward. But I won’t be discouraged. Being a woman convenient for Master-sama—that’s my reason for existing.”
+“Ugh, my reward got fudged. But I still won’t be discouraged. A woman convenient for Master-sama—that’s my reason for existing.”
 
-Subaru caught his breath at the sharp salute Shaula gave as they were about to part before the room. He turned his back to her, lowered his head, and closed his eyes.
+They were about to separate in front of the room when Shaula said it and gave him a crisp salute. Taking in what she had said, Subaru’s breath caught.
 
-“…What in Natsuki Subaru is worth doing that much for?”
+Keeping his back to her, he lowered his face and shut his eyes.
+
+“…Where in Natsuki Subaru is there anything worth going that far for?”
 
 “…? Master-sama?”
 
-“Damn it!”
+“Argh! Ah, damn it!”
 
-Unable to bear the irritation rising in him, Subaru raked at his head. Then he turned toward the puzzled Shaula, walked up to her as she stood there, spread his arms, and tightly embraced her slender body.
+Unable to hold down the irritation welling up in him, Subaru raked his hands through his hair and turned around toward Shaula, who had been tilting her head at him. He walked up to where she stood rooted, spread both arms, and hugged that slim body with everything he had.
 
-Shaula caught her breath.
+Her breath went out of her.
 
-“You don’t have to think things like being a convenient woman. I was wrong.”
+“You don’t have to think about being convenient or anything like that. It’s my fault.”
 
-If he had only tried to use her, Subaru would have become the same as *Natsuki Subaru*. Shaula’s body stiffened at the action that rejected that.
+Trying to use her one-sidedly and nothing more, Subaru had been about to become the same as *Natsuki Subaru*. At the action that refused it, Shaula caught her breath and her body went stiff.
 
-She was tall, not much shorter than Subaru. Yet the body in his arms was slim, its suppleness and softness utterly unlike his own. He did not have enough peace of mind to be conscious of that.
+Shaula was tall; her height was not much different from Subaru’s. Even so, the body he had his arms around was slender, and its suppleness and softness were on a different order from his own. Not that he had any room in his heart to be conscious of a thing like that.
 
-“Master-sama…”
+“Master… sama…”
 
-“I was helped because you were here. …That’s all.”
+“I’m glad you were there. …That’s all.”
 
-For a full thirty seconds or so, Subaru held Shaula. Then he released her, thinking that was enough. It was embarrassing, but the sense of accomplishment was stronger. Better that than become someone who merely accepted gifts offered to him.
+Neither of them said anything more.
 
-Better than becoming the same as *Natsuki Subaru*—
+He must have held her for a good thirty seconds. Subaru decided that was about enough and let her go. Honestly it was embarrassing, but the sense of having accomplished something was stronger. Better than staying a man who only had things given to him and offered up. Better than becoming the same as *Natsuki Subaru*—
 
-“Master-samaa…”
+“Master-sama~…”
 
-Shaula approached unsteadily, her cheeks flushed. Her eyes were moist, her breath strangely hot, and her gaze was fixed on Subaru’s lips.
+Seeing him thinking it, Shaula came unsteadily closer, her cheeks red. Her eyes were wet, her breath somehow feverish, her gaze fixed on Subaru’s lips.
 
 “Master-sama, have you finally decided to love me—”
 
-“Beyond my pure heart!”
+“Beyond pure and innocent!”
 
-“Geh!”
+“Gweh!”
 
-He pushed her approaching chin upward with his palm, bringing Shaula back to her senses.
+He shoved the approaching chin up with his palm and returned Shaula to her senses.
 
 ***
 
-“If I give her a reward, she gets carried away… She’s hard to handle in the right measure…”
+“Give her a reward and she gets carried away… tricky one to gauge…”
 
-After somehow soothing the excited Shaula and escaping the situation, Subaru sighed.
+Having somehow soothed the overexcited Shaula and escaped the situation, Subaru sighed that out. In the end she had gone on floating in a dream afterward too, but she had withdrawn with, “Knowing when to pull back is also a condition of being a good woman. Secret makes woman woman.” Honestly it did not mean that at all, but calling her on it was too much bother.
 
-Shaula had remained dreamy afterward, but retreated, saying, “Knowing when to pull back is part of being a good woman. Secret makes woman woman.” Subaru had not meant it that way at all, but correcting her seemed tiresome.
+“There are things in this world that fall under need-not-know.”
 
-“There are things in this world you need not know.”
+In any case, for all that lighthearted little scene, Subaru’s situation was not particularly promising. He had hoped that at the very least a poke at Julius would shake loose what had happened in the archive, and now that this too had come to nothing, he was as good as back at square one again.
 
-In any event, contrary to that carefree interlude, Subaru’s situation was not good. He had hoped Julius would give up something if pressed about the library. Now that expectation had proved wrong, he was back at the starting line again.
+Or was it, as he had assumed at the start, that no one else had any hand in his memories going missing? The only one whose expression he had failed to check was Ram—
 
-Perhaps, as he had first assumed, no one else was involved in Subaru losing his memories. The only one whose expression he had failed to examine was Ram.
+“If that near-crying face of hers was fake crying, I’m all out of ideas…”
 
-“If I decide the way she looked ready to cry was fake crying, I won’t understand anything anymore…”
+The one who had stubbornly refused to believe the story of Subaru losing his memories was Ram. Of course there was a possibility she was acting, or a possibility she was single-mindedly unable to admit that she had some part in it, but once you started down that road there was no end to it.
 
-Ram had been the one most resistant to believing Subaru’s story of amnesia. Of course, it was possible that she had been acting, or was desperate not to admit some involvement. But if he started saying that, there would be no end to it.
+The reality was that unless a man believed in something, he could not even begin to doubt anything.
 
-The fact was that one had to believe something before one could begin to doubt something else.
+And the foundation Subaru had, for the moment—
 
-For Subaru, that tentative foundation was—
+“Right now, that means Patrasche.”
 
-“Patrasche, for now.”
+Having said it outright, he was disgusted with himself: that was the conclusion of a man who had fallen into complete distrust of humanity. But in fact there was a lot of truth to that side of it. Other people were one thing, but now that he could not fully believe even himself, his *distrust of people* could only be called deep-rooted.
 
-Once he said it, he was disgusted with himself. What a conclusion for someone who had fallen completely into distrust of humanity.
+“Maybe I’d be happier just living in a paradise with nobody but Patrasche and other earth dragons…”
 
-But it was true. Distrusting others was one thing; now that he could not fully trust even himself, the distrust ran deep.
+“Ah, I hea~rd that.”
 
-“Maybe I’d be happier living in a paradise with only Patrasche and ground dragons…”
+“Ueh?!”
 
-“Oh, I heard that.”
+The instant that muttering left his mouth, a girl came bounding out from around a corner of the corridor. Blue braids dancing, a hand over her mouth, giggling: Meili. Having his dull soliloquy overheard, Subaru let his shoulders slump at the sight of her.
 
-“Wah?!”
+“It’s a joke, more like nonsense. You didn’t go and take it seriously, did you?”
 
-The instant he muttered it, a girl sprang from around the corridor’s corner. Meili’s blue braids danced as she covered her mouth and giggled. Subaru’s shoulders sank when he realized she had heard his foolish soliloquy.
-
-“It was a joke, just nonsense. You aren’t taking it seriously, right?”
-
-“Of course not. But even if that’s what onii-san really thinks, I won’t laugh. If there was a place where I could live with only bad animal-sans, I think I’d be fine living there too.”
+“Of course no~t. But I wouldn’t laugh even if that was what onii-san really felt~. Even I think that if there were a place where I could live with nobody but the bad animal-sans, I wouldn’t mind living the~re.”
 
 “…Huh.”
 
-At Subaru’s awkward excuse, Meili pinched the hem of her skirt and spoke with a gesture that was impossible to call either elegant or freewheeling. Subaru did not know what to say even after her answer. His halfhearted response apparently did not please her.
+Against the awkward Subaru’s excuse, Meili pinched the hem of her skirt and said all that with a gesture he could not tell was refined or unrestrained. Even with the reply in hand, Subaru had no idea what he was supposed to answer. His half-hearted response was apparently not to her liking.
 
-“Oh, what a flat reply. I’m talking seriously for once, so I think not listening properly is proof you’re a bad boy.”
+“Ah, you’re just making noises at me~. I went to the trouble of talking to you seriously, so not listening properly is proof of a bad child, I thi~nk.”
 
-“Sorry about that. …Are you alone? Aren’t you with Beatrice?”
+“Sorry about that. …You on your own? Not with Beatrice?”
 
-“Oh, come on. Why would I be with Beatrice-chan? I think that’s a question I should be asking onii-san instead.”
+“No wa~y, why would I be with Beatrice-chan? That’s the sort of question I’d rather be asking onii-san~.”
 
-He had only thought that girls around the same age might spend time together, but apparently not. Beatrice often acted with Emilia. Which meant the two could not be separated when Subaru considered his suspicions.
+He had simply assumed that two girls of the same age would knock about together, but apparently that was not how it worked. Certainly Beatrice spent most of her time acting alongside Emilia. Which was why, when it came to suspicion, the two of them were a set and could not be considered apart.
 
-“Well, fine. But I don’t have time to play with you. Sorry, if you want someone to talk to, find someone else. Shaula’s over that way.”
+“Well, if that’s how it is, fine. Still, I haven’t got time to play with you. Sorry, but if you want somebody to talk to, go find someone else. Shaula’s over that way.”
 
-“I don’t mind talking with the half-naked onee-san, but I have business with onii-san right now.”
+“Talking to the half-naked onee-san would be fine to~o, but right now my business is with onii-san~.”
 
 “With me?”
 
-Subaru did not want his time to meet—or rather, think beside—Patrasche interrupted. But Meili’s unexpected approach made his eyes widen. Like Shaula, she occupied a position that somehow felt easier to approach than Emilia and the others.
+Subaru had not wanted his rendezvous with Patrasche—rather, his thinking time—interrupted, but Meili’s unexpected invitation made his eyes go round.
 
-Like Shaula, Meili was somehow easier for Subaru to deal with than Emilia and the others. Her corpse, in the previous ending, had not been ruined to the point where it was unbearable to look at. She had looked like a girl who had died sleeping. Meeting her directly did not overlay the shocking image so badly, and Subaru’s heartbeat was calm.
+Come to think of it, like Shaula, Meili occupied a position in Subaru’s mind that was somehow easier to deal with than Emilia and the others. Even at the end of the last round, her body had not been broken to a degree that was unbearable to look at. Because she had been a girl who died as though sleeping, even standing face to face with her like this, the shocking image did not overlap her too badly. His heartbeat was steady too.
 
-“What business do you have with me? Can you make it brief?”
+“So what’s this business with me? Something that’ll be quick?”
 
-“Yes, it won’t take long.”
+“Yes, I won’t keep you lo~ng.”
 
-With that reassurance, Subaru decided to hear her out. Meili touched a finger to her lips, then licked the fingertip. The gesture was strangely sensual for her childish appearance, making Subaru frown.
+With that reassurance, Subaru found himself willing to hear Meili out. And to a Subaru settling into a listening posture, Meili put a finger to her own lips and licked the tip of it with her tongue. It was a gesture with something sultry in it, unsuited to a child’s appearance, and Subaru frowned.
 
-Still smiling bewitchingly, the girl spoke.
+“About last night’s talk. How seriously should I be taking it, I wonde~r?”
 
-“About last night: how seriously should I take it?”
+That was what the girl said to Subaru, wearing that bewitching smile.
 
 ***
 
-“Mm…?”
+“Nn, ah?”
 
-Suddenly released from a strange feeling of constriction in his consciousness, Subaru touched his throat. He felt short of breath, a scratchiness in his throat, and coughed.
+Subaru was suddenly released from a strange feeling of his consciousness being sealed off, and pressed a hand to his own throat. There was a breathlessness in it, a rawness, and he coughed.
 
-“Cough, cough…”
+“Kah, kah…”
 
-Holding his throat, he coughed several times as though its dryness hurt. Then he suddenly noticed.
+Fingers at his throat, tasting something like the pain of a terrible dryness, Subaru coughed again and again. And then he noticed.
 
-“Huh? What was I…”
+“Huh, I was…”
 
 What had he been doing?
 
-He had been talking to Julius just before. Then there had been the farce with Shaula. He had headed toward Patrasche, and on the way he had met Meili—
+He had been talking to Julius just before, and then there had been the farce with Shaula, and then he had set out for Patrasche, and on the way, Meili—
 
 “Ow…”
 
-As he thought, Subaru rubbed his arm and clicked his tongue at a sharp pain. Both hands, right and left, had scratches just above the wrists, painful blood seeping from them.
+Thinking, Subaru rubbed his own arm and clicked his tongue at a sharp pain. He looked, and saw his hand—both hands, in fact. On the right and on the left alike, just above the wrist, something like claw marks had been carved into him, and blood was seeping out of them in a way that hurt to see.
 
-“Tch, what is this…?!”
+“Gh, what is this…!”
 
-The wounds were fairly deep, yet their shape was strange. Calling them scratches was not wholly wrong, but they were certainly not cuts from a sharp blade. They were wounds made by nails dug deeply into flesh with enough force to gouge it out.
+The wounds were fairly deep, and yet the openings themselves gave a lopsided impression. Calling them scratches was not far off; they were certainly not the wounds of a sharp blade. Nails driven deep, with force behind them, gouging at the flesh.
 
-Where had he received wounds like these—?
+Where on earth could he have taken wounds like these—
 
 “Ah?”
 
-Grimacing at the pain, Subaru looked around for something he could use to cover them. He realized that he was in one of the many similar stone rooms on the fourth floor, and then he noticed it.
+Grimacing at the pain, Subaru looked around for something he could press against them. And he registered that he was in one of the fourth floor’s many identical stone rooms, and then he registered the other thing.
 
-White legs lay thrown out on the floor.
+He made no sound.
 
-They were motionless, limp and devoid of strength. Subaru slowly followed them upward. A skirt. A torso. And then—
+A white leg was flung out across the floor.
 
-Then—
+The leg did not move; it lay slack, with all the strength gone out of it. Turning his eyes slowly upward from the toes, he came at once to a skirt, and then the upper body was visible, and then.
+
+And then—
 
 “Huh?”
 
-There was a girl lying there, not moving even slightly.
+And then, there, a girl who had stopped moving entirely lay collapsed.
 
-Meili lay dead before Subaru’s eyes.
+Meili lay before Subaru’s eyes with the life gone out of her.

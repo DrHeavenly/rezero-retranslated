@@ -24,7 +24,7 @@ The instant he realized that, what happened in the last loop flashed through Sub
 
 He could not forget the unbearable rage he had felt then. Rage at his own powerlessness, able to do nothing. Rage he could not suppress toward the giant scorpion that had slaughtered them.
 
-And the giant scorpion that had been the object of that rage was supposedly Shaula, their companion.
+And the giant scorpion that had been the object of that rage was Shaula, who was supposed to be their companion.
 
 Now that he knew that, Subaru was filled with aimless passion and a storm of doubts. Why did Shaula take the form of a giant scorpion? Why did she attack them, try to kill them? Why reveal her true nature here and interfere in the fight? Why, why, why, why, why, why, why, why, why, why, why—
 
@@ -88,7 +88,7 @@ She had listened to Subaru’s request and helped stop Meili. She had shown extr
 
 “If that makes Subaru’s thinking soft, Shaula’s plan was not a bad one, I suppose.”
 
-“Yeah. My feelings are a straight line for Emilia-tan, though—whoa?!”
+“Yeah. My feelings are a straight line for Emilia-chan, though—whoa?!”
 
 Beatrice suddenly pulled Subaru’s arm. It was not a protest, but a forceful rescue. Subaru stumbled as white light passed over his head, saving his life by a hair.
 
@@ -158,7 +158,7 @@ With Emilia gone, Subaru expected the situation to have become difficult. But—
 
 “Tch!”
 
-“Eek! Ane-sama, you’re so cruel, so cruel!”
+“Eek! Sister, you’re so cruel, so cruel!”
 
 The huge body with its sticky smile flew backward, shaking its head. Ram’s elbow had struck its face; it retreated to disperse the impact.
 
@@ -166,7 +166,7 @@ Ram turned sharply and drove into close combat with the master calling himself t
 
 Her white fist drove mercilessly into the opponent’s centerline even now.
 
-“You’re amazing! Amazing, amazing, you’re way too amazing! Ane-sama, you’re stronger than I knew! What is this? Why can you move like that?!”
+“You’re amazing! Amazing, amazing, you’re way too amazing! Sister, you’re stronger than I knew! What is this, what is this? Why can you move like that?!”
 
 “Do not speak as though you know me. Die quietly.”
 
@@ -198,7 +198,7 @@ But—
 
 “Fall already. If you drag this out much longer, our errand boy will collapse.”
 
-“So cold, so cold, so cold! Ane-sama, ane-sama! Let’s play more! Let’s have fun! We’re sisters, but we never even wrestled like this once!”
+“So cold, so cold, so cold, so cold I can’t stand it! Sister, Sister! Let’s play more! Let’s have fun! We’re sisters, but we never even wrestled like this once!”
 
 “Then I will grant your wish.”
 
@@ -216,7 +216,7 @@ There was no need for grand destruction. It was the minimum strike needed to dig
 
 Ram’s strike was about to decide the fight—
 
-“Honestly. Doing whatever you like while I’m sleeping. This is why the youngest sisters are so selfish. Ane-sama, as the older sister, you agree, don’t you?”
+“Honestly. Doing whatever you like while I’m sleeping. This is why the youngest sisters are so selfish. Sister, as the older one, you agree, don’t you?”
 
 “—!”
 
@@ -226,7 +226,7 @@ The next moment, a back kick from a much shorter Louis—no, Lye Batenkaitos—c
 
 “You switched?!”
 
-“Wrong, wrong, wrong, wrong! I didn’t mean to do it! I just woke up and my little sister happened to be losing. You get it, don’t you, onii-san? When your sibling’s bad at a game and you can’t bear to watch, so you take the controller away.”
+“Wrong, wrong, wrong, wrong, wrong! I didn’t mean to do it! I just woke up and my little sister happened to be losing. You get it, don’t you, onii-san? When your sibling’s bad at a game and you can’t bear to watch, so you take the controller away.”
 
 Lye, malicious with dark brown hair, dangled his tongue and smiled at Subaru. Behind that vicious smile, Ram had staggered far back from the kick into her abdomen. The hit twisted her face, and she breathed heavily.
 
@@ -238,9 +238,9 @@ Then—
 
 A burning pain erupted in Subaru’s abdomen, and he screamed under unbearable heat. It felt as though a poker were stirring through his belly. His sight turned white from the shock, and every organ inside him screamed at once.
 
-“Huh? I knew it. The reason ane-sama, who shouldn’t be able to move, could move was you, onii-san! Ane-sama, deepening your bond with the guy your little sister loves while I wasn’t around?!”
+“Huh? I knew it. The reason Sister, who shouldn’t be able to move, could move was you, onii-san! Sister, deepening your bond with the guy your little sister loves while I wasn’t around?!”
 
-Lye kicked the floor as he spouted nonsense, looking at Subaru’s scream. A short hidden blade protruded from his heel, its point wet with Ram’s blood.
+Lye kicked the floor as he spouted nonsense, watching Subaru scream. A short hidden blade protruded from his heel, its point wet with Ram’s blood.
 
 She had been stabbed. Subaru had taken the pain from Ram and was suffering it himself. Maybe the burning meant poison coated the blade. His temperature fell at a frightening rate, and sweat began pouring from his body.
 
@@ -276,7 +276,7 @@ The wall would not last a second before the scorpion’s pincers. But one second
 
 Then—
 
-“Hey, hey, hey, wait, wait! You think I’ll just let you go with a ‘sure, fine’ when you run back like—”
+“Hey, hey, hey, wait, wait, wait! You think I’ll just let you go with a ‘sure, fine’ when you run back like—”
 
 “Be quiet.”
 
@@ -328,7 +328,7 @@ Ram frowned thoughtfully at Beatrice’s analysis. Then she looked at Subaru, jo
 
 “Y-you think I can’t take it? I’m a boy, you know. Gritting your teeth and acting tough are a man’s privilege…”
 
-“You are that battered and being carried by Emilia-sama. You say that well.”
+“How can you say that, as battered as you are and being carried by Emilia-sama.”
 
 “Ugh.”
 
@@ -348,13 +348,13 @@ Beatrice seemed to know something about the power Subaru was using.
 
 “Beatrice-sama, what is an Authority?” Ram asked.
 
-“A higher version of a Divine Protection, I suppose. Subaru is going to unreasonable lengths to use it. Emilia’s and Ram’s condition are because of it, in fact.”
+“A higher version of a Divine Protection, I suppose. Subaru is going to unreasonable lengths to use it. Emilia’s and Ram’s conditions are because of it too, in fact.”
 
 Silence.
 
 Emilia caught her breath. Ram’s eyes sharpened. Her body had been eased, but strong anger lived in the pale pink eyes as she glared at Subaru.
 
-“When did you become so important that you could carry off Ram’s responsibilities without permission?”
+“When did you become so important that you could carry off my responsibilities without permission?”
 
 “Sorry… I’m a gentleman. I carry girls’ burdens smoothly…”
 
@@ -398,7 +398,7 @@ His head did not work well enough to think of what that fact had to do with thei
 
 “If we don’t solve the problems happening, we’ll only get more and more cornered even if we run!” Emilia cried, as though lamenting.
 
-It perfectly expressed their current state. Meili held off the Witchbeast horde. The giant scorpion and Gluttony were currently tearing at each other. There was still no sign of the black shadow arriving.
+It perfectly expressed their current state. Of the five problems, Meili held off the Witchbeast horde. The giant scorpion and Gluttony were currently tearing at each other. There was still no sign of the black shadow arriving.
 
 But Reid Astrea, the irrational violence machine, the hammer of a god’s injustice—
 

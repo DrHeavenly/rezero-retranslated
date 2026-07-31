@@ -12,7 +12,7 @@ There was only one thing he could say for certain.
 
 The flame of life in the girl before him had already gone out.
 
-“N-no. It’s too early to be dazzled.”
+“Ngh—it’s too early to g-give up.”
 
 Breathing raggedly, Subaru shook his head and rushed to the girl lying on her back. Each step was heavy, as if the soles of his shoes had stuck to the floor. He tore them free and crouched beside Meili.
 
@@ -34,13 +34,13 @@ Subaru broke off, held his breath, and tried every resuscitation measure he coul
 
 “Hah… hah! Meili! Hey, Meili!”
 
-No answer. The girl’s blue-white body rocked limply under his hands.
+No answer. The girl’s face was blue-white, and her body rocked limply under his hands.
 
 “Damn it!”
 
 He tilted her head to secure her airway and tried artificial respiration. CPR was chest compressions and breaths, over and over.
 
-“What else? What else is there? What is there, what is there? Damn it, damn it, damn it!”
+“What else? What else is there? What is there, what is there? Damn it, damn it damn it, damn it!”
 
 He desperately pulled at his memories, fighting to find something more he could do. But it was only half-learned knowledge from television, crude practice picked up by hearsay. The harder he tried, the more it felt as though he were reaching his arm into fog.
 
@@ -64,7 +64,7 @@ Meili was dead.
 
 It would not fit here to say that cruel fate had mercilessly taken the young girl’s life. Fate had not killed her. Something clearer had. Intent to kill had killed her.
 
-Blue-black bruises remained on Meili’s slender throat.
+As proof, painful-looking blue-black bruises remained on Meili’s slender throat.
 
 As he silently steadied his breathing, remorse filling him, Subaru looked down at his hands. The wrists on those arms that had just struggled so desperately to save Meili bore uneven nail marks on both sides.
 
@@ -204,19 +204,19 @@ Shaking his head in denial, Subaru insisted to the room that held only the Meili
 
 Someone who strangled Meili had wounded Subaru too—no.
 
-No. That was wrong. Utterly wrong. He had to admit it. He had to understand. He already knew that it was not someone else. This was the work of no other being but Natsuki Subaru.
+No. No. That was absolutely wrong. Mistaken. In error. He had to admit it. He had to understand. He already knew that it was not someone else. This was the work of no other being but Natsuki Subaru.
 
 The *Natsuki Subaru* who was not Subaru had killed Meili, then carved a medal on his own arm as if boasting of the deed.
 
-“I’m… insane.”
+“Cra… zy.”
 
-His head was wrong. Broken. There was no other way to think of it.
+It was madness. Deranged. There was no other way to think of it.
 
 Was *Natsuki Subaru* the name of an incomprehensible monster?
 
 This was not the first time Subaru had felt distrust toward *Natsuki Subaru*. Starting with the unnatural actions last night that still had no answer, *Natsuki Subaru* had plainly done things that made no sense.
 
-There was the secret contact with Echidna that he had heard about when questioning Julius, and some maneuver that had driven even Julius into mental distress. Compared to Subaru, who possessed only the experience points of walking home from a convenience store, *Natsuki Subaru* was a completely different being.
+There was the secret contact with Echidna that he had heard about when questioning Julius, and some maneuver that had driven even Julius into mental distress. Compared to Subaru, who possessed only the experience points of walking home from a convenience store, *Natsuki Subaru* was by now a being that merely resembled him.
 
 It would make more sense if someone said another existence had genuinely possessed Subaru’s body.
 
@@ -236,7 +236,7 @@ Was that *Natsuki Subaru* killing Meili after some kind of falling-out, leaving 
 
 That part made no sense at all.
 
-“We have the same body, so why me…? No, what am I? What are you trying to do? Who the hell are you…?”
+“You’ve got your own body, so why me…? No, what am I? What are you trying to do? Who the hell are you…?”
 
 He gripped his face as though to crush it, whispering in a shaking voice. In a foreign world with nowhere to turn, where he did not know friend from enemy, Subaru had finally been forced to remove even himself from the category of harmless things.
 

@@ -16,7 +16,7 @@ Roswaal was seated on the drawing room sofa, clapping his hands to greet their r
 
 “I-I did not. What about you, Subaru? Didn’t you give him some strange present? I mean, you and Roswaal go off and whisper about things sometimes…”
 
-“Like hell I did! If I had that kind of time and money to burn on a present for Roz-chi, I’d put it into figuring out how to give it all back to Emilia-tan and Beako and Petra and Frederica and Patrasche and, okay, fine, Ram, with all my everyday gratitude attached.”
+“Like hell I did! If I had that kind of time and money to burn on a present for Ros-cchi, I’d put it into figuring out how to give it all back to Emilia-tan and Beako and Petra and Frederica and Patrasche and, okay, fine, Ram, with all my everyday gratitude attached.”
 
 “That was nothing but the names of women, I suppose.”
 
@@ -112,7 +112,7 @@ Roswaal’s view was of a piece with Subaru’s, and the thought was probably co
 
 “…Contact with Shaula, the Sage, is iiit.”
 
-“I know it’s gonna be a tall order. But since there’s no other method to be found, all we can do is try the things we can try. If there’s a sage out there who’s omniscient and omnipotent—no, just omniscient, right—then going to hear her out doesn’t cost us anything, does it?”
+“I know it’s gonna be a tall order. But since there’s no other method to be found, all we can do is try the things we can try. If there’s a sage out there who’s omniscient and omnipotent—no, just treated as omniscient, right—then going to hear her out doesn’t cost us anything, does it?”
 
 “Theeere are any number of people over these past few hundred years who tried exactly that and ended up paying with their lives. A considerable loss, I’d saaay.”
 
@@ -164,7 +164,7 @@ Julius’s cheeks had stiffened, and Roswaal went smoothly on. Behind the clown�
 
 “Margrave Mathers, mind leavin’ it there?”
 
-Anastasia checked the choking Julius with a hand and faced Roswaal in his place. She smiled, soft and elegant, and tilted her head prettily.
+Anastasia checked the faltering Julius with a hand and faced Roswaal in his place. She smiled, soft and elegant, and tilted her head prettily.
 
 “Honest truth, I don’t have him in my memory either… but even so, seems this boy here’s my knight. Watchin’ him picked on over somethin’ he can’t help ain’t a nice feelin’, y’know.”
 
@@ -244,9 +244,9 @@ But to that Subaru, Emilia said, “It’s all right,” and went on.
 
 Emilia pushed Subaru’s decision forward with strong words. Something in them rang like a kind of confession, and it was Subaru who was startled by it; his knees shook. There had been several times before when Emilia had told him something resembling affection. There had been, but none of it had ever left the range of her fondness.
 
-“Me, and Rem, and Beatrice, and Petra and Patrasche, and Otto-kun and Garfiel! It’s reaaally, reaaally all right for Subaru to be that lucky.”
+“Me, and Rem, and Beatrice, and Petra and Patrasche, and Otto-kun and Garfiel! It’s reaaally, reaaally all right for Subaru to be such a lucky man.”
 
-“There was a ground dragon and a couple of guys mixed into the back half of that, but okay.”
+“There was a earth dragon and a couple of guys mixed into the back half of that, but okay.”
 
 Also, there had been a loli in the middle.
 
@@ -292,11 +292,11 @@ Roswaal let that slip, leaning his weight into the back of the sofa, sinking dee
 
 “Does this make me another member of the party favorably disposed toward him? What do you think?”
 
-“Betty thinks you should not start saying such revolting things, I suppose,” Beatrice said. “And in your case it is not as though you could not actually go through with it, so there is nothing to call it but frightening, in fact.”
+“Betty had a feeling you were about to start saying something revolting, I suppose,” Beatrice said. “And in your case it is not as though you could not actually go through with it, so there is nothing to call it but frightening, in fact.”
 
 “I am not so lacking in discretion as to make advances in this body, I assure yooou.”
 
-“You have been a woman before, in fact. Betty will keep her guard up.”
+“You have been a woman before, in fact. Betty will keep her guard well up, I suppose.”
 
 Roswaal laughed, more amused than ever, and the girl who had answered him kept her face primly composed while she tugged at one of her drill curls and started fiddling with it. It was a habit of hers when her hands had nothing to do, or when she was irritated.
 
@@ -306,13 +306,13 @@ Roswaal laughed, more amused than ever, and the girl who had answered him kept h
 
 “A house dog. How cruel. Though if I were Teacher’s, that would be exactly what I want.”
 
-“You are a hopeless pervert, in fact. …Roswaal, do not test Subaru so much, I suppose. Betty will not permit any unnecessary provocation.”
+“You are a hopeless pervert, in fact. …Roswaal, do not test Subaru so much, I suppose. Betty will not permit any unnecessary provocation, in fact.”
 
 Beatrice pulled a sour face at the faintly lewd smile on him and told him so out of nowhere. At that Roswaal withdrew the smile and, as he always did, closed one eye—the blue one—and looked back at her with the yellow gaze alone.
 
 “You and I do not stand in the same position. Unlike you, who are so easily swayed, I am constant.”
 
-“And seeing how that constancy has not brought you anywhere near Mother, Betty, who can hold Subaru’s hand, is several hundred times better off. So it does not even annoy her, I suppose.”
+“And seeing how, for all that constancy, you have never so much as grazed Mother, Betty, who can hold Subaru’s hand, is several hundred times better off. So it does not even annoy her, I suppose.”
 
 “How you have leeearned to talk. You, playing at librarian of the Forbidden Library. Do be as happy as you possibly caaan.”
 

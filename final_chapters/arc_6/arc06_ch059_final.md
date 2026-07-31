@@ -12,7 +12,7 @@ The talk had settled itself into that shape, and Subaru and Julius shared a stra
 
 “Shut up!”
 
-Subaru barked at Julius, who was smiling thinly and mocking their own conversation of a moment before. Julius shrugged at the objection, entirely at his leisure. So he had seriously managed a little rebuilding of his heart after all. The thrower had been unpractised and his words clumsy, but the receiver was capable, and had saved the throw. And while the two of them were going at it like that—
+Subaru barked at Julius, who was smiling thinly and mocking their own conversation of a moment before. Julius shrugged at the objection, entirely at his leisure. So he had seriously managed a little rebuilding of his heart after all. The thrower had been unpracticed and his words clumsy, but the receiver was capable, and had saved the throw. And while the two of them were going at it like that—
 
 “Master-sa~ma, are you do~ne?”
 
@@ -70,7 +70,7 @@ He roared.
 
 “Oh! Subaru, look! We found Reid’s book!”
 
-Emilia had noticed his face appearing over the top of the stairs, and her face broke into a smile as she said it in that silver-bell voice. What she pointed to in her delight was the thick book Ram was holding. Apparently that was Reid’s Book of the Dead. It had turned up remarkably fast.
+Emilia had noticed his face appearing over the top of the stairs, and her face broke into a smile as she said it in that silver-bell voice. What she pointed to in her delight was the thick book Ram was holding. Apparently that was Reid’s Tome of the Dead. It had turned up remarkably fast.
 
 An archive with an enormous collection of books as far as the eye could see. There was no telling what age it dated from, but if this recorded every dead person in the world, then the volumes here felt, not as a figure of speech, as numerous as the stars.
 
@@ -86,7 +86,7 @@ Emilia threw her chest out and disclaimed the achievement, and what she meant by
 
 Taking Emilia’s cue, Subaru praised the unexpected contributor. Meili, who had her arms around Emilia’s slender waist while Emilia stroked her head, looked away in embarrassment.
 
-“I-it wasn’t anything. It just happened to catch my eye, so I happened to say so~. It only got found a little bit sooner, so it isn’t a big deal~.”
+“I-it wasn’t anything. It just happened to catch my eye, so I happened to say so~. It only got found a little bit sooner, so I don’t think it’s a big deal~.”
 
 “Don’t talk nonsense. When you’ve done something yourself, you’re allowed to be smug about it. Good work, Meili. That’s your minus for trying to shove me off a ledge back to zero already!”
 
@@ -118,7 +118,7 @@ A finger dug into his side, and Subaru writhed where he stood. Having silenced h
 
 “Hah!”
 
-His own line, which had no persuasive force even to him, was snorted out of the air by Ram. In fact there was almost no chance that the amnesia and the Books of the Dead were unrelated. Finding the book they wanted and then quarreling over how to handle it was the inevitable course of things.
+His own line, which had no persuasive force even to him, was snorted out of the air by Ram. In fact there was almost no chance that the amnesia and the Tomes of the Dead were unrelated. Finding the book they wanted and then quarreling over how to handle it was the inevitable course of things.
 
 “So the book has been found safely, I suppose. What remains is how to use it,” said Beatrice, following the same line of thought Subaru had.
 
@@ -132,29 +132,29 @@ At her words, a tension that painted over the joy of the discovery came down on 
 
 Echidna shrugged as she said it and raised one hand, then held up the index finger of it.
 
-“First, the danger of the Books of the Dead. That one is easy, and it is what Natsuki-kun’s present condition demonstrates: you may lose your own memories. From what Natsuki-kun says, the memories that spill out are fragmentary… though in this case it may be more accurate to say that what remains is the fragment.”
+“First, the danger of the Tomes of the Dead. That one is easy, and it is what Natsuki-kun’s present condition demonstrates: you may lose your own memories. From what Natsuki-kun says, the memories that spill out are fragmentary… though in this case it may be more accurate to say that what remains is the fragment.”
 
 Of the amount spilled and the amount remaining, the former overwhelmingly exceeded the latter. Echidna was right. What diverged slightly from fact here was that Subaru was using the loss and the remainder as camouflage to hide Return by Death.
 
 In fact, on the first occasion, when he had truly lost his memories, Subaru had lost all of them—with the proviso that it meant everything since he came to this other world. From which it was better to assume that no mercy was applied to which memories went. His case was the milder one only in that he had not lost his self as well. If not only his episodic memory but his very self had gone. The thought chilled him. And at the same time, a question budded in him: why were his memories of his original world, and not of this one, still intact?
 
-“As for why the memories vanished, speculation is possible there too. First, that memories are lost as the price of reading a Book of the Dead. That is hard to credit, given the difference between the case of Natsuki-kun, who read a book once, and Julius, who also read one.”
+“As for why the memories vanished, speculation is possible there too. First, that memories are lost as the price of reading a Tome of the Dead. That is hard to credit, given the difference between the case of Natsuki-kun, who read a book once, and Julius, who also read one.”
 
 “…Betty would rather not think about it, but there is a possibility that a small amount was lost. If the volume read and the volume of memory lost are proportional, then that inference does hold, I suppose.”
 
 “I agree. Which is to say that what differs between Subaru’s circumstances and mine is the number of books read… which matches what Miss Meili witnessed of Subaru’s behavior last night.”
 
-Subaru said nothing. Picking his careful way through the conversation of the clever members of the party, he nodded his agreement with the inference.
+Subaru said nothing. Beatrice had objected to Echidna’s inference, and Julius had affirmed the objection. Picking his careful way through the conversation of the clever members of the party, he nodded his agreement with the inference.
 
 “Meaning the number of books you read might be what’s tied to losing your memories?”
 
-“Meaning that is one way to think of it. If we accept the inference, then the ones who should look through Reid’s Book of the Dead are those of us who have never read one at all. Natsuki-kun and Julius, who already have, may be in danger.”
+“Meaning that is one way to think of it. If we accept the inference, then the ones who should look through Reid’s Tome of the Dead are those of us who have never read one at all. Natsuki-kun and Julius, who already have, may be in danger.”
 
 No one answered that.
 
 The view that the experienced should read it and the view that the inexperienced should read it stood against each other. There was reason in both, and neither was easy to call wrong. What bothered him at that point was—
 
-“Then where does that leave me, the guy who’s already lost his memories once? If the condition for losing them is a buildup of Book of the Dead information, am I reset or not?”
+“Then where does that leave me, the guy who’s already lost his memories once? If the condition for losing them is a buildup of Tome of the Dead information, am I reset or not?”
 
 “That is a grave problem. Having to give the same explanation over again because Barusu’s memories dropped out a second time… the thought alone chills me.”
 
@@ -164,7 +164,7 @@ The view that the experienced should read it and the view that the inexperienced
 
 Ram and Emilia each confirmed his own worry from their own direction. In truth there was no way to know. Whether the one who had read many would vanish, or the one who had read few was in more danger, none of it could be known.
 
-He could not say it out in the open, but Subaru also carried the memory of reading Meili’s Book of the Dead in the previous loop. Did that count as a volume read this time around too?
+He could not say it out in the open, but Subaru also carried the memory of reading Meili’s Tome of the Dead in the previous loop. Did that count as a volume read this time around too?
 
 “…Wha~t? Is that the look of a person thinking I could be made to read it as atonement~? Ow!”
 
@@ -184,7 +184,7 @@ Meili had made a joke that was not funny after catching his eye on her, and Suba
 
 He had said it in front of Echidna as she laid out the candidates, and Beatrice took his hand. In the girl’s eyes there was less anxiety than plain worry, and Subaru winked at her.
 
-“This is no time for playing the fool, I suppose. Subaru, your memories are—”
+“This is no time for playing the fool, I suppose. Subaru, your own memories…”
 
 “No, obviously I don’t want to lose my memories. But in risk-management terms this is the right call. However you slice it, I’m the one least likely to put everybody in danger as a result of losing them. I’m the weakest one here.”
 
@@ -214,7 +214,7 @@ The members of this group understood by now that this was Subaru’s way of putt
 
 Beatrice went red in the face and slapped away at him around the waist. There was no note of denial in what she had said, though, and the same seemed to hold for everyone besides Beatrice.
 
-“Forget your promise to me and I will grind you to paste.”
+“Forget your promise to me and I will grind you to paste,” Ram said.
 
 “Right when I’ve got a decent monologue going, what was that for?!”
 
@@ -248,11 +248,11 @@ Subaru lifted the book slightly, and Echidna’s brows came down in apology. The
 
 He patted the worried Beatrice’s head and pushed at that broad forehead of hers. She puffed out her cheeks in dissatisfaction and stepped back. Then, with every eye on him, Subaru sat down heavily where he was, crossed his legs, and let out a long breath.
 
-On his knees lay Reid Astrea’s Book of the Dead.
+On his lap lay Reid Astrea’s Tome of the Dead.
 
 The room was silent.
 
-Pay attention to it and there was a definite foulness coming off the book. There had been something similar when he had gone to read Meili’s Book of the Dead, but the pressure this one gave off exceeded it. Whose book you picked up did change how the holder felt, then. What kind of life was he about to be made to read?
+Pay attention to it and there was a definite foulness coming off the book. There had been something similar when he had gone to read Meili’s Tome of the Dead, but the pressure this one gave off exceeded it. Whose book you picked up did change how the holder felt, then. What kind of life was he about to be made to read?
 
 And could Subaru’s memories bear it?
 
@@ -266,7 +266,7 @@ He put his hand to the cover and looked once toward the people watching over him
 
 “…Idiot.”
 
-Seen off by Emilia’s smile, Subaru turned back the cover of the Book of the Dead.
+Seen off by Emilia’s smile, Subaru turned back the cover of the Tome of the Dead.
 
 In that instant the letters written in the book seemed to rise off the page, and an illusion took him of information being hammered from his eyes straight into his brain. His awareness was drawn into the book in the space of a moment, and—
 
@@ -274,13 +274,13 @@ In that instant the letters written in the book seemed to rise off the page, and
 
 ***
 
-The sensation of reading Meili’s Book of the Dead had gone fairly vague on him.
+The sensation of reading Meili’s Tome of the Dead had gone fairly vague on him.
 
-The scenes he had witnessed, the track of the life she had walked, were vivid enough. But his own memory of the time spent watching them was this: plainly put, you were made one with the person whose name titled the Book of the Dead, and made to live through their subjective thoughts and the scenery they moved in. Put simply, the journey through a Book of the Dead’s contents was a merging with the other person.
+The scenes he had witnessed, the track of the life she had walked, were vivid enough. But his own memory of the time spent watching them was this: plainly put, you were made one with the person whose name titled the Tome of the Dead, and made to live through their subjective thoughts and the scenery they moved in. Put simply, the journey through a Tome of the Dead’s contents was a merging with the other person.
 
-In that moment, the Natsuki Subaru tracing the contents of the book had been *Meili Portroute*. Which was surely why a strange self-awareness carrying Meili’s shadow had clung to the edge of Subaru’s mind ever since, always as *Me*.
+In that moment, the Natsuki Subaru tracing the contents of the book had been *Meili Portroute*. Which was surely why a strange self-awareness carrying Meili’s shadow had clung to the edge of Subaru’s mind ever since, always as *watashi*.
 
-If that was how the Books of the Dead worked, then what Subaru was about to see was Reid Astrea’s life, and the subjective world of a man whose way of thinking was beyond understanding. What he thought, what he liked, what he hated, what he loved, what he despised, what he did. He should have been made one with Reid Astrea’s philosophy and shown his life.
+If that was how the Tomes of the Dead worked, then what Subaru was about to see was Reid Astrea’s life, and the subjective world of a man whose way of thinking was beyond understanding. What he thought, what he liked, what he hated, what he loved, what he despised, what he did. He should have been made one with Reid Astrea’s philosophy and shown his life.
 
 Which was why Subaru noticed at once that something was wrong.
 
@@ -292,7 +292,7 @@ He was standing in a white, white place.
 
 All around him a vast white space stretched out, real and unreal at once, with no end anywhere in sight, and Subaru, with no idea where he was, stood at a loss.
 
-He looked at his hands. He looked at his feet. He turned his head and found a torso and a waist there too. Which meant Subaru had a body. From that point alone it failed to line up with what had happened in Meili’s Book of the Dead. He had been thrown into a situation that did not match, that was not natural.
+He looked at his hands. He looked at his feet. He turned his head and found a torso and a waist there too. Which meant Subaru had a body. From that point alone it failed to line up with what had happened in Meili’s Tome of the Dead. He had been thrown into a situation that did not match, that was not natural.
 
 As far as he could tell, his clothing was the same as when he had decided to read the book. Was that the result of Subaru’s mind recognizing his *present state* as taking this form, or had some other will—something like a spirit of the book—reproduced Subaru in this shape? He did not want to think that the instant he read it, Subaru had been drawn in body and all, but—
 

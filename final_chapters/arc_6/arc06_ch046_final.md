@@ -1,417 +1,599 @@
 # Chapter 46 — Meili Portroute
 
-“Meili Portroute.”
+Meili Portroute.
 
-Emilia murmured the name as she stared at the book’s spine, and Subaru went rigid. His eyes flew wide. He glared at the lettering on the spine, though he could not read a single character written there.
+Staring at the spine of the book, Emilia murmured the name, and Subaru was struck dumb. His eyes went wide and he glared at the spine. The letters written there he could not read at all.
 
-But Emilia had no reason to play a meaningless trick on him now. Then the title of the Tome of the Dead before them had to be Meili’s name. There was no room to doubt it.
+But there was no reason, here and now, for Emilia to be shaking him for nothing.
 
-Sweat slicked Subaru’s back. His mind was screaming one word, over and over: *Why?*
+Which left the single volume in front of his eyes—the Tome of the Dead—bearing Meili’s name for its title as a fact with no room in it for doubt.
 
-Why was Meili’s name here? Why had this library, which kept the records of the dead, prepared her book so quickly? Why, among its innumerable volumes, had hers been found so easily? Why had this happened at the very moment he wanted to trust Emilia and the people in the tower? Why was fate never merciful to Natsuki Subaru? Why, why, why, why, why, why, whywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhywhy—
+Not a sound came out of him.
 
-“Beatrice,” Emilia asked, “have you looked at what’s inside the book?”
+Still voiceless, his cheeks going hard, Subaru felt a greasy sweat soaking down his back.
 
-That question rang clear through the enormous mass of whys filling his skull. Subaru jerked his head up. Emilia was glaring at the spine still lodged in the shelf as she questioned Beatrice.
+Inside his skull, what his brain was screaming with everything it had was a single word—*Why*—and that alone.
 
-From what Subaru had heard, a Tome of the Dead found in this library poured the memories of someone the reader knew into their mind when they touched it. It was a magical book with a chilling power, but the problem now was not its fantastical nature.
+Why was Meili’s name here? Why had an archive that kept the records of the dead readied her book this quickly? Why, out of this vast a number of books, had Meili’s been found so easily? Why had it come to this at the very moment Subaru had thought he wanted to trust Emilia, wanted to trust the people inside the tower? Why was fate this merciless to Natsuki Subaru? Why, why, why, why, why, why, why, why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why why—
 
-If it showed Meili’s memories from when she was alive, it should show her final memories too. In other words, it would show who had strangled her.
+“Beatrice, have you checked what’s inside the book?”
 
-Subaru did not doubt that his own hands had killed Meili, and that the one who had done it was *Natsuki Subaru*. But only Subaru himself could make that distinction. A memory was like security footage from the scene of a crime; it could not distinguish him from the man he had been. And Subaru in this loop had concealed his amnesia from Emilia and the others.
+His breath caught.
 
-If the memories exposed Subaru’s crime and he confessed his amnesia only then, it would be an excuse too feeble to accept from anyone else. Emilia and the others would naturally think the same of him.
+Even with his head buried under that vast quantity of *Why*, the words shook his eardrums with a strange clarity. He jerked his face up, and the one who had put the question to Beatrice was Emilia. She was glaring at the spine in question, still seated in its place on the shelf, as she asked.
 
-If Beatrice had already seen the memories around Meili’s death—
+From what Subaru had heard, a Tome of the Dead found in this archive, if the person who touched it had known its subject, sent that subject’s memories from life flooding into the reader’s head.
 
-“No, I have not checked, I suppose.”
+A magic book with a power that hardly bore thinking about. But what mattered in this place was not that strongly fantastical side of it. It was something far more practical.
 
-“You… haven’t?” Subaru asked.
+If Meili’s memories from life could be seen, then her final memories should be visible too.
 
-“Of course not. We must handle it cautiously, in fact. We do not yet know whether it is truly the book of the Meili we know. If it really is that girl’s book…”
+Which was to say, nothing less than this: the answer to who had strangled her would be visible.
 
-“Then Meili is somewhere in this tower… Oh no! We have to look for her right away!”
+No words came.
 
-Emilia went pale and started to run, but Beatrice stepped in front of her and shook her head.
+Given the circumstances, Subaru did not doubt that the hands that had killed Meili were his own, and that the one who had carried it out was *Natsuki Subaru*.
 
-“Wait, I suppose! If it truly is that girl’s book, rushing out to search will be meaningless. The fact that a book has been added here means exactly that.”
+But the only person who could tell that distinction was Subaru himself. A kind of recording, a memory playing the part of a security camera at the scene of the crime, was hardly going to draw it for him. On top of which, the Subaru of this loop had been hiding his amnesia from Emilia and the others.
 
-“…That’s why Ram is looking for us and for Julius and the others.”
+The memory would expose Subaru as the culprit, and only at that stage would he confess to having lost his memories. Such a stopgap of a move, if somebody else had tried it, would look like nothing but a badly made excuse.
 
-“If Meili shows up along the way with an innocent face, then this will merely be Betty’s adorable misunderstanding, I suppose.”
+Naturally, Emilia and the rest would think exactly what Subaru was thinking.
 
-Beatrice’s calm observation slowly robbed Emilia of her momentum. Still unable to shake the urgency from her face, Emilia clasped her hands before her chest as if in prayer. She was clinging to the hope that the book on the shelf belonged to some stranger with the same name.
+If Beatrice had gotten ahead of him and already consulted the memories from around Meili’s death—
 
-And Natsuki Subaru knew that hope would not come true.
+“Betty has not checked it yet, I suppose.”
 
-As Emilia and Beatrice spoke, Subaru desperately turned his thoughts over. Most of that spinning thought was devoted to one question: how could he get out of this situation and keep the truth to himself?
+“Is that… so?” Subaru said.
 
-As he had simulated already, Emilia and the others could not be allowed to see Meili’s memories. It was sheer luck that Beatrice had not read them, but it was only a matter of time. Meili was dead. She would not stroll into the library with an innocent face, so sooner or later someone would read the Tome of the Dead.
+“Obviously. Betty has no choice but to be careful in how she handles it, in fact. To begin with, there is still no telling whether that is the book of the Meili that Betty and the rest of you know. And if it truly is that girl’s book…”
 
-Then they would accuse Subaru.
+“Meili, in this tower… Oh no! We have to look for her right away!”
 
-Could he dispose of Meili’s book somehow? No. He wanted to avoid that conclusion. It would be difficult enough in this situation, but more than that, Subaru desperately wanted to know what the book contained.
+Her color changing, Emilia started to run at Beatrice’s words. But Beatrice cut in front of her and shook her head.
 
-He was certain that *Natsuki Subaru* had killed Meili. If he looked into her record, he might see that Natsuki Subaru. He might see the literal hidden enemy who could be inside him.
+“Wait, I suppose! If this really is that girl’s book, then hurrying to search for her is meaningless. A book being added here means precisely that, in fact.”
 
-If he could do that, Subaru’s situation would change completely. At the very least, he could make up his mind. To do it, he needed some way to keep Emilia and the others from reading the book here, and let only Subaru touch it—
+“…And that’s why Ram is out looking for us, and for Julius and the others.”
 
-“I got called here all noisy-like. What’s goin’ on, huh?”
+“If Meili turns up along the way with an innocent look on her face, it all ends as one of Betty’s adorable misunderstandings.”
 
-“Shaula, you came.”
+At Beatrice’s calm reasoning, the force went slowly out of Emilia. Even so, with the anxiety undimmed on her face, she clasped her hands in front of her chest as though praying.
 
-Shaula appeared in Taygeta’s library while he was still thinking. Tilting her head and sending her black hair dancing, she was greeted by Emilia and Beatrice. Then she noticed Subaru farther back in the library and waved to him.
+Praying, clinging, that this book sitting in the shelf was not Meili’s, that the name belonged simply to somebody else who happened to share it.
 
-For an instant, she overlapped with Meili as she had come into breakfast that morning. Subaru turned his face away, swallowing back the nausea rising in him.
+And Natsuki Subaru knew that the prayer was a frail thing that would not be granted.
 
-“Oh my, Master-sama, how cold. We just spent such a hot time together a little while ago too~.”
+He said nothing.
 
-“What happened between you and Subaru is interesting, but it can wait, I suppose,” Beatrice said. “Have you seen Meili anywhere? Were you on good terms with her?”
+Watching the exchange between Emilia and Beatrice out of the corner of his eye, Subaru was turning his head over desperately. Most of those circling thoughts were spent on one question: how to get clear of this situation and keep the truth his and his alone.
 
-“The little kid… uh, Number Two? Mmm, come to think of it, I haven’t seen her for a while. Dunno anything after breakfast.”
+As he had already simulated a moment ago, Emilia and the others must not be allowed to see Meili’s memories. That Beatrice had not looked was a piece of luck, but that too was a matter of time.
 
-Shaula waved both hands as she answered. Then she put one to her cheek and tilted her head. “Did something happen to Number Two?”
+Meili being dead was a fact; she was not going to walk into this archive with an innocent face. So the chance to check the Tome of the Dead would come, and it would come soon.
 
-Emilia lowered her eyes uneasily. “We found a book with Meili’s name in the library. We haven’t looked inside it yet, but before that, I wanted to make sure she was safe…”
+If the book were read, Emilia and the others would denounce him.
 
-“Ahh, got it. Number Two died? Seems pretty hard to imagine, but there’re any number of ways to die, so I guess it could happen.”
+Then would it be enough if he could somehow dispose of Meili’s book? No—that was a conclusion he wanted to avoid.
 
-Emilia’s cheeks stiffened. Beatrice glared at Shaula, anger in her eyes, but Shaula showed no particular reaction to either of them.
+It was true that the circumstances made it extremely difficult, but the bigger problem than that was how Subaru felt. Subaru, too, had a strong interest in what the book held.
 
-“So where’s the important book? If we hurry up and look inside, maybe we’ll find out where and how Number Two died.”
+As things stood, Subaru believed there was no mistaking that the one who had killed Meili was *Natsuki Subaru*. If he could look into Meili’s record, he might be able to see that *Natsuki Subaru*.
 
-“C-cut it out!” Subaru snapped. “You’ve been talking like that this whole time…”
+To see the figure of a literally latent *enemy*: his own, or something that might be inside him.
 
-He could not stand by and listen to her cruel words. There was far too little human feeling in what Shaula was saying.
+If that were possible, Subaru’s situation would change enormously. At the very least, his resolve would be settled.
 
-The thoughts Subaru had just had were not anything he could ever let Emilia hear, but at least he possessed the discretion not to voice them. Shaula had none of that—
+For that too, he needed a way to keep Emilia and the others from reading the book here, so that only Subaru touched its contents—
 
-“Don’t get mad, Master-sama. I don’t mean anything bad by it! But there’s a book, so shouldn’t we actually do it?”
+“Somebody was making an awful lot of noise calling for me, so what’s the deal?”
 
-“At least wait until everyone’s together,” Subaru said.
+“Shaula, you came,” said Emilia.
 
-“We don’t need to take things that slow. We can read it and get the answer in one go. If Number One’s worried that we don’t know what’ll happen when we do…”
+While he was thinking it, Shaula showed herself in the Taygeta archive. Head cocked, black hair swinging, she was met by Emilia and Beatrice, and then she noticed Subaru at the back of the room and waved at him. In that instant it overlapped with Meili that morning, the way she had come into the breakfast gathering, and Subaru turned his face aside as though holding down a rising nausea.
 
-As Subaru’s objection lost force, Shaula pressed on. She sent a sidelong glance at Beatrice, stopped there, and looked at Subaru again. Her face was guileless and blunt.
+“Oho, Master-sama’s being cold. And here we were spending such a hot time together a little while ago~”
 
-“Master-sama should try reading it.”
+“What happened between you and Subaru is interesting, but it goes to the back of the line for now, I suppose. You—if you have seen Meili anywhere, tell Betty. She was on good terms with you, I suppose.”
 
-Subaru had no answer.
+“The little kid… uh, you mean Number Two? Hmmm, now that you mention it, I haven’t seen her for a while. After morning breakfast, no idea.”
 
-“When we found this library, Master-sama and that other handsome guy already had their first experience, right? If nothing bad happened after that, then… yeah?”
+Questioned by Beatrice, Shaula answered with both hands waving. Then she brought one of those waving hands to her own cheek. “Something happen to Number Two?” she asked, tilting her head.
 
-Her full breasts swayed as she stepped close enough for her breath to reach him. Subaru drew in a breath, and his thoughts began to race again.
+At Shaula’s question, Emilia lowered her eyes uneasily.
 
-For all the terrifying things Shaula said and did, her suggestion made sense. No one knew what adverse effect a Tome of the Dead had on its reader, but two people had already experienced one. It was worth trying.
+“The thing is, we found a book in the archive with Meili’s name on it. We haven’t been able to look inside yet, but before we do, I want to make sure she’s safe…”
 
-That experience might have taken Subaru’s memories and divided *Natsuki Subaru* from the person he was now. But if that were the case, Julius should have shown some change too. Suspecting that Julius was concealing amnesia just like Subaru would be too much of a leap.
+“Ahh, I get it. So Number Two went and died. Kind of hard to picture, but there’s no end of ways to die, so I guess it happens.”
 
-The Tome of the Dead had nothing to do with his amnesia. Given the circumstances, he could conclude that much. And if so, this proposal came at exactly the right time.
+Emilia’s breath caught.
 
-“Shaula may have a point,” Subaru said.
+“…You,” said Beatrice.
 
-“…Subaru, are you really going to do it? Meili ate meals with you, I suppose.”
+With zero regard for the stricken Emilia, Shaula had stated her breezy view of life and death.
 
-By going along with Shaula, he could clear the first hurdle. His claim, concealing his plan to become the first and last reader of Meili’s Tome of the Dead, was met by Beatrice’s straightforward concern.
+At the content of it Emilia’s cheeks went stiff, and Beatrice glared at Shaula with anger plain on her face. But Shaula showed no particular reaction to either of them.
 
-She was worried that it would hurt Subaru’s mind. Until now, the dead Natsuki Subaru had seen here had apparently only been people with whom he had little connection. Meili was different. They had traveled together, spoken together, shared meals: comrades of a sort.
+“So where’s the book itself, the one that matters? Look inside it quick and you might find out where Number Two died and what it looked like.”
 
-Beatrice was concerned about what kind of wound seeing her death would leave on Subaru’s heart.
+“Th-that’s enough out of you! Ever since you got here it’s been nothing but that kind of talk…”
 
-“…It’s all right. Don’t worry. Like Shaula said, I’m the most likely candidate.”
+Unable to keep watching, Subaru turned on Shaula’s outrageous mouth. There was far too little of a human heart in the way she was speaking and acting now. Subaru’s own thoughts from a moment ago were nothing he could ever let Emilia hear either, but he at least had the discretion not to say them out loud. Shaula did not have that, and—
 
-Subaru tightened his cheeks and nodded, trying to look serious. Certainly, looking into the record of someone he knew could be likely to damage a person’s mind. A good person might not have endured it.
+“Please don’t get angry, Master-sama. I don’t mean anything bad by it! But, but, the book is right there, so isn’t that what we ought to do?”
 
-But he was not. He was not.
+“That’s… at least, not until everyone’s together.”
 
-Meili was not a comrade to Subaru now. For only a few hours he had pretended they knew each other. They had eaten breakfast together two or three times, and for a moment her presence had even comforted him. That was all.
+“You don’t have to take it that slow. Read the book and it’s settled in one shot, isn’t it? And if what Number One is worried about is not knowing what happens when you read it…”
 
-She was a girl he barely knew. Her death would not wound his heart.
+Subaru mumbled, and the force of his objection weakened, and Shaula pressed in on him. She sent a quiet sidelong glance at Beatrice, cut her words off there, and looked at Subaru again. Then, with a frank and guileless face, she went on.
 
-“I’m against it after all. If someone has to do it, then not Subaru—me…”
+“Master-sama should be the one to read the book.”
 
-“If Emilia means to look, Betty objects, I suppose. If someone must read it… regrettably, Subaru or Julius is the safest choice. After seeing Julius this morning, Betty would rather remove him from that list as well.”
+Silence.
+
+“When we found this archive, Master-sama and that other hot guy had already gotten your first time over with, hadn’t you? And if nothing bad’s come of it since… see?”
+
+Her ample chest swaying, Shaula took a step and brought her face near enough for her breath to reach him. Subaru caught his breath at her proposal, and his brain began working again.
+
+For something coming out of Shaula’s mouth, the proposal was, frighteningly enough, sound.
+
+In fact, what ill effects a Tome of the Dead worked on the person who read it were an unknown quantity, but at the very least there were two people who had already been through it. There was more than enough value in trying.
+
+Of course, there was also the possibility that the experience was what had stolen Subaru’s memories, the trigger that had severed *Natsuki Subaru* from the self he was now. In that case it would be strange for nothing to be wrong with Julius as well. Suspecting that he, like Subaru, was hiding a loss of memory was surely too great a leap.
+
+There was no connection between the effect of a Tome of the Dead and the loss of memory.
+
+Given the circumstances, he ought to be allowed to settle on that. In which case this proposal was a boat come to him at the crossing—
+
+“Sure, maybe there’s something to what Shaula’s saying.”
+
+“…Subaru, are you truly going to do it? She was someone you even shared meals with, I suppose.”
+
+Riding on Shaula’s words, he could get through the first gate at least. The road to becoming the first reader of Meili’s Tome of the Dead—and the last—would open too. Into Subaru’s claim, with that thinking hidden in his chest, came Beatrice’s undisguised concern.
+
+She was worried about the damage to Subaru’s mind, and that was why she was calling out to him.
+
+Up to now, the dead that *Natsuki Subaru* had seen here had been, in the end, people he had only shallow ties with. But with Meili, a great difference arose.
+
+Someone he had traveled with, exchanged words with, shared meals with—a kind of comrade-in-arms.
+
+What sort of wound Subaru’s heart would take from seeing that *death* through to the end: that was what Beatrice was worrying over on his behalf.
+
+“…It’s fine, don’t worry. Like Shaula says, I’m the one with the best odds.”
+
+At Beatrice’s concern, Subaru tightened his cheeks so as to look serious, and nodded.
+
+Certainly, peering into the record of a dead person whose face you knew would very likely derange the mind. A decent human being might not have been able to bear it.
+
+But that was not the case. That was not the case.
+
+To the Subaru of now, Meili was by no means someone he had traveled with, exchanged words with, shared meals with—no kind of comrade-in-arms at all.
+
+A few hours of behaving as though they knew one another, two or three breakfasts taken together, and yes, her being there had saved his heart a little. But that was the whole of what lay between them.
+
+Only that much: a girl he barely knew. From her death, there was no wound to his heart to be had.
+
+“Still, I’m against it. If we absolutely have to, then not Subaru, but me…”
+
+“If Emilia intends to be the one to look, Betty is against it. If somebody has to look… it is galling, but Subaru or Julius looking is the safest course, I suppose. And after the state Julius was in this morning, Betty rather wants to strike him from the list as well.”
 
 “Even you, Beatrice…”
 
-Beatrice silenced Emilia’s emotional protest with reason. At least she had chosen to respect Subaru’s will. Yet Emilia had seen how unstable Subaru had been only a little earlier. The worry did not leave her purple eyes as Subaru nodded to her.
+Emilia pressed her case on feeling, and Beatrice silenced her with logic. At the very least, Beatrice appeared to have chosen to respect Subaru’s will. Only, Emilia too had seen the state Subaru had been in just before—unstable, to put it plainly.
 
-“I’ll look. Maybe this is just a misunderstanding, and nothing will happen even if I get worked up and read it.”
+So to Emilia’s violet eyes, where the color of worry would not fade, Subaru gave a nod.
 
-“…If anything happens, I’ll pull you off the book right away. I’ll pull your hair.”
+“I’ll be the one to look. Come on, maybe it’s all a misunderstanding, and I charge in and read it and nothing happens at all, right?”
 
-“I’d appreciate it if you could go with shaking my shoulders and calling to me instead.”
+“…If anything happens, I’ll pull you off the book right away. I’ll yank your hair.”
 
-If Emilia’s monstrous strength pulled his hair, the back of Subaru’s head would become a wasteland forever. Returning that hollow joke, he went to the shelf.
+“I’d be a lot happier if you kept it moderate and shook my shoulder and called my name.”
 
-Meili’s book still sat there with its strange presence. At first it had looked like an utterly ordinary volume. The moment he learned that a familiar name was written on it, though, it had taken on this atmosphere. Human awareness was unreliable like that.
+If Emilia’s monstrous strength dragged him off by the hair, an eternal wasteland would be born on the back of Subaru’s head. Returning that hollow bit of banter, Subaru went to the shelf.
 
-And to investigate that unreliable self, Subaru took the book in his hand.
+Meili’s book sat where it had been, unchanged, giving off a strange presence. When he first spotted it, it had looked like an utterly ordinary volume, and the moment he learned a name he knew was written on it, this atmosphere. A person’s awareness was not a thing to be relied on.
 
-Behind him, Emilia and Beatrice drew breath. Shaula watched his decision with an easy air, her hands clasped behind her head. Under the eyes of all three, Subaru took a shallow breath and put his hand to the cover of the dictionary-thick book.
+And to search out that unreliable self of his, Subaru took the book in his hands.
+
+Nobody spoke.
+
+Behind him, the feel of Emilia and Beatrice catching their breath. Shaula watched Subaru’s decision at her ease, hands laced behind her head. Bathed in the gazes of all three, Subaru took a light deep breath and put his hand to the cover of the book, thick as a dictionary.
 
 “Here goes.”
 
-Muttering it as if to convince himself, Subaru opened the book—and his awareness went black.
+Murmuring it as though to convince himself, Subaru opened the book—and his consciousness went black.
 
 ***
 
-When she first became aware of herself, the woman had nothing.
+When she first became aware of her own beginning, the woman had nothing.
 
-There was no one around her. No men, no women, no adults, no children, no old people, no babies. In a dark, dark, black, black forest, she was alone. Only alone.
+There was no one around her.
 
-To stand and walk. To speak and make herself understood. To cry out in order to live. She possessed none of it. All of it was distant, vanished beyond oblivion.
+No man, no woman, no adult, no child, no old person, no infant. No one.
 
-She did not know words, so she did not know how to grieve. She did not know how to walk, so she did not know how to resist. She did not know how to live, so there was no way she could know a reason to die.
+Dark, dark, black, black, alone in a forest, the woman simply was alone.
 
-So the woman had no choices at all. Before the meaning of being born or the meaning of dying could bring her anything, she should have been taken by the fangs of a beast. A beast of slaughter, vicious and hideous, a horn rising from its forehead, moving only with savage killing intent.
+To stand and walk. To speak and be understood. To cry and scream in order to live.
 
-Why its fangs did not tear out her throat, why it dragged her home by the collar instead, what grace had brought that about—she did not understand it in the least. Only, choices that should not have existed were born, and her way of being was settled beneath the beasts.
+She had none of it in her keeping, and all of it was far away, gone off beyond forgetting.
 
-She did not know words, so she did not know how to grieve. She did not know how to walk, so she did not know how to resist. But she had learned how to live, so she never thought of dying.
+She made no sound.
 
-Before she knew it, she commanded the beasts of slaughter and had become the queen of beasts ruling the region. She attacked prey as she pleased, ate when hungry, slaughtered when the mood took her, slept when she wished to sleep, lived as she wished to live, killed as she wished to kill, and grew within the motherhood of slaughter.
+If she knew no words, she knew no way to grieve.
 
-She had long forgotten what she had once been. She became something that was nothing, something that had no need of a designation. And she thought that, as one such beast, for better or worse, she would die alone.
+If she knew no way to walk, she knew no way to resist.
 
-“That is a warmer welcome than I expected. I do not intend to harm you, at least.”
+If she knew no way to live, she had no way of knowing a reason to die.
 
-It was a black girl. A black girl steeped in a bloodstained evil.
+And so the woman had no choices at all, and without the meaning of her birth or the meaning of her death ever being brought to her, she should have been taken by the fangs of a beast.
 
-The woman led a pack that had gathered every beast in the area, beasts that even capable fighters could not approach. That black girl without regard for her own life took away everything she had built. Flesh and blood spilled. Dying cries scorched the sky. The black girl’s smile was stained with blood spray.
+A horn grown from its brow, writhing on nothing but ferocious murderous intent, a vicious and hideous beast of slaughter.
 
-The woman watched helplessly, and once again had nothing.
+What grace it had been that kept those fangs from tearing her throat out, that dragged her home to the nest by the collar of her clothes instead, the woman had no idea at all.
 
-“I have been told to bring you back. So you will come with me.”
+Only, choices that should never have existed were born, and the woman’s way of being took its shape beneath the beasts.
 
-The black girl hoisted up the woman with nothing and forcibly carried her away. She took the place where the woman had lived so long, the beasts she had lived with so long, the place where she herself was herself. Even so, the woman could do nothing.
+Because she knew no words, she knew nothing of grieving.
 
-She did not know words, so she did not know how to grieve. She did not know how to walk, so she did not know how to resist. Now that she had lost the means to live, perhaps this time she could only die.
+Because she knew no way to walk, she knew nothing of resisting.
 
-“You lost how to grieve, how to resist, how to live? I don’t give a damn if you pile up those boring excuses.”
+Only, because she had learned the way to live, she had no thought of dying.
+
+Before she knew it, the woman had the slaughtering beasts at her command and had become the beast queen who ruled the whole region.
+
+Attacking prey as she pleased, eating when she was hungry, slaughtering when the mood took her, sleeping when she wanted to sleep, living as she wanted to live, killing as she wanted to kill, she was reared inside a motherhood of slaughter.
+
+What she had once been—that memory was long since gone.
+
+Something that was nothing, something with no need of a sign to name it. That was what she had been reduced to.
+
+She had thought she would go on as she was, one head among the beasts, and die alone, for better or for worse.
+
+“A warmer welcome than I expected. For what it is worth, I have no intention of doing you any harm.”
+
+It was a girl in black. A girl in black with a bloody, demonic nature soaked into her.
+
+The woman led a pack raked together out of every beast in the region, one that not even those confident in their own skill would touch, and that reckless girl in black took from her everything she had built.
+
+Flesh and blood spilled, death cries scorched the sky, and the smile of the girl in black was painted over with the blood of her kills.
+
+Watching it through with no means of stopping it, the woman once again had nothing.
+
+“I have been told to bring you back. So you will be coming with me.”
+
+The girl in black hauled the woman who had nothing over her shoulder and carried her off by force.
+
+Taking the place she had spent so long in, the beasts she had been with so long, the place where she was herself.
+
+Even with all that done to her, the woman could do nothing.
+
+Because she knew no words, she knew no way to grieve.
+
+Because she knew no way to walk, she knew no way to resist.
+
+Because she had lost the means to go on living, perhaps this time there was nothing left but to die.
+
+“Lost how to grieve, how to resist, how to live, have you? Line up boring excuses like that, like that, and it is still no concern of mine, you know.”
 
 That made her regret not knowing how to grieve.
 
-“Grieve for me. Resist for me. Live in order to love me.”
+“Grieve, for my sake. Resist, for my sake. Live, in order to love me.”
 
 That made her regret not knowing how to resist.
 
-“If you’re gonna say you lost it all, forgot it all, had it all taken away, then I’ll train you. That’s a mother’s duty, after all.”
+“If you are going to tell me you lost it, forgot it, mislaid every bit of it, then I shall simply have to discipline you myself. That is the duty of a *Mother*, after all.”
 
-That made her regret having forgotten how to live and never thought of how to die.
+That made her regret having forgotten how to live, and never having been made to think about how to die.
 
-Worse than hell, worse than nightmare, worse than evil. That—*Mother*—gave every kind of training not for the woman’s sake, but for her own.
+More hell than hell, more nightmare than nightmare, more evil than evil.
 
-*Mother* did not lie. *Mother* was fair. *Mother* would use any means at all to be loved. Only, every one of those means was warped.
+That thing, *Mother*, applied every discipline there was, not for the woman’s sake but for her own.
 
-The woman remembered words. The way to grieve was peeled away. She remembered how to walk. The way to resist was painted over. She remembered how to live. It was carved into her that she should never wish to die.
+*Mother* did not lie.
 
-“Stop doing whatever that person tells you. Anyone but me would surely run out of lives, no matter how many they had.”
+*Mother* was fair. *Mother* would take any means whatsoever to be loved.
 
-When she had remembered words, walking, living, she met the black girl again. The black girl often came to see her, and before she noticed it, they were together more often than they had been.
+It was only that every one of those means was warped.
 
-She remembered being thrown into hot water before she first met *Mother*. The black girl had washed her, ruthlessly and roughly, stripping blood and mud and filth and stains that would not come out from her. Perhaps that had been the last relief the woman ever felt.
+She remembered words. The way to grieve was stripped from her.
 
-At *Mother*’s command, the woman began spending distinctly more time with the black girl. The girl was monstrously strong. She excelled at killing. She knew how to kill better than she knew how to live, and at the same time she was ignorant of everything else.
+She remembered how to walk. The way to resist was painted over.
 
-“■■■■ is here. In that case, you would manage it better.”
+She remembered how to live. That a way to die was not to be hoped for was carved into her.
 
-Everything was like that. The black girl was slovenly. She was not dependable. She required care. She could not be left unwatched. She was not loyal to *Mother*. Not only her way of killing, but her way of living, was free.
+“Stop doing whatever that person tells you. For anyone but me, however many lives you had, they would surely not be enough.”
 
-The woman had seen hell. She had seen nightmare. She had seen evil. She had thought she would never forget that *fear* for as long as she lived.
+Around the time she had remembered words, and walking, and living, she met the girl in black again. The girl in black often showed her face where the woman was. Before she noticed, she was acting together with the girl in black more than she had before.
 
-But when she was with the black girl, when she was helping that careless girl, it felt as though the thing carved into her faded. And so—
+She remembered being thrown into hot water before she was first taken to meet *Mother*. Caked in blood and mud and grime, in filth that would not come off, the woman was washed down by the girl in black without mercy and without care. Perhaps that was the last time the woman ever felt anything like release.
 
-“Elsa died.”
+By *Mother*’s wishes, the woman came to be with the girl in black distinctly more often.
 
-Died. Died. She became ash and died.
+The girl in black was abnormally strong. She excelled at the arts of killing. More than how to live, she knew how to kill. And at the same time, she was hopeless at everything else.
 
-The black girl who did not die even when killed—no, the time when she was a girl had ended. She was Elsa.
+“■■■■ is here. So it will be done better if I leave it to you.”
 
-Died. Died. She became ash and died.
+One instance stood for all of them; that was how it went.
 
-Once, the woman had seen a spear pierce Elsa’s belly, both her arms torn off at the shoulders, her neck broken. Still Elsa had not died. She had thought Elsa would not die.
+She was slovenly. She was not dependable. She was someone who took looking after. She was someone you could not take your eyes off. She was not faithful to *Mother*. Not only in how she killed—in how she lived, too, there was freedom.
 
-Died. Died. She became ash and died.
+She had seen hell. She had seen nightmare. She had seen evil.
 
-She had endured *Mother*’s training. She had endured the *fear* of hell and nightmare and evil. But Elsa died. She was alone again. The pack was gone; Elsa was gone; she was alone.
+She had thought she would never, for the rest of her life, forget *fear*.
 
-Died. Died. She became ash and died.
+And yet while she was with the girl in black, while she was helping that slovenly girl along, the thing carved into her seemed to thin.
 
-Killed. Killed. She turned them to ash and killed them.
+So—
 
-Those who had turned Elsa to ash captured the woman and thrust her into a cell. Alone in a dark room, she asked the emptiness a question.
+“Elsa is dead.”
 
-Did she hate them, hate them, hate them? What was hatred? Was she sad, sad, sad? What was sadness? She did not know how to grieve. She did not know how to resist. Even her own life had no value.
+Dead. Dead. Turned to ash, and dead.
 
-It had always been so.
+The girl in black who would not die however she was killed—no, the time when she was a girl was over; she was Elsa.
 
-Before Elsa died. Before she had learned that the black girl was Elsa. Before she met *Mother* and began her training. Before the black girl destroyed her beast pack. Before she became leader of it. Before a beast’s whim saved her life. Since she had been torn away from her real father and mother and from those who should have been there, she had been defective.
+Dead. Dead. Turned to ash, and dead.
 
-She had merely been carried along through life. With the beasts, she copied the beasts’ way of living. Once *Mother* trained her, she obeyed that training. Once she began spending time with Elsa, she even copied Elsa’s manner of speaking, imitated her, followed her.
+The woman had seen a spear go through her belly, both arms taken off at the shoulder, her neck snapped. Even so Elsa had not died. She would not die: that was what the woman had thought.
 
-From the beginning, she had been that kind of creature. A human-shaped creature that copied people. Something that behaved as it was wanted to behave, as it was expected to behave. All she could do was imitate others, mimic others: a thing shaped like a person, but not a person.
+Dead. Dead. Turned to ash, and dead.
 
-Was she supposed to think of killing them? Was she supposed to want to follow after Elsa?
+She had endured *Mother*’s discipline. She had endured the *fear* of hell and nightmare and evil.
 
-If *Elsa* had died, she wanted to copy someone whose Elsa had died. She wanted imitation. She wanted to see the correct model. What should she do? Having lost Elsa, whom should she imitate?
+But Elsa was dead. Back to being alone. The pack lost, Elsa lost, alone.
 
-Without learning the answer, time passed. All the while, keeping up appearances, she continued to be the woman those around her wanted.
+Dead. Dead. Turned to ash, and dead.
 
-She wanted change. If something different happened, if the circumstances changed, perhaps she would find an answer. Perhaps *Mother* would want her dead one day. That might be all right too.
+Killed. Killed. Turned to ash, and killed.
 
-She had shaped herself as she was wanted, carried along, demanded to be. If *Mother* wished it, then this life, in which she found no particular value, could be taken.
+The ones who had turned Elsa to ash seized the woman and shoved her into a cell.
 
-…
+Alone in a dark room, the woman put a question to the empty air.
 
-…
+Hateful, hateful—did she hate? What on earth was hatred?
 
-…
+Sad, sad—was she sad? What on earth was sorrow?
 
-…
+She knew no way to grieve. She knew no way to resist. The worth of a life was not a thing she held, not even her own.
 
-No.
+It had been that way from the very start.
 
-She did not want it to end there. She did not want it to end here.
+Before Elsa died, before she could recognize the girl in black as Elsa, before she met *Mother* and began to be disciplined, before the girl in black destroyed her pack of beasts, before she came to lead the pack of beasts, before a beast’s whim saved her life, from the time she was torn away from her real father and mother and whoever else there must have been—the woman had been defective goods.
 
-Urgency burned her heart. A soul that had lived only as it was wanted insisted on a desire of its own. At least, she wanted to know the answer. What could she do, now that *Elsa* had been killed? She wanted an answer.
+The woman had lived by being carried along, and nothing more.
 
-“Oh, you came too, ■■■■.”
+When she was with the beasts she copied the way beasts lived; once *Mother* disciplined her she did as the discipline told her; once she came to spend her days with Elsa she copied even her way of speaking, imitated her, followed her.
 
-It was night. In the library of the sand tower, where the Tomes of the Dead were kept, a voice called to her from behind. She turned.
+From the very beginning, the woman had been that kind of creature.
 
-A familiar black-haired boy stood there.
+A creature in human shape that imitated people. As she was wanted, she would behave the way she was wished to behave.
 
-Her heart jumped. Terror seized her that he had noticed what lay within her. If he asked why she was here, she could not answer. She could not say whose book she had come secretly seeking.
+All the woman could do was mimic others, ape other people, a thing in human form that was not human.
 
-“There’s a book I want to find. I should probably work with everyone, but I can’t hold back the impatience…”
+Was one supposed to think, I will kill them?
 
-The boy was saying something. She smiled, tilted her head, hid the pounding of her heart, and pretended to be as usual.
+Was one supposed to think, I want to follow after her?
+
+If *Elsa* had died, what was the right thing to do? She wanted to imitate somebody who had once had an *Elsa* die on them. She wanted to copy them. She wanted to see the correct model.
+
+What should she do? The woman who had lost *Elsa*, whom should she imitate?
+
+Time passed, and still she did not know.
+
+All the while, keeping up appearances, the woman went on being the woman those around her wanted.
+
+She wanted change. If something different happened, if the situation shifted, an answer might come.
+
+Or perhaps *Mother* would come to wish for her death. That, too, might be fine.
+
+As she was wished for, as she was carried along, as she was asked for, that was the self she had shaped.
+
+So if *Mother* wished it, then this life, in which she could find no particular value, might as well be taken from her.
+
+A silence.
+
+A longer silence.
+
+Longer still.
+
+Longer than any of them.
+
+*No.*
+
+She did not want to end there. She did not want to end here.
+
+Impatience seared her heart. The soul that had lived as it was wished to live cried out a wish of its own.
+
+At the very least, she wanted to know the answer.
+
+The answer to what she, the one whose *Elsa* had been killed, could do.
+
+“What, so you came too, ■■■■.”
+
+It was night.
+
+In the tower of sand, in the archive, in that place where the Tomes of the Dead were, a voice called to her from behind.
+
+She turned. A black-haired boy she knew, a boy she was used to the sight of, was standing there. Her heart jumped. She was afraid he would notice what was inside her. If he asked why she was here, she could not answer. Whose book she had come here in secret to look for, of all things.
+
+“There’s a book I want to find, see. I know I ought to be working with everybody on it, but I couldn’t keep a lid on how impatient I was…”
+
+Something, something the boy was saying.
+
+She smiled, tilted her head a little, hid the pounding of her heart, and put on her usual manner.
 
 “Don’t stay up too late, ■■■■.”
 
-At that, she left the library. First she walked slowly, then faster, and at last she ran. He had seen her. He knew. He had noticed.
+Told that, she left the archive. Walking slowly, then faster by degrees, and at the last she broke into a run.
 
-She crouched until her breath settled, biting her nails and drawing her brows together. She had not wanted him to see, to know, to notice. But it was all ruined. He had understood why she had come so far.
+What she had been doing—he had seen it, he knew it, he had noticed.
 
-Then she should set every preparation in motion and truly ruin everything—
+Biting her nails, brows drawn tight, the woman stayed crouched until her breathing settled.
 
-The impulse seized her mind. Clenching her back teeth against the emotion with nowhere to go, she turned around. She retraced the path she had run down. Her steps slowed, then she walked, then she moved so delicately that even the sound of her shoes vanished as she returned to the library of the Tomes of the Dead.
+She had not wanted to be seen. She had not wanted it known. It must never have been noticed.
 
-The black-haired boy was sitting on the ground with his back to her. A number of books lay scattered around him. Had he found the Tome he sought? Even that guess was unbearable now. Before he could notice her, she should simply—
+But it was all off the board now.
 
-“You’re shallow, huh.”
+What the woman had come to a place like this for had been found out.
 
-It felt as though someone had rebuked the reckless act born of her despair. She stopped and could only stare at the black back of the boy’s head. She had made no sound. She had held her breath when she returned. She was nowhere near Elsa, but even she could erase her footsteps.
+Then she might as well set everything she had planted in motion and put every last thing off the board in earnest—
 
-Why had he noticed?
+Impulse took over her brain. Giving herself to a feeling with nowhere to go, grinding her back teeth, the woman turned around.
 
-Thoughts tangled together. She had just left, returned without a sound, and been seen behind him. What excuse could she offer now?
+She went back along the road she had run down. Her steps slackened by degrees, until she was walking slowly, and at last, with a tread so fine that the sound of her shoes vanished, she came back to the archive of the Tomes of the Dead.
 
-No. She still had to speak. There were preparations to consider. She only had to get through this moment. It was the boy and the others who had brought her here; surely they had taken that into account.
+The black-haired boy sat on the bare floor with his back to her.
 
-She should smile without guilt, tilt her head, hide her pounding heart, and pretend to be as usual—
+Several books lay scattered about. Had he found the Tome of the Dead he was after? Even that guess made her envious now, but before he noticed her, she might as well—
 
-“Don’t fawn so disgustingly. No one wants that from you.”
+“You’re a thin, flimsy thing, aren’t you.”
 
-Her words were cut off before she could form them. She fell silent and thought. What was this black-haired boy trying to say?
+Ruled by a feeling of self-abandonment, she felt as though her impulsive act had been rebuked.
 
-“Don’t put on that composed face, you obedient doll. Can’t you even hear the desire inside your own chest?”
+She stopped, and could do nothing but look at the black back of the boy’s head in front of her, still turned away.
 
-The desire inside her chest. For some reason, the accusation weighed heavily.
+She had come back without a sound, holding even her breath. She fell far short of Elsa, certainly, but even so the woman could at least erase her own footsteps.
 
-“Listen to what you want. Then you’ll see a little of what you are. Once you can see what you are, you’ll understand what you want to do.”
+So why had she been found out?
 
-What she wanted to do. What she wanted. That was—
+No words came to her.
 
-“That face is good. It has depth.”
+Every thought tangled at once. She had only just gone out, had come back with her steps silenced, had been seen through while standing behind him. What excuse could stand now? No—even so, she should spin one. There was what she had planted to consider. She only had to get through this. In any case, it was the boy and the others who had brought the woman here. That much should have been factored in.
 
-The black-haired boy had turned around. He stood before her, seized the end of her hanging braid, and looked at her with black eyes holding an intensely perverse pleasure. She could not take her eyes from them.
+Smiling without a trace of guilt, tilting her head a little, hiding the pounding of her heart, she put on her usual—
 
-“Once you know your wish, once you see what you are, act more like yourself. I’ll remember your boring worries and your dull suffering for you.”
+“Don’t fawn like that, it’s creepy. Nobody wants that out of you.”
 
-Having decided her feelings for her without leave, he kissed the end of her hair. A shudder rose in her, but a faint pain burned in her chest.
+Cut off, she fell silent.
 
-“I’ll remember it for you.”
+She turned it over and thought hard. What was the black-haired boy trying to say?
 
-If she understood her wish, if she could properly see what she was, could she, as ■■■■, do what she ought to do? Could she act *like herself*?
+“Quit putting on that prim face, you obedient little doll. Can’t you even hear what you want, down in your own chest?”
 
-“About what you said last night… how seriously should I take it?”
+What she wanted, down in her chest.
 
-The following morning, breakfast over and before they began their next action in the tower, she approached the black-haired boy.
+For some reason the remark landed strangely heavy on her.
 
-She had thought until she could not sleep. Thought and thought and thought, yet had not found an answer. The boy greeted her as if the night before had never happened.
+“Listen to what you want. Do that and you’ll start to see a little of what you are. Once you can see what you are, you’ll know what you want to do.”
 
-That was why she made an opportunity and spoke to him. She could not contain her impatience. Perhaps she should have taken him somewhere no one would hear first.
+She would know what she wanted to do. Her self would come into view.
+
+What she wanted to do, what she wished for, it was—
+
+“That face. Nice. Real depth to it.”
+
+Before she noticed, the black-haired boy had turned and was standing right in front of her. His hand caught the braid hanging at her shoulder, and he looked at her with eyes holding a badly perverse pleasure.
+
+She could not take her eyes off those black eyes in front of her.
+
+“Once you know what you want, once you can see what you are, act more *like yourself*. Your boring worries and your dull suffering, I’ll remember them for you.”
+
+Saying it flat out, deciding the contents of another person’s chest for her, the boy kissed the tip of the woman’s hair.
+
+A revulsion rose in her, and yet a faint ache burned in her chest.
+
+“I’ll remember them for you.”
+
+Once she knew what she wanted.
+
+Once she could properly see the thing that was herself.
+
+Could the woman, as ■■■■, do what she ought to do, *like herself*?
+
+“About last ni~ght. How seriously am I supposed to take all that, I wo~nder?”
+
+A night passed, breakfast was finished, and before the tower’s next move began, she made contact with the black-haired boy.
+
+She had thought about it enough that she could not sleep. Thought and thought and thought, and still no answer came. The boy, for his part, greeted the woman that morning as though nothing had happened the night before. So she made an opportunity on purpose and spoke to him. She could not hold her impatience down. She should at least have taken him somewhere no one would hear first, perhaps.
 
 “Not here. Let’s go somewhere else.”
 
-The boy proposed exactly that. Change places, enter some empty room, ask what he had meant last night. Come to think of it, what had he been about to tell everyone in the library last night?
+The boy proposed that very thought himself.
 
-“Sorry, ■■■■.”
+Change places. Go into some suitable room and ask what his words last night had really meant. Come to think of it, what was it the boy had been about to tell everyone, there in the archive last night?
 
-A voice whispered beside her ear. Then her light body was shoved to the floor.
+“Sorry about this, ■■■■.”
 
-She fell. Her back struck the floor, and no sound came. Through her flashing vision, she saw the boy straddle her. He was smiling with a cruelty she had never seen in him before.
+The voice was whispered at her ear, and the instant after, her light body was shoved to the floor.
 
-“Asking that directly breaks the rules.”
+She went down. Her back struck, and no sound came out of her. In her flickering vision she saw the face of the boy straddling her. He was laughing with a face more vicious than any she had ever seen.
 
-Strong hands compressed her neck. Her mouth opened and closed, but the air she needed would not enter her body. She struggled. She clawed at the hands around her throat. Her legs kicked desperately.
+“Asking that straight out is against the rules.”
 
-She could not move. She could not throw him off. If this were Elsa—
+Her throat was crushed with terrible strength.
 
-“You’re out this time for breaking the rules, but I’m expecting bolder work from you next time. Keep up the good work like you have been.”
+Her mouth opened and closed, but the air she needed would not come into her body. She writhed. She thrashed. She dug her nails into the hands at her throat. She moved her legs, desperately.
 
-She did not understand. What was he saying? What was he saying? What was he telling her?
+He did not move. She could not throw him off. An opponent like this, Elsa would have—
 
-“This will make an interesting story too. Natsuki Subaru’s murder case.”
+“You’re out this round on a rules violation, but next time I’m expecting a bolder performance. Keep at it hard, the way you have been.”
 
-She was going to be killed. Her understanding got no further than that. Killed. Since she had been alone in that forest, what had she done? Killed. Without ever doing anything, without meaning. Killed. With such enjoyment. Killed. As though it were part of some child’s game. Killed, killed, killed, killed, killed, killed, killed.
+She did not understand what it meant.
 
-*I’ll kill you.*
+What was he saying? What was he saying? What was being said to her?
+
+“This makes for an interesting story in its own right. The Natsuki Subaru murder case.”
+
+She was being killed. Her understanding reached no further than that. She was being killed. In the end, what had she been able to do? She was being killed. Since the days she was alone in that forest, what had she— She was being killed. Able to do nothing, with no meaning in any of it. She was being killed. As if he were enjoying it. She was being killed. Enjoying it. She was being killed. As though it were one part of some child’s game. She was being killed. She was being killed. She was being killed. She was being killed. She was being killed. She was being killed. She was being killed.
+
+*I will kill him.*
 
 ***
 
-“U-aaaaah?!”
+“Gh, aaaaaahh—?!”
 
-In an instant, Subaru’s head snapped back as if struck, and he fell over where he stood. The book slipped from his hand. His vision spun. His lungs, starved for air, panicked and convulsed as he gasped through his tightened throat.
+In that instant, the head snapping backward as though flung, ■■■ went over where he sat.
 
-“Subaru?!”
+What he held slipped out of his hands and his vision spun all the way around. His throat gasped at the suffocation, and lungs in respiratory distress convulsed in panic.
 
-Hearing his pained cry after he struck the hard floor, the silver-haired girl ran to him. The pale-haired girl was beside her, and both of them laid hands on his shoulders at once.
+“Wai— Subaru?!”
 
-“I-I’m… ah, uh, I? Just now, now, now-now-now, what, wha—?”
+A silver-haired girl came running to ■■■, who felt the pain of the hard impact and let a cry of anguish escape. Beside her was a girl with pale-colored hair, and the two of them laid their hands on his shoulders at the same moment.
 
-“Take deep breaths! Take deep breaths, I suppose! You do not have to force yourself to speak! Emilia, do not touch the book!”
+“W-*watashi*… ah, uh, *ore*? Now, now, nownownow, what, wh, huh?”
 
-The girl—no, Beatrice—called to the figure frothing at the mouth as his eyes spun. At Beatrice’s call, the silver-haired girl—Emilia—pulled back the hand she had almost extended toward the book and nodded in panic.
+“Deep breaths! Take deep breaths, I suppose! There is no need to force yourself to talk! Emilia, you must not touch the book!”
 
-“But Beatrice, Subaru is acting strange! This book…”
+Eyes rolling, foam at the corner of his mouth, ■■■ was being called to desperately by the girl—no, by Beatrice.
 
-“That is why it would be a problem if Emilia were put in the same state, I suppose! He must have gone too deeply into it. His manner of speaking is mixed up, in fact.”
+At Beatrice’s call, the silver-haired one who had been reaching a hand toward the book—Emilia. Yes, Emilia too pulled her hand back and nodded hurriedly.
 
-Emilia’s cheeks tensed as she took in Beatrice’s analysis. Then she sprang toward Subaru, held his cheeks, and made him face her eyes.
+“But Beatrice, something’s wrong with Subaru! This book is…”
 
-“Subaru, remember. You’re all right. You’re Natsuki Subaru, my knight. The unmatched penniless man, lend me your ears, everyone and all… and then, and then…”
+“Which is exactly why it would be a problem if Emilia fell into the same state, I suppose! He must have dived too deep. The way he is speaking is mixed together, in fact.”
 
-Emilia began pulling out absurd phrases while she searched through her own memories. Listening to her, ■■■ became ■■ru, became Su■ru—
+At Beatrice’s analysis, Emilia’s cheeks went stiff and she caught her breath. Then she flung herself at ■■■, took him by the cheeks, and turned him to face her own eyes.
 
-Subaru called himself back.
+“Subaru, remember. It’s all right, you’re Natsuki Subaru, my knight. The undying penniless of all under heaven, stand aside, one and all… and then, and then…”
 
-“M-me… ah, Emilia, Beatrice… I’m—I’m me, right? Not ‘me’ as a girl, but me… and Elsa isn’t here, and, um…”
+Groping through her own memory, Emilia began lining up all sorts of preposterous words.
 
-“It’s all right. Calm down. You’ll be fine… slowly, slowly.”
+Listening to it, ■■■, then ■■ru, then Su■ru—
 
-“Slowly pull out the other memories lodged in you like thorns. Then you should properly return to the Subaru you were, I suppose.”
+Subaru called his self back.
 
-Emilia and Beatrice were speaking to Subaru—Subaru. To Subaru. As he listened, he tried somehow to put in order what he had just seen: the memories, all the way to the instant a life ended.
+“*O*… *re*… ah, Emilia, Beatrice… I’m *ore*, right? Not *watashi*, *ore*… and Elsa, she isn’t here, um…”
 
-“Emilia-sama, apologies for keeping you waiting. On the way, I spoke with Lady Ram—”
+“It’s all right, calm down. You’re fine… slowly, slowly, okay?”
 
-“Is it true that a book bearing that girl’s name has been found?”
+“Draw the other memory out slowly, the way you would a splinter that stuck in you. That should get you properly back to the Subaru you were, I suppose.”
 
-Julius and the others came up the stairs then, delayed in joining them. Julius, Echidna, and Ram at the rear caught up, and at the mention of the absent Meili’s name, Emilia and Beatrice began explaining the situation to the three of them.
+“Ugh, kh…”
 
-Shaula watched it quietly, with no interest in the book that had fallen at their feet. Her black eyes narrowed, her gaze impossible to read.
+Emilia and Beatrice were speaking to Subaru—Subaru. Yes. They were speaking to Subaru.
 
-She only watched.
+Listening to their words, he somehow set in order the thing he had just seen. The memory right up to the very last, to the instant life was cut off: somehow, to set that in order.
+
+“Emilia-sama, forgive the wait. On the way we heard from Miss Ram—”
+
+“Is it true that a book with that girl’s name on it has been found?”
+
+There, running up the stairs, came Julius and the others who had been slow to join them. Julius, Echidna, and Ram at the rear caught up, and the name of the absent Meili came out. Emilia and Beatrice began explaining the situation to the three of them.
+
+Nobody said anything.
+
+Indifferent to the book fallen at her feet, Shaula watched it quietly.
+
+Black eyes narrowed, her gaze giving nothing of her feeling away, simply, quietly.
+
+Quietly, she watched.

@@ -1,511 +1,621 @@
-# Chapter 34 — When I Left the Convenience Store, I Found Myself in a Strange World
+# Chapter 34 — Out of the Convenience Store, and There It Was—a World of Wonders
 
-Natsuki Subaru had been born in Heisei-era Japan, a product of its easygoing education generation.
+Natsuki Subaru had been born in Heisei-era Japan, out of the pressure-free education generation.
 
-He had lived for seventeen years, and recounting every last bit of them would naturally require seventeen years. To spare everyone that, his present circumstances could be summarized as: a third-year high school student and a *hikikomori*.
+His life ran to seventeen years, and telling all of it would require seventeen years to do. Skipping all that and putting his present position simply, it came to: third-year high school student, and shut-in. In more detail: an irredeemable piece of trash who, with entrance exams right in front of him, threw his parents’ expectations and everything else overboard and shut himself up inside his own shell.
 
-To be more exact: a hopeless piece of trash who had shut himself inside his shell, cast aside his parents’ expectations and everything else, despite entrance exams being close at hand.
+There was no particular reason he had shut himself in. On an ordinary weekday he had happened to think, vaguely, that getting up was too much bother, and had put a day of skipping into practice, and that had been the start of it. From there the self-declared holidays piled up and up, and before he noticed he was a fine, fully qualified shut-in who made his parents cry. Gorging on sloth from morning to night, sinking further and further into an internet with no communication in it—
 
-There had been no particular reason he became a shut-in. On an ordinary weekday, he had vaguely thought, *Getting up sounds like too much trouble today,* and put that truancy into practice. Then the self-imposed absences kept mounting, until he had become a proper shut-in who made his parents cry. He spent every day wallowing in laziness and sinking deeper into the internet, where communication was nonexistent—and then.
-
-“And the result was getting summoned to another world… oof.”
+“And the end result is a summons to another wor— hbff.”
 
 “Subaru?”
 
-As Subaru groaned through an inventory of his situation, white hands seized his cheeks. The owner stood right before him: a silver-haired beautiful girl.
+Groaning to himself as he labored at putting his situation in order, Subaru had both cheeks seized in a pair of white hands. He looked, and the one who had done it was the silver-haired girl right in front of him.
 
-To be frank, she was outrageously beautiful. Long silver hair glittered like moonlight; violet eyes seemed set with jewels. As she peered into his face with concern, lashes trembling, her beauty was so far beyond reason that he could almost mistake her for a divine work of art, enough to make every artist in the world snap their brushes.
+Honestly, she was a devastating beauty.
 
-And this girl was holding his face close enough that he could feel her breath, tilting her head with a soft “Mmm?” while looking into him. She smelled unbelievably good.
+Long silver hair that glittered like moonlight, deep violet eyes like set jewels. Long lashes trembling, the face peering into his in concern was outside all normal bounds, enough that he could mistake it for some divine artwork so far beyond the rest that every artist in the world would break their brushes together. And this girl, with a face like that, was of all things gripping Subaru’s own at a range close enough to feel her breath, leaning in with a curious “Mm?” She smelled amazing.
 
 “Subaru?”
 
-“Y-yes, ma’am! Natsuki Subaru, right here.”
+“Y-yeh, I’m Natsuki Subaru.”
 
-Her silver-bell voice spoke his name again, and Subaru answered with a strained smile. Perhaps his voice shook too. His smile might also have been creepy. He did not know why, but this beautiful girl was awfully familiar with him. Otherwise, she would not be staring at him this closely or talking to him like this.
+Called by name a second time in that silver-bell voice, Subaru answered with a smile stretched thin.
 
-“You are Subaru… right? Sorry. You looked a little strange.”
+His voice might have been shaking along with his face. His smile might also have been gross. For reasons he could not identify, this beautiful girl was oddly friendly with him. Otherwise she would not be staring at him from point-blank range like this, or speaking to him at all.
 
-“S-strange how? You mean my eyes, or something?”
+“Mm, you are Subaru… right? Sorry. It’s just, you looked a little strange somehow.”
 
-“No. Your eyes are as reaaally bad as always, but I wondered whether you hit your head.”
+“S-strange as in… that? Like, my eyes, that kind of thing?”
 
-“My eyes are as reaaally bad as always?!”
+“No, that’s not it. Your eyes look reaaally bad, same as always. I just wondered if you’d hit your head.”
 
-Trying to make a light joke had gotten him struck from an unexpected direction. Subaru’s voice broke; the girl stuck out her tongue a little and said, “Sorry.”
+“Same as always, reaaally bad?!”
 
-Cute. What was with this beautiful girl? She was not merely friendly. She liked him an awful lot.
+He had gone for a light joke to soften things and been punched from an angle he had not expected. Subaru’s voice cracked, and at his reaction the beautiful girl said, “Sorry,” and stuck out her tongue a little in apology.
 
-The phrase *as always* caught at him, but then another voice spoke.
+Cute. What was she, this girl? Friendly did not cover it; she was tremendously well disposed toward him. That expression in what she had said, *same as always*, snagged on him a little, though.
 
-“Emilia, it is premature to decide that nothing is wrong from that alone, I suppose. There is still something unnatural about him.”
+“Emilia, it is far too hasty to conclude from that alone that nothing is wrong, I suppose. There is something off about him after all, in fact.”
 
-“Hm? But I think Subaru’s eyes look the same as always.”
+“Hm? But I think Subaru’s eyes look just like they always do.”
 
-“We are not discussing Subaru’s bad eyes! At a time like this, the badness of his eyes does not matter, I suppose!”
+“The subject at hand is not Subaru’s bad eyes, I suppose! The badness of his eyes is beside the point, in fact!”
 
-“Quit saying my eyes are bad! Picking on somebody’s weak point isn’t a classy hobby! What are you two—no, what are you girls, acting all cute…”
+“Quit saying my eyes are bad, bad, bad! Picking at a guy’s weak points is a lousy hobby! What’s the deal with you two— ah, no, with you ladies, just ’cause you’re kind of cute…”
 
-Subaru sprang up, almost raising his voice at the beauty in front of him and the speaker: a fairy-like little girl in an extravagant dress, with drill curls magnificent enough to rival the clothes. But his force petered out. He had meant to barrel forward with his usual nerve, yet these were a beautiful girl and a beautiful little girl he had only just met. Even if he wanted to bite, his meter was critically low.
+Subaru surged to his feet and started to raise his voice at the beautiful girl in front of him and at the one who had spoken to her, a little girl as pretty as a fairy, in a gorgeous dress, with drill curls as striking as the finery she wore. But his tone dwindled away at the end. He had meant to hit them square with his native brazenness, and yet the parties in question were a beautiful girl and a beautiful little girl he was meeting for the first time. Even to bite at them, his gauge was seriously short.
 
-Besides, this situation was strange. If things were as he imagined, these two were important key people in his life here. Not merely the first villagers he met, but something more. So Subaru slowly straightened himself, choosing first impressions over everything else.
+And besides, this situation was odd.
+
+If it was the situation Subaru imagined, then those two were fairly important key persons where he was concerned. Not merely the First Villager, but a position beyond that. So Subaru slowly composed himself and decided to give priority to first impressions.
 
 “Ahem.”
 
-He cleared his throat and faced them again. Taking one step back so the two suspicious girls—and the huge black lizard curled up behind them—were all in sight, he raised one finger at the ceiling and planted his other hand on his hip.
+One cough to reset, and Subaru turned to face the pair. He stepped back so that both the two dubious-faced girls and the enormous black lizard curled up behind them fell inside his field of view.
 
-“Allow me to introduce myself anew! My name is Natsuki Subaru!”
+“Allow me to introduce myself properly. My name is Natsuki Subaru!”
 
-He regretted the lack of spotlight and disco music, but did not let it deter him. Flashing his teeth, he gave it everything he had.
+Finger thrust smartly at the ceiling, other hand on his hip, posing. A pity that there was no spotlight and no disco music, but undaunted by that, Subaru let his teeth shine and gave it everything he had.
 
-“Ignorant and unenlightened, an imperishable wanderer who fears no demon or heaven! I am unworthy, but please favor me!”
+“Ignorant and unenlightened, the drifter undying against heaven and demon alike! I am an unworthy sort, but pray treat me kindly!”
 
-The two girls and the lizard stared at him blankly. Subaru kept the pose. This was a contest now, and whoever moved first lost.
+Silence.
 
-After more than ten seconds of silence, the beautiful girl and the little girl looked at each other.
+Having delivered the whole flourish of his name at full volume, he found the two girls and the one beast listening to him struck dumb. With that in front of him, Subaru held the pose until there was a reaction. Whoever moved first lost, he decided on his own authority, making a contest of it.
 
-“Um… we already know that, don’t we?” Emilia said.
+Eventually, after ten-odd seconds of silence, the beautiful girl and the beautiful little girl looked at each other.
 
-“That is an introduction rather late in coming, I suppose,” the little girl added.
+“Um… we already know you, though? Right?”
 
-“Huh?!”
+“That introduction is far too late in the day, I suppose.”
+
+“Whaaat?!”
+
+And so, his fired-up self-introduction sidestepped entirely, those were the impressions the two of them let slip.
 
 ***
 
-The seriousness of things became fully clear a little later.
+The true seriousness of the matter came out properly a little after that.
 
-His introduction had received a poor response, and Subaru had tilted his head over it. But when the two explained matters again, something astonishing came to light. The girls who ought to have been strangers to Subaru said they knew him. Subaru had no memory of them at all.
+His fairly self-satisfied introduction had gone over badly, leaving Subaru scratching his head. Afterward, however, when he heard the circumstances again from the two of them, something astonishing came to light. A mismatch of memories between Subaru and the beautiful girls: the two who by rights he was meeting for the first time said that they knew him. Naturally, Subaru had no such memory. And so—
 
-“So Subaru… does not remember anything? Not this tower, not what happened at Priestella… no, not even Ram and the others, or Beatrice. Not… me?” Emilia asked.
+“So, Subaru… you don’t remember anything? Not this tower, not what happened in Priestella… no, more than that, not Ram and the others, not Beatrice. …Not me, either?”
 
-“Um… yes. That seems to be the case, yes.”
+“Um… yes, uh, so it seems, yes.”
 
-Kneeling and answering apologetically, Subaru saw intense dismay fill Emilia’s eyes. The sight gave him a crushing sense of guilt. And she was not the only one shocked.
+The beautiful girl said nothing.
 
-“No memories…? Surely, that cannot…” the little girl murmured, pale.
+Knees folded, Subaru answered with his shoulders drawn in, and her eyes went wide. Seeing the violent agitation floating in them, Subaru tasted a fierce guilt of his own. And the beautiful girl was not the only one shocked by his answer.
 
-She looked even more bewildered than Emilia. Subaru sat on a bed woven from vines, and the girl beside him lightly pinched his sleeve. Her slender fingertips trembled.
+“No memories…? There’s no way such a thing…”
 
-He wanted to say something to the two frightened girls, but he did not have that kind of room in himself. Frankly, he had been hit with enough out-of-nowhere revelations to drown in them.
+The one murmuring it was the beautiful little girl, her face gone white. Wearing a face perhaps even more confused than the beautiful girl’s, she could not take the shock in. Subaru was sitting on a bed woven out of vines, and the little girl seated beside him had taken hold of his sleeve. Her slender fingertips were trembling faintly, and again Subaru’s heart hurt.
 
-At first, Subaru had thought this was simply an otherworld summoning. Putting *simply* in front of that already broke all common sense, but the guess was not far off. This was not the world Subaru had known for all his seventeen years. The girls’ bizarre clothing and inhuman beauty made that plain. If that was insufficient, the defense submitted as evidence the horse-sized black lizard. Even a Komodo dragon would not compare to that thing, and when you added vine-like life-forms that grew beds and chairs on their own, the verdict was clear.
+He said nothing.
 
-This was a world governed by different common sense. An otherworld. A fantasy world Subaru did not know.
+He wanted somehow to give the two of them, startled and shaken as they were, some word, but unluckily Subaru did not have that kind of room either. Honestly, this was so much water poured into a sleeping ear that he was liable to drown in it.
 
-The remaining question was why he had been called here, and who had summoned him. He had assumed it was these two, the beautiful heroines expected in this sort of story. But the story had taken a suspicious turn: they claimed to know Subaru, and Subaru had no memory of them.
+At the outset, Subaru had assumed that what had happened to him was *just* a summoning to another world.
 
-“So I’d already met you two, and I’m the only one who forgot…”
+The moment you could attach *just* to a summoning to another world you were already outside common sense, but that assumption was not far off the mark. No, you could call it almost exactly right.
 
-His capacity had already been full once the otherworld summoning became fact. Learning that he had apparently been active in this world after arriving made the container in his head feel impossibly cramped. He could have laughed the claim away. Yet their faces were too earnest to look like lies. Subaru had no trace of the memories they described and could have stubbornly rejected them, but faced with them, he could not bring himself to.
+This was not the world Subaru knew, the world he had lived in for seventeen years. That much was clear from the existence of two girls with outlandish costumes and beauty beyond the human. And if that was not enough, the defense submits a black lizard the size of a horse. A Komodo dragon, which he had heard was quite large, would not come up to this black lizard’s build. Add in a vine lifeform that stands upright by itself and produces beds and chairs, and the verdict is plain.
 
-He had spent seventeen years being the sort of person who disappointed those expecting something of him. It did not take much imagination to believe he might have forgotten something important, or that his own certainty mattered less than the fear in Emilia’s eyes. He lacked the nerve to call her a liar merely to protect the thin ground beneath his feet.
+Therefore, this was a world whose common sense was different. In other words, another world.
 
-Besides, if it came down to his word against the beautiful girl’s, Subaru trusted himself little enough to think hers was probably true.
+There was no doubt it belonged to the so-called fantasy category, a world unknown to Subaru. What remained at issue was the reason Subaru had been called to this world, and the identity of the caster who had summoned him. He had been perfectly certain that it was the two in front of him, the beautiful girls who take up the heroine position as this kind of story promises. Here, though, the wind of the conversation had turned strange: the aforementioned mismatch in understanding between the two who claimed acquaintance with Subaru and the Subaru who had no memory of it.
 
-There was stronger evidence, too: something wrong with his body.
+“So I’d already met you two, and I’m the only one who’s forgotten it… is that what it is?”
 
-“Yeah… this definitely isn’t the body I had just after leaving the convenience store.”
+Subaru pulled a difficult face at the information the exchange just now had added.
 
-Subaru raised his right arm, opening and closing his hand. It seemed a little more muscular. New calluses covered his palm, nothing like ones from swinging a bamboo sword—and he had not even done that in over a year.
+At the very least, his capacity had been filled to the brim the moment the summoning became real. On top of that he had now been informed that in fact he had been up and doing things after being summoned, and Subaru’s receptacle had reached a state of extreme cramping. Honestly, from where he stood it was a claim he was entitled to laugh off with a *there’s no way*.
 
-Then he turned the arm over and frowned. “Gross.”
+But the manner of the beautiful girl and the beautiful little girl was seriousness itself, and they did not look in the least like liars. Of course, Subaru could find no fragment in himself of the memories the two of them described, so he could have stubbornly refused it, but their manner gave him a guilty conscience about that. And besides, given a choice between his own opinion and a beautiful girl’s, Subaru did not trust himself enough to think anything other than that the beautiful girl was probably the one telling the truth.
 
-From elbow to wrist, black mottled markings covered the back of his arm. Vein-like things stood out, blanketing it like an ugly tattoo. If they looked less organic, he might have passed them off as ink. But no matter how he struggled, they were part of his arm, and their grotesqueness was undeniable.
+That was not the only grounds, of course. Stronger grounds lay in the change to his body.
 
-He dug his nails into the black markings. They felt no different from ordinary skin; no pain or odd numbness came with them. His nails simply produced the sharp pain they ought to.
+“…Yeah, this really isn’t the body I had walking out of the convenience store.”
 
-If he tore through the black skin with all his strength, would it bleed? And would that blood really be red?
+Grousing that, Subaru raised his right arm and opened and closed the fist.
 
-“Subaru…” Emilia said anxiously.
+There was an arm there that had gained some sturdiness, or so it seemed to him. His palm too had gained calluses he did not recognize. They were not calluses from swinging a shinai, and in any case he had not touched a shinai in over a year. Nor did the arm’s changes stop there.
 
-“Ah! No, no, it’s nothing. I was just thinking I’d overdone it with the well-done tanning, that’s all.”
+“That’s gross…”
 
-The change was a little shocking, so he hid it behind a joke. Subaru was not especially preoccupied with scars on his body. He did feel some guilt about damaging the body his parents had given him, but he had already piled up enough guilt toward them that it hardly mattered now. Still, this covered a lot. Long sleeves, and gloves if possible, would probably keep other people from feeling sick.
+He turned the raised arm over, looked at the back of the hand, and grimaced.
 
-“Always long sleeves, legally equipped with fingerless gloves. Then danger comes, the gloves come off, and the black arm is revealed… ‘Could it be? That man is Black Arm…!’ Doesn’t that sound awesome?”
+The arm was a little more muscular, but far more than that, its appearance had turned quite grotesque. From the elbow of his right arm down to the wrist ran black mottled markings, something like blood vessels standing out under the skin, covering the arm the way a tasteless tattoo would. If the image had been less biological he might have passed it off as a tattoo, but struggle as he might, it was plainly a part of the arm, and the grotesqueness could not be denied.
 
-He waved the arm as though joking, then licked his dry lips. Including this abnormality, the girls’ explanation had become extremely credible. His newest memory was shopping at a convenience store. He had been in a tracksuit, but now wore a dirty travel outfit. His sneakers were gone, and there was no convenience-store bag in his overly tanned hand.
+Silence.
 
-He had jumped not just between worlds, but through time. Subaru remembered leaving the convenience store, blinking, and waking here. When had he lost consciousness? He had realized he was asleep, then been called awake. What filled the blank before that?
+He tried setting a nail firmly into the black mottled pattern. Traced with a finger, the texture was no different from ordinary skin. Not a trace of pain, not a trace of odd numbness. Dig in a nail, and only a correspondingly sharp pain came back.
 
-He had been summoned to another world at the convenience store, lived through time afterward, and lost his memories.
+If he tore the black skin open now with his nail, in earnest, would blood come?
 
-An otherworld summoning was precisely the dream development he had imagined over and over. What a gift, to receive it in a way he could not purely celebrate.
+And would the blood that came really be red?
 
-There was time Subaru had spent in this unknown world, and facts he did not know: that he had grown close to girls he did not know. Could he believe that? Could he believe their affection and take it as something to lean on?
+“Subaru…”
 
-There was no answer in him. He had only the two of them before his eyes: girls who knew him, who were suffering because he did not know them, and who nevertheless looked as if they wanted to help him. The more seriously he tried to weigh it, the less any conclusion would come. Their story was too much to swallow, but dismissing it would mean dismissing the pain on their faces.
+“Ah! No, no, it’s nothing. Just, I was worried I’d gotten myself tanned a little too well-done here. That’s all, that’s all.”
 
-Whatever the truth was, it was not a truth he could settle by sitting still and panicking. The immediate problem was that these two people had decided he needed them. For a Subaru who did not know which way was forward, that was at least something he could accept. They could not restore a missing past in one morning, but they could choose what to do with the present moment.
+It was a somewhat shocking change, but he covered it with a joke at the beautiful girl’s worried voice. Fortunately, if fortune was the word, Subaru was not the sort to fuss much over marks on his own body. It was not that he had no guilt about damaging a body his parents had given him, but guilt toward his parents was already piled up well past any need to earn more, so it was too late for that.
 
-Subaru did not have a better answer than allowing himself to be led by that choice, and trying not to let their courage go to waste. Until he could understand more, that was the smallest honest thing he could do for them. It was not much, but it was more useful than pretending fear had an answer.
+Still, this covered too wide an area. Long sleeves, and gloves if he could manage them, would keep from turning other people’s stomachs, he thought vaguely.
 
-“Uh, um, well! I get why you’re feeling down, but let’s pick ourselves up here!”
+“Long sleeves at all times, and I get to legitimately equip fingerless gloves. Then when things get dangerous I peel the glove off and out comes the black arm. ‘Don’t tell me that man is the Black Arm…!’ A development like that. Isn’t that hot?”
 
-The words came out in hollow cheer. Beside and across from him, the two girls wore unhappy faces, and Subaru’s heart boiled. They were hurt and troubled by this situation. The cause being Subaru sat a little wrong with him, but he was probably the only one who could do anything about it.
+Silence.
 
-He held both hands out, deliberately playing the fool. “From what I know, temporary amnesia like this can come back all at once over some little trigger. No need to worry too much. In a movie, it would all be settled inside two hours and go right back to normal. Tragedy is seasoning for the grand happy ending!”
+Waving the right arm about in that clownish way, Subaru licked his dry lips.
 
-“Sorry, I do not really know what you are talking about,” Emilia said.
+Counting this change to his arm and the strangeness of it, the girls’ explanation was extremely credible. In the first place, Subaru’s most recent memory was *just after shopping at the convenience store*. He should have finished that shopping in a tracksuit, but his present outfit was nothing like the tracksuit he was used to, more like travel clothes, dirty enough to bother him. His feet were no longer in sneakers, and his excessively sunburnt arms held no convenience-store bag.
 
-“Oh. Right…”
+He had leapt, without question, not only worlds but time.
 
-“But…” She shook her head, rubbed the corner of her eye, and smiled. “Subaru is still Subaru… mm, that is a relief.”
+Out of the convenience store, one blink, and the moment of waking. That was Subaru’s understanding of it. If so, at what moment had he lost consciousness? He had found himself in sleep, and had been called here and woken. Then what about the blank up to that point?
 
-“Eh? I-is that so? Hearing you say that makes me feel a little better…”
+Summoned to another world at the convenience store, spending the time that followed, and losing the memory of it.
 
-“There!”
+Summoning to another world, a development he had dreamed of any number of times, a dream in the fullest sense, and to end up receiving it without being able to be purely glad about it. What a gift.
 
-“Why are you suddenly hitting yourself?!”
+Subaru had time he had spent in another world he did not know, and inside that time, unknown facts of having deepened his ties with these girls he did not know.
 
-At her sharp cry, Emilia clapped both hands against her own cheeks with considerable force. The sound cracked through the room, and her cheeks turned bright red.
+Should he believe that, believe their goodwill, and make it something to lean on?
 
-“Okay, I put some spirit into myself. This will not do. Subaru must be much more troubled than we are, and we cannot keep making upset faces.”
+Nothing came.
 
-“She looks nothing like it, but this girl’s ridiculously brave…”
+“A-ah, um, well, that! I get wanting to feel down about it, but let’s pull ourselves together here!”
 
-“Come on, Beatrice!” Emilia said.
+Subaru, who had been thinking his way through all these difficult things, had suddenly produced that in a voice of forced cheer.
 
-The little girl, still frozen beside Subaru, drew back a little from her force. “B-Betty…”
+At his side and in front of him, the sunken faces of the two girls made his heart boil violently. There was no question that they were pained and troubled by this situation. If you said the cause of it was Subaru, that left him with something not entirely settled, but he was probably the only one who could do anything about it. So Subaru held both hands out toward the two startled girls and, playing the clown for all he was worth—
 
-“I know you were surprised, and I know it hurts. But we have to think about who is suffering most right now. We have to do something for him, do we not?”
+“Far as I know, this kind of temporary amnesia comes right back at some random trigger, so there’s no need for major worrying. In a movie it’d be like this: wrapped up inside two hours, everything back the way it was. Tragedy’s just the spice for a happy ending!”
 
-Emilia did not press her. She simply watched and waited. She could have forced Beatrice’s heart into motion with more words, but did not. Perhaps that was because she trusted this little girl. There was trust between them that Subaru, without memories of either, could not know. The sight made the absence of those memories feel newly sharp. Emilia knew when to wait; Beatrice could turn fear into a complaint and then into resolve. Subaru was seeing a relationship already made, but could only stand outside it, trying to learn what these two had meant to him before he woke.
+“Sorry, I don’t really understand what you’re saying.”
 
-“Subaru is… troubled right now, I suppose,” Beatrice said.
+“Huh, is that so…?”
 
-“Well, I can’t exactly deny it.”
+“But…”
 
-His tiny pride made him joke, but Beatrice did not accept it. Subaru scratched his head. “No, honestly. Yeah. I want you to help me.”
+Subaru had rattled all that off at speed, and the answer from the beautiful girl made his bluff worthless. Her words left him feeling the strength go out of him, but she shook her head at once. And then, rubbing lightly at the corner of her eye with a finger, she smiled.
 
-Her pale blue eyes widened. Their peculiar pupils looked to Subaru, for some reason, like butterfly wings.
+“Subaru is still Subaru after all… mm. That’s a relief.”
 
-“Oh, honestly! Subaru really is such a hopeless contractor, I suppose!”
+“Eh. R-really? You saying that does take some weight off me…”
 
-As if those wings had made a tornado, the little girl’s attitude changed at once. She folded her short arms and raised her voice in exasperation.
+“Hup!”
 
-“You always bring Betty nothing but trouble! If you do this again, Betty will finally wash her hands of you, I suppose!”
+“Whoa, what are you doing all of a sudden?!”
 
-“O-oh… Um, so that means?”
+Along with the spirited cry, the beautiful girl slapped her own cheeks with force that could not exactly be overlooked. A dry sound rang from the blow, delivered with both palms as though clamping her face, and her cheeks went bright red. Subaru panicked wildly at the sight, but she gave her head a light shake.
 
-“Because you honestly said you needed help, Betty will overlook it just this once. Besides, Subaru is a coward who would be lonely enough to die without Betty, I suppose.”
+“Right, I’ve put some spirit in. That was no good of me. Subaru must be far more troubled than we are, and here we are pulling troubled faces forever.”
 
-“You’re going that far?!”
+“She doesn’t look it, but this girl’s ridiculously gutsy…”
 
-Her spirits had risen with astonishing force. Without this little girl, he would be too lonely to live? What an extravagant thing to say.
+“Come on, Beatrice, you too!”
 
-“Hmph. Even if you say you forgot, Betty will make you remember soon enough. Betty’s contractor does not turn sepia in memory, no matter what happens. He is an annoying, noisy man.”
+Subaru was startled by the beautiful girl making such stout declarations with her face still red. Carrying that same momentum, she now turned to the beautiful little girl frozen at Subaru’s side. The girl in the dress shrank a little at her vehemence.
 
-“I don’t get a lot of that, but if it’s about me, that’s one hell of a thing to say!”
+“I know you were surprised, and I know you’re sad, but… we have to think about who’s having the hardest time right now. We’re the ones who have to do something for him, aren’t we?”
 
-Words like *contractor* had been tossed around in ways he could not ignore, but the girl who had been so downcast had lifted her face. For now, it would be boorish to poke at it. There would be time later to ask what a Great Spirit was, what a contractor did, and why Beatrice spoke as if Subaru depended upon her to live. He could not trade the returning spark in her expression for answers. Whatever he had been to her, it had brought her out of despair, and that alone was enough to make him hold his tongue.
+“B-Betty is…”
 
-Subaru could not say he had accepted the situation calmly. His confusion had not settled. He could not face reality all the way, nor swallow the explanation as fact. Even so, their spirit had reached him.
+Nothing followed.
 
-He stood again and pointed at the ceiling. “My name is Natsuki Subaru. I don’t know right from left, but I’m probably your friend. I know it’s presumptuous, but I have one favor to ask you.”
+The beautiful little girl faltered and hesitated over what she ought to say. At that childish confusion, however, the beautiful girl said nothing at all, only gazed steadily at her and waited for an answer. She could have piled on words and forced her heart to move. She did not. That was probably because this beautiful girl believed in this beautiful little girl. Because there was a trust between them that Subaru, who had no memories of the two, could not know.
 
-Then he held a hand out to each of them and tipped his head.
+“Subaru is… troubled right now, I suppose.”
 
-“Tell me your names.”
+“…Well, you could say that, I guess?”
 
-For some reason, Emilia caught her breath, and Beatrice blinked. But only for a moment. After a pause, the two girls slowly smiled.
+A tiny scrap of pride and a flippant tongue made Subaru say it. But the beautiful little girl was not satisfied by those words. So Subaru scratched his head.
 
-“My name is Emilia. Just Emilia. Nice to meet you again, Subaru.”
+“Ah, honestly, yeah. Yeah, I want someone to help me.”
+
+She did not answer.
+
+At having his cornered state of mind conveyed to her plainly, the little girl’s eyes widened in surprise. Pale blue eyes, with a strange pupil floating in them, which for some reason looked to Subaru like the beating of butterfly wings.
+
+“…Ah, honestly, really! Subaru truly is a hopeless contractor, I suppose!”
+
+Directly afterward, as though the beat of those butterfly wings had raised a tornado, the little girl’s manner changed enormously. Folding her short arms, she raised her voice as if utterly exasperated. At the force of it the beautiful girl smiled and Subaru’s shoulders jumped. And then the little girl aimed a finger smartly at the end of his nose.
+
+“Always, always, having nothing but trouble brought to her, Betty is thoroughly put upon, I suppose! If you do not make this the very last time, Betty will lose patience with you at long last, in fact!”
+
+“O-oh… um, so, that means?”
+
+“In light of your having managed to say *help me* honestly, Betty will turn a blind eye just this once, I suppose. In any case, without Betty, Subaru is a weakling who would be too lonely to go on living, in fact.”
+
+“You’d go that far?!”
+
+Subaru was dumbfounded at how tremendously the little girl’s mood had turned upward. To say he could not live for loneliness without her, what an enormous exaggeration that was.
+
+“Hmph, you may say you have forgotten, but Betty will have you remembering soon enough, I suppose. That Betty’s contractor is an aggravating, noisy man who will never fade to sepia inside anyone’s memories, no matter what happens.”
+
+“There’s a lot I don’t get, but if that’s about me, that’s some way to describe a guy!”
+
+*Contractor* and other terms he could not let pass seemed to keep coming up, but the girl who had been sitting with her face down had lifted it. He swallowed, for the moment, the boorishness of pressing on that.
+
+Honestly, it was still hard to say that Subaru had accepted this situation calmly. The confusion had not settled, he could not face reality all the way through, and swallowing the explanation as fact was difficult. But even so, for now, their spirit had reached him.
+
+“My name is Natsuki Subaru. I don’t know left from right, but I’m probably a friend of yours. I know it’s shameless of me, but I’ve got one request to make of you.”
+
+Standing up again, Subaru pointed a finger at the ceiling and named himself. And then, at the last, he held out a hand to the two of them and tilted his head.
+
+“I’d like you to tell me your names.”
+
+For a moment neither of them answered.
+
+At those words, for some reason, the beautiful girl’s throat closed and the beautiful little girl blinked. But that lasted only an instant. The two of them let a pause go by, then slowly wore their own separate smiles.
+
+“My name is Emilia. Just Emilia. It’s nice to meet you again, Subaru.”
 
 “Betty is the Great Spirit Beatrice, and Subaru is Betty’s contractor, I suppose.”
 
-They had told him their names. Emilia, who had slapped courage into her own cheeks and smiled despite her hurt; Beatrice, who complained while offering to help. They were names he ought to have known, and their introductions made the missing space inside him feel more unmistakable. Yet at the same time, being given those names felt like being handed the first threads of a way forward.
+And that was how they told him their names.
 
 ***
 
-And so Subaru completed what ought to be called his second first meeting with Emilia and Beatrice. At breakfast—or rather, in the place called breakfast where explanations were being given—he felt as though he sat on a bed of needles.
+Well, and so, having for the moment gotten through what ought to be called a second first meeting with Emilia and Beatrice, Subaru—
 
-Emilia and Beatrice were there, naturally. So were five more people: four women and one man. Emilia explained that they were companions traveling with Subaru to conquer this tower, though he could not tell from inside it what sort of tower it was.
+Subaru said nothing.
 
-There was a voluptuous beauty in outrageously sexy clothes, a beautiful girl with a seductive air beyond her age, a pink-haired girl with a lovely face and sharp, charming eyes, a young-faced girl wrapped in gentle warmth, and a handsome young man with the air of a noble. Everyone was beautiful. Subaru was already learning the terrifying power of an otherworld.
+At the breakfast table, an occasion that went by the name of an explanation of the circumstances, he was tasting the sensation of sitting on a mat of needles.
 
-“Personally, though, silver-haired beauty Emilia-chan is ahead by a horse length.”
+Attending along with him were, naturally enough, Emilia and Beatrice. Besides those two there were five more men and women. The ratio was somewhat lopsided, but the form of it did consist of men and women. According to Emilia and Beatrice’s account, they had been traveling with Subaru, companions vying with one another to conquer this tower, though from the inside he could make nothing of it at all.
 
-His useless mutter received an arctic response. Naturally. They had just learned that Subaru had forgotten them.
+To describe that fine set of members from one end in order: a glamorous beauty in absurdly erotic dress; a beautiful girl with an air more bewitching than her years warranted; a pink-haired beautiful girl whose lovely face was made charming by a hard glint in the eye; a beautiful girl with young features wrapped in a soft, graceful atmosphere; and then a young man with an unusually well-arranged face and an aristocratic air. That was all of them. Every one of them beautiful, and at this point Subaru understood how tremendous another world was.
 
-Even with the room’s gender balance tilted hard toward women, Subaru had no leisure to savor the good fortune. Each face turned toward him was a face he had apparently known. Each had just been told that he had left them behind in a hole in his memory. His flippant remark did not make the air any easier, but it was the only sort of remark he knew how to make when the quiet pressed in on him.
+“Well, in terms of personal preference, silver-haired Emilia-chan has a length’s lead on the field.”
 
-“I know everyone is surprised, but Subaru is in a lot of trouble right now,” Emilia said. “Even in a situation like this… no, because it is like this, please help him.”
+Silence.
 
-Emilia had helped explain Subaru’s circumstances, though it had become clear in a short time that she was not good at explaining things. Beatrice had controlled the conversation as it tried to roll in every direction, filling in the gaps. Thanks to her, everyone should have learned Subaru’s position without excess or omission.
+He had let that useless mutter drop deliberately loud enough to be heard, but the reaction was arctic. Naturally so. After all, they had only just learned of Subaru’s amnesia, of the fact that they had been forgotten. The same shock Emilia and Beatrice had taken was unavoidable for them.
 
-“Emilia-sama, may I?” the pink-haired girl asked, raising her hand.
+“So, I think everyone’s surprised too, but… Subaru is really, really troubled right now. Even in a situation like this… no, because it’s a situation like this, please lend him your strength.”
 
-“Yes.” Emilia nodded as if being addressed that way were natural. “That girl is Ram. She is a maid at the manor… Do you know what a maid is?”
+That was Emilia, who had helped with explaining Subaru’s circumstances.
 
-“No problem there. But a manor with maids, huh? Got it.”
+That said, as he had learned in a short time, she was not much good at talking. The one who had controlled a conversation forever threatening to roll off in one direction or another and explained things properly was Beatrice. Thanks to her, everyone should have received Subaru’s situation with nothing missing and nothing extra, but—
 
-Ram’s pale pink gaze pierced Subaru. “Is this some sort of prank, Barusu?”
+“Emilia-sama, may I?”
 
-“I can see why you’d suspect that, but I’m serious. Also, my name is starting to sound like a blinding spell. You’re the sister of the girl sleeping on that bed, right?”
+Raising a hand, the pink-haired girl put the question to Emilia. Addressed with *-sama*, Emilia accepted it as the most natural thing in the world and drew in her chin with a “Yes.”
 
-At that tactless wording, Ram’s eyes narrowed.
+“That girl is Ram. She’s a maid at the manor, and… maid, do you know that word?”
 
-He meant the girl who had been in the Green Room where he woke. She had bright blue hair and a face identical to Ram’s; despite all the commotion, she had slept on. Once Subaru got through that second first meeting, she was the first person he asked Emilia and Beatrice about. One purpose of tackling this tower, apparently, was to find a way to wake her.
+“No problem there… but a maid at a manor, huh. Yeah, understood.”
 
-“Sorry that I turned into trouble right when you’re trying to wake your sister. But I’m at my limit too. Save the big complaints for me after I get my memories back.”
+The pink-haired girl, whom Emilia’s footnote identified as Ram, was apparently a maid. The presence of maids suggested that Emilia was of considerable rank, he guessed, but heedless of Subaru’s inner workings, Ram drove a pale pink stare into him.
 
-“…Do you truly remember nothing? Your frivolous attitude and manner of speaking look no different from the usual Barusu.”
+“Is this some sort of bad joke, Barusu?”
 
-“When you put it that way, it sounds like I’ve got a consistent charm, and that cheers me up a little. People’s basic nature doesn’t change that easily. So treat this new me the same way you treated the old one.”
+“I figure I can’t blame you for suspecting it, but this is serious. Also, my name’s turned into a spell for blinding people. …So you’re the older sister of that girl who was asleep in the bed?”
 
-The easygoing way Subaru said it made Ram suspicious. Yet the fact that he had changed so little, enough for her to question it, did not seem bad apart from the loss of memory. At least he would not make people walk on eggshells around him. If he had become someone entirely different, perhaps their concern would have been gentler but more distant. Instead, Ram found the same frivolous tone and the same habit of meeting pressure with a joke. Subaru did not know whether to be proud or embarrassed that this was the part of himself that had survived the blankness intact.
+Ram did not answer.
 
-“Which means… whoa?!”
+He grimaced at the blockheaded way she had of naming him even as he replied, and Ram’s eyes narrowed to slits.
+
+What he had brought up was the green room where Subaru had woken, a room named, exactly as it sounded, the Green Room, and the girl who had been in it besides Emilia and Beatrice. Bright blue hair, features exactly like Ram’s. Sleeping straight through all that uproar as though it were no concern of hers, that girl had been the first person Subaru asked about once he was through his *second* first meeting. Apparently one of the purposes of coming to conquer this tower was to search out a way to open the eyes of the girl who slept and would not wake.
+
+“Sorry that I turned into a hassle right when you want to wake your sister up. But I’m honestly at my limit too. Complaints go to the me who gets his memories back, in full, with interest.”
+
+“…That way of talking. Are you truly forgetting? That shallow attitude and that mouth seem no different at all from the usual Barusu.”
+
+“Put like that, it sounds like you’re telling me I’ve got a charm that doesn’t change, so my mood picks up a little. Well, a person’s nature doesn’t shift that easily, so go ahead and deal with the new me the way you did with the old one.”
+
+Some of it was forced cheer, but Ram looked dubious at Subaru’s unburdened manner. That she could entertain such a doubt, that there was no change in him, meant he was managing a Subaru much as before. Setting the loss of memory aside, that seemed to him a fact that was not bad at all. At least where dealing with people was concerned, there was no worry of making anyone put on strange care around him.
+
+“So anyway— whoaaah?!”
 
 “Master-sama~?”
 
-The moment Subaru tried to take a breath after dealing with Ram, sweet breath brushed his ear. He leapt sideways. The black-haired beauty standing close enough to lick his left ear wore a black bikini, hot pants, and a cape. Her outfit seemed almost too deliberately aimed at a particular fetish, but that was not the surprising part. Just moments ago she had been sitting cross-legged on the floor. When had she stood and approached?
+He had just brought the exchange with Ram to a stop and was about to take a breath when a sweet gust of breath was blown into his ear, and Subaru all but jumped out of his skin. Springing hastily aside, he found that the one standing close enough to lick his left ear was a glamorous black-haired beauty. A black bikini with hot pants, and a cloak: a beauty who gave the sense of aiming rather too hard at one specialized fetish. But it was not the outfit that surprised him, it was the movement. She had been sitting cross-legged on the floor right up until a moment ago. When had she stood, and when had she come over?
 
-“Uh, um…”
+“Ah, um…”
 
-“Shaula, Master-sama’s most beloved disciple and Star Keeper of Pleiades Watchtower!”
+“Shaula’s the name, Master-sama’s most beloved disciple and the Star Keeper of this here Pleiades Watchtower!”
 
-“Star Keeper…? And Master-sama means me?”
+“Star Keeper…? And this Master-sama, that’s supposed to be me…?”
 
-“Yes, sir!”
+“Yes it is!”
 
-Shaula nodded at him with a smile as bright as the sun. Her cheerfulness overturned Subaru’s impression of her. She looked the most mature woman in the room, and her clothes gave her an intensely adult allure, but she behaved like a child—or a puppy thrilled to have its owner’s attention.
+With a smile that rivaled the sun, the beauty—Shaula—nodded at the Subaru pointing at himself. At that smile, so utterly without a shadow on it, his impression of her turned completely over. By looks alone she seemed the most fully grown woman there, and with the getup on top of it he would have expected a very adult sort of allure, and yet her manner was like a child’s. Or perhaps like a puppy so glad of being paid attention that it cannot contain itself. In fact, Shaula did not betray that impression of Subaru’s in the least, shaking the long black hair bound at the back of her head like a tail.
 
-Her long black hair, tied behind her head, swished like a tail. “Still, Master-sama never learns and never gets tired, do you~? How many times do you have to forget me before you’re satisfied?”
+“Still, Master-sama, you really never learn and never get tired of it, huh~. How many more times you gotta forget about me before you’re satisfied?”
 
-“This is not a matter of learning or getting tired! Wait, I lose my memory that easily? Did crossing dimensions make it fall out easier?!”
+“This isn’t on the level of learning or getting tired of it! And more to the point, do my memories really go poof that often?! Did crossing dimensions make them fall out easier?!”
 
-He stared around the room. He was reluctantly accepting amnesia, but if it was frequent, that was another matter. It was not a constitution anymore; it was a disease. If this world’s endemic illness was amnesia, it was a lot more than hard to live in.
+At Shaula’s breezy assessment, Subaru’s eyes went round, and he looked around for confirmation. He was grudgingly coming to accept the fact of the amnesia, but if it happened frequently that became another matter entirely. That was not a constitution, that was a disease. If some endemic illness of another world was taking his memories, *hard to live here* would not begin to cover it.
 
-“Do I lose my memories that often?”
+“Well? Do I lose my memory that often?”
 
-“Of course not. Calm down, I suppose,” Beatrice said, holding Subaru’s left hand as she had all along. She glared at Shaula. “And do not confuse Subaru so much, Shaula. He had only just calmed down.”
+“There is no possibility of that, so calm yourself, I suppose. Shaula, you are not to confuse Subaru so much either, in fact. He has only just settled down…”
 
-“I wasn’t trying to trouble Master-sama. But if Master-sama gets so full of thoughts about me, maybe that’d be nice. I’ll become a femme fatale. Does Master-sama like femme fatales?”
+Holding Subaru’s left hand, Beatrice, who had stayed at his side the whole time, let out a sigh to that effect. She turned a flat, sidelong glare on Shaula, and Shaula stuck out her tongue with a “Bleh.”
 
-“At the moment, a femme fatale would only add to the confusion, so no thanks. I want help from an angel, goddess, or fairy. I’m good on half-naked big sisters.”
+“It’s not like I was trying to give Master-sama a hard time~. Ah, but if it means Master-sama’s head gets filled up with me, maybe that’s fine too. I’ll be a femme fatale. Master-sama, you into the wicked type?”
 
-“Chee, you’re mean~! Even though I’m so bouncy-bouncy~.”
+“At this point in time wicked only helps out the confusion, so no thanks. What I want right now is a hand from an angel or a goddess or a fairy, so I’m all stocked up on half-naked big sisters.”
 
-Subaru smiled wryly and declined Shaula’s eager advances. He could not say they felt bad, exactly. But the affection she gave was for the Subaru she called Master-sama, not the Subaru of this moment. Then again, Emilia’s and Beatrice’s warmth was the same.
+“Aww, you’re mean! I’m this bouncy and you’re still mean~”
 
-That was what made it difficult. Every kindness directed his way had been earned by someone he could not remember being. He was grateful for it, and at the same time uneasy about taking it as his own. The Subaru they knew was a person with a past in this tower, with promises and bonds and an absurdly affectionate disciple. The Subaru sitting at this table only had their testimony.
+At Shaula’s pushily high-affection behavior Subaru declined the offer with a wry smile. Honestly, if you asked whether it felt bad, it did not, but the goodwill she was pointing at him was not for the Subaru of this moment; it belonged to the Subaru she looked up to as *Master-sama*.
 
-“Onii-san is reaaally a troublesome person, isn’t he~?”
+Once he started saying that, the same went for Emilia’s and Beatrice’s fondness, but—
 
-The sweet, childlike voice came from the little girl with dark blue hair braided into plaits. She was about Beatrice’s apparent age, but unlike the fairy-like Beatrice, she had a cute face that was still plainly human. She gave Subaru a languid, grown-up glance that did not suit it.
+“Rea~lly, onii-san, you’re an awfully troublesome perso~n.”
 
-“You look like the sort of kid who’d have something to say to the parent who raised her, baby.”
+Heedless of Subaru’s inner workings, a young girl offered that comment in a sugary voice. In appearance she was of an age with Beatrice, but unlike Beatrice, who could be mistaken for a fairy, this was a girl with a pretty face still inside the human range. Deep blue hair worked into braids, and a languid sidelong look aimed his way that did not suit that appearance at all.
 
-“You shouldn’t do that~. Onii-san would definitely not get along with Mama. Anyway, we’re talking about onii-san’s memories, aren’t we~?”
+“That’s a bearing that makes a guy want to have a word with the parents who raised you, baby.”
 
-“Even so, it’s not like they’re about to come back. Right now, learning your name matters more. Tell me, and it’ll be the first step toward getting friendly again.”
+“Hm. You’d better not do tha~t. Onii-san, you’d absolutely not get along with Mama~. Anyway, right now we’re talking about onii-san’s memories, aren’t we~?”
 
-“Pfft… getting friendly?”
+“Even so, it’s not like there’s any prospect of getting them back right away… more than that, your name matters more right now. Tell me, and it’ll be the first step to getting friendly again.”
 
-She covered her mouth and laughed lightly. It was not mockery or exasperation, though it resembled both. Subaru did not understand why she laughed.
+“Pff… friendly, he sa~ys.”
 
-“I’m Meili, onii-san. If you haven’t forgotten how good you are at sewing along with your memories, I want you to make me another stuffed animal~.”
+Something in it amused her; the girl put a hand to her mouth and laughed at Subaru in a light voice. It resembled scorn, and it resembled exasperation, and yet it was neither of them. Subaru had not the slightest idea why he should be laughed at that way.
 
-“Oh, one of my hidden talents is out in the open? Then I must have spoiled Meili a lot. Like Beatrice, you’re a little-sister type?”
+“It’s Meili, onii-san. If you haven’t forgotten how to do your good sewing along with your memories, I’d like you to make me another stuffed animal~.”
 
-“That girl is an assassin who came to kill Subaru and Betty, I suppose,” Beatrice said.
+“Oh ho, one of my hidden talents is out. Which would mean I must have doted on Meili quite a bit. Same as Beatrice, then. A little-sister type?”
+
+“That girl is an assassin who came to kill Subaru and Betty, I suppose.”
 
 “What kind of joke is that?!”
 
-No one denied Beatrice. Subaru looked at Meili, but she only gave him a thin smile and waved. Whatever the truth, a child assassin was very fantasy-like, so he would keep the fact somewhere in mind.
+It was a fairly heavy joke from Beatrice, but for some reason nobody denied it. Surely not, Subaru thought, and looked at Meili, but she only smiled thinly and waved a hand at him. Whatever the actual state of affairs, a child assassin was an extremely fantasy sort of thing, so he wanted at least to file it away and keep it in mind.
 
-“So we have Ram, Shaula, and Meili. That leaves…”
+“So, that’s introductions from Ram, Shaula, and Meili in a row…”
 
-He looked to the last two: the scarfed girl with light purple hair, and the handsome young man. Neither had said a word about Subaru’s situation. Subaru wanted to put considerable hope in the one man here amid all these women.
+Shelving Meili’s assorted problems, Subaru turned his gaze on the remaining two, the pale purple-haired beauty in the scarf and the finely featured young man. In this gathering, those two were the only ones who had not said a single word during his explanation. For Subaru’s part, in a place this heavily weighted toward women, he rather wanted to invest considerable hope in the young man, the only other member of his own sex.
 
-But the young man’s yellow eyes trembled, and he was silent with something desperate about him. It was enough to make even Subaru, renowned for deliberately breaking the mood, hesitate to approach. He almost seemed the person most shocked in the room.
+The young man made no sound.
 
-“Could we give him… give him a little time to calm down?” the scarfed girl asked, lifting one hand.
+Yellow eyes trembling, silent, he had something harrowing about him. There was an air to it that made speaking to him lightly difficult, and Subaru could not easily broach it. Subaru had a certain reputation for reading the mood and then deliberately breaking it, but even so, the young man’s state was more than enough to make him hesitate to step in. Enough to make him think that of everyone in this room, the one taking the greatest shock might well be him.
 
-Her clothes were heavier than the others’, and despite her cute appearance, she spoke in a masculine tone. Subaru felt rescued by the suggestion. Emilia and the others had been wondering what to do too.
+“A little…”
 
-“Yeah. You’re right. It was sudden, and I definitely surprised him…”
+“Mm.”
 
-“In my judgment, it is not only that, but…”
+“I’d like to give him a little time to settle. Would that be all right?”
 
-“Ah, so you really are a boyish ‘I’ girl.”
+The one who spoke in the young man’s place, raising a hand lightly, was the beauty in the scarf. Dressed more warmly than anyone else there, she opened with a mannish way of speaking that did not match her cute looks, the air of what people call a *boku*-girl.
 
-She gave a wry smile and toyed with her scarf. “For now, call me Anastasia. I had planned to make a surprising confession of my own if your shocking announcement had not come first, but the order was reversed.”
+At any rate, her words were a rescue. Subaru and Emilia and the rest had all been racking their brains over what to do.
 
-“A surprising confession.”
+“Ah, yeah, right. It was sudden, and there’s no question I gave him a shock…”
 
-What kind of confession could that be? Subaru wondered, but Anastasia only smiled faintly. Emilia and Beatrice also looked confused, though it felt slightly different from not knowing what Anastasia meant.
+“By my reckoning it isn’t only that, but…”
 
-“In any case, if Knight Julius needs time to settle himself…” Ram rose and brushed her knees off. “Let us prepare breakfast in the meantime. Emilia-sama, may I borrow Barusu to fetch water?”
+“Ah, so you really are a boku-girl.”
 
-“Hm?”
+The girl who looked exactly like a boku-girl was in fact a boku-girl.
 
-Ram’s desire not to let the situation stagnate was dependable, but perhaps too rational. Emilia looked surprised, particularly at sending a Subaru with amnesia to fetch water.
+With a thoughtful air about her, toying with the scarf, the girl smiled wryly at Subaru’s words.
 
-“Subaru’s memories are still unclear. Wouldn’t it be better to let him rest?”
+“For now, let’s say I go by Anastasia. In fact, if it weren’t for that shocking confession of yours, I’d have been making a surprising confession of my own instead. The order got turned around.”
 
-“Resting will not make his memories return. Barusu said as much himself. And with or without memories, Barusu has duties as Roswaal-sama’s servant. I will not have him think he can slack off because he has become a little more forgetful.”
+“A surprising confession, huh.”
 
-“Pretty harsh, Ram-chan… Ram-san?”
+What sort of confession she had meant to make, Subaru genuinely wondered, but Anastasia only smiled thinly and did not answer. And what also caught at him was that Emilia and Beatrice wore confused faces at that exchange. It was not quite that Anastasia’s confession, that its contents, were unknown to them either. The impression he got was a little different from that.
 
-Ram glared at him, and Subaru shrank his shoulders. Still, she had a point. He knew he was in a difficult position, but being handled too carefully felt uncomfortable. And seeing Julius supported by Anastasia with his head lowered, Subaru thought he might be better off outside until the man calmed down. Perhaps that was why Ram had taken him out.
+“In any case, if the knight Julius needs time to settle down… let us use it to prepare breakfast. Emilia-sama, may I borrow Barusu to fetch water?”
+
+“Eh?”
+
+Standing and brushing off her knees as she said it was Ram.
+
+Her attitude of disliking a stalled situation and putting the time to use was dependable. On the other hand there was a part of him that wondered whether it was not a little too rational, and the unexpected offer left Emilia looking startled too. Above all, the judgment to bring the amnesiac Subaru along for the water—
+
+“Subaru’s memories are still all hazy, so I think it would be better to let him rest…”
+
+“Letting him rest offers no prospect of the memories returning. Barusu said so himself. And with memories or without them, Barusu has his role as Roswaal-sama’s servant. I cannot have him thinking he may slack off merely because his forgetfulness has gotten a bit worse.”
+
+“That’s pretty scathing, Ram-chan… Ram-san?”
+
+No answer came.
+
+Glared at, Subaru pulled his shoulders in and shrank. Still, there might be something to Ram’s argument. Subaru was aware that his own position was a difficult one, but being handled with excessive care was uncomfortable too. And besides—
+
+Silence.
+
+Looking at the young man with his head down, supported by Anastasia, Subaru felt it might be better for him not to be here until the man had settled. Or perhaps she had sensed as much, and taking Subaru out of the room had been the aim.
 
 “If that’s it, you’re not to be underestimated, Ram…”
 
-“In any event, come along, Barusu. I expect nothing of your other abilities, so at least learn to fetch water.”
+“…In any case, we’re going, Barusu. I expect nothing of your other abilities, so at least become capable of fetching water.”
 
-“We could come too—” Emilia began.
+“Ah, we’ll come too…”
 
-“Indulging him too much will not be for Barusu’s sake.”
+“Coddling him too much will do Barusu no good.”
 
-Emilia tried to object, but Subaru interrupted with, “Now, now.” “Ram’s got a point. My head’s a mess, but there’s nothing wrong with my body. And I hear I’m a servant? An errand boy? Something like that. Let me get back to work with fetching water, at least.”
+Whether calling her by the plain name had been the right answer, Ram did not argue against what Subaru had said. Instead she stopped Emilia, who had tried to keep the departing Subaru company. Emilia started to answer back, but Subaru cut in with a “now, now.”
 
-“Subaru is not a servant. He is my—”
+“Ram’s got a point. Setting aside what’s in my head, there’s nothing wrong with my body, and from what I hear I’m a servant? An errand boy? Something like that, so let me get back on the job as far as hauling water goes.”
 
-“Your what? —! Don’t tell me, I’m your, um, b-boyfriend kind of…”
+“…Subaru isn’t a servant, he’s my—”
 
-“No, nothing like that at all.”
+“Your what? Wait. Could it be, um, uh, a l-lover, sort of…”
 
-“Nothing like that at all! Right. Of course…”
+“No, not at all like that.”
 
-He had eagerly dared to hope and been shot down without mercy. Emilia was exactly his type, but she was too high above him for it to be possible that he could touch such lovely petals, memories or no memories.
+“Not at all like that! Well, yeah, sure…”
 
-It was not only that she was beautiful. She had met his confusion with concern, rallied Beatrice when Beatrice faltered, and tried to protect him from being pushed too hard. To Subaru, who had known her for only the short time since opening his eyes, that was already enough to make her seem impossibly distant and bright. It made the matter of what she had almost called him all the more dangerous to dwell on.
+He had ventured it snorting with hope, and Emilia had shot him down without ceremony. There was no question she ran straight down the line of his taste, but she was a bloom on too high a peak for his hand to reach. Memories or no memories, could a Subaru like him ever touch petals as lovely as these?
 
-“Anyway, I’m fine. Please take care of him. I hope he’ll be a little better by the time I’m back.”
+“Anyway, never mind me, look after him over there. I’d be glad if he’s pulled himself together a bit by the time we’re back…”
 
-“…Yes, you’re right. I understand. I’ll try to talk to him.”
+“…Mm, you’re right. All right. I’ll try somehow to talk with him.”
 
-Jokes aside, Subaru quietly indicated Julius. The man was speaking with Anastasia, but had not recovered. Emilia and Beatrice helping him might set things a little right. Subaru had a feeling he should not expect much from Shaula or Meili.
+Jokes set aside, Subaru dropped his voice and pointed toward the young man as he told her. The young man appeared to be exchanging some words with Anastasia, but he had not pulled himself back together. It would be a help if Emilia and Beatrice went at him with real warmth and put him partway right. As for Shaula and Meili, he somehow felt it was better not to expect much.
 
-“Beatrice, I’m counting on you. You’re my contract kid.”
+“So, Betty, you’re my one reliable pillar. I’m leaving it to you, contract-kid.”
 
-“…Betty would like you to stop calling her that.”
+“Hm. I would rather you stopped calling me that, I suppose.”
 
 “Hm? Really? Then, Beatrice?”
 
-“For the moment, that will do, I suppose. Betty accepts Subaru’s request.”
+“…That will do for now, I suppose. Subaru’s request is accepted, in fact.”
 
-Subaru thought he had chosen something wrong, but could not grasp what. Beatrice released the hand she had held and glanced toward Ram.
+Beatrice, who had been holding his hand, made a small objection to the way Subaru called her. From the reaction he gathered he had apparently picked something wrong, but he could not get hold of any more than that. Releasing the hand of the Subaru who was off to fetch water, Beatrice sent a glance toward Ram.
 
-“Elder sister, Betty entrusts Subaru to you.”
+“Elder of the sisters, Subaru is left in your hands, I suppose.”
 
-“Yes. Though it is not far, and it is not as though there is danger—”
+“Yes. Though it is not so far a distance, and whether there is any danger in it…”
 
-“Subaru lost his memories in a place where there should have been no danger.”
+“It was in a place with supposedly no danger that Subaru dropped his memories, I suppose.”
 
 “True.”
 
-“Guh. Can’t argue with that…”
+“Urk, I can’t argue…”
 
-Emilia returned from the far end of the room carrying a bucket and offered it to Subaru. “Go slowly with Ram. I’ll do my best to be able to talk to him before you return.”
+Subaru tasted chagrin at the exchange between Beatrice and Ram. And then, to that Subaru, Emilia came back from the edge of the room carrying a bucket. She held the bucket out to him.
 
-“Yeah, I’ll do my best. I’m counting on you too, Emilia-chan.”
+“Take it slowly with Ram. I’ll do my best so we can talk by the time you’re back.”
 
-“…Mm. Okay.”
+“Yeah, I’ll do my best. Hold down your end too, Emilia-chan.”
 
-Her answer seemed delayed for an instant, but he had no chance to ask. Ram called, “Barusu,” and Subaru left with the bucket. Before going, he glanced at Julius, but the man still could not speak with him.
+“Hm. Mm.”
 
-“Can I ask what’s up with that?” Subaru said as he walked the corridor with Ram.
+For an instant there seemed to be a gap before her answer, but he could not pursue it.
 
-“Knight Julius? That is cruel of you to ask, Barusu.”
+Chivvied along by a Ram who called out “Barusu,” Subaru left the room with the bucket in one hand. Just before he went he shot a glance toward the young man and the others, but they were not yet in any state for exchanging words.
+
+“…Is it all right if I ask what that was about?”
+
+“The knight Julius? That is a considerably cruel thing to do, Barusu.”
 
 “Cruel, huh…”
 
-All he learned was the young man’s name, and that it was as sleek as the man himself. Emilia and Beatrice could handle him. Ram had intentionally led Subaru out like this, so surely fetching water was not truly her only purpose.
+Walking the corridor, the two of them, Subaru had made a topic of the party left behind in the room, and in particular of the young man shocked to the point of being unable to produce a word. Ram’s answer to that was *cruel*; what he had learned amounted to the young man’s name being Julius, and the impression that even the name was a smart one.
 
-“There’s something else, right?” Subaru asked once they had gone a little way. “Why take me out like this?”
+“I’ll leave that guy to Emilia and Beatrice, but you went out of your way to lead me out here like this. Don’t tell me the water was really the whole point?”
+
+A little away from the room, Subaru went at Ram with a straight ball.
 
 Ram said nothing.
 
-“No response. I’m not saying I was sure. Maybe I’m wildly off base and just made myself look like an idiot with a smug ‘There’s something, right?’ face.”
+“Silence, huh. Well, it’s not like I had any real conviction about it, and maybe I’m way off the mark and about to embarrass the hell out of myself.”
+
+Nothing again.
+
+“…Could it seriously just be the water? Um, in that case, I’d like you to forget what I just said, because, well, the smug face going *there’s something going on, right?* is kind of a lot.”
 
 Still nothing.
 
-“Wait. Was it really only to fetch water? If so, please forget I said anything. The whole smug-face thing is a little—”
+“Hm?”
 
-“Enough with the boring act, Barusu.”
+Since there was no reaction, Subaru’s cheeks stiffened at the thought that he might really be off the mark. But in the middle of going on with his patch-up words, Ram abruptly stopped walking. Having gone two steps or so past her, Subaru halted and turned back. And she swept her pink hair up lightly.
 
-Ram stopped. Subaru took two more steps, then turned back. She swept her pink hair aside, a trace of anger in her pale red eyes.
+“Enough of this. Drop the tedious performance, Barusu.”
 
-“Huh? An act?”
+She said it with a faint anger lodged in her pale pink eyes.
 
-“We went to the trouble of changing places. You understand, do you not? Do not make a woman embarrass herself so much. How indecent.”
+“Huh? Performance, as in…”
 
-“Indecent?”
+“We have gone to the trouble of changing locations, so you must understand. You ought not to shame a woman like this. How lewd.”
 
-Subaru frowned, entirely lost, while Ram hugged one elbow and shook her head in weary exasperation.
+“‘Lewd,’ she says.”
 
-“Barusu has surely thought up another one of his worthless schemes. Emilia-sama cannot play at hiding intentions, Anastasia-sama belongs to another camp, and Shaula cannot be trusted. But at least tell Ram what you are planning.”
+Wondering what on earth was being said to him, Subaru frowned, kneaded by confusion. Meanwhile Ram held her own elbow and shook her head, exasperated.
 
-Her meaning was clear enough: then she could deal with it when the time came.
+“Knowing Barusu, you have thought up something disgraceful again. Emilia-sama cannot dissemble, Anastasia-sama belongs to another camp, and Shaula cannot be trusted, but at the very least tell me what you are plotting.”
 
-Subaru let his eyes wander and scratched his black hair with his black right arm. “Um. Ram, I kind of get what you’re saying, but… I’m sorry. This isn’t an act or a scheme. I really have completely lost my memories. I can’t live up to what you expect.”
+That way it would be easier to respond when the moment came.
 
-“Obstinate. Barusu always carries everything alone, but this time it will not do. Ram has Rem to think of. Let Ram be involved.”
+With that nuance loaded into it, Ram delivered the words to Subaru flatly.
 
-“No, I’m telling you…”
+Taking it, Subaru’s eyes wandered, and he scratched weakly at his black hair with his black right arm.
 
-His words would not move her. It was true that the amnesia was hard to accept, but this much stubbornness left Subaru helpless. What possible use would pretending to lose his memory have while they were trying to conquer a tower?
+“Uh, well. Ram, this argument of yours is, look, it’s not that I don’t follow it, but…”
 
-“Ram does not know that either. But Barusu must have a plan of his own. Tell Ram all of it. Ram will keep it secret properly.”
+“But?”
 
-“Sharing a secret between just the two of us is tempting, but…”
+“Sorry, but this isn’t a performance or an act or a scheme. My memories really have dropped clean out of me. So I can’t live up to your expectations.”
 
-She did not know what was going on, but she was certain Subaru had an answer. That astonished him so much he was almost exasperated. Such vague reasoning did not give him anything to say. How highly did she think of him, to say *Subaru would*?
+“Stubborn. Barusu taking things on alone is nothing new, but this time that will not do. Rem is riding on this for me too. Cut me in properly.”
+
+“No, like I said…”
+
+Which of them was the stubborn one, he wondered, at his wits’ end before a Ram who refused his words so obstinately. There was no question that the amnesia itself was hard to accept, but with her this bullheaded about it, Subaru had nowhere left to go. And anyway, in a situation like conquering a tower, what use would putting on an act of amnesia be?
+
+“I do not know that either, but Barusu will have some plan of his own. So tell me all of it, from top to bottom. I will keep it a proper secret.”
+
+“A secret shared just between the two of us is tempting, but…”
+
+She did not know the inner workings, but Subaru must have some idea in mind. At Ram’s argument, past being surprised, he was faintly exasperated. Pressed with reasoning that vague, Subaru had no way to answer at all. In the first place, *if it is Barusu*—just how far did she overrate him?
+
+But at those thoughts of Subaru’s, Ram—
 
 “Barusu.”
 
-“Yeah? Hey!”
+“Hm? …Hey, whoa?!”
 
-Ram stepped forward and suddenly knocked the bucket out of Subaru’s left hand. Metal struck the stone floor, and the hard sound rang through the corridor. Before Subaru could protest, she grabbed his collar and shoved him into the wall.
+Closing the distance between them by a step, Ram swung her arm and knocked the bucket out of Subaru’s left hand without warning. Metal struck the stone floor and a high sound rang down the corridor. He was startled by it and began to raise his voice, demanding to know what she was doing. But—
 
-Pain ran through his back. Only afterward did he realize that the small girl in front of him had done it, and he could not understand why.
+“Guh.”
 
-“What do you think you’re—”
+Seized by the collar, before he understood it his balance was gone and he was pinned against the wall. A pained sound leaked out of him at the impact on his back, and Subaru realized belatedly that this had been done to him by the small girl standing directly in front of him. He realized it belatedly, and he did not understand her aim.
 
-“Speak. If you do not stop this, Ram has methods of her own.”
+“You, what do you think you’re—”
 
-“Damn it, you really don’t get it! I’m telling you there’s nothing! I’m not lying! I—”
+“Say it. If you will not stop this, I have my own ideas.”
 
-Her low threat and the violence pushed Subaru’s patience past its limit. If she would not believe him after all this, then he would grab the slender wrist clutching his collar and—
+“Kh! You’re one thick-headed woman! I told you, there’s nothing! I’m not lying! I—”
 
-“Just tell me everything!”
+Threatened in that low voice, and with violence done to him on top of it, Subaru’s patience reached its limit as well. If she would not try to believe him even after all this. And so, as he moved to grab the slender wrist of the hand at his collar—
 
-Subaru’s anger drained from his ears.
+“Just tell me, tell me everything!!”
 
-It was not only the surprise. He had been startled by the sudden shout, and his strength had left him at once. But something else stopped him even more.
+He said nothing.
 
-The bucket lay on the floor beside them, its ringing long since died away. The corridor was otherwise silent. Ram’s fingers were still twisted in his collar, but the threat had drained from the grip. Subaru could not reconcile this trembling girl with the sharp, composed maid who had scorned him all through breakfast. The difference was too stark to be an act.
+The roar of a voice thrown at him at that range, and the anger drained out of Subaru through his ears.
 
-“Tell me… everything.”
+It came from surprise, but not only from that. There was surprise. Startled by the sudden shout, he had let the strength go out of him on reflex. But more than that, what had stopped Subaru’s hand was something else.
 
-Her voice shook terribly. Though Subaru had no memories, it struck him. Whether that was merely because it betrayed his impression of Ram, or for some other reason, he could not tell.
+“Tell me everything…”
 
-“Please,” she said, pressing her forehead against his chest. “Please tell me everything.”
+Her voice was shaking terribly.
+
+At that, memories or no memories, Subaru was shocked. Whether the shock he took was simply that the impression he had held of her had been betrayed, or whether there was some other reason for it, was not clear.
+
+“…I’m asking you, please. Tell me everything.”
 
 “R-Ram?”
 
-“Please.”
+“…Please.”
 
-The force she had possessed moments before was gone. Her voice had become nothing but pain. It was not tearful. She was not fragile enough for that. It was not a lament. She was not kind enough to herself for that.
+Weakly, forehead pressed against Subaru’s chest, the girl let those words out in a trembling voice. Every trace of the force she had carried a moment ago was gone, and what was left had been reduced to something purely grief-stricken.
 
-But the grief and anger inside it had nowhere to go. Toward whom? Toward where?
+Not a tearful voice. She was not that fragile.
 
-“If Barusu forgets, then Ram… Rem…”
+Not a lament. She was not that kind to herself.
 
-Silence swallowed the name she could not finish.
+Only, the bitterness lodged in the voice had nowhere to go.
 
-“Rem. That child…”
+At whom, toward where, was it meant to be directed?
 
-Rem was her sister’s name. The sleeping princess lying in the Green Room bed, a girl who looked exactly like Ram. Subaru could not imagine what had passed between that girl, her sister, and Subaru. But he understood one thing: Ram had genuinely clung to something Subaru had forgotten.
+“If Barusu has forgotten, then I… Rem…”
 
-“…I’m sorry.”
+Subaru said nothing.
 
-Subaru let his arms hang and apologized in a faint voice to Ram, who kept her face hidden against his chest. Was he apologizing for forgetting, or for having no answer? Surely it was both, and feelings beyond either as well.
+“Rem, that girl…”
 
-Ram said nothing more. Subaru could say nothing either. He closed his eyes, feeling her grip tighten on his clothes.
+Rem. That was her sister’s name. The *sleeping princess* laid out on the bed in the Green Room, the girl who was her double down to the last detail. What history there had been between that girl, and this elder sister in front of him, and Subaru, the present Subaru could not so much as imagine. But that Ram had been clinging in earnest to something Subaru had forgotten, that much he understood.
 
-Only the fallen bucket watched the two of them, helplessly.
+“…Sorry.”
+
+Arms hanging loose at his sides, Subaru apologized in a thin voice to a Ram who kept her forehead pressed to his chest and showed him nothing of her face. Was he apologizing for having forgotten, or for being unable to give her any answer? Surely it was both, and there were surely other feelings in it too that belonged to neither one alone.
+
+Silence.
+
+Ram said nothing further. Subaru, unable to say anything either, closed his eyes at the feel of her grip pulled tight on his jacket.
+
+Only the rolling bucket watched the two of them, and the state they could do nothing about.

@@ -52,7 +52,7 @@ He had known in theory that the human body was a mass of fat, but did it truly m
 
 “This is the second time you’ve shown that rare kindness of yours?”
 
-“What appalling insolence to direct at Ram, who is compassion and mercy incarnate. The others have returned while you wasted our time.”
+“What appalling insolence to direct at me, who am compassion and mercy incarnate. The others have returned while you wasted our time.”
 
 Ram pointed her lantern toward the left from Subaru’s perspective, her own right. Another light was approaching from farther inside the cavern. The lantern bobbed one head higher than Ram’s, and as Subaru already knew, it belonged to Anastasia, riding astride Patrasche.
 
@@ -70,7 +70,7 @@ It was the same opening as before. Ram pinched up her skirt and curtsied, just a
 
 “Thank you for your concern. Yes, I understand…or mean to.”
 
-Though Ram answered Anastasia’s concern from atop the earth dragon in something like her usual manner, it was not quite the same. Since Ram had the lantern this time, Subaru could see her profile clearly.
+Though Ram answered the concern Anastasia offered from atop the earth dragon in something like her usual manner, it was not quite the same. Since Ram had the lantern this time, Subaru could see her profile clearly.
 
 Anastasia had been right in the previous loop. The faint exhaustion in Ram’s face revealed just how badly being separated from Rem had shaken her.
 
@@ -78,7 +78,7 @@ Anastasia had been right in the previous loop. The faint exhaustion in Ram’s f
 
 “You’re takin’ this better than I expected, Natsuki-kun,” Anastasia observed. “Or did Ram-san give ya some special charm while ya were alone?”
 
-“Regrettably, leaving Ram alone with Barusu will cause nothing to happen,” Ram replied. “Barusu will merely be found stabbed to death the next day.”
+“Regrettably, leaving me alone with Barusu will cause nothing to happen,” Ram replied. “Barusu will merely be found hacked to death the next day.”
 
 “What’re you, the werewolf in a game of Werewolf? That’s terrifying.”
 
@@ -112,7 +112,7 @@ He prayed nothing terrible had happened to them. Prayed they had not been hurt s
 
 “I tried, but it’s no good. If the path were open, Beako should be able to feel me from her side, but…the connection’s too weak even when I try to call her.”
 
-“Could be the miasma,” Anastasia said. “Echidna’s always complainin’ that spirits can barely breathe here too. Emilia-san was the only one who stayed well, after all.”
+“Could be the miasma,” Anastasia said. “Echidna’s been grumblin’ now and then that spirits can barely breathe here too. Emilia-san was the only one who stayed well, after all.”
 
 “Maybe Beako was feeling it too.”
 
@@ -204,7 +204,7 @@ He rose with a grimace at the faint pain in his nape, brushed away the sand, and
 
 “Under the dunes…” Ram murmured. “Let us hope this is not a Sand Worm burrow.”
 
-“Could be something even worse.”
+“Could be something even worse,” Subaru said.
 
 Anastasia pulled her robe closed to show how chilled she was, and Ram agreed with her. Subaru nodded along, weaving a small amount of truth into their speculation.
 
@@ -216,13 +216,13 @@ If he faced it head-on again, he was confident he would die in precisely the sam
 
 “It isn’t only Sand Worms,” Subaru said. “We could run into any of the Witchbeasts that lived in these dunes. We should talk through how to deal with them.”
 
-“Yes. Though all Ram has is her own knowledge and what Meili told us along the way. And that is probably limited to ordinary Witchbeast behavior.”
+“Yes. Though all I have is my own knowledge and what Meili told us along the way. And that is probably limited to ordinary Witchbeast behavior.”
 
 “The miasma seems to have made the Witchbeasts in the Augria Sand Dunes more ferocious,” Anastasia added, “and there are creatures here that shouldn’t be, ecologically speakin’. Even so, some knowledge is better than none.”
 
 Ram and Anastasia nodded at Subaru’s proposal, and as they continued their search deeper into the cavern, the three of them discussed Witchbeasts.
 
-“Sand Worms stand out for their hideous appearance and stench,” Ram explained, “but despite their ferocity, their bodies are not especially strong. They make large targets as well, so Ram’s magic can kill them easily. Even Barusu’s whip might not be entirely useless.”
+“Sand Worms stand out for their hideous appearance and stench,” Ram explained, “but despite their ferocity, their bodies are not especially strong. They make large targets as well, so my magic can kill them easily. Even Barusu’s whip might not be entirely useless.”
 
 “Seriously? I can hurt one with the whip?”
 
@@ -254,7 +254,7 @@ If it had some simple weakness, like fire making it vulnerable to water, that wo
 
 “…Sorry, but nothin’ comes to mind,” Anastasia said at last. “Ram-san?”
 
-“Regrettably, neither does Ram. Merely hearing the description fills me with disgust.”
+“Regrettably, neither do I. Merely hearing the description fills me with disgust.”
 
 “So you don’t know…”
 
@@ -284,7 +284,7 @@ With no way to prepare for the centaur, all he could do was warn them of the dan
 
 “I’m calling it a centaur for now, but I think it’s seriously bad news. A mane grew out of the human torso’s back, and it burned like fire. It looked really persistent. Well, it didn’t have a face, so I can’t know that, but I got that kind of feeling. Worst case, it might be following us.”
 
-“Why did you leave something worse and worse each time you describe it alone?” Ram asked. “Do you want to die?”
+“It sounds worse each time you describe it. Why did you leave such a thing alone?” Ram asked. “Do you want to die?”
 
 “I’ll admit my explanation just now gave the wrong impression.”
 
@@ -402,7 +402,7 @@ Since Ram did not correct her, the translation was accurate enough. In short, bo
 
 His happiness was short-lived. The two of them readily kicked aside his declaration of responsibility.
 
-How much of Anastasia Scarfdna’s imitation truly meant was unclear, but Subaru would do everything he could to keep them from regretting this. That feeling, at least, was real.
+How serious Scarfdna was about her imitation of Anastasia was unclear, but Subaru would do everything he could to keep them from regretting this. That feeling, at least, was real.
 
 “Besides, persuasion wasn’t our only hurdle.”
 
@@ -456,6 +456,8 @@ She had chosen silence until now, only to suddenly cry out in apparent refusal a
 
 Patrasche believed they would make it safely out of here.
 
+Then silence settled over them again.
+
 Their order had not changed. Subaru led, with Patrasche behind him. His lantern illuminated several yards of passage and let him check his footing as their search continued.
 
 Their speed, however, had dropped dramatically compared with the path so far. They were moving far more slowly than they had when taking the left passage before Subaru Returned by Death.
@@ -474,7 +476,7 @@ Subaru had hoped it might be part of the Sage’s unpleasant Trial, that once th
 
 He swallowed without a word and pulled one heavy foot from the sand to step forward.
 
-His legs trembled, but he was not frozen in place. Subaru knew his own heart was frail and weak, but even he would not cower and curl up before anything had happened in a simple passage of sand.
+It was not as though his legs had seized up and left him unable to move. Subaru knew his own heart was frail and weak, but even he would not cower and curl up before anything had happened in a simple passage of sand.
 
 His heart was not afraid. His mind was clear.
 
@@ -602,7 +604,7 @@ At least they would be spared the worst possibility: the centaur waiting for the
 
 “Still, the path narrowing means we need to be even more careful,” Subaru said. “We won’t be able to move in an emergency, so you two keep watch too.”
 
-Ram clicked her tongue.
+There came a faint, sharp sound.
 
 “Hey.”
 
@@ -624,11 +626,11 @@ Unable to bear it, Subaru raised his voice and kicked the wall of sand beside hi
 
 All Subaru could see now was Ram’s insolence.
 
-“I’ve been hearing it while I kept quiet and walked! Click, click, click! That wasn’t your first one, was it? Hey, what the hell is your problem?!”
+“I’ve been hearing it while I kept quiet and walked! Click, click, click, click! That wasn’t your first one, was it? Hey, what the hell is your problem?!”
 
-“There is no problem. Ram has nothing to say to Barusu.”
+“There is no problem. I have nothing to say to Barusu.”
 
-“You don’t go around clicking your tongue all day for no reason! You don’t, do you? If you’re doing it now when you normally don’t, there’s gotta be a reason!”
+“You don’t go click, click, click, click all year round for no reason! You don’t, do you? If you’re doing it now when you normally don’t, there’s gotta be a reason!”
 
 In contrast to Ram’s cold attitude, Subaru had only grown hotter.
 

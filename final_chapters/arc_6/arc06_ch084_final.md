@@ -2,7 +2,7 @@
 
 To make ice into the shape she wanted, the important thing was to fix the *image* in her mind.
 
-When Subaru had first suggested Icebrand Arts, Emilia had thought it sounded terribly useful, but she had worried whether she could manage it.
+When Subaru had first suggested Ice Brand Arts, Emilia had thought it sounded terribly useful, but she had worried whether she could manage it.
 
 “It’ll be fine! No worries! Emilia-tan can definitely do it!”
 
@@ -72,13 +72,13 @@ With four points of the tail held down, even the Divine Dragon had been bound—
 
 “You who have reached the tower’s summit. Almighty petitioner who treads upon the first floor.”
 
-The next moment, the world seemed to be gouged away. The four ice soldiers who had high-fived vanished from the waist up, leaving only their lower halves to collapse. It was not the tail’s counterattack. It was a claw.
+The next moment came the sound of the world being shaved away, and the four ice soldiers who had high-fived were gouged out wholesale. They vanished cleanly from the waist up, leaving only their lower halves to collapse. It was not the tail’s counterattack. It was a claw.
 
 Volcanica, lying on the floor, had swung its left foreleg instead. That alone forced Emilia’s ice soldiers to vanish in an instant.
 
 She had nearly been fooled into thinking it was feeble.
 
-“Your tail and limbs work, and now you can breathe fire too… Why is only the important part of your head blank?!”
+“If your tail and limbs work fine… honestly! Why is only your important head blank?!”
 
 “I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
 
@@ -154,7 +154,7 @@ It was the Divine Dragon Volcanica, so of course it could fly. Still, Emilia had
 
 “I’ve only ever seen Puck and Roswaal flying…”
 
-Puck was a spirit, and Roswaal a magician of freakish ability; it was only natural they could fly. She had heard that the southern Vollachian Empire had winged dragons, flying dragons much like earth dragons and water dragons. Was Volcanica the same sort of dragon? Or was the mistake thinking dragons and Divine Dragons were the same thing at all?
+Puck was a spirit, and Roswaal a magician of freakish eccentricity; it was only natural they could fly. She had heard that the southern Vollachian Empire had winged dragons, flying dragons much like earth dragons and water dragons. Was Volcanica the same sort of dragon? Or was the mistake thinking dragons and Divine Dragons were the same thing at all?
 
 “Hup! Heave-ho! Heya! Ha!”
 
@@ -176,9 +176,9 @@ As though it had no intention of listening, it overlaid her words with its own. 
 
 “Nyaah!”
 
-An application of Icebrand Arts: rather than clinging to the pillar and climbing, she could create footholds on its side and run up them faster.
+An application of Ice Brand Arts: rather than clinging to the pillar and climbing, she could create footholds on its side and run up them faster.
 
-“Your limbs move freely too—kyan!”
+“My hands and feet are free too—kyan!”
 
 The twin ice swords she drew in a flash struck the tail down hard. One wild swing made both her arms numb from wrist to elbow, and for several seconds she would not be able to grip a new weapon.
 
@@ -214,7 +214,7 @@ New soldiers threw ice swords and axes at the Divine Dragon in the air. Volcanic
 
 It was a spectacular sight for something that might be called walking on thin ice, but standing on the strength and sacrifice of the ice soldiers, Emilia’s hand finally reached the pillar’s highest part. The tower’s top floor ought to be another ten meters above, but the upper pillar curved outward like a rat guard, making the climb from here extraordinarily difficult.
 
-Even someone skilled at mountain climbing would struggle. Fortunately, Emilia was good at climbing trees. Long ago, she had done it so much that Fortuna and Archi had scolded her.
+Even someone skilled at mountain climbing would struggle. Fortunately, Emilia was good at climbing trees. Long ago, she had done it so much that Fortuna and Arch had scolded her.
 
 “My fingers aren’t numb anymore. If that’s so…!”
 
@@ -348,12 +348,12 @@ Before it did, she had to find the Trial that would save Subaru and the others.
 
 Volcanica having forgotten the Trial was a serious problem, but Emilia also feared whether she could solve the first floor’s Trial at all. With that fear, she reached the center of the highest floor and the base of the pillar stretching from it toward heaven. There, she opened her eyes wide.
 
-There was something the six pillars a level below did not have, something only the central pillar on the highest floor had.
+There was something the six pillars a level below did not have, a curious feature only the central pillar on the highest floor had.
 
 “Someone’s handprints?”
 
-At the base of the central pillar on Pleiades Watchtower’s highest floor stood a black monolith.
+At the base of the central pillar on Pleiades Watchtower’s highest floor stood a black Monolith.
 
-And on that black monolith were handprints.
+And on that black Monolith were handprints.
 
 Six handprints, each from a different man or woman.

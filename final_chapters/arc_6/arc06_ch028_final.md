@@ -18,7 +18,7 @@ Even though there was nothing left in him now that would give him any right to h
 
 Compared with his beloved broken sword, this one was slightly broader and carried more weight toward the point. But if he accounted for that when delivering his strikes, he could quickly correct for the slight differences.
 
-A battle would not always allow him to wield a familiar weapon. He had trained with every possible situation in mind, taking pride in having learned to fight without choosing his sword whenever circumstances permitted.
+A battle would not always allow him to wield a familiar weapon. He had trained with every possible situation in mind, taking pride in having learned to fight, so far as possible, with whatever sword he held.
 
 “You’re boring, you,” the red-haired man said.
 
@@ -94,11 +94,11 @@ It did not matter. He expelled a sharp breath and poured his whole being into th
 
 He would reach him. He had to. He had to be strong, stronger.
 
-“Pathetic, aren’t you? How long’ve you had a sword? I’ve only had one for three months, you know that? I can cut light. What can you cut?”
+“Pathetic, you. How long’ve you had a sword, you? I’ve only had one for three months, you. I can cut light. What can you cut?”
 
-“Here and now, I shall cut—”
+“Here and now, I shall—”
 
-“Don’t talk stupid. You can’t. You can’t do it. You ain’t swung till your blade reaches. You ain’t swung till you can do it. You never did what you needed to do, so quit talking about what you wanna do.”
+“Don’t talk stupid, you. Like you could, you. You can’t, not you. You can’t swing till it reaches. You ain’t swung till it reaches. You can’t swing till you can do it. You ain’t swung till you can do it. You never did what you needed to do, so quit talking about what you wanna do, you.”
 
 Rather than answer, he brought his sword down once, with every ounce of strength he had.
 
@@ -126,7 +126,7 @@ He had soon relinquished that ambition as beyond him.
 
 That had been when he saw in an instant, with his own eyes, the immense burden carried by a red-haired boy who had taken up the sword.
 
-“Nobody’s looking at you. Nobody expects a damn thing. Don’t cling to me just ’cause you think I’m playing with you. Hitting and kicking you ain’t even fun.”
+“Nobody’s looking at you. Nobody expects a damn thing. Don’t cling to me just ’cause you think I’m playing with you. Hitting and kicking you ain’t even fun. Not when it’s you.”
 
 He had known admiration. Radiant stories had overflowed around him.
 
@@ -166,7 +166,7 @@ He could not let go. Not this. If he relinquished even this, what would it mean 
 
 Or perhaps what he held now was something else that merely wore the shape of a *sword*.
 
-There had been no error in the way he lived. This was his path. He had believed it as he walked, and he had always thought that conviction could never waver for as long as he lived.
+There had been no error in the way he lived. This was his path. He had believed it as he walked. That was still true now, and he had always thought that conviction could never waver for as long as he lived.
 
 So when everything slipped from his grasp and vanished, surely that was a matter separate from whether he had been right or wrong.
 
@@ -180,7 +180,7 @@ What if even the one thing that should have remained was trivial, not worth clin
 
 He had sworn to his liege that he would be strong and support her.
 
-The one friend left to him had said that he remembered his strength.
+The one friend left to him had said that he remembered that strength.
 
 In a world where he had lost everything, that *strength* was the only thing sustaining him.
 

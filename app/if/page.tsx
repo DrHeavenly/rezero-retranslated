@@ -24,7 +24,12 @@ export default function IfLibraryPage() {
       </nav>
 
       <header className="border-b border-[var(--rule)] pb-10 pt-6 text-center">
-        <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">IF Routes</h1>
+        <h1 className="flex items-center justify-center gap-3 font-serif text-3xl text-stone-100 sm:text-4xl">
+          IF Routes
+          <span className="rounded-sm border border-amber-400/50 bg-amber-400/10 px-1.5 py-0.5 font-sans text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-amber-300">
+            Work in progress
+          </span>
+        </h1>
         <p className="mx-auto mt-4 max-w-[52ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
           Self-contained alternate-timeline side stories, kept separate from the main arcs. Each one
           asks what the story becomes if a single choice goes the other way.

@@ -16,9 +16,9 @@ Saying so would not make her stop, but Meili hated to let her think she had give
 
 It was not that. It was red, red blood, spilling from deep inside her body.
 
-“Damn it! The blood won’t stop! Beako, what do I do?!” Subaru shouted.
+“Damn it! The blood won’t stop! Beako, what do I do?!”
 
-“First, make her get all the blood out, I suppose! It’ll be bad if she chokes!” Beatrice answered.
+“First, make her get all the blood out, I suppose! It’ll be bad if she chokes!”
 
 A man and a woman were shouting beside Meili’s ears. Then her body was tilted sideways. She coughed, but blood still streamed from her throat and lips without stopping.
 
@@ -200,7 +200,7 @@ He gave a new name to the Lion’s Heart, the Authority he had named himself, an
 
 In doing so, he expanded the Authority he had imposed upon himself as the Little King—the way of a solitary king who stood bearing everyone’s feelings. He had been scolded for that.
 
-But he could not become a shameless greedy man who forced his cargo onto someone else. What Subaru wanted at the end of this Authority was to share the load with companions who wanted to be with him, as he wanted to be with them.
+But he could not become a shameless Greed who forced his own cargo onto someone else. What Subaru wanted at the end of this Authority was to share the load with companions who wanted to be with him, as he wanted to be with them.
 
 In other words—
 
@@ -254,7 +254,7 @@ But just like her companions fighting for their lives, Emilia had endured a fier
 
 At the uppermost level of the Pleiades Watchtower, higher even than the first floor, she had reached its true summit. There, won at the cost of many ice soldiers, Emilia saw a black Monolith set at the foot of the central pillar.
 
-The Monolith itself looked the same as the ones she had seen during the trials on the third floor. The difference was that this one was not floating, and its once-perfectly flat surface bore a striking feature.
+The Monolith itself looked the same as the ones she had seen during the Trial on the third floor. The difference was that this one was not floating, and its once-perfectly flat surface bore a striking feature.
 
 “Someone’s… handprints?”
 
@@ -262,7 +262,7 @@ Emilia’s violet eyes widened. Several handprints had been pressed into the Mon
 
 Since they had deliberately left their handprints in a row like this, they must have been close to one another and connected to the Watchtower.
 
-“…Could they be Master-sama’s master and Reid?” Emilia wondered.
+“…Could they be Shaula’s Master-sama, or Reid?” Emilia wondered.
 
 Those were about the only people she could think of when she considered those connected to the tower. Volcanica was here as well, but these were all human handprints, with no sign of the dragon’s traces.
 
@@ -350,9 +350,9 @@ But what confused Emilia more was—
 
 Volcanica did not reply.
 
-“Did you come to your senses? If you did, can we talk about lots of things? The trials, how I want to change the Watchtower’s rules—I have so much to discuss…”
+“Did you come to your senses? If you did, can we talk about lots of things? The Trial, how I want to change the Watchtower’s rules—I have so much to discuss…”
 
-Hopeful at Volcanica’s condition, Emilia spoke quickly. If the Divine Dragon she had thought senile had recovered, they could speak about the trials again. Then she would not need to resort to force.
+Hopeful at Volcanica’s condition, Emilia spoke quickly. If the Divine Dragon she had thought senile had recovered, they could speak about the Trial again. Then she would not need to resort to force.
 
 “Please! Let’s talk properly—”
 
@@ -376,7 +376,7 @@ His name appeared again and again in the materials she had studied for the Royal
 
 And he was the Last Lion King who had formed a covenant with Volcanica, the Divine Dragon himself, taking the first step toward the Kingdom of Lugunica’s long prosperity.
 
-Emilia glanced back at the Monolith. If Volcanica’s words were not unrelated, perhaps three of the handprints belonged to Flugel, Reid, and Farsale. The other three were unknown, although one seemed likely to match Emilia’s handprint, despite her not knowing why.
+Emilia glanced back at the Monolith. If Volcanica’s words were not unrelated, perhaps three of the handprints belonged to Flugel, Reid, and Farsale. The other three were unknown, although one, unconfirmed as it was, seemed likely to match Emilia’s own handprint.
 
 The remaining two were probably one man and one woman.
 
@@ -384,9 +384,9 @@ The remaining two were probably one man and one woman.
 
 That seemed the most likely possibility. The last man’s handprint was still unknown, but that was as far as she could get for now. The biggest problem remained the fact that there was a handprint she did not know that seemed to be hers.
 
-“Could it be that I… forgot something besides the mothers in the forest, too?!”
+“Could it be that I… have forgotten something else, besides Mother-sama and everyone in the forest?!”
 
-Once she began to suspect it, Emilia had once sealed away her own memories. Besides, she knew the Sin Archbishop of Gluttony could make memories and names into a complete mess.
+Once she began to suspect it, there was the fact that Emilia had once sealed her own memories away herself. Besides, she knew the Sin Archbishop of Gluttony could make memories and names into a complete mess.
 
 Could Emilia have wandered here before, pressed her handprint on the Monolith, and simply forgotten all about it?
 
@@ -396,7 +396,7 @@ Could Emilia have wandered here before, pressed her handprint on the Monolith, a
 
 “Ah, um, I’m okay. Thank you for worrying about me. Thank you, but…”
 
-In the end, Emilia was troubled because it still felt doubtful that they were actually conversing. It was much better than being struck without warning by his tail or foreleg, but she remained at an impasse over the trials.
+In the end, Emilia was troubled because it still felt doubtful that they were actually conversing. It was much better than being struck without warning by his tail or foreleg, but she remained at an impasse over the Trial.
 
 As she wondered what to do—
 
@@ -404,7 +404,7 @@ As she wondered what to do—
 
 At that name, Emilia stopped breathing.
 
-Satella was not the first name she had been called. Anyone living in this world who saw Emilia’s silver hair, violet eyes, and half-elf features would think of the same being. The only difference was what they called that being.
+It was not the first time she had been called by that name, Satella. Anyone living in this world who saw Emilia’s silver hair, violet eyes, and half-elf features would think of the same being. The only difference was what they called that being.
 
 Some called her Satella. Some called her the worst calamity. Some called her the Witch of Envy.
 

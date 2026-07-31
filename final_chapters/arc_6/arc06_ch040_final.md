@@ -2,13 +2,13 @@
 
 Everything was a disaster.
 
-Literally. It was written with the characters for scattered and miserable: a disaster.
+Literally. Write the character for scatter twice over and you get the word for a disaster.
 
 They had found him, brought him back, and demanded to know what had happened. With every fragment Subaru muttered out, he could tell the situation was getting worse.
 
 “Then you really don’t remember anything at all, Subaru?” Emilia asked.
 
-The silver-haired girl looked down at him where he hugged his knees, violet eyes clouded with grief. Beside her, the small, lovely girl could only stare, unable to take in what he had said.
+The silver-haired girl looked down at him where he hugged his knees, her gaze clouded with sorrow. Beside her, the small, lovely girl could only stare, unable to take in what he had said.
 
 “We were beside ourselves when we heard you had vanished,” Anastasia said stiffly, the white fox-fur scarf around her neck standing out against her. “But I never imagined matters had come to this. It seems we have run into a most difficult problem.”
 
@@ -38,7 +38,7 @@ The fact that he had repeated the same situation—no, the same time—three tim
 
 He had died twice.
 
-Both times, probably from falling in the same place. The first time, he had lost consciousness on the way down and never experienced the instant of death, so he had failed to realize it. The second time had not let him off so easily. He had fallen badly, collided with one thing after another, destroyed his whole body, and only then died.
+Both times, probably from falling in the same place. The first time, he had lost consciousness on the way down and never experienced the instant of death, so he had failed to realize it. The second time had not let him off so easily. He had fallen badly, and having no talent for dying, he had struck one thing after another on the way down, had his whole body destroyed, and only then died.
 
 And after finally dying, he had come back.
 
@@ -58,11 +58,11 @@ There was nothing else he could do but laugh. Honestly, he felt as if his tears 
 
 With that suggestion from the silver-haired girl, his treatment was decided before he knew it. Perhaps they feared he would start thrashing around again. In an absurdly heavy guard of every one of them, Subaru was returned to the Green Room.
 
-“Leaving Barusu with Rem as he is now makes Ram shudder. Ram objects.”
+“Leaving Barusu with Rem as he is now hardly appeals to me,” Ram said. “I object.”
 
 “But aside from discovering what caused this, relying on the spirit in that room would seem to offer the best possibility of restoring Subaru’s condition,” Julius said.
 
-“Then… then we take Rem out of that room. Ram will attend to her constantly. Ram is the only one worrying about that girl anymore.”
+“Then… then I will take Rem out of that room. I will attend to her constantly. I am the only one left who worries about that girl.”
 
 He wished they would save their arguing and their clashing opinions for somewhere he could not hear them. Either way, he had no choice in it. Subaru had no strength left to take the lead and bravely overcome this situation.
 
@@ -84,7 +84,7 @@ And to someone who spoke to him with such concern—
 
 Subaru shrank away from the finger she reached toward him.
 
-The marked girl’s eyes trembled painfully when she saw that movement.
+The girl’s eyes, with their distinctive patterning, trembled painfully when she saw that movement.
 
 They were strangers.
 
@@ -98,7 +98,7 @@ The affection, the concern, even something close to fondness that they showed hi
 
 Alone in the Green Room, Subaru ground his back teeth and muttered it.
 
-Being given uncomfortable goodwill built on affection and trust he did not remember, on time and bonds that were supposedly his, was still tolerable. But why did he have to clean up the murderous intent *Natsuki Subaru* had earned? The good and the bad alike were not all his. So why did he have to struggle here, drowning?
+To have blown away affection and trust he did not remember, and time and bonds that should have piled up, and to be handed uncomfortable goodwill instead, was still tolerable. But why did he have to clean up the murderous intent *Natsuki Subaru* had earned? The good and the bad alike were not all his. So why did he have to struggle here, drowning?
 
 “I refuse…”
 
@@ -110,7 +110,7 @@ It sounded thin, lonely. Subaru immediately shook his head. There was a limit to
 
 “Someone’ll bring you food. Stay put.”
 
-The lizard’s thin cry followed him still, but Subaru shut it out. He shook off the reluctance pulling at his hair and stepped outside, checking both directions before he crept along the passage.
+The lizard’s thin cry followed him still, but Subaru shut it out. He shook off the reluctance tugging him back and stepped outside, checking both directions before he crept along the passage.
 
 “The water and food are…”
 
@@ -248,7 +248,9 @@ Was this the sort of world where monsters like this existed? Each impossible sig
 
 “You damned bastard…”
 
-Subaru forced himself up, coated in sand, and shook his head hard. The worm had probably blown him away with an attack from under the ground. Or maybe he had simply stood directly above it as it came up for air. Either way, it had knocked him onto the sand, and it did not intend to let him go.
+Subaru forced himself up, coated in sand, and shook his head hard. The worm had probably blown him away with an attack from under the ground. Or maybe he had simply stood directly above it as it came up for air. Either way, it had knocked him onto the sand, and on top of that—
+
+“It isn’t going to let me go…!”
 
 Knowing how overwhelmingly bad the odds were, Subaru looked around. He was only four steps from the tower. Pathetic as that was, he could still run back inside and save his life.
 
@@ -279,6 +281,8 @@ He threw himself to the worm’s right and avoided the first blow.
 He thought of nothing else. He could see an illusion of himself doing it successfully. His body only needed to move after his awareness, copying that illusion.
 
 It did.
+
+“—Hss!”
 
 Dust burst up, and a shock wave exploded at his side. Taking the aftershock, Subaru rolled across the sand, copying the illusion in his mind.
 

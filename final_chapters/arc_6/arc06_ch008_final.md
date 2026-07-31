@@ -38,7 +38,7 @@ A swan boat surfaced in Subaru’s mind while he thought it over, but that was o
 
 Never mind that, though.
 
-“Is it really okay to bring my Patrasche to the kind of place these guys are the ones who go? I can’t ask the finest lady in our camp to overdo it.”
+“Is it really okay to bring my Patrasche to the kind of place these sand-adapted guys are the ones who go? I can’t ask the finest lady in our camp to overdo it.”
 
 “Your beloved dragon is of the Diana breed, held to be the ancestor of every earth dragon. Hers is the lineage of the first ancestral dragon, which once claimed mastery of land and sea and sky alike. Whatever the environment, she has a certain measure of adaptability. Regrettably, my own Shakunar will have to wait for us in the town.”
 
@@ -82,11 +82,11 @@ Ram had narrowed her eyes meaningfully, and Emilia, catching that, showed her fa
 
 “There you go. Reassuring. See that, Ram? Emilia-tan says so herself, so relax.”
 
-“Just so, Emilia-sama. I am greatly reassured as well. However, it is not only beings with ill intent that attack. Among us there are also those in whom wicked appetites are at work.”
+“Just so, Emilia-sama. I am greatly reassured as well. However, it is not only beings with ill intent that attack. Among us there are also those in whom wicked appetites are at work…”
 
 As she said it, Ram’s meaningful gaze turned, still meaningful, toward Subaru.
 
-The backing behind her look and her words got through at once, and Subaru twisted his lips.
+What lay behind her look and her words got through at once, and Subaru twisted his lips.
 
 “We’ve had close to a month of peaceful nights already and you’re still suspecting me?! Have I ever once gotten worked up like that in front of you?! I haven’t got that kind of nerve!”
 
@@ -278,7 +278,7 @@ The voice had been thrown at the two of them, who carried no sense of tension wh
 
 “It’s nice that onii-san and Beatrice-chan are so close~,” Meili said, “but if I get left alone too much I’ll start sulking to~o, you know~.”
 
-That came with a sidelong look wildly unsuited to her appearance.
+That came with a sidelong look unsuited to her appearance.
 
 In taking on the Augria Sand Dunes, Meili, their whole countermeasure against witchbeasts, had to be kept working at all times. So, as a watch against the witchbeasts living in the dunes, she had been stationed in the place from which she could respond most easily, which was the driver’s seat, where the ground ahead of the carriage could be taken in. Which meant Julius was the one endlessly taking on the job of relieving her boredom.
 
@@ -316,7 +316,7 @@ More to the point, though:
 
 Beatrice’s quiet call, and the faint cry of Patrasche glaring straight ahead of her. Called back to attention by them, Subaru narrowed his eyes as well.
 
-Before them, running unbroken all the way from Mirula, stood the outline of an immense tower, too distinct to be overlooked by anyone. And around that tower, the land of sand had come into view.
+Before them, in view without a break all the long way from Mirula, stood the outline of an immense tower, too distinct to be overlooked by anyone. And around that tower, the land of sand had come into view.
 
 The sand labyrinth encircling the Pleiades Watchtower. A stately arrival at the Augria Sand Dunes.
 
@@ -570,7 +570,7 @@ He had grasped one part of why so many reckless adventurers had challenged the p
 
 A squalling argument started, and for the moment nobody reproached them for it. Making a commotion risked bringing witchbeasts in, but the power of the presence that countered them had been amply proved. Which was why even Julius made no attempt to stop the two of them.
 
-Still, they were walking on thinner ice than he had imagined, and he braced his awareness again.
+Still, they were walking on thinner ice than Subaru had imagined, and he braced his awareness again.
 
 And that first day of the assault on the dunes was one they could look back on as having had meaning enough.
 
@@ -590,6 +590,6 @@ The number of them, as it happened, matched the number of times the silver-haire
 
 What that meant, no one at this point could know.
 
-Only one thing was clear: conquering the sand labyrinth would be anything but easy.
+Still, conquering the sand labyrinth would be anything but easy.
 
 That much alone was certain fact.

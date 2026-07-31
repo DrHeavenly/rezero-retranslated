@@ -16,7 +16,7 @@ They were instincts for survival raised in a peaceful modern Japan and therefore
 
 That, and this next part could hardly be helped, being the result of an unforeseen situation—against this creature with her knowing look, the knowledge Subaru possessed fell hopelessly short. Witch Cult, Sin Archbishop, and now something like Od and the Corridor of Memories. Perhaps all of it was common knowledge in this world, but Subaru unfortunately had none of that common knowledge to hand. Which made it hard even to put a follow-up question to her.
 
-“The Witch Cult, right, put simply, it’s the gathering of everything this world hates.”
+“The Witch Cult, right, put simply, it’s the gathering of everyone this world hates.”
 
 “Oh?”
 
@@ -106,7 +106,7 @@ Not wanting to be carried any further by her rhythm, Subaru pulled the topic bac
 
 “…Going by that, you don’t feel much comradeship.”
 
-“Well, obviously. We call ourselves Sin Archbishops, but we’re just the gathering of everything the world hates anyway. It’s only the name that’s different. We’re the same as the Witches.”
+“Well, obviously. We call ourselves Sin Archbishops, but we’re just the gathering of everyone the world hates anyway. It’s only the name that’s different. We’re the same as the Witches.”
 
 Saying so, Louis dropped flat onto her knees where she stood, which put her half sunk into her own long golden hair, an altogether odd sight. Subaru scratched his head, sat down at a spot where he would not tread on it, and tilted his head.
 
@@ -148,9 +148,9 @@ Subaru’s head filled with question marks at the unfamiliar expression. To stra
 
 “If that’s easier for you to grasp, then why not? Do as you like, onii-san.”
 
-Louis stuck her tongue out at him, and Subaru’s cheek twisted as he swept his gaze around them. The white space—the Corridor of Memories—held nothing new to see. In all that endless white there was not a scrap of the plain physical evidence her account called for. If this really were the place she described, there ought to be souls drifting about, or filtered memories and experiences made visible in some form.
+Louis stuck her tongue out at him, and Subaru’s cheek twisted as he swept his gaze around them. The white space—the Corridor of Memories—held nothing new to see. In all that endless white there was not a scrap of the plain physical evidence her account called for. If this really were the place she described, there ought to be soul-flames drifting about, or filtered memories and experiences made visible in some form.
 
-“It isn’t as easy to see as all that.”
+“It isn’t as easy to see as all that,” Louis said.
 
 “This Od Laguna god of yours is pretty mean-spirited.”
 
@@ -176,7 +176,7 @@ The culprit answered his question without ceremony.
 
 Silence.
 
-His question had been affirmed with no resistance at all, and Subaru closed his eyes. He had had the feeling he would not be denied. In the little time they had spent going back and forth, he had gotten the sense she was not the sort to do that.
+His question had been affirmed with no resistance at all, and Subaru closed his eyes. He had had the feeling she would not deny it. In the little time they had spent going back and forth, he had gotten the sense she was not the sort to do that.
 
 Louis knew too much. She knew far too deeply what was in Subaru’s heart. Including things the Natsuki Subaru of now could not know, Louis Arneb was thoroughly acquainted with *Natsuki Subaru*. That went past anything you could paper over with words like *an exceptional eye for observation*, and so Subaru had asked her honestly and gotten his answer.
 
@@ -334,7 +334,7 @@ Still he said nothing.
 
 One eye closed, wearing a look of reluctance, Louis punched at Subaru’s feelings. Still pinned under him, she clasped her hands in front of her chest and fixed his black eyes with the gaze of a dreaming maiden.
 
-“Poor Emilia! A pitiful girl shunned by everyone for nothing more than being born with the same look as the Witch of old! Ah, and how kind I am to stay beside her anyway!”
+“Poor Emilia! A pitiful girl shunned by everyone for nothing more than being born the same as a Witch of old! Ah, and how kind I am to stay beside her anyway!”
 
 “Wha—”
 

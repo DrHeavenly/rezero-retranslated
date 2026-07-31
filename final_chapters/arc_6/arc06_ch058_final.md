@@ -90,7 +90,7 @@ Listening to the two of them, the end of the last loop came back to Subaru. With
 
 The conversation had drifted too far off the point, and Subaru took his eyes off Julius and brought the subject back to Reid’s book.
 
-“So. Now that we’ve settled that Reid’s an energetic dead man, back to the top. Taygeta has the Books of the Dead in it. That much is certain too, right?”
+“So. Now that we’ve settled that Reid’s an energetic dead man, back to the top. Taygeta has the Tomes of the Dead in it. That much is certain too, right?”
 
 “That is our understanding at present. The memories of the dead flow into the head of whoever reads one. Barusu and Julius confirmed that much. Unfortunately those memories appear to have dropped out as well.”
 
@@ -106,17 +106,17 @@ Alongside that exchange, Beatrice let out a small “Oh.”
 
 “Beatrice, you understood what Subaru wanted to say?”
 
-“Betty understood. So that is what it is. Which is to say, Reid’s Book of the Dead is to be used as a manual of secrets for conquering Reid.”
+“Betty understood. Of course, so that is what it is, I suppose. Which is to say, Reid’s Tome of the Dead is to be used as a manual of secrets for conquering Reid.”
 
 “That’s the one.”
 
 Shaking out the twisted finger, Subaru confirmed it with an evil look on his face. Emilia listened to the explanation too, her violet eyes going round, and murmured, “Oh, I see.”
 
-Conquering a dead man by way of his own Book of the Dead.
+Conquering a dead man by way of his own Tome of the Dead.
 
-Put simply, a Book of the Dead was a record of a person’s life and at the same time a *strategy guide*, one that set down in precise detail how that person had died. And if you asked Subaru, a veteran player of *death* who had already died four times over, the cause of a death was not an easy thing to avoid.
+Put simply, a Tome of the Dead was a record of a person’s life and at the same time a *strategy guide*, one that set down in precise detail how that person had died. And if you asked Subaru, a veteran player of *death* who had already died four times over, the cause of a death was not an easy thing to avoid.
 
-“So read the Book of the Dead and you learn what killed him. That’s a perfectly respectable strategy. Maybe the Books of the Dead are there for that in a roundabout way, y’know?”
+“So read the Tome of the Dead and you learn what killed him. That’s a perfectly respectable strategy. Maybe the Tomes of the Dead are there for that in a roundabout way, y’know?”
 
 “That was… a blind spot. And yet, said aloud, it holds. They have gone to the trouble of stationing a dead man as the Trial’s examiner. It would not be strange if the aim lay exactly there,” Echidna said.
 
@@ -144,7 +144,7 @@ He had been scratching his cheek at the unwavering assessments of *Natsuki Subar
 
 Ram took the hand Emilia had suddenly turned against herself and cautioned her about it. Emilia and Beatrice had been reacting oversensitively for a while now, and it was probably around there that they felt what remained of *Natsuki Subaru*. Honestly, he was sorry for it. He wanted to give them *Natsuki Subaru* back soon.
 
-Either way, going by their impression of him, the odds were high that the Subaru of up through yesterday had arrived at the same approach through the Books of the Dead. And hearing that much of his thinking, Meili put a hand to her mouth with an “Oh.”
+Either way, going by their impression of him, the odds were high that the Subaru of up through yesterday had arrived at the same approach through the Tomes of the Dead. And hearing that much of his thinking, Meili put a hand to her mouth with an “Oh.”
 
 “…Now that you mention it, I saw onii-san in Taygeta last night with a lot of books spread open~. Was that what that was about~?”
 
@@ -154,17 +154,17 @@ Either way, going by their impression of him, the odds were high that the Subaru
 
 “Um… I couldn’t tell that much. Sorry~.”
 
-Perched on Shaula’s lap with her head being rubbed vigorously, Meili lowered her eyes. Subaru waved a hand at her, said, “Don’t worry about it,” and carefully consulted the memories of *Me*, which were not his own. He reached the same conclusion. In the memories of Meili he had confirmed through the Book of the Dead, there was Subaru with several books open in front of him, and nothing in detail past that.
+Perched on Shaula’s lap with her head being rubbed vigorously, Meili lowered her eyes. Subaru waved a hand at her, said, “Don’t worry about it,” and carefully consulted the memories of *Me*, which were not his own. He reached the same conclusion. In the memories of Meili he had confirmed through the Tome of the Dead, there was Subaru with several books open in front of him, and nothing in detail past that.
 
 It had been a long-shot question, so the disappointment was not great. But the mere fact that he had been in the Taygeta archive at that hour made it certain something had already gone wrong with *Natsuki Subaru*. Before he opened the books, or a little after—
 
 “Or could the act itself be connected to the loss of his memories?” Julius said.
 
-“Spread open a great many, was it. …Surely we are not talking about reading past the permissible quantity of Books of the Dead until the place where memories are kept filled up and overflowed?”
+“Spread open a great many, was it. …Surely we are not talking about reading past the permissible quantity of Tomes of the Dead until the place where memories are kept filled up and overflowed?”
 
 “I’d like to think not, but I can’t rule it out. Because, y’know—amnesia!”
 
-Subaru threw out his chest and pointed at himself, and Julius and Echidna sighed at the same instant. He was getting rather good at brazening out the memory loss, and for his part Subaru had little doubt that the cause of his head emptying out lay in a book. Which was why, even if Reid’s Book of the Dead did turn up, he wanted to avoid letting anyone else read it.
+Subaru threw out his chest and pointed at himself, and Julius and Echidna sighed at the same instant. He was getting rather good at brazening out the memory loss, and for his part Subaru had little doubt that the cause of his head emptying out lay in a book. Which was why, even if Reid’s Tome of the Dead did turn up, he wanted to avoid letting anyone else read it.
 
 If anyone read it, it should be Subaru, whose memories had gone once already and would be less affected if they went again. No. By now Subaru too had far too many memories he could not afford to lose.
 
@@ -180,7 +180,7 @@ Emilia had spoken to the silent profile beside her, and Subaru hurriedly patched
 
 “So that’s why I’m proposing we head for Taygeta. A guy in the position of a past hero or a legendary so-and-so gets his great deeds handed down to later ages. In exchange, the stories of his failures and his weak spots survive too. Let’s call that the price of fame and poke at it without shame.”
 
-“You do speak with great confidence, as though you had heard all of it yourself.”
+“You do speak with great confidence, as though you had heard all of it yourself,” Ram said.
 
 “Heh. I never thought I’d get a chance to use this strategy for real. Learn the enemy’s True Name and you can pin down his cause of death and his Noble Phantasm. This is what they call a modern-knowledge cheat…!”
 
@@ -188,7 +188,7 @@ Emilia had spoken to the silent profile beside her, and Subaru hurriedly patched
 
 “And what is a Noble Phantasm, I suppose…”
 
-Emilia and Beatrice tilted their heads at exactly the same moment as Subaru’s fist tightened. That part was nonsense, so he did not explain it, but there was no doubt that Reid Astrea was famous enough in this world to have left his name in history.
+Subaru’s fist had clenched tight as he spoke, and Emilia and Beatrice tilted their heads at exactly the same moment. That part was nonsense, so he did not explain it, but there was no doubt that Reid Astrea was famous enough in this world to have left his name in history.
 
 “Which means the reason he loses is the price of fame. Pretty novel weakness, isn’t it?”
 
@@ -208,7 +208,7 @@ Letting Subaru’s banter pass, Ram and Echidna got to their feet, and Emilia, B
 
 Julius shook his head slowly and rose smoothly to his feet. Being told not to concern himself and then genuinely not concerning himself was impossible, so it weighed on Subaru rather more than a little, but—
 
-“Set that aside for now. Anyway, apart from the Book of the Dead, how famous is Reid? He gives off a serious vibe.”
+“Set that aside for now. Anyway, apart from the Tome of the Dead, how famous is Reid? He gives off a serious vibe.”
 
 “It seems to have made quite the strong impression on you,” Ram said. “For a man whose memories have gone missing in pieces, that one appears to have stayed. …Reid Astrea is one of the Three Great Heroes who defeated the Witch of the distant past.”
 
@@ -220,7 +220,7 @@ Julius shook his head slowly and rose smoothly to his feet. Being told not to co
 
 Taking what Shaula said not at half value but at something more like a tenth, Subaru dug deeper into the legend of Reid as one of the Three Great Heroes. On that subject, Emilia and the rest turned their eyes to Julius. He took the look and touched a finger to his own forelock.
 
-“It is true that the legends Reid Astrea left behind in every corner of the land are past counting. The famous ones would be… the battle in which he cut down a hundred dragons, and a record of six thousand undefeated bouts in the arena of the Sword Slave Isle. There are odder ones as well, such as out-drinking a being called a demon god.”
+“It is true that the legends Reid Astrea left behind in every corner of the land are past counting. The famous ones would be… the battle in which he cut down a hundred dragons, and a record of six thousand undefeated bouts in the arena of Gladiator Island. There are odder ones as well, such as out-drinking a being called a demon god.”
 
 “Every one of those sounds like nonsense, but after meeting the guy…”
 
@@ -234,7 +234,7 @@ Julius brushed his forelock aside and closed his display of knowledge there. Hea
 
 “Ah, we’re here.”
 
-At a pause in the conversation they arrived at the room with the staircase up to Taygeta. Climb from here and the archive buried in Books of the Dead, the third floor, Taygeta, would be waiting to greet them—
+At a pause in the conversation they arrived at the room with the staircase up to Taygeta. Climb from here and the archive buried in Tomes of the Dead, the third floor, Taygeta, would be waiting to greet them—
 
 “Ram, can you take the lead for everybody? There’s something I want to talk to Julius about.”
 
@@ -312,7 +312,7 @@ And surely this was something the Subaru of up through yesterday could not have 
 
 “Nothing’s tying me down, so I can take a big step. I can’t stand watching you look at my face, and Echidna’s face, and hear talk of Reid, and shrink up. I’m the type who drags things around too, so I’m in no position to say it about anyone else. I’m shutting my eyes to that and saying it straight.”
 
-“Then say it.”
+“Let me hear it.”
 
 Julius drew a breath, straightened where he stood and looked at him, and Subaru took that straight gaze and went on.
 
@@ -390,7 +390,7 @@ Unable to touch what had happened in the last loop, Subaru clutched his own ches
 
 His head still lowered, the pitch of Julius’s voice changed. Into a voice that until then had felt somehow untouchable, a very little strength came back, and a softness settled in it, and a warmth budded. Giving Subaru that impression, Julius raised his head and faced front. And then—
 
-“Forgotten by the world, forgotten even by you, the only one who remembered me, unable to confirm that my liege exists, I had grown uncertain of where I myself stood. But even in such a state, everything I have cultivated until now has not been lost. That is what you wish to say.”
+“Forgotten by the world, forgotten even by you, the only one who remembered me, unable to confirm that my liege exists, I had grown uncertain of where I myself stood. But even in such a state, not everything I have cultivated until now has been lost. That is what you wish to say.”
 
 “It wasn’t put together anywhere near that cleverly, but that’s the nuance.”
 

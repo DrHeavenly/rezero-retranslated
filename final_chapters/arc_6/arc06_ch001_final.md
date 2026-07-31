@@ -28,7 +28,7 @@ Imagining the sway of a dragon carriage that did not sway, Subaru murmured to th
 
 There were four gazes in all. Five people occupied the compartment, Subaru included, so every last one of them was looking at him.
 
-“What’s strange?” Emilia asked.
+“What’s strange? Did something happen?” Emilia asked.
 
 “Nothing important, Emilia-tan.” Subaru shrugged. “I was just thinking this is a pretty unexpected group to find sharing one dragon carriage all nice and friendly.”
 
@@ -94,7 +94,7 @@ Because of that experience, Subaru understood just how extraordinary it was for 
 
 Or had there been someone who offered Julius a hand as well?
 
-Forgotten by Anastasia, unable to rely on anyone in his camp, cut off from the lesser spirits bound to him, and unable even to remember the younger brother who shared his blood—had someone still been there for him?
+Forgotten by Anastasia, unable to rely on anyone in his camp, cut off from the quasi-spirits bound to him, and unable even to remember the younger brother who shared his blood—had someone still been there for him?
 
 If so, Subaru was glad.
 
@@ -152,7 +152,7 @@ He had continued stroking her head the entire time. Now her hair was disordered,
 
 “Whoa! Sorry, Beako! I ruined your adorable look and made you all ugly—”
 
-“Betty’s beauty cannot be disturbed by a mere hairstyle, in fact! More importantly, you have a frightening look on your face, I suppose.”
+“Betty’s cuteness cannot be disturbed by a mere hairstyle, in fact! More importantly, you have a frightening look on your face, I suppose.”
 
 Beatrice shifted half a backside away from him and desperately set about fixing her hair with both hands. Subaru choked on an “Urk,” and she looked at him as though he could not be helped.
 
@@ -168,7 +168,7 @@ The two were both artificial spirits, and both had ties to the same Witch, Echid
 
 Given Beatrice’s feelings, Subaru did not think it wise to involve her too deeply with Echidna, but—
 
-“Instead of troubling yourself with useless worries, Subaru ought to act like Subaru and ask absolutely everyone for help as usual, I suppose. But Betty must be the first one you tell, in fact. This time, Betty will praise you.”
+“Instead of troubling yourself with useless worries, Subaru ought to act like Subaru and ask absolutely everyone for help as usual, I suppose. But Betty must be the first one you tell, in fact. This time, Betty will praise you, I suppose.”
 
 That had been her answer, and so the matter was settled.
 
@@ -248,9 +248,9 @@ Petra blushed at the substance of their praise. Julius looked down at her, then 
 
 “Betty does not believe she works nearly so conveniently for Subaru that he may claim to use her, I suppose,” Beatrice said. “You must not misunderstand that either, Subaru, in fact.”
 
-Subaru answered Julius’s joke acidly, only for Beatrice to rebuke him with even greater force.
+Subaru answered Julius’s joke acidly, only for Beatrice to rebuke him even more acidly.
 
-He pursed his lips and fell silent. Beatrice sighed, went over to Petra, and stood beside her. Pinching a tiny fold of Petra’s maid skirt, she began to compare them.
+He pursed his lips and fell silent. Beatrice sighed, went over to Petra, and stood beside her, pinching a tiny fold of Petra’s maid skirt.
 
 “Besides, look. There is hardly so much difference between Petra and Betty, I supp— Wait, I suppose. Petra, Betty believes you have grown a little taller. Your hair seems a little longer too, in fact…!”
 
@@ -294,7 +294,7 @@ Her tail swung as if to say *wrong*, struck Subaru head-on, and left him covered
 
 “Are you all right? Patrasche started swinging her tail again. Do you think she means to do the same thing if you can’t give her the right answer?”
 
-Subaru got to his feet with Emilia’s help, then froze at her terrifying suggestion. He looked at Patrasche and found the earth dragon whirling her long tail, the tip slicing through the air as though to threaten him. It seemed to declare that the force would double with every mistake.
+Subaru got to his feet with Emilia’s help—and what a terrifying thing she had just suggested. He looked at Patrasche and found the earth dragon whirling her long tail, the tip slicing through the air as though to threaten him. It seemed to declare that the force would double with every mistake.
 
 A chill ran through Subaru, and his throat tightened as he realized he could not risk a careless answer.
 

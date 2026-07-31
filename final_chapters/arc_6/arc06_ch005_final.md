@@ -24,7 +24,7 @@ He had tilted his head, thoughts running on ahead down the road, when Emilia cut
 
 “Huh?! Did I just get slipped into the non-combatant category?!”
 
-“Oh, Subaru. It was obviously a joke. Honestly, you always take me seriously.”
+“Oh, Subaru. It was obviously a joke. Honestly, taking me seriously like that.”
 
 Emilia balled her fist, Subaru’s voice cracked, and she could not hold it in any longer and started laughing. Subaru laughed a beat behind her, and if the smile came out slightly stiff, that could be forgiven.
 
@@ -116,7 +116,7 @@ His face had gone thoroughly grave, and Roswaal nodded. “Yes. A life.”
 
 “As Subaru-kun and Emilia-sama know, Ram’s constitution is a little unusual. Her body is too small a vessel to contain all the talent poured into it. Or put it the other way, if you prefer: the body cannot supply fuel to match the flame that is her talent.”
 
-“…I’ve never heard the details in enough detail for ‘as you know.’”
+“…I’ve never heard the story in enough detail for ‘as you know.’”
 
 “Was that so? Theeen how about the matter of her being an oni?”
 
@@ -126,7 +126,7 @@ That the sisters Ram and Rem were oni, of course he knew.
 
 He had been saved more than once or twice by a Rem who grew a horn and wielded the full power of an oni. And from Ram’s own mouth he had heard that she had lost her horn, that she was one of the *Hornless*.
 
-So Subaru had not thought it anything worth being surprised at.
+So Subaru had not thought it anything worth being surprised at—
 
 “Oni, you say?” Julius murmured.
 
@@ -280,7 +280,7 @@ That much Roswaal said with no air of joking, in a serious voice.
 
 He took his eyes off Subaru’s face and looked up at the blue sky.
 
-“A twin sister neither I nor she herself should have any memory of. And yet I suppose the person herself still feels something after aaall. Seeing Ram defy my decision out of emotion chills me to the core. So I want to ask this of you all.”
+“A twin sister neither I nor she herself should have any memory of. And yet I suppose the person herself still feels something after aaall. Seeing Ram go against my opinion out of emotion chills me to the core. So I want to ask this of you all.”
 
 “…Yeah. I’ll keep it in mind.”
 
@@ -362,7 +362,7 @@ He caught what the look meant and let out a long breath.
 
 “Given why I came along, you should yield that place as a matter of course. …For catching it without my having to put it into words, I may think a little better of you.”
 
-Subaru reluctantly gave up the position, and Ram took over pushing in his place. As though sparing the sister who sat asleep in it, the wheelchair advanced slowly toward the carriage.
+Subaru reluctantly gave up the position, and Ram took over pushing in his place. As though tending the sister who sat asleep in it, the wheelchair advanced slowly toward the carriage.
 
 Watching her back go, Subaru opened and closed his freed hand for no reason at all. Then a small palm reached in gently from the side and took it.
 

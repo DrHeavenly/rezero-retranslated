@@ -1,569 +1,573 @@
 # Chapter 79 — READY STEADY GO
 
-At the opening of the melee, the giant scorpion fired the first shot.
+The melee opened, and the first shot came from the giant scorpion.
 
-Its red compound eyes gleamed, and white light burst from the tail it swung a moment later. What was frightening was that its blow, meant to deal a fatal wound, came without even a cry. The giant scorpion did not roar. It dealt death matter-of-factly.
+No sound came.
 
-Subaru had many bad memories of that white light. Specifically, in more than fifteen attempts inside the tower, it had killed him in about half of them. The beam had come from a different distance, from different angles, with him alone or with someone beside him; every repetition had left the same immediate certainty that there was no surviving it if he failed to move.
+The red compound eyes blazed, and an instant later the tail lashed and white light burst out of it. What was terrible about it was that a blow meant to plant a fatal hit came without so much as a shout to announce itself. The giant scorpion did not roar. It dealt out death matter-of-factly.
 
-But after being killed by something that many times, there were things he understood whether he wanted to or not.
+Subaru had a great many bad memories of that white light. Specifically: out of more than fifteen rounds of trial and error inside the tower, about half of them had ended with this thing killing him. But get killed that many times and there are things you understand whether you want to or not.
 
-“Its initial speed and the warning before it attacks!”
+For instance:
 
-Its compound eyes and tail stinger both brightened slightly at the instant of attack. The sign was so faint he might have mistaken it for nothing. Yet that tiny change was the chance at life Subaru had seized through life-or-death trial and error.
+“Its opening speed, and the sign before the attack…!”
 
-To use it as fully as possible, Subaru ran while holding Beatrice and deliberately closed the distance to the scorpion.
+The compound eyes and the tail stinger each brightened, very slightly, at the instant of an attack. A hint of change so thin you would take it for a trick of the eye. That was the chance of survival Subaru had pulled out of trial and error staked on his life. To make the most of it he ran with Beatrice in his arms and deliberately closed the distance to the giant scorpion. Because:
 
-“The initial speed is the slowest!”
+“That’s where the opening speed is slowest…!”
 
-He twisted aside from the white light as he said it. Slow as it was, it still flew much faster than a mediocre high-school pitcher’s ball. Fortunately, Subaru trusted his eye for pitches. Without it, he could not survive.
+As he said it he twisted clear of the bursting white light. Slow was a relative word. The beam still came far faster than a ball off some mediocre high-school pitcher. Fortunately, he had confidence in his eye for a pitch. He had to. Without it he would not survive.
 
-Some great person somewhere had said that life was trial and error. That great person probably had not meant a situation where every error risked his life. But when something was lacking, the only way to gain it was to keep failing. That was truth.
+Life is trial and error, some great man somewhere had said. Though that great man had surely not been imagining a situation with a life on the line when he said it. Still, when a thing is lacking, the only way is to pile up failures. That much was true. And Subaru, *fortunately*, possessed the ability to run trial and error on situations where his life was at stake. He used it to the fullest to search out the chance of survival. This was the ring Natsuki Subaru fought in.
 
-And fortunately, Subaru had the ability to put a life-or-death situation through trial and error. He used it to seek a way to live. This was Natsuki Subaru’s arena.
+“Sorry I couldn’t live up to expectations, me!”
 
-“Sorry I couldn’t live up to your expectations, me!”
+To the other self who had wanted an all-capable Natsuki Subaru, he apologized from the heart for having no way to fight but this grubby one. But in his arms, held tight against him and dancing this near-death dance along with him, Beatrice snorted.
 
-He apologized sincerely to the other self who wanted an all-purpose Natsuki Subaru. All Subaru could do was fight with muddy, desperate methods. But Beatrice, held in his arms and dancing this near-death dance with him, snorted.
+“What are you talking about? Not once has Subaru failed to live up to expectations, I suppose.”
 
-“What are you saying? Subaru has never failed to live up to Betty’s expectations, I suppose.”
+Beatrice, saying something that made him glad. She threw her hand up smartly, and what she chanted from those thin lips was the yin magic that bends the law of gravity out of true: Murak.
 
-Beatrice said something wonderful. She raised a hand, and her thin lips began the chant for Murak, yin magic that twisted the law of gravity.
-
-The giant scorpion had suffered its effect once and been dropped far below. Now it tightened its black shell and braced itself hard, determined not to endure the same thing twice.
+The giant scorpion had taken that effect once already and been dropped far below. It drew its jet-black shell tight and braced hard, refusing to meet the same fate twice.
 
 But—
 
-“If you stop moving, you’ll do exactly what we want!”
+“Once you stop moving, everything goes exactly how we wa~nt!” Meili called.
 
-Meili ordered an all-out attack, and a concentrated assault of Witchbeasts hit the braced scorpion. The attackers were bizarre creatures called winged earth dragons, their wings and horns seeming to merge together. Like bullets unafraid of death, they rushed the giant scorpion and drove their horns into its hard shell. Impacts and cracking sounds came one after another.
+Onto the giant scorpion, braced and motionless, the concentrated attack of the Witchbeasts came down. What Meili had ordered into the all-out charge were the misshapen Witchbeasts called Winged Moles, things that looked as though wing and horn had been fused into one body. They bore down on the giant scorpion like bullets with no fear of death, driving their horns into the hard shell without hesitation, and impact and the sound of shattering came in a chain. The giant scorpion writhed under that chain of impacts and raised its great pincers to deal with them—
 
-The scorpion writhed under the chain of blows. Each winged earth dragon spent itself against the shell, one after the next, and the harsh reports overlapped until they became a single violence. When it raised a massive claw to deal with them—
+A sound with no words in it.
 
-The King of Hungry Horses struck in turn. A centaur, monstrous even among monsters, it looked like a nightmare of a fevered night made flesh.
+Into that gap, taking their place, hammering in a savage attack, came the misshapen among the misshapen, a thing like a nightmare out of a fevered night made flesh, man and horse in one body, a centaur: the Starving Horse King. The magnificent wailing of an infant swept the watchtower’s balcony, and a grating roar that made you want to cover your ears, and blasting flame, filled the space so near to the sky with violence.
 
-The loud crying of an infant swept across the Watchtower balcony. A squealing roar so awful one wanted to cover one’s ears, and explosive flame, violently filled the space near the sky.
+The same wordless sound again.
 
-At the heart of those flames, the King of Hungry Horses drove in the flaming spear it carried without hesitation. The scorching tip was a killing blow, capable of burning and piercing even an ironlike shell.
+Into the center of that fire the Starving Horse King drove the fire spear in its hand without hesitating. The searing point was a killing blow, one that would burn through and pierce even an iron-hard carapace.
 
-The giant scorpion overwhelmed it in simple fighting strength, but that did not mean attacks could not hurt it. The fire spear’s point had bitten into the hard shell; every battering horn had carried impact through it. If a blow landed, it hurt. That was only natural for a living thing.
+In simple combat strength the giant scorpion overwhelmed them, but that did not mean attacks had no effect at all. If it hits, it hurts. For a living thing that is only natural.
 
-If it landed, it hurt.
+If it hits, it hurts. If it hits.
 
-So the giant scorpion demonstrated that if it did not land, there was nothing to worry about. It caught the flame spear with its claw and cut off the King of Hungry Horses’s arm as it swatted the weapon away. The creature tried to regenerate from the wound, but its own flame spear mercilessly seared it closed. The bubbling, writhing wound stopped restoring itself.
+Silence.
 
-There, they gained the unnecessary knowledge that a burned injury could not regenerate. Then the giant scorpion’s stinger exploded into the stopped centaur’s body. Its huge body burst from within.
+And so the giant scorpion embodied the principle that if it doesn’t hit, it’s nothing at all.
 
-Blood and flesh scattered, and the ferocious King of Hungry Horses died. The winged earth dragons whose horns were crushed against the shell died too. A tactic that spent lives so violently deserved to be called evil and inhuman.
+It caught the thrust of the fire spear on a great pincer and, in the motion of flinging it aside, severed the Starving Horse King’s arm. The Starving Horse King began to regenerate from the cut, but the wound was mercilessly seared shut with its own fire spear. Bubbling and frothing, the writhing of the wound as it tried to restore itself stopped. Burn a wound and it cannot regenerate: an unnecessary insight, acquired then and there. And into the trunk of the now-motionless Starving Horse King the giant scorpion’s tail stinger burst, and the huge body blew apart from within.
 
-It was wrong to close his eyes and say it did not matter because they were Witchbeasts. But Subaru did not intend to recite pretty words about all lives having equal value.
+No cry came.
 
-Lives had value. Without question, there were differences in that value. The weight of the life of someone precious to him was clearly different from the life of someone who was not. Subaru would not hide that behind hypocrisy. He would use Witchbeast lives to win.
+Blood and flesh were flung wide, and the life of the ferocious Starving Horse King was scattered. The Winged Moles broken against the shell were no different: crush the horn fused with the head and the life is over. A way of fighting that spent lives magnificently, as disposable goods, deserved every word of abuse that could be thrown at it, inhuman, unspeakable.
 
-Then—
+To shut one’s eyes to it and say it was fine because they were Witchbeasts would be wrong. But Subaru had no intention of lining up the pretty sentiment that no life is nobler than another. Lives have value. And unmistakably, differences in value. The weight he felt in the life of someone precious to him and in the life of someone who was not were plainly different, and he did not intend to hide that behind a lie. So he used Witchbeast lives to win.
 
-“Ignoring me is right, but it’s wrong too!”
+And so:
 
-The Witchbeast vanguard was blown away. Subaru planted his feet on the red-paved floor. Beatrice remained in his left arm; in his raised right hand he held his drawn whip.
+“Passing me over is the right call, but it’s the wrong one!”
 
-The Guiltywhip, made from the corpse of a former enemy and given a blasphemous finish, cracked through the air. Natsuki Subaru’s fastest blow struck one part of the giant scorpion’s shell.
+The Witchbeast vanguard was blown away and he planted his feet hard on the red-paved floor. Beatrice still held in his left arm, what his right hand gripped as it wound back wide was a drawn whip. The Guilty Whip, made from the corpse of a once-formidable enemy and given a blasphemous finish. Natsuki Subaru’s fastest strike, tearing through sound itself, hit part of the giant scorpion’s shell dead on.
 
-The noise sounded like thunder. The red compound eyes glared at Subaru. The scorpion showed no sign of damage, no sign of pain. That was fine. Damage was not the aim. That was why it had delayed dealing with Subaru until after the other Witchbeasts.
+A sound like thunder rang out, and the red compound eyes glared at Subaru. There was no sign the giant scorpion had taken damage, no sign whatever that it had felt pain. But that was fine. The aim was not to deal damage. That was exactly why the giant scorpion had presumably put off dealing with Subaru until after the other Witchbeasts. That judgment was right, but it was wrong.
 
-The judgment was right, but it was wrong.
+“Uoraaaah—!!”
 
-“Hyaaah!”
+“Fishing it in, I suppose!!”
 
-“Fishing it in, I suppose!”
+He put his strength into the whip wrapped around the shell and hauled up, and the giant scorpion’s huge body floated off the ground with the recoil. Proof that the effect of Beatrice’s yin magic still held and the great beast’s weight had dropped away. The giant scorpion tried on reflex to brace, but its footing was fouled with a great quantity of blood and entrails, the worst possible condition for bracing. Its sharp claws tried to pin its body to the floor, and Subaru, with one grand sweep of his whole body, reeled it up all at once.
 
-Subaru hauled on the whip wrapped around the shell. The giant scorpion’s huge body lifted with the recoil. That proved Beatrice’s yin magic was still reducing the giant beast’s weight.
+To an onlooker it was a situation in which Subaru’s monstrous strength appeared to be swinging a giant beast around. The sight, grandness itself, realized only with Beatrice’s cooperation, swung the giant scorpion’s huge body on the whip to the limit, swung it, swung it, and hurled it away.
 
-The scorpion tried to brace itself, but the ground under it was fouled with vast amounts of blood and guts. It was the worst possible footing. Its sharp claws tried to anchor it to the floor, but Subaru made one grand motion and reeled it up.
+“Get— blown— the hell— awaaaay—!!”
 
-To an outside eye, it looked as though Subaru’s brute strength was swinging a giant beast around. With Beatrice’s help, he whirled the scorpion with the whip again and again, to the limit, and threw it.
+With the momentum of a super giant swing, the giant scorpion’s body spun through the air. All the while, spinning violently, it still meant to hammer white light into Subaru with accurate aim. But what struck every one of them down was Beatrice’s upraised palm. She made crystals that shone violet in midair and shot the white light out of the sky head-on. While that teamwork still held, Subaru released the giant scorpion from the whip, and once again the giant scorpion went flying off into the sky.
 
-“Fly! Away! Already!”
+“That should buy us more…”
 
-With the force of a super giant swing, the giant scorpion spun through the air. Even while rotating violently, it aimed a white beam precisely at Subaru. Beatrice’s raised palm knocked every beam aside, forming purple crystals in the air and shooting down the light head-on.
+Time, was how it would have ended. Subaru had found his way through in an attack thin as ice, one that let flesh be cut in order to cut bone. But before he could finish the sentence, his eyes went wide. In front of him, the giant scorpion flying up into the sky performed an astonishing piece of acrobatics.
 
-While that coordination held, Subaru released the scorpion from the whip. It flew skyward again.
+No sound at all.
 
-“That buys us time again—”
+A sweeping blow of the great pincers cut the giant scorpion’s own tail away at the root. The tail flew off scattering dark red fluid, and out of it, at the very last, white light was fired. That white light caught the tailless giant scorpion and blew it at terrific speed back toward the watchtower’s balcony. A brute-force trick that made use of the weight it had lost, of how light it had become. The giant scorpion returned to the balcony with a shock wave in tow, drove its great pincers into the floor to brake, and glared their way.
 
-Before Subaru could finish, his eyes widened. The giant scorpion performed an unbelievable acrobatic feat in the air. One sweeping blow of its claw cut off its own tail at the root. The tail flew away, spraying dark-red fluid, and at the very end it fired a white beam.
+“Th-that’s one hell of a stunt! But if that means the tail’s gone, then honestly, that suits us just fine…”
 
-The beam struck the tailless scorpion and blasted it at terrible speed back toward the Watchtower balcony. A reckless trick that exploited its reduced weight. It returned to the balcony with a shock wave, drove its claws into the floor to brake, and glared at them.
+Nothing answered.
 
-“That’s an absurd stunt! But if you lost your tail, that’s good for us—”
+“—Wait, hey hey hey hey!”
 
-Dark-red blood flowed from the scorpion’s tail end as it landed and crouched low. Yet the wound was not worsening. The severed tail regenerated from it.
+From the tail end of the giant scorpion, landed now and crouched low, came more dark red bleeding. But the wound had not gotten deeper. The opposite. Out of the wound, the torn-off tail was regenerating. Not only that: the cracks in the shell made by the white light it had taken on itself to launch itself away were visibly filling in, bubbling in the same way.
 
-Not only that. The cracks in its shell caused by the white beam it had used on itself visibly filled as the wound bubbled and closed.
+“Hard, and it heals, and it’s smart. Quit racking up features that are nothing like Shaula, would you?!”
 
-“It’s tough, it heals, and it’s clever! Stop adding traits that aren’t like Shaula!”
+Healing aside, Shaula’s body had been soft and her head had been bad. But the giant scorpion had thrown those Shaula traits away and was coming at them with overwhelming annihilating power. It swung the regenerated tail around and loosed tail stingers into the space around it, not with precise aim but in a scattering spray. That was an area attack with no relation to the sign before an attack, and for a Subaru inferior in raw strength it had to be called the worst possible means of attack.
 
-Shaula’s body had been soft and her head had been empty. The giant scorpion threw away all those Shaula-like traits and targeted them with overwhelming killing power.
+“Whoaaaaaa—?!”
 
-It swung the regenerated tail and fired not a precise shot, but a scattering of stinger beams. The attack was an area strike unrelated to the usual warning. For Subaru and the others, whose basic strength was lower, it was the worst possible attack.
+“Ngh… Subaru, we have no choice but to fly, I suppose!!”
 
-“Whoa!”
+There was no way on the ground to escape the white light being fired. Which meant the way through had to be found in the air. On the instant, Beatrice cancelled the magic on the giant scorpion and cast it again on Subaru. Whether or not that magic had taken hold, Subaru trusted his partner, kicked off the ground and threw himself into the air with everything he had. Grazing just below his feet, white light broke the balcony apart.
 
-“Guh… Subaru, we have no choice but to fly!”
+“Safe by a hair…!”
 
-There was no escape from the white beams on the ground. The only path was upward. Beatrice canceled the scorpion’s gravity magic and placed it on Subaru again at once. In the instant it took for her to choose the spell and invoke it, their only safety on the balcony had become the empty air above it.
+“It is not going to be that simple, in fact…!”
 
-Trusting his partner to make it work, Subaru kicked the ground and jumped into the air with all he had. White light grazed beneath his feet and shattered the balcony.
+He had literally leapt over the possibility of death, and there was no leisure for relief. It was the same thing Subaru and the others had done to the giant scorpion a moment ago. Flee into the air and you lose the footing to brace on and the room to run alike. Which left nothing but being broken by the attack.
 
-“Just barely safe!”
+“Beako! Original spell, round two—!”
 
-“Not safe at all, I suppose!”
+A trump card he could play only three times a day, but he could not afford to botch the timing and die of it. Subaru pulled her hard against his shoulder, and Beatrice reached the same decision at once. In that instant the special formula went into its preparation to deploy, and a fixed span of invincibility for Subaru’s body—
 
-They had literally jumped over possible death, but had no time to relax. It was exactly what they had done to the scorpion. Once they fled into the air, they had no ground to brace on and no escape route. All that remained was to be broken by an attack.
+A wordless sound cut across it.
 
-“Beako! Original spell, second round—”
+“Whoa?!”
 
-It was a trump card usable only three times a day, but they could not die by choosing its timing wrong. Subaru drew Beatrice close by the shoulder; she made the same judgment immediately.
+“Wapf?!”
 
-Just before the special technique formed and gave Subaru a fixed period of invulnerability, something swept Subaru and Beatrice from the side. A white beam passed through the space they had occupied. They had nearly evaporated.
+Just before the formula fired, Subaru’s body and Beatrice’s were snatched away from the side. At the same moment the white light passed through the space where they had been. A hair more and they would have been vaporized. What saved them from that crisis and shielded the two of them through the giant scorpion’s pursuit was—
 
-What saved them and kept them safe from the scorpion’s pursuit was the King of Hungry Horses. The blue-black Witchbeast with its vicious appearance carried them in its rubbery body.
+“Th-thanks for the save. What the hell just… bleagh?!”
 
-“When I first saw you underground, I never thought we’d fight together in the climax!” Subaru said.
+“I suppose?!”
 
-The King of Hungry Horses answered his bravado with a sound painful to hear. Another of its kind ran alongside it, with Meili clinging to its back.
+Clinging to something with the texture of rubber, Subaru checked what had happened to him and his throat shook with shock. In his arms, Beatrice’s face was screwed up just as hugely. Because what had saved the two of them from the giant scorpion’s attack, and was still protecting them for all it was worth, was a Witchbeast with a blue-black hide and a vicious appearance: a Starving Horse King.
 
-“You almost used your trump card just now, didn’t you? Be more careful, onii-san. Subaru and Beatrice-chan’s trump card is my lifeline too!”
+“When I first laid eyes on you down in the basement, I never dreamed we’d be fighting side by side at the climax!”
 
-“Nice save! Nice follow-up! You did great, Meili! Can we change the battlefield like this?”
+A cry came back.
 
-“You want to change places? I can do that, but…”
+In answer to Subaru’s bluster, the Starving Horse King gave a call that was miserable on the ears. And as Subaru’s cheek twitched at it, a second Starving Horse King drew up alongside. Clinging to that one’s back with her small body was Meili.
 
-“Then please! There are too few ways out here!”
+“You were just about to use your trump card there, weren’t yo~u? Be more careful about it. Onii-san and Beatrice-chan’s trump card is my lifeline to~o!”
 
-Subaru looked about and decided to abandon the fight on the balcony, where there was little footing. Many Witchbeast corpses already lay scattered about, and irregular accidents could happen at any time.
+“Nice save! Nice follow-up! You did great, Meili! Can you keep it going and change the field we’re fighting on?!”
 
-Meili considered the efficiency of the decision, nodded, patted the King of Hungry Horses’s back, and said, “Please.” The two creatures accelerated at once. They leapt off the balcony and began racing down the Watchtower wall with astonishing speed.
+“You mean you want to move somewhere el~se? I can do that, bu~t…”
 
-“Whoa!”
+“Then please! There’s way too little room to run here!”
 
-“Wah-wah-wah-wah-wah, I suppose!”
+Looking around him, Subaru decided to abandon the fight on this balcony with its scarce footing. Witchbeast corpses were already scattered across it in numbers, a situation in which some irregular accident could easily happen. Weighing how efficient the decision was, Meili nodded, slapped the Starving Horse King’s back and gave the order, “Please.” Hearing it, the two Starving Horse Kings accelerated, out past the edge of the balcony, and with a terrific motion began running straight down the watchtower’s wall.
 
-Subaru and Beatrice screamed while clinging to each other at the wilder-than-expected move. At the same time, Subaru could only take his hat off to Meili’s ability to make even the King of Hungry Horses part of her fighting strength.
+“Wh-whoaaaaaa—?!”
 
-With the high-attack Kings of Hungry Horses, winged earth dragons flying in the air, huge sandworms on the ground, oiran bears, and many other Witchbeasts as allies, their strategic range expanded enormously. For Subaru, who wanted to buy time through repeated delaying tactics, Meili was the best possible partner.
+“Wababababababababababababa, I suppose?!”
 
-“All these varied methods of attack! Meili! Maybe we work better together than I thought!”
+At a stunt rougher than they had bargained for, Subaru and Beatrice clung to each other and screamed. But at the same time, there was nothing to do but take his hat off to Meili’s ability, which brought even Starving Horse Kings to heel and added them to her own forces.
 
-“Stop that, onii-san! I absolutely don’t want Petra-chan and Beatrice-chan glaring at me!”
+Silence.
 
-As they raced vertically down the Watchtower, Subaru traded shouted words with Meili, clinging to the back of the King of Hungry Horses alongside him. Meili’s expression showed genuine dislike of his joke. It hurt his delicate male heart a little, but now was the time to ignore small wounds.
+With the high-offense Starving Horse Kings at the head, Winged Moles flying through the middle air, and on the ground giant Sand Worms, Courtesan Bears and others besides, with that many Witchbeasts turned ally, the strategy opened out enormously. For a Subaru who wanted to pile delaying tactic on delaying tactic and buy time, she could be called the best possible partner.
 
-“When we hit the sea of sand, round two starts. She’ll follow me! For now, she shouldn’t be able to harm everyone inside…”
+“A whole variety pack of ways to attack! Meili! You and me, maybe we’re a better match than I thought!”
 
-“But it’s the same that we don’t have a finishing blow, right? We can’t pick up victory by running forever.”
+“Cut it o~ut, onii-san! There’s no way I want Petra-chan and Beatrice-chan glaring at me~!”
 
-The Augria Sand Dunes produced an inexhaustible, ever-growing supply of Witchbeasts. That ensured their ability to keep fighting, not a decisive blow. Every creature Meili sent forward could buy a moment or make an opening, but none of them could by itself end the giant scorpion. Subaru glanced at Meili. She wiped sweat from her brow and breathed a little hard.
+Running vertically down the watchtower, he traded words at a shout with Meili, clinging to the back of the Starving Horse King beside them. At Subaru’s banter Meili’s face screwed up in genuine distaste. Something delicately naive in a man’s heart was wounded by that reaction, but this was a time to shut his eyes to small wounds.
 
-There was tension in standing on the front line, but Subaru could not help thinking there was also feedback from controlling the Witchbeasts. Subaru lacked a Divine Protection, so he could not know. But a Divine Protection might well become poison if used too much.
+“Once we hit the sand sea, round two starts. That thing’ll come after me! For now, it shouldn’t be able to lay a hand on anybody inside…”
 
-Otto had joked, when drunk, that the world was hell before he could control his Divine Protection. Perhaps the words that had spilled from him were not foolish after all. If Otto was right and a Divine Protection was a burden, Meili’s battle had a limit. If she collapsed in the middle of it, Subaru and the others would lose at once.
+“But we still don’t have a finishing blow, do we~? Running around forever isn’t going to pick up a win, is i~t?”
 
-That meant this battle—
+These were the Augria Sand Dunes, where Witchbeasts welled up without limit. Their reserve of ammunition never ran dry, never ran out, kept increasing, but what that guaranteed was the ability to sustain combat, not a finishing blow.
 
-“Will be decided by how much we can treasure Meili like a butterfly or flower!”
+There was no answer to that.
 
-“That sounds like the most unacceptable strategy imaginable, I suppose!”
+A glance showed Meili wiping the sweat standing on her forehead, her breathing faintly rough. Part of that was the tension of the firing line, of being put out in front of the arrows, but he could not help thinking there was no small amount of feedback from controlling the Witchbeasts in it as well. It was not something Subaru, who had no Divine Protection, could know, but there was every possibility that a Divine Protection overused became a poison.
 
-Right after Beatrice raised her brows at Subaru’s declaration, impact shot through them. The King of Hungry Horses had reached the end of its furious descent. They had broken through the Watchtower’s vertical wall and returned to the sea of sand.
+“Back when I couldn’t control my Divine Protection, the world was like hell, that’s the kind of joke that guy Otto used to make, but…”
 
-“It’s been close by all this time, but coming down makes it feel completely different.”
+Maybe the remark that had come flying out of an Otto drunk into a stupor was not so easy to laugh off after all. If Otto was right and a Divine Protection became a burden, then there was a limit to Meili’s fight as well. If Meili went down in the middle of it, defeat for Subaru’s side was decided on the spot.
 
-“How does it feel?” Beatrice asked.
+Which meant this fight came down to—
 
-“Awful. I hate deserts because they’re full of sand. I just remembered I never liked sand levels in games either.”
+“—how thoroughly I can dote on Meili like she’s a butterfly, like she’s a flower!”
 
-In some game systems, simply walking through brutal heat made the character’s HP decrease. This sea of sand was not hot sand, but Subaru still had no good memories of it. Less so when a countless horde of Witchbeasts surrounded them.
+“That is a strategy Betty absolutely cannot let pass, I suppose!”
 
-“Even knowing they won’t attack…”
+Just as Beatrice’s brows went up at Subaru’s declaration, a shock ran through both their bodies. Proof that the Starving Horse King, tearing down the tower at furious speed, had reached the end of the run. That is, proof it had broken past the watchtower’s vertical wall and come back to the sand sea.
 
-The air was terrible, filled with cloying sweet scents and a beast smell still more ferocious. The setting held all kinds of Witchbeasts, familiar and unknown; a researcher might have drooled over it. For Subaru and the others, it was merely unpleasant.
+“Say what you like, it’s been right there beside us the whole time… but coming down to it like this, it feels pretty different again.”
 
-“So what’s the answer to my question?” Meili asked from the King of Hungry Horses beside them.
+“And how does it feel, I suppose?”
 
-Subaru looked up at the tower.
+“The worst. Deserts are nothing but sand and I hate them. Just remembered I never liked the sand stages you always get in games, either.”
 
-“You’re right. We can’t deal with Shaula—this giant scorpion. So Emilia-tan holds every key.”
+Depending on a game’s system, there were cases where the heat alone drained a character’s HP just from walking. This sand sea had nothing to do with burning sand, but he had no good memories of it regardless. On top of which, being ringed by countless packs of Witchbeasts made it that much worse.
 
-“The silver-haired lady from before?”
+“Even knowing they aren’t going to attack…”
 
-“Yes. Emilia-tan and the fifth rule are the keys.”
+Between a cloying sweetness that bent the nose and a ferocious animal stink that overpowered even that, the badness of the air around the sand sea could fairly be called world-class. An environment stocked with so many Witchbeasts, from the familiar to the entirely unknown, would presumably have set a Witchbeast researcher drooling, if such a person existed. Unfortunately, for Subaru and the rest it was simply and only uncomfortable.
 
-Subaru held his palm toward the suspicious Meili. His five raised fingers represented the rules imposed on challengers in Pleiades Watchtower.
+“So~, what’s the answer to my question~?”
 
-“You cannot leave without finishing the test. You cannot break the rules of the test. Disrespect to the archive is not permitted. You cannot destroy the tower. And…”
+Meili, astride her Starving Horse King, drew up beside the shivering pair. To her, wanting an answer to what she had asked, Subaru glanced up at the tower.
+
+“You’re right, we can’t do anything about Shaula… about that giant scorpion. Which is why the key to all of it is in Emilia-tan’s hands.”
+
+“…You mean that silver-haired onee-san from before?”
+
+“That’s right. Emilia-tan, and the fifth rule. That’s the whole key.”
+
+He nodded to a dubious Meili and thrust his palm out at her. Five fingers raised. Those were the rules imposed, in this Pleiades Watchtower, on Subaru and the rest as challengers.
+
+“You can’t leave without finishing the Trial. You can’t break the Trial’s rules. Disrespect toward the archive isn’t permitted. The tower must not be destroyed. And…”
 
 “And?”
 
-Meili had heard the first four. But not the fifth. Shaula had tried to hide it, so only Shaula herself and Subaru, who had returned by death, knew it.
+Meili should have heard as far as the fourth rule. But the fifth she did not know either. Shaula had tried to hide it, so the only ones who had managed to learn it were Shaula herself and the Subaru who had used Return by Death. The fifth rule Shaula had held her tongue on and refused to teach. It was this:
 
-The fifth rule Shaula had kept silent about was this:
+“Breaking the Trial is not forbidden. This tower’s rules can be broken.”
 
-“Destroying the test is not forbidden. We can destroy the tower’s rules.”
+The Trial bound the actions of the challengers, of Subaru and the others. But at the same time it was a rule that bound the actions of Shaula, the examiner. Shaula was bound by the tower’s rules. Which was why, however little she wanted to kill Subaru and the others, she could not escape the causality that turned her into a giant scorpion and set her to killing them. If that was the wedge that had held her fast for more than four hundred years—
 
-The test bound the challengers’ actions. At the same time, it bound the examiner Shaula. Shaula was tied to the tower’s rules. Even if she did not want to kill Subaru and the others, she could not escape the chain of cause that turned her into the giant scorpion and made her try.
+“—Ngh! It is coming, I suppose!”
 
-If that was the wedge binding her for more than four hundred years—
+Right after Beatrice’s warning cry, a tremendous plume of smoke and dust erupted in front of them. It was the shock wave thrown up by a huge shadow that had not run down the tower at all but dived straight from the balcony to the ground without hesitating. What came from inside the plume was the dull, heavy grinding of great pincers scraping together. The compound eyes of the giant scorpion, showing itself slowly, were fixed not on the countless enemies ringing it but singlemindedly on Subaru.
 
-“It’s coming!” Beatrice warned.
+“Beako! Meili! We’re buying time! Our win condition is Emilia-tan’s win!”
 
-A tremendous cloud of dust erupted before them. A huge shadow had not run straight down the tower; it had leapt from the balcony to the ground without hesitation. From within the dust came the dull, heavy scrape of massive claws. The giant scorpion slowly appeared, its compound eyes ignoring the countless enemies around it and turning single-mindedly toward Subaru.
+“Understood and agreed, I suppose!”
 
-“Beako! Meili! We buy time! Our victory condition is Emilia-tan’s victory!”
+“And how much time is that, exact~ly?” Meili asked.
 
-“Understood, in fact!”
+“The fastest speed Emilia-tan can manage.”
 
-“And how long exactly is that?”
+Emilia was always in earnest, always giving it everything she had. Which meant it was impossible for her to compromise with the problem in front of her, or to cut a corner. The result she produced was always the greatest and highest firepower she could put out. Because he believed that and loved it and held it precious, he could dig in here.
 
-“Emilia-tan’s top speed!”
-
-Emilia was always serious and always tried her hardest. She would never compromise before a problem or hold back. The result she produced was always her greatest and strongest output. Subaru trusted that, loved it, valued it. That was why he could hold out here.
-
-“Let’s do it. We’ll smash fate—no, the tower’s system!”
+“All right, let’s do it. We’re smashing fate— no, the tower’s system!”
 
 ***
 
-“I see. So that is why you—”
+“I see. So that is what you came for—”
 
-“Yes! Subaru told me that if I climb to the very top of the tower, I’ll definitely find a way to rewrite this situation!”
+“Yes! That’s right! Subaru told me. If we get all the way to the top of the tower, we’re sure to find a way to rewrite this whole situation!”
 
-Emilia answered briskly as she put strength into running feet. In her arms, Echidna had made herself small. Emilia had originally held Echidna’s hand while running, then grown impatient and picked her up. Echidna had been left to accept it.
+Answering briskly, Emilia put more strength into her running legs. And held in the arms of the running girl, curled small, was Echidna. At first she had run with Emilia pulling her by the hand, but partway along Emilia had found that too slow and scooped her up, and since then she had let herself be carried. In fact this was much faster, and it spared her body the strain, which was a help, but—
 
-It was faster and less demanding on the body. Still—
+“For your own part, shouldn’t you be conserving your strength? You have no idea at all what is waiting for us, do you?”
 
-“Shouldn’t you conserve your strength? You do not know what awaits you,” Echidna said.
+“Huh? Oh, don’t worry, it’s fine! Anastasia-san’s body is reaaally light, so it doesn’t change a thing even with Echidna inside. It’s easy!”
 
-“Huh? Don’t worry! Anastasia-san’s body is really light. It doesn’t change at all even with Echidna inside. Easy!”
+“Whether I am in here or not has nothing to do with Ana’s weight… no. That is not what I meant.”
 
-“Whether I am present has no connection to Ana’s weight… No, that is not my point.”
+Feeling the awkwardness of an exchange that kept subtly missing, Echidna looked at Emilia, at the unfamiliar beauty of the half-elf. One of their companions, whose *name* as an existence had been stolen by the Authority of Gluttony. Her circumstances ought to have been exactly the same as Julius’s, and yet her conduct differed from his by a great deal. A difference in innate mentality, perhaps. Or a difference in the person supporting her.
 
-The answer slipped past the point, and Echidna found the unfamiliar half-elf beauty difficult to deal with. Emilia was one of the companions whose Name had been stolen by Gluttony. Her circumstances should have been exactly the same as Julius’s, yet her conduct was greatly different. Was it a difference in inborn spirit? Or in the person who supported her?
+“Are you not frightened that you have been forgotten?”
 
-“Are you not afraid that you have been forgotten?”
+“It’s reaaally scary, and lonely. But there isn’t time to sit hugging my knees. Right?”
 
-“I’m terribly scared and lonely. But there isn’t time to sit hugging my knees. Right?”
+A question that had slipped out of her on its own, and Emilia gave it a conscientious answer. Was that strength at switching over proof of her mental toughness, or did some other factor come into it? Emilia had said it. Because Subaru remembered her, she was not anxious. It was a terribly simple, dreamy sort of line, and at the same time it seemed to be a truth.
 
-Emilia answered the quietly spilled question dutifully. Was that strength of recovery proof of her mental toughness, or something else? Emilia had said she was not afraid because Subaru remembered her. It was an extremely simple, dreamy statement, but it seemed like truth too: having even one person who knew she existed gave her a place from which to stand against the rest of the world’s forgetting.
+Nothing.
 
-No one knew why Natsuki Subaru rejected Gluttony’s Authority. Strictly, he was not completely untouched: his own memories had been lost because of an unforeseen encounter with Gluttony. So not everything could be attributed to Subaru’s special nature.
+Why Natsuki Subaru did not take the effect of the Authority of Gluttony was unknown. Strictly speaking, it was not that he took no influence at all. In fact, was it not said that his own *memories* had been lost because of an unforeseen encounter with Gluttony? So one could not declare that everything that had happened came down to Subaru’s specialness. Which was to say: had there not been a possibility? That by some method, both *memories* and *names* could have been protected? If that had been done, then Anastasia, and Julius as well—
 
-There might have been a way to protect both memories and Names. If there had been, Anastasia and Julius too—
+Still nothing.
 
-Thinking of Julius, forgotten by everyone, who could blame him for wavering? Yet seeing Emilia’s strength in the same situation made Echidna wonder at the difference. Was it the difference in the person beside them, the person who tried to support them?
-
-If Julius had had support too, could he have avoided breaking? Could someone have been for him what Natsuki Subaru was for Emilia?
+Thinking of what Julius must feel, forgotten by everything, who could blame him for wavering? But seeing the strength of an Emilia placed in the same situation, one could not help wondering what the difference was. That difference was a difference in the people beside them. A difference in who stood at their side meaning to hold them up. Was that not it? Could Julius, too, have kept from crumbling if he had had support? And could someone not have been that for him, the way Natsuki Subaru was for Emilia?
 
 “I…”
 
-Echidna could not find the answer to what she should do. It might have been the first time in her life as an empty artificial spirit that she had been forced to agonize so much.
+What she ought to do: Echidna could not produce the answer inside herself. So much so that she was made to think it might be the first time in her life as a hollow artificial spirit that anything had troubled her head this badly.
 
 “Echidna?”
 
-“Nothing. More importantly, is it true that you once passed the second-floor test—Reid Astrea’s violence?”
+“…It is nothing. More to the point, is it true? That you cleared the second floor’s Trial… that you got past Reid Astrea’s violence, once?”
 
-“Mm, it’s true. It’s really hard to explain when even that has been forgotten.”
+“Mm, it’s true. Honestly, having even that forgotten makes it reaaally hard to explain.”
 
-Emilia puffed her cheeks adorably. Echidna was astonished that she had passed the test of the man who was violence itself walking in clothes. Emilia did not seem the sort who could lie, and in this situation there was no reason for one. Her maneuvering against the giant scorpion on the balcony had also proved she was a formidable fighter.
+Emilia puffed her cheeks out prettily, and Echidna was struck with awe at the fact that this girl had cleared the Trial of that man, who was *violence* walking around in clothes. It was inconceivable that she would lie in this situation, and even on short acquaintance one could tell her character was unsuited to lying, so it must all be fact. And from the way she had handled herself against the giant scorpion on the balcony, for a moment only, there was no doubt she was a considerable talent. So the question that remained was—
 
-“What basis do you have for saying the top of the tower will break open the situation?” Echidna asked.
+“Climb to the top of the tower and the situation can be broken open. On what basis?”
 
-“Subaru heard the fifth rule from Shaula. Then he thought about it really hard and came up with this, so it must be right.”
+“Subaru heard the fifth rule from Shaula, apparently. And it’s what he came up with after thinking about all sorts of things, so it’s sure to be right.”
 
-“That seems a remarkably unquestioning belief.”
+“That, too, strikes me as a rather blindly credulous notion, but…”
 
-“If doubting would help us move forward, I would. But I don’t think this is that time… Echidna came with me because you trust Subaru too, didn’t you?”
+“If doubting would move things along I’d do it, but I don’t think this is that kind of time… and Echidna, you came with me because you believed in Subaru too, didn’t you?”
 
-Echidna had no response to those utterly clear eyes. Emilia smiled happily at the response that was not a response.
+Faced with eyes without a speck of cloud in them, Echidna could not manage a peep. Seeing that reaction, Emilia, out of place as it was, let her lips break into a happy smile.
 
-“See? My knight works really, really hard.”
+“See? My knight-sama works reaaally hard for me.”
 
-Emilia showed how proud she was that his effort had been recognized. Echidna felt an equally misplaced emotion, gripped Anastasia’s thin chest, and let out a breath.
+Emilia’s whole bearing said she was proud that his effort had been acknowledged, and Echidna felt an equally out-of-place sentiment, and gripped Anastasia’s slight chest, and let out a breath.
 
-She told herself this feeling was dangerous. It was irrational and out of place, not something to have at this instant. If possible, she should forget it forever; if not, at least during this crisis.
+Silence.
 
-Envy toward a girl who trusted herself and the person at her side so fiercely. Emilia had been relied on by that Subaru.
+This emotion is dangerous, she told herself. Terribly irrational, and out of place. At the very least not something to be holding at this exact moment. Forget it forever if possible, and if not, then at least while this situation lasted.
 
-Forget it now. Focus on breaking open the situation.
+“—Because that Subaru relied on me!”
 
-Emilia’s long legs turned elegantly as she flew up the stairs. Beyond the staircase that should have been long, tremendous silver light scattered sparks.
+Envy, of all things, for the girl who so strongly, so strongly believed in herself and in the one who stood close beside her. Forget it for this moment, and concentrate on breaking the situation open.
 
-Before them, fighting right and left through the open space was a knight with pale-violet hair and a white uniform stained with blood: Julius Juukulius.
+No words came.
 
-Facing him—
+Emilia’s long legs turned over gracefully and she ran up the stairs at a pace like flight. And beyond the staircase that ought to have been long, a tremendous silver light was throwing off sparks. Filling the whole of the view that opened in front of them, ranging right and left through a great melee, was a knight with pale violet hair streaming and a white uniform fouled with blood: Julius Juukulius. And facing him—
 
-“Guh, kuh—!”
+“Ngh, kh—!”
 
-“Ora, ora, ora! Think you can do anything to me like that? Don’t screw with me, you! You here to play? If you want me to play, put on some makeup. Then I’ll step on you, bully you, and dote on you!”
+“Ora ora ora ora! You think that’s gonna do anything to me, you? Don’t get cocky, you. You, did you come here to play? You want playin’ with, go put your makeup on. Then I’ll stomp you and torment you and pet you nice, you!”
 
-Reid Astrea, violence made flesh, danced a dance of death on the second floor with nightmare slashes from the two chopsticks in his hands. It was a battle beyond human understanding, but even an amateur could see the clear gap that left Julius at a disadvantage.
+Along with the foul language, the incarnation of violence, loosing nightmare slashes with the two chopsticks in his hands, Reid Astrea danced a dance of death with the second floor for a stage. That this was an exchange beyond human understanding, and that Julius was nonetheless losing ground, was, sadly, clear at a glance even to an amateur eye. The gap was that stark.
 
-Julius handled countless slashes and kicks at once, rotated his knight’s sword, and drove a thrust into a gap. The acute, superhuman thrust appeared no more than a flash of light. Reid, though one side of his vision was covered by an eyepatch, avoided it easily with a yawn.
+A caught breath.
 
-“Hrah!”
+Handling countless slashes and the kicks thrown in among them at the same time, Julius spun his knight’s sword and answered by driving thrusts into the gaps. Those sharp-angled thrusts of superlative technique, which looked like nothing so much as bursting light, Reid evaded easily and with a yawn mixed in, half his vision sealed off by an eyepatch.
 
-The next instant, a casually raised foot struck Julius’s torso. The sole of Reid’s zori gouged his abdominal muscles, and Julius staggered back with a groan. Then a chopstick blow fell from above like a bamboo-cleaving stroke.
+“Hrraa!!”
 
-“Scatter, you.”
+An instant later a foot swung up carelessly landed square in the body of the Julius who was still staring at the evaded thrust. The sole of a *zori* gouged into his stomach muscles, and Julius’s body staggered back with a cry of pain. And into that, from overhead, a blow of the chopstick dropped in a straight downward split—
 
-The vertical slash, with its shockwave, cut the air, cut space, cut concepts. It was an overwhelming sword stroke beyond expression. Though its weapon was a chopstick, it had beauty that seized the eyes of even someone ignorant of swordplay: an embodied pinnacle of the art.
+“Go and splatter, you.”
 
-It was a slash beautiful enough that staring at it might cause death. Julius leapt sideways, but the end of his cloak failed to escape and evaporated. A ridiculous vertical cut marked the unknown material of the Watchtower’s second floor.
+One vertical flash, and the slash, a shock wave riding it, cut the air, cut space, cut concept itself apart. An overwhelming sword stroke for which no method of description came to mind any longer. For all that the weapon was a chopstick, for all that the one watching was an amateur in swordsmanship, it had a beauty that took the eye whether one wished it or not. The destination of sword technique, its furthest extremity, made real.
 
-“Hey, hey. If you think that means you dodged, you’re soft.”
+Not a sound.
 
-The cut air warped and distorted with Reid’s mocking smile, creating wind. In an instant, Julius, who had jumped away, was pulled back as if dragged into the cut space and returned to Reid’s sword range. It was the unbelievable attractive force of space restoring itself.
+A slash whose beauty could, if one were careless, become the cause of one’s death by admiring it. Julius dodged it with a sideways leap, and the tip of his cloak, which did not get clear in time and was swallowed by the sword, evaporated. Into the second floor of the watchtower, whose material was unknown, a vertical cut was carved as though it were a joke. And on top of that—
 
-Reid’s fist flew straight at Julius, who could not move in time.
+“Hey hey, if you think that counts as dodging, you’re soft.”
 
-“That is far enough.”
+A sharp intake of breath.
 
-Between the two swordsmen came a dignified silver-bell voice. Yet in contrast to the beautiful sound, its entrance into the battle was overwhelming. Echidna lost her voice at the sight.
+Along with a jeering smile, the cut air bent, warped, and wind rose out of it. In that instant Julius, who should have leapt clear, caught his breath as his feet were dragged, hauled toward the cut space, pulled back into the range of Reid’s sword. Unbelievably, it was the pull of cut space restoring itself. It hauled back a Julius who had escaped death once and dumped him neatly inside the range of the next blow. Unable to move at the suddenness of it, Julius faced Reid’s fist as it came straight at him—
 
-“Huh?”
+“—That’s far enough.”
 
-Reid looked up suspiciously. Julius’s eyes widened in silence. Above them lay an object filling the ceiling: a mighty mass of ice. A ruinous mass capable of crushing even a dragon carriage fell upon the fighters.
+In that instant, what cut in between the two swordsmen was a clear, ringing voice like a silver bell. But contrary to the beautiful sound of it, the manner of her entry into the fight was bold in the extreme. At the sheer sight of it, Echidna lost her voice.
 
-Julius sprang away from it. Reid grinned.
+“Haah?”
 
-“Hah!”
+Not a word.
 
-With a ferocious smile, Reid thrust one chopstick upward at the falling ice. The falling point and the raised chopstick collided. Miraculously, force balanced at a point and the chopstick bent.
+Reid looked up overhead with that dubious sound, and the eyes of a silent Julius went wide. The foreign object deployed above the pair of them was a colossal block of ice, large enough to fill the ceiling. A mass of destruction that could shatter even a dragon carriage to fragments in an instant came pouring down on the swordsmen. In that moment the actions of Reid and Julius split in contrast. Julius sprang backward to get clear of the descending ice; Reid twisted his cheek and laughed.
 
-Reid stamped the floor hard in his zori. The force of the stamp traveled through the chopstick into the ice block held on its tip. The chopstick snapped halfway, and a crack ran through the ice.
+And then—
 
-“…You’ve got something.”
+“Hah!!”
 
-The moment Reid spat that out, the ice shattered from the crack in an instant. Ice fragments fell around him as he turned slowly. His one blue eye pinned Emilia, whose palm remained aimed at him.
+Wearing a ferocious grin, Reid thrust one of the chopsticks up at the falling ice. The point where the ice came down and the chopstick he swung up collided, and miraculously the forces balanced point against point, and the chopstick bent. On top of that, when Reid stamped hard on the floor with his zori, the force of the step traveled up the chopstick and flowed on into the ice its tip was holding, and the chopstick snapped in the middle, and a crack ran through the ice.
 
-“You came in awful ready to fight. I don’t dislike women like that, but—what? You’re too gorgeous! Damn, you’re gorgeous! Why’s a gorgeous woman like you in the middle of this sea of sand? You fight me!”
+“…Well, ain’t you somethin’.”
 
-“I’m sorry for interrupting without asking. But Julius has to defeat you…”
+Reid muttered it as though spitting it out, and immediately the ice shattered in an instant around the crack. Fragments came down in a patter, and Reid turned slowly beneath them. Pierced straight through by that single blue eye, Emilia, palm held out toward him, tightened her cheek. Meeting her gaze, Reid opened his eyes wide as though in surprise.
 
-Reid’s self-centered complaint did not reach Emilia. More confused than Reid was Julius, rescued by her intervention. He had escaped the ice block’s range and kept a distance from Reid, yet could not hide his doubt at the suddenly appearing Emilia.
+“That was pretty damn eager for a fight, hey. I don’t hate a woman like that, but— haah?! The hell, you, you’re too fine, ain’t you?! You’re a total stunner! What’s a stunner like you doin’ in the dead middle of a sand sea?! You be my opponent, hey.”
 
-“I understand I have been helped, but… Echidna, who is she?” Julius asked. “What is she?”
+“I’m sorry. For butting in without asking. But Julius has to be the one who beats you, so…”
 
-“I am not in a position to explain her identity easily either. But simply put, Julius, she is a person in the same position as you.”
+“Whazzat?”
 
-“What?”
+Emilia lent no ear to Reid’s self-centered complaints; she let the ends of her brows drop and went on. Reid’s cheek twisted at that line, but the one more bewildered still was Julius, who had been the one rescued. He had escaped the range of the ice Emilia loosed and was keeping a set distance from Reid, and he could not hide his doubt toward the Emilia who had appeared out of nowhere. He turned those yellow eyes on the Echidna standing at Emilia’s side.
 
-Julius studied Emilia again. His eyes widened slightly as her traits matched someone in his knowledge.
+“I understand that we have been helped, but… Echidna, who is she? Just what is she?”
 
-“An elf with silver hair and violet eyes… No, such a distinctive person could not have suddenly appeared in the tower. Then, could she be…”
-
-The strangeness of her features, the lack of any impression of her inside him, and the tower’s situation brought Julius to the answer himself. Emilia nodded deeply to his astonished eyes.
-
-“Julius, now I understand your feelings very well.”
-
-“Then you too…”
-
-Two people whose Names had been stolen by Gluttony understood the situation at once. Once they did, Julius seemed certain that Emilia was an ally. He shielded Emilia and Echidna behind him and raised his sword at Reid again.
-
-“Thank you for your assistance before. But given the tower’s condition, I do not understand why you came here. What has happened outside, to Lady Rem, and in Taygeta’s archive?”
-
-“An attempt is underway to settle all of that at once. Natsuki-kun proposed it, and everyone in the tower is helping,” Echidna said.
-
-“Subaru? But he—”
-
-At the name of Subaru, Julius frowned. As far as he knew, Subaru had challenged Reid’s *Book of the Dead* in Taygeta’s archive and had not properly returned to consciousness. Beatrice had said returning would be difficult. Julius had continued to fight Reid to break the tower’s confusion in his own way.
-
-So it was only natural that he could not connect this to an awakened Subaru’s proposal.
-
-“Hate to break up your cozy chat, but don’t sit around talking while you ignore me!”
-
-The floor exploded under Reid’s feet. Julius received the incoming chopstick strike. One chopstick was gone, but one remained. In any case, if Reid had none, he would simply use knife-hands; his strength would not decrease.
-
-“Kuh!”
-
-Julius recovered his stance under the sharp attacks and continued his desperate defense. Reid launched blows that could literally slaughter dragons with one hand, while pointing the fingers of his free hand toward Emilia, who watched for an opening.
-
-“Don’t know what you’ve been aiming for, but don’t think I’ll let you do it. I’ll deal with you after I put this half-baked guy away… Huh?”
-
-Reid suddenly tilted his head. Still tilted, he touched the eyepatch over his left eye with his pointed finger and muttered irritably.
-
-“What’s this? For some reason, my hand won’t move to stop you. Unless I suddenly fell for you, could it be… You passed the test?”
-
-“Yes! You lost because you touched my chest with chopsticks!”
-
-“Hah! What a satisfying way to lose. Shame I don’t remember it, gorgeous!”
-
-Reid’s words showed that some wedge binding him kept him from catching Emilia. That meant the interference with the role she needed to perform was gone.
-
-“Julius, I…”
-
-“Go. You beautiful person whose name I do not know, just like mine.”
-
-Julius interrupted Emilia, who had turned only her head to say something. He readied his knight’s sword again, and Emilia closed her mouth at his words.
-
-Julius smiled bravely at her surprised face.
-
-“You have your own role. I understand it is not to become my strength. Then that is enough. Please go in perfect condition.”
-
-“Yes. You too!”
-
-Encouraged by Julius, Emilia nodded and began to run. Reid did not try to stop her. He let her pass beside him, and the one-eyed red lion watched her go.
-
-At the stairs leading higher from the deepest point of the second floor, Emilia stopped and looked back.
-
-“Emilia.”
-
-Julius fell silent.
-
-“My name is Emilia, just Emilia. We will certainly meet again later!”
-
-Leaving her name behind, Emilia ran splendidly up the stairs. Echidna watched her back disappear and let out a long, long breath.
-
-Going upward was Emilia’s role. Echidna’s role was—
-
-“Will you go nowhere and watch my battle through?” Julius asked.
-
-“If you permit it. No, that is not it. I myself have judged that I should do so.”
-
-Julius glanced to Echidna by the wall and pressed his lips together. Seeing the many feelings running through his profile, Echidna took a small breath.
-
-“It is not as though I can do anything. But Ana would have done this. My position is unstable anywhere in this tower, so I will stand behind you by my own will. Because…”
-
-Echidna paused.
-
-“Because you are Anastasia Hoshin’s knight. Aren’t you?”
-
-Trusting something one cannot feel takes immense courage. Compared with trusting something that has form, how much strength was needed to believe in something without a basis for confirmation? Echidna could not know.
-
-Yet she believed that uncertain thing and spoke to the back before her. Julius lowered his eyes under long lashes and let out a quiet, deep, long breath.
-
-“It gives one more strength than one might expect,” he said. “Someone summoned the courage to believe in and expect something from me, who may no longer be anyone at all.”
-
-For Julius, the ground he had lost was uncertain. For Echidna, the bonds she should have known were vague. Depending on such unreliable things, the two had to form a relationship unlike the one that should have connected them. It was not the bond Anastasia and Julius had built, nor anything Echidna could prove with memory. Yet at this moment, the two were certainly looking at the same thing.
-
-“Julius, I have a message for you.”
-
-“A message?”
-
-“Yes. Everyone is fighting all through the tower. So: finish this quickly and go help the others. That is what he says.”
-
-Echidna knew it was Subaru’s encouragement, so she delivered it just as she had heard it. Julius’s slender shoulders tightened faintly as he took it in.
-
-“Hah.”
-
-The short sound seemed like a sharp breath. It was not. It was a smile. Julius let out a breath from the bottom of his stomach for the sake of one smile. Anyone who knew him would have been astonished: Julius Juukulius smiling in the middle of battle.
-
-“If he has broken out of his shell, I cannot afford to lose either.”
-
-It was a quiet declaration of resolve, but hot feeling lay hidden within it. Julius held his knight’s sword before him, reflected himself in the blade, and faced the enemy. Reid had worn a long, bored face. Then he smiled like a shark.
-
-“You finally feel like doing it?”
-
-“Pardon me, but I have always faced battle sincerely.”
-
-“No, no, not that. You know it too, don’t you?”
-
-Laughing, Reid raised his left hand and lifted the eyepatch covering his eye. With both blue eyes sound, the summit of swordsmen turned a pleased killing intent toward the challenger.
-
-It was such a dreadful sword aura that a timid person might die from the gaze alone. Julius received its sharp edge straight on. Behind him, Echidna stiffened and endured it too.
-
-Reid bared his teeth at them.
-
-“I’m Reid the Stick-Swinger. Remember only that name before you scatter.”
-
-In battle, exchanging names before crossing swords was proof that warriors recognized each other as equals. Echidna did not know how much Reid valued that custom. Whatever Reid thought, it changed the one receiving it dramatically.
-
-Julius breathed, steadied himself, and pressed down his rising heart.
-
-“I will introduce myself again. I am Julius Juukulius, first knight of Anastasia Hoshin-sama, Royal Selection candidate of the Kingdom of Lugunica. I withdraw my pretense of being a nameless knight.”
-
-He declared his Name proudly, as though carving it into himself and into the world.
-
-***
-
-Leaving Julius and Echidna below, Emilia raced up the stairs. Her long legs moved desperately, and she flew up two or three steps at a time with abnormal speed. But all Emilia could think was faster, faster.
-
-She clenched her back teeth, desperation coloring her beautiful profile. She worried about the two left on the second floor. Reid was very strong, violent, and foul-mouthed. Julius and Echidna might be hurt in body and mind.
-
-Her worries did not end there. Could Subaru and Beatrice hold Shaula back with Meili? Could Ram do her part? Would Patrasche protect Rem? Because her Name had been eaten, would she have to build her relationships with everyone from the beginning again? There was no end to the seeds of anxiety, and stopping felt as though it would make her cry.
-
-But Emilia did not stop. She did not cry either. She endured the sting at the back of her nose.
-
-“Nothing is over yet!”
-
-What she could believe and what others believed in her supported everything Emilia was now. There was much worry, so much anxiety, but even more belief filled her.
-
-“Light!”
-
-Her violet eyes caught white light ahead as she ran upward single-mindedly. Emilia understood it to be the end of the long staircase, and the entrance to the unknown first floor. The instant she thought it, she kicked the ground and accelerated further.
-
-“I’m out!”
-
-The stairs ended before Emilia as though she had broken through the light. What spread before her was not a space that could be called the first floor.
+“I am in a poor position myself to explain her background. But if you will let me put it plainly, she is a person in the same position as you, Julius.”
 
 “What…?”
 
-Emilia stopped, dumbfounded, and let out a voice at the sight. Her eyes did not show a familiar continuation of the Watchtower. She had expected another floor enclosed by stone, another section of the tower, perhaps another test waiting for her. The walls were gone. The ceiling was lost. An intensely blue sky spread out.
+At that, Julius looked hard at Emilia again. And if his eyes widened faintly afterward, it was perhaps because he had found a match between Emilia’s features and some existence in his knowledge.
 
-She was not inside a building. She was outside. Having run up the second-floor staircase, Emilia had emerged onto the top of the tower, its roof.
+“Silver hair, and an elf with violet eyes… no, it is hard to believe an existence that distinctive appeared inside the tower all at once. In which case, surely she is—”
 
-“The first floor is outside? We’re higher than the clouds…”
+The strangeness of those outward features, and the fact that no impression of them remained inside him. Taking that together with the situation in the tower, Julius drew the sense of wrongness out of himself unaided. To the astonished eyes of the Julius who had reached the answer on his own, Emilia gave a deep nod.
 
-The round summit had a broad floor, with no partitions and no railing around its edge. From the edge, one could easily look down. Clouds that should have been far above in the sky touched the tower, and Emilia caught her breath as she realized she had come into or above them.
+“Julius, right now I understand exactly how you feel.”
 
-Even Emilia had never been so high. The breadth of the open sky, the clouds brushing against the tower, and the absence of any wall to shelter behind were enough to make the height itself feel unreal. But another feeling stole away her attention at once.
+“Then you, too, are…”
 
-It was a presence too quiet and too overwhelmingly dignified for her to notice at first.
+Two who had had their *names* taken by Gluttony, they grasped each other’s situation at once. And with that done, the certainty that Emilia was an ally seemed to sprout inside Julius as well. He put Emilia and Echidna behind him and turned his sword on Reid again.
 
-“Ah…”
+“My thanks for your assistance a moment ago. But considering the situation the tower is in, I cannot grasp the reason the two of you came rushing here. What of the state of things outside, and Lady Rem, and the archive of Taygeta?”
 
-Emilia had been looking at where she stood, at the clouds, at the first floor’s conditions. Then she noticed the existence that had passed through the edge of her vision. She slowly turned and breathed out.
+“An attempt is underway to gather all of it together and somehow settle the lot at once. The idea is Natsuki-kun’s; the collaborators are everyone who came to the tower.”
 
-Her Name had been stolen and the whole world had forgotten her. Emilia had nearly fallen into despair, but her heart had held firm at the last. Even she was speechless.
+“Subaru? But he is—”
 
-The existence before her lay outside anything she could have imagined.
+At Subaru’s name cutting into the middle of the explanation, Julius knit his brows dubiously. As far as he understood it, Subaru had challenged Reid’s Tome of the Dead in the archive of Taygeta and had been left in a state where the return of his consciousness was uncertain. Told by Beatrice that a recovery would be difficult, he had gone on fighting Reid in his own way in order to break the tower’s deadlock open. So to be told now that this was the idea of an awakened Subaru, it was only natural that his understanding did not connect up. But—
 
-“You are…”
+“Sorry to break up the friendly chat, but don’t stand around jabberin’ and ignorin’ me!”
 
-“You who have reached the summit of the tower. Almighty petitioner who sets foot upon the first floor.”
+With a boom of the floor bursting, Julius took the chopstick strike of a charging Reid. He had lost one chopstick, but he still had the other. And in any case, without chopsticks Reid would simply use a knife-hand instead; his fighting strength was not diminished by it.
 
-The heavy voice seemed to thunder directly into Emilia’s soul, and she felt her own voice shake. Who could call Emilia weak of heart for it? No one could. Every existence could only prostrate itself before this being.
+“Kh!”
 
-“I am Volcanica. By the ancient covenant, I shall ask the will of one who has reached the summit.”
+Taking the sharp attacks, Julius reestablished his footing and kept up a desperate defense. Watching that, Reid, literally with a hand to spare, loosed blows that looked capable of butchering a dragon, and with the free hand he pointed a finger at the Emilia who was watching for an opening.
 
-Its colossal body was covered in blue-glittering scales. The Divine Dragon Volcanica looked down at Emilia and spoke with a presence that seemed capable of blowing out even a soul.
+“Dunno what you’ve been aimin’ at this whole time, but don’t go thinkin’ I’ll let you have your way, you. I’ll take you on after I clean up this half-baked… huh?”
+
+As he said it, Reid suddenly cocked his head. Head still tilted, he touched the pointing finger to the eyepatch over his left eye and spat out an irritated “Hey, hey.”
+
+“The hell, you. For some reason my hand won’t move to stop you. If it ain’t that I’ve fallen for you all of a sudden, then this is— you, you cleared the Trial, didn’t you!”
+
+“Yes, that’s right! You lost by touching my chest with your chopstick!”
+
+“Hah! What a way to lose, exactly how a man would want it. Not rememberin’ it is a damn waste, stunner!”
+
+Reid clicked his tongue, and what he said showed that whatever wedge bound him could not get hold of Emilia. Which meant the obstruction to the role she had to fulfill was gone. Which was to say—
+
+“Julius, I…”
+
+“Go, by all means. Beautiful one whose name is not known, the same as I.”
+
+Emilia had turned back with just her head and started to say something, and Julius cut her off with that. At the words of the man who had reset his guard with the knight’s sword, Emilia closed her mouth. At her astonished face, Julius smiled bravely.
+
+“You have your own role. I understand that it is not to become my strength. And that is as it should be. Please, be at full strength.”
+
+“…Yes. You too!”
+
+Taking Julius’s encouragement, Emilia nodded and made to run. Reid made no attempt to stop her sprint. He let her pass by him, and the one-eyed red lion saw her off. And when Emilia came to the far end of the second floor, before the stairs that continued upward from there, she stopped and turned back.
+
+“It’s Emilia.”
+
+Silence.
+
+“My name is Emilia. Just Emilia. Let’s be sure to meet again later!”
+
+Leaving her name behind her in that place, Emilia went dashing up the stairs. Watching her back disappear from view, Echidna let out a long, long breath. From here on, going up was Emilia’s role. And Echidna’s role was—
+
+“You will go nowhere, then, and see my battle through to the end?”
+
+“If you will permit it. …No, that is not right. I judged, I myself and no one else, that this is what I should do.”
+
+He said nothing.
+
+Julius glanced toward Echidna standing by the wall and pressed his lips tightly together. Watching various emotions swirl across his profile, Echidna took a small breath. And—
+
+“It is not as though I can do anything. But if Ana were here, this is what she would have done. Inside this tower, wherever I stand, my position is unstable. So I will stand behind you by my own will. Because…”
+
+Silence.
+
+“—Because you are Anastasia Hoshin’s knight. Is that not so?”
+
+To believe in a thing you have no felt sense of takes an outrageous amount of courage. Set beside believing in a thing that has a shape, there is no grasping how much strength one would need before one could feel safe believing in a thing with no foothold from which to verify it. But believing in that uncertain thing, Echidna said it to the back in front of her.
+
+No answer came.
+
+Receiving it, Julius lowered eyes framed by long lashes. And then, quietly, deeply, at length, he let out a breath—
+
+“It gives one more strength than one would expect. That someone who has wrung out their own courage believes in me, and expects something of me, when I may no longer be anyone at all.”
+
+“Julius…”
+
+For Julius, the footing he had lost was uncertain. For Echidna, the bond she ought to have known was vague. Relying on such unreliable things, the two of them, who had to form a relationship different from the one that should properly have connected them, were nonetheless, in this moment alone, certainly looking at the same thing. And so—
+
+“—Julius, I have a message for you.”
+
+“A message?”
+
+“Yes. Everyone is fighting all over the tower. And so. ‘Hurry up and finish, then go and back somebody else up.’ That is how it went.”
+
+Nothing came back.
+
+Knowing it was cheering in his own fashion, Echidna passed it on to Julius exactly as she had heard it. Hearing the message relayed, Julius’s slim shoulders went faintly rigid. And inside him the content of it was chewed over and swallowed. The reaction that followed was clear, and dramatic.
+
+“Ha.”
+
+Short; it might have been taken for a sharp breath. But it was not. It was a smile. From the pit of his stomach Julius let out one breath, and only one, for the sake of a smile. And had anyone here known Julius, that would have been an astonishing thing. That Julius Juukulius should wear a smile in the middle of a battle.
+
+“—If he has broken out of his shell, then I cannot afford to lose either.”
+
+It was a quiet declaration of resolve, with a hot feeling hidden inside it. Holding the knight’s sword up before him, his own face reflected in the blade, Julius faced the enemy across from him. Reid had worn a bored expression for a long while, and then he grinned like a shark.
+
+“So you got serious on me, you.”
+
+“With respect, I face battle in earnest at all times.”
+
+“Nah, nah, that ain’t it. Even without me sayin’ it, you know it too, you?”
+
+Laughing, Reid raised his left hand and flipped up the eyepatch covering his eye. And with both blue eyes sound and whole, the summit of swordsmen turned a cheerful murderous intent on his challenger. A sword-aura so vast that anyone faint of heart would be killed by the glare alone. But Julius took that keen-edged glare head-on, and behind him Echidna stiffened her body and bore it as well. Seeing the two of them endure that storm, Reid gnashed his fangs loudly.
+
+“Reid the Stick-Swinger. Remember that name, at least, and go scatter.”
+
+Silence.
+
+In battle, to exchange names before crossing swords is proof of recognizing the other as an equal warrior. How much weight Reid placed on that etiquette was unknown, but whatever Reid thought, the thinking of the one it had been thrown at changed dramatically. Letting out a breath, steadying himself, Julius held down his rising heart.
+
+“Let me give my name again. I am Julius Juukulius. First Knight to Anastasia Hoshin-sama, Royal Selection candidate of the Kingdom of Lugunica. Playing at the nameless knight, I hereby give that back.”
+
+As though carving it into himself and into the world itself, he declared his own *name* for all to hear.
 
 ***
 
-Outside the tower, the battle between Shaula transformed into the giant scorpion and Natsuki Subaru’s group had begun.
+Leaving Julius and Echidna below her, Emilia ran on up the stairs. Working her long legs for all they were worth, going up two and three steps at a time as though flying, her speed was out of the ordinary, but inside herself she had one refrain and no other: faster, faster still.
 
-On the tower’s second floor, the swordfight between laughing violence, Reid Astrea, and Julius resumed.
+A sharp breath.
 
-On the first floor, Emilia made an unexpected encounter with the powerful being waiting there.
+Biting hard on her back teeth, Emilia let a desperate color settle into her beautiful profile. She was worried about the two she had left below on the second floor. Reid was very strong, and violent, and his mouth was really foul. The two facing him might be hurt in body and in mind alike.
 
-And on the spiral staircase connecting the fourth and sixth floors—
+Of course, Emilia’s worries did not stop at Julius and Echidna. Could Subaru and Beatrice, together with Meili, really keep Shaula held back? Could Ram carry out her role too? Would Patrasche protect Rem? And because her *name* had been eaten, would she have to build her relationships with everyone up from scratch all over again? The seeds of anxiety were endless, and if she stopped her feet she would be close to crying.
 
-“Ah, honestly! We stole it and this is a sensation we can barely use!”
+But she did not stop her feet. She did not shed tears. The sting at the back of her nose, that she endured.
 
-A boy clicked his tongue, scratching at dark-brown hair in irritation. When he swung down the hand that scratched his head, a beautiful ornamental sword made of ice formed there.
+“Because nothing at all is over yet…!”
 
-It was a special power reproduced from a stolen Name. Despite its beautiful appearance, adjusting the mana was exquisitely difficult, and using it with other memories was hard. The sword could be made, but controlling it as its true owner had done was another matter entirely. Combining techniques belonging to different people required suitable talent in the first place; Roy and Louis were not good at it.
+Being able to believe, and being believed in, were what held up the whole of Emilia now. Plenty of worries, no end of anxieties, and loaded on top of them, outweighing them, was *I believe*.
 
-“Well, we’re outstanding at that, so we can do it.”
+“—Ah! Light!”
 
-Even among the three siblings who possessed Gluttony’s Authority, the way each used it was subtly different. As one proud to be a Gourmet, Lye had things to say about his brother and sister’s ways. Strength led to superiority. Giving advice was not his style.
+At the end of her single-minded climb, Emilia’s violet eyes caught a white light. She understood it as the end of this long, long staircase, and the light leading on to the unknown first floor. The instant she thought it, Emilia kicked hard off the floor and accelerated further.
 
-“I can’t talk sense into cute Louis or that Roy… Ah, it can’t be helped! If the two of them can do nothing, it can’t be helped! That means all the delicacies in this tower can go on our plate, every last one! Good, fine, perfect, great, all right, okay, sure, exactly, wonderful! Gluttony! Gluttony!”
+And—
 
-Lye Batenkaitos bit down on the ice sword in his hand. Baring sharp teeth, Gluttony decided that every target in the tower would go on his own plate. Fortunately, he understood the circumstances. Only the order and choice of main course remained.
+“—I’m out!”
 
-“Do you think you have the right to choose that? How carefree.”
+Breaking through the light, the stairs ended in front of Emilia. And what spread out before her eyes in that instant was a space that ought to be called the first floor, and was not.
 
-At the voice falling from above the spiral stairs, Lye stopped chewing ice and raised his head. Standing on the stairs between the fourth and fifth floors, he was looked down on by pale-pink eyes from the fourth floor.
+“Huh…?”
 
-Those eyes held the same color as blood and flame, yet carried a cold heat. They looked down on Lye’s savage hunger as though pitying it.
+She stopped in a daze and let the sound slip out at the sight in front of her. And no wonder: what her violet eyes reflected was not a continuation of the familiar watchtower. The walls were gone, the ceiling was lost, and what spread out was a terrifically blue sky. Where Emilia stood was not inside a building but outside one. Running up the second floor’s stairs had brought her out on top of the tower, out onto its roof.
 
-“From what I hear, you people tore apart Ram and Rem’s sisterly love. Die squealing like a pig.” Ram’s cold gaze did not waver from Lye for even an instant.
+“Does the first floor mean outside…? This is higher than the clouds…”
+
+The top of the tower was a round, wide-open floor, with no partitions on it and nothing like a railing at the tower’s rim. So if one went to the edge of the floor, one could look straight down without difficulty. Clouds that ought to have been far up in the sky were touching the tower, and Emilia, realizing she had come as high as inside the clouds, or above them, caught her breath.
+
+Even for Emilia, it was the first time she had ever been anywhere this high. But the astonishment of it had her attention stolen at once by another sensation.
+
+Silence.
+
+It was a presence too quiet, and far too imposing, for her to have noticed.
+
+“…Ah.”
+
+Emilia, who had had her eyes on where she was standing and the height of the clouds and the state of the first floor, noticed only belatedly the existence that had brushed the edge of her vision, and then turned slowly around, and let out a breath. Her *name* stolen, on the verge of despair at being forgotten by the whole world, her heart had still dug in at the last. But even that Emilia was struck speechless. To that degree, the *existence* that had appeared before her was outside the bounds of imagination. Because it was—
+
+“You’re…”
+
+“—Thou who hast reached the summit of the tower. Almighty petitioner, treading the first floor.”
+
+A voice came, heavy, roaring directly into the soul, and Emilia became aware of the trembling in her own. Who could disparage such an Emilia as weak-hearted? No one could. Such a thing was impossible. Because every existence there is can do nothing but prostrate itself before this one. The name of that existence was—
+
+“—I am Volcanica. By the ancient covenant, I shall ask the purpose of the one who reaches the summit.”
+
+A vast body clad in blue-shining scales, the Divine Dragon Volcanica, looked down at Emilia and flung those words at her with a presence that could blow a soul out like a flame.
+
+***
+
+Outside the tower, the battle between Shaula, turned giant scorpion, and Natsuki Subaru’s party had begun.
+
+On the tower’s second floor, the swordplay between the laughing engine of violence, Reid Astrea, and Julius had resumed.
+
+On the tower’s first floor, Emilia had achieved an unlooked-for encounter with the mighty existence waiting there.
+
+And on the spiral staircase joining the tower’s fourth floor to its sixth—
+
+“Aaah, honestly! We went to all that trouble stealing it, and it turns out we can’t handle the feel of it properly at all, can we!”
+
+Spitting it out irritably, clawing at his dark brown hair, the boy clicked his tongue. When he swung the hand that had been tearing at his head back down, what came into being there was a beautifully ornamented sword formed out of ice. It was a special power reproduced from a stolen *name*, but contrary to its appearance the adjustment of mana was exquisitely difficult, and using it together with other *memories* was quite hard. Combining the techniques of separate people took a corresponding sense for it to begin with, and Roy and Louis were no good at that part.
+
+“Weeell, we’re the ones who excel there, so we can pull it off.”
+
+Even among the three siblings who held the Authority of Gluttony, the way each of them used that Authority differed subtly. And so, as one who took pride in being the Gourmet, there was no shortage of things he wanted to say about how his younger brother and sister carried themselves. Strength leads to a sense of superiority. Handing out advice was not his style, though.
+
+“Sweet Louis won’t listen and neither will that Roy… aaah, it can’t be helped! If the two of them say they can’t do a thing, then it can’t be helped! Which means every feast inside this tower is ours to lick clean down to the roots! Fine, all right, sure, certainly, no trouble, why not, it’s fine, it’ll be fine, of course it’s fine! Binge! Gluttony!”
+
+Crunching the ice sword in his hand between his teeth, baring those sharp teeth as he did, Gluttony—Lye Batenkaitos—resolved to set every target in the tower on his own plate without leaving out a single one. Fortunately, he had a read on the circumstances. All that remained was the order, and what to choose for the main course—
+
+“—And you imagine that the right to choose it belongs to you? How carefree.”
+
+No reply.
+
+At the voice falling down the spiral staircase, Lye stopped chewing the ice and lifted his head. Above him, looking down on the Lye standing on the stairs between the fourth and fifth floors, were pale crimson eyes standing on the fourth. Eyes of the same substance of color as blood and flame, and yet holding a terribly cold heat, gazed down on Lye’s ferocious hunger as though pitying it.
+
+And—
+
+“From what I hear, you are the one who tore the sisterly love between me and Rem apart. Die squealing like a pig.”

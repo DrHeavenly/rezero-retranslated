@@ -6,7 +6,7 @@ Ram stood in the entrance before him. Her pale pink eyes held frozen fire as she
 
 “Nnh…”
 
-“Why are you so upset? Ram asked you a question. It is Barusu’s—no, *your*—role to answer.”
+“Why are you so upset? I asked you a question. It is Barusu’s—no, *your*—role to answer.”
 
 “I, I just…”
 
@@ -54,7 +54,7 @@ The thought gathered black sludge at the bottom of Subaru’s gut. The horrible 
 
 People might call that hostility, malice, ill will—or perhaps murderous intent.
 
-“No one but someone desperately lacking in composure could overlook how unnatural you are. Not even Julius or Anastasia-sama… Echidna.”
+“No one but someone desperately lacking in composure could overlook how unnatural you are. Unless one happened to be Julius, or Anastasia-sama… or Echidna.”
 
 “You sure have a lot to say when I’m standing here listening.”
 
@@ -82,13 +82,13 @@ Subaru stopped breathing, forced to search for the meaning behind it. See. Be se
 
 What did Ram’s *see* refer to? What did it mean? Meili’s corpse? Meili before she became a corpse? Subaru’s shameful concealment of the corpse? Or—
 
-“Even if you thought no one and nothing saw you, the ground dragon properly watched your suspicious behavior. Ram ‘saw’ it in the same way.”
+“Even if you thought no one and nothing saw you, the earth dragon properly watched your suspicious behavior. And I *Saw* it just the same.”
 
 Ram put a finger to her lips, displaying a gesture wholly unsuited to the scene.
 
 “What the hell are you talking about?”
 
-Subaru could only answer in confusion, unable to grasp it. Yet he remembered that gesture from very recently. He himself had shown it to Patrasche before leaving the spirit’s room.
+Subaru could only answer in confusion, unable to grasp it. Yet he remembered that gesture from very recently. He himself had shown it to Patrasche before leaving the spirit room.
 
 Why did it overlap with Ram here? He did not understand, but—
 
@@ -122,7 +122,7 @@ He was inferior in build, inferior in strength, and inferior in experience killi
 
 Without signal or prompt, Subaru moved with Ram’s blink. To the phantom’s cheering, he stepped toward the Ram who stiffened faintly. He did not hesitate.
 
-He stepped toward her right.
+He stepped toward her *right*.
 
 He drove Ram’s body toward the wall—
 
@@ -130,7 +130,7 @@ He drove Ram’s body toward the wall—
 
 In the instant before Subaru’s arm could reach her, Ram formed those words. Their eyes met, and Subaru caught his breath at the cold in hers.
 
-“Did you think a weak Ram would face a barbaric man like you alone?”
+“Did you think frail little me would take on a barbaric man like you alone?”
 
 The sound of air cracking joined Ram’s words, which were less scornful than pitying. It was not an auditory illusion. Moisture in the air condensed at tremendous speed, forced from gas into solid, the death cry of the atmosphere.
 
@@ -180,7 +180,7 @@ But before that—
 
 “That’s…”
 
-At this point, Emilia still asked Subaru’s true intention with concern. The anxiety in her eyes was sincere. But having come this far, it seemed like foolish, single-minded sincerity, no more than a mistake that every action possessed a logical reason.
+At this point, Emilia still asked Subaru’s true intention with concern. The anxiety in her eyes was sincere. But having come this far, it could only seem like a single-minded honesty a hair’s breadth from foolishness. She was mistaken in believing that everything had a reason that made sense.
 
 Subaru had an explanation. There was a reason he had become this way. But who would believe such a cloud-grasping story?
 
@@ -188,9 +188,9 @@ Subaru had an explanation. There was a reason he had become this way. But who wo
 
 “But Subaru is Subaru. You know that too, Ram.”
 
-“It only has the same appearance. Ram judges it an inferior counterfeit.”
+“It only has the same appearance. I judge it an inferior counterfeit.”
 
-Ram seemed, if anything, nearer Subaru’s own way of thinking as she checked Emilia’s intent. She had surely been the one who suspected Subaru and proposed watching his nighttime actions. Emilia had likely waited as support, prepared for trouble.
+Emilia’s intent seemed, if anything, to lean toward Subaru’s side, and Ram checked her for it. She had surely been the one who suspected Subaru and proposed watching his nighttime actions. Emilia had likely waited as support, prepared for trouble.
 
 In Ram’s mind, then, the response to a Subaru who was not *Natsuki Subaru* had long been decided. Only a painful confirmation remained.
 
@@ -208,7 +208,7 @@ If he could do nothing, if he could find no means to strike back, they would inv
 
 Yet it was Emilia, the one who had bound Subaru in the ice cage, who stopped Ram from carrying out the extreme conclusion. She stood with the cage behind her, protecting it, and faced Ram directly.
 
-“…Did Emilia-sama not agree with Ram?”
+“…Did Emilia-sama not agree with me?”
 
 “I agreed that Subaru was acting strange, and that we needed to hear him out. I thought this might happen… That’s why I thought I had to be here.”
 
@@ -234,7 +234,7 @@ A white memory flashed back. It was not Natsuki Subaru’s, but a fragment glimp
 
 The treatment inflicted on *me* in the name of discipline. Many fears had been carved into her, but the most horrible was when her body had been changed into countless frogs.
 
-Her consciousness existed in only one individual, but innumerable divided selves jumped wherever they pleased and fled away. The terror that she would never return to normal, and the sensation of forgetting what *normal* even was, caused the value of her existence as life to plummet. When she was restored, she thanked Mother from the bottom of her heart.
+Her consciousness existed in only one individual, but innumerable divided selves jumped wherever they pleased and fled away. The terror that she would never return to normal, and the sensation of forgetting what *normal* even was, caused the value of her existence as life to plummet. When she was restored, she thanked *Mother* from the bottom of her heart.
 
 At the same time, her soul was carved with the rule that she must never disobey an order.
 
@@ -270,7 +270,9 @@ There was another intention at work. Someone besides Subaru and them—
 
 “You can’t decide real and fake so easily! Subaru here is—”
 
-“I HAVE AMNESIA!”
+“I have amnesia!”
+
+“Huh…?”
 
 Gripping the ice bars, Subaru shouted into their argument. Ram’s eyes widened, blank with surprise at a blow from a wholly unexpected direction. If it had been a scheme to disrupt her mind and exploit the opening, it would have succeeded. But it was not a scheme. It was Subaru’s earnest cry.
 
@@ -392,9 +394,9 @@ But—
 
 *Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 
-*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
+*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 
-*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
+*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 
 *Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 

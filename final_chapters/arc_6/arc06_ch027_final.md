@@ -110,7 +110,7 @@ His mood souring, the man fixed his one eye on Beatrice.
 
 “Give me what straight?”
 
-“The answer is obvious, I suppose. Emilia told you that if you moved even one step, *we* would win. Therefore, Emilia’s victory belongs to all of us, in fact!”
+“The answer is obvious, I suppose. Emilia told you that if you moved even one step, *we* would win. Therefore, Emilia’s victory is a victory for Betty and every one of us, in fact!”
 
 Subaru sucked in a breath at Beatrice’s observation and turned instinctively to Emilia. Had that bold negotiation concealed such a scheme? He stared in amazement at the wicked woman Emilia had kept hidden inside herself.
 
@@ -152,11 +152,11 @@ A furious lash of Subaru’s whip answered the careless remark. Drawing the weap
 
 Subaru had never expected much chance of landing the surprise attack, but his ambush had failed all the same.
 
-“Kah! Didn’t take ya for a stick-swinger, but a whip? What kinda tastes ya got? Save the whippin’ for your enemies and your woman.”
+“Kah! Didn’t take ya for a *stick-swinger*, but a whip? What kinda tastes ya got? Save the whippin’ for your enemies and your woman.”
 
 “You *are* my enemy! And I plan on doing things properly with Emilia, step by step. Even after we’ve taken all those steps, a whip isn’t gonna be one of the options!”
 
-“Subaru, calm down, I suppose. You are babbling nonsense. Besides, you are letting him set the pace, in fact!”
+“Subaru, Subaru, calm down, I suppose. You are babbling nonsense. Besides, you are letting him set the pace, in fact!”
 
 “Beatrice is right, Subaru! You shouldn’t get so angry! He only touched my chest. He didn’t do anything strange.”
 
@@ -234,7 +234,7 @@ A gust of terror swept over Subaru’s entire body.
 
 The man had even tucked away his chopsticks and abandoned every weapon. The corner of his mouth twisted. It was unquestionably a smile, yet entirely different in nature from those he had shown until now.
 
-There was none of the brightness that had accompanied his ferocity before. It was the smile of a savage beast, wrapped in bleak, blood-drenched malice.
+There was none of the brightness that had accompanied his ferocity before. It was the smile of a savage beast, wrapped in bleak, blood-drenched murderous intent.
 
 “…Ah.”
 
@@ -266,7 +266,7 @@ Meili obeyed the instinct that demanded she leave this place as soon as possible
 
 “I see. So that’s why you came slinking back from the second Trial,” Ram said.
 
-“…That’s harsh, Nee-sama,” Subaru muttered.
+“…That’s harsh, Nee-sama,” Subaru muttered, aping Shaula’s way of talking.
 
 “Stop talking that way. You’re making the theory that you’re the master of the girl lying there sound plausible.”
 
@@ -404,7 +404,7 @@ Ram had sounded incredulous, but Emilia backed Subaru up. She had actually cross
 
 “Reinhard is the Kingdom’s strongest, and each of the other three nations has its own?”
 
-“The Sacred Vollachia Empire has its First General, the Blue Lightning, Cecilus Segmunt. The Holy Kingdom of Gusteko has the Mad Prince, and the Kararagi City-States have the Admirer, Halibel. None of their descriptions match.”
+“The Vollachia Empire has its First General, the Blue Lightning, Cecilus Segmunt. The Holy Kingdom of Gusteko has the Mad Prince, and the Kararagi City-States have the Admirer, Halibel. None of their descriptions match.”
 
 “No one with long red hair?”
 
@@ -428,7 +428,7 @@ And there was one more thing.
 
 Subaru could not shake the question of whether a man incorporated into the Pleiades Watchtower’s bizarre workings could truly be an ordinary human being.
 
-“Oh, can I have everyone’s attention?” Meili raised a hand from the corner of the room.
+“Oh, onii-san, everyone, can I have your attentio~n?” Meili raised a hand from the corner of the room.
 
 “Hm?”
 
@@ -452,7 +452,7 @@ Shaula kicked her long legs upward and swung them down to spring lightly to her 
 
 “And then Master-sama hugged me, smiled, and swore he’d never let me go…”
 
-“*That* was a dream! You fainted the second the second Trial started!”
+“*That* was a dream! You fainted the moment the second Trial started!”
 
 Subaru shouted down her alarming dream and tried to remind her what had happened just before she lost consciousness. For some reason, Shaula snorted at him as though the idea were ridiculous.
 

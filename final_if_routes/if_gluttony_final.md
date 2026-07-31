@@ -2360,7 +2360,7 @@ Patchwork, patchwork, patched together, brought nearer to finished.
 
 Patchwork, patchwork, patched together, and patched so many times that the original shape is unrecognizable, and even when the new shape has been patched, still.
 
-Patching, and going on living.
+Patching together, and going on living.
 
 Patching, and going on living.
 

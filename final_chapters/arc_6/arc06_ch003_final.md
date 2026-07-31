@@ -1,461 +1,413 @@
 # Chapter 3 — The Girl’s Cage
 
-“Did your discussion with the master go well?” Frederica asked.
+“Did your talk with the master go well?” Frederica asked.
 
-“As usual is as usual, and if you asked whether it pissed me off more than usual, that feels about right too. Read between the lines.”
+“Same as ever, in the sense that it was the same as ever. And if you told me it pissed me off even more than usual, that’d feel about right too. Read between the lines.”
 
-“I see. Let us leave it at that, then.”
+“I see. Then I shall leave it at that.”
 
-Subaru’s party had left the drawing room and was making for the manor’s east wing, and the one entrusted with guiding them this time was Frederica.
+Leaving the reception room, Subaru’s party made for the mansion’s east wing, and the one entrusted with guiding them this time was Frederica. The stern-faced serving woman, her beautiful golden hair worn long and her maid uniform crisply correct, exchanged courteous greetings with Anastasia and Julius—at last, as one of the mansion’s presentable maids—and then spoke so to Subaru, who had started walking in a sulk.
 
-The stern-faced maid, her beautiful golden hair grown long, her uniform worn without a crease out of place, exchanged courteous greetings with Anastasia and Julius—at last, as one of the manor’s proper maids—and then spoke to Subaru, who had set off walking with a sullen look on his face.
+“On the road and in the city, was Garf properly of use to you all? I impressed any number of things on that boy before he left, and now he is too badly hurt to even come home… I worry whether he was a burden on Emilia-sama and the rest of you over there as well.”
 
-“On the road and in the city, was Garf of any real use to you all? I gave that boy any number of instructions before he left, and to be hurt so badly he cannot come home… I worried the whole time about whether he was causing Emilia-sama and the rest of you trouble over there.”
+“No, there’s no need to worry. Garfiel worked reaaally hard for us. He’s resting quietly now with Otto-kun… I wonder if he will stay quiet. I hope he does, anyway. At any rate, I asked him to rest.”
 
-“Oh, there’s no need to worry. Garfiel worked reaaally hard for us. He’s resting quietly with Otto-kun now… well, I hope he’s staying quiet. I think it would be nice if he did, but anyway, I asked him to rest.”
+“I apologize that my foolish younger brother has been a trouble to your heart.”
 
-“I am sorry that my foolish younger brother has troubled your heart so.”
+Even Emilia, only half-believing it herself, could not carry the reassurance through, and Frederica shrank with apology.
 
-Emilia’s cover was too half-doubting to hold, and Frederica shrank in embarrassment.
+Still, Garfiel, whose conduct was fretted over by Petra and Ram and Roswaal and Frederica alike, had unmistakably come through the events in Priestella with some change of heart. Call it growth; something of the kind had happened. His strength had always been exceptional for his age, for fifteen. Judging by the accounts of his fierce battles against the Bowel Hunter and Eight Arms, he was still far from the strongest he boasted of being, but his strength surely contended for the top ranks not only of Emilia’s camp but of the entire continent.
 
-Whatever else was true, Garfiel’s conduct worried Petra and Ram and Roswaal, and Frederica along with them—but there was no mistaking that something in Priestella had changed how he felt about things. Growth, you might call it.
+His greatest problem was likely his still-unripe mentality. When that fragility of spirit was overcome, he would climb one stage higher again. Then again, that was no road to hurry down. Growing strong slowly and surely, one deliberate stair at a time, was the way of growing suited to a boy of fifteen.
 
-Garfiel’s strength had always been exceptional for his age, for fifteen. From what Subaru had heard of the fierce fights with the Bowel Hunter and Eight Arms, the strongest he loudly claimed to be was still far off, but there was no doubt he stood among the top ranks not only in Emilia’s camp but across the whole continent.
+Besides—
 
-His greatest problem was probably that his mind was still unripe. Once that fragility of spirit was overcome, he would climb up one more stage.
-
-Still, that was not a road to hurry down. Slowly and surely, growing stronger the way you take stairs one at a time, was the manner of growth that suited a fifteen-year-old. And besides—
-
-“This time in particular, he’s got his reasons for not coming straight home.”
+“This time around, he’s prob’ly got his own reasons for not coming straight home.”
 
 “You mean Mimi?”
 
 “That’s part of it.”
 
-Subaru gave a wry smile at Emilia cutting in with such delicately sharp ears.
+Subaru smiled wryly at Emilia, cutting in with oddly quick ears. Even Emilia, supposedly a stranger to romance between men and women, apparently had a fair curiosity about other people’s affairs of the heart. In the matter of Garfiel and Mimi, she was interested to the hilt.
 
-Even Emilia, who was supposed to know nothing about romance between men and women, had a fair share of curiosity about other people’s love affairs. Garfiel and Mimi’s relationship had her fascinated. And of course Garfiel must have developed some feeling for Mimi, who had shielded him at the risk of her life and declared her affection openly before the fight and after it. Frankly, Subaru was no exception either; no man stays steady when someone he does not dislike hammers him with affection. On that score, being a man of experience, Subaru could say nothing at all. How Garfiel would answer his own longing for Ram and the feelings coming from Mimi was something to watch as it developed.
+And of course Garfiel had to be warming toward Mimi, who had shielded him at the risk of her own life and declared her feelings wide open both before the fight and after. Frankly, Subaru was no exception either: there was not a man alive who did not wobble when someone he did not exactly dislike came hammering affection into him. Being an experienced man in that department, Subaru could say nothing. How Garfiel would answer his own yearning for Ram on one side, and Mimi’s feelings on the other, was something to watch unfold from here.
 
-Apart from that, though, Garfiel had left a problem behind in the city of Priestella.
+But separate from all that, Garfiel had a matter left behind in the city of Priestella.
 
-“Subaru-sama? Is there something you need of me?”
+“—Subaru-sama? Is there some business you have with me?”
 
-“Nah, nothing in particular from me. On this one, I don’t think I’m the right guy to be talking.”
+“Nah, nothing from my end. On this one, I don’t think I’m the right person to do the talking.”
 
-He had been looking at Frederica’s profile with a certain weight, and its owner had demanded to know what the look meant.
+He had been gazing at Frederica’s profile with too much meaning in it, and the owner of the profile had demanded to know what the look meant. Deflecting her question, Subaru imagined what was in Garfiel’s heart. The family Garfiel had watched over in Priestella—golden hair and green eyes, features that recalled Frederica and Garfiel, sister and brother. Those people’s tie to Garfiel, and the tie to Frederica it implied. Surely that was something Garfiel would want to report with his own chest out, to Frederica and Ryuzu and the rest of his family.
 
-Deflecting her question, Subaru imagined what was in Garfiel’s heart. The family Garfiel had been so concerned about in Priestella—a family with golden hair and green eyes, features that called up the two Tinsel siblings at once. The tie between those people and Garfiel, and what it meant about his tie to Frederica. Surely that was something Garfiel would want to report with his own chest thrown out, to his family, to Frederica and Ryuzu.
+“So I’m not saying a thing. Natsuki Subaru makes his exit, *ultra cool*.”
 
-“So I’m not saying a word. Natsuki Subaru exits *ultra cool*.”
+“Oh, right, speaking of Garfiel, there were some children in Priestella he was reaaally close with, and they…”
 
-“Oh, that’s right, speaking of Garfiel, there were some children in Priestella he got reaaally friendly with, and those children—”
+“Emilia-tan, Emilia-tan, you’re wasting my whole monologue!”
 
-“Emilia-tan, Emilia-tan, you’re wasting my monologue!”
+Airheaded innocence was about to squander bridge-laying of every kind, so Subaru stopped Emilia’s mouth. The synergy if he left it alone was frightening; he resolved in his heart to set aside proper time soon and explain the whole background to Emilia thoroughly. To Frederica, whose face had grown more dubious than ever, Subaru waved a hand with an ingratiating smile.
 
-With her natural obliviousness about to waste all kinds of bridge-building, Subaru clapped a hand over Emilia’s mouth. Leaving that alone had frightening synergy in it, so he resolved to make proper time later and explain the background to her from the ground up. To Frederica, whose face had grown more dubious still, he waved with an ingratiating smile.
+“I am sorry to intrude on this happy warming of friendships,” Julius said, “but the place we are headed now would be?”
 
-“Forgive me for interrupting so merry a deepening of friendship, but this place we are bound for is?”
+“Ah, a place we call the Confinement Room. The one I told you about is in there, more or less.”
 
-“Ah, it’s a spot we call the Confinement Room. The person I told you about is down there, more or less.”
+“Hm, the person in question. Can the talk be made to go well, I wonder.”
 
-“Hm, the individual in question. Will the conversation go the way we want it to, I wonder.”
+“No telling till we try. For now, even just asking is worth something. Call it insurance.”
 
-“Won’t know ’til we try. For now, just asking is worth it as insurance.”
+Julius, following behind, pondered Subaru’s explanation with a difficult face. In truth, Subaru was well aware himself how many problems the proposal carried. But if it went well, it could cut down a great deal of this journey’s risk.
 
-Following behind, Julius took in Subaru’s explanation with a difficult look and sank into thought.
+“Besides, she’s fairly attached to you, Subaru. It seems like it’ll be all right, doesn’t it?” Emilia said.
 
-The truth was that Subaru was already well aware of how many problems this proposal carried. Still, if it went well, it could cut the risks of this journey considerably.
+“The one she’s seriously attached to is Garfiel more than me. Could be the feline streak she likes about him… oh, we’re here.”
 
-“And that girl’s pretty fond of Subaru, so it should be all right, don’t you think?”
+Just as he answered Emilia’s optimism with a wry smile, Frederica’s feet stopped. In the same moment, a level whose atmosphere was plainly foreign to the rest of the mansion leapt into view before them.
 
-“The one she’s really taken with is Garfiel, not me. Maybe it’s the cat-family thing she likes about him… ah, here we are.”
+In its broad layout the True Roswaal Manor differed nothing from the mansion before it, but the underground level of the east wing—here alone was a place changed beyond mistaking. The central main building was the mansion’s core, where the facilities needed for daily life were concentrated. The west wing gathered the guest rooms for servants and visitors, along with halls of general use. And the east wing served as storehouse and repository, where the heirlooms and books of the storied Mathers family were kept.
 
-He had answered Emilia’s optimism with a wry smile, and just then Frederica’s feet stopped. At the same moment a floor plainly alien to the rest of the manor came into view ahead of them.
+The east wing’s underground, though—this alone was the exception. In that cold stone-built space, the element of a noble mansion’s cellar came attached to an easily grasped purpose.
 
-The general layout of the True Roswaal Manor was no different from the old manor’s, but the underground portion of the east wing—here alone was a place changed in a way you could see at a glance. The central main wing was the heart of the house, where everything needed for daily life was concentrated. The west wing gathered guest rooms for servants and visitors along with multipurpose facilities, and the east wing served as storehouse and repository for the historic Mathers family’s inheritance and its books.
+“My, ain’t this a place with a naaasty air driftin’ about it,” Anastasia said with a sniff, summing up the change in atmosphere.
 
-The basement of the east wing was the one exception. To that cold stone space, on top of the plain fact of being the cellar of a noble’s house, an easily understood purpose had been attached.
+And it was an assessment so plain that no dissent could arise—unanimous on the spot. The air hanging over this level could be called nothing but an unpleasant feeling.
 
-“My. There’s an awful nasty air hangin’ about this place.”
+“Seems it ain’t quite miasma, but it sure don’t do the body any good.”
 
-Anastasia sniffed and summed up the change in the atmosphere in a phrase.
+“The building’s structure, and the purpose of this facility to begin with… I do not think those are unrelated,” Julius said, “but ultimately it must come down to the being lurking within.”
 
-It was an assessment so plain that no dissenting view was possible; the air on this floor was, unanimously, nothing you could call anything but a bad feeling.
+Looking down the stairway into the dark underground, Anastasia and Julius traded words. He had already told them as much as “Confinement Room.” The two of them could surely picture, with all but perfect accuracy, what sort of facility existed below.
 
-“Not quite the same as miasma, seems like, but it sure don’t feel good for the body.”
+“Then allow me to show you down. Do please take care not to slip.”
 
-“The structure of the building, and the purpose of this facility to begin with—I do not think either is unrelated to it. But ultimately it must come from the presence lurking within.”
-
-Anastasia and Julius traded words as they looked down the stairs into the dark below. They had already been told the words *confinement room*. The two of them could no doubt picture what the facility down there was, near enough to the truth.
-
-“Then allow me to lead the way. Please take care not to lose your footing.”
-
-With that, Frederica went ahead of them down the stairs. Subaru and the others followed her tall back down into the earth, and Julius and Anastasia wore the faces of people bracing themselves.
-
-Footsteps rang off the stone steps far louder than they should have. Cold air came pushing up from below and stirred his bangs faintly, and it grated on his nerves past all reason.
+With that, Frederica led the way down the stairs. Subaru and the others followed her tall back into the underground, Julius and Anastasia wearing faces braced for it. Shoe-heels rang strangely loud on the stone steps. A cold wind blew up from below, and the faint stirring of his bangs grated on Subaru’s nerves to a degree he could not explain.
 
 “I shall open it.”
 
-An iron door blocked the way as soon as they reached the bottom. Any number of heavy locks had been fitted to it, and Frederica worked through them one at a time. Locks and padlocks came away with a clatter, and the iron door swung open on a creak, revealing a stone passage beyond and, at the far end of it, another door.
+At the bottom, an iron door immediately barred the way. Sturdy locks had been fitted to it in numbers, and Frederica undid them one after another. With a clatter of locks and padlocks coming free, the iron door swung open on creaking hinges. Beyond it stretched a corridor of stone, and at its farthest end yet another door came into view.
 
-“The person you have come for is on the other side of that.”
+“The person in question is on the other side.”
 
-Frederica drew back beside the door and bowed as she gave way. Subaru answered her bow with a dip of his chin, and the four of them went straight down the passage with him at the head.
+Frederica drew aside from the door and bowed her head as she yielded the way. Answering her bow with a tuck of his chin, Subaru took the lead, and the four of them went straight for that far door.
 
-The door at the very back was not locked.
+The door at the deepest point of the underground was not locked. Reach for the handle and push, and they would be face to face with the inside at once. Subaru touched the door timidly, then held his breath and glanced back.
 
-Reach for the handle, push, and you would be face-to-face with what was inside on the instant.
+None of them spoke. Emilia, Julius, Anastasia—all three were watching what he did, fixedly. Subaru nodded to them, drew a deep breath, and put strength into the hand gripping the handle.
 
-Subaru laid a hand on the door and hesitated, held his breath, and glanced behind him.
+And with a groan of metal, the iron door was pushed open—
 
-Nobody said anything.
+“Graaar, graaar! I’m gonna eeeat you u~p!”
 
-Emilia, Julius, Anastasia, all three watched what he did without a word. Subaru nodded to them, drew a deep breath, and put his strength into the hand on the handle.
+“Eeek, help meee, nooo!”
 
-Then the iron door was shoved open with a sound, and—
+“Gwehehehe, cry for help all you want, nobody’s comin’ for youuu.”
 
-“Rawr! Rawr! I’m gonna eeeat you u~p!”
+As the door opened, bright light spilled into the corridor, and gleeful little voices came with it. Beyond the flung-open door, inside the room, a lone girl sat with her back to them, heaps of stuffed animals arranged around her, playing with a doll in each hand. Changing her voice as she went—how many parts she was performing was anyone’s guess—she was utterly absorbed.
 
-“Eek, help me, no, no!”
+“Nuh-uh, somebody wi~ll come. ’Cause, ’cause, they promised they’d come whenever I was in trouble~… Hm?”
 
-“Heh heh heh heh. You can cry for help all you like, nobody’s coming for you.”
+Hugging the doll of a little girl, the girl rose to her feet and suddenly noticed something. She turned around fearfully, saw Subaru and the others standing planted in the doorway, and her big round eyes flew wide open.
 
-As the door opened, bright light spilled into the passage, and with it those playing voices.
+A girl with brown hair in hanging braids, and an artless, endearing face.
 
-Past the flung-open door, inside the room, a single girl sat with her back to them, a great many stuffed animals arranged around her, working a doll in each hand. She changed her voice for each part—how many she was playing by herself was anyone’s guess—and she was lost in it.
+“Yo. Been keeping well?”
 
-“No, they will come! Because, because, they promised to come whenever I was in trouble… hmm?”
+For a start, Subaru raised one hand and greeted her as though nothing whatsoever had happened.
 
-Hugging the doll of a little girl, she stood up, and something caught her attention. She turned toward them then, timidly, and the sight of Subaru and the rest filling the doorway made her big round eyes open wide.
+“O-Onii-san, you idio~t! At least knock before you come i~n!”
 
-A girl with brown hair worked into braids, with a simple, lovable face.
-
-“Yo. You been doing all right?”
-
-Subaru raised a hand and called out as though nothing at all had happened.
-
-“Y-you idiot, onii-san! Knock before you come in!”
-
-Being yelled at was the natural result of a bad joke.
+Naturally, the prank earned him a good yelling-at.
 
 ***
 
-“So there you have it. This is the prisoner of our manor, Meili, who’s going to be letting us pick her brain as our adviser on witchbeasts this time out.”
+“So, like I said—this is Meili, our mansion’s prisoner of war, who’ll be lending us her expertise this time as adviser on all things witchbeast.”
 
-“I’ve been defiled… onii-san hurt me… sniff, sniff…”
+“I’ve been sullied~… Onii-san went and hu~rt me… sniff, sniff…”
 
-The girl huddled in the corner of the room, ringed by stuffed animals and sunk in gloom—as Subaru finished introducing Meili, Julius put a finger to the bridge of his nose and shook his head. Keeping the girl at the edge of his sight, he spoke as though calling Subaru to account for taking the joke too far.
+When Subaru introduced the girl in question—Meili, hunched in the corner of the room, deflated amid her stuffed animals—Julius pressed a finger between his brows and shook his head. As though to censure Subaru for riding the joke too far, keeping the girl at the edge of his vision, he said,
 
-“Some of the fault is ours for failing to ask the details in advance. But you, for your part, are conspicuous in the badness of your character. Are you incapable of being satisfied unless you play a prank whenever an opening presents itself?”
+“Some of the fault is ours, for not asking after the details beforehand… but you, for your part, are conspicuously ill-natured. Can you truly not rest without playing a prank at every opening?”
 
-“I don’t think this rises to the level of a prank, exactly… all right, I’ll grant you it’s in poor taste. But she’s genuinely a dangerous individual, you know?”
+“I don’t think it quite rises to the level of a prank… okay, fine, I’ll cop to the bad taste. But her being a dangerous individual is the honest truth, for the record, you know?”
 
-Julius’s eyes stayed doubtful through Subaru’s defense. Leaving the two suspicious men to it, Emilia and Anastasia had gone over side by side to speak to Meili.
+Julius turned a doubtful gaze on Subaru’s excuses. Leaving the men to their mutual suspicion, Emilia and Anastasia went side by side to call to Meili.
 
-“I’m sorry, Meili. I’ll be sure to give Subaru a proper telling-off later.”
+“I’m sorry, Meili. I’ll give Subaru a good ‘no-no’ over it later, I promise.”
 
-“My, what a cute little thing she is. What with Beatrice-chan and Petra-chan too, ain’t Natsuki-kun’s household reflectin’ his tastes just a bit too much?”
+“My, ain’t she just the cutest lil’ thing. What with Beatrice-chan, an’ Petra-chan—ain’t your place reflectin’ your tastes a weee bit too much, Natsuki-kun?”
 
-“Don’t say outrageous things like they’re perfectly reasonable! It’s not like the lolis pile up because I set out to collect them!”
+“Don’t go saying something that outrageous like it’s perfectly reasonable! It’s not like lolis come flocking because I set out to collect them!”
 
-The nickname Lolimancer was taking on a horrible plausibility, and he would rather she did not say frightening things.
+The alias “Lolimancer” was suddenly taking on a ring of reality; he dearly wished she would not say such terrifying things.
 
-That aside, Meili had sulked herself solid and would not lend an ear to Emilia or anyone else. The way she had a child’s sensibilities in that department sat oddly against the rest of her.
+Be that as it may, Meili, sulking through and through, refused to lend an ear even to Emilia and Anastasia. In that respect she was the owner of a genuinely childlike sensibility—an incongruous thing in her.
 
 “Meili.”
 
-“Can’t hea~r you.”
+“Ca~n’t hear you.”
 
 “Meili, come on.”
 
-“Don’t kno~w you.”
+“Do~n’t know you.”
 
-And there it was. Being met with a flat refusal to listen was a nuisance.
+This was what they were up against. Once she settled into refusing to listen, she was a proper handful. So Subaru elected to break out the last resort early. Reaching around behind his waist, he thrust what he had been hiding there out at Meili.
 
-So Subaru brought out his last resort early. He reached behind his back and thrust out what he had been keeping hidden there.
+“Here, Meili. A souvenir. Take it. The newest plushie: Darepanda.”
 
-“Here, Meili. Souvenir. Take it. Brand-new stuffed animal, the Darepanda.”
+“—! Waa, so cu~te!”
 
-Her breath caught. “Wow, cuuute!”
+What Subaru held out to her was the stuffed animal he had been stitching away at inside the dragon carriage on the road home from Priestella. After a year of leveling up his skills as a domestic helper, Natsuki Subaru’s needlework was a size or two beyond what it had once been. Plushie-making was well within reach; at this point he could very possibly even tailor women’s clothing.
 
-What Subaru held out to her was the stuffed animal he had been stitching away at inside the dragon carriage on the road back from the city of Priestella. Over the past year Natsuki Subaru’s sewing had come up a rank or two as part of his general improvement in housework. Stuffed animals were within his powers now, and if pressed he might even manage to tailor a woman’s dress. This latest piece was an ambitious one, taking a panda for its motif and adding a *gone limp in the heat* flavor on top. He had a feeling something similar existed somewhere, but it was not going to come across worlds to press its claim, so he let it go.
+At any rate, the new plushie was an ambitious work: a panda motif, with an added flavor of “gone limp in the heat.” He had a nagging feeling it resembled something somewhere, but that something was not going to press its claims from across the divide between worlds, so he let it slide. So it was that the new work was offered up, and Meili’s eyes shone as she received it.
 
-Presented with the new work, Meili took it with her eyes shining.
+“So cute! A new chi~ld! Now, what name shall I give… mm, decided! This child’s name will be Great Bear-Cat~!”
 
-“Cute! A new child! What shall I name her… mm, decided! This one’s name is Great Bear-Cat!”
+“That’s a name that cuts right to the essence, huh.”
 
-“That name gets right at the essence, huh.”
+Her naming sense aside, her eye for piercing to a thing’s essence was really quite keen. Meili hugged the panda plushie close as though it were precious, and turned back to face them with her good mood restored.
 
-Her sense for naming was one thing; her eye for the heart of a matter was really rather good.
+“Oh, that’s right. Welcome ba~ck, Onii-san, Onee-san. Sounds like you went a~wfully far away. Petra-chan was lonely, you know?”
 
-Meili gathered the panda up as though it were precious and turned back to Subaru and the others with her mood restored.
+“We were gone a month and change, after all. And now we’re about to head off on another long trip, so I’m not thrilled about catching it from Petra…”
 
-“Oh, that reminds me. Welcome ba~ck, onii-san, onee-san. Seems you went awfully far away. Petra-chan was lonely, you know?”
+“Petra-chan lo~ves you, Onii-san, that’s why. …Oh my? New faces?”
 
-“We were gone a month and a bit. And now we’re heading off again, which means Petra’s gonna be mad at me, and I hate that part…”
+Setting her scattered stuffed animals back in their rows on the shelf, Meili made a face of only now noticing Julius and Anastasia. Julius looked startled by the swing of her moods, but Anastasia nodded with the face of long practice.
 
-“Petra-chan loves onii-san, after all. …Oh my, new faces?”
+“Next to Mimi, gettin’ jerked around like this’s barely a warm-up.”
 
-Setting the scattered stuffed animals back on their shelf, Meili put on the face of someone noticing Julius and the rest only now. Julius appeared startled by how fast her moods turned over, but Anastasia only nodded like someone used to it.
+“…Put that way, it is quite true. Let us be grateful to Mimi.”
 
-“Next to Mimi, gettin’ dragged around like this is the beginner’s course.”
+Mistress and knight found their accord in an odd place, and then Julius’s gaze went abruptly to the room around them. When he had surveyed the underground space from end to end, he said,
 
-“…Put that way, you are quite right. Let us be grateful to Mimi.”
+“Even so, having heard ‘confinement room,’ I had pictured harsh conditions… yet it has been made a rather comfortable environment, has it not.”
 
-Master and servant reached agreement on a strange point, and then Julius let his gaze travel about the room. Having looked the underground space over, he said:
+“The one staying in it is a girl, and it was never that we wanted to make her suffer. …But there are reasons we can’t very well let her outside, either, so it’s complicated.”
 
-“I must say, having heard the words *confinement room*, I had assumed a harsh environment. It has been made surprisingly comfortable to live in.”
+Emilia’s brows drooped, her face full of helplessness. And it was as she said: the Confinement Room, Meili’s living quarters to give the thing its plain name, was, as environments of house arrest went, an exceedingly loose one. The stone corridor might look cold, but the room at its far end was papered and carpeted in bright colors, and since she was not restrained, she moved as she pleased. The shelves held a whole row of Subaru’s handmade stuffed animals, and books and playthings for passing the time besides.
 
-“It’s a girl in here, and we didn’t want to make her suffer. …But there are reasons we can’t let her out very much either, so it’s complicated.”
+Nor was she ever denied meals, and bathing and necessities posed no problem. In short, it was a life of comfortable, self-sufficient seclusion. If anything, Subaru wanted to hole up in there himself.
 
-Emilia let her brows drop with a look of failure.
+Except—
 
-Just as she said, the Confinement Room—Meili’s living quarters, that is—was, put bluntly, an extremely lax environment for keeping someone under house arrest. The stone passage looked cold enough, but the room at the far end had brightly colored wallpaper and a carpet laid down, and since she was not bound in any way she could move as she liked. The shelves held any number of stuffed animals Subaru had made by hand, and books and toys to pass the time were set out as well.
+“Though it seems a peculiar air, something close to miasma, has gone on leaking out of it without end.”
 
-She was not denied meals, and bathing and the toilet were no trouble. In short, it was an easy, unhurried *hikikomori* setup. Subaru rather wanted to shut himself in there.
+“An’ that, seems like, is comin’ from the lil’ one herself… that about the size of it?”
 
-But—
+At Julius and Anastasia’s pointed looks, Meili nodded, all smiles. From that artless-faced girl seeped a ghastly, bloodcurdling menace no effort could quite conceal. That, precisely, was the greatest reason Meili was kept confined here and had not been released.
 
-“Though a distinctive air, close to miasma, does appear to seep out of it without end.”
+“Like I said in the dragon carriage, she originally came after Emilia and the rest of us as… well, call it a hired killer. We’re good on that much, right?”
 
-“And that’d be comin’ from the girl herself, by the look of it.”
+“I suspect none of it is good from that point on, but let us hear the rest.”
 
-Under Anastasia and Julius’s eyes, Meili smiled and nodded.
+“That’s a loaded way to put it… Anyway, a killer. And as for what kind of work Meili does with this little body of hers—long story short, she controls witchbeasts. A Witchbeast Master.”
 
-Out of that simple-faced girl, all the same, an appalling menace welled up too strongly to be hidden. That, exactly, was the greatest reason Meili was confined here and not set free.
+“That’s right, the bad animal-sans and I are reaaally good friends.”
 
-“I told you in the dragon carriage, but this kid’s background is that she came after Emilia and the rest of us. Uh, she’s something like an assassin. You’re good with that much, right?”
+Meili puffed out her chest as if to say ahem, but what she had just described was nothing short of staggering. Witchbeasts were, by their very nature, enemies of mankind that never took to people. The sole exception: break a witchbeast’s horn, and by some mechanism it was said to obey the one who broke it—
 
-“I feel it is already not good at that point, but let us hear the rest.”
+“In Meili’s case, it works with no relation to horns at all. The theory behind it, I don’t really follow even when it’s explained to me.”
 
-“That’s a loaded way to put it… Anyway, she’s an assassin. And what Meili does with that little body of hers, to put it quickly, is control witchbeasts. She’s a Witchbeast Master.”
+“The way Mama tells it, I do the same job as a ‘horn’ for the witchbeasts~. So tha~t’s why I can be friends with the witchbeast-sans.”
 
-“That’s right. Me and the bad animal-sans are very good friends.”
+Serving in the role of a witchbeast’s horn—what that actually meant remained less than clear. In this world, after all, research of the sort that might unravel witchbeast ecology had apparently never been carried out. There were people who made witchbeast-hunting their livelihood, to be sure, but however versed they were in the creatures’ habits, they would never have looked at them from a scholar’s standpoint.
 
-Meili threw out her chest as if to say *ahem*, but what she had said was astonishing in a word.
+“Meili first came to attack us together with one other person,” Emilia said. “Garfiel beat that other one, and this girl we caught. And ever since, we’ve been sheltering her here at the mansion.”
 
-Witchbeasts were not creatures that took to people at all; they were mankind’s enemy. The single exception was that a witchbeast whose horn had been broken would apparently obey whoever broke it—
+“Why’d ya go an’ do that? If she was an enemy, say what ya like, settlin’ it quick woulda been… nah. Guess that ain’t somethin’ ya could do to a lil’ child.”
 
-“With Meili it works whether the horn’s there or not. The theory behind it goes over my head even when it’s explained.”
+“…Killing her—I couldn’t even think of it. But sending her away is hard too. Because, by her own account, if she’s set loose—”
 
-“Mama says I do the same job as a *horn* for the witchbeasts. So that’s why I can be friends with the witchbeast-sans.”
+“Mama will be ma~d at me. Elsa went and died, and I failed too, so if I’m found I’ll be killed for su~re. So staying here is safest.”
 
-To serve the role of a witchbeast’s horn. What that meant remained less than clear.
+Meili answered in an easy tone, but a shadow fell over her expression as she did. She had lost Elsa, her partner, and failed the job. Their guardian, most likely something like the ringleader of the killers, would never forgive that failure.
 
-For one thing, no research of the sort that would unravel witchbeast ecology had ever been carried out in this world. There were people who made a living hunting them, certainly, but however well they knew their habits, they would not be looking at them from a scholar’s angle.
+Cast her out and she would face her punishment. Certainly that was a bed of her own making, something that perhaps need not concern Subaru and the others at all—and yet,
 
-“Meili first came to attack us with one other person. Garfiel beat that other one, and we captured this girl. Since then we’ve been sheltering her here at the manor.”
+“One thing’s for certain: it’d give me bad dreams.”
 
-“Why’d ya go and do that? If she was an enemy, surely it’s better to finish the business quick… though I don’t suppose anyone could do that to a little girl.”
+“That thinking, from you and Emilia-sama, is nothing new,” Julius said. “And for us, who remain bystanders whatever we say, to expend words on it would be out of place. …Incidentally, this mother of hers would be?”
 
-“…Killing her is unthinkable. But letting her go is hard too. Because, according to her, if she were released—”
+“No idea. Everything except the name Mama is a secret, apparently. And by Meili’s telling, she doesn’t even know her face. What kind of home life is that?”
 
-“Mama would be angry with me. Elsa died, and I failed, so if I’m found I’ll surely be killed. That’s why it’s safest in here.”
+But for one who made a livelihood of the killing trade, perhaps a life lived in that sort of darkness could not be helped. Either way, drawing this mother’s identity out of Meili’s mouth and cutting off trouble at the root looked to be a lost cause.
 
-Meili answered in a light, easy tone, but a shadow lay across her face.
+“Roswaal’s useless too. The bastard says with Elsa dead there’s no channel…”
 
-Meili, who had lost Elsa, her partner in the work, and failed the job. Their guardian, likely something on the order of the one who ran the assassins, would never forgive that failure. To throw her out and let her be punished for it was, no doubt, her own doing coming back to her, and perhaps nothing to do with Subaru at all, but—
-
-“It’d give me bad dreams. That much is a fact.”
-
-“Neither this way of thinking of yours nor Emilia-sama’s is anything new. Whatever we say, we are outsiders here, and it would be out of place for us to spend words on it. …Incidentally, this mother?”
-
-“No idea. Everything but the name Mama is a secret, apparently. Meili says she doesn’t even know her face. What kind of home life is that.”
-
-Then again, so long as one made one’s living in the assassin trade, a life spent in the dark like that might be unavoidable. Either way, prying this so-called mother out of Meili’s mouth and cutting off the trouble at its root looked to be difficult.
-
-“That bastard Roswaal too, telling me there’s no point of contact now Elsa’s dead, useless…”
-
-“Did you say something?”
+“Did you say something?” Julius asked.
 
 “Talking to myself.”
 
-The uproar over the insignia in the royal capital, on Subaru’s first day in this world, had been Roswaal’s setup. Naturally Elsa, who had gone after Emilia’s life, had been acting on his commission, so tracing the chain back from how the commission was placed should have made identification easy. Somehow or other the line was dead: the man who had served as the go-between had died, and there was no reaching him. The attack Elsa and Meili made afterward had nothing to do with Roswaal’s designs, if his word was to be believed—which left this mother, whoever she was, as the thing to worry about.
+The Insignia incident that struck the royal capital on the very first day of Subaru’s summoning had been Roswaal’s own arrangement. Naturally Elsa, targeting Emilia’s life, had been working on his commission as well, so tracing the chain by which the commission was placed should have made identification simple. Yet for whatever reason, the person who had served as the go-between on that line was dead, and no contact could be raised. And the later attack by Elsa and Meili had, if Roswaal’s word was to be believed, nothing to do with his designs. This Mama, whoever she was, nagged at him.
 
-“Anyway, that’s the Meili situation in a nutshell. She’s here because she has to be. We’re not trying to spoil her. Not on purpose, anyway.”
+“Anyway, that’s about the size of things where Meili’s concerned. She’s here because she has to be. And we’re not spoiling her. For now, anyway.”
 
-“Even so, Subaru and everybody are being just a little too nice to her.”
+“For all that, Subaru, you and everyone else are being a little too nice to her, you know,” Emilia said.
 
-“On that one it’s good dreams first, right!”
+“On that count, hey, good dreams take priority!”
 
-Because it hurt to think of a little girl at her most playful shut away in a cold cellar. It was not a thing you could forget by deciding to forget, and trying to ignore it gave him bad dreams. So, since he held no particular grudge, better she pass her time in a good mood.
+Because a small girl at the very height of her playing years, held in a cold cellar: it weighed on the heart. It was not something he could forget by deciding to, and trying to ignore it meant the bad dreams. In which case, since they bore her no particular grudge, better to fix things so she could pass her days pleasantly.
 
-“…Normally you’d think there’d be a grudge, wouldn’t ya?”
+“…Thinkin’ about it normally, wouldn’t ya have a grudge?”
 
-“…You think?”
+“…Would we?”
 
-“Well, ya said yerself she nearly killed ya. In that case—”
+“I mean, ya said she near killed ya, didn’tcha. If that’s so—”
 
-“Sure, there’s such a thing as idle malice, and wrong is wrong regardless of age, but…”
+“Sure, there’s such a thing as malice with nothing behind it, and a crime’s a crime no matter the age. But still.”
 
-At Anastasia’s question Subaru scratched his cheek and thought about it. Glancing sideways at Meili, he found her watching him with eyes he could not read anything from.
+At Anastasia’s questioning, Subaru thought it over, scratching his cheek. A sidelong glance found Meili watching him with eyes whose feeling could not be read. Not that he meant it as any consideration toward her; he simply put his honest thinking into words.
 
-It was not that he was making allowances for her, but he said what he honestly thought.
+“If somebody with no judgment of their own gets ordered into wrongdoing, I figure the one who gave the order carries the guilt. All the more so with a kid. If you’ve got a head to think with and you still do it anyway, then fine, same conditions apply. But an eye for an eye, the Code of Hammurabi—that road’s nothing but losses.”
 
-“If somebody ordered a person with no judgment to do wrong, I think the one at fault is the one who gave the order. All the more if it’s a kid. If you’ve got a head to think with and you go ahead anyway, then sure, the conditions are the same. An eye for an eye, the Code of Hammurabi, it’s all minuses.”
+“Pretty talk, that. Think the people this girl’s killed so far would be satisfied by it?”
 
-“That’s a pretty story. D’ya think anyone that girl’s killed would be satisfied with it?”
+“Nope. And if those people want to take revenge on Meili, that’s their freedom. If somebody had died on our side, I wouldn’t be standing here saying I forgave her either.”
 
-“They wouldn’t, and it’s their business if they want to pay Meili back for it. If somebody on my side had died, I wouldn’t be standing here saying I forgave her either.”
+When it came down to it, Subaru’s opinions and his thinking flip-flopped with how each meeting happened to go. No fixed axis; swept along by feeling. If that was the charge, fine. Honestly, it was about right.
 
-In the end, Subaru’s opinions and his thinking shifted constantly depending on how he had met a person. If people wanted to say he had no fixed axis, that he was carried along by feeling, then let them. That was about the size of it, honestly.
+“When I was a brat, the responsibility I couldn’t take myself, my parents and the other adults took for me. So when a kid close at hand, one I can get along with at least, does something she can’t take responsibility for, I figure it’s fine to try taking it in her place. That’s all.”
 
-“When I was a kid, the responsibility I couldn’t carry myself got carried by my parents, by adults. So if some kid near me, a kid I get along with, does something she can’t take responsibility for, I figure it’s fine to try and take it in her place. Isn’t it? That’s all it is.”
+“…Well. My thanks for the precious opinion, I’m sure.”
 
-“…Thanks for the valuable opinion.”
-
-Anastasia, whose interest had been draining away partway through, capped Subaru’s words with that.
-
-Naturally he was not wounded by it, since he took that sort of response to be the ordinary one. In an organization where scrupulous judgment was prized, wrongdoing was tried as wrongdoing regardless of age. The reason there was any slack here was that this camp was a slack camp. And Subaru did not think that air, that environment, was a bad thing.
+Anastasia, who had begun losing interest somewhere in the middle, tied it off with that. Of course, hers was no doubt the ordinary reaction, so it did not wound him. In any organization that prized clean judgment, a crime would be judged a crime regardless of the criminal’s age. That a reprieve was granted here was because this camp was a lax camp. And Subaru did not think that air, that environment, a bad thing.
 
 “I…”
 
-“Hm?”
+“—Hm?”
 
-“I don’t think what Subaru’s saying is all that strange, you know.”
+“I don’t think what you’re saying is all that strange, Subaru. Just so you know.”
 
 “…Thanks.”
 
-He did not need to be agreed with completely, but words like that saved him.
+It was not that he wanted to be affirmed completely, but words of that kind saved him a little. And then Subaru turned back to Meili, left behind by a conversation that was supposed to be about her, and brought his eyes down level with hers.
 
-So Subaru turned back to Meili, who had been left out of a conversation that was about her, and lowered himself until his eyes were level with hers.
+“There’s something I want to borrow your power for. Will you go along with me on it?”
 
-“There’s something I want to borrow your power for. Mind going along with me on it?”
+“…All ri~ght. I’ll go alo~ng with you, Onii-san.”
 
-“…All ri~ght. I’ll go along with onii-san.”
-
-To Subaru’s plea, Meili nodded quietly.
-
-That there might have been the faintest gleam of tears at the corner of her eye, behind the panda she had hugged up over her face, was something neither Subaru nor anyone else remarked upon.
+Meili nodded quietly at his appeal. That in the corner of the eye of the girl hiding her face behind the panda hugged to her chest, a faint shine of tears had seemed to show—neither Subaru nor anyone else pointed it out.
 
 ***
 
-“The Augria Sand Dunes? I’ve been there twice.”
+“The Augria Sand Dunes? I’ve been there, but only twice, you know?”
 
-Meili said it when the explanation was finished, toying with one of her braids. She shut her eyes as though calling up the memory.
+Having heard Subaru and the others’ explanation to the end, Meili said it while toying with one of her braids. She shut her eyes as if winding back through the memory.
 
-“We stopped in to restock the witchbeasts I had in hand. That place had loads of them, so it went reaaally well, bu~t…”
+“We stopped by to restock the witchbeast-sans in my hand~. That place was cra~wling with witchbeasts, so the work went wonderfully, bu~t…”
 
 “But?”
 
-“Onii-san, are you really going? Probably everyone except me is going to die, you know?”
+“Are you really going, Onii-san? Prob’ly everybody except me is going to die, you know…?”
 
-Even to the eyes of a girl with no ethics in her, what Subaru and the rest meant to do apparently looked reckless. However thick they had swarmed there, the opinion of the foremost authority on witchbeasts carried weight.
+So even in the eyes of a girl missing her share of ethics, their venture looked reckless. Just how thick the feeding frenzy she had seen there must have been was anyone’s guess, but the opinion of the foremost authority on witchbeasts carried weight.
 
-“I’d love to take an experienced hand’s account into account, but the ‘you’ll die if you go’ opinion has been argued to death already, so it’s old news at this point. And as far as the desert being a maze goes, we’ve got a way through prepared on our end.”
+“An experienced hand’s experience is exactly what I want to draw on, but ‘go and you die’ has been argued to death already, so that one’s old news. And if it were only the desert being a maze, we’ve got our way through lined up on our end already.”
 
-“That’d be me, aye.”
+“Aye, that’d be me,” Anastasia said, fluttering a hand, advertising her own credentials as guide.
 
-Anastasia gave a light wave of her hand, advertising her services as guide.
+But merely not losing the way scored thirty points, as desert strategies against the watchtower went—a failing mark, flunking guaranteed. Or rather, unless a full-marks answer could be turned in on this problem, getting through it alive was likely beyond them.
 
-Simply not getting lost, however, scored thirty points as a strategy for crossing the desert to the Watchtower. A failing grade, sure to flunk. Or rather, on this particular problem, getting through alive was likely impossible without a perfect answer.
+The problems were three: the Desert Labyrinth, the Witchbeast Den, and the Sage’s Eye. Of the three, the Desert Labyrinth could be managed by Anastasia—which was to say, Scarfdna. What Subaru had wanted was a counter to the second, the Witchbeast Den. And for that, he had wanted the details out of Meili—
 
-There were three problems: the Desert Labyrinth, the Witchbeast Den, and the Sage’s Eye.
+“Isn’t there, y’know, some trick you’d know of, a good way to steer clear of witchbeasts, or the other way around, a way to bait them in? Anything like that?”
 
-Of those, the Desert Labyrinth could be handled by Anastasia—Scarfidna, rather—so what he wanted was a counter to the second one, the Witchbeast Den. Which was why he had wanted to hear the details from Meili.
+“If you ran on ahead all by yourself, Onii-san, I bet lo~ts and lots of them would come flocking?”
 
-“Something like a good way to steer clear of witchbeasts, or the reverse, a way to lure them off. Nothing along those lines comes to mind?”
+“Already done that one a few times, thank you, and it hurt every time.”
 
-“If onii-san went running on ahead all by himself, lo~ads of them would come, though?”
+Once at the mansion a year ago, once on the plains with the Whale a little after; it was a habit he would like to retire. Of course, if it was the only means going, he was not unwilling—but the arrangement where Subaru alone got left in the middle of a desert was one he would rather avoid.
 
-“I’ve already run that play a couple of times and paid for it, thanks.”
+“If you won’t do, Onii-san, then how about getting lo~ts of other people as decoys? Witchbeasts a~ll jump at living creatures over ordinary food, so maybe something like that.”
 
-Once at the manor a year ago, once out on the plains against the whale a little after that. He wanted to stop soon. If it were the only means available he was not unwilling, of course, but he would rather avoid any arrangement that left Subaru alone in the middle of the desert.
+“Absolutely not! I’m against it! I am against it!” Emilia cried.
 
-“If onii-san won’t do, then get lots of other people to be decoys. Witchbeasts a~ll go for a living thing over ordinary food, so maybe like that.”
+“You don’t have to fight it that hard,” Subaru said. “Nobody’s choosing that one, it’s fine.”
 
-“Absolutely not! I’m against it! I am against it!”
+Even so, no constructive idea seemed likely to surface. If Meili—longer versed in the ways of witchbeasts than anyone else, surely—could not think of an effective plan, there was no move left to play.
 
-“You don’t have to fight it that hard. Nobody’s going to pick that one, so it’s fine.”
+“So we’re back to the strategy of flattening every witchbeast that comes at us, huh. All expectations rest on Emilia-tan and Julius.”
 
-Even so, nothing constructive looked likely to surface. If Meili, who surely outstripped everyone else alive on witchbeast ecology, could not come up with an effective plan, there was nothing to be done.
+“That you do not count yourself in makes me wonder what has become of your self-assessment… But—does that seem possible to you?”
 
-“Guess it’s the strategy where we beat down every witchbeast that jumps us, one after another. Big expectations riding on Emilia-tan and Julius.”
+At Subaru’s proposal, Julius pressed Meili on how realistic it was. Hearing him, Meili looked back and forth between Emilia and Julius.
 
-“That you do not include yourself in that does make me curious about your self-assessment, but… do you believe that is possible?”
+“Prob’ly no good, I think. Onee-san, you two—can you keep casting magic for about a week without resting~?”
 
-Julius put Subaru’s proposal to Meili for a verdict on how realistic it was. Meili looked from Emilia to Julius and back.
+“What is this, some end-stage trench-warfare scenario we’re being asked for?!”
 
-“Probably no good, I think. Onee-san and the rest of you, can you use magic for a week without resting?”
+“Sh-shall I try…?” Emilia ventured.
 
-“Are we being asked for the last days of trench warfare here?!”
+“It’s fine, don’t! This whole line of talk is impossible! Emilia-tan’s hair and skin would go all rough and ruined, so let’s stop! Okay, rejected!”
 
-“W-we could try…?”
+The plan of forcing their way straight up the middle was, it seemed, unworkable in its very substance. How much the scenes Meili had actually witnessed amounted to, no one could know—but if she was not inflating them with a child’s excess, recklessness was not to be risked.
 
-“It’s fine! This whole line of talk is impossible! Emilia-tan’s hair and skin’ll go all rough, so let’s drop it! Okay, rejected!”
+“What of painting the dragon carriage with witchbeast blood, to fool the noses of the others?” Julius offered.
 
-The plan of forcing a way straight up the middle was, in its very substance, apparently impossible. Nobody knew how great a scene Meili had actually witnessed, but if she was not speaking with a child’s exaggeration, they could not take that kind of risk.
+“No, the earth dragons can’t be fooled that way, and like sharks, there’s no guarantee it wouldn’t just draw more of them. Hiring an escort, or… while we’re at it, what about a great host, like the one against the White Whale?”
 
-“What of coating the dragon carriage in witchbeast blood, to confuse the other witchbeasts’ sense of smell?”
+“That will not serve either. I told you before of the challengers who set out for the Pleiades Watchtower, did I not? If not an army, then bands of considerable size have made the attempt. The result you can guess. What of breaking a powerful witchbeast’s horn, and making it a wall against the rest?”
 
-“Nah, you can’t fool the earth dragon, and there’s no guarantee they wouldn’t gather in even thicker, like sharks. Hiring guards, then… or at this point, a big army like we had for the White Whale?”
+“That one’d take something as overwhelming as the Whale, or we’d just get buried by the numbers. What I want is something simpler: a witchbeast repellent, easy as bug spray.”
 
-“That will not serve either. I told you before of the challengers who set out for the Pleiades Watchtower, did I not? Nothing on the scale of an army, perhaps, but large parties have made the attempt. The results are as you would guess. What of breaking a powerful witchbeast’s horn and using it as a wall against the others?”
+Subaru’s body odor—rather, the Witch’s Lingering Scent—was bug-attractant spray, and so useless. As for the barrier that had divided Earlham Village from the witchbeasts’ living range, that worked only because Roswaal maintained it perpetually; conjuring a barrier around oneself and traveling inside it, barrier and all, was apparently not a thing that could be done.
 
-“That’s exactly the kind of thing that gets swamped by numbers unless it’s as overwhelming as the whale. I want something easier. A witchbeast repellent you could spray on like bug spray.”
+“Might as well have everybody grab onto Roswaal and hit the place from the sky.”
 
-Subaru’s body odor—the Witch’s lingering scent, rather—was a bug-attracting spray, so it was no help at all. And the barrier that had divided Earlham Village from the witchbeasts’ range only worked because Roswaal maintained it constantly; you could not, apparently, do something like build a barrier around yourself and carry the barrier along with you.
+“Were there a way to slip past the Sage’s Eye, that might indeed have been an option.”
 
-“Might as well all grab hold of Roswaal and come at it from the sky.”
+“Ah, damn, right. There’s still the Sage on top of everything.”
 
-“If we could slip past the Sage’s Eye, that might have been a hand worth playing.”
-
-“Ah, damn, right. There’s the Sage to think about too.”
-
-Unrealistic opinions were shot down on realistic grounds.
-
-Even avoiding the desert and the witchbeasts, the problem of the Sage remained. Honestly, since not one person had ever slipped past that one, there was no telling what would be done to them.
+Ideas with no reality to them were struck down from realistic standpoints. Even with the desert and the witchbeasts dodged, the problem of the Sage remained. And on that one, honestly, precisely because no one had ever slipped past, there was no telling what would even be done to them.
 
 “If we could at least get it down to one problem…”
 
-“Oh, honestly. You’re hopeless.”
+“—Honestly, fi~ne. Hopeless, aren’t you.”
 
 “Huh?”
 
-Meili had finally said it, to Subaru and the others sitting in a ring on the floor of the room with their heads in their hands. She stood up, gave a small shake of her head in front of the seated group.
+They had settled into a circle on the floor of the room, racking their brains over what to do, when Meili finally said it. She stood, and in front of the seated company gave a small shake of her head.
 
-“I could go with you, you know. If I’m along, I’ll do whatever you like about the witchbeast-sans. Drive them off, make them pets, make them kill each other, feed them this Sage person. Anything.”
+“I wouldn’t mind going with you, you know. If I’m along, the witchbeast-sans can be handled however you please. Keeping them away, making them pets, setting them to kill each other, having them eat this Sage person, take your pick.”
 
-“Hey, don’t do any of the second half of that! I mean—”
+“Whoa, don’t do a single thing in the back half of that list! Or rather…”
 
-Subaru’s eyes went wide at how extreme it was, but what surprised him more was the offer itself. Not only that she was willing to help. Meili had just voiced an opinion she had never once put into words before: that she did not mind going outside.
+The extreme talk made his eyes bulge, but the offer itself startled him more. Never mind the cooperative posture—Meili had said she did not mind going outside. An opinion she had never once let out of her mouth before now.
 
-“Going out scares you, right? You okay with this?”
+“Aren’t you scared of going out? You sure you’re okay?”
 
-“It’s not as though Mama’s going to find me the moment I step out of the manor, is it? Being found is scary, but I can’t stay inside my whole life either.”
+“It’s not like Mama finds me the second I step out of the mansion, right? Being found is scary, but it’s not like I can stay inside my whole life eithe~r.”
 
-That Meili carried any awareness of having to come out someday was a surprise.
+That the awareness of someday having to leave had been in Meili at all came as a surprise. But then, perhaps it was only natural. They had made their occasions, taking turns like this to look in on her, and kept it up—but even so, the hours she spent shut in this room alone had been far, far more. Time to think, she must surely have had until the silence itself turned frightening.
 
-Perhaps it should not have been. They had made the time, taking turns to look in on her like this, but even so the hours she spent alone in that room were far greater in number. She must have had time enough to think that the silence became frightening.
-
-Shutting yourself alone in a room is easy and terrifying at the same time. And even after the sensation goes numb, it comes back as though remembering, and torments the heart.
+Shutting oneself alone in a room was ease and terror at once. And even when that feeling eventually went numb, it would rear up as if suddenly remembered, and hound the heart.
 
 “Subaru…”
 
-Emilia tugged softly at his sleeve while Subaru was feeling that odd sympathy with what lay in Meili’s chest. He knew what she was thinking. He thought it himself.
+Just as Subaru felt an odd sympathy stirring for what was in Meili’s chest, Emilia softly pulled at his sleeve. He knew what she was thinking, because he was thinking the same.
 
-“This isn’t going to be a fun outing. We’ve got a guide, but it’s a desert crossing, and you’ll be with us, but we’re going through a witchbeast den. Plus there’s a scary sage who might be watching the whole time.”
+“This isn’t going to be some fun day out. We’ve got a guide, but it’s still a desert crossing; we’ll have you, but we’re still passing through a den of witchbeasts. And on top of all that, there’s a chance the scary Sage is watching.”
 
-“For a walk after so long indoors, it sounds about right, doesn’t it?”
+“Sounds just right for my first wa~lk in ages, doesn’t it?”
 
-Meili said it to Subaru with her chin up and her nerve intact to the last. How much of it was bluff and how much was true feeling, there was no telling, but—
+Defiant to the last, Meili said it looking down at the seated Subaru from where she stood. How much of the words was bravado and how much was her true feeling, there was no telling. But—
 
-“Our trump card against the witchbeast problem. Right?”
+“Our trump card against the witchbeast problem. That’s right, isn’t it?” Emilia said.
 
-“Yeah, that’s right. Counting on you, Meili.”
+“Yeah. That’s right. We’re counting on you, Meili.”
 
-“You don’t have to ask. I’ll do it for you.”
+“You don’t even have to ask—I’ll do just tha~t.”
 
-Emilia and Subaru looked at each other, then nodded to Meili, and the girl answered with that slightly grown-up air and squeezed the panda in her arms tight.
+Emilia and Subaru looked at each other, then nodded to Meili. Receiving it, the girl delivered her answer with the air of a child stretching up on tiptoe, and hugged the panda in her arms tight.
 
-And so, with one step forward toward the completion of this journey, Julius, who had watched the result of it, folded his arms with an impressed look and offered a word.
+And so, with one step duly gained toward this journey’s goal, Julius, who had watched the result through to the end, folded his arms, his face impressed, and offered a word.
 
-“It is an odd thing to say, but you truly do seem skilled at wooing young girls. …Not a talent that will earn you a good name, I must add.”
+“Forgive my saying so, but you truly do seem to have a gift for talking young girls around. …Though I could not call it a specialty of the finest reputation.”
 
-“That’s because you lot keep making me out to be a Lolimancer! And for the record, Meili isn’t small enough to count as a little girl! A little girl is—!”
+“That’s because you all keep piling the Lolimancer treatment on me! And for the record, Meili isn’t small enough to count as a loli anyway! A loli, I’ll have you know, is—!”
 
-Stamping his feet at Julius’s useless remark, Subaru flung out a finger toward the entrance of the room. And just then the door opened from the other side, and the face that showed itself was—
+At Julius’s unprofitable remark, Subaru stamped his feet and jabbed a finger toward the entrance of the room. And at exactly that moment, the door swung open from the far side, and the face that showed itself—
 
-“I thought I heard a racket. What is Subaru making a fuss about this time, I suppose.”
+“—I thought I heard some sort of racket, and what is Subaru carrying on about this time, I suppose.”
 
-The little girl in question, her secret talk with Roswaal concluded, had joined them, and there was another round of squabbling, but that shall be set aside for now as an event not worth relating.
+The loli in question, Beatrice, her private talk with Roswaal concluded, had come to join them, and one more round of commotion followed. But that affair was an event that needed no telling, and there, for the time being, the matter was allowed to rest.

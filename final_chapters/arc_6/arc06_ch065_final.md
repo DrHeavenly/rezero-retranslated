@@ -8,7 +8,7 @@ The unexpected arrival, the sharp blue eyes that made no allowance for their sur
 
 “Hey, hey, what’re you idiots standing around dumb for? Is me being here really that surprising? Of course I’m here, yeah?”
 
-Reid looked over the frozen Subaru and the others, tapped the eyepatch covering his left eye, then slapped the floor with the sole of his sandal. The gesture indicated the whole tower.
+Reid looked over the frozen Subaru and the others, tapped the eyepatch covering his left eye, then slapped the floor with the sole of his *zori*. The gesture indicated the whole tower.
 
 “It’s this damn noisy inside and out, so I can’t even take a nap proper. I’m bored enough with no booze. You think I could put up with this shit?”
 
@@ -36,7 +36,7 @@ He had not been this afraid of Reid then. Why did Reid feel so sharply dangerous
 
 Reid bared his teeth in a shark’s grin. Subaru concealed the cold feeling in his chest.
 
-What Reid had just declared was, in one way, a hopeless pronouncement. But Subaru had never considered Reid an ally. All it did was confirm that. He could not afford that misunderstanding.
+What Reid had just declared was, in one way, a hopeless pronouncement. But Subaru had never considered Reid an ally. All it did was confirm that. He was under no such misunderstanding.
 
 Then, as that exchange between Subaru and Reid reached a pause—
 
@@ -66,7 +66,7 @@ Silence.
 
 Reid leaned forward irritably at Gluttony, baring white teeth and glaring with his single eye. He looked like no more than a thug.
 
-Unfortunately, the pressure coming off him was incomparably stronger than any thug loitering outside a shop. Even the aftershock carried the terror of threatened life.
+Unfortunately, the pressure coming off him was incomparably stronger than any thug loitering outside a convenience store. Even the aftershock carried the terror of threatened life.
 
 He was like a beast made from a tiger, a bear, a lion, and a dragon all mixed together. Carrying every trace of violence, Reid bared his fangs.
 
@@ -84,7 +84,7 @@ Then—
 
 “Witch Cult Sin Archbishop, representing Gluttony: Lye Batenkaitos.”
 
-Whether it was pride or arrogance, Lye Batenkaitos named himself. In the next instant, he kicked off the ice floor and ran with the speed of an arrow.
+Whether it was pride or arrogance, Gluttony—no, Lye Batenkaitos—named himself. In the next instant, he kicked off the ice floor and ran with the speed of an arrow.
 
 It was a run so wild it looked like the hunting charge of a savage four-legged beast.
 
@@ -94,11 +94,11 @@ Reid watched Batenkaitos come straight at him, picked his ear with one finger, a
 
 “Who the hell is that?!” Subaru shouted.
 
-“Guy who lived next door to my home village.”
+“Guy who lived in the house next door back in my hometown.”
 
 At Reid’s utterly brazen false name, Subaru could only shout. Reid answered carelessly, pulled his finger from his ear, and looked down at Batenkaitos already before him.
 
-“Let’s eat!”
+“Let’s eat!” Batenkaitos cried.
 
 “I’d be happy if a hot babe said that to me, but hearing it from a dirty runt like you does nothing.”
 
@@ -132,7 +132,7 @@ Batenkaitos bounced across the floor at insane speed, unable to break his fall. 
 
 He lay facedown, spread-eagled. Not a trace remained of his earlier vigor. He looked dead.
 
-“That guy was the formidable enemy Emilia and Julius were struggling against together just a minute ago, right?” Subaru asked.
+“That guy was the formidable enemy Emilia-chan and Julius were struggling against together just a minute ago, right?” Subaru asked.
 
 “That is correct, in fact,” Beatrice answered. “It only means that one is even further beyond the standard, I suppose. Depending on how you look at it, the situation has gotten worse.”
 
@@ -294,7 +294,7 @@ From the sidelines, it was hard to judge who had advantage, disadvantage, superi
 
 “Subaru?!”
 
-Subaru, forced to watch the battle in frustration, clutched his chest and fell to his knees. Beatrice rushed to him, touched his labored shoulder, and peered into his face.
+Subaru, forced to watch the battle in frustration, clutched his chest and fell to his knees. Beatrice rushed to him, touched his heaving shoulder, and peered into his face.
 
 “Subaru, Subaru! What is it? What happened, I suppose?”
 

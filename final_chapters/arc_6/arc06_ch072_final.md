@@ -1,811 +1,891 @@
 # Chapter 72 — ■■ · ■
 
-At the sudden arrival of *death*, Natsuki Subaru heard something crack.
+At the abrupt arrival of *death*, Natsuki Subaru heard the sound of his ■ cracking.
 
-Yet whenever that unavoidable sound rang out, he thought this: this was proof that he had not stopped walking. These were footsteps carrying him closer to the future. However small the stride, however slight the distance gained, he had walked on. Certainly, he had walked on.
+But every time that unavoidable sound rang out, he thought this. That it was proof, certainly, that he had not stopped walking. That it was the sound of footsteps drawing nearer to the future. However small the stride, however slight the ground covered, certainly, a step.
 
 “Subaru.”
 
-The instant his mind was drawn awake, blue eyes marked by their distinctive pattern filled his vision. Beatrice was peering down at him, worry plain on her face. Her hand rested gently against his cheek, and Subaru swallowed hard.
+No answer came.
 
-He had only just left Beatrice’s tear-streaked face behind. His mind had not managed the change. They had not exchanged anything as fine as a farewell, but she had certainly been there before him.
+The instant his awareness was drawn up into waking, blue eyes with their distinctive pattern filled his vision, right in front of him. It was Beatrice, leaning in and peering at him with worry. Her hand rested gently against his cheek, and Subaru caught his breath. Only a moment ago he had parted from Beatrice’s weeping face. He could not switch his mind over cleanly. Just now they had not exchanged anything so fine as a farewell, and yet here she was in front of him, unmistakably.
 
 “…Ah.”
 
-“Are you properly awake, I wonder? You took so long to come around that Betty was worried. Perhaps we ought to make sure you haven’t gone and dropped your memories again. To begin with, Betty is…”
+“Is your mind working properly, I suppose? You took such a long time waking just now that Betty was uneasy. Perhaps we had better check whether you have carelessly dropped your memories. To begin with, Betty is…”
 
-“Bea… trice.”
+“Bea… trice…”
 
-“—Then it seems you remember properly, in fact. Good boy, good boy, I suppose.”
+“It seems you remember properly, in fact. Good boy, good boy, I suppose.”
 
-Beatrice moved the hand on his cheek to his head and stroked his hair with her small palm. Slowly, reality caught up with his consciousness.
+With that, Beatrice moved the hand from his cheek up to his head. As that small palm stroked his hair, his awareness slowly caught up with reality.
 
-“Count one…”
+“Count one, huh…”
 
-Beatrice tilted her head at the murmur. She could not know what it meant, and Subaru had no intention of explaining. Even if he did, she would not understand, and he did not want to make her understand.
+Beatrice tilted her head at the mutter. Its meaning was beyond her, and he had no intention of explaining. Even explained she would not understand it, and he had no intention of making her understand. She was kind. Beatrice was very kind. So if she learned what it was Subaru was attempting, she was certain to oppose it. And that was not a matter of Beatrice alone.
 
-She was kind. Beatrice was terribly kind.
+“So? How did it go? Did you accomplish what you read the book for, I suppose?”
 
-If she learned what Subaru was trying to do, she would surely oppose it. And that was not true of Beatrice alone.
+“Yeah, about that.”
 
-“So? Did you accomplish what you meant to by reading the book?” Beatrice asked. “You were looking for a way to deal with Reid, weren’t you?”
+That was Beatrice’s question to Subaru, who still had the book resting on his knees. Just before—just before in a sense that ignored Subaru’s own felt experience—he had been challenging Reid Astrea’s Tome of the Dead in search of a way to beat the man. That attempt had broken down for complicated reasons, and so many events had been wedged into the interval since that it felt like something from long ago. But that was Subaru’s business and nobody else’s.
 
-“Ah. About that…”
+What he ought to do and what he had to do were both already decided.
 
-The book still lay in Subaru’s lap as Beatrice questioned him. Just before—before the moment that disregarded Subaru’s own sense of time—he had challenged Reid Astrea’s *Book of the Dead*, seeking a way to defeat him.
+So—
 
-For complicated reasons, that had failed. Then so many events had been wedged between then and now that it felt like an age ago. But that was Subaru’s business alone.
+“Beatrice, things are about to get a little hectic. Lend me your strength.”
 
-What he had to do, and what he needed to do, had been decided.
+“That is only natural, in fact. Betty is Subaru’s partner, I suppose.”
 
-“Beatrice, things are about to get busy. Lend me your strength.”
+He had opened with it and offered no explanation at all, and Beatrice promised him her help.
 
-“Of course I will, in fact. Betty is Subaru’s partner, I suppose.”
-
-Without an explanation, Subaru made his request, and Beatrice promised him her help. Her existence was truly, truly strong.
+Her being there, truly and truly, put ■ into him.
 
 ***
 
-Impacts ricocheted in every direction through the Watchtower’s stone corridor.
+Impacts went leaping the length and breadth of the stone tower’s corridors.
 
-“Ha-ha! Ha-ha-ha! You’re good, you’re good, you really are! You’ll do it, you will do it, you did it, and because you will do it! Gluttony! Gluttony!”
+“Haha! Hahaha! You’re good, you’re really good, you’re something else, you might just be something, you do it for me, you did it for me, and it’s because you do it for me—! Guzzling! Gluttony!”
 
-“Have you time to be playing? You seem awfully relaxed.”
+“You have time to play? How very relaxed of you.”
 
-Lye Batenkaitos, the Sin Archbishop representing Gluttony, sprang from wall to ceiling to wall, employing one shapeshifting style after another. Ram chased him at high speed, moving nimbly despite her body’s condition.
+Using the corridor walls and the ceiling as footholds, the Sin Archbishop representing Gluttony, Lye Batenkaitos, wielded one protean tactic after another. Clinging to his heels at high speed was Ram, moving nimbly with her body’s ailment shunted off elsewhere. Her slender frame danced, and the sound of her blows blew Gluttony’s body away without mercy. And into that, as though she had been waiting all along, came—
 
-Her slender frame danced. The sound of her blows sent Gluttony flying without mercy. Then, as though she had been waiting for precisely that opening—
+“Whooosh—then bam!”
 
-“Spin around, then bam!”
+—Emilia, a huge ice hammer braced in both hands, swinging big like a home-run hitter. The striking head of it, as thick as a man’s torso, came down on Lye’s back with everything she had. With a roar, the small body bounced away like a rubber ball.
 
-Emilia swung a huge ice hammer in both hands like a home-run hitter. The striking head, as large as a person’s torso, slammed into Lye’s back with all her strength. With a roar, his small body bounced away like a rubber ball.
+No—it bounced too well.
 
-No. It bounced too far.
+He had kicked off the ice hammer at the last instant, throwing himself forward to kill the impact.
 
-He kicked the ice hammer on reflex, propelling himself forward and bleeding off the force.
+“Ahahahaa! Good, good, gooood! But, but, that won’t do it! Not like that, I can’t let you win!”
 
-“Ahahaha! You can do it, do it, do it! But that’s not enough! That’s not enough to make us lose!”
+“Ngh—he’s so quick!”
 
-“He’s so quick!” Emilia cried, her lovely face tightening in frustration.
+Emilia’s pretty face twisted with frustration at the acrobatic body work Gluttony put on display. Having chewed up masters of every martial art from every age and country, the Sin Archbishop representing Gluttony had literally become a *master of all the martial arts*, and the combat power Lye brought to bear—or perhaps it should be called adaptability—was outstanding. His precision in producing the optimal and finest technique for each passing instant was on another level.
 
-Gluttony had chewed through masters of every art, from every age and land, and had become a literal master of all martial arts. Lye Batenkaitos’s fighting strength—or perhaps his adaptability—was extraordinary. At every moment, he brought out the optimal, supreme technique with an accuracy on another level.
+“If *memories* take in all of it, the effort somebody piled up, the training…”
 
-“If memories include all the effort and training someone has accumulated…”
+Hateful as it was, Gluttony probably did not even need the conscious thought of *drawing it out*. His Authority produced *my body moved before I noticed* in every situation.
 
-It was infuriating, but Gluttony likely did not even need to think, *I’ll draw that out now.* His body simply moved before he noticed, in every situation. The memories he stole included even the body’s experience.
+The *memories* he stole took in even the body’s experience points.
 
-Subaru knew that because he could not remember a thing about using the whip he carried. It appeared to have been his main weapon before he lost his memories, but he could not remember how to grip it correctly, let alone swing it.
+That much was clear from the fact that Subaru could not remember the first thing about using the whip he carried. Apparently it had been his main weapon before he lost his memories, but from the correct grip to the swing, not one scrap of it would come back. And why choose a whip as a main weapon to begin with? No doubt some shallow notion about being more useful working nimbly than handling a sword or a spear. He had no objection to that in itself, but—
 
-Why had he chosen a whip as his main weapon in the first place? Probably some shallow thought like, *I’ll be more useful fighting cleverly than trying to use a sword or spear.* He had no objection to the idea itself, but—
+“Would’ve been nice if you’d worked out a countermeasure for losing your memories too…!”
 
-“You could at least have planned for what to do if you lost your memories!”
+He knew perfectly well it was an unreasonable demand, and Subaru cursed anyway. Doing so let him forget, for an instant at least, his unmanly envy of the *memories* that were gone.
 
-It was an unreasonable demand, and Subaru knew it. He cursed anyway, if only to forget, for one moment, the pathetic resentment he felt toward the memories that had vanished. The resentment he felt toward the vanished *Natsuki Subaru*.
+Envy of the vanished *memories*—of *Natsuki Subaru*.
 
-“Subaru, Betty will ask one more time. Are you truly all right?”
+“Subaru, Betty will ask once more, in fact. Are you truly all right, I suppose?”
 
-Beatrice spoke to Subaru’s profile. She was supporting his kneeling body, and Subaru nodded at her question.
+Beatrice, at his side, spoke to his profile. She was propping up his body where he knelt, and Subaru nodded to her question.
 
-“The fight is balanced right now. If we can upset that, we have a chance…”
+“Yeah. Right now the fight’s… even. If we can break that, there’s a chance…”
 
-“But Betty does not want to leave Subaru’s side now, I suppose.”
+“But Betty does not like leaving Subaru’s side while he is like this, in fact.”
 
-“But it has to be done. You understand, Beatrice.”
+“It’s necessary, though. You know that, Beatrice…”
 
 “That is—”
 
-“Lend me your strength. I’m asking you again.”
+“Lend me your strength. I’m asking you again… please.”
 
-Subaru took the utmost care to keep the constant chills from shaking his voice, then used cowardly words to corner Beatrice. At his cruel request, she lowered her eyes with a troubled expression.
+Taking the greatest care that the ceaseless chills should not put a shake in his voice, Subaru coerced Beatrice with a cowardly form of words. At that cruel request, she lowered her eyes, her face difficult.
 
-Lending him her strength meant what they had discussed in Taygeta’s archive. But then Subaru had not yet activated Cor Leonis, and Beatrice had not known how badly the situation in Pleiades Watchtower had deteriorated.
+Lend me your strength. It was the same thing he had said in the Taygeta archive. But at that point Subaru had not yet activated Cor Leonis, and Beatrice had not known how far the situation in the Pleiades Watchtower had deteriorated. So this was a thoroughly vicious method of Subaru’s: preying on Beatrice’s kindness.
 
-So this was Subaru’s vile way of exploiting Beatrice’s kindness.
+Silence.
 
-The connection between Subaru’s sudden worsening condition and Ram’s recovery was obvious. Ram and Beatrice, even Emilia, understood that Subaru was forcing himself to endure. Yet none of them could tell him to stop, because they all knew that the front was barely holding only because Subaru bore the suffering.
+Beatrice weighed his proposal, her face difficult.
 
-If Subaru released Cor Leonis here because he valued his own safety, Ram would collapse first. Emilia would have her Name eaten by Gluttony; their cooperation would fail, and they would lose. Once Gluttony was free, the balance of power in the tower would become irretrievable. Everyone would die. Game over.
+The sudden collapse of Subaru’s condition and the recovery of Ram’s fighting strength that came with it—the connection was obvious, and Ram and Beatrice, even Emilia, had noticed the strain Subaru was hiding. Even so, none of them could say aloud that he should stop, because they all understood.
 
-“In the end, me carrying it is the best option.”
+That it was only because Subaru shouldered the suffering that the line was barely holding.
 
-Subaru could not even use the whip that was of little use to begin with. Yet by taking on Ram’s burden, he could raise their fighting strength enormously. It was an indispensable condition for conquering the tower.
+Suppose Subaru released Cor Leonis here to spare himself. Ram would crumble first, Emilia would have her *name* devoured by Gluttony, their coordination would collapse, and they would lose. And once Gluttony was free, the balance of power inside the tower would tip into a state past recovery, and in the end every one of them would be beaten and killed. Game over.
 
-There was a trap in Cor Leonis’s effect that could not be solved so simply: Ram was consciously or unconsciously restraining her own fighting strength.
+“…In the end, me carrying it is the better choice by a mile.”
 
-With overwhelming talent and physical technique beyond common sense, Ram ruled the field completely. Yet she could not press through because she was holding herself one step back. She hesitated because she was considering Subaru’s condition.
+Subaru, who could not even use that not-particularly-useful whip, could raise their fighting strength by leaps and bounds simply by taking on Ram’s burden. That was a requirement he could not drop in conquering the tower.
 
-If Ram moved at full strength, an enormous burden would come down on Subaru. He could not endure it. That possibility stopped Ram’s hands and feet.
+However, the effect of Cor Leonis carried a trap that could not be solved so simply.
 
-Something close to that had happened in the loop when Subaru went to Julius and Reid. He had confirmed that Cor Leonis could take on Ram’s ill health even without joining up with her. But when Ram did not know that her condition was linked to Subaru’s, she did not restrain herself.
+The trap was Ram, holding her own combat power in reserve, whether consciously or not.
 
-The merciless backlash burned Subaru and threatened to take them both down. It would also mean the end of Ram’s invincible period: the worst possible mutual collapse. No one could sprint at full speed for long without oxygen. That was all.
+No one said anything.
 
-So Ram’s judgment to restrain her own strength, and make the boost from Cor Leonis last thinly but long, was correct. Yet Gluttony’s limitless martial training let him barely keep pace with even that improved Ram. Emilia filled what Ram could not shake off, but even two against one, Gluttony clung on with abnormal resilience.
+With overwhelming instinct and body technique beyond common sense, Ram had complete control of the field. That she could not push it through anyway was because she kept a limiter on her own combat power, one step short of the end. In that limiter was a hesitation born of concern for Subaru’s condition. If Ram moved in earnest, an enormous load would fall on Subaru in proportion. Subaru could not endure it, and that possibility stopped her hands, stopped her feet.
 
-That was why—
+In fact, in the loop where he had gone to Julius and Reid, something close to it had happened.
+
+He had already confirmed that taking on Ram’s ailment through Cor Leonis was possible without joining up with her—but where Ram did not know that her own good condition was tied to Subaru’s state, Ram did not hold her combat power back. The result was an unstinting backfire that burned Subaru, and they could go down together. That also meant the end of Ram’s window of invincibility: the worst possible way to fall together.
+
+You cannot sprint at full speed for long with no oxygen. It came down to that.
+
+So for the boost Cor Leonis gave her, Ram’s judgment in saving her ability was, in the end, the correct one. Thin and long was the best move available.
+
+But Gluttony could just barely keep pace with that improvement of Ram’s, on the strength of the boundless martial training he had stolen. Emilia covered the part where Ram could not shake him off, and even so, even two against one, Gluttony sank his teeth in and would not be pried loose, clinging with an abnormally high capacity for survival.
+
+So, into that—
 
 “Minya!”
 
-Purple crystals spread until they filled the corridor, then fired all at once. Beatrice raised and lowered her small arm. In response to her chant, a concentrated barrage of yin magic tore toward Lye’s back.
+Purple crystals, deployed thickly enough to fill the corridor, were loosed all at once. Beatrice had raised her small arm and brought it down, and in answer to her incantation the concentrated barrage of the magic called yin magic fell on Lye, his back turned toward them, with terrific force. An instant later the wild dance of purple light swallowed the small body, and the sound of shattering glass filled the corridor.
 
-Purple light danced over his small frame, and the sound of glass shattering filled the corridor.
+No cry came out of it.
 
-Emilia and Ram leapt free of the area of attack amid flying purple fragments. Their instant judgment and nimble escape showed their athletic ability. Lye had been under the same threat, but he had been facing away and reacted later than they did.
+Through the scattering purple fragments, two figures came leaping clear of the attack’s range: Emilia and Ram. Escaping the line of fire on split-second judgment, dodging nimbly—their athleticism was as formidable as ever. Lye, under the same conditions but slower to react for having his back turned, could not evade as easily as they had.
 
-Minya crystallized whatever it struck, turning it brittle and transient before shattering it. A graze could be fatal. With so many shots scattered across such a narrow space, even an inhuman opponent could not escape unharmed.
+It was a fearsome magic that crystallized whatever it struck, made it brittle and fleeting, and shattered it. A Minya that could kill on a graze alone, fired off in this volume inside a narrow space—however transcendent the enemy, coming through unhurt would be hard.
 
-When the riot of light caused by the purple arrows ceased, Gluttony was nowhere to be seen.
+When the wild dance of light stirred up by the purple arrows subsided, the figure of a Gluttony who had taken enormous damage was—not there.
 
-“—What?!” Beatrice gasped.
+Beatrice caught her breath in shock.
 
-“Where did he go?” Emilia looked around, her face stiff.
+“Huh?! Where did he—”
 
-Ram grasped the situation first. She put a hand over her right eye and turned, opening only the left. Through the connection like a path between them formed by Cor Leonis, Subaru understood: Ram was activating some sort of technique. With that special power, she had located the vanished Gluttony.
+Emilia’s face stiffened as her eyes swept the corridor. In the middle of that confusion, the one who grasped the situation fastest was, as ever, Ram. She put a hand over her right eye and turned, only her left eye open. Subaru, joined to Ram by something like a path through Cor Leonis, understood. Ram was invoking some kind of spell formula, and with that special power she had pinpointed where the vanished Gluttony had gone.
+
+And his location was—
 
 “Barusu!”
 
-Ram’s pale-pink eye opened wide as she shouted. From her gaze Subaru understood that danger had appeared directly behind him. It was aimed at Subaru—no, at Beatrice’s back.
+Ram had opened her pale pink eyes to shout. In that instant, from the direction of her gaze, Subaru understood that a dangerous presence had appeared directly behind him. It was aimed at Subaru—no, at Beatrice’s back.
 
-Was Gluttony calling Beatrice’s interference with Minya a stain on the fight? Whatever the reason, the result would not differ.
+Did he mean to say that the Minya interference just now had soiled the fight? Either way, what was about to happen was much the same.
 
-“I mean, if that kind of thing keeps coming, it gets tough.”
+“Havin’ that come at me over and over would be rough, y’know.”
 
-With mocking words, the short sword tied to Lye’s arm flashed. He had escaped the concentrated purple arrows by leaping through space: the ability of someone called the Jumper, short-range teleportation. There seemed to be a limit to its distance, but an ability that crossed space was dreadful against encircling attacks.
+With those jeering words, the short blade strapped to his arm flashed. It was a blow from Lye, who had escaped the concentrated barrage of purple arrows by leaping through space. The uncanny power of the person called the Leaper, which he used as heavily as the Fist King’s—a short-range warp, so to speak. By the look of it there was some limit to the distance, but even so, a power that vaulted across space was the worst possible match for an encircling attack.
 
-Surprise attacks meant nothing. They would have to defeat him in a straight fight—
+Surprise had no meaning against him. In the end there was nothing for it but to beat him head-on—
 
-“Beatrice!”
+“Beatrice.”
 
 “Suba—”
 
-Thought and action, the heart’s decision and the body’s response, did not always agree. Subaru shoved Beatrice’s small body away on reflex. The next instant, a sharp sensation gouged deeply into his chest.
+Thought and action, the responses of ■ and body, did not always agree.
 
-“Kah.”
+The instant after he shoved the small body away on reflex, a sharp sensation gouged deep into his chest.
 
-The pain and impact were like scratching a scab with a fingernail, multiplied thousands of times. Subaru regretted receiving it in his chest immediately. He regretted it, but there had been no more suitable shield.
+“Kh.”
 
-If he hesitated and Beatrice had been cut down, the thought alone made him shudder. Compared to that, being a shield of flesh was nothing. It hurt, it hurt, but if it was only pain, if it was only a bodily wound, it would pass in an instant. Maybe not an instant. Still, it was far better than letting something precious be hurt. Far better than letting it die.
+Pain and shock like a fingernail scratching a scab, magnified thousands of times over. He regretted taking it in the chest at once. He regretted it, but there had been no other shield of the right size. If he had wavered in that split-second judgment and Beatrice had been cut down—the thought alone chilled him through. Set against that, what was being a shield of meat? It hurt, it hurt, but if it was only pain, if it was only a wound to the body, it was an instant. Maybe not even an instant. But far better than his ■ being hurt.
 
-“Subaru!”
+Far better than his ■ dying.
 
-A high voice rang through the tower. Subaru tried to turn toward whoever had called him, but his knees buckled. Strength fled his limbs with astonishing ease. He could not even hold up his head. Infants could hold up their heads before long; what was a grown man doing, unable to manage it?
+“Subaru—!!”
 
-Even that cheap joke did not come. His consciousness fell into a deep, dark hole.
+A high voice rang through the tower, and as he tried to turn and see whose call it was, his knees folded. The strength went out of his limbs with surprising ease. He was frail in a way that shamed him, unable to hold his own head up. Even a baby learns to steady its neck; what was a grown man doing? His awareness dropped to the bottom of a hole too deep and dark for a joke like that to surface in.
 
-Vivid pain and loss burned his brain.
+Vivid pain and a sense of loss burned his brain.
 
-“Ghh—”
+“Gh—”
 
-He bit down and held back the scream trying to burst out. Screaming would not make it easier. Neither would silence. But if Subaru screamed here, someone would surely have their heart broken by that cry.
+A scream started up out of him, and he ground his teeth and held the voice back. Screaming would not make it easier. Not screaming would not make it easier either. But if Subaru screamed here, there would certainly be someone whose ■ that scream would shatter.
 
-He could not allow that. So die quietly, Natsuki Subaru.
+He could not allow it. Since he could not, die quietly. Natsuki Subaru.
 
-“Nice, onii-san. Is this how you move on to the next one?”
+“Nice, onii-san. That how you go on to the next one, I wonder?”
 
-Someone looked down at Subaru as he collapsed, unable to suppress his scream. Subaru had endured the scream. He could not endure that taunting voice.
+Still holding the scream in, he heard the voice looking down on him as he crumpled. He had held the scream. But this jeering voice he could not bear.
 
-With none of his limbs able to move, he forced strength into a trembling arm and moved his fingers. Then he raised one middle finger and moved his lips.
+Not one limb would move. He forced strength into a trembling arm and made his fingers work.
 
-“Go to hell, idiot.”
+And with one middle finger raised, his lips moved.
 
-Then his consciousness cut off.
+“Die, idiot.”
 
-***
-
-■ Count Two
-
-- Cooperated with Emilia and Ram, aiming to settle Lye Batenkaitos quickly. Failed.
-- Timing is essential when taking on Ram’s burden with Cor Leonis.
-- A surprise attack by Beatrice is poorly matched against Gluttony.
+And with that, his awareness broke off—
 
 ***
 
-Sand and dust surged up, threatening to swallow Subaru’s field of vision.
+> ■ Count Two
+>
+> Cooperating with Emilia and Ram to settle things early with Lye Batenkaitos: failed.
+>
+> With Cor Leonis, timing is essential in taking on Ram’s burden.
+>
+> Beatrice’s surprise attacks are a bad match for Gluttony.
 
-His entire body was tossed by the violent shaking, and he clung on desperately to avoid being thrown off. In front of him, twin braids swayed from side to side.
+***
 
-“Do your best, sandworm-chan!”
+A furious cloud of sand hung in the air, on the point of blotting out his vision entirely.
 
-At Meili’s call, the sandworm shuddered its massive body and slammed forward with a powerful charge. The shock wave opened a great hole in the formation of Witchbeasts rushing toward them.
+A sound with no words in it forced its way through his teeth.
 
-Yet only seconds later, the hole filled. Trampling the scattered corpses of their own kind, the Witchbeasts charged on without slowing. The battle was going badly.
+Thrown around bodily by the violent shaking, Subaru clung on desperately so as not to be flung off. In front of him, braided hair swung left and right.
 
-Below them—no, from every direction—countless Witchbeasts pressed in. Meili was fighting desperately, using preparation that was far from sufficient against them.
+“Do your beeest, Sand Worm-chan!”
 
-To an observer, it was difficult to see Meili’s effort in controlling the Witchbeasts. She issued orders; vicious monsters obeyed and ran wild. It could look as simple as that. But the sweat on her brow and the strained breaths she sometimes let out showed at a glance how blind that judgment would be.
+Obeying Meili’s call, the Sand Worm shook its huge body and drove in a tremendous ram. Swallowed by the shockwave, the ranks of the onrushing Witchbeast horde opened in a great hole. But the hole filled in within seconds, and trampling the scattered corpses of their own kind, the horde came on without breaking stride. The battle was going badly.
 
-“Hah, hah… Honestly, onii-san, you work people so hard…”
+No sound came from Subaru.
 
-Meili wiped the sweat running down her chin with the back of her hand and complained. Her eyes were bloodshot.
+Below them—no, from every direction—came countless Witchbeasts. Against them Meili was making the most of preparations that could not be called adequate, and fighting hard. Honestly, the effort she put into controlling the beasts was difficult to see from outside. She threw orders at them, and vicious monsters rampaged accordingly. It would be no wonder if that was all it looked like.
 
-Unlike Subaru’s Cor Leonis, she was not directly linked to the Witchbeasts. But bending the instincts of vicious creatures to her will took a vast amount of mental strength. Subaru had read Meili’s book once and literally lived through her life. He understood the weight of that cost.
+But—
 
-That was why he could feel it: Meili was genuinely trying to conquer the tower alongside them.
+“Haa, haa.”
 
-“—!”
+—one look at the girl, sweat standing on her forehead, breathing hard now and then, and anyone would see at a glance how blind that impression was.
 
-“Hey, onii-san! If you don’t hold on properly, you’ll die!”
+“Haa, hoo… honestly, onii-san works people so haaard…”
 
-“I-I know!”
+Meili wiped the sweat running down her chin with the back of her hand, and the eyes above that piece of backtalk were bloodshot. She did not link directly with the beasts the way Subaru’s Cor Leonis did, but bending the instincts of vicious Witchbeasts to her will took enormous strength of mind. Subaru had read Meili’s book once and literally lived through half her life, so he knew the weight of that price precisely. Which was exactly why it came through to him.
 
-Just after being moved by that realization, a sideways jolt almost tore him from his position. He caught himself in time, but Meili saw and scolded him. Answering her, Subaru calmly clung to a protrusion on the huge body.
+That Meili genuinely meant to conquer the tower alongside Subaru and the rest.
 
-At present, Subaru and Meili were riding atop the sandworm.
+A lurch threw his balance.
 
-“If I give orders directly from close up, some of the ones I didn’t prepare should listen too.”
+“Hey the~re, onii-san?! If you don’t hold on properly you’re gonna diiie!”
 
-“Even so, I never thought I’d get a chance to ride a Witchbeast…”
+“I-I know…!”
 
-The Witchbeast tore through the wind with a tremendous roar. Subaru marveled at Meili, who shifted her weight skillfully and rode its back as though she had been born there.
+He had just been moved by all that when a sideways swing nearly carried him off and his posture broke. He caught himself at the last moment, and Meili spotted it and yelled at him. Answering her, Subaru settled down and clung to a protrusion on that colossal body.
 
-This time as well, Meili’s battle against the horde began from the fourth-floor balcony. Her role was to use the several sandworms she had prepared for control, strike the horde advancing on the Watchtower, and keep it from entering.
+At present, Subaru and Meili were riding atop the Sand Worm.
 
-But she had quickly abandoned attacks from the balcony. She jumped onto the sandworm below and charged headlong into the oncoming Witchbeasts with the force of a high wave. Subaru, acting as bait, was the one accompanying her in that audacious strategy.
+“If I give the orders directly from close up, some of the ones I haven’t trained should listen to me too~o.”
 
-“Witchbeast-chan really do love you, onii-san.”
+“Doesn’t mean I ever expected a chance to ride a Witchbeast…!”
 
-“I’m not happy about that at all…”
+Shaken by the speed of the beast tearing through the wind with a roar, Subaru marveled at Meili, shifting her weight deftly, riding the Witchbeast’s back.
 
-Meili sighed as she had the sandworm crush the excited Witchbeasts closing in. Subaru agreed and narrowed his eyes at the pursuing horde.
+This time as well, Meili’s fight with the horde had started from the fourth-floor balcony. Her role was to use the several Sand Worms she had prepared for control, land a blow on the beasts surging toward the watchtower, and keep them from getting inside. But she had given up attacking from the balcony early, leapt down onto the back of the Sand Worm below, and driven straight into the Witchbeasts as they came on like a high wave. Subaru’s present situation was the result of going along with that bold tactic of hers as bait.
 
-He did not know why, but the result was clear. The Witchbeasts surrounding the Watchtower had not been targeting the tower itself, strictly speaking. They had gathered for Subaru inside it. The scene before him proved it: all their fangs had turned toward the sandworm carrying Meili and Subaru. The monsters that should have been running for the tower wheeled around and chased them down.
+“The Witchbeast-chans reeeally do love you, onii-san~.”
 
-It could not merely be their instinct to kill living things.
+“Which makes me not one bit happy…!”
 
-“It’s not as though I didn’t believe it, but…”
+Meili sighed at the excitement of the oncoming beasts and had the Sand Worm crush them flat. Agreeing with her, Subaru narrowed his eyes at the horde chasing them from every side.
 
-Until yesterday, Subaru had lived in modern Japan. A trait that drew Witchbeasts to him was impossible to verify through personal experience. A dog named Pocky from his neighborhood had bitten him once. Had that been an early symptom of this trait? He could not know now.
+The principle was unknown, but the result he had already grasped. The beasts surrounding the watchtower had not, strictly speaking, been after the watchtower; they had gathered for the Subaru inside it. This situation made that obvious. The spearpoint of the horde was concentrated wholly on the Sand Worm carrying Meili and Subaru. That they had reversed feet which should have been headed for the tower and came after them baring fangs was surely not merely Witchbeast instinct wanting something alive to kill.
 
-“It really looks as if most of the five obstacles are my fault.”
+“Not that I only half believed it…”
 
-The Witchbeasts closing in on the Watchtower. Gluttony trying to approach it through Subaru’s memories. Reid gaining a body by taking in Gluttony. Shaula changing form and beginning to target Subaru. The pitch-black shadow that would swallow the Watchtower whole.
+That his own constitution drew Witchbeasts was a trait Subaru had no way to verify, since as far as his own felt experience went he had been in modern Japan until yesterday. He had been bitten once, long ago, by Pocky, a dog kept in the neighborhood. Had that been an early symptom of this constitution? There was no telling now. No telling, but—
 
-Looking back, it was hard not to think Subaru caused every one of them, though much of it was beyond his control.
+“Looks like most of the five obstacles are my fault, no mistake.”
 
-“It’s depressing.”
+The horde of Witchbeasts closing on the watchtower. The Gluttonies attempting their approach to the watchtower out of Subaru’s *memories*. Reid, who took that Gluttony into himself and gained a body. Shaula, who transformed and began hunting Subaru. And the jet-black shadow that swallowed everything, watchtower and all.
 
-Still, if he could lure the Witchbeasts, Shaula, and the pitch-black shadow outside the Watchtower, perhaps they might find a way to break the situation open.
+Looking back over them like this, he could not shake the feeling that the cause of every one of them really did lie with Subaru. Of course, forces beyond his control accounted for a good part of it.
 
-“…Destruction of the ‘test’ isn’t forbidden.”
+“It’s depressing…”
 
-The fifth rule for conquering Pleiades Watchtower. Thinking of Shaula’s feelings for having hidden it hurt his chest, but the rule she had finally told them gave him a new way to look at the Watchtower.
+Still, if he could lure the Witchbeasts, Shaula, and the jet-black shadow outside the watchtower, some means of breaking the deadlock might just be born.
 
-Knowing it did not suddenly open a revolutionary path before him. But being given a measure he had never considered broadened the world dramatically. What did not exist could not be obtained. That was one of the world’s fundamental laws.
+“…Destroying the Trial is not forbidden, huh.”
 
-Leaving without completing the test was forbidden. Acting against the rules of the test was forbidden. Yet destroying the test itself was not forbidden. What did that mean? What—
+The fifth rule in conquering the Pleiades Watchtower.
+
+It hurt his chest to think of what had been in Shaula’s ■ as she hid it, but the rule he had finally gotten from her own mouth gave him a new way of seeing this place, the Pleiades Watchtower. Knowing it had not opened the road ahead of him in some revolutionary fashion. But being handed a yardstick he had never thought of widened the way the world looked enormously. What is not there cannot be obtained. That was the world’s basic law.
+
+Leaving without finishing the Trial, acting against the rules of the Trial: forbidden.
+
+And yet destroying the Trial itself was not forbidden. What did that mean?
+
+What—
 
 “Mei—”
 
-Before he could finish her name, Subaru saw it. Just as they turned the sandworm to search for terrain they might use around the Watchtower, white light came down from above and blew away the creature’s thick body.
+He meant to add the rest of her name, and then Subaru saw it.
 
-“—!”
+He had been about to change the Sand Worm’s course and check whether there was usable terrain around the watchtower, and that aim collapsed. Because a white light came down from overhead and blew the Sand Worm’s thick trunk out of existence.
 
-More than eighty percent of a body nearly ten meters around vanished. The sandworm gave a death cry. Its low roar resembled thunder. Hearing it so close, Subaru felt the blast coming through his eardrums bleach his vision white.
+His voice tore and did not become a word.
 
-The separated front and back portions of the beast tore away from each other, spraying blue-violet fluid. Subaru and Meili were thrown from its body.
+More than eight-tenths of a girth close to ten meters was blasted away, and the Sand Worm gave its death scream. The low, rolling bellow was like thunder, and Subaru, taking it at point-blank range, felt his vision stain white with the blast that came in through his eardrums. On top of that, the body tore into front and rear sections that could no longer hold together, and atop the beast as it flung blue-purple fluid everywhere, Subaru and Meili were thrown clear.
 
-“Ah!”
+“Ah—”
 
-“Guh!”
+“Gh—!”
 
-Subaru reached out and pulled Meili’s slender body into his arms. He had been about to tap her shoulder and call to her. Throwing himself forward on reflex let him catch her as she flew away.
+He threw out a hand on the instant and pulled Meili’s slender body into his arms. It was a by-product of having been about to tap her shoulder and call to her. Because he had leaned out on reflex, he was able to catch her as she flew.
 
-But that did not solve the fundamental problem. The sandworm’s enormous body was twisting violently, and both Meili and Subaru had been sent flying. Even if he pulled her close, they would fall into the sand, surrounded by Witchbeasts.
+But it solved nothing fundamental. The Sand Worm’s bulk was thrashing violently, and Meili was not the only one thrown; Subaru had been too. Pulled in or not, they would fall onto the sand in the end, into a place ringed with Witchbeasts. If that happened, the two of them could be made food while they tried to recover.
 
-Before they could recover, the two of them might become food.
-
-More than that—
+And above all—
 
 “Shaula.”
 
-Clinging to the Watchtower’s outer wall, a giant scorpion aimed its tail stinger at them. Shaula’s huge body appeared in the dusk, visible even from afar.
+Clinging to the tower’s outer wall, tail stinger turned toward them, the great scorpion—Shaula’s giant body—had appeared amid the dusk, visible far off.
 
-Time was up. Someone had broken a rule inside the tower. Obeying that, Shaula had lost herself and changed into the giant scorpion. True to what she had said, she was attacking Subaru.
+Time was up.
 
-Her first shot had blown away the sandworm’s body and flung Subaru and Meili into the air.
+Someone inside the tower had broken a rule. In accordance with it, Shaula had lost her self and changed into the great scorpion, and just as she had declared she would, she had launched her attack aimed at Subaru. That one shot had blown the Sand Worm’s body away and flung Subaru and Meili into midair—
 
 “Onii-sa—!”
 
-Subaru hugged the shrieking Meili tightly and did not take his eyes off the giant scorpion—no, Shaula. Her red compound eyes shone clearly in the night air. Though he could not tell where their gaze was directed, he knew with certainty that they were looking at him.
+Holding tight to Meili, who was crying out almost in a scream in his arms, Subaru did not take his eyes off the great scorpion—no, off Shaula. The red compound eyes gave off a distinct light in the gathering night, and though there was no telling which way that field of vision faced, he knew clearly that it was looking at Subaru.
 
-Light gathered at the stinger. A white beam was about to fire again.
+Light gathered at the tail stinger. The white light was about to be loosed again.
 
-If it hit him, he would evaporate. But he could not let it hit him. However worn away his heart might be, he wanted to avoid letting Shaula kill him. If he bent there, he would finally become inhuman.
+Take that and he would evaporate. But he could not take it. Being killed by Shaula was something he wanted to avoid however far this ■ of his wore down. Bend on that point and this time he really would stop being human.
 
-But in midair, he had no means of stopping it.
+But in midair he had nothing to stop it with.
 
-At the instant the white light fired, the writhing sandworm moved into its line of fire. Whether it was simple instinct, or whether Meili had done something, Subaru did not know. But the shot Shaula fired was prevented from evaporating him for that one moment.
+A breath caught in his throat with no sound to it.
 
-Then—
+In the instant the white light was released, the writhing Sand Worm cut into the line of fire. Whether that was mere instinct on the Sand Worm’s part or whether Meili had worked on it somehow, there was no telling. But the moment in which the shot Shaula fired would have evaporated Subaru was, at least, averted.
 
-“Gah—”
+And then—
 
-Subaru and Meili crashed headfirst into the sand at tremendous speed. Meili, held tight in Subaru’s arms, was probably unharmed. Subaru was not. He had no chance to break his fall; the enormous mass of sand took his head.
+“Gah, gh.”
 
-A dull sound rang out. A joint of bone that must not break broke.
+Head first, at furious speed, Subaru and Meili came down on the sand.
 
-In that instant, the world went dark.
+Meili, held tight in Subaru’s arms, was probably unhurt. Subaru was another matter. With no way to break his fall, his head was taken by that vast weight of sand.
 
-A nerve that must not be severed tore.
+A dull sound rang out, and a joint of bone that must not break, broke.
 
-Sound, touch, sight—everything receded. Only his nose stayed alive. What a strange thing. He usually did not expect much of his nose. Yet for some reason, even at the very end, he could smell.
+In that instant his vision went black.
 
-A sweet scent.
+A nerve that must not be severed was torn through.
 
-The scent that had been in his arms until a moment ago. The scent of someone who was probably not dead. The sce—
+Sound, sensation, not only the things the eyes could see—everything grew distant.
+
+Only his nose was still alive. A strange thing. He never expected much work out of his nose ordinarily. For some reason, right up to the very last, he could smell.
+
+A sweet smell.
+
+The smell that had been there in his arms until a moment ago.
+
+Probably, not dead, the smell, the sme—
 
 ***
 
-■ Count Seven
-
-- Escaping the tower with Meili lures out the Witchbeasts.
-- The Witchbeasts are targeting Subaru. The shadow and giant scorpion are probably targeting him too.
-- Natsuki Subaru alone cannot protect Meili.
+> ■ Count Seven
+>
+> Escaping outside the tower with Meili does draw the Witchbeasts out.
+>
+> The beasts are after Subaru. The shadow and the great scorpion are probably after the same thing.
+>
+> Natsuki Subaru alone cannot protect Meili.
 
 ***
 
-“Guh…”
+“Gh—”
 
-Holding down the nausea rising in his throat, Subaru looked forward again. He planted his feet hard and somehow held his swaying body still. The suffering had not eased. He had merely become skilled at disguising it.
+Holding down the nausea rising in him, Subaru looked ahead again. He planted his feet hard and somehow kept his body from swaying. It was not that the suffering had eased. He had only become skillful at ways of disguising it.
 
-“Hyah! Hyah-hyah! Take that!”
+“Hyah! Hyah, hyah! Heeyah!”
 
-Emilia swung two ice swords furiously before him. Lye Batenkaitos avoided her attacks at leisure, grinning nastily: that hated enemy Subaru was already sick of seeing.
+Subaru bit down on the bitterness of stomach acid, and in front of him Emilia brandished twin ice swords in a fury. Evading her attacks at his leisure and laughing nastily was the enemy he was sick of the sight of by now, Lye Batenkaitos.
 
-Since the restart point for Return by Death had been set just after Subaru confronted Louis Arneb inside a *Book of the Dead*, Emilia and Gluttony could not avoid meeting. By the time Subaru returned by death, Emilia’s battle with Gluttony had already begun.
+Nothing about it was new.
 
-The simplest way to change the situation would be to alter the match-up itself. But Subaru activated Cor Leonis as soon as he returned and could identify the locations of his companions in the tower. That naturally told him this battle was unavoidable.
+As long as the restart point of Return by Death was set immediately after facing Louis Arneb inside the Tome of the Dead, an encounter between Emilia and Gluttony could not be avoided. By the time Subaru returned by death, the fight between Emilia and Gluttony had already begun. The simple way to change the situation was to tamper with the matchmaking. But Subaru, who could activate Cor Leonis the instant he returned and pinpoint his companions inside the tower, could see for himself that this fight was unavoidable.
 
-Emilia and Ram would have to fight Lye together. But if that was so, there was a way to do it.
+So the situation of Emilia and Ram fighting Lye as a pair could not be changed.
+
+But if that was so, there were still ways to work with it.
 
 “Julius!”
 
 “I know!”
 
-A shadow stepped in response to Subaru’s sharp call. Julius ran dashing through the frozen corridor with his knight’s sword drawn. His pale-violet hair streamed in the cold wind, and from a low stance he thrust.
+A figure stepped in, answering Subaru’s sharp call. It was Julius, knight’s sword at the ready, racing gallantly down the freezing corridor. His light purple hair streamed in the cold wind, and a thrust came out of a low stance.
 
-“Haha! The nameless knight is joining us too!”
+“Haha! Even the nameless knight-sama’s joining in!”
 
-“If that was meant as provocation, I am afraid it lacks force. Subaru strikes far more painful places.”
+“Unfortunately, if that is meant as provocation, it is a soft touch. Subaru strikes far more painful places.”
 
-“What’s that supposed to mean when you’re allies?”
+“And you two are supposed to be comrades? What’s that about?”
 
-Lye knocked the incoming thrust aside with his short sword. Julius and Lye exchanged words at close range while their blades traded supreme techniques, entirely at odds with their conversation.
+Batting the oncoming thrust aside with his short blade, Lye traded words with Julius at close range. All the while the clash of blades went on between them, and contrary to the content of the conversation, an exchange of consummate skill was taking place.
 
-Bringing Julius along had been a gamble. In the first loop when the five obstacles attacked the Watchtower, Julius had accompanied Subaru too. Then Emilia’s Name had been eaten, and because Julius did not understand how she fought, their coordination was poor. It had not been enough to drive Gluttony into a corner.
+Bringing Julius here had been a kind of gamble.
 
-This time, no one had forgotten Emilia. And more than that—Emilia and Julius’s coordination steadily pushed Lye into a disadvantage. Then Ram came down from the ceiling in Subaru’s line of sight, cutting in viciously.
+In the very first loop, when the five obstacles struck the watchtower, Julius had accompanied Subaru then as well. That time Emilia had had her *name* devoured, and Julius, who did not know how she fought, coordinated badly with her; it had not been enough to corner Gluttony.
 
-Making her into fighting strength through Cor Leonis was Subaru’s greatest role. He did so again, and Ram closed on Lye with an abnormal agility.
+But—
 
-“Enough. Get off the stage already.”
+“This time, nobody’s forgotten Emilia-chan. And on top of that…”
 
-“Geh—”
+The coordination between Emilia and Julius steadily drove Lye toward a losing position. And there, where Subaru’s eyes went, a figure kicked off the ceiling and plunged—Ram, cutting in savagely. Naturally, turning her into a fighting force through Cor Leonis was Subaru’s greatest role. This time too it was carried out, and Ram closed inside Lye’s guard with extraordinary movement.
 
-Her cold words landed with the same sharpness as the fist driven into Lye’s side. The blow seemed to pass directly through the gap in his ribs and into his organs, and a clear groan left his lips.
+And then,
 
-As his body folded, Ram’s knee met him. She grabbed his hair, slammed the back of his head into the ground, then brought her heel down on his face again and again. The merciless force and consecutive strikes drove Lye surely toward defeat.
+“That is quite enough. Kindly exit the stage.”
 
-But Lye did not simply accept it. He seized Ram’s slim ankle from the side as she brought down her heel again, then glared up at her with a blood-smeared, vicious face.
+“Gh, ugh.”
 
-“Big sis, gotcha—”
+Cold words, and a fist with an edge to match driven into Lye’s flank. It was the kind of punch that passes damage straight through the gaps between the ribs to the organs, and an unmistakable cry of pain escaped Lye’s lips. Ram’s knee met the body as it folded, and she seized the hair of her reeling opponent and slammed him down onto the floor on the back of his skull. Then she brought her heel down on his face, again and again.
 
-“Take this!”
+Merciless power, an unbroken chain of attacks, driving Lye surely toward defeat.
 
-“—Ggeh?!”
+But Lye did not simply take it. He caught the slender ankle of the heel coming down on his face, seizing it from the side, and glared up at Ram with a blood-soaked, vicious face.
 
-Emilia swung the ice hammer she had created in a full golf swing, knocking Lye’s body sideways. It was a fine save, catching him as he tried to do something nasty while holding Ram’s foot. Lye rolled away, and Emilia put her chest out with her brows raised proudly.
+“Nee-samaaa, ca~ught you…”
 
-“You are still as merciless as ever, I suppose,” Beatrice murmured beside Subaru. She was supporting him, and her voice held admiration, exasperation, and a little pride.
+“Take thiiis!”
 
-Subaru agreed. Emilia had a cute face, but she was truly dependable.
+“Gegefh?!”
 
-“Thank you, Emilia-sama,” Ram said.
+Lye was about to bring a smile to that vicious face when a blow from directly beside sent his body flying: Emilia, following through with a conjured ice hammer like a golf swing. A nice save, right as he grabbed Ram’s leg and was about to do something nasty. As Lye tumbled away head over heels, Emilia raised her brows gallantly and threw out her chest.
 
-“No, it’s all right. I only caught him because Ram was moving around so sharply. Julius, thank you for coming too.”
+“…As merciless as ever, I suppose.”
 
-“No. Gluttony is an enemy with whom I have my own deep connection. Rather, I apologize for putting Emilia-sama and Lady Ram in danger. Ordinarily I would ask you to fall back, but against that opponent…”
+Right beside him, Beatrice, who was holding Subaru up, muttered it with admiration and exasperation at Emilia’s handiwork, and a little pride under both. Subaru was of the same opinion. That pretty face, and she really was someone you could lean on.
 
-“There is no room to play at chivalry or gentlemanly manners against that sort of person,” Ram cut in, hugging her own elbow.
+“Emilia-sama, that was a great help,” said Ram.
 
-Julius could not argue. It seemed to cause him real pain. There was a style to battle and rules for warriors. But if one clung too fiercely to them, to pride, many people would be endangered. It must have been difficult for Julius, but he had to endure it—at least against a wicked man such as the Sin Archbishop representing Gluttony.
+“No, it’s fine. I could only catch him because Ram moves so sharply. And Julius, thank you for coming too.”
 
-“Ahh, you really did it to us. It’s impressive you can get us this far behind.”
+“No. Gluttony is an opponent I have deep ties with as well. If anything, I must apologize for exposing Emilia-sama and Lady Ram to danger. By rights I would wish to ask you both to stand back, but…”
 
-The Sin Archbishop in question shook his head as he stood. Emilia’s powerful blow had struck his shoulder, and his right arm hung limply. Perhaps even the bone of the shoulder had been shattered. If so, that was fatal to Lye Batenkaitos’s Authority, which reproduced fighting methods from memories. No matter how skillful the style, it was useless if he could not wield it completely.
+“Against that thing, there is no room to play at chivalry or gentlemen.”
 
-“Or will you switch places with your little sister and change bodies with somebody else?” Subaru asked.
+Ram, holding her own elbow, cut Julius off flatly, and he could not argue with it. That fact itself appeared to fill him with chagrin. Battle has its manners, and warriors have their rules. But cling to them, insist too far on pride, and much would be put at risk. It must be hard on Julius. Still, he would have to bear it.
 
-“—Haha, I see. Onii-san knows about our Solar Eclipse and Lunar Eclipse. You see straight through us, huh? But…”
+At least against the Sin Archbishop representing Gluttony, a creature of pure villainy—
 
-Gluttony broke off meaningfully and stuck out his tongue, mocking them. Subaru frowned, but the answer came at once.
+“…Aah, you really do it for me. To do this much against us is really something.”
 
-“In a situation this unfavorable, is there any reason for us to keep fighting?”
+So saying, the Sin Archbishop in question shook his head and got to his feet. Perhaps taking Emilia’s mighty blow on the shoulder was telling on him; his right arm hung limp. It was possible the shoulder bone had been shattered outright. If so, it would be fatal to the Authority of Lye Batenkaitos, which reproduced ways of fighting out of *memories*. However accomplished a style, it meant nothing if he could not use it fully.
 
-“—! This is bad!”
+“…Or are you gonna switch out with your little sister and swap bodies with somebody else?”
 
-It was obvious. Cursing the shallowness of his own thinking, Subaru shouted. Emilia and the others seemed to reach the same conclusion, but they were too late.
+“Hahaan, I see. So onii-san knows about our Solar Eclipse and Lunar Eclipse. Well, well, seen right through, aren’t we. But y’know…”
 
-“Bye-bye!”
+Gluttony broke off suggestively and stuck his tongue out as though mocking them all. Subaru frowned at the gesture, but the answer came at once.
 
-With a light wave, Lye jumped across space and vanished from the corridor.
+It was—
 
-“Watch the surroundings! We do not know where he will emerge!” Julius called.
+“In a situation this bad for us, is there really any meaning in going on fighting?”
 
-“Useless. Once that sort of person chooses flight, he flees. That is why no one has caught him until now,” Ram replied, shaking her head.
+“Ngh—! This is bad!”
 
-Subaru agreed. As Lye himself had said, there was no reason for him to continue in such an unfavorable position. Lye Batenkaitos was a Sin Archbishop, not a warrior. He had no nature that insisted on fighting to the end or enjoyed a hard struggle. According to Louis, what Gluttony wanted was the best life and the path of optimal answers. They would never choose a danger like struggle or defeat.
+It was self-evident, and Subaru shouted, cursing the shallowness of his own thinking. Hearing him, Emilia and the others seemed to arrive at the same thought, but too late.
 
-“…So it’s over?” Emilia murmured, turning the ice hammer in her hand back into the air.
+“Byyye-byyye.”
 
-Her voice held no relief that the enemy had gone. It held disappointment that they had let their foe escape—no, something different from that.
+With a light wave of his hand, Lye’s figure vaulted across space. Using the Leaper’s power, he vanished from the corridor.
 
-“We were so close!”
+“Watch your surroundings! There is no telling where he may reappear!”
 
-Ram dropped to her knees and raised her thin, high voice. She slammed a fist into the corridor floor, trembling at Gluttony’s escape.
+“Pointless. Once that sort commits to running, he runs. That is why he has never once been caught.”
 
-“One more step. Just a little more, and we could have made the people who did that to Rem…”
+Julius called for vigilance against a surprise attack from the vanished Gluttony, but Ram shook her head, coolly reading the situation. Subaru was of Ram’s opinion. Just as Lye had said in parting, there was not one reason for him to go on fighting in a situation this far against him.
 
-Everyone understood her regret painfully. It was why Emilia left her words unfinished, Julius lowered his yellow eyes, and Beatrice shrank her shoulders beside Subaru. Gluttony had been a clue that came from nowhere, but questioning Gluttony directly about the damage caused by Gluttony’s Authority seemed more direct and reliable than depending on the Watchtower’s knowledge. Of course they were disheartened to have let that chance escape.
+Lye Batenkaitos was a Sin Archbishop, not a warrior.
 
-“…Does driving Lye away count as getting rid of him?” Subaru asked, understanding Ram’s feelings yet troubled by another question.
+He had no nature that fought to the last, nor any that enjoyed a hard fight. By Louis’s own account, what they wanted was the best life, the optimal path.
 
-Lye had judged three against one unfavorable and left this place. But that did not guarantee he had entirely left as a threat in the Watchtower. Ram had said Julius need not watch for an ambush here, but that only applied here. A dangerous Gluttony still wandering through this tower did not change.
+A hard fight, the peril of defeat—they would never choose to fall into such things.
 
-Then one of the five obstacles had not truly been removed. They had merely let an enemy loose, one they could not know where they would clash with next.
+“…So, is it over now?”
 
-“We need to decide whether to chase the one who ran or hurry to another problem. For now—”
+Emilia murmured it blankly, returning the ice hammer in her hands to the air. In the words was no relief at the enemy being gone, but the disappointment of having let their enemy escape—no, a disappointment quite different even from that.
 
-“Situations move on without thinking a damn thing about the other guy.”
+The answer to it was—
 
-At the voice from behind, Subaru’s hair stood on end. Everyone turned at once. Zori sandals approached from farther down the corridor.
+“We were so close!” Ram cried.
 
-A master could surely walk without a single footstep. The man in question did not. Why?
+Nobody answered her.
 
-“Why should I be considerate of anybody when I’m walking through my own yard?”
+“One step. One more step, and the one who did that to Rem…!”
 
-The man who declared that proudly, without a trace of shame, was Reid, coming down to the fourth floor. Subaru felt the situation worsen again.
+She was on her knees, her voice thin and high. She struck her fist against the corridor floor, her voice shaking at the Gluttony who had gotten clean away, and everyone there understood her frustration painfully well. The reason Emilia had trailed off, the way Julius lowered his yellow eyes, the way Beatrice hunched her shoulders at Subaru’s side—all of it came together in that.
 
-They had put Reid aside and hurried to kill Lye Batenkaitos. Lye had escaped, and they had failed to prevent Reid’s revival.
+The lead had fallen into their laps out of nowhere. But unlike relying on the watchtower’s knowledge, questioning Gluttony about the damage Gluttony’s Authority had done was direct, and had seemed a sure means. To have let it slip away in front of them, of course they were disappointed.
 
-“Since when has this tower been your yard?” Emilia asked.
+“…Does this count as having driven Lye off?”
 
-“Hey, hey, don’t get it wrong, gorgeous. I’m not calling this shabby tower my yard. When I say my yard, I mean the whole world, obviously.”
+Even as he understood what was in the grieving Ram’s ■, Subaru had a different kind of doubt.
 
-“When a man who became legend with a single sword says it, that cannot be dismissed as a joke,” Julius said.
+Seeing three against one as unfavorable, Lye had withdrawn from this place. But whether he had withdrawn completely as a threat to the watchtower was another matter, and far from certain. Ram had declared to Julius that vigilance against an ambush was unnecessary, but that applied to this spot only. The situation of a dangerous Gluttony wandering somewhere inside this tower had not changed, had it? If so, there was no way to say one of the five obstacles had been removed. On the contrary, they had merely let loose an opponent they might collide with anywhere.
 
-Emilia and Julius both spoke in surprise at Reid’s appearance when he should have been unable to leave the second floor. Reid’s answer was exactly as concise as the man himself. For a transcendent powerhouse beyond human understanding, the idea of considering his footsteps—no, of considering others at all—did not fit.
+“Ngh—chase the one who ran, or hurry to another problem, either way, right now…”
 
-“Why have you come down? You should not be able to leave that floor, examiner,” Ram said.
+“A situation’s the kinda thing that moves around wi’out givin’ a damn what the other guy’s plannin’.”
 
-“I’ve got no hobby of talking to a woman kneeling around looking miserable. If you want an answer, beg for it. I don’t dislike strong women. Don’t dislike weak women either.”
+Something behind him.
 
-“I see. You’re filth.”
+In the instant he braced himself to move, a voice from behind raised every hair on his body. All of them spun around, and what approached from down the corridor was the sound of *zori*. For a master it would be easy enough to walk without a single footfall, and yet the fellow in question did not do so.
 
-Ram abandoned the exchange at once, expecting no reasonable answer. The next moment she kicked off the floor hard enough to explode it and charged straight at Reid, a pink whirlwind striking the Sword Saint as he stood still.
+Why?
 
-Using her small frame, she spun at high speed and sent a kick from her heel at Reid’s neck. Without exaggeration, it had the force to reap his head. If it struck, his neck would physically break—or at least his consciousness would be blown away.
+“Why the hell should I go worryin’ about anybody else when I’m walkin’ in my own garden?”
 
-The reaction from a blow of that power shot through Ram and into Subaru. Pain like lightning tore across his entire body.
+The man declared it boldly, with not a shred of shame in it—Reid, come down to the fourth floor, and at the sight of him Subaru felt the situation worsen further. He had put Reid off and hurried to bring down Lye Batenkaitos. The result was that Lye escaped, and Reid’s revival went completely unprevented—
 
-“Gih, guhh!”
+“Since when did this tower become your garden?” said Emilia.
 
-Subaru had heard that a burst artery caused pain beyond anything in the world. He could boast that what raced through his body now was close to that.
+“Oi oi, don’t go gettin’ the wrong idea, hot babe. Let me tell you, when I said garden I wasn’t talkin’ about some crummy tower. My garden means the whole world, obviously, you.”
 
-And the result of Ram’s desperate strike—
+“…Spoken by a man who became a legend with a single sword, it cannot be dismissed as a joke,” said Julius.
 
-“Not bad. But that’s all. Theresia would’ve split the ground in one shot.”
+Emilia and Julius each got a word out, startled by the appearance of a Reid who should not have been able to leave the second floor. His answers were blunt in a way that could only be called characteristic of him. To this overwhelming being beyond human understanding, the notion of considering his footsteps—no, not just his footsteps. The very idea of considering another person did not suit him at all.
 
-“A monster…”
+“Why have you come down here?” said Ram. “You should not be able to leave that floor, Examiner.”
 
-“Don’t lump me in with monsters. It cheapens my value.”
+“Got no taste for talkin’ to a woman who’s kneelin’ there sulkin’. You want an answer, try beggin’ for it. I don’t mind a strong-willed woman. Don’t mind a weak-willed one either, mind you.”
 
-Reid caught her kicking foot and sent the impact into the ground. Subaru had seen it before: a killer of physical attacks. The corridor’s floor and walls cracked, but no damage reached Reid himself.
+“I see. Scum.”
 
-Then Reid turned his body and swung up his thick, powerful leg. The sole of his zori caught Ram and sent her magnificently upward.
+Judging that no proper answer could be expected, Ram cut off the exchange with Reid early. The next instant she kicked off the floor hard enough to burst it and charged straight at him, a pink whirlwind leaping at the Sword Saint standing idly there. A high-speed spinning kick that made use of her small frame came heel-first at Reid’s neck. Without exaggeration, a kick with force enough to reap a head. A direct hit would take the neck physically, and if not that, then consciousness.
 
-“Kahf!”
+Naturally, the corresponding recoil flowed through Ram into Subaru, and pain ran the length of his body like lightning.
 
-The air was squeezed from Ram’s lungs. Her eyes rolled, and blood poured from her mouth. Reid did not even dodge it. Bathed in it, he narrowed the uncovered eye beside his eyepatch and twisted his lips.
+“Gh, guuh!”
 
-Then his narrowed eye opened. “What’s this?” escaped him.
+They say that when an artery bursts, a pain runs through you that seems to belong to no world of ours. Subaru could boast that what had just torn through him came close to that.
 
-“You let your guard down,” Ram said.
+And the fruit of the blow Ram delivered at that cost was—
 
-She had grabbed the leg embedded in her torso and used her whole body to lock his knee joint. Though the strike had buried itself in her body, she treated its impact as nothing. Reid looked at her suspiciously—then looked at Subaru as he ground his back teeth against a pain like a bowling ball being screwed into his solar plexus.
+“Not bad. But that’s all it is. Trisha would’ve split the ground with one.”
 
-“So this is you too, small fry.”
+“…Monster.”
 
-“—No! Don’t go any closer to Subaru!”
+“Don’t lump me in with monsters. Lowers my value, that does.”
 
-Emilia saw the dangerous feeling pass through Reid’s blue eyes and stepped forward. Reid waved an arm in annoyance, snatched the ice sword she struck at him, beat Emilia’s shoulder without mercy with its hilt, then kicked her sprawling body away.
+He caught the kicking leg and ran the shock down into the ground. The physical-attack killer Subaru had seen before—it cracked the corridor’s floor and its walls, and blocked all damage to Reid himself perfectly.
 
-“Aah!”
+And then, into the torso of the now-motionless Ram,
+
+“There. Try takin’ this, you.”
+
+He spun, and that thick, powerful leg snapped up. The sole of the zori caught Ram’s body and drove it magnificently straight upward.
+
+“Kah.”
+
+The air was wrung out of her lungs, and Ram’s eyes bulged wide as she brought up a great gout of blood. Taking it full on without troubling to dodge, Reid narrowed the eye not covered by his eyepatch and twisted his lips. But the narrowed eye opened wide again at once, and a “The hell?” leaked out of him.
+
+“Careless… of you.”
+
+In that instant Ram seized the leg buried in her torso and used her whole body to lock the knee joint. Her manner said the shock of the blow driven into her body was nothing at all. Reid’s face went dubious at the sight—
+
+“Ah. This is you too, is it, fry.”
+
+Subaru had no answer in him.
+
+Reid said it in a cooled voice, looking at Subaru as he cracked his back teeth against an agony like a bowling ball being screwed into his solar plexus, breathing raggedly.
+
+“No! Don’t come any closer to Subaru!”
+
+Reading the dangerous emotion that crossed Reid’s blue eyes, Emilia stepped out in front. But at her advance Reid swung his arm irritably, tore away the ice sword she drove at him, struck her shoulder with its hilt without mercy, and kicked her sprawling body away with tremendous force.
+
+“Aaah!”
 
 “You’re in the way.”
 
-Emilia was kicked through the physical distance. Horrifyingly, Reid used the leg whose knee Ram had locked. That meant he had sent Emilia flying while Ram clung to his leg. Even when Ram exerted more force, Reid’s knee did not move.
+Emilia took the kick and was blown a physical distance away. Terrifyingly, Reid had done it with the leg whose knee was supposedly locked. That is, he had kicked Emilia away with Ram still clinging to that leg. And however much more strength Ram put into it, Reid’s knee did not budge.
 
-“This gets us nowhere!”
+“Tsk. This is going nowhere!”
 
 “Prepare yourself!”
 
-Ram released the advantage of the joint lock and sprang backward as Julius stepped in. They attacked together, but their result was dreadful. Kick and knife-hand strike alike were repelled. Ram, who should have been at the peak among warriors, and Julius were both struck down. Ram was hit in the neck, Julius’s leg broke, and neither could rise.
+Ram abandoned the advantage of the joint lock and sprang back, and Julius stepped in, and the two of them closed at once. But the result of their attack was dismal too.
+
+A kick, a knife-hand, every one of them shot down Ram and Julius, who ought to have stood at the very summit as warriors. Ram was struck in the neck, Julius had his leg broken, and neither could get up.
 
 “Damn it.”
 
-Reid advanced down the corridor strewn with Subaru’s fallen companions, literally having removed the obstacles. Before him remained only Subaru, groggy from taking on Emilia and the others’ damage, and Beatrice, standing with both arms spread as though to shield him.
+And so Reid came on down the corridor where his companions had fallen, obstacles literally cleared away. Ahead of him there was only Subaru, groggy from taking on the damage Emilia and the rest had suffered, and Beatrice, both arms spread as though to shield him.
 
-“Bea… Don’t. You can’t…”
+“Bea… don’t… it’s impossible…”
 
-“It does not matter whether it is impossible or reckless, I suppose. That is Subaru’s specialty. Then it is Betty’s field as Subaru’s partner too, in fact.”
+“Impossible or unreasonable makes no difference, in fact. That is Subaru’s exclusive patent… and if it is, then it is a field of expertise for Betty as well, being Subaru’s partner, I suppose.”
 
-Beatrice’s brave voice rang terribly empty. Subaru wanted to answer her resolve, but his hands and feet did not respond to fighting spirit. Even with Subaru taking their damage, the injuries had left his companions unable to move. The fact that three of them remained conscious was merely stubbornness.
+Beatrice’s bluffing voice rang strangely hollow now. Try as he might to answer that spirit of hers, Subaru’s hands, his feet, would not respond to the will to fight. Even with Subaru taking it on, the damage was enough to leave his companions unable to act.
 
-“Reid, why are you targeting Betty and Subaru?” Beatrice asked.
+Three people’s worth of it, and that he was conscious at all was the product of sheer stubbornness.
 
-“Saying it’s because the test’s still going is kinda an excuse afterward. Originally I was interested in dealing with that beauty over there, but…”
+“Reid, why do you target Betty and the rest… why Subaru, in fact?”
 
-“But what?”
+“’Cause the Trial’s still runnin’—that one’s mostly tacked on after. My original aim, if we’re talkin’ about that, was takin’ on the beauty over there, but…”
 
-“I saw him directly and changed my mind. He feels gross, so I’m gonna shave him down.”
+“But what, I suppose?”
 
-With a judgment based on that peculiar sensibility, words could not reach him. At the same time, Beatrice understood that there was no chance of changing his mind. She clenched her small teeth and glanced behind her at Subaru, collapsed and unable to move.
+“Got a look at him direct and changed my mind. He’s disgustin’, so I’m gonna shave him down.”
 
-She drew a small breath. She had decided to fight to protect Subaru. Subaru wanted to tell her to run, but only a rasping breath leaked from his mouth.
+A judgment founded on a sensibility all his own. Against an opponent like that, talk got nowhere. With any possibility of his changing his mind extinguished at the same time, Beatrice bit down on her pretty back teeth and glanced behind her at Subaru, collapsed and unable to move.
 
-“No need to hurry into dying, brat,” Reid said.
+She caught her breath, faintly.
 
-“Unfortunately, I refuse to live as though I were already dead.”
+She had made up her mind to fight and shield Subaru. He wanted to tell her to run. But only a rasping breath came out of Subaru’s mouth.
 
-“Heh. Is that so? Then it can’t be helped.”
+“No need to go rushin’ to die, brat.”
 
-If he were a hero worthy of his name, he would not lay hands on women and children. Reid’s unwavering gaze declared that such thoughts were fantasy. Even if the one before him was a child, he would not change. So Beatrice had expected no mercy from the start and was already at full strength.
+“Unfortunately, Betty has had quite enough of living as though she were dead, in fact.”
+
+“Huh. That so. Then it can’t be helped.”
+
+A hero worthy of the name does not raise a hand against women and children. As if to say that such a notion was a fantasy, the light in Reid’s eye did not waver. It declared that nothing would change even if what stood in his way was a small child.
+
+So Beatrice expected no ■ from him, and went all out from the very first.
 
 “Ul Minya.”
 
-Countless purple arrows rose and filled the corridor, blocking every escape route. A graze from Minya was fatal. Reid saw that trait at a glance, yet did not flinch. He twisted his lips.
+Countless purple arrows rose and filled the corridor, sealing Reid’s escape completely. That a graze alone was fatal was Minya’s nature. Reid saw through it at a glance, and without flinching in the slightest, he twisted his lips.
 
 “Beatrice, Great Spirit of Natsuki Subaru.”
 
-“Fine. Reid Astrea, ‘the Stick-Swinger.’”
+“Good enough. The *stick-swinger*, Reid Astrea.”
 
-They named themselves, and the air tightened. Beatrice had laid purple crystals through the space. Reid picked up Julius’s knight’s sword from the floor and readied it.
+Names exchanged, the air drew tight. Beatrice had laid her purple crystals across the space; Reid picked up Julius’s knight’s sword from where it had fallen at his feet and took his stance.
 
-Until the very end, Subaru could not speak. But his eyes stayed open. He did not close them.
+To the very last, no voice came out of Subaru.
 
-He did not look away from the result of his decisions and choices. He could not look away.
+But he kept his eyes open, and did not close them.
 
-***
+He did not look away from his own decisions and choices, or from what they had come to.
 
-■ Count Fifteen
-
-- Gluttony flees when visibly placed at a disadvantage.
-- If left alone, Reid will always come to kill Subaru in the end.
-- Never again let someone die before Subaru does.
+He could not look away.
 
 ***
 
-“Beatrice!”
+> ■ Count Fifteen
+>
+> Gluttony runs once the situation is visibly against him.
+>
+> Reid left alone will come to kill Subaru in the end, without fail.
+>
+> Never again let anyone die before he does.
 
-The instant Subaru opened his eyes, he hugged the girl before him without thinking. Startled by it, Beatrice’s small body went rigid.
+***
 
-He had just reunited with the girl who had kept her tragic resolve to the end. The reunion put relief in his chest and an unbearable guilt that blew a painful wind through it.
+“Beatrice—!”
+
+“Fwah?! Wh-what is the matter, I suppose?! Subaru?! Subaru?!”
+
+The instant he opened his eyes, he had pulled the girl in front of him into his arms without thinking. Startled by the suddenness of it, the girl—Beatrice—went stiff in his hold. It was a reunion with the girl who, until a moment ago, had carried a tragic resolve through to the end, and it blew relief into his chest, and an unbearable guilt, a wind that stung his ■.
 
 “Beatrice…”
 
-He was glad to see her again. At the same time, he was sorry for what he had let happen to her.
+He was glad to have met her again.
+
+And at the same time, he was sorry for having put her through that.
 
 “Subaru?”
 
-“No, it’s nothing. I remember properly. You’re Beatrice, I’m Natsuki Subaru. You and I are good partners. Let’s keep getting along. Very good.”
+“No, it’s nothing. I remember fine. You’re Beatrice, I’m Natsuki Subaru. Me and you, best-buddy partners, so let’s keep it merry, let’s keep it cheery, berry good.”
 
-“V-very good, in fact…”
+“B-berry goood, in fact…”
 
-Beatrice raised her thumb, confused by Subaru’s rhyming words. Such an expression probably did not exist in this other world; she must have caught it from Subaru. Subaru stroked her head, drew in a long breath, and let it out shortly.
+Beatrice put up a thumb, bewildered, at Subaru’s rhyme. The gesture surely did not exist in this other world, so hers was the result of being poisoned by Subaru. He stroked her head, drew a long breath in and let a short one out, then told himself he had to grasp the situation at once, and switched his mind over—
 
-Then he tried to understand the situation at once, but Beatrice stopped him.
-
-“Calm down, Subaru.”
+“Calm down, I suppose, Subaru.”
 
 “Huh?”
 
-“Tell Betty properly what happened. What happened inside the book? Did you see Reid’s memories? Do you remember Betty, Emilia, and everyone else? Betty wants to make sure you remember all of what is precious to you.”
+“Tell Betty properly what happened, in fact. What happened inside the book, I suppose? Were you able to see Reid’s memories? Never mind Betty—what about Emilia and everyone else? Check whether you remember them properly, in fact. Everything precious, all of it, remember it, I suppose.”
 
-“Th-that’s… Yeah. You’re right.”
+“Th-that’s… ah, yeah. You’re right.”
 
-Beatrice held Subaru’s cheeks between her hands and appealed to him from close by. In his urgency, Subaru had neglected the girl right in front of him. It was something that could happen in stories about loops.
+Beatrice took Subaru’s cheeks between her hands and pressed her appeal on him from right in front of his face. Hearing her, Subaru reflected that in his hurry he had slighted the girl directly before him. It was a phenomenon common enough in stories about loops. For the individual piling up loops, the freshness wears off what he experiences over and over, and his sense of events falls out of alignment with people who always react as though for the first time, until at last he can no longer see people as people—
 
-For a person who repeated loops, things experienced countless times lost their freshness. Their experience of events drifted apart from the people who were always having their first reaction. Eventually, they stopped thinking of people as people.
+“…Never thought I’d seriously wind up in that position myself.”
 
-“…I never thought I’d seriously end up in that position.”
+Besides, in those stories, anyone who fell into that state of mind had come through dozens, hundreds, or some far more enormous number of attempts against a wall they could not get over.
 
-In those stories, people reached that state only after dozens, hundreds, or some even greater number of attempts against an obstacle they could not overcome. Compared with that, Subaru had only—only died fifteen times.
+Compared with that, Subaru had only—only fifteen.
 
-Had his heart grown so rough that he already could not regard people as people, after only fifteen times?
+In a mere fifteen, was he saying his ■ had gone so coarse that he could no longer see people as people?
 
-“Am I an idiot? No. I am an idiot.”
+“Am I an idiot? No—I’m an idiot.”
 
-Spitting out the weakness, fragility, and shamefulness of his heart, Subaru pulled himself together. He had only died fifteen times. He had merely wasted lives without making progress. What right did someone like that have to say he was tired?
+Spitting out the weakness of his own ■, the brittleness of it, the wretchedness of it, Subaru braced himself. He had died a mere fifteen times. He had gone on burning up his life for nothing, with nothing to show for it. What right did a man like that have to say he was tired?
 
 He had none. None at all.
 
-Stand. Raise your face. Clench your fist, Natsuki Subaru. There is only you. Only you.
+*Stand. Lift your head. Make a fist, Natsuki Subaru.*
 
-If it were *Natsuki Subaru*, he would never make failures like these—
+*There is no one but you. No one but you.*
 
-“Subaru was never some Superman who could do anything, I suppose.”
+*Natsuki Subaru* would never, ever have made a failure like this.
 
-Subaru froze. Beatrice had suddenly spoken to his repeated self-questioning. Her blue eyes held sorrow as she looked directly into his black ones and shook her head.
+“Subaru was never a Superman who could do anything from the start, in fact.”
 
-“Betty will say it any number of times. Subaru was never some Superman who could do anything, I suppose. He always struggled desperately with what was in front of him. He got hurt for everyone’s sake… and he was not even good at enduring pain. He was an ordinary boy, in fact.”
+Subaru had no answer for that.
 
-“Th-that can’t be true. It can’t. Because if it isn’t, then…”
+Abruptly, Beatrice had flung it at him in the middle of his own questions and answers. He caught his breath and opened his eyes wide. Looking straight into his black eyes, Beatrice shook her head, sorrow settled in the blue of her own.
 
-“Then what?”
+“Betty will say it as often as she must, I suppose. Subaru is not a Superman who can do anything. He is always desperate about whatever is in front of him, and he gets hurt for everyone’s sake… he is not even good at bearing pain. He is an ordinary boy, I suppose.”
 
-“Then this…”
+“Th-that can’t be right. It can’t be. Because if that’s not it…”
 
-He remembered the scars on his arms and across his body, the arms grown a little stronger, Emilia and Beatrice and Ram who relied on him, Echidna and Julius and Meili and Shaula. He chewed on all of it and seized his own chest. His heart beat so loudly it was annoying.
+“If that is not it?”
 
-Perhaps more than when he faced death, it might tear his heart away.
+“If that’s not it, then all of this…”
 
-“Natsuki-kun, are you back?” Echidna asked. “Did something happen?”
+The scars on his arm, the scars all over his body, arms that had grown a little stronger, Emilia who relied on him, Beatrice, Ram and Echidna and Julius, Meili and Shaula—he called them up, chewed them over, and gripped the front of his own shirt tight.
 
-“Onii-san, after making everyone worry about you, that’s what you do? Don’t do that. You’re fighting with Beatrice-chan now too?” Meili said.
+His ■ was hammering loudly enough to be a nuisance.
 
-Subaru and Beatrice had not been having a fight—not anything so fierce. But Echidna and Meili, who had been inspecting the archive, returned and saw them facing each other. Subaru could not properly look either in the face.
+More than when he had stood on the brink of *death*, it was perhaps setting Subaru’s ■ racing ahead of him.
 
-“Beatrice, what happened to Natsuki-kun? Was the shock really that severe?”
+“Natsuki-kun, you are back. …Has something happened?”
 
-“I do think that is part of it, in fact. But Betty and the others have not thought nearly enough about what a hard time Subaru has had, I suppose.”
+“Onii-saaan, first you make everybody worry and now thi~s? Give it a rest~, quarreling with Beatrice-chan this ti~me.”
 
-“That…”
+An argument between Subaru and Beatrice—no, it was nothing so fierce as that. But seeing the two of them facing each other, Echidna and Meili came back from their round of the archive. He could not look either of them in the face.
 
-Echidna frowned at Beatrice, who looked at Subaru and lowered her eyes. Then she seemed to understand and dipped her chin.
+“Beatrice, what happened to Natsuki-kun? Was the shock too great after all?”
 
-“Shaula ran out, and Julius went after her, but neither has returned. I’m worried about Emilia-san and Ram-san too, since they went to fetch Rem-san. At least we should join up with one group…”
+“…That is not nothing, in fact. But Betty and the rest of us have thought far too little about Subaru, who is having such a terrible time of it, I suppose.”
 
-“Echidna and Meili, go toward the balcony, in fact. Betty will look for Emilia and the others who went to the Green Room. Be careful.”
+“That is…”
 
-“Fine, but what will onii-san do?” Meili asked as Beatrice gave brisk orders. Echidna and Meili looked to Subaru.
+Echidna knit her brows at Beatrice, who gazed at Subaru and then lowered her eyes. But she drew her chin in at once, as though grasping the circumstances.
 
-Naturally, Subaru started to say that he would go with Beatrice. But—
+“Shaula ran out and Julius went after her, and neither has come back. I am worried about Emilia-san and Ram-san too, who went to fetch Rem-san. At the very least I would like to join up with one group or the other, but…”
 
-“Subaru will stay here quietly, I suppose.”
+“…Echidna and Meili will head for the balcony, in fact. Betty will look for Emilia and the others, who went to the Green Room, I suppose. Take every care.”
 
-“What? Don’t say something stupid, Beatrice! I’m fine. I came back from the book with a bit of what feels like a fever, but it’ll settle down right away…”
+“That’s fi~ne, but what’s onii-san going to do~o?”
 
-Subaru snapped at her on reflex and tried to put strength into his legs so that he could stand beside them. He did put strength into them, but—
+At Beatrice’s brisk instructions, Echidna’s eyes and Meili’s turned to Subaru. Under them Subaru naturally started to say that he would go with Beatrice, but—
 
-“—Huh?”
+“Subaru will stay here and behave himself, I suppose.”
 
-“It will settle down, and then what?”
+“Wha—! Don’t say something stupid, Beatrice! I’m fine! Sure, I was a bit feverish coming back out of the book, but it settled down right away and…”
 
-At Beatrice’s question, Subaru stared in shock at his trembling legs. He bent his knees and tried to force strength into them, but he could not balance. No matter what he did, his posture collapsed. He could not stand.
+Told this by a Beatrice who had risen to her feet, Subaru snapped back on reflex. Then he put strength into his legs to fall in beside them.
 
-“Why?”
+He put strength into his legs, but—
 
-“Of course you can’t. Subaru has been trying too hard this whole time, I suppose.”
+“Huh?”
 
-“No, wait. Wait! I’m not someone who can be stopped by something like this. I’m…”
+“It settled down, and then what, in fact?”
 
-Beatrice said nothing.
+At Beatrice’s question Subaru stared down at his own shaking legs in shock. He got a knee up, but however he tried to force strength into it, he could not hold his balance. Whatever he did, his posture broke, and he could not stand.
 
-“That can’t be true. I…”
+“Why…”
 
-He shook his head in refusal and tried again and again, but the result did not change. There was no pain, no suffering, no exhaustion, yet his fighting spirit did not reach his hands and feet. Even while he struggled, Beatrice took one step toward the stairs.
+“Of course you cannot, I suppose. Subaru has been trying too hard for far too long, in fact.”
 
-“Subaru, Betty and the others will fill in what you lack, in fact. So you do not have to think you must do everything yourself. Because…”
+“No, wait, wait a second! Something like this isn’t enough to put me—”
+
+No answer came.
+
+“There’s no way. I’m…”
+
+He shook his head in refusal and tried again and again, and the result did not change. There was no pain, no suffering, no fatigue, and still Subaru’s will to fight would not reach his hands and feet. While he struggled, Beatrice took a step toward the stairs.
+
+“Subaru, Betty and the others will fill in whatever is lacking, I suppose. So there is no need to think you must do every last thing on your own, in fact. Because—”
 
 “Beatrice…”
 
 “Because that is the Natsuki Subaru way, I suppose.”
 
-Leaving a smile for the stunned Subaru, Beatrice ran. Echidna and Meili also turned their backs on him to match her pace.
+Leaving a smile for the stunned, wide-eyed Subaru, Beatrice broke into a run. Matching her momentum, Echidna and Meili turned their backs on him too.
 
-“Natsuki-kun, I expect things of you. You need not chase us right away. Still, you might be the final push,” Echidna said.
+“Natsuki-kun, I have expectations of you. There is no need to follow at once. Even so, you may yet be the last push we need.”
 
-“I think it’s fine if you rest. But you were the one who said such big things to me, onii-san, so try a little harder,” Meili added.
+“I think it’s fi~ne if you rest~. But onii-san’s the one who talked so big at me~, so try a little harder than tha~t.”
 
-They said whatever they pleased and left Subaru behind. The three vanished from the archive.
+Leaving Subaru to be told whatever they pleased with no chance to answer, the three of them vanished from the archive.
 
-If they went down the stairs from the third floor, they should collide with Julius and the others around the time they returned. Subaru even hoped Julius might drag him out despite that. But if Beatrice had said that, he knew they would respect it.
+If they went down the stairs from the third floor, the three of them ought to run into Julius, who was about due back. He entertained a hope that Julius might simply drag him out of here—but—
 
-The change in Subaru after returning from the *Book of the Dead* had been seen by Echidna and Meili as well. People as kind as them could not possibly ignore it.
+“He won’t come… not once Beatrice has said that.”
 
-But that consideration would cost them their lives. He never wanted to see a companion die before him again.
+He would respect it. What was more, the change in Subaru since he came back from the Tome of the Dead had been seen by Echidna and Meili as well. Kind as all of them were, there was no chance they would not mind it.
 
-“Because I’m weak… How can I falter over something like this?”
+But that consideration was exactly what would prove fatal. And he never wanted to see one of his companions die before him again.
 
-The real *Natsuki Subaru* would not have stopped over something this small. Anger at his own uselessness heated Subaru’s chest. At the same time, another thought welled up: the words Beatrice had left him.
+“Because I’m weak… falling apart over something this small, why…”
 
-*Subaru was never some Superman who could do anything, I suppose.*
+The real *Natsuki Subaru* would not have stopped over anything on this scale. Anger at his own uselessness heated Subaru’s chest. But at the same time another feeling welled up in him.
 
-*Betty will say it any number of times. Subaru was never some Superman who could do anything, I suppose. He always struggled desperately with what was in front of him. He got hurt for everyone’s sake… and he was not even good at enduring pain. He was an ordinary boy, in fact.*
+It was the words Beatrice had left behind.
 
-Beatrice’s image of the *Natsuki Subaru* who was not here. Subaru heard it, but could not believe it. It was hard to believe. That would make him truly just an ordinary human being.
+“Subaru was never a Superman who could do anything from the start, in fact.”
 
-“Something must have happened. Something changed you, didn’t it, *Natsuki Subaru*?”
+“Betty will say it as often as she must, I suppose. Subaru is not a Superman who can do anything. He is always desperate about whatever is in front of him, and he gets hurt for everyone’s sake… he is not even good at bearing pain. He is an ordinary boy, I suppose.”
 
-Perhaps he had met something tremendous. Perhaps he had gained a power beyond belief. Perhaps he had gone through experiences the present Subaru could not imagine.
+The image Beatrice had drawn of the *Natsuki Subaru* who was not here.
 
-There had to have been something that let the helpless Natsuki Subaru shed himself. That was why *Natsuki Subaru* had won everyone’s trust in life in another world.
+Having been told it, Subaru could not believe it. It was hard to believe. Because at that rate the man really was nothing but an ordinary human being.
+
+“Something must have happened. Something that changed you, right, *Natsuki Subaru*…”
+
+Some tremendous encounter, maybe.
+
+Some unbelievable power he had gotten hold of.
+
+Some experience the man he was now could not imagine.
+
+There must have been something that let him break out of being the hopeless Natsuki Subaru, and that was how *Natsuki Subaru* had won everyone’s trust in his life in another world.
 
 “Otherwise…”
 
-Still sitting there with trembling legs, Subaru hit them and rolled up his sleeve. On his arm, a black, ugly lump of flesh formed a pattern. Subaru’s memories offered no cause for it.
+Still striking his shaking legs, Subaru rolled up his sleeve. There, an ugly black tumor whose cause existed nowhere in his memory had carved its pattern into him. Could a man go through an experience that left something like a curse on his body and still be unchanged at the root? Impossible.
 
-Could someone have undergone an experience that left a curse-like thing on his body, and still not have changed at the root? That could not be true. So *Natsuki Subaru*—
+So *Natsuki Subaru* was—
 
-“Natsuki Subaru, reporting in…”
+“Natsuki Subaru was here…”
 
-The words that slipped from him were the beginning of his distrust toward the *Natsuki Subaru* of this world. At times they had been carved into his arm; at times they had been written through an entire room like a curse. Messages from an existence that should not be here.
+The words that slipped out of him were the origin of the distrust he felt toward this world’s *Natsuki Subaru*. Carved into his arm one time, scrawled all over a room like an incantation of malice another: a message from a being who should not be here. It seemed almost like a curse directed at the one who had stolen his role.
 
-They seemed like a curse against the one who had stolen its role.
+“If you’re really in here, inside me… then come out…!”
 
-“If you really are inside me, then come out…!”
+Gripping his own arm hard, putting in strength enough to make the bone creak, Subaru appealed to himself—no, to the *Natsuki Subaru* who was not here. A being who kept up his suggestive silence and could reach an ideal the Subaru standing here could not. If *Natsuki Subaru* existed, then come out.
 
-Subaru gripped his own arm hard enough that his bones creaked. He appealed to himself—no, to the *Natsuki Subaru* who was not here. If there was a being who could carry through an ideal that Subaru here could not reach, then come out.
+“Come on, come on, come on…! Show yourself, *Natsuki Subaru*!”
 
-“Come on, come on, come on! Show yourself, *Natsuki Subaru*!”
+If the arm was not enough, he put his hands to his own throat. Of course, strangling your own neck with your own hands is neither simple nor effective. And nothing so convenient as *Natsuki Subaru* appearing whenever his life was in danger could happen in the first place. If that were the trigger, Subaru had pulled it nearly twenty times already.
 
-As though his arm were not enough, he put his hands around his own neck. Naturally, strangling himself with his own hands was not easy, and he could not do it well.
+And how many times had *Natsuki Subaru* shown his face?
 
-More importantly, it was impossible that *Natsuki Subaru* would conveniently show himself when Subaru’s life was in danger. If that were the trigger, Subaru had already pulled it nearly twenty times. How many times had *Natsuki Subaru* shown himself?
+“Damn it, damn it, damn it…! Me! I’m not enough! I need you, *Natsuki Subaru*!”
 
-“Damn it, damn it, damn it! I can’t do it! I’m no good! I need you, *Natsuki Subaru*!”
+He stopped holding his shaking knees down and struck his fist against the floor. His fist hurt against the archive floor, whose material he did not know, but it came nowhere near the helplessness torturing his chest.
 
-Giving up on holding his shaking knees, Subaru struck the floor with his fist. The unknown material of the archive floor hurt his hand, but it could not compare to the helplessness tearing at his chest.
+He wanted to save them. All of them, he really wanted to save them.
 
-He wanted to save them. He truly wanted to save everyone.
+Nobody was at fault. Nobody wanted to hurt anybody else. He understood that now. Whom to save, whom to love—he could believe in it without hesitating.
 
-No one was bad. No one wanted to hurt one another. He understood that. He could believe without hesitation whom he should save and whom he should love.
+He wanted to save all of them, and he did not have the strength to do it.
 
-Yet he lacked the power to save all of them.
+“Isn’t now exactly when I need you…? So why is it me? A coward, a spineless me, everyone… and still…”
 
-“Don’t I need you now? Then why am I here? Why me? A coward, a spineless coward like me can’t save everyone. And still…”
+Even now his legs would not move. Because of it he had sent Beatrice, Echidna and Meili, and Emilia and Ram who were not here, and Julius and Shaula, off to a place of death. Because Subaru could do nothing, he could not save them from the fate of dying.
 
-Even now his legs would not move. Because of that, he had sent Beatrice, Echidna, and Meili, and Emilia and Ram, Julius and Shaula who were not here, toward places of death. Because Subaru could do nothing, he could not save them from the fate of dying.
+“…Cor Leonis.”
 
-“Cor Leonis.”
+He murmured it feebly, and activated his own Authority in order to be hurt.
 
-Weakly, Subaru invoked his Authority in order to be hurt. The power of the Little King dwelling inside him immediately conveyed the locations of his companions in the tower. And beyond that, it showed the ends awaiting them, the end awaiting this tower.
+The power of the Little King lodged inside him told him at once where his companions were within the tower. And the ends they would meet at the finish, and the end this tower would meet, just as vividly. Far off, the light unfolding what seemed to be a furious battle was Emilia. This time the light of Ram, who ought to have been beside her, was a little apart, together with other lights—Patrasche, and Rem. She was accompanying the two of them. On the balcony Shaula was fighting hard, and Meili had probably joined her there. Julius and Echidna seemed to be moving together, and he could tell that Beatrice, acting alone, was making her way toward Emilia’s group.
 
-Far away, the fierce fighting light belonged to Emilia. Ram’s light, which should have been beside her this time, was a short distance away with another light: Patrasche and Rem. She was accompanying the two of them.
+Everything flowing as it should, according to Beatrice’s instructions, according to the situation Subaru already knew.
 
-Shaula struggled on the balcony, and Meili had probably joined her. Julius and Echidna were moving together. Beatrice was moving alone toward Emilia and the others.
+At this rate, this loop too would end in failure—
 
-Everything flowed naturally, following Beatrice’s instructions and the situation Subaru knew. This loop, too, would fail.
+He stopped short.
 
-“—?”
+In a mind wholly given over to that pessimism, Subaru had felt a strange wrongness. Turning his head, he looked behind him, across the shelves holding an enormous quantity of books, over the great archive pregnant with countless Tomes of the Dead: Taygeta.
 
-Then, through the brain governed by that pessimistic thought, Subaru felt a strange discomfort. He turned his head and looked behind him, across the shelves holding a vast number of books: Taygeta, the great archive containing innumerable *Books of the Dead*.
+Silence.
 
-It was an odd sensation. It was certainly his first time feeling it. Since Subaru had become aware of Cor Leonis and begun returning by death to this point, he had activated the Authority here constantly. Each time he had hurried to his companions, changed tactics, changed the situation, and spent his life trying to do so.
+It was a strange sensation. A sensation he had never felt before—of that there was no doubt. Ever since becoming aware of the Cor Leonis Authority and beginning to return by death to this place, he had activated the power here every time. Each time, Subaru had gone to his companions, tried this way and that, run himself ragged trying to change the situation, and used up his own life. So activating the power in Taygeta was a matter of course.
 
-So it was natural for him to activate the Authority in Taygeta.
+But stopping in this place as Beatrice had told him to, and taking in the situation inside the tower from a position one step removed from the core—that might have been the first time.
 
-But perhaps this was the first time he had stopped here as Beatrice told him to, standing one step away from the center and looking down on the situation within the tower.
+Was that what did it?
 
-Was that why?
+“This… response.”
 
-“This response…”
+Faintly, so faintly it seemed it might vanish at any moment, he felt it. Set beside the distant but certain sense of his companions within the tower, it was a far feebler sensation—but a sensation unmistakably there.
 
-He could feel it faintly—so faintly that it seemed it might disappear. Compared with the distant but certain sense of his companions in the tower, it was far weaker. Yet it was undeniably there.
+Forcing his shaking legs to move, Subaru advanced at the crawling speed of a caterpillar. Then he leaned his body hard against the shelf and hauled his upper half upright with all his strength. Somehow he stood, resting his weight on the shelf. And he reached out toward that feeble light, the one that looked ready to go out, and took hold of it.
 
-Forcing his trembling legs to move, Subaru crawled forward with the slow pace of an inchworm. He leaned hard against a bookshelf and pushed his upper body up with all his strength.
+The book he had grasped, a single Tome of the Dead. He pulled it out—
 
-At last, supporting his weight on the shelf, he stood. He reached for the weak light that seemed about to vanish and grasped it.
+His breath caught.
 
-He pulled out the book he had caught, a single *Book of the Dead*.
-
-Subaru held his breath.
-
-It was a simple, dry book: a black cover with nothing but its title. Yet to Subaru, it carried an immense meaning.
+A single book, black-covered, nothing on it but a title, dreadfully curt and dry. And yet, for Subaru, it carried an enormous meaning.
 
 Because—
 
-“Natsuki Subaru.”
+“*Natsuki Subaru*.”
 
-There was a *Book of the Dead* that could not possibly be there.
+—there, a Tome of the Dead that should not have existed.

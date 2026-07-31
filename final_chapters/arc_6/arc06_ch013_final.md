@@ -90,11 +90,11 @@ But Rem was different.
 
 Unlike everyone else, Rem was wholly incapable of acting on her own. Even if she was with someone, traveling while protecting her sleeping body would be extraordinarily difficult. And in the worst case, if Rem had been separated all by herself, she might be left with nothing to do but await *death* in this lonely sea of sand.
 
-“Finding everyone else matters, but securing Rem comes first! I can’t leave her behind in a place this lonely. Anything but that… I absolutely can’t. I can’t…!”
+“Finding everyone else matters, but securing Rem comes first! I can’t leave her behind in a place this lonely. Anything but that, absolutely… I absolutely can’t. Absolutely, I can’t…!”
 
 “Barusu…”
 
-“This only happened because I said I’d bring her. I thought meeting the Sage might wake her, and now she’s in this mess. No. Damn it, anything but Rem…!”
+“This only happened because I said I’d bring her. I thought meeting the Sage might wake her, and now she’s in this mess. No. Absolutely not—damn it, anything but Rem…!”
 
 “Barusu, calm down. Panicking now won’t—”
 
@@ -124,7 +124,7 @@ Ram had assured him that Rem was safe for now, but that did not erase the fear t
 
 “Anyway, let’s hurry and regroup. Can’t you use that shared sense of yours to find where Rem is?”
 
-“It would be difficult. Since she’s asleep, all that reaches me is something like her heartbeat. There is another option, my Clairvoyance, but… that won’t be especially reliable either.”
+“It would be difficult. Since she’s asleep, all that reaches me is her heartbeat. There is another option, my Clairvoyance, but… that won’t be especially reliable either.”
 
 “Why not?”
 
@@ -196,7 +196,7 @@ But none of that had occurred in this loop, and only Meili knew why she had orig
 
 “Call it a wish. More importantly, what did you see around here?”
 
-Setting his position on Meili aside, Subaru asked Anastasia for her report. She slipped a hand into the sleeve of her robe and tilted her head.
+Setting his position on Meili aside, Subaru asked Anastasia for her report. She slipped a hand into the sleeve of her robe and tilted her head. “Well, about that…”
 
 “From what I saw, we’re definitely inside the dunes… but I reckon this place is underground.”
 
@@ -232,7 +232,7 @@ Turning away from Ram’s sigh, Subaru quietly leaned close to Anastasia. He whi
 
 “So can you fight? What’s the story?”
 
-“If the need arises, of course I will,” Echidna answered through Anastasia. “But it will cost Ana some of her life. I would prefer to avoid it wherever possible. I’ll place my hopes in the two of you.”
+“If the need arises, of course I will,” Echidna answered through Anastasia. “But it will cost Ana some of her life. I would prefer to avoid it wherever possible. I’ll place my hopes in the rest of you.”
 
 “Those hopes are gonna be betrayed. Whether that’s in a good way or a bad one, I couldn’t tell you.”
 
@@ -248,7 +248,7 @@ Sharing his fears with Patrasche, Subaru turned when Ram called. Arms folded, sh
 
 “Right… Wait, did Anastasia bring these lights out with her?”
 
-“Right before the dragon carriage got swallowed, I grabbed the emergency bag Natsuki-kun had packed. So we managed to bring lights, a knife, and emergency rations.”
+“Right before the dragon carriage got swallowed, I grabbed just the emergency bag Natsuki-kun had packed. So lights, a knife, and emergency rations were all we managed to bring.”
 
 Anastasia pointed to a small emergency bag hanging from Patrasche’s saddle. It was precisely the set of supplies Subaru had stocked in the dragon carriage *for emergencies*. He had hoped the occasion to use it would never come, but he was relieved it had proved useful.
 
@@ -262,7 +262,7 @@ Ram handed him the lantern, then she and Anastasia climbed onto Patrasche’s ba
 
 “Three riders might be a bit… Maybe if Ram-san and I squeeze together, we could manage?”
 
-“Let’s not, Anastasia-sama. If pressing close became an option, Barusu would undoubtedly take the opportunity to rub himself against us.”
+“Let’s not, Anastasia-sama. If pressing close became an option, I can just imagine Barusu taking the opportunity to rub himself against us.”
 
 “Imagine whatever you like, but if that’s how you wanna play it, I’ll imagine something way more intense! That’s not a threat! Don’t underestimate puberty!”
 
@@ -310,7 +310,7 @@ He clicked his tongue and exchanged banter with Echidna, using it to disguise th
 
 With conversations like that breaking up the journey, the party continued deeper into the cavern. Nothing changed: sand beneath them, walls of sand beside them. As Subaru walked that road, several thoughts occurred to him.
 
-“For all our worrying that this might be a Witchbeast den… we haven’t run into a single one.”
+“For all our worrying that this might be a Witchbeast den… we haven’t run into a single one.” Subaru kicked at the sand underfoot.
 
 “That had occurred to me as well,” Ram said.
 
@@ -338,7 +338,7 @@ Ram dismissed the pessimism born from their lack of progress with cold reason, t
 
 “According to what I know, Kurapika said you should choose the right in situations like this.”
 
-“Who’s that?”
+“Who’s that?” Anastasia asked.
 
 Subaru remembered hearing that, behaviorally speaking, when people were lost they unconsciously tended to choose the left. The issue probably became complicated once dominant eyes, hands, and feet all entered the equation, but the idea existed, at least. Following the logic of the brainy character Subaru knew, he wanted to believe the right path was the correct one.
 
@@ -406,7 +406,7 @@ All he knew was that they had made no progress whatsoever.
 
 Subaru moved his dry lips and muttered the thought, and Ram stabbed him with her usual venom. Yet even her barbs lacked energy. He could tell that the fear of finding nothing if they continued this way had begun to rule her too.
 
-Though they were traveling on foot over treacherous sand, Subaru felt certain they had already covered several miles. If the cavern’s end remained out of sight even so, he could hardly help being brushed by foreboding. It was only natural to wonder whether they had chosen the wrong road.
+Though they were traveling on foot over treacherous sand, Subaru felt certain they had already covered several kilometers. If the cavern’s end remained out of sight even so, he could hardly help being brushed by foreboding. It was only natural to wonder whether they had chosen the wrong road.
 
 If only they could reach a dead end, they might at least resign themselves to turning back.
 
@@ -520,7 +520,7 @@ The ground beneath his feet abruptly gave way.
 
 “Wha—?!”
 
-Caught completely by surprise, Subaru forgot even to brace himself as he tumbled down the sandy slope. The fine grains offered nothing to grab, and he plunged all the way to the bottom. He struck a mound of sand headfirst and, after rolling down the steep slope for well over thirty feet, sat up spitting sand yet again.
+Caught completely by surprise, Subaru forgot even to brace himself as he tumbled down the sandy slope. The fine grains offered nothing to grab, and he plunged all the way to the bottom. He struck a mound of sand headfirst and, after rolling down a dozen or more meters of the steep slope, sat up spitting sand yet again.
 
 “Blegh! Ptooey! More sand… No, never mind that…”
 
@@ -574,7 +574,7 @@ Worse still, a mane of flame erupted from the back of the centaur’s human tors
 
 One look at that fire made the creator of the corpses scattered around them obvious. Subaru had been wrong to let a purposeful flame awaken hopes of civilization.
 
-The arms of the centaur’s human half were perfect human arms, five fingers and all. The legs of its horse half were perfect equine limbs ending in hooves. Its bulk stood some twenty to twenty-three feet tall, just the right size to roam this cavern.
+The arms of the centaur’s human half were perfect human arms, five fingers and all. The legs of its horse half were perfect equine limbs ending in hooves. Its bulk stood some six or seven meters tall, just the right size to roam this cavern.
 
 Which meant the creature before him was the master of this place.
 
@@ -644,7 +644,7 @@ Dark. He could see nothing. It summoned the terror of mere seconds ago.
 
 “How appalling. Frightened by ordinary darkness like that? You’re not a child.”
 
-Subaru had flinched and curled in on himself, but his eyes flew open at the sound of that voice. Ram held the lantern up to illuminate his face and breathed a small sigh. Then she quietly knelt and stroked Subaru’s cheek with one hand.
+Subaru had flinched and curled in on himself, but his eyes flew open at the sound of that voice. Ram held the lantern up to light her own face and breathed a small sigh. Then she quietly knelt and stroked Subaru’s cheek with one hand.
 
 “What a pathetic face.”
 
@@ -658,6 +658,6 @@ Once again, he had Returned by Death.
 
 And this was a different starting point from either of the two *deaths* he had met in the dunes.
 
-He would have to stake his life on finding a way through the maze of sand.
+He would have to stake his life on conquering the Desert Labyrinth.
 
 The cold sand flowing through the sandy sea seemed to watch and mock the Subaru who had burned.

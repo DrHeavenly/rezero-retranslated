@@ -110,13 +110,13 @@ He needed to put distance between himself and Emilia, walking fast, and find som
 
 “I’m not worried you’ll hear me pee…”
 
-Emilia came alongside him as he tried to get away and peered into his face. It was a sound argument, if an argument that made the person it was made to suffer. This was no exception, and Subaru struggled because he could not think of a sound answer.
+Emilia came alongside him as he tried to get away and peered into his face. It was a sound argument, but a sound argument is fundamentally something that makes the person it is aimed at suffer. This was no exception, and Subaru, on the receiving end, struggled because no sound argument of his own came to him.
 
 Behind that struggle, though, he carefully tried to judge Emilia’s feelings.
 
 What did Emilia mean by wanting to accompany Subaru?
 
-Emilia made a blankly puzzled face at Subaru’s sidelong stare. It was a cute face that looked like it was plotting nothing, but she was truly a strong suspect.
+Emilia made a blankly puzzled face at Subaru’s sidelong stare. It was a cute face that looked like it was plotting nothing, but in reality she was a strong suspect for being the enemy.
 
 During the last massacre, Subaru had not seen the bodies of Emilia or Beatrice.
 
@@ -134,11 +134,11 @@ Emilia gently reached a hand toward Subaru. He could not bring himself to knock 
 
 “…You watch me closely.”
 
-“Mm, I do. Lately, I notice I’m looking for Subaru with my eyes a lot… I don’t really know why, but it’s strange.”
+“Mm, that’s right, I do watch you closely. Lately, somehow, I notice I’m following Subaru with my eyes a lot… I don’t really know why, but it’s strange.”
 
 “Yeah. Strange.”
 
-He watched every movement Emilia made with care. Her smiling hand touched his face. In the instant it took him to blink, it might slash open his throat. Or she might not need to do that; with Emilia’s strength, she could probably break his neck as she was.
+He watched every movement Emilia made with care. Emilia was smiling, and her hand was touching his face. In the instant it took him to blink, it might slash open his throat. Or she might not need to do that; with Emilia’s strength, she could probably break his neck as she was.
 
 But he could sense no malice or hostility in her touch, and Subaru was at a loss.
 
@@ -170,11 +170,11 @@ After a faint hesitation, she said, “Will you get mad that I’m getting ahead
 
 “Of course, what she did a year ago was bad, and I understand Otto-kun saying we can’t trust her easily… But we got across the dunes thanks to Meili, and if she still meant to do something bad, I think she could have done a lot before we came to the tower.”
 
-Pinching the hem of her clothes, Emilia laid out what she had been thinking. Meili’s position among the party in the tower was unusual. Supposedly she had once been an assassin after Emilia and Beatrice’s lives. Having failed that task, she had been a prisoner, but she used her inborn special ability to accompany this journey and contributed to the purpose of her former targets.
+Pinching the hem of her clothes, Emilia laid out what she had been thinking. It was not that he was taking her words at half value, but Meili’s position among the party in the tower was unusual. Supposedly she had once been an assassin after Emilia and Beatrice’s lives. Having failed that task, she had been a prisoner, but she used her inborn special ability to accompany this journey and contributed to the purpose of her former targets.
 
 “So, a pardon?”
 
-“I think everyone would object if I said we should set her free. But something else—letting her live outside the dungeon, at least. Don’t you think?”
+“I think everyone would object if I said we should set her free. But something else—letting her live outside the Confinement Room, at least. Don’t you think?”
 
 Subaru had no reply.
 
@@ -224,7 +224,7 @@ And yet—
 
 “What’s gotten into you? Even if you’re in a bad mood, you can’t talk like that.”
 
-Expecting surprise, horror, and then tears as she hurtfully looked down, Subaru was swept aside by her response. Emilia briskly cupped his cheeks in both hands and looked straight into his black eyes.
+Subaru had expected her to be startled, then stunned, to look down as the hurt sank in, and to sob. As if to scatter that expectation, Emilia briskly cupped his cheeks in both hands and looked straight into his black eyes.
 
 “Ah.”
 
@@ -234,7 +234,7 @@ Emilia earnestly poured the words at Subaru. Then she took her hands from his st
 
 She held it against her chest and gently stroked him.
 
-“Do you understand? My heart isn’t angry at all. I’m not disappointed in you, so tell me.”
+“Do you understand? My heart isn’t angry at all. And I won’t be disillusioned, so tell me.”
 
 Against the soft warmth pressed to him, he felt the rhythm beating with life. It was gentle, like a lullaby played for a baby, and Subaru caught his breath.
 
@@ -266,13 +266,13 @@ She might not believe all of it. But she might. And if she did, they might find 
 
 If they found even that, Subaru—
 
-“Emilia-sama! Barusu!” Ram called.
+“Emilia-sama! Barusu!”
 
 It came just as he tried to squeeze something out of the mess in his head. A sharp, urgent voice cut in from the side, blotting out Subaru’s anguish. Still held in Emilia’s embrace, he could not turn toward it at once. Above him, Emilia recognized the person and murmured, “Ram.”
 
 “What is it? I’m having a reaaally important talk with Subaru right now…”
 
-“Ram can see that. But please interrupt it. This is urgent.”
+“I can see that much for myself, but please interrupt it. It is an urgent matter.”
 
 “O-okay…”
 
@@ -282,11 +282,11 @@ Then he and Emilia turned to face Ram.
 
 Part of him wanted to throw the swelling feeling at Ram: she had seen him in an embarrassing state, or her timing was awful. He had just reflected on that, yet he truly hated that he could not immediately pull himself together.
 
-But Ram had no room to tease the two of them embracing or to show consideration for Subaru, who had nowhere to put his feelings after being seen. 
+But Ram had no room to tease the two of them embracing or to show consideration for Subaru, who had nowhere to put his feelings after being seen.
 
 “Ram, what happened?” Emilia asked.
 
-“…It’s urgent. Please come to the library on the Third Floor at once. Beatrice-sama has found something terrible.”
+“…It is an urgent matter. Please come to the library on the Third Floor at once. Beatrice-sama has found something terrible.”
 
 “Beatrice did?”
 

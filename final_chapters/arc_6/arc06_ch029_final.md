@@ -12,13 +12,13 @@ Not that he even knew if this could be called a contest of *swordsmanship*. It w
 
 White light washed the already white space in a fiercer white.
 
-The principle behind it was unknown. Perhaps this was possible because the man boasted that his stroke could cut even light, or perhaps it was the work of that swordsman’s defiance of every convention. The slash carried a shock wave with it and swept the space clean.
+The principle behind it was unknown. Perhaps this was possible because the man boasted that his stroke could cut even light, or perhaps it was a feat that only the unconventional swordsman’s own nature could produce. The slash carried a shock wave with it and swept the space clean.
 
 The man in its path was swallowed by the light as well and blown away without any means of resistance.
 
 Then, quite literally in the blink of an eye, the light vanished. Left in the space as the white glare cleared were the tall figure of a redheaded man with one sleeve stripped from his arm—and a purple-haired swordsman sprawled like a corpse.
 
-“Well, well. If it ain’t the small fry,” Reid called.
+“Well, well. If it ain’t the small fry, you,” Reid called.
 
 The redheaded man addressed the speechless Subaru with easy familiarity. As though he had already forgotten the clash of blades just before, not one breath out of place, he showed Subaru his sharklike grin.
 
@@ -34,7 +34,7 @@ Being called by name put the *stick-swinger*—or rather, Reid—in a foul mood.
 
 Subaru had complaints of his own about that wildly misplaced accusation, but he did not let them show in any blatant action. Slowly, without taking his eyes off Reid, he went to the fallen Julius.
 
-“I ain’t gonna catch and eat him. No need to glare that hard.”
+“I ain’t gonna catch and eat you. No need to glare that hard.”
 
 “Sorry, but where I come from, common sense says you don’t look away when you’re dealing with a bear. Julius…”
 
@@ -64,7 +64,7 @@ As he had done barely an hour ago, he forced Julius onto his back. An unconsciou
 
 Leaving Julius alone here was never an option.
 
-“Bring one of the hot women next time. That knockout’ll do.”
+“Bring one of the hot women next time, you. That knockout’ll do.”
 
 Without once calling anyone by name, Reid waved them off to the very end.
 
@@ -144,7 +144,7 @@ Subaru’s breath and his feet both stopped for an instant at the certainty in J
 
 Carefully choosing words that would keep the agitation from traveling to the man on his back, Subaru said, “You figured that out? Shaula knew who he was. Naturally she would, since she knew him four hundred years ago, but it looks like she really wasn’t kidding about being scared of him. She passed out the second she saw his face, and apparently that’s why.”
 
-“There was plenty from which to discern it. Flame-red hair and blue eyes. Swordsmanship of that caliber… If swordsmanship is the right word. I could not even make him draw his sword. Let me call it simply exceptional strength. The expression *stick-swinger* is also used of him in the records.”
+“There was plenty from which to discern it. Flame-red hair and blue eyes. Swordsmanship of that caliber… If swordsmanship is the right word. I could not even make him draw his sword. Let me simply call him a man of real ability. The expression *stick-swinger* is also used of him in the records.”
 
 “Don’t tell me people called him that back then because he fought with chopsticks.”
 
@@ -214,7 +214,7 @@ It was difficult to call the result a straightforward victory.
 
 As a Trial, Emilia had made the examiner Reid acknowledge her resolve and ability, but the truth of what happened would be difficult to explain to anyone who had not witnessed it. No one but Emilia could have won the same way.
 
-“Anyway, a bunch of complicated factors came together, and Emilia cleared the Trial. But he says only the person who passes gets to go through. If all of us are going up, we all still have to beat him. If anything, it’s worse.”
+“Anyway, a bunch of complicated factors came together, and Emilia cleared the Trial. But he says only the person who passes gets to go through. If all of us are going up, we all still have to beat him. If anything, it’s downright nasty.”
 
 No answer came.
 
@@ -374,7 +374,7 @@ Once he established the pace, Julius had no chance to object.
 
 Julius said nothing.
 
-“But right now, there’s no reason you need to walk down these stairs—these stupidly long stairs—all by yourself. I’ll lend you a shoulder. And I won’t call it a debt.”
+“But right now, there’s no reason you need to walk down these stairs—these stupidly long stairs—on your own, all by yourself. I’ll lend you a shoulder. And I won’t call it a debt.”
 
 Talk of debts was ridiculous.
 

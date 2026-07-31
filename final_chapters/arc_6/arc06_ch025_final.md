@@ -1,4 +1,4 @@
-# Chapter 25 — The One Waiting on Electra
+# Chapter 25 — The One Awaited on Electra
 
 There was a woman. One woman.
 
@@ -50,7 +50,7 @@ Then, alone in the dwelling, the woman let out a long, long breath. For the firs
 
 No one would ever disturb her again. In a place where neither thought nor action was required, she fell asleep.
 
-And the Witch of Sloth went on indulging in endless sleep, in peace without end.
+And the Witch of Sloth went on indulging in endless idle slumber, in insatiable peace.
 
 ***
 
@@ -72,7 +72,7 @@ For some reason, those same familiar faces brought Subaru a curious sense of rel
 
 “Wanted to feel like you were really here… Ahem. Never mind that. Sorry.”
 
-He gave the suspicious Beatrice an ingratiating smile and released the hand he had been kneading. Then he faced everyone in the room again and pointed to the grand staircase behind him.
+He gave the suspicious Beatrice an ingratiating smile. Then he faced everyone in the room again and pointed to the grand staircase behind him.
 
 “Anyway, setting that aside… This grand staircase wasn’t here from the start and we all just happened to miss it, right?”
 
@@ -122,7 +122,7 @@ Unlike the stairs they had climbed to reach the Fourth Floor, the grand staircas
 
 “Or maybe it only looks like it goes to the Second Floor, and it actually leads somewhere completely different,” Emilia suggested. “Would that be too mean?”
 
-“This tower’s corrupting Emilia-tan’s innocent heart and staining it with more and more mean-spirited thoughts. We need to clear this place fast.”
+“Stay in this tower and there’s a real danger Emilia-tan’s innocent heart gets corrupted and stained with more and more mean-spirited thoughts. We need to clear this place fast.”
 
 Emilia tilted her head, unable to understand him. Yet she had been the one whose words led them to discover this grand staircase, just as her words had first provided the clue they needed to clear the Third Floor.
 
@@ -172,11 +172,11 @@ In any event, much of the exchange between Emilia and Anastasia left Subaru puzz
 
 “Honestly, if it’s as nasty as the one on the Third Floor, I’m not so confident.”
 
-To put it plainly, Subaru had cleared the Trial on Taygeta only because it happened to concern stars and constellations and landed squarely within his knowledge. It had been a difficult question that required knowledge of the constellations from Subaru’s original world. That fact had led him to conclude that Flugel, the designer of the tower, was a modern person summoned from another world just as Subaru had been.
+To put it plainly, Subaru had cleared the Trial on Taygeta only because it happened to concern stars and constellations and landed squarely within his knowledge. It had been a difficult question that required knowledge of the constellations from Subaru’s original world. That fact had led him to suspect that Flugel, the designer of the tower, was a modern person summoned from another world just as Subaru had been.
 
 In that respect, there was a good chance the Second Floor’s Trial would also require modern knowledge, which might make Subaru useful. But—
 
-“If it asks for knowledge I don’t have, we’re in trouble… Flugel or not, tell me to explain German history and I’m stumped.”
+“Unlike the Third Floor, if it asks for knowledge I don’t have, we’re in trouble… It’s Flugel we’re dealing with—tell me to explain German history and I’m stumped.”
 
 He could not voice that vague unease under the expectant eyes around him. Subaru was weak to those looks from Emilia and Beatrice. They made him want to dredge up whatever scraps of German history or anything else he lacked and somehow make it work.
 
@@ -460,7 +460,7 @@ The click of a tall shoe taking one step forward and the man’s ill-tempered gr
 
 The elegant knight who had stepped forward struck the floor with the heel of a white shoe. Julius had picked up the sword Subaru dropped when he fell, and his expression was taut.
 
-The man saw Julius and twisted one corner of his mouth with irritation. “Haaah?”
+“Haaah?” The man saw Julius and twisted one corner of his mouth with irritation. “The hell’re you? An’ where is this? You makin’ fun of me, you?”
 
 “No, we are not mocking you,” Julius said, his vigilance plain despite the courtesy of his manner. “We, too, are bewildered. You appeared here without warning. I ask that you understand why caution is unavoidable.”
 
@@ -544,7 +544,7 @@ Before the battle—before the Trial—began, Julius introduced himself with pro
 
 The man narrowed his lone blue eye with delight. An abnormal sword aura poured from him.
 
-“Ain’t got a name to give. I’m just a stick-swinger.”
+“Ain’t got a name to give. I’m just a *stick-swinger*.”
 
 The Trial of Electra, the Second Floor of the Great Library Pleiades.
 

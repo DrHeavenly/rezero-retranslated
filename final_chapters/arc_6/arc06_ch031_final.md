@@ -190,7 +190,7 @@ Emilia puffed herself up, bursting with enthusiasm, and Beatrice sighed. Then, s
 
 “Betty will be *interested* to see it, I suppose.”
 
-Beatrice sent Emilia on her way in the place of the Subaru she had reduced to jelly. Her reply reflected the subtle difference between their expectations.
+Beatrice sent Emilia on her way in place of Subaru, who had been reduced to jelly. Her reply reflected the subtle difference between their expectations.
 
 “I’ll call you when the food’s ready, so don’t go too far away.”
 
@@ -238,7 +238,7 @@ That said, the place was called a Watchtower. No one could have expected its hab
 
 “Hard to say without a map, but if we had one, this layout would definitely make me sick,” Subaru said. “I really hate buildings that were a mess from the design stage onward…”
 
-“What are you even saying, I suppose?” Beatrice replied. “The Trials themselves are already that malicious. It is far too late to concern yourself with the warped personality of the person who made this tower, in fact.”
+“What are you even saying, I suppose?” Beatrice replied. “The Trials themselves are already that malicious. It is far too late to concern yourself with the warped personality of the person who made this tower. Far too late, in fact.”
 
 “Hey! That was an insult to Master-sama!” Shaula cried. “This little squirt just insulted Master-sama, the guy who built the tower! You gonna stand for that, Master-sama?! Letting her off easy ’cause she’s a runt’ll only make her get cocky! You oughta chew her out with a truly childish lack of restraint! Then you can give me all the spoiling you’ve got left over! Bring it on!”
 
@@ -256,7 +256,7 @@ He could hardly lecture her every time on the difference among Subaru, her maste
 
 “Emilia is younger than Betty, yet treats Betty as a child as though it were the most natural thing in the world. Betty cannot accept this, I suppose…”
 
-“There, there. This is your chance to show her the dignity of her elder.”
+“There, there. This is your chance to show her the magnanimity of her elder.”
 
 Subaru soothed the dissatisfied Beatrice with a strained smile.
 
@@ -288,11 +288,11 @@ Ram delivered the harsh judgment on Julius’s unilateral actions with a cold ex
 
 “…My apologies, Emilia-sama. I shall take greater care in the future.”
 
-Rebuked by Emilia for the cruelty of it, Ram immediately apologized and inclined her head to Julius as well. Once she had withdrawn the words that far, they could press her no further. Nor would it be right to blame Ram for having less composure than usual. She neither disliked nor hated Julius. She simply longed in earnest to save Rem and wanted to devote every part of her heart to doing so.
+Rebuked by Emilia for the harshness of it, Ram immediately apologized and inclined her head to Julius as well. Once she had withdrawn the words that far, they could press her no further. Nor would it be right to blame Ram for having less composure than usual. She neither disliked nor hated Julius. She simply longed in earnest to save Rem and wanted to devote every part of her heart to doing so.
 
 “I have caused grave trouble for you, Ms. Ram, and for everyone else.”
 
-Julius understood that too. He accepted Ram’s cruelty as the consequence of his own conduct, bowed his head without an objection, and let the matter end.
+Julius understood that too. He accepted Ram’s harshness as the consequence of his own conduct, bowed his head without an objection, and let the matter end.
 
 This reckoning was what Julius had wanted when he took their time before the meal. Subaru more or less understood the true motive behind Julius’s independent action. Subaru could forgive him for it, but whether Julius could forgive himself was another matter. This ritual had been a necessary first step.
 
@@ -302,7 +302,7 @@ Subaru nodded at Emilia’s words, and Beatrice did as well.
 
 “Well, I already told you what I wanted to say, so I’ll show a warrior’s mercy and leave it there.”
 
-“Betty shall also show you a warrior’s mercy, I suppose. You may make amends through your work from here onward, in fact.”
+“Betty shall also show you a *warrior’s mercy*, I suppose. You may make amends through your work from here onward, in fact.”
 
 “…Thank you.”
 
@@ -428,7 +428,7 @@ About seventy percent of today’s meal was probably Ram’s accomplishment to b
 
 Shaula folded her arms and nodded deeply at Subaru’s question, thrusting out her ample chest. The wretchedness of a diet centered on Witchbeasts went without saying. Subaru turned to Beatrice and asked her bluntly, “Well?”
 
-“We just talked about how you can’t drink water made with mana polluted by miasma.”
+“We just talked about how you can’t drink water made with mana polluted by miasma,” he added.
 
 “Betty would rather not consider whether Witchbeast meat is good or bad for the body, I suppose. Still, it is not said to be so dangerous that it causes immediate harm, in fact.”
 
@@ -554,7 +554,7 @@ Hard to tell, and yet—
 
 “Julius. Actually, you should wait for Anastasia-san to wake up. I’ll come get you when I’m finished, so do that.”
 
-Julius stopped, but gave no reply.
+Julius said nothing.
 
 “I’ll have you know, I’m pretty sure I’ve regretted things more times than you have. That’s my advice as the expert. Try taking it a little seriously.”
 
@@ -568,7 +568,7 @@ Anastasia occupied the nearer bed. Rem lay on the one farther in.
 
 “And there you are at the very back.”
 
-Patrasche looked up at the visiting Subaru and made a quiet sound in her throat. The pitch-black ground dragon greeted him as naturally as if she had known he would come.
+Patrasche looked up at the visiting Subaru and made a quiet sound in her throat. The pitch-black earth dragon greeted him as naturally as if she had known he would come.
 
 The perceptive Patrasche probably had known. She had already shifted aside on the bed of vines where she lay, opening half of it to make space for Subaru.
 

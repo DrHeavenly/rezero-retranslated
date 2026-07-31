@@ -36,7 +36,7 @@ His parents. His father and mother loved Subaru from the bottom of their hearts.
 
 He knew it. Of course he did. That was why Subaru wanted to disappear.
 
-He could not love himself when his parents loved someone with no worth to be loved.
+Even though his parents loved him, he could not possibly love a self that had no worth to be loved.
 
 *I love you. I love you. I love you. I love you. I love you.*
 
@@ -106,7 +106,7 @@ He had not watched the decisive moment, but the thought of what had become of Ju
 
 Natsuki Subaru was a bringer of plague. Death clung darkly to his existence.
 
-He could almost believe the ridiculous hypothesis that, in exchange for making his own *death* never happen, he forced the misfortune onto those around him.
+He could almost believe the ridiculous hypothesis that, in exchange for making his own *death* never happen, he forced the misfortune onto those around him. That was how much a child of pitch-black fate he was—
 
 “That’s enough.”
 
@@ -122,7 +122,7 @@ They faced one another and looked directly into each other’s eyes.
 
 Before he knew it, the shadow trying to take Subaru in was nowhere around them. Had they escaped it while running? If so, would it appear again if they went back?
 
-It seemed the best thing to erase Natsuki Subaru with his existence.
+That shadow, it seemed, was the most fitting thing to erase Natsuki Subaru, existence and all.
 
 “Why did you come save me? It’s strange. You too thought I was a fake… That’s why you locked me in an ice cage and tried to kill me.”
 
@@ -136,7 +136,7 @@ But Subaru’s low intention could not work against Emilia, who looked straight 
 
 In the ice cage, he had confessed the truth of his amnesia as if it were a desperate escape. But no one with sound thinking could believe a story like that. Ram and Echidna had the right reaction. Emilia and the others were more than half fools.
 
-“No, not just that… They’re all fools! In the end… like that, in the end, even Echidna apologized to me… I don’t understand it.”
+“No, that’s wrong… They’re all fools! In the end… like that, in the end, even Echidna apologized to me… I don’t understand it.”
 
 “Echidna, in the end…? Subaru, what happened? Echidna and the others…”
 
@@ -162,17 +162,17 @@ It was exactly what it meant to be all talk. A grand aim spoken aloud, and then,
 
 “If she was going to disappear like that, she shouldn’t have done it. Take me out? She took me out? Either way, it doesn’t matter. If she pulled me out of somewhere that wasn’t here, then she shouldn’t have. If she hadn’t, then…”
 
-She would not have had to see that face when she vanished.
+She would not have had to vanish wearing a face like that.
 
 “Julius too. By now he must be… There are so many terrifying Witchbeasts there, and Reid getting in the way too, and then he says, go, I’m counting on you… Idiot.”
 
 They were all fools. What did they expect?
 
-Counting on him, bringing them back, being sorry for doubting—what were they saying? What would counting on him do? What meaning was there in bringing them back? Was it not natural to doubt him?
+Counting on him, getting his memories back, being sorry for doubting—what were they saying? What would counting on him do? What meaning was there in getting his memories back? Was it not natural to doubt him?
 
 Natsuki Subaru was here because he had betrayed everything placed upon him. He alone had survived peacefully, and because that was unbearable, he wanted to disappear.
 
-The biggest fool, the stupidest, most hopeless, most unsalvageable one—that was not Natsuki Subaru, then what was it?
+The biggest fool, the stupidest, most hopeless, most unsalvageable one—if that was not Natsuki Subaru, then what was?
 
 “The first time Subaru and I met was at a place called the Loot House in the royal capital,” Emilia said.
 
@@ -228,7 +228,7 @@ The tremor in Emilia’s voice, her asking, its pleading sound, made it plain. T
 
 Presented with a fact he already knew, Subaru burned with envy and jealousy toward himself.
 
-Why was it you, Natsuki Subaru? Why were you and I so different, Natsuki Subaru?
+Why was it you, *Natsuki Subaru*? Why were you and I so different, *Natsuki Subaru*?
 
 Emilia and everyone must be thinking it: give us back the real *Natsuki Subaru*. You, Natsuki Subaru, should die.
 
@@ -332,7 +332,7 @@ It was an affirmation of Natsuki Subaru.
 
 It would have been easier if she had said he was a fake, if she had demanded the real Natsuki Subaru back, if she had cursed him that way. Because that was precisely what Subaru himself had wanted.
 
-He had wished that, because he could not become the Natsuki Subaru they wanted, they would deny him, erase him, make him never have existed.
+He had wished that, because he could not become the *Natsuki Subaru* they wanted, they would deny him, erase him, make him never have existed.
 
 But Emilia—no, not only her.
 
@@ -372,7 +372,7 @@ At the same time, mockery rose inside him toward *Natsuki Subaru*.
 
 “Hah.”
 
-So that was it, Natsuki Subaru. You fell for a beautiful girl like that.
+So that was it, *Natsuki Subaru*. You fell for a beautiful girl like that.
 
 It was beyond not knowing your place. Why would a girl like that ever look your way? That cool knight, that clever-looking woman, that lovely little girl—and the beautiful girl before him.
 
@@ -468,7 +468,7 @@ In this world that was ending, this world that was beginning, even if they did n
 
 He would remember. He would remember all of it. This time, even if he had to cling to it, he would not forget.
 
-“Even if you forget, I won’t forget you.”
+“Even if you forget—I won’t forget any of you.”
 
 *Keep remembering forever, Natsuki Subaru.*
 

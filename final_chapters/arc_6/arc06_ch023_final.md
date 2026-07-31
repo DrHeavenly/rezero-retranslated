@@ -54,7 +54,7 @@ Given the company, perhaps being tested on knowledge from another world had been
 
 “So, then,” Anastasia cut in.
 
-Subaru sighed at Shaula’s defense, which had defended nothing, and Anastasia cut in while surveying their surroundings. Restlessly touching the scarf at her neck, she looked over one bookcase after another, all packed tight with books.
+Subaru sighed at Shaula’s defense, which had defended nothing, and it was Anastasia, until then surveying their surroundings, who had broken in. Restlessly touching the scarf at her neck, she looked over one bookcase after another, all packed tight with books.
 
 “Thanks to Natsuki-kun, we cleared the Trial… That’s all well and good, but what purpose does this archive serve? I’m mighty curious what sort of books it holds.”
 
@@ -68,6 +68,8 @@ Expectations had been low from the start, but it was probably safe to assume the
 
 “Yeah. …Are you kind of excited about this?”
 
+“There is no such… Well, perhaps there is, I suppose.”
+
 Beatrice had come straight to Subaru’s side and taken hold of his hem, speaking a little faster than usual.
 
 Her eyes gleamed faintly as she gazed around the archive with obvious interest. Realizing the reason, Subaru forgot their situation for a moment and found the sight strangely heartwarming.
@@ -78,7 +80,7 @@ Her eyes gleamed faintly as she gazed around the archive with obvious interest. 
 
 “Besides?”
 
-“It was the place where Subaru seduced Betty by telling her, ‘Choose me,’ in fact. Even if Betty wished to forget it, she never could, I suppose.”
+“It was the place where Subaru wooed Betty by telling her, ‘Choose me,’ in fact. Even if Betty wished to forget it, she never could, I suppose.”
 
 Subaru stared in surprise. Beatrice turned her face away from him, but her averted ears were dyed bright red, making her embarrassment plain.
 
@@ -130,9 +132,9 @@ Emilia nodded, apparently satisfied by Subaru’s theory. Then, without a trace 
 
 Right before Subaru’s astonished eyes, despite what he had just said, she flipped through its pages.
 
-“Hmm. It looks like an ordinary book… I suppose. What’s wrong, Subaru?”
+“Hmm. It looks like an ordinary book… I think? What’s wrong, Subaru?”
 
-“Nothing, that’s fine. I’m just amazed by your nerves of steel, and I’ve fallen for you all over again. I’m the one who said it’d probably be okay, but shouldn’t *I* be the one who goes first?”
+“Nothing, that’s fine. I’m just amazed by your nerves of steel, and I’ve fallen for you all over again. I’m the one who said it’d probably be okay, but, y’know, this is *me* we’re talking about.”
 
 “But if you said it was all right, then it should be all right, shouldn’t it? Did I say something strange?”
 
@@ -508,7 +510,7 @@ Julius had read its contents and probably experienced the same thing Subaru had.
 
 Emilia looked at him from the corner of her eye, and Subaru nodded back with confidence.
 
-He took a fair amount of pride in his memory. When it came to his connections in this world, he remembered everyone from the people of Arlam Village to the old man at the fruit stand in the Royal Capital.
+He took a fair amount of pride in his memory. When it came to his connections in this world, he remembered everyone from the people of Earlham Village to the old man at the fruit stand in the Royal Capital.
 
 There was no Balroy on that list. Anastasia, however, tilted her head at the name and looked as though something had occurred to her.
 
@@ -546,7 +548,7 @@ For one instant, he braced himself for another of those *relived experiences*. B
 
 Julius lowered his eyes under Subaru’s glare.
 
-Touching his dark forelock, the knight said, “There is no one in whom I should place more trust now than those gathered here. Anastasia-sama and you have both given me an emotional support I could not receive even from Reinhard.”
+Touching his own forelock, the knight said, “There is no one in whom I should place more trust now than those gathered here. Anastasia-sama and you have both given me an emotional support I could not receive even from Reinhard.”
 
 “…When you put it that way, it feels kind of gross.”
 
@@ -644,4 +646,4 @@ Setting aside the burr those thoughts left in his mind, Anastasia spread her arm
 
 Correction. The creator of this archive did not have a rotten personality.
 
-It was the absolute worst.
+His personality was the absolute worst.

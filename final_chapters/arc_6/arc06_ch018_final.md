@@ -38,7 +38,7 @@ Would hands be enough? Legs? Perhaps a nose and mouth?
 
 No. Creating and reproducing a single human being was no simple matter.
 
-Natsuki Subaru knew far too little about Natsuki Subaru to create him. Natsuki Subaru was not so simple that he could be fashioned solely from one person’s knowledge and memories. For now, therefore, it was impossible to create any more of him.
+Natsuki Subaru knew far too little about Natsuki Subaru to create him. Natsuki Subaru was not so simple that he could be fashioned solely from one person’s knowledge and memories. For now, therefore, it was impossible to create a more complete Natsuki Subaru.
 
 Yet the incomplete Natsuki Subaru could not perceive what he lacked.
 
@@ -70,7 +70,7 @@ Feeling that this was going nowhere, Subaru turned his back on the two *consciou
 
 Having a body was convenient. It let him show through gesture that he had no desire to talk. The two streams of abuse seemed to continue behind him, but if he paid attention to them, he would see them, so he did not.
 
-Sight functioned even without his turning around. In that case, what he likely needed was not *sight* but the existence of *eyes*. If the opportunity arose, he would keep creating those in mind.
+Sight functioned even without his turning around. In that case, what he likely needed was not *sight* but the existence of *eyes*. If the opportunity arose, he would keep the idea of creating those in mind.
 
 But he had no time to concern himself with such trifles now.
 
@@ -134,7 +134,7 @@ What lay under his head could only be called a pillow. In other words—
 
 “I’m in a bed…”
 
-Saying it aloud, he confirmed that a white towel blanket covered his prone body. On closer inspection, the pillow and mattress did not feel unfamiliar. He had grown quite used to them lately and soon recognized the bedding fitted inside the dragon carriage.
+Saying it aloud, he confirmed that a white towel blanket covered him where he lay. On closer inspection, the pillow and mattress did not feel unfamiliar. He had grown quite used to them lately and soon recognized the bedding fitted inside the dragon carriage.
 
 Which meant this was the dragon carriage they had used to reach the Pleiades Watchtower.
 
@@ -168,9 +168,7 @@ He had been enjoying Emilia’s little groans as he played with her cheek when t
 
 Subaru nearly cried out in joy at their reunion, only for Beatrice to stop him just in time. He clapped his left hand over his mouth and looked down carefully at the still-sleeping Emilia. Her lips worked faintly, and her face relaxed into an oddly happy smile.
 
-*That was close.*
-
-“Beako, c’mere. Let me hug you.”
+“That was close… Beako, c’mere. Let me hug you.”
 
 “What nonsense… I-it cannot be helped, I suppose.”
 
@@ -262,7 +260,7 @@ There was no trace of the inexplicable hatred that had tormented him underground
 
 “Maybe getting away from the miasma fixed it. I don’t like leaving something that frightening alone when we don’t know the cause or the cure, but…”
 
-“Subaru, if you still feel ill or are worried about your condition, you may stay in bed, I suppose. There is no need to hurry and get up. Betty and the others will manage the Trial ourselves, in fact.”
+“Subaru, if you still feel ill or are worried about your condition, you may stay in bed, I suppose. There is no need to hurry and get up. Betty and the others will manage the Trial on their own, in fact.”
 
 “…What?”
 
@@ -306,7 +304,7 @@ Subaru carefully freed his hand from Emilia’s and laid the girl, deep asleep a
 
 The carriage where they had spent more than a month appeared unchanged from just before they were separated. The body bore no major wounds, nor did any part seem broken.
 
-“Unlike you, Betty and the others were unharmed after being swallowed by the break in the Sand Time, I suppose,” Beatrice said. “We were cast out somewhere different from that flower field… Everyone’s faces went far paler when we realized you were not with us.”
+“Unlike you, Betty and the others were unharmed after being swallowed by the break in the Sand Wind, I suppose,” Beatrice said. “We were cast out somewhere different from that flower field… Everyone’s faces went far paler when we realized you were not with us.”
 
 “Including yours.”
 
@@ -406,11 +404,11 @@ Touched by Beatrice’s concern, Subaru tousled her hair in thanks. Her hairstyl
 
 “So this is the sixth floor… Either way, we need to go up, right?”
 
-“Julius and the others are likely in the middle of the Trial now, I suppose. For the moment, you should meet the *Sage* first and hear a detailed account.”
+“Julius and the others are likely in the middle of the Trial now, I suppose. For the moment, you should meet the Sage first and hear a detailed account.”
 
 “The Sage… Oh, now that you mention it.”
 
-Something about that word caught Subaru’s attention. They had come to the Watchtower for the very purpose of meeting the *Sage*, yet Beatrice had not said a word about the person until now.
+Something about that word caught Subaru’s attention. They had come to the Watchtower for the very purpose of meeting the Sage, yet Beatrice had not said a word about the person until now.
 
 “You met the Sage, didn’t you, Beako? What were they like? Did you give ’em hell for pelting us with those prickly white beams?”
 
@@ -504,7 +502,7 @@ Without doubt, it was the last face Subaru had seen before he lost consciousness
 
 This was the person who had attacked the centaur without mercy and slaughtered it. The countless lights she had used against the creature were an attack Subaru knew.
 
-“…Are you the *Sage*?”
+“…Are you the Sage?”
 
 The woman walked toward him in silence, and Subaru asked the question through a dry throat.
 
@@ -520,13 +518,13 @@ At least he had been fortunate enough to encounter the woman while in contact wi
 
 Of course, it was better not to fight at all. He would spare no effort toward that end.
 
-“H-hey… You listening? Look, I hear you’ve been helping my friends, and I’m not planning on being hostile…okay?”
+“H-hey… You listening? Look, I hear you’ve been helping my friends, so you’re not planning on being hostile…right?”
 
 The woman only stared.
 
 “It’s kinda nerve-racking when you don’t say anything, so could you answer…? Or are you one of those people who communicates through telepathy instead of words? That’d be a problem. Ha-ha.”
 
-The presumed *Sage* continued to stare without reacting to Subaru’s words.
+The presumed Sage continued to stare without reacting to Subaru’s words.
 
 The discomfort had reached its peak. Anyone could have heard the extent of Subaru’s confusion in the disarray of his speech. At this rate, the sheer awfulness of the atmosphere might kill him.
 
@@ -582,7 +580,7 @@ Her long ponytail whipped around as she squeezed Subaru with monstrous strength 
 
 “W-wait! Wait, wait! What?! What’re you talking about?!”
 
-“What’s so cruel about that?! You’re the one who gave the order, Master-samaaa. You told me to keep anybody from gettin’ close to the shrine…though the method was sorta different.”
+“‘What’?! That’s so mean! You’re the one who gave the order, Master-samaaa. You told me to keep anybody from gettin’ close to the shrine…though the method was sorta different.”
 
 “That’s not what I mean! *I’m* Master-sama?! What the hell are you talking about?!”
 
@@ -604,7 +602,7 @@ Whatever trauma drove the stubborn woman, she would not release Subaru. Grabbing
 
 “I don’t remember any of that!”
 
-The woman called herself Shaula, but that was supposed to be the name of the tower’s *Sage*. There was no way the great *Sage* of the Pleiades Watchtower could be this incomprehensible woman.
+The woman called herself Shaula, but that was supposed to be the name of the tower’s Sage. There was no way the great Sage of the Pleiades Watchtower could be this incomprehensible woman.
 
 Subaru objected in the strongest possible terms.
 
@@ -626,4 +624,4 @@ Emilia tumbled out through the door of the dragon carriage, her hair wild from s
 
 The noisy shouting continued for some time after Emilia’s awakening.
 
-In the end, their struggle with the Pleiades Watchtower’s provisional *Sage* continued until Julius and the others noticed the commotion and joined them.
+In the end, their struggle with the Pleiades Watchtower’s provisional Sage continued until Julius and the others noticed the commotion and joined them.

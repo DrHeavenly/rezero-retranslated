@@ -2,7 +2,7 @@
 
 “Honestly, Betty was in a cold sweat over it. But Subaru was the one who asked, so Betty put up with it, I suppose.”
 
-“Master-sama’s an immortal. I wasn’t worried a bit. If anything, I figured the second Shorty Number Two got behind Master-sama there was a fair chance she’d blow up and scatter.”
+“Master-sama’s an immortal man. I wasn’t worried a bit. If anything, I figured the second Shorty Number Two got behind Master-sama there was a fair chance she’d blow up and scatter.”
 
 “Ah— uh…”
 
@@ -24,7 +24,7 @@ At the sight of Beatrice and Shaula, Meili whirled on Subaru, thunderstruck. Eve
 
 “Sure, I know Emilia-chan’s way more powerful than her stupidly cute face would suggest, but there’s always the one-in-ten-thousand. If Emilia-chan slipped trying to save me and the two of us went over together, that’s not funny at all.”
 
-At the end of the last loop, Subaru and Emilia had met a fall from a height together. He had pulled her in close, and he had not saved her. It was lodged deep in his heart. If the same situation came again, he wanted to claim he would at least shove Emilia somewhere safe this time, but there was no point staking anything on his own capacity to act at the extremes, a thing on which no data could be gathered.
+At the end of the last loop, Subaru and Emilia had met a fall from a height together. He had pulled her in close, but he had not been able to save her. It was lodged deep in his heart. If the same situation came again, he wanted to claim he would at least shove Emilia somewhere safe this time, but there was no point staking anything on his own capacity to act at the extremes, a thing on which no data could be gathered.
 
 “So I took steps to keep even the one-in-ten-thousand from happening. Two of them below us—Beatrice and Shaula—watching, and I figured we’d be all right for now.”
 
@@ -66,7 +66,7 @@ A smile joined the look from under her lashes, and Subaru’s breath caught at t
 
 Still smiling, she let the nonsense slide straight past her, and Subaru’s shoulders dropped. Just then the two who had finally finished the climb caught up with the three of them.
 
-“Again: Betty is relieved that nothing happened.”
+“Again: Betty is relieved that nothing happened, I suppose.”
 
 “‘Nothing happened’ is a little misleading, though. Figure a whole lot of consciousness-raising went on inside Meili, and… you get a nothing that counts as a something.”
 
@@ -106,7 +106,7 @@ While he was lost in thought, Shaula had come to stand right beside him and put 
 
 “Don’t ask me alarming stuff like that. …It’s fine. As for punishment, Meili’s already taken hers. But nobody ever properly taught her the part about why she was being punished, and that’s why she’s like she is. So that’s what gets taught from here on.”
 
-“Master-sama said as much yourself, but what if she goes for you again after all that?”
+“Master-sama said as much yourself, but what if she tries to kill you again after all that?”
 
 “Then I’m one seriously bad teacher. But I’m not doing it on my own.”
 
@@ -154,7 +154,7 @@ Meili’s face screwed up magnificently.
 
 ***
 
-The room they used for meals and for talking things over—call it the Great Room—and the first to greet Subaru and the rest as they came back into it was Ram, standing there with a hand on her hip.
+There was a room they used for meals and for talking things over—call it the Great Room—and the first to greet Subaru and the rest as they came back into it was Ram, standing there with a hand on her hip.
 
 “I see. It’s been settled without incident. Not bad work. I’ll praise you for it.”
 
@@ -198,7 +198,7 @@ Subaru turned toward the voice with his cheek twisted into a grin. Julius stood 
 
 “Julius, did you have a stomachache?”
 
-“Emilia-sama, I would advise against taking his words too seriously. He is your first knight, and no one’s position deserves more of your trust, that is beyond question, but at times his conduct does go past what one can overlook…”
+“Emilia-sama, I would advise against taking his words too seriously. He is your First Knight, and no one’s position deserves more of your trust, that is beyond question, but at times his conduct does go past what one can overlook…”
 
 “Hey, hey, don’t go filling Emilia-chan’s head with junk. You’re the one who wasn’t here in the first place. I say ‘bathroom’ one time and this is the treatment I get.”
 
@@ -230,7 +230,7 @@ He did not want to make them look straight at the reality that they were losing 
 
 “Mm-hm, none. Let’s do our best.”
 
-“Betty has some resistance to that ‘best-buddies team’ name.”
+“Betty has some resistance to that ‘best-buddies team’ name, I suppose.”
 
 Emilia and Beatrice agreed at opposite extremes with the fist Subaru raised, and the rest looked to have no objection either, which was a relief.
 

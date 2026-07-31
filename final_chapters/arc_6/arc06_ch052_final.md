@@ -18,7 +18,7 @@ The stick was not scorched because he swung it faster than it could be scorched.
 
 Reid had resumed the Trial, reveling in a mad situation as though it were spring at its height.
 
-“There, there, there, there, there, there, there! What’s wrong, you? You gonna play, you? It ain’t like last time. This is your chance, you! Use your friends around you and pay me back a little! C’mon, c’mon, c’mon, c’mon, c’mon, c’mon, c’mon!”
+“There, there, there, there, there, there, there, there! What’s wrong, you? You gonna play, you? It ain’t like last time. This is your chance, you! Use your friends around you and pay me back a little! C’mon, c’mon, c’mon, c’mon, c’mon, c’mon, c’mon, c’mon!”
 
 Reid held a stick in each hand and spat as he roared through the flames. His blue eyes glared at Julius, who was likewise surrounded by fire.
 
@@ -56,7 +56,7 @@ Flesh and bone made a raw sound. It was rougher treatment than Reid had given Su
 
 The burning enormous bodies and rampaging hooves turned the Fifth Floor into a furnace of hell. Seeing Julius alone resist despair as a human being, Reid gave a cruel smile as though he had gotten exactly what he wanted.
 
-The Witchbeasts had no basis to judge and saw Julius and Reid alike as enemies. But anyone with intelligence could see which was more troublesome than fire.
+The Witchbeasts had no basis to judge and saw Julius and Reid alike as enemies. But which of them was the greater danger would have been plain as day to anything with intelligence.
 
 Bleeding, his usual elegance ruined, Julius’s sword weathered the beasts’ assault and steadily cut down one enemy after another. Reid did not lose his cool expression as he harvested their lives like the reaper with physical skill equal to or beyond Julius’s.
 
@@ -74,7 +74,7 @@ The impact ran through the tower. The Witchbeasts gave high cries to welcome the
 
 Julius met the onrush of death by sliding his upper body backward along the ground, kicking away hooves with his long legs, and springing up. In the same movement, he used the centaurs’ torsos and shoulders as footholds to break through their encirclement, then aimed his left hand at a group of beasts showing an opening.
 
-Nothing happened. Julius clenched the extended hand, anguish on his face. The Witchbeasts turned and moved to rush the opening he had shown—
+Nothing happened. Julius clenched the extended hand, anguish on his face. The Witchbeasts turned and moved to close on Julius, who had let the opening slip—
 
 “Even now, you still ain’t givin’ it all you got, you.”
 
@@ -108,7 +108,7 @@ Reid seemed to think something similar. He folded his arms.
 
 Julius ground his back teeth. Fury rose in him at Reid’s attitude, but he hesitated to show it. If he erupted now, negotiating with Reid would be over. Then they would be fighting on two fronts again: Witchbeasts and Reid. His reason must have told him that.
 
-Seeing Julius hesitate for an instant, Reid muttered as though deeply disappointed, “That nature of yours really is hopeless.”
+Seeing Julius hesitate for an instant, Reid muttered as though deeply disappointed, “That nature of yours is hopeless.”
 
 How much pain had that produced in Julius? The complicated swirl that crossed his eyes and face was like a child whose mountain peak had vanished behind clouds. No one but him could know the pain in his heart.
 
@@ -118,7 +118,7 @@ But to an ordinary man looking down upon the battlefield from above, the hellfir
 
 Watching the battle on the Fifth Floor from directly overhead, Natsuki Subaru realized his attention had been seized by the floor below so completely that he had forgotten to breathe.
 
-Below, the melee between Reid, Julius, and the Witchbeasts was a realm so far beyond him that even considering whether he could intervene was presumptuous.
+Below, the melee between Reid, Julius, and the Witchbeasts was in a realm where even the thought of a lump of mediocrity like Subaru breaking into it was presumptuous.
 
 His amazement and awe at the extraordinary Reid were no longer worth mentioning. Set them aside.
 
@@ -164,9 +164,9 @@ His gaze had gone upward, to Subaru, who had frozen after giving warning.
 
 Their eyes met across the long height between them. They were far enough apart that their faces could not be seen clearly, but Subaru saw the complicated feelings in Julius’s yellow eyes and let a groan out at the back of his throat.
 
-Doubt, confusion, hesitation, concern. Emotions in many dark shades swirled in his eyes. They pierced Natsuki Subaru’s nameless guilt, and then—
+Doubt, confusion, hesitation, concern. Emotions in many dark shades swirled in his eyes. They pierced Natsuki Subaru’s nameless guilt, and then—and then, to a Subaru who wanted nothing more than to flee from it that instant, Julius—
 
-“Entrust Echidna—entrust Anastasia-sama to you!!” Julius shouted.
+“Echidna—Anastasia-sama—I’m counting on you!!” Julius shouted.
 
 He pointed his knight’s sword at Subaru—no, past Subaru, as though indicating the whole Fourth Floor—and shouted it.
 
@@ -218,7 +218,7 @@ Was that why he had fled so desperately?
 
 Regardless of the words Julius had given him, entrusted to him—
 
-“Subaru!” Beatrice called.
+“Subaru!”
 
 The sudden call forcibly stopped Subaru’s mindless run. He halted, nearly falling, and realized the voice had come from a side passage he had passed without noticing.
 
@@ -228,7 +228,7 @@ Someone ran toward him from around the corner.
 
 “Beatrice!? And…”
 
-Beatrice lifted her dress’s hem and ran toward him with a desperate face. Following Julius, confirming she was safe filled Subaru with relief and surprise at once.
+Beatrice lifted her dress’s hem and ran toward him with a desperate face. After Julius, she was the second whose safety was confirmed, and that filled Subaru with relief and surprise at once.
 
 But the surprise did not end there. Behind her came—
 
@@ -272,7 +272,7 @@ But he accepted the danger to his life as natural. From Echidna’s position, wa
 
 “…Even so, I cannot trust him! He is outside the cage in this situation! How can I believe him? He cannot give an explanation that would satisfy me!”
 
-Echidna’s face overflowed with emotions Subaru had never seen from her before. She seemed cornered, desperately trying to remove the threat before her.
+Echidna’s face overflowed with emotions Subaru had never seen from her before. She seemed cornered, desperately trying to remove the threat before her. She was desperate. She had been made desperate.
 
 So many Witchbeasts had emerged below; the entire tower was in danger. Looking at her eruption of feeling, which was understandable in that situation, Subaru suddenly thought:
 
@@ -320,21 +320,21 @@ Beatrice tugged on his sleeve, looking at the expressionless Subaru from the sid
 
 “…You lost your memories. Do you still intend to keep up such a poor performance? Knowing that Ram’s memories of her sister vanished, that Julius was forgotten, that so many had their memories of dear people erased, you still keep up such a cruel performance!”
 
-“A performance!? You call it a performance!? Don’t screw with me! If it were a performance, I’d put myself in a better role! Who—who would choose to become Natsuki Subaru!? I can’t become this disgusting bastard!!”
+“A performance!? You call it a performance!? Don’t screw with me! If it were a performance, I’d put myself in a better role! Who—who would choose to become *Natsuki Subaru*!? I can’t become this disgusting bastard!!”
 
 Subaru’s mind was nearly coming apart. His fury blotted out even Echidna’s anger.
 
-If he had the freedom to choose, if he had time to choose, who would ever think of becoming Natsuki Subaru? Who would want to become something so warped and unbearable?
+If he had the freedom to choose, if he had time to choose, who would ever think of becoming *Natsuki Subaru*? Who would want to become something so warped and unbearable?
 
-Who would ever wish to become Natsuki Subaru?
+Who would ever wish to become *Natsuki Subaru*?
 
-“You all don’t know a damn thing! Who am I!? I lost everything! I was coming home from the convenience store! The only person I remember speaking to today was a clerk! Then suddenly another world? A tower in the sand? Corpses! A Trial! A fake! Natsuki Subaru! Don’t screw with me! Don’t screw with me!”
+“You all don’t know a damn thing! Who am I!? I lost everything! I was coming home from the convenience store! The only person I remember speaking to today was a clerk! Then suddenly another world? A tower in the sand? Corpses! A Trial! A fake! *Natsuki Subaru*! Don’t screw with me! Don’t screw with me!”
 
 Beatrice and Echidna stared at Subaru’s exploding feelings, frozen wide-eyed. They could not understand. They could not understand his pain.
 
 Once, he had told them this was another world. But they had not truly understood the *other world* Subaru meant. There was a divide that could not be filled.
 
-Subaru was not the Natsuki Subaru they wanted.
+Subaru was not the *Natsuki Subaru* they wanted.
 
 And they could never be the salvation Subaru wanted.
 
@@ -378,7 +378,7 @@ But that had nothing to do with the salvation Subaru wanted.
 
 Echidna turned her back, and Beatrice respected her decision. As Beatrice tried to lend Subaru her small shoulder, he watched Echidna’s retreating back.
 
-*Entrust Echidna—entrust Anastasia-sama to you!!*
+*Echidna—Anastasia-sama—I’m counting on you!!*
 
 “What do you mean by this?”
 

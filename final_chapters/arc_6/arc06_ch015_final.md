@@ -22,7 +22,7 @@ And once it did, Ram would regret what she had said.
 
 She had claimed Subaru had neglected Rem, that Rem meant nothing to him. Selfish, baseless nonsense. She had wounded his heart with those thoughtless, utterly misguided words, and he would make her pay for them with her life.
 
-“This is your fault. Yours. Yours, yours, yours!”
+“This is your fault. Yours, yours, yours!”
 
 He hated Ram. Hated Ram. Hated Ram.
 
@@ -34,7 +34,7 @@ Feeling the heat of her blood against his fingertips, Subaru panted as Ram glare
 
 Once he had strangled her, he would gouge those eyes out. He decided that then and there.
 
-“I’ll tear you apart, you fucking bitch. Just thinking that you looked at me with a face exactly like Rem’s makes me sick.”
+“I’ll tear you apart, you fucking bitch. …Just thinking that you—that someone like you—looked at me with a face exactly like Rem’s makes me sick.”
 
 Ram’s lips moved soundlessly.
 
@@ -92,7 +92,7 @@ Subaru jabbed a finger at Ram and spat the words, but Anastasia only looked exas
 
 “What a foolish question. Barusu’s behavior is too much to bear. My patience has reached its limit. If he values nothing but himself, I’ll give him exactly what he wants and cast him alone into the darkness.”
 
-“I’m amazed you can even say it. Drop dead.”
+“I’m too appalled to speak. Drop dead.”
 
 “She’s hopeless too, huh? What is this? This is far too much for me to handle…”
 
@@ -126,7 +126,7 @@ Ram’s reaction upon hearing that was perfectly straightforward.
 
 Ram snorted and delivered her answer with heartfelt contempt.
 
-There it was. Her chance at forgiveness had been lost forever.
+That was her answer. Her chance at forgiveness had been lost forever.
 
 “You heard her. Stay out of the way. I’ll make sure there’s only one face like Rem’s left in this world.”
 
@@ -164,7 +164,7 @@ Something plunged into the left side of Ram’s chest—a broad-bladed knife cle
 
 “I compared the two of ya and decided which one was more useful. Forgive me, won’tcha?”
 
-With practiced ease, Anastasia twisted the knife and pulled it free of the wound. Ram looked down at the mortal injury in her left breast, blood spilling from the corner of her mouth. Then she raised her eyes to Anastasia, who lifted one hand and smiled, and collapsed.
+With practiced ease, Anastasia twisted the knife and pulled it free of the wound. Ram looked down at the mortal injury in her left breast, blood spilling from the corner of her mouth. Then she looked up at Anastasia, saw the girl lightly raise a hand and smile, and collapsed.
 
 Ram crumpled limply onto the sand. The dry grains drank the blood pouring out of her.
 
@@ -304,7 +304,7 @@ Already small, Anastasia had lost half her body and an enormous quantity of bloo
 
 Subaru did not spare her a glance. He pressed a hand to the wound in his right shoulder. His vision flashed with the pain, and the blood loss sent his heart racing as though it might burst, but the injury was not fatal.
 
-Nauseated with tension, his thoughts belatedly caught up.
+Nauseated with tension, Subaru arrived at the thought far too late.
 
 The strike that had killed Anastasia—
 
@@ -388,7 +388,7 @@ Subaru wiped his face roughly with his sleeve and looked around.
 
 He did not know how long he had spent writhing in agony. Yet he could not possibly have been allowed enough time to do so.
 
-Something had happened. Something that had spared him—
+Something had happened, and so he—
 
 “Patrasche?”
 

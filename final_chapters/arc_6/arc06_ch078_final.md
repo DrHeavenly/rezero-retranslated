@@ -1,625 +1,685 @@
 # Chapter 78 — Four Corners
 
-“All right? The tower’s in a seriously bad state right now. How bad? It’s like the other player has taken all four corners in Othello.”
+“Listen up. Right now this tower is in a seriously bad way. How bad, you ask? We’re talking about a game of Othello where the other guy has taken all four corners.”
 
-“That is… extremely bad,” Ram said, her expression clouding as Subaru raised one finger and began his solemn explanation.
+“That is… quite bad indeed.”
 
-Emilia and Beatrice, listening to the same explanation, grew serious as well.
+Subaru held up one finger and began the explanation with a solemn face, and Ram’s expression clouded over. She was not the only one turning grave. Emilia and Beatrice, listening to the same explanation, were too.
 
-Othello—or Reversi, which was probably the more considerate name to use—was a board game in which players fought over sixty-four squares, eight by eight, with black and white pieces.
+Othello. Reversi was the more considerate name for it, out of regard for various parties, but it was a board game in which two players used white and black pieces to fight over a board of eight by eight, sixty-four squares.
 
-It was knowledge from Subaru’s old world, naturally. But it was easy enough to reproduce here that he had brought it to Roswaal Manor fairly early on. It became a major craze, and Emilia in particular had given it rave reviews.
+It was naturally a scrap of the knowledge Subaru had brought from his original world, but as these things went it was relatively easy to reproduce on this side, so it had been carried into Roswaal Manor at a fairly early stage, kicked off a considerable movement, and won rave reviews from Emilia in particular.
 
-That was why the gravity of his explanation had reached them. In Othello, losing all four corners meant utter desperation.
+Which was why the gravity of what he had just said got across to Emilia and the others properly. In Othello, having all four corners taken meant your situation was hopeless.
 
-Ram had not participated much, but when she did, she was literally demonically strong. Which figured.
+Ram had rarely joined in, though on the odd occasion she played she was strong as an oni, literally, so that was only to be expected.
 
-Anyway—
+In any case—
 
-“All four corners is an outrageous situation, I suppose. Even as a handicap, it is too much.”
+“Four corners is an outrageous state of affairs, I suppose… Even as a handicap, that is going much too far, in fact.”
 
-“If I were given that many corners, even I could win while running around in a panic…”
+“If someone handed me that many corners, even I might win, all in a tizzy…”
 
-“You don’t hear ‘running around in a panic’ much these days.”
+“You don’t hear *in a tizzy* these days…”
 
-“Subaru! Say that again.”
+“Oh! Subaru, that just now, say it again. One more time.”
 
-“Later. Later.”
+“Later. Later, okay?”
 
-Emilia looked disappointed at having her request refused after pouncing on Subaru’s customary jab. He felt a little guilty seeing it, but flirting could wait. As he kept saying, it was time to deal with the situation first.
+Emilia had bitten at Subaru’s standard bit of quipping, and when the request was rejected she looked sorry about it. That stirred up guilt in him, but as he kept having to remind himself, flirting went to the back of the queue.
 
-“The four corners are the two Gluttonies in the tower, the pack of Witchbeasts they called here, and… this is hard to say, but one of our companions. Though whether that is the right word is up for debate.”
+Cracking the situation open came first. And to that end—
 
-“?”
+“The four corners. There’s the two of Gluttony inside the tower, and the horde of Witchbeasts they called in. And then, this is a hard one to say, but one of our own… ah, whether that’s the right way to put it is open for debate.”
 
-He hesitated at the fourth corner. He did not have an easy answer for what to call the girl who had unintentionally become it.
+A questioning look came back at him.
 
-‘Acquaintance’ was not too distant. Their connection was not so thin as fellow travelers forced into the same boat. But had they shared enough fate for him to call her a companion? At least from Subaru’s side, perhaps unconscious, unlicensed master and pupil was an adequate explanation.
+He had reached for the fourth corner and hesitated for a moment over the words to follow.
+
+That was because there was no easy answer inside Subaru as to what was the correct way to describe her, the one who, without meaning to, stood in their way as the fourth corner. They were nearer than “acquaintances.” Nor was the tie so thin as fellow travelers forced into the same boat. But had they shared enough fate for him to flatly call her a comrade? At least for Subaru, master and disciple might do as a description, unrecognized by either of them and licensed by nobody.
 
 But what was she to Emilia and the others?
 
-“Did something happen to our companion, Shaula?” Emilia asked.
+Into the gap in Subaru’s hesitation, though—
 
-Subaru had no immediate answer.
+“One of our own? Did something happen to Shaula?”
 
-“Subaru?”
+He had no answer ready.
 
-“No, it’s nothing. That’s right. Shaula.”
+“Subaru? What is it?”
 
-Emilia had slipped in the word so casually that Subaru could only nod. Beatrice and Ram did not find anything strange in her understanding either.
+“No, it’s nothing. That’s right. It’s Shaula.”
 
-Regardless of whether Emilia had her memories, their recognition was the same. In their minds, Shaula’s position had been recorded as friendly.
+Slipped in so lightly, as if it were nothing at all, that Subaru only nodded back at Emilia. And it was not just her. Beatrice and Ram felt nothing strange about the way Emilia had put it, either.
 
-*Am I an idiot? No, I am an idiot.*
+Whether or not Emilia had her *memories*, on that point their understanding did not differ. Which was proof that inside them, Shaula’s position was engraved as a friendly one.
 
-Stumbling over something so obvious was Natsuki Subaru’s bad habit. He would reflect deeply. And Natsuki Subaru’s good point was that he could use that reflection and work harder.
+“Am I an idiot? No. I *am* an idiot.”
 
-For every insult, one compliment. Ideally, a hundred compliments. The true ideal was ten thousand compliments without a single insult.
+Tripping over the obvious was Natsuki Subaru’s bad habit. Great and searching self-reproach was called for. And putting that self-reproach to use and pushing on afterward was Natsuki Subaru’s good point.
 
-“Anyway, Shaula. Before that, do you remember the rules inside the tower? The things we were told not to break?”
+One insult, one compliment. Ideally, one insult, a hundred compliments.
 
-“Yes. There were rules: do not finish the Trials, do not obey the rules of the Trials, do not show respect to the archive, do not damage the tower. Breaking those was the violation, I suppose,” Ram answered smoothly.
+About that much was right. The true ideal was not a single insult and ten thousand compliments.
 
-“Exactly.”
+“Anyway, about Shaula. Before that, do you remember the rules inside the tower? The things we’re not allowed to break, there was an explanation about them.”
 
-Subaru snapped his fingers, pointed down with that same hand, then made the fingertip circle to indicate the whole tower.
+“Yes, there was. Leaving the Trial unfinished, not keeping to the Trial’s rules, showing no respect to the archive, not damaging the tower… those were the violations of the rules, weren’t they.”
 
-“Break one of those rules, and the fourth corner appears. I don’t know which one got broken, but one did. Then…”
+“Exactly that.”
 
-“As she said, she bares her fangs at Ram and the others. Troublesome.”
+Subaru snapped his fingers at Ram, who had listed them off without a stumble, and with the same finger pointed at his own feet. Then he turned the fingertip in a circle to take in the tower as a whole.
 
-With her usual hand on her elbow, Ram shut one eye as she envisioned the worst.
+“Those rules. Break them and the fourth corner shows up. I don’t know specifically which one gets broken, but one of them will be. And when it does…”
 
-Subaru knew Shaula’s battle strength from the loop in which she had killed him. Emilia and the others knew it too, after being relentlessly sniped from afar across the sand sea.
+“She bares her fangs at us, exactly as she said she would. How troublesome.”
 
-“That airheaded girl is terribly capable, I suppose. Being shot from far away and unable to do anything was worse, but it is still bad if she becomes our enemy.”
+In her usual pose, holding her own elbow, Ram closed one eye and assumed the worst.
 
-Ram and Beatrice crossed their arms, frowning. Quick understanding saved him the trouble of lengthy explanations.
+Subaru had lived through a round in which Shaula was his cause of death and knew perfectly well how high her combat power was, and Emilia and the others, who had gone on taking sniper fire from far off across the sand sea, knew it just as well.
 
-Emilia alone, her adorable face free of any wrinkle, raised her hand.
+“That vacant girl has considerable ability for all that, I suppose. Better than being shot at from a distance with nothing we can do about it, but it is no less awful having her turn on us, in fact.”
 
-“But it’s Shaula, right? Can’t we persuade her by talking? Shaula is reaaally attached to Subaru, and if Subaru explains as hard as he can…”
+Arms folded, Ram and Beatrice both creased their brows.
 
-“I want that peaceful solution too. But Shaula probably won’t come to the negotiating table. The part where she’s attached to me hasn’t changed… in the broad sense.”
+Quick understanding saved an enormous amount of explaining, which was a help. Among all those sour faces, only Emilia raised her hand, the world’s cutest face still untouched by any crease.
 
-“Then Barusu is the concentrated target. At least we know where to aim.”
+“But it’s Shaula we’re talking about, isn’t it? Can’t we talk to her somehow and persuade her? Shaula is reaaally fond of Subaru, so if Subaru talked to her with all his heart…”
 
-It could also be seen as his weakness being targeted, but Subaru agreed with Ram. It was easier to plan for Shaula coming after him desperately than for her to hide through the tower and leave them unable to tell who she would attack.
+“That peaceful resolution is what I want too, but it looks like getting Shaula to the negotiating table is going to be tough. As for her being fond of me… in the broad sense, that part hasn’t changed, I guess.”
 
-“So the four corners are two Gluttonies, a pack of Witchbeasts, and Shaula attacking us,” Beatrice summarized.
+“Which means Barusu will be targeted, and intensively. Being able to narrow the target down suits me very well.”
 
-“We’ve handled two of them already. That’s thanks to Beako’s direction.”
+You could also read it as the weakest link being singled out, but Subaru agreed with Ram’s thinking.
 
-While Subaru had crouched in Taygeta’s archive, smart and adorable Beatrice had led people around and worked frantically to address the damage through the tower.
+Having her lurk anywhere she liked inside the tower, nobody knowing who would be attacked next—rather than a situation like that, Subaru being charged at headlong made countermeasures easier to work out.
 
-Sending Meili to the balcony overlooking the Witchbeasts, joining Emilia and Ram as they went to bring Rem out of the Green Room—those had all been part of it. Unfortunately, Emilia and Ram met Lye on the way, and Emilia had had her name eaten.
+Summing the problem up, then—
 
-“No, it’s all right. Subaru remembered me, so I’m completely fine. You forget promises all the time, but you remembered me properly. That made me reaaally happy.”
+“Two of Gluttony and the horde of Witchbeasts, plus Shaula coming at us. Four corners, isn’t it.”
 
-“Mm. Why did that suddenly feel like being stabbed in the back?”
+“Two of those corners are already handled. That part’s thanks to Beako’s command.”
 
-“Your everyday conduct appears to be showing, I suppose. That girl understands you well too. Not as well as Betty does, of course.”
+While Subaru was crouched in the Taygeta archive, the clever, adorable Beatrice had taken each of them in hand and run herself ragged dealing with the damage done to the tower.
 
-“Don’t compete. You adorable thing.”
+Sending Meili to the balcony that overlooked the horde of Witchbeasts was part of it, as was joining up with Emilia and Ram, who had gone to bring Rem out of the Green Room. Unfortunately, on the way, Emilia and the others had made contact with Lye, and it had ended with Emilia’s *name* being stolen.
 
-Subaru stroked Beatrice’s head and nodded again and again at the feeling that he was loved.
+“No, I’m all right. Since Subaru remembered me, I’m completely fine. You forget your promises all the time, and yet you remembered me properly. That made me reaaally happy.”
 
-“Barusu,” Ram called. “You said two corners are being handled. Meili holding back the Witchbeasts is one. What is the other?”
+“Mm, why am I getting stabbed in the back all of a sudden?”
+
+“Your everyday conduct is showing itself, apparently, in fact. That girl seems to understand Subaru quite well, I suppose. Not as well as Betty, of course.”
+
+“Don’t compete, don’t compete, you adorable thing.”
+
+Stroking Beatrice’s head, Subaru nodded over and over at the real sense of being loved. And to a Subaru sunk that deep in feeling, Ram called out, “Barusu.”
+
+“You said two of the corners were handled. Meili holding down the horde of Witchbeasts I understand. What is the other one?”
 
 “Julius.”
 
-Subaru gripped the breast of his clothes and focused on his heartbeat.
+Answering Ram, Subaru gripped the front of his own clothes and gave his awareness over to his heartbeat.
 
-Cor Leonis was still functioning. Not only did it take Ram’s burden; it relayed the presence of his companions around the tower in real time.
+The power of Cor Leonis was still going strong. Along with the burden he was taking off Ram, the presence of his companions all over the tower was being relayed to Subaru in real time.
 
-There was unmistakably a light that seemed to be Julius, and its location was—
+Among them there was certainly a light that had to be Julius, and its position was—
 
-“The second floor. He’s fighting an enemy right now.”
+“Second floor. Right in the middle of fighting an enemy.”
 
-“The second floor… Don’t tell me.”
+“The second floor… don’t tell me.”
 
-“Yeah. Exactly.”
+“Yeah. That’s exactly it.”
 
-Subaru nodded to Emilia as her face changed. He looked lightly upward. The ceiling hid the floor above, but beyond his gaze he could feel a fierce battle taking place.
+Nodding back at Emilia, whose color had changed in an instant, Subaru raised his eyes lightly. The ceiling blocked him; he could not see past it directly. But at the far end of that gaze he could feel the unmistakable sign of a fierce battle being fought.
 
-Julius Juukulius and Reid Astrea had begun their rematch.
+Julius Juukulius and Reid Astrea had already begun their rematch.
 
-In the end, perhaps their conclusion could not be avoided.
+Subaru said nothing at all.
 
-Beatrice had given directions to their companions in Subaru’s place when he had fallen to his knees and could not rise. Yet even under Beatrice’s command, Julius’s opponent had ended up being Reid Astrea.
+In the end, it came down to a settling that could not be avoided. Beatrice was the one who had directed their companions in place of the Subaru who had gone to his knees and could not stand. And even under Beatrice’s command, Julius’s opponent had ended up as that same Reid Astrea.
 
-Of course, that was partly because Reid, who had taken the body of the Sin Archbishop of Gluttony Roy Alphard and nearly completed the takeover, wanted a conclusion with Julius.
+Part of that, of course, was that Roy Alphard—Reid, who had taken over the body of the Sin Archbishop of Gluttony and gained his freedom by it—was after a settling with Julius.
 
-But Subaru, who had piled up death after death and traveled many possibilities whether he wished to or not, knew something.
+But there was something Subaru understood, having stacked up *deaths* over and over and walked across a great many possibilities whether he wished to or not.
 
-It was infuriating, but fate existed.
+Infuriatingly, *fate* existed.
 
-There were unchangeable, solid realities that lay waiting no matter what route was taken. Those were what people called fate. History could possess a current so resilient that it made you feel its result had been presented first and every process was only traveling toward it.
+The unchangeable, iron reality that lay across the path however you came to it was what they called *fate*.
 
-It was the result of many wills binding together and trying to fulfill their own purposes. That was why they tangled so tightly and would not come apart.
+There were surges of history strong enough to make a man think a thing had been laid down in advance. As though the result *fate* had presented came first, and every process arrived there. Such a surge was the product of many wills binding together and each trying to fulfill its own purpose, and precisely for that reason they were tangled up close and would not come undone.
 
-But did that not also mean there was hope?
+But could that not, at the same time, be called a light?
 
-The conclusion between Julius Juukulius and Reid Astrea could not be avoided. Then—
+The settling between Julius Juukulius and Reid Astrea could not be avoided. In that case—
 
-“Leave Reid to Julius. Reid has merged with one of the Gluttonies and almost finished taking him over, but Julius handles that. We’ll handle the remaining three.”
+“Reid. He’s fused with one of the Gluttony and the takeover’s pretty much complete, but leave settling things with that Reid to Julius. We handle the other three.”
 
-“You are content with that, Barusu?”
+“You are all right with that, Barusu?”
 
-“What do you mean?” Subaru asked Ram, genuinely tilting his head.
+“Huh? All right with what?”
 
-Ram looked at him, muttered, “I see,” and said, “I understand very well why Barusu is Barusu. Ram must be losing her touch if she has no choice but to rely on Barusu’s proposal.”
+Subaru tilted his head at Ram’s demand, fairly seriously. But Ram, seeing that reaction of his, murmured a short, “I see,” and went on.
 
-“I don’t know what that means, but I know I’m being insulted.”
+“I am thoroughly satisfied as to what makes Barusu Barusu. I must be past my prime, if I have nothing to lean on but a plan proposed by that Barusu.”
 
-“No, no, I’m praising you,” Emilia said. “Ram says she reaaally relies on Subaru. Heehee. We have to do our best, right?”
+“I don’t really get it, but I can tell I’m being made fun of?”
 
-“Emilia, Ram will have words with you later.”
+“Eh? No, no, she’s praising you. Ram is saying she relies on Subaru reaaally a lot. Hehe. We’ve got to do our best.”
 
-Emilia answered the disgruntled Ram with a slightly happy, “Okaaay.” Perhaps Ram’s lack of honorifics was new to Emilia, and pleased her. Now that their master-servant relationship was gone, Ram treated Emilia like a friend or a troublesome younger sister.
+“…Emilia. I will be having a word with you later.”
 
-Since Ram’s actual younger sister was no trouble at all, perhaps she rarely got a chance to play big sister. Emilia’s unnaturally positive outlook made even that possible.
+Emilia answered Ram’s sullen remark with a rather delighted, “Okaaay.”
 
-“Anyway, that’s the tower situation! Next we put the right people in the right places. This sorting operation is Natsuki Subaru’s greatest moment!”
+Given the situation, Emilia probably found it fresh that Ram did not use polite speech with her, and that surely pleased her. Now that the relation of mistress and servant was gone, Ram’s manner toward Emilia was the manner one took with a friend, or with a little sister who was a handful.
 
-“Far too plain, I suppose.”
+Since her real little sister was no trouble at all, Ram had never had much opportunity to play the capable older sister. That he could see it that way was thanks to Emilia’s abnormally positive nature.
 
-“Plain work is important! This is what they mean by understated excellence. Work only I can do—yeah, only I can do it! This is my battle… Ow!”
+“Anyway, that’s the tower’s situation sorted out. Now we assign the best people to the best places. This sorting operation is Natsuki Subaru’s greatest showcase!”
 
-“Then sort us out already.”
+“Plain. Far too plain, in fact…”
 
-Ram slapped his cheek because his introduction was too long. Taking that damage, Subaru looked around at the three girls and one ground dragon.
+“Plain but important work! This is what you call understated excellence. A job only I can do… that’s right, something only I can do! This is my battle— ow!”
 
-From here on, it was an all-out battle in the true sense. The difference between person and ground dragon was negligible, and Patrasche was normally more useful than Subaru anyway.
+“Enough of that. Divide them up, quickly.”
 
-With Super Subaru joining, their odds were doubled, and doubled again.
+His preamble ran long, and Ram slapped him across the side of the face for it. Bearing the damage, Subaru said, “All right?” and looked around at the three of them, and at the face of one earth dragon besides.
 
-“One for all, all for one. Everyone for one person, one person for everyone. We don’t win unless we become one. I don’t want to lose a single person. We’ll win without losing anyone. Because we…”
+From here on it was total war, total war in the true sense of it. In that, the difference between a person and an earth dragon was a trifle, and in any case Patrasche was more use than Subaru on an ordinary day. Add Super Subaru to that and the odds were doubled, and doubled again.
 
-“Came to this tower not to lose people, but to take them back,” Emilia said.
+“One for all, all for one. Everybody for one person, one person for everybody. Unless every one of us moves as a single body we don’t get to grab a win. And I don’t want a single person missing from us. We’re going for the win without losing anybody. Because we…”
 
-“Exactly.”
+“Came to this tower so nothing would be lost, and to take back what was taken. Didn’t we.”
 
-He snapped his fingers at her and tightened his resolve.
+“That’s the one.”
 
-“First, we deal with Lye Batenkaitos—”
+Snapping his fingers and nodding to Emilia, Subaru gathered himself again.
+
+And then—
+
+“First, the matter of dealing with Lye Batenkaitos of Gluttony…”
 
 ***
 
 “Barusu.”
 
-As they finished their discussion and were about to head for their respective positions, someone seized Subaru’s collar and forcibly stopped him. Not hard enough to choke him.
+“Hnah?”
 
-There was probably a reason for that consideration.
+The talk had ended and they were on the point of setting off for their separate posts when a hand caught his collar and forced him to stop. Even so, there was no force in it that would choke him.
 
-“It’s unlike you to worry about not breaking me, sister.”
+There was probably a reason for that consideration, which was—
 
-“If Ram tried to observe an insect in her palm, she would take care not to squeeze. The same thing. …Ram would not put an insect in her palm to begin with. Disgusting.”
+“Taking care not to break me. That’s not like you, nee-sama.”
 
-“Don’t deny your own comparison.”
+“If you were going to observe a winged insect in your palm, you would take pains not to close your hand. It is the same thing. …I would never put a winged insect on my palm to begin with. Revolting.”
 
-Subaru shrugged at Ram’s very Ram-like turn of phrase. Before him, Ram opened and closed her hand lightly, repeatedly confirming the feeling in it.
+“Don’t say a thing and then deny it yourself.”
 
-Her slight uncertainty was unusual. Subaru thought of the ever-transcendent Ram as her natural state. Seeing Ram confused was a special privilege. It gave him enough feeling to endure the exhaustion crushing his whole body.
+Subaru shrugged at the very Ram-like turn of phrase. In front of him, Ram opened and closed her own palm lightly, checking the feel of it over and over. There was a faint bewilderment in the gesture, and to Subaru, who thought that the always aloof Ram was Ram in her natural state, the sight was a rare one indeed.
 
-Cor Leonis took on the burden that continually tormented Ram’s hornless body, leaving her enough room to move fully. It was one of the indispensable measures for conquering this tower.
+Getting to see Ram at a loss was a perk of the job. With that much to feel about it, he could bear even this weariness that pressed down on his whole body.
 
-Whatever the exact principle, Ram knew the outline. Her burden flowed into Subaru; her body grew lighter. Subaru suffered, so she should conclude things quickly.
+He kept his mouth shut.
 
-“If Barusu alone were suffering, Ram would not care how long it continued.”
+The burden of the *Hornless*, which tormented Ram’s body without ceasing. Subaru took it off her by activating Cor Leonis, granting her enough reserve to move at full capacity.
 
-“But it’s a joint operation with my sister. That makes you want it over a second faster, right?”
+That was one of the absolutely indispensable contrivances in taking this tower.
 
-“Yes. It makes Ram sick.”
+Whatever the detailed principle, Ram had been told the outline of what was happening. Put simply, Ram’s burden flowed into Subaru, and by that much her body grew lighter. But Subaru had a rough time of it, so he would appreciate a quick finish. Something along those lines.
 
-“That’s too much.”
+“If I thought of it purely as Barusu suffering, I would not mind in the least how long it went on.”
 
-The abuse was more like Ram, anyway. Subaru accepted that while holding back nausea. Ram hugged her elbow in her familiar pose and glared.
+“But it’s a joint effort between me and nee-sama. Think of it that way and you’d want it over a second sooner, right?”
 
-“Barusu. Ram will not hold back.”
+“You are right. It makes my skin crawl.”
 
-If Ram moved closer to her full strength, the load on Subaru increased in return. But if he wanted her at her best, he had to be prepared to take all of it.
+“Skin crawling is going too far…”
 
-Even with Ram simply standing and breathing, he could complain that it hurt more than enough. But it was a pain she experienced constantly.
+Well, she was more herself when she was cursing him out on that scale. Holding down his nausea, Subaru accepted as much. In front of him, Ram glared his way in that familiar pose, holding her own elbow.
 
-“Sister is too kind, is she?”
+“Barusu. I will not be holding back.”
 
-It was something Rem, still asleep even now, had said of Ram often. He had not understood it then. He did now.
+He said nothing.
 
-By Ram’s way of speaking, perhaps even putting it that way was part of what made Ram herself.
+Naturally, the more Ram moved in her true condition, the more the load rose as a counterweight. If he still wanted her to keep that condition, Subaru was prepared to take the whole of the increase onto himself.
+
+With Ram merely standing there and breathing, he had grounds enough and more to whine about how hard it was. But this was the suffering she went on tasting every single day.
+
+And so—
+
+“‘Nee-sama is too kind,’ was it.”
+
+That was Ram’s appraisal, one Rem, who still slept on, had spoken often. At the time he had not properly understood it. Now he understood what her words meant.
+
+To borrow Ram’s own style of speech, prefacing it like that was the very thing that made Ram Ram.
 
 “Barusu?”
 
-“Nothing. Of course, don’t hold back. I can judge whether you’re serious by how much I’m suffering. What torture.”
+“It’s nothing. And of course, don’t you dare hold back. Whether you’re going all out or not, I can measure it by how much pain I’m in. What kind of torture is that?”
 
-“The better Ram feels, the more Barusu suffers and writhes. That is the mechanism.”
+“The mechanism being that the better my condition gets, the more Barusu writhes in agony.”
 
-“It’s like giving the nuclear launch button to the last person who should have it.”
+“Feels like I handed the nuclear button to the one person who shouldn’t have it.”
 
-Still, if Subaru had to give a nuclear button to someone close to him, he could not imagine anyone but Ram.
+That said, if Subaru were to hand the nuclear button to anyone in his own circle, Ram was the only candidate he could think of.
 
-“Otto was a contender, but I’d worry he’d trip and press it by accident. If we mean using it properly, sister is the surest.”
+“Otto was a decent shout too, but there’s the worry he’d trip and press it by accident. If we’re talking about using it properly, nee-sama is the surest bet.”
 
-“Ha! Flattery is useless. …Take proper care of Beatrice-sama and Emilia. Barusu can become anything. Ram knows it is difficult for you.”
+“Hah. Flattery is wasted on me. …Take proper care of Beatrice-sama and Emilia. It doesn’t matter to me what becomes of Barusu. You will have a rough time of it regardless, I know that much.”
 
-“Yeah, yeah. I know. Rem…”
+“Yeah, yeah, I know. About Rem…”
 
-“Ram is the one most worried about Rem in this world.”
+“The one who worries about Rem most in this world is me.”
 
-Ram stated it sharply, as if it were an obvious truth. Subaru caught his breath at the strength in her words.
+Ram cut in and declared it flatly, as though stating an obvious principle. When Subaru caught his breath at the strength of the words, she narrowed her crimson eyes.
 
-“Barusu may worry in his own way, as the second-most worried person in the world. Then he will not allow a single hair on Rem’s head to be harmed.”
+“Barusu may worry about her second-most in the world, in his own way. Do that, and you will lose any will to put so much as one hair’s worth of a wound on Rem.”
 
-“…Because I’d want to die.”
+“…Yeah. Because I’d want to die.”
 
-Having exchanged only that much, Ram turned her back on Subaru. There must have been mountains she wanted to say, things she wanted said. But she cut off words that would never end and changed gears at once.
+That much passed between them, and Ram turned her back on him.
 
-That was what truly made Ram herself.
+She must have had mountains of things she wanted to say and things she wanted to get said, and still she drew a line under words that had not run out and switched herself over at once. That, precisely, was the true reason Ram was Ram.
 
-“Barusu, be careful. If you die, you will not meet Rem.”
+“Barusu. Do take care. If you die you will not be able to see Rem.”
 
-“Yeah. I love you too.”
+“Yeah. Love you too.”
 
-Subaru answered Ram’s unstraightforward worry by teasing her back. He saw her run away without another word, then joined Emilia and the others waiting in the corridor.
+Subaru answered Ram’s graceless worrying with that kind of joke.
+
+Then, seeing off the back of Ram as she ran away without another word, Subaru fell in beside Emilia and the others, who had been marking time in the corridor waiting for him.
 
 “Sorry to keep you. Let’s get moving too.”
 
-“Yes. Shall we? Ram will be all right?”
+“Yes, let’s. Is Ram going to be all right?”
 
-“Ram will probably be okay. If I’d said something really stupid, she wouldn’t have left without saying anything.”
+“Probably, almost certainly. Ram will be fine. If I’d said anything really stupid, there’s no way she’d have kept quiet about it.”
 
-“You put great faith in Ram, I suppose.”
+“You have come to trust Ram a very great deal, I suppose.”
 
-“I love you at least as much. Don’t sulk.”
+“I love you just as much, or more. Don’t sulk.”
 
-“Betty is not sulking!”
-
-Beatrice puffed her cheeks. Subaru took the hand she offered and looked at Emilia beside him. He had expected she was worried about Ram going alone, but little worry colored her profile.
+“Betty is not sulking, in fact!” Beatrice said, puffing out her cheeks. Subaru took the hand she held out and glanced at Emilia beside him. He had thought she too might be uneasy about Ram acting alone, but there was little unease in her profile.
 
 “Emilia-tan?”
 
-“No, it’s nothing. I just feel reaaally reassured.”
+“No, it’s nothing. It’s just, I was thinking how reaaally reassuring this is.”
 
-“Funny enough, I’m feeling exactly the same.”
+“Huh. What a coincidence. I happen to feel exactly the same.”
 
-Emilia’s groundless words nevertheless felt like the greatest push Subaru could receive.
+There was no basis at all for what Emilia had said, and yet to Subaru it felt like the greatest push forward he could have had.
 
-Expectation was greater than fear. Entrusting was stronger than asking to be protected. Believing let you face forward better than clinging. Not one problem had been solved, and still—
+Expectation ran larger than anxiety. Entrusting a thing to someone was stronger than handing it over for safekeeping. Believing let you face forward better than clinging did. Not one single problem had been solved yet, and even so—
 
-“It’s natural to believe in companions. I can believe in myself for relying on those companions, too. Since I came to this sand-covered tower, I can see more clearly now than ever.”
+“Trusting your companions is a given, and I can trust the me who leans on them, too. Since coming to this tower full of sand, right now is the clearest my view has ever been.”
 
-“That face is Betty’s favorite Subaru, I suppose.”
+“That face is the Subaru Betty likes best, I suppose.”
 
-Beatrice smiled fearlessly. Emilia covered her mouth and gave a small laugh.
+Beatrice smiled boldly at the sight of Subaru shouldering it so firmly. And at that one remark of hers, Emilia put a hand to her mouth and laughed.
 
-“What is it?” Beatrice asked.
+Beatrice noted the reaction with a “What is it, in fact.”
 
-Emilia shook her head. “Beatrice doesn’t remember, but I thought the same thing.”
+At which Emilia shook her head.
 
-***
-
-A huge body seized by its hind legs was whirled and smashed without mercy against floor and wall.
-
-The monstrous strength delivered a devastating blow. The enormous body gave an ugly cry like countless babies screaming, a discord that creaked through the air.
-
-The grotesque Witchbeast that made that despairing sound was one Subaru would have called a centaur from his own knowledge. But someone who had known this Witchbeast before had given it another name: the Famine Horse King.
-
-The Famine Horse King was hurled across the balcony of the sand tower and rolled head over heels. It rose at once and spewed flame from its mane.
-
-The human upper half instantly formed two swords of flame. With two-sword technique no Witchbeast should possess, it tried to strike the attacker with a red-hot blow.
-
-But a white light stabbed into its torso. The shock drove the huge body back, but it endured and stepped in to counterattack. Then the white light inside it exploded.
-
-White light became a forest of swords inside the Famine Horse King and tore the Witchbeast to pieces from within. No matter how vicious its vitality, having every vital organ destroyed from the inside meant death. The Famine Horse King was no exception, dying terribly before the light.
-
-The body that had made the assault tumbled across the balcony, but it had not been ordinary prey. Even as it rolled, the king of the sand sea had risen. Fire roared from its mane, and its human upper body had shaped the flames into paired blades. There was no hesitation in the way it used those swords, no clumsy instinct of a beast; it had the technique of a fighter wielding two weapons, and it sent its burning strike straight at the one who had thrown it.
-
-Then the white light lodged in its torso came alive. The Famine Horse King resisted the initial hit, held its ground, and committed itself to retaliation. That made the detonation crueler. The light burst from inside its body and multiplied, swords of white radiance filling its chest and tearing through it. With its organs destroyed from within, even the malicious life force of the sand sea’s king could not continue. Its death was violent, final, and immediate.
-
-And the woman who had done it—Shaula—did not stop killing.
-
-Her dark braided hair flying, she kicked the floor and flew level across the balcony. Light wrapped her extended hands. Two Witchbeasts with monkey bodies and lizard scales lay in her path, and light flashed.
-
-It was a blow Subaru would have called a pile bunker. The two monkeys, their faces caught in Shaula’s palms, had their heads blown away by the white light before they could retaliate. Shaula spun, kicked down a monkey leaping at her, drove its face into the floor, and exploded its head.
-
-The battlefield was the fourth floor of Pleiades Watchtower. The outer balcony stood over a hundred meters up, but no small number of Witchbeasts had wings or could climb walls with ease.
-
-Shaula shot down climber after climber. The terrace had become a sea of blood.
-
-The fight allowed no pause. Witchbeasts clung to the outer walls, leapt upward from the sand below, or came down from the air; all of them were climbing toward the tower. Shaula struck each one from its route. Light pierced a body before it reached the stone, a kick sent another tumbling from the wall, and the balcony floor received the remains. Blood spread among the piled corpses until the place built to overlook the sand sea was almost indistinguishable from a slaughterhouse.
-
-After all that killing, Shaula had not even disturbed her breath.
-
-The number of Witchbeasts flooding toward Pleiades Watchtower was too enormous to count. That they had not yet poured into the tower was without question largely due to Shaula’s overwhelming fighting ability.
-
-But the dangerous balance she maintained—
-
-“Shaula!”
-
-“Ghh, ugh…”
-
-A high voice called her name, but Shaula did not answer. Grimacing in pain, she caught a winged Witchbeast flying at her and slammed it beneath her feet.
-
-White light struck its followers. Red flowers burst in the air, ending their pursuit. But Shaula did not change. She clutched her face and stamped her feet.
-
-Through the gaps of her fingers, the dark pupils visible in her eyes were splitting and beginning to throb red. Compound eyes were appearing. Shaula was changing.
-
-“Someone, someone broke a rule… ss…”
-
-With one hand over her face, Shaula fended off the Witchbeasts pressing in. Her long leg knocked aside an attack, then a sharp back kick crushed an enemy’s torso.
-
-“This is bad. She is at her limit. Meili, how are you—?” Echidna asked.
-
-“Can’t you see? I’ve got my hands full with the ones flying in! If the naked big sister can’t fight too, we’ll be short-handed. Absolutely, absolutely short-handed!”
-
-“I suppose so. This is quite severe.”
-
-Meili’s Divine Protection held the attention of the Witchbeasts she could command, keeping some of the incoming creatures from joining the attack. But the sky and walls remained filled with enemies, and she was already occupied dealing with those who slipped through. Shaula’s loss would not merely remove a fighter; it would break the balance that kept the tower from being overrun. Echidna could see that plainly, and the thought gave no comfort.
-
-Echidna, borrowing Anastasia’s body, watched Shaula’s suffering with a grim face. Beside her, Meili shook her dark blue braids and used her Divine Protection to somehow preserve the balance.
-
-Shaula, Echidna, and Meili were the team fighting to intercept the Witchbeasts attacking Pleiades Watchtower. But unlike Meili, with her Divine Protection of Mabeast Taming, and Shaula, with raw destructive strength, Echidna was nearly useless.
-
-She did not want to go back to Taygeta. But she also did not want to retreat into the tower where an ominous presence waited and become more baggage. It was a passive position.
-
-“I can’t keep saying that,” Echidna muttered.
-
-She moved slim fingers and focused on the Od inside her—or, strictly speaking, inside Anastasia’s body. Anastasia’s Gate was defective and could not take in mana. The only magic available was the Od she had been born with.
-
-That was tantamount to shaving off Anastasia’s life. Echidna could not choose it except when life truly stood in danger.
-
-But if the alternative was sitting down to wait for death, they should act before that. At least, Anastasia as Echidna knew her would think so.
-
-Everyone played with the cards dealt to them. Victory and defeat were decided by how one played one’s hand.
-
-The abnormality assailing Shaula was likely caused by something rooted deep within her. It existed as a kind of shackle that could not be overturned. Echidna, as an artificial spirit in a similar condition, knew it could not be changed by willpower.
-
-If Shaula’s earlier words were true, a rule of Pleiades Watchtower had been broken. As its guardian, she had to act to correct it.
-
-She resisted only because she truly, from the bottom of her heart, did not want to hurt these people—no, probably Natsuki Subaru.
-
-“How ironic.”
-
-Because she had remained the tower’s guardian, she had been able to meet someone she wanted to see. Because she remained the tower’s guardian, she could not defy an order to hurt that someone. It was precisely the sorrow of a created being.
-
-Perhaps only Echidna and Beatrice, also created beings, could understand Shaula’s pain in its true meaning.
-
-So when a person burst from the passage leading from tower to balcony with a spirited cry of “Here I go!” Echidna could only widen her eyes and catch her breath.
+“Beatrice doesn’t seem to remember it, but I was thinking the exact same thing.”
 
 ***
 
-The instant Subaru burst onto the balcony, he was struck by the difference between the scene he knew and the scene before him, and understood just how fierce the battle here had been.
+A vast body was seized by its hind legs and swung around in a fury, then slammed without mercy into the floor, into the wall.
 
-Dead Witchbeasts lay in heaps. The fourth-floor balcony had become a sea of blood.
+The magnificent feat of strength that a superhuman power performed struck that great frame hard, and it raised an ugly scream. It was a dissonance that grated on the air, like countless infants wailing at once.
 
-The exhibition platform overlooking the sand sea was dyed red because countless Witchbeasts crashing toward the watchtower would not stop their reckless assault. Left alone, they would enter the tower and spread the confusion.
+The one raising that despairing cry was a hideous Witchbeast of grotesque appearance. Natsuki Subaru, checking it against his own knowledge, had called this Witchbeast a centaur. But the ones who had known it long ago had given it another name. The Starving Horse King.
 
-The greatest contributor to preventing that damage was—
+That great body of the Starving Horse King was flung away and went tumbling head over heels across the balcony of the tower of sand. Yet the king of the sand sea, mauled by the impact, was up again at once, and flame gushed from its mane. In an instant the human upper body created two swords of fire, and wielding a two-blade technique no beast should have had, it made to drive a red-hot blow into the one who had attacked it.
+
+But it did not land.
+
+White light stabbed into the torso of the Starving Horse King as its flaming mane roared and the fire swords began to swing. The impact drove the huge body far backward. Yet it held. It held on. And as the Starving Horse King stepped in to answer with a counterattack, the white light lodged in it burst inside its body.
+
+The white light became a bed of blades inside the Starving Horse King and tore the Witchbeast into eight pieces from within.
+
+However vicious the vitality its owner possessed, having every vital organ destroyed from the inside meant death was unavoidable. The Starving Horse King was no exception, and it scattered its life savagely before the light.
+
+And the woman who had done it, Shaula, did not stop her slaughter there.
+
+Throwing her distinctively braided brown hair about, Shaula kicked hard off the floor and flew across the balcony parallel to it. Light wrapped the hands she thrust out, and she caught the two Witchbeasts lying along her straight path, enemies with the bodies of monkeys and the scales of lizards, and there the light burst forth.
+
+Subaru, had he been watching, would have called that blow a pile bunker. The two monkeys, their faces gripped in her palms, had their heads blown clean away by the fired white light without the time to answer it. On top of that Shaula spun wide on the spot, her long leg shooting down a monkey that sprang at her, her toe driving the thing’s face into the floor, and its head burst apart where it lay.
+
+The stage where Shaula was fighting the Witchbeasts was the fourth floor of the Pleiades Watchtower. The balcony that faced the outer wall stood at a height of a hundred and some tens of meters, but not a few of the Witchbeasts had grown wings, and not a few climbed sheer walls with ease.
+
+She shot down those climbers one after another, and the terrace had already become a sea of blood.
+
+Having wrought that much slaughter, Shaula was not out of breath in the slightest.
+
+The number of Witchbeasts pressing in on the Pleiades Watchtower was so vast that counting them felt idiotic, and that it had not yet become the fatal situation of them pouring into the tower owed unmistakably in large part to her overwhelming combat power.
+
+But the dangerous equilibrium Shaula was maintaining—
 
 “Shaula!”
 
-“Master…?”
+“Guh, uuuuuuh…!”
 
-Shaula turned at Subaru’s shout, eyes fixed wide. Her eyeballs had split, three compound eyes forming on each side.
+A high voice called Shaula’s name, and Shaula did not answer it. She only twisted her cheek in pain as she seized a winged Witchbeast flying at her and slammed it down at her feet.
 
-Subaru had already seen this transformation once. It meant a rule of Pleiades Watchtower had been broken and Shaula’s duty as guardian had come around.
+White light stabbed into those following behind it, red flowers bloomed riotously in the air, and the Witchbeasts’ pursuit broke off. But nothing changed in Shaula, who had driven them back. She gripped her own face and stamped her feet.
 
-Against her will, she would turn into the Great Scorpion and begin moving to wipe out the tower’s challengers—Subaru and the others.
+Through the gaps between Shaula’s fingers, the dark eyeball that showed was splitting, and a red pulsing had begun in it. It was the emergence of compound eyes, which meant Shaula’s transformation.
 
-“Master, please… command me, ss!”
+“Somebody, somebody broke a rule…”
 
-Subaru answered only with silence.
+Covering her face with one palm, she met the oncoming Witchbeasts in that crippled state. Her long leg beat aside a Witchbeast’s attack, and a sharp back kick pulverized an enemy’s torso.
 
-“Someone broke a rule. At this rate, I’ll… Master…! Before it happens, I have to, or else, Master, Master…”
+“This is bad. She is at her limit. Meili! And on your side…”
 
-Holding her own body, Shaula begged Subaru with a desperate face for an order.
+“Just look at it, I’ve got my hands full with the ones flying at me~! If the naked onee-san can’t fight anymore on top of that, we’re absolutely, absolutely going to run short of hands~!”
 
-Apparently unable by instinct to choose self-destruction, she sought the final push to harm herself. If it came from Subaru’s mouth, she would throw away her life without hesitation. If he gave the command, the threat of the Great Scorpion could be eliminated.
+“I should think so. This is quite severe.”
 
-So Subaru nodded firmly.
+Watching Shaula’s agony with a hard look on her face was the girl with the waving light purple hair, Anastasia, or rather Echidna, borrowing that body. Beside her, deep blue braids swaying, was Meili, holding the balance of the situation together somehow with her own Divine Protection.
 
-“Shaula.”
+Shaula, Echidna, and Meili were the team that had been fighting to the last to hold off the Witchbeasts pressing in on the Pleiades Watchtower. That said, unlike Meili with her Divine Protection of Beast Mastery and Shaula with her pure bias toward firepower, Echidna’s presence was as good as worthless.
 
-“Y-yes… for Master, I…”
-
-“I keep saying it, but I have no memory of doing anything that would make you call me Master.”
-
-Shaula’s compound eyes filled with despair. Had the person she had waited four hundred years to see denied that, and now trampled her last wish too? She was afraid like a child.
-
-Watching her fear, Subaru breathed in and out.
-
-“So we can postpone whether I am or am not your Master.”
-
-“Eh…?”
-
-“I won’t tell you to die. I won’t leave you crying. I won’t let your four hundred years end here.”
-
-Having gathered memories he had lost once, Subaru knew something.
-
-The people of this world had far too much patience. Do not wait faithfully for someone for four hundred years. Grab them by the neck if you have to and drag out the person you want to meet.
-
-“I’ll do it! I won’t meekly obey someone else forever! Bring it on, fate!”
-
-Shaula was speechless. Even then, an unbearable impulse was likely exploding inside her.
-
-But at this moment, what mattered to her was not the tower’s rules or the impulse swelling to burst out from within.
-
-“Master… I love you, ss.”
-
-It was probably only the love she could no longer hold back for the person she had longed for four hundred years.
-
-The transformation began in earnest after she said it.
-
-Her slender white hands swelled into great claws. Her feminine body burst, blood and flesh streaming backward as if a tape ran in reverse and rebuilding her body. Black carapace formed. Red compound eyes looked down on the world. Many legs drove into the floor, completing the administrator of the sand tower.
-
-The Great Scorpion raised a shrill cry and warned those punished for violating the tower’s rules. Its compound eyes caught first, cruelly, the black-haired boy its former self had obsessed over.
-
-An unforgiving blow was about to fly at him—
-
-“Hyaaah!”
-
-—when a magnificent flying kick struck the Great Scorpion’s side.
-
-The monstrous impact lifted the huge body from the floor. It rolled violently over the stone, swept up Witchbeasts on the way, passed over the balcony edge, and was flung into the air over the sand sea.
-
-But the Great Scorpion did not simply take it. Its tail stinger stabbed the watchtower wall, launching its huge body upward. It twisted in the air and tried to return fiercely to the balcony.
-
-“Murak.”
-
-A single spell prevented its return.
-
-Directed mana interfered with reality and produced an effect that would not naturally occur. This time, that effect obstructed the Great Scorpion’s return.
-
-The Great Scorpion rushed toward the balcony on a gust of sand. Its body was carried by the wind and veered far from the balcony’s trajectory.
-
-How strong would a wind need to be to blow away the immense body of a creature that could not weigh less than several hundred kilograms? But it was not that.
-
-Murak, a type of yin magic, controlled a target’s gravity.
-
-Put simply, if the Great Scorpion weighed as little as dust, its massive body could not move according to its appearance. That was all they had done.
-
-The Great Scorpion cried out and was flung away from the balcony again. In the next instant it whipped its tail stinger, abandoning the return and aiming at them above.
-
-But it was too late.
-
-“Winged earth dragon!”
-
-A high command from a girl sent an attack surging at the Great Scorpion borne on the wind. A Witchbeast with feather-like wings and a head mostly turned to horn flew into it. The blows did not pierce the carapace, but drove it far away with their impact, pushing it from the tower.
-
-Even the Great Scorpion could not float its own weight without support. Carried by the wind, it reached a point where the spell wore off and fell straight toward the ground.
-
-A fall from several hundred meters would not defeat it. But it bought enough time.
-
-“Meili! Echidna!”
-
-“Natsuki-kun! You recovered… no?”
-
-Echidna frowned as she raised her face at Subaru’s call. In Anastasia’s thoughtful face, she went on: “Don’t tell me your memories returned?”
-
-“Quick on the uptake! But how’d you know?”
-
-“I can tell when Beatrice beside you looks that smug.”
-
-Echidna jerked her chin toward Beatrice holding Subaru’s hand with a proud expression. The improvement in her heart was plain to see. Her straightforward inability to hide things was really lovely.
-
-Of course, Echidna’s insight was excellent too. She turned that insight to Emilia, who had kicked away the Great Scorpion.
-
-“And the girl I do not recognize is…”
-
-“Gluttony’s Authority. Her damage is the same as Julius’s. Everyone else forgot her, but she remembers. Her name is Emilia. My tough, cute princess.”
-
-“Thank you for the swift information. But the tower inside and out is in great confusion. May I ask what we are to do?”
-
-“Yeah. I’ve got the answer ready.”
-
-Behind Subaru, Emilia spread both arms and formed countless ice bullets overhead. They fired in a breath, tearing through Witchbeasts in the sky and on the ground. Subaru could not see it, but the Great Scorpion that had fallen below was probably struck too. Against the vast number of Witchbeasts, it was a drop in the bucket.
-
-“Echidna, you handle the inside. Join Julius on the second floor for now. Emilia knows what you do after that.”
-
-“I do not object to going with her, but what will you and Natsuki-kun do?”
-
-“Betty and Subaru’s role is decided, I suppose.”
-
-Beatrice answered, squeezing Subaru’s hand as she looked up at his profile.
-
-“We will fight that Great Scorpion here. We must hold back and not defeat it, so honestly, what a bother.”
-
-“Big words. That’s my Beako.”
-
-“Ehepero, I suppose.”
-
-Beatrice stuck out her tongue after boasting to encourage herself and her contractor.
-
-Echidna blinked at their exchange, then shook her head. Rather than spend time arguing, she had apparently decided to entrust herself to the method she thought best. In that regard, she was every bit Anastasia’s equal.
-
-“Your judgment has saved us in every phase of this tower. So betting on you here has the highest chance of success, I think.”
-
-“That’s an honor. Makes it all the more tragic you’re a creature named Echidna.”
-
-“When this is over, I would like a proper conversation about the strong influence our creator has had on us. A message for Julius?”
-
-Subaru paused. Cor Leonis still felt Julius fighting continuously one floor above. He had now joined up with every ally in the tower except Julius. Julius had worried for the Subaru who lost his memories, so Subaru ought to tell him they had returned.
+Going back to Taygeta gave her pause, and yet withdrawing into a tower with that ominous air about it and turning into an unnecessary burden there was also something she wanted to avoid. It was that sort of passive position.
 
 But—
 
-“Nothing in particular.”
+“I shall not be able to say so at my leisure much longer…”
 
-Natsuki Subaru had no words to give Julius Juukulius as he fought Reid Astrea.
+Moving her slender fingers, Echidna turned her attention to the od inside her, or strictly speaking inside Anastasia’s body. With a defective gate, in a body that could not take mana in, the only thing Anastasia could use to work magic was the od she had been born with.
 
-Subaru’s method in a terrible situation was to put people in the best places. He had to speak to them when he needed to rearrange them, but Julius did not need rearranging.
+Which was to say it amounted to shaving away Anastasia’s life. For that reason it was a means Echidna did not wish to take except when life was truly in danger.
 
-Julius’s place was before Reid Astrea.
+But rather than sit and wait for death, one ought to act before it came to that. At the very least, the Anastasia that Echidna knew would think so.
 
-“For that, I have to say he’s impressive. Even if I say nothing, he ended up at Reid’s side.”
+Everyone played with the cards they were dealt. Which was why winning and losing were decided by how the hand was played.
 
-Because of that, Subaru had been able to speak to Shaula before she became the Great Scorpion. At the final moment, her familiar words of love had given him limitless strength. A hot flame was lit in his heart: he would save her, absolutely.
+Echidna said nothing.
 
-“Everything I need to say has already been said by me a little while ago and the me before that. There’s nothing to add now. He’s Julius Juukulius.”
+The disorder assailing Shaula was most likely caused by something rooted at her foundation. And that thing existed as a kind of shackle, one that could never be overturned. Echidna understood, being in a similar situation herself as an artificial spirit. It was not something the power of will could touch.
 
-Subaru truly admitted that solid fate existed in this world. The many problems surrounding the watchtower could not be avoided; they would surely bare their fangs at Subaru and the others. But being unable to avoid a thing and being unable to overcome it were different.
+If Shaula’s words just now were the truth, a rule of the Pleiades Watchtower had been broken. Therefore she had to act as the watchtower’s guardian in order to set it right.
 
-If Reid Astrea standing before Julius was fate, what came after was inevitable too.
+And what resisted that was Shaula wishing, in earnest and from the bottom of her heart, not to harm the people here. No. Most likely, not to harm Natsuki Subaru.
 
-The one who would cut down the revived Reid Astrea was Julius Juukulius.
+“…What an ironic thing.”
 
-“I understand. I will tell him exactly that.”
+Because she had gone on standing as the guardian of this watchtower, she had been able to meet again the someone she wanted to see.
 
-“Oh, I do have one thing. Everyone else is having trouble too, so hurry up, finish it, and go help them.”
+But because she went on standing as the guardian of this watchtower, she could not defy an order to harm that someone she wanted to see. Truly, the sorrow of a created thing.
 
-Subaru waved, earning a wry smile from Echidna as she ran away. He turned toward Emilia, who cut down two Witchbeasts with ice swords.
+Echidna even thought that perhaps the only ones who could understand the suffering Shaula carried, in the true sense, were herself and Beatrice, who had likewise been made.
 
-“Emilia-tan! Just as we discussed! I’m relying on you!”
+And so—
 
-“Yes, leave it to me! And Subaru, you cannot die!”
+“Deryaaaaaah!”
 
-“You got it!”
+Seeing the figure that came flying out of the corridor connecting the tower to the balcony along with that spirited cry, Echidna widened her eyes without a sound and caught her breath.
 
-Emilia’s ordinary words filled Subaru with more feeling than usual. He did not want to die. That basic principle had not changed. But the danger of using Return by Death in this situation was beyond imagining.
+***
 
-If the restart point had not changed, he would return to before separating Louis Arneb from himself along with the Witch Factor. What trouble would that create? No one knew.
+The instant he came out onto the balcony, Subaru was startled by the difference between the scene he knew and the state of it now, and understood at the same time that a battle of that scale had been fought here.
 
-Would Louis be gone from him or not? The Corridor of Memories was a kind of extraterritorial space, but how would Return by Death affect it? Everything was unclear.
+He stopped where he stood.
+
+The fourth-floor balcony, strewn with the corpses of a great many Witchbeasts, had turned into a sea of blood.
+
+This viewing seat with its sweep of the sand sea was dyed red because the countless Witchbeasts pressing in on the watchtower would not stop their reckless charges. Left alone, the Witchbeasts would get inside the tower, and the chaos would spread.
+
+The one who deserved the most credit for keeping that damage from spreading was—
+
+“Shaula!”
+
+“Master-sama…?”
+
+Shaula turned at Subaru’s shout and stared, her eyes going wide, and those eyeballs were splitting apart, on the point of dividing into six compound eyes, three to a side.
+
+It was a phenomenon of transformation Subaru had already seen once with his own eyes. It meant that the rules of the Pleiades Watchtower had been broken and that Shaula’s duty as the watchtower’s guardian had come around to her.
+
+The result would be that Shaula, against her own will, would take the shape of the great scorpion and begin moving to wipe out the challengers inside the tower. Which was to say Subaru and the others.
+
+Which was why—
+
+“Master-sama, order me… please, order me…!”
+
+Subaru did not answer.
+
+“Somebody broke a rule. If this keeps up, I’ll… I’ll do it to Master-sama…! Before that happens, or else, Master-sama, Master-sama…”
+
+Clutching her own body, Shaula begged Subaru for an order with desperation on her face.
+
+Instinctively, Shaula seemed to have had the function of taking her own life stripped out of her. What she was asking for here was the last push required to destroy herself.
+
+If it came from Subaru’s mouth, Shaula would throw her life away without hesitating. If Subaru simply gave the order, the threat of the great scorpion could be called removed.
+
+And so Subaru nodded firmly.
+
+“Shaula.”
+
+“Y-yes… if it’s for Master-sama, I…”
+
+“I’ve said it plenty of times, but I’ve got no memory of doing anything that would let you call me Master-sama.”
+
+She flinched.
+
+For an instant, at that answer of Subaru’s, Shaula’s compound eyes filled with despair.
+
+Four hundred years of waiting in vain, and now the one she had waited for denied it, and on top of that even her final wish looked to be trampled underfoot. Shaula shrank back from it like a child.
+
+Watching that fear, Subaru breathed in, then out.
+
+“So whether I’m your Master-sama or not, whether I admit it or not, all that comes later.”
+
+“Eh…”
+
+“I’m not telling you to die. I’m not leaving you like this, crying. I’m not letting your four hundred years end here.”
+
+Subaru had spent time gathering up the *memories* he had once lost, and so he understood.
+
+The guys in this world had too much patience. Don’t go on waiting for someone with your whole heart for four hundred years. Grab the person you want to see by the scruff of the neck and drag them out, if that is what it takes.
+
+“I’ll do that for you! Like hell I’m going to be somebody’s obedient little puppet! Fate-sama, bring it on!”
+
+She could not speak.
+
+Subaru raised a fist and declared it, strongly, strongly. Watching him, Shaula was struck dumb. Even in that time, an unendurable explosion of impulse was surely going on inside her.
+
+But in this moment, for her at least, what mattered was neither the tower’s rules nor the impulse swelling until it was ready to burst out of her.
+
+“Master-sama… I love you.”
+
+It was, most likely, only the uncontainable feeling of love for the one she had longed for over four hundred years.
+
+The words were barely out when Shaula’s transformation began in earnest.
+
+The slender white hands swelled and turned into great pincers, the full, womanly body burst apart, and like a tape played in reverse the spilling flesh and blood came flying back and rebuilt her. A jet-black carapace was born, and red compound eyes glared down at the world. Multiple legs stabbed into the floor, and the administrator of the tower of sand stood complete.
+
+Then the cry came.
+
+The great scorpion in all its terrible majesty gave out a shrill shriek, a warning to those who had transgressed against the tower’s rules. The first thing its compound eyes caught was, ironically, the black-haired boy that its predecessor had been so fixed upon.
+
+Aimed straight at him, a merciless blow was about to be loosed—
+
+“Eeeeeeeeeyah!”
+
+And a magnificent flying kick was driven into the great scorpion’s torso from directly beside it.
+
+Nothing else could be heard.
+
+Tremendous force went into it, and the great scorpion’s enormous body came off the floor and was blown away. It rolled magnificently over the stone, sweeping up Witchbeasts along its path, and its bulk went over the lip of the balcony and was thrown out into the sky above the sand sea.
+
+But the great scorpion was not one to simply take it. The tail-needle it stretched out on reflex stabbed into the wall of the watchtower and flung that bulk upward as though hurling it. Twisting its body in midair, the great scorpion tried in a fury to make its return to the balcony.
+
+“Murak.”
+
+What blocked that return was a single spun word of incantation.
+
+Mana given direction interfered with reality and brought into the world effects that would never arise naturally. What this one produced was the obstruction of the great scorpion’s return.
+
+Gathering up wind, the great scorpion made to land grandly on the balcony. Its body was carried on the blowing sand wind and swung wide off its trajectory.
+
+The great scorpion’s bulk could hardly weigh less than several hundred kilograms, and for a thing like that to be swept along by wind, how strong would the wind have to be? But that was not what had happened.
+
+Murak, a variety of yin magic, was magic that manipulated the gravity acting on its target.
+
+Put simply, if the great scorpion’s weight became as light as a mote of dust, it followed entirely naturally that its frame could no longer move the way it looked as though it should. That had been done. That was all.
+
+The great scorpion gave a cry of pain and was thrown out beyond the balcony again. In that instant it swung its tail-needle, abandoning its return in order to snipe at the ones above it on the tower.
+
+But that too was a move too late.
+
+“Winged Mole-chan!”
+
+The command in a girl’s high voice sent an attack swarming over the wind-blown great scorpion. What dove in were Witchbeasts grown with something like a bird’s feathers, the greater part of their heads turned into a horn. They were fired into the great scorpion’s outer shell wave after wave, and though they did it no damage, the impacts shoved the great scorpion far off into the distance, driving it away from the tower.
+
+Even the great scorpion could not keep its own weight afloat without support. Carried off on the wind, it reached a point where the magic’s effect was released, and it dropped headlong toward the ground.
+
+A fall from several hundred meters. Naturally that was not enough to bring the thing down. But it was more than enough to buy time, and using that narrow gap—
+
+“Meili! Echidna!”
+
+“Natsuki-kun! You’re back on your feet… no?”
+
+Echidna lifted her face at the call from the approaching Subaru and drew her brows together. With Anastasia’s pondering expression, she continued, “Could it be.”
+
+“Have your *memories* come back, by any chance?”
+
+“That was quick! But how’d you know?”
+
+“Of course I know. Not with Beatrice standing at your side wearing a face as proud as that.”
+
+Echidna jerked her chin, and at the end of it was the smug face of Beatrice, hand in hand with Subaru.
+
+Certainly, seeing this, the change for the better in Beatrice’s heart was plain, and the honest, incapable-of-keeping-a-secret side of her really was lovely.
+
+Of course, there was no doubting that Echidna’s powers of observation were excellent as well, and following them she looked past Subaru to Emilia, the one who had kicked the great scorpion away.
+
+“And this girl I don’t recognize is…”
+
+“Gluttony’s Authority. The damage to her is the same as Julius. Everyone around her forgets, and she remembers. Her name’s Emilia. My tough and adorable princess.”
+
+“I am grateful for the quick briefing. Still, the confusion is severe both inside the tower and out. Would you mind if I asked what you mean to do?”
+
+“Yeah, I’ve got that answer ready already.”
+
+Behind the deeply nodding Subaru, Emilia spread both arms and deployed countless ice pellets in the air above. They were fired in one breath, and a tremendous force struck the ground and the Witchbeasts flying in the middle air.
+
+Subaru could not see it, but far below, the great scorpion that had fallen was surely taking pursuit fire as well. Even that, though, was a drop in the bucket before the enormous number of Witchbeasts.
+
+“Echidna, your assignment is inside! For now, join up with Julius, he’s fighting on the second floor! What you do after that, I’ve told Emilia!”
+
+“I have no objection to going with her, but what will Natsuki-kun and the others do?”
+
+“Betty and Subaru’s role is decided, in fact.”
+
+Beatrice thought for an instant, then answered the question Echidna had put. She glanced up at Subaru’s profile, tightening her grip on his hand.
+
+“We shall take on that great scorpion here, I suppose. We have to hold back so as not to finish it off, so, good grief, it will be hard work, in fact.”
+
+“Big talk out of this one. That’s my Beako.”
+
+“Ehepero, I suppose.”
+
+Having spoken grandly, as though to rouse herself and her contractor both, Beatrice stuck out her tongue.
+
+Echidna’s eyes went round at the exchange between Subaru and the girl, and then she shook her head. Rather than spend time bickering, she seemed to have decided that giving herself over to the method she believed best was the wiser bet. That readiness to draw a line was, indeed, a match for Anastasia’s.
+
+“It is a fact that at every juncture in this tower, Natsuki-kun’s opinion has saved us. So here as well, betting on you gives us the best chance of winning. That is how I see it.”
+
+“I’m honored. Makes me all the sorrier that you’re a creature who goes by the name Echidna.”
+
+“As for how deeply my creator’s influence is marked on me, once this business is settled I would like to sit down and discuss it properly. Any message for Julius?”
+
+Subaru fell silent.
+
+Even now, through the effect of Cor Leonis, he could feel Julius endlessly, fighting on the floor above. Come to think of it, this meant he had now joined up with every ally in the tower except Julius. Julius too was one of those who had worried about the Subaru who had lost his *memories*, and Subaru felt he ought to report that the *memories* were back, but—
+
+“No. Nothing in particular.”
+
+As things stood, Natsuki Subaru had nothing to say to a Julius Juukulius fighting Reid Astrea.
+
+Subaru’s whole plan, after all, lay in placing his people in the best positions under the worst circumstances. He was going around talking to them because reassignment was needed for that, and for Julius there was no such need.
+
+Julius’s post was Reid Astrea and nothing else.
+
+“On that count I’ve got to say he’s a cut above. Even without me telling him anything, in the end he’s the one who went to Reid.”
+
+Thanks to that, Subaru had been able to trade words with Shaula before she became the great scorpion.
+
+In that last moment, the strength that Shaula’s familiar words of love gave Subaru had no limit. He would save her, absolutely, absolutely, and a hot fire was lit in his heart at the thought.
+
+And so—
+
+“What I ought to say, the me from a little while ago and the me before him already said all of it. There’s nothing to add now. That’s Julius Juukulius we’re talking about.”
+
+Natsuki Subaru had definitely acknowledged that an unyielding *fate* existed in this world.
+
+The many difficulties surrounding this watchtower could not be avoided, and would without fail bare their fangs at Subaru and the others. But being unable to avoid a thing and being unable to overcome it were separate matters.
+
+If it was *fate* that Reid Astrea should stand in Julius’s way, then what followed was settled as well. The one who would cut down the revived Reid Astrea was Julius Juukulius.
+
+“…Understood. I shall pass that along exactly as it is.”
+
+“Ah, turns out I did have something. Everybody else is having a rough time too, so wrap it up quick and go back the others up.”
+
+Subaru waved a hand and played his part in the wry smile Echidna wore as she ran off. Having seen her go, Subaru turned his face toward where she was heading, toward Emilia, cutting down two Witchbeasts with a sword of ice.
+
+“Emilia-tan! Just like we arranged! I’m counting on you, Emilia-tan!”
+
+“Yes, leave it to me! Subaru, you’re the one who mustn’t die!”
+
+“You bet!”
+
+At Emilia’s obvious words Subaru raised his fist, but with more conviction behind it than usual.
+
+He did not want to die. That basic principle was unchanged, and there was a further reason on top of it: the danger of a Return by Death under these circumstances was beyond imagining.
+
+If the restart point had not moved, the place Subaru would fly back to was the stage before he separated Louis Arneb, Witch Factor and all, out of himself. What inconvenience would arise if he flew back there, neither Subaru nor anyone else knew.
+
+Had Louis vanished from inside Subaru, or had she not? The Corridor of Memories was a kind of extraterritorial ground, but how would Return by Death take effect in it? None of it was clear.
 
 Which meant—
 
-“We settle this now!”
+“We settle it this time!”
 
-Following Subaru’s declaration, Emilia caught Echidna and left the balcony.
+At Subaru’s declaration, Emilia caught hold of Echidna and left the balcony.
 
-They had their battlefield. Subaru and the others had theirs.
+They to their battlefield. And Subaru and his to theirs.
 
-“Soo? You haven’t explained anything and I have no idea what’s going on. Are you going to explain properly to me?”
+And therefore—
 
-Meili, who had patiently not interrupted the conversation with Echidna, spoke the instant only Subaru and Beatrice remained on the balcony.
+“So~o? Nobody’s explained anything and I’m completely at sea, but is somebody going to explain it to me properly~?”
 
-Subaru gave her a thumbs-up and bared his teeth in a vicious grin. There was only one reason he had not spoken to Meili in this desperate moment. Like Julius, she was already in the best battlefield.
+Meili had waited patiently, without cutting into the conversation with Echidna, and now that Subaru and Beatrice were the only ones left on the balcony she judged the moment and called out.
 
-“Sorry, but you’re coming with us, Meili. You, Beako, and me will hold back two corners: the Witchbeast pack and the Great Scorpion.”
+Subaru raised a thumb at her and bared his teeth in a wicked grin.
 
-“That isn’t an explanation!”
+At this eleventh hour there had been just one reason Subaru did not speak to Meili: like Julius, she too was one of the people already standing in her best battlefield.
 
-“It is coming, I suppose!”
+“Sorry, but I need you with me, Meili. Me, Beako, and you, the three of us. We hold down the horde of Witchbeasts and the great scorpion. Two corners!”
 
-They had no time for details. At Beatrice’s call, a giant body leapt from the outer wall to the balcony. It had black carapace, cruel great claws, and red compound eyes.
+“That still isn’t an explanation~!”
 
-“So, the four-hundred-year shut-in.”
+“It’s coming, in fact!”
 
-Breathing lightly, Subaru scooped Beatrice up beside him. With Meili running near, he faced the Great Scorpion straight on.
+Meili shook her braids and puffed out her cheeks, and there was no time for a detailed explanation. The next moment, as if answering Beatrice’s voice, a huge body sprang up from the tower’s outer wall onto the balcony. It was a thing of jet-black shell and red compound eyes, carrying savage great pincers.
 
-He distorted his lips at the enemy staring quietly at them.
+“So. The four-hundred-year *hikikomori*.”
 
-“It’s a shut-in contest. Over there, one person for four hundred years. Here, two people for four hundred and one.”
+Breathing a little hard, Subaru scooped Beatrice up beside him. Then, drawing level with Meili as she came running over, he faced the great scorpion straight on. Against an enemy that glared quietly back at them, he twisted his cheek.
 
-“Would three people for four hundred and two not be more correct?”
+“It’s a hikikomori showdown. Over there, one of them for four hundred years. Over here, two of us for four hundred and one.”
+
+“Wouldn’t three of us and four hundred and two be the right answer~?”
 
 “Which means we win!”
 
-“Nothing apart from ‘we win’ makes sense!”
+“Nothing in that makes any sense except the winning, I suppose!”
 
-In Subaru’s arms, Beatrice shouted at the perfectly timed banter between Subaru and Meili. Amid the right amount of tension, Subaru glared at the Great Scorpion and breathed out.
+In his arms, Beatrice howled at the perfectly matched banter between Subaru and Meili. Then, worked on by a fitting tension, Subaru glared at the great scorpion and let out a breath.
 
-The situation had settled into the match-up he expected. Now—
+With this, the situation had settled into the matchup he had planned for. All that remained—
 
-“I’m seriously relying on you, Emilia-tan. You’re the key to everything.”
+“I’m really counting on you, Emilia-tan. You’re the key to all of it.”
 
-The battle against the four corners surrounding Pleiades Watchtower began in earnest.
+The battle with the *Four Corners* surrounding the Pleiades Watchtower had begun in earnest.

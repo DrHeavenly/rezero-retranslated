@@ -1,445 +1,407 @@
-# Chapter 66 — A Second Chance Before the End
+# Chapter 66 — A Second Chance Toward the End
 
-First, he had to take in the fact that he had Returned by Death.
+He had used Return by Death. Before anything else, he took that fact in deeply.
 
-With Beatrice’s head in his arms, Subaru stroked her as she looked up at him in worry, and recalled what had just happened to him—and what had happened in the future.
+He said nothing.
 
-Returning by Death meant he had failed to avert the crisis that put his life in danger. He had left a disaster he knew was coming alone and exposed his companions’ lives to danger. No. That was too mild. He had not put Emilia and the others in danger.
+In his arms Beatrice was looking up at him with worry, and Subaru stroked her head while he went back over the *crisis* that had happened to him a moment ago and that was also still to come.
 
-He had let them die.
+To have used Return by Death meant he had failed to avoid a situation that put his life in danger. He had left a disaster he knew was coming unaddressed and exposed his companions’ lives to it. No. That was too soft a way of seeing it. That was not what had happened. He had not exposed their lives to danger. Subaru had let Emilia and the others die. He had known it would turn out that way, and he had still let it go past him.
 
-He had known it would turn out that way, and still looked the other way.
+Five obstacles bearing down on the tower, not one of them possible to ignore. He had known about all five, and through his own shallow thinking and soft perception he had failed to head them off. In the final moment, what had almost certainly taken his life was the black shadow that destroyed even this vast, unyielding tower without mercy. That was the greatest and the last of them.
 
-There were five obstacles attacking the tower, five obstacles too serious to ignore. Despite knowing that, Subaru’s shallow thinking and poor grasp of the situation had kept him from avoiding the problem. In the final moment, what had likely taken Subaru’s life decisively was the black shadow that destroyed even this immense, sturdy tower without mercy. That was the greatest and last obstacle.
+That one included, he set the five in order again.
 
-Including it, he set the five obstacles in order again.
+The first was the great horde of Witchbeasts converging on the tower all at once. The second was the Sin Archbishop of Gluttony, come for Subaru’s *memories* and his *name*. The third was the giant scorpion that had slipped inside the tower at some point and struck out of blind spots. The fourth was Reid Astrea, who walked where he pleased through the tower and ran riot without regard for friend or enemy. The last, the fifth, was the black shadow that swallowed everything and ruined it.
 
-First, the vast horde of Witchbeasts converging on the tower.
+These ran at the same time, and overlooking a single one of them would bring the whole plan down easily. Perhaps the flooding of that dreadful jet-black shadow could be called a kindness from an absurd and unreasonable world, a way of informing Subaru of his time limit. Unwanted kindness could go no further.
 
-Second, the Sin Archbishop of Gluttony, who would come for Subaru’s “memories” and “name.”
+“Number one, the Witchbeast horde, goes to Meili and Shaula…”
 
-Third, the giant scorpion that had slipped into the tower at some point and would lurk in a blind spot before attacking.
+That choice, he could state flatly, had not been a mistake.
 
-Fourth, Reid Astrea, who would stalk freely through the tower and rampage without regard for friend or foe.
-
-Fifth, the black shadow that would swallow everything and ruin it all.
-
-All of these events moved at once, and overlooking even one would easily collapse the plan. The horrifying overflow of that jet-black shadow might be called a kindness from an absurd, unreasonable world: a thing to tell Subaru his time limit. A favor he could not have wanted less.
-
-“For the first one, the Witchbeast horde, I leave it to Meili and Shaula…”
-
-He could state with certainty that this choice had not been wrong.
-
-In the last loop—no, now it was the loop before last—the five obstacles must have been occurring in parallel as well. Subaru had also seen the scenario where Witchbeasts broke into the tower. When that happened, Emilia or Julius, some precious fighting strength, would have to go and restrain them. This loop, in which Meili had lived, had avoided that.
-
-Thanks to Meili’s existence, they had unquestionably taken one step forward.
+Last loop, no, two loops ago now, and in the loops before that as well, the five obstacles must have been running in parallel, and among them Subaru had seen the scenario in which Witchbeasts forced their way inside. When that happened, Emilia or Julius, some piece of precious fighting strength, had to be turned to holding them back. This loop, the one in which Meili had lived, had avoided it. By her presence alone he had unquestionably gained a step.
 
 But it was nowhere near enough.
 
-Even if they could hold back the Witchbeast horde, Subaru and the others had been helpless before the obstacles that followed. The Sin Archbishop of Gluttony had appeared and stolen Emilia’s “name.” They had somehow succeeded in bringing Julius to the fight with Batenkaitos, only for Reid to join in.
+Even when the horde could be held, Subaru and the others had been powerless against the obstacles that came after. The Sin Archbishop of Gluttony had appeared and taken Emilia’s *name*. He had managed somehow to bring Julius with him into the fight against Batenkaitos, and then Reid had joined in. Emilia and Julius were forced into a two-front battle against Gluttony and Reid, precious time was shaved away from them, and on top of that came the giant scorpion’s intrusion and the shadow’s declaration that time was up.
 
-As a result, Emilia and Julius had been forced into a two-front battle against Gluttony and Reid. After wasting precious time, they had been struck by the giant scorpion’s intrusion and the shadow’s announcement that time had run out.
+That balance could not be allowed to happen. There had not been enough hands. And beyond that, what worried Subaru was this: if the words of the Sin Archbishop of Gluttony, Louis Arneb, had been true, there ought to be two Gluttonies. He had met Lye Batenkaitos. The other one was nowhere in sight.
 
-That balance could not be allowed to happen. They had not had enough hands.
+*Bad. Bad, bad, bad. Bad any way I look at it.*
 
-What worried Subaru further was that, if the Sin Archbishop Louis Arneb had spoken correctly, there should be two Gluttonies here. He had encountered Roy Batenkaitos. But he had not seen the other one.
-
-*Bad. Badbadbad. This is bad.*
-
-The situation changed moment by moment. Subaru alone understood every problem, yet even after piling up this much *death*, he still had not made the whole picture clear. He had spent far too long treading water. Why had he wasted so much time—
+The situation shifted moment by moment, only Subaru had hold of every one of the problems, and after piling up this many *deaths* he still could not bring the whole picture into the light. He had spent far too long marking time. Why had he wasted so much—
 
 “Calm down, I suppose!”
 
-“Ow!”
+“Ith hurth!”
 
-Just as his overheated thoughts seemed ready to smoke, Beatrice clapped both her small hands hard around Subaru’s cheeks and dragged his attention back to reality with pain. Keeping his cheeks squeezed, she continued from close enough that he could feel her breath.
+Subaru’s thoughts had been heating until they threatened to give off smoke, and Beatrice caught his cheeks between her two small hands and squeezed with real strength, and the pain hauled his awareness back into reality. She kept his cheeks crushed and went on from a distance close enough for him to feel her breath.
 
-“Tell Betty what happened in the book, Subaru. There is no point keeping it all to yourself, I suppose. Tell us properly, and we will think together. That… is Betty and the others’ strength.”
+“Subaru, tell us what happened inside the book. There is no point in carrying it alone, I suppose. Speak properly, and we think about it together. That is where Betty and the others are strong.”
 
-“What happened in the book…”
+“What happened inside the book…”
 
-At Beatrice’s earnest appeal, Subaru looked down on the position he was in. He had accepted the fact that he had Returned by Death. He also had to accept and imprint where he had come back to.
+Hearing Beatrice make that earnest appeal, Subaru took a wider view of the situation he was standing in. He had accepted the fact of Return by Death. Now the place he had come back to had to be acknowledged in the same way and cut into him.
 
-This was the archive on Taygeta, the third floor. In the room surrounded by shelves holding innumerable Tomes of the Dead, Subaru had returned to the moment just after his consciousness came back from challenging Reid’s Tome of the Dead.
+This was the archive of the third floor, Taygeta.
 
-And what had happened to Subaru in that book was—
+In a room walled around by shelves holding countless Tomes of the Dead, the point Subaru had returned to was the moment just after his awareness came back from his attempt at Reid’s Tome of the Dead. And as for what had happened to him inside the book—
 
-“‘Get up.’”
+“It was, ‘Get up.’”
 
 “Huh?”
 
-“No, I mean I got kicked in the back and chased out of giving up. Damn, that’s pathetic. How much more am I not gonna improve?”
+“I mean I got kicked in the back and thrown out of giving up. Damn it, that’s pathetic. Just how little progress do I make?”
 
-Before the wide-eyed Beatrice, Subaru scratched his head roughly. Then, with Beatrice still in his arms, he stood and slowly looked over Echidna and Meili. They had patiently waited for Subaru to wake.
+Beatrice’s eyes went round, and in front of her Subaru scratched hard at his own head. Then, still carrying her, he stood and looked slowly around him, at Echidna and Meili. The two of them had waited quietly for him to wake.
 
-He knew what Emilia, Ram, Julius, and Shaula, who were missing, were doing. The situation had already begun. There was no time to stand still.
+He knew what the missing ones were doing: Emilia and Ram, Julius and Shaula. Events were already in motion, and there was no time to stand still. So—
 
-So—
+“I’ll keep it short. Reading Reid’s memories out of the Tome of the Dead failed. Something got in the way. The Tome of the Dead connects to the foot of an existence called Od Laguna, and I ran into somebody troublesome there.”
 
-“I’ll keep it short. Reading Reid’s memories through the Tome of the Dead failed. Something got in the way. The Tome of the Dead connects to the feet of something called Od Lagna, and I met a troublesome person there.”
-
-His quick explanation made all three of them open their eyes in surprise. Apologizing inside himself that he could not wait for their thoughts to catch up, Subaru went on with the decisive words.
+The three of them widened their eyes, taken aback by his rapid explanation. He could not give them time for their hearts to catch up, and he apologized for it inwardly as he went on to the words that decided everything.
 
 “The Sin Archbishop of Gluttony, Louis Arneb, has declared war on us.”
 
 ***
 
-“Even at this eastern end of the world, another Sin Archbishop,” Echidna said after hearing the explanation. “It seems Natsuki-kun and they have a truly inseverable connection.”
+“Still, to come as far as the eastern edge of the world and meet a Sin Archbishop again. It really does seem there is an unbreakable tie of fate between Natsuki-kun and them, mhm?”
 
-While she teased Subaru’s circumstances with that comment, they ran down the archive stairs, moving to rejoin the companions who had left Taygeta.
+Having heard the explanation out, Echidna needled Subaru’s circumstances with that comment. Listening to it, Subaru and the others were already running down the archive stairs, moving to join the companions who had left Taygeta.
 
-“Sadly, I’m an amnesiac. I don’t know anything about a relationship with these Sin Archbishop guys that deserves ‘truly.’ Do I really have that much history with them?”
+“Sorry, but the amnesiac’s standing right here. I don’t know about any acquaintance with the Sin Archbishop crowd that’d earn a *really*. Am I honestly that tied up with them?”
 
-“At the least, they are the reason Betty and the others came to this tower, I suppose,” Beatrice answered. “We made a long journey through the sand to seek a way to resolve what they did.”
+“At the very least, they are the reason Betty and the others came to this tower, I suppose. We travelled a long way through the sand looking for a way to undo what they did.”
 
-“I thought I’d heard just the outline of why we came to the tower, but they were the beginning of it all? They really don’t do anything decent.”
+“I thought I’d at least been given the outline of why we came here, but so they’re what started the whole thing. They really don’t do one decent thing, do they.”
 
-Subaru grimaced, sick of the connection tying him to such unpleasant opponents. Neither Beatrice nor Echidna had limited the old connection to Gluttony. If Subaru’s guess was correct, there were probably seven Sin Archbishops in all, so perhaps it was not Gluttony alone he had been involved with.
+Subaru screwed up his face in disgust, thoroughly sick of the tie of fate binding him to people he wanted nothing to do with. He did not press the point, but neither Beatrice nor Echidna had limited the other party of that tie to Gluttony. If his guess was right there were seven Sin Archbishops in all, which suggested that Gluttony alone was not the whole of what he had been involved with.
 
-“That’s depressing, so I don’t wanna talk about it right now, but—”
+“That’s depressing, so I don’t want to get into it now, but— oh.”
 
-“Echidna! And Subaru is with you as well!”
+“Echidna! And Subaru is with you!”
 
-When they returned to the fourth floor and burst into the corridor, Julius, who had been running toward them, called out in surprise. In the last loop, Julius had returned to Taygeta to inform Subaru and Echidna of the situation around the tower after confirming it. This time, they had caught him just a little sooner.
+Subaru and the others had come back to the fourth floor and burst out into the corridor, and the person who had been running toward them at that moment, Julius, raised his voice in surprise. Last time as well, Julius had confirmed the abnormality surrounding the tower and then returned to Taygeta to tell Subaru and Echidna what was happening. This time Subaru had caught him a little earlier than that. Julius saw that the man back from the Tome of the Dead was unhurt.
 
-Seeing that Subaru had safely returned from the Tome of the Dead, Julius asked, “Are you unharmed, Subaru? Did you obtain the vital information from the Tome of the Dead?”
+“Are you all right, Subaru? Were you able to obtain the essential information from the Tome of the Dead?”
 
-“It’ll be the same explanation I gave Beatrice and the others, but that failed. I’ll answer the details through questions I ask you from here, while we handle this abnormal situation at the same time.”
+“Same answer I gave Beatrice and the others. It failed. The fine detail I’ll settle through the questions I’m about to ask, in parallel with this mess.”
 
-“What does that mean?”
+“Meaning what, exactly?”
 
-“It means I’ve got a rough grasp of what’s happening. There are Witchbeasts around the tower right now, aren’t there?”
+“Meaning I’ve got a rough grasp of the situation. Right now there are Witchbeasts around the tower, aren’t there?”
 
-The instant Subaru asked, an especially heavy tremor shook the tower. The faint, constant vibration like rumbling earth had reached everyone inside. Julius widened his eyes slightly when Subaru named its cause, then quickly lowered his chin and nodded.
+The instant Subaru put that question out, a rumble larger than the rest went shuddering through the tower. It never stopped, that faint sound like a distant earth tremor, and it had been reaching every single person inside. That it was the reason all of them had mobilized was the truth, and Subaru had named that truth exactly, and Julius’s eyes widened a little. He drew in his chin at once and nodded.
 
-“That is correct. At present, Pleiades Watchtower is surrounded by numerous Witchbeasts. Shaula-dono is fighting fiercely around the tower’s outer edge and preventing their intrusion, but…”
+“That is correct. At present this Pleiades Watchtower is surrounded by a great number of Witchbeasts. Lady Shaula is fighting hard at the tower’s outer rim and holding back their entry, but—”
 
-“If these tremors are a bunch of bad animal-sans,” Meili said, “then no matter how strong that naked onee-san is, she’ll eventually be unable to hold them back.”
+“If this rumbling is a whole pack of bad animal-sans, the~n no matter how strong the naked onee-san is, sooner or later she wo~n’t be able to hold them all ba~ck.”
 
-“Therefore, I would ask for your help,” Julius said, turning to Meili with an earnest expression. “What do you say, Meili?”
+“Which is why I would like to borrow your strength. What do you say, Meili?”
 
-Meili gave Subaru a meaningful look, as though asking him whether she should do it. He breathed out lightly and nodded.
+Meili had cut into the conversation, and Julius turned to face her and asked her sincerely. Taking in that posture of his, Meili sent a look full of meaning in Subaru’s direction. It seemed to him that the look was asking whether what she did was for him to approve, and he let out a light breath before he nodded.
 
-“I’m asking too. Meili, this can’t be done without you. Sorry to throw you in right away, but help us all take one step forward.”
+“I’m asking too. Meili, nobody but you can do anything here. Sorry to throw it at you the moment you’re up, but help us out so that all of us can take a step forward together.”
 
-“Hmmm? Onii-san was acting all arrogant, and now you’re so pitiful. But you said it honestly, so I’ll leave this to you for now. You should thank me, okay?”
+“Hmm~? Onii-san, after all that big talk of yours, you’re so~ pathetic. But you asked me honestly, so I’ll let you leave this place to me. Be grateful, oka~y?”
 
-“Oh, huge thanks! I love you!”
+“Yeah, hugely grateful! I love you!”
 
-“Cheeeap…”
+“That’s so chea~p…”
 
-Pursing her lips at Subaru’s gratitude, Meili readily agreed to handle the Witchbeasts. That settled one of the five obstacles. Up to here, it was the same as last time.
+Meili pushed her lips out at his thanks and readily agreed to deal with the Witchbeasts. With that, one of the five obstacles was cleared. Up to here it was the same as last time. Which meant—
 
-Which was why—
+“Then I shall take her to Lady Shaula—”
 
-“Then I shall take her to Shaula-dono—”
+“No, we’re moving separately from that. Meili, do you know where the balcony is? Work with Shaula from there and hold the Witchbeasts off somehow.”
 
-“No. We’re splitting off from that. Meili, do you know where the balcony is? Work with Shaula there and hold the Witchbeasts back somehow.”
+“The end of the corridor, ri~ght? You really do wo~rk people hard.”
 
-“The end of the corridor, right? You really work people haa~rd.”
+That was all she waited to hear before she let out a sighing breath and started to run. She had the air of someone listless and unwilling, but that this was a pose of hers was clear from the way her feet moved as she went to do what Subaru had told her. That was her running at full stretch.
 
-With only that, Meili breathed out as if weary and ran off. She looked listless and unenthusiastic, but the stride with which she obeyed Subaru’s order showed that it was her own pose. That was Meili sprinting at full speed.
+“Subaru, between this and the Witchbeasts, it seems you have some certainty of your own. What do you know?”
 
-Then Julius asked, “Subaru, you seem to have some certainty about the Witchbeasts and more besides. What do you know?”
+“Fair question. I’ll explain it on the way. Just come with me for now. If we don’t hurry, Emilia-chan and the others are in danger.”
 
-“I’ll explain on the way. Just come with me now. If we don’t hurry, Emilia-tan and the others are in danger.”
+Julius’s eyes went wide. Subaru clapped him on the shoulder and broke into a furious run, Beatrice held in his arms, Echidna hauled along behind him. Blank for an instant, Julius came back to himself at once and caught up to his back with ease.
 
-Julius’s eyes opened in shock. Subaru patted his shoulder and took off running in earnest, Beatrice in his arms and Echidna in tow. Julius was blank for an instant, then recovered and easily caught up with them.
+“I told you diving into the Tome of the Dead failed. I couldn’t see Reid’s memories. What I got instead was somebody else there. The Sin Archbishop of Gluttony.”
 
-“I said a second ago that entering the Tome of the Dead failed. I couldn’t see Reid’s memories. Instead, I met someone else in there—a Sin Archbishop of Gluttony.”
+“Absurd. Why would Gluttony be inside a Tome of the Dead?”
 
-“Impossible. Why would Gluttony be in a Tome of the Dead?”
+Julius’s expression froze at the name of an enemy he was tied to. It was Echidna who called to that profile, saying, “Julius.” Alone among them, wearing the look of someone chafing at the slowness of her own legs, she raised one finger.
 
-At the name of the enemy tied to him by fate, Julius’s face froze. Echidna called his name and lifted one finger, looking frustrated by her own slower feet.
+“By Natsuki-kun’s account, the Tome of the Dead is Od Laguna’s cradle. It seems to be part of an apparatus for storing the memories of the dead, the trajectories of their lives. And the Sin Archbishop of Gluttony devours other people’s *memories* and *names*. Which is to say—”
 
-“According to Natsuki-kun, the Tome of the Dead is part of Od Lagna’s cradle, a device for storing the dead’s memories, the paths of their lives. And the Sin Archbishops of Gluttony devour other people’s ‘memories’ and ‘names.’ That is…”
+“That their Authority makes use of one portion of Od Laguna’s power? No. You said you met Gluttony inside the book. In that case, Subaru, the cause of your amnesia is—”
 
-“Their Authority uses part of Od Lagna’s power? No… you said you met Gluttony in the book. Then Subaru, the cause of your amnesia is—”
+“Yeah, this was never about a trap or some mechanism in the tower. A pure FOE. An accident brought on by a random encounter. Puts me in the same bracket of victim as you.”
 
-“Yeah, it’s not a trap or mechanism of the tower. It was a pure F.O.E.… an accident from a random encounter. You and I are matching victims.”
+That facing a Tome of the Dead should mean running into Gluttony was beyond imagining. And if the guess Subaru and the others had made last loop was correct, the only Tome of the Dead where that encounter was even possible was the single volume of Reid’s, the one reproduced inside this tower. How unlucky did a man have to be for that to happen? He wanted to lodge a complaint about the everyday conduct of the Subaru up through yesterday. Enough to make him half want to believe the nonsense about a tie of fate with the Sin Archbishops.
 
-He could never have imagined that confronting a Tome of the Dead would make one encounter Gluttony. And if Subaru and the others’ guess last time was correct, the only Tome of the Dead in the tower that could have allowed that encounter was the one belonging to the Reid reproduced here.
+“To be matched with you in that, of all things, is in remarkably poor taste. Still, if there was a point of contact between you and Gluttony as early as last night, then this Witchbeast assault as well?”
 
-Just how bad did Subaru’s conduct have to be for that to happen? He wanted to lodge a complaint with the Subaru up through yesterday. He almost wanted to believe the nonsense about an inescapable bond with Sin Archbishops.
+“It means we gave the other side half a day and more to prepare, I suppose. If Subaru had remembered, then— ah! Th-that is, Betty is not blaming Subaru!”
 
-“To match in this is profoundly distasteful,” Julius said. “But if you had contact with Gluttony last night, then this Witchbeast attack as well?”
+“I know. But I deserve blaming. It’d have been better if yesterday’s me hadn’t messed up, and better if today’s me were smarter.”
 
-“It means we gave them more than half a day to prepare, I suppose,” Beatrice said. “If Subaru had remembered, we could have… Ah! Betty is not blaming Subaru!”
+Then he could have met the enemy in a far more complete state. But there was no use saying so now. Play the cards in hand: that was what mattered. What was needed was resolve and the strength to decide, and the will to believe in his companions, whatever he thought of himself.
 
-“I know. But I deserve blame. It would have been better if yesterday’s me hadn’t screwed up, and if today’s me had been smarter.”
+“Like you guessed, the Witchbeast horde is Gluttony’s doing. And Gluttony itself is coming in as well. What it’ll be aiming at is Emilia-chan and the others.”
 
-Then they could have met the enemy in better shape. But there was no point saying so now. What mattered was to fight with the cards they had: resolve, decisiveness, and the will to believe in himself—well, in his companions.
+Subaru and the others had been late to notice, and before they could arrive, Emilia, forced to fight alone, sent Ram and the rest away and brought about the result of having her *name* devoured. This time he would stop it before it happened. That was why he had taken short cuts through so many stages.
 
-“You guessed right. The Witchbeast horde is Gluttony’s doing. And Gluttony itself is coming in. They’re going to target Emilia-tan and the others.”
+“If Emilia-chan’s *name* doesn’t get taken…”
 
-Before Subaru and the others could arrive, Emilia would be forced to hold out alone. She would let Ram and the others escape, and would have her “name” eaten as a result.
+Then in all likelihood he could keep Ram from dropping out of the fight.
 
-This time, Subaru would prevent it. That was why he had shortened so many parts of the route.
+There was no answer.
 
-“If Emilia-tan’s ‘name’ doesn’t get taken…”
+Last loop, the reason Ram had become unable to act was that Batenkaitos took Emilia’s *name*, and Ram could not bear up under the hole it left in her memory, the place where Emilia did not exist. Remove that danger and Ram could be counted on as fighting strength. As for Rem, whom she was carrying, taking her into their own keeping should settle the matter. Then, if Emilia and Ram together could hold Batenkaitos down—
 
-Ram’s withdrawal from the front could probably be prevented.
+“Julius! There’s a job for you too! We’ll handle Gluttony on our end. I know he’s an enemy you’re tied to, and I know exactly how badly you want to smash him, but—”
 
-In the last loop, Ram had become unable to act because Batenkaitos took Emilia’s “name,” and Ram could not bear the gap in her memories where Emilia had ceased to exist. Without that danger, Ram could be counted on as fighting strength. And if they took custody of the Rem Ram was carrying, there should be no problem.
+“But what? In this place, an opponent to be given priority over Gluttony—”
 
-If Emilia and Ram together could hold Batenkaitos down—
+“Reid is coming down. If he sticks his oar in, the whole thing’s ruined. Somebody has to have the job of stopping that.”
 
-“Julius! You have a job too. We’ll deal with Gluttony here. I know full well they’re an enemy bound to you too, and you want to knock them flat, but…”
+The astonishment that had come to Julius again and again cut another crease between his brows at that explanation. This time, though, what dominated was less simple surprise than confusion and doubt.
 
-“But what? There is no opponent in this place to prioritize above Gluttony—”
+That was only natural.
 
-“Reid is coming down. If he barges in, everything’s ruined. Someone has to stop him.”
+The horde of Witchbeasts and the attack by the Sin Archbishop of Gluttony could both be processed as things heard directly from Gluttony inside the Tome of the Dead. Once Reid entered into it, the matter was different. There was no point of contact between Reid and Gluttony. The tower’s functions, at the very least, had nothing to do with the Sin Archbishops. No logical grounds could be demanded for the explanation, and yet—
 
-The repeated shocks had furrowed Julius’s brow again, but this time confusion and suspicion outweighed simple surprise. Naturally. The Witchbeast horde and the Sin Archbishop of Gluttony could be treated as things Subaru had heard directly from Gluttony inside the Tome of the Dead.
+“Supposing that it is true, and that Reid Astrea does come to the floors below. That under these circumstances he would act with no regard for any of it—”
 
-But Reid’s existence was another matter. There was no connection between Reid and Gluttony. At least, the tower’s functions and a Sin Archbishop were unrelated. Subaru could offer no logical grounds for that explanation, but—
+“You can’t see it? Really? Is he the kind of guy who lets the situation around him decide what he does?”
 
-“Suppose that is true and Reid Astrea comes down from the second floor. In these circumstances, would he act while ignoring all this?” Julius asked.
+“Sorry, but Betty cannot see it that way. That one’s nature is to put whatever he most wants to do at that moment first, I suppose. In any situation at all.”
 
-“You can’t imagine it? Really? Is he a guy influenced by what’s going on around him?”
+Carried in Subaru’s arms, Beatrice nodded on the strength of a certainty she did not like. Julius’s words dried up, and he looked to Echidna as though asking for a final opinion. Echidna answered that look with a shrug of her thin shoulders.
 
-“Betty is sorry, but cannot think so, I suppose,” Beatrice said from Subaru’s arms. “He is the sort who gives priority to whatever he wants to do most at the moment. In any situation.”
+“I am of the same view. That said, the idea of him walking freely about the tower is hard to believe. Or, to put it more accurately, I would rather not believe it. Natsuki-kun, is that information from the same source?”
 
-Based on an unpleasant certainty, Beatrice nodded. Julius was at a loss for words, then looked to Echidna for her final opinion. Echidna gave a small shrug of her slender shoulders.
+“…Yeah. I heard it from Gluttony.”
 
-“I agree. Still, that he can freely walk through the tower is hard to believe. More accurately, I do not wish to believe it. Natsuki-kun, did that information also come from…?”
+After an instant’s hesitation, Subaru told Echidna a bold lie to her face and nodded.
 
-After a moment’s hesitation, Subaru nodded boldly. “Yes. I heard it from Gluttony.”
+In fact, the odds that Gluttony had anything to do with Reid beginning to walk about were low. At the very least, Batenkaitos had been startled by Reid’s presence, and after seeing how easily he had been swatted aside, there was no chance he had been summoned as an ally. So this was entirely a matter of Subaru being unable to convey the credibility of what he knew. An emergency measure outside the law, if he was going to name it.
 
-In truth, it was unlikely that Gluttony had any part in how Reid began walking freely. Batenkaitos had been surprised by Reid’s existence, and seeing how easily he had been brushed aside, there was no way he had summoned Reid as an ally.
+Julius said nothing.
 
-So this was completely an extralegal measure, you might say, born from Subaru’s inability to convey the credibility of information he possessed.
+He had heard the strained places in Subaru’s answer, and his face was difficult as he turned it over. But time went by moment after moment while he agonized, and as things stood, with a Sin Archbishop added to the horde of Witchbeasts, the tower’s situation was worsening even as they spoke. Unable to watch any longer, Echidna said, “Julius.”
 
-Julius made a difficult face and thought over Subaru’s somewhat strained answer. But time passed while he worried. Worse, the tower’s situation was actively deteriorating with the Witchbeast horde and the Sin Archbishop.
+“As things stand, I share your reluctance to pull you away from a visible threat and send you toward a potential one. But Natsuki-kun’s words—”
 
-Seeing that, Echidna said, “Julius. I feel the same resistance you do to pulling you away from the visible threat and sending you toward a potential danger. But Natsuki-kun’s words…”
+“Should be trusted. Yes, I know that, Echidna. Honestly, I do find it galling to be drawn away from the Sin Archbishop of Gluttony, who is my own sworn enemy as well. And yet.”
 
-“Should be trusted. Yes, I understand, Echidna. Frankly, I also find it regrettable to move away from the Sin Archbishop of Gluttony, my own sworn enemy. But—”
+“Reid Astrea is the one thing I can’t trust to anybody but you,” Subaru said. “Same as I said before.”
 
-“Reid Astrea can only be left to you. Like I said before.”
+“‘If I do not win, your calculations go wrong,’ was it. Truly, an incorrigible way to win a man over.”
 
-“If I do not win, the calculations go wrong, was it? That is an intolerably effective line.”
+If the calculations went wrong, if the gears failed to mesh, the tragedy born of it would be beyond measuring. Julius seemed to see that in Subaru’s earnest black eyes, and he let out a long, deep sigh.
 
-If the calculations went wrong and the gears slipped out of mesh, an unimaginable tragedy would likely be born. Perhaps Julius saw that in Subaru’s serious black eyes. He let out a deep breath.
+“I shall make you a promise. Reid will be mine to handle. But if he does not stir from the second floor, I will come and join you. Any objection?”
 
-“I promise. I will take responsibility for Reid. But if he does not move from the second floor, I will join you. Any objection?”
+“None. If Reid stays put and you come free, nothing better than that. I’ll leave the calls to you as they come, but beating Reid is your job too.”
 
-“None. If Reid doesn’t walk around and you’re free, there’s nothing better. I’ll leave the judgment to you when the time comes, but beating Reid is your job too.”
+“Understood, let us say. Echidna, Beatrice-sama, I leave the rest to you.”
 
-“I will keep that in mind. Echidna, Beatrice-sama, I leave Subaru in your care.”
+“Leave it to *me*…”
 
-“Leave me in your care…” Subaru muttered, twisting his cheek as Julius entrusted him to the other two instead of saying he entrusted them to Subaru.
+Subaru’s cheek twisted at being passed over in favor of the other two, and Julius smoothed his forelock with an affected little gesture and turned smartly away. The hem of his white coat swung loose as his long legs kicked off the floor and carried him toward the stairs to the second floor.
 
-Julius smoothed his forelock in a showy gesture, then turned away smartly. His white robes whipping, he kicked off across the floor on long legs, bound for the stairs to the second floor.
+“I will not ask in any depth how you came by your certainty.”
 
-“I will not ask closely how you gained your certainty,” Echidna said quietly once they had seen Julius’s back off.
-
-Subaru said nothing.
+Subaru made no reply.
 
 “What matters is that we trust you. I would be glad if you did not betray my feelings, or his.”
 
-“I don’t know what you mean, but I’m grateful.”
+“No idea what you’re talking about, but I owe you.”
 
-What Echidna meant was that Reid and Gluttony had little connection. She and Julius had swallowed that unease and trusted Subaru’s claims. He had to answer that trust and expectation.
+Echidna had waited until Julius’s back was gone before she lowered her voice like that. What her words truly pointed at was the thinness of any connection between Reid and Gluttony. She and Julius had swallowed that wrongness and believed what Subaru said. He had to be worth that trust and that expectation.
 
-“Ugh…”
+“Ngh.”
 
-Thinking that, Subaru felt a prickling sensation deep in his chest. Beatrice furrowed her brow at his sudden reaction, but Subaru ignored it and turned, narrowing his eyes.
+Just as he thought it, Subaru felt a prickling sensation deep in his chest. Beatrice’s brows drew together for an instant at the reaction, but Subaru left her to it, turned his head, and narrowed his eyes.
 
 He knew this heat.
 
-It was the strange heat he had felt at the end of the last loop, just before the shadow swallowed him. His heartbeat sped up. Subaru gritted his teeth against the prickling heat and shut his eyes.
+It was the strange heat he had tasted at the end of the last loop, in the moment before the shadow swallowed him. His heartbeat went quick, and he set his teeth against the prickling of it and shut his eyes. Behind his eyelids rose grains of light, pale and frail and swaying. They were right there in his arms and there at his side, and in the direction he had turned his face as well.
 
-Behind his eyelids appeared faint, fleeting particles of light. They were soon within his arms and at his side, and in the direction Subaru faced as well—
+“Let’s hurry! We’ve got our own job, and it’s joining up with Emilia-chan and the others!”
 
-“Hurry! We’re joining Emilia-tan and the others!”
+“I have no objection to that, but can we be of any use? To speak plainly, you as you are now, and Beatrice, and myself, are non-combatants and then some.”
 
-“I do not mind, but can we actually be useful?” Echidna asked. “Frankly, you, Beatrice, and I are noncombatants through and through.”
+“Betty can be some amount of fighting strength if she means to fight. Besides, Subaru’s aim is surely not to bring reinforcements, I suppose.”
 
-“If Betty means to fight, Betty can be some fighting strength, I suppose,” Beatrice said. “And Subaru’s aim is not to act as reinforcements, I suppose.”
+Subaru ran on and left Echidna and Beatrice to trade opinions behind him. Echidna’s concern was correct, and Beatrice’s guess was right. Sadly, Subaru and the rest were not going to be reinforcements for Emilia in any sense of fighting power. What they were instead—
 
-Echidna’s concern was correct, and Beatrice’s guess was right. Sadly, Subaru and the others could not serve as reinforcements to Emilia’s strength. Instead—
-
-“Barusu! You woke up!”
+“Barusu! You’re awake!”
 
 “Ram!”
 
-Turning the corner of the corridor, Subaru saw the same sight as before. Ram rode on Patrasche’s back, holding Rem. Ram leapt smartly down from Patrasche and threw the reins to Subaru.
+They rounded the corner of the corridor and the same sight as before was waiting: Ram up on Patrasche’s back with Rem held in her arms. She sprang down smartly and threw the reins across to Subaru.
 
-“You woke up too late! Leave Rem to me! If you hurt her or touch her strangely, I will never forgive you, so protect her as though your life depends on it. Ram will—”
+“You took long enough waking up! I am leaving Rem to you! If you hurt her or touch her strangely I will not forgive it, so protect her as though your life depended on it. I am going—”
 
-“Waitwaitwait, everything’s happening too fast! I get what you mean, but calm down! You’re—”
+“Wait, wait, wait, that’s all too fast! I follow you, but calm down! You’re—”
 
-“The Sin Archbishop of Gluttony is here! Emilia-sama is holding them off, but she is at a disadvantage. Unless Ram returns right now, it will be too late!”
+“The Sin Archbishop of Gluttony is here! Emilia-sama is fighting him, but the odds are against her. If I do not get back this instant it will be too late!”
 
-In that instant, several complicated feelings ran through Subaru’s chest. He worried for Ram, hurrying back to the battlefield. He felt relief at Emilia’s name leaving Ram’s mouth. And he felt anger, certain that Batenkaitos was there.
+What came over Subaru’s chest in that moment was complicated. Worry for Ram, who was in a rush to get back to the battlefield. Relief that Emilia’s name had come out of her mouth. And anger, budding at the confirmation that the hated Batenkaitos was here. He forced all of it down and handed the reins he had just received on to Echidna.
 
-Forcing all of them down, Subaru handed the reins he had received to Echidna.
+“Echidna! Get Rem and Patrasche somewhere safe! Not the balcony, not the second floor! The Green Room’s off limits right now too. Taygeta’s probably the least bad!”
 
-“Echidna! Take Rem and Patrasche somewhere safe! Not the balcony or the second floor! Don’t go near the Green Room either. Taygeta is probably the best place!”
+“Natsuki-kun, and you?”
 
-“Natsuki-kun, what about you?”
+“Beatrice and I go with Ram, after the Sin Archbishop!”
 
-“Beatrice and I are going with Ram to the Sin Archbishop!”
+The reins were pushed firmly into her hands, and Subaru looked into Echidna’s startled, pale blue-green eyes. She caught her breath faintly. He stroked Patrasche’s neck and jerked his chin at the sleeping girl on her back.
 
-Subaru fixed his eyes on Echidna’s light-blue eyes as he placed the reins in her tight grip. She caught her breath faintly. Subaru stroked Patrasche’s neck, then gestured with his chin toward the sleeping Rem on her back.
+“You said it just now. Don’t betray your trust. I’m asking you for the same thing. Rem’s in your hands. This girl is somebody *Natsuki Subaru* can’t do without.”
 
-“You said it before. You asked me not to betray your trust. I’m asking the same of you. Take care of Rem. This girl is indispensable to *Natsuki Subaru*.”
+“That is a strange way to put it. You are Natsuki Subaru yourself, surely.”
 
-“That is a strange way to say it. You too are Natsuki Subaru, are you not?”
+“I’ve also got a little faith that you, of all people, might understand a bit of how I feel.”
 
-“I trust that you might understand how I feel, just a little.”
+Echidna’s existence, he had been told, was fundamentally a matter of borrowing the body of the girl called Anastasia. That could be described as the same position as the Natsuki Subaru of now, who was writing himself over the existence of *Natsuki Subaru*. At his words, her face came alert.
 
-Subaru had heard that Echidna’s existence was ordinarily sustained by borrowing the body of a girl named Anastasia. In that respect, she stood in much the same position as the present Natsuki Subaru, who had overwritten himself on the existence of *Natsuki Subaru*.
+“Natsuki-kun, don’t tell me you—”
 
-Echidna’s face changed sharply at his words.
+“Counting on you.”
 
-“Natsuki-kun, surely you—”
+Subaru did not let her finish. He left the two of them and ran. Ram had already gone ahead down the corridor. On his way past he stole one glance at Rem’s sleeping face on Patrasche’s back, and used it to stiffen his courage.
 
-“I’m counting on you.”
+“Why did you come, Barusu? Rem is—”
 
-Without letting Echidna finish, Subaru left her and the others behind and ran. Ram had already headed farther down the corridor. At the departure, Subaru glanced only once at Rem’s sleeping face on Patrasche’s back and summoned his courage.
+“Rem said to do what needs doing instead of fussing over her! I got a lecture inside the book!”
 
-“Why did you come, Barusu? Rem is…”
+“From Rem? What is that supposed to mean?”
 
-“Rem told me to quit worrying about her and do what I have to do! She lectured me in the book!”
-
-“Rem did? What does that mean?” Ram asked, her pale-red eyes shaken.
-
-There was no time to explain everything that had happened in the Corridor of Memories. So Subaru told her only what mattered most.
+Subaru had drawn level with her, and at his words Ram’s pale pink eyes wavered. There was no leisure for a careful, thorough account of what had happened in the Corridor of Memories. So he passed on only the one thing that mattered most, and briefly.
 
 “Rem told me to fight and take it back. So I’m coming with you!”
 
-“And do not forget Betty is here too, I suppose,” Beatrice added.
+“Betty is here as well, of course, so do not go forgetting it.”
 
-“For now, that will do. Later, I will question you a hundred times over.”
+“For now, that will do. Later I will question you a hundred times over.”
 
-“A hundred times is scary!”
+“A hundred times is terrifying!”
 
-In Ram’s case, it did not sound like a joke, and Subaru shuddered. Still, it was her kindness that she accepted that much from Subaru, who had explained none of the important things.
-
-And the situation that made it necessary was directly before them.
+Coming from Ram it did not sound like a joke, and Subaru shivered. But he had explained nothing of importance to her, and that she let him off with only that much was her mercy. And the thing that made such mercy necessary was already right in front of them.
 
 “Ice Brand Arts!”
 
-The next instant, in the freezing center of the corridor, Subaru saw Emilia’s back as she danced with a weapon of ice in hand. Facing her was Roy Batenkaitos, the Sin Archbishop in filthy clothes.
+In the next instant, at the center of a corridor gone bitterly cold, he saw Emilia’s back as she wove and danced with weapons of ice in her hands. Facing her was a filthy-looking Sin Archbishop, Lye Batenkaitos. Ram saw it and cried out.
 
-“Emilia-sama!” Ram cried.
+“Emilia-sama!”
 
-Because that had been Emilia’s name, Subaru knew they had made it in time.
+That it was Emilia’s name she called convinced Subaru they had made it in time. At the same moment Emilia, hearing her own name, noticed them behind her and said, “Huh, Ram?”
 
-At her name, Emilia noticed them behind her. “Huh, Ram!? And Subaru and Beatrice too. I’m glad you’re safe… but! It’s reaaally dangerous now! Get back! Move away!”
+“Why did you come back? And Subaru and Beatrice too, I’m so glad you’re all right— but! But right now it’s reaaally dangerous! Get back! Stay away!”
 
-“Rem has been evacuated somewhere safe. Ram will lend aid now.”
+“Rem has been evacuated somewhere safe. From here on, I will lend my aid as well.”
 
-“But Ram, you…”
+“But, Ram, you—”
 
-“Do you think Ram will retreat because she is told to?”
+“Do you imagine I could withdraw simply because I am told to?”
 
-As she answered Emilia, Ram reached down to her leg and drew the slim wand fixed there. It was the short wand one imagined a magician carrying. It looked unremarkable, yet somehow seemed to give off a strange pressure.
+Answering Emilia as she spoke, Ram reached down to her own leg and drew out a slender wand that had been fitted there. It was the short kind of wand people picture in the hands of a mage. It looked like an entirely ordinary article, and yet, oddly, it seemed to give off a strange pressure. Gluttony, keeping his distance from Emilia, saw Ram take her stance with it and laughed.
 
-Seeing Ram ready it, Gluttony, standing some distance from Emilia, laughed.
+“Ha-haa! What’s this, what’s this, you came back, Sister! Oh my, how manly! Why, why is Sister so wonderfully cool? Really, Sister is marvelous!”
 
-“Ha-ha! What’s this, what’s this? You came back, Onee-sama! Wow, how manly! Why, why are you so cool, Onee-sama? Seriously, Onee-sama is wonderful!”
+“Bothersome. I will kill you, Sin Archbishop.”
 
-“Annoying. I will kill you, Sin Archbishop.”
+The Sin Archbishop was clapping his hands and cackling, and Ram’s quiet killing intent went into him like a blade. Standing beside her, catching it out of the corner of his eye though it was not aimed at him, Subaru felt an anger strong enough to run cold down his spine. Batenkaitos took it head-on and his composure did not crack.
 
-Ram’s quiet murderous intent pierced the Sin Archbishop as he clapped and laughed loudly. Though it was not directed at him, it was anger so fierce that Subaru felt a chill run down his spine. Yet Batenkaitos’s composure did not break under its direct force.
+“Good, good it is, it’s good, good indeed, good enough, isn’t it good, it’ll be good, it must be good, because I can think of it as good! Guzzling! Gluttony! I’m sorry that our tie of fate stays so one-sided and overwhelming. By rights this ought to be a much more moving reunion!”
 
-“Good, great, fine, wonderful, splendid, all right, sounds good, it sure does, because I think it’s good! Gluttony! Gluttony! I’m sorry for letting it stay a one-sided, overwhelming connection. Really, it should have been a more moving reunion, y’know.”
+“What are you—”
 
-“What are you…”
+“Stealing the *name* and the *memories* of somebody precious, if you think of it as a revenge story, makes for the finest enemy there is, right? And yet the people we devour mostly don’t remember it happened. We love Sister this much, we understand her this much, and Sister hasn’t got the faintest idea of any of it! It’s a waste, like dumping solte all over top-grade ingredients so good they make you drool.”
 
-“Taking the ‘name’ and ‘memories’ of someone important, if you think of it as a revenge story, makes us the ultimate enemies, right? But most of the people we eat don’t remember that. No matter how much we love and understand Onee-sama, Onee-sama does not understand those feelings even a little! It’s like dumping salt all over gourmet food so good you’d drool. Such a waste!”
-
-The Sin Archbishop of Gluttony began rattling off circumstances that were no help at all. In truth, Gluttony’s power to steal another’s memories was equal to trampling on their life. If family, a lover, or a benefactor was attacked by them, the worst thing to happen would vanish beyond forgetfulness, and the hatred that should have existed would be lost.
-
-In one sense, it functioned as a safeguard against letting anyone take revenge on them.
+The Sin Archbishop of Gluttony rambled on, explaining circumstances that were of no use to anyone. In fact, Gluttony’s power to steal the memories of others amounted to trampling a life underfoot. Let family, or a lover, or a benefactor be attacked by them, and that worst of all events vanished past the horizon of forgetting, and the hatred that ought to have existed was lost with it. In a sense that would work as a safety measure, keeping people from taking revenge on them.
 
 But—
 
-“Isn’t that the most boring thing?” Batenkaitos said.
+“Doesn’t that strike you as supremely boring?”
 
-The Sin Archbishop declared it boring.
+Batenkaitos, of all things, had just called it boring.
 
-“The rich hatred we should have gotten, the muddy anger so thoroughly clouded over, those fresh emotions with a stench to them, all denied at the root. For us, that was an enormous loss. Until that onii-san showed up.”
+Subaru had no answer for that.
 
-“Me…?”
+“The rich hatred we ought to have gotten, the thick, muddied rage, all that fresh, gamey feeling gets denied at the root. For us that was a tremendous loss. Right up until onii-san over there turned up.”
 
-“Onii-san, for some reason, even when we eat someone’s ‘name,’ you remember them, right? We learned various things about why that happens. Maybe it has to do with the place onii-san was born being a little different from here. But the important part is what it leads to. Onii-san is our savior.”
+“Me?”
 
-As he spoke, Batenkaitos spread both arms and looked at Subaru with an intoxicated expression, as though he were truly looking at Subaru with the passionate eyes of someone in love.
+“Onii-san, for some reason, even when we eat a *name*, you remember the person, don’t you? We found out all sorts of things about why. Probably something like onii-san being born in a place a bit different from here. But what matters is the result. Onii-san, you’re our savior.”
 
-“No, let me put it this way! Onii-san is our hero! So dear, so earnest, someone you get anxious about if you do not stay beside him, so mean, and the more we think of you, the more and more our chests ache. And a hero who understands those feelings…!”
+As he spoke Batenkaitos spread both arms and looked at Subaru with a face gone rapturous. The eyes were passionate, as though he genuinely pined for him.
 
-“Quit saying creepy stuff! What are you trying to—”
+“No, let me come right out and say it! Onii-san is our hero! Endearing, always giving it everything, so helpless you can’t leave his side, mean-spirited, and the more I think of him the more my chest aches and aches, and he’s a hero who understands that feeling too!”
 
-“Of course those are my sincere feelings. How cruel. How pitiful. We are so devoted, so faithful in thinking about onii-san, and yet…”
+“Cut the creepy talk! What do you think you’re—”
 
-Subaru did not know how much of the mingled feelings in Batenkaitos’s words was sincere. He could not imagine it, and did not want to.
+“Of course it comes from the heart. How cruel of you, how sad. When we’re this devoted, this single-minded about onii-san.”
 
-But considering what Batenkaitos had said, one thing showed itself without asking.
+How much of that, out of all those mixed-up feelings, was sincere, Subaru did not know. He could not imagine it, and did not want to. But weighing everything Batenkaitos had said so far, one thing came into view on its own. The feelings that the existence he had taken in held toward Subaru. No, there was no need to soften it. They were the feelings of Rem, whom he had taken in—
 
-The existence he had taken in held feelings for Subaru. No, there was no need to disguise it. He held Rem’s feelings for Subaru.
+“How about it! If you like, let’s do that moving scene one more time! Let’s start from here, onii-san! From one, no, from ze—”
 
-“What do you say? Should we repeat that moving scene once more? Let’s start from here, onii-san! From the beginning, no…”
+“Heeyah!”
 
-“Eiyah!”
+“Bughn?”
 
-“Bugan?!”
+In that instant Emilia, who had stolen up behind Batenkaitos, drove the massive ice hammer she held in both arms into the back of the Sin Archbishop’s head without a moment’s hesitation. At a blow as merciless as something out of a comic, Batenkaitos’s words broke off, his eyes rolled entirely white for a moment, and he toppled forward.
 
-At that instant, Emilia crept behind Batenkaitos and, without hesitation, drove the mighty ice hammer held in both arms into the back of the Sin Archbishop’s head.
+Nobody spoke.
 
-The merciless blow, as though from some comic, cut Batenkaitos off. His eyes rolled white for an instant, and he fell forward flat.
+“Huh. Did we win?”
 
-Batenkaitos lay silent.
+“I did it!”
 
-“Uh… did we win?” Emilia asked.
+Batenkaitos lay silent, and Emilia stood with her fist clenched in a triumphant pose. Subaru looked from one to the other and his eyes went wide at how appallingly easy the ending had been.
 
-“We did it!”
+“What a limp way for the curtain to come down, in fact.”
 
-Subaru stared, eyes wide, between the silent Batenkaitos and Emilia clenching a fist in victory. The ending was frighteningly abrupt.
+“Quite. Where am I supposed to put the feelings I was having a moment ago, when I meant to tear that thing limb from limb? Emilia-sama!”
 
-“What an anticlimactic end, I suppose,” Beatrice said.
+“Huh, what? W-was that bad?”
 
-“Really. Where am I supposed to put the feelings Ram had just now, wanting to tear him into eight pieces? Emilia-sama!”
+“No. It was splendid. Yes, truly, splendid.”
 
-“What? W-was that bad?”
+Beatrice, held up in Subaru’s arms, and Ram both voiced their disappointment at the fallen Gluttony. Ram in particular had watched her score with a sworn enemy trampled by a surprise attack, and her feelings toward Emilia’s deed, which deserved a commendation, were complicated.
 
-“No. It was splendid. Yes, truly splendid.”
+However—
 
-Beatrice, lifted in Subaru’s arms, and Ram spoke with disappointment at the fallen Gluttony. Ram, whose connection to her enemy had been ambushed by Emilia’s act worthy of a service medal, looked especially conflicted.
+“Okay, I’ve got a mountain of things I could say, but the first word out of me is: Emilia-chan, good job! Now we tie Gluttony up and—”
 
-Still—
+“I’m afraid it doesn’t work that way, onii-san.”
 
-“Yeah, I’ve got a mountain of things to say, but the first words out are Emilia-tan, good job! Now we tie Gluttony up—”
+Subaru had been thinking that the second of the five obstacles had been disposed of in an unexpected form, and there in front of him Batenkaitos, who ought to have been lying limp on the floor, rose swaying to his feet. Subaru’s eyes went wide at the unnaturalness of the movement, and Beatrice’s body stiffened. Emilia and Ram, naturally, put wariness into their eyes as well.
 
-“Sadly, that will not do, onii-san.”
+“Have you gone soft in the head from being hit? If you cannot read the situation, and that includes the courtship you were making at Barusu—”
 
-Before Subaru, who had thought the second of the five obstacles had been dealt with in an unexpected way, Batenkaitos, who should have been lying limp, rose unsteadily.
+“Yes, yes, never mind all that. We’ve already told you how we feel, and we don’t intend to hold ourselves back any longer either.”
 
-Subaru opened his eyes at the unnatural movement. Beatrice went stiff. Emilia and Ram naturally watched with caution in their eyes as well.
+Batenkaitos cut Ram off. He stood with his head down, his face hidden behind his long dark-brown hair, muttering something under his breath. Laid over the muttering, a warped and hideous sound rang out along the corridor.
 
-“Did getting hit in the head make you crazy? Including those statements that sounded like courting Barusu, if you cannot understand the situation…”
+“No…”
 
-“Ah, ah, no need for that. We’ve already told you our feelings, and we aren’t planning on holding back anymore…”
+Emilia blinked her violet eyes at the strange thing that came with that hideous sound. What those beautiful eyes reflected was Batenkaitos’s body altering from the bones outward with that warped noise, the frame of a small boy remaking itself into that of a huge, heavily muscled man.
 
-Cutting Ram off, Batenkaitos stood with his face hidden by long dark-brown hair and muttered something. Along with the muttering, a warped, horrifying sound rang through the corridor.
+It was a thing out of a nightmare, and Subaru’s real nightmare began after it.
 
-“No…” Emilia said.
+“Ye~s, onii-san, surprised? This is Solar Eclipse. Just one of our trump cards, I suppose you’d say. Not like just now. This time I’ll take you by force.”
 
-At the strange event that came with that horrible sound, Emilia blinked her deep violet eyes. Reflected in them was Batenkaitos’s body changing from its skeleton out with warped sounds. The small boy’s body transformed into that of a massively muscled man.
+“That’s a hell of a creepy thing to say, you cross-dressing freak. Who are—”
 
-It was nightmarish. But Subaru’s true nightmare came after that.
+Subaru asked it with a nightmarish dread crawling over him and cold sweat standing on his skin. The big man received the question, smiled bewitchingly without troubling to hide the strangeness in the air about him, and bowed.
 
-“Hii, onii-san. Surprised? This is Eclipse… you could call it one of our trump cards. Unlike before, this time I’ll make you mine by force.”
+“Witch Cult Sin Archbishop representing Gluttony. Louis Arneb.”
 
-“You sure say creepy things, you cross-dressing bastard. You are…”
+Subaru could not make a sound.
 
-Sweating coldly under a nightmare-like dread, Subaru asked. The huge man smiled alluringly without hiding his abnormal air and gave a bow.
-
-“Louis Arneb, Sin Archbishop of the Witch Cult, representing Gluttony.”
-
-Subaru froze.
-
-“I cannot stay long. While my big brother is asleep, I have to go around and settle everything, every last thing, with a little snacking.”
+“I can’t stay very long. This is only a bit of nibbling while onii-chan is asleep, and I have to go around and clear it all up, all of it, you see.”

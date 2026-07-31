@@ -1,6 +1,6 @@
 # Chapter 16 — The Remnants of Mastication
 
-His consciousness went on listening endlessly to the sound of something breaking.
+His consciousness alone went on listening endlessly to the sound of something breaking.
 
 Bone was crushed between teeth. Brain matter was mashed flat. Eyeballs cracked, spilling the fluid inside.
 
@@ -10,7 +10,7 @@ Gray brain tissue and fluid slopped free, mingling with some incomprehensible ye
 
 All of it mixed together, everything without exception, until consciousness and memory became vomit the color of flesh.
 
-There was pain. There was also the struggle to breathe.
+Pain—there was pain. There was also the struggle to breathe.
 
 His head ached as though it might split—and at the thought, his consciousness gave a bitter laugh.
 
@@ -176,7 +176,7 @@ Silence.
 
 Only now, terribly late, did Subaru recognize the deception, and the words caught in his throat.
 
-He knew he had to say them to avoid discord, but even so, his heart balked at deceiving Ram with a hollow performance. To weigh the odds before showing concern for his companions, and then deceive another companion in turn—he was sick of himself.
+He knew he had to say them to avoid discord, but even so, his heart balked at deceiving Ram with a hollow performance. To show concern for his companions out of calculation, and to deceive those companions—he was sick of himself.
 
 Of course he had to swallow his hesitation. Earning her displeasure over it would be the most pointless outcome of all.
 
@@ -228,7 +228,7 @@ Rem, who had supported Subaru with such devotion and forgiven him so much.
 
 His first relationship with each of them had been abysmal. They had tried to take his life, and they had succeeded.
 
-Compared with that, something done against Patrasche’s true will was almost endearing.
+Compared with that, the recent events, born of no one’s true intent, were almost endearing.
 
 “Right. That’s right… It has to be.”
 
@@ -238,7 +238,7 @@ This place below the sandy sea, ruled by sand and darkness, truly was cold. But 
 
 “Natsuki-kun, looks like you’re awake,” Anastasia called.
 
-“Thanks to Ram. So, what did you find scouting around?”
+“Thankfully, yes,” Ram replied. “So, what did you find scouting around?”
 
 Ahead of him, Ram and Anastasia exchanged words.
 
@@ -348,7 +348,7 @@ This was the horizon the madman Petelgeuse Romanée-Conti had reached.
 
 The madman had been aware of his own insanity, had recognized his abnormality with perfect sanity. This was the world as Petelgeuse had seen it.
 
-“Barusu, is something wrong?” Ram called to his trembling back.
+“Barusu, is something wrong?” Ram called to his trembling back as he tasted that unwelcome kinship.
 
 Subaru swallowed the blood mixed with his saliva, then turned to the two women as though nothing had happened.
 
@@ -450,7 +450,7 @@ But was that truly all there was to it?
 
 “No, it’s not! I’m not looking at you like that. Now *that’s* a persecution complex!”
 
-“After putting yourself aside? There’s no hope for you.”
+“Says the man with his own faults up on a shelf? There’s no hope for you.”
 
 “If I put myself on a shelf, you climbed onto a shrine altar all by yourself so you could look down on me.”
 
@@ -500,7 +500,7 @@ Ram and Anastasia looked at one another, nodded together, and spoke.
 
 “The Witch’s stuff,” Subaru said. “Then what’s waiting up ahead is…”
 
-“We can’t be certain, but everyone knows there’s a Witch’s shrine deep in the dunes,” Ram replied. “Now that the sandy sea has opened, it might have connected to the shrine by some mistake…”
+“We can’t be certain, but everyone knows there’s a Witch’s Shrine deep in the dunes,” Ram replied. “Now that the sandy sea has opened, it might have connected to the shrine by some mistake…”
 
 “Would that mean we found one hell of a shortcut?” Anastasia asked. “Anyway…”
 

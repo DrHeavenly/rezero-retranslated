@@ -2,7 +2,7 @@
 
 No sound came out of her.
 
-Caught just short of pitching down the spiral staircase, the girl—Meili—had her eyes wide with surprise. With those big round eyes right in front of him, Subaru could not help the complicated turn his feelings took now that a situation he had half been certain of had come true. He had made Return by Death work, and the tragedy had been headed off before it happened, and that was worth being glad of. It also proved that this small girl had twice already, on other timelines, put her hands to his back.
+Caught just short of pitching down the spiral staircase, the girl—Meili—had her eyes wide with surprise. With those big round eyes right in front of him, Subaru could not help the complicated turn his feelings took now that a situation he had half been certain of had come true. He had made Return by Death work, and the tragedy had been headed off before it happened, and that was worth being glad of. It also proved that this small girl had twice already, on other timelines, put her hands to his back and pushed.
 
 The culprit who shoved Natsuki Subaru from a height and killed him in the fall was Meili Portroute. The same girl who, last loop, had been taken out of the picture early on by *Natsuki Subaru*’s own hand.
 
@@ -78,7 +78,7 @@ Even while she howled, her hands moved restlessly over her own braids. Subaru co
 
 “Onii-san doesn’t understand what I was about to do just now~! If you did, this would be strange. If you did…”
 
-Her words came out halting; desperately, Meili argued that this was unnatural. It was the first time Subaru had seen her come apart like this—no. He had seen it once, and clearly, inside the Book of the Dead.
+Her words came out halting; desperately, Meili argued that this was unnatural. It was the first time Subaru had seen her come apart like this—no. He had seen it once, and clearly, inside the Tome of the Dead.
 
 Last night she had run into Subaru in Taygeta and been thrown badly off balance, and afterward, by way of a conversation with *Natsuki Subaru*, she had settled on killing the Natsuki Subaru who had lost his memories. But that hastily built plan must have been a double-edged blade for her as well. Subaru, pushed off and dead at the bottom of the drop, had no way of knowing, and still: after his death, how had she meant to talk her way out of being the suspect?
 
@@ -100,17 +100,17 @@ Meili had flared up and bitten at him, and now she stood frozen as though cold w
 
 Her face turned badly frightened at the shrugging way he said it. Subaru thought that only fair, and at the same time he was struggling with how to hand over something that was simply true. Struggling with this warped *self-love* at the bottom of his chest.
 
-What came back to him was the temptation of *Me*, repeated over and over. It had shown up as a voice whispering at every turn Natsuki Subaru took, trying again and again to steer him toward the solution called murder, toward the worst move available and the one that left nothing behind. A temptation from the ghost of the dead Meili Portroute, made one with him inside himself by his reading of the Book of the Dead—
+What came back to him was the temptation of *Me*, repeated over and over. It had shown up as a voice whispering at every turn Natsuki Subaru took, trying again and again to steer him toward the solution called murder, toward the worst move available and the one that left nothing behind. A temptation from the ghost of the dead Meili Portroute, made one with him inside himself by his reading of the Tome of the Dead—
 
 “No. That’s not it.”
 
-Subaru shook his head, and by shaking it condemned the way he was shifting the blame onto a girl he had killed. Madness, at this stage. Look at the confusion in the girl in front of him, and the desperation. Above all, remember Meili’s Book of the Dead, which he had seen with his own eyes. Think of the anguish she carried, and there was no room in her for a personality that would conveniently talk a man into murder.
+Subaru shook his head, and by shaking it condemned the way he was shifting the blame onto a girl he had killed. Madness, at this stage. Look at the confusion in the girl in front of him, and the desperation. Above all, remember Meili’s Tome of the Dead, which he had seen with his own eyes. Think of the anguish she carried, and there was no room in her for a personality that would conveniently talk a man into murder.
 
-That had not been the Meili he was made one with in the Book of the Dead. It was a sham his own weak heart had shown him. The proof of it: not once, ever, had the girl of that voice appeared in front of him.
+That had not been the Meili he was made one with in the Tome of the Dead. It was a sham his own weak heart had shown him. The proof of it: not once, ever, had the girl of that voice appeared in front of him.
 
 Neither of them spoke.
 
-In a terribly abrupt, terribly one-sided way, Subaru had lived Meili’s life through in the Book of the Dead. Her days from the first time she knew herself, the establishing of who she was, the settling of how she would be, and a life nobody could call long being closed on her for no reason at all. In those days there was an emptiness no one else could see the bottom of, and an experience of *fear* given her on a scale to match that oversized hollow, and one attachment, the only thing in all of it that shone.
+In a terribly abrupt, terribly one-sided way, Subaru had lived Meili’s life through in the Tome of the Dead. Her days from the first time she knew herself, the establishing of who she was, the settling of how she would be, and a life nobody could call long being closed on her for no reason at all. In those days there was an emptiness no one else could see the bottom of, and an experience of *fear* given her on a scale to match that oversized hollow, and one attachment, the only thing in all of it that shone.
 
 And the name of that attachment was—
 
@@ -128,7 +128,7 @@ And as a member in good standing of that family, Natsuki Subaru walked up into t
 
 The factor rooted at the very bottom of her, the one that sent her running to violence on impulse. A black-clad slaughterer Natsuki Subaru had never met and yet felt tremendously close to. When he thought of her, what rose in him was relief and longing, grief and blazing anger, and a blank. What Meili had felt for her looked complicated and was in fact as simple as anything could be.
 
-Meili had adored Elsa, and loved her, and looked up to her. So when Elsa was taken from her she grieved, and suffered, and hated, and raged, and held on to murder and to despair. That she had traveled with Subaru and the others without letting a scrap of it show, all of it an act for the sake of revenge—she was nowhere near deft enough for that. If anything, her clumsiness was total. A sad girl so ignorant of her own feelings that she did not even know how deep the wound in her went. A farmed killer, grown in the conditions she was raised in: that was Meili Portroute.
+Meili had adored Elsa, and loved her, and looked up to her. So when Elsa was taken from her she grieved, and suffered, and hated, and raged, and held on to murderous intent and to despair. That she had traveled with Subaru and the others without letting a scrap of it show, all of it an act for the sake of revenge—she was nowhere near deft enough for that. If anything, her clumsiness was total. A sad girl so ignorant of her own feelings that she did not even know how deep the wound in her went. A farmed killer, grown in the conditions she was raised in: that was Meili Portroute.
 
 “Did you want revenge?”
 
@@ -138,7 +138,7 @@ Meili had adored Elsa, and loved her, and looked up to her. So when Elsa was tak
 
 “She wouldn’t have wanted that. I know that~.”
 
-Meili shook her head twice, once for each question. Subaru understood how she felt, and Meili understood that what Subaru said hit the mark. In this, the two of them stood equal.
+Meili shook her head twice in a row. Subaru understood how she felt, and Meili understood that what Subaru said hit the mark. In this, the two of them stood equal.
 
 Which was why she was a sad thing to him: a girl with more feeling than she could carry, wandering into a dead end with no idea what the right answer was, holding no way to clear that confusion away except *murder*. And at the same time he felt something close to hatred for a world that had handed Meili no other option. Not even the way Elsa had been, the thing Meili ached for, could overturn it. Elsa may have been a light to Meili, but the road that light lit was far too harsh for an ordinary person to walk.
 
@@ -238,7 +238,7 @@ Taking it in, Meili let her eyes wander several times, as though thinking it thr
 
 “Yeah, that’s fine. There’s no need to forget someone you love. It’s just, well…”
 
-He broke off there, thinking of the beautiful woman in black he had seen in the Book of the Dead. A strange impression, all told. There was no connection between them, and still she felt near to him, known. Remembering her, Subaru found his hand moving over his own stomach without his meaning it to.
+He broke off there, thinking of the beautiful woman in black he had seen in the Tome of the Dead. A strange impression, all told. There was no connection between them, and still she felt near to him, known. Remembering her, Subaru found his hand moving over his own stomach without his meaning it to.
 
 “Even if you love her, I’d rather you didn’t copy her methods.”
 

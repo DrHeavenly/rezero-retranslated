@@ -30,7 +30,7 @@ There was no danger of the ice melting, and it could also protect them from less
 
 “It’s fine. Remember what I said? You and Subaru are working hard while we’re moving. Besides, I said this too, but I’m feeling reaaally good.”
 
-“Most people apparently get sick to their stomachs here, so that worries me in its own way.”
+“Most people apparently get sick to their stomachs here,” Subaru said, “so that worries me in its own way.”
 
 Emilia flexed an arm at Julius’s concern. Glancing at her soft-looking white upper arm, Subaru decided he would need to keep an eye on her condition as well.
 
@@ -138,6 +138,8 @@ There was no point doubting her, but there were details Subaru wanted pinned dow
 
 “Of course.”
 
+“We shall listen with all due respect.”
+
 Anastasia puffed out her slight chest. Subaru and Julius adopted attentive postures.
 
 Accepting their attention, Anastasia looked back at the dragon carriage with an air of great importance.
@@ -160,9 +162,9 @@ Tilting his head at the question, Subaru looked back over their day.
 
 They had arrived at the Augria Sand Dunes around noon and waited out the morning Sand Time. After that, they spent nearly half a day traveling. They had passed through the afternoon Sand Time before stopping at sunset. As for what they had learned in the meantime—
 
-“We confirmed the tower works perfectly as a landmark, there are the trail markers I asked Emilia-tan to make, and Meili turned out to be even more effective than we expected. That about cover it?”
+“We confirmed the tower works perfectly as a landmark, there are the markers for the way back I asked Emilia-tan to make, and Meili turned out to be even more effective than we expected. That about cover it?”
 
-“Our preparations and your quick thinking made our precautions against Sand Time thoroughly effective,” Julius said. “The problem, however, is that we cannot discern the route to the Pleiades Watchtower.”
+“Our preparations and your quick thinking made our precautions against Sand Time thoroughly effective,” Julius said. “The problem, however, is perhaps that we cannot discern the route to the Pleiades Watchtower.”
 
 “Can’t discern the route?”
 
@@ -172,7 +174,7 @@ Subaru frowned. Julius had seemed to be continuing his thought, yet had reached 
 
 “Quit beating around the bush. Bad habit of yours. Just zip straight to the point.”
 
-“Very well, then. Subaru, have you not noticed what is wrong with the tower?”
+“Then I shall be brief. Subaru, have you not noticed what is wrong with the tower?”
 
 Subaru caught his breath at Julius’s quiet question.
 
@@ -180,7 +182,7 @@ Then he stared toward the Watchtower, visible through the ice wall on the other 
 
 No matter that Julius had pointed out something was wrong, Subaru could see nothing strange about the Watchtower. He had kept his eyes on it all day, and it had not changed at all since they reached the dunes.
 
-It had not changed at all.
+It had not changed at all… supposedly.
 
 “…!”
 
@@ -200,9 +202,9 @@ The distant Pleiades Watchtower remained precisely as it had been, too large to 
 
 Subaru kicked at the sand and raised his voice, leaving Julius at a loss. He crouched in front of the bewildered knight, scooped sand into his palm, and pouted.
 
-“You’ve gotta be kidding me. Now that I know, all the exhaustion’s hitting at once. Finding out all that work got us nowhere is seriously brutal. Aw, man. This is the worst.”
+“Whoa, whoa, whoa, whoa—you’ve gotta be kidding me. Now that I know, all the exhaustion’s hitting at once. Finding out all that work got us nowhere is seriously brutal. Aw, man. This is the worst.”
 
-“It does not appear to have distressed ya as deeply as I expected,” Anastasia observed.
+“Doesn’t seem to have hit ya as deep as I expected,” Anastasia observed.
 
 “What are you looking at?! I’m in agony here! I’m crushed! I feel completely awful! If you noticed, you should’ve said something sooner!”
 
@@ -250,7 +252,7 @@ Even Reinhard had abandoned the attempt. This was the obstacle that barred all w
 
 “Breakin’ it might be the wrong way to look at the matter. This is a natural trap created by the miasma. Nobody set it up.”
 
-“This is natural?!”
+“A natural trap?! This?!”
 
 On the rarest of occasions, nature laid traps whose very existence seemed animated by murderous intent.
 
@@ -332,7 +334,7 @@ Patrasche drew alongside the dragon carriage, allowing them to watch the pack of
 
 Apparently she could not sense the Witch’s Lingering Scent surrounding Subaru. He had assumed it was the same thing as the miasma, but it seemed the truth would remain unknown. In any case, the scent had not faded from him, nor had the trait that drew Witchbeasts to it disappeared.
 
-“Hey, don’t those look like some old friends of ours? Ram, take a look!”
+“Hey, don’t those Witchbeasts look like some old friends of ours? Ram, take a look!”
 
 “I find it deeply unpleasant that you speak of them as though they were part of a fond memory. All I remember is that I—and Barusu as an afterthought—suffered terribly because of them.”
 
@@ -340,7 +342,7 @@ The pack of demon dogs watching from a distance belonged to the same species as 
 
 “Don’t say that. Those things were basically the matchmakers for you, me, and Rem. If they hadn’t been there, I might not be who I am today. Looked at that way, maybe our relationship with them isn’t all bad… No, it’s awful! Screw those things!”
 
-“Stop setting yourself alight and then putting out the fire. Watching you is pitiable, listening to you is miserable, and merely thinking about you becomes pathetic.”
+“Stop setting yourself alight and then putting out the fire. Watching you is pitiable, listening to you is miserable, and merely thinking about you is pathetic.”
 
 The pack of Witchbeasts resurrected Subaru’s anguish from a year ago. Ram sighed at his mounting agitation, shut the carriage window, and ended the conversation.
 
@@ -378,25 +380,25 @@ The sandy wind had risen into a gale and become something close to a sandstorm.
 
 Though Subaru and the others were entirely serious in their attempt, their exchange resembled a scene from a comedy.
 
-Even carrying a thin sheet of ice meant only to block the sand was suicidal in a headwind. The wiser plan was to wrap their whole bodies in cloth, huddle as low as possible together with the ground dragons, and reduce the amount of wind they caught.
+Even carrying a thin sheet of ice meant only to block the sand was suicidal in a headwind. The wiser plan was to wrap their whole bodies in cloth, huddle as low as possible together with the earth dragons, and reduce the amount of wind they caught.
 
 That strategy, however, came with one fatal difficulty.
 
-“Come on! You can do it, Gian! We’re counting on your horsepower!”
+“Come on! You can do it, Gian! Your horsepower is our only hope!”
 
-The ground dragon was being driven straight into the sandy headwind. Several days had already passed in their attempt to cross the dunes, and the bond that had formed between them had manifested in a name.
+The earth dragon was being driven straight into the sandy headwind. Several days had already passed in their attempt to cross the dunes, and the bond that had formed between them had manifested in a name.
 
-In short, Subaru had named the Gairas ground dragon pulling the carriage Gian.
+In short, Subaru had named the Gairas earth dragon pulling the carriage Gian.
 
 And inside the sandy wind, Gian’s efforts were the key to breaking through. There was no way for the carriage carrying the women to make itself smaller against the wind.
 
-Their only remaining course was for Gian to pull with all his strength and overpower the gale.
+Their only remaining course was for Gian to pull with all its strength and overpower the gale.
 
-“I dislike forcing such hardship upon a ground dragon,” Julius called from the driver’s seat, “but we must rely upon you now!”
+“I dislike forcing such hardship upon a earth dragon,” Julius called from the driver’s seat, “but we must rely upon you now!”
 
 “Come o~n, keep going!” Meili cheered beside him. “I don’t wanna go back to that endless sandy plain again!”
 
-No one had watched Gian’s labors more closely than Julius and Meili. That was why they could trust his reserves of strength and call out to him.
+No one had watched Gian’s labors more closely than Julius and Meili. That was why they could trust its reserves of strength and call out to it.
 
 The carriage windows could not be opened in this wind, but Subaru was certain Emilia and the others inside were praying anxiously for them.
 
@@ -404,7 +406,7 @@ As their one concession to the sandy wind, he had asked Emilia to modify the car
 
 Subaru’s desperate alternative had been to form fins that diverted the wind and sharpen the carriage’s outline. He had imagined a single spear driving fiercely into the gale.
 
-“It’s an application of Mini 4WD customization! We can’t cut holes in it to save weight without getting ourselves killed, but we’ve done everything we can. Now go, Gungnir—pierce right through!”
+“It’s an application of Petit 4WD customization! We can’t cut holes in it to save weight without getting ourselves killed, but we’ve done everything we can. Now go, Gungnir—pierce right through!”
 
 As if answering Subaru’s cry, Gian drove his feet forward with terrific force. The carriage had become a single spear, biting head-on through the wind that surged against it and advancing, onward and onward.
 
@@ -432,7 +434,7 @@ Julius, frozen until Subaru called his name, dipped his chin. As if by agreement
 
 Beside Julius, Meili brushed the sand off herself and praised Gian. Without question, Gian deserved the highest honors of their journey.
 
-They would thank him lavishly, show him their appreciation, and give him a reward. But for now—
+They would thank Gian lavishly, show their appreciation, and hand over a reward. But for now—
 
 “We made it! That’s what matters! We did it! We—”
 
@@ -456,7 +458,7 @@ He had plenty of arguments of his own, but he could not deny that he had gotten 
 
 Beatrice remained sulky, but there was no question they had broken through the barrier of sand.
 
-Subaru stroked Patrasche’s neck, thanking his beloved ground dragon for her gallantry and the lack of fatigue in her dignified face.
+Subaru stroked Patrasche’s neck, thanking his beloved earth dragon for her gallantry and the lack of fatigue in her dignified face.
 
 Then he hurried toward the carriage to share their delight.
 

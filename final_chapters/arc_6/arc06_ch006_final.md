@@ -88,7 +88,7 @@ A year ago, at the training grounds in the Capital, that was precisely the abili
 
 “Reinhard’s the same, but you guys have got a bad habit of underrating yourselves. Modesty in excess is poison! I figure that’s a line that works anywhere.”
 
-“I should like to return that to you exactly as it stands. Whatever may be true of you or me, though, what Reinhard does is neither modesty nor underestimation.”
+“I should like to return that to you exactly as it stands, but I wonder. Whatever may be true of you or me, what Reinhard does is surely neither modesty nor underestimation.”
 
 “Not modesty and not underrating himself…?”
 
@@ -98,13 +98,13 @@ Julius shook his head at Subaru’s puzzlement. “No,” he said.
 
 “In rating Reinhard’s ability highly, you and I are the same. Or rather, every human being who knows him is bound to hold the same feeling about him. That he is the point humanity has arrived at, or else a being beyond it.”
 
-“The scary part is that isn’t an exaggeration.”
+“The amazing part is that isn’t an exaggeration.”
 
 “It is not only his ability. His very way of being, down to his awareness of what he is, is complete. I first met him when I was not yet ten, and he has not changed since.”
 
 “He was already like that at ten? Seriously?”
 
-Gripping Patrasche’s reins, Subaru was dumbfounded by Julius’s reminiscence. When exactly had Reinhard become the Reinhard of now? It seemed a rather philosophical question, but at least it appeared he had been complete a good ten years ago. And in that case, here was a boy who had shouldered a fairly terrible fate.
+Gripping Patrasche’s reins, Subaru was dumbfounded by Julius’s reminiscence. When exactly had Reinhard become the Reinhard of now? It seemed a rather philosophical question, but at least it appeared he had been complete nearly ten years ago. And in that case, here was a boy who had shouldered a fairly terrible fate.
 
 “Was Reinhard the Sword Saint even back then?”
 
@@ -204,7 +204,7 @@ Julius’s way of putting it was flat, and that alone drove it home as fact. The
 
 Subaru could not answer.
 
-Perhaps because Subaru had taken more of a shock than expected, Julius had said it as though making a joke of it. His mouth dry and his stomach clenching, Subaru ground his teeth at himself. Making the Julius of now handle *his* feelings for him was stupidity past all measure.
+Perhaps because Subaru had taken more of a shock than expected, Julius had said it as though making a joke of it. His mouth dry and his stomach clenching, Subaru ground his teeth at himself. Making the Julius of now worry about him was stupidity past all measure.
 
 “With a background like that behind me, I was unsteady at the time. My adoptive father took me up to the royal castle, and I had just finished displaying the rudimentary etiquette I had been taught and was about to go home. There I saw Reinhard, who was still only eight. That is the whole of the story.”
 

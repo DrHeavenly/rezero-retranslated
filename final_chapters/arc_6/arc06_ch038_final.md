@@ -20,7 +20,7 @@ As he groped through those vague memories, Emilia spoke.
 
 “Subaru, are you all right?”
 
-“Wah! Emilia-tan, you’re too close!”
+“Wah! Emilia-chan, you’re too close!”
 
 Her lovely face had drawn close enough that he could feel her breath. Long lashes framed her violet eyes; he could see his own reflection in them. Startled by that defenseless closeness, Subaru climbed down on the other side of the vine bed.
 
@@ -48,7 +48,7 @@ He looked at his open hands, then at Emilia and Beatrice. After thinking for a m
 
 “Hehe, you’re welcome,” Emilia added. “But I’m really glad you’re all right. I was so relieved.”
 
-“Yeah. Sorry for causing Emilia-tan trouble at this pace.”
+“Yeah. Sorry for causing Emilia-chan trouble at this pace.”
 
 He raised a hand in thanks, but Emilia drew her fine brows together. Her violet eyes wavered with confusion.
 
@@ -56,7 +56,7 @@ He raised a hand in thanks, but Emilia drew her fine brows together. Her violet 
 
 “That’s a pretty vague question. What part of the problem are you asking about?”
 
-“You keep calling me Emilia-tan. It feels reaaally unsettling when you call me that.”
+“You keep calling me Emilia-chan. It feels reaaally unsettling when you call me that.”
 
 As she spoke, Emilia wound a finger into her long silver hair and looked at him timidly. The lonely look in her eyes seemed to claw at his chest, and Subaru swallowed.
 
@@ -90,7 +90,7 @@ Beatrice spoke slowly, as if making him understand. Pressed by the weight of her
 
 “Huh?”
 
-Beatrice’s imposing expression and bearing shattered at the very start of his explanation. Subaru stared, startled by her unexpected reaction. Emilia hurriedly put a hand on Beatrice’s shoulder from behind, but Emilia was hardly calm herself. She, too, was looking at Subaru in surprise.
+Beatrice’s imposing expression and bearing shattered at the very start of his explanation. Subaru stared, startled by her unexpected reaction. Emilia gently steadied the flustered Beatrice’s shoulders from behind, but Emilia was hardly calm herself. She, too, was looking at Subaru in surprise.
 
 “Subaru, I’m sorry, but I don’t really understand what you’re saying…”
 
@@ -106,7 +106,7 @@ Then Subaru realized something.
 
 “The conversation when I woke up…”
 
-He remembered it. No—not vaguely. He remembered it.
+He vaguely remembered it. No—not vaguely. He remembered it.
 
 This was almost exactly like the exchange he had had with Emilia and Beatrice when he first met them. His first meeting with them, that was, as far as the Subaru who had lost his memories was concerned. More than that, the situation itself—waking in the Green Room, laid in a vine bed—was a repeat of the situation in which Subaru’s amnesiac self had awakened.
 
@@ -290,7 +290,7 @@ If she stood straight with a dignified expression, her beauty alone could have c
 
 “Aww, if only that mean side of you would soften up too~.”
 
-Subaru pushed his forehead against Shaula’s and forcibly drove her away as she tried to cling to his arm. A beautiful woman in such an eye-harming outfit getting all over him was a distance his human fortitude—and his boy fortitude—begged to be spared.
+Subaru shoved Shaula back by the forehead, forcing her away as she tried to cling to his arm. A beautiful woman in such an eye-harming outfit getting all over him was a distance his human fortitude—and his boy fortitude—begged to be spared.
 
 They were now in Taygeta’s library on the Pleiades Watchtower’s third floor. As in the dream, the purpose of the search was to determine why Subaru had lost his memories, and, if possible, restore them.
 
@@ -338,7 +338,7 @@ Pretending to collapse in sobs, Shaula turned her back on Subaru. He scratched h
 
 That was without any ulterior motive or malice. Perhaps for that very reason, Meili’s words struck Subaru hard. She said it without the least compunction, as though it were ordinary. He could chalk it up to a difference between the values of this world and his own, but—
 
-Meili watched Emilia and the others searching the library with a face that gave no clue what she was thinking. She was short, with a child’s age-appropriate face, limbs not yet grown out, and little of a woman’s curves. Put simply, she was a child.
+Meili said nothing—more than that, her face gave no clue what she was thinking—as she watched Emilia and the others search the library with no interest at all. She was short, with a child’s age-appropriate face, limbs not yet grown out, and little of a woman’s curves. Put simply, she was a child.
 
 He could not bear that someone so young regarded such desiccated values as right.
 
@@ -418,7 +418,7 @@ It would be difficult if he were asked to prove the precognitive dream. In that 
 
 With that thought in his chest—
 
-“About Natsuki-kun: is it not dangerous to take him along while he is in a state of confusion?”
+“About Natsuki-kun: is it not dangerous to take him along while he is in a deranged state?”
 
 Subaru stopped breathing as he arrived before the great room to rejoin the others. The intelligent voice was unmistakably Echidna’s.
 
@@ -588,7 +588,7 @@ His consciousness flew away in an instant. Just as it was about to break off com
 
 “Aaaah! Giaaaaaah!!”
 
-It hurt. It hurt, hurt hurt hurt hurt hurt hurt hurt.
+It hurt, hurt hurt hurt hurt hurt hurt.
 
 Pain, suffering, nausea, and burning heat tore Natsuki Subaru to pieces. His arms, his legs, his face were scraped, smashed, and crushed against the stone stairway, making him something no longer human. Something that was not human, not *Natsuki Subaru*.
 

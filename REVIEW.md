@@ -175,8 +175,9 @@ valid, common, and reportable result. Between "nothing" and "flag it," the healt
 review is two or three precise fixes.
 
 ## The note file
-Write `reviews/notes/<chapter-id>.md`, removing the final file’s `_final` suffix (for example,
-`arc06_ch012_final.md` → `reviews/notes/arc06_ch012.md`). Create it or overwrite any prior one:
+Write `reviews/notes/<section>/<chapter-id>.md`, filed by section and dropping the final file’s
+`_final` suffix — `final_chapters/arc_6/arc06_ch012_final.md` → `reviews/notes/arc_6/arc06_ch012.md`,
+and an IF route → `reviews/notes/if/if_gluttony.md`. Create it or overwrite any prior one:
 
 ```markdown
 # arc06_ch012 — fidelity review (YYYY-MM-DD)

@@ -1,501 +1,483 @@
 # Chapter 89 — Shaula
 
-Bit by bit, it spilled away.
+Crumbling, crumbling, spilling away.
 
-Bit by bit, it peeled away.
+Crumbling, crumbling, flaking away.
 
-Bit by bit, it faded.
+Crumbling, crumbling, fading away.
 
-Bit by bit, bit by bit, everything grew distant and glittered.
+Crumbling, crumbling, crumbling, and everything grew distant, and glittered.
 
 ***
 
-Outside the tower, they had broken through the stampede of countless Witchbeasts with the Witchbeast Master’s hard fight. On the second floor, they had defeated Reid Astrea, who had taken Roy Alphard’s body. On the fourth, they had defeated Lye Batenkaitos, the hated Sin Archbishop who had profaned their bond. And on the first, Emilia’s valiant effort had broken through the unknown Trial waiting for them.
+Outside the tower: the stampede of countless Witchbeasts surging in, broken through by the Witchbeast Master’s hard fighting.
 
-They had cleared the many challenges prepared for them in the Pleiades Watchtower. Their friends had become one, trusted each other, and combined their strength. In Emilia’s words, they had managed to get along nicely. That was why they had made it this far.
+Floor Two: Reid Astrea, who had stolen Roy Alphard’s body, defeated.
 
-Which meant all that was left was—
+Floor Four: the blasphemer he had a score to settle with, the hated Sin Archbishop Lye Batenkaitos, defeated.
 
-“If we can’t win with everybody, then it’s a lie!” Subaru shouted.
+Floor One: the still-unseen, unknown Trial, broken through by Emilia’s brave fight.
 
-When they had first come to the Pleiades Watchtower, Emilia had said they were not coming to lose things. They were coming to take back what had been lost. Subaru had agreed with her, so every one of them had to get safely home from the sea of sand. Even if there were more of them on the way back than when they came, that was that.
+In the conquest of the Pleiades Watchtower, the several hard problems laid out for them were being cleared one after another. That, too, was the result of his companions banding together as one, trusting each other and putting their strength together. To say it the way Emilia would, it was the result of *everyone getting along* coming true. Thanks to that, they had made it this far. Which meant, all that was left—
 
-Subaru, Emilia, Beatrice, Ram, Rem, Meili, Anastasia-Echidna, Julius, and Patrasche. They could add Shaula to that number, too. He did not care how noisy or annoying the trip home became.
+“—If we can’t win this with everyone, then the whole thing’s a lie!” Subaru shouted.
 
-“Let’s go!”
+At the very start, when they were setting out for this Pleiades Watchtower, Emilia had said it. That they were not going to lose things. That they were going to take back what had been lost. He had agreed with those words of hers, so every one of them had to come home from the sea of sand safely. If the number going back was larger than the number who had come, well, that was that.
 
-The two Spirit Knights stood side by side, and naturally, Julius took the lead. He had briefly stepped away from the healing and called back his spirit Qua. Once more borrowing the power of all six spirits, he was clad in aurora.
+Subaru, Emilia, Beatrice, Ram, Rem, Meili, Anastasia-Echidna, Julius, and Patrasche. And Shaula could be added to that list too. However noisy she made the road home, however much of a pest she was, he did not care.
 
-Through Cor Leonis, Subaru could tell that the enormous swell of Od light was putting a serious burden on both Julius and his spirits. Julius was putting on a damn fine show, but none of them had intended to make this a long fight.
+“—I go!”
 
-*A short, decisive battle.*
+Of the two spirit knights standing abreast, the one to take the first move was, as a matter of course, Julius. He had stepped briefly out of the rotation of treatment, pulled back the Kua he had lent to the healing, and now, borrowing the power of his six spirits again, he clothed himself in the aurora. Cor Leonis let Subaru see it: in exchange for od-light swelling to an enormous size, a considerable load had to be falling on Julius himself and on the spirits too. He was putting on quite a show. But then, nobody here had ever intended to fight long.
 
-Leaving a rainbow trail behind him, Julius ran across the sand as if flying. He closed the distance in an instant, and his sword stroke came for the Red Scorpion. The scorpion caught it in its savage compound eyes, then swept it aside with its storming pincers and tail stinger.
+“—Short and decisive,” Subaru said.
 
-But where the rainbow blade touched its shell, white smoke rose. It had melted.
+Trailing a rainbow wake, Julius ran across the sand as though flying. He closed the open distance in an instant, and his slash bore down on the Red Scorpion. The Red Scorpion caught it with savage compound eyes and beat it away with great claws and tail-stinger raging like a storm. But where the rainbow strike touched the scorpion’s shell, a moment’s contact raised white smoke.
 
-Julius’s sword attacks had become rainbow as Al Clarista, the magic sword clad in aurora, remained continuously active. Even defense could not properly meet those strikes. And the rainbow light covering his whole body was not only for show.
+It had melted.
 
-The Red Scorpion fired its tail stinger from point-blank range. Hell’s Snipe: the one thrust of *death* that had killed Subaru more than ten times, and had killed Emilia and Julius too.
+Julius’s slashes, turned to rainbow, kept the aurora-clad magic sword Al Clarista permanently in effect, and against them even the protection of *receiving* a blow could not properly be brought to bear. On top of that, the rainbow light he wore over his whole body was not merely a flashy look.
 
-Julius did not knock it away with his sword. He let the aurora’s defense turn it aside. The thin layer of aurora covering him applied the principle of Al Clauseria, the spell that made a rainbow wall.
+The Red Scorpion made no sound.
 
-Attack and defense in one. Before them stood a fighter beyond all reason, a man fit to be called the Rainbow Spirit Knight.
+Its tail-stinger, loosed at point-blank range, the single thrust of *death* that had killed Subaru more than ten times over and had been the cause of Emilia’s death and Julius’s as well—Hell’s Snipe. Julius did not knock it aside with his sword. He let the defensive power of the aurora turn it away. The thin aurora laid over his body was itself an application of the magical principle of Al Clauseria, the spell that raised a rainbow wall. In short, offense and defense in one: a swordsman of a higher dimension, one who deserved to be called the Rainbow Spirit Knight, had been born.
 
-“~~!!”
+A shriek with no words in it tore out of the Red Scorpion.
 
-The Red Scorpion’s killing blow did not work. Its defenses were broken. It had taken a thorough beating. Yet the enormous Witchbeast that had spent four hundred years as the tower’s Star Keeper had its pride. Its gleaming red shell brightened further, and it released the heat building inside it through its pincers. The blow sent the rainbow knight flying.
+Its killing blow did not land, its protection was broken, and it was having a wretched time of it. But a giant Witchbeast that had spent four hundred years as the tower’s Star Keeper had its own pride. The Red Scorpion made the glow of its red shell more vivid still, discharged the heat that rose from it out of its great claws, and slammed it grandly into Julius, blasting the rainbow knight far back.
 
-The pincers took on an intense heat, so fierce that the air around the Red Scorpion began to warp. Scorching pincers. If Subaru were naming them, they would be Jesus Scissors Hellfire Form.
+The great claws took on a fierce heat, and the air around the Red Scorpion began to warp with the terrific firepower. Scorching claws. If Subaru were to give them a name, Jesus Scissors Hellfire Form. He took his hat off to an attitude that would unveil a new technique at this stage, going out of its way to liven up the last battle, but from the side that had to deal with it, that capacity for growth was something he would rather be spared. An enemy character that breaks out of its shell and levels up was not, under present circumstances, wanted.
 
-He had to respect the thing for unveiling a new move just to liven up the last battle, but from the other side of the fight, Subaru would appreciate it if the enemy stopped growing. Enemies who broke out of their shells and powered up were not wanted right now.
+“Minya!!”
 
-“Minya!” Beatrice cried.
+The crimson claws swept the air aside toward Julius, and purple arrows came in from the flank to spoil the swing. To cut into a fight at that class between Julius and the Red Scorpion, Subaru on his own did not have the strength. Supporting Julius with Beatrice’s interference, Subaru hunted for Subaru’s turn to act.
 
-Purple arrows cut in from the side, stopping the bright red pincers as they went after Julius. Subaru was not strong enough to intrude alone on a battle between Julius and the Red Scorpion. While Beatrice’s interference supported Julius, Subaru looked for his own opening.
+He glanced sideways, minding his position so the aftershocks would not kill him.
 
-Careful to keep from dying in the aftershocks, Subaru glanced toward the Witchbeast horde that the dust whirlwind had swept from the sand. The harm and vigilance those Witchbeasts had brought to their journey through the Augria Sand Dunes had been immense. Seeing them now, standing a fixed distance from the tower and watching them, was strange.
+What he looked at was the sand the dust whirlwind had swept clean, and the herd of Witchbeasts driven off it. In this environment called the Augria Sand Dunes, the harm the Witchbeasts had brought to their journey, and the wariness, had been unusually large. The sight of them now, keeping a fixed distance from the tower and watching, was uncanny.
 
-The clouds over the Watchtower had cleared, and Emilia had probably rewritten the tower’s rules on the first floor. Perhaps that had restored a measure that kept Witchbeasts away. The Watchtower had apparently been designed to keep them from approaching in the first place, so the stampede itself must have been unnatural.
+The clouds over the watchtower had cleared, and on Floor One, Emilia had probably rewritten the tower’s rules. With that in force, had some sort of measure for keeping Witchbeasts away come into effect? Apparently the watchtower had been built from the start so that Witchbeasts would not approach, which meant the state in which that stampede occurred had been the unnatural one. Either way, the Witchbeasts keeping their hands off was a help to Subaru and the others, who wanted to bring the Red Scorpion—Shaula—back to her senses.
 
-Whatever the reason, it helped that the Witchbeasts would not interfere. Subaru and the others wanted to bring the Red Scorpion—Shaula—back to her senses.
-
-“Subaru!” Beatrice called.
+“—Subaru!!”
 
 “Ah.”
 
-As Subaru cut diagonally across the sea of sand for a better position, her voice reached him. He looked up to see the Red Scorpion dodge one of Julius’s thrusts and land, carelessly, right beside him.
-
-At Beatrice’s cry, Subaru stopped at once. But the Witchbeast swung its tail as though brushing away an insect, and Subaru knew *death* was coming.
+Beatrice’s voice reached him as he cut diagonally across the sea of sand for the best position. He lifted his face to see what it was and found that the Red Scorpion, having slipped Julius’s thrust, was carelessly coming down to land right beside him. At the appeal of the Beatrice whose hand he held, Subaru stopped dead. But the Witchbeast’s tail swung with the gesture of someone brushing off an insect, and in that single blow Subaru felt *death*.
 
 “Guts—!”
 
-“Murak!”
+“—Murak!”
 
-Subaru and Beatrice decided at the same instant. Gravity loosened its hold, making them light as cotton candy. At the same moment, Subaru’s whip wrapped around the base of the Red Scorpion’s tail.
+Subaru’s decision and Beatrice’s decision fell at exactly the same instant. The influence of gravity lightened, and the two of them turned as light as cotton candy. At the same moment, the whip Subaru had loosed wound around the base of the Red Scorpion’s tail. The next moment, swung by the force of the whipping tail, Subaru and Beatrice went sailing through the air at speed.
 
-The next instant, the force of its swinging tail flung Subaru and Beatrice through the air at high speed.
+“Wha—”
 
-“Wah—”
+“Buyan?!”
 
-“Buyaaan?!”
+Not swung around. Swung off.
 
-They were not spun around. They were thrown off. The moment their feet left the ground, they were slammed into the sand from head to toe.
+An instant after he felt his feet leave the ground, Subaru and Beatrice were driven bodily into the sand. Light as cotton candy or not, at that speed and force their whole bodies would have been smashed apart if the ground below them had been hard. Luckily it was sand, so they got away with the wind knocked out of them.
 
-Even light as cotton candy, they would have shattered over hard earth at that speed. Luckily, this was sand, so it only knocked the breath from them.
+“You will have to give up the pursuit—!” Julius called.
 
-“I will not permit a follow-up!” Julius called.
+A sharp breath went out.
 
-The Red Scorpion came for Subaru and Beatrice, buried in the sand, but rainbow light cut across its path. Burning heat and aurora clashed. Light scattered, the sea of sand split with every blow, and shockwaves raised sand winds beneath a clear sky.
+The Red Scorpion went straight for the buried Subaru and Beatrice, but a rainbow light cut into its path and blocked it, and a duel of searing heat and aurora unfolded. Light scattered, and with every scattering the sea of sand split, and shockwaves raised sand wind under a cloudless sky. Destructive power, even; speed, Julius; endurance, the Red Scorpion. With no decisive blow anywhere, they might well be ground down when time ran out.
 
-Their destructive power was even. Julius had speed; the Red Scorpion had endurance. With no decisive blow, they could be overwhelmed when time ran out.
+“—Pah, pah! Damn it, I have to do something!”
 
-“Peh, peh! Damn it, we’ve gotta do something!” Subaru spat.
+“—Pah, pah! We have to find a way to win, in fact!”
 
-“Peh, peh! We have to find a way to win!” Beatrice spat beside him.
+Subaru and Beatrice, hauling out of the sand together, spat sand with the same gesture. Both of them teary-eyed, they groped for a way to make Julius’s rainbow, and their own voices, reach Shaula.
 
-They climbed out of the sand together, both weeping from grit, and searched for a way to carry Julius’s rainbow, Subaru’s voice, to Shaula.
+There were three possibilities worth clinging to.
 
-There were three possibilities to cling to. Julius could awaken further and sweep the Red Scorpion aside, annoyingly enough, for the win. Subaru and Beatrice could complete a new move and shut the Red Scorpion down for a team victory. Or Emilia could suddenly descend from the sky, and her cuteness could make the world peaceful through love and peace.
+Julius achieves a further awakening, brushes the Red Scorpion aside, and they win. Galling, but a win.
 
-“I’d like to hope for the first one, closer to the third one, but…”
+Subaru and Beatrice complete a new technique, it shuts the Red Scorpion out entirely, and the team wins.
 
-As he had already said, Subaru did not believe in his own awakening. Nor did he expect the convenience of Emilia arriving at the perfect moment. That made a huge leap in Julius’s raw ability the best hope, but—
+Emilia suddenly falls out of the sky, her cuteness brings peace to the world, love and peace.
 
-“He already did it once, so expecting it again right away is asking too much…”
+“I’d like to pin my hopes on the first one with a bit of the third mixed in, but…”
 
-Julius and the Red Scorpion continued their swordfight at a speed Subaru’s eyes could not follow. Watching the destruction, too close to which could burn him in its aftershocks, he searched for his next move.
+He did not believe in an awakening of his own, as already stated, and he was not counting on the convenient plot device of Emilia turning up right on cue either. That left a leap in Julius’s raw ability as the most promising stock, but—
 
-In the end, he had no choice but to fight with every card in his hand. Then he had to make sure he overlooked none of them and see Natsuki Subaru through.
+“He’s already done that once, so expecting it twice in a row is asking too much…”
 
-*Think, think, think…*
+The exchange between Julius and the Red Scorpion went on at a speed Subaru’s eyes could not follow. Watching a scene of destruction whose aftershocks could burn him if he came any closer, Subaru searched for the next move. In the end there was nothing to do but fight with every card he held. Then at the very least, do not overlook a card. Carry Natsuki Subaru through to the end.
 
-With his mind at full throttle, Subaru reached for something real—not wishful thinking, not a fairy tale. And when he searched through every card he had, he realized he still held one last card he had not used.
+“Think, think, think…”
 
-“Beako!”
+His head spinning at full throttle, he hauled in something real, not wishful thinking, not a pipe dream. And then, going through the cards he could hold, Subaru noticed. He had one last card left, one he had not yet played.
 
-“Did you think of something?” Beatrice asked.
+“—Beako!”
 
-As if she had been waiting, Beatrice answered his call. Blessed with a partner who understood him, Subaru took her small hand again and nodded hard.
+“Have you thought of something, I suppose!”
 
-“We’ll use every bit of strength we’ve got from this journey!”
+As if she had been waiting for it, Beatrice answered his call. He was a lucky man, blessed with a partner who understood him. Subaru said, “Yeah!”, took her small hand in his again, and nodded hard.
 
-***
+And then—
 
-Bit by bit, it spilled away.
-
-Bit by bit, it peeled away.
-
-Bit by bit, it faded.
-
-Bit by bit, bit by bit, everything grew distant and glittered.
-
-Shaula batted aside the rainbow light flashing furiously before her with both arms, moved by instinct. Her bright-red pincers held enough heat to cut through anything—rock or steel, it would slice them apart like butter.
-
-“Though I don’t really know what butter is, I suppose,” Shaula said.
-
-She talked from scraps of knowledge as she pressed after the glittering target. But they were fighting over a broad sea of sand, without so much as an obstacle, and she could not quite close in. Somewhere with no escape route, or a long-range fight, would be her own stage.
-
-“Snipers are always lonely, after all.”
-
-That was something she had heard as well: a sniper was supposed to sit still and wait until the prey was taken. So she waited. Proud to be a sniper, she went on waiting.
-
-Day after day, she looked into the distance, looked for those who came to the tower, and waited. There were rules. Rules that bound her to this tower.
-
-They had troubled her at times, but without them, forgetful as she was, she thought she would have forgotten everything at once. The times they walked together, talked together, the days they spent and the feelings they traded. All of it.
-
-“Ah… I wouldn’t like that.”
-
-Everything had left her behind. If someone told her to wait, she could wait forever. But if they made her wait, she wanted them to come back. If they only came back, she could wait as long as they wanted.
-
-“I was happy when Master-sama came back.”
-
-Everyone, everyone had gone away. She had stopped knowing whether she could trust the words saying they would return.
-
-She did not know whether she had waited because she believed, or simply from inertia. She had not even thought about it. She had not needed to. The promise had been kept before she decayed.
-
-“I’m such a lucky girl, Master-sama.”
-
-So she did not want him to go. She wanted him to stay here with her forever. She was no longer lonely, so she had graduated from being a sniper. And a girl who had graduated from sniper duty deserved a suitable reward.
-
-“I don’t want to be left behind anymore, Master-sama. …I want to be loved too.”
-
-Everything had left her behind. This time, she wanted to follow him everywhere, forever.
-
-“I want you to love me, Master-sama.”
+“—We’re using every bit of strength from this whole trip, right here!”
 
 ***
 
-The Red Scorpion trembled, and the light in its shell became brighter still. It looked like a more pronounced reaction of its attack coloration, but Subaru saw something else.
+Crumbling, crumbling, spilling away.
 
-That vivid red looked like the result of Shaula screaming her heart out. Shaula had shut away her feelings for four hundred years, obeyed her orders, and stayed in this tower. Now that overflowing feeling burst free and made her shine.
+Crumbling, crumbling, flaking away.
 
-Red was passion. Red was violent feeling. Red was the color of uncontainable *love*.
+Crumbling, crumbling, fading away.
 
-The Red Scorpion glowed red because it loved someone, and wanted to be loved.
+Crumbling, crumbling, crumbling, and everything grew distant, and glittered.
 
-“They say Scorpion women are devoted lovers!” Subaru roared.
+A rainbow light tore past in front of her, and she batted it away with both arms swung on instinct. The claws on those arms, glowing red, held firepower enough to burn through anything at all. Rock or steel, they were guaranteed to slice it like butter.
 
-He kicked off the sand and snapped his whip with a wide turn of his shoulder. It went for the unfaithful Red Scorpion’s back as it fought Julius. Sorry to interrupt while she was busy, but Subaru’s whip was telling her that the Master-sama she obsessed over was here. When she had come at him so insistently, he had found it annoying and pushed her away, but—
+“Well, not that I really know what butter is.”
 
-“When she goes after another guy, that makes a man all muddled up inside!”
+Talking out of knowledge she had picked up secondhand, she pressed the glittering target. But the place was a wide sea of sand with no obstacles anywhere in it, so she could not quite close that last step. Somewhere with no way out, or a fight at long range: those were her stage and nobody else’s.
 
-“That is a terrible thing to say, even for Subaru!” Beatrice scolded.
+“A sniper’s always alone, y’know.”
 
-Her severe words, sitting on his shoulders, gave him a push. Subaru’s whip wrapped neatly around the base of the Red Scorpion’s tail, exactly as he had aimed.
+That was another thing she had heard: a sniper, a marksman, was a creature that held its position and waited until it took its prey. So she waited. She too kept waiting, with a sniper’s pride in her chest. Day after day she fixed her eyes on the far distance, fixed her eyes on whoever might come to the tower, and kept waiting.
 
-But that changed nothing from the moment before, when they had been swung about and buried in sand. Perhaps because of that ridiculously easy game of tug-of-war, the Red Scorpion kept its focus on Julius and treated Subaru and Beatrice as a secondary concern.
+There were rules. Rules that tied her to this tower. There had been times she found them a nuisance, but she also thought that without them, forgetful as she was, she would have forgotten all kinds of things right away. Walking together, talking, the days they spent and the feelings they traded, every last bit of it.
 
-They were weak. Subaru would exploit that understanding.
+“Aah… yeah, I’d hate that.”
 
-“El Vita!”
+Everything had left her behind. If she was told to wait, she would wait forever, but if he was going to make her wait, she wanted him to come back. Because if he only came back, she could wait forever. And so—
 
-“Gwooooh!” Subaru roared.
+“I was happy Master-sama came back.”
 
-Beatrice cast her spell, and tremendous weight bore down on Subaru’s whole body, driving both feet into the sand. Vita was the opposite of Murak. Where Murak lessened gravity’s effect, Vita increased it. It turned him from a sumo wrestler into a yokozuna.
+Because everyone, every last one of them, had gone. She had stopped knowing whether she was allowed to believe the words that said he would return. Whether she had waited because she believed, or waited out of nothing but inertia, she did not know the answer to even that. She had never thought about it. There had been no need to think about it. Because the promise was kept before she rotted away.
 
-Still, it was not enough. Even if he weighed over a hundred kilograms, he was nowhere near Shaula’s monstrous strength, the strength that could carry a dragon carriage with ease.
+“I’m a lucky girl, Master-sama.”
 
-“This is your big moment! Do it!” Subaru shouted.
+So she did not want him to go. It would be fine if he spent the rest of it right here. She was not alone anymore, so she had graduated from being a sniper. And a girl who had graduated from being a sniper deserved a reward of some appropriate kind, she thought.
 
-The next instant, the Red Scorpion’s tail almost tore Subaru from the ground—but his body stayed planted. The reason was plain: the opposing forces had become even. Between the Red Scorpion and Subaru—no, Subaru and the others.
+“No more getting left behind, Master-sama. …I wanna be loved too.”
 
-The Starving Horse King had joined the tug-of-war in its huge, grotesque body, gripping the taut whip in front of Subaru. And it was not the only one joining this unprecedented contest.
+Because everything had left her behind. This time she wanted to follow, anywhere, forever. And so—
 
-A bear covered in flowers. A winged mole. A suspicious snake. Witchbeasts who should have been enemies were helping Subaru fight.
+“I want you to love me. —Master-sama.”
 
-Only one person could have made that happen.
+***
 
-“Honestly, you make people work too hard,” Meili said.
+The Red Scorpion shuddered, and the light of its shell grew more vivid still. It could be taken for a more pronounced reaction of *attack coloration*, but to Subaru it looked like something else. That vivid red looked like the result of Shaula screaming and crying.
 
-The girl’s voice carried a languid, displeased air. Meili stood on the sand, her face drained of color and her breathing rough. She tightened her lovely profile, drew a long, deep breath, and then clapped hard.
+For four hundred years the being called Shaula had shut her own feelings away, kept to what she was told, and stayed sealed in this tower. Now she was blowing feelings fit to overflow wide open, and shining. Red was passion. Red was fury. Red was the color of *love* that could not be held down. The Red Scorpion glowed red because, surely, it loved someone and wished to be loved.
 
-“Come on, everybody. Just watching would be such a waste.”
+“—Word is, Scorpio women love deep!!”
 
-One beat after Meili clapped, the sea of sand trembled. It was the footfalls and cries of the Witchbeasts still pressing in, answering the ruler of the Augria Sand Dunes—the Witchbeast Master. No, that title no longer fit.
+Shouting it with everything he had, kicking off the sand, Subaru put his whole shoulder into it and loosed the whip.
 
-Witchbeast Master was nowhere near large enough for what she was doing. Using the Divine Protection of Beast Mastery to command at will the Witchbeast horde occupying the Augria Sand Dunes, she could no longer be called some mere Witchbeast Master.
+The Red Scorpion did not turn.
 
-It was the return of the Witchbeast Mother, the being that had once ravaged the southern Empire. Her true power had come forth, turning the stampede into a proper all-out battle.
+His target was that fickle scorpion, its back to him while it traded blows with Julius. Sorry to bother you when you’re busy, but the Master-sama you’re fixated on is over here. That was what the whip asserted. When she had been pushing at him hard he had treated her as a nuisance and shoved her off, but—
 
-Meili’s expression was pained, but there was a trick behind how she had recovered enough to join the last battle. Naturally, Subaru had taken on and distributed the damage Meili suffered through Cor Leonis. With his final card.
+“And then when she runs off to another man, a guy’s heart gets all knotted up—!”
 
-It was not Emilia, Beatrice, or Ram. Not Julius, Echidna, Patrasche, Meili, or even sleeping Rem. It was their final collaborator in conquering the Augria Sand Dunes.
+“Even for Subaru, that is a rotten thing to say, in fact!”
 
-“Sorry for dragging you into this, Gian! Help us!”
+Pushed on by the harsh judgment of the Beatrice riding his shoulders, the whip Subaru loosed went exactly where he had aimed it and wound neatly around the base of the Red Scorpion’s tail. Only, that changed nothing from the situation a moment ago, when he had been swung around and planted in the sand. And the Red Scorpion, perhaps because that tug-of-war had proved so absurdly light, kept its attention concentrated on Julius and left dealing with Subaru for later.
 
-Far below, in the Watchtower’s sixth floor, Subaru caught hold of Gian through Cor Leonis. The earth dragon had been left behind there, and Subaru forced a share of the burden onto him.
+Subaru and Beatrice were weak. That was the scorpion’s assessment, and he meant to abuse it.
 
-It hurt terribly to make that choice. What hurt more was that Gian met the conditions to bear the Cor Leonis burden. Like Beatrice and the others, Gian wanted to support Subaru.
+“El Vita—!!”
 
-Subaru leaned on that movie-worthy feeling and had the earth dragon shoulder most of Meili’s burden through himself. That was the trick behind Meili getting to her feet. It was also why the Red Scorpion had unexpectedly lost the contest of strength.
+“Gwoooh!!”
 
-“And that is your reason for losing, Shaula.”
+Beatrice chanted the spell, and as its effect settled over Subaru’s whole body, a terrific weight sank both his feet into the sand. The opposite of Murak, which lightened the influence of gravity: Vita, which increased it. With this he raised his weight from rank-and-file *makuuchi* to *yokozuna* class and set himself against the Red Scorpion’s tail.
 
-Having won an all-out battle that literally borrowed the strength of Witchbeasts and an earth dragon, Subaru’s words made the Red Scorpion’s legs lift from the ground. The Finest of Knights did not miss that moment.
+But of course, even that was not enough. However much heavier he got, it came to a hundred and some kilos at most, nowhere near the monstrous strength of a Shaula who could carry a dragon carriage without effort. And so—
 
-His rainbow slash cut the Red Scorpion’s tail at its root, the tail still straining in the contest of strength.
+“—This is the big scene! Do it!!”
 
-The severed tail burst, scattering destruction like its self-amputation, but rainbow light would not let it through. Its trump card blocked, the Red Scorpion brought its pincers down savagely toward Julius’s back.
+Strength packed into his arms, feet buried in the sand, Subaru shouted it. The next moment, his body, on the point of being ripped free by the pull of the Red Scorpion’s tail, held to the ground. The reason was plain. The pulling forces had come even. Between the Red Scorpion and Subaru—no, between it and Subaru’s whole side.
 
-But after losing the contest, having its tail cut, and growing shaken and desperate, its attack could not reach the knight who had overcome a fight with the first Sword Saint and broken through his wall.
+Something huge strained against the pull.
 
-“Hah!”
+In front of the Subaru who had held his ground, the thing gripping the whip stretched taut was a Starving Horse King, which had barged into the contest with its misshapen bulk. And it was not the only one joining that unheard-of tug-of-war. A bear clothed head to foot in flowers, a mole with wings, a snake of dubious appearance, all of them threw themselves in. Witchbeasts that ought to have been sworn enemies were lending their aid to Subaru’s fight.
 
-Julius’s sweeping cut severed the left pincer cleanly at its fragile joint. The force of that arm’s flight rocked the Red Scorpion, but the remaining right pincer still came together to cut his tall body in two.
+The only one who could bring that about—
 
-“Al Cranvel.”
+“…Honestly, you work people so haaard.”
 
-Just before it closed, the aurora over Julius’s body came undone and expanded all at once. As he shed the rainbow armor, the aurora exploded outward. It burst the closing pincer from inside and blew it away at the root.
+A girl’s voice, sullen, wrapped in a languid air. The one who let it out was a girl standing on the sand, the blood gone from her face, breathing hard. Meili. She set her pretty profile firm and let out a long, deep breath. Then she clapped her hands together hard and said, “Theeere.”
 
-The shockwave sent the huge Red Scorpion flying. It rolled violently across the sand, stripped of its tail and both arms, battered all over. Then Witchbeasts closed in around it, pinning it down.
+“Everybody, come on ooover. Just watching would be such a waaste.”
 
-They held all eight legs and bound its movements. The Red Scorpion writhed as though refusing the end closing in, moving its fanged head.
+A beat behind Meili’s clap and Meili’s voice, the sea of sand shook. It was the tramping of Witchbeasts still surging in, and their cries, and it was the Witchbeast Master who ruled the Augria Sand Dunes that had been called a demon realm—no, she could not be called that any longer.
 
-With its adaptability, it would not have been strange for it to create a new move and grow past this crisis. But—
+Witchbeast Master. It was not a phenomenon on that scale.
 
-“This is far enough, Shaula.”
+Using the power of the Divine Protection of Beast Mastery to move the Witchbeast herds occupying the Augria Sand Dunes exactly as she pleased—that figure did not fit a title as small as a mere Witchbeast Master. This was the second coming of the being that had once ravaged the empire in the south. The Mother of Witchbeasts. Turning the stampede itself to use, making this fight a total war in the proper sense of the word: that was her true worth, put on display.
 
-Subaru stood directly before the writhing Red Scorpion, where every one of its compound eyes could see him. It had lost its weapons and had its legs pinned down. Killing it would be easy. But that was not what Subaru wanted.
+She said nothing more.
 
-Even after pushing it this far, he did not know what the right answer was.
+Meili’s expression was painful to see, but there was a trick behind her regaining consciousness and recovering enough to enter the last battle. Of course there was. Subaru had taken on the damage Meili had suffered through Cor Leonis, and distributed it. To the last card in Subaru’s hand.
+
+Not Emilia, not Beatrice, not Ram. Not Julius or Echidna, not Patrasche or Meili, and certainly not the sleeping Rem. The final collaborator in the conquest of the Augria Sand Dunes—
+
+“—Sorry for dragging you into this, Gian! Give me a hand!!”
+
+Far off, in the basement of the watchtower, the earth dragon left behind on Floor Six. Gian’s presence had caught on Cor Leonis, and Subaru had gone ahead and distributed the burden to the earth dragon. It was a decision that hurt his heart terribly, and what hurt worse was that Gian satisfied the conditions for Cor Leonis to distribute a burden at all. Which meant that Gian, like Beatrice and the rest of his companions, had wanted to support Subaru.
+
+Leaning on feelings of a quality worthy of Gian’s feature-film appearances, he had the greater part of Meili’s burden shouldered by the earth dragon by way of himself. That was the trick behind Meili getting to her feet. It was also the reason the Red Scorpion had unexpectedly lost the contest of strength. And that—
+
+“—And there, right there, is why you lose, Shaula.”
+
+Literally borrowing the strength of Witchbeasts and an earth dragon, they had won the total war, and at Subaru’s words the Red Scorpion’s legs came off the ground. The Finest of Knights did not let that instant slip. The rainbow slash he loosed cut the tail, locked in the contest of strength, clean through at the root.
+
+The severed tail did not scream.
+
+It burst, and destruction like its own self-amputation spread outward, and the rainbow light would not let it through. Blocked, its trump card sealed, the Red Scorpion brought a great claw down furiously on Julius’s back. But an attack carrying agitation and impatience, from a beast that had lost a contest of strength and had its tail cut away, did not work on a knight who had come through a fight with the first Sword Saint and broken his own wall.
+
+“Hah—!”
+
+An arcing slash struck the left claw off cleanly at the brittle joint. Rocked by the force of that arm blowing away, the beast still closed the remaining right claw on Julius. And as the claw began to shut, to cut his tall frame in two at the waist—
+
+“—Al Clanvel.”
+
+An instant before it closed, the aurora over Julius’s whole body unravelled and expanded all at once. In the moment he shed the rainbow armor he wore, the explosively spreading aurora burst the half-closed claw from the inside and blew it away at the root.
+
+There was no cry for it, only the shock.
+
+Tossed on the shockwave, the Red Scorpion’s huge body flew through the air. The Witchbeast rolled spectacularly across the sand, tail and both arms gone, wounded from end to end. And on top of that, Witchbeasts closed in a ring around the overturned scorpion and pinned it down. Its eight legs held, its movement sealed, the Red Scorpion twisted as though refusing the end closing in on it, and moved its head with its sharp fangs.
+
+Given the Red Scorpion’s adaptability, it would not have been strange for it to derive a new technique from here and achieve the growth to get through this crisis. But—
+
+“—This is as far as it goes, Shaula.”
+
+Subaru stood in front of the twisting Red Scorpion, so as to be reflected in every one of its compound eyes. Weapons gone, legs held down, driven into a pitiful state. Finishing it off would be easy from here, but that was not what Subaru wanted. He had pushed it this far and still did not know what the right answer was, and yet—
 
 “Meili.”
 
-“…I wonder what you big brother people would have done without me,” Meili sighed.
+“…I wooonder what all you Onii-sans would have done if I hadn’t been heeere.”
 
-At his call, Meili approached the Red Scorpion. Beside Subaru, she snapped her fingers with a breath, drew the compound eyes’ attention to herself, and asked,
+Called by name, Meili came toward the Red Scorpion with a sigh mixed into it. Drawing level with Subaru, she let out a breath and snapped her fingers. And once she had gathered the attention of the compound eyes onto herself—
 
-“Who are you? A scary red scorpion? Or…”
+“Who are yooou? A big scary red scorpion-san? Or maybe…”
 
-The Red Scorpion did not answer.
+The compound eyes did not answer.
 
-“Or who might you be?” Meili asked.
+“Or el~se, who are you, I wonder?”
 
-The movement of its compound eyes slowed. They swayed, quietly watching Meili, then shifted to Subaru.
-
-Those hostile red eyes slowly changed color.
+At the question, the movement of the compound eyes slowed. They wavered, gazed quietly at Meili, and then the gaze moved to Subaru. Aggressive red eyes, changing color slowly.
 
 “Shaula.”
 
-Along with the vivid red light in its shell, they calmed. The eyes became green. The shell became black. Slowly, it settled, and then—
+Along with the red glow of the shell, they settled. The eyes toward green, the shell toward black, settling by degrees, until at last—
 
-“Shaula!”
+“—Shaula!”
+
+At last—
 
 ***
 
-Bit by bit, it spilled away.
+Crumbling, crumbling, spilling away.
 
-Bit by bit, it peeled away.
+Crumbling, crumbling, flaking away.
 
-Bit by bit, it faded.
+Crumbling, crumbling, fading away.
 
-Bit by bit, bit by bit, everything grew distant and glittered.
+Crumbling, crumbling, crumbling, and everything grew distant, and glittered.
 
-Bit by bit, bit by bit, everything grew distant and glittered in his sight.
+Crumbling, crumbling, crumbling, and everything looked distant, and glittering.
 
-Everything spilled away, peeled away, faded away, and glittered far, far off. She had been left behind, and her memories had receded. Yet they certainly shone, because every one of those days had been precious to her. She could struggle desperately to scoop them back up.
+Everything spilled and flaked and faded, and looked far, far away, and glittering. Left behind, the memories drawing off, and yet certainly shining. Because those days had been everything that mattered, she could throw herself into scooping them up.
 
-Shaula sat hugging her knees, tilting her head at Subaru. “Do you remember, Master-sama? You told me to wait because you would definitely come back, then you left.”
+Silence.
 
-“I don’t remember. I keep telling you, I don’t know it. Don’t make me say it again.”
+“You remember, Master-sama? You told me you’d definitely come back so wait for you, and then you were gone.”
 
-“Well, it can’t be helped. You got your forgetfulness from me, Master-sama. You and I are alike.”
+Shaula sat with her arms around her knees, head tilted a little as she put the question to him. Her manner was that of somebody recounting a fond old memory, and Subaru shook his head.
 
-“That gives me the creeps! I admit our sense for words is similar, though.”
+“Don’t remember. I keep telling you, I don’t even know about it. Quit making me say it over and over.”
 
-Still, it was only a kind of familiarity he felt because she used the words of his world so freely. Subaru was not as charming as she was, not as cute, not as devoted. He could not spend four hundred years serving someone who had left him behind.
+“Well, that can’t be helped. Master-sama’s forgetfulness got handed down to me, after all. Me and Master-sama, we’re two of a kind.”
 
-“I’m impatient. I want results right away. If I could at least stay beside the person all the time, I might feel like being patient, but…”
+“That’s not a comforting thought! Okay, I’ll grant our sense for language is close.”
 
-“Ah~, that won’t do at all, Master-sama. Listen, there’s a famous saying: Love is patience!”
+Then again, that was a kind of closeness he could not help feeling only because she worked words from Subaru’s own world to death. Subaru was not as charming as she was, not as cute, not as devoted. He could never devote himself for four hundred years to somebody who had left him behind.
 
-“You mean fashion is patience! That sounds like the slogan of a woman who keeps giving to a guy!”
+“I’ve got no staying power. I’m impatient, and I want results right away. If I could at least stay near the person the whole time, I might feel like putting up with it, but…”
 
-“Everything is for fulfilling these swelling feelings in my heart. You can laugh and call me a foolish woman or a pitiful woman. Even that smile would be lovely… I suppose.”
+“Aa~h, that’s no good at all, Master-sama. Listen up. There’s this great saying. Love is endurance!”
 
-“No, I can’t laugh. Look, I’m getting teary-eyed.”
+“That’s supposed to be ‘fashion is endurance,’ isn’t it?! And it’s not the slogan of a woman who gives her all, it’s the slogan of a woman who bankrolls a guy!”
 
-“Let’s see, I suppose~.”
+“It’s all so the feelings surging deep in this chest come true. Call me a stupid woman, a pitiful woman, laugh all you like. And that smile of yours is lovely, too. …Y’know.”
 
-Shaula came closer when Subaru pointed at his face. Rising quickly, she brought her face close enough that he could feel her breath. Looking at her properly from that distance, he saw how exquisitely she was made.
+“No, I can’t laugh. Look, my eyes are starting to water.”
 
-Her large, long-lashed eyes were sharp and powerful. Her nose was straight. Her skin, delicate despite all that time in the sea of sand, was fine and smooth. Her expressions changed too quickly to make it obvious, but the beauty of her whole figure outshone its prettiness.
+“Lemme see, lemme see~”
 
-She had been given the name of a star and fated to wait here for someone dear to her.
+Subaru pointed at his own face as he said it, and Shaula brought hers close. She shot to her feet, and her face came near enough for her breath to reach him, and he looked at the fine construction of it up close all over again.
 
-“Huh? Master-sama, you’re not just teary-eyed. You’re crying a little, aren’t you?”
+Large, long-cut eyes with force behind them, the line of her nose running straight and clean. Long lashes, and skin too fine-grained for someone who had spent so long in a sea of sand. Her expression changed so quickly that it was hard to see, but in the whole shape of her it was beauty rather than prettiness that stood out. A being given the name of a star, saddled with the fate of waiting in this place forever for someone she loved.
 
-“…Your Master-sama is a bastard. I want to punch him out with these hands.”
+“Huh? Master-sama, those aren’t watery eyes, you’re actually crying a little, aren’t you?”
 
-“That leaves me with really complicated feelings, I suppose! Master-sama knocking out Master-sama—what kind of situation even is that? …Geez.”
+“…That Master-sama of yours is a piece of garbage. I’d like to knock him flat with these hands.”
 
-Subaru’s lips trembled, and he squeezed his eyes shut. The hot thing surging up in him pushed out beneath his lids and ran down his cheeks.
+“That’s the kind of thing I’d have to watch with seriously complicated feelings! Master-sama KOs Master-sama—what kind of situation even is that?! …Honestly.”
 
-Seeing those clear drops, Shaula whispered, “Geez,” one more time. Then, catching him off guard, something wet brushed Subaru’s closed cheek.
+Lips trembling, Subaru squeezed his eyes shut. Something hot welling up was pushed out from under his eyelids and ran down his cheek. Seeing that clear drop, Shaula murmured, “Honestly,” once more, small, and then—
 
-When he opened his eyes, Shaula’s face was slowly pulling away. She smiled mischievously, touched a finger to her lips, and showed him a flash of red tongue.
+She did not say anything else.
 
-“Master-sama’s body fluids are salty and sweet.”
+Taking him by surprise, something damp brushed the cheek of Subaru, whose eyes were closed. When he opened them, Shaula’s face was drawing slowly away. She laughed mischievously, put a finger to her own lips, and flicked out a red tongue.
 
-“The way you say that…”
+“…Master-sama’s bodily fluids are salty and sweet.”
 
-“Words don’t change anything, I suppose. My feelings are expressed with all my body and soul. Master-sama, I love you.”
+“The way you put things…”
 
-She said she loved him often. Knowing what lay behind it, he could never call it a light phrase.
+“Putting it a different way doesn’t change anything at all. My feelings are exactly what my whole body and soul are showing you. —Master-sama, I love you.”
 
-Shaula said “I love you” whenever she did because love overflowed from her. The words she had wanted to say for so long spilled from inside her. For four hundred years, she had wished to love and to be loved. That feeling—
+She said she loved him, again and again. Nobody who knew what stood behind those words could ever call them light. Shaula said *I love you* at every opportunity because love overflowed out of her. Because words she had wanted to say for so very long came pouring out of her. Because the feelings of a woman who had gone on wishing, for four hundred years, to love and to be loved—
 
 “I love you, Master-sama.”
 
 “…I’m not going to tell you I love you.”
 
-“I know, I suppose. Master-sama is mean, embarrassed, and shy. But I love that too. I’m head over heels. Only you, I suppose.”
+“I know. Master-sama’s mean, and bashful by nature, and shy. But I like that part of you too. Head over heels. Only you.”
 
-Time had left her behind. The role forced upon her had bound her like a chain. When it seemed it might hurt the one she loved, she had cried and begged for *death*.
+Subaru had nothing to say to that.
 
-She had said that if she might hurt them, she could be lost instead. What had he said to that sobbing girl? He had said he would not leave her crying.
+Time had left her behind, and the role laid on her bound her body like a chain. When that came close to hurting the person she loved, she had wept and begged for *death*. Better to be lost than to hurt him, she had said. What had he said to her, sobbing like that? He had said he would not leave her crying.
 
-“I’m not going to tell you… I love you…”
+“I’m… not going to tell you… I love you…”
 
-“…That’s fine. I’ll keep saying it for both of us when you won’t. Then someday, I’m sure there’ll come a day when you want to say it back.”
+“…That’s fine. Whatever Master-sama won’t say, I’ll keep on saying. And then someday there’ll come a day you want to throw it back at me.”
 
-“Someday… That’s a long wait. Are you going to wait four hundred years?”
+“Someday, huh… that’s a patient sort of plan. You mean to wait four hundred years?”
 
-“Is it? Four hundred years went by in no time.”
+“You think so? Four hundred years went by in no time at all.”
 
-There had been a time when she cried out in anguish that she had waited all that time. Left behind by time, chained through love as a hostage, she cried that she had been lonely all along.
+There had been a time when she wailed in a voice full of grief that she had been waiting all along. Left behind by the passing of time, bound with her love held hostage, she had wailed that she had been lonely the whole while. The Shaula here had no way of knowing there had been a world in which she poured all that out. So behind a manner that looked breezy, how fiercely must the feelings be storming in her chest?
 
-The Shaula before him could not know there had been such a world. So behind the light way she acted, how fiercely must feeling be raging in her chest?
+He had sworn not to make her cry. He had no intention of going back on it now either. And so he had wanted her to cry. To cry, and to tell him it was still not enough. If she would cry and cry, and wail, and sob, and break down completely, then Natsuki Subaru, who was no Master-sama or anything of the sort, would have run himself ragged with his whole soul to stop those tears. And yet—
 
-He had sworn not to make her cry. He had no intention of betraying that vow now. And so he wanted her to cry. To cry and plead that it was still not enough.
+“Four hundred years was about like tomorrow, and then tomorrow again.”
 
-If she cried and cried, wailed, sobbed, and collapsed in tears, then Natsuki Subaru—not her Master-sama, not anything else—would run with all his soul to stop those tears.
+She showed not a scrap of the Red Scorpion’s shape. She smiled simply, as a beautiful girl. Beautiful enough to hold his eyes without meaning to, fragile enough that a fingertip might crumble her, Shaula flushed faintly in her white cheeks and, with the face of a girl in love, went on: “Because.”
 
-And yet—
+The girl in love went on with her “Because”—
 
-“Four hundred years were like the day after tomorrow.”
-
-Without a trace of the Red Scorpion in her, she smiled as only a beautiful girl. So beautiful he caught himself staring, so fragile she seemed as though a finger might make her crumble, Shaula flushed her white cheeks and went on with the face of a girl in love.
-
-“Because even the time I spent waiting was time I loved you.”
+“—I loved the time I spent waiting, too.”
 
 Subaru could not answer.
 
-“Hey, Master-sama. So again, someday—”
+“Hey, Master-sama. So, again, someday—”
 
 ***
 
-Bit by bit, it spilled away.
+Crumbling, crumbling, spilling away.
 
-Bit by bit, it peeled away.
+Crumbling, crumbling, flaking away.
 
-Bit by bit, it faded.
+Crumbling, crumbling, fading away.
 
-Bit by bit, bit by bit, everything grew distant and glittered.
+Crumbling, crumbling, crumbling, and everything grew distant, and glittered.
 
-Bit by bit, bit by bit, everything grew distant and glittered in his sight.
+Crumbling, crumbling, crumbling, and everything looked distant, and glittering.
 
-“Shaula.”
+“—Shaula.”
 
-Parts of the shell peeled away bit by bit and became dust on the sand. It did not stop there. The loss spread to every part of her body: the severed tail, the cut-off pincers, the many legs held down by Witchbeasts, even the head Natsuki Subaru held in his arms. All of it—
+Crumbling away, a piece of the flaking shell turned to dust on the sand. It did not stop at the one piece; it spread to every part that flaked loose. The severed tail, the amputated claws, the several legs the Witchbeasts had been pinning, and the head held in Natsuki Subaru’s arms, all of it—
 
-“Has she fulfilled her role?” Beatrice whispered.
+“…She has finished carrying out her role, I suppose.”
 
-Subaru tried to gather up the presence growing thin in his embrace. Beatrice, that lovely spirit, watched the Witchbeast collapsing helplessly—not a Witchbeast, but a companion who, like herself, had kept serving the role fate had imposed—with sadness in her eyes.
+Beatrice let that fall in a small voice to the Subaru who was trying to gather up the thing growing thinner and thinner in his arms. The lovely-looking spirit was gazing sadly at the Witchbeast crumbling away without strength. No, at a kinswoman like herself, one who had gone on martyring herself to a role that fate had set her.
 
-His mind rejected what Beatrice said. But instinct understood. This was not *death*.
+His brain refused to understand Beatrice’s words. But his instinct understood. This was not *death*. This was the unavoidable end, decided from the moment she was entrusted with the Pleiades Watchtower as its Star Keeper, for whenever the today that had to come at last came.
 
-It was the unavoidable end that had waited for Shaula when, as the Star Keeper, she had been entrusted with the Pleiades Watchtower, and this day finally came.
+“Then… we’re the ones who…”
 
-“Then… if we had not…”
+If they had never come here, could she have stayed here forever? In this tower of sand, waiting forever for someone who would not come back, in this place—
 
-If they had not come here, could she have stayed here forever? In this tower of sand, waiting forever for someone who would not come back—
+“—Subaru, you must know it. That supposition is an insult to her.”
 
-“Subaru, you know it. That assumption insults her,” Julius said.
+Subaru said nothing.
 
-Subaru had no answer.
+“And what you ought to be doing is not regretting.”
 
-“And regret is not what you ought to do.”
+The knight who told him so had already sheathed his knight’s sword and set his blood-and-sand-fouled clothing straight. It was merciless, and he was entirely right. Biting down on his back teeth, hiding how hateful that rightness was to him, Subaru let out a breath. And he held the girl who had been alone all that time more tightly still.
 
-The knight had already sheathed his knight’s sword and straightened clothes stained with blood and sand. It was merciless, but he was right to the end.
+To her, left behind, who had spent so long a time in a place with nobody in it. Slowly ceasing to be alone, and being seen off, and he was nearer to her than anyone. Subaru, and Beatrice, and Julius, and Meili. Far off, the faint sense of somebody running from the watchtower. That was the companions inside it. For a girl who had spent all that time alone, everyone was gathering.
 
-Subaru clenched his back teeth, hid how bitter that correctness felt, and exhaled. Then he held the girl who had been alone for so long even more tightly.
+*But one Master-sama all to myself is plenty for me.*
 
-For her, abandoned in a place with no one, through all those long years. Now she was no longer alone, and she was being seen off with Subaru closest to her.
+The sight of her saying something so unendearing rose in front of his eyes, and turned straight into tears. Slowly, the Witchbeast’s fangs traced the drop running down Subaru’s cheek. With sharp fangs that looked ready to break anything at all, so as not to break the Subaru who was surely the most breakable thing there, as if cherishing him, gently, gently.
 
-Subaru, Beatrice, Julius, Meili. Far away, the faint signs of someone running from the Watchtower. Their companions in the tower were coming. Everyone was gathering for the girl who had spent so long alone.
+And then—
 
-*But I only need Master-sama to be here,* he could picture her saying, as uncharmingly as that. The image became tears.
+“—Ah.”
 
-Slowly, a Witchbeast’s fangs traced the drops running down Subaru’s cheek. They were sharp enough to break anything, yet they did not break Subaru, who was surely more fragile than anyone here. Tenderly, tenderly, they cherished him.
+The arms that held her lost, without warning, the feel of her.
 
-Then—
-
-“Ah.”
-
-The arms holding her suddenly lost their feeling. The Red Scorpion’s shell came loose bit by bit, losing its substance and becoming dust. Black dust rose over the sand, and Subaru opened his mouth wide.
+Crumbling away, the Red Scorpion’s outer shell shed its mass, came unravelled, turned to dust. Black dust danced over the sand, and Subaru’s mouth opened wide.
 
 “Shaula…”
 
-*“Yes, Master-sama.”*
+*Yes, Master-sama.*
 
 “Shaula… Shaula… Shaula…”
 
-*“Did you call, Master-sama?”*
+*You called? Master-sama.*
 
 “Shaula, Shaula…”
 
-*“Geez, I’m so loved by Master-sama, I don’t know what to do with myself~!”*
+*Geez, Master-sama loves me so much I don’t know what to do with myself~!*
 
-If he closed his eyes, her voice answering his calls came back to his ears. But she was nowhere now.
+When he closed his eyes, her voice answering his call came back to his ears. And yet she was nowhere at all anymore.
 
-“Ah.”
+“—Ah.”
 
-Subaru crouched on the sand and clawed at the sea of sand. Someone’s voice reached his eardrums. He did not know whose it was. He had no room to check. As if drawn by it, he raised his face and opened his eyes.
+Subaru crouched on the sand, clawing at the sea of it. Somebody’s voice reached his eardrums. He did not know whose. Without the room to check, drawn by it, he lifted his face, and his eyes went wide.
 
-The sandy ground where black dust had settled trembled faintly. Something crawled out.
+The sandy ground where the black dust had settled shifted faintly, and something crawled out of it. A small thing, about the size of a palm. Raking the sand with two claws, using its tail deftly to haul its body free, a small thing with a red shell—
 
-It was small enough to fit in a palm. With two pincers it scraped at the sand, using its tail skillfully to pull free: a small creature with a red shell.
+It made no sound.
 
-It came to Subaru, kneeling on the ground, and nestled gently against the hand he had placed in the sand. The simple touch seemed to leave a trace of that familiar charm.
-
-***
-
-Bit by bit, it spilled away.
-
-Bit by bit, it peeled away.
-
-Bit by bit, it faded.
-
-Bit by bit, bit by bit, everything grew distant and glittered.
-
-Bit by bit, bit by bit, everything grew distant and glittered in his sight.
-
-Because you were in everything that glittered away.
-
-*“Four hundred years were like the day after tomorrow.”*
-
-*“Because even the time I spent waiting was time I loved you.”*
-
-*“Hey, Master-sama. So again, someday—”*
-
-*“Someday, I want you to meet me again.”*
-
-*“Next time, it’ll be Master-sama’s turn to wait for me, okay? A woman worth chasing is better than a woman who chases.”*
-
-*“Master-sama, it’s an important, important promise.”*
-
-*“Next time, please don’t forget.”*
-
-*“Master-sama, I love you.”*
+It came toward the Subaru kneeling on the ground and nestled softly against the hand he had set on the sand. And that simple gesture of touching seemed to hold some trace of that charm of hers—
 
 ***
 
-“You’re an idiot,” Subaru whispered in a trembling voice. There was no way he could forget.
+Crumbling, crumbling, spilling away.
 
-He lifted the thing tickling the back of his hand and cupped it in both hands. The tiny, tiny scorpion trembled as though it found the touch ticklish, too.
+Crumbling, crumbling, flaking away.
 
-Its shell was red. So red it was vivid to the eye, bright crimson.
+Crumbling, crumbling, fading away.
 
-It was the color of *love* that even four hundred years could not fade.
+Crumbling, crumbling, crumbling, and everything grew distant, and glittered.
+
+Crumbling, crumbling, crumbling, and everything looked distant, and glittering.
+
+Because you were in every part of it as it glittered away.
+
+*Four hundred years was about like tomorrow, and then tomorrow again.*
+
+*Because I loved the time I spent waiting, too.*
+
+*Hey, Master-sama. So, again, someday—*
+
+*I want you to meet me again someday.*
+
+*This time it’s Master-sama’s turn to wait for me. Better the woman who’s chased than the woman who chases.*
+
+*Master-sama, it’s a promise. A precious, precious promise.*
+
+*This time, don’t forget.*
+
+*Master-sama, I love you.*
+
+***
+
+“You are an idiot.”
+
+As if he could ever forget. Subaru murmured it in a shaking voice. And he picked up the thing tickling the back of his hand and cupped it in both palms. Accepting that as though it tickled, as though it itched, the small, small scorpion trembled.
+
+Its shell was red, red enough to be vivid to the eye, bright red.
+
+It was the color of *love*, which four hundred years of time had not been able to fade.

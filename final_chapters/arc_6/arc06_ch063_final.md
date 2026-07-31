@@ -1,425 +1,413 @@
 # Chapter 63 — Five Obstacles
 
-The witchbeasts had come to the watchtower.
+Witchbeasts, arriving at the Watchtower.
 
-When Julius reported that the witchbeasts of the Augria Sand Dunes were converging on them all at once, Subaru and the others stiffened, grave looks passing through every pair of eyes.
+Every Witchbeast in the Augria Sand Dunes was surging in at once. At Julius’s report the faces of Subaru and the rest went stiff, and a grave color crossed each pair of eyes.
 
-The tremor beneath their soles faintly shook the tower’s floor. They had been told it was the sound of countless witchbeasts’ feet and cries, reverberating through the entire tower without exaggeration. It was no wonder they were unsettled.
+What they felt through the soles of their shoes was a rumbling of the earth, a shuddering that faintly shook the tower’s floor. To be told that these were, with no exaggeration whatsoever, the footfalls and the whinnying of Witchbeasts carrying through the whole of the tower—it was too much to ask of anyone not to be shaken.
 
-“I only have a vague sense of how enormous this desert is…”
+“I’ve only got a fuzzy idea how big this desert is, but…”
 
-In the loop when suspicion had driven him to try to leave the tower, Subaru’s escape plan had failed on its very first step. The dunes’ harshness lay outside his own experience.
+In the loop where suspicion had driven him to attempt a departure from the tower, the escape plan had ended in failure at the very first step, so the harshness of the dunes lay outside Subaru’s actual experience. Still, the sight of nothing but sand as far as the eye could see was hard to forget, and he could imagine a severity to match it. Even so, a desert overflowing with life was a hard picture to hold in the head—
 
-Still, he could not forget the sight of sand as far as the eye could see, and he could imagine the terrain’s severity. It was hard, though, to picture a desert being so full of life.
+“The Augria Sand Dunes were a breeding ground for Witchbeasts to begin with,” Julius said. “The damage done by Witchbeasts preying on humans who went into the sand was, if anything, more serious than the harshness of nature.”
 
-“The Augria Sand Dunes have always been a breeding ground for witchbeasts,” Julius said. “The damage from witchbeasts preying on people who entered the sands was severe enough to outweigh the severity of nature itself.”
+“I hear that at one point an army was dispatched, and a plan was drawn up to sweep the dunes clean of them,” Echidna said. “Though the result seems to be exactly what this rumbling tells you.”
 
-“I hear there was once a plan to send in the army and wipe out the witchbeasts of the dunes,” Echidna added. “Though the result seems clear enough from this rumbling.”
+Each of them had an answer for Subaru’s question.
 
-So much for Subaru’s hope that the rumble was all show and the enemy numbered no more than a zoo’s worth. Apparently there were enough witchbeasts for a whole savanna.
+Which meant that this rumbling of the ground was no paper tiger, and Subaru’s hope that the enemy numbered at most a zoo’s worth was wide of the mark. To be precise, there were Witchbeasts out there on a savanna scale. That was what it came to.
 
-No wonder the situation invited despair.
+Naturally enough, it made a man want to look at the situation and call it hopeless.
 
-“So that’s why you came to get me, is it?”
+But—
 
-Meili spoke up as she toyed with one of her braids.
+“—So, is that why you came to fetch me~?”
 
-She alone had shown no unease born of anxiety at the news of the witchbeasts’ arrival. It was not that she had expected it. She simply did not see witchbeasts as a threat.
+The one who raised her voice then was Meili, working her own braid between her fingers.
 
-“It is a pathetic request, but yes,” Julius said, his cheeks tense. “We need your strength.”
+She was the only one who, on hearing of the Witchbeasts’ arrival, had shown no agitation rooted in *unease*. It was not a reaction that meant she found nothing surprising in it. It was the sort of reaction that came from not feeling Witchbeasts to be a threat at all.
 
-Against the oncoming horde, they would use Meili’s ability to command witchbeasts. Subaru understood Julius’s thought. It was the first idea that had occurred to him too.
+“It is a shameful thing to admit, but that is exactly it. We would like to borrow your strength,” said Julius, his cheeks stiff as he nodded to her question.
 
-And yet something strange was sounding an alarm deep in his chest.
+Set Meili, who had the power to give Witchbeasts orders, against the Witchbeasts that had come in force. Subaru understood Julius’s thinking. The first idea to surface in his own head was the same. And yet a strange sensation deep in his chest was ringing an alarm bell in him.
 
-“Subaru? What is it, I suppose? You are making a strange face.”
+“Subaru? What is the matter, I suppose? You are making a strange sort of face, in fact.”
 
-“Making a strange face has been my fate since the moment I was born.”
+“…Me having a strange face has been my fate since the second I was born.”
 
-“Only your eyes, I suppose.”
+“That would be the look in your eyes only, I suppose.”
 
-Noticing Subaru’s bitter expression beside her, Beatrice looked up at him with concern. He drew a long breath beneath her gaze, exhaling carbon dioxide with enough force to carry away the shapeless anxiety with it.
+Right beside him, Beatrice had noticed the sour look on Subaru’s face and was gazing up at him in worry. Taking her eyes on him, he breathed out long and deep. With the force of expelling a great quantity of carbon dioxide, he pushed out along with it something like a formless unease. Which remained, as ever, vague and blurred and refused to take on any concrete shape.
 
-It remained vague, without anything definite to it.
+“Subaru. Something on your mind?” Julius asked.
 
-“Is something troubling you, Subaru?”
+“Don’t come at me one after another like that. Not that I can complain—it’s my fault for standing here making a face like I’ve got something to say. So I’ll apologize for it, and then I’ve got an addition to the briefing. An exclusive scoop I picked up out of a Tome of the Dead.”
 
-“Don’t all ask at once. Though it’s my fault for looking so loaded with meaning. Sorry about that, but there’s something else I need to say. An exclusive scoop I picked up from the Book of the Dead.”
+Nobody made a sound.
 
-Julius drew in a breath. Around him, Beatrice and the others, who had already heard those words, widened their eyes. Subaru knew the reaction was predictable, but there was no explaining this situation without saying it.
+Julius held his breath, and around him Beatrice and the others, who had already heard the word, widened their eyes. Honestly, the reactions were predictable, but there was no explaining the situation without saying it. The cause of this sudden turn, of Witchbeasts surging at the tower in force, was—
 
-The sudden turn of events, the reason the witchbeasts were descending on the tower in such numbers—
+“—Gluttony. The Sin Archbishop of Gluttony is sending Witchbeasts at the tower.”
 
-“It’s Gluttony. One of the Sin Archbishops of Gluttony sent these witchbeasts after the tower.”
+“—Why?” said Julius.
 
-“Why?”
+“That part’s on me, sorry. Inside Reid’s Tome of the Dead, I met one of the Gluttonys. More precisely, I met one of them again. Apparently I met her last night, too. And that’s…”
 
-“That part’s on me. In Reid’s Book of the Dead, I met one of Gluttony. More exactly, I met one of Gluttony again. Apparently I met her last night too. And that’s…”
+“—the root cause of your memories being lost. Is that it.”
 
-“The cause of your lost memories,” Julius finished.
+Julius cut in ahead of the conclusion, and Subaru pulled in his chin. It was a strange thing to call it as expected, but Julius’s grasp was high. He connected the name Gluttony with the ability and arrived at once at the conclusion Subaru wanted him to reach.
 
-Subaru dipped his chin. It was strange to call it expected, but Julius’s comprehension was sharp. He had connected Gluttony’s name and power, arriving at the conclusion Subaru wanted him to reach.
+“It is not that I am unshaken. Let me ask again—nothing has been taken from you this time?”
 
-“That does not mean I am not shaken,” Julius said. “Once again, have you truly had nothing else taken from you?”
+“Luckily, aside from getting hit with a declaration of lifelong stalking, my body’s still clean. I only just finished explaining myself to Beatrice and the others, though.”
 
-“Luckily, other than somebody declaring she’s going to stalk me for life, I’m still whole and clean. I just got done explaining that to Beatrice and the others.”
+“I see. …Beatrice-sama?”
 
-“I see. Beatrice-sama?”
+“Your concern is Betty’s worry as well, in fact. For the moment, no abnormality is to be seen, I suppose.”
 
-“Your concern is Betty’s concern as well, I suppose. There do not seem to be any abnormalities for now.”
+“Nobody trusts me…”
 
-“No trust at all, huh…”
+Julius, with the look of a man satisfied, had shot the confirmation straight over to Beatrice. Subaru understood that it could not be helped, but it left him in a complicated frame of mind.
 
-Julius nodded and immediately asked Beatrice to confirm it. Subaru understood why, but it still left him with complicated feelings.
+In any case—
 
-“It seems they knew we were here as of last night. So, after about half a day, they brought their pets over to pick a fight. Is that about right?”
+“Looks like the enemy already had a grip on us being here as of last night. Half a day or so on from that… and they show up to pick a fight with their pets in tow. That’s what this is?”
 
-“At ordinary travel speed, reaching this tower in half a day would be hard to imagine,” Echidna said. “Especially with witchbeasts impeding the way. But…”
+“At an ordinary rate of travel, reaching this tower in half a day is difficult to imagine. Especially given the interference of Witchbeasts along the way. However…”
 
-“But?”
+“However?”
 
-“Unlike our arduous journey, if Gluttony has a power that makes witchbeasts obey… then it becomes a question of travel speed alone.”
+“Unlike our own miserable journey—if Gluttony possesses the power to make Witchbeasts obey, then all that remains is a question of travel speed, you know?” said Echidna.
 
-Subaru folded his arms at Echidna’s shrug. They had to assume Gluttony could make witchbeasts obey. At the least, there was no doubting that the enemy had guided this swarm toward the tower.
+At her comment, delivered with a shrug, Subaru folded his arms with a difficult look on his face. That Gluttony had the power to make Witchbeasts obey was the minimum assumption they ought to be working with. At the very least, there was no doubting that the Witchbeasts were surging at the tower under the enemy’s guidance. That they had means of that kind was something to keep in mind.
 
-They needed to keep such means in mind.
+“What’s this problem with travel speed?”
 
-“What do you mean, a question of travel speed?”
-
-“The land is sand. Even without witchbeasts in the way, your pace slows when your feet sink into it. Even if you walked straight and never lost the way to the tower, I would expect it to take days.”
+“…It is a land of sand. Even without interference from Witchbeasts, feet caught in sand mean speed drops. Even going straight, even never losing the road to the tower, I would want to reckon on several days.”
 
 “But there’s another possibility?”
 
-“If the road takes too long, the air route changes things.”
+“—If the land route eats the time, going by air is another matter entirely.”
 
-“The air route…!”
+“By air…!”
 
-Subaru’s black eyes flew open. If they could travel through the air, it would greatly improve their speed. Birds flying through the sky naturally traveled faster than people walking the ground.
+Presented with a means he had not thought of, Subaru’s black eyes went wide with open surprise. By air. Certainly, with that available, travel speed was revised drastically. It stood to reason that a bird dancing through the sky moved faster than a man walking the ground.
 
-“I had this weird assumption that flying was something special. There’s magic in this world, so is flying generally normal?”
+“I had this preconception stuck in my head that a way to fly would be something special. But there’s magic in this world, so flying around is, what, normal?”
 
-“Not at all, I suppose. Flying is a sort of composite magic and the method is complicated. Considering the danger of crashing, it is ordinarily too dangerous to attempt. Only fools, geniuses, or foolish geniuses do it, I suppose.”
+“Nothing of the sort, I suppose. Flying through the sky is a kind of compound magic, and the method is complicated, in fact. Factor in the danger of falling and it is ordinarily too dangerous to attempt, I suppose. The only ones who do it are fools, or geniuses, or fellows who are fools and geniuses both, in fact.”
 
-“It was well known that Margrave Mathers visited the royal castle from the sky…”
+“It is a well-known story that Margrave Mathers presents himself at the castle from the sky, though…” Julius put in.
 
-“That is a foolish genius, I suppose.”
+“That would be the fool-and-genius fellow, I suppose.”
 
-Apparently Beatrice did not care for this as-yet-unseen margrave. Subaru glanced at her adorably sulky face and tilted his head. If magic was not the answer, then—
+Apparently this Margrave he had yet to lay eyes on was not to Beatrice’s liking.
 
-“A huge bird… Oh, dragons! They rode on a flying dragon’s back!”
+Stealing a glance at her adorably sulky manner, and having been told that flying by magic was not common either, Subaru cocked his head.
 
-“The art of handling flying dragons is an established secret tradition in the southern Vollachian Empire,” Julius said. “The Empire monopolizes that technique, but with Gluttony’s methods, stealing it would be easy.”
+“If it’s not magic, then a huge bird… ah, a dragon! Riding on a flying dragon’s back or something, right!”
 
-“They just have to ask somebody who knows it. Take a little bite out of their memories.”
+“In fact, the art of flying-dragon handling is established as a secret tradition in the Vollachian Empire to the south. The Empire monopolizes the technique, but with Gluttony’s methods, seizing it would be easy.”
 
-That made the enemy’s advantage in an information war far too great.
+“So hear the technique out of a guy who knows it. Lick up his memories and help yourself, huh.”
 
-By eating memories, they could make every hidden mystery their own. By eating a name, they could erase the very fact that they had done it, along with the victim’s existence.
+Put that way, the enemy held a means far too powerful for a war of information. Devour a *memory*, and everything from the secret someone meant to keep hidden on down became yours; devour a *name*, and even the fact that you had done so could be cancelled out, along with the other’s existence entire.
 
-*Memory is what makes a person,* as the saying went.
+Memories are what make a person. Well said, that.
 
-Subaru believed a person’s value, their journey, was recorded in memory and history. He felt that especially now. From the bottom of his heart, he loathed Gluttony’s vile power.
+Silence.
 
-It ruined everything.
+A person’s worth, the path they had walked—those were things engraved into memory and into history. So Subaru thought. Holding a set of values that let him feel that especially keenly now, Subaru loathed the despicable power of Gluttony from the bottom of his heart.
 
-Gluttony’s power to steal others’ memories was malice that profaned and ruined all things.
+Ruined.
 
-To use it for one’s own happiness, to pursue one’s own happiness with it, was absurd. To twist fate with wrong means, with methods that defied reason—
+Gluttony’s power to strip away another’s memories was a malice that profaned everything and ruined it. To use a thing like that for one’s own happiness, in the pursuit of happiness, was absurd. To bend fate out of shape by the wrong means, by a method that answered to no reason.
 
-*And you’re the one saying that, onii-san? The onii-san who Returns by Death?*
+*—And onii-san, who does Return by Death, is the one saying that?*
 
-“—Ah!”
+Subaru’s breath caught.
 
 “Subaru!”
 
-Subaru had bitten down hard on his lip without noticing. Beatrice called to him, and he looked down at the pull on his arm to meet her worried blue eyes. Pain cut at the corner of his mouth. It was pathetic that he had caused it himself.
+Without meaning to, he had bitten down hard on his own lip, and Beatrice called to him. Feeling his arm pulled, he looked, and his gaze crossed with anxious blue eyes. There was a sharp pain at the corner of his mouth, and that it was a wound he had bitten open himself was pathetic. He licked the blood from it with his tongue and bowed his head.
 
-He licked away the blood and bowed his head. “Sorry. A smug face crossed my mind for a second. Making that thing cry is one of the main goals here, but first we’ve got to deal with her brothers.”
+“Sorry. For a second there an obnoxious face went grazing past my head. Making that thing bawl its eyes out good and proper is one of the big goals here… but the problem that comes first is that thing’s older brothers.”
 
-“We knew there were multiple Sin Archbishops of Gluttony,” Julius said. “Have you learned something?”
+“That there are multiple Sin Archbishops of Gluttony was already understood. Have you grasped something?”
 
-“Their self-reference makes it confusing, but probably. I think there’s one who was complaining inside the Book of the Dead, and two brothers of hers.”
+“It’s tangled up because of a really confusing way of saying ‘I,’ but probably. There’s one of them rambling away inside the Tome of the Dead, and I think that one’s got two older brothers.”
 
-In the Corridor of Memories, Louis had kept mentioning “onii-chan” and “aniki.” Taken at face value, that meant she had two older brothers. It did not necessarily prove they were Gluttony’s three siblings, but—
+In the Corridor of Memories, Louis had said the names *onii-chan* and *nii-sama* over and over. Take that at face value and it meant Louis had two older brothers. Whether that, precisely as it stood, amounted to proof of three Gluttony siblings was a separate matter, but—
 
-“At least, she didn’t seem like the sort who could pull off that kind of scheme. Not that I can talk. I nearly lost to her little act.”
+“At least she wasn’t the type who looked capable of that kind of maneuvering. Well, I’m not one to talk, since I damn near lost to her acting.”
 
-What would have happened if he had gone along with her plan and strangled that thin neck? If not for the blue-haired girl’s voice that appeared there, then by now—
+If he had been taken in by her design and had wrung that slender neck, what would have become of him? If not for the voice of the blue-haired girl who appeared in that place, by now, surely.
 
-“So what is onii-san trying to say? You keep taking detours and going around in circles. That’s a bad habit of yours.”
+“—So~, what is it onii-san wants to sa~y? Taking detours all over the place—being roundabout is one of onii-san’s bad habits~.”
 
-Meili swayed with apparent impatience. She had been given her role at the outset, only to have Subaru put it on hold, and she clearly disliked that.
+Meili, as though her patience had run out at last, shook her body and registered her complaint. The girl who should have been handed her role at the very outset was evidently sorely put out at having been kept waiting there. Understanding her dissatisfaction well enough, Subaru held up a hand to check her.
 
-He raised a hand. “I know. I get how you feel. That was the minimum we needed to say. Sure, going around in circles is a bad habit of mine, but I think you should love it as part of my charm—”
+“I know. I get how you feel, but that was the bare minimum I had to cover. It’s true that being roundabout is a bad habit of mine, but think of it as part of my flavor and love it—”
 
-“Do you want me to bite you?”
+“Do you wanna get bitte~n?”
 
-“Sorry! But witchbeasts just came in a huge wave! So naturally we go, ‘Professor Meili, witchbeast expert, please handle it!’ Right? I told you. The enemy is the one who stole my memories.”
+“My bad! Look—a whole load of Witchbeasts came at us, whoosh! So let’s leave that to the Witchbeast specialist, Professor Meili! That’s obviously the way this goes, right? But I told you. The ones we’re up against are the ones who stole my memories.”
 
-“That means…”
+“That mea~ns…”
 
-Meili lowered her voice as Subaru grew careful. She understood what he was trying to say, as did the others whose faces changed around them.
+Seeing Subaru’s tone turn careful, Meili too dropped the pitch of her voice. She had caught the real meaning of what he wanted to convey. And it was the same for the companions around them, whose faces had changed. Subaru looked around at those faces and went on, scratching at his own head.
 
-Subaru looked across them, scratching his head.
-
-“I’ll start by saying it’s my fault. But they have my memories. They’ll set traps knowing our group’s strengths. We have to surpass that.”
+“I’ll preface it with ‘this is my fault,’ okay? But they’ve got my memories. They’ll lay their traps knowing exactly what the people on our side are strong at. Which means we have to go one better than that.”
 
 ***
 
-Whoever controls the information war controls the battle. Natsuki Subaru, poisoned by all manner of game culture from modern Japan, thought that was supposed to be the formula for victory in modern warfare.
+Whoever controls the information war controls the battle.
 
-Even apart from that, any child could understand there was no winning at poker when the other side could see your hand.
+That had been something like the victory equation of modern warfare, or so Natsuki Subaru, poisoned as he was by the assorted game cultures of modern Japan, seemed to recall. And even setting that aside, playing poker with your hand in full view of your opponent was as good as having no chance at all. That much was an equation a child could work out.
 
-Which was why—
+Hence—
 
-“If the enemy has seen our capabilities, I can understand your concern,” Julius said, leading the way ahead while sending his voice back to them.
+“If our fighting strength is visible to the enemy, then your concern is one I can nod along with.”
 
-They had briefly explained the circumstances and shared the understanding that the enemy’s move might be bad. Subaru could not help wondering whether adding another source of anxiety to an unknown threat would only throw them further off balance, but—
+Leading from the front, sending only his voice back behind him, Julius narrowed his eyes.
 
-“Being kept from important information would be much scarier when we learned it later. Subaru’s thinking is right, I suppose.”
+Having finished a simplified account of the circumstances, they now shared the recognition that whatever the enemy did next might be very bad. That said, the thought did rear its head that heaping an extra element of anxiety onto a move nobody could read might upset their balance instead—
 
-“Really? It’s okay? Nobody hates me now?”
+“Having important information kept secret and then learning it later is far more frightening, in fact. Subaru’s thinking just now is the correct answer, I suppose.”
 
-“Why are you so worried about that? It is all right, I suppose. Nobody will hate Subaru. Rather, l-l-l…”
+“Really? It’s fine? Everybody hasn’t started hating me?”
 
-“I get it, I get it. It’s okay. I’m relieved. I love you.”
+“Why are you fretting over something like that, in fact. It is all right, I suppose. Nobody is going to come to dislike Subaru, in fact. If anything, they l-, l-, l-…”
 
-They ran hand in hand, and Subaru nodded to Beatrice as she tried desperately to send him a comforting message. Honestly, making her say the part she could not get into words was more embarrassing.
+“All right, all right. It’s fine, I’m reassured. I love you.”
 
-Words of love were much easier to say than to hear. He had no need to doubt his own feelings.
+Running alongside her hand in hand, he nodded to Beatrice as she struggled to get some letter of encouragement out. Honestly, having the part she could not say put into words for her would be the more embarrassing outcome. Words of love were far easier to say than to be told. There was no need to doubt his own feelings.
 
-“So where’s Shaula?”
+“So, where is it Shaula’s at?!”
 
-“Ah, just ahead. There.”
+“Yes—it is almost… there.”
 
-Julius, running in front, pointed down the stone corridor. It seemed to end in a dead end, but a side passage camouflaged along the right wall lay just before it.
+At the head of them, running, Julius pointed down a stone corridor. It looked like a corridor with a dead end, but immediately to the right a camouflaged side passage lay hidden.
 
-Julius bent down and slipped through the wall. Subaru followed him, and the instant they emerged outside the tower, a savage, sand-laden wind and a chain of unfamiliar sounds met them.
+Bending at the waist, Julius ducked under the wall, and following after him, the instant Subaru’s body came out of the tower he was met by a fierce sand-laden wind and by a chain of unfamiliar sounds.
 
-To Subaru’s ears, it sounded like innumerable panes of glass breaking at once.
+To Subaru’s ears it sounded very much like countless panes of glass being smashed all at once.
 
-“Uryaryaryaryaryaryaryaryaryaryaryaryaryaryaryaryai!”
+“Uuuh, ryaryaryaryaryaryaryaryaryaryaryaryaryaryarya-i!!”
 
-The place was a balcony-like space set into the tower wall.
+None of them had a word for it.
 
-The great spiral stairs leading below had already made it clear, but the fourth floor stood at a height far beyond a few dozen meters. Leaping sideways and dancing across the balcony in that distant, dry wind was a beautiful woman with a superb figure and glossy black braids streaming behind her.
+The place was a balcony-like space set into the tower’s outer wall. It had been clear enough from the great spiral staircase running down to the lower floors, but the fourth floor stood at a height that a sense of a few dozen meters above the ground did not begin to cover. Far up in that high air, on a balcony where a parched wind blew, someone was bounding sideways as though dancing—a beauty of magnificent figure, her glossy black braid streaming out behind her—
 
-“Shaula!”
+“—Shaula!”
 
-“Ah! Master-sama came to see me, ssuka?! I’m happy, ssuka! It’s like my big moment, or maybe a workplace tour! Like a Master Observation Day, ssuka! Watch closely, ssuka!”
+“Ah! Master-sama, ya came for me?! I’m so happy! This is my big stage, or, like, a workplace tour! Think of it as parents’ day for masters and feast your eyes!”
 
-Subaru shielded his eyes from the sandy wind as Shaula answered brightly. What she was doing was an unbelievable fantasy.
+Shielding his eyes from the sand wind with his arm, Subaru had shouted, and Shaula answered in a bright, gaudy voice. And what she was doing while she carried on like that was a fantasy hard to believe.
 
-Countless gun ports stretched in a row through the air, filling the balcony’s width.
+Filling the whole breadth of the balcony, deployed in a single row, were countless gun ports formed out of midair. Calling them gun ports was somewhat grandiose, but no other word would serve. Gun ports, muzzles, launch apertures—whatever they were, they were unmistakably hollows for firing something.
 
-Gun ports might have been an overstatement, but no other word fit. Cannon mouths, muzzles, firing ports—whatever they were called, they were hollow spaces made to launch something. Large white gate-like openings, arranged in the air like magic circles, aimed far down toward the ground.
+Great gun ports, deployed with white things like magic circles floating in the air, turned their aim sharply, diagonally downward, toward the ground.
 
-“Infinity Hell Snipe!”
+And then—
 
-“That sounds so cool!”
+“—Infinity Hell Snipe!!”
 
-The instant Shaula shouted the technique’s name, the white gun ports blazed.
+“What is that, that’s so cool!!”
 
-Subaru’s foolish comment was drowned beneath the glass-breaking sounds that rang out one after another through the sky above the dunes. At the same moment, the ports lost their form and dissolved into the air.
+The instant Shaula shouted the name of the technique, the white gun ports blazed.
 
-Those light sounds had greeted them when they stepped onto the balcony. And Shaula had only one purpose in making them.
+Painting over Subaru’s nonsense immediately after, the sound of shattering glass rang out across the sky over the dunes, one after another. At the same moment the gun ports lost their shape and dissolved into the air as though unravelling. This was the true identity of the light sound that had welcomed Subaru and the rest onto the balcony a moment ago. And Shaula’s purpose in playing it was one thing only.
 
-A single volley fired, white light rushing toward the ground at the speed of light.
+A single-shot bombardment was loosed, and white light closed on the ground at what was precisely the speed of light.
 
-When it struck the sand, it flashed fiercely and blasted the earth apart. It did the same when it pierced the backs of witchbeasts racing through the sand.
+Where the white light struck sand, it flared violently and blew the earth apart. The same held true where it drove into the back of a Witchbeast running full tilt across the sand. The Witchbeasts kicking up sand clouds as they made for the tower took the white light in back after back after back, and scattered blood and scraps of flesh across the sand. The dry sand drank the blood and meat, the strewn corpses were trampled underfoot by other Witchbeasts, and the carpet bombing of white light, never once missing, cut boldly into the total number of the oncoming horde.
 
-The witchbeasts charging for the tower received white light in their backs, scattering blood and flesh across the dunes. The dry sand drank it up. The scattered corpses were trampled by other witchbeasts, while the carpet bombardment of white light reliably and dramatically cut down the swarm.
+The white lights numbered close to a hundred, and the force of a single shot smashed two or three Witchbeasts at a time. And Shaula had fired them off in rapid succession in the space of a moment. Considering that she had been fighting alone the whole time Julius went to fetch Subaru and the others, her kill count was probably already approaching a thousand.
 
-There were nearly one hundred shots, and each one smashed two or three witchbeasts at once. Shaula had fired them all in a short time. Considering she had been fighting alone while Julius went to summon Subaru and the others, her total kills might already be nearing a thousand.
+But even Shaula’s carpet bombing, set against the swarm of Witchbeasts filling the ground around the tower like a great host of ants, amounted to no more resistance than a drop of water on a hot stone. That was how vast the total number of Witchbeasts gathering out of the dunes was.
 
-But even Shaula’s carpet bombardment could only be a drop on a hot stone before the witchbeasts filling the tower’s surroundings like a mass of ants.
+“Hey. Hey. Hey… I don’t wanna ask this, but don’t tell me—”
 
-The number gathering from the dunes was that enormous.
+“From this foothold we can see only one face of the tower. But the same sight extends on the far side as well. You would not be wrong in assuming so.”
 
-“Hey, hey, hey… I don’t want to ask this, but don’t tell me—”
+“There’s a chance somebody smeared sugar water on the wall on just this side of the tower, right.”
 
-“From this footing, we can see only one side of the tower,” Julius said. “But the same sight is spread across the other side as well. You may safely assume so.”
+“If there were a fellow who had done anything that idiotic, Betty would slap him across the side of the face and mean it, I suppose.”
 
-“Maybe somebody only smeared sugar water over this side of the tower’s walls.”
+The rumbling of the ground that would not stop, and the black mass writhing far below.
 
-“If anyone did something that idiotic, Betty will slap them across the face with all her strength, I suppose.”
+Told that it was closing in from every direction around the tower, Subaru felt ready to fall over at the sheer reality of it. As an aside, he had a word to say about the visuals of the Witchbeasts he could make out at a distance, too. Grotesque, eerie, incomprehensible—God’s design ability rated a C-minus.
 
-The rumbling never stopped. A black mass writhed below them. Hearing it was closing from every direction made Subaru feel faint.
+“How about it, Master-sama! Did ya see me in action?! Oh, and that angle from behind just now was a killer—that was my appeal to Master-sama. How about that one too?!”
 
-As an aside, he had something to say about the visible witchbeasts too. They were grotesque, eerie, incomprehensible, and God’s design skill had earned a C-minus.
+“You, the mental fortitude on you not to get crushed in this situation is amazing, I’m honestly impressed! I read you as the type who grows more from praise on process than on results, so—good, seriously good! Nice bulk! And even if you nail the angle, I’ve got no room to look, so let’s stay focused!”
 
-“How was that, Master-sama? Did you see me in action, ssuka?! And I made sure the angle from behind was amazing, to appeal to Master-sama! How was that too, ssuka?”
+“Okay Google! Deee-fense! Ooo-fense!”
 
-“Your spirit in this situation is incredible. I’m honestly impressed! You seem like the type who grows more from praise for the process than the result, so good! Really good! Nice bulk! But even if you set the angle, I don’t have room to look, so focus!”
+The truth was that Shaula’s unbreakable spirit made him bow his head. Even as he threw her a fairly slapdash sort of cheering, the sight of her back as she answered him so gamely raised a guilt in him. At the very least, if this fight ended safely, he wanted to repay her a little—
 
-“Okay Google, ssuka! Defense! Offense!”
+“First priority is getting through this…! Meili!”
 
-Shaula’s unbroken spirit really was admirable. Subaru felt guilty for tossing such sloppy cheers at her back, even though she answered eagerly.
+“You don’t have to yell so loud, I hea~rd you. But…”
 
-At least, once this fight ended safely, he wanted to repay her a little. But first—
+“But?! But what?! Is it, ‘But you don’t actually mi~nd if I slaughter every last Witchbeast, do you~?’ Yeah, go ahead—please do!”
 
-“Getting through this comes first! Meili!”
+“Don’t go expecting anything that convenie~nt. Even I can’t handle this ma~ny bad animal-chans~.”
 
-“I know without you shouting. But…”
+Hands clapped over both her ears, Meili looked down from the balcony with a sour face. She let Subaru’s outrageous sort of hope go past her and drew her lovely young profile tight. Then, licking her pink lips with something almost sultry in it—
 
-“But? What but? ‘But it’s okay if I slaughter every witchbeast, right?’ Yeah, do it! I’m begging you!”
+“—So I’ll move the children I planted and throw them at the~m.”
 
-“Don’t expect something so convenient. Even I can’t handle this many bad animals.”
+Subaru’s throat locked.
 
-Meili put her hands over her ears and looked down from the balcony with a grim face. She ignored Subaru’s unreasonable hope, her cute young profile tightening. Then she licked her faintly alluring pink lips.
+Meili said it and turned her hand toward the ground, and in that same instant a vast mass burst out of the earth, blasting the dune apart. There was considerable distance; from this position, where even a large Witchbeast looked the size of a bean, the shape of the thing that had blown the ground open was plainly visible. Which meant it was that enormous. A giant earthworm, probably twenty or thirty meters from end to end, had appeared, and with that huge body it went about crushing the Witchbeasts around it flat.
 
-“So I’ll set the ones I prepared in motion and make them crash into them.”
+“That thing is…”
 
-At the same moment Meili held a hand toward the ground, a gigantic mass burst from beneath the dunes, blasting the sand apart.
+“I set it up and tamed it in case something like this happened~. Really I was going to sneak off and run away, and now I’ve gone and brought it out here—what a fai~lure.”
 
-Even from this great distance, where large witchbeasts looked no bigger than beans, they could see the creature plainly. That meant it was enormous. A giant worm perhaps twenty or thirty meters long rose up and crushed nearby witchbeasts beneath its huge body.
+Confronted with the giant earthworm, Subaru caught his breath, and Meili stuck out her tongue at him.
 
-“That thing…”
+Unfortunately, Subaru’s astonishment lay less in the earthworm itself than in the fact that he recognized it. That was the Witchbeast he had run into once, when he tried to flee the tower. Looking back on it, Subaru himself had suffered from that earthworm bursting up out of the ground all at once. And that afterward the earthworm had been blown apart by white light was certainly there in a corner of his memory too.
 
-“I had it prepared and tamed for a time like this. I was really planning to sneak away with it, but using it here has ruined that plan.”
+So the earthworm had been Meili and the light had been Shaula.
 
-Meili stuck out her tongue at Subaru as he stared at the worm. What astonished him was not the worm itself, but that he recognized it. It was the witchbeast he had met when he tried to escape the tower.
+Tasting the unexpectedness and the surprise along with an understanding that had arrived late, Subaru reached out to the head of the Meili who was playing at being wicked, and since she could not dodge in time, patted it by force.
 
-That worm had burst from underground and caught Subaru up in the damage. Afterward, white light had blown it away too.
+“Wah—ah—he~y!”
 
-The worm had been Meili, and the light had been Shaula.
+“Dunno if it’s your nature or a habit, but you don’t have to act wicked. I don’t believe for a second that you were going to leave us behind and run.”
 
-With that belated realization and its surprise, Subaru reached for Meili’s head. She could not dodge in time, and he forcefully ruffled her hair.
+“Mm, why can you say a thing like that so fla~tly?”
 
-“Wah! Hey!”
+“Well, because I’m you and you’re me, and everyone’s different and everyone’s fine the way they are, I guess.”
 
-“I don’t know if it’s your nature or a habit, but you don’t have to act like a bad girl. I don’t believe you were really going to leave us and run away.”
+“Huu~h?”
 
-“Hm. Why can you say that so certainly?”
+Meili announced her incomprehension at Subaru’s words, and Subaru had no intention of making her understand. At the extreme of it, the deception in Meili’s words was something Subaru could read through at once at this stage. He had, after all, taken the memories of the girl who had died once and viewed them as his own. About a girl whose values had not greatly changed during her time in this tower, he could surely talk as though he understood her.
 
-“Because I’m you and you’re me, and everyone’s different and everyone’s good, I guess.”
+And so, with his hand still resting on the head of a Meili growling a dissatisfied “U~gh,” Subaru turned his mind to the situation happening now—and to how it matched the events of the previous loop.
 
-“Huh?”
+The Witchbeasts surging in force probably had a cause in common with the situation last time, when a burning centaur had been allowed inside the tower. Which meant that Witchbeasts getting into the tower had happened last time as well. The one driven to deal with it had been Julius, fighting hard on a lower floor.
 
-Meili made her incomprehension plain, and Subaru had no intention of making her understand.
+Which would mean Shaula had been handling the Witchbeasts outside from the balcony just as she was now. And there had not been enough hands, and the result was Witchbeasts getting in.
 
-At the extreme, he could easily see through her lie at this stage. He had, after all, read the memories of the girl who had died at one point and made them his own.
+But this time it would not go that way.
 
-As long as they were in this tower and her values had not changed greatly, he could probably speak as though he understood her. Keeping his hand on the head of the dissatisfied Meili, who went “Uu,” Subaru considered what was happening now and how it matched the last loop.
+Against this horde of Witchbeasts, they held an advantage vastly different from last time. That was Meili’s presence. The girl who last time had, unintentionally, lost her life at Subaru’s hands was the one holding the key to breaking this situation open.
 
-The witchbeasts arriving in a great wave likely shared a cause with the flaming centaur’s entrance into the tower last time. In other words, witchbeasts entering the tower had happened then too. Julius had been fighting desperately on the lower floors to deal with them.
+“If Meili fights the Witchbeasts alongside Shaula, the situation changes. That means Julius’s hands are free? In that case…”
 
-So Shaula had probably been handling the witchbeasts outside from the balcony, just as she was now. There had not been enough hands, and they had allowed the witchbeasts inside.
+The fighting strength that was Julius could be assigned to dealing with a different problem.
 
-But that would not happen this time.
+He held his breath.
 
-They possessed an advantage against this horde that had been absent in the previous loop.
+The instant he reached that thought, Subaru understood that the multiple problems breaking out all at once in this tower demanded that the people needed to deal with them be moved into the positions where they were needed.
 
-Meili. The girl who had died by Subaru’s hand last time was the key to overcoming this situation.
+The horde of Witchbeasts blanketing the dunes.
 
-“If Meili fights the witchbeasts alongside Shaula, it changes things. Julius will be free, right? Then…”
+The Sin Archbishop of Gluttony, mounting an attack on the tower.
 
-Julius’s strength could be assigned to another problem.
+The vicious giant scorpion prowling the tower’s interior as though it owned the place.
 
-In that instant, Subaru understood that the tower now held multiple simultaneous problems, and that he had to put the necessary people in the necessary places to deal with them.
+The immense black shadow that meant to swallow not only the tower but the dunes along with it.
 
-The horde of witchbeasts filling the dunes.
+And Reid Astrea, who at some point would begin walking the tower freely and as he pleased.
 
-The Sin Archbishops of Gluttony attacking the tower.
+“Our fighting strength is me and Beatrice, Emilia-chan and Ram. Meili and Shaula, plus Echidna and Julius…”
 
-The vicious giant scorpion roaming the tower as though it owned the place.
+“Shall we add the two earth dragons as extras, off the roster, and the spirits of the Green Room who do the healing? As options to have in hand, I think it isn’t a bad idea.”
 
-The enormous black shadow that threatened to swallow not only the tower but the dunes as well.
+Echidna shrugged at Subaru, who had begun counting friend and foe off on his fingers. Nodding at her words, Subaru added Patrasche and the large earth dragon on the lower floor to the count of cards in his hand.
 
-And Reid Astrea, who would eventually begin walking the tower at his leisure.
+As Echidna said, this was no situation for grudging a card. Whatever it was, add it to the hand, run his cunning little head at full tilt—because Subaru had to satisfy his side’s conditions for victory. In that sense too, he wanted every ally accounted for within reach of his hand, but—
 
-“On our side, there’s me and Beatrice, Emilia-chan and Ram. Meili and Shaula, plus Echidna and Julius…”
+“—Hey, hold on. Whatever else, isn’t this taking too long?”
 
-“Shall we add the two ground dragons and the spirits in the Green Room that can heal us?” Echidna said with a shrug. “It is not bad to keep them as options.”
+No one answered.
 
-Subaru nodded and added Patrasche and the large ground dragon below to the cards in his hand. Echidna was right. This was no time to hold back resources.
+“Emilia-chan and Ram only went to the Green Room to collect Rem and the others, right?”
 
-He had to add every card he could, run his petty brain at full speed, and fulfill their conditions for victory.
+Two allies who were not in this place. At how slow they were to rejoin, Subaru tasted a dryness in his throat. The Green Room was on the fourth floor, which was to say the very floor where Subaru and the rest were standing. It was possible they simply did not know about this place and had gotten separated somewhere inside the tower.
 
-That also meant keeping every ally within reach. But—
+“Given this situation, if it were merely that they did not know where we were, Madam Ram would find a means of some sort. Or Emilia-sama would break down a wall or the like and show herself.”
 
-“Hey, wait. Isn’t this way too late?”
+“Ram aside, what exactly is your assessment of Emilia-chan? There’s no way those cute skinny arms can break a wall. And even if she could break one, she’s not the type who would, right?”
 
-“Emilia-chan and Ram only went to the Green Room to pick up Rem and the others, right?”
+“That your confidence has run out is good proof of it, in fact. But Betty has a bad feeling as well, I suppose.”
 
-The delayed return of the two allies not present made Subaru’s throat go dry. The Green Room was on the fourth floor, the same floor where they were. It was possible the women merely did not know this place and had gotten lost inside the tower.
+“—Shaula! Meili! Can I leave this place to you?!”
 
-“Given the situation, if they merely do not know where we are, Lady Ram will find some way,” Julius said. “Or Emilia-sama will make herself known by breaking through a wall.”
+With agreement from Julius and Beatrice as well, Subaru called out to Shaula and Meili. Shaula, who was still stacking up the setting and firing of her gun ports of light, gave a thumbs-up, and Meili flicked her braid back and threw out her thin chest.
 
-“What is your opinion of Emilia-chan that you think that? She can’t break a wall with those cute slender arms. Even if she could, she wouldn’t do it, right?”
+“Leave this to me and go on ahead!”
 
-“The fact that you are losing confidence is proof enough, I suppose. But Betty has a bad feeling as well.”
+“Something this much, I’ll deal with it somehow for you~. And you’d better find the onee-sans and bring them back safe, or I won’t forgive yo~u.”
 
-“Shaula! Meili! Can we leave this to you?”
+Shaula having blurted out the number-one line she wanted to say before she died, and Meili having shown him a back he could rely on, Subaru nodded to Beatrice and the others and broke into a run.
 
-With Julius and Beatrice in agreement, Subaru called out to the two women. Shaula continued setting and firing white gun ports as she gave him a thumbs-up. Meili swept aside her braid and thrust out her thin chest.
+Ducking under the wall, out into the corridor—
 
-“Leave this to me and go on ahead, ssuka!”
+“Meili and Shaula are digging in for us, but what’s the chance of Witchbeasts getting into the tower?”
 
-“I can handle this much. You had better find the older girls safe and sound, or I will not forgive you.”
+“It isn’t zero. The underground Sand Palace we fell into… ah, Natsuki-kun doesn’t remember it. There was a chance of them coming into the tower from there. Except that, thanks to Meili-kun—”
 
-Shaula blurted out the line she most wanted to say before dying, and Meili showed them her reliable back. Subaru nodded to Beatrice and the others, then ran.
+“The earthworm rampaged and the underground collapsed?”
 
-He slipped through the wall and sprang into the passage.
+“An underground passage with that many branching paths. Structurally it would not hold up, you know?”
 
-“Meili and Shaula are holding them back, but can witchbeasts still get into the tower?”
+At Echidna’s confirmation Subaru made a fist.
 
-“It is not impossible,” Echidna said. “The underground sand palace where we fell—do you remember it, Natsuki-kun? There was a way into the tower from there. But thanks to Meili-kun…”
+Which meant that in two senses Meili’s presence had checked the Witchbeast stampede. If they could come in neither from above ground nor from below, the tower could be defended well enough.
 
-“The worm went wild and the underground passages collapsed?”
+With the horde of Witchbeasts handled, the five large problems came down to four. It was still a course to make a man’s head swim, but that one of them had been crushed was what mattered.
 
-“There were so many branching paths underground. They could not have endured structurally.”
+Past those five hard places—
 
-Subaru clenched his fist at Echidna’s confirmation. In two ways, Meili’s presence had stopped the witchbeast stampede. If witchbeasts could enter neither from above nor below, their defense was solid enough.
+“And this tower, we’re going to…”
 
-With the horde dealt with, four of the five great problems remained. The path still made him dizzy, but it mattered that one had been eliminated.
+*Conquer it.* It was the instant before Subaru got that word out of his mouth.
 
-Once they overcame those five obstacles—
+“—Barusu!!”
 
-“We will conquer this tower…”
+“—Ram?!”
 
-Subaru was about to say the words when—
+On the way as they ran toward the Green Room, a voice reached them from down the corridor and he lifted his face. Ahead of them, coming at the four of them at a furious run, was a jet-black shadow. Patrasche. He could see Ram clinging to the back of the sharp-featured earth dragon, her slender arms holding tight around the body of the still-sleeping Rem.
 
-“Barusu!”
+“Ram! And Patrasche and Rem, are you all right?!”
 
-“Ram?!”
+“Yes, more or less. I had a dreadful time of it while Barusu was napping. How anyone manages to sleep like the dead through a situation like that. Get on your feet, quickly.”
 
-A voice came from ahead in the corridor on the way to the Green Room, and he raised his head. Charging toward the four of them was a black shape—Patrasche.
+“I’m sorry! Don’t gang up on me as sisters! Look at that, I’m standing! I’m running!”
 
-Ram clung to the sharp-faced ground dragon’s back, holding the still-sleeping Rem tightly in her slender arms.
+She dropped lightly from the earth dragon’s back, leaving Rem in the saddle, and Subaru took a beating from the sharp edge of her tongue. It happened to resemble the words Rem had used to light a fire under him in the dream, and so a strange feeling welled up in him—that they were sisters in more than looks alone.
 
-“Ram! Patrasche, Rem, are you all safe?”
+“—? Barusu’s odd manner bothers me, but this is no time for it.”
 
-“More or less. While Barusu was napping, we had quite an ordeal. How can you be asleep through something like that? Stand up at once.”
+Hearing what Subaru said, Ram knit her brows in faint suspicion, but at once she shook her head and turned her attention behind her. That was the corridor she had just come down, the direction the Green Room lay in.
 
-“Sorry! Don’t gang up on me as sisters! Look, I’m standing! I’m running!”
+Subaru, for his part, had also felt something off in Ram bringing only Patrasche and Rem, and not Emilia, who was supposed to have gone with her.
 
-Ram leaped lightly from the ground dragon’s back, leaving Rem on the saddle, and struck Subaru with her sharp tongue. Her words happened to resemble what Rem had said to urge him on in the dream, and Subaru felt the strange thought that they were sisters not only in appearance.
+“Yeah, I’ve got things to ask you and things to tell you. The one who was supposed to be with you…”
 
-“Barusu’s strange manner concerns me, but this is not the time.”
+“—Down the corridor, I ran into someone calling themselves a Sin Archbishop of Gluttony.”
 
-Ram faintly furrowed her brows at him, then shook her head and turned her attention behind her, toward the corridor from which she had come—the direction of the Green Room.
+Nobody spoke.
 
-Subaru had been uneasy too. Ram had brought Patrasche and Rem, but not Emilia, who should have been with her.
+Cutting his question off, Ram had declared it plainly. Daunted by the force of the words, Subaru, and Beatrice and Julius as well, shut their mouths. So the one who reacted in their place was Echidna, who among them had come away the least shaken.
 
-“Yeah, I want to ask something, and I have something to tell you. The one who was supposed to be with you…”
+“You said a Sin Archbishop of Gluttony? And that one is down the corridor?”
 
-“We encountered someone ahead in the corridor claiming to be a Sin Archbishop of Gluttony.”
+“Yes, that’s right. —And someone is fighting that Sin Archbishop of Gluttony.”
 
-Ram cut him off and stated it plainly.
+“…Someone?”
 
-The force of the words startled Subaru. He, Beatrice, and Julius all fell silent. Echidna, who had been least shaken, reacted in their place.
+It was an account that gave a stranger impression the further it went.
 
-“You said a Sin Archbishop of Gluttony? They are ahead in the corridor?”
+Ram’s words were as always brimming with spirit and confidence, and precisely for that reason, the existence of an unclear part in them produced a vast and terrible wrongness. When Subaru pressed her on that unclear part, Ram nodded and said, “That’s right.”
 
-“Yes. And someone is fighting that Sin Archbishop of Gluttony.”
+She nodded, and then she spoke.
 
-“Someone?”
-
-The explanation grew stranger still. Ram’s words remained full of spirit and confidence, which made the unclear part feel all the more wrong.
-
-When Subaru pressed that unclear point, Ram nodded.
-
-Then she said:
-
-“A silver-haired stranger is clashing with the Sin Archbishop of Gluttony. They told Ram and the others to run, and they are still fighting now.”
+“—A silver-haired person I don’t know is up against the Sin Archbishop of Gluttony. They told us to run, and they are still at it now.”

@@ -1,4 +1,4 @@
-# Chapter 11 — A Tearful Voice
+# Chapter 11 — A Tearful Voice Can Be Heard
 
 All he saw was light. Nothing more.
 
@@ -94,7 +94,7 @@ A glance toward the driver’s seat showed Ram leaping out to take the reins fro
 
 It was all exactly the same.
 
-Forced to follow the same course of events, Subaru ground his back teeth hard.
+Forced to follow the same course of events, Subaru ground his back teeth hard, so hard.
 
 His awareness failing to catch up after a sudden Return by Death was no excuse.
 
@@ -178,7 +178,7 @@ Before that happened—
 
 “What?!”
 
-With the crisis so pressing, even Ram had no time to coat her words in poison. Her voice struck him with blunt disbelief while Subaru pulled on the reins and conveyed his will to Patrasche.
+With the crisis so pressing, even Ram had no time to coat the blade of her words in poison. Her voice struck him with blunt disbelief while Subaru pulled on the reins and conveyed his will to Patrasche.
 
 He wanted to turn, not continue straight.
 
@@ -204,7 +204,7 @@ Emilia stopped Ram from rejecting a decision that could only sound deranged. She
 
 “Thanks for going out of your way to correct yourself!”
 
-Should he mourn being treated as the boy who cried wolf, or celebrate being considered dependable in a crisis?
+Should he mourn being treated as the boy who cried wolf, or celebrate being considered a dependable man in a crisis?
 
 Putting both remorse and self-satisfaction aside, Subaru guided Patrasche into a sharp turn. Her feet bit into the sand, and her tail sliced through the air to sweep a Witchbeast from its feet. She kicked another Courtesan Bear brutally aside with a hind leg and began racing back the way they had come.
 
@@ -236,7 +236,7 @@ Subaru and Beatrice looked over their shoulders at the unknown sensation behind 
 
 Emilia and Julius stared wide-eyed from atop the dragon carriage racing just behind them.
 
-“The Sand Worm…”
+“The Sand Worm-chan…”
 
 Meili leaned out from the driver’s seat, her voice trembling with shock.
 
@@ -292,7 +292,7 @@ Beatrice cut Subaru off and blasted aside the Courtesan Bears blocking their pat
 
 Subaru swung the whip and struck at the face of another Witchbeast trying to close in. But that was not enough to halt the momentum of a beast lunging at them with reason stripped from its expression.
 
-A sword could deal a fatal wound. Magic could rob an enemy of its ability to move. The power Subaru had chosen fell far short of either.
+A sword could deal a fatal wound. Magic could rob an enemy of its ability to move. The power Subaru had chosen fell far short of either. Petty cleverness was crushed flat before overwhelming power.
 
 He had done what he could. Expanded the range of what he could do. Thought he had become at least a little better.
 
@@ -420,6 +420,8 @@ Air escaped through the breach in his abdomen, bubbling through the blood with a
 
 “Ah…gh…”
 
+“—baru! Subaru!”
+
 His ragged breath escaped just as his field of vision tipped sideways.
 
 He understood that he had fallen over and could no longer move. He understood, but his thoughts would go no further. The wound in his flank burned, and pain spread from it as though his body were melting away.
@@ -434,9 +436,9 @@ Perhaps his brain had burned out. He could no longer remember the girl before hi
 
 She had an adorable face, but she was crying, and he thought nobody should ever make her wear that expression.
 
-Beyond her lay an enormous lizard.
+Beyond her lay a big, big lizard.
 
-It was black, a beautiful-looking lizard. Several long, thin white objects protruded from its body. It did not twitch, and it was plainly dead.
+It was black, a beautiful-looking lizard. So many long, thin white objects protruded from its body. It did not twitch, and it was plainly dead.
 
 He thought he had probably been struck by one of those too.
 

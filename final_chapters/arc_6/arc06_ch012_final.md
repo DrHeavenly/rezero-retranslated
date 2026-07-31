@@ -72,7 +72,7 @@ Invisible Providence.
 
 Unfortunately, because his lips were busy whispering his affection, he could only invoke the name of the technique in his mind.
 
-At once, something stirred at Subaru’s center. It was a different sensation from having his mana dragged out through his connection with Beatrice, and he cheered the summoning of something black. Proclaiming loudly that it had done well to answer, the thing would accomplish his goal in place of the *slothful* Natsuki Subaru: an Unseen Hand that did not exist in this world.
+At once, something stirred at Subaru’s center. It was a different sensation from having his mana dragged out through his connection with Beatrice, and it shouted acclaim at the summoning of something black. Proclaiming loudly that Subaru had done well to call it forth, the thing would accomplish his goal in place of the *slothful* Natsuki Subaru: an Unseen Hand that did not exist in this world.
 
 The black palm emerged from Subaru’s chest and slowly manifested in the world. Naturally, no one but Subaru could see it. Since he was embracing Beatrice, the Unseen Hand passed through her, but apparently it would not affect anything it touched unintentionally.
 
@@ -111,6 +111,8 @@ It was Subaru’s creed that more cards in the hand were always better, but hold
 “Mmm, mmm, mmm.”
 
 “What exactly have you been doing all this time, I suppose?”
+
+“Huh? What do you mean, what…”
 
 Subaru was groaning softly over the problem when a displeased voice suddenly interrupted. He opened his eyes to see what was going on and met Beatrice’s sullen stare as she looked back at him.
 
@@ -246,7 +248,7 @@ He felt bad that he could only relate the facts in this roundabout way, but—
 
 By leaving the details vague, Subaru had allowed Emilia and the others’ thinking to run in a different direction. Of course, they had made this journey seeking friendly contact. If the Sage was the source of the light, it was only natural that such an opinion would arise.
 
-But Subaru knew the light was anything but friendly. To him, their conclusion looked like nothing less than a runaway carriage hurtling toward a cliff.
+But Subaru knew the light was anything but friendly. To him, their conclusion looked like nothing less than a headlong rush toward a cliff.
 
 “Wait. We should’ve organized our information before now. Let’s do that before deciding whether to call out to the Sage.”
 
@@ -350,7 +352,7 @@ The Watchtower’s silhouette was clearly closer now than it had been before the
 
 “That’s true. Ah, damn it. Don’t you know anything else?”
 
-His idea rejected, Subaru took out his frustration on Scarfdna. Playing the role of Anastasia, she managed to move her own scarf-shaped body beneath the robe.
+His idea rejected, Subaru took out his frustration on Scarfdna. Playing the role of Anastasia, she deftly moved her own scarf-shaped body.
 
 “You put me in a difficult position. Simply being able to assert that a path existed beyond the Sand Time was an unprecedented achievement. Do you not think you should be praising me more?”
 
@@ -438,7 +440,7 @@ They would head left, keeping the silhouette of the Watchtower constantly to the
 
 “Our first… Oh! When I cleared that hallway in Roswaal’s manor that looked like it’d loop forever on the first try! Sorry about that. You put all that effort into setting it up, and I trampled all over your hard work… Forgive me?”
 
-“It is genuinely infuriating to receive a genuine apology for that, in fact! Betty will never forgive you, I suppose!”
+“It is genuinely infuriating to receive a genuine apology for that, in fact! Betty will never forget it, I suppose!”
 
 “You’re the one who brought it up…”
 
@@ -474,7 +476,7 @@ They were apparently a remarkably dull bunch.
 
 “Bit late to ask, but what’re they trying to accomplish by pretending to be a flower field? If it’s supposed to be camouflage, don’t they realize it doesn’t work when they’re doing it on top of sand?”
 
-“You should not expect such detailed intelligence from Witchbeasts, I suppose. They can do nothing beyond what is written into their instincts, and they never try, in fact. That is the kind of creature they are.”
+“You should not expect such detailed intelligence from Witchbeasts, I suppose. They can do nothing beyond what is written into their instincts, and they never try, in fact. That is the kind of creature they are, I suppose.”
 
 “Gotcha. That’s pretty—”
 
@@ -498,7 +500,7 @@ Once again, Subaru had not seen it. But now he understood.
 
 Shards of shattered ice pelted Subaru as he twisted his head at Beatrice’s warning. The Watchtower flashed again, and he knew by instinct.
 
-The next attack after the light had been launched at him.
+The light’s next strike had been aimed at him.
 
 It came faster than an eye could blink, aiming to gouge out a vital point in one blow. Subaru, who had already died to it, knew the depth of its hopeless power. The instant his brain registered that he had been targeted by the light, his *death* was decided.
 
@@ -526,7 +528,7 @@ E.M.M. could be described as an inferior version of the same ability. It did not
 
 “Still, gogh?! Buying time—grwoh?!—is imp—bweh?!”
 
-“Subaru! You are doing nothing but screaming, I suppose! Are you all right?!”
+“Subaru! You are doing nothing but screaming, I suppose! Are you all right, I suppose?!”
 
 Beatrice had moved behind Subaru and was using his body as a shield, but concern filled her voice. It was only natural. Even if the attack was blocked, the noise and impact still reached him.
 
@@ -600,9 +602,9 @@ The changed interval and speed made it clear that this shot intended to finish h
 
 But then—
 
-“Stop!”
+“Stop!” Emilia cried.
 
-Several vortices of magic opened before Subaru. One ice wall had not been enough, so they raised six simultaneously from the sand in quick succession.
+Several vortices of magic opened before Subaru. One ice wall had not been enough, so she raised six simultaneously from the sand in quick succession.
 
 The light plunged straight into the six defenses. It passed effortlessly through the first, easily through the second, and through the third as if nothing were there. The fourth offered slight resistance, and the fifth held for a fraction of a second. At the sixth and final wall, the light clearly slowed.
 
@@ -686,7 +688,7 @@ Beatrice, who had been leaning into the relief of surviving the attack, jolted. 
 
 “Betty told you, I suppose! The distortion here resembles the Door Crossing Betty showed you at the manor. That means the warped space is returning to its original state, in fact!”
 
-“What does that mean is gonna—”
+“Meaning what’s gonna happen to—”
 
 Subaru’s question never reached its end. He felt only Beatrice clinging to him.
 

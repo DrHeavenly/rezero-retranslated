@@ -90,7 +90,7 @@ Fill in the two paths, change nothing else.
 > surgical. Skip any fidelity fix that would cost more function than it buys, and log it as
 > declined.
 >
-> Write your note file to `reviews/notes/arc06_ch012.md` in the format `REVIEW.md` gives.
+> Write your note file to `reviews/notes/arc_6/arc06_ch012.md` in the format `REVIEW.md` gives.
 > Then run `python3 check_render.py <the final>` and fix what it reports.
 > Do not edit `GLOSSARY.md`, any raw, or any file other than that one final and your note.
 >
@@ -121,7 +121,7 @@ a good review, and a half-corrected final is the worst possible input to the re-
    whole point of the brief:
 
    > A previous render of this chapter was rejected at review. Read
-   > `reviews/notes/arc06_ch012.md` — its `## Re-render brief` lists what that render got wrong
+   > `reviews/notes/arc_6/arc06_ch012.md` — its `## Re-render brief` lists what that render got wrong
    > and what the Japanese actually says at each point. Treat it as binding: do not repeat those
    > misreads. It is a list of errors to avoid, **not** prose to copy, and it does not replace
    > translating the raw yourself from scratch.

@@ -106,7 +106,7 @@ Subaru grabbed Beatrice, prim and composed as she was, and hauled that light bod
 
 “Wh-wh-wh-what is this, I suppose?! What has gotten into you?! This is far too sudden, I suppose!”
 
-“You— you… you’ve really got a face that settles a guy right down! You’re cute like coming home to your parents’ place. I could just gaze at you.”
+“You— you… you’ve really got a face that settles a guy right down! You’re cute like coming home to my parents’ place. I could just gaze at you.”
 
 “I should very much like to believe you do not intend any of that as praise!”
 
@@ -122,7 +122,7 @@ There had been more worry than anger in her before. Now the feeling mixed into h
 
 “…Uh. Kh.”
 
-“Subaru? Subaru, whatever is the matter, I suppose. Betty is right here. It is all right. It is all right. There is no need to cry.”
+“Subaru? Subaru, whatever is the matter, I suppose. Betty is right here. It is all right. It is all right, I suppose. There is no need to cry.”
 
 Noticing the voice choking in his throat, noticing the sobbing, Beatrice wiped the confusion off her face and gently stroked his tear-wet cheek. His finely trembling hands refused to let go of her small child’s body, and Beatrice understood that this came from fear and from dread. So she called out gently, conversationally, to Subaru’s heart. There was no need to cry. She was here. Subaru was going to be all right.
 
@@ -130,7 +130,7 @@ Noticing the voice choking in his throat, noticing the sobbing, Beatrice wiped t
 
 Like Beatrice, Emilia comforted the Subaru on the bed. The hand that had hesitated a moment ago touched his shoulder without hesitating now, and that silver-bell voice of hers gave Natsuki Subaru’s actions and his decisions their due respect.
 
-Neither of them said another word for a while.
+Subaru had no words.
 
 The two of them, both that they were here and the way they were, unchanged. In a world where everything had collapsed and been lost and gone past saving, the two who had still put others before themselves, who had put Subaru first, who had stayed noble even in a place of death, were unchanged. To confirm that. To want that. And this time, to see it through. For Natsuki Subaru, as *Natsuki Subaru*, to take everything back—
 
@@ -148,13 +148,13 @@ Nobody answered him.
 
 At the breakfast table, right in front of his companions seated in a ring, Subaru said that and bowed politely. Reactions to the bombshell—or rather, to the carpet-bombing—varied. That said, the thickest of them was confusion. Bewilderment and grief were apparently being held for later.
 
-“I think everyone’s reaaally worried about Subaru. But if we don’t hold ourselves together for him, well, Subaru’s the one who’s most afraid of any of us…”
+“I think everyone’s reaaally worried about Subaru. But if we don’t hold ourselves together for him, well, Subaru’s the one who’s most afraid…”
 
 “…Emilia-sama says as much,” Ram said.
 
 That was Emilia backing him up, standing at the side of the bowing Subaru, her expression pensive. But the one whose eyes went skeptical at Emilia’s words was Ram. Arms folded, she narrowed her pale pink eyes and glared at him.
 
-“I don’t see Barusu himself, the one it supposedly matters to, looking especially afraid. In fact, what is this farce, Barusu?”
+“I don’t see Barusu himself, the one it supposedly matters to, looking like the one who is most afraid. Or rather, what is this farce, Barusu?”
 
 “It’s not a farce. I’m being super honest with you about the facts and about being scared. If I dug my heels in and said nothing, I can just about see the tragedy that’d come of it, and it makes my chest feel like it’s splitting open.”
 
@@ -248,7 +248,7 @@ Meili narrowed her eyes, and the pitch of her voice dropped a little. Subaru hes
 
 “Yesterday’s events, is it. That… that would be so, yes,” Julius murmured.
 
-The ones who took a shock from Subaru’s answer that in a sense exceeded the *amnesia* announcement itself were Julius and Echidna, with whom there had supposedly been some suspicious secret meeting. Off to the side of their reactions, though—
+The ones who took a shock from Subaru’s answer that in a sense exceeded the *amnesia* announcement itself were Julius and Echidna, the latter supposedly party to some suspicious secret meeting. Off to the side of their reactions, though—
 
 “Master-sama, did you lose your memory again? How many times you gotta forget me before you’re satisfied? I’m Maicching~”
 

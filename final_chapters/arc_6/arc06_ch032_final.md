@@ -38,7 +38,7 @@ At Anastasia’s exasperated remark, Subaru went, “Ah,” and clapped his hand
 
 “At this height, I can’t exactly rule that out.”
 
-Looking out from the balcony had made him realize their present altitude. This floor, the Watchtower’s fourth level, was not merely a few dozen yards above the ground, but hundreds. It had not felt like it, but the stairs they had climbed from the fifth level to the fourth had carried them that high.
+Looking out from the balcony had made him realize their present altitude. This floor, the Watchtower’s fourth level, was not merely a few dozen meters above the ground, but hundreds. It had not felt like it, but the stairs they had climbed from the fifth level to the fourth had carried them that high.
 
 “…And even here, we might not be halfway up the tower.”
 
@@ -64,7 +64,7 @@ Subaru and Anastasia were the only two people facing each other here, but the ba
 
 There were far too many for any placid count like one or two. No fewer than fifty birds perched around the balcony’s outer edge, resting their wings. There were enough to call them a flock, yet Subaru resisted the word because the gathered birds were not all of one kind.
 
-White birds and blue birds, black birds and mottled birds, large and small, thin and fat—birds of every sort and no unity at all had assembled together. That alone was strange enough, but their behavior disturbed Subaru even more.
+White birds and blue birds, black birds and mottled birds, large birds and small birds, thin birds and fat birds—birds of every sort and no unity at all had assembled together. That alone was strange enough, but their behavior disturbed Subaru even more.
 
 Despite the sheer number of birds, not a single cry or beat of wings could be heard.
 
@@ -146,7 +146,7 @@ Until now, he had meant to treat and address her almost entirely as Anastasia. B
 
 “Honestly, I’m not getting anywhere talking to you while you wear somebody else’s skin. No matter what you say, I can’t trust you from the bottom of my heart. So…”
 
-“You wish to speak not with the me who plays Ana, but with me,” Echidna finished for him.
+“You wish to speak not with the me who plays Ana, but with me,” she finished for him.
 
 In that instant, as though responding to Subaru’s proposal, Anastasia’s entire presence changed. The air around her renewed itself. Her appearance had not altered, yet the presence he faced clearly had. The emotion in her eyes and the expression woven from her thoughts had switched.
 
@@ -154,7 +154,7 @@ Subaru caught his breath at the change. Before him, Anastasia—no, the artifici
 
 “It is true that this is the first time you and I have spoken alone like this.”
 
-Accepting Subaru’s proposal, Echidna smiled faintly.
+Accepting Subaru’s proposal, Echidna smiled wistfully.
 
 ***
 
@@ -234,7 +234,7 @@ Yet not even Anastasia Hoshin, the great merchant at the head of the Hoshin Comp
 
 If anyone in the Emilia camp was involved in controlling information about Subaru, Roswaal was the leading candidate, followed by Otto or Clind. None of the three would surprise him. And either they were not kind enough to tell Subaru the fact, or they considered doing so tactless.
 
-“In any event, the trail went back only to a minor incident in the Royal Capital shortly before the Royal Selection began. We obtained testimony that the knight Reinhard saw you when he discovered Felt, one of the candidates. Nothing more.”
+“In any event, all we could trace was your involvement in a minor incident said to have taken place in the Royal Capital shortly before the Royal Selection began. We obtained testimony that the knight Reinhard saw you when he discovered Felt, one of the candidates. Nothing more.”
 
 No record of Subaru could possibly have existed before that.
 
@@ -342,7 +342,7 @@ The words sky burial crossed Subaru’s mind, and he put a stop to Echidna’s s
 
 “If we’re doing it, let’s prepare first. For now, we put it off.”
 
-“Nor do they show any sign of fleeing. Very well. That will suffice… In truth, I find it unlikely that examining them will yield anything.”
+“You show no sign of running from it, then. Very well. That will suffice… In truth, I find it unlikely that examining them will yield anything.”
 
 “Quit making it sound like you only said it because your curiosity and thirst for knowledge got the better of you.”
 

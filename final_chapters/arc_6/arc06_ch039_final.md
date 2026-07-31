@@ -42,7 +42,7 @@ Still screaming, he flailed his arms and legs, trying to protect the body being 
 
 They moved, but he lost his balance. A brief sensation of floating took him, then his body struck the floor.
 
-His voiceless cry dissolved as he rolled across it.
+He let out a voiceless cry and rolled across the floor.
 
 The floor felt wrong, like thick ropes laid side by side. His whole body felt it as he writhed. When his throat, concerned only with screaming, swelled in search of air, a sharp pain made him cough at once.
 
@@ -134,7 +134,7 @@ Calling it a mystery, making it sound pretty, did not suit it. It was hideous, a
 
 He should have been dead already—
 
-The blast of his heartbeat shook his eardrums, and his vision flickered. Trying to escape the fear of death with less skill at living than a baby who had forgotten how to breathe—it was laughable.
+The blast of his heartbeat shook his eardrums, and his vision flickered. Trying to escape the fear of death with less skill at living than a baby, having forgotten even how to breathe—it was laughable.
 
 But even if it was laughable, no laughter came. Everything was terrifying.
 
@@ -178,7 +178,7 @@ He had only been fleeing desperately.
 
 He had raced through the stone corridor to get away from a place he recognized. The result was that he found a stairway leading up in an unfamiliar room, and clung to it.
 
-Maybe he had been told about those stairs yesterday, or at some time like yesterday, a few hours ago, whenever it had been. It was beyond forgetting now.
+Maybe he had been told about those stairs yesterday, or at some time like yesterday, a few hours ago, whenever it had been. It was lost beyond recall now.
 
 He climbed the long, long long, far-too-long stairs, gasping as he climbed, and then.
 
@@ -280,7 +280,7 @@ There was a warped sound. The middle and ring fingernails of the right hand he h
 
 “Guh, ngh…!”
 
-The relief of avoiding the fall lasted only a moment. The next instant, a scorching sensation rushed from his fingertips. He looked at his hand through the sharp pain: two nails had peeled back like a box lid opening, and the little finger beside them was half torn away. The sight of it spurred his brain on.
+The relief of avoiding the fall lasted only a moment. The next instant, a scorching sensation rushed from his fingertips. He looked at his hand through the sharp pain: two nails had peeled back like a box lid opening, and the nail of the little finger beside them was half torn loose. The sight of it spurred his brain on.
 
 “It hurts… It hurts, hurts, it hurts…”
 
@@ -304,7 +304,7 @@ He should have been swallowed by scorching heat and vanished, yet he was still h
 
 If it had all been a dream or an illusion, that would have been better.
 
-“Precognition… a dream…”
+“Precognitive… dream…”
 
 That was how he had supposed what was happening to him.
 
@@ -436,7 +436,7 @@ In that world, with him unable to move, there was only one thing that did.
 
 It was—
 
-“I love you,” said a black woman.
+“I love you.”
 
 She was probably a black woman.
 
@@ -462,7 +462,7 @@ Slender fingers passed through his chest, skin, flesh, and bone, and nestled aga
 
 He had been aware of that organ again and again since awakening—perhaps only minutes or more than ten minutes had passed; he could not tell—but never had he felt it so strongly as now.
 
-He had never resented its existence.
+Never had he found its existence so hateful.
 
 Because—
 
@@ -510,7 +510,7 @@ He held his head. Blood was still flowing from the wounds where his nails had be
 
 Those words did not become a voice.
 
-If he were killed, would he really be allowed to be *killed*?
+If he were killed, would he really be *able to be killed*?
 
 Until footsteps and anxious voices came running up the stairs, he simply kept crying like a foolish child, covered in filth and despair.
 

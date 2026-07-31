@@ -1,333 +1,345 @@
-# Chapter 81 — “Pleased to Meet You”
+# Chapter 81 — Pleased to Meet You
 
-The Divine Dragon Volcanica had, through long neglect, met the death of its mind.
+The Divine Dragon Volcanica, through long years of being left alone, had met the *death* of his mind. Put plainly, he had been abandoned so long that he had gone senile.
 
-Put plainly, it had been left alone so long that it had become senile.
+“But it’s reaaally a problem for me if you go acting like some old man! Hey, Volcanica!”
 
-“But it can’t be like some old person! Volcanica!” Emilia cried, striking one of its forefeet.
+“You who have reached the tower’s summit. Omnipotent petitioner who treads the first floor.”
 
-“You who have reached the tower’s summit. All-powerful petitioner who treads the first floor.”
+“Honestly! That’s no good at all!”
 
-“Ugh! This is completely hopeless!”
+Emilia slapped at his foreleg and called to him desperately, but what came back was the feel of hard scales, and a mental barrier called forgetting that seemed sturdier still.
 
-All her desperate call got her was the feel of hard scales and a mental barrier of forgetfulness that seemed harder still. Reid’s Trial, reviving a dead person as he had been, had been difficult enough. But now even that brute seemed almost cute.
+A trial like Reid’s, where the dead revived in the state they had been in, had been a hard enough problem too, and yet looking back on it now, that one seemed a good deal cuter. That she should find that violent brute Reid cute was like a joke, and still—
 
-“Reid could talk, and he told us what we had to do, but…”
+“Reid could hold a conversation, at least, and he told me what I had to do…”
 
-Volcanica could not. For Emilia, who had to clear the Trial on the first floor, having the questioner become senile was the worst possible thing. She had to bring good news back to Subaru and the others as quickly as she could.
+Volcanica was not like that. For Emilia, who had to break through the first floor’s trial, having the examiner go senile was about as bad as it could possibly get. And she had to carry good news back to Subaru and the others as fast as she possibly could.
 
-“What do I do? What do I do? It can’t mean I need to defeat Volcanica like Reid… right?”
+“Ugh… what do I do, what do I do, what am I supposed to do… It can’t be that I just have to beat Volcanica the way I did Reid…”
 
-Even if it did, that would be a terrible Trial. And the differences between the third and second floors stopped her from accepting the idea.
+Even supposing that were so, it promised to be a dreadful trial, but the difference between the third floor’s trial and the second floor’s put a halt to that thought. The trial of the third floor, Taygeta, had required using your head to solve the question it posed. Fortunately they had managed to solve it thanks to Subaru holding knowledge from beyond the Great Waterfall; without that it would have been terribly hard.
 
-Taygeta’s Trial had required her to solve a question with her head. Fortunately Subaru had possessed knowledge from beyond the Great Waterfall, but without it, it would have been terribly hard.
+And the trial of the second floor, Electra, had, as everyone knew, Reid Astrea for its obstacle. Even that, Emilia had won only because she had worked hard enough to land a knock on Reid’s head, and there was a case to be made that it had worked because it was her first attempt. Either way, there was no doubting that the third floor and the second floor alike had been narrow, hard-won victories.
 
-Electra’s Trial had been Reid Astrea, of course. Emilia had somehow managed to bonk Reid on the head, but that may only have succeeded because it was her first attempt.
+So challenging one in the ordinary way was hard enough, and yet—
 
-Either way, the third and second floors had both been narrow victories by the skin of their teeth.
+“And now I can’t even get the question asked…”
 
-And now she could not even get the question asked.
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of one who reaches the summit.”
+“Honestly! I heard you the first time! I want you to tell me what comes after that!”
 
-“I know! I want you to tell me what comes after that!”
+She kept hoping that if she tried a few more times he might tell her what came next, but the time to test it was time she could not spare. Holding back the urge to stamp her feet, Emilia let her eyes travel around her.
 
-She hoped perhaps it would say more after she tried enough times, but she could not waste time testing it. Holding back the urge to stamp her feet, Emilia searched the room.
+The third floor’s trial had been in a white room, and there had been a black stone slab that posed the question—the thing Subaru and Julius had cheerfully taken to calling a Monolith. Perhaps something like that was hidden on this first floor too. Since Volcanica could not be relied on, the wise move was to hunt down the question herself.
 
-The third-floor Trial had taken place in a white room, with a black slab that presented the questions. Subaru and Julius had cheerfully called it a monolith. Maybe something like that was hidden here too.
+“I have to do everything I can do right now…!”
 
-Since Volcanica could not be relied on, Emilia’s best course was to find the question herself.
+Keeping constant watch on what Volcanica was doing, Emilia set off at a run to survey the first floor.
 
-“I have to do everything I can right now!”
+To begin with, the first floor was the topmost level of the Pleiades Watchtower—set at a height so great it could not be seen from the ground below. Six pillars stood around the edge of the space and one huge pillar at the center, and Volcanica crouched leaning against that central pillar, and the space was perhaps a hundred meters in radius.
 
-Remaining alert to the dragon’s movements, she ran to investigate the first floor. It was the topmost level of Pleiades Watchtower, so high that it could not be seen from below. Six pillars stood around the space, and one enormous pillar stood in the center. Volcanica crouched against that central pillar. The room seemed perhaps a hundred meters in radius.
+It felt considerably wider than the second floor, though the presence of Volcanica’s vast body threw off her sense of its actual size.
 
-It felt much wider than the second floor, though Volcanica’s enormous body distorted her sense of its size.
+“Below is… made so you can’t see it?”
 
-“I can’t see below…?”
+Gripping one of the pillars that ringed the first floor’s edge, Emilia checked what lay beneath her. Inside the tower and on the ground, Subaru and Ram and the rest ought to be fighting hard, but thick cloud cut off her view, leaving her unable to confirm what was under it. Or if she dove into the cloud, rejoining her companions seemed possible, but—
 
-Clinging to one of the surrounding pillars, Emilia looked down. Subaru, Ram, and the others should be fighting within the tower and on the ground, but thick clouds blocked her sight.
+“I feel like I’d get scolded for cheating and climbing from the outside like that… No, wait, in the first place, just from me running as hard as I could, I couldn’t have gotten above the clouds this fast.”
 
-She might possibly rejoin them by diving into those clouds. But that felt like cheating from outside the tower, which would surely anger someone. Besides, even if Emilia ran with all her strength, she could not arrive above the clouds this quickly.
+She liked to think her reflexes were not bad, but Emilia also liked to think she knew how high up clouds and sky were. When she was little, she had reached out and could not catch a cloud, and when she was not little she had tried and it was the same. Someone on Reinhard’s level might possibly be able to leap all the way to the clouds, but Emilia could do nothing of the kind. So some strange power must have worked to bring her to the top of the tower.
 
-She knew she was not unathletic. She also knew clouds and sky were high. As a little girl, she could not catch a cloud by reaching for it; it had been the same when she was not little. Perhaps Reinhard could leap as far as the clouds, but Emilia could not.
+“Then the trial has to be in this place, or it doesn’t make sense!”
 
-Some strange power had brought her to the tower’s summit. Then the Trial had to be here.
+Encouraged by her own reasoning, Emilia made a round of the six pillars, striking them, trying to climb them. But she found nothing that looked like a phenomenon or a word written anywhere. If there was any possibility left—
 
-Encouraged by that thought, Emilia examined all six pillars, striking them and trying to climb them. No writing or phenomenon appeared.
+“—the big pillar in the middle, the one Volcanica’s stuck to.”
 
-That left one possibility.
+If there was nothing on the pillars around the edge, the likeliest was the large one at the center. Unlike the other six, that pillar alone went on extending higher than the first floor. Or perhaps there was a place above the first floor, somewhere that ought to be called a zeroth floor. If anywhere, that seemed the place to hold the means of changing this place where nothing changed. Except—
 
-“The big pillar Volcanica is leaning against.”
+“You who have reached the tower’s summit. Omnipotent petitioner who treads the first floor.”
 
-If the surrounding pillars held nothing, the central one was most likely. Unlike the other six, it extended above the first floor itself. Was there a zeroth floor above it?
+To examine that pillar, there was no getting around Volcanica, repeating the same words.
 
-There might be a way there to change this place where nothing happened. But to investigate it, she would have to evade Volcanica as it repeated the same words.
+Emilia said nothing.
 
-Emilia had resolved to face the first-floor Trial, but that was different from facing Volcanica.
+She had made up her mind to challenge the first floor’s trial, but challenging Volcanica was another matter entirely. Holding on to that tension, Emilia went toward the central pillar, toward Volcanica.
 
-“Volcanica, what do I do for the Trial?”
+“Volcanica, what do I have to do for the trial?”
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
 
-The reply did not change. Strangely, that made Emilia feel relief rather than disappointment. If Volcanica’s response never changed, then perhaps it was as indifferent to her as it had been when she touched its forefoot.
+Volcanica’s answer did not change. Rather than dejection or disappointment at that, what Emilia felt instead was relief. If Volcanica’s reaction did not change, then he must be as indifferent to her as when she had touched his foreleg. Believing that, she circled around to the side away from him and was about to examine that thick pillar—
 
-Believing that, Emilia went around to the opposite side and reached toward the thick pillar.
+“—Huh?”
 
-“Eh?”
+The instant she reached to touch it, Emilia heard the sound of wind. Before she could confirm what it was, her instincts threw up a wall of ice above her head. In that instant an impact struck her through the ice wall and her slender body was flung away.
 
-She heard wind. Before she could identify it, instinct made Emilia raise an ice wall over her head. A moment later, impact struck through the wall and flung her slender body away.
+“Kah—”
 
-“Kah!”
+The impact drove through from her back to her chest, and Emilia rolled violently across the first floor and coughed. She planted a hand on the floor to stop the momentum, and somehow braked the body that was still being blown away. What in the world had happened—Emilia raised her face slowly and saw.
 
-The blow drove through her back and chest. Emilia rolled violently across the first-floor stone, coughed, and stopped herself with a hand on the ground.
+The tail of the Divine Dragon leaning against the pillar, being lowered slowly to the floor.
 
-Slowly raising her face, she saw Volcanica’s tail lowering to the floor.
+“…I got hit… with his tail?”
 
-“It hit me with its tail?”
+Put into words, it was a truly simple blow. A dragon using its tail to express emotion happened often enough between Subaru and Patrasche as well, since whenever Subaru played some bad joke, Ram or Patrasche would smack him as though racing each other to get there first.
 
-In words, it was a simple attack. Dragons used their tails to express feelings; Subaru and Patrasche did it all the time, and when Subaru fooled around, Ram or Patrasche competed to smack him.
+But the blow of Volcanica’s tail was nothing to compare with that expression of affection between one person and one beast. Her reflexive defense was why she had gotten off this lightly; had Emilia’s reaction been any slower, it would have been no surprise if her neck had broken or her head had been blown off. And for Volcanica, in his hazy state of consciousness, the motion amounted to no more than brushing away an insect. She was being handled exactly like a small insect knocked about at the feet of some giant creature.
 
-But Volcanica’s tail was nothing like affection between a man and his ground dragon. Her instant defense was the only reason she was intact. A slower reaction could have broken her neck or blown her head away.
+Silence.
 
-And to Volcanica, it was probably no more than brushing off an insect in its hazy state of mind.
+Understanding that fact, a chill, cold sweat traced the nape of Emilia’s neck and her spine. But at the same time, it brought one possibility to the surface for her.
 
-Cold sweat traced Emilia’s neck and spine. But that fact also gave her one possibility.
+“There’s something in that pillar after all, isn’t there.”
 
-“There is something in that pillar after all.”
+Volcanica said nothing.
 
-Volcanica gave no answer beyond its silence.
+“You’re here for the sake of the trial. And even now, when you’ve forgotten all about the trial, you haven’t forgotten that. That’s why you keep explaining the same thing over and over.”
 
-“You are here for the Trial. Even if you have forgotten what the Trial is, you have not forgotten that. That is why you keep repeating the same explanation.”
+Volcanica looked as though he had forgotten what he was supposed to do. Even so, that the Divine Dragon went on sitting here was proof of how firm his will was to keep the promise he had exchanged before his mind met its *death*.
 
-Volcanica appeared to have forgotten what it had to do. Yet it remained here because the will to keep its promise, made before its mind died, was that strong.
+The Sage, the Sword Saint, and the Divine Dragon, each of them setting a trial to test wisdom, strength, and resolve respectively.
 
-That stubborn remnant of duty had survived where thought and memory had failed.
+In that case—
 
-The Sage, the Sword Saint, and the Divine Dragon tested wisdom, strength, and resolve. Then—
+“—Half-hearted feelings won’t do, then. I’m coming at you seriously too.”
 
-“I can’t do this halfheartedly. I’m serious too.”
+On the premise that her opponent would obstruct her, Emilia declared that she would use force as well.
 
-Emilia declared that she would use force, assuming the dragon would interfere. The air around her screamed, and the world began slowly to freeze. Ice warriors appeared one after another as if serving Emilia as their queen: a new possibility beyond Ice Brand Arts.
+At once the air around Emilia screamed, and slowly the world began to freeze over. As though attending Emilia as their queen, warriors of ice were born one after another—a new possibility of Emilia’s, developed a step further out of the Ice Brand Arts.
 
-She had never been able to try it inside the cramped watchtower. With this room and this opponent, she did not need to hold back.
+She had never been able to test it inside the cramped Watchtower, but with this much room and this opponent, there was no need for mercy. She had not told Subaru about it, so he had not given it a name. So Emilia named it herself.
 
-The ice warriors were not merely weapons placed at her side. They were an extension of Emilia’s will, each one shaped as a person and armed for a battle their creator would enter herself. The first-floor space was broad enough for them to move, and Volcanica was enormous enough that their numbers would not become an obstacle. In the narrow passages below, she had not been able to test what they could do. Here, even the pressure in the air seemed to accept the ice gathering at her command.
+“Ice Soldier-san and Ice Brand Arts…!”
 
-She had not told Subaru, so he had not named it. Emilia would name it herself.
+Seven ice warriors were brought into being, shaped in human form, each leveling its own weapon: brave companions to challenge a place of death alongside Emilia—
 
-“Ice soldiers, and Ice Brand Arts!”
+“—Here I come, Sleepyhead-san! If you’re going to wake up, be sure to wake up early!”
 
-Seven ice warriors took shape. The human forms held their weapons, brave attendants challenging death with Emilia.
+Saying it, Emilia leveled her ice weapon and closed on Volcanica together with the ice warriors. Glaring down at that with eyes from which no emotion could be read, Volcanica opened his mouth.
 
-“Let’s go, sleepyhead! If you wake up, wake up early!”
+“You who have reached the tower’s summit. Omnipotent petitioner who treads the first floor.”
 
-With ice weapons ready, Emilia and her soldiers rushed Volcanica. The dragon watched with unreadable eyes and opened its mouth.
-
-“You who have reached the tower’s summit. All-powerful petitioner who treads the first floor.”
-
-Its mind remained buried beyond the same blank haze.
+His awareness stayed buried, unchanged, in the far reaches of a vast vagueness.
 
 ***
 
-At the same time, Emilia was not the only one facing an enemy beyond her strength.
+At the same hour, Emilia was not the only one challenging a mighty enemy beyond her own strength. One level below where Emilia fought the senile Divine Dragon, on the second floor, Electra, the clash of swordsmen was mounting in ferocity as well. Though the fact that it was one-sided remained unshaken.
 
-One floor below her battle with the senile Divine Dragon, the clash of swordsmen on Electra grew fiercer. The fact that it was one-sided did not change.
+“Ora, ora, ora, ora! What’s wrong, what’s wrong, what’s wrooong! I’m down one chopstick over here, fightin’ with just the one hand, you know that? And if that still ain’t enough for you to reach me, you, then what the hell is this if it ain’t playtime, you, you, you there!”
 
-“Come on, come on, what’s wrong with you?! I’ve lost one chopstick and got one hand left! If you still can’t reach me, what is this if not a game?!”
+“Guh…!”
 
-Reid’s red hair danced as he shouted and unleashed a powerful kick. Julius caught it with the hilt of his knight’s sword and leapt backward. He could not erase the force, only scatter it. Before it had fully scattered, the next blow came.
+Showering him with that boisterous abuse, the man with long red hair dancing let fly a savage kick. The knight with the graceful profile took it on the hilt of the knight’s sword in his hand and threw himself back and away. The impact could not be killed, only scattered. And before the scattering had finished, the next came.
 
-Again and again, that was the battle on the second floor.
+Again and again and again, that repetition was being played out on the second floor’s battlefield.
 
-When Julius was sent flying once more, Reid spat, “Your sword changes when your mood changes. I’m waiting for that explosion. So when the hell will you change? Or are you going to lose clinging to manners? Is that enough for you?”
+And then—how many times did this make?—the knight was blown back by the swordsman’s blow, and as he staggered a long way backward the swordsman spat, “Fer cryin’ out loud.”
 
-“You speak as you please,” Julius answered, lips softening.
+“Change your mood and your sword changes. That’s the explosion I’m expectin’ outta you, you know? And yet when in the whole wide world are you gonna change, you. Or else…”
 
-He felt the numbness in his knight’s sword and met Reid’s sharp gaze directly. The knight who had abandoned being nameless and chosen to defy fate: Julius Juukulius.
+So saying, the red-haired swordsman—Reid—twisted his neck and bent his lips. In a grandly mocking posture, as though looking down on the man across from him, the peerless swordsman glared at the knight he faced.
 
-“You have said that to me repeatedly. That my battle is uninteresting, my swordsmanship well behaved, that I lack play. I have heard those words before.”
+“You gonna cling to yer manners and lose, you? That satisfy you, does it, you?”
 
-“Of course. Anyone can see your sword has nothing but desperation.”
+“—You certainly do say whatever you please.”
 
-“Desperation…”
+At Reid’s way of putting it, the knight who had been taking all of it let his lips soften. Solemnly, to the last, he tested the feel of the knight’s sword still numb from the kick while meeting Reid’s sharp gaze head-on. Julius Juukulius, who had relinquished the title of the nameless knight and resolved to defy fate.
 
-Reid was surely not speaking from lofty thought. He only said what came to mind. Yet he caught the truth because, even with one eye covered, that blue eye saw through all things. Perhaps he saw the thin ideal covering Julius’s true metal.
+“Again and again you throw such words at me. A dull way of fighting, well-mannered swordplay, not enough play in it… They are words I recognize in myself as well.”
 
-Julius glanced behind him. There stood the woman watching the fight, the form of the person he valued most in the world, though another person lived inside it. Since the Water Gate City, almost two months had passed in their empty master-and-servant relationship.
+“Hah, I’d say so. Even if nobody sees it like I do, anyone lookin’ at you’d feel the same. There ain’t a thing in your sword but desperation.”
 
-“I think you and I should have opened our hearts and spoken more.”
+“…Desperation, is it.”
 
-“Julius?” Echidna asked.
+Reid’s loose talk was surely not spat out of any lofty thinking. Most likely he simply said whatever he thought, exactly as he thought it. That it caught the essence of the thing was because, even with one eye deliberately covered, that blue eye saw straight through everything. Perhaps he could see the flimsy ideal Julius had laid over his base metal.
 
-“Had we done so, perhaps we could have become good friends. We both loved and admired the same woman.”
+Julius said nothing.
 
-He said what he felt and challenged the Sword Saint again. Reid held a short, thin chopstick in his one right hand and met him head-on.
+A glance behind him found the figure of a woman watching over the fight between Julius and Reid. She was the living form of the woman who was now, for Julius, the most revered being in the world—and yet a woman whose contents had been exchanged for someone else’s. Unavoidable though it had been, some two months had passed since the events in that Water Gate City, and what a hollow relation of master and servant the two of them had gone on keeping up.
 
-Julius cut, thrust, raised, and brought down his blade, raining linked attacks. He mixed in the sword’s hilt and false movements of his feet. Reid defended them all easily, without even looking serious.
+“Looking back on it, both you and I ought to have opened our hearts and talked more.”
 
-The same exchange had repeated so many times that the second floor itself seemed to remember it: Julius committed himself to the attack, Reid scattered it with contemptuous ease, and the knight was forced back before he could recover. Every blow made clear the gap between a swordsman who had climbed to the world’s summit and a knight striving to meet him. Yet Julius did not stop. He held the knight’s sword that had absorbed the kick, felt the numbness running through its hilt and into his arm, and returned to the line again.
+“Julius…?”
 
-“Again? How many times do I have to say that won’t—”
+“Had we managed that, you and I could have become good friends. Because both of us are able to hold the same woman dear, and to look up to her.”
 
-“Even if you call it boring, this is my sword!”
+Having spoken what was in his heart, Julius challenged the Sword Saint once more. Reid took the short, slender chopstick in his right hand alone and met the advancing Julius head-on.
 
-Reid’s yawning assessment was drowned by Julius’s roar. Reid’s kick met his strike, knocking his posture apart. The chopstick came diagonally for the opening—then Julius snapped his cloak up and hid behind it.
+He swept, he thrust, he raised the blade high, he brought it down, he hammered in a chain of blows.
 
-“Huh.”
+Julius pressed the attack, weaving in feints with the hilt of his sword and with his footwork, and Reid blocked all of it with ease, in a manner that did not look serious even for a moment.
 
-Reid laughed and tried to split Julius through the cloak. But when the blow sent it flying, Julius had already flown level backward, beyond the chopstick’s killing range.
+“This again. Don’t make me say over and over that this ain’t gonna work…”
 
-“That’s it!”
+“Even so! Call it dull if you like—this is my sword!”
 
-“No. It isn’t.”
+“Whoop!”
 
-Julius rejected Reid’s praise of the fight that used white clothing as a blind. He ran to the blown-away cloak, picked it up despite the tear, and wrapped it around himself again. He fastened the clasp, white cloak over white uniform, embodying a knight.
+That yawning assessment was drowned out by a roar, and Reid met Julius’s sword blow with a kick.
 
-He might stop being nameless. He would not stop being a knight.
+The kick broke his posture, and into the opening Julius showed, Reid’s chopstick strike came slanting in—and in that instant Julius swirled the cloak on his shoulders and hid himself behind it.
 
-Reid clicked his tongue. “I thought when those gorgeous ladies arrived, you’d change. I thought you’d come to win without caring how you looked. You don’t understand yourself, do you? You act like a stiff knight, but that isn’t what you are. Inside you’re a stick-swinger like me. You’re too cramped to watch.”
+“Ho.”
 
-Julius closed his eyes. After a silence, he said, “I think I finally understand.”
+Reid sneered at the movement and made to cut the Julius on the far side in two, cloak and all. But by the time the force of the chopstick strike had blown the cloak away, Julius had already flown horizontally straight backward, escaping the chopstick’s killing range.
 
-“Understand what?”
+“Right, that’s it!”
 
-“Why you are so persistent with me. You saw something the same as yourself in me.”
+“No. It is not!”
 
-Reid kept speaking to Julius despite his irritation. Violently and without any intention of doing so, he was like an elder teaching and leading Julius. At last Julius understood why Reid dragged him about so much.
+“Haah?”
 
-He mocked Julius’s dull style and well-mannered sword because he believed a sleeping lion lay inside the shell Julius wore.
+Reid was praising a way of fighting that used white garb as a blind and flung the orthodox road aside. But Julius cut that praise down on the instant and ran to the cloak where it had landed. He picked up the cloak the chopstick strike had torn and wrapped it around his body again. He fastened the clasp firmly, white cloak over white uniform, embodying the knight.
 
-Julius thought calling himself a lion was absurd overestimation. But—
+Though he had stopped being nameless, he did not stop being a knight. Seeing the attitude with which Julius showed as much, Reid clicked his tongue in ill temper yet again.
 
-“I don’t care about the little details. I do what I want. And my gut says you’d be more fun with a layer peeled off. That’s why I’m trying to peel you. You know it too. Like this, you can’t reach me or look good for the beauty behind you.”
+“You there. When that hot babe turned up before, and the babe behind you, I was expectin’ you’d change, you know? Come at me to win with no care for how you look. Figured I’d get to see that kind of you. You, you don’t understand yourself at all, do you?”
 
-Reid jerked his chin toward Echidna. Julius smiled bitterly. Reid’s eyes really were remarkable. He saw perfectly that Julius Juukulius was only a man who wanted to look good.
+Julius did not answer.
 
-“Which is why I will not bend what I am.”
+“You put on this stiff act about bein’ a knight, but that ain’t what’s inside you. What’s inside you is a *stick-swinger*, no different from me. You’re so cramped I can’t stand to watch you, you.”
 
-“What?”
+Leveling the chopstick at Julius, Reid spat it out with a sour face. Hearing what Reid said, Julius closed his eyes. Then, after a while of silence, he murmured just one word: “I see.”
 
-“Your words are probably right. I can think of many reasons. In a world where everyone forgot me, I had no occasion to say it, but I was not born the heir of House Juukulius.”
+“I think I finally understand.”
 
-Julius spoke for Reid and the resolutely forward-facing Echidna to hear: the history now remembered by no one but Natsuki Subaru.
+“Huh? Understand what?”
 
-His father had left his noble house and married Julius’s commoner mother. Julius had been born to them, so he was common-born. Until his parents died and the man who had been his uncle took him in as a son, he knew nothing of a noble education.
+“Why it is that you are so persistent with me.”
 
-“So the way I am was made.”
+Irritated as he was, Reid did not stop putting words to Julius. The method was violent, and the man himself surely had no such intention at all, but it was exactly the method of a predecessor trying to teach Julius and to guide him. At last it made sense to him, why Reid went to such lengths to drag him around.
 
-“An ugly prop.”
+“—You were seeing in me the same thing as yourself.”
 
-“Maybe. My true self may be the crude child who wore ordinary clothes, ran wild through fields laughing with friends, and knew no ideal.”
+That he had jeered at Julius over and over for a dull way of fighting and well-mannered swordplay was because he thought a sleeping lion lay hidden inside the shell Julius wore. That it should be a lion, Julius himself thought overvaluation of the highest order, but—
 
-He had known no etiquette, no ideal to seek. He had only struggled to live each day. That existence should have been the future promised to Julius. But a flash flood swept it away with his birth parents.
+“I don’t know about the fine details, pasty-face. I just do what I feel like doin’. And my gut’s tellin’ me you’d be more interestin’ with a layer peeled off you.”
 
-“That is why I will wear the knight. I will cling to appearances and seal away my original self.”
+Julius said nothing.
+
+“So I’m tryin’ to peel it off for you. You get it too, don’t you? Stay like that and you’ll never reach me, and you’ll never look good for the babe behind you either.”
+
+Reid jerked his chin to indicate Echidna, and Julius gave a wry smile. Truly, Reid’s eye was something, and it saw well. He understood perfectly well that Julius Juukulius was a man who only wanted to keep up appearances.
+
+“That is precisely why I will not bend on being myself.”
+
+“The hell’d you say?”
+
+“Your words are probably correct. There is a great deal in them that I recognize in myself. …In a world where everyone had forgotten me there was never occasion to speak of it, but I am not the legitimate heir of House Juukulius.”
+
+He began to speak so that it would carry to Reid, whose face had knotted, and to Echidna, who faced forward with fortitude. The history of Julius Juukulius that no one now remembered but Natsuki Subaru.
+
+“My father ran away from a noble house and was joined with a commoner mother, and I was born between them. So my origin is a commoner’s. Until my mother and father died and I was taken in by the man who had been my uncle and is now my father, I had nothing whatever to do with a noble’s education… And so the way I am is a thing that was built.”
+
+“An ugly hunk of papier-mâché, you mean.”
+
+“Perhaps so. My essence is likely the coarse child who knew no ideals, back when he wore plain clothes rather than formal dress and ran about the fields laughing with his friends.”
+
+Knowing no etiquette, with no ideal to aim for, desperate merely to get through each day. That way of being, as Julius, should have been the future promised to his true self. But that future was swept far away and vanished in a flash flood, together with his real parents.
+
+And that was precisely why—
+
+“That is precisely why: let me costume myself as a knight. Let me cling to appearances and seal away what I truly am.”
 
 “You…”
 
-“I was ignorant, but I met an ideal. I admired knights. I admired the dignified, pure figure of a knight. So I will hold to that admiration.”
+“And yet I, who knew nothing, I who was ignorant, met an ideal. I longed for the knight. I longed for the figure of the knight, gallant and pure. And so let me carry that longing through.”
 
-He fastened his cloak clasp with a sound, yellow eyes strengthening. Reid’s expression changed from irritation to puzzlement; he had his words rejected but could not bite back.
+He refastened the clasp of his cloak with an audible click, and strength gathered in Julius’s yellow gaze.
 
-Julius raised his voice while the man who embodied lawlessness was caught by it.
+Reid, who had been sullen until then, had his expression change from irritation to puzzlement. It was surprise at having his own words denied and yet being unable to bite back. The very picture of a high-handed, lawless man had his attention stolen by Julius’s words.
 
-“I am an awkward man. I always begin with outward form. I believed a fine sword, good clothes, and proper words could make me worthy of them, and so I have acted. Therefore I will see this stubbornness through. I will preserve my appearances.”
+So Julius raised his voice and went on.
 
-He did not mean that the sword, clothes, or words made a person by themselves. He meant that a person could choose the outline of who they wished to become and keep filling it in. The form could be an empty shell, yes. But Julius had used that shell as a guide, a restraint, and a promise. He had polished the way he held himself because he wanted to be the kind of man whom others could see and believe in.
+“I am a clumsy man. With everything, I can only begin from the form. If I held a splendid sword, if I wore refined clothes, if I could use correct and proper speech, I believed I could become like the thing itself, and on that belief I have come this far. That is precisely why I will carry that stubbornness through. Let me keep up appearances.”
 
-He knew some people despised the word ‘appearance.’ Natsuki Subaru, who came to mind, might be the foremost of them. But Julius thought otherwise.
+He knew there were people who disliked appearances and words of that kind. Natsuki Subaru, who came suddenly to mind, was surely the foremost of them. But, Julius thought.
 
-“Straighten your spine. Attend to your grooming. Wear the figure you wish to be, and make it the staff that keeps your will standing. That is the prop I have decided to wear forever.”
+“To straighten my spine, to order my grooming, to costume myself in the figure I wish to be, and to make of it the staff that carries my will through. That is exactly the papier-mâché I have decided to wear forever.”
 
-Reid did not immediately answer.
+Reid said nothing.
 
-“Some may scorn appearances. But I believe just as many find them radiant. As I have continued to yearn for the way of a knight.”
+“Some will make a fool of appearances, no doubt. But I believe that just as many find appearances dazzling. As I go on burning for the way of the knight.”
 
-He could not remember who first awakened his admiration for knights. But Julius had become one.
+Who it was who had first made the longing for knighthood put out its shoot in him, that he could not remember. But Julius had become a knight.
 
-He was called the Finest of Knights not merely for a trained sword, polished spirit arts, and the strength they proved. People had looked at the way Julius Juukulius lived and thought, *that is how a knight should be.* The sight of him holding up that appearance was radiant: the way of the finest knight.
+That Julius was called the Finest of Knights was not solely because of the swordplay he had honed, the spirit arts he had polished, and the height of the ability those two backed. It was because people had come to feel that the way Julius Juukulius was, was the way a knight is. Because that was the way of the *most* *excellent* *knight*, because the sight of a man keeping up appearances was dazzling.
 
-Julius smiled and turned to Echidna, borrowing the form of his beloved master. He shook his head gently, to tell the one who deeply regretted being unable to remember him that she had no need to carry such guilt.
+Having said it all through to the end, Julius let his lips soften and turned back to Echidna. To her, who had borrowed the form of the master he revered, Julius gave a small shake of his head. To her, who had regretted from the bottom of her heart that she had been unable to keep remembering him. To tell her that there had never been any need to carry such guilt.
 
-“There was no need to fear, regret, or grieve being forgotten. I exist in the chivalry everyone knows and yearns for.”
+“There was never anywhere any need to fear being forgotten, to regret it, to grieve over it. Because the existence that is me lies within the chivalry that everyone knows and everyone burns for.”
 
-The same was true for the girls who were with him.
+And the same thing could be said of *the girls* who were here for him.
 
-“I am sorry, my buds. I clung to the lost bond and would not let you go, leaving you uneasy all this time. I will free you from that yoke now.”
+“I am sorry for everything until now, my buds. I clung to a bond that was lost, refused to let go of you, and left you uneasy all that while. From that yoke, now, I release you.”
 
-Six pale lights of vivid color appeared: Julius’s quasi-spirits, beautiful spirits asserting the six attributes. They had been beside him since before he became a knight.
+Drawn out by Julius’s whisper, pale lights shining in vivid colors became visible—beautiful spirits asserting six attributes, the quasi-spirits of Julius Juukulius. Beings hard to part from, at his side since before Julius Juukulius became a knight. They too had forgotten the Julius whose *name* had been stolen by the Authority of Gluttony.
 
-They too had forgotten the Julius whose name Gluttony took. Yet the contract that could not disappear and Julius’s Divine Protection of Gathering Spirits kept them near him, neither joining nor leaving.
+Yet drawn by the undying contract tied between spirit and contractor, and by the power of the Divine Protection of Gathering Spirits Julius had been born with, they had gone on existing neither drawing close nor departing. Julius too had believed that if his *name* were taken back the relationship could be taken back, and had refused to let them go.
 
-Julius had believed their relationship would return once his name did, and would not let them go. What folly. Everything had changed, so perhaps he had not wanted to change what remained.
+How foolish a thing that had been. Because everything had changed, he must not have wanted to change the something that remained. But—
 
-The contract still bound them, and the Divine Protection that called spirits to him still drew them close. But neither was the same as the affection and understanding they had once shared. Julius had treated the remaining thread as though it could restore everything that had vanished. He had held on, fearing the moment he would admit that the old bond was gone. In doing so, he had asked the buds to remain beside a man they no longer knew.
+“My buds, who kept company so faithfully with the man I was before. I presumed upon your affection, and clingingly could not let go of your kindness. I hoped we might return to those days as though nothing had happened. That weak, wretched, unsightly self of mine, I relinquish.”
 
-“You buds who stayed with the former me: I leaned on your affection, clung to sentiment, and hoped without cause that we could return to those days. I relinquish that weak, pathetic, uncool self.”
+As if bewildered, the six quasi-spirits ringed Julius and wavered. Julius gently held out an arm toward them. Seeing the arm extended like a perch, the quasi-spirits gathered slowly onto it. And to the pale lights perched on his arm, Julius smiled.
 
-The six quasi-spirits wavered around him in confusion. Julius offered an arm like a perch, and they slowly gathered there. He smiled at the pale lights alighting on it.
+“There was a part of me that feared change. But there are things one cannot gain without the resolve to lose. For instance, the blooming of the bud named affection. A future in which I see with my own eyes what petals the buds so long at my side will open.”
 
-“I feared change. But there are things you cannot gain without being prepared to lose. The blooming of buds called love. A future in which I see what petals you, who have been by me so long, will unfold.”
+No answer came.
 
-They did not answer. Yet they seemed to foresee what came next.
+The girls said nothing. But they seemed to anticipate what was about to happen. And so Julius moved exactly as they expected.
 
-“My buds! I free you. Forgive me for clinging so long to a bond that had slipped away.”
+“My buds! Let me release you. I am sorry for clinging so long to a bond that had spilled away.”
 
-At those words, the quasi-spirits sprang away from his arm. It looked almost as though an impact had thrown them off, a lightning-like sensation piercing only Julius and them.
+With those words, the quasi-spirits ringing Julius’s arm sprang away as though flicked off. It looked almost as if it came with a shock: a searing sensation like lightning, and it pierced Julius and the quasi-spirits and nothing else.
 
-The connection that had existed, the bond, the contract joining soul and soul, was severed.
+A connection that had certainly been there, a bond, a contract binding soul to soul, was severed. It was a pain and a grief only a spirit mage could know, the loss of a being truly bound to one’s soul. Julius did not know it, but Emilia had once wept at this same pain and crouched down under it.
 
-It was pain and grief only a spirit arts user could know: the loss of an existence whose soul had truly been joined to one’s own. Emilia had once wept and crouched in the same pain, though Julius did not know that.
+Julius went through it by his own hand, experiencing parting with six spirits at once, and it opened a wound in his soul. A warping sensation clawed at his chest, and Julius tasted the peeling away of his soul. It was a pain fundamentally different from the time the buds had forgotten him through the Authority of Gluttony.
 
-Julius chose it himself, losing all six spirits at once and wounding his soul. His chest twisted as though clawed apart. This was fundamentally different from the pain of being forgotten by the buds through Gluttony.
-
-The quasi-spirits felt the pain too. They may have regretted ever contracting with a human, cursed the wound left on their souls.
-
-For Julius, the break tore through more than magic. It took away the familiar presences that had stood beside him from before he became the knight people knew. It was an absence with a shape, a sudden distance where six small lights had always been. The pain was sharp because it was chosen. He had not lost them to an enemy’s Authority this time; he had opened his own hand and let them go, accepting that he could not ask for yesterday to return unchanged.
+Not only Julius; the quasi-spirits must have tasted the same pain and regretted it. They might have cursed the wound left on their souls, thinking they should never have made a contract with a human.
 
 But—
 
-“And now I call you once more.”
+“—And having done that, let me call to you once more.”
 
-The six spirits remained silent.
+Silence.
 
-“I love you. If you will accept this courtship from a man concerned with appearances, then let us make it again: a new contract between you and me!”
+“I love you. If you will accept the courtship of this man who lives for appearances, let us tie it anew. A new contract, between you and me!”
 
-Julius raised the arm he had lowered and cried toward the sky. The scattered quasi-spirits blinked quietly once. Their hesitation lasted only one second.
-
-***
-
-Warm light enclosed Julius Juukulius. It sank gently into the wound on his soul left by the broken contract.
-
-There had been joy, anger, sadness, love, hate. More than ten years’ worth of countless feelings between Julius and them. They had once made those things nothing, and would now weave a future anew.
-
-He did not know if this was the right answer. He wanted to make it right.
-
-There was no guarantee that a newly made contract would grant them the same days they had once possessed. They could not erase the loss of his name, the years of familiarity disrupted, or the fear that had settled between them. The future would not be a recovery of the past. It would be a future they chose with open eyes, beginning from the point at which they now stood.
-
-They might make mistakes again and again. They might not always choose the correct road. But each time, they would make themselves anew.
-
-Even if he made mistakes, Julius was not alone. Before him stood the ideal created by magnificent predecessors. If his feet tried to stop, the warmth of buds that had watched him with love remained. At his side stood his master’s profile, and the vow to offer the conviction that made him who he was.
-
-What was Julius Juukulius to fear now?
-
-“Isn’t that right, my lovely maidens in full bloom?”
-
-Six buds—no, six blooming maidens—answered. Light was born.
+Julius cried it aloud, stretching toward the heavens the arm he had once lowered. Hearing that plea, the quasi-spirits who had scattered as though flicked away blinked quietly, for one second only. Hesitation and vacillation: it was a matter of only one second.
 
 ***
 
-“From now on, deeply and gently, even while we hurt one another, I will walk this road.”
+A warm light wrapped Julius Juukulius from head to foot. It soaked gently and faintly into the wound cut into his soul by the severing of the contract.
 
-The pain of a severed contract was healed by the bond made again. Wreathed in six lights more mysterious than before, Julius Juukulius looked forward.
+There was joy. There was anger. There was sadness. There was affection. There was hatred too.
 
-Before him stood the summit he had admired as one who devoted himself to the sword. But Julius’s yearning lay somewhere other than that summit.
+Of those many emotions there were more than ten years’ worth between Julius and the girls. To set all of it aside once as never having been, and to spin out a future, new again. Whether this was the right answer he did not know. But he found he wanted to make it the right answer.
 
-Therefore he did not hesitate to cut open that admiration with rainbow light.
+He might go wrong many times over. He could not go on choosing the right road forever, and there might be times when he erred. But each time, let him shape himself anew.
 
-“I have kept you waiting, Sword Saint Reid Astrea. Pleased to meet you.”
+Even if he did go wrong, he was not one man on his own. He was not alone. When he tried to go forward, there was the ideal that splendid predecessors had built up. When he was about to stop walking, there was the warmth of the buds who had gone on watching over him with deep affection. And when he looked beside him, there was the profile of the master to whom he vowed to devote the conviction that had shaped him.
 
-Julius swept his knight’s sword aside, caught his cloak, and bowed elegantly. Then he raised his face, became fully the thing he admired most in this world, and announced himself.
+What, from here on, could anyone tell Julius Juukulius to fear?
 
-“I am the Finest of Knights, Julius Juukulius. The Kingdom’s sword, here to cut you down.”
+“—Is that not so, my lovely maidens in full bloom.”
+
+To that one call came the answer of six buds—no, of maidens opening into flower. And a light was born—
+
+***
+
+“From here on too, deeply, gently, wounding one another, let me walk this road.”
+
+The pain of a contract severed was healed by a bond tied again. Wearing six lights more mystical than they had been before, Julius Juukulius looked ahead.
+
+There stood the summit he had admired as one who grinds his body away in the sword. And yet Julius Juukulius’s envy lay in a place other than that peak. And so he had no hesitation in cutting open that longing with rainbow light.
+
+“Forgive me for keeping you waiting, Sword Saint Reid Astrea. —It is a pleasure to make your acquaintance.”
+
+Julius swept his knight’s sword aside, took his cloak in hand and bowed with elegance. Then he raised his face and, wholly becoming *that* which he admired most in all the world, gave his name.
+
+“—I am the Finest of Knights, Julius Juukulius. The kingdom’s sword that will cut you down.”
