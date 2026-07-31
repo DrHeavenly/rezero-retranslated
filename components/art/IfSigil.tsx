@@ -6,7 +6,7 @@ import { Sigil, polar, polygonPoints } from "@/components/art/Sigil";
  * The generic `Sigil` picks an inner figure by hash, which is fine for arcs but
  * made the routes read as variations on one another. Each route instead gets a
  * device drawn for it here, keyed to its own premise, inside a shared frame so
- * the seven still read as one set.
+ * the eight still read as one set.
  *
  * All of it is original geometry — heraldic primitives (a split disc, a crown,
  * a chain, an ice crystal), nothing traced from or derived from existing art.
@@ -70,6 +70,20 @@ const greed = (
     <line x1={50} y1={55} x2={50} y2={66} strokeWidth={1.35} />
     <line x1={40} y1={67} x2={60} y2={67} strokeWidth={1.35} />
     <circle cx={50} cy={32} r={2.6} fill="currentColor" stroke="none" opacity={0.75} />
+  </g>
+);
+
+/** Mimagau — the same shape reflected, and the reflection does not match. */
+const mimagau = (
+  <g>
+    {/* Above the line: the figure, solid, its mark off to the left. */}
+    <path d="M50 29 L63 45 H37 Z" fill="currentColor" stroke="none" opacity={0.8} />
+    <circle cx={30} cy={38} r={2.1} fill="currentColor" stroke="none" opacity={0.6} />
+    {/* The mirror itself. */}
+    <line x1={26} y1={50} x2={74} y2={50} strokeWidth={1.4} opacity={0.9} />
+    {/* Below it: the same shape comes back hollow, and the mark has changed sides. */}
+    <path d="M50 71 L63 55 H37 Z" strokeWidth={1.3} opacity={0.85} />
+    <circle cx={70} cy={62} r={2.1} fill="currentColor" stroke="none" opacity={0.9} />
   </g>
 );
 
@@ -149,6 +163,7 @@ const EMBLEMS: Record<string, EmblemSpec> = {
   azamuku: { spokes: 8, sides: 4, rot: 45, dash: "72 22", figure: azamuku },
   gluttony: { spokes: 12, sides: 7, rot: 0, dash: "26 12", figure: gluttony },
   greed: { spokes: 10, sides: 5, rot: 180, dash: "88 16", figure: greed },
+  mimagau: { spokes: 10, sides: 8, rot: 22.5, dash: "34 18", figure: mimagau },
   pride: { spokes: 9, sides: 3, rot: 0, dash: "104 14", figure: pride },
   sasageru: { spokes: 6, sides: 6, rot: 30, dash: "46 14", figure: sasageru },
   sloth: { spokes: 8, sides: 4, rot: 45, dash: "82 18", figure: sloth },

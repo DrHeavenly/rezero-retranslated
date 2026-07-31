@@ -26,6 +26,47 @@ paragraph restructuring, no scene-level attribution rebalancing, no polish pass 
 already works. Function is both a defect class and a veto: an accurate word that damages the
 prose is not applied. The full rules the subagent follows are in `REVIEW.md`.
 
+## First: is one subagent enough for this file?
+
+**One reviewer per final is right for a chapter and wrong for a long one.** A chapter raw is
+~12k Japanese characters. The IF routes run 11k–58k — up to five chapter-equivalents — and
+`REVIEW.md`'s mechanism (translate the whole raw yourself, then a semantic-inventory sweep, then a
+clean-eyes function read) degrades badly at that length. The later scenes get a skim, and the later
+scenes are where the defects hide.
+
+**Rule: if a raw exceeds ~15k Japanese characters, review it in segments, not in one pass.**
+
+```bash
+python3 -c "import re,sys;from pathlib import Path;
+print(len(re.findall(r'[぀-ヿ㐀-䶿一-鿿]', Path(sys.argv[1]).read_text(encoding='utf-8'))))" raws_jp/if/if_wrath_jp.md
+```
+
+**Segment-parallel review**, which found what a whole-file pass missed on six of seven IF routes:
+
+1. Split the story on **its own scene dividers** into chapter-sized slices (~6–9k JP chars). Raws
+   use different divider glyphs — `※` rows, `△▼△▼△▼△`, `× × ×`, and some raws use **two kinds** —
+   so define a divider the way `check_render.py` does, by what it *lacks*, not by a glyph list.
+2. One reviewer per slice, all in parallel, each given its raw range **and** its final range.
+3. Reviewers are **read-only**: they write `OLD`/`NEW` edit blocks to
+   `reviews/notes/<section>/_segments/<story>_sN.md`. Parallel agents editing one file clobber each
+   other. (Say this explicitly and still expect a few to edit anyway — verify before applying.)
+4. An **applier** then applies every proposed edit in **descending line order**, merges the segment
+   notes into the one story note, and runs `check_render.py`.
+
+The orchestrator still reads nothing: the segmenter emits line ranges only.
+
+**Why this finds more.** Each reviewer works at the length the method was designed for, and
+because several independent reviewers cover one story, a defect that recurs shows up as the *same
+finding from different agents* — which is how you tell a systematic failure from a scatter of nits.
+Six of seven IF routes failed on aggregate while most individual segments reported "no re-render
+needed"; that signal only exists when the story is reviewed in parallel pieces.
+
+**The story-level call is yours, not the segments'.** A reviewer sees its own slice and will judge
+locally. Sum the edits across segments, divide by chapter-equivalents, and read the systematic
+findings together. Past ~8 edits per chapter-equivalent, or **any** defect that recurs across
+segments and cannot be fixed by a sentence-level edit, is a re-render regardless of what the
+individual segments recommended.
+
 ## Loop
 
 **1. Plan (no file reads).**

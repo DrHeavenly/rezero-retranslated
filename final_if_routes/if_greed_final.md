@@ -1,1896 +1,1902 @@
 # Greed IF — Repeating From Zero in Another World
 
-A dream. He had been dreaming a dream.
+A dream. A dream was being dreamed.
 
-A dream that would not thin out, a dream repeated, a dream that would not end, a dream he would not let end.
+A dream that would not fade, a dream that repeated, a dream that would not end, a dream that would not be allowed to end—
 
-Piled up again and again, done over again and again, got wrong again and again, put right again and again.
+Piled up again and again, done over again and again, gotten wrong again and again, set right again and again.
 
-A thousand times, spun. Ten thousand times, joined. A hundred million times, passed. And at some point, counting forgotten.
+A thousand times, spun. Ten thousand times, joined. A hundred million times, passed. And somewhere along the way, the counting forgotten.
 
-There was pain, there was shock, there was muddle, there was ruin, there was hatred, there was frenzy.
+There was pain, there was shock, there was clouding, there was ruin, there was hatred, there was frenzy.
 
-Worn away, shaken, twisted out of true, made rotten, made to wail, his heart broken through.
+Worn away, shaken, wrenched out of true, left to rot, forced into wailing, broken through the heart.
 
-And even so, there was a place he wanted to reach.
+Even so, there was a place he wanted to reach.
 
-And even so, there was a wish he wanted to protect.
+Even so, there was a wish he wanted to protect.
 
-So that even if no one knew the shape of the tragedy repeated and piled up, he would not forget.
+So that, though no one might know the shape of the tragedy repeated and piled up again, he would not forget.
 
-So that even if no one ever noticed it, he alone could not forget it.
+So that even if no one ever noticed, he alone would be unable to forget.
 
-Even if the ones he wanted to save wept, he wanted to save them.
+—Even if the one he wanted to save wept, he wanted to save them.
 
-So he had no regret, even now, about having taken that hand.
+And so, for having taken that hand, there was no regret in him even now.
 
-If there was anything he regretted, it was that his own heart—weak, brittle, nowhere near steel—had held hesitation and doubt about taking it, and that galled him.
+If there was anything to regret, it was that his own heart—weak, brittle, never reaching steel—had held hesitation and doubt about taking that hand, and that galled him.
 
 ***
 
-Waking from the hollow dream, the first thing he always felt was a dull headache.
+—When he woke from the hollow dream, the first thing he felt was always a dull headache.
 
-He lay still a moment.
+No words yet.
 
-Resisting the fingertips of sleep, he opened his eyes and blinked a few times to bring his awareness up.
+He opened his eyes against the fingertips of sleep and blinked several times to float his awareness up.
 
-A vague fog hung over that awareness, but the poor circulation lasted only a few seconds. His mind peeled itself off sleep at once, and waking gave his body the power to move.
+A vague fog still lay over his mind, but the sluggishness of his blood lasted only a few seconds. His awareness peeled away from sleep at once, and waking brought his body its capacity to move.
 
 “Ah, aah.”
 
-Contrary to that waking of the body, what leaked out of his mouth was a long, drawn-out sound.
+Against that waking of the body, what leaked out of his mouth was a long, drawn-out sound.
 
-At a glance it looked like a man still half asleep, but this too was one of the important morning rites. Lying flat on his back and making the sound like this let a great deal of information flow in.
+At a glance it looked like the noise of a man still half asleep, but this too was one of the important rituals of his morning. Lying there on his back, putting out a voice like that let a whole set of information come flooding in.
 
-The condition of the voice, the establishment of self-awareness, the state of his arms and legs, the ordering of his memory, the running of the day’s schedule, the presence of a life—
+The tone of his voice, the establishment of self-awareness, the soundness of his arms and legs, the ordering of his memories, the running of the daily routine, whether or not there was a life—
 
-Performing a fixed act every morning without fail let all of it be checked.
+Performing the same fixed actions every morning, without fail, was how all of that got confirmed.
 
-That was what proved that Natsuki Subaru had come to a morning without serious incident.
+That, and nothing else, was the proof that Natsuki Subaru had come through to morning without serious mishap.
 
-“Hwah.”
+“Fwah.”
 
-With a yawn he shoved the quilt aside and sat up by swinging his raised legs down.
+Yawning, he shoved the quilt aside and swung his legs up and down again to lever his torso upright.
 
-Scratching his head roughly and looking around him, he found a room he knew well: reasonably fine furnishings and a canopied bed, the interior of his own room jumping into view.
+Scratching roughly at his head, he looked around at a room he knew well—the reasonably lavish furnishings, the canopied bed, the inside of his own room jumping into view.
 
-Except that Subaru had woken not in the canopied bed but on the sofa set at the far end of the room. Wrapping himself in a quilt there and curling up to pass the night was Natsuki Subaru’s sleeping habit these days—no, these few years.
+Except that Subaru had not woken in the canopied bed. He had woken on the sofa at the back of the room. Wrapping himself in a quilt there and curling up to pass the night was his habit of late—no, for the last several years, that had been Natsuki Subaru’s way of sleeping.
 
-That said, there was no very large reason for not sleeping in the bed.
+There was no very great reason for not sleeping in the bed.
 
-He was simply going to some trouble to arrange whatever gave him the best sleep. In the course of that trial and error he had learned that sleeping on the sofa brought him more of a sense of relief than sleeping in the bed.
+He was simply taking pains to arrange an environment even slightly more comfortable to sleep in. The result of that trial and error was learning that he felt more at ease sleeping on the sofa than lying in the bed.
 
-He had done it that way ever since. That was all there was to it.
+Since then, that was what he did. That was all there was to it.
 
-Rubbing his eyes, Subaru got down off the sofa he used for a bed and went to the washroom to make himself presentable. He washed his face in the washroom next to the bedroom, put his wet face in the mirror, and studied it carefully.
+Silence.
 
-A face with fatigue left in it, and a gaze that suggested something drained. Together with slack, spiritless cheeks it was three parts short of anything and thoroughly gutless.
+Rubbing his eyes, Subaru got down off the sofa he used for a bed and headed for the washroom to put himself in order. In the washroom adjoining the bedroom he washed his face, then held the wet face up to the mirror and studied it carefully.
 
-To pull that face into order, Subaru struck both his cheeks with both hands as hard as he could.
+A face with fatigue still on it, and eyes that suggested something hollowed out. Add the slack, spiritless cheeks and it came up short on all three counts, gutless straight through.
 
-The dry crack of it and the stinging brought tears up, and he threw cold water over his face to wash them off. Then he put the wet face in the mirror again and, working the expression and the eyes and the cheeks over with care, willed it.
+To tighten that face up, Subaru slapped both hands against his cheeks as hard as he could.
+
+The dry crack of it and the numbing sting brought tears up, and he sluiced them away with cold water. Then he put the wet face to the mirror again and, working over the expression and the eyes and the cheeks with care, willed it.
 
 “Smile, me. If you can’t, die.”
 
-He recited the magic spell, and then Subaru made a smile with the mouth pulled crooked and a villain’s cast to it.
+He recited the magic spell, and then Subaru built a smile with the mouth twisted into it, an ill-favoured one.
 
-Teeth showing, the too-white eyes narrowed: the bad man’s face he had been living with for eighteen years and more. The eyes, the expression, the colour—the *mimicry* was working without a problem.
+White teeth showing, three-white eyes narrowed, it was the villain’s face he had been on terms with for eighteen years and more. Eyes, expression, colour: the *mimicry* came off without a problem.
 
-“Right, good. Hold that.”
+“Aaall right, good. Hold that.”
 
-Having confirmed the smile, Subaru wiped his face with a towel and got straight on with changing.
+Having checked the smile, Subaru wiped his face with a towel and set briskly about changing his clothes.
 
-For his time in the manor, Subaru’s dress was not a servant’s uniform but the reasonably dignified formal wear of a man of rank. That said, he had shed the stiff coat and rolled the sleeves of the white shirt up, wearing it loose. But a look suited to how he was seen from outside was now expected of him as a matter of course.
+For the time he spent in the manor, Subaru’s dress was a servant’s uniform—no, it was the reasonably dignified formal wear of a person of rank. Even so, he left the stiff jacket off and wore it loose, the sleeves of the white shirt rolled up. But dressing to suit how he was seen from outside was expected of him now as a matter of course.
 
-All of it was stifling, and there was no helping it either. Dressing to suit one’s position was a duty, and it was a position Subaru had wanted and taken for himself.
+All of it was stifling somehow, but it could not be helped. Dressing as befitted his position was an obligation, and the position was one Subaru himself had wanted and gotten.
 
-“About that time of the morning.”
+“About time for the usual hour, isn’t it.”
 
-Finished dressing, he looked up at the Magic Hour Crystal fixed above the door of the room and murmured it.
+Changed, he looked up at the Magic Hour Crystal fitted above the door of the room and muttered it.
 
-Glowing a deep green, it showed that morning had come and that the appointed hour of rising was close. He seemed to have spent a little too long forming the smile this morning.
+Glowing a deep green, it showed that morning had come and that his scheduled waking time was close at hand. It seemed he had spent a little too long this morning on the shaping of the smile.
 
-In a few minutes more a girl who was punctual to the minute would knock on the door at the exact time.
+In a few more minutes, a girl punctilious about time would knock at the door right on schedule.
 
-Before that, what had to be done had to be done.
+Before that, he had to finish what had to be finished.
 
-He shut everything else out.
+Not a word.
 
-Changing gears, Subaru opened the front of his own shirt. Hanging there, not taken off even in sleep, was a pendant: the Black Crystal on a thin chain.
+Shifting his mind over, Subaru opened the front of his shirt. Hanging there, never taken off even while he slept, was a pendant: the Black Crystal strung on a thin chain.
 
-He closed his hand around the strangely gleaming black crystal and shut his eyes.
+The black crystal glittered strangely. Subaru closed it in his palm and shut his eyes.
 
-The feel of the cold, hard crystal—wrapped in Subaru’s palm, it took on presence at once as though it had grown warm, and began to beat as though it were alive.
+The feel of the crystal stone, cold and hard—wrapped in Subaru’s palm it swelled at once in presence, as if it had taken on heat, and began to pulse like a living thing.
 
-His unconscious mind naturally began to count the rhythm and the number of that strange pulse in his hand.
+Naturally enough, some part of him began to count without meaning to, the rhythm and the number of that strange beating in his hand.
 
-The crystal went on beating faster and higher than a pulse after a flat sprint. In time its beating overlapped with Subaru’s own heartbeat, and the heart’s beat and the crystal’s beat became one.
+The crystal stone went on beating faster and higher than a pulse after a full sprint. At some point its pulsing overlapped Subaru’s own heartbeat, and the beat of his heart and the pulse of the crystal stone became one and the same.
 
-When his brain understood that, Subaru’s awareness was released from the yoke of his body and invited into another space, one that could not exist in reality.
+When his brain understood that, Subaru’s awareness was released from the yoke of his body and drawn away into another space that could not exist in reality.
 
-In that instant sound and presence went out of the world, and a dazzling light wrapped his awareness up instead.
+In that instant sound and presence both went out of the world, and a dazzling light wrapped his awareness up instead.
 
-Everything was white.
+Nothing.
 
-His awareness, painted over with light, was slowly led toward waking.
+His awareness, painted over with light, was led slowly toward waking.
 
-When he opened his closed eyelids, what came down was sunlight sharp enough to sting. And what spread out before his blinking eyes was a magnificent grassland with the wind blowing through it.
+When he opened his closed eyelids, what poured down was sunlight sharp enough to sting. And what spread before his blinking eyes was a vast grassland with the wind blowing through it.
 
-A wide grassland, green, running on and on.
+A wide green grassland, running on and on without end.
 
-A sea of grass continued as far as he could see, and the low-standing grasses bent softly in a gentle wind. Overhead the sky was clear without a single cloud, and the light coming down glittered like a jewel.
+A sea of grass ran as far as he could see, the low grasses bending softly in a gentle wind. Overhead the sky was clear without a single cloud, and the sunlight pouring down glittered like a jewel.
 
-The blue of the sky and the green of the earth went on endlessly and met, faintly, at a far horizon. There was a stillness that felt eternal, exactly suited to a dream world short on reality.
+The blue of the sky and the green of the earth went on and on, meeting thinly at the far horizon. A silence that felt eternal lay there, fit for a dreamlike world with no sense of reality to it.
 
-A vast, clear, empty space—and in that world there was one thing out of place.
-
-He turned around.
-
-At the centre of the grassland, when the Subaru standing there turned, there was a gentle slope directly behind him, and it ran up to a low hill.
-
-On the hill was a modest flower garden, and right beside those pretty flowers stood a parasol taking the sun, and a white table.
+A vast, clear, empty space. —And in that world there was exactly one part out of keeping with it.
 
 He said nothing.
 
-Without a word, Subaru went up the hill and stepped in under the parasol.
+Standing at the centre of the grassland, Subaru turned, and directly behind him was a gentle slope that ran up to a low hill.
 
-On the white table a steaming cup had been set out, and the porcelain was filled, warmly, with an amber liquid.
+On top of the hill was a modest flower garden, and right beside those lovely flowers stood a parasol catching the sunlight, and a white table.
+
+A moment passed.
+
+Without a word, Subaru climbed the hill and stepped in under the parasol.
+
+On the white table sat a steaming cup, the porcelain filled warm with an amber liquid.
 
 Two cups laid out, and white chairs set on either side of the table.
 
-One of them was prepared for him. Subaru sat down without checking, put his lips to the cup that seemed to have only just been poured, and wetted his throat with the tea.
+Taking it that one of them had been prepared for him, Subaru sat down without checking, put his lips to the cup that seemed only just poured, and wet his throat with the tea.
 
-The same as ever: a strange tea that tasted neither good nor bad.
+—The same as ever: a strange tea that tasted neither good nor bad.
 
-Only, this tea was to be drunk from first, without fail.
+Only, this tea had to be the first thing he touched, without fail.
 
-That was the promise he had exchanged with the mistress of this place, and served as the greeting of a strange relationship.
+That was the promise he had exchanged with the owner of this place, and it stood in for a greeting in their strange relationship.
 
-Except that—
+Except—
 
-“Right, drunk it, drunk it, much obliged. Now let’s get to the point.”
+“Right, drank it, drank it, thanks for the meal. Now let’s get straight to the point.”
 
-“It is true that I said the first mouthful was as good as a greeting. But I do not think that means it is all right not to greet me at all, you know?”
+“—It’s true that I said the first mouthful was as good as a greeting. But I don’t think that ever meant it was fine to skip the greeting itself, you know?”
 
-Subaru drained the tea and tossed the cup down on the table with that one line. At the content of it, the person across the table from him raised her complaint with a thin smile.
+That was Subaru’s line, tossed off as he drained the tea and dropped the cup back onto the table. At the content of it, the figure facing him across the table lodged a complaint with a thin smile.
 
-At the reproach, Subaru scratched the tip of his nose with a finger.
+Subaru scratched the tip of his nose with a finger at the reproach.
 
-“…What do we need greetings for? For someone who’s watching the inside of my head around the clock, hello and goodbye shouldn’t mean anything.”
+“…Do we even need greetings? For someone who’s watching the inside of my head around the clock, meeting and parting don’t mean much, right?”
 
-“That is a separate matter entirely. And for a start, I would rather you did not put it so unkindly as *peeping at you around the clock*. Even supposing that were the case, I am a maiden of an age to blush at flowers. If it got out that I sit gazing at the boy I am fond of the whole day long, my reputation would be past saving.”
+“That and this are separate matters. And to begin with, I’d rather you didn’t put it so unkindly, peeping at you around the clock. Even supposing that were true, I am of an age to be a maiden who makes the flowers blush. If it got out that I spend all my time gazing at the boy I’ve set my heart on, there would be no end to the damage to my reputation, would there?”
 
-“A maiden who blushes at flowers. Did the concept of how words work change while I wasn’t looking?”
+“A maiden who makes the flowers blush. Did the whole concept of how words get used change while I wasn’t looking?”
 
-“Harsh. Well, I grant that at my age *maiden* may be a difficult claim to press.”
+“Harsh. Well, insisting on maiden may be a stretch, at my age.”
 
-She said it, and contrary to the substance of the complaint her mouth loosened with enjoyment.
+Saying so, and against the substance of the complaint, she let her mouth soften with enjoyment.
 
-The exchange of light insults was thoroughly worn in by now, and she was more than tolerant of Subaru’s rudeness. Or rather, she gave every sign of enjoying even that trading of words.
+It was a thoroughly worn-in exchange of banter, and she was quite tolerant of Subaru’s rudeness. —Or rather, she had the look of someone enjoying even this trading of words.
 
-Being smiled at like that could not help but heap a crooked guilt on Subaru’s heart.
+Being smiled at like that, Subaru could not keep a warped guilt from building in him.
 
-And yet what the correct way of dealing with her would be, he did not know either. Against the person in front of him, and only her, every means of pinning down the optimal answer failed entirely.
+And yet what the correct way to deal with her would be, he did not know that either. Against this one person in front of him, his means of pinning down the optimal answer did not work at all.
 
-“You really are a horrible woman.”
+“You really are a nasty woman.”
 
-“That pleases me. To one as kind and greedy as you, being one more agreeable person out of a hundred, or being some indifferent person in whom you find no value worth extending a saving hand to—compared to either, being the hateful someone who cruelly wounds your heart and drives in a wedge you cannot pull out is far more welcome to me.”
+“That makes me happy. For a man as kind and as greedy as you, I would far rather be the hateful someone who cruelly wounds your heart and drives in a wedge that will not come out, than one agreeable someone among a hundred, or an indifferent someone you see no value in reaching a saving hand out to. That is much more pleasing to me.”
 
-Neither sarcasm nor spite worked on someone this thoroughly seasoned.
+Sarcasm and spite got nowhere with someone so thoroughly seasoned.
 
-Subaru snorted with a sour face at the reply, and the only result was to please her further.
+Subaru snorted at the answer with a sour face, and all that did was please her further.
 
-“Now, it pains me to go on earning your dislike. Let us get to the purpose of this morning’s tryst.”
+“Well. It pains me to earn any more of your antipathy and be disliked for it. Shall we get to the purpose of this morning’s rendezvous?”
 
-“Weren’t you saying being disliked was what you wanted?”
+“Wasn’t being disliked exactly what you wanted?”
 
-“A girl’s charming bluff. I should like you to see through that much and accept it.”
+“That is a girl’s cute bit of bluffing. I’d like you to see through that much and accept it.”
 
-“Charming…?”
+“Cute…?”
 
-At Subaru, who tilted his head in genuine and profound doubt, she gave a wry little smile.
+Subaru tilted his head, dubious to the bottom of him, and she gave a small wry smile.
 
 And then—
 
-“You truly are a man who is frightened of nothing. As the Witch of Greed, that is a quality of yours I am fond of. Natsuki Subaru.”
+“Truly, you are a human being who will not be daunted, however far it goes. As the Witch of Greed, that is the part of you I like. —Natsuki Subaru.”
 
-Her contractor being worthy of her, the Witch of Greed—
+That her contractor should suit her so well—the Witch of Greed,
 
-Echidna narrowed her eyes bewitchingly and smiled with genuine pleasure.
+Echidna, narrowed her eyes charmingly and smiled with delight from the heart.
 
 ***
 
-“Today’s the fourteenth of the month of Kisdom. …That’s right, isn’t it?”
+“Today is the month of Kisdom, the fourteenth. …That’s right, isn’t it?”
 
-“You may rest easy. Last night you went to sleep with nothing happening, and this morning you woke with nothing happening. No worst case occurred in the course of a night. There is no need to worry so much.”
+“You can set your mind at ease. You went to sleep last night without incident, and you woke this morning without incident. Nothing of the worst kind occurred during the night. There’s no need to worry so.”
 
-“Don’t talk rubbish. I’ve gone to sleep thinking nothing’s wrong and woken up dead in the morning before now. However hard you brace yourself, it’s never enough to say when and where you’re going to die.”
+“Don’t be stupid. I’ve gone to sleep thinking nothing was wrong like that and woken up dead in the morning. When and where you’re going to die—no amount of bracing yourself is ever enough for that.”
 
-Clicking his tongue at the witch’s optimism, Subaru remembered the *deaths* whose sense of loss had been past hope.
+Clicking his tongue at the witch’s optimism, Subaru remembered a *death* in which he had tasted a hopeless sense of loss.
 
-A tomorrow he had idly, unquestioningly assumed would come—it had been taken away without any warning, and the fact of an abrupt Return by Death, and the reality of being forgotten by people he had lived close beside, had brought a terror and a disappointment he could not possibly forget.
+A tomorrow he had idly, unquestioningly assumed would come—it had been taken with no warning at all, and the fact that he had abruptly Returned by Death, and the reality of being forgotten by people he had lived close to, and how much terror and disappointment those had brought him, were not things he could ever forget.
 
-“You are right. That was careless of me just now. I apologize.”
+“You’re right. That was careless of me just now. I apologize.”
 
-“…You’re unusually meek about it.”
+“…Awfully meek about it, aren’t you?”
 
-“If I think I have done wrong I apologize. I am not a woman so slow on the uptake as all that, and I believe I have shown you as much properly enough.”
+“If I think I have done wrong, I apologize. I’m not so unreasonable a woman as that, and I rather thought I had shown you as much, properly.”
 
-To a Subaru made awkward by his own over-reaction, the one who said it and winked was a girl dressed in black.
+Subaru had reacted too sharply and felt awkward about it, and the one who said that and winked at him was a girl in black clothing.
 
-The first thing that struck anyone trying to describe her was an unholy beauty that took the eye and tangled up the heart—and the astonishing fact that the beauty was expressed in exactly two colours.
+In trying to speak of that girl, the first thing to strike the eye was a bewitching beauty that stole the gaze and snared the heart, and the astonishing fact that only two colours expressed that beauty.
 
-Long white hair, beautiful as snow, fell to about her waist, and her slim, supple body was wrapped in a black dress like mourning clothes. Seated in the chair with her long legs crossed, she carried a decadent sort of allure, and there was an abnormally provoking gloss in the way her thin lips swallowed the liquid in the cup.
+Long white hair, beautiful as snow, fell to her waist, and her slender, supple frame was wrapped in a black dress like mourning clothes. Sitting in the chair with her long legs crossed, she carried a decadent sort of allure, and there was an abnormally arousing gloss to the way her thin lips swallowed the liquid in the cup.
 
-It was a perverse, unholy beauty at which one intuited that touching it without leave meant certain ruin—and in spite of which, the stories said, there had never been an end of those who tried to touch it: a witch of calamity who brings about the end.
+It was a perverse, uncanny beauty that let a man know by instinct that to touch it by force was to be destroyed—and even so, the tales that survived told of no end of those who dared to try: the witch of calamity, who brought about the end.
 
-That was the true identity of the white girl in black from head to foot, Echidna, with whom Subaru had exchanged a contract.
+That was the true nature of the white girl dressed all in black who had made a contract with Subaru. Echidna.
 
-“…Staring.”
+“—Staaare.”
 
-“—? What is it? Gazing at my face like that. Is there something on it?”
+“—? What is it? Gazing at my face so fixedly. Is there something on it?”
 
 “Yeah. Eyes and a nose and a mouth and ears and hair.”
 
-“…Why is it that I am being told perfectly obvious things and yet somehow feel insulted?”
+“…I wonder why. You have told me nothing but the obvious, and yet I feel strangely insulted.”
 
-Echidna frowned at Subaru’s answer and put on a disgruntled face. Subaru raised a hand at her—“Wait, wait”—and said:
+Echidna frowned at Subaru’s answer, her face dissatisfied. Subaru raised a hand at her—“Wait, wait”—and went on.
 
-“I don’t mean it as an insult. It’s just, I was thinking a witch isn’t as much of a freak of nature as the advance billing made out.”
+“I didn’t mean it as an insult or anything. I was just sort of thinking that for all the advance billing a witch gets, you’re not that shocking a human being.”
 
-He had used words like *decadent* and *perverse* a moment ago, but talking to her like this she was an ordinary girl with a somewhat strong streak in her, who could even be called approachable.
+Decadent, perverse, all the words he had reached for a moment ago—but talking to her like this in the flesh, she was an ordinary girl, a little strong-flavoured in places, but not what anyone would refuse to call easygoing.
 
-That there were warped parts to her, witch-fashion, he did not deny.
+Of course, he did not deny that there were parts of her twisted in a way befitting a witch.
 
-“Ho ho. Now, that is a fairly rare opinion.”
+“Ho-ho. Now that is quite a rare opinion.”
 
-At Subaru’s assessment Echidna let her lips loosen with something like enjoyment.
+At Subaru’s impression of her, Echidna let her lips soften, amused by something in it.
 
-She set the cup on the table, recrossed her long legs, and pushed her white hair back.
+She set the cup down on the table, recrossed her long legs, and swept back her white hair.
 
-“Whatever you may think, I am one of the witches who left stories behind her in a good many places four hundred years ago. To catch that witch and call her ordinary is more than I can let pass.”
+“Whatever you may think, I am one of the witches who left all manner of legends in all manner of places four hundred years ago. To take hold of that me and call me ordinary—I can’t let that pass.”
 
-“Now you sound like a middle schooler who wants to be told he’s special.”
+“Now you sound like a middle schooler who wants to be treated as special.”
 
-“*To you*—add that and you come rather closer to my feelings. But it is not only that. I told you about it when we first met, I believe.”
+“Add ‘by you’ and you come a good deal closer to how I feel. But that isn’t all of it. I ought to have told you that as well, when we first met.”
 
-“Ah, what was it. Right, you look like something people with no tolerance throw up at on first sight.”
+“Ah—what was it. Right. Anybody without a tolerance for it throws up at the sight of you.”
 
-“When only that part is cut out, I feel my character is being violently misrepresented.”
+“When only that part is cut out, I feel my character is being violently misunderstood.”
 
-The dignity of a witch overturned in an instant; Echidna sulked at Subaru’s replies.
+The dignified bearing of a witch flipped over, and Echidna sulked at Subaru’s reply.
 
-Subaru answered that reaction with a vague “there, there” and set about correcting the drift of the subject. Even so, as a morning routine the conversation had gone far enough.
+Subaru answered the reaction with a vague “All right, all right,” and set about correcting the drifted topic. Even so, what they had said was enough for the morning’s routine.
 
-“No time to spend the whole thing on idle talk. I’ll be getting back to reality.”
+“No time to spend the whole thing on idle chatter. I’m getting straight back to reality.”
 
-“Going already? A little longer here and nobody would complain, you know. As you are aware, time spent here has no effect on reality. If it eases you at all, then as much as you like… I should like that too.”
+“Going already? No one would complain if you killed a little more time here. As you know, time spent here has no effect on reality. If it is any comfort to you, take as much as you like… I am hoping for that too.”
 
-Subaru stood and stretched, and Echidna tried to hold him with that.
+Subaru had stood up from his chair and stretched, and Echidna said that to hold him back.
 
-At the witch’s sweet talk Subaru cracked the bones of his neck.
+At the witch’s honeyed words Subaru cracked the bones of his neck.
 
-“True enough. Honestly, I know staying here a long time is a way to save myself, but—”
+“Sure. Honestly, I know the option of staying here a long while would save me, but…”
 
-He cut the words off there and looked down at Echidna as he turned.
+He cut the words off there and, turning back as he did, looked down at Echidna.
 
-The witch’s black eyes and Subaru’s black eyes met and held, straight on and tangled.
+The witch’s black eyes and Subaru’s black eyes tied their lines of sight straight together and tangled.
 
 But—
 
-“I’m not going to lean on you like that. You know that’s not the kind of contract this is.”
+“I’ve got no intention of leaning on you that way. You should know this isn’t the kind of contract that was meant for.”
 
-“Honestly, you are not a frank man. And I who mean to be the one accomplice in this world who can share both your suffering and your grief.”
+“Honestly, you aren’t straightforward at all. And here I consider myself the one accomplice in this world who can share both your suffering and your sorrow.”
 
-“I don’t intend to hand my suffering or my grief to anyone. This is mine, and settling it as mine alone is the reason you and I made the contract. Isn’t it.”
+“—I’ve got no intention of handing my suffering or my sorrow to anyone. This is mine alone, and keeping it mine alone is the reason you and I made a contract. Isn’t it.”
 
-To Echidna, who shrugged with a sulky face, Subaru declared it in a low voice. At the reply she lowered her eyes and put her lips to her cup without a word.
+Subaru said it flatly, in a low voice, to Echidna as she shrugged with the sulk still on her face. At the answer Echidna lowered her eyes and put her lips to her own cup without a word.
 
-That was her way of showing she had run out of words to argue with and out of reasons to continue the conversation.
+It was her way of showing that she had run out of words to argue with, and out of reason to continue the conversation.
 
-Seeing it through, Subaru turned his back on her and stepped off toward the foot of the hill. But before that he stopped and turned back to the witch.
+Seeing that through, Subaru turned his back on her and stepped off toward the bottom of the hill. But before he went he stopped and looked back at the witch.
 
-“By the way. Just now, you didn’t deny watching me around the clock, did you?”
+“By the way. You didn’t actually deny peeping at me around the clock just now, did you?”
 
-“…I did say *supposing*, I believe?”
+“…I believe I said supposing.”
 
-“*Even supposing that were the case* is a construction that admits by implication it is the case. That’s what my grasp of the language tells me.”
+“‘Even supposing that were true’ is a phrasing that admits between the lines that it is true. That’s what my grasp of the language says, anyway.”
 
-Echidna put her lips to the cup.
+He waited.
 
-Subaru waited.
+She gave him no answer.
 
-At Subaru’s pursuit of the point, Echidna let out a small breath. Then she put her lips to the cup again. That was her way of showing she had run out of reasons to continue the conversation, and—
+Echidna let out a small breath at his pressing. Then she put her lips to the cup again. It was her way of showing she had run out of reason to continue the conversation, and—
 
-“You’re not thinking that doing that makes me back off, are you. When it’s a case with ethical problems, you stop watching, right? Right? You do, right?”
+“Don’t go thinking I’ll back off if you pull that. When there’s an ethical problem with it, you stop the peeping, right? Right? You do, right?”
 
-“But of course. I am not so vulgar as to look in on your bathing or your visits to the privy either. Only that unless I am certain nothing will happen during such defenceless moments, I do not think I can, as your contractor, permit myself to look away. This is purely from a sense of duty as the Witch of Greed observing the terms of an agreement, and—”
+“Of course I do. Even I am not so vulgar as to peep in on you bathing or relieving yourself. Only, unless I can be certain that nothing will happen during such defenceless moments, I also think that as the party to your contract I cannot look away. This is, purely and simply, an act arising from my sense of duty as the Witch of Greed, who keeps to the terms of her covenant…”
 
 “From now on I’m taking the pendant off when I get in the bath or go to the toilet.”
 
-Saying that to the witch making her excuses at speed, Subaru swallowed his embarrassment and went down the hill.
+He said it to the witch as she rattled out her excuses, and, biting down on his embarrassment, Subaru went down the hill.
 
-At the foot of it, at the point where Subaru had first appeared on the grassland, a door had come into being at some point. A single door standing alone: the one door that made it possible to go in and out of the world outside.
+At the bottom of the hill, at the spot where Subaru had first appeared in the grassland, a door had come into being at some point. A single freestanding door, and the only door that made passage to and from the outside world possible.
 
-He reached it and put his hand on the knob and, for no particular reason, turned around.
+Nothing said.
 
-Up on the hill Echidna stood holding her hair against the wind, at a loose end, looking down at his back.
+Arriving in front of the door and setting a hand on the knob, Subaru looked back for no particular reason.
 
-When she noticed Subaru’s eyes on her, she hesitated a little and then gave him a small wave. Returning nothing for it and leaving only a sigh, Subaru went through the door.
+Up on the hill, holding down her hair where the wind took it, Echidna stood looking somehow at loose ends, gazing down at his back.
 
-An instant later the awareness held in the dream world was let go and returned to reality.
+When she noticed Subaru’s eyes turned up at her, she hesitated a moment, and then gave him a small wave. Returning nothing for it, leaving only a sigh behind him, Subaru went through the door.
 
-He came back to himself.
+—And immediately, his awareness, held captive in the dream world, was let go and returned to reality.
 
-When his awareness returned to reality, Subaru was standing planted in the middle of his own room with the black crystal still gripped in his hand.
+Then nothing at all.
 
-He let out a long breath and turned his eyes to the Magic Hour Crystal over the door. The colour was green, the glow unchanged.
+With his awareness back in reality, Subaru was standing stock-still in the middle of his own room, still in the posture of gripping the black crystal stone.
 
-That the time he had spent in the dream world came to a few seconds of real time was the proof of it.
+He let out a long breath and turned his eyes to the Magic Hour Crystal above the door. The colour was green; the glow had not changed.
+
+The time he had spent in the dream world came to only a few seconds of real time, and that was the proof of it.
 
 “Still can’t get used to it, though…”
 
-Going into the dream world and passing a tea party with Echidna was a daily morning routine.
+Going to the dream world and passing a tea party with Echidna was his daily routine every morning.
 
-But coming back to reality from it, the wrongness produced by the gap between felt time and real time did not settle easily into the brain. It was a different sensation again from Return by Death.
+But coming back from there into reality, the wrongness produced by the gap between felt time and actual time did not settle into his brain at all easily. It was a sensation different again from Return by Death.
 
-Subaru sighed over it. And then—
+Subaru sighed over it. And—
 
-*What if you turned the idea around and got used to not getting used to it? It is only a palliative, but it might make things a little easier, mhm?*
+“Why not reverse the idea and get used to not getting used to it? It’s no more than a palliative, but it might make things a little easier, don’t you think?”
 
-As though it were whispered at his ear, he heard the voice of the witch he had only just said goodbye to.
+The voice of the witch he had taken his leave of a moment ago came as though whispered right at his ear.
 
-It had not in fact been whispered at his ear. By the terms of the contract the voice was the witch’s thought-wave, flowing in through the crystal hung at his neck. Even without going to the dream world, Subaru and Echidna were linked by a pass through the contract.
+It had not actually been whispered at his ear. By the contract, that voice was the witch’s thought wave, flowing in through the crystal stone hung at his neck. Even without going to the dream world, Subaru and Echidna were joined by a path through the contract.
 
-Which meant that the witch could speak to Subaru directly like this from the dream world.
+Which was how the witch could speak to Subaru directly, like this, from the dream world.
 
-Except that—
+Except—
 
-“I told you not to talk to me on a whim when you’ve got no business.”
+“I’ve told you not to go talking to me lightly when you haven’t got business.”
 
-*There is nobody around. I do not think a bolt of lightning would fall on you for keeping me company at least when you are alone in your room.*
+“There is no one around. I don’t think you’d be struck down for indulging me at least while you’re alone in your room,” came her voice through the stone.
 
-“And if I slip and do the same thing in front of people, and everyone decides I’m the sad case who talks to somebody nobody can see?”
+“And if I slip and do the same thing in front of people, and everybody decides I’m the sad type who has conversations with someone invisible, then what?”
 
-*I feel that assessment is a little late in coming. Besides, among spirit users it is hardly unusual to converse with a contracted spirit by thought-wave. Talking to yourself will not stand out so very much.*
+“I feel that assessment is rather late in coming. Besides, spirit users converse with their contracted spirits by thought wave often enough. Talking to yourself doesn’t stand out that much.”
 
-“With spirit users it’s thought-waves both ways. In my case you’re on thought-waves and I’m talking to myself. From outside, I’m the sad one.”
+“With spirit users it’s thought wave on both sides. With me it’s thought wave from you and talking to myself from me. From the outside, I’m the sad one.”
 
-*Yes, yes, understood. As you wish, I shall keep silent except when necessary. Ordering a witch about as you like—you are quite the lord and master of the house, are you not.*
+“Yes, yes, I understand. As you wish, I’ll keep quiet except when it’s necessary. Bending a witch to your will—you’re quite the domineering husband, aren’t you.”
 
-“Sh-u-t u-p.”
+“S. H. U. T. U. P. A. L. R. E. A. D. Y.”
 
-*Good grief. Should you require anything, do not hesitate to call, contractor-dono.*
+“Good grief. If you have need of me, please do not hesitate to call, contractor-dono.”
 
-When he mixed anger into his voice, Echidna left him a theatrical line and withdrew.
+He had put anger into his voice, and Echidna withdrew, leaving that theatrical line behind her.
 
-The witch was presumably still looking in on the world through the pendant, but for the moment he put that out of his head, and Subaru let out a sigh that had thoroughly become a habit.
+Even so, the witch was surely still peeping at the world through the pendant, but he drove that out of his head for now, and Subaru let out the sigh that had become a thorough habit with him.
 
-From now on the pendant would go into a back pocket or somewhere at bath and toilet time, without fail. He was thinking that when it happened.
+From here on he would make sure to shove the pendant into a back pocket or somewhere whenever it came time for the bath or the toilet. —Just as he was thinking that.
 
-“Subaru-sama, are you awake?”
+“—Subaru-sama, are you awake?”
 
-The door of the room was knocked from outside, announcing the arrival of the usual hour of rising.
+A knock came at the door of the room from outside, announcing the arrival of the usual waking hour.
 
-At the soft voice that came in, Subaru gave a small cough. Then he put a hand to his cheek, made sure he could form the smile he had checked in the mirror, and answered with a lazy “Yeah, up.”
+At the soft voice thrown his way, Subaru gave a small cough. Then he put a hand to his cheek, made sure he could produce the smile he had checked in the mirror, and answered with a slack “Yeah, yo.”
 
-At that, the door opened slowly and a girl came into the room.
+At that, the door swung slowly open and a girl came into the room.
 
-“Good morning, Subaru-sama. It’s a lovely morning again today.”
+“Good morning, Subaru-sama. This morning, too, is a lovely morning.”
 
-The one who said it, smiling, was a girl in a maid’s uniform: Subaru’s own attendant maid, Petra Leyte.
+The one who said it, smiling, was a girl in a maid’s uniform—Petra Leyte, the maid assigned to Subaru.
 
-When they met she had still been a young bud, and now she had entered her growth and was in the very process of coming into beautiful bloom. Compared with the old days her height and her limbs had lengthened, and the pretty maid uniform suited her better than ever.
+Still a young bud when they met, she had entered her growing years and was now in the very process of blooming into beauty. Her height and her limbs had lengthened compared with before, and the pretty maid’s uniform suited her more and more.
 
-Her bearing and her manner were not the least bit outdone by the lovely clothes either. She had always been a girl quick to learn and quick to grasp. Now Petra had reached first-class standing as a maid too.
+Her movements and her manner lost nothing to the lovely outfit either. She had always been a girl quick to learn and quick to get the knack of things. The Petra of now had reached first-class territory as a maid as well.
 
-The flower of fourteen—at the smile of a Petra grown thoroughly adult, Subaru answered with a smile of his own.
+The flower of fourteen—Subaru answered the smile of a thoroughly grown-up Petra with a smile of his own.
 
-“Morning to you too, Petra. A lovely morning—I’m with you there. I get to see Petra’s cute face first thing again today, so I’m perfectly satisfied.”
+“Morning to you too, Petra. A lovely morning… yeah, I’m with you there. I get to see Petra’s cute face first thing again today, so I’m plenty satisfied myself.”
 
-“There you go again, Subaru-sama. …But there’s cloud over the sky beyond the forest, so it looks like the weather might break from the afternoon. We’re supposed to go into town to shop today, so I’m hoping it stays clear.”
+“There you go again, Subaru-sama, saying things like that. …But there are clouds over the sky beyond the forest, and it seems the weather might turn from the afternoon. I’ve got plans to go shopping in town today, so I hope it stays sunny, I really do.”
 
-She tilted her head at Subaru’s greeting and murmured it with her eyes turned quietly toward the window. A trace of something childish had stayed at the end of her sentence, and Subaru snorted a small laugh.
+Petra tilted her head at Subaru’s greeting, turned her eyes softly toward the window, and murmured it. A faint trace of childishness lingered at the tail of her words, and Subaru snorted a small laugh.
 
-“Ah, don’t, Subaru-sama.”
+“Ah—don’t, Subaru-sama.”
 
-“No, no. The shell of the fine, accomplished maid cracked a little just then. Very Petra.”
+“No, no. Just then the shell of the fine, proper maid cracked a little. That’s Petra for you.”
 
-“Honestly, please stop treating me like a child. I’ve grown up completely. I’ve been doing the work of a maid for two years now… I’m a full maid.”
+“Honestly, please stop treating me like a child. I have grown up completely too. And I’ve been doing a maid’s work for two years now… I’m a full-fledged one.”
 
-Her reddish-brown hair swinging, Petra reddened with embarrassment and pushed out her lips. At the sight of his lovely little sister figure, Subaru went on smiling and patted the girl’s head.
+Her reddish-brown hair swayed as Petra reddened her cheeks in embarrassment and pushed out her lips. At the sight of his lovable little-sister figure, Subaru kept on laughing and patted the girl on the head.
 
-Petra narrowed her eyes happily at the feel of it, and then sighed as though sorry to lose it.
+Petra narrowed her eyes happily at the feel of it, and then let out a breath, reluctant to have it end.
 
-“So what will you do this morning? It’s still early for breakfast, but—”
+“So, what will you do this morning? It’s still an early hour for breakfast…”
 
-“Ah, for now I’ll just get the usual round done, and if it looks all right we can all have breakfast together. If it looks rough… well, the usual, then.”
+“Ah—for now I’ll just get the usual daily routine out of the way, and if things look all right, breakfast with everyone, I guess. If it looks rough… then for now, the usual.”
 
 “…Yes.”
 
-At Subaru’s answer her eyes lowered slightly and Petra’s face went difficult. Unable to bear leaving a lovely girl with a face like that, Subaru scratched his head.
+Petra lowered her eyes faintly at his answer and made a difficult face. He could not bear to leave a face like that on such a lovely girl, and Subaru scratched his head.
 
-“Anyway, thanks for today too. For coming all the way up to wake me.”
+“Anyway. Thanks again today. For going to the trouble of coming to wake me.”
 
-She looked at him without answering.
+Petra did not answer.
 
 “Petra?”
 
-“That part of you, Subaru-sama—it’s really clumsy.”
+“That part of you, Subaru-sama. It’s really clumsy.”
 
-Judging the Subaru who was so bad at changing the subject, Petra sighed as though exasperated. Then the girl shook her head, made a smile like a flower opening, and said:
+That was her verdict on how bad Subaru was at changing the subject, and Petra sighed as though exasperated. Then the girl shook her head and made a smile like a flower opening.
 
-“Noo, this is my work as well. And you never oversleep, Subaru-sama, so it’s very easy. …Though you could afford to be a little less tidy about it.”
+“Noo, this is my work as well. And Subaru-sama never oversleeps, so it’s very easy on me. …Though it would be all right if you were a little more slovenly about that.”
 
 “Hm?”
 
-“Nothing at all. Well then, until later. Excuse me.”
+“It’s nothing. Well then, until later. Excuse me.”
 
-Her morning duty done, her task of waking Subaru finished, Petra pinched her skirt in good order and made a curtsey. And with Subaru seeing her off, she left the room.
+Her every-morning duty done, her post as Subaru’s alarm clock finished, Petra pinched her skirt politely and curtsied. And then, with Subaru seeing her off, she left the room.
 
-The door closed, and Subaru nodded, satisfied with how Petra had grown.
+The door closed, and Subaru nodded, satisfied at how Petra had grown.
 
-“Petra’s turned out fine. I’m proud of her, as her big-brother figure.”
+“Petra’s turned out fine. Makes me proud, as her big brother figure.”
 
-*She, on the other hand, does not appear to think of you as a big-brother figure.*
+“She, for her part, doesn’t seem to think of you as any big brother figure, though,” said the witch’s voice through the stone.
 
-“…You said you’d shut up except when necessary a minute ago, and here we are. Witches break promises pretty easily, don’t they.”
+“…You’ve only just said you’d keep quiet except when it’s necessary, and this is what I get. A Witch-sama sure breaks a promise easily.”
 
-Having his talking to himself answered, Subaru marvelled at how poorly a witch bore a silence. But he left an immediate sigh of resignation instead and turned his eyes to the door Petra had gone through.
+Having his talking to himself answered, Subaru marvelled at the poor patience of a witch who could not endure silence. But he let a resigned sigh out right away and turned his eyes to the door Petra had disappeared through.
 
-“I’m that kid’s big-brother figure. And Petra is my dear, dear little-sister figure. So I’m going to see that she gets to be happy. That’s absolute.”
+“I’m that kid’s big brother figure. And Petra’s my cute, cute little sister figure. So she’s going to be happy. —That one’s absolute.”
 
-*Absolutely see that she is happy, is it. …That may be a more frightening sentence than it appears.*
+“Absolutely going to be happy, is it. …That may be a more frightening thing to say than one would think.”
 
-At Subaru’s hard voice, Echidna said it without making a joke of it.
+Echidna said it without making a joke of it, at the hardness in Subaru’s voice.
 
-Letting the witch’s words pass, Subaru stretched lightly and left the room.
+Letting the witch’s words pass him by, Subaru stretched lightly and went out of the room.
 
-The corridor of the manor had gone cold with early morning, and Subaru shivered and set off, cutting through the cold air with his shoulder.
+The manor’s corridor had gone cold with the feel of early morning, and Subaru shivered as he set off, cutting the chill air with his shoulders.
 
-Because the daily *round* had to be got on with.
+—Because there was the *daily routine*, the one he did every day, and he had to get to it.
 
 ***
 
-For these several months a savage *fight to the death* had been carried on in the mornings at Roswaal Manor.
+These past several months, a ferocious *killing match* had been playing out at Roswaal Manor every morning.
 
-Though calling it a fight to the death might be unwelcome to the parties concerned.
+Granted, calling it a *killing match* might well have offended the two parties involved.
 
-Only that to Subaru, watching the attack and defence from outside, it was an exchange so fierce there was no other way to name it.
+Still, to Subaru, watching the attack and the defense from the side, what passed between them was savage enough that there was no other word for it than *killing match*.
 
-In fact, at least one of the two colliding was without question coming at the other meaning to kill. But, sadly, the other one turned that ferocious will to fight aside without effort.
+In fact, there was no mistaking that at least one of the two who collided came at the other meaning to kill. But sadly, the one who took him on turned that ferocious will to fight aside without effort.
 
-The difference in ability between the two was hopelessly obvious to anyone.
+The gap in ability between the two was hopelessly obvious to any eye.
 
-Which was, of course, precisely why this dangerous routine went on being repeated every morning.
+Of course, that must have been precisely why so dangerous a daily routine went on every morning.
 
-“Rrr, aaaah!”
+“Rrr, aaaah—!!”
 
-A roar, and a kicking foot exploded with force enough to blow the turf out of the courtyard.
+A raging howl, and the kicking foot exploded with force enough to blow the courtyard’s turf away.
 
-A golden shape drove in, took on tremendous momentum, charged straight ahead, and slammed its beast-claws down on the enemy.
+Driving in, the golden shape took on savage momentum and charged straight ahead, hammering its beast claws into the enemy shape.
 
-It was a merciless blow that could rip through thick iron plate and would turn a human body easily into mince—the claws went wild in an endless chain of strikes, coming down as if to seal off any escape for the prey.
+It was a merciless blow, one that would tear open thick iron plate and turn a human body easily into mince—and the beast claws went wild in a countless chain of strikes, coming on as though to seal off the prey’s every way out.
 
 But—
 
-“Sorry, but that leaves you very open.”
+“That is a shame, but you are leaving too much open.”
 
-“Ga, aah?!”
+“Gh, ah—?!”
 
-The shape avoided the deadly storm of beast-claws with the smallest possible movements. Immediately after, with a single call, a long leg whipped up and the beast’s torso was skewered from directly below.
+The shape slipped the whole raining dance of lethal beast claws with the barest movements of its body. An instant later, with a single shout, a long leg snapped up and drove into the beast’s torso from directly below.
 
-A cry of anguish went up at the blow, and the body of the one who had attacked was driven straight upward—
+A cry of agony went up at the blow, and the body of the one who had attacked was launched straight upward—
 
-“Ga, dzo—?!”
+“Gh, gwoh—?!”
 
-—or should have been, and was not.
+—or that was what should have happened. It did not.
 
-The body being driven upward was met by a heel brought down to intercept it and slammed into the ground. The shock made a circular crater in the turf, and the beast lay spread-eagled, completely silenced, unable to move.
+The body thrust straight upward was met by a heel swung down to intercept it, and slammed into the ground. The impact carved a circular crater into the turf, and the beast lay spread-eagled, entirely silent, no longer able to move.
 
 “Shall we continue?”
 
-“—Ah, oh.”
+“—Ah… ugh.”
 
-The winner asked the groaning loser whether he wished to go on.
+The victor was asking the groaning loser whether he meant to go on.
 
-It was neither spite nor sarcasm; it was a question put purely to a fighting spirit. Which was exactly why it wounded the loser’s soul so deeply.
+It was neither a jab nor sarcasm, only a question thrown purely at the other’s fighting spirit. Which was exactly why it cut so deeply into the loser’s soul.
 
-So—
+And so—
 
-“You don’t know it, but that only comes out as sarcasm. Have some mercy and let him be.”
+“You’re probably not aware of it, but that only ever lands as sarcasm. Show him a samurai’s mercy and let it go, I’m telling you.”
 
-Cutting into a scene where the outcome had already been settled, Subaru called across while scratching his head. At the words, the young man who had been looking down at the figure sprawled on the ground turned and put on a smile.
+Cutting into a scene whose winner and loser were already decided, Subaru scratched his head and called that out. At the words, the young man who had been looking down at the opponent sprawled on the ground turned and smiled.
 
-The young man with hair like burning flame raised a hand to Subaru.
+The young man with the burning red hair raised a hand to Subaru.
 
-“Ah, good morning, Subaru. Up early again today.”
+“Hello. Good morning, Subaru. You are up early again this morning.”
 
-“Not as early as you two. Still, every day—I don’t know whether to call it not getting bored or not learning… you don’t have to be so conscientious about humouring him, Reinhard.”
+“Not as early as you two. Still, every single day—I dunno if you never get bored of it or just never learn… You really don’t have to keep him company that faithfully, Reinhard.”
 
-“His resolve to get stronger is not wrong. And it is a fact that he is getting stronger day by day. I would not be surprised if the time when he catches up with me comes before long.”
+“His ambition to grow stronger is not mistaken. And it is a fact that he is getting stronger day by day. Before very long, I expect the time will come when he catches up to me.”
 
-“You think? …I can’t quite picture that myself.”
+“Yeah? …I can’t quite picture that myself.”
 
-There was nothing joking or modest in the way the red-haired young man, Reinhard, said it.
+There was nothing of a joke or of modesty in the way the red-haired young man—Reinhard—said it.
 
-At his assessment of himself and of the other, Subaru closed one eye and looked at the person still lying on the ground.
+Subaru shut one eye at that assessment of himself and of the other, and looked at the figure still lying flat on the ground.
 
 Sprawled there was a boy with short golden hair.
 
-He was gasping painfully and still unable to fight, and yet the will to fight lodged in his green eyes had not dimmed in the slightest. His body would not obey his intent, though, and he only ground his teeth in frustration.
+He was gasping in pain, still incapable of fighting, and yet the will to fight in his green eyes had not thinned in the slightest. His body would not follow that will, though, and all he could do was grind his teeth in frustration.
 
-Understanding that frustration, Subaru held out a hand to the boy.
+Understanding that frustration, Subaru held a hand out to the boy.
 
-“Here. Can you stand, Garfiel? Don’t take it too hard. You—”
+“Here. Can you stand, Garfiel? Don’t get too down on yourself. You’re…”
 
-“…Don’t go layin’ hands on me so damn friendly. I c’n stand wi’out borrowin’ yer hand, thanks.”
+“…Don’t go gettin’ familiar an’ tryin’ to touch me. I c’n stand up jus’ fine wi’out borrowin’ a hand from the likes o’ you.”
 
-Slapping Subaru’s offered hand aside, the golden-haired boy—Garfiel—bared his fangs.
+He slapped away the hand Subaru held out, and the golden-haired boy—Garfiel—bared his fangs.
 
-But that it was bravado was plain to anyone. The pain was heavy on his face and his breathing was ragged. Only that Subaru was not childish enough to mock the front he was putting up.
+But it was plain to any eye that he was putting on a front. The pain lay thick on his face, and his breathing was ragged. Even so, Subaru could not be childish enough to make fun of the bluff.
 
-He shook out the arm that had been slapped away and sighed at Garfiel getting up.
+Shaking out the arm that had been knocked aside, Subaru sighed at Garfiel as the boy pushed himself upright.
 
-“Well, if that’s how you want it, suit yourself. But wash before breakfast and get the sweat and the mud off. Otherwise Ram will hate the sight of you.”
+“Well, if that’s how you want it, suit yourself. But wash off before breakfast and get the sweat and the mud off you. Otherwise Ram’s gonna hate you.”
 
-“…Sh’t up. I know that wi’out bein’ told.”
+“…Shaddap. I know that much wi’out bein’ told.”
 
-Garfiel shook his head at Subaru’s advice and stood, grimacing. His knees were still trembling, but not so badly that he could not walk.
+Garfiel shook his head at Subaru’s nagging and got to his feet with his face screwed up. His knees were still shaking, but not so badly that he could not walk.
 
-Recovering with astonishing speed, Garfiel got upright and glared at Reinhard, who stood there entirely cool.
+Recovering with an astonishing power of recuperation, Garfiel glared at Reinhard, who stood there cool and unruffled.
 
-“Next time I ain’t losin’.”
+“Next time, I ain’t losin’.”
 
-“I look forward to it.”
+“I am looking forward to it.”
 
-At Reinhard’s answer, which held not a scrap of falseness in it, Garfiel snorted. Then, dragging one foot, the boy glanced sidelong at Subaru as he passed him.
+There was not a shred of falsehood in the way Reinhard answered, and Garfiel snorted. Then the boy dragged one leg past Subaru, glancing over at him as he went—
 
-“Tch.”
+“—Tch.”
 
-And with that resentful click of the tongue he withdrew from the courtyard back into the manor.
+—and clicked his tongue in disgust, and withdrew from the courtyard into the manor.
 
-Subaru saw him off with a wry smile and shook his head. Good grief.
+Subaru saw him off with a wry smile and shook his head.
 
-His pride was hurt, and there would be awkwardness in it too. Even so, it was enough if the bad feeling went into the water with the sweat before breakfast. He really was at a difficult age.
+His pride was wounded, and he had to be feeling awkward about it as well. Still, so long as he let the bad feeling wash away with the sweat before breakfast, that was fine. Honestly, he was at a difficult age.
 
-“Sorry for leaving him all to you. If you’re tired yourself, a bath might—no, then you’d run into him in the bathhouse, which is no good either.”
+“Sorry for leaving that guy entirely to you. If you’re tired too, go take a bath… wait, then you’d run into him in there, and that’d be a problem.”
 
-“That is true; it would be unfair on him. Fortunately I have not moved enough to sweat, so I will do without. And it would be a pity to make Garfiel go before Ram-san covered in mud.”
+“That is true. It would be unkind to him. Fortunately, I did not move enough to work up a sweat, so I will decline. And it would be cruel to Garfiel to march him out in front of Ram-san covered in mud.”
 
-Reinhard smiled at what Subaru said after Garfiel had gone.
+Reinhard smiled at Subaru, who had thrown that out after seeing Garfiel off.
 
-Just as he said, the morning’s practice had left no visible mark on the Sword Saint at all. He had treated a Garfiel who came at him with a fury capable of killing entirely as a child.
+Just as he said, there was no sign whatsoever of the morning’s practice on the Sword Saint. He had treated Garfiel, who came at him with a fury fit to kill, entirely as a child.
 
-On top of which, still perfectly cool, he smoothed the sunken turf where Garfiel had been driven down with his foot. And by some principle or other the turf came back exactly as it had been.
+On top of which, his face still cool, he smoothed the turf with his foot where Garfiel had been slammed down and left it caved in. By whatever principle, the grass came back cleanly to the way it had been.
 
-Was this too the power of one of the countless Divine Protections he held? It made the thought of ever standing against him more chilling than ever.
+Was this too the power of one of the countless Divine Protections he possessed? All the more so, then—a man who was chilling to think of as an enemy.
 
-Which was precisely why drawing him into their own camp had to be counted Subaru’s greatest gain.
+Which was exactly why bringing him into their own camp had to count as Subaru’s greatest spoil of war.
 
 The Sword Saint, Reinhard van Astrea.
 
-His present allegiance lay with the camp of Emilia, a candidate for the throne backed by Roswaal.
+He belonged now to the camp of Emilia, the candidate for ruler with Roswaal behind her.
 
-Right after the Royal Selection began, the Sword Saint had stood with Felt as her knight, and with a fame outstanding even in the Kingdom he had reigned as their greatest opponent—but—
+Right after the Royal Selection began, the Sword Saint had sided with Felt as her knight, and with a renown that stood out even within the Kingdom, he had reigned as their single greatest adversary—
 
-“It’s a rotten thing to say, but the thought of ending up on opposite sides from you again if Felt ever comes back gives me chills.”
+“Not that I should be the one saying this, but if Felt came back now and you and I ended up enemies again, the thought gives me chills.”
 
-Reinhard was silent for a moment.
+Reinhard did not answer.
 
-“What is it?”
+“What’s wrong?”
 
-“…No. I am grateful for the concern, but I probably cannot return to being Felt-sama’s knight. It seems she judged me unsuited to her. Otherwise she would not have gone off somewhere and left me behind.”
+“…No. I am grateful for the concern, but I will most likely never be able to return to being Felt-sama’s knight. It seems I was judged unworthy of her. If I had not been, she would never have gone off somewhere and left me behind.”
 
-Turning his eyes away in loneliness at what Subaru said, Reinhard shook his head.
+Reinhard turned his eyes away in loneliness at what Subaru had said, and shook his head.
 
-Subaru closed his eyes at the answer and let out a breath, hiding what was inside him.
+Subaru closed his eyes at that answer and let out a breath, holding down what was inside him.
 
-Nearly a year had passed since Felt, one of the candidates for the throne and Reinhard’s own lord, had disappeared from in front of her knight.
+Felt—the girl who was one of the Royal Selection candidates and Reinhard’s liege besides—had vanished from before her knight close to a year ago now.
 
-That girl like a cat had broken with House Astrea, taken with her the one old man who was as good as family and whom she could relax around, and run from the Royal Selection, leaving behind the Sword Saint who had sworn her his loyalty.
+That cat of a girl had broken with House Astrea, taken with her the one old man she could let her guard down around, who was as good as family, and fled the Royal Selection, leaving behind the Sword Saint who had sworn her his loyalty.
 
-That was the public account of her, and it was very nearly the truth.
+That was the rumor of her that went about the world, and it was very nearly the truth.
 
-In fact Reinhard had been abruptly cut out of the Royal Selection without being told anything by Felt.
+In fact, Reinhard had been told nothing at all by Felt, and was abruptly flicked out of the Royal Selection.
 
-How much helplessness the Sword Saint had felt at the master to whom he had given his loyalty vanishing without trace was beyond measuring.
+There was no measuring how much helplessness the Sword Saint felt at the fact that the master to whom he had given his loyalty had disappeared.
 
-The one who held out a hand to him and drew him into a new camp as an ally was Subaru.
+It was Subaru who held out a hand to him and drew him into a new camp as an ally.
 
-Reinhard, who had been rigid with self-reproach and a sense of responsibility, had been struck by Subaru’s desperate persuasion and agreed to offer his sword to Emilia as his new master.
+Reinhard, stubborn with self-reproach and his sense of responsibility, had been struck to the heart by Subaru’s desperate persuasion, and had consented to offer his sword to Emilia as his new master.
 
-Since then the Sword Saint had been the sword of the Emilia camp and had played an enormous part in the Royal Selection as well. The descendant of the Sword Saint who had once sealed away the Witch of Envy had joined the side supporting Emilia, who was scorned as a half-demon. The meaning of that was larger than anyone had imagined.
+Since then, the Sword Saint had been the Emilia camp’s sword, and had played an enormously large role in the Royal Selection as well. The descendant of the Sword Saint who had once sealed away the Witch of Envy had joined the side supporting Emilia, who was scorned as a half-demon. The significance of that was greater than anyone imagined.
 
-And outside matters of the Royal Selection, Reinhard’s presence was a help too.
+And it was not only in Royal Selection matters that Reinhard’s presence helped.
 
-One instance was managing Garfiel, who was defiant despite belonging to the same camp.
+Handling Garfiel, who belonged to the same camp and yet kept pushing back, was one such matter.
 
-“I can’t hold my head up around you and Ram. Otherwise I’ve no idea how many times Garfiel would have flattened me by now.”
+“I’ll never be able to hold my head up around you and Ram. Without you two, I can’t even imagine how many times Garfiel would’ve beaten me to a pulp by now.”
 
-“He would not be so unreasonable as that. It is true that on the surface Garfiel is hard on you, Subaru, but that is the reverse side of acknowledging your ability. Only, your strength is of a kind that is difficult to see at a glance. It is simply taking him a while to accept that.”
+“He surely would not do anything that reckless. It is true that on the surface Garfiel is hard on you, Subaru, but that is the reverse side of his acknowledging your ability. It is only that your strength is difficult to see at a glance. He simply has trouble accepting that.”
 
-“Well, anyone would be annoyed after being blinded with that many tricks in a row. There wasn’t any other hand to play, so I don’t regret it and I’m not sorry.”
+“Well, anybody’d be pissed off at having that many cheap tricks fired off at them and getting smoke blown in their face. There wasn’t any other hand to play, so I don’t regret it and I’m not sorry about it either.”
 
-Shrugging at Reinhard’s defence of him, Subaru thought back over what had happened at the Sanctuary.
+Subaru shrugged at Reinhard’s defense of him and looked back on what had happened at the Sanctuary.
 
-The Sanctuary, where a barrier tied to the tomb made the villagers’ escape impossible. And the threat of the witchbeast, the Great Rabbit, pouring in on it—to break through that problem Subaru had played a great many hands.
+The Sanctuary, where a barrier linked to the tomb had made the villagers’ escape impossible. And the threat of the Witchbeast, the Great Rabbit, avalanching in on top of that—to break through that problem, Subaru had played a great many hands.
 
-Managing Garfiel, who feared the liberation of the Sanctuary and meant to stop Subaru and Emilia and the rest by any means, was something into which he had poured the benefit of Return by Death with his whole soul.
+Garfiel, who feared the Sanctuary’s liberation and meant to stop Subaru and Emilia and the rest whatever it took: dealing with him was a place where he had poured the blessing of Return by Death in with the whole of his soul.
 
-That was, precisely, the beginning of the contract between Subaru and Echidna.
+That was precisely where the contract between Subaru and Echidna began.
 
-Having chosen to take the witch’s hand, Subaru had repeated Return by Death in that Sanctuary beyond anything imaginable, and piled up trial and error of every conceivable kind.
+Having chosen to take the witch’s hand, Subaru repeated Return by Death at that Sanctuary beyond anything imaginable, and piled up trial and error of every conceivable kind.
 
-The result was that Subaru came to know the movements of every single person staying in the Sanctuary, and by putting Garfiel completely outside the loop he nullified his interference at the root.
+As a result, Subaru grasped the movements of every last person staying in the Sanctuary, and by keeping Garfiel entirely outside the net, nullified his interference at the root.
 
-The Trial in the tomb was passed in secret and the barrier undone; Roswaal finished squaring things with Ryuzu and directed the evacuation, and the inhabitants were got out before the Great Rabbit’s threat fell on the Sanctuary.
+The Trial in the tomb was passed in secret and the barrier undone; Roswaal squared things with Ryuzu beforehand and guided the evacuation, and the residents were gotten out before the threat of the Great Rabbit fell on the Sanctuary.
 
-And all the while Garfiel struggled to hold off the hour of liberation bearing down on him, and every scrap of that resistance was suppressed.
+And all the while, Garfiel struggled to somehow hold off the hour of liberation bearing down in front of him, and every last piece of that resistance was smothered.
 
-In the end Garfiel understood the whole of it only after everything was over.
+In the end, Garfiel understood all of it only after everything was over.
 
-Learning that the evacuation of the Sanctuary’s people was finished and that he was too late, Garfiel still fought to stay in the Sanctuary. But the Sanctuary took the Great Rabbit’s assault, and unable to hold out alone the boy was driven to the edge of death. There Subaru and Roswaal saved him.
+When the evacuation of the Sanctuary’s residents was finished and Garfiel learned he was too late, he fought to remain in the Sanctuary even so. But the Sanctuary came under the Great Rabbit’s attack, and the boy could not hold out against it alone; he was driven to the brink of death. There, he was saved at the hands of Subaru and Roswaal.
 
-Insufficient strength, misjudgement, and a matter that had kept a boy’s heart rigid for more than ten years resolved by an outsider, willy-nilly, and outside the loop at that: Garfiel’s resolve was left in tatters.
+His lack of strength, his misjudgment, the circumstances that had hardened the boy’s heart for more than ten years—all of it settled piecemeal by outsiders, and settled with him kept outside the net besides. Garfiel’s ambition was left covered in wounds.
 
-That afterward he turned that gloomy feeling into anger and hated Subaru was only natural.
+That he afterward turned those pent-up feelings into anger and hated Subaru was only natural.
 
-Without Ram and his own older sister Frederica persuading him, Garfiel might not have chosen even the formality of joining the Emilia camp.
+Without the persuasion of Ram and of Frederica, his elder sister, Garfiel might never have chosen to join the Emilia camp even in form alone.
 
-And what became the outlet for Garfiel’s fury was the newly arrived Reinhard.
+And what became the outlet for Garfiel’s fury was Reinhard, the newest arrival.
 
-In the end, what Garfiel could least forgive was presumably his own lack of strength.
+When it came down to it, what Garfiel could least forgive was his own lack of strength.
 
-Garfiel, struggling recklessly to get stronger, had come to know the Sword Saint’s strength as a definite goal, and signs of change were appearing in him little by little.
+Garfiel, thrashing recklessly to grow stronger, had come to know the Sword Saint’s strength as a definite goal, and signs of change were being born in him little by little.
 
-If that continued, then a day might come when he reached the answer he could not reach in the Sanctuary.
+If that went on, a day might eventually come when he arrived at the answer he had not been able to find at the Sanctuary.
 
-“And if he warms up to me a bit along the way, I’ll be satisfied.”
+“And then, if he’d open up to me a little too, I’d be satisfied. That’s about the size of it.”
 
-“What you feel will get through before long. There is no need to rush.”
+“Your feelings will get through to him before long. There is no need to be impatient.”
 
-At Subaru’s modest conclusion Reinhard shook his head as though in consolation. Then the red-haired knight turned his eyes toward the manor.
+Reinhard shook his head as though in comfort at Subaru’s modest conclusion. Then the red-haired knight turned his eyes toward the manor.
 
-“Leave Garfiel to me for a while longer. …If you still have expectations of a man who could not win Felt-sama’s trust.”
+“I would like you to leave Garfiel to me a while longer. …If you still have expectations of me, when I could not even earn Felt-sama’s trust.”
 
-“Don’t get self-deprecating. If I can’t trust you, who can I trust? I’m counting on you.”
+“Don’t go all self-deprecating on me. If I can’t believe in you, who am I supposed to believe in? I’m counting on you.”
 
-“Understood. Then you do what you must do. That is the duty of a First Knight.”
+“Understood. Then you must do what you have to do. —That is your duty as First Knight.”
 
-Into that last sentence alone Reinhard had put a particular feeling.
+Into that last sentence alone, Reinhard had put a special feeling.
 
-A First Knight—in the relation of master and servant, a position permitted only to those bound by the strongest tie of all. Reinhard had not been able to become that to Felt.
+First Knight: a position permitted only to those bound by the strongest bond within a master-and-servant relationship. Reinhard had not been able to become that for Felt.
 
-He did not want Subaru to end that way: that seemed to be what was in it.
+Subaru had the feeling the words carried a wish that he not end up the same.
 
-“Until later, then.”
+“Well then, until later.”
 
-With not a fragment of the sentiment showing in his face, Reinhard clapped Subaru’s shoulder and left the garden. Under his departing feet, on the turf that had been driven in, there was not a mote left of the fight of a moment before.
+Without letting a fragment of that sentiment reach his face, Reinhard clapped Subaru on the shoulder and left the garden. Under his departing feet, on turf that should have been caved in, there was not a speck of the fight of moments before.
 
-Standing on the turf that had gone back to what it was, Subaru made sure Reinhard was entirely out of the garden and let out a sigh.
+Standing on the restored grass, Subaru waited until Reinhard was entirely gone from the garden, and let a sigh spill out.
 
-“Leave Garfiel to me… he says.”
+“Garfiel, I left him to you… huh.”
 
-*A performance quite in the round. You have become a shameless creature yourself.*
+“That was quite a practiced performance,” said the witch’s voice in his head. “You have grown brazen yourself, you know.”
 
-Subaru said nothing.
+He did not deny it.
 
-Again the witch’s voice, breaking their agreement. But Subaru no longer said anything about it.
+Once again he heard the voice of the witch breaking their agreement. But Subaru no longer said anything.
 
-Taking the silence for permission, apparently, Echidna sent her thought-wave through the crystal.
+Perhaps taking that silence for permission, Echidna sent her thought wave across the crystal stone.
 
-*Pitying Garfiel is your privilege. But we discussed the solution to the Sanctuary problem thoroughly, I think. After that many attempts, you chose the best of them. Nobody wounded, nobody killed… in the end every life was saved. Was it not so?*
+“It is your own business if you want to pity Garfiel. But surely we talked the Sanctuary’s problem through thoroughly. After piling up that many attempts, surely we chose the best of them. Nobody hurt, nobody killed… and in the end, every life saved. Is that not so?”
 
-“I know. So I didn’t say anything, did I.”
+“I know that. That’s why I’m not saying a damn thing, am I?”
 
-*Nor is there any need to feel guilt over Reinhard. In the first place, that girl—Felt was never enthusiastic about the Royal Selection. So you offered her a way out with no strings attached. By now she will be living quietly in Kararagi with that old giant of hers.*
+“And there is no need to feel guilt over Reinhard either. To begin with, that girl—Felt—was surely never enthusiastic about the Royal Selection. So we offered her a way out with nothing left dangling behind her. By now she will be living quietly in Kararagi with that old giant.”
 
-Subaru did not answer.
+That one Subaru let stand.
 
-Echidna comforted Natsuki Subaru’s choices carefully, carefully, the way one lifts the edge of a scab.
+Carefully, carefully, as though peeling back a scab, Echidna consoled Natsuki Subaru for his choices.
 
 Garfiel’s stagnation, Reinhard’s anguish—all of it was the result of Subaru’s choices.
 
-Garfiel was still all right. That had been a necessary process for solving the Sanctuary’s problem without a sacrifice. Reinhard was another matter.
+Garfiel was still all right. That had been a process necessary to solving the Sanctuary’s problem without a sacrifice. But Reinhard was another matter.
 
-Separating him from his master had been entirely Natsuki Subaru’s scheme. If the fact of it were known, denunciation and contempt could not be avoided. That was the kind of plot it had been.
-
-But even so—
-
-*You needed strength to fend off the Witch Cult’s malice against Emilia. Nobody is saved by keeping your hands clean. All you did was make the correct choice.*
-
-“Shut up.”
-
-*That Priestella could be saved without an upheaval is also owed to that choice. Against the disaster that fell on that Water Gate City, how much could have been done without Reinhard?*
-
-Subaru had no answer for it.
-
-*Of course, with the strength gathered in that place other means might have driven them off as well. But that in an incident of that size not a single victim was lost and several Sin Archbishops were driven back is unmistakably because you had Reinhard in hand before it began.*
-
-Echidna’s words, piled one on another, seemed to comfort Subaru and went on producing the opposite result.
-
-They were blades of speech that came down again and again in order to justify what he had done.
-
-Cutting Subaru’s heart to shreds was perhaps the real aim, so precisely did the blades of speech carve up Natsuki Subaru’s actions, and his self-deception.
-
-However many times, tens of times, hundreds of times he repeated it, it had not been enough.
-
-He had been overwhelmingly short of power. And that power could never be made up by the experience of a Natsuki Subaru repeating Return by Death.
-
-Memory and experience of the future—there were despairs in this world that those alone could not overturn. Even so, if he had been able to compromise, he might have been able to get over the hard places.
-
-But Subaru could not become strong enough, or weak enough, to permit sacrifices out of care for his own skin.
-
-To accept giving up, to permit compromise, to shut his eyes to a sacrifice, was meaningless.
-
-It meant losing the meaning of stopping putting his own life on the scale and taking the witch’s hand.
-
-So he ran himself ragged to get the necessary strength and to scrape together the necessary force.
-
-And in the end he ensnared the strongest sword there was, Reinhard van Astrea, and made him an ally.
-
-How much trial and error he had piled up to bring about what was needed for it—Felt’s withdrawal from the Royal Selection—he had no energy to tell in full.
-
-Standing against Reinhard and falling before that sword had happened not ten times or twenty.
-
-And in the end, quietly, with not a single person sacrificed, it was achieved.
-
-That result alone was Natsuki Subaru’s salvation.
-
-However badly his heart was wounded, so long as lives were saved—
-
-“There are lives. If there are lives, there’s a future. If there’s a future, there’s hope. If there’s hope, there are possibilities. If there are possibilities—”
-
-*—people are saved. You are right. You are not wrong. I guarantee it.*
-
-“I don’t need your guarantee…”
-
-Warning himself, bracing himself, Subaru said out loud the thing that lay at his own foundation.
-
-The witch affirmed it, understood it, shared it, praised it.
-
-He answered the words with abuse, and it was also a fact that he was saved by them.
-
-Lives. Lives, then.
-
-So long as there were lives, it could be done over again. There were possibilities. Hope could be carried on.
-
-*Sacrifice* meant lives other than Subaru’s. If everything but Subaru’s life—which he had stopped counting into the sum at all—could be protected, then there was value, always, in going on throwing himself at Return by Death.
-
-*Even if the ones I want to save weep, I want to save them.*
-
-That, precisely, was the salvation Subaru had decided to bring about even if it meant taking a witch’s hand.
-
-***
-
-Having taken the witch’s cruel comfort, Subaru left the courtyard.
-
-Reinhard and Garfiel’s morning practice was in fact nothing to do with Subaru’s round.
-
-He had simply happened to pass that scene, and had ended up having to say something.
-
-Subaru’s real round would be carried out from here, in the manor’s library.
-
-“Hey, Beatrice. Mind if I come in.”
-
-The library stood in good order at the far end of the manor’s east wing.
-
-Push open the heavy double doors and the first thing that came pouring out was an overwhelming smell of paper. In a room lit by the faint glow of magic lamps, bookshelves were crammed in until there was hardly space between them, and every one of them was packed solid with thick volumes.
-
-It could fairly be said to hold no fewer books than the Forbidden Library that had once existed.
-
-Which was presumably why.
-
-Knowing perfectly well that this place was not the Forbidden Library she was meant to guard, the girl went on settling here because she saw in it a shred of the place she had belonged to.
-
-Nothing moved.
-
-At the back of the dim room, in one corner of the library, was the figure of a girl with her arms around her knees.
-
-Just inside the door, sitting on the wooden stepladder, had been her fixed position. Because that memory was still vivid, and although the huddled figure had been the longer of the two by now, the wrongness of it went on smouldering in Subaru as a lump that would never dissolve.
-
-Dressed in the same dress as always, Beatrice sat huddled with her forehead pressed to her knees. In that posture, the girl did not stir so much as a finger at Subaru’s presence in the room or at his voice.
-
-Only, that she was not asleep was obvious from the fingers gripping that small body of hers so tightly that they had gone white.
-
-Once Beatrice had met Subaru in ill temper and, even so, called herself the librarian with her head up.
-
-Of that dignified bearing, backed by pride and responsibility, there was no trace.
-
-Subaru narrowed his eyes at the girl and threw away with a blink the feeling that crossed his chest for an instant. Then he made a ridiculously bright smile and pulled the library’s curtains open.
-
-Unlike the Forbidden Library, this place was a space that existed physically. Naturally it had windows, and its door could not become a barrier refusing entry. So—
-
-“Hey, Beako. It’s a fine morning again. There’s a nice wind blowing. How about giving up shutting yourself in a mouldy room and getting out to play?”
-
-She did not move.
-
-“If you don’t want to play outside and get your dress covered in mud, then at least come and eat with everyone. Come down to the dining room like you used to. That much can’t be so hard, can it?”
-
-She did not answer.
-
-The curtains open, sunlight came down through the window into the library.
-
-At that light and at Subaru calling out to her, laughing openly, Beatrice kept her face down and kept her silence. Her arms held her knees and bound the girl in place, and to Subaru it looked as though she were punishing herself.
-
-“Hey, Beako—”
-
-“…Be quiet, for once, I suppose.”
-
-He stopped where he stood.
-
-Unable to watch her like that, Subaru moved to walk over, and Beatrice suddenly spoke.
-
-Her voice was heavy and sunken, and cracked besides. And yet at that tone of voice Subaru could not help feeling relief. Even hearing her voice had become a rare thing lately.
-
-When the days of being utterly sunken and unable to exchange a single word go on and on, even words of refusal and denial connect straight to joy.
-
-Whatever was inside Subaru, Beatrice went on without lifting her face.
-
-“Betty is tired. Betty has given up already, I suppose. She went against Mother’s instruction… broke the contract… and after all that she is still alive… why.”
-
-“Beatrice…”
-
-“If you had abandoned her that time… why did you come to save her, in fact. …Nobody—you least of all, you—is That Person…!”
-
-It was an unfading reproach, an ineradicable resentment, an unpardonable regret.
-
-It was the thought Beatrice had carried alone for four hundred years, and the terrible resolve she had made to let that thought go, and hatred at that resolve being trampled, at having been trampled.
-
-In the Forbidden Library the spirit had resolved to abandon her mission, and contrary to that resolve she had been kept alive.
-
-Living on against her wish, what she had been given was the time of a life with its reason taken out.
-
-The Forbidden Library was lost together with the burning manor, and her place was lost for ever.
-
-And still Beatrice would not forget the fact that she had given up her mission, thrown it aside.
-
-That stayed in the heart of a girl with a strong sense of responsibility as an unhealing wound, cruelly.
-
-So much so that ever since the night the Forbidden Library burned she had been reduced to huddling in a corner of a library, endlessly, weeping and weeping the time away.
-
-Even so—
-
-“Let go! Let go, I suppose! Don’t touch Betty—!”
-
-Unable to watch her make herself smaller, Subaru put his arms around the huddled body.
-
-At the embrace Beatrice’s voice broke upward, and with disgust and anger bare she set her nails into Subaru’s neck. She scratched him without holding back and beads of blood came up in the wound. Even so, he did not let go.
-
-He held the small shaking body as though to comfort it.
-
-But perhaps the one who really wanted comforting by doing that was Subaru.
-
-“Why do you keep coming to see her…! You—you of all people…!”
-
-“As long as you take it out on me like that, I’ll keep coming, however many times. The fire of regret that looks like it’ll never go out now—if you keep letting it out, maybe it goes out someday.”
-
-“It could never go out…! Betty—!”
-
-“I’m glad you’re alive. So I’m waiting for the day you stand in front of me and puff yourself up at me again. That hope’s only there because you’re alive.”
-
-She flinched against him.
-
-When he spent his words gently and as sincerely as he could, Beatrice’s resistance stopped.
-
-Then Beatrice’s face went blank, and she wept helplessly with her mind elsewhere. That was the sign that no more conversation was possible.
-
-Once a fortnight, the exchange of tantrum and vacancy that passed between Subaru and Beatrice.
-
-When he unwound his arms Beatrice pressed her forehead to her drawn-up knees again. To the girl bowed down and shut into her own shell, Subaru could say nothing more.
-
-Subaru’s words still could not open the hard gate of Beatrice’s heart.
-
-Even so, if he went on knocking at the gate this many times, one day it might open. The possibility of believing that is what is called hope.
-
-“…Maybe I should’ve said I was That Person that time, even as a lie.”
-
-Leaving Beatrice and coming out of the library, leaning his back on the door, Subaru said it to himself.
-
-The attack on the manor, and a Beatrice who had put her hope of That Person on Subaru’s existence and had it broken. She had resolved on the end of her long mission, and had had both the frail expectation and the sad resignation broken.
-
-To a girl who had spent four hundred years longing for the coming of That Person, who could take the Forbidden Library off her hands, should Subaru have claimed to be That Person even falsely?
-
-Would her heart then have been kept from being scorched along with the burnt-out Forbidden Library, and have been protected to the end?
-
-*Losing the Forbidden Library is beyond recovery. That the knowledge in it vanished without being handed on is a bitter thing for me too, but it cannot be helped. To you, Beatrice’s life being saved must matter more than the knowledge.*
-
-“You’ve no business saying that. You’re the one person who can’t.”
-
-Echidna, staying in the dream world, argued against a Subaru still snagged on time that had passed.
-
-But was Echidna herself not the one who had entrusted the Forbidden Library to Beatrice and made her spend four hundred barren years?
-
-As the result of the role Echidna had ordered, Beatrice’s heart had frailly shattered.
+Severing him from his liege had been entirely Natsuki Subaru’s scheming. If the truth were known, denunciation and contempt could not be avoided. That was the kind of plot it had been.
 
 And yet—
 
-“If you hadn’t told her to wait for That Person—!”
+“You needed power in order to turn aside the Witch Cult’s malice, aimed at Emilia. Pretty words save no one. All you did, in the end, was make the correct choice.”
 
-*I should like you to wait a moment. That is surely a switching of terms past what is fair. I had reasons of my own, and I needed to do it. Of course, that Beatrice spent a long loneliness for its sake is my responsibility too. But it was never that I set out to force unhappiness on that child. I should like that much understood.*
+“Shut up.”
 
-“Nngh…”
+“That Priestella could be saved without turmoil was thanks to that choice as well. Against the calamity that struck that Water Gate City, how much could you have done without Reinhard?”
 
-Taking Echidna’s counter, Subaru realized he was taking it out on her and shut his mouth.
+Subaru left the question alone.
 
-The witch’s words were right. In the end, Subaru’s blaming Echidna here was only shifting the responsibility for what he himself had not been able to do.
+“Of course, with the fighting strength gathered in that place, driving them off by some other means might have been possible. But that an incident of that scale ended without producing so much as a single victim, and with several Sin Archbishops driven off, was unmistakably because you had Reinhard in your hands before it began.”
 
-“…Who was That Person, in the end?”
+Echidna’s words, laid one on top of another, seemed to comfort Subaru and went on producing the opposite result.
 
-*That, unfortunately, is not for my mouth to reveal. And now that the Forbidden Library is lost there is no meaning in arguing it either. Even if you were to find the person, he would no longer be aware of any of it.*
+They were blades of language, falling on him again and again to justify what he had done.
 
-“*He*—so it’s a man.”
+They landed so precisely that they made him wonder whether their true aim was to tear Subaru’s heart to shreds—those blades of language went on cutting Natsuki Subaru’s deeds, and Natsuki Subaru’s deceptions, to pieces.
 
-*—A slip of the tongue, perhaps? But there is no way whatever to find him. And in any case, if you found him, what would you want? To let him meet Beatrice? Or to punish him in some form? Then on what charge? The man himself has no chance of even being aware of it now, and one cannot judge a person for a crime that does not exist. Besides, you have no leisure for it.*
+However many times, however many tens of times, however many hundreds of times he repeated it, it had not been enough.
 
-At Echidna’s rhetoric, which never let a slip look like a slip, Subaru clicked his tongue.
+He had been overwhelmingly short of power. And that power was something Natsuki Subaru’s experience, gathered by repeating Return by Death over and over, could never make up on its own.
 
-As statements of fact the witch’s words were all correct. He could not find him. He could not judge him. Subaru did not have the time to be occupied with such things.
+Memory and experience of the future—there existed in this world despair that those alone could not overturn. Even so, if he had been able to compromise, he might have been able to get past the hardship.
 
-*Beatrice certainly spent a pitiful stretch of time. But that is no reason for her future to be promised the same. Without meaning to, you said as much yourself.*
+But Subaru could not become strong enough, or weak enough, to allow sacrifices for the sake of his own precious skin.
 
-Subaru said nothing.
+To accept resignation, to permit compromise, to close his eyes to sacrifice: it would all mean nothing.
 
-*Even if she is beaten down by regret now, a time will come when that child is released as well. When it does, someone has to receive her. You, or if not you, someone else can be that someone. That is what being alive makes possible.*
+There would be no meaning left in having stopped setting his own life on the scales and taken the witch’s hand.
 
-It was sophistry.
+So he ran himself ragged, to gain the power he needed, to scrape together the fighting strength he needed.
 
-It was a convenient piece of patching-over.
+And as a result, he entrapped the strongest sword, Reinhard van Astrea, and made him an ally.
 
-But beyond doubt it was also hope.
+Felt’s withdrawal from the Royal Selection had been necessary for that, and how much trial and error he had piled up to make that event real, he had no strength left to tell in full.
 
-What looked like Echidna’s sweet talk was a possibility Subaru had no choice but to believe in.
+He had made an enemy of Reinhard, and the times he had fallen before that sword did not stop at ten or twenty.
 
-So however clearly it showed through that the witch bound to him by contract was only playing with words, Subaru could not deny what she said. He clung to it and leaned on it.
+Even so, in the end, without turmoil, without a single person sacrificed, it was achieved.
 
-On his only accomplice, whose presence kept him always conscious of his sin and would never let him forget it.
+That result alone was Natsuki Subaru’s salvation.
 
-“Parallel lines.”
+However badly hearts were wounded, so long as lives were saved—
 
-*Yes. Parallel lines.*
+“There’s life. If there’s life, there’s a future. If there’s a future, there’s hope. If there’s hope, there’s possibility. If there’s possibility—”
 
-Ending a conversation that way was, in the end, how Subaru and Echidna faced his sin.
+“—people are saved. You are right. You are not mistaken. I guarantee it.”
 
-Entrusting hope to the future, believing there was a road in possibility, waiting for the day the ideal came within reach.
+“I don’t need any guarantee from you…”
 
-However many chances he was given, Subaru would arrive at this place all the same.
+Warning himself, rousing himself, Subaru spoke aloud the thought that lay at his foundation.
 
-Carrying Beatrice, desperate to remain, out of the burning manor; making the girl lose the Forbidden Library, and knowing days of weeping would follow, and wanting her, still, to be alive.
+The witch affirmed it, understood it, shared it, and praised it.
 
-Piling up trial and error, in worlds repeated by the thousand, Subaru had never found a way to save Beatrice with no one dead.
+He answered her words with a curse, and it was also a fact that her words saved him.
 
-And so, growing his own hope for his own consumption, he went on walking, on and on.
+Life. It came down to life.
 
-*Saved.* *Was saved.*
+So long as there was life, he could start over again. There was possibility. Hope could be carried on.
 
-Making those words the fuel of a future, praying for possibility to put out a shoot, again today.
+Sacrifice meant lives other than Subaru’s. He had stopped counting his own in any reckoning at all, and so long as everything but Subaru’s life was protected, there was without fail a value in going on challenging Return by Death, over and over, without pause.
+
+*Even if what I want to save weeps, I want to save it.*
+
+That, precisely, was the salvation Subaru had resolved to achieve, even if it meant seizing the witch’s hand.
 
 ***
 
-“Weeell now, if it isn’t Subaru-sama standing there. On your way back from Beatrice’s?”
+Taking the witch’s cruel comfort with him, Subaru left the courtyard behind.
 
-Subaru stopped where he was.
+Watching Reinhard and Garfiel’s morning practice through to the end was, in fact, an event with no connection at all to Subaru’s daily routine.
 
-A voice was thrown at his back as he walked the corridor, and Subaru stopped on reflex.
+He had simply happened to pass by that particular spot, and had ended up with no choice but to call out. That was all it was.
 
-From the pitch and the tone of it he knew at once who it was. Which was exactly why he regretted stopping, and having stopped, could not very well ignore it.
+Subaru’s real daily routine was about to be carried out in the manor’s library.
 
-Turning around reluctantly, he found the man standing at his ease directly behind him.
+“Yo, Beatrice. Mind if I bother you?”
 
-“Roswaal.”
+The library stood in orderly existence at the very back of the manor’s east wing.
 
-“Yes indeed. Good morning. And Beatrice this morning?”
+Push open the heavy double doors and the first thing that came spilling out was an overwhelming smell of paper. Inside, lit by the vague glow of magic lamps, bookcases were crammed in as though there were no room to spare, and every one of them was packed tight with thick volumes.
 
-“…She talked to me for the first time in a while. Progress remains to be seen; watch this space.”
+It was a collection that could stand comparison with the Forbidden Library that had once existed. That much could be said of it.
 
-“I see. …It appears you were rather badly handled.”
+Which was probably the reason.
 
-At Subaru’s sullen answers, the one who narrowed his mismatched eyes was Roswaal.
-
-His gaze was on Subaru’s neck and his cheek. There the scratches Beatrice’s nails had left a short while before were still raw.
-
-“Unfortunately I am quite unsuited to treating wounds. I doubt I could heal those. The ones who can use healing arts are… Beatrice and Garfiel, and Emilia-sama.”
-
-“The first two are a bit of a stretch. Asking Emilia is… well, I’ll think about it.”
-
-“She would be delighted to heal them if you asked her. Or perhaps having the wound hurt is a comfort to you as you are now.”
-
-Subaru only looked at him.
-
-In place of a Subaru with little to say, Roswaal talked freely, and every point of his tongue was sharp. At the last remark in particular, when Subaru narrowed his eyes, Roswaal shrugged in a clownish way.
-
-The clown’s paint and the outlandish clothes: in shape and in bearing Roswaal was as he had always been, and even so there was one decisively different part.
-
-His way of dealing with Subaru, his manner, and behind them a definite respect.
-
-It was proof that Roswaal had, against his own expectation, recognized Natsuki Subaru’s existence as useful.
-
-“But there is no need to worry. Given time, you will find the breach without fail. Whatever the method, you are a man devoted to seizing the best of the options. If you wish to save Beatrice’s heart, you will surely have that method in hand as well. There is no need whatever to huuurry.”
-
-“You make it sound easy. It isn’t that convenient a business.”
-
-“Modesty. And I do not think it easy either. Only that the fact does not cloud what you have achieved up to now, and nothing more than that.”
-
-Bowing respectfully, Roswaal praised Subaru’s achievements to his face.
-
-As a matter of fact, the only one who knew Subaru’s power to be Return by Death was Echidna, who was in contract with him. But Roswaal knew of a power along the lines of a *redo*, and it was Roswaal who rated the achievements together with that knowledge.
-
-Since Echidna held no power in reality, it would be no exaggeration to declare that in the proper sense the one who rated Subaru highest was Roswaal.
-
-“The Royal Capital, my manor, the Royal Capital again. Then the Sanctuary, Priestella. You have let nothing at all fall, and you are still here today. That is beyond question a result, and beyond question a feat you have accomplished. In time, you will grant my great wish as well. For that I shall spare no cooperation. Please make full use of me.”
-
-“Optimistic of you. …You can’t be sure I’ll dance in your palm.”
-
-“But you want the dragon’s blood. Otherwise that girl—Rem does not wake. So long as that conclusion holds, you will make Emilia-sama the ruler. Will you not?”
-
-At Roswaal’s low, probing look, Subaru glared back with a coldness of his own.
-
-It was a cooperation between two who each held the other’s vital point, standing on dangerous ground.
-
-Roswaal had a purpose he wanted to accomplish using Subaru’s Return by Death, and he meant to steer Subaru into a situation in which he had no choice but to accomplish it.
-
-And Subaru, knowing that design perfectly well, had to advance matters in line with it in order to save the Rem who still slept.
-
-“Come, it will never be a bad bargain. You grant your wish and I grant mine, the wishes we mean to have at any cost. To that end we use each other. It is no more than that.”
-
-Subaru held his tongue.
-
-“My power ought to be useful. For this hour I have spent four hundred years. Just as, to me, your power is.”
-
-Against Roswaal’s certainty Subaru could not argue.
-
-It was an answer that had been out since long before, since he learned of Roswaal’s betrayal in the Sanctuary. For the Royal Selection, and as a means of answering the obstacles that would try to bar the way, Subaru and the rest could not do without Roswaal.
-
-Even supposing he was using Subaru and scheming to grant his own wish.
-
-“If you were a bit more honest about what it is you want, maybe I wouldn’t be this rigid about it and we could actually work together.”
-
-“Regrettably, that will most likely never happen. You will not choose it.”
-
-Roswaal cut off a Subaru trying to come a little nearer for the sake of easing the tension. At Subaru’s round eyes, Roswaal went on with the same uncanny smile.
-
-“The less aware you are of it, the more so. You will always drive forward with all your strength the matter you hold to be of first priority. And should you judge that anything is an obstacle to it, or might become a drag on your feet, you will cut a wish away easily, whatever the circumstances behind it. You can do that; you are able to do that. You have already decided so. Which is why you became my trump card.”
-
-Subaru gave him nothing.
-
-“And what of it? I grant my wish and you grant yours, as we each please. If one of us falls short, that only means the one who fell short did not want it enough.”
-
-“…Yeah. Sure.”
-
-That a mad fixation was what held Roswaal up he already understood. And that where the root of it came from was something the man had no intention of revealing.
-
-Understanding that much, Subaru broke off the conversation with Roswaal and walked away quickly. At that posture, which showed the severance in his heart, Roswaal did not move.
-
-“Ah, that reminds me. Ram is in Rem’s room just now. I mention it for what it is worth.”
-
-Subaru gave no answer, turned the corner, and got out from under his gaze.
-
-***
-
-“Thank you for troubling to come all this way for my unworthy sister, Natsuki Subaru-sama.”
-
-Since the contract in the Sanctuary—or perhaps, more accurately, since the shape of Natsuki Subaru was settled.
-
-Inside the manor and outside it, countless changes had been unavoidable, and among them the change in her might be counted one of the largest.
-
-The one who bent deeply from the waist toward the Subaru who came into the room was a pink-haired maid.
-
-The line above was, beyond any doubt, spoken by Ram.
-
-Her character had been arrogance itself, drawn from the life, and having come through what happened at the Sanctuary and everything since, her attitude toward Subaru had changed beyond recognition.
-
-“However long it goes on, I never get used to that attitude of yours.”
-
-“…Again, I apologize for my former rudeness. My ignorance and thoughtlessness caused Natsuki Subaru-sama a great deal of trouble. But Roswaal-sama and Emilia-sama have instructed me to pay Natsuki Subaru-sama the greatest possible respect, so there will never be anything of the kind again. Please rest easy.”
-
-Without a change of expression, with the perfect deportment of a lady’s maid, Ram answered him.
-
-In that manner there was not a mote of the old familiarity, of the closeness that could equally be called affection. It was a wall—no; a wall can be climbed. What had no method of being climbed was better called not a wall but a separation between worlds.
-
-Ram, who adored Roswaal and respected his way of being. Just as Roswaal had revised his way of dealing with Subaru, the value of Subaru’s existence had changed greatly inside Ram.
-
-The result was her attitude, which counted Subaru as an object of deference.
-
-Turning his eyes away from a Ram like that, Subaru looked at the centre of the room, at the reason he had come here: the blue-haired girl laid on the bed.
-
-Lying on her back, in a form unchanged for more than two years now: Rem.
-
-He had sworn to wake her, and without reaching the certainty of keeping that oath, only time went on leaving her behind, pitilessly.
-
-“Any change in Rem?”
-
-“None. She continues to sleep as before… With so many problems to trouble you, I have no words for my foolish sister making you anxious as well.”
-
-“Don’t put it like that. Rem—thinking about Rem is never, ever a waste. Don’t ever do that again.”
-
-“—Yes.”
-
-At Subaru saying it harshly, Ram answered briefly.
-
-There was no dissatisfaction or objection in it, and no relief or gratitude either. Toward the Rem she called sister, Ram had neither the feeling of it nor the understanding of it. She acknowledged Rem as her sister in form, and inside her, most likely, there was no longer any place for Rem.
-
-Her heart had come to rest entirely and only on her loyalty to Roswaal.
-
-That owed a great deal to the influence of Subaru’s own conduct: to his having gone along with Roswaal’s design and made the choice that severed the wish Ram had held.
-
-If Rem woke, would the place of a sister come back into her heart?
-
-To the sister she had so revered, to the sister she had so doted on, could the two of them go back to being sisters?
-
-“—Ram, sorry, but let me be alone with Rem.”
-
-“…Very good. Please call if you require anything.”
-
-Grinding his teeth at an image that chilled him, Subaru felt fear at being in the same room as Ram. Before the shaking could, miraculously, get into his voice, he drove her presence out of the place.
-
-Fortunately Ram did not argue with what Subaru said; she left only a graceful curtsey and went quietly out of the room. That left Subaru and Rem alone.
-
-“…Rem.”
+Knowing perfectly well that this place was not the Forbidden Library she was supposed to guard, the girl went on settling herself in here anyway, because in it she could see a fragment of the place where she had once belonged.
 
 Nothing came back.
 
-The girl lying on the bed, repeating a breathing that could hardly be called sleeping breath, did not answer. Only the faint rise and fall of her chest and a body that was warm with living blood when touched were the proof of life.
+At the back of the dim room, in one corner of the library, there was the figure of a girl with her arms around her knees.
 
-Coming to this place, taking her hand without fail, and checking that feeble pulse was the whole of what Subaru could do for Rem, and the whole of the comfort Subaru allowed himself.
+Her fixed position had been a wooden stepladder, just inside the door. That memory was still so vivid that although by now she had spent longer huddled on the floor than she ever had up on the ladder, the wrongness of it lingered in Subaru as a knot that would never dissolve, smouldering on and on.
 
-“…Echidna.”
+Dressed in the same unchanged dress, Beatrice crouched with her forehead pushed against her knees. In that posture the girl gave no reaction—not so much as a twitch—to Subaru’s presence in the room or to his voice.
 
-*Rare for you to call me.*
+That she was not simply asleep, though, was obvious from the fingers clamped around that small body, and the force in them, enough to turn them white.
 
-Sitting beside the bed and holding Rem’s hand, Subaru called, and Echidna answered. The witch, who evidently knew both that she was never called and that she began talking without being called, waited quietly for Subaru’s words as he soaked in the tepid water of feeling.
+The Beatrice who used to meet him in a foul mood and yet declare herself the librarian with perfect composure.
 
-Presently ten seconds of silence went by, or perhaps some minutes.
+Of that upright bearing, backed by pride and by responsibility, not a trace remained.
 
-“The way to wake Rem is what you said before, right?”
+Subaru’s eyes narrowed at the sight of her, and with a blink he threw away the feeling that crossed his chest for one instant. Then he made an idiotically bright smile and pulled the library’s curtains wide open.
 
-*Yes. To question the Sin Archbishop representing Gluttony, the cause of her sleep. Though I must say the odds are poor. Finding them is a fearsome undertaking, and even if you caught one, the means of making him talk… if you could only make contact, then a means of making him talk might be easy enough to find with your power.*
+Unlike the Forbidden Library, this was a space that physically existed. Naturally it had windows, and its door could never become a barrier that refused entry. So—
 
-“Yeah, that’s right. That’s it exactly. If finding them and catching them and making them talk wakes Rem, I’ll go at it ten thousand times. And yet…”
+“Hey, Beako. It’s another good morning. There’s a nice wind blowing. Isn’t it about time you quit shutting yourself up in a musty room and felt like getting outside and playing your heart out?”
 
-He could not find them. The Sin Archbishop representing Gluttony, the hateful blasphemer, would not show himself.
+Nothing from the corner.
 
-Even when the Sin Archbishops of Wrath, Lust, and Greed were all gathered in the Water Gate City of Priestella, the one who mattered, Gluttony, had not appeared.
+“If you don’t want to get your dress all muddy playing outside, then at least come eat with everyone. Come out to the dining hall like you used to. That much wouldn’t be hard, right?”
 
-Why, why, why, why, why—
+Still nothing.
 
-“If Gluttony’s no good, what about the Sage’s tower? The Sage, Shaula, who knows everything—”
+The curtains were open, and sunlight poured down into the library through the windows.
 
-*I will say it plainly as a witch. Even if you go to the Pleiades Watchtower, all you will do is make a wasted journey. The Sage will not answer your expectations. More than that, there is even a chance the Sage will not tolerate your existence. A pointless death on a side road is not what you want either.*
+Against that light, and against Subaru’s open, laughing call, Beatrice kept her face down and kept her silence. The arms around her knees stayed wrapped tight around the girl, and to Subaru it looked as though she were punishing herself.
 
-Denied. Denied. Natsuki Subaru’s wish, by the Witch of Greed, carefully.
+“Hey, Beako…”
 
-The Sin Archbishop representing Gluttony could not be found, the Sage’s existence was no help, and it came to a dead end. Then what on earth was he to—
+“…Shut up already.”
 
-*—Which is why you have no choice but to obtain the dragon’s blood.*
+Subaru had no reply.
 
-“With the dragon’s blood I can wake Rem.”
+Unable to keep watching her, he had started to walk over, and it was then that Beatrice suddenly spoke.
 
-*It is a Divine Dragon, after all. With the all-purpose power hidden in that blood, releasing the soul of a girl caught in sleep should be within reach.*
+Her voice was heavy, sunken, and hoarse on top of that. And yet a tone like that was enough to give Subaru a kind of relief. Even hearing her voice had become a rare thing lately.
 
-Echidna’s words were no more than conjecture. But it was conjecture with certainty in it.
+When the days went on and on with her sunk so far down that not one word passed between them, even words of rejection and denial connected straight to joy.
 
-She kept to a posture of avoiding any flat statement, and there was a considerable strength in the witch’s words. So Subaru could believe this was the way to save Rem.
+Heedless of what was going on inside Subaru, Beatrice went on without lifting her face.
 
-The dragon’s blood: one of the treasures Volcanica the Divine Dragon was said to have granted to the Kingdom of Lugunica.
+“Betty is tired. Betty has given up already, I suppose. Going against Mother-sama’s instructions… breaking the contract too… and even after all that, still alive… why.”
 
-It brought abundance to the land, kept every sickness at a distance, and held the possibility of miracles.
+“Beatrice…”
 
-The only one who could make use of it was the being in the most exalted position in the Kingdom.
+“Back then, if you had only abandoned Betty… why did you come to save her. …Nobody—someone like you, you of all people, when you’re not That Person at all…!”
 
-Which is to say, that being was—
+It was a grievance that would not disappear; it was a rancour that could not fade; it was a repentance that would not be forgiven—
 
-“If I get the throne, I can reach it.”
+It was the feeling Beatrice had carried entirely alone for four hundred years, and the terrible resolve she had made to let that feeling go, and hatred toward the trampling of it, toward having been trampled.
 
-*Just so. Which is precisely why you must make her—make Emilia—the ruler.*
+Inside the Forbidden Library, the spirit who had steeled herself to abandon her own mission had, against that resolve, been kept alive.
+
+Living on contrary to her wish, what she had been given was time to live with its reason gone.
+
+The Forbidden Library was lost together with the burning manor, and her place to belong was lost forever.
+
+Even so, Beatrice did not forget the fact that she had given up her mission and thrown it away.
+
+In the heart of a girl who held so strong a sense of responsibility, that fact went on remaining, cruelly, as a wound that would not close.
+
+So much so that ever since the night the Forbidden Library burned down, she had been left with no choice but to huddle endlessly in a corner of a library and spend all her time, all of it, crying.
+
+And even so—
+
+“—! Let go! Let go, in fact! Don’t touch Betty…!”
+
+Unable to watch that shrinking figure, Subaru wrapped his arms around the huddled body and held it.
+
+At the embrace her voice cracked upward, and Beatrice bared her disgust and her fury and set her nails into the side of Subaru’s neck. She raked him without any restraint at all, and beads of blood welled up in the cuts. He did not let go.
+
+He held the small, trembling body as though to comfort it.
+
+But perhaps the one who had really wanted comforting by doing that was Subaru.
+
+“Why do you keep coming to see Betty, I suppose…! You, you of all people…!”
+
+“As long as you keep taking it out on me like that, I’ll keep coming, however many times it takes. Even the fire of regret that looks like it’ll never go out—if you keep spitting it out, maybe someday it goes out after all.”
+
+“There’s no way it goes out…! Not for Betty!”
+
+“I’m glad you’re alive. So I’m waiting for the day you stand in front of me sulking at me again. That expectation exists because you stayed alive too.”
+
+Her breath caught.
+
+Gently, and as sincerely as he could manage, he spent every word he had, and Beatrice’s resistance went out of her.
+
+Then Beatrice’s face went blank, and she sobbed with her mind somewhere else entirely. It was the sign that no more conversation could be had.
+
+Once every two weeks, the exchange of tantrum and vacancy passed between Subaru and Beatrice.
+
+When he unwound his arms, Beatrice pressed her forehead against her gathered knees again. To the girl shut down inside her own shell like that, face lowered, Subaru could say nothing more.
+
+Subaru’s words still could not open the hard gate of Beatrice’s heart.
+
+Even so, if he went on knocking at that gate again and again like this, someday it might open. A possibility he could believe in: that was what hope was.
+
+“…Back then, maybe it would have been better if I could’ve told her I was That Person, even as a lie.”
+
+Leaving Beatrice behind, Subaru came out of the library and leaned his back against the door as he said it.
+
+The attack on the manor, and Beatrice, who had let herself hope that Subaru’s existence was That Person, and had it broken. She had steeled herself for the end of her long mission, and had both that fragile expectation and that sad resignation broken.
+
+For four hundred years the girl had ached for the arrival of That Person, the one to whom she could hand over the Forbidden Library. Should Subaru have passed himself off as That Person, lie or not?
+
+If he had, would her heart have been protected to the end, without being scorched away along with the Forbidden Library that burned down?
+
+“The loss of the Forbidden Library is beyond recovering. That all that knowledge is gone without being passed on is bitter for me too, but there is no helping it. For you, Beatrice’s life being saved ought to matter more than the knowledge.” The witch’s voice came through the crystal stone against his chest.
+
+“You’re the one person out of line saying that. You’re the only one who shouldn’t be able to say it.”
+
+Subaru was still clinging to time already past, and Echidna, who remained in the dream world, argued back at him.
+
+But was Echidna not the very one who had entrusted the Forbidden Library to Beatrice and made her spend four hundred barren years?
+
+As a result of the role Echidna had ordered, Beatrice’s heart had shattered, frail as it was.
+
+And in spite of that—
+
+“If you hadn’t told her to wait for That Person…!”
+
+“Hold on, please. Even making every allowance, isn’t that a substitution of one argument for another? I had my own reasons, and I needed to do it that way. Of course, that Beatrice spent so long a loneliness for its sake is my responsibility too. But it was never that I was trying to force unhappiness on that child. I’d like you to understand that.”
+
+“Guh…”
+
+Taking Echidna’s rebuttal, Subaru recognized that he was taking it out on her, and his words dried up in his mouth.
+
+The witch’s words were right. In the end, Subaru blaming Echidna here was only foisting onto her the responsibility for what he himself had failed to do.
+
+“…So who was That Person, in the end?”
+
+“That, unfortunately, is not something I can reveal from my own mouth. Now that the Forbidden Library has been lost, there is no meaning in arguing about it either. And even supposing you found that person, he would no longer be able to understand any of it.”
+
+“‘He’… so it’s a man.”
+
+“Was that a slip of the tongue? But there is no method whatever of finding him. And to begin with, if you did find him, what would you want to do? Have him meet Beatrice? Or would you want to inflict some form of punishment? On what charge, then. The man himself has no chance left even to be aware of it, and no one can be judged for a crime that does not exist. Besides, you have no free time for that.”
+
+A slip of the tongue, made not to seem like one: Subaru clicked his tongue at Echidna’s rhetoric.
+
+As a matter of fact, everything the witch said was right. He could not find him. He could not judge him. Subaru had no time to spare on occupying himself with any of that.
+
+“Beatrice certainly spent a pitiable stretch of time. But that is no reason for her future to be promised the same. Without meaning to be, you were right in what you said.”
 
 Subaru did not answer.
 
-*Support Emilia, sustain her, save the people you want to save, and make her the ruler. And by obtaining the dragon’s blood, only then can you save Rem.*
+“Even if she is beaten down by regret now, the time will come when that child is released from it. And when that happens, someone has to accept her. That someone can be you, or it can be someone who is not you. That is the possibility of being alive.”
 
-Echidna’s words soaked into Subaru’s brain like poison.
+It was sophistry.
 
-To save Rem, Emilia had to become the ruler. Making Emilia the ruler, granting Emilia’s wish, was one of the purposes Subaru had given himself over to achieving.
+It was a convenient papering-over.
 
-All to the good. Sustaining Emilia connected to saving Rem.
+But without any doubt, it was also hope.
 
-Making Emilia the ruler was in order to save Rem.
+What looked like Echidna’s honeyed words was, all the same, a possibility Subaru had no choice but to believe in.
 
-That Rem was saved as a result was thanks to Subaru’s resolve to want Emilia made ruler.
+So no matter how transparently he could see that the witch he was bound to by contract was merely playing with words, Subaru could not deny what she said. He clung; he let his weight fall.
 
-So—
+On her—his only accomplice, the presence that kept his sin always in front of him and never let him forget it.
 
-*So—*
+“Parallel lines, huh.”
 
-“Stop it, you bastard. …Don’t shake my resolve every time an occasion comes up. Why do you always try to push Emilia down inside me?”
+“Yes. Parallel lines.”
 
-*I mean nothing of the kind, mhm?*
+In the end, finishing the talk that way was how Subaru and Echidna faced their sin.
 
-“That’s not convincing. We’ve been through this exchange over and over, tens of times, hundreds of times.”
+Entrust hope to the future, believe that there is a road inside possibility, and wait for the day the ideal is reached.
 
-As though brainwashing Subaru’s heart, the witch poured her poison in again and again.
+However many chances he was given, Subaru would arrive at this same place all the same.
 
-As if to substitute another purpose for Subaru’s, to make him hold Emilia’s value cheap. But that was a line Subaru could not yield. Cross it and Natsuki Subaru would lose the right to trample on the corpses of himself that he had spent up to now.
+Dragging Beatrice out of the burning manor while she fought desperately to stay, making the girl lose the Forbidden Library, knowing that days of collapsing into tears would follow—he still wanted her alive.
 
-“You’re not supposed to bring your own agenda into it. Whatever you’ve got against Emilia.”
+Piling up trial and error, across worlds he had repeated by the thousand, Subaru had never found a way to save Beatrice without letting anyone die.
 
-*A misunderstanding. Well, however much I say it you will not believe me, so these are parallel lines too.*
+And so, growing his own hope to feed himself with, he went on walking, on and on.
 
-“You’ve got a nerve calling them parallel lines when we’ve repeated the exchange this many times.”
+People are saved. People were saved.
 
-Working with Echidna had this about it: there was no relaxing.
+Making those words his provisions for the future, praying that possibility would put out a bud, again today.
 
-The witch called herself Subaru’s accomplice, and while in fact she contributed to Subaru by lending her intelligence, she also schemed to make use not only of Subaru’s Return by Death but of the very shape of Subaru himself.
+***
 
-Though thanks to her being soft in the endgame, those fangs had never quite got through.
+“Oooh myyy, if it isn’t Subaru-sama theeere. On your way back from Beatrice’s, are you?”
 
-“I’ll get the dragon’s blood. By making Emilia the ruler. But that’s not something I do incidentally while saving Rem. Making Emilia the ruler leads to saving Rem—my first resolve doesn’t change. I don’t get that backward.”
+Subaru said nothing.
 
-*Good grief. I would not complain if you danced to my convenience just occasionally. If you never leave me an opening, a witch cannot save face.*
+A voice had caught at his back as he walked the corridor, and Subaru stopped on reflex.
 
-“Your endgame’s soft. …Or rather, you’re soft at the root, I think. You’re not cut out for playing the villain all the way through. It’s what saves me, mind.”
+From the pitch and the timbre of the voice he knew at once who it was. Which was exactly why he regretted stopping—and having stopped, he could hardly ignore it either.
 
-*I see. I shall take that to heart.*
+He turned around, unwillingly, and the other was standing perfectly at ease directly behind him.
 
-Told the cause of her defeat, Echidna accepted it with startling ease. Even if she tried to make a lesson of it and use it next time, she almost certainly could not.
+“Roswaal, huh.”
+
+“Yes, indeed I am. Good morning. And how were things with Beatrice this morning?”
+
+“…She spoke to me, first time in a while. Well, stay tuned for further progress.”
+
+“I see. …It rather looks as though you were dealt with harshly, dooesn’t it.”
+
+It was Roswaal who narrowed his mismatched eyes at Subaru’s sullen answer.
+
+That gaze was aimed at Subaru’s neck and at his cheek. The scratches Beatrice’s nails had opened a short while ago were still there, painful to look at.
+
+“Unfortunately, I am thoroughly unsuited to treating injuries. It does not look as though I can heal those wounds. The ones who can use healing magic are… Beatrice and Garfiel, and Emilia-sama, though.”
+
+“The first two are a bit of a stretch. Asking Emilia is… well, I’ll think about it.”
+
+“If you asked, she would be delighted to heal you. Or perhaps, for you as you are now, having the wounds hurt is the greater comfort.”
+
+For a moment, nothing.
+
+In place of a tight-lipped Subaru, Roswaal talked on freely, and every thrust of his tongue was sharp. At that last remark in particular—when Subaru’s eyes narrowed at what it said, Roswaal shrugged with a clown’s flourish.
+
+The clown’s paint, the outlandish costume: in shape and in bearing this was the same Roswaal as ever, and yet there was one part of him that was decisively different from before.
+
+The way he dealt with Subaru, his attitude, and behind them a genuine respect.
+
+It was proof that Roswaal had, without meaning to, acknowledged Natsuki Subaru’s existence as useful.
+
+“But there is no need for concern. Given time, you will find the breakthrough without fail. Whatever the method, you are a man wholly devoted to seizing the best outcome. If you wish to save Beatrice’s heart, then surely that method too will come into your hands. There is no need to hurry at aaall.”
+
+“You make it sound awfully easy. It’s not that convenient a story.”
+
+“You are too modest. And besides, I do not think it easy either. Only that the fact does not cloud the achievements you have made until now. That is all it amounts to.”
+
+Bowing reverently, Roswaal praised Subaru’s achievements to his face.
+
+As a matter of fact, the only one who grasped that Subaru’s strange power was Return by Death was Echidna, who stood in a contract with him. But the one who grasped a comparable *do-over* power, and who valued his achievements together with that fact, was Roswaal.
+
+Since Echidna held no real power in the physical world, it was no exaggeration at all to declare that the one who valued Subaru most, in the proper sense of the word, was Roswaal.
+
+“The royal capital, my manor, the royal capital again. Then the Sanctuary, and Priestella. You have let nothing at all slip through your fingers, and you have gone on existing to this day. That is an unmistakable result, and beyond question a feat that you accomplished. In time you will grant my own long-held wish as well, without fail. I shall spare no cooperation to that end. Please make full use of me.”
+
+“Optimistic. …You shouldn’t have any confidence that I’ll dance on your palm for you.”
+
+“But you want the dragon’s blood. Without it, that girl—Rem—will not wake. So long as that conclusion stands, you will make Emilia-sama the ruler. Will you not?”
+
+At Roswaal’s low, probing look, Subaru glared back with a cold look of his own.
+
+It was a partnership between two who each had hold of the other’s vitals, standing on precarious footing.
+
+Roswaal had an aim he wished to accomplish by using Subaru’s Return by Death, and he intended to steer Subaru into a situation where he would have to fulfil it by degrees.
+
+And Subaru, knowing that intention perfectly well, had to move things along in accordance with it in order to save Rem, who was sleeping still.
+
+“Come now, it will never be a bad bargain. You grant yours, I grant mine—the wish each of us means to see granted no matter what. We use each other to that end. That is all it is.”
+
+Subaru held his tongue.
+
+“My power ought to be useful. I have spent four hundred years for this moment. Exactly as your power is, to me, mm?”
+
+Against that certainty of Roswaal’s, Subaru could not argue.
+
+It was an answer that had been out for a long time, ever since he learned of Roswaal’s betrayal at the Sanctuary. Both for the Royal Selection and as a means of countering whatever obstacles tried to block their progress, Subaru and the others could not do without Roswaal’s existence.
+
+Even supposing he was using Subaru, scheming to have his own wish granted.
+
+“If you’d just come out with what you actually want, honestly, for once, maybe I wouldn’t have to be this stubborn about working with you.”
+
+“Regrettably, that will probably not happen. You will not choose it.”
+
+Subaru had tried to meet him halfway, if only to ease the tension a little, and Roswaal cut it off. When Subaru’s eyes went round at what he said, Roswaal, still smiling that unsettling smile—
+
+“All the more so if you are not aware of it. You will always drive forward, with everything you have, on the matter you must give priority to. And if you judge something an obstacle to that, or a possible cause of dragging your feet, then whatever the circumstances, you will cut a wish away without difficulty. You can do that; you find that you can. I have already made up my mind about you on that point. And that is why you became my trump card.”
+
+Subaru gave him nothing.
+
+“Where is the harm in it? I grant mine, you grant yours, each of us as we please. If either of us falls short, it simply means the one whose wish went ungranted did not want it enough.”
+
+“…Yeah. Sure.”
+
+A mad fixation—that this was what held Roswaal up, Subaru already understood. And that where the root of it had come from was something Roswaal had no intention of revealing.
+
+Understanding that much, Subaru broke off the conversation with Roswaal and walked briskly away. At that posture, which announced the severing of the thread between them, Roswaal stayed where he stood.
+
+“Ah, that reminds me. Ram is in Rem’s room just now. I shall mention it, for what it is worth.”
+
+Subaru kept walking.
+
+He gave that no answer at all, and turned the corner, out from under Roswaal’s eyes.
+
+***
+
+“Thank you for going out of your way to come all this distance for my unworthy sister, Natsuki Subaru-sama.”
+
+Since the contract at the Sanctuary—or, more accurately, since the shape of what Natsuki Subaru was had settled into place.
+
+Inside the manor and outside it alike, there had been no avoiding the countless changes that came; and among them, hers might well be called one of the largest.
+
+The one bending deeply at the waist toward Subaru as he entered the room was a maid with pink hair.
+
+That opening remark had come, beyond any mistaking, out of the mouth of Ram. That Ram.
+
+Her character had been arrogance and insolence drawn from life, but after the events at the Sanctuary, and now that she had come through all the various things that followed, her attitude toward Subaru had changed beyond recognition.
+
+“No matter how much time goes by, I’m never gonna get used to that attitude of yours.”
+
+“…Again and again, I apologize for my past discourtesy. Through my own ignorance and lack of awareness, I caused Natsuki Subaru-sama a great deal of trouble. However, Roswaal-sama and Emilia-sama have instructed me to show Natsuki Subaru-sama the utmost respect, so there will be nothing of that kind from now on. Please set your mind at ease.”
+
+Without changing her expression, with the flawless bearing of a lady’s maid, Ram answered him.
+
+In that attitude not a speck remained of the old free-and-easy manner, of the closeness of distance that could just as well be called affection. It was a wall—no. A wall could be climbed. A thing with no method of climbing it was not a wall; a gulf between worlds was the more accurate word.
+
+Ram was devoted to Roswaal and held his way of being in reverence. Just as Roswaal had revised how he dealt with Subaru, the value of Subaru’s existence had changed enormously inside Ram as well.
+
+The result was this attitude of hers, which had made Subaru into an object of reverence.
+
+Turning his eyes away from that Ram, Subaru looked toward the middle of the room—toward the reason he had come here at all, the blue-haired girl laid out on the bed.
+
+Lying on her back, in the same shape she had kept for more than two years now—Rem.
+
+He had sworn to wake her, and without ever reaching the certainty that he could keep the oath, time alone went on mercilessly leaving her behind.
+
+“Any change in Rem?”
+
+“None. She goes on sleeping as before… With so many problems to trouble your head as it is, I have no words for the worry my foolish sister causes you.”
+
+“Don’t talk about her that way. Rem is… thinking about Rem is never, not ever, a waste. Don’t do it again.”
+
+“Yes.”
+
+Ram gave a short answer to the order Subaru laid down so harshly.
+
+There was no discontent in it and no objection, no relief and no gratitude. Toward Rem, whom she called her younger sister, Ram had neither real feeling nor understanding. In form she acknowledged Rem as her sister, but inside her there was, most likely, no longer any place where Rem belonged.
+
+Her heart had come to rest entirely and solely on her loyalty to Roswaal.
+
+That owed a great deal to what Subaru had done—going along with Roswaal’s designs, making the choice that would sever the wish Ram had held.
+
+Even if Rem woke, would the place for a younger sister come back into her heart?
+
+Back to the elder sister Rem had revered so deeply, back to the younger sister Ram had doted on so completely—could the two of them go back to being sisters?
+
+“Ram. Sorry, but let me be alone with Rem.”
+
+“…As you wish. Please call for me if you have need of anything.”
+
+Grinding his teeth at the chilling thought, Subaru had felt fear at being in the same room as Ram. Before the shaking of it could reach his voice—and by a miracle it did not—he drove her presence out of the place.
+
+Fortunately Ram raised no objection to his words; she left nothing behind but a graceful curtsy and went quietly out. With that, the two left in the room were Subaru and Rem.
+
+“…Rem.”
+
+Nothing.
+
+The girl lying on the bed, repeating a breathing that could hardly be called sleeping breath, did not answer. Only the faint rise and fall of her chest, and the warm blood in her body if he touched it, were proof that she lived.
+
+Coming to this place, taking her hand without fail, checking that feeble pulse—that was everything Subaru could do for Rem, and everything of the comfort he allowed himself.
+
+“…Echidna.”
+
+“It’s rare for you to be the one calling me,” came the voice through the crystal stone.
+
+Echidna was answering the call of Subaru, who had sat down at the bedside and taken Rem’s hand. The witch, who seemed perfectly aware both that she was never called and that she started talking without being called, waited quietly for the words of a Subaru soaking in the lukewarm water of his own feelings.
+
+The silence ran on for ten-odd seconds, or perhaps some minutes.
+
+“The way to wake Rem up is what you told me before, right?”
+
+“Yes. Putting the question to the Sin Archbishop representing Gluttony, the one who caused her sleep. Though I have to say the odds of it are poor. Finding them is a task of the utmost difficulty, and even if you caught them, the means of making them talk… if you could manage contact at all, a means of making them talk might be easy enough to find, with your power.”
+
+“Yeah. That’s right. That’s exactly right. If finding those bastards and catching them and making them talk is what wakes Rem up, then I can go at it however many tens of thousands of times it takes. And yet…”
+
+They were not to be found. The Sin Archbishop representing Gluttony, that hateful blasphemer, would not show himself.
+
+Even when the Sin Archbishops representing Wrath, Lust, and Greed had all been assembled in Priestella, the Water Gate City, the Sin Archbishop representing Gluttony, the one who actually mattered, had never appeared.
+
+Why, why, why, why, why—
+
+“If Gluttony’s a dead end, what about the Sage’s tower? Shaula, the Sage, who knows everything about everything, she could…”
+
+“I can tell you this as a witch. Even if you went to the Pleiades Watchtower, all you would do is make a wasted trip. The Sage will not answer your expectations. Worse than that, there is even a possibility that the Sage would not permit your existence. A detour into a pointless death is not what you want either, I should think.”
+
+Denied. Denied. Natsuki Subaru’s wish, by the Witch of Greed, carefully.
+
+The Sin Archbishop representing Gluttony could not be found, the Sage’s existence would be no help, and it came to a dead end. Then what, in the end, was he supposed to do—
+
+“That is why you have no choice but to obtain the dragon’s blood.”
+
+“With the dragon’s blood, Rem can be woken.”
+
+“He is a Divine Dragon, for all that. With the all-purpose power hidden in that blood, releasing the soul of one girl held captive in sleep should be within its reach.”
+
+Echidna’s words were no more than conjecture. But it was conjecture with the look of certainty about it.
+
+Her stance was to avoid saying anything outright, yet there was a considerable strength in the ring of the witch’s words. So Subaru could believe that this, precisely, was the way to save Rem.
+
+The dragon’s blood: one of the treasures the Divine Dragon Volcanica was said to have granted to the Kingdom of Lugunica.
+
+The possibility of bringing abundance to the land, of holding every disease at a distance, of bringing about miracles.
+
+The only one who could make use of it was the being in the most exalted position in the kingdom.
+
+Which was to say, that being was—
+
+“If I get the throne, I can reach it.”
+
+“Just so. And that is exactly why you have to make her—make Emilia—the ruler.”
+
+Subaru gave nothing back.
+
+“Back Emilia, support her, save the people you want to save, and make her the ruler. And then, by obtaining the dragon’s blood, you can save Rem—only then.”
+
+Echidna’s words seeped into Subaru’s brain like poison.
+
+To save Rem, Emilia had to become ruler. Making Emilia ruler, granting Emilia’s wish, was one of the ends Subaru had offered himself up to achieve.
+
+Everything came out perfectly. Supporting Emilia connected to saving Rem.
+
+Making Emilia ruler was in order to save Rem.
+
+That Rem was saved in the end would be thanks to the resolve of a Subaru who had wished to make Emilia ruler.
+
+And so—
+
+“And so…”
+
+“Stop it, you jackass. …Quit shaking my resolve every chance you get. Why do you keep working to knock Emilia down a peg inside me?”
+
+“I have no such intention, though?”
+
+“Not convincing. We’ve repeated this exchange over and over, tens of times over, hundreds of times over.”
+
+As if to brainwash Subaru’s heart outright, the witch poured her poison in again and again.
+
+As if to swap out Subaru’s purpose and make him hold Emilia’s worth cheap. But for Subaru that was a line he would not yield. If he got that wrong, Natsuki Subaru would lose the right to trample the corpses of himself he had sacrificed until now.
+
+“You’re not supposed to put your own motives in. Whatever it is you’ve got against Emilia.”
+
+“A misunderstanding. Well, no matter how much I say it you will not believe me, so this too is parallel lines.”
+
+“You’ve got some nerve, saying that about an exchange we’ve repeated enough times to make it parallel lines.”
+
+There was this about his cooperative relationship with Echidna: he could never let his guard down.
+
+The witch called herself Subaru’s accomplice and did in fact contribute to him by lending him her wisdom, while at the same time scheming to make use not only of Subaru’s Return by Death but of the very shape of what Subaru was.
+
+Though thanks to a certain softness in her endgame, those poison fangs had yet to reach him.
+
+“I’ll get the dragon’s blood. By making Emilia the ruler. But that isn’t a side errand I run on the way to saving Rem. Making Emilia the ruler is what connects to saving Rem; I’m carrying my original purpose through, and that hasn’t changed. That much I don’t get wrong.”
+
+“Good grief. I would not complain if you danced to my convenience once in a while. If you never show me an opening, a witch has no face left to save.”
+
+“Your endgame’s soft. …Or rather, you’re probably soft down at the root. Not cut out for playing the villain the whole way through. Which is what’s saving me, mind.”
+
+“I see. I shall take that to heart.”
+
+Told the cause of her defeat, Echidna accepted it with remarkable readiness. And even if she meant to take it for a lesson and put it to use next time, she probably could not.
 
 Because a nature does not change so easily. It is not a thing that can be changed.
 
-Just as Natsuki Subaru, go as far as he liked, was Natsuki Subaru.
+Just as Natsuki Subaru, however far he went, was Natsuki Subaru.
 
-The Witch of Greed, Echidna, could only ever be the Witch of Greed, Echidna.
+Echidna, the Witch of Greed, could be nothing but Echidna, the Witch of Greed.
 
-One has to live with what cannot be changed for a weapon.
+There was nothing to do but live with what could not be changed, no matter what, for a weapon.
 
-Because in life one has no choice but to play the cards one is dealt.
+Because in life you can only play the hand you are dealt.
 
-“Rem, wait for me. I’ll wake you up without fail. For that—”
+“Rem, wait for me. I’ll wake you up, without fail. And to do it—”
 
 However many times he had to die.
 
 It was a resolve with no exaggeration in it, and a stake far too light to be worth putting up.
 
-However much he threw it away, he went on paying with a life that would not run out. If that eventually connected to her waking, he had no regrets whatever.
+However much of it he threw away, he would go on paying out a life that never ran out. If that eventually connected to her waking, he had no regrets at all.
 
-That alone, that alone, only that, would do.
+Just that, just that, just that much would do.
 
 ***
 
-Beatrice’s library, Rem’s bedroom, and then the last stop of the round.
+Beatrice’s library, Rem’s bedroom, and then the last stop of the daily routine.
 
-Subaru knocked on the closed door of a room in an easy manner. At once a knock came back from inside by way of reply. Not an answer: a knock.
+Subaru gave the shut door of the room an easy, unbothered knock. At once a knock came back from inside, in return. Not an answer—a knock.
 
-Answering that, Subaru knocked again. At once the other side knocked. Not to be outdone, he knocked. Not to be outdone, she knocked. Knock, knock, knock—
+As if to answer that, Subaru knocked again. At once the other side knocked. Not to be outdone, he knocked. Not to be outdone, the other side knocked. Knock, knock, knock—
 
-“Honestly, how long are you going to keep this up! It makes me reaaally impatient.”
+“Honestly, how long are you going to keep this up? It makes me sooo impatient.”
 
-The first patience to run out was the room’s occupant’s.
+The one whose patience gave out first was the owner of the room.
 
-The door opened from inside, and the one who showed her face was a beautiful girl with silver hair and violet eyes—the incarnation of a supreme beauty, matchless, that would not stop enchanting whatever met it.
+The door opened from the inside, and the face that showed itself belonged to a beautiful girl with silver hair and violet eyes—beauty without equal in the world, the embodiment of a supreme loveliness that never stopped enchanting everything it touched.
 
-When Emilia showed her face with reddened cheeks puffed out like that, the loveliness stood out more sharply than the beauty, and Subaru snorted a laugh before he could stop himself.
+And when that Emilia showed her face with her reddened cheeks puffed out, it was her charm rather than her beauty that stood out, and Subaru burst out laughing before he could stop himself.
 
-“Ah, why are you laughing? Honestly, Subaru, you numbskull.”
+“Ah, why did you laugh? Honestly, Subaru, you numbskull.”
 
-“You don’t hear *numbskull* these days. Anyway, Emilia-tan was the one who started knocking back. I only went along with it.”
+“You don’t hear *numbskull* these days. Anyway, the one who started knocking back first was Emilia-tan, wasn’t it. I just went along with it.”
 
-“So that’s how you’re going to put it. Hmph, that’s fine. In that case I just won’t let you into my room.”
+“Oh, that’s how you’re going to put it. Hmmm. That’s fine, I don’t mind. It just means I won’t be letting you into my room.”
 
-At Subaru’s grinning words, Emilia sulked and moved to close the door. Subaru hurriedly stuck his hand into the gap and—
+At the words Subaru delivered with his loose grin, Emilia sulked and started to shut the door. Seeing it, Subaru hurriedly shoved his hand into the gap—
 
-“Owww!”
+“Owwww!”
 
-“Ah! Subaru, are you all right?!”
+“Ah! Subaru, are you all right?”
 
-At Subaru howling melodramatically with his fingers caught, Emilia jumped. She flew out of the room in a panic and seized his right hand where the sharp pain was, and—
+Emilia jumped at the theatrical scream Subaru put up with his fingers caught. She rushed out of the room, seized the right hand he was complaining so sharply about, and—
 
 “Nom.”
 
-“E-Emilia-tan?! Isn’t that a bit bold?!”
+“E-Emilia-tan? Isn’t that a little bold?”
 
-“Ith not that, juth hold thtill a thecond.”
+“Ith fine, jutht hold thtill a thecond.”
 
-Whatever she was saying, the fierceness of an Emilia with her violet eyes narrowed carried the point.
+What she was saying was anyone’s guess, but the force of Emilia with her violet eyes gone sharp overawed him.
 
-Emilia’s thin lips had Subaru’s reddened fingers in them. Inside those soft lips he could feel Emilia’s warm pink tongue tracing gently over the numbing pain in his fingers.
+Her thin lips were closed around the reddened fingers of Subaru’s right hand. Inside those soft lips he could feel her hot pink tongue tracing gently over the numbing pain in them.
 
-At that sensation a lush shiver crawled up Subaru’s spine.
+At the sensation, a creeping, unmistakably sensual shiver ran up Subaru’s spine.
 
-“Mm… all right, I think. Subaru, does it hurt—wait, why is your face bright red?”
+“Mm… that should be all right, I think. Subaru, does it still hurt—wait, why is your face bright red?”
 
-“There are reasons a boy can do nothing about, or you could say a sudden development has thrown me into chaos… no, I’m fine. Thank you very much. I can go on living now.”
+“Reasons a boy can’t do anything about, or maybe just total confusion at an unexpected development… no, I’m fine. Thank you very much. I can keep going on this.”
 
-“—? I don’t really understand, but I’m going to put healing magic on it, all right?”
+“…? I don’t really understand, but I’m going to put healing magic on it, all right?”
 
-At Subaru holding up the licked finger and bowing his head, Emilia looked baffled. But she switched her attention at once and put healing on the finger with a pale blue wave.
+Subaru held up the licked finger and bowed his head, and Emilia’s face went baffled. But she switched over at once and laid healing on that finger of his with a pale blue pulse.
 
-The pain that Emilia’s tongue had eased was completely cured by the healing magic. All that was left was how Subaru would deal with a finger wet with her saliva.
+The pain her tongue had eased was completely cured by the healing magic. All that remained was how Subaru would handle a finger wet with her saliva—that alone.
 
-“Wipe it on my clothes… no, that feels like a waste. But openly licking it is too advanced a move, surely?! And yet if I let this chance go—”
+“Wipe it on my shirt… no, that feels like a waste. But licking it right out in the open would be way too advanced, wouldn’t it…?! Still, if I let this chance go…”
 
-“Ah, sorry. Spit’s dirty, isn’t it. Rub, rub—there, clean.”
+“Ah, sorry. It’s dirty with spit, isn’t it. Rub, rub—there, all clean.”
 
-“Too late—?! It was a time-limited option—?!”
+“Damn it—?! That was a timed dialogue option—?!”
 
-Not noticing Subaru’s devastation, Emilia wiped the finger with a handkerchief and looked pleased with herself. Then her eyes happened on the side of Subaru’s neck and she blinked.
+Oblivious to Subaru’s dismay, Emilia was thoroughly pleased with herself, having wiped the finger with her handkerchief. Then her eyes happened to go to the side of his neck, and she blinked.
 
-There, untreated, were the scratches Beatrice had left. Emilia, sharp-eyed enough to catch it, touched the wound softly with a white finger.
+There, with no treatment done to them, were the scratches Beatrice had left. Emilia caught them at once with her sharp eyes, touched them softly with a white finger, and—
 
-“Subaru, that looks painful. How did you get this?”
+“Subaru, that looks like it hurts. How did you get this?”
 
-“Ah, ah, that? I caught it on something on the way—”
+“Oh—this? This is, uh, I just caught it on something on the way…”
 
-“That’s a lie.”
+“Lie.”
 
-Cutting off the words Subaru had reached for, Emilia said it briefly.
+Cutting off the words Subaru had grabbed for on the spot to paper it over, Emilia said the one word briefly.
 
-She kept her large round eyes wide and stroked Subaru’s wound with her fingers, over and over, and then murmured.
+Her big round eyes stayed wide open as she stroked the wound with her finger over and over, and at last she murmured.
 
 “It was Beatrice, wasn’t it.”
 
-The instant she said it, Emilia’s voice had frozen into something with no feeling in it.
+The moment she said it, Emilia’s voice had frozen into something without emotion.
 
-An instant later, what came surging out of Emilia’s body was an enormous quantity of pure white power. It swept the corridor of the manor at a stroke, and Subaru’s skin was brushed by an air cold enough to burn.
+An instant later, what came bursting out of Emilia’s body was a vast quantity of pure white power. It swept the manor corridor in a single stroke, and a cold that burned stroked over Subaru’s skin.
 
-Feeling the air freeze and make a grinding sound, Subaru scrambled.
+Feeling the air freeze and creak, Subaru said in a great rush,
 
-“Emilia! Emilia, calm down! It’s all right, it’s all right!”
+“Emilia! Emilia, calm down! It’s fine, it’s fine!”
 
-She did not hear him.
+Emilia gave no sign of hearing.
 
-“Emilia! Look at me, I’m here!”
+“Emilia! Look at me, I’m right here!”
 
-“—Ah.”
+There was a small sound.
 
-Forcing his arms out, gathering that slender body roughly against him, he called to her.
+He forced his arms out, hauled her slender body roughly against him, and spoke to her.
 
-He said Emilia’s name at her ear again and again, close enough for his breath to reach her, and shouted with his own face reflected in the violet eyes.
+He said Emilia’s name at her ear over and over, and close enough for his breath to reach her, with himself reflected in those violet eyes, he shouted.
 
-At the voice, the focus of Emilia’s blurred eyes came in and a sound leaked out of her.
+At that voice, the focus came back into Emilia’s blurred eyes, and a sound leaked out of her.
 
-In that instant the cold that had spread as though to swallow the whole top floor of the manor dispersed, and the overwhelming pressure wrapped around them vanished and everything went back as it had been.
+In that instant the cold that had spread almost far enough to cover the manor’s top floor scattered, and the overwhelming pressure wrapped around his whole body vanished as well; everything went back to how it had been.
 
-“That was close. Another second and Reinhard would have come running…”
+“Th-that was close. Any more and Reinhard would’ve come running…”
 
 “I—I just, um…?”
 
-“It’s all right, it’s all right. Emilia-tan is a good girl, a good girl, nothing’s wrong.”
+“It’s fine, it’s fine. Emilia-tan’s a good girl, a good girl, there’s nothing wrong.”
 
-With Emilia’s eyes rolling and the girl sinking straight down where she stood, Subaru sat down with her. He held her head, which had not caught up with the situation, and patted her back over and over to settle her.
+Emilia’s eyes rolled and she sank down flat where she stood, and Subaru sat down with her. He held her head, which had not caught up with the situation, and patted her back over and over to settle her.
 
-Little by little Emilia’s breathing steadied, and she looked timidly up at Subaru’s face.
+Her breathing steadied by degrees, and she looked timidly up into Subaru’s face.
 
-“I—I’m sorry? I went strange again…”
+“I-I’m sorry? I’ve gone strange again…”
 
-“Never mind that. Trouble I get from Emilia-tan isn’t trouble. This is a job I take on because I want it. So relax.”
+“Never mind that. Trouble from Emilia-tan doesn’t count as trouble. This is a role I wanted and took on myself. Relax, all right?”
 
-“…Mm. Yes.”
+“…Mm. Mm-hm.”
 
-At the words Subaru spoke to her, Emilia nodded, though her brows stayed knitted with worry.
+Emilia nodded at the words he spoke to her, though her brows stayed drawn with worry.
 
-Until her heart found peace in the true sense of it, Subaru did not let go of her.
+Until her heart found peace in any true sense, Subaru would not let go of her body.
 
-Emilia’s instability owed itself to the fact that she had not been able to get through the Trial in the Sanctuary.
+Emilia’s emotional instability came out of the fact that she had not been able to overcome the Trial at the Sanctuary.
 
-What she had seen in the first Trial, the one that shows a glimpse of your own past, was never in the end discovered.
+What she had seen in the first Trial, the trial of glimpsing one’s own past, he never did learn.
 
-Only that the merciless memory broke Emilia’s heart to pieces and took away her will to get up. And with it still unsurmounted, the Trial was brought to an end by Subaru’s hand.
+Only that the brutal memory broke her heart to pieces and crushed the will she needed to stand up again. And with her still unable to get past it, the Trial was brought to an end by Subaru’s hand.
 
-Which is perhaps why Emilia’s walking was still shut inside that tomb even now.
+So perhaps Emilia’s steps were still trapped inside that tomb even now.
 
-But however much she refused it or grieved over it, time went on without stopping. And the world, and those around her, and everyone, refused to allow her to stand still.
+But however much she refused it and grieved over it, time went on advancing without stopping. And no one would permit her to stand still—not the world, not the people around her, no one.
 
-So Subaru went on pulling the hand of an Emilia on the point of stopping.
+So Subaru went on pulling the hand of an Emilia on the verge of stopping where she stood.
 
-“I’m sorry, Subaru. I’ve put you to trouble again…”
+“I’m sorry, Subaru. I’ve gone and caused you trouble again…”
 
-“It’s fine. No prob, no problemo. If anything I welcome it.”
+“It’s fine, no prob, no problemo. If anything, it’s more like you’re very welcome to.”
 
-“…Hehe, Subaru, honestly. Mm, thank you. It’s all right, I’ve calmed down.”
+“…Hee, Subaru, really. Mm, thank you. I’m all right, I’ve calmed down.”
 
-After a while in the embrace, Emilia lifted her face out of Subaru’s chest. Her warmth left as she rose smoothly, and Subaru pushed out his lips as though sorry to lose it.
+There was an embrace for a while, and then Emilia lifted her face out of Subaru’s chest. Her warmth left him as she rose smoothly to her feet, and Subaru pushed his lips out, sorry to see it go.
 
-“Shame. I wanted to enjoy Emilia-tan’s softness a bit longer.”
+“Shame. I wanted to enjoy Emilia-tan’s softness a little longer.”
 
-“Um, would that be better? If Subaru says to do that, then I’ll do it.”
+“Um, would it be better if we did? If Subaru tells me to, I’ll do it.”
 
-“No, no, no, it’s fine. The trick with this kind of thing is to hold out at a level that’s slightly not enough; that’s how it lasts. Keep feeding an animal until it’s full and it’s just livestock. Rather than be a pig kept in a pen, I intend to be a wolf that hunts for himself.”
+“No, no, no, it’s fine. With this kind of thing, putting up with a little less than you want is the trick to making it last. Keep feeding something until its belly is full and all you have is livestock. Rather than be a pig kept in a pen, I intend to be a wolf that hunts its own prey.”
 
-“That might be true. I think Subaru is closer to a dog than a pig too.”
+“Maybe so. I think Subaru’s closer to a dog than a pig, too.”
 
-“Pig versus dog is a completely different conversation, though?!”
+“Pig versus dog is a whole different conversation, though!”
 
-Trading nonsense, Subaru was relieved to see Emilia had got her smile back.
+Trading nonsense like that, Subaru was relieved to see Emilia’s smile back.
 
-Fortunately she seemed to have forgotten her agitation over the wound, which was one worry less.
+Luckily she seemed to have forgotten her upset over the wound a moment ago, which was one worry gone.
 
-*Painful to look at.*
+“I can hardly stand to look at that.”
 
 “Shut up.”
 
-“—What?”
+“Huh?”
 
-“Ah, I didn’t mean Emilia-tan. Sorry, talking to myself.”
+“Ah—that wasn’t aimed at Emilia-tan. Sorry, talking to myself.”
 
-At the thought-wave suddenly cutting in, he answered on reflex and startled Emilia.
+He had snapped back on reflex at the thought wave that cut in without warning, and startled Emilia doing it.
 
-The thought-wave through the crystal reached Subaru alone, naturally. And Echidna, who had spat that out with her disgust at the state of the Emilia in front of him quite bare, and the contempt and the mockery in it, reached Subaru alone as well.
+A thought wave through the crystal stone naturally reached no one but Subaru. Echidna, spitting out her open revulsion at the state of the Emilia in front of him—that contempt and that mockery of hers reached no one but Subaru either.
 
-“Sh-should I be quiet? If it’s better for Subaru, I’ll do my best to be quiet…”
+“Sh-should I be quiet? If Subaru would rather I was, I’ll do my best to stay quiet…”
 
-“That’s not it! It’s fine, so let’s talk lots. You can talk to me.”
+“That’s not it! It’s fine, let’s talk lots, okay? You’re allowed to talk to me.”
 
 “…Really?”
 
-Uneasily, Emilia’s violet eyes began to swim. When Subaru nodded, Emilia’s face relaxed with relief and she laid her own hand over Subaru’s.
+Uneasily, Emilia’s violet eyes began to well up. When Subaru nodded, relief came over her face and she laid her hand over his.
 
 “Then tell me, Subaru. What should I do today?”
 
-Subaru did not answer at once.
+The question hung there.
 
-“Yesterday I stayed in my room studying exactly as you told me to. If it’s something Subaru says, it can’t be wrong. So tell me what I should do?”
+“Yesterday I did exactly as I was told and studied in my room the whole time. Whatever Subaru says is right, after all. So tell me what I should do?”
 
-*Do as Subaru says, Subaru won’t be wrong, I trust Subaru.*
+Do as Subaru says, Subaru does not get it wrong, I believe in Subaru.
 
-At Emilia’s words, Subaru had to work at keeping the mask of his smile from coming away.
+At those words of Emilia’s, Subaru had to work to keep the mask of his smile from peeling off.
 
-The smile practised in front of the mirror had its finest hour here. Thanks to it Emilia felt no distrust, and waited for Subaru’s words with her eyes shining with expectation.
+The smile practised in front of the mirror, the sum of all of it, was brought to bear here. Thanks to it, Emilia harbored no distrust and waited for his words with her eyes shining in expectation.
 
-Emilia, having failed to get over the Trial in the tomb, was trying to protect her heart by making it entirely dependent on Subaru.
+Emilia, who had broken down short of overcoming the Trial in the tomb, was trying to protect her heart by depending on Subaru completely.
 
-Which, if one thought about it, was only natural.
+It was natural enough, if one called it natural.
 
-Using the power of Return by Death, Subaru had removed every obstacle that stood in Emilia’s way, perfectly. Taking advantage of the fact that Emilia never went against Subaru’s word, mistaking it for trust earned, he had gone on that way all this time.
+By using the power of Return by Death, Subaru had removed every obstacle standing in Emilia’s way, all of it, perfectly. Taking advantage of the fact that Emilia never went against his word, he had mistaken it for trust earned, and had gone on that way all this time.
 
-He was only able to notice that Emilia’s heart had fixed on Subaru’s existence and gone into a badly unstable state after however many Returns by Death could no longer take him back to the Sanctuary.
+That Emilia’s heart had fixed itself on his existence, and had gone into a terribly unstable state, was something he had only managed to notice after the point where, however many times he used Return by Death, he could no longer get back to the Sanctuary.
 
-Even so, Subaru did not consider this situation the worst.
+Even so, Subaru did not think this situation was the worst.
 
-“All right, a request for Emilia-tan. For today, the same as yesterday—more studying! And whenever we’re going to do something big, I’ll tell you in advance.”
+“All right, a request for Emilia-tan. For today, same as yesterday—carry on with the studying! When there’s something big to do again, I’ll let you know in advance, properly.”
 
-“Like Priestella?”
+“Like Priestella and so on?”
 
-“Right, like Priestella. Until then, build up your strength. Preparing for the crisis by improving yourself is the most important thing for Emilia-tan right now.”
+“That’s right, like Priestella and so on. Until then, build up your strength. Preparing for an emergency by raising yourself up—that is the most important thing for Emilia-tan right now.”
 
-“Mm-hm. Yes, understood, Professor Subaru! I’ll do exactly as I’m told. So—”
+“Mm-hm, yes, understood, Professor Subaru! I’ll do exactly as I’m told. So—”
 
-At Subaru putting on a bit of a comic performance, Emilia joined in with a will. Having received the order with something like a salute, Emilia hesitated over her words at the last.
+Emilia fell in with a will as Subaru put on his faintly teasing performance. Having received her orders with something like a salute, at the last she hesitated a little over her words.
 
 “So—if I do it properly, will you pat my head?”
 
-Subaru did not answer.
+Subaru made no reply.
 
-Looking up at Subaru from under her lashes, Emilia said it uneasily, shyly.
+Emilia looked up at him from under her lashes and said it uneasily, shyly.
 
-At the sight of her Subaru caught his breath, and for one instant there was a stall. Had that instant lasted a few beats longer, it is not hard to imagine despair crossing Emilia’s eyes.
+The sight of her caught Subaru’s breath, and for one instant a stall opened up. If that instant had gone on only a few moments more, it was not hard to imagine despair crossing Emilia’s eyes.
 
-But fortunately Subaru made a smile before it came to that.
+But fortunately, before it came to that, Subaru made his smile.
 
-“Obviously? If anything I’d like to ask permission to touch Emilia-tan’s hair legally myself.”
+“Obviously I will. If anything, I’m the one who ought to be asking, so I can legally touch Emilia-tan’s hair?”
 
-“—? If Subaru wants to touch it, I’ll let you any time—”
+“…? If Subaru wants to touch it, I’d let you any time you like…”
 
-“That’s the point! That’s a reward too, so no. When something good happens, that’s the arrangement. Same as patting Emilia-tan. Okay?”
+“Li-i-ike I said! That’s a reward too, so it’s off limits. When something good happens—that’s the deal. Same as Emilia-tan’s head-pats. Okay?”
 
-“Mm, okay.”
+“Mm, oh-kay.”
 
-At Subaru’s check, thumb up and teeth flashing, Emilia nodded haltingly. Then, unwilling to lose it, she kept her hand laid over Subaru’s a while longer, but—
+Emilia nodded haltingly at the confirmation Subaru gave with his thumb up and his teeth flashing. After that she kept her hand laid over his, reluctant to move it, but—
 
-“Well, I’ll go back to my room.”
+“Well then, I’ll be back in my room.”
 
-“Yeah, I’ll have Petra bring the food up. Let’s eat together.”
+“Yeah, I’ll have Petra bring the food up, so let’s eat together.”
 
-“Yes, I’ll be waiting. Until later, then.”
+“Mm, I’ll be waiting. See you later, then.”
 
-Waving, Emilia went back into the room. Seeing her shortened silver hair sway forlornly, Subaru managed to hold back a sigh right to the end.
+Emilia waved and went back into her room. Watching the shortened silver hair sway forlornly, Subaru somehow held back his sigh right to the end.
 
-Presently the door closed with a sound, and the link between Subaru and Emilia was physically cut.
+Then the door shut with a sound, and the connection between Subaru and Emilia was physically cut.
 
-*Honestly, there is a limit to how ugly a thing can be.*
+“Honestly. There is a limit to how ugly a thing can be.”
 
-Subaru said nothing.
+A moment went by.
 
-The moment Emilia was out of sight Echidna began her abuse. To her words, coated with revulsion, Subaru gave no answer.
+The instant Emilia was out of sight, Echidna began her cursing. To those words of hers, smeared over with disgust, Subaru gave no answer.
 
-Exchanging no words at all: that was the countermeasure he had learned, in his dealings with Echidna, against her harshness toward Emilia.
+Exchanging no words at all: that was the way of handling her when she turned harsh about Emilia, learned over his association with Echidna.
 
-Not speaking, not letting her speak.
+Not to speak, and not to let her speak.
 
-Against a Subaru holding stubbornly to that, the witch understood the futility and stopped opening her mouth.
+Faced with Subaru holding to that stubborn stance, the witch too would grasp the futility and stop opening her mouth.
 
 On the subject of Emilia alone, Echidna was absolutely not to be relied on.
 
-And the relation between Emilia and Subaru looked unchanged from before and had all the same become something else, and there was no time now to put it right.
+And the relationship between Emilia and Subaru looked unchanged from before, and even so had certainly become a different thing, and there was no time now in which to correct it.
 
-*It suits your purposes better to have her be a doll that does as it is told, after all.*
+“Her being a doll that does as she is told is convenient for your purposes, after all.”
 
-Subaru’s throat closed.
+His breath caught.
 
-At the cruel remark his throat closed, and Subaru regretted having reacted.
+The cruel observation closed his throat, and Subaru regretted having reacted at all.
 
-It was a line that ought not to be affirmed, and a line that could not be denied.
+It was a remark that should not be affirmed—but a remark that could not be denied.
 
-By protecting lives, protect the future, protect hope, protect possibility.
+By guarding life, to guard the future, to guard hope, to guard possibility.
 
-And for that, sacrifice the *now* of Emilia’s heart.
+For that, the *now* of Emilia’s heart was being sacrificed.
 
-And that this did not stop with Emilia was something Subaru was aware of.
+And Subaru was well aware that it did not stop with Emilia.
 
 ***
 
-When he declined to join the camp for breakfast together in the dining room, Petra, who held the office of meals, looked disappointed, but she carried food for Subaru and Emilia up to the room.
+When he declined to join the whole camp for breakfast in the dining hall, Petra, who held the office of meal duty, made a disappointed face, but she carried the food for Subaru and Emilia up to the room herself.
 
-Supporting Emilia through several wobbles of the spirit over the meal, and once breakfast was done, Emilia turned obediently to her own desk exactly as Subaru had instructed.
+Through the meal he propped Emilia up the several times her spirit wavered, and once breakfast was over she went obediently to her own writing desk, exactly as Subaru had instructed her.
 
-“I have to do exactly what Subaru says and become a fine ruler.”
+“I have to do just what Subaru says and become a fine ruler, after all.”
 
-Cheering on an Emilia bracing herself for it, Subaru left her room.
+Subaru cheered on Emilia as she braced herself for the day, and left her room.
 
-She stood in for part of Roswaal’s work as lord of the domain, and Emilia’s grasp of the Royal Selection was beyond comparison with when they first met. The results of her effort proved themselves more each day.
+She stood in for a part of Roswaal’s work as lord of the domain, and her knowledge of the Royal Selection was beyond comparison with what it had been when they first met. The fruit of her effort proved itself more with every passing day.
 
 But—
 
-*Whatever she does, at the end she asks for your sanction without fail. She will make a very interesting ruler.*
+“Whatever she does, in the end she always asks for your sanction. She is going to grow into a very interesting ruler.” The voice came through the stone against his chest, into his head and no one else’s.
 
 “Shut up.”
 
-*You have that anxiety yourself. I know you are always wavering over whether it is right to seat that on a throne. And that you have no choice about it.*
+“You carry that unease yourself. I know you are forever wavering over whether that one should be set on the throne as she is. But you have no choice.”
 
-Coming out of Emilia’s room and walking the corridor of the manor, Subaru had Echidna’s poison poured out at him.
+Echidna went on dribbling her poison over Subaru as he left Emilia’s room and walked the manor corridor.
 
-It was a fact that Emilia’s mind had become unstable and that the resolve she had held at the start of the Royal Selection was badly shaken. Even so, she would take the throne of the Kingdom of Lugunica without fail.
+It was a fact that Emilia’s mind had grown unstable, and that the resolve she had begun the Royal Selection with was badly shaken. Even so, she would take the throne of the Kingdom of Lugunica without fail.
 
-Because Natsuki Subaru, and nobody else, would make it so.
+It was Natsuki Subaru, no one else, who would make it so.
 
-Repeating Return by Death, clearing every hardship out of her path, driving off whatever obstacle stood in the way, Emilia’s great ambition would be achieved.
+Repeating Return by Death, clearing every hardship out of her path, driving back whatever obstacle rose in front of her—Emilia’s great ambition would be fulfilled, without fail.
 
-And doing that connected not only to Emilia but to saving Rem.
+And doing so led not only to Emilia, but to saving Rem as well.
 
-Sustain Emilia, save Rem, keep the people close to him away from suffering. That was precisely the future Natsuki Subaru had wished for when he made his contract with a witch, was it not?
+Hold Emilia up, save Rem, keep the people near him away from suffering.—Wasn’t that precisely the future Natsuki Subaru had wished for when he contracted with the witch?
 
-*I’m sorry, Natsuki-san. This is where we part.*
+—It’s a shame, Natsuki-san. But this is where we part.
 
-Subaru’s feet stopped.
+He made no sound.
 
-Suddenly a voice shook not his eardrums but his memory, and Subaru stopped walking.
+Out of nowhere a voice shook, not his eardrums, but his memory, and Subaru’s feet stopped.
 
-He turned and looked around and there was nobody. Then the witch’s bad taste, he thought—but it could not be one of her thought-waves either. It was something else, a call out of memory.
-
-The voice went on.
-
-*I did think of you as someone I owed, Natsuki-san. As a man I owed a great deal, and I wanted to repay it as far as I could.*
+He turned and looked around him, and there was no one. The witch’s bad taste, then—no, it could not be her thought wave either. It was something else, a call out of memory.
 
 The voice went on.
 
-*But watching you decide, I understood. You aren’t asking anybody for help, and more than that, you try to manage every last thing on your own—and you can.*
+—I did think of you as a benefactor, Natsuki-san, for whatever that is worth. Someone I owed a great deal to, someone I wanted to repay as far as I could. That is how I felt.
 
 The voice went on.
 
-*So this is my way of repaying you. You’ll probably be desperate to protect everybody around you, the whole lot together, so I’ll take myself off the list.*
+—But watching the decision you made, I understood. You are not asking anyone for help; more than that, you try to handle every single thing by yourself, and you manage it.
 
 The voice went on.
 
-*Well then, goodbye, Natsuki-san. Look after yourself.*
+—So this is my way of repaying what I owe. You will probably be desperate to protect everyone near you, all of them together, so I have decided to step down.
 
 The voice went on.
 
-*I did think of you as a friend.*
+—Well then, goodbye, Natsuki-san. Take care of yourself.
 
 The voice went on.
 
-*Though you didn’t, I suppose.*
+—I thought of you as a friend, you know.
 
-“Hah!”
+The voice went on.
 
-The instant the last of it rang in his head, Subaru slammed his fist into the wall with everything he had. A hard sound went down the corridor and Subaru’s knuckles split painfully.
+—Though you did not, I expect.
 
-Blood seeping through his fist, Subaru breathed roughly and gripped his head with his other hand.
+“—Kh!”
 
-That had been, unforgettably, what Otto Suwen left behind him.
+The instant the last words rang through the back of his skull, Subaru drove his fist into the wall with everything he had. The hard sound went ringing down the corridor, and his knuckles split open, painfully.
 
-After the Sanctuary, after driving off the witchbeast the Great Rabbit, after Subaru carried Beatrice out of the burning manor and came through all of it on his own experience alone, Otto had said that and left the house.
+With blood seeping through his fist, Subaru let out a ragged breath and seized his own head with his other hand.
 
-His back as he went was still there, more than a year later, and would not go away.
+That had been—he would never forget it—the words Otto Suwen had left behind him.
 
-It was as though it reproached the Subaru who had chosen to save everything.
+After the Sanctuary, after the Witchbeast the Great Rabbit was driven off, after Beatrice was carried out of the burning manor, with Subaru having come through all of it on nothing but his own experience, Otto had said that and gone from the manor.
 
-*And yet you did nothing to stop him. In fact, one fewer person to protect must have been fortunate for you as well.*
+His back as he went—more than a year had passed since then, and it would not disappear.
 
-“No. That’s not why I didn’t stop him. I just respected what he wanted. He had no reason to stay here in the first place.”
+As though it were reproaching Subaru for having chosen to save everything.
 
-Buying his cargo, and repaying being rescued from the Witch Cult.
+“But you did not stop him, either. In fact, having fewer people to protect must have been a piece of luck for you as well,” came Echidna’s voice through the stone.
 
-But as for the debt, it was settled the moment he flew the dragon carriage and helped save an Emilia who should have been blown up by a timed device.
+“No. It’s not that I didn’t stop him for some calculating reason like that. I just respected what he wanted. He was a guy who had no reason to stay here in the first place.”
 
-As for the cargo, that too was settled the moment he was handed an appropriate sum.
+The purchase of his cargo, and repaying the debt for having been rescued from the Witch Cult.
+
+But as for the debt, the lending and borrowing had ended at the point where he raced his dragon carriage out and helped save Emilia, who was otherwise to have been blown up by a timed device.
+
+As for the cargo, that too came out even at the point where a fitting sum was put in his hands.
 
 Otto Suwen had no reason at all to cooperate with the Emilia camp.
 
-For him to stay here without such a reason, there would have to be some reason of his own to stay greater than his reason to leave and go on being a travelling merchant.
+If he were to stay here without such a reason, it could only stand if this place offered him, for himself, more reason to remain than going out to go on being a travelling merchant.
 
-So Subaru did not stop the man who had decided to go. And Otto’s Divine Protection of Soul Language, useful as it was, could not be called indispensable to winning the Royal Selection.
+So Subaru had not stopped him when he decided to leave. Besides, Otto’s Divine Protection of Soul Language had been useful, but it could not be called essential to winning through the Royal Selection.
 
-In the first place, staying involved with the Emilia camp could not be cleared of danger from two directions, the Royal Selection and the Witch Cult. Leaving was better for Otto.
+And to begin with, staying entangled with the Emilia camp carried a danger that could not be wiped away, from two directions: the Royal Selection and the Witch Cult. Leaving here was better for Otto.
 
-He had heard nothing of him since, but they had known each other about two weeks. It was not much of a connection.
+He had heard no rumour of him since, but it had been an acquaintance of barely two weeks. Not much of a connection.
 
-There were other people for whom Natsuki Subaru had to throw his life away.
+There were other people Natsuki Subaru had to throw away his life to protect.
 
-He stood there a moment.
+A moment went by with nothing in it.
 
-Grinding the dripping blood under his shoe, Subaru shook his head and set off again.
+Grinding the dripping blood under the sole of his shoe, Subaru shook his head and started walking.
 
-Lately there was far too much of this, his thinking being forced by things that could not be helped. Irritating. Infuriating. And above all, Echidna showed signs of enjoying it.
+Lately there was far too much of this, his thinking being violated by things nothing could be done about. Irritating. Infuriating. And above all, there were signs that Echidna enjoyed it.
 
-There were countless things to think about. He had no leisure to be tangled up in the inside of his own head.
+There were countless things to think about. He had no leisure to be tangled up inside his own head.
 
-The optimum, the best, the finest, the highest, the greatest, had to be chosen.
+The optimal, the best, the finest, the highest, the greatest—those were what he had to choose.
 
-And even so—
+And yet—
 
-He kept his face down.
+Nothing followed it.
 
-Walking the corridor fast, Subaru got back to his own room. His face as it was now could not be allowed to be seen by anyone, even by accident.
+Walking fast, Subaru got through the corridor and back into his own room. His face as it was now could not be seen by anyone, not even by accident.
 
-Natsuki Subaru was calm, rational, optimistic, no different from usual.
+Natsuki Subaru was calm, and rational, and optimistic, and no different from usual.
 
-Everyone in the manor had to be made to believe he was that way.
+Every last person in the manor had to be made to believe he was that.
 
-Otherwise he could not protect what he wanted to protect—
+Otherwise he could not protect even what he wanted to protect—
 
-“Oh dear. It looks as though you have come back in rather a hurry.”
+“Oh my. You have come back looking rather flustered.”
 
-The moment he entered the room and locked the door behind him, a voice from inside made Subaru look up.
+The moment he stepped in and turned the lock behind his back, a voice from inside the room brought Subaru’s face up.
 
-Taking in that excessive reaction of his, the woman in black seated on the bed smiled bewitchingly and pushed her long braided black hair back with a hand.
+Watching that excessive reaction of his, *the woman in black*, seated on the bed, smiled charmingly and gently swept back her long black hair, worn in a braid.
 
-“I came back precisely on time, so being glared at like that is rather awkward.”
+“I came back exactly on time, so being glared at like that is rather troubling for me.”
 
-“Elsa.”
+“—Elsa, huh.”
 
-“Yes, quite. Elsa Granhiert, the Bowel Hunter, come running in obedience to my master’s orders. Was I in the way?”
+“Yes, quite so. Elsa Granhiert. The Bowel Hunter. In obedience to my master’s orders, I have hurried here as you see.—Have I come at a bad time, I wonder?”
 
-Tilting her head with a glossy little gesture, she was a beautiful woman in black that showed off a woman’s body without stinting—alluring, and giving off the beauty of a venomous snake: the killer Elsa.
+She said it and tilted her head with a lustrous little gesture: a beauty in black clothing that displayed her womanly body without the least reserve—bewitching, and giving off the good looks of a venomous snake, the killer Elsa.
 
-Subaru had got past his first surprise at a woman who had come round ahead of him into his bedroom without sound or presence, and now took it easily enough.
+The woman had got ahead of him into his bedroom without a sound or a sign of her presence, and Subaru’s first surprise had long since passed, so he took it in his stride.
 
 Naturally. She was not an enemy. Not an ally he could open his heart to, but an ally all the same.
 
-Because—
+After all—
 
-“I went to the trouble of hauling you out of a burning house to save you. You work for it accordingly.”
+“I went to the trouble of dragging you out of a burning manor to save you. You’re going to put in work for it.”
 
-“I know. It isn’t as though I have any complaint about you as my present employer. I’ll choose my commissions within the range of what doesn’t offend my tastes, but… so far I’ve nothing to complain of.”
+“I understand. It is not as though I have any dissatisfaction with you, my current employer. I do let myself pick my commissions within the range of what does not go against my tastes, but… so far, I have no complaint.”
 
-Drawing the kukri set at her hip and showing off its dull shine, Elsa smiled.
+Drawing the kukri knife fitted at her waist, showing off its dull gleam, Elsa laughed.
 
-At present she had been offered a role as the camp’s back-room hand.
+At present she had been offered a role cooperating with the camp from behind the scenes.
 
-Emilia, the head of the camp and a symbol who could not be soiled.
+Emilia, the head of the camp, a symbol who could not be allowed to be soiled.
 
-Reinhard, who as the Sword Saint held an unshakeable reputation in the open.
+Reinhard, who as the Sword Saint held an unshakable reputation in the open.
 
-And Natsuki Subaru, who had stopped and come through crisis after crisis with zero casualties.
+And Natsuki Subaru, who had held back and come through crisis after crisis with zero casualties.
 
-In place of Subaru and the others, unable to move freely under such bright reputations, Elsa had a good many chances to put her hands into dirty work. Though dirty work did not necessarily mean the content was contemptible—
+Beneath bright reputations of that kind, Subaru and the others could not move freely, and in their place Elsa had a great many opportunities to dirty her hands. Of course, dirty work did not necessarily mean the content of it was contemptible—
 
 “So, how did it go?”
 
-“I’m sorry to say Gluttony didn’t seem to be at the base you told me about. All that was there was a rabble of Witch Cultists… I set every last one of them free, mind.”
+“I am sorry to say there seems to have been no sign of Gluttony at the base you told me of. There was nothing there but a rabble of Witch Cultists… though I was allowed to do as I pleased with every last one of them.”
 
-“Right. You can do as you like with them. …But another miss.”
+“Yeah. That part you can do as you like with. …But a miss, huh.”
 
-At Elsa’s report as she licked her red-wet lips, Subaru grimaced and let out a breath.
+Elsa licked her lips, wet with crimson, as she made her report, and Subaru grimaced and let out a breath.
 
-A miss; again he could not reach. He had played hand after hand to catch the Sin Archbishop representing Gluttony, and however he struggled he could not reach the man.
+A miss; out of reach again. He had made move after move to capture the Sin Archbishop representing Gluttony, and however he struggled, he could not reach him.
 
-“So all I’ve got is Greed killed.”
+“So in the end all we managed to kill was Greed.”
 
-“And Wrath is in hand. I’d have called that a good result, though it may not be to you.”
+“And Wrath has been taken alive. I would call that a fine result, but perhaps it is not one to you.”
 
-“…Anyway, I’ve got your report. Wait around somewhere for a while. I’ll get in touch when I’ve got something to ask.”
+“…Anyway, I’ve got the report. For now, go back to standing by wherever suits you. When I’ve got something to ask of you, I’ll get in touch from this end.”
 
-“I see. Then I shall be waiting.”
+“I see.—Then I shall be waiting.”
 
-Subaru did not take up her words; he simply gave that instruction quickly. Taking it, she stood without appearing to mind and made for the window.
+Subaru did not take up what Elsa said, giving her only that much, and quickly. She took it without any particular sign of minding, stood up and headed for the window.
 
-Subaru’s room was on the third floor of the manor, so she had presumably come in by the window. Acrobatics of that order were nothing to be surprised at from her—
+Subaru’s room was on the third floor of the manor; had she come in by the window, then? Not that acrobatics on that scale would be any surprise at all from her, but—
 
 “Ah, wait, Elsa. There’s something I want to ask.”
 
-“—? What might that be? I don’t understand difficult things.”
+“—? What might that be, I wonder. I am no good at difficult things.”
 
-“It’s nothing much. If you came here from outside… what was the weather like on the other side of the forest? Was it all right for rain?”
+“It’s nothing much. If you came here from outside… what was the weather like beyond the forest? Rain and so on, was it all right?”
 
-“The weather? Yes, there was no trouble with it. The cloud is a little thick, but I doubt there’s any worry of it breaking. What of it?”
+“The weather? Yes, there was nothing the matter with it at all. The cloud is a little thick, but there is probably no fear of it turning. What of it?”
 
 “No…”
 
-Subaru cocked his head and looked at the Magic Hour Crystal of his room. The time was already the Hour of Fire—past seven by the sun, well past midday.
+Subaru cocked his head and looked at the Magic Hour Crystal in his room. The time had already gone past the Hour of Fire, seven by the sun, and it was already past the middle of the day.
 
-Having checked that much, Subaru walked over to Elsa, who had a foot on the window frame.
+Having confirmed that much, Subaru walked over to Elsa, who had a foot up on the window frame, and—
 
-“Something’s come up I want to ask you. Take my head off with that knife.”
+“I’ve got something to ask of you after all. —With that knife, cut off my head.”
 
-“—You haven’t gone mad, I take it.”
+“—You have not gone mad, have you, I wonder.”
 
-“I’m saying it in perfect sanity. I’m asking because it’s necessary.”
+“I’m saying it in perfectly sound mind. I’m asking because it’s necessary, that’s all.”
 
-At Subaru’s statement Elsa’s eyes went round, which was rare for her, and then a ferocious air came pouring out of her. Bathed in it, Subaru’s bearing did not alter in the slightest.
+Elsa’s eyes went round at what Subaru said, which was rare for her, and then a savage air came pouring out of her. Even standing in it, Subaru’s bearing did not change in the slightest.
 
-At his boldness, Elsa shrugged.
+At how boldly he stood there, Elsa shrugged.
 
-“Thinking about it ordinarily, a person whose head is taken off generally dies.”
+“Thinking about it in the ordinary way, a human being whose head is cut off generally dies.”
 
-“I’d put myself in that category too. Don’t know about you.”
+“I figure I fall into that category too. Don’t know about you.”
 
-“I think I’d die if my head came off as well. …Are you truly certain?”
+“I believe I would die as well, if my head came off. …Are you truly sure?”
 
-“I said it when I first saved you. One thing, unconnected to any commission, that you’d do as I said. This is that time.”
+“I told you at the start, when I saved you. —One thing, unrelated to any commission, and you’d do as I said. This is that time.”
 
-At Subaru pressing the request a second time, Elsa’s eyes narrowed. Then she took her own weapon, the kukri, in hand and spun the sharp blade over in her palm.
+At Subaru’s manner as he asked it a second time, Elsa’s eyes narrowed to a slit. And then she took up the kukri knife, her own chosen weapon, and spun the keen blade around in her palm.
 
 “Any last words?”
 
-“Don’t make it hurt.”
+“Don’t make it hurt, okay?”
 
-She waited.
+Elsa did not answer.
 
-“Ah, and one more—you can do as you like with my bowels afterward, but keep your hands off the people in this house. Well, that’s why I’ve got Reinhard here—”
+“Ah, and—you can do what you like with my bowels once I’m dead, but keep your hands off the people in this manor. Well, that’s why I put Reinhard—”
 
-Before he could finish the line, Elsa’s arm had cut the air.
+Before he could finish saying it, Elsa’s arm had already cut the air.
 
-For one instant Subaru’s view turned neatly over. Looking around the room as he spun, he saw blood thrown across the room he knew so well, and—
+For an instant Subaru’s field of vision turned neatly over. Spinning around and around, taking in the room as it went, he saw the blood flung across the bedroom he knew so well, and—
 
-*Ah—sorry about the cleaning, Petra.*
+*Ah—the cleaning up. Sorry about that, Petra.*
 
-—and thinking that, Subaru’s life snapped out.
+—and thinking that, Subaru’s life went out with a snap.
 
 ***
 
-Waking from the hollow dream, Subaru always tasted a feeling of not being able to breathe.
+—When he woke from the hollow dream, Subaru always tasted a suffocating feeling.
 
-But release from it was quick this time.
+But this time release from it came quickly.
 
-Presumably because Natsuki Subaru had been reconstructed in some form other than waking from sleep.
+Probably because Natsuki Subaru had been reconstituted in a form other than waking out of sleep.
 
-He came up hard.
+A blank.
 
-Throwing his upper body upright roughly, Subaru put a hand to his sweating forehead. What was on it was less night sweat than the oily sweat of a man dragging the shock of his own death behind him.
+Throwing his upper body upright with no care for it, Subaru put a hand to the sweat beading on his forehead. The coldness of it was less night sweat than the greasy sweat of a man still dragging the shock of dying with him.
 
-At any rate, Subaru’s body was on the sofa in his own room, and sunlight came in at the window.
+In any case, Subaru’s body was on the sofa in his own room, and sunlight was slanting in through the window.
 
-“Morning, then.”
+“Morning, huh.”
 
-Touching the neck that ought to have been cut through, Subaru got slowly to his feet. He turned his head, made sure it did not carelessly fall off onto the floor, and checked the time by the Magic Hour Crystal above the door.
+Touching the neck that ought to have been severed, Subaru got slowly to his feet. He twisted it, checking that his head did not carelessly fall to the floor, and made sure of the time by the Magic Hour Crystal above the door.
 
-The faintly green crystal showed that the time was early morning.
+The crystal, glowing faintly green, showed that the time was early morning.
 
-The question was *which* morning it was.
+The problem was *when* this morning was—
 
-He put his hand to it.
+There was no answer to that.
 
-To find out, Subaru touched his pendant. The black crystal on its chain was something like a pass connecting Subaru’s reality to the castle of dreams.
+To make sure of it, Subaru touched his pendant. The thing, a black crystal stone strung on a chain, was something like a pass connecting Subaru’s reality with the dream castle.
 
-Heat and a pulse flowed in from the crystal gripped in his palm. When that and Subaru’s heartbeat came into agreement, what arrived was white light, and the proof of the world changing over.
+Heat and a pulse flowed in from the crystal stone gripped in his palm. When it matched Subaru’s own heartbeat, what came was white light and the proof of a world switching over.
 
-He opened his eyes.
+Nothing.
 
-When he opened his eyes Subaru was standing, once again, in the middle of that immense grassland.
+When he opened his eyes, Subaru was standing once again in the middle of that vast grassland.
 
-Turning, he saw the hill, and under the parasol beside the flower garden he saw the black-clad witch at the white table tilting her cup elegantly.
+Turning, there was the hill, and beneath the parasol right beside the flower garden he could see the witch in black at the white table, tilting her cup elegantly.
 
-He went up the hill and over to the witch.
+He went up the hill, toward the witch.
 
-“Hey, what day is—”
+“Hey, today’s…”
 
-She did not answer.
+Silence.
 
-He put his hands on the table and snapped at a witch continuing her elegant tea time. But she answered nothing at all and only pointed, quietly, at the seat opposite.
+He put a hand on the table and snapped at the witch, who went on with her elegant tea time. But she answered none of it, and only pointed quietly at the seat opposite.
 
-There was an empty chair and a cup of tea poured for the guest. And that was the minimum condition she had laid down for taking part in the tea party.
+What was there was an empty chair, and a cup of tea brewed for a guest. And that was the minimum condition she had put to Subaru for taking part in the tea party—
 
-“Fine, I’ll drink it, I’ll drink it, all right!”
+“Damn it, I’ll drink it, all right? I’ll drink!”
 
-Clicking his tongue, he seized the cup and poured the contents down his throat at one go. At once, at the heat of freshly made tea, his eyes bulged, and—
+Clicking his tongue as he grabbed the cup, Subaru poured the contents down his throat in one go. Instantly his eyes flew wide at the heat of the freshly brewed tea, and—
 
-“Gobwuh—?!”
+“Gbwah—?!”
 
-“Whaaa?! Wait, wait! Surely that is going too far even for you?”
+“Wahh?! Hold on, hold on! Don’t you think that is a little much, even for you?”
 
-“Shut up! It’s you playing the difficult witch and making me go through fiddly procedures that gets us—kaff, gaff, bwuff!”
+“Shut up! This is what happens when you go playing the difficult witch and making me follow a load of troublesome steps—gehk, hack, bwuh!”
 
-At Subaru choking with tea coming back up, even Echidna got out of her chair in a great hurry. Then she put a hand on Subaru’s back and went on rubbing it until the coughing settled.
+Even Echidna leapt up out of her seat in a rush at Subaru choking with the tea coming back up. Then she laid a hand on his back and went on rubbing it until the coughing settled.
 
-Then, after Subaru had hacked away for a while—
+And after Subaru had gone on hacking and coughing for a while,
 
-“Ah—the tea?”
+“Uh, the tea?”
 
-“Hah, never mind it this time. I would rather not have another carefully poured cup spat out at me. And it seems unkind to leave the table dirty besides.”
+“Haah. It is fine this time. Having tea I went to the trouble of brewing spat out again would be more than I could take. And the table, too—leaving it dirtied is a pity for it.”
 
-Wiping his mouth, Subaru moved to start over, and Echidna shook her head.
+Wiping his mouth, Subaru made to start the whole thing over, and Echidna shook her head.
 
-The witch looked at the table dirtied with the tea Subaru had spat out, and snapped her fingers lightly. The table came undone as though melting, turned to dust, and vanished.
+The witch looked at the table dirtied by the tea Subaru had spat, and lightly snapped her fingers. At that the table came undone as though melting, turned to dust, and vanished.
 
-“Good grief, some of it reached the chair as well. There have been very few people who made me hold a conversation standing… you are a sinful man.”
+“Good grief, some of it caught the chair as well. There have not been many people who could make me stand and talk… you are a sinful man.”
 
-“I choked and spat, that’s all. Never mind that, this is important.”
+“All I did was choke and throw up. —Never mind that, there’s something important.”
 
-Cutting off Echidna’s teasing, Subaru raised a finger.
+Cutting off Echidna’s teasing words, Subaru raised a finger.
 
-There was one thing, and one thing only, he had to confirm.
+There was one thing he had to make certain of, and only one.
 
-“What day is it? The fourteenth of the month of Kisdom. Am I right?”
+“What’s today? The month of Kisdom, the fourteenth… that’s right, isn’t it?”
 
-She did not answer at once.
+She said nothing.
 
 “Echidna?”
 
-“I was only making you wait a little. Rush a thing too hard and it runs away, you know.”
+“I was only teasing you a little. If you are too impatient, the matter will run away from you.”
 
-“Echidna.”
+“—Echidna.”
 
-He had no time to keep company with the witch’s games. At Subaru’s words Echidna shrugged.
+He had no time to keep the witch company in her games. At Subaru’s word Echidna shrugged, and—
 
-“You are correct. You may rest easy. Your *death* pulled you back to the morning of the same day. The starting point this time seems to have been fixed on this morning. Were you certain of it?”
+“You are right. You may rest easy. Your *death* pulled you back to the morning of the same day. This time the starting point seems to have been fixed to this morning. Did you have some certainty of it?”
 
-Answering Subaru’s question, Echidna turned one back on him.
+Answering Subaru’s question, Echidna turned one back on him instead.
 
-Subaru, meanwhile, was relieved to have it confirmed that the Return by Death had put him at the morning of the same day. And in that state of mind he shook his head at Echidna’s question.
+Subaru, for his part, was relieved to have it confirmed that his Return by Death had landed on the morning of the same day. And in that same mood he shook his head at Echidna’s question.
 
-“No, I wasn’t certain of anything. Worst case I thought I’d go back to the last save point.”
+“Nah, no certainty in particular. Worst case, I figured I’d go back to the previous save point.”
 
-“The last would be two months ago. That was a very decisive thing to do.”
+“The previous one would be two months ago. That was quite a decisive thing to do.”
 
-“Maybe. Though every time I get the odd feeling that even Elsa can be startled.”
+“Maybe so. Every time, it gives me this strange feeling that even Elsa can be surprised.”
 
-That said, when an employer suddenly tells you to kill him, even a pleasure-killer like Elsa can be forgiven for doubting his sanity.
+Still, if an employer suddenly told her to kill him, it was only natural that even Elsa, that pleasure-killer, would doubt his sanity.
 
-And that fairly reliably, every time, she cut her hesitation short and obeyed made her extremely good as a Return by Death device.
+Even so, the way she cut her hesitation away and obeyed almost every time made her an extremely excellent Return by Death device.
 
-“Only, this Return by Death landing on this morning means—”
+“Only, this Return by Death landing on this morning—that’s the thing, isn’t it.”
 
-“Yes. It means that something is going to happen again, and soon.”
+“That’s right. Which would mean… it seems some sort of trouble is going to come up again, before long.”
 
-Echidna closed her eyes and agreed with what Subaru said with a grimace.
+Echidna closed her eyes and agreed with what Subaru said through his grimace.
 
-The beginning of a Return by Death and the shifting of a save point were, for Natsuki Subaru, the sign of a hardship coming down that could not be got over without Return by Death.
+The start of a Return by Death, the shifting of the save point—for Natsuki Subaru those were an omen that a hardship he could not get past without Return by Death was coming down on him.
 
-Which meant, in other words—
+And that meant—
 
-“I’ll be borrowing your power again.”
+“Looks like I’ll be borrowing your power again.”
 
-“Come, that is the contract. And there is, as ever, nothing much in the way of power I can lend. At most, putting my oar in here is the best I can manage.”
+“What of it, that is the contract. Besides, there is, as ever, nothing in particular I am able to lend power to. —At most, putting in a word for you here is the very best I can do.”
 
-“That best of yours saves me fairly often, though.”
+“That very best of yours saves me pretty often, you know.”
 
-“…You should not try to roll a witch about in your palm. If people think I go your way that easily, I could not look the other witches in the face.”
+“…You should not try too hard to roll a witch around on your palm. If I am taken for someone who bends to your will that easily, it sets a bad example for the other witches.”
 
-Turning her eyes aside, Echidna ran her fingers through her long hair and let that out with something bashful about it. It did not raise anything like a flutter in Subaru’s chest, and even so, on the eve of a fight, it gave him the feeling of having seen something that made him smile.
+Looking away, running her fingers through her own long hair, Echidna let that out somehow bashfully. Subaru felt nothing like a leap of the heart at the sight, but even so, with a battle in front of him, it did make him feel as though he had seen something that warmed him.
 
-“Anyway. I’m counting on you, Witch of Greed.”
+“Anyway, I’m counting on you, Witch of Greed.”
 
-“By all means. And for my part I shall have great expectations of your struggle. If you could be more cooperative about satisfying my curiosity, I should be glad—”
+“By all means. And I in turn shall have great expectations of your struggle. If possible, I would be glad if you were to be more cooperative about satisfying my curiosity…”
 
-“I decline. If I kept your infinite curiosity company, my humanity running dry would only be a matter of time. Who could go through trying every option out of an infinity of them?”
+“That I refuse. If I kept up with that infinite curiosity of yours, my humanity withering away would only be a matter of time. Who could go around trying out an infinite set of options like that?”
 
 “How disappointing.”
 
-At Echidna’s clowning, the tea break before a new fight was over.
+Echidna said it with a clowning gesture, and the tea break before a new battle was over.
 
-The point of his Return by Death had changed in an unforeseen way, but in a sense he could settle for having gained the chance of a pre-emptive strike.
+The point of his Return by Death had shifted in a way he had not looked for, but in a sense he could settle for taking it as having gained the chance to strike first.
 
-“A Return by Death that always gets struck first turns out to be good for striking first.”
+“Return by Death, that never gets anything but struck first, turning out to be useful for striking first, of all things.”
 
-Saying that to himself, Subaru went down the hill toward the door back to reality.
+Reflecting on that, Subaru went down the hill and toward the door back to reality.
 
-At his back, Echidna raised her voice slightly.
+At his back, Echidna raised her voice a little.
 
-“Now that I think of it.”
+“Come to think of it.”
 
 “Mm?”
 
-“If you had not understood that the Return by Death point had changed, then what did you go to the trouble of Returning by Death *for*?”
+“If you did not understand that the Return by Death point had changed, then what did you go to the trouble of Returning by Death for?”
 
 “Ah. That’s—”
 
@@ -1898,98 +1904,98 @@ That was—
 
 ***
 
-Passing the door of the dream world, Natsuki Subaru’s awareness returned to reality.
+Passing through the door of the dream world, Natsuki Subaru’s consciousness came back to reality.
 
-He blinked.
+Not a sound.
 
-Looking above the door, the time shown by the Magic Hour Crystal had not changed from a moment ago. Still unused to the difference between real time and true time, Subaru went to the washroom.
+Looking up above the door, the time the Magic Hour Crystal showed had not changed from before. Still not used, as ever, to the difference between time in reality and time as it was actually spent, Subaru headed for the washstand.
 
-He washed his face, brushed his teeth, went to some trouble over forming his smile, and then changed quickly.
+He washed his face, brushed his teeth, laboured over the shaping of a smile, and then changed his clothes quickly.
 
-And just as he finished—
+And just as that was done,
 
-“Subaru-sama, are you awake?”
+“—Subaru-sama, are you awake?”
 
-The sound of a knock came from outside the room, and Subaru rose from the sofa thinking it was right on time. Then he put his hand to the door of the room and threw it open from his side.
+The sound of a knock reached him from outside the room, and thinking that it was right on time, Subaru got up off the sofa. Then he put a hand to the door of the room and threw it open from his side.
 
 “Wah.”
 
-“Hey. Morning, Petra. Cute again today.”
+“Yo, morning, Petra. Cute again today.”
 
-With the door opening suddenly, Petra, standing beyond it, had her eyes round. But she realized at once that it was one of Subaru’s pranks and laughed shyly.
+With the door suddenly open, Petra, standing on the other side, had her eyes round. But she realized at once that it was one of Subaru’s pranks, and smiled shyly.
 
-“Honestly, don’t startle me.”
+“Honestly, please don’t startle me.”
 
-“Sorry, sorry. So, Petra. Aren’t you going to say good morning?”
+“Sorry, sorry. So, Petra. Aren’t you going to greet me?”
 
-“You’d better really be sorry. Honestly… Yes. Good morning, Subaru-sama. It’s a lovely morning again today.”
+“Please do actually reflect on it, all right? Honestly… All right—good morning, Subaru-sama. This morning, too, is a lovely morning.”
 
-Without remarking on Subaru’s flippancy, Petra went on with that lovely smile still on her. The words were exactly the same run as the morning before the Return by Death.
+Without touching on Subaru’s flippancy, Petra went on with that, her lovely smile unchanged. Those words were exactly the same flow as the morning before the Return by Death.
 
-Which meant her next line would be the same as well.
+Which meant her next remark would be the same as well.
 
-“A lovely morning—I’m with you. Petra’s cute again today, so I’ve nothing to add.”
+“A lovely morning—agreed. Petra’s cute again today too, so there’s nothing left to ask for.”
 
-“There you go again, Subaru-sama. …But there’s cloud over the sky beyond the forest, so it looks like the weather might break from the early afternoon. We’re supposed to go into town to shop today, so I’m hoping it stays clear.”
+“There you go again, Subaru-sama, saying things like that. …But there are clouds over the sky beyond the forest, and it seems the weather might turn from just past noon. I’ve got plans to go shopping in town today, so I hope it stays sunny, I really do.”
 
-Hearing the girl put that wish into words, and hearing her own age look out from the end of her sentence, Subaru nearly snorted a laugh. Seeing it, Petra puffed out her cheeks, and Subaru said “sorry, sorry” by way of preface.
+Hearing the girl put that wish into words, and hearing a face her own age peek out at the tail of it, Subaru nearly burst out laughing. Seeing that, Petra puffed out her cheeks, but Subaru put in a “Sorry, sorry” first, and—
 
-“But you can relax, Petra. It’s going to stay clear all day today. The cloud’s all show, no problem. I guarantee it.”
+“But don’t worry, Petra. Today’s going to stay clear all day, right the way through. The clouds are all show, no problem there. I guarantee it.”
 
-“Eh? Really? That’s a huge relief. …But how do you know?”
+“Huh? Really? That would be such a help. …But how do you know?”
 
-“Well, obviously—”
+“Well, obviously…”
 
-At Subaru’s declaration Petra’s eyes went round and she tilted her head.
+Petra’s eyes went round at Subaru’s guarantee, and she tilted her head.
 
-At the girl’s question Subaru laughed with his teeth showing, and said it.
+At the girl’s question, Subaru laughed, showing his teeth, and said,
 
-“Because I went back at the cost of my life to find out.”
+“—Because I went back for that with my life on the line, that’s why.”
 
 ***
 
-The green grassland, the low hill smelling of its flower garden, the fixed position where the white parasol and the white table stood, and a girl white all through, wrapped in black clothes like mourning, tilting a cup elegantly.
+On the green grassland, on the low hill scented by the flower garden, in the fixed place where a white parasol and a white table stood, a girl white through and through, wearing black clothes like mourning dress, tilted her cup elegantly.
 
-Enjoying the taste of the warm tea on her tongue, the witch let out an entranced breath.
+Enjoying the taste of the warm tea on her tongue, the witch let out an enraptured breath, and—
 
-“To offer up your own life in order to save someone, protect someone, keep someone from being hurt—that is a very lofty and noble thing, a feat that anyone ought to praise. And to face a repeated ordeal of it, not once but again and again, makes me feel that all the more strongly.”
+“To offer up your own life, to save someone, to protect someone, to keep someone from being hurt. That is a very high-minded thing, a noble thing, a feat that anyone at all ought to praise. And to take on a repeated ordeal that does not end with a single time—all the more so, I cannot help but think it.”
 
-Putting a hand to her own breast, the witch pictured the boy who had contracted with her.
+Laying a hand on her own breast, the witch called up the figure of the boy who had contracted with her.
 
-Desperately seeking an ideal, beaten by reality and not giving up the fight, taking the worst of all powers, Return by Death, for his own and going on struggling with all he had: a beloved human being.
+Desperately reaching for his ideal, struck down by reality and never once stopping his resistance, making the worst of powers, Return by Death, his own, and going on fighting for all he was worth—a *human being* worth loving.
 
-“—But protecting those around you by offering your own life through Return by Death is a double-edged thing. Making so little of your own life, you fixed too hard on the value of lives other than your own. Because you could find no value in your own life, you grew too desperate to protect the lives of the people dear to you… and now nothing *but* the lives of the people dear to you catches your eye. That is, endlessly—”
+“—But protecting those around you by offering up your own life through Return by Death is a double-edged blade. Because you make so little of your own life, you have grown too fixed on the value of lives other than your own. Because you can no longer find value in your own life, you have become far too desperate to protect the lives of the people who matter to you… and now you have no eyes for anything *other than* the lives of the people who matter to you. That is, endlessly—”
 
-Endlessly, endlessly, a posture that clings to one single thing is far too foolish.
+Endlessly, endlessly, that posture of clinging to one single thing was far too foolish.
 
-And being foolish, being ignorant, means being able to learn.
+And that he was foolish meant that he was ignorant, and that he was ignorant meant that he could be brought to know, and that he could be brought to know meant—
 
-“You truly are a man after my own heart.”
+“—You really are, to me, a very likable person.”
 
-Colouring her cheeks like a maiden in love, the witch thought of the boy who was not there.
+Her cheeks colouring like a maiden in love, the witch thought of the boy who was not there.
 
-Through the crystal, through his Gate, the world came to her as though she could take it in her hands. And the hardships that came down on him broke him, and each time, without knowing it, he grew more dependent on the witch.
+Through the crystal stone, by way of his Gate, the world came through to her as though she could take it in her hands. And the hardships that came down on him broke him, and each time, without knowing it, he leaned further on the witch.
 
-Even while he held his mind firm and believed he was resisting the witch’s temptation, even as he was turned into a puppet.
+Even if he held that spirit of his strong, and believed he was enduring the witch’s temptation, and turned into a puppet all the same.
 
-Even as his mind became one that would not grudge a Return by Death merely to check on something as small as the weather, without ever noticing it.
+Even if he had become a spirit that would not begrudge a Return by Death merely to check on one day’s weather—without noticing any of it.
 
-“But be easy. I shall pour out my wisdom to protect the lives of your dear ones with my whole soul as well. So, for that, please go on being—”
+“But rest easy. I too will pour out every scrap of my wisdom, staking all that I am, to protect the lives of the people who matter to you. So for that, you too—”
 
-—the accomplice who satisfies a witch’s inexhaustible curiosity.
+—go on being an accomplice, one who satisfies a witch’s inexhaustible curiosity.
 
-Hours of hardship, and unreasonable fate, would come down on the boy any number of times yet.
+Times of hardship, unreasonable fates, would come down on the boy any number of times yet.
 
-However bitter they were, however high the wall, the boy and the witch would take each other’s hands, lend each other strength and wisdom, and get over them.
+However bitter they might be, however high the wall, the boy and the witch would take one another’s hands, lending each other strength and wisdom, and get over them.
 
-That was the searing thing the Witch of Greed held out to him, and called *love*.
+That was the searing *love* the Witch of Greed had held out to him.
 
-“Ah, and even so—”
+“Ah, but even so—”
 
-Through the boy’s Gate, feeling the people he ran himself ragged to protect and who, protected by him, had taken wounds through much of their hearts, the witch sighed.
+Through the boy’s Gate, feeling the people who had taken so many wounds in their hearts as the result of the boy running himself ragged to protect them, and of being protected by the boy, the witch sighed.
 
 It was a proposition that would never be solved, a riddle that held her captive even in death and would not let her go.
 
-Ah, and even so—
+Ah, but even so—
 
-“Why is it that love diminishes?”
+“—Why is it that love diminishes?”

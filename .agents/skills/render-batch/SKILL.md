@@ -12,6 +12,36 @@ find yourself about to Read a raw, you have already broken the system.
 
 Everything else here follows from that.
 
+## First: is one subagent enough for this file?
+
+**One renderer per chapter is right; one renderer per *long* file is not.** A chapter raw is ~12k
+Japanese characters. The IF routes run 11k–58k. A single agent holding five chapters' worth
+degrades on the later ones — the same failure this skill exists to prevent, just inside one file
+instead of across four.
+
+**Rule: if a raw exceeds ~15k Japanese characters, render it in scene-aligned segments and stitch.**
+
+1. **Write a story brief first.** One agent reads the whole raw end to end and produces a decision
+   sheet: scene map, cast, voice notes, every settled term, **every wordless beat with the character
+   it belongs to**, every counted run verified **by script**, and the continuity hazards — which
+   names are staged and on which raw line each becomes available. This is what keeps parallel
+   renderers agreeing. It is a decision sheet, **not prose to copy**; each renderer still translates
+   its own scenes from the Japanese.
+2. **Split on the raw's own scene dividers**, never mid-scene, into ~6–9k JP-char groups.
+3. One renderer per group, in parallel. Each emits only its prose — no heading, and no `***` at its
+   range edges, since the stitcher supplies the seam.
+4. **A stitcher assembles and reconciles.** This step is not clerical and must not be skipped: it
+   catches what no single renderer can see. On this project it found a refrain rendered three
+   different ways across segments, five instances of a name a brief had got wrong, 44 spaced em
+   dashes, and repeated beats that were only visible once the file was whole.
+5. Then review it — segment-parallel too, per `review-batch`.
+
+**The brief is fallible.** Briefs on this project miscounted a repeated run (11 vs a true 14),
+placed a beat in the wrong segment, and invented a character spelling that contradicted
+`GLOSSARY.md`. Renderers caught all three. **`GLOSSARY.md` and the KB outrank any brief** — where
+they disagree, the brief has a bug. Tell renderers to verify a brief's counts against the raw
+rather than trusting them.
+
 ## Loop
 
 **1. Plan (no file reads).** Resolve the request to a list of chapters with `ls`. Skip any that

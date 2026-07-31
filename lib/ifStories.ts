@@ -48,6 +48,7 @@ const STORY_LABELS: Record<string, string> = {
   azamuku: "Azamuku IF",
   gluttony: "Gluttony IF",
   greed: "Greed IF",
+  mimagau: "Mimagau IF",
   pride: "Pride IF",
   sasageru: "Sasageru IF",
   sloth: "Sloth IF",
@@ -67,6 +68,8 @@ const STORY_BLURBS: Record<string, string> = {
     "After losing his memories in the Pleiades Watchtower, Subaru is left with a question no one else can answer for him: who is Natsuki Subaru? Gluttony IF follows his desperate search for a self he can believe in.",
   greed:
     "At the Sanctuary, Echidna offers Subaru her hand and a way forward. Greed IF asks what kind of future begins if he accepts—and whether reaching the best possible result can ever be enough.",
+  mimagau:
+    "Natsuki Subaru is summoned to another world as a girl, and the first person to reach for her is a half-elf youth who gives a name that is not his. Mimagau IF retells those first days with every role turned around, and asks what changes when the one being saved is the one doing the saving.",
   pride:
     "Pride IF begins with Subaru refusing the help that could have changed his first days in Lugunica. It follows the road opened by stubbornness, obsession, and a promise he will not abandon.",
   sasageru:

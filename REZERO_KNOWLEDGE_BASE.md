@@ -89,10 +89,15 @@ Arcs 8+ are deliberately unlisted — add them only once verified, never from me
 - **Pleiades Watchtower** — in the **Augria Sand Dunes**; Arc 6, guarded by Shaula and the Sage's trials.
 - **Kararagi** — western merchant confederation. **Vollachia (Sacred Vollachia Empire)** — southern martial empire. **Gusteko (Holy Kingdom of Gusteko)** — frozen northern theocracy.
 
-## Witchbeasts / Mabeasts (魔獣)
+## Witchbeasts (魔獣)
+**魔獣 is rendered `Witchbeast` in every final. "Mabeast" is a variant spelling, recorded here
+only so the token is recognizable — never write it into a render.** This heading previously read
+"Witchbeasts / Mabeasts", which read as a licence to use either; three IF finals drifted to
+"mabeast" as a result.
+
 Beasts born of the Witch of Gluttony; obey whoever breaks their horn, or a Witchbeast-user like Meili.
-- **The Three Great Mabeasts** — **White Whale** (fog erasing memory/existence), **Black Serpent**, **Great Rabbit** (endless swarm). *(var.: Sizeable Hare → Great Rabbit.)*
-- **Guiltylowe** — black-pelted lion-headed mabeast under Meili's command. *(var.: Guiltilaw, Guiltylawe.)*
+- **The Three Great Witchbeasts** — **White Whale** (fog erasing memory/existence), **Black Serpent**, **Great Rabbit** (endless swarm). *(var.: Three Great Mabeasts; Sizeable Hare → Great Rabbit.)*
+- **Guiltylowe** — black-pelted lion-headed Witchbeast under Meili's command. *(var.: Guiltilaw, Guiltylawe.)*
 
 ## Spelling reconciliation (source token → canonical)
 | Source / WCT | Canonical |

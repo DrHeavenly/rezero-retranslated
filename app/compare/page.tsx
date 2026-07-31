@@ -1,106 +1,35 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { comparisons, sourceFor, type Comparison, type ComparisonKind } from "@/lib/comparisons";
+import { comparisons } from "@/lib/comparisons";
+import { ifComparisons, IF_ROUTES_WITH_FAN_TRANSLATION } from "@/lib/ifComparisons";
+import { resolveFeatured } from "@/lib/featuredComparisons";
+import { ComparisonCard } from "@/components/ComparisonCard";
 
 export const metadata: Metadata = {
   title: "Comparisons",
   description:
-    "Over a hundred passages from Arc 6 set against the existing fan translation, with the Japanese source and a note on what differs.",
+    "Five passages set against the existing fan translation and the Japanese they come from — and the full sets they were drawn from, covering Arc 6 and the IF routes.",
 };
 
-const SECTIONS: {
-  kind: ComparisonKind;
-  slug: string;
-  label: string;
-  blurb: string;
-}[] = [
+const MORE = [
   {
-    kind: "significant",
-    slug: "significant",
-    label: "Moments that matter",
+    href: "/compare/arc-6",
+    label: "Arc 6",
+    count: comparisons.length,
     blurb:
-      "The scenes from this arc that readers remember and return to — the emotional peaks, the reveals, the farewells. Where the existing translation held up as well as ours, the scene was left off this list rather than argued over.",
+      "The arc translated end to end, sampled three ways: the scenes readers return to, the passages where the difference has a name, and a set chosen by position rather than picked for effect.",
   },
   {
-    kind: "notable",
-    slug: "notable",
-    label: "Notable improvements",
+    href: "/compare/if-routes",
+    label: "IF Routes",
+    count: ifComparisons.length,
     blurb:
-      "Passages where the difference is large and has a name: a reversed meaning, a dropped clause, a flattened voice, a sentence that does not parse.",
-  },
-  {
-    kind: "random",
-    slug: "random",
-    label: "Randomly selected",
-    blurb:
-      "Chosen by position in the chapter rather than picked for effect, so these show what the typical difference looks like. Several notes point out where the other translation is closer than ours.",
+      "The alternate-timeline side stories, narrowed to the moments the fandom actually cites — the declaration, the ending, the wall of one repeated word. Four of the eight routes have an English fan translation, and those are the ones here.",
   },
 ];
 
-function Panel({
-  label,
-  text,
-  tone,
-}: {
-  label: string;
-  text: string;
-  tone: "jp" | "wct" | "ours";
-}) {
-  const toneClass =
-    tone === "ours"
-      ? "border-amber-400/30 bg-amber-400/[0.04]"
-      : "border-[var(--rule)] bg-white/[0.015]";
-  const bodyClass =
-    tone === "jp"
-      ? "font-sans text-[0.875rem] leading-[1.95] text-stone-400"
-      : "font-serif text-[0.9375rem] leading-[1.75] text-stone-200";
-
-  return (
-    <div className={`rounded-sm border px-4 py-3.5 ${toneClass}`}>
-      <p className="mb-2 font-sans text-[0.625rem] uppercase tracking-[0.16em] text-stone-500">
-        {label}
-      </p>
-      <p className={bodyClass} lang={tone === "jp" ? "ja" : "en"}>
-        {text}
-      </p>
-    </div>
-  );
-}
-
-function ComparisonCard({ c }: { c: Comparison }) {
-  return (
-    <article className="border-t border-[var(--rule)] pt-7">
-      <header className="mb-4">
-        {c.moment && (
-          <p className="mb-1.5 font-serif text-base text-amber-200/90">{c.moment}</p>
-        )}
-        <Link
-          href={`/arc/06/ch${String(c.chapter).padStart(3, "0")}`}
-          className="font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-500 transition-colors hover:text-amber-200/80"
-        >
-          Chapter {c.chapter} — {c.chapterTitle}
-        </Link>
-      </header>
-
-      <div className="space-y-3">
-        <Panel label="Japanese source" text={c.japanese} tone="jp" />
-        <div className="grid gap-3 md:grid-cols-2">
-          <Panel label={sourceFor(c.chapter)} text={c.wct} tone="wct" />
-          <Panel label="This translation" text={c.ours} tone="ours" />
-        </div>
-      </div>
-
-      <p className="mt-4 max-w-[72ch] font-sans text-[0.875rem] leading-relaxed text-stone-400">
-        {c.note}
-      </p>
-    </article>
-  );
-}
-
 export default function ComparePage() {
-  const counts = Object.fromEntries(
-    SECTIONS.map((s) => [s.kind, comparisons.filter((c) => c.kind === s.kind).length]),
-  ) as Record<ComparisonKind, number>;
+  const featured = resolveFeatured();
 
   return (
     <main className="mx-auto max-w-4xl px-5 pb-20 sm:px-6">
@@ -113,67 +42,67 @@ export default function ComparePage() {
       <header className="border-b border-[var(--rule)] pb-10 pt-6 text-center">
         <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">Comparisons</h1>
         <p className="mx-auto mt-4 max-w-[62ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
-          {comparisons.length} passages in three forms: the Japanese they come from, the existing
-          fan translation, and this one. Excerpts are short and quoted exactly as each version has
-          them — neither side is tidied up.
-        </p>
-        <p className="mx-auto mt-3 max-w-[62ch] text-pretty font-sans text-xs leading-relaxed text-stone-600">
-          These cover Arc 6 only, because Arc 6 is the only arc translated so far. More will follow
-          as other arcs are finished.
+          Passages in three forms: the Japanese they come from, the existing fan translation, and
+          this one. Excerpts are short and quoted exactly as each version has them — neither side is
+          tidied up, and where this version&rsquo;s advantage is small or absent, the note says so.
         </p>
       </header>
 
-      {/* Point readers at the scenes they actually came for. */}
-      <nav aria-label="Sections" className="mt-10 grid gap-3 sm:grid-cols-3">
-        {SECTIONS.map((s) => (
-          <a
-            key={s.slug}
-            href={`#${s.slug}`}
-            className={`rounded-sm border px-4 py-3 transition-colors ${
-              s.kind === "significant"
-                ? "border-amber-400/40 bg-amber-400/[0.06] hover:border-amber-400/70"
-                : "border-[var(--rule)] hover:border-[var(--rule-strong)]"
-            }`}
-          >
-            <span
-              className={`block font-serif text-[0.9375rem] ${
-                s.kind === "significant" ? "text-amber-200/90" : "text-stone-200"
-              }`}
-            >
-              {s.label}
-            </span>
-            <span className="mt-0.5 block font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
-              {counts[s.kind]} passages
-            </span>
-          </a>
-        ))}
-      </nav>
+      <section className="mt-14">
+        <h2 className="eyebrow">Five passages</h2>
+        <hr className="rule-accent mb-1" />
+        <p className="max-w-[68ch] py-4 font-sans text-sm leading-relaxed text-stone-500">
+          A sentence, a second sentence, two lines of dialogue, a paragraph.
+        </p>
 
-      {SECTIONS.map(({ kind, slug, label, blurb }) => {
-        const items = comparisons.filter((c) => c.kind === kind);
-        if (items.length === 0) return null;
-        return (
-          <section key={slug} id={slug} className="mt-16 scroll-mt-[calc(var(--header-h)+1rem)]">
-            <h2 className="eyebrow">{label}</h2>
-            <hr className="rule-accent mb-1" />
-            <p className="max-w-[68ch] py-4 font-sans text-sm leading-relaxed text-stone-500">
-              {blurb}
-            </p>
-            <div className="mt-4 space-y-9">
-              {items.map((c) => (
-                <ComparisonCard key={c.id} c={c} />
-              ))}
-            </div>
-          </section>
-        );
-      })}
+        <div className="mt-6 space-y-10">
+          {featured.map((f) => (
+            <ComparisonCard
+              key={f.id}
+              moment={f.moment}
+              contextLabel={f.contextLabel}
+              contextHref={f.contextHref}
+              japanese={f.japanese}
+              wct={f.wct}
+              wctLabel={f.wctLabel}
+              ours={f.ours}
+              note={f.note}
+            />
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16">
+        <h2 className="eyebrow">More examples</h2>
+        <hr className="rule-accent mb-1" />
+        <p className="max-w-[68ch] py-4 font-sans text-sm leading-relaxed text-stone-500">
+          The full sets those five came from.
+        </p>
+
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {MORE.map((s) => (
+            <Link
+              key={s.href}
+              href={s.href}
+              className="flex flex-col rounded-sm border border-[var(--rule)] px-5 py-5 transition-colors hover:border-amber-400/50"
+            >
+              <span className="font-serif text-xl text-stone-100">{s.label}</span>
+              <span className="mt-1 font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
+                {s.count} passages
+              </span>
+              <span className="mt-3 font-sans text-[0.8125rem] leading-relaxed text-stone-400">
+                {s.blurb}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <p className="mt-16 border-t border-[var(--rule)] pt-6 font-sans text-xs leading-relaxed text-stone-600">
-        Witch Cult Translations is the long-running fan translation of the Re:Zero web novel; a few
-        Arc 6 chapters were handled by Translation Chicken and Eminent Translations, and each excerpt
-        is labelled with its translator. Their work is quoted here only in short excerpts, for
-        comparison. Differences are described as concretely as possible, and where this
-        version&rsquo;s advantage is small or absent, the note says so.
+        Witch Cult Translations is the long-running fan translation of the Re:Zero web novel; some
+        chapters and routes were handled by other groups, and each excerpt is labelled with its
+        translator. Their work is quoted here only in short excerpts, for comparison. Of the eight IF
+        routes, {IF_ROUTES_WITH_FAN_TRANSLATION} have an English fan translation to compare against.
       </p>
     </main>
   );

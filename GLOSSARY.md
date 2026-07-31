@@ -3,8 +3,9 @@
 Standing state for the pipeline: terms settled, voices settled, rules settled. Canonical *spellings* live in `REZERO_KNOWLEDGE_BASE.md` and are not repeated here — this file holds what the KB doesn't cover. Add to it whenever you settle a new name, term, voice, or translation call.
 
 ## Status
-- **Rendered and reviewed (served):** Arc 6 ch. 74 only. This label means the final’s current content hash has passed the fidelity/function gate in `reviews/ledger.tsv`.
-- **Rendered, review pending or re-render required (served):** Arcs 1–5 ch. 1; Arc 6 ch. 1–73 and 75–90; Arcs 7–10 ch. 1; **seven IF stories** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed. Do not describe any file in this category as fully completed. The app shows seven IF stories.
+- **Rendered and reviewed (served):** Arc 6 ch. 74, and **all eight IF routes** — Pride, Sloth/Rem, Azamuku, Sasageru, Gluttony, Wrath, Greed, **Mimagau**. This label means the final’s current content hash has passed the fidelity/function gate in `reviews/ledger.tsv`.
+- **Rendered, review pending or re-render required (served):** Arcs 1–5 ch. 1; Arc 6 ch. 1–73 and 75–90; Arcs 7–10 ch. 1. Do not describe any file in this category as fully completed.
+- **The IF routes, 2026-07-31.** All eight passed a segment-parallel review. **Six of the seven legacy renders failed it and were rebuilt**; the causes and the corrections are in `IF_ROUTES_STATUS.md`, and the per-story notes are in `reviews/notes/if/`. The app shows **eight** IF stories.
 - **Retired:** everything in `legacy_wct/`, `chapters/`, `if_routes/` — WCT-derived, reference only.
 - **Raws on hand (2026-07-28):** the complete WN — Arcs 1–10 (735 chapter files), 22 arc extras, 17 side stories, 9 IF routes. Nothing is blocked on a missing raw except the Lust IF (see DL-0034). `raws_jp/READING_ORDER.md` is the generated episode → file map.
 - Exemplar to read before rendering: `final_chapters/arc_6/arc06_ch055_final.md` beside its raw.
@@ -19,7 +20,7 @@ Standing state for the pipeline: terms settled, voices settled, rules settled. C
 - **■■■** (Sasageru IF) — the Witch of Melancholy, the name the world will not let anyone say. Reproduced as the raw's own black blocks verbatim, including 「ペ■■」 → "Pe■■".
 - **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
 - **Other IF names:** Amyu Sears, Regin Suwen (Gluttony IF); Sigrum, the sixty-year-old merchant beheaded on a coin flip (Wrath IF — **collides with the Vollachian Sigrum above; the raw names both, neither altered**).
-- **Chuden, vice-chairman of the Hoshin Company** — a WCT-only name. It appears **nowhere** in `if_greed_jp.md`; the entry that had it filed under Greed IF was wrong. Never render it.
+- **Chuden, vice-chairman of the Hoshin Company** — appears **nowhere** in `if_greed_jp.md`, so any Chuden in a Greed IF render is WCT residue and is removed. **But the ban is Greed-IF-only:** チュデン does occur in the Gluttony IF raw (`if_gluttony_jp.md`, one occurrence) and is rendered there normally. Check the raw before deleting the name.
 - **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
 - **Scarfdna** (襟ドナ) — Subaru's nickname for Echidna in her scarf form. Use this exact closed spelling throughout Arc 6, never "Scarfdona."
 - **Ros-cchi** — Subaru's nickname for Roswaal.
@@ -166,3 +167,68 @@ Read the relevant note before translating a character's lines. All provisional; 
 - **Arc 6 ch. 64:** アイスブランド・アーツ → **Ice Brand Arts**, Emilia’s technique.
 - **Arc 6 ch. 65:** **Hauroy Lariol** — Reid’s deliberately false self-introduction, the supposed neighbor from his home village.
 - **Arc 6 ch. 69:** **Nect** — sensation-sharing magic, used as a comparison point for Cor Leonis.
+
+## IF routes — settled in the 2026-07-31 segment-parallel review pass
+
+Collected from the eight per-story review notes in `reviews/notes/if/`. Subagents proposed;
+appended once here.
+
+**Names and races**
+- **Puck** is the only permitted romanization of パック. The Wrath IF drifted to "Pack" across two
+  renders undetected — `check_render.py` now greps for KB-spelling drift, but the entry is the rule.
+- **Beako** (not "Bea-ko"). Azamuku drifted; normalized.
+- **Cufman Iluluks** — not "Kafma". A working brief invented the variant and five instances reached
+  the stitch. **A brief never overrides `GLOSSARY.md` or the KB.**
+- **Lolimancer** for 幼女使い holds outside Arc 6, including Azamuku IF.
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+- **犬人 → dogkin**; **超越者 → transcendent(s)** (Azamuku IF).
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative
+  address too** ("First General Chisha Gold"), not bare "General".
+- **『薄紅』/薄紅 → pale pink** (Wrath IF) — load-bearing for DL-0038; the italic callback and the
+  roman first use must match. **魔境 → demon realm.**
+- **メィリィ嬢 / 嬢 → "Lady Meili"** (Gluttony IF), distinct from the settled 女史 → Lady.
+- **判官びいき → "favoritism for the underdog"** (Gluttony IF).
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own
+  repeated self-description rely on.
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 →
+  **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6
+  entry, which is scoped to Arc 6 address forms.
+
+**Withheld names — never resolve early**
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel
+  until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+- **Mimagau IF:** 「ルナ」 is a false name; its meaning lands at P1 1081, the narration calls him
+  **the false Luna** exactly **14** times (P1 1477–1623), and "Emilio" appears only from P1 1713.
+
+**Typography**
+- **DL-0043 — the within-turn escalating pause stack.** A speaker may stack dashes *inside a single
+  utterance* at increasing length: `「――。――――。――――――――。そうですか」` (Azamuku IF raw L1465, L1499).
+  That is **one speaker pausing three times, each pause longer**, before finally speaking — not three
+  turns, and not a scene of silence. Render the growing pauses as growing pauses inside that
+  character's own line: never collapsed to one ellipsis, never split into separate paragraphs.
+  `AGENTS.md` § Typographic apparatus covers stacked beats across *speakers*; this is the other case.
+- **DL-0044 — wordless beats are individuated, not formulaic.** Every `「――――」` becomes a *minimal*
+  narration beat saying only what **that** silence says, attributed to the character whose silence it
+  is, and worded differently from the others. **One reusable sentence for every beat is a defect, not
+  a convention**: it flattens the layer and it *hides misattribution* — in Gluttony, Azamuku and
+  Sasageru IF a single repeated frame concealed silences belonging to the wrong character. Never
+  dropped, never absorbed into the next paragraph, never a paraphrase of the sentence that follows,
+  never an empty pair of quotes.
+- **DL-0045 — dialogue-final punctuation is content, and interruptions are rare.** `――` ending a
+  **spoken** line is an interruption → em dash before the closing quote; `……` is trailing off → `…`.
+  Track each occurrence to the raw. **Do not compute a target rate from `――」` line-endings**: those
+  counts include wordless beat lines, which become narration, and counting them inflates the
+  interruption rate three- to tenfold. Measured correctly, the IF raws run 0–21% genuine interruption.
+
+**Fan-translation availability, checked 2026-07-31** (for `/compare`, never as a translation source)
+- **Has an English fan translation:** Pride (WCT, distributed as a 42-page PDF, `ayamatsu-april-fools-2017.pdf`), Gluttony (WCT, single page — the cleanest of the four), Greed and Wrath (both already retired into `if_routes/`).
+- **Has none:** Azamuku and Sasageru are listed on WCT's progress monitor as unreleased ("proofreading and alignment" / "initial translation pass"); **Mimagau is not listed anywhere.** For these, this project's version is the first English one.
+- **⚠ "Sloth IF" is two different works.** Ours is 第三章断章 『ナツキ・レム』 (ep 163, ~10k JP chars), per DL-0034. The text fans host as the "Sloth IF" (remonwater, nine parts, ~418k EN chars) is a **different story** — it is dominated by Halibel and Tia, who appear **zero** times in our raw, and it is ~15× the length. Same premise, different text. **Never treat it as a translation of `if_sloth_jp.md`**, and do not put the two side by side in a comparison.
+
+**Open questions, recorded rather than settled**
+- **剣奴孤島** — `GLOSSARY.md` prints "the Gladiator Island"; Sasageru IF is internally consistent in
+  lowercase. Decide whether it is a proper name or descriptive.
+- **ニードナットゥノウ** — scope: fixed across all stories, or local to Azamuku IF?
+- **微精霊** — lesser vs. minor spirit (Pride IF).
+- **オコーネル兄妹 → "the O'Connell siblings"** (Sasageru IF) — own romanization, no KB form.

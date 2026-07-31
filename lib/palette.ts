@@ -34,6 +34,7 @@ const IF_ACCENTS: Record<string, string> = {
   azamuku: "#c08a6e",
   gluttony: "#a8b58f",
   greed: "#b9a3c4",
+  mimagau: "#86bbae", // mirror-glass green: the same first days, seen from the other side
   pride: "#c98a8a",
   sasageru: "#8fa8c4",
   sloth: "#82a9c4",

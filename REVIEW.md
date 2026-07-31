@@ -75,6 +75,30 @@ Reading the final first anchors you to its readings and you will ratify its erro
   rendered inconsistently with its own earlier appearances in the same file.
 - Lost counts: the raw stacks seven adjectives or repeats a token N times and the final does not
   match; a parallel construction rendered two different ways.
+- **Name supplied ahead of the raw's reveal** (`AGENTS.md` rule 4). Where the raw withholds a name,
+  the final may not use it earlier — **in narration or in a dialogue attribution tag**, which is
+  where it actually breaks. For every staged name, find the raw's own first-supply line and check
+  the final's first occurrence against it.
+- **A repeated device rendered as one reusable formula** (`AGENTS.md` rule 5, DL-0044). Most often
+  the wordless `「――――」` beats. This is Class A rather than a style note for a specific reason: the
+  formula **hides misattribution**. Do not check these one at a time — **extract every beat in your
+  range as a list, with the character each silence belongs to, and read the list.** Two identical
+  sentences, a beat that paraphrases the line after it, or a beat silently missing are all defects.
+
+## Before you start: measure, don't estimate
+
+Anything countable, count **by script** against the raw. Reviewers on this project have been wrong
+by eye and right by script, in both directions, and a confidently wrong number propagates into a
+re-render brief and out into six parallel renderers.
+
+- **Counted runs:** get the number from the raw, not from the brief. Briefs have miscounted.
+- **Wordless beats:** count only genuinely wordless lines. A regex for `「――…」` also matches voiced
+  lines (`「――か」`, `「――閣下！！」`) and will overcount badly — one such count came in at 33 against a
+  true 27.
+- **Dialogue-final punctuation:** `――」` line-endings **include the wordless beat lines**, which
+  become narration rather than quoted dialogue. Counting them as interruptions inflates the rate
+  three- to tenfold. Measured correctly these stories run 0–21% genuine interruption (DL-0045).
+  **Never derive a target percentage and render toward it** — track each occurrence to the raw.
 
 **Class B — fix only if the fix is free.** The semantic inventory is intact, but the shading is
 off: a register slightly too formal or too casual for that character, a concrete detail gone

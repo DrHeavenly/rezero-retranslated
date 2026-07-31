@@ -1,2336 +1,1940 @@
 # Sasageru IF — Offering Up From Zero in Another World
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never call anyone by name.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will call no one’s name.
 
 ***
 
-Roaring, a cold that cut to the bone, wind wrapped around the whole of the Frozen Glacier.
+A roaring wind, cold enough to cut a body open, had wrapped the whole of the frozen glacier.
 
-He said nothing.
+He made no sound.
 
-Even bundled into heavy cold-weather gear he tasted an air cold enough to pierce him through, and he forced open a field of vision that kept fogging over with his own white breath, and looked ahead.
+Bundled into heavy winter gear and still tasting air cold enough to run him through, he forced his sight open against the fog of his own white breath and looked ahead. If the cold had been the only thing he had to deal with, there would no doubt have been any number of ways to put on more layers. But the true enemy to be faced here was not the driving wind, or the snow. It was a threat that held a blade to his life far more plainly than that.
 
-If the cold were the only opponent, there were any number of further layers he could have put on. But the true enemy to be faced here was not the wind or the snow blowing against him.
+“Are you scared, I suppose?”
 
-It was a threat that held a blade to his life far, far more definitely than that.
+The question, coming out of nowhere, made him conscious of the soft hand in his. The warm heat in that left hand, the one he had never once let go of, belonged to the finest partner there could be, someone who would never abandon him however bad the ground under him got, with nothing in her but trust and love.
 
-“Are you frightened, I wonder?”
+“Nah. There’s protectiveness and cuteness and passion in here too, just about any positive feeling you can name, and I can cram in as many as I want… I’m running short of words to praise you with.”
 
-At the voice that asked it he became conscious of the soft hand in his.
+“Heh, naturally, in fact. Those words you’re short of, I’d love to hear as many of them as time allows, but… right now there’s a bit of a nuisance in the way, I suppose.”
 
-The warm heat in his left hand, which he had not let go of once, belonged to the finest partner there was: one who, whatever the straits they were driven into, would never abandon him, and who held nothing but trust and affection for him.
+“Yeah. Jeez, I knew it was coming, but give me a break.”
 
-“No. I can pack in protectiveness and cuteness and passion and pretty much every positive feeling going, so… I haven’t got enough words to praise you with.”
+He agreed with his cute partner and shrugged, but his eyes stayed forward. Light banter or not, his wariness never slackened by a hair, and all of it went on pouring into the presence standing in front of them. Honestly, this was an opponent you could pour any amount of tension and vigilance into and never call it enough.
 
-“Hmph, obviously. And I’d love to hear every one of those words you haven’t got, for as long as time allows, I suppose… but just now there’s rather an obstruction in the way, in fact.”
+“I’ve got my doubts about whether he still works as a yardstick, but… next to how bad you are, Regulus is cute… no, he’s not cute. Regulus is more like a flea.”
 
-“There is. Damn it, I knew it was coming and I still want out of it.”
+“We shall take that, and take it, as a special assessment from you.”
 
-He agreed with his adorable partner, shrugged, and kept his eyes to the front, trading light remarks, and pouring an attention that did not slacken by so much as a hair into the thing standing there.
-
-Honestly, no amount of tension or wariness poured into this opponent could be called enough.
-
-“I’m not sure he should still work as a measuring stick, but compared to how bad you are, Regulus is cute… no, he wasn’t cute. Regulus was more like a flea.”
-
-“We shall take that as a special appraisal from you, sir. Take it we shall.”
-
-He closed one eye at an opponent with the ears of the damned, who had picked his grumble up and answered it dutifully.
-
-An easy standing posture; a magnificent costume over a long, trained frame; a gaze that declared a will terrifyingly strong and carried right through; and a dark complexion faintly touched by snow-burn. Faintly raised on that skin was a tattoo of strange characters, something like Sanskrit.
-
-A man who looked at a glance like no ordinary man was, unmistakably, no ordinary man. At the very least, you could sweep the whole of the present world and find nobody who could beat him.
+He shut one eye at the man, whose ears were sharp enough to catch the muttering and who answered it dutifully. A relaxed stance, a long frame drilled hard beneath magnificent dress, eyes that showed a will terrible in its strength and carried through to the end, and skin faintly darkened as though by snowburn. On that skin, surfacing pale, was a tattoo in strange patterns like Sanskrit characters. A man who looked plainly like no ordinary person, and who was, beyond question, no ordinary person. Or at least, search the whole of the world as it now stood and there would probably be nobody in it who could beat him.
 
 Men called him the Mad Prince.
 
-That was the enemy they faced, now, on a Frozen Glacier where a wind of killing cold went whirling around them.
+And he was the formidable enemy the two of them faced now, here on the frozen glacier where a freezing gale went round and round.
 
-“Faced. …Why is it we have to do this, exactly?”
+“Facing off, huh. …Why is it we’ve gotta go at each other, anyway.”
 
-“Is that a question to yourself? If it is a question to us, we must question the attitude that questions. As for why, we have exchanged words with you at length, and we broke off nonetheless. Which is how it comes to this. It is against our own will, as well.”
+“Is that a question to yourself? If it is a doubt, then the attitude that doubts is one we must doubt. As to the why, we should have exchanged words with you all at exhausting length. And on that basis we broke off. Hence this. For our own part, we find it against our will.”
 
-“Against your will? And how’s that?”
+“Against your will? Now how do you figure that.”
 
-“We hold neither grudge nor hatred toward you. Whether we like or loathe each other has nothing to do with why we must face each other like this. Only—”
+“We bear you neither grudge nor hatred. In the reason we and you must stand facing one another like this, liking, disliking and hatred have no part. Only—”
 
-Cutting himself off there, the Mad Prince narrowed his eyes and lowered his gaze a little. By that he could tell the man’s line of sight had moved from him to the partner at his side.
+Having said that much, the Mad Prince cut himself off, narrowed his eyes and lowered his gaze slightly. By that he could tell the direction of the man’s eyes had moved off him and onto the partner at his side. In that instant a thick, viscous hatred that would never go out leaked out of the man. It was certainly a feeling the Mad Prince never turned on the one he was squared up against. And it was also the reason that man and he could never be reconciled.
 
-In that instant a thick, viscous hatred that did not go away leaked out of the man.
+Letting that unhidden hatred run out of him, the Mad Prince spoke.
 
-It was certainly an emotion the Mad Prince never turned on the one he was facing. And it was, on top of that, the reason the man and he could never be reconciled.
+“Over that filth, we and you, sir, can never be reconciled.”
 
-Letting that unhidden hatred spill freely out of him, the Mad Prince said it.
+“First off, I can’t understand the aesthetic sense that looks at my super-cute partner and calls her dirt. That’s why you and me are never gonna be friends.”
 
-“Over that filth, you and we cannot be reconciled.”
+“Utterly regrettable. Regrettable, and so it is beyond regrettable. Regrettably, we do not withdraw our hand.”
 
-“First off, calling my super-cute partner filth means I don’t understand your aesthetic sense at all. Which is why you and I can’t be friends.”
+Shaking his head slowly from side to side, the Mad Prince sighed like a man regretting a failed persuasion. Though if that had really been an attempt at persuasion, the gulf between their values would never be filled, not ever.
 
-“That is a great pity. So great a pity that it is nothing but a pity. Regrettably, we do not withdraw our hand.”
+“The man genuinely can’t hold a conversation, in fact. …Cecilus was easier to talk to, I suppose.”
 
-The Mad Prince shook his head slowly and sighed as though he regretted the failure of a persuasion. Though if that had been meant as persuasion, the gulf between their values would never in eternity be filled.
+“Comparing them’s rough on Sesshi. Sesshi could talk fine… it’s just the conclusion of the talk always landed wherever Sesshi liked it, all on its own. Real logic of the strong.”
 
-“He really is a creature you can’t have a conversation with, in fact. …Cecilus was easier to talk to, I suppose.”
+“But we can’t let him have his way with it, in fact. You know that already, I suppose.”
 
-“That’s not fair on Sesshi. Sesshi was actually completely talkable-to—it’s just that the conclusion of the talk always landed wherever Sesshi liked it. The logic of the strong.”
+“Yeah, you don’t have to tell me. Though it fires me up when you do.”
 
-“But we can’t let that be pushed through here. —You should know that already, I suppose.”
+He tightened his grip on the joined hand, and they turned their eyes to each other for an instant and traded smiles. Ahead of a clash with a formidable enemy, the solidarity with his partner was ample. And then the reason they had chosen this place for the battlefield, and spent so long on talk, arrived without warning.
 
-“Yeah. Don’t need telling. Being told does put a bit more fight in me, though.”
-
-He tightened his grip on the joined hand, and they glanced at one another and traded a smile.
-
-Solidarity with his partner, ahead of a confrontation with a terrible enemy: sufficient. And then the reason they had chosen this place as the battlefield and spent so long on the talking arrived, without warning.
-
-At the edge of his vision, a prism of the deep ice flashed for a fraction of a second—
+At the edge of his vision, a prism of unmelting ice seemed to flash for a single instant.
 
 “E.M.M.!”
 
-The chant, voiced by both of them at once, went off in that instant, and the absolute-defense magic wrapped him and his partner and nullified all interference by shifting their existence half a step out of this world.
+The chant, voices layered, went off in that same instant, and the Absolute Defense Spell wrapped him and his partner and shifted their existence half a step out of the world, nullifying every interference. Passing through their blurred, unreal bodies and punching out the far side was a white light that had been about to blow mercilessly through their legs below the knee. If they had not blocked it, the two of them standing companionably side by side would have had their legs shot out together and been left unable to fight.
 
-What passed through their blurred, shifted bodies and out the other side was a white light that had come without mercy to blow their legs off below the knee. If they had not blocked it, the two of them standing companionably side by side would have had their legs shot out from under them together and been rendered unable to fight.
+It had been aimed at the Mad Prince in the same way.
 
-And it had gone for the Mad Prince in the same way—
+“Is that your full strength? Or is it that you wish to anger us? If you call it provocation, you will be made to take the recompense for it. We shall have it taken; you, sir, are the one who takes it.”
 
-“Is that your full strength? Or do you wish to anger us? If it is provocation, you shall receive what provocation earns. We give, and you receive.”
+As he said it, the Mad Prince had caught the white light between two raised fingers and held it there. The light slowly lost its radiance at the man’s fingertips, and at last laid bare the body of one long needle, which then broke apart and dispersed into nothing. The thing that built needles out of magic and fired them at ultra-high speed went by a name.
 
-—except that the Mad Prince, having said it, had caught the white light between two raised fingers and stopped it.
+“Hell’s Snipe… so that means…”
 
-The light lost its glow slowly at the man’s fingertips, and when it finally showed the body of a single long needle, that scattered and dispersed too. A needle constructed by magic and fired off at tremendous speed. It went by this name.
+“You again? You don’t learn, do you. It’s the same however many times you come, though.”
 
-“Hell’s Snipe… which means—”
+He had no answer for that voice.
 
-“It’s you again? You never learn. It’s the same however many times you come.”
+The voice came down out of the sky without warning, and his breath stopped in his throat. The wind was still roaring and beating down on them. And yet, why was that? Why, even inside wind like this, did that voice shake his eardrums so distinctly? Or did the logic of the strong hold the power to force even the laws of nature down and make them obey? If that were in fact so, then it stood to reason that her voice cut the blizzard open and arrived. After all, there was the presence that had appeared at her leisure in the sky above this frozen glacier.
 
-He caught his breath in spite of himself at the voice falling on them from overhead.
+“It has been a while, Witch of Melancholy. Are you in good health?”
 
-The wind was still roaring against them. And yet, somehow. Why was it that even inside a wind like this, that voice shook his eardrums so cleanly?
+“Could you not talk to me like we’re acquainted? I’m not your friend or some easy acquaintance or anything. Whether I’m well or not shouldn’t matter to you, right?”
 
-Or perhaps the logic of the strong had the power to wrestle even nature’s laws down and make them obey.
+“Not so, and not so. At present you, sir, and this fellow here are a definite obstacle to us in achieving our purpose. If there is a season of poor health, we should very much like to take advantage of it.”
 
-If that were the fact of it, then it was only reason that the voice should cut through the blizzard and arrive.
+“Huh, is that right? So if I put out a fake rumour that I was in terrible shape, you’d come blundering straight in believing it? Wo~ow. Just die.”
 
-Because the being who had appeared at her leisure in the sky over the Frozen Glacier was—
+Clapping her hands together lightly in front of her chest, the woman floating in that cold sky laughed cruelly.
 
-“It has been some time, Witch of Melancholy. Are you well?”
+He watched her without a word.
 
-“Could you not talk to me like we’re acquainted? I’m not your friend or your casual acquaintance or anything. Whether I’m well or not doesn’t matter to you.”
+She was a beautiful woman. Her long reddish-brown hair was gathered up with a ribbon, and she wore a dress worked with a peculiar pattern, pink and pale blue and gold, several colours mixed into it. The outfit left her thin white shoulders bare, unbelievably light for the killing cold of the frozen zone, but for a woman whose breath did not so much as come out white it was apparently no impediment at all. Just as the noise of the blizzard could not block the beautiful tone escaping her lips, neither heat nor cold nor foul weather could interfere with what she wanted to do or how she wanted to look.
 
-“Not so, and not so. As matters stand, you and this gentleman here are a definite obstacle to us in achieving our aim. If there is a season of ill health, we should very much like to exploit it.”
+“She has come, in fact.”
 
-“Huh, is that right? So if I put out a false rumor that I was in terrible shape, you’d believe it and come trotting straight in? Amaaazing. Go die.”
+He had caught his breath and gone stiff, and that call drew his awareness back. His partner was looking up at the same person and must surely have arrived at the same feeling, and yet she was making allowance for how he felt and holding down the emotion overflowing in her with everything she had. He did not think that being spared like that was pathetic, or a thing to be sorry for. He only drew a great breath, because such goodwill was not to be wasted.
 
-Clapping her hands together in small, quick pats in front of her chest, the woman floating in that freezing sky laughed cruelly.
+“I’ve finally got to meet you again, ■■■!”
 
-She was a beautiful woman.
+She gave nothing back.
 
-Long, reddish-brown hair gathered with a ribbon, and a dress worked in a peculiar pattern that mixed several colors: pink and pale blue and gold.
+He raised his voice and called out to her, out beyond the white smoking wind. Unfortunately, unlike her and the Mad Prince, he had no technique for forcing the wind down. And having saved up the words of this moment for so long, he absolutely refused to do anything as lame as saying them over again because they had failed to carry.
 
-The costume left her white, slender shoulders bare, unbelievably light for a zone of killing frost, but for a woman who did not even breathe white, that was apparently no obstacle at all.
+How long had he waited for this moment? How much helplessness had he chewed through and stepped past to get himself here?
 
-Just as the noise of a blizzard could not block the beautiful notes leaking from her lips, heat and cold and foul weather could not obstruct what she wanted to do or how she wanted to look.
+Seeking the fruit of all of it, he drew breath—and Natsuki Subaru looked at ■■■.
 
-“She’s come, in fact.”
+Looking at her, he spoke.
 
-He had caught his breath and gone rigid, and the words called him back.
+“I’m taking you back, ■■■. Fate-sama, bring it on!!”
 
-Looking up at the same person, his partner must certainly have arrived at the same state of mind, and yet she was holding down her own overflowing feelings out of consideration for his.
-
-He did not think being cared for like that was pathetic, or something to apologize for. He only drew a large breath, on the grounds that a kindness like that must not be wasted.
-
-And then—
-
-“I’ve finally found you again, ■■■!”
-
-Raising his voice, he called out to her, out past the white fog of the wind.
-
-Unfortunately, unlike her and the Mad Prince, he had no technique for wrestling a wind into submission.
-
-And for a voice he had been saving up and saving up for this moment, saying it again because it had failed to reach her was an unbelievably lame thing to do, and he absolutely refused to do it.
-
-How long, exactly, had he waited for this moment?
-
-How much powerlessness had he chewed and swallowed and walked over to get here?
-
-Seeking the fruit of all of it, he drew breath, and Natsuki Subaru looked at ■■■.
-
-Looked at her, and spoke.
-
-“I’m taking you back, ■■■. Fate-sama—bring it on!”
-
-That was the fruit of the long time Natsuki Subaru had spent getting his feet onto this ground of killing cold, the reason he had spent all that time, and it was the reckoning of the days on which he had decided to offer up everything.
+That was the fruit of the long time Natsuki Subaru had spent before he set foot in this land of killing cold, of the reason he had spent all of that time, and it was a declaration, the settling of accounts for the days in which he had decided to offer up everything.
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never carry anyone’s life.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not carry anyone’s life.
 
 ***
 
-Dark. Dark. Dark. He drifted on in a dark abyss.
+Dark. Dark. Dark. In a dark abyss, the drifting continued.
 
-Vague as a doze, uncertain as eternity, diffuse as a bog.
+Vague as a doze, uncertain as eternity, diffuse as a mire.
 
-He went on drifting in a darkness that never ended, vague and uncertain and diffuse, like being forever at the seam in a single book between the page of dream and the page of waking.
+It went on drifting in a darkness without end, vague and uncertain and diffuse like that, as though it stayed forever at the boundary in a single book between the page of dreaming and the page of waking.
 
-How long, exactly, had this been going on?
+How long had this gone on?
 
-How much longer, exactly, would it go on?
+How much longer would it go on?
 
-How far, exactly, did this endlessly continuing instant continue?
+How far would this endlessly continuing instant continue?
 
-Even thoughts of that kind, questions, propositions that ought naturally to occur, the darkness drew out thin.
+The darkness stretched out thin even such thoughts, such questions, such propositions as it was natural to have. Stretched that way they were like flimsy tissue paper: poke a little harder and they tore easily, the seams became impossible to find, and in time they lost their original shape. No doubt that had already been repeated any number of times. Gathering the scattering consciousness, drawing it together, joining it up, then breaking it apart again with the merest application of force, and reducing it to powder again.
 
-Drawn out, they were like flimsy tissue paper: poke them a little hard and they tore easily, the joins became unfindable, and eventually they lost their original shape.
+Better to stop trying to hold together something so broken you could no longer count the pieces. And yet that could not be done.
 
-He had certainly repeated that any number of times already.
+Dark. Dark. Dark. In a dark abyss, the drifting continues.
 
-Gathering up a scattering awareness, collecting it, joining it together, and then knocking it apart with the smallest misapplication of force, and having it fly into pieces again.
+Vague as a doze, uncertain as eternity, diffuse as a mire, and yet it went on drifting in a darkness where it was never alone.
 
-Something broken so many times over that he had lost count of them; he might as well give up trying to hold it together. And yet he could not do that.
+Not alone. It would not become alone.
 
-Dark. Dark. Dark. He was drifting on in a dark abyss.
+The instant being stretched out, the failure repeated and repeated, the darkness drifted through: all of it was held back by the reason it was not alone, which would not consent to their vanishing. The definition of self was incomplete, and the grounds for not being alone were covered in black fog as well, and even so it could not throw them away, or let go of them, or give up on them.
 
-Vague as a doze, uncertain as eternity, diffuse as a bog—but drifting on in a darkness in which he was never, ever alone.
+Giving up could not be done. Because giving up would not have suited.
 
-He was not alone. He would not become alone.
-
-The drawn-out instant, the failure that repeated, the darkness he drifted in: the reason that he was not alone held all of it in check, and would not consent to his vanishing.
-
-Even the definition of himself was incomplete, and the grounds for not being alone were covered in black fog, and still he could not throw it away, or let go of it, or give up.
-
-Giving up, he could not do. Giving up did not suit him.
-
-So—
+And so—
 
 ***
 
-He said nothing.
+There were no words in him.
 
-The moment his vision opened and he was thrown out into the outer world, the flood of information came surging in, stirred the inside of his head into an enormous churn, and his body writhed violently.
+The moment his sight opened and he was thrown out into the outside world, the flood of information rushing in stirred up the inside of his head magnificently, and his body writhed hard.
 
-His vision flickered on and off, and a contrast of red and black violated the world in alternation.
+His breath caught on nothing.
 
-His stretched arms and legs went taut, and the abuse of a body whose unconscious brakes had come off cramped, terrifyingly, every joint’s muscles in order, from fingertips to the roots of the limbs.
+His vision flickered on and off, and a contrast of red and black violated the world by turns. His outstretched limbs went taut with force, and the abuse of a body whose unconscious brakes had come off cramped the muscle of every joint in order, horribly, from fingertip to socket. Pain, pain that reached into every corner of mind and body, and it took hold of both of them and would not let go.
 
-Pain, pain reaching into every corner of body and mind, and it had hold of both of them and would not let go.
+“Burned clean through! And then, wai-wai-wait?! Is this all right, if you please?! He is in the state of a poor fish washed up on land, I do declare!”
 
-“He’s burnt right through! And—wait, wait, wait? Is this all right, I wonder?! He’s in a state of fish-san washed up on land, I wonder!”
+“Be silent, Lumela. However far outside the normal your looks may be in their loveliness, I do not recall giving you leave to shriek beside my ear. And besides, this is the natural result.”
 
-“Be silent, Lumela. However far outside the ordinary run your appearance may be for loveliness, I do not recall giving you leave to shriek beside my ear. Besides, this is only to be expected.”
+“Natural?! Your Excellency, did you just say natural? You knew this would happen?!”
 
-“Expected?! Your Excellency, did you just say expected? Did you know this would happen?!”
+“My Yang Sword burns what I would burn and cuts what I would cut. That said, since it was brought out by means that did not follow the proper procedure, it cannot be denied that drawbacks come into play.”
 
-“My Yang Sword burns what it would burn and cuts what it would cut. That said, this was not brought forth by the correct procedure, so we cannot deny that inconveniences may work themselves out.”
+“…Could you have said that beforehand, mind?”
 
-“…Did you say that in advance, mind?”
+“Surely a thing of this order needs no saying. Every one of you is older than I, who am wise and still a child. Or have the whole row of you been slacking at life?”
 
-“You should grasp a thing of this size without being told. The lot of you are all older than I am, and I still a child. Or have the whole row of you idled your lives away?”
+Sight, hearing, smell, taste, touch. Overhead, while he was swallowed by the muddy torrent of everything the five senses caught and his consciousness was forced into churning, voices like that flew back and forth. Those voices were new information as well. Which was to say, one more strand of the torrent bearing down on him.
 
-Sight, hearing, smell, taste, touch. Swallowed by a torrent of every kind of information the five senses could catch, forced into a churning of consciousness, and overhead voices like that flying back and forth.
+“This is bad, this is bad, this is bad!” a new voice broke in. “If he dies on us here, long years of hard work go up in smoke! After running around everywhere and grinding my forehead into the dirt over and over, we finally got this far, and… ugh, I won’t be able to look anyone in the face!”
 
-Those voices were new information too. Which is to say, one more limb of the surging torrent.
-
-“Bad, bad, bad! If he dies on us now, years of hard work go up in smoke, don’t they?! Running all over the place and grinding my forehead into the dirt everywhere I went, and we finally got here… ugh, I won’t be able to face anyone ever again!”
-
-“This is no time for talk, I wonder! In a case like this—yes, drastic treatment! A little pain is masked by results, and that is elegant! I’m sure Master would smile and say we had done well, I wonder!”
+“This is no occasion for talking, if you please! In a case like this… yes, drastic treatment! A little pain, so long as results follow, blurs away and turns elegant! I am sure Master-sama too would smile and say well done, I do declare!”
 
 “That’s it! Can you do it, Lumela-san?!”
 
-“Absolutely not, I wonder! I am fire-attributed to the point of blazing! What flame can do is the destruction half of destruction and rebirth, I wonder! Oh-ho-ho-ho-ho!”
+“Utterly impossible, if you please~! I am fire-attribute enough to blaze, I am! What flame can do is only the destruction half of destruction and rebirth, I do declare! Ohohohoho!”
 
-“Is this an absolutely enormous waste of time right now?!”
+“So is this whole thing right now a total, complete waste of time?!”
 
-The noisiest information of all went back and forth even inside the flood and the torrent.
+Loud even inside the flood and the torrent, that information went clamouring right and left. Feeling the exchange conducted over the top of him roaring back and forth, mixed into the pain of mind and body, he took in one more slowly approaching threat—the information that he could not breathe.
 
-Feeling the exchange being roared back and forth over him, he obtained, muddled in among the pain of mind and body, one slowly closing threat: the information called suffocation.
+“oh.”
 
-“…oh.”
+The wall of his stomach convulsed, and the tube that served as the passage for air was half closed off by an internal contraction. It was a tragedy brought on by his body’s unnatural peristalsis, but what waited beyond it was a comedy nobody could laugh at. A body already weakened by extreme exhaustion was losing function to respiratory failure. And with so much information disordering him now, no way of doing anything about it could be found.
 
-His stomach wall spasmed, and the pipe that served as the air’s road was closing off from the contraction inside it.
+“Is it well for you to go on making a racket in that fashion? This one is dying. He is a man I have never met, so his death costs me nothing whatever, but the same is not true of you.”
 
-It was a tragedy brought on by the unnatural peristalsis of his body, but what waited beyond it was a comedy nobody could laugh at. A body already weakened by extreme exhaustion was losing function to respiratory failure.
+“No, that’s really, truly true, but we’ve poured resources in right up to our limits too, so there’s nothing left over! How about putting him back inside that sphere from before, no, no good, right, yes!”
 
-And the method of doing something about it, in a present disordered by a multitude of information, could not be found.
+“You resolved that at high speed. An entertaining man. Hmm, quite so. Even with my radiance there is nothing to be done for a dying jester… but this one is another matter.”
 
-“Is it well for the lot of you to go on making noise in that fashion? This fellow is dying. I am not acquainted with the man, so his death would cost me neither itch nor ache, but you are not so placed.”
+“What do you mean to do, mind?”
 
-“No, that’s true, that’s genuinely true, but we’ve dumped resources in right up to our limit too, so we haven’t got any slack! Shall we put him back in the sphere from before—no—right, yes.”
+“Fool, why do you wear a face like this is someone else’s business, Cloud Dragon. Set that man aside; for the dear little girl here there is something that can be done.”
 
-“You resolved that at high speed. An amusing man. —Hm, very well. Even with my radiance, there is nothing to be done for a dying clown… but this is another matter.”
+With nothing done about it, the suffering built and built and built. Under that suffering, that pain, that convulsion, everything was painted over, and the instant that should have been stretched out forever came to have a thick, final end laid over it.
 
-“What are you going to do, mind?”
+At this rate—
 
-“Fool, why do you wear the face of a bystander, Cloud Dragon? The man there aside, there is something that can be done for the sweet girl over here.”
+Nothing would come out of him now.
 
-Unable to be dealt with, the suffering piled and piled and piled.
-
-Under that suffering, that pain, those spasms, everything was painted over, and an instant that ought to have been drawn out for eternity was having a thick, heavy ending laid over it.
-
-Like this—
-
-He said nothing.
-
-*Does it end like this?*
+At this rate, was this the end?
 
 “Subaru!”
 
-In that instant, another kind of information struck the consciousness that had been closing into darkness. But this one did not merely prolong pain and suffering.
+In that instant another piece of information struck the consciousness that had been closing into the dark. But this one did not merely prolong the pain and the suffering. It wiped pain away with pain, suffering with suffering, information with information.
 
-It wiped pain away with pain, suffering with suffering, information with information.
+“You mustn’t die, in fact. Don’t you dare die, I suppose…!”
 
-And—
+And that information, that suffering, that pain, was something precious that he knew well.
 
-“You mustn’t die. Don’t go dying, I suppose…!”
+“ah.”
 
-And that information, that suffering, that pain, belonged to something precious that he knew well.
+The convulsing stomach wall, the closing throat, the tangled tongue, the flickering sight, the consciousness half swallowed by the instant, the life that should have scattered away into the dark distance, all of it stayed.
 
-“…ah.”
+Let nothing go. Throw nothing away. Cling to the world.
 
-The peristalsing stomach wall, the closing throat, the tangling tongue, the flickering field of vision, the consciousness on the edge of being swallowed by the instant, the life that should have gone scattering into a dark distance: all of them stayed.
+Unless he did that, unless he could do that, there was no other way but—
 
-*Don’t let go of anything. Don’t throw any of it out. Cling to the world.*
-
-*Because unless you do, unless you can, it is only by doing that—*
-
-“…oh, eh, oh.”
+“oh, eh, oh.”
 
 “Subaru!”
 
-The obstructive flicker of red and black light went out, and he saw tear-filled eyes lit from behind.
+The flickering, hateful red and black light went out, and he saw tearful eyes lit from behind. Eyes patterned with the distinctive shape of a butterfly, a beloved voice calling his name, a great presence in a small body holding back with all its strength an existence that was starting to scatter.
 
-Eyes with a distinctive butterfly-shaped pattern in them, a beloved voice calling his name, a great presence in a small body holding an existence on the point of scattering back together with everything it had.
+“eh-ah, o.”
 
-“…ea, ko.”
+“Yes, yes it is, in fact. Is that so, I suppose. It’s all right, in fact, Betty is by your side, I suppose.”
 
-“Yes. That’s right, in fact. That’s it, I suppose. It’s all right. I’m here, I suppose.”
+With a body in which nothing at all obeyed him, with a heart gone brittle and numb and battered, he spun out sound even so, to prove himself, to tell her that he remembered her.
 
-With a body in which nothing anywhere would obey him, with a heart gone brittle and numb and battered to pieces, he spun the sounds out anyway, to prove himself, to tell her that he remembered her.
+She received it. Yes, the way you cross a bridge called trust with your eyes shut.
 
-She would receive them. Trust as a bridge, and walking across it with his eyes shut.
+“No matter what is going on, Betty and you can get through it, in fact, Subaru.”
 
-“However things stand, we can get through it, Subaru. Betty and you.”
+Holding those dependable, heartening words tight, his consciousness cut out.
 
-Holding those reliable, heartening words hard against himself, his consciousness cut out.
-
-That was what happened on the first day of Natsuki Subaru’s walking again.
-***
-
-God, Buddha, Od Laguna. I swear that as long as I live I will never think of yesterday.
+That was the resumption of Natsuki Subaru’s walking, and what happened on its very first day.
 
 ***
 
-When his eyelids came faintly open, the first thing that came flying in was a ceiling he did not know.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not think of yesterday.
 
-“…oah.”
+***
 
-He went to say it as he saw it, and a mouth dry to the point of crusting and a throat wrecked past all reason would not sound a decent note for him; all he managed was an ugly groan.
+When his eyelids came faintly open, the first thing to leap into view was an unfamiliar ceiling.
+
+“oh-ah.”
+
+He tried to say what he saw, but the inside of his mouth was crusted dry and his throat was wrecked past all reason and would not play him a decent note; all he managed was an ugly groan.
 
 Like the death cry of a squashed frog.
 
-But—
+“You’re awake, I suppose. Quite the sleepyhead, and a bad child, in fact.”
 
-“Awake, I suppose. Quite the sleepyhead. A bad boy, in fact.”
+Still, it served well enough to tell the one who had been waiting at his pillow for him to wake. A small hand reached out gently and tickled his forehead, fringe and all, and when he narrowed his eyes at the ticklishness and looked that way, there was a girl with the corners of her eyes softening—Beatrice. Unchanged in form, unchanged in gaze, unchanged in her warmth, there she was. Without question, without a hair’s difference, Beatrice, in exactly the shape burned into his awareness.
 
-—it did well enough at telling the one who had been waiting at his pillow for that waking.
+“eh-ah, o.”
 
-A small hand came out and tickled his forehead, bangs and all, and when Subaru narrowed his eyes at the ticklishness and looked that way, there was a girl with the corners of her eyes gone soft. Beatrice.
+“Yes, it is Betty, no mistake, I suppose. There’s no need to worry, so you mustn’t do anything reckless, in fact. Subaru’s mind and body are wired up all wrong at present, and you’re as unfree as it is possible to be, I suppose.”
 
-The same figure, the same gaze, the same warmth, right there.
+“ha, ah-oo.”
 
-Beatrice, with not one hairsbreadth of difference from the shape burned into his mind.
+He had not been trying to do anything reckless enough to be called reckless. He had only wanted to sit up, scoop Beatrice into his arms on the strength of the feeling welling up in him, rush straight out of the room with her, and spin the two of them round and round somewhere good and wide.
 
-“…ea, ko.”
+But apparently even that was aiming too high for Subaru as he was now. The wiring of mind and body, as Beatrice had put it.
 
-“Yes, it’s Betty, no mistake, I suppose. There’s no need to worry, so don’t go doing anything rash, in fact. The wiring between Subaru’s mind and body is a shambles at the moment, and he is inconvenienced beyond measure, I suppose.”
+“oh.”
 
-“Ha… au.”
+And in fact it seemed to be true that Subaru’s brain had forgotten how to move his body. At the corner of eyes that would not move he could just barely get Beatrice into frame, which was how he had her, but neither his fingers nor even his eyeballs would roll the way Subaru wanted them to. Never mind sitting up; that he could manage to breathe at all felt like a miracle. He supposed he ought to be grateful that his heart had not forgotten how to beat.
 
-He had not been trying to do anything rash enough to be called rash.
+“It’s no laughing matter, surprisingly enough, in fact. All the while you were shut up inside that thing, Betty aside, Subaru’s life activity was very nearly stopped, I suppose. Stopped far enough that the body forgot the things it takes for granted, in fact.”
 
-He had only wanted to sit up, and lift Beatrice into his arms as the feelings welling up in him directed, and rush out of the room with her and go spinning round and round with her in some good wide place.
+“ah.”
 
-Apparently even that was aiming high for Subaru as he was. The wiring of mind and body, as Beatrice had put it.
+“That space… it was woven out of yin magic Betty doesn’t know, an outrageous piece of work, I suppose. Beyond question Mother’s hand was in it, in fact. Why that man had mastered a forbidden art Mother made, the mysteries never end, I suppose.”
 
-“…oh.”
+“ee.”
 
-In fact it was true that Subaru’s brain had forgotten how to move his body.
+“Betty has no intention of arguing with Subaru about that, in fact. Whatever Subaru says, to Betty, Mother is Mother, an irreplaceable person, I suppose. Hmph, in fact.”
 
-He had caught Beatrice at the edge of an eyeball he could not move, only just managing to have her in frame; his fingers, and the eyeball itself, would not roll where Subaru wanted them.
+The interjections that came haltingly in were nothing but Subaru’s scraped breath. Yet Beatrice, receiving them, made the conversation work with outstanding comprehension, and on top of that, her hand still on Subaru’s forehead, puffed out her cheeks in displeasure and turned her face away with a hmph. The way she could not tip all the way over to either affection or grievance was excessively lovable, but—
 
-Never mind sitting up—that he was somehow breathing at all seemed a miracle.
+“…Is that really a conversation? To me it looks like Beatrice-chan going up and down all on her own.”
 
-He supposed he should be glad his heart had not forgotten how to keep beating.
+The voice that suddenly reached him was neither Subaru’s nor Beatrice’s but a third party’s. In his field of view, Beatrice said “Mm” and turned her eyes toward the foot of the bed where Subaru lay, so the owner of the voice was apparently standing over there. Unfortunately, Subaru had no means of looking over there.
 
-“It isn’t even a funny story, oddly enough. While we were shut inside that thing, leaving Betty aside, Subaru’s vital activity was very nearly stopped, I suppose. Stopped so thoroughly that the body forgot the obvious things, in fact.”
+To the party who would not come into his view, Beatrice said, cheeks still puffed:
 
-“…ah.”
+“Don’t say rude things, I suppose. In any case, the bond between Subaru and Betty is infinite… Betty can read what Subaru wants to say just by looking into his eyes, in fact.”
 
-“That space… it was woven out of shadow magic Betty has never heard of, and it was an outrageous piece of work, I suppose. Mother’s hand was in it beyond any question, in fact. Why that man had learned a forbidden art of Mother’s making, the mysteries never run out, I suppose.”
+“I see, I see. That would be the spirit user and his contracted spirit for you, would it? I’m fairly well surrounded by people involved with spirits, but that part is hard for an outsider to get a feel for.”
 
-“…ee.”
+“Others aside, the relationship between Betty and Subaru is one of a kind, I suppose. Well, every contracted spirit surely thinks the same, so it’s for your own good not to talk about what you don’t know, in fact.”
 
-“Betty has no intention of arguing about her with Subaru, in fact. Whatever Subaru says, to Betty, Mother is Mother, and irreplaceable, I suppose. Hmph. In fact.”
+“Yes, thanks for the advice. Whoops, is it about time I was allowed to introduce myself?”
 
-The interjections Subaru managed to insert were nothing but hoarse breath.
+With that, the party beyond his feet seemed to be asking Beatrice’s leave to greet him. Petitioned, Beatrice let out a small breath and looked at Subaru with those big eyes. To her checking whether the man could be allowed to greet him, Subaru nodded in his heart.
 
-Even so, Beatrice took them with peerless comprehension and made a conversation out of them, and then, with her hand still on Subaru’s forehead, puffed her cheeks out in displeasure and turned her face away.
+“uh.”
 
-That figure, unable to lean all the way into either affection or grievance, was excessively lovable—
+“‘It can’t be helped, so I’ll deign to look at your mug. Be grateful.’ That’s what he says, I suppose.”
 
-“…Is that really a conversation, though? To me it looks like Beatrice-chan going up and down all by herself over there.”
+“Well, aren’t I honoured! His mouth runs exactly the way I was told it does, honestly.”
 
-The voice that came was neither Subaru’s nor Beatrice’s; a third party’s.
+Talking as he came, the owner of the voice pressed heavily across the floor and drew closer. Something about the way he talked was familiar—but the voice itself was one Subaru had never heard. All Subaru could do was meet the man’s approach exactly like a carp on the chopping board. When Beatrice slowly drew back, a face poked into the space of vision that opened up. It was the face of an *unknown* mild-featured man: clothing based on green and a large hat, wavy grey hair, and a cast of features with something androgynous in it—
 
-In frame, Beatrice said, “Nn,” and turned her eyes toward Subaru’s feet, so the voice’s owner was presumably standing that way. Unfortunately Subaru had no means of looking that way.
+“Hello, and nice to meet you, Natsuki Subaru-san. My name is Nicola Suwen. I have all sorts of titles, but if I had to pick one, merchant probably gets across best.”
 
-Cheeks still puffed, Beatrice answered the person outside his field of view.
+The mild-featured man with the softened eyes—Nicola Suwen—named himself so. At the family name he spoke, so familiar to the ear, Subaru’s eyes went wide. But as though to spur that shock and confusion on, the man did not stop.
 
-“Don’t say discourteous things, I suppose. In any case, the bond between Subaru and Betty is infinite: what Subaru wants to say is an open book to Betty from his eyes alone, in fact.”
+“I imagine this is startling, coming out of nowhere, but while your body still barely moves I’m going to be cruel and tell you something even more shocking. From the day you were sealed away by the hand of Aldebaran the Traitor until today, roughly four hundred years have passed.”
 
-“I see, I see. That would be the spirit user and the contracted spirit, would it? I’m actually fairly surrounded by people connected to spirits, but that part is hard for an outsider to get a feel for.”
+——
 
-“Others aside, the relationship between Betty and Subaru is one of a kind, I suppose. Well, every contracted spirit doubtless thinks the same, so it is for your own good not to talk as though you knew, in fact.”
+————
 
-“Right, thanks for the advice. Ah—may I be allowed to say hello about now?”
-
-Saying it, the person beyond his feet had apparently asked Beatrice’s leave to greet him.
-
-Beatrice, thus petitioned, sighed a little and looked at Subaru with those large eyes. To her question of whether the greeting was permitted, Subaru nodded in feeling.
-
-“…uu.”
-
-“He says: it can’t be helped, so I’ll grant you an audience with my face. Be grateful, apparently, I suppose.”
-
-“Well, that’s very kind of him! The mouth is exactly as unstoppable as I was told, honestly.”
-
-Saying it, the owner of the voice came tramping across the floor toward him.
-
-Something about the way he spoke felt familiar, but the voice itself he had never heard. There was nothing to do but receive that approach in the state of a fish laid out on the cutting board.
-
-Beatrice drew back slowly, and into the space that opened in his secured field of view, a face leaned in.
-
-Green-based clothes and a large hat, wavy grey hair, and the face of a *stranger*, a soft-featured young man with something androgynous about him—
-
-“Hello, and nice to meet you, Natsuki Subaru-san. My name is Nicola Suwen. I have a variety of titles, but merchant is probably the one that travels best.”
-
-The young man, Nicola Suwen, gave his own name with the corners of his eyes crinkled.
-
-Suwen. At the family name he had heard so often, Subaru’s eyes went wide. And as though to put on speed against that shock and confusion, the man did not stop.
-
-“I imagine this is a surprise, coming out of nowhere, so while your body still won’t move properly, I’m going to be cruel and tell you something even more shocking. Since you were sealed away by the hand of Aldebaran the Traitor, roughly four hundred years have passed.”
-
-A blank.
-
-A longer blank.
-
-A blank longer still.
+——————
 
 “—. ——. ———ah?”
 
-“Four hundred years. Do you follow? You—no, you and Beatrice-chan have woken four hundred years after the era you were living in. And I’ll tell you this as well.”
+“Four hundred years. Do you follow? You… no, you and Beatrice-chan have woken four hundred years after the era you were in. And there’s this to tell you as well.”
 
-Understanding could not begin to keep up.
-
-Subaru was pushed under and swallowed not by the quantity of the information but by its quality. In front of him the soft-featured young man who had raised that outrageous torrent, Nicola, with the same features as a friend he knew well, went on.
-
-It was this.
+Understanding could not begin to keep up. It was not the quantity of the information but its quality that swept Subaru away and swallowed him. And in front of that Subaru, the mild-featured man who had raised such an outrageous torrent—Nicola, who shared the features of a friend Subaru knew well—went on.
 
 “By any measure, you’ve kept us waiting far too long, Natsuki-san.”
 
-It was a friend’s exasperated scolding, delivered across four hundred years, passed through any number of lives on the way.
+It was a friend’s exasperated scolding, delivered four hundred years late, with any number of lives set in between.
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never mourn anyone’s death.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not mourn anyone’s death.
 
 ***
 
-“It really has been a long, long history of hardship. Truly a great undertaking handed down through the Suwen family, generation to generation. Recovering the pair of you from the bottom of the Mogorade Great Vent.”
+“It really was a long, long history of hardship. Truly a great undertaking, handed down through the Suwen family generation after generation. Recovering the two of you, I mean, from where you had sunk at the very bottom of the Mogorade Great Vent.”
 
-Talking, spinning his removed hat around with both hands, the soft-featured young man, Nicola, sighed deeply, as though looking back over all of it.
+As he spoke, the soft-featured man, Nicola, turned the hat he had taken off round and round in both hands, and let out a deep sigh, as though thinking back over all of it.
 
-In the way he spoke of the hardship he had shouldered, and in the atmosphere of a delivery that wanted to say it couldn’t be helped, Subaru felt the common ground between Nicola and his friend, Otto Suwen, and his chest tightened.
+In the way he spoke of the burdens he had shouldered, in the resigned air of the telling, Subaru felt what Nicola had in common with his friend, Otto Suwen, and his chest tightened.
 
-He was alike. So alike that every attempt to pile up denials only made the denials emptier.
+Alike. So alike that the more denials he piled up, the emptier every one of them became.
 
-But to admit it meant having to accept the rest of it.
+But if he admitted it, he would have to accept it. That the situation Natsuki Subaru now found himself in was not a dream or a vision, but real.
 
-That this situation Natsuki Subaru was in was no dream and no illusion, but reality.
+“Nicola, Betty understands that you are excited, and she can never thank you enough, in fact. But Subaru is a long way short of even being on the mend, I suppose. Actually, only seeing your face and hearing your name was enough to knock him out cold, in fact. No strain, I suppose.”
 
-“Nicola, Betty understands the urge to get excited, and she can’t thank you enough, I suppose. But Subaru is a long way past merely convalescent, in fact. He fainted just from seeing your face and hearing your name. Nothing rash, I suppose.”
+“No, I understand? I do understand, but I have been kept waiting rather a long time myself, and my patience has nowhere left to go… I was pulled back at the salvage site, I was pulled back at the first meeting, and I would very much like to know when exactly I get to feel that four hundred years of Suwen family longing have actually come to something!”
 
-“No, I understand, all right? I understand, but I’ve been made to sit and wait rather a lot myself, and my patience has its limits, and I was pulled back at the salvage site and pulled back at the first meeting, so when exactly am I allowed to feel four hundred years of the Suwen family’s dearest wish being fulfilled?!”
+“If it is feeling it you want, Betty should have given you quite enough of that, in fact. Or has she not flung you here and there through Door Crossing often enough yet, I suppose?”
 
-“Betty gave you quite enough feeling, I suppose. Have you not been thrown about here and there by Door Crossing sufficiently yet, in fact?”
+“Would you kindly stop putting it as though I asked to have that done to me!?”
 
-“Could you please stop phrasing it as though I asked to have that done to me?!”
+Nicola lamenting with his eyes flung wide open was the very image of Otto.
 
-Nicola’s eyes bulged as he lamented; he was Otto’s living image.
+Still, Nicola was slightly younger than Otto had been, and there was a finer line to him. His hair was longer than Otto’s as well, gathered at about the middle of his back, which gave him the look less of a merchant than of a scholar.
 
-Except that Nicola was a shade younger than Otto and finer in the line, and his hair was longer than Otto’s, gathered about the middle of his back, which gave him less the look of a merchant than of a scholar.
+Differences in the details, and things held in common. Nicola Suwen was, beyond any doubt, exactly what he had declared himself to be.
 
-Differences in the details, and the points in common. Nicola Suwen was unmistakably, exactly as he had declared himself—
+“He rings when you strike him, in fact. Otto’s descendant through and through, I suppose.”
 
-“Strike him and he rings, I suppose. Otto’s descendant, and no mistake, in fact.”
+“Honestly, when I think what sort of dealings my ancestor must have had with the two of you, I start to feel sorry for the man. Well, I imagine that kind of familiarity only comes of being close.”
 
-“Honestly, it makes me want to pity my ancestor for whatever kind of association he had with you two. Well—I suppose the familiarity comes from being close.”
+“Just so, in fact. He was a good human, and an excellent man, I suppose. Making his own descendants dig Subaru and Betty back up is going too far, in fact.”
 
-“In fact. He was a good human being and an excellent man, I suppose. Making his descendants dig Subaru and Betty out is very nearly overdoing it, in fact.”
+It struck Subaru as a story that stood less for Otto’s excellence than for his tenacity.
 
-That struck him less as a symbol of excellence than of sheer tenacity.
+True enough, Otto had made himself so indispensable to the camp that no one would have guessed he had joined them by chance along the road. But what truly made Otto Otto was not his head for domestic affairs, nor the power of his Divine Protection of Soul Language. It was the nerve, the quick wits and the guts he had been born with.
 
-It was true that Otto had made himself indispensable to the camp with a competence you would never guess at from a man who had joined by chance, but what had truly made Otto Otto was not his administrative skill or the power of his Divine Protection of Soul Language; it was his native nerve, his quick thinking, and his guts.
+A doggedness that begrudged no amount of effort if it served his purpose. That was Otto Suwen’s greatest weapon, and in the end he had used even his own descendants, Nicola and the rest, and got it done.
 
-A stubbornness that spared no effort whatsoever if it served the goal. That was Otto Suwen’s greatest weapon, and with it he had in the end made use even of his descendants, Nicola among them, and got it done.
+He really was an amazing guy. And there was no chance left to tell him so to his face. No talking with him again, no laughing together again.
 
-Truly an incredible man. And there was no longer any chance to praise him for it in person.
-
-No chance now to talk, or to laugh together.
-
-“…ee.”
+“…Uh.”
 
 “Subaru…”
 
-Tears welled up mercilessly and blurred his vision, and Beatrice, noticing that Subaru had stopped breathing, wiped the drops away gently with a handkerchief.
+Tears welled up without mercy and blurred his sight, and Beatrice, noticing that his breath had caught, gently wiped the drops away with a handkerchief.
 
-His grief wiped away by that kindness of Beatrice’s, Subaru sobbed.
+With his grief wiped off him by that kindness of hers, Subaru sobbed.
 
-He had admitted it. He had been left no choice but to admit it.
+He admitted it. He had no choice but to admit it. The cruel passage of time, and the ending in which they had lost.
 
-The cruel current of time, and the ending in which they had lost.
+No words came.
 
-He said nothing.
+Slowly raking together the scattered pieces of Natsuki Subaru’s awareness, the last memory before he woke was a scene in the Pleiades Watchtower, ringed by shelves of the Tome of the Dead. The instant when Al, worried for his heart, had betrayed him and sealed him away by a forbidden art, Beatrice and all.
 
-Gathering the scattered pieces of Natsuki Subaru’s consciousness up slowly, his last memory before waking was a scene at the Pleiades Watchtower, surrounded by the shelves of the Tomes of the Dead. The instant when Al, worried for his state of mind, had betrayed him and by his hand sealed Subaru and Beatrice together inside a forbidden art.
+And ever since, Subaru and Beatrice had stayed sealed and spent four hundred years, and had woken in the present age. In this age, where nobody from back then was left.
 
-And after that Subaru and Beatrice had stayed sealed and passed four hundred years, and woken in this era. An era where none of the people from back then remained.
+“…Ih.”
 
-“…ee.”
+He could not hold back the sobs and the tears spilling out of him.
 
-He could not hold back the sobbing or the tears.
+It was only that he was so worthless he wanted to die. Pitiful, wretched, disgraceful, lame enough to die of, and stupid.
 
-He was so utterly useless that he wanted to die, simply and entirely.
+A single failure was all it took for something past recovering to happen. He should have known that. None other than Priscilla’s death should have taught him that.
 
-Pathetic, wretched, unsightly, lame enough to die of, and stupid.
+And yet Natsuki Subaru had failed. Failed, and left everything behind, and thrown away every duty and every mission, and come to this.
 
-A single failure was all it took for something irrecoverable to happen. He should have known it. Priscilla’s death, if nothing else, should have taught him that.
-
-And in spite of it Natsuki Subaru had failed.
-
-Failed, and left everything behind: duty, mission, the whole lot thrown away, and come to this.
+A catch in him, and then nothing.
 
 He wanted to die.
 
-And it was not only wretchedness or powerlessness that made him want it; there was a practical *death* here worth attempting.
+And not only out of the wretchedness and the helplessness. It was a *death* worth attempting for practical gain. If he did Return by Death now, he might be able to go back. Back to four hundred years ago. But.
 
-If he returned by death now, he might be able to get back. To four hundred years ago.
+There was no answer in him.
 
-But—
-
-He said nothing.
-
-Subaru’s body would not move. He could not even die by his own hand.
-
-And even setting that aside, Beatrice, who was watching over him without leaving his side for a moment, could not possibly permit Subaru a decision that wanted *death*.
+Subaru’s body would not move. He could not so much as manage his own death. And even if it would move, there was no chance that Beatrice, who had not left his side for a moment, could allow a Subaru who wanted *death* to make that decision.
 
 He could not die. He could not die.
 
-Even *death* had slipped out of Natsuki Subaru’s hands now.
+Even *death* was slipping now out of Natsuki Subaru’s hands.
 
-“Betty understands wanting to cry perfectly well, I suppose. Shed a lot of tears, Subaru, a lot of them, in fact. However many tears you shed, Betty will wipe every one of them away, I suppose.”
+“Betty understands perfectly well that you want to cry, I suppose. Shed a great many tears, Subaru, a great many, in fact. However many you shed, Betty will wipe away every one, I suppose.”
 
-Beatrice’s gentle hand wiped away Subaru’s endlessly overflowing tears.
+Beatrice’s gentle hands wiped away the tears that kept overflowing.
 
-Unable even to hold the hope of drowning in tears, and at the same time tasting the sensation of being saved by that thoughtfulness of Beatrice’s, Subaru’s heart was wrecked by the contrast of hope and despair.
+He could not even hold on to the hope of drowning in them, and yet at the same time he tasted the sense of being saved by her care, and the contrast of hope and despair wrecked his heart.
 
-If he had been thrown out into this unthinkable future alone, Natsuki Subaru’s heart would without question have broken, and there would have been nothing for it but to rot.
+If he alone had been flung out into this outrageous future, Natsuki Subaru’s heart would without question have broken, and there would have been nothing left for it but to rot. But if Beatrice had not been there, Subaru might have been able to choose to kill himself. Of course, with his body as it was, that was only a possibility he had no way of choosing.
 
-And if Beatrice had not been here, Subaru might have been able to choose his own death. Though as it was, with his body immobile, that was only a possibility with no way of being chosen.
+Silence, and nothing behind it.
 
-He said nothing.
+Hope and despair, life and death, past and future violated Natsuki Subaru’s soul.
 
-Hope and despair, life and death, past and future, violated Natsuki Subaru’s soul.
+There was no helping it. He could not help it. There was no way at all that it could be helped.
 
-There was nothing to be done. Nothing he could do. No way for anything to become anything.
+And yet in that cornered despair there was one point.
 
-And in that dead-ended despair, at a single point—
+“…Ah.”
 
-“…ah.”
+One point only, where in his trampled soul a doubt took on heat. And it was this.
 
-At a single point, the trampled soul had a suspicion that carried heat.
+“…E-i, i-a.”
 
-It was—
+“Betty knows, in fact.”
 
-“…’mi… ’ia.”
+The uncertain sounds spun out by his trembling lips, Beatrice took as certain ones.
 
-“Betty understands, I suppose.”
+Four hundred years had passed, the world had turned over, and most of the people who had been in the world Subaru and Beatrice lived in were nowhere on earth any more. But there were exceptions to that, a few of them. Beings whose lives would not run out though four hundred years went by, and the foremost example of those.
 
-The uncertain sounds his shaking lips had spun out, Beatrice received as certain sounds.
+“Nicola,” said Beatrice.
 
-Four hundred years had gone by, the world had turned over, and a great many of the people who had been in the world Subaru and the rest had lived in were no longer anywhere on earth. But there were some exceptions even to that.
+“Yes, of course. Emilia-sama, you mean.”
 
-Beings whose lives did not run out even after four hundred years had passed, and the foremost of them was—
+Not a syllable left him.
 
-“Nicola.”
+It was the feeling of clinging to a thin thread, to a spider’s thread let down from heaven.
 
-“Yes, right. Emilia-sama.”
+And yet the name had been spoken so calmly that Subaru’s heart leapt hard enough to hurt. That he could not ride the surge of it upright, seize Nicola by the collar and shake him, was maddening.
 
-He said nothing.
+But something of the force must have carried, because Nicola leaned back a little with a “Frightening,” and said,
 
-It was the feeling of clutching at a thin thread, a spider’s thread hanging down from heaven.
+“She asked me before you did, so I have already told Beatrice-chan, but… ah, as for Emilia-sama.”
 
-And in spite of that, the name was said as though it were nothing, and Subaru’s heart leapt hard enough to hurt. Not to be able to sit up on that momentum and take Nicola by the collar and shake him was maddening.
-
-But the force of it had apparently carried, because Nicola said, “That’s frightening,” and leaned back a little.
-
-“Since you asked earlier, I’ve already told Beatrice-chan, but—well, Emilia-sama, you see.”
-
-Subaru waited, his heart feeling as if it were being crushed in a vice.
+Subaru waited without a sound.
 
 “The truth is, we don’t know.”
 
-“…ah?”
+“…Ah?”
 
-“D-don’t be angry. I’m not messing about and I’m not drawing it out; we genuinely don’t know! Whether Emilia-sama is safe or not.”
+He had waited with his heart feeling as though it were being cranked tight in a vice, and this was the letdown he got.
 
-“…Then explain the reason too, I suppose. Otherwise there’s no accepting it, in fact.”
+A low, menacing sound escaped him before he could stop it, forced out of a throat that would not obey, and a flustered Nicola waved his hands in front of his face with a “No, no, no,” and said,
 
-“That should come from Beatrice-chan’s mouth—no, that’s cruel of me. Oh, honestly, I can’t very well leave it to Lumela-san or His Excellency Rosalind, so it’s the short straw for me.”
+“D-don’t be angry. I’m not joking about it and I’m not being coy, I genuinely do not know! Whether Emilia-sama is safe, that is.”
 
-Nicola scrubbed at his own head and let out a large breath at the inevitable. Then he raised one finger and said, “Now, then.”
+“…Then you will explain why, I suppose. Otherwise Betty cannot possibly accept it, in fact.”
 
-“First, so there’s no misunderstanding, let me say this. Emilia-sama is alive. There’s no doubt about that. It’s only that we have no means of making contact, so we don’t know whether she is safe.”
+“I would rather it came from Beatrice-chan’s mouth… too cruel, is it. Oh, honestly. It isn’t as though I can leave it to Lumela-san or to Her Excellency Rosalind. What a short straw.”
 
-“…I, ee-ah.”
+Nicola scrubbed roughly at his own head and let out a great breath, as though there were nothing for it. Then he raised one finger and said, “Now, listen.”
 
-“That makes no sense, does it. Let me break it down a little further. Emilia-sama is currently in the Agzad Canyon, which lies along the border between the Unified Vollachian Empire and the Holy Kingdom of Gusteko, and she has frozen that great canyon solid and cut off all contact with her surroundings. And what is more—”
+“First of all, so there is no misunderstanding, let me tell you this. Emilia-sama is alive. There is no mistake about that. It is only that there is no means of contacting her, so we don’t know whether she is safe.”
 
-He said nothing.
+“…I, ia.”
 
-“—she has shut Aldebaran the Traitor into that ice along with herself.”
+“You don’t follow, do you. Let me break it down a little further. Emilia-sama is at present in the Agzad Canyon, which lies along the border between the Unified Vollachian Empire and the Holy Kingdom of Gusteko. She has frozen that great canyon solid and cut off all contact with everything around her. And on top of that,”
 
-At information he could hardly believe his ears for, Subaru’s breath stopped again.
+He gave Nicola nothing back.
 
-If his eyelids had had more freedom he would have blinked two or three times, eyes rolling white. That was how much of a shock the fact Nicola had disclosed was.
+“She sealed the Traitor, Aldebaran, into that absolute ice along with herself.”
 
-Emilia was alive. In a great canyon, frozen in the ice with Al.
+Poured full of information he could hardly believe he was hearing, Subaru’s breath stopped again.
 
-He said nothing.
+If his eyelids had moved more freely he would have blinked two or three times, his eyes rolling in confusion. That was how staggering what Nicola had disclosed was.
 
-The principle, he understood.
+Emilia was alive. But in the great canyon, frozen into the ice with Al.
 
-It was the same as the cold sleep put on the people harmed by the Authority of Lust in the Water Gate City of Priestella. Emilia had spoken of having sealed herself away for over a hundred years in the past.
+He had nothing to say to that.
 
-She had done that same thing to herself and to Al, and shut herself into the ice.
+The principle of it, he understood.
 
-And the reason was—
+The same as when, in the Watergate City of Priestella, she had put the people harmed by the Authority of Lust into cold sleep. Emilia herself had spoken of a past in which she had shut herself away for more than a hundred years.
 
-“To keep that man from dying, I suppose. And that is—”
+She had done that same thing to herself and to Al, and shut herself up in ice. And the reason.
 
-“…u… an’ me.”
+“Was to keep that man from dying, I suppose. And that is…”
 
-“—so that the method of getting Subaru and Betty back would not be lost, in fact.”
+“…Uh… us.”
 
-Beatrice had arrived at the same conclusion Subaru had, and he agreed with all his heart.
+“To keep from losing the means of getting Subaru and Betty back, in fact.”
 
-The background of Emilia freezing herself with Al inside the ice could only have been to keep Al from dying. And the reason Emilia had done that was that she had believed only Al, who had sealed Subaru and Beatrice, could undo the seal.
+Beatrice had arrived at the same conclusion as Subaru, and he agreed with her words from the heart.
+
+What lay behind Emilia freezing herself along with Al could only be that she meant to keep Al from dying. And her reason for that was that she had judged that only Al, the one who had sealed them away, knew how the seal might be undone.
 
 At the very least, if Al’s life were lost, the option of getting it out of him would be lost forever.
 
-To prevent that, Emilia had taken a drastic measure.
+To prevent that, Emilia had resorted to force.
 
-“In fact, considering what Aldebaran the Traitor had done, given the situation at the time, execution would have been unavoidable. Well—in the end we used a different method for undoing your seal, so we didn’t have to rely on Aldebaran’s knowledge.”
+“Actually, given what the Traitor Aldebaran had done, even in the situation at the time he could hardly have escaped execution. Well, in the end we used a different method to break your seal, so we never did have to rely on Aldebaran’s knowledge.”
 
-“’ut…”
+“…Bu, t…”
 
-Having been rescued, he could not complain about a choice of Nicola’s that rendered Emilia’s struggle meaningless. But by the same token, with Subaru and the rest recovered, there was no longer any reason for Emilia to maintain a state in which she froze herself and let nobody touch her.
+Having been saved by it, he could hardly complain about the choice of Nicola’s that had made Emilia’s struggle meaningless. But by the same token, now that Subaru and Beatrice had been recovered, Emilia’s reason for keeping herself frozen and letting nobody touch anything should have disappeared as well.
 
-Which meant that releasing the frozen Emilia should be possible too. What he was supposed to say to the Al frozen along with her, he had no idea.
+If so, it should be possible to free Emilia from the ice too. Though what he was supposed to say to the Al who had been frozen along with her, he had no idea.
 
-Still, if Al’s aim had been to remove Subaru forever, then his aim had failed too, and the only thing exposed after several hundred years was an ending with no winner in it.
+Only, if Al’s aim had been to remove Subaru forever, then that aim too had failed, and all that stood exposed several hundred years later was an ending with no winner in it.
 
-Even so. Even so. If he could at least meet Emilia—
+Even so, even so. Even so, if he could at least see Emilia—
 
-“Actually, that isn’t the only thing. The reason you can’t meet Emilia-sama.”
+“Actually, that isn’t the only thing. The reason you can’t see Emilia-sama, I mean.”
 
-“—! Betty hasn’t heard this, I suppose. She was quite convinced Emilia could be brought out if only the ice were melted, in fact. Were you deceiving her?!”
+“—Betty has heard nothing of that, I suppose. Betty was quite certain that if the ice were only melted, Emilia could be brought out, in fact. Did you deceive her, I suppose!?”
 
-“Please don’t put it so unkindly! I wasn’t deceiving anyone—it just complicates the situation, so it was difficult to explain—in any case! Emilia-sama froze herself with the ice so nobody could interfere, and there’s a problem besides the fact that it’s powerful magic.”
+“Please don’t put it in a way that makes me sound so awful! I didn’t deceive anyone, it is more that it invites a complication of the situation, so it was difficult to explain, if anything… Anyway! Emilia-sama froze herself along with everything else so that nobody could interfere, but there is a problem with that beyond its being powerful magic.”
 
-“S-so… wha’?”
+“…Th, at?”
 
 “A Witch.”
 
-He said nothing.
+Neither of them answered.
 
-At the unexpected word Subaru and Beatrice both caught their breath.
+At the unexpected word, Subaru and Beatrice caught their breath.
 
-For a Witch to be standing in the way here, the Witch Cult or the Witch of Envy, one or the other: what a long-lived problem this was.
+For a Witch to stand in the way here, the Witch Cult or else the Witch of Envy, one or the other—how long-lived a problem was this going to be?
 
-But what Nicola went on to say betrayed even that expectation of theirs.
+But what Nicola said next betrayed that guess of theirs still further. Because of this.
 
-Because—
+“The Witch of Melancholy has made her stronghold of the frozen glacier where Emilia-sama is, and she attacks anyone who tries to approach, one after another. That’s why nobody can lay a hand on it.”
 
-“The Witch of Melancholy has made her lair on the Frozen Glacier where Emilia-sama is, and she attacks anyone and everyone who tries to approach. So nobody can lay a hand on it.”
-
-It was the rise of a Witch that Subaru and Beatrice, four hundred years across, had never heard of.
+Because it was the rise of a Witch that Subaru and Beatrice, having stepped across four hundred years, knew nothing about.
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never hold anyone in my arms.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will embrace no one.
 
 ***
 
-“Natsuki Subaru-sama! I heard that you had woken, I wonder!”
+“Natsuki-Subaru-sama! I heard that you had awakened, if you please!”
 
-“Gehf-gahf-gohf—”
+“Gehf—gahf—gohf!”
 
-Startled by a door flung noisily open, Subaru got the porridge he was eating into his windpipe.
+Startled by the door being flung noisily open, the rice porridge Subaru was eating went down his windpipe.
 
-Subaru choked violently, and Beatrice, sitting in front of him and feeding him, took the ejected porridge full in the face and went over backwards with a cry of “Ukyaaa, in fact!”
+Subaru choked violently, and Beatrice, seated in front of him spooning the food into his mouth, took the sprayed porridge full in the face and went over backwards with an “Ukyaaa, in fact!”
 
-In one instant the bedroom had become a scene of carnage.
+In one instant the bedroom had become a catastrophe strewn with the dead.
 
-“Wh-wh-wh-why cough deliberately at Betty’s cute face, I suppose?! Every grain of rice hit Betty’s face, in fact!”
+“Wh-wh-wh-why would you deliberately cough at Betty’s adorable face, I suppose! Every last grain of rice landed on Betty’s face, in fact!”
 
-“Ah, ui… ’cause I… was… lookin’ at you.”
+“…A, ui… i was, lookin’, at you.”
 
-“Nn… then it can’t be helped, I suppose. There, show me your face. Betty will wipe around your mouth, in fact.”
+“Mm… then that is unavoidable, I suppose. Here, show Betty your face, in fact. She will wipe around your mouth, I suppose.”
 
-At Subaru’s excuse, delivered with the aftershocks of choking still in it, Beatrice finished wiping her own face and, with a sigh, wiped his as well. But contrary to the gentleness of her hands, the voice that went on, “Now, then,” was somewhat cold.
+At Subaru’s excuse, still ragged with the aftermath of the coughing, Beatrice finished wiping her own face and then, sighing, wiped his as well. But at odds with the gentleness of her hands, the voice that went on with “And so,” was rather cold.
 
-Not at Subaru, though; at the one who had caused all this.
+Not at Subaru, though. At the one who had caused all this.
 
-At Beatrice’s cute but thorny voice the other party’s shoulders jumped enormously.
+At that cute, thorned voice of Beatrice’s, the visitor’s shoulders gave a tremendous jump.
 
-“You came flying in very noisily, I suppose. If you are visiting a person who has only just come off his sickbed, there is such a thing as manners, in fact.”
+“You came bursting in awfully noisily, in fact. If you are calling on somebody who is barely on the mend, there is such a thing as manners, I suppose.”
 
-“A-ah, um, Beatrice-sama… I meant no harm whatsoever, I assure you. I have only, with my whole self, gone on praying like a blaze for the safety of you both, I wonder…”
+“E-excuse me, Beatrice-sama… I had not the slightest ill intent in me, it is indeed so? I have only gone on praying with my whole self, burningly, for the safety of you both, if you please…”
 
-“In which case you nearly put the full stop to that prayer with your own hand, I suppose. …Betty doesn’t think it was deliberate, so stop shrinking like that, in fact.”
+“In that case you very nearly put a full stop to your own prayer with your own hands, in fact. …Betty doesn’t think you did it on purpose, so stop making yourself so small, I suppose.”
 
-“My! I am a larger body than Beatrice-sama, I wonder. This Lumela has grown big, big, like a raging flame!”
+“My! I am larger of body than you are, Beatrice-sama, if you please. This Lumela has grown big, big, like a blazing fire!”
 
-“When your spirits go up the room gets hot, so restrain yourself for Subaru’s sake, I suppose.”
+“When you get worked up the room gets hot, so restrain yourself for Subaru’s sake, in fact.”
 
-“Ooh, yes, I wonder…”
+“Ooh, yes, I do declare…”
 
-The one whose shoulders dropped in dejection at that was a tall, beautiful woman with long, brightly waving scarlet hair and eyes to match, in a dress of the same color.
+The one whose shoulders drooped forlornly at that was a tall beauty with long, brightly waving scarlet hair and eyes of the same colour, wearing a dress in that colour too.
 
-She was taller than Subaru; a hundred and eighty centimeters at least, surely. A full figure to suit that height, married to a showy, sumptuous costume: a striking beauty.
+She was taller than Subaru, perhaps over a hundred and eighty centimetres. A full figure in proportion to that height, married to gaudy, sumptuous dress, and a striking beauty to go with it.
 
-At the entrance of yet another woman he did not recognize, Subaru, propped upright in bed and being fed by Beatrice’s own hand, blinked.
+At the appearance of yet another woman he did not recognize, Subaru, propped upright in bed and being fed by Beatrice’s own hand, blinked.
 
-“Er… um?”
+“…U, hm?”
 
-“Oh! Oh my, my, my! You look far, far better than I had heard from Nicola-sama, and I am moved to the point of spreading like wildfire, I wonder! And truly, Beatrice-sama and yourself both quite unchanged… I offer my congratulations from the heart, I wonder!”
+“Oh! Oh my, oh my, oh dear me! You look far, far better than I had heard from Nicola-sama, and I am moved as though the fire were spreading through me, if you please! And truly, you and Beatrice-sama both are quite unchanged… I offer you my joy from the bottom of my heart, I do declare!”
 
-“Lumela! It’s warm—no, it has gone straight to hot, I suppose!”
+“Lumela! It’s hot in here… no, by now it has gone to burning, I suppose!”
 
-“Oh my! And I who blaze like a boiling pot, at that!”
+“Oh my! That I, boiling over as I am, should do such a thing!”
 
-Beatrice cut in with her small body between them and pushed back at the beauty bearing down on her in great strides. That beauty, the person called Lumela, brought her hands together in front of her chest, colored at her own momentum and conduct as though ashamed of them, and laughed an embarrassed “oh-ho-ho.”
+Beatrice cut in between them as the beauty bore down in great tramping strides, pushing her back with that small body. The beauty, the person called Lumela, clasped her hands in front of her chest, coloured at the cheeks as though ashamed of her own momentum, and laughed an “Ohoho” to cover her embarrassment.
 
-At her energetic approach Subaru felt a definite heat approaching too. What Beatrice had said was fact: Lumela was plainly responding to the mana around her and giving off heat.
+In her forceful approach Subaru felt a definite heat approaching too. What Beatrice had said was true. Lumela was plainly resonating with the mana around her and giving off heat.
 
-And unconsciously, and strongly, in step with the rise of her feelings. From that fact, and from something faintly unearthly about her, Subaru dimly grasped what she was.
+And it was unconscious and intense, answering the rise of her feelings. From that, and from the faintly otherworldly air about her, Subaru dimly guessed what she was.
 
-“A s’irit?”
+“…Spi, rit?”
 
-“—? Yes, affirmative to the point of burning it to ash, I wonder! And not merely a spirit, of course. I am a Great Spirit! Long, long years have passed since then, I wonder, and this Lumela too has attained to Great Spirithood!”
+“…? Yes, affirmative enough to burn everything away, if you please! Though of course I am no mere spirit, it is indeed so. I am a Great Spirit! Long, long years have passed since then, and this Lumela too has attained to a Great Spirit!”
 
-Beaming, Lumela put a hand to her ample chest and looked proud.
+Lumela’s face broke into a beam, and she laid a hand on her ample chest, proud.
 
-Which meant a human-shaped Great Spirit, the same as Beatrice. Spirits could choose their own form when they matured, so he had heard, and far fewer of them took a human shape for it. So for two human-shaped spirits, Beatrice and Lumela, to be lined up like this was a very rare sight.
+Which meant a humanoid Great Spirit, the same as Beatrice. He had heard that a spirit could choose its own shape once it grew, but far fewer of them took a human form, apparently. Two humanoid spirits together like this, Beatrice and Lumela, was therefore a very rare sight.
 
-But something in Lumela’s speech and manner had snagged oddly at Subaru.
+But something in the way Lumela spoke and behaved snagged oddly at Subaru.
 
-“Can’… follow…”
+“…Don’ fol, low.”
 
-Lumela’s choice of words was a touch idiosyncratic, so it might be nothing but strange word choice. But there was a nuance running all through her manner not merely of being glad to have met Subaru, but of being glad at a *re*union.
+Lumela’s turns of phrase were somewhat idiosyncratic, so it might simply be that her choice of words was strange. But in every corner of her manner there was, beyond mere delight at meeting Subaru, a nuance of delight at meeting him again.
 
-And Subaru had never seen her before. He hardly had any acquaintances among spirits in the first place, so there was no need even to go looking through his memory.
+Yet Subaru did not recognize her. He hardly knew any spirits at all to begin with, so there was little point searching his memory.
 
-He said nothing.
+Subaru offered her nothing at all.
 
-“Ah, oh? Oh my, my, my? Whatever is the matter, Natsuki Subaru-sama… surely, in a way frightening enough to smolder, you are not unhappy at being reunited with me?”
+“Ah, oh? Oh my, oh my, oh dear? Whatever is the matter, Natsuki-Subaru-sama… could it be—a thought dreadful enough to leave me smouldering—that you are not pleased at being reunited with me?”
 
-“That is a persecution complex too far, I suppose. Subaru is only surprised at hearing you have become a Great Spirit, in fact. He will get used to it presently… Subaru?”
+“That is a persecution complex gone too far, I suppose. Subaru is only startled to hear you have become a Great Spirit, in fact. He will grow used to it soon enough, I suppose… Subaru?”
 
-Sensing Subaru’s bewilderment in the poorness of his reaction, Lumela looked anxious. And the one who followed up on Lumela’s anxiety was, of all people, Beatrice.
+Sensing Subaru’s confusion from how poorly he had reacted, Lumela grew uneasy. And the one who covered for that unease was, of all people, Beatrice.
 
-Beatrice, who was supposed to be Subaru’s absolute ally, had somehow failed to notice that Subaru had no idea who Lumela was, and wore the face of someone for whom it was obvious.
+Beatrice, who ought to have been Subaru’s absolute ally, had somehow not noticed that Subaru had no idea who Lumela was, and wore the face of someone for whom it went without saying.
 
-Why such a crossing of wires had occurred, Subaru did not know, but he set about clearing up the misunderstanding.
+Why such a crossed wire should have arisen. For the moment Subaru tried to clear the misunderstanding up, and,
 
-“Ia…”
+“…Ia…”
 
-“Yes, I wonder!”
+“Yes, if you please!”
 
-“Eh?”
+“…Eh?”
 
-He had gone to make a space with a *nah*, and the moment he did, Lumela answered him at the top of her voice. At her reaction, at the face that brightened all at once, Subaru’s eyes went round again.
+The instant he tried to buy himself a beat with a single *nah*, Lumela answered him in a loud voice out of nowhere. At the reaction, her face lighting up all at once, Subaru’s eyes went round again.
 
-Ignoring his astonishment, Lumela stroked her own chest in relief.
+Paying no mind to Subaru’s surprise, Lumela stroked her own chest in relief and said,
 
-“Haah, I am relieved from the bottom of my heart, to the point of burning out, I wonder. I had thought Natsuki Subaru-sama had forgotten me… and besides, it has been a long time since I was called by that, and it makes me happy, I wonder.”
+“Haa, I am relieved from the bottom of my heart, relieved enough to burn out entirely, if you please. I had begun to wonder whether Natsuki-Subaru-sama had forgotten me… And it has been such a long while since I was called that, so I am glad, I do declare.”
 
-“Na… me…”
+“…Na, me…”
 
-Told that he had called her name, Subaru thought it over.
+Told that he had called her name, Subaru thought hard about it.
 
-And then immediately he arrived at what it was in his own word that had made Lumela think so, and grasped what that meant, and caught his breath with an “ah.”
+But almost at once it came to him what in his own words had made Lumela believe so, and he grasped what that meant, and caught his breath with an “Ah.”
 
 She had certainly reacted in the belief that her own name had been called.
 
-Because Lumela was—
+Because of what Lumela was.
 
-“I-a?”
+“…Ia, is it?”
 
-“Yes, that is so, I wonder! This is the first time we have met in this form, after all. I, Lumela Ia Juukulius, have been searching for Natsuki Subaru-sama and Beatrice-sama in order to carry out a special commission from Master-sama, a commission to set one alight, I wonder!”
+“Yes, just so, if you please! This is the first time we have met in this shape. I, Lumela Ia Juukulius, have been searching for Natsuki-Subaru-sama and Beatrice-sama in order to carry out a special commission from Master-sama, a commission to set one blazing!”
 
-He said nothing.
+From Subaru, no sound.
 
-At an affirmation delivered violently, blazingly, Subaru stared at her.
+At that fierce affirmation, an affirmation that fairly blazed up, Subaru stared hard at her.
 
-Lumela Ia Juukulius. Called Ia, and having affirmed it, she certainly did have the standing to be glad at a reunion with Subaru.
+Lumela Ia Juukulius. Called Ia, and answering to it, she was indeed a being with every right to be glad of a reunion with Subaru.
 
-One of the six quasi-spirits contracted to Julius Juukulius, the Finest of Knights, who had supported his ability and his fame as a Spirit Knight—no, promoted to spirit, and at length attained to Great Spirit.
+One of the six quasi-spirits contracted to Julius Juukulius, the Finest of Knights, who had supported his strength and his fame as a spirit knight—no, one who had been raised to spirit, and had come at last to be a Great Spirit.
 
-Four hundred years ago, back when she was still a quasi-spirit, Subaru had been helped by her. And that Ia had now appeared before Subaru as Lumela. No, that was not it.
+Four hundred years ago Subaru too had been helped by her, when she was still a quasi-spirit. And now that Ia had appeared before Subaru as Lumela. No, that was not it. That was not it at all.
 
-She had also lent her strength to recovering Subaru and Beatrice.
+She had lent her power to recovering Subaru and Beatrice as well.
 
-“Lumela is Nicola’s collaborator, I suppose. She lent her strength to hauling Betty and you out of the Mogorade Great Vent, in fact. And all of it on Julius’s instructions, I suppose.”
+“Lumela is Nicola’s collaborator, I suppose. She lent her strength to hauling Betty and you out of the Mogorade Great Vent, in fact. All of it on Julius’s instruction, I suppose.”
 
-“Juli’us… did.”
+“…Juli, us.”
 
-“I wonder! We six spirit princesses now serve as the small lords governing the Juukulius domain, I wonder. Truly, Rapicha and Soyone and Dolena and Kiara and Cinica were all looking forward to a reunion with Natsuki Subaru-sama to the point of scorching, but they could not come here, and were very disappointed, I wonder.”
+“Just so, if you please! These days the six of us spirit princesses serve as the minor lords who govern the Juukulius domain. In truth Rapicha and Soyone and Dorena and Kiara and Sinika were all looking forward to a reunion with Natsuki-Subaru-sama enough to scorch themselves black, but they could not come here, and it was a very great pity, I do declare.”
 
-“I… see.”
+“…I, see.”
 
-Lumela leaned forward, roaring like a raging fire.
+Lumela leaned in, roaring, like a raging fire.
 
-The several names she had produced were presumably all names that the spirits Julius had kept were going by now that they had become Great Spirits. Their original names had become middle names, and they had taken Juukulius as a family name.
+The names she had rattled off were probably all names that the spirits Julius had kept with him now went by, having become Great Spirits. Their original names became middle names, and the family name they took was Juukulius. That seemed to be the arrangement.
 
-“…They took four hundred years to keep their promise to Julius, I suppose. Very dutiful, in fact.”
+“…They spent four hundred years keeping their promise to Julius, in fact. Very dutiful, I suppose.”
 
-“My! Every one of us is devoted to Master-sama to the point of spreading like wildfire, after all. To grant that gentleman’s wish, four hundred years is only natural, I wonder! And to that end we cooperated with Nicola-sama—no, no, that was a way of putting it wrong enough to be doused, I wonder.”
+“My! Every one of us is devoted to Master-sama alone, devoted enough to spread like fire. If it is to grant that person’s wish, four hundred years is only natural, if you please! And to that end we worked together with Nicola-sama… no, no, that was a way of putting it wrong enough to douse me, I do declare.”
 
-“Wrong… how?”
+“…Wr, ong?”
 
-“Correctly, it is: in cooperation with all the generations of the Suwen family, I wonder. The accumulation of long years bore fruit, and in this generation it was achieved, I wonder.”
+“Properly speaking, it is: together with all the Suwen family, generation upon generation, it is indeed so. The long years of accumulation bore fruit, and in this generation it was accomplished, if you please.”
 
-That she did not claim the achievement solely for her own side came not just from Lumela’s dutiful character but from a recognition born of the good relationship she had built with Nicola.
+That she did not claim the achievement for her own side alone was probably not only a matter of Lumela’s dutiful nature, but a recognition that came of the good relationship she had built with Nicola.
 
-At the presence of Otto and Julius in the background of that, Subaru sighed.
+Behind that stood Otto and Julius, and Subaru sighed.
 
 “…You idiot.”
 
-Binding spirits he had contracted with and who had served him long, binding them with a covenant that did not vanish at his death; it was an inelegant choice, unlike Julius.
+Binding the spirits who had contracted with him and served him so long by a covenant that would not dissolve even after his death was a choice lacking in grace, unlike Julius.
 
-And to do it in cooperation with Otto, with whom he had bickered constantly in the Vollachia Empire, showed a total refusal to be choosy about methods. No—that was almost certainly not confined to Julius and Otto.
+And to push it forward in cooperation with Otto, with whom he had been at daggers drawn in the Vollachian Empire, was to show far too little care for the means. No, most likely that was not a story confined to Julius and Otto.
 
-“Everyone…”
+“…Everyone…”
 
-Otto’s and Julius’s actions were legible because Nicola and Lumela were directly connected to them, but there was no possibility the rest of them had nothing to do with it.
+With Nicola and Lumela there as direct connections, the results of Otto’s and Julius’s actions were easy to see. But the rest of them could not possibly have had nothing to do with this.
 
-He understood. He was certain. All of them had done everything they could for Subaru and Beatrice.
+He knew it. He could be certain of it. That every one of them had thrown themselves into it for Subaru and Beatrice’s sake.
 
-Garfiel had. ■■■ had. Frederica had. Ryuzu had. Meili had. Patrasche had. Roswaal had. Clind had. Annerose had. Ram had. Spica had. Rem had.
+Garfiel had. ■■■ had. Frederica had. Ryuzu had. Meili had. Patrasche had. Roswaal had. Clind had. Annerose had. Ram had. Spica had. —Rem had.
 
-Emilia had used her power to leave the means of saving them in the future.
+Emilia had used her power to leave behind, for the future, the means of saving them.
 
-There was no possibility that everyone else in the camp, Emilia excepted, had failed to move for Subaru and Beatrice’s sake. They had chased after the vanished Subaru, and what kind of time they had all spent since, and how it had come to this.
+There was no way that everyone in the camp apart from her had not moved for Subaru and Beatrice’s sake. Chasing after the two of them who had suddenly been lost, what kind of time had they all spent, and how had they come to now?
 
-What had everyone done with their own era, and how had they met their endings—
+How on earth had they all passed through their own era, and how had they met their ends?
+
+Something snapped short in him.
 
 Everything had been ahead of them.
 
-Getting better, resolving to make things better, all of it had been ahead of them. A future that ought to have existed had been lost, a hope that ought to have been reached had been let slip, and now he knew nothing.
+Things getting better, and the resolve to make them better, all of it had been ahead. The future that should have been was lost, the hope that should have reached them slipped away, and now he knew nothing at all.
 
-“…Lumela, how much do you know about Betty’s friends, I suppose.”
+“…Lumela, how much do you know about Betty’s companions, in fact.”
 
-“My deepest apologies, I wonder. Of the people of your camp, I do not know a great deal, I wonder. Around the time you both disappeared and the Agzad Canyon became a zone of frozen ice, far too much happened at once, I wonder.”
+“My apologies, if you please. Concerning the people of your camp, I do not know very much, it is indeed so. Around the time the two of you vanished and the Agzad Canyon became the frozen zone, altogether too much happened, I do declare.”
 
-“—. Utterly useless, I suppose.”
+“…Honestly. What a useless creature, I suppose.”
 
-“Ooh… I am now a Great Spirit standing shoulder to shoulder with Beatrice-sama herself, and even so I cannot lift my head to anyone who has passed years enough to match the Four, I wonder…”
+“Ooh… I am a Great Spirit standing shoulder to shoulder with you now, Beatrice-sama, and even so I cannot hold my head up before anyone whose years rival the Four Great Spirits’, if you please…”
 
-When it became clear that Lumela could not return the answer the stricken Subaru wanted, Beatrice said it with particular coldness and deflated the large spirit princess.
+Subaru was crushed, and when it became clear that Lumela could not return the answer he wanted, Beatrice said that with particular coldness and deflated the large spirit princess.
 
-That was Beatrice’s consideration, to keep Subaru and Lumela from being made awkward with each other. And because he could tell that, being carried on her back and in her arms like this made him more pathetic still.
+That was Beatrice’s care, so that Subaru and Lumela would not be left awkward with each other. Because he could see it, being carried piggyback and in her arms this way made him feel all the more pathetic.
 
-At the very least—
+At the very least.
 
-“Even one day… sooner.”
+“…Even a day, sooner.”
 
-He had to become able to move through this world and confirm it with his own hands and feet.
+He had to become able to move through this world with his own hands and his own feet, and see it for himself.
 
-Because the Subaru of now did not even have the right to regret anything grandly.
-***
-
-God, Buddha, Od Laguna. I swear that as long as I live I will never leave my own name behind.
+Because the Subaru of now did not have so much as the right to regret anything so grandly.
 
 ***
 
-The wiring of mind and body, in Beatrice’s phrase, was a shambles. Reconnecting it properly, he was told, would take a long and punishing rehabilitation.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will leave no name of my own behind.
 
-“It’s the aftereffect of being left as a soul alone in that space for a long time, with the connection to the flesh peeled away, I suppose. A human being bound to a vessel of meat and a spirit like Betty are a different conversation, in fact.”
+***
 
-“Long time since… the su’erior-’ein’… talk.”
+The wiring between mind and body, wrecked, as Beatrice put it. Reconnecting it properly, so he was told, would take a long and brutal rehabilitation.
 
-“Betty was only putting the difference from herself into words so that Subaru wouldn’t blame himself excessively, I suppose. To have her motives read wrongly wounds Betty greatly, in fact. Hmph. In fact.”
+“It is the aftereffect of being kept in that space as nothing but a soul for so long, with the connection to the flesh peeled away, in fact. A human bound into a vessel of meat and a spirit like Betty are two different stories, I suppose.”
 
-Beatrice turned her face away charmingly, and unlike Subaru, she showed no aftereffects from having taken Al’s Ol Shamak. The reason was exactly as he had heard, and while it was a joy that Beatrice at least was unharmed, it was also true that the frustration grew stronger for it.
+“there it is, the, superior-bein’, talk.”
 
-Unlike a spirit whose body and od were directly joined, Subaru had to check the connection between soul and flesh one at a time, and then make his brain remember how to operate the body he had reconnected.
+“Betty only put the difference between herself and you into words so that Subaru would not blame himself too much, in fact. To have that read as spite wounds Betty greatly, I suppose. Hmph, in fact.”
 
-If he got the wiring wrong, he was told, mismatched things could happen: he might try to move a hand and move a leg.
+Beatrice, turning her face away so prettily, showed none of the aftereffects of having swallowed Al’s Ol Shamak the way Subaru had. The reason was exactly what he had just been told, and while it was a good thing that at least she had come through unharmed, it was also true that it sharpened the frustration in him. Unlike a spirit, whose body was wired straight into its od, Subaru had to verify the connections between soul and flesh one at a time, and then make his brain remember how to work whatever he had connected. If he got the wiring wrong, so the explanation went, he might end up in the mismatched position of trying to move a hand and moving a foot instead.
 
-“Reha’… ilitation, huh…”
+“rehabi, litation, huh…”
 
-At the state of his hopelessly unfree body Subaru muttered it in a stumbling voice.
+Subaru muttered it in a halting voice, at the state of his utterly unfree body. It was guesswork and nothing more, since neither he nor anyone close to him had ever fallen into such a condition, but a person who had been bedridden a long while and set out to rehabilitate might well face hardships much like these. If so, the knack was probably the same too. Not to rush too badly, and to hold a goal firmly and drive toward it a step at a time. And when it came to driving toward a goal, there could not be many people alive holding a stronger motive than Natsuki Subaru held now.
 
-Neither Subaru himself nor anyone close to him had ever been in such a state, so it was pure imagination, but perhaps a person who had been bedridden a long time and set about rehabilitation went through something like what Subaru was going through.
+Even so.
 
-If so, the knack was probably the same too. Not rushing, and having a firm goal, and going at it step by step, one step at a time.
+“What is this? I had hoped you might be somewhat better than before, and you appear to be no different from last month. Wasting my time—impertinence. Impertinence.”
 
-And on the point of going at a goal, there could hardly be a human being anywhere with a stronger motive than Natsuki Subaru now had.
+There was a voice that judged the results of Subaru’s rehabilitation harshly. A harsh opinion, and Subaru could not make a squeak against it. The assessment was correct. Even seen from outside, his efforts were in no state anyone could call fruitful.
 
-That said—
+At Subaru, unable to answer back, the one who had passed that verdict snorted, “Hmph,” and went on.
 
-“What is this? I had hoped you might be somewhat better than before, and it seems you have not changed since last month. To waste my time is impertinence. Impertinence.”
+“You seem to lack even the spirit to answer back. A thoroughly contemptible man. If you will not at least grit your teeth and refuse to be beaten in your heart, those who spent their time on you will never rest.”
 
-There was a voice that judged the results of Subaru’s rehabilitation harshly.
+“Excellency. Too far.”
 
-It was a severe opinion, and Subaru had not a groan to say against it. In fact the judgment was correct. Even objectively, Subaru’s efforts were in no state to be called fruitful.
+“Even to the dragon it’s starting to look pitiful, mind.”
 
-At Subaru, unable to answer back, the person who had passed judgment snorted.
+“Hah. Those around him are too considerate and say too little. Well done, well done, you can chew your food. A splendid fellow, to manage to swallow. Why not drown in tears of self-directed rage at your own uselessness?”
 
-“You have not even the spine to answer back. A contemptible man. If you cannot at least grind your teeth and refuse to lose in spirit, the ones who spent their time on you will never rest easy.”
+“tha’s, really, goin’ too far…”
 
-“Your Excellency. Too much.”
+He had done nothing to deserve being spoken to like that, and, exactly as she wanted, Subaru got angry. But the angry voice he squeezed out was let past with a cool face, and there was no word for that but infuriating.
 
-“Even to a dragon he starts to look pitiful, mind.”
+“If you came to get in the way, go home, I suppose, Rosalind. Subaru is busy with his rehabilitation, in fact. And you are supposed to be in a reasonably busy position yourself, I suppose, Unified Emperor.”
 
-“Hah, the people around you are too considerate and say too little. You chew your food properly, well done, well done. Merely swallowing makes you a great fellow. Why not drown in tears of self-fury at your own uselessness?”
+“I stitch a gap out of that busyness to come here, and this is how I am handled? Lumela and her sisters are the same—how long do you spirits intend to remain outside the order of the world? The ground you live on and the sustenance you take are all of them my realm’s. Beatrice, were your appearance not of the supreme adorableness, I would be taking your head.”
 
-“That’s… goin’ too far…”
+“Say it, then. …That you’re distracted, and can’t work.”
 
-There were limits to what he deserved to be told, and, exactly as she had asked for, Subaru got angry.
+“Guard your mouth, Diamond Princess. You and the Cloud Dragon are as short on respect for me as they are. You take me for an artistic temperament that dotes upon beautiful things, and you presume too far.”
 
-But the person let even that squeezed-out shout of anger flow past her with a cool face, which made her thoroughly infuriating, there was no other word for it.
+Putting a hand to her forehead as though in lament, the one stacking up remarks whose severity was impossible to gauge let out a great sigh. The two who exchanged a look at that were standing on either side of the person in question, flanking her: a silver-haired dog-woman and a small girl with black horns growing out of her head—and both of them were faces Subaru and Beatrice knew.
 
-“If you came to be a nuisance, go home, I suppose, Rosalind. Subaru is busy with rehabilitation, in fact. You are supposed to be in a moderately busy position yourself, I suppose, Unified Emperor.”
+They were not people he had come to know in this era.
 
-“You handle roughly the very person who cut a path here between those busy hours. You and Lumela and the rest of you: how long do you spirits intend to stay outside the world’s order? The ground you live on and the food you take are all my nation’s. Beatrice, if your appearance were not the supreme article of loveliness, I should have your head off.”
+“There is no end to your troubles either, in fact. Arakiya. Madelline.”
 
-“Just say it. …That you’re so distracted you can’t get any work done.”
+“The dragon has no need of extra consideration, mind.”
 
-“Mind your mouth, Diamond Princess. And the two of you are short on respect for me as well, you and the Cloud Dragon. You take me for an artistic sort who loves beautiful things, and you get above yourselves.”
+“Better. Than Cecilus.”
 
-Putting a hand to her forehead as though it were all deplorable, piling up remarks it was impossible to weigh as severe or not, the person sighed enormously. Exchanging a look at that were the two flanking the person in question on left and right: a silver-haired dog-woman and a small girl with black horns. Both faces Subaru and Beatrice knew.
-
-Not people they had come to know in this era, either—
-
-“You two never run out of hardship, I suppose. Arakiya. Madelline.”
-
-“A dragon has no need of surplus consideration, mind.”
-
-“Better than Cecilus.”
-
-Answering Beatrice’s words of concern in turn were two acquaintances from four hundred years back, two of the Vollachia Empire’s Nine Divine Generals: Arakiya and Madelline.
-
-Astonishingly, the two of them, reunited in this era, had gone on existing as members of the Vollachia Empire even four hundred years later, with their appearances and their positions unchanged.
+The two who answered Beatrice’s words of concern in turn were acquaintances of four hundred years’ standing, two of the Vollachian Empire’s Nine Divine Generals—Arakiya and Madelline. Astonishingly, the pair he had met again in this era had altered neither in appearance nor in station, and four hundred years on they went on existing as members of the Vollachian Empire.
 
 And the one who had those two in her service was—
 
-“You have some nerve, the lot of you. Whom do you take me for? I am the great Unified Emperor, Rosalind Vollachia. To leave me out of it is impertinence. Impertinence.”
+“You have nerve, the pair of you. Who do you take me for? I am the great Unified Emperor, I, Rosalind Vollachia. To leave me out of it is impertinence. Impertinence.”
 
-—the small girl detonating an age-appropriate grievance: Rosalind Vollachia, the Vollachia Empire’s Emperor of this generation, and the descendant of Abel and Medium.
+So said the small girl exploding with an age-appropriate sulk, Rosalind Vollachia—the Vollachian Empire’s Emperor of this generation, and a descendant of Abel and Medium. The proof of it was that while her arrogant speech and the size of her manner were the Vollachian imperial line’s own, the golden hair and blue eyes, the lovely face with its round eyes so at odds with her way of talking, carried a great deal of the O’Connell siblings Subaru knew well. Once, when Olbart’s handiwork had shrunk Subaru, Medium had been shrunk at the same time, and this girl looked very much like that Medium.
 
-For proof, her arrogant speech and her outsized manner were pure Vollachian imperial family, but the golden hair and blue eyes, and the round eyes in a lovely face that contradicted her way of speaking, showed a great deal of the O’Connell siblings Subaru knew well.
+“like this, even with, a mouth as, bad as abel’s, she’s just cute…”
 
-Once, when Olbart had shrunk Subaru down, Medium had shrunk at the same time, and this girl looked very much like that Medium.
+“You mean the previous Emperor Vincent Vollachia, known for his fine reign. Well, an emperor with less talent than I is of no consequence in any case. More to the point, the Diamond Princess will not talk however much I beg her, so you shall tell me of the Blue Lightning.”
 
-“Like this, even with a mouth like A’el’s, she’s just cute…”
+“It’s fine. Don’t.”
 
-“You mean the former Emperor Vincent Vollachia, known for an excellent reign. Well, an emperor with less talent than I have hardly matters. More to the point: the Diamond Princess will not tell me however much I beg, so you shall tell me about the Blue Lightning.”
+“You shall, you shall! I will hear the legend of the Blue Lightning!”
 
-“Don’t. Need to.”
+Kicking her short legs about, the still-childish Emperor pestered noisily. At the demand Arakiya’s face went as sour as a face could go, and Madelline’s was exasperated. Rosalind’s visits had already gone past the count of one hand, so Subaru had begun to understand: this child Emperor, apparently, admired Cecilus intensely. And since Arakiya and Madelline, who ought to know that period, were heavy-mouthed about it, she came to Subaru for a substitute. There were, of course, any number of Blue Lightning stories Subaru could tell.
 
-“I shall, I shall! I shall hear the legend of the Blue Lightning!”
+“When you come, the schedule for the rehabilitation goes wrong, and that is no good, I suppose. And Arakiya, stop being mean and tell her, in fact. You saw it through with Cecilus to the end, I suppose.”
 
-Kicking her short legs about, the still-childish Emperor pestered him noisily. At the request Arakiya wore the sourest possible face and Madelline looked exasperated.
+“Completely, wrong.”
 
-Rosalind’s visits had passed a handful in number by now, so Subaru had begun to understand: this child Emperor was apparently a fervent admirer of Cecilus. And because the mouths of Arakiya and the others, who ought to know the period, were heavy, she came to Subaru instead.
+“Is it wrong, mind? If you were there right up to where he died, there’s nothing strange in calling that seeing it through together, the dragon thinks, mind. Besides—”
 
-Not that Subaru had any shortage of Blue Lightning stories to tell.
+“—What.”
 
-“When you come the rehabilitation schedule goes off the rails and it isn’t good, I suppose. And Arakiya, stop being spiteful and tell her, in fact. You are supposed to have seen Cecilus to the end, I suppose.”
+“She lent a hand in searching for these two, just the way Cecilus asked her to, mind.”
 
-“Completely wrong.”
+Told this by a Madelline wearing a mean smile, Arakiya’s sour face reached its absolute limit. Perhaps deciding that nothing she said now would help, she gave up on arguing and only pressed her lips together. But knowing the background of her having lent her strength for their sake left Subaru with a feeling he could not put a name to. That Cecilus, of all people, would entrust anyone with the stage after he had walked off it.
 
-“Wrong, mind? If you were present all the way to the dying, a dragon thinks there’s nothing strange about calling it seeing him to the end, mind. And besides—”
+“You left more behind than one would expect, the two of you. That I lent the flame of the Yang Sword was on account of a tale handed down in the Vollachian imperial house… and the plea of an oni girl.”
 
-“—. What.”
+Subaru’s answer did not come.
 
-“You lent a hand looking for these two, exactly as Cecilus asked you to, mind.”
+“Without my Yang Sword there was no possibility of you two ever seeing the light of day. Do not you ever forget it.”
 
-Told that by a Madelline wearing a spiteful smile, Arakiya’s sour face reached its absolute limit.
+As she spoke, Rosalind raised a hand with the Yang Sword drawn from an empty scabbard gripped inside it. Smiling wryly at the child Emperor’s way of flaunting that red-glowing blade, Subaru was moved deeply by a story that today was not the first telling of. The Yang Sword Vollachia, handed down to each Vollachian Emperor—the mighty power it held had broken the black sphere of Ol Shamak that sealed Subaru and Beatrice in. That had come of Nicola and Lumela asking for cooperation, and the reason Rosalind had answered the asking was the very thing she had just said: an oni girl who had begged the Vollachian imperial house for aid in saving them, and had come away with a promise.
 
-Apparently deciding that nothing she said would help, Arakiya gave up on rebuttal and only pressed her lips shut. But knowing the background of her having lent her strength for Subaru’s sake left him unable to name what he felt.
+“…rem.”
 
-That Cecilus of all people should have entrusted the stage after his own exit to someone.
+At footprints coming clear a little at a time, Subaru tasted the itching ache he never got used to no matter how many times he tasted it, and the heat of the tears it dragged along behind it. Rem too, after the tragedy that fell on them, had crossed to the Vollachian Empire to accomplish what she could, and had settled matters there with Abel and the rest. Perhaps Cecilus’s decision to entrust the future to Arakiya had come of Rem’s presence as well. Far, far too many people had tried to save them, and had actually reached a future in which they were pulled free.
 
-“You appear to have left rather a lot behind you, the pair of you. That I lent the flame of the Yang Sword was on account of a story handed down in the Vollachian imperial house, and of an oni girl’s appeal.”
+And so.
 
-He said nothing.
+“i…”
 
-“Without my Yang Sword, you would never have seen the light of day again. Do not on any account forget it.”
+“Which reminds me, I heard a thing. When the day comes that you can move again, the two of you mean to challenge that frozen glacier. To pick a quarrel with the Witch, so they say.”
 
-Saying it, Rosalind held up in her raised hand the Yang Sword she had drawn from an empty scabbard.
+“…yeah.”
 
-Smiling wryly at the child Emperor’s manner of thrusting that red blade in his face, Subaru was moved deeply by a story he was not hearing for the first time.
+With few words, Subaru nodded and affirmed Rosalind’s question. The purpose for which he was reclaiming the freedom of his body through rehabilitation was a reunion with Emilia, who was said to be in the frozen zone. Nicola and Lumela held it to be extremely dangerous and wanted the matter discussed again once he could move, but he had no intention of bending. It was true that, things having come to this, Subaru and Beatrice had no choice but to give a great deal up. But unlike the things they had to give up for the reason that they could never be reached, Emilia was certainly there. That was never, ever going to be a reason to give up.
 
-The Yang Sword Vollachia, handed down through the Vollachian Emperors: the enormous power it held had destroyed the black sphere of Ol Shamak that had sealed Subaru and Beatrice.
+“A road of thorns, but the posture of choosing to walk it is not bad. The Witch Cult, or whatever it called itself, went away in exchange for the kingdom’s ruin, and in an age where the fear of the Witch of Envy has become an all but empty form, the reason the title of Witch still wears dread about it is the existence of the Witch of Melancholy… If that were gone, it would have meaning for me as well.”
 
-That was the result of Nicola’s and Lumela’s petition, and the reason Rosalind had answered that petition was exactly what she had just said: the existence of an oni girl who had begged the Vollachian imperial family for aid in saving Subaru and the rest, and won a promise from them.
+Subaru held his tongue.
 
-“…Rem.”
+“Mm? Why have you gone silent? Impertinence. Impertinence.”
 
-At the footprints becoming clear a little at a time, Subaru tasted a pain he never got used to no matter how often he tasted it, and the heat of the tears it dragged along after it.
+“One would want to go silent, in fact. You had better learn to show Betty and Subaru a little more consideration, I suppose. For Betty and Subaru, the events that go into history books are things of the other day, in fact. And still less can we take in that the kingdom… that Lugunica is gone, I suppose.”
 
-Rem, too, after the tragedy that struck Subaru and Beatrice, had gone to do what she could, crossed to the Vollachia Empire and settled things there with Abel and the others. Perhaps even Cecilus’s decision to entrust the future to Arakiya had been influenced by Rem being there.
+“What cannot overcome the hardships that press in on it perishes. That is all it is, and it holds the same for a person, for a land, for a nation. Lugunica and Kararagi alike are names that have quietly vanished into the history books now.”
 
-Far, far too many people had tried to save Subaru and Beatrice, and had actually reached a future in which they were pulled out.
+As though that were simply the way of the world, Rosalind—the Unified Emperor, the head of a Vollachian Empire that had swallowed the Kingdom of Lugunica and the Kararagi City-States whole—shrugged. Honestly, so many unbelievable things came washing in at once that he could not tell whether he had managed to be sufficiently astonished by that fact either. To put it plainly, nothing had shaken the two of them more than the fact that four hundred years had passed and they had left everything behind. Even so, as a man who until very recently had been throwing everything he had into the royal selection that contested that kingdom’s throne, the news that the kingdom had perished did not go down easily.
 
-So—
+“In the flow of time, some things change. Some things do not, mind. Whichever of the two you find value in, to be swept along and regret it is foolish, mind.”
 
-“I…”
+Perhaps that was advice, or a warning, from an ancient dragonkin who, childish as she looked, had lived more than four hundred years alongside humans and had gone on watching what they made of it. Madelline, Arakiya, even Rosalind, Emperor of a Vollachia that had swallowed three nations to become a state more enormous still—none of them could stop the flow of time. Which was why, he thought, he had been advised not to hand himself meekly and obediently to the current.
 
-“That reminds me, I have heard it. That in the event you become able to move, you intend to take on that Frozen Glacier. That you mean to make an issue of it with the Witch.”
+Either way.
 
-“—. Yeah.”
+“…let’s do it.”
 
-Subaru nodded with few words and affirmed Rosalind’s question.
+“That is the spirit, in fact. Betty will support Subaru with everything she has, I suppose.”
 
-Subaru’s purpose in taking back his body’s freedom through rehabilitation was to be reunited with the Emilia said to be inside the frozen zone. Nicola and Lumela had told him it was extremely dangerous and that they wanted to talk it over again once his body worked, but he had no intention of bending.
-
-It was true that because of what had happened, Subaru and Beatrice had to give up a great deal.
-
-But unlike the things one had to give up on the grounds that they could never be reached, Emilia was definitely there. That could never, ever be a reason to give up.
-
-“A road of thorns, but the posture of walking it deliberately is not bad. In a world where the Witch Cult, or whatever it was, went away in exchange for the Kingdom’s ruin, and fear of the Witch of Envy has become very nearly a dead formality, what still wraps dread around the title of Witch is the existence of the Witch of Melancholy. If that goes away, it has meaning for me too.”
-
-He said nothing.
-
-“Mn. Why have you gone silent? Impertinence. Impertinence.”
-
-“He would want to go silent, I suppose. Learn to have a little more consideration for Betty and Subaru, in fact. Events that are in the history books for you are extremely recent for them, I suppose. And on top of that, the Kingdom—that Lugunica is gone—cannot be taken in, in fact.”
-
-“If you cannot overcome the hardships that come surging at you, you perish. Whether a person or a land or a country, that does not change. Lugunica and Kararagi are both names that vanished quietly into the history books.”
-
-As though it were the way of the world, the Unified Emperor, Rosalind, at the head of a Vollachia Empire that had swallowed the Kingdom of Lugunica and the Kararagi City-States, shrugged.
-
-Honestly, with so many unbelievable things breaking over him at once, he did not know whether he had managed to be sufficiently astonished at that fact either. Frankly, nothing had shaken Subaru and Beatrice more than the fact that four hundred years had passed and they had left everything behind.
-
-Even so, for a man who until very recently had been throwing everything into a Royal Selection contesting that Kingdom’s throne, the news that the Kingdom had perished did not go down easily.
-
-“In the flow of time there are things that change. There are things that don’t change, mind. Whichever you find value in, only being carried along and regretting it is foolish, mind.”
-
-Perhaps that was advice, or a warning, from an old dragonkin who looked young and had lived alongside human beings for over four hundred years, watching what they made of themselves.
-
-Madelline and Arakiya, and even Rosalind Vollachia, Emperor of a Vollachia that had swallowed three nations and grown into something vaster still, could not stop the flow of time.
-
-Which was exactly why he was being advised not simply to give himself over to the current, he thought.
-
-In any case—
-
-“Le’s… do it.”
-
-“That’s the spirit, I suppose. Betty will support Subaru with everything she has, in fact.”
-
-Time was precious. However much of it there was, there would not be enough.
-
-However much you grudged it, what spilled through your fingers like grains of sand could not be put back into your hand. So it had to be done while it was still in the hand.
-
-So that he would not notice how blessed he was only after losing it.
+Time was precious. However much of it there was, there was not enough. However much he grudged it, what spilled between his fingers like grains of sand could not be put back into his hand a second time. So it had to be while it was still in his hand. So that he would not notice how blessed he was only after it was lost.
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never seek peace.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not seek peace.
 
 ***
 
-Contrary to Subaru’s impatience and his frustration with a rehabilitation that crawled, the days passed gently and evenly and, ironically, without incident.
+Against his own impatience and the frustration of a rehabilitation that crawled, their days flowed by gently and evenly and, ironically, without serious incident.
 
-“It’s Beatrice-chan’s wish, so I’ll leave the care of Natsuki-san’s daily needs to her, basically. If you need anything at all, just say so, any time. Too large a house would only be a burden, so for now, use this one as much as you need.”
+“Since it is Beatrice-chan’s wish, I’ll leave Natsuki-san’s day-to-day care to her, in the main. If there’s anything you need, tell me any time. Too large a house would only be a burden, so for now use this one for as long as you need it.”
 
-Nicola astonished him by handing over an entire house just like that, but in their present state Subaru and Beatrice had no option but to lean on his kindness.
+Nicola, saying that and handing over an entire house just like that, was a shock, but as things stood there was no option open to them but to lean on his kindness. Even so, when they told him they would repay the debt properly—
 
-Even so, when Subaru told him he would repay the debt properly—
+“Settle debts precisely, both ways. As a merchant of sorts myself, I like that way of thinking. But this, for Natsuki-san and Beatrice-chan, I don’t really count as a loan.”
 
-“Settling debts cleanly. As a merchant of sorts I like that way of thinking too. But I don’t really think of this thing with you two as a loan, you know.”
+“an’ why, is that.”
 
-“Why is… that.”
+“Let me see. …I might be thinking that the long years of hard work bore fruit because Natsuki-san and Beatrice-chan came through.”
 
-“Well. …It may be that I think years of hard work paid off *because* you two were saved.”
+Subaru, for his part, gave nothing back.
 
-He said nothing.
+“I’m rather the odd one out inside the Suwen family, you see. My brothers and my relatives are steadier, or rather more grown-up in the way they think, but that doesn’t suit me. I’ve been told all my life that I’d either make something of myself or die in a ditch. And, well—this.”
 
-“I’m rather an oddity within the Suwen family, you see. My siblings and relations are a bit more settled, more grown-up in their thinking, and it doesn’t suit me. I was always told I’d either make it big or die in a ditch. And then—this.”
+“this…”
 
-“This…”
+“I fulfilled the Suwen family’s four-hundred-year wish. Which means that whenever I die now, I can hold my head up and say I did something before I died in a ditch. So no payment. Just spend your tomorrows in a way that lets me think it was good that I helped.”
 
-“Four hundred years of the Suwen family’s dearest wish, fulfilled. So whenever I die now, I can hold my head up and say I did something before I died in a ditch. So no charge. Just live a tomorrow that lets me be glad I helped.”
+Against a Nicola who declared that so brightly, thinking he owed no great debt was flatly impossible. And he felt it strongly all over again—the Otto-ness that Nicola, treated as the odd variety even among the Suwens, could not conceal.
 
-Hearing Nicola say that so brightly, thinking he did not owe the man an enormous debt was flatly impossible. And it made him feel something else strongly all over again: the Otto-ness Nicola, treated as an oddity even in the Suwen family, could not hide.
+“Forgive the intrusion, if you please, Natsuki-Subaru-sama! And how has your condition been since? This Lumela has been worried hot enough to boil over, I do declare!”
 
-“Forgive the intrusion, I wonder, Natsuki Subaru-sama! And how have you been keeping since? This Lumela has been worrying to the point of boiling over, I wonder!”
+What was becoming of the governance of the Juukulius domain, one had to wonder—Lumela showed her face fairly often, and, no doubt partly because of the friendship she was building with Beatrice, she was very good to them. He had been in her care without a break since her days as Ia. Her sisters, other than her, did not come to Subaru’s sickbed, naturally, but they came up in the daily conversation, so she said.
 
-Whatever was becoming of the governance of the Juukulius domain, Lumela showed her face fairly often, and although some of it was the friendship she was building with Beatrice, she was extremely good to him.
+“It leads naturally to occasions for remembering Master-sama, and we have been heaping up hours precious enough to blaze, if you please. Of course there is no day on which we do not think of Master-sama, but we are able to savour memories rich in both colour and flavour, I do declare.”
 
-He was in her debt without a break, going back to her Ia days. Her sisters, understandably, never came to visit Subaru, but they came up in the daily conversation, apparently.
+“tha’s, a complicated, feelin’… come to, think of it, when you found us.”
 
-“It naturally leads to occasions for remembering Master-sama, and we too are piling up precious hours to the point of blazing up, I wonder. Of course, not a day passes when we do not think of Master-sama, but we are able to savor memories thick in color and in taste, I wonder.”
+“Oh! Oh my, oh my! You wish to hear it, if you please? Why, it was such a great affair as would burn a person entirely away, was it not? The great shaft of the Mogorade Great Vent runs through to the far side of this world, and searching for what had flowed down into it was terrible, terrible labour…”
 
-“That’s a… com’licated feelin’… Speakin’ of which, when you found us…”
+“…you found us, at all.”
 
-“Oh! Oh my, my! Would you like to hear, I wonder? Oh, oh, it was a great affair, enough to burn one out. Because the great hole of the Mogorade Great Vent runs through to the far side of this world, and searching for what has flowed into it was frightful labor—”
+“Of course it did not go well the first time, if you please. Across four hundred years we gathered the techniques and the strength we lacked, and it was a thing all of us together saw through to the end, I do declare.”
 
-“…You found us… somehow.”
+That left Subaru wordless.
 
-“Of course it did not go well the first time, I wonder. Over four hundred years we gathered the technique and the power we lacked, and it was accomplished by all of us together, I wonder.”
+“So, Natsuki-Subaru-sama, please, please do not grieve, if you please. That we could not bring you back to the age Master-sama lived in was a bitter regret for us as well, I do declare. But…”
 
-He said nothing.
+“ahh. i know, lumela.—thanks.”
 
-“So, Natsuki Subaru-sama, please, please, do not grieve, I wonder. That we could not get you back to the era Master-sama lived in is a bitter thing for us too, I wonder. But—”
+Four hundred years—put into words, the thing took only a single phrase, but for those who had actually lived that stretch of time it held a meaning past measuring. The days Beatrice had spent in the Forbidden Library came, ironically, to about the same four hundred years, and it went without saying that Beatrice knew the weight of that time. That four hundred years was long enough to end the lives of the people they knew well, and then to end the lives of those who came after them, and still not be long enough to reach. Long enough to hammer home that where they stood now stood on top of the struggles of a great many people they did not even know, struggling to save them.
 
-“Yeah. I know, Lumela. Thanks.”
+“Worthless sentiment. For those in a position such as mine to have hopes hung on them by assorted dust and rubbish such as you is neither a thing that began now nor a thing that will end someday.”
 
-Four hundred years: put into words it took only a moment, and for the ones who had actually lived that time it held enormous meaning.
+Without anyone having consulted her on anything, Rosalind saw through the worries and the anguish they carried, with her native insight, and jeered at them as though making light of the whole business. It was without question an outrageous attitude to take toward a serious trouble. That it raised no anger in him was partly because her appearance softened them, and partly because her conduct and her way of dealing with them told them plainly that her true feelings were nowhere near as sharp as her words.
 
-The days Beatrice had spent in the Forbidden Library came, ironically, to about the same four hundred years. Needless to say, Beatrice knew the weight of that time.
+“All the same, there is no progress in you worth calling progress. When are you going to reproduce the legendary Sparca, that they say is still talked of on the Gladiator Island?”
 
-She knew that four hundred years was long enough to end the lives of the people Subaru and Beatrice knew well, and then to end the lives of those who came after them, and still not be long enough to reach.
+“like hell, i could do, that.”
 
-Long enough to make him understand that the Subaru of today stood on top of the struggles of countless people he did not even know, all of them struggling to save him.
+“Be at ease. Even I have no intention of setting you against a brute with no sense of humour, like a Guiltylowe. I shall have the Diamond Princess or the Cloud Dragon do it. Well?”
 
-“Trivial sentiment. For persons in a position like mine, having our hopes entrusted to us by miscellaneous dust like yourselves neither began today nor will end at any point.”
+“‘well’ nothin’. you’re, stupid?”
 
-Without having been consulted at all, Rosalind saw through the trouble and torment he was carrying with her native insight, and laughed at it as though making light of him.
+“You would call me, of all people, a fool? Impertinence. Impertinence.”
 
-It was without doubt too much of an attitude to take toward serious grief. And the reason it did not make him angry was that he was disarmed by her appearance, and that her actual feelings were not as sharp as her words, which her conduct and her manner told him plainly enough.
+Chuckling low and letting the gaps in her guard show, Rosalind looked as though she came to their house under the banner of hearing tales of old legends in order to stretch her wings a little. Rosalind’s excellence, allowing for her age, was probably not inferior even to Abel’s, so far as he could gather; but running a unified empire nearly three times the size of the one Abel had governed no doubt cost her extraordinary labour. He had no intention of leaning on it, but since Nicola and Lumela would not push him, Rosalind’s harsh way of speaking had the effect of a boot to the backside, and it straightened his spine.
 
-“Still, you make no progress worth calling progress, do you. When exactly will you reproduce for me the legendary Sparca that I hear became a byword on the gladiator island?”
+Though.
 
-“Like hell I could do… tha’.”
+“Miscalculation. If you talked, I thought Excellency wouldn’t ask me anymore.”
 
-“Be easy. There is no need to worry; even I do not intend to set you against a beast with no sense of humor, like a Guiltylowe. I shall have the Diamond Princess or the Cloud Dragon do it. How about it?”
+“And instead, the more she learns the more her interest grows, mind. Watching Arakiya’s face when she hates something is one of Excellency’s pleasures too, mind, so you’re being led about, mind.”
 
-“How about it nothin’… you’re an idiot?”
+“…Madelline. Won’t help either.”
 
-“You call me a fool? Impertinence. Impertinence.”
+“Trying to bend the dragon to your will—don’t get carried away, mind, human.”
 
-Chuckling, showing a side of herself with its guard down, Rosalind looked as though she came to Subaru’s place to stretch her wings under the pretext of hearing the legends of a former age.
+From the point of view of Arakiya, who was squarely bearing the cost of Rosalind’s attitude, Subaru’s stance and Madelline’s, which encouraged it, were apparently not to be welcomed. Honestly, Subaru thought that four hundred years on it was a problem on Arakiya’s side, that she still had not properly digested Cecilus after his death—but he and Madelline both simply left it there as material for teasing.
 
-Rosalind’s excellence was, once you deducted her years, presumably not inferior to Abel’s; but running a unified Empire nearly three times the size of the one Abel had governed had to come with extraordinary labor.
+At any rate.
 
-He had no intention of taking advantage of it, but since Nicola and Lumela never tried to hurry Subaru, Rosalind’s severe way of putting things had the effect of a boot to the backside, and it straightened his spine.
+“Subaru. You did well again today, I suppose.”
 
-Though—
+On days with visitors and days without, the close of it was always met with his beloved Beatrice. Facing a Subaru who held his impatience so strongly, and standing in a position where the frustration might well be greater than his, Beatrice never once let any of it show. He thought that was because of Beatrice’s kindness.
 
-“Miscalculation. I thought if you talked, Your Excellency would stop asking me.”
+“You are overthinking, in fact. Betty simply knows perfectly well that rushing gets no good results, I suppose. Believe it or not, she is an eight-hundred-year-old adult, in fact.”
 
-“And instead the more she knows the more her interest grows, mind. Watching Arakiya’s face go sour is one of Her Excellency’s hobbies, mind, so you are being led about, mind.”
+“super, old-timer…”
 
-“…Madelline won’t help me either.”
+“O-of all the things to say, I suppose! Betty will not rush you, but she will get angry at rudeness, in fact! And if Subaru ever breaks, she will scold him properly, I suppose.”
 
-“Don’t get above yourself trying to bend a dragon to your will, mind, human.”
+“if i, break.”
 
-From the perspective of an Arakiya who was fully bearing the cost of Rosalind’s attitude, neither Subaru nor a Madelline who encouraged it were welcome.
+“In fact. Apart from that, there is nothing that would ever make Betty strike Subaru, I suppose. Betty said it the first time you woke. Do you remember, I suppose?”
 
-Honestly, Subaru thought it was Arakiya’s own problem that four hundred years on she had still not properly digested Cecilus’s death; but for now, he and Madelline both kept it as teasing material.
+Subaru left the question where it was.
 
-At any rate—
+“No matter what is going on, Betty and you can get through it, in fact, Subaru.”
 
-“Subaru, well done again today, I suppose.”
+Yes. That was it. That was what she had said to him. And that they truly had to make it so became the thing that drove Subaru forward. The days went by. Without serious incident. But he must not accept that idly. Time was precious enough to grudge, and not a day, not an hour, not a single second could be wasted.
 
-On days with visitors and days without, the closing of it was always with his beloved Beatrice.
-
-Facing a Subaru who felt his impatience keenly, Beatrice, who might have been in a position of even greater frustration, never once showed a sign of it.
-
-That was Beatrice’s kindness, he thought. But—
-
-“You’re overthinking, I suppose. Betty simply knows perfectly well that rushing brings no good results, in fact. She is an eight-hundred-year-old adult, whatever she looks like, I suppose.”
-
-“Super… senior… citizen…”
-
-“Th-that is quite the thing to say, I suppose! Betty will not hurry you, but she will get angry at rudeness, in fact! And if Subaru ever gives up, she will scold him properly, I suppose.”
-
-“If I… ’reak.”
-
-“In fact. Apart from that, there is no occasion on which Betty would ever slap Subaru, I suppose. She said it when you first woke. Do you remember, in fact?”
-
-He said nothing.
-
-“However things stand, we can get through it, Subaru. Betty and you.”
-
-Yes. That was it. That was what she had said to him.
-
-And that it truly had to be made to happen became Subaru’s motive power.
-
-The days went by. Without incident. But he must not accept that idly.
-
-Time was precious enough to grudge, and not a day of it, or an hour, or a second, could be wasted.
-
-That was—
+And that—
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never lament a failure.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not lament failure.
 
 ***
 
-—that was when the thing that stood in the way of Natsuki Subaru’s walking came: at one edge of an ordinary, unremarkable day, in other words as a disaster with no warning.
+—what stood in the way of Natsuki Subaru’s walking was one corner of an utterly ordinary, indistinguishable day: a calamity with no warning at all.
 
-“We think, and think it. We think it always.”
+“We think, and we think it. We think it always.”
 
-The big man broke into Subaru and Beatrice’s ordinary life abruptly.
+The large man cut into Subaru and Beatrice’s everyday without warning. Splendid black garb, with a white coat hung from his shoulders. His bright yellow-green hair was carefully smoothed down, and the contrast with his dark complexion made his presence stand out vividly. In his harsh but well-ordered features lived a contradictory quality, a wild sort of nobility, and there was a density of soul to him that carved an unforgettable presence directly into the brain at a single glance.
 
-A magnificent black outfit with a white coat over the shoulders. Bright yellow-green hair combed carefully back, and the contrast with the dark skin made his presence stand vividly out.
+Which was how Subaru knew, beyond any doubt, that this was a man he was seeing for the first time. Unlike with Lumela, this was not someone he knew whose appearance had changed with the passage of time. The uninvited man had appeared at the dinner table out of nowhere.
 
-In a stern but well-arranged face lived a contradictory quality, a wild sort of dignity, and there was a density of soul about him that carved his presence directly into your brain the moment you saw him and would not let you forget it.
+As it happened, that day Nicola and Lumela, and Arakiya besides, were all gathered at the table. Nothing had been arranged; and at a meal livelier than usual, Subaru had just been working himself up to show off the results of his rehabilitation.
 
-Which was exactly how Subaru knew he was seeing him for the first time.
+“In our experience, anger lasts only about six seconds. A mere six seconds. Get past those six seconds and you escape the maximizing of that primitive burst of feeling which is the venting of anger.”
 
-Unlike with Lumela, this was not an acquaintance who had changed appearance over time. The uninvited man had appeared suddenly at their dinner table.
+Subaru was struck dumb by the presence of a man walking into the house. But leaving Subaru out of it, everyone else changed colour in an instant and kicked their chairs back and stood, on guard. The one who moved fastest of all was Arakiya, who held the greatest suppressive power present—no, suppressive power of the highest class to be found anywhere in the whole world. In the middle of the Great Disaster in Vollachia, by taking into herself a part of the Boulder, Muspel, one corner of the Four Great Spirits, Arakiya the Spirit Eater had come into power outside every normal bound. With time she had made that power still further her own, and was called the Diamond Princess, and as the dagger at the belt of the present Emperor, Rosalind Vollachia, she wielded it to the full.
 
-As it happened, Nicola and Lumela and Arakiya were all at the table that day.
+“In short.”
 
-Nobody had arranged it, and at a mealtime livelier than usual Subaru had just been working himself up to show off the results of his rehabilitation.
+From Arakiya’s whole body a number of glittering bands of light stretched out, became blades of the highest hardness, cutting whatever they touched without mercy, and tore violently across the dinner table. Twelve bands of light, and what they aimed at was the big brown-skinned man standing there boldly and without moving. On the left side of his face a tattoo like Sanskrit script glowed faintly—
 
-“From experience, anger persists only some six seconds. A mere six seconds. Ride out those six seconds and the maximization of that primitive emotional detonation, the venting of rage, is avoided.”
+“To make an opponent taste our anger at its maximum, matters must be settled inside six seconds. That is what it comes to.”
 
-Subaru was struck dumb at the presence of a man walking into their house. But ignoring Subaru, the others’ faces changed in an instant, and they kicked their chairs back and stood in alarm.
+In that instant a burst of light raging out around the man swept aside, head-on, the bands that should have cut him to pieces, and split Arakiya, who had been working them, into twenty-eight pieces. The backwash of that cutting light spread explosively, and Nicola and Lumela, to the left and right of her, were blown away.
 
-The one who moved fastest of all was the greatest suppressing force present—no, one of the greatest classes of suppressing force in the entire world: Arakiya.
+And then.
 
-During the Great Disaster in Vollachia, by taking part of Muspel the Boulder, one corner of the Four Great Spirits, into herself, Arakiya the Spirit Eater had obtained a power outside all ordinary bounds.
+“Exactly six seconds.”
 
-With time she had made that power more thoroughly her own, and she was called the Diamond Princess, and displayed that power without stinting as the dagger of the current Emperor, Rosalind Vollachia.
-
-“Which is to say.”
-
-Out of the whole of Arakiya’s body extended any number of glittering bands of light, blades of the highest hardness that cut whatever they touched without mercy, and they went tearing violently across the dinner table.
-
-Twelve bands of light, aimed at the dark-skinned giant standing openly there. The Sanskrit-style tattoo on the left of the man’s face glowed faintly—
-
-“—which is to say, to make an opponent taste our anger to the fullest, we must finish it inside six seconds.”
-
-In that instant the explosion of light that raged around the man swept the bands that should have shredded him aside from the front, and cut their wielder, Arakiya, into twenty-eight pieces, and the backwash of that cutting light spread explosively and blew Nicola and Lumela, on either side, out of existence.
-
-And—
-
-“Six seconds exactly.”
-
-The man who said it without one change of expression had at some point acquired twin swords in his hands: two strange blades whose bodies were made of light from the grip onward.
-
-That was the sword dance that had killed Arakiya in an instant, and Nicola and Lumela in its backwash, and that had driven Subaru, caught in the wind of the blades, to the edge of death.
+The man said it without a change of colour, and in both his hands, at some point, were twin swords—two strange blades whose length past the grip was a blade of light. That was the truth of the sword dance that had killed Arakiya in an instant, and Nicola and Lumela in its backwash, and that had carried Subaru too, caught in the sword-wind it raised, to the edge of death.
 
 “…ah.”
 
-Flat on his back on the ground, wearing the wreckage of a prepared dinner, Subaru groaned.
+Sprawled face-up on the floor, wearing the wreckage of the dinner that had been laid out, Subaru groaned. There was no pain. Ironically, his body, its rehabilitation incomplete, was not merely hard to move: the wiring of all five senses, pain included, was a mess, and the sudden catastrophe visited on his flesh felt no more real to him than something happening on the far side of a screen.
 
-There was no pain. Ironically, Subaru’s incompletely rehabilitated body was not merely hard to move; the wiring of the five senses including pain was a mess, and even a sudden tragedy visited on his flesh had a lack of reality to it, like something happening on the other side of a screen.
+But.
 
-But—
+“…What are you, in fact?”
 
-“…What are you, I suppose.”
+“…We are surprised. Surprised, and surprised. You survived?”
 
-“—. We are surprised. Surprised, and surprised. You survived.”
+Even if the pain that had struck his own body could feel like someone else’s affair, he could not be indifferent to the gallantry of Beatrice, who had planted herself in front of him with both arms spread. An instant before the shockwave hit, she had reflexively shielded herself and Subaru. Regretting that her hands had not reached Nicola and Lumela, she bit the regret down in a moment and glared hard at the man who had done it. In her eyes were a definite anger and a slight confusion. The reason for the confusion was this.
 
-The pain visited on his own body might seem like someone else’s business, and the bravery of Beatrice, standing with both arms spread to shield Subaru, was not something he could be indifferent to.
+“A human…? Or a spirit, I suppose…?”
 
-An instant before the shock wave hit, Beatrice had reflexively protected herself and Subaru. Regretting that her hands had not reached Nicola and the others, she bit that regret down in an instant and glared hard at the perpetrator.
+“Both, and neither. We are we. And—”
 
-In those eyes was definite anger, and a small bewilderment. The reason for the bewilderment was this.
+“bea, trice…!”
 
-“Human…? Or a spirit, I suppose…?”
+The scream of blood-spitting resolve came out a rasp and served as no real check at all. All it did was harden a resolve unfitting to Beatrice’s small body and send her recklessly at him. The result of that, needless to say, was pitiful to look at.
 
-“Both and neither. We are we. And—”
+“We erase the filth that is spirits. Six seconds.”
 
-“’ea… ’trice—!”
+With that cruel pronouncement as the last thing spoken, in less than six seconds Beatrice, and then Natsuki Subaru, were wiped from the world together. A spirit and her contractor, salvaged into the far future because so many had passed hope down across four hundred years—for their last moment, a conclusion far too bitter.
 
-The blood-spitting cry of resolve was a hoarse voice and did not even work as a warning. All it did was harden an unfitting resolve in Beatrice’s small body and send her at him recklessly.
+And that—
 
-The result of that, needless to say, was pitiful to look at.
+***
 
-“The filth called spirits, we erase. Six seconds.”
+“We think, and we think it. We think it always.”
 
-With that cruel pronouncement for a last word, in less than six seconds Beatrice, and Natsuki Subaru with her, were wiped out of this world together.
+—it meant the beginning, for the Natsuki Subaru who came back to himself standing in the place where an intruder had broken into dinner, of his battle four hundred years on: a hopeless, unwinnable quagmire of attack and defence against the Mad Prince, Veig Adgard.
 
-Across four hundred years, at the end of a great many people passing hope from hand to hand, salvaged into the far future: a spirit and her contractor, and a conclusion far too grievous for the pair of them.
+***
+
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will ask no one to understand me.
+
+***
+
+The Mad Prince, Veig Adgard.
+
+One of the strongest beings of the four great nations, ranked beside the Sword Saint Reinhard van Astrea, the Blue Lightning Cecilus Segmunt, and the Admirer Halibel—with the proviso attached that this was strictly a matter of the four hundred years ago in which Subaru and Beatrice had lived. Given the Sword Saint of the Kingdom of Lugunica, the Blue Lightning of the Vollachian Empire and the Admirer of the Kararagi City-States, the Mad Prince of the Holy Kingdom of Gusteko was the obligatory fourth; but against that overwhelming name value, information about the man himself was astonishingly thin.
+
+He was famous for the episode in which, though a member of the Holy Kingdom’s royal family, he put more than a dozen blood relations of his own standing to the sword with his own hands, and an army of thousands took seven days and seven nights to subdue and imprison him—or rather, he was a figure of whom it was even said that no other rumour about him had ever circulated at all. From how utterly absurd the rumour was, he had heard, the existence of the Mad Prince itself had been suspected of being a performance by the Holy Kingdom to hold the strongest of the other nations in check.
+
+But the suspicion was no more than a suspicion.
+
+The Mad Prince did exist. His ability was that of an overwhelming powerhouse, no different from the rumour, and from the position of a man who knew all three of the strongest he was said to stand beside, Subaru could say flatly that he matched them. And unlike them, the Mad Prince alone had survived into the present, four hundred years on.
+
+And the trick behind it was this.
+
+“a human, and a spirit, half?”
+
+“It’s what you’d call an open secret. That he is the only spiritkin in the world.”
+
+At Nicola’s words, which came out as though he were crushing something bitter between his teeth, Subaru caught his breath in spite of himself. A half of human and spirit—he was startled that such a being could be born at all, and startled by the incomprehensible fact that this spiritkin, of all beings, was hunting spirits down. It was true that the world held spirits with forms no different from a person’s, like Beatrice and Lumela. But their mana-bodies, built out of mana, differed from a human’s at the root of their mechanism, and making children of them seemed impossible.
+
+And yet.
+
+“As a matter of fact, he exists. As the world’s greatest disaster, one that never stops declaring in public that it will wipe out the spirits that make up half of its own roots.”
+
+That settled information from Nicola drove the point home to Natsuki Subaru. Until now Subaru had collided with every sort of difficult enemy, and been forced into a hard fight every time. Even so, the beings he had truly had no choice but to fight, setting aside the Witch Cult with its screws loose, came down to exceptions like Todd Fang and Elsa Granhiert. Subaru sometimes thought that even with Todd and Elsa, depending on the method and the goal, fighting side by side might have been possible. With this opponent there was no such prospect.
+
+Much of what Subaru loved was inseparable from spirits. Which meant that the Mad Prince, Veig Adgard, was absolutely irreconcilable with Natsuki Subaru. Because Subaru could never walk beside a being that killed spirits.
+
+“—Six seconds.”
+
+Above all, the blades the Mad Prince swung did not mind in the least who else was caught, so long as the point was to kill a spirit. And so Subaru was killed again.
+
+Once, twice, ten times, twenty times. The count piled up without mercy.
+
+Return by Death, which he had not once been able to test in this era four hundred years on, had activated, and that could be called a stroke of luck. Even setting aside the disappointment and the letdown that the restart point had not been set four hundred years back, it could be called a stroke of luck. But it left a large problem behind it.
 
 And that was—
 
 ***
 
-“We think, and think it. We think it always.”
+“We think, and we think it. We think it always.”
 
-The moment his mind cleared and Natsuki Subaru returned to the place with an intruder at the dinner table, it meant the beginning of his war four hundred years on: the hopeless, unwinnable quagmire of a fight with Veig Adgard, the Mad Prince.
+—that the Natsuki Subaru who came back to the moment just before the Mad Prince’s violence began again was still incomplete in his rehabilitation, still in no condition to stand without borrowing someone’s hand.
 
-***
+“—Six seconds.”
 
-God, Buddha, Od Laguna. I swear that as long as I live I will never ask anyone to understand me.
-
-***
-
-Veig Adgard, the Mad Prince.
-
-He was one of the strongest beings of the Four Great Nations, standing level with Reinhard van Astrea the Sword Saint, Cecilus Segmunt the Blue Lightning, and Halibel the Admirer, with the note appended that that had been true four hundred years ago, in the era Subaru had lived in.
-
-The Sword Saint of the Kingdom of Lugunica, the Blue Lightning of the Vollachia Empire, the Admirer of the Kararagi City-States, and then, as the form demanded, the Mad Prince of the Holy Kingdom of Gusteko, except that against that overwhelming name value, the information about the man himself was startlingly thin.
-
-He was a member of the Holy Kingdom’s royal family, and famous for an episode in which he killed a dozen-odd blood relations of his own standing, and an army of several thousand took seven days and seven nights to subdue and imprison him; famous, or rather, it was said that no other report of him circulated at all.
-
-From the sheer absurdity of that rumor, Subaru had heard, the existence of the Mad Prince was even suspected of being a performance by the Holy Kingdom to check the strongest of the other nations.
-
-But the suspicion had been only a suspicion.
-
-The Mad Prince was real. His ability was that of an overwhelmingly strong man, as the rumor had it, and from the standpoint of someone who knew all three of the strongest he was said to stand level with, one could declare flatly that he matched them.
-
-And unlike them, only the Mad Prince had survived into the present, four hundred years later.
-
-The mechanism of that was—
-
-“A half of human… and s’irit?”
-
-“An open secret, as they say. That he is the world’s only spiritkin.”
-
-At Nicola’s words, delivered as though he had bitten down on something bitter, Subaru caught his breath.
-
-A half-human, half-spirit—he was astonished that such a being could be born at all, and astonished by the incomprehensible fact that this spiritkin of all people was hunting spirits down.
-
-It was true that the world contained spirits shaped indistinguishably from people, like Beatrice and Lumela. But their mana bodies, built of mana, were different from human beings at the root of their mechanism, and the making of children seemed impossible.
-
-However—
-
-“As a matter of fact, he exists. As the world’s greatest disaster, one who never stops declaring publicly that he will exterminate the spirits who make up part of his own roots.”
-
-That confirmed information from Nicola drove it home to Natsuki Subaru.
-
-Subaru had come up against every kind of difficult enemy and been forced into a hard fight every time. Even so, the ones he had genuinely had no option but to fight, leaving aside the Witch Cult whose screws were all missing, were exceptions like Todd Fang and Elsa Granhiert.
-
-And there were times when Subaru thought that even with Todd or Elsa, depending on the approach and the objective, a joint fight might have been possible. That prospect did not exist with this opponent.
-
-A great many of the things Subaru loved were inseparable from spirits. Which meant that Veig Adgard the Mad Prince could never be reconciled with Natsuki Subaru.
-
-Because Subaru could never walk alongside a being who killed spirits.
-
-“Six seconds.”
-
-Above all, the blades the Mad Prince swung, if they were for killing spirits, took no account whatsoever of anyone caught in the way. So Subaru was killed again.
-
-Once, twice, ten times, twenty times. The count piled up without pity.
-
-That Return by Death, which he had not once been able to test in this era four hundred years on, had activated at all could be called a blessing. Even setting aside the disappointment and the sinking of the heart at the restart point not having been set four hundred years back, it could be called a blessing.
-
-Only, it left one large problem.
-
-That problem was—
+And with nothing he could do, the world of a powerless Subaru was cut apart by the cutting light again.
 
 ***
 
-“We think, and think it. We think it always.”
+Of all the spirals of Return by Death Natsuki Subaru had ever tasted, this assault by the Mad Prince belonged, more or less, in the very worst class of ordeal.
 
-—that the Natsuki Subaru who returned to the moment just before the Mad Prince’s violence began again was still incompletely rehabilitated, and in a state where he could not so much as stand without borrowing somebody’s hand.
+If it had to be set beside anything, perhaps the game of tag with Olbart Dunkelken in Chaos Flame, the demon city, or the whole run of business on Gladiator Island Ginunhive, the Sparca included, might come near it. But his body had only been shrunk then; his arms and legs still moved as he told them to, and he had been able to go and check this and that for himself in search of a way through. Set against now, those obstacles looked like paradise.
 
-“Six seconds.”
-
-And, able to do nothing, a powerless Subaru’s world was cut apart by cutting light once more.
-***
-
-Even among the spirals of Return by Death Natsuki Subaru had tasted, this assault by the Mad Prince belonged roughly in the worst class of hardship.
-
-If he had to line it up beside something, the game of tag with Olbart Dunkelken in the demon city of Chaos Flame might match it, or the whole sequence on the gladiator island of Ginunhive, Sparca included.
-
-But those obstacles, where his body had been shrunk and yet his limbs moved freely and he could go and check this and that himself in order to break the situation open, looked like paradise next to this.
-
-Because even now, after several months of rehabilitation, Natsuki Subaru’s physical incapacity had barely improved at all, and walking under his own power was still beyond him.
-
-And when the opponent was a possessor of power as absurd as Reid Astrea, the first Sword Saint, among all the enemies Subaru had met, the eye of a needle was wider than his chances of surviving.
+Because even now, after several months of life in rehabilitation, there was almost no improvement to be seen in the unfreedom of Natsuki Subaru’s body, and walking under his own power was still out of reach. Put in front of that an opponent who, of every enemy Subaru had ever met, held power as absurd as Reid Astrea, the first Sword Saint, and the chance of surviving was smaller than the eye of a needle.
 
 So Subaru went on dying.
 
-Unable to save Arakiya or Nicola or Lumela, unable even to get Beatrice away, rather blocking their escape route with his own useless body, he went on letting them die, and went on dying.
+Unable to save Arakiya, or Nicola, or Lumela, unable even to let Beatrice get away, his crippled body serving instead to block their road out, he went on getting them killed and went on dying.
 
-“You really are an irritating gentleman, enough to scorch, I wonder! Making enemies of us—thanks to you the Juukulius domain has suffered terribly!”
+“Truly, you are a scorchingly tiresome person, if you please! Making enemies of us all… thanks to you the Juukulius domain is in ruins, I do declare!”
 
-Naturally, a Juukulius domain governed by six Great Spirits was, from the perspective of a Mad Prince who intended the extinction of spirits, the very front rank of land that ought not to exist.
+Naturally enough. A domain governed by six Great Spirits was, to a Mad Prince who schemed at the extinction of spirits, the very foremost of the lands that must not be allowed to exist.
 
-Perhaps they had clashed any number of times before, because Lumela’s feelings toward the Mad Prince when he appeared were fear and anger mixed in equal parts.
+Perhaps there had been any number of clashes before this one. Lumela’s feeling toward the Mad Prince standing there was fear and anger mixed in equal parts.
 
-“That’s the sword Cecilus wanted. Take it. Break it at his grave.”
+“That. The sword Cecilus wanted. I’ll take it. Break it in front of a grave marker.”
 
-The twin swords the Mad Prince held, the ones with bodies of light: Arakiya’s observation revealed them to be Aion, the Cursed Blade, one of the world’s foremost demon swords, standing alongside the Dragon Sword and the Yang Sword.
+Arakiya’s observation made it plain: the twin blades the Mad Prince held one in each hand, their edges made of light, were one of the world’s foremost demon swords, ranked with the Dragon Sword and the Yang Sword—the Cursed Blade Aion.
 
-The wind off a Cursed Blade said to draw up its owner’s mana and produce a sharpness to match it cut easily through even the defense of an Arakiya called the Diamond Princess.
+The Cursed Blade was said to draw up its owner’s mana and to cut in proportion to what it drew, and the storm of its edge would break easily even through the defence of the Arakiya they called the Diamond Princess.
 
-Against its raging there were not many means of defense available to Subaru and the rest as they were.
+Against that thing running wild, Subaru and the others had very few ways left to protect themselves.
 
-“Bad, bad, bad! Saying we were careless makes it sound as if it were our fault, but isn’t this rather too unforeseeable a disaster?! If we’re going to run into the world’s most terrifying man with no warning at all, no amount of preparation is going to be in time, is it?!”
+“Bad, bad, bad! If I say we let our guard down it makes it sound as though the fault is ours, but isn’t this simply too unforeseeable a disaster!? When you end up running into the most terrifying thing in the world with no warning whatsoever, no amount of preparation is going to be in time, now is it!?”
 
-Behind an immobile Subaru, the non-combatant Nicola shouted desperately with his face gone white at the sudden contact.
+Here in this room, after Subaru, who could not move, there was Nicola, who had no fighting strength, shouting for his life with his face gone white at the sudden contact.
 
-Unlike Otto, Nicola was apparently a merchant in earnest, without the nerve to stand unflinching in a firefight. Then again, expecting that of a man younger than Otto was cruel, and not getting in the way of his allies was praiseworthy enough.
+Unlike Otto, Nicola was apparently a merchant’s merchant through and through, and his nerve was not settled enough to keep him from flinching in a firefight. Then again, it was cruel to expect it of a man younger than Otto had been, and simply not getting in his allies’ way was creditable enough.
 
-And above all—
+And above all else.
 
-“Betty will protect Subaru, I suppose. There’s nobody left but Betty, in fact.”
+“Betty will protect Subaru, in fact. There is no one left but Betty, I suppose.”
 
-However many times the Mad Prince’s blades cut her life away, Beatrice always stood in the way before Subaru’s fortune ran out, and shielded him with that small body.
+However many times the Mad Prince’s blade cut her life short, Beatrice always put herself in the way before Subaru’s fortune ran out, shielding him with that small body of hers.
 
-Because her unchanging devotion put fight back into Subaru’s heart every single time—
+Because her devotion never changed, and it lifted Subaru’s heart again and again.
 
-“Six seconds.”
+“—Six seconds.”
 
-—Subaru’s heart did not bend, not even in a repeating spiral of *death*.
+Even in the repeating spiral of *death*, Subaru’s heart did not bend and break.
 
-Break once and you never get up again. So breaking was the thing to be most afraid of. And to keep it from happening, Subaru—
+Once it broke, he would never stand again. That was why breaking was the thing he feared most. So that it would not happen, Subaru—
 
-“E’M’T!”
+“ee-em-tee!”
 
 “E.M.T.!”
 
-At the look on the desperate Subaru’s face, Beatrice responded and activated E.M.T.: the field of absolute nullification magic expanded and wrapped the whole of the group around the dinner table.
+Answering the desperation on Subaru’s face, Beatrice reacted and triggered E.M.T. The field of the Absolute Nullification Spell spread, wrapping the whole of the group around the dinner table.
 
-Inside that field every effect connected to mana was nullified. That included Arakiya the Spirit Eater and Lumela the Great Spirit. Which meant that if it ended there it would simply be aiding the enemy—
+Inside the field, every effect connected to mana was nullified. That went the same for Arakiya, the Spirit Eater, and for Lumela, a Great Spirit. Which meant that ending it there would have been nothing but an act of aid to the enemy.
 
-“’S a magic sword, righ’?!”
+“a mag’c sword, righ’!?”
 
-The body of the Cursed Blade Aion frayed, and its light dispersed inside the E.M.T. field.
+The blade of the Cursed Blade Aion frayed, and its light scattered inside the field of E.M.T.
 
-The aim was true: it cut off the effect of the demon sword the Mad Prince held, and for the first time it succeeded in pushing back the cause of death that had cut Subaru and the rest to pieces dozens of times over.
+Their aim was not off. It severed the effect of the demon sword the Mad Prince held, and for the first time succeeded in pushing away the cause of death that had cut Subaru and the others to pieces across dozens of repetitions.
 
-“Strange magic with a strange effect. Outside our estimate.”
+“A strange spell, and a strange effect. That is outside anticipation.”
 
-His first strike obstructed by E.M.T., the Mad Prince made his first remark that was not an act of aggression. Into the side of that Mad Prince’s face, a kick from Arakiya slammed home.
+His first strike obstructed by E.M.T., the Mad Prince made his first remark that was not simply aggression. Into the side of that face, Arakiya’s kick came in with fury.
 
 “Die.”
 
-Arakiya the Spirit Eater had had the powers of the spirits she carried inside herself sealed by E.M.T. But even leaving that aside, her physical capability was among the world’s greatest.
+Arakiya, the Spirit Eater, had the power of the spirits taken inside her sealed away by E.M.T. But even leaving that aside, her physical ability was among the world’s foremost.
 
-The force of a full-strength kick was something like a cannon shell, and the impact and the shock wave that spread from it did in fact hold enough firepower to snap a trained warrior’s neck in one blow.
+The force of that full-strength kick was like a cannon shell; the sound of the impact and the shockwave that spread out of it held firepower enough to snap the neck of a trained warrior in a single blow.
 
-Except—
+However.
 
-“Unfortunately we have no reason to comply with your request, and therefore do not comply.”
+“Unfortunately, we have no reason to answer your request, and so we do not answer.”
 
-The Mad Prince facing her was a monster equal to Arakiya or better.
+The Mad Prince facing her was a monster equal to Arakiya, or beyond her.
 
-The Mad Prince caught Arakiya’s kick easily with the hand holding a demon sword that was now only a grip. Man against woman, hand against foot, attack against defense: he shoved every contrasting condition aside by main force.
+With the hand that gripped a demon sword now reduced to its hilt, he caught her kick and held it, easily. Man and woman, hand and foot, attack and defence—every condition of the contrast shoved aside by main force.
 
-But the Mad Prince did not have only Arakiya to deal with.
+But Arakiya was not the only one dealing with the Mad Prince.
 
-“I am here as well, I wonder!”
+“There is one over here as well, if you please!”
 
-Crying it out at the top of her voice, Lumela struck the Mad Prince from behind with a chair.
+The voice went up in a shout, and the one who struck the Mad Prince from behind with a chair was Lumela.
 
-The Great Spirit, who had given up on using magic early, had slipped behind the Mad Prince while Arakiya held his attention, and brought a merciless overhead blow down from that tall frame.
+The Great Spirit had given up early on using magic; while Arakiya drew his attention, she came around behind him and brought the chair down out of her considerable height without mercy.
 
-The wooden chair shattered with a cracking noise, and the Mad Prince’s posture, struck defenseless at the back of the skull, wavered forward. It worked, and a small hope raised its head—
+The wooden chair burst apart with a splintering crack, and the Mad Prince, hit at the back of the head with nothing to guard it, pitched forward off his balance. It had worked. The faint hope lifted its head.
 
-“You interfered with the composition of our mana. Impressive, and impressive. But—”
+“Interference with the composition of the mana, was it. Impressive, and impressive it is. But—”
 
-—and in that instant, light blades came bursting one after another out of the Mad Prince’s body where he had caught himself, sweeping and shearing off both of Arakiya’s arms and her left leg and Lumela’s torso.
+In that instant, blades of light burst one after another out of the body of the Mad Prince as he caught himself, and they swept away Arakiya’s arms and her left leg, and Lumela’s torso, and sent them flying.
 
-“Wha—”
+“wha…”
 
 “Divine Protection of Adaptation.”
 
-Seeing Arakiya and Lumela blown back, leaking the mana that composed their existence, Subaru caught his breath, and the Mad Prince’s eyes turned on him.
-
-Instantly judging Subaru and Beatrice to be a danger, the Mad Prince activated the Cursed Blade inside a field that was supposed to nullify everything, and its light blade came down in a diagonal slash—
+With the mana that composed their existence leaking out of them, Arakiya and Lumela were blown back before his eyes, and the Mad Prince’s gaze turned on Subaru, whose breath had caught. Judging the two of them a danger at once, the Mad Prince activated the Cursed Blade inside a field that was supposed to nullify everything, and its blade of light was loosed in a slanting cut.
 
 “E.M.M.!”
 
-—and in that fraction of a second Beatrice’s switch of magic pulled Subaru’s life back from death by a hair.
+In that fraction of a moment, Beatrice’s switch of spells carried Subaru’s life away from death by a hair.
 
-He said nothing.
+No sound came from Subaru.
 
-In exchange for being unable to move, attacks no longer reached a Subaru and Beatrice shifted half a step out of the world. But that did not mean they had no means of attacking.
+In exchange for being unable to move, attacks no longer reached the two of them in their world half a step aside. But that did not mean they had no means of attack.
 
-“Invi-’ro!”
+“’nvi-proh!”
 
-An unseeable black hand appeared out of Subaru’s chest and drove at the bridge of the Mad Prince’s nose. Punch that face through, and put Beatrice’s shadow magic into the opening.
+An unseeable black demon hand came out of Subaru’s chest and closed on the Mad Prince’s nose. Punch clean through that face, and into the opening, drive Beatrice’s yin magic. Worst case, it would not matter if Subaru went down from lack of mana. Something on the order of throwing the Mad Prince into another dimension of Al Shamak.
 
-At worst, Subaru collapsing from mana exhaustion did not matter. Something on the order of throwing the Mad Prince into the other dimension of Al Shamak.
+“A blatant leading of the eye. A trap? If it is not a trap, then it is immaturity.”
 
-“Blatant direction of the eye. A trap? If not a trap, then immature.”
+The Mad Prince evaded that invisible fist easily, with nothing more than a tilt of his head.
 
-The Mad Prince dodged that invisible punch easily, by tilting his head.
+E.M.T. had been answered, and E.M.M.’s defence would not hold long. Above all, what E.M.M. protected was only Subaru and Beatrice; their companions around them were left defenceless. Arakiya and Lumela both needed treatment at once. And Nicola, naturally.
 
-E.M.T. had been answered, and E.M.M.’s defense would not hold long. Above all, E.M.M. protected only Subaru and Beatrice; their companions were left exposed.
-
-Arakiya and Lumela needed treatment immediately. And Nicola, of course—
-
-He said nothing.
+From Nicola, nothing.
 
 There was no reaction from Nicola.
 
-He was not a combatant; he should have withdrawn so as not to get in the way of Subaru and Arakiya.
+He was not a fighting man; he should have fallen back so as not to get in the way of Subaru and Arakiya and the rest.
 
-“Honestly, it came at us so suddenly that I wasn’t confident this preparation would be usable.”
+“Honestly, with it all so sudden, I had no confidence this preparation would work, but…”
 
-Directly after Subaru became conscious of it, Nicola, who had backed to the wall, raised his right hand. And his fingers snapped hard, and made a high note.
+The instant that thought crossed Subaru’s mind, Nicola, fallen back to the wall, raised his right hand. His fingers snapped hard, and a high note sounded.
 
-It was the gesture an ancestor with the same features had favored as a trigger for setting off whatever he had shrewdly planted somewhere.
+It was the gesture that an ancestor with the same characteristics had favoured as the trigger for setting something off, whenever he had shrewdly planted something in advance.
 
-And that habit, and that shrewdness, had apparently been passed down intact to his descendants—
+And that habit, and that shrewdness, seemed to have been passed down to his descendant intact.
 
-“—except that nothing whatsoever is happening, I suppose?!”
+“Wait, nothing at all is happening, in fact!?”
 
-Beatrice, who must have held the same expectation as Subaru, stared at the absence of any change.
+Beatrice, who must have held the same expectation as Subaru, stared at the absence of any change with her eyes bulging.
 
-A dud, then; anxiety went up Subaru’s spine. But there was no tragedy on the face of the man who had snapped his fingers. What was there was the eye of a gambler who had made a bet on a coin toss.
+A misfire, then—impatience ran up Subaru’s spine, but there was no anguish on the face of the Nicola who had snapped his fingers. What was there was the eye-light of a gambler who had staked everything on one throw.
 
-Facing him, the Mad Prince, Cursed Blade in hand, narrowed his eyes—
+Facing that, the Mad Prince, the Cursed Blade in his hand, narrowed his eyes.
 
-“That’s odd. I’m fairly sure I told you not to lay a hand on my glacier.”
+“Huh, that’s odd. I’m pretty sure I said not to lay a hand on the glacier, right?”
 
-A voice came. In that instant, countless white lights came surging in from every direction, pierced the safe house Nicola had prepared from the outside, and a vicious dance of light trampled the room.
+A voice. In that instant, countless white lights surged in from every side, pierced the safehouse Nicola had prepared from the outside, and a vicious dance of light overran the room.
 
-He said nothing.
+Subaru had nothing to say.
 
-Not understanding what had happened, Subaru stared fixedly at the sight in front of him.
+Not understanding what had happened, Subaru held rigid, his eyes wide on the sight in front of him.
 
-In a single moment the lodging Nicola had given them had collapsed, and the site the light had blown away had become a wreck with white dust hanging thickly over it.
+In a single moment the temporary lodging Nicola had given them had collapsed, and the ground where the light had blown it away was a wreck with white dust hanging thick over it.
 
-The Mad Prince who had been bearing down on them was gone; a corner of Subaru’s mind supposed the explosion of light had blown him away. Beatrice, who had thrown herself against Subaru’s chest on reflex, looked over at him with her large eyes round and her face astonished at the suddenness of it, and caught her breath with an “ah.”
+The Mad Prince, who had been right in front of them, was gone; a corner of Subaru’s mind thought the explosion of light had blown him away. Beatrice, who had thrown herself against Subaru’s chest on reflex, looked up at him with her big eyes round and her face startled at the suddenness of it, and caught her breath with a small “ah.”
 
-“S-Subaru, your leg—”
+“S-Subaru, your leg…”
 
-“M’… leg?”
+“Le, g?”
 
-At Beatrice’s shaking voice Subaru looked down at his own body with difficulty. The bad feeling in her words gave him a chill of having had one of his legs blown off, but as long as E.M.M. was still running, no calamity could injure them. Instead, the light had passed clean through the shifted images of their bodies.
+At the tremble in Beatrice’s voice, Subaru looked down at his own body with difficulty. The bad feeling in her words gave him a chill that one of his legs had been blown off, but as long as the E.M.M. that had gone on running held, no calamity could injure them. Instead, the light had passed clean through the true images of the two of them, shifted aside as their existences were.
 
-“This is—”
+“this, is…”
 
-Below Subaru’s blinking eyes, standing upright as though it had pierced an afterimage, was a light whose glitter was peeling away in threads: one long needle.
+Below Subaru’s blinking eyes, driven into the ground as though it had pierced an afterimage, the light—the shimmer it wore peeling away like fraying thread—was one long needle.
 
-A needle about the length from Subaru’s elbow to his fingertips, formed from mana, which came apart the instant it had done its work and vanished. And he knew it.
+A needle about the length from Subaru’s elbow to his fingertips, shaped out of mana, coming apart in scattered pieces and vanishing the moment it had accomplished its purpose. He had seen it before.
 
-He had probably had his life taken by this same light any number of times.
+Probably his life had been taken by this same light any number of times.
 
-But that could not happen anymore, no matter how much he wished for it—
+But that was something that should no longer happen, however much he wished for it.
 
-“You, is it.”
+“So it is you.”
 
-A low voice with the emotion pressed out of it shook the eardrums of an astonished Subaru.
+A low voice with its emotion crushed down shook the eardrums of a Subaru caught flat-footed.
 
-Subaru and Beatrice looked sharply that way, and out past the thick smoke, seeping slowly into their field of view, was a faintly glowing tattoo across the face of a terrible man.
+Subaru and Beatrice snapped their eyes toward it, and through the billowing smoke, what slowly encroached on their sight was the faintly glowing tattoo set into the face of a terrible man.
 
-Having been at the center of that explosion of light, the Mad Prince did not have so much as a scratch on him.
+He had been at the centre of that explosion of light, and there was not so much as a single graze to be found on the Mad Prince.
 
-But in a hundred-odd repetitions of Return by Death, in which the Mad Prince had never once let his expression slip, Subaru saw for the first time the color of wariness settle on the man’s profile.
+But across the close to a hundred repetitions of Return by Death so far, that expression had never once broken, and now, for the first time, Subaru saw the colour of wariness settle into the Mad Prince’s profile.
 
-And what that wariness was pointed at was—
+And what the Mad Prince’s wariness was pointed at was this.
 
-“Bullying the weak again? You never get bored, do you, Mad Prince-san.”
+“Bullying the weak again? You never get sick of it, Mad Prince-san.”
 
-—a beautiful Witch in a dress woven through with any number of colors.
+There, in a dress with any number of colours woven into it, stood the beautiful Witch.
 
-He said nothing.
+Subaru could not get a word out.
 
-A Witch. Yes—a Witch.
+The Witch. Yes. The Witch.
 
-At one glance, Natsuki Subaru—no, every living thing there is—would have the alarm bell of instinct make them understand that she could be nothing else.
+At a glance, that she could be nothing else was a thing Natsuki Subaru—no, every living thing there is—was made to understand by the alarm bell of instinct.
 
-See a monster the size of a mountain, smell the raw breath of a blood-hungry beast, hear the roar of a dragon that has settled on its prey, and anyone knows instinctively that this is a threat to their life.
+See a monster as big as a mountain, smell the rank breath of a blood-hungry beast, hear the roar of a dragon that has settled on its prey, and anyone grasps by instinct that it is a threat to their life.
 
-That same function was speaking now. That is a Witch.
+The same function was speaking now. That is the Witch.
 
-“That offends us, and offends. To have our conduct so belittled offends us.”
+“Offensive, and offensive it is. To have our doings belittled that far is offensive.”
 
-The Mad Prince at twelve o’clock, the Witch at three: holding each of them at opposite edges of his vision, Subaru could not hold down the shaking that rose in him.
+The Mad Prince at twelve o’clock, the Witch at three—holding each of them at one edge of his vision, Subaru could not hold down the shaking that welled up in him.
 
-Perhaps this was the meeting of the most terrifying things in the world as it now stood.
+This was, perhaps, the meeting of the most terrifying things in the world as it now stood.
 
-But there was more meaning in it than that, for Subaru.
+But, still, there was more than that, a meaning, for Subaru, here.
 
 “…Subaru.”
 
-No. Beatrice, who had said his name just now, as well. For them, there was.
+No. For Beatrice too, who had just called Subaru’s name. For them, there was.
 
 Because the beautiful Witch who had appeared there was—
 
-“It was six seconds, wasn’t it? The Mad Prince-san rule.”
+“Six seconds, was it? Mad Prince-san’s little fixation.”
 
-He said nothing.
+The Mad Prince gave her no answer.
 
-“Then, bye—”
+“Well, bye—”
 
-Tipping her head slightly, the Witch’s lips spun a beautiful note out of a dark, high-humidity gaze. Before she could finish saying it, the Mad Prince moved.
+Tilting her head lightly, the Witch, her gaze dark and heavy with damp, spun a beautiful note out of her lips. Before it could be finished, the Mad Prince moved.
 
-The distance between him and the Witch vanished, and his blades came to sweep that slender neck away from both sides, and in that fraction of a second the Mad Prince’s twin swords were stopped by a pouring rain of light.
+The distance between him and the Witch vanished, and his blades came to sweep that slender neck from left and right—and in that fraction of a moment the twin blades, and the man wielding them, were stopped by a rain of light pouring down.
 
-The shock wave and the roar the rain of light produced caught a Mad Prince in combat mode without mercy. He beat it away with the twin swords and defended himself, defended, defended.
+The shockwave and the roar the rain of light made caught the Mad Prince in his combat mode without mercy. He beat them away with the twin blades, guarding himself, guarding, guarding.
 
-But the time that took was, against a Witch, a fatal instant.
+But the time that took was, against the Witch, a fatal instant.
 
-“I’ll make it a million times. Compress Agony.”
+“I’ll make it a million times over. Compress Agony.”
 
-Saying it, the Witch snapped her fingers. In the next moment the movements of the Mad Prince working the twin swords lost their precision. Threading through the disorder in that faultless sword dance, the pouring storm of light slipped past his guard and drove one after another into the man’s body.
+Saying that, the Witch snapped her fingers. In the next moment the movement of the Mad Prince working the twin blades lost its precision. Threading the disorder that had entered that flawlessly exact sword-dance, the storm of falling light slipped past his guard and drove into the man’s body, one after another.
 
-And it did not end there. The light gouged deep into the Mad Prince’s body and detonated at the deepest point of the wounds, blowing one corner of the world’s strongest apart from the inside.
+And it did not end there. The light gouged deep into the Mad Prince’s body and detonated at the deepest point of the wounds, blowing one corner of the world’s strongest to pieces from the inside.
 
-He said nothing.
+Nothing came out of Subaru’s mouth.
 
-At that collision of overwhelming power and its momentary conclusion, he was struck dumb.
+That collision of overwhelming power, and its conclusion in a single moment, left him dumbfounded.
 
-When the pressure of light on his vision cleared, there was not a fragment of the Mad Prince there. That terrible power had been slaughtered by the Witch alone, in the blink of an eye. No—not alone.
+When the pressure of the light-blast on his vision cleared, there was not a fragment of the Mad Prince left. That terrible powerhouse of a man, the Witch had slaughtered alone, in the space of a blink. No. Not alone.
 
-“Good work, Crimson Scorpion-chan.”
+“Good work, Red Scorpion-chan.”
 
-Beside the Witch, who had let out a listless breath, something came slowly forward: a gigantic scorpion in bright red carapace, as large as an earth dragon or larger. A mabeast.
+Beside the Witch, who let out a breath heavy with ennui, something came slowly forward: a giant scorpion as large as an earth dragon or larger, wrapped in a bright red carapace—a Witchbeast.
 
-The mabeast the Witch had brought with her: that was the true source of that overwhelming suppression by light.
+The Witchbeast the Witch had brought with her: that was the true source of that overwhelming suppression by light.
 
-And behind the combination—
+And in the background of that pairing—
 
-“…So, are you still going?”
+“…Hey, are we still doing this?”
 
-“No. Bitterly, and bitterly, we shall admit it. Bitterly, we have lost.”
+“No. Galling, and galling though it is, we will admit it. Gallingly, the loss is ours.”
 
-A chill ran up Subaru’s spine and traced his back, and he turned his attention toward the voice. About ten meters from the epicenter where the rain of light had fallen, a haze wavered—no, not a haze; a human figure, thin as mist.
+Subaru’s breath snagged.
 
-The Mad Prince was there, his existence thinned to the utmost limit, like a wisp of fog.
+A chill ran up and traced his spine, and Subaru turned his attention toward the voice. At the epicentre where the rain of light had come down, about ten metres from it, a haze wavered—no, wrong, what wavered was not haze but a human figure, thin as mist.
 
-“Switching between a flesh body and a mana body… that’s impossible, I suppose…”
+His existence thinned to its very limit, the Mad Prince stood there like a haze.
 
-“If we are to discuss possible and impossible, our present form is proof beyond argument. Infuriating as it is, and infuriating, what should be said is not impossible but incomprehensible. Infuriatingly.”
+“Switching between a body of flesh and a body of mana… that should be impossible, I suppose…”
 
-To Beatrice, who had murmured it without meaning to, the Mad Prince answered about his own body with the indifference of a bystander—or perhaps with something like emptiness in it.
+“If possible and impossible are to be argued, this form of ours is proof over argument. Infuriating, and infuriating though it is, what should be said is not impossible but inexplicable, we would think. Infuriatingly.”
 
-When Beatrice fell silent at that, the thinned Mad Prince looked at the Witch.
+To Beatrice, who had murmured it without meaning to, the Mad Prince answered with an indifference that treated his own body as another man’s business—or with something even emptier mixed into it.
 
-“If you are here, then the Frozen Glacier is thinly held.”
+When Beatrice closed her mouth after that, the Mad Prince, faint as he was, looked over at the Witch.
 
-“Maybe. But it’s no good. There’s no way I’d leave without any countermeasures at all, is there? Everyone’s stupider than me.”
+“If you are here, then the frozen glacier is thinly held.”
 
-He said nothing.
+“Maybe. But it’s no good. There’s no way I’d leave without setting anything up, is there? Everyone’s stupider than me.”
 
-“Scheming’s no good either. You and I have different amounts of time to agonize in. Or—shall I make it sixty million seconds this time?”
+Nothing came back from the Mad Prince.
+
+“Sche~ming won’t help. You and I don’t have the same amount of time to agonize in. Or—shall we make it sixty million seconds this time?”
 
 “And what do you intend to pay for that amusement?”
 
-“Who knows? Is that any of your business?”
+“Who knows? Is that anything to do with you?”
 
-Inch by inch, a quiet powder-keg tension rose between the Mad Prince and the Witch. Both looked as though they were restraining their feelings, and it was plain that each found the other an obstruction.
+Little by little, a quiet hair-trigger air rose between the Mad Prince and the Witch. Both looked to be holding their feelings down, but it was plain that each found the other in the way.
 
-Sensing the rise of the will to fight, the mabeast called the Crimson Scorpion rubbed the pincers of both arms together. The stare-down went on a while longer—
+Feeling that rise in fighting spirit, the Witchbeast they called the Red Scorpion rubbed the pincers of its two arms together. The stare between them held a while longer.
 
-“Unnatural filth we shall wipe out entirely, by our hand. Remember it, and do not forget.”
+“All unnatural filth, we will erase by our own hand. Remember it, and do not forget.”
 
-“Then why don’t you start with yourself?”
+“Then why don’t you start by erasing yourself?”
 
-“That is still early, and early. Still.”
+“That is early yet, early. Not yet.”
 
-Whether that pronouncement was addressed to the Witch or to the Subaru who kept company with what he called filth, the Mad Prince’s presence thinned and blinked out of the place.
+Whether that declaration was addressed to the Witch, or to the Subaru who sat close beside what he called filth, the Mad Prince’s existence thinned and scrubbed itself out of the place.
 
-Not a pretense of vanishing; he had vanished. The threat was gone. Leaving another threat behind.
+Not a pretence of vanishing; he had vanished. The threat was gone. Leaving another threat behind.
 
-“Only people like that are left. It’s so tiresome.”
+“Only people like that stick around. What a pain.”
 
-Letting out a small breath at the Mad Prince’s departure, the Witch shrugged her bared white shoulders. Then she stroked the mabeast’s carapace beside her and turned smartly around.
+Breathing a small sigh at the vanished existence of the Mad Prince, the Witch shrugged bare, white, slender shoulders. Then she stroked the carapace of the Witchbeast beside her and turned smartly around.
 
-With the movement, the long, bright reddish-brown hair and the large ribbon that gathered it swung in the wind. And then the Witch walked briskly off, came toward Subaru and Beatrice, and went straight past them, heading behind.
+With the motion, long, bright, reddish-brown hair and the big ribbon that gathered it swayed in the wind. The Witch started walking, brisk, toward Subaru and Beatrice—and went straight past them, on to what lay behind.
 
-He hurried to follow her back with his eyes, and realized: behind them were Arakiya and Lumela, in tatters, and Nicola sheltered by the two of them.
+Following her back hurriedly with his eyes, he noticed. Behind them were Arakiya and Lumela, in tatters, and Nicola, sheltered by the two of them.
 
-In that explosion of light that had blown the house away, all three had survived. E.M.T. had cut out just beforehand, and Arakiya and the rest, able to use magic again, had managed it.
+In that explosion of light that had blown the house away, all three of them had lived. E.M.T. had cut out just before it, so Arakiya and the others, able to use magic again, had managed it.
 
-Not unharmed, though. The most seriously wounded was—
+They were not unhurt, however. The worst of them was—
 
-“You’re the one who did something to my place?”
+“Was it you who did something to my place?”
 
-“—! Now, what could you be referring to…”
+“Ngh. Now, whatever could you mean…”
 
-“Haah, pointless bargaining is exhausting. Look. Magic sigils are individual to each person, so if you examine them carefully you can tell exactly who set what. And I have all the time in the world to examine things. So it was you. That’s what you get.”
+“Ugh, meaningless bargaining is so tiring. Look, magic sigils are individual to each person, so if you examine them carefully you can tell exactly who set what. I have all the time in the world to examine things. So the one who did it is you. That’s the payback.”
 
-The Witch’s white finger indicated Nicola, sitting on the ground with his legs out in front of him, and the left leg that had lost everything below the knee.
+The Witch’s white finger, as she said it, pointed at Nicola, who sat with his legs thrown out on the ground—at his left leg, gone from the knee down.
 
-He said nothing.
+Nicola did not make a sound.
 
-“Does it hurt? Then don’t do it again. I don’t like being used because it’s convenient.”
+“Does it hurt? Then don’t do it again, okay. Being used for someone’s convenience is unpleasant.”
 
-Having told that to a Nicola bleeding heavily with oily sweat on his face, the Witch, ignoring the glares of Arakiya and the others, smoothed her hair and turned her back.
+Telling that to a Nicola pouring blood and slick with cold sweat, the Witch gave Arakiya and the others glaring at her a sidelong look, smoothed her hair down and turned her back.
 
-Without a word to Nicola or to Subaru, the Witch made to leave, and Subaru called out to stop her without thinking.
+Just like that, without a word to Nicola or to Subaru and Beatrice, the Witch made to walk away—and before he knew it, Subaru was calling her back.
 
-And the word he called with was—
+And the word he would call her with was—
 
-“■■■.”
+“■■■”
 
-—except that the word he ought to have said somehow refused to become a word.
+But the word he was sure he had called somehow would not become a word.
 
 “Huh?”
 
-He said nothing.
+Again, nothing from Subaru.
 
-The voice he had let out did not become a voice, and Subaru doubted his own throat. But he could feel nothing wrong with it. If anything, only the same maddening, unfree throat he had had all along.
+The voice he was sure he had let out did not become a voice, and Subaru doubted his own throat. But he could feel nothing wrong there. If anything, it was the same maddening throat, unfree as ever.
 
-He had pronounced it. He had called out to the Witch. Called the Witch’s name, which he knew.
+He had made the sound. He had called the Witch. By the Witch’s name, which he was supposed to know.
 
-“■■■… ■■■! Why… ■■■!”
+“■■■… ■■■! why… ■■■!”
 
 “…You.”
 
-The Witch turned back and, for the first time, looked at Subaru head on.
+The Witch turned, and for the first time looked straight at Subaru.
 
-Those pale blue-green eyes reflected Subaru vaguely and resolved him into an image. Subaru waited for the words that would follow, hoping a positive emotion would grow in them.
+Those pale blue-green eyes took him in vaguely and brought him into focus. Hoping that something positive would sprout there, Subaru waited for the words that came next.
 
-Rolling the thing that would not take shape at the back of his throat—
+Maddeningly, it would not take shape at the back of his throat, and he rolled it there—
 
-“Why the desperate face? Weird.”
+“Why are you making such a desperate face? Weird.”
 
-But the Witch showed none of the reaction he had hoped for, and with her eyes still surveying the world in boredom, left it at that and moved to walk on.
+But the Witch showed none of the reaction he had hoped for; the eyes that looked out at the world as though bored stayed exactly as they were, and leaving only that behind, she made to resume walking.
 
-He did not want to let that receding back simply go.
+That receding back—he did not want to let it go like that.
 
-“W-wait, ■■■—gh.”
+“w-wait, ■■■… gh”
 
 “Subaru!”
 
-The hand he tried to stretch out did not stretch, the legs he tried to move did not move, and Subaru’s body, insufficient in both, fell to the ground in an unsightly, undignified heap. At Subaru’s pitiful state Beatrice gave something like a scream and crouched immediately beside him.
+The hand he tried to stretch out did not stretch, the legs he tried to move did not move, and his body, insufficient in both, fell to the spot in a graceless, unsightly heap. At that pitiful sight of him, Beatrice raised a voice like a scream and crouched down right beside him.
 
-“■■■… I—”
+“■■■… i, ’m”
 
-He could not spare any attention at all for Beatrice’s support just then.
+For Beatrice’s support he had no attention at all to spare now.
 
-For this moment only, the Witch in front of him, drawing away, took priority. Because if he let her go here, and if that meant they never met again, then—
+For this moment alone, the Witch in front of him, the one about to go away, took priority. Because if he let her go here, if it turned out he could never meet her again, then that was—
 
-So even one second would do; just the Witch in front of him, just ■■■—
+So even if it was only one second, the Witch in front of him, ■■■—
 
-“Hey, is one second that important?”
+“Hey. Is one second that important?”
 
-Perhaps Subaru’s desperation had caught her interest, because ■■■ had crouched right in front of him and was looking into his face. Elbows propped on her folded knees and that small face resting on them, the Witch tilted her head a little and said, “In that case.”
+Perhaps Subaru’s desperation had caught her interest: ■■■ had crouched right in front of him and was looking into his face. Elbows propped on her folded knees and her small face resting on them, the Witch tilted her head slightly and said, “In that case.”
 
-Beatrice’s expression changed color at the sight of it.
+Seeing it, Beatrice went pale.
 
-“S-stop it, I suppose! ■■■—!”
+“S-stop it, I suppose! ■■■…!”
 
-“I’ll make it a million times. Compress Agony.”
+“I’ll make it a million times over. Compress Agony.”
 
-Directly after the Witch sang the words out, Subaru’s consciousness was wrapped in darkness.
+The moment the Witch hummed that out as though singing it, Subaru’s consciousness was wrapped in darkness.
 
-But the thing he could not make sense of at first, Subaru came to unpick slowly, over time.
+But it was something he had not understood at first, and Subaru would come to unravel it slowly, over time.
 
 Because—
 
-“…ah.”
+“…ah”
 
-—a blank of one million seconds had been delivered to Subaru by ■■■’s hand.
-
-***
-
-God, Buddha, Od Laguna. I swear that as long as I live I will never rejoice in any success.
+A million seconds of blank had been brought to Subaru by ■■■’s hand.
 
 ***
 
-■■■ ■■■, the Witch of Melancholy.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not rejoice in any success.
 
-That was the trump card Nicola had used to drive off the suddenly appearing Veig Adgard, the Mad Prince, and the spider’s thread they had all clutched at in order to live.
+***
 
-“Getting off with one leg was a blessing, really. Fortunately magic implements have come along since your era… a prosthetic isn’t all that inconvenient.”
+The Witch of Melancholy, ■■■ ■■■.
 
-So laughed Nicola, gamely, having paid with his left leg below the knee and saved them.
+That was the trump card Nicola had used to drive off the Mad Prince, Veig Adgard, when he appeared out of nowhere, and the spider’s thread they had all clung to in order to survive.
 
-Of course Subaru could not laugh and say a young man’s lost leg was fine, exactly as stated. Nicola had saved all of them in exchange for his own thoroughness and quick wits, and a future of being sound of body.
+“Getting away with just the one leg was a stroke of luck, you know. Fortunately, magic tools have come further now than in the era of Natsuki-san and the others… so a prosthetic leg isn’t all that inconvenient.”
 
-While he was deeply grateful for it, Subaru could not help checking one thing.
+So said Nicola, who had lost his left leg below the knee as the price and saved them all, laughing bravely.
 
-“That thing fightin’ the Mad Prince…”
+Of course, no one could laugh and call the loss of a leg on a man still that young all right, whatever his words said. With his thoroughness and his quick wits, and in exchange for a future of sound health, Nicola had saved every one of them.
 
-“Yes. The Witch of Melancholy. She’s a calamity in herself, scattering danger in all directions as you saw, but there’s exactly one thing about her we can trust from objective fact.”
+Deeply grateful for it, and at the same time, Subaru could not keep from making sure.
 
-“Which is…”
+“um, the one that was fightin’ the madprinsh…”
 
-“That Witch doesn’t kill people. Which is why the retaliation was one leg of mine. People have interfered with the Witch of Melancholy’s territory for all sorts of reasons, but I’ve never heard of anyone dying directly at her hand. People have died from mishandling the aftermath, but at that point it starts to come down to personal responsibility.”
+“Yes, the Witch of Melancholy. As you saw, she is calamity itself, scattering danger in every direction—but there is exactly one thing about her that can be trusted, from objective fact.”
 
-That it rested not on the Witch’s character or personality but on a supposition drawn from objective data, and that he grounded himself on that, was very like Nicola.
+“tha’s…”
 
-And in fact Nicola’s prediction had hit: the Witch of Melancholy took nobody’s life.
+“That Witch does not kill people. Which is why the reprisal was one leg of mine. People have laid hands on the Witch of Melancholy’s territory for all sorts of reasons, but I have never heard of anyone who died directly at her hands. There are people who died because they botched dealing with the aftermath, but once you get that far it starts to fall under personal responsibility.”
 
-What she had taken was Nicola’s leg, and two weeks of Subaru’s, who had been bathed in the Authority of Melancholy: that was the number of days he had spent collapsed and unconscious, and no more.
+That it rested not on the Witch’s character or personality but purely on a guess drawn out of objective data, and that he grounded himself on that, was very like Nicola.
 
-“Tell us, Nicola. How did you call ■■■… the Witch of Melancholy out to that place, I suppose.”
+And in fact Nicola’s prediction hit the mark, and the Witch of Melancholy took no one’s life.
 
-“As I told you before, the Witch of Melancholy has the Agzad Frozen Glacier as her territory. Basically she doesn’t interfere with events outside it, but if her territory is touched, and only then, she absolutely will not permit it. She identifies the person and retaliates without fail.”
+What was taken was Nicola’s leg, and the two weeks of Subaru’s that had been bathed in the Authority of Melancholy—that many days of lying unconscious without waking, and no more.
 
-“…Which is to say, you touched the territory deliberately and lured the Witch out, I suppose?”
+“You will tell Betty, I suppose, Nicola. How did you call ■■■… the Witch of Melancholy out to that place, in fact.”
 
-“Well, that’s about the size of it. I prepared a formula that activates remotely, and the mechanism poked at her territory with it. …Do you suppose I could sell this as information, as a crisis countermeasure?”
+“As I told you before, the Witch of Melancholy holds the Agzad Frozen Glacier as her territory. As a rule she does not interfere with what happens outside it, but only when a hand is laid on that territory, she absolutely never forgives it. She identifies the party and always takes reprisal.”
 
-“Betty admires the sturdiness of your commercial instinct, but she doesn’t think situations that require getting a Witch to come and fix them are all that common, I suppose.”
+“…So you laid a hand on her territory deliberately and lured the Witch out, I suppose?”
 
-“No, I suppose not. And honestly, that was for dealing with the Mad Prince.”
+“Well, that’s about the size of it. I prepared a formula that could be triggered remotely, a mechanism for poking at her territory from a distance. …Do you think there’s information to be sold in that, as a way of handling emergencies?”
 
-Nicola, wanting to demonstrate the proverb about never falling without picking something up, apparently judged the odds against him and withdrew his prospectus meekly.
+“Betty is impressed by the sturdiness of that merchant spirit, but Betty does not think situations dire enough to need a Witch brought in come along all that often, I suppose.”
 
-And the last thing he added drew Subaru’s attention hard.
+“You’re right. And in truth that was set up as a countermeasure against the Mad Prince to begin with.”
 
-“You knew? That the bastard was comin’?”
+Nicola had wanted to demonstrate the maxim about never getting up empty-handed after a fall, but he must have decided the odds were against him, and he drew his proposal back with his tail between his legs.
 
-“—. I thought he might, eventually. I hadn’t expected him to sniff us out this fast, so not telling you was my oversight.”
+And the one thing he added at the end pulled hard at Subaru’s attention.
 
-“O’ersigh’…”
+“you knew, then? that basta’d, was comin’”
 
-“You’ll have gathered this, but the Mad Prince, Veig Adgard, hates spirits to an extreme degree. It’s fair to say he loathes them. Beginning with the extermination of Odglass the Spirit Beast, who was called the merciful mother of the Holy Kingdom of Gusteko, he’s been killing spirits everywhere in the world.”
+“…I thought it might happen sooner or later. I didn’t think we’d be sniffed out this quickly, so not telling you was an oversight on my part.”
 
-“Odglass… one of the Four, the same as Nii-cha, I suppose. To kill that—”
+“oversigh’…”
 
-“Not only the Spirit Beast. Kararagi’s Slasher was killed too, and Arakiya-san, who carries the Boulder inside her, is still being hunted. And Lumela-san’s sisters, being Great Spirits—”
+“You will have gathered as much, but the Mad Prince… Veig Adgard hates spirits to an extreme degree. You could say he holds spirits in hatred. Beginning with the extermination of Odglass the Spirit Beast, who was even called the merciful mother of the Holy Kingdom of Gusteko, he has been killing off the spirits of the whole world.”
+
+“Odglass… one of the Four Great Spirits, the same as Nii-cha, in fact. To kill something like that…”
+
+“Not just the Spirit Beast. The Slasher of Kararagi was killed as well, and Arakiya-san, who holds the Boulder inside her, goes on being targeted. And Lumela-san’s sisters, who are Great Spirits—”
 
 “Eh?”
 
-In the middle of the Mad Prince’s atrocities being laid out, Subaru’s and Beatrice’s eyes went wide at what Nicola had let slip. At their reaction Nicola put a hand to his own mouth and closed his eyes with the face of a man who had said too much.
+While the Mad Prince’s atrocities were being listed off, at the thing Nicola had let slip Subaru’s and Beatrice’s eyes went wide. At that reaction Nicola put a hand over his own mouth and shut his eyes with the face of a man who had caught his own slip.
 
-Then he said, “I’m sorry,” and went on.
+Then he went on with an “I’m sorry.”
 
-“Could you pretend you didn’t hear that? I promised Lumela-san I wouldn’t tell you two.”
+“Could you treat what I just said as something you didn’t hear? I promised Lumela-san I wouldn’t tell Natsuki-san and the rest of you.”
 
-“…No chance… of tha’.”
+“…tha’s, imposs’ble”
 
-“Put like that, Betty and Subaru have an obligation to hear it, I suppose. Lumela’s sisters—the five besides Lumela—don’t tell me.”
+“Put that way, Betty and the others have a duty to hear it, I suppose. Lumela’s sisters… the five other than Lumela—surely not.”
 
-“—. They died at the Mad Prince’s hand some time ago. All of them went into the rescue of you two prepared for it.”
+“…They fell to the Mad Prince’s hand and are already dead. All of them went into the rescue of Natsuki-san and the others prepared for it.”
 
-He said nothing.
+Subaru had no answer to that.
 
-It was a secret they had agreed to keep quiet, and to keep from Subaru and Beatrice in particular. Naturally the chance that it was connected to Subaru and Beatrice had been high.
+It was a secret they had agreed to keep quiet, and to keep from Subaru and Beatrice in particular. Naturally, the odds had been high that it was connected to the two of them.
 
-But how, concretely, their lives had been spent was outside imagining.
+But exactly how their lives had been spent was outside imagining.
 
-“The Mogorade Great Vent… finding Betty and Subaru adrift on the far side of that is no simple matter, I suppose. It is like an enormous pool of mana, and to pick out one tiny, tiny black sphere from inside it takes time, and labor, and opportunity. And—”
+“The Mogorade Great Vent… finding Betty and Subaru drifting behind that is not a simple thing, in fact. It is like an enormous pool of mana, and to pick a small, small black sphere out of the middle of it takes time and labour and opportunity too, I suppose. And…”
 
-He said nothing.
+Subaru did not fill the pause.
 
-“—and if a Great Spirit were doing anything of the kind, anyone with an antenna out would notice it at once, I suppose. To keep from being interfered with, there was nothing for it but to set out a decoy, in fact.”
+“And if a Great Spirit were doing anything of the sort, anyone with an antenna out would notice it at once, in fact. To keep from being interfered with, there is nothing for it but to set out a distraction, I suppose.”
 
-“A-and that role, don’ tell me—”
+“th-that job, don’ tell me”
 
-“For us, it was the obvious decision, I wonder.”
+“For us, that was the natural decision to make, if you please.”
 
-The inference Beatrice was assembling was confirmed by the very person concerned.
+Beatrice’s reasoning, assembled piece by piece, was confirmed by none other than one of the parties to it.
 
-Lumela had come bursting into the room where Subaru and Nicola were talking, and she looked at the Nicola who had disclosed the secret with those red eyes, in a way that said what could one do.
+Lumela had burst into the room where Subaru, Beatrice and Nicola were talking, and she looked at Nicola, who had given the secret away, with her red eyes and an air of helplessness.
 
-“Nicola-sama, what a light mouth you have, I wonder. You would not even honor my sisters’ last request, I wonder.”
+“Nicola-sama, what a light tongue you have, I do declare. Not to grant even my sisters’ last request, if you please.”
 
-“…I haven’t got an excuse.”
+“…I have no excuse to offer.”
 
-“Well, you are the Nicola-sama I have known since he was a baby, I wonder. That you should want, whatever it takes, to speak of my sisters’ achievements cannot be helped, I wonder.”
+“Well, this is the Nicola-sama I have known since he was a baby, if you please. That he should want so badly to speak of my sisters’ deeds is only to be expected, I do declare.”
 
-Lumela’s hand stroked the head of a Nicola who had sunk and looked down. From the sight of it their relationship looked exactly as it appeared: an older woman and a boy.
+Lumela’s hand stroked the head of a downcast Nicola gently. From the look of it, the relation between the two of them was what it appeared to be: an older woman and a boy.
 
-And in fact, in places Subaru and Beatrice knew nothing about, Nicola’s life and Lumela’s had crossed, and there had been twists and turns before this day arrived. And in among them, an agreement in which Lumela’s sisters staked their lives to save Subaru and Beatrice.
+In fact, in places Subaru and Beatrice knew nothing of, Nicola’s life and Lumela’s had crossed, and there had been twists and turns before the day they arrived at today. And in there, too, a promise: that Lumela’s sisters would stake their lives to save Subaru and Beatrice.
 
-“Why…”
+“why…”
 
-Why that far—he could not help demanding it.
+Why go that far. He could not keep from demanding it.
 
-He knew it was wrong of Subaru to think this from the position of the rescued. But this was strange. It was wrong. The size of what had been spent to save Subaru and Beatrice was far too badly matched to them.
+He knew it was a bad thing for Subaru, standing in the place of the one who had been saved, to think this way. But this was strange. It was wrong. What had been spent to save Subaru and Beatrice was too far out of balance.
 
-Otto’s descendants before Nicola, and the Juukulius domain Lumela and her sisters had been keeping, and further back, the Emilia who had frozen Al together with herself to keep him from being killed. All of it.
+Otto’s descendants before Nicola, and the Juukulius domain Lumela and her sisters had kept in trust, and, further back, Emilia, who had frozen Al along with herself so that Al would not be killed—the same.
 
-Far too many had been sacrificed for Subaru and Beatrice. In Lumela’s sisters alone, five had been sacrificed for it. He could not conveniently reason that it was fine because they were spirits.
+Too much had been sacrificed for their sake. In Lumela’s sisters alone, five had been sacrificed for it. He could not conveniently tell himself that spirits were all right.
 
-And even if all that labor, all that time and all those lives offered up, had succeeded in pulling Subaru and Beatrice out, what was waiting for them there was—
+And even if, with all that trouble, with time and lives offered up, they had gone that far and pulled Subaru and Beatrice out of it, what was there now was—
 
-“When nobody’s there.”
+“they’re all, gone though”
 
-Being thrown out into a world like that, left behind in it, and being deft enough to feel joy: he could not do it.
+Thrown out into a world like that, left behind in it, he could not manage anything so deft as being glad.
 
-Wanting to fight the sense of duty and of mission and the powerlessness that surged in whenever he shut his eyes, Subaru had thrown himself desperately into rehabilitation, trying to find a meaning. But somewhere in his heart he had been thinking it.
+Wanting to fight the sense of duty, the sense of mission, and the powerlessness that came surging in whenever he closed his eyes, Subaru had thrown himself desperately into rehabilitation, trying to find a meaning. But somewhere in his heart, he had been thinking it.
 
-“There isn’ any meanin’.”
+“there isn’ any, meanin’”
 
-Become able to move, become able to walk, become able to take hold of things, and what?
+So he could move, so he could walk, so he could take hold of things—and what.
 
-Move? For what.
+*Move? For what.*
 
-Walk? Where, exactly.
+*Walk? Where, exactly.*
 
-Take hold? In this empty future.
+*Take hold? In this empty future.*
 
-In a world where he could never again meet or speak with most of the people who mattered to him.
+In a world where he could no longer meet or speak with most of the people who mattered to him.
 
-“I wan’ to see ’em.”
+“wanna see ’em”
 
-He had wanted to see everyone.
+He wanted to see everyone.
 
-Right now, he had wanted to see everyone. He had wanted to trade words with everyone who mattered.
+He wanted to see everyone right now. He wanted to trade words with everyone who mattered.
 
 If he could not do that, there had been no meaning in being saved.
 
 “Subaru…”
 
-He let the tears run down his cheeks as they liked.
+Left to run, tears went down his cheeks.
 
-Seeing it, hearing that feeble mutter, Beatrice wiped the tears away with a stricken expression, quickly hidden under a face full of tenderness.
+Seeing it, and hearing that feeble murmur, Beatrice wiped them away with a face full of pain and then, at once, with a face of tenderness laid over it to hide it.
 
-Wiped, and wiped again, and the tears kept running.
+Wiped away and wiped away, the tears ran.
 
-As though, exactly like Subaru and Beatrice having been saved, wiping them were meaningless.
-
-***
-
-God, Buddha, Od Laguna. I swear that as long as I live I will never deny anyone’s dream.
+As though, exactly like Subaru and Beatrice being saved, the wiping were meaningless.
 
 ***
 
-He gave up the rehabilitation after that.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not deny anyone’s dream.
 
-Reconnect the wiring of mind and body, escape the incapacity, and put his own feet on the ground. Live this world four hundred years on, this tomorrow-after-tomorrow he had arrived at, as a today.
+***
 
-A hope as thin as that was powerless before a despair that had been abandoned by everything.
+Since then, he had given up on the rehabilitation.
 
-“Subaru, food, I suppose. Betty will feed you, in fact.”
+Reconnecting the wiring between mind and body, shaking off the helplessness, setting his own feet on the ground. Living this world four hundred years on, this tomorrow of a tomorrow he had washed up in, as today. Hope of that sort, a comfort dressed up as a purpose, was powerless in front of the despair of a man forsaken by everything.
 
-Beatrice bustled attentively about the daily needs of a Subaru who had lost the will to move of his own accord.
+“Subaru, it is time to eat, I suppose. Betty will feed you, in fact.”
 
-She had always tried to devote herself to Subaru, but between that and a native clumsiness there had been a great deal she never quite managed.
+Subaru had lost the will to move of his own accord, and Beatrice bustled about him, small and busy and devoted, taking care of everything. She had always tried to do things for him, but between that and her inborn clumsiness, a great deal of it had tended not to go well. Now, though—whether a sense of duty drove her, or whether the reason was the sheer awkwardness of having no one left to lean on and be spoiled by—Beatrice’s nursing improved by the day, ironically enough, unlike Subaru’s rehabilitation, which produced no results at all, until she handled him briskly and well.
 
-Now, whether it was the sense of mission driving her, or the inconvenience of having nobody left to lean on and depend on, ironically enough, unlike a Subaru whose rehabilitation was bearing no fruit, Beatrice’s nursing ability improved by the day, and she became brisk and efficient at handling Subaru.
+Meals morning and night; wiping him down with hot water; stretches that bent and straightened the muscles of the arms and legs he could not move himself. For a body her size it must have been heavy labour, and she never voiced a single complaint. More than that, every time she had worked through one of those daily tasks exactly and completely, she would say:
 
-Meals morning and evening; wiping his body down with hot water; stretching, bending and extending the muscles of limbs he could not move. It should have been heavy labor for Beatrice’s build, and she never voiced a single complaint.
+“You worked hard, I suppose. That was well done, Subaru, in fact.”
 
-More than that, having gone precisely through each item of that daily routine, she would say:
+That was how she smiled at him, at a useless thing that did nothing at all. If it had been sarcasm, a barb aimed at a freeloader, Subaru’s heart might still have been saved by it. And of course there was no malice in Beatrice anywhere in it. It was only her feeling, her worry for him, and that was what rotted his heart further.
 
-“Well done, I suppose. You’re a good boy, Subaru.”
+Nothing came back out of him.
 
-—smiling like that at a useless man who did nothing at all.
+At night—no, not only at night—what he pictured behind closed eyelids was not this present world, changed past all recognition, but the scenes of a past he had left behind. Everything Subaru held precious was there. His precious companions, the mansion they had lived in together, the memories they had laughed over, the problems they had worried through to the end, the future they had sworn to get past; all of it had been left there.
 
-If it had been irony or a dig at a parasite, Subaru’s heart might still have been saved. And obviously there was no malice of Beatrice’s in it whatsoever.
+He could see the smiles. He could hear the laughter. He could remember the warmth. And yet there was no one, there was nothing. He could not touch. He could not speak. He could not laugh.
 
-It was simply Beatrice’s feeling, her care for Subaru, and it rotted his heart further.
+Subaru, said the voices calling him.
 
-He said nothing.
+All kinds of voices, all kinds of ways of saying it, all kinds of feeling, calling Natsuki Subaru. He felt each of them, one by one, until it hurt, and Natsuki Subaru sank. Let it be so, he thought. No reason to stand up came welling up in him now.
 
-At night—no, not only at night; whenever he shut his eyes, what he pictured was not this world that had changed past all recognition but the scenes of a past he had left behind.
+“i wanna see everyone.”
 
-Everything precious to Subaru was there.
+He supposed he ought to stand up, if only to make certain. However much he wanted to throw it all down and say that no one and nothing was left, however far out of reach her shape might be, she alone was still in this world. Emilia. With a reunion with her as his only hope, he supposed he ought to make the effort to stand. Emilia, who had shut herself into the permafrost to save them; he supposed he ought to struggle with everything he had for that reunion and nothing else. He ought to. He certainly ought to. He knew perfectly well that he ought to.
 
-Precious companions, the manor they had lived in together, memories of laughing together, problems they had agonized over, futures they had sworn to get past: all of it had been left there.
+But.
 
-Smiles were visible. Laughter was audible. Warmth could be remembered. And in spite of that, there was nobody and nothing left. Not to be touched. Not to be spoken to. Not to be laughed with.
+“if.”
 
-*Subaru*, said a voice calling him.
+Was even Emilia truly down there, deep under the ice?
 
-Every kind of voice, a great many ways of saying it, every kind of feeling, calling Natsuki Subaru. Feeling each of them acutely, one by one, Natsuki Subaru sank.
+“if.”
 
-Let that be enough, he thought. No reason to stand up came to him now.
+If she was not there.
 
-“I want to see them.”
+If every last thing had been thrown away to keep Subaru and Beatrice alive.
 
-Probably he ought to stand up in order to make sure.
+“if.”
 
-Even if he threw it away saying nobody and nothing was left, even if the shape of her was not in reach, she alone was still in this world.
+If it was a lie Nicola and the others had agreed on together, to give him a reason to live. If in truth, Emilia included, no one at all was left in this world.
 
-He ought to hope for Emilia, for the reunion with her alone, and make the effort to stand.
+“if.”
 
-He ought to want nothing but reunion with the Emilia who had shut herself inside permafrost to save Subaru and the rest, and struggle for it with everything he had. He ought to. He really ought to. He knew that he ought to.
+If he lost even that reason, if he went and made certain there was nothing, what would become of Subaru? What would Subaru do—Subaru, whom they had brought back at the cost of every sacrifice imaginable, to this land where no one was left?
 
-But—
+No one was there.
 
-“What if.”
+Emilia, and Rem, and Ram, and Otto, and Garfiel, and ■■■, and Frederica, and Spica, and Ryuzu, and Meili, and Roswaal, and Annerose, and Clind, and Reinhard, and Felt, and Old Man Rom, and Anastasia, and Julius, and Crusch, and Ferris, and Wilhelm, and Priscilla, and Al, and Schult, and Abel, and Medium, and Flop, and Tanza, and Cecilus, and Yorna, and the Pleiades Battalion, and the Shudraq, and no one no one no one no one no one no one no one no one no one no one no one no one no one no one no one was here, when—
 
-Was Emilia truly at the bottom of that ice, even her?
+“no one.”
 
-“What if.”
+Not there. Not there? Not there. Not there. Not there?
 
-What if Emilia were not there?
+Then.
 
-What if all of it, every bit, had been sacrificed to keep Subaru and Beatrice alive?
+“what about ■■■?”
 
-“What if.”
-
-What if it were a lie Nicola and the rest had conspired to tell in order to give him a reason to live?
-
-What if in truth, Emilia included, there were nobody at all left in this world?
-
-“What if.”
-
-If he lost even that reason, if he went and confirmed the absence, what would become of Subaru?
-
-The Subaru whom everyone had paid every conceivable sacrifice to get back onto this earth where nobody was left: what would he do?
-
-Nobody is here.
-
-Emilia, and Rem, and Ram, and Otto, and Garfiel, and ■■■, and Frederica, and Spica, and Ryuzu, and Meili, and Roswaal, and Annerose, and Clind, and Reinhard, and Felt, and Old Man Rom, and Anastasia, and Julius, and Crusch, and Ferris, and Wilhelm, and Priscilla, and Al, and Schult, and Abel, and Medium, and Flop, and Tanza, and Cecilus, and Yorna, and the Pleiades Battalion, and the People of Shudrak—nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody, nobody is here, and yet—
-
-“Nobody.”
-
-Is here. Is here? Is here. Is here. Is here?
-
-Then—
-
-“—what about ■■■?”
-
-A name he could not pronounce spilled out.
-
-He tried to bring back a memory he could not remember.
-
-Piece by piece, piece by piece, from the very edge of what he had begun to grasp, it crumbled away piece by piece, and he wanted to doubt the wrongness that had arisen inside him. He wanted to doubt having felt the wrongness at all.
-
-*Was there ever a reason to feel something wrong? What about ■■■, exactly?*
+A name he could not pronounce spilled out of him. He could not remember it; he tried to bring the memory back to life. Crumbling, crumbling, crumbling, and the instant he half caught hold of it, it went crumbling apart, and he wanted to doubt the wrongness that had risen up inside him. He wanted to doubt that he had ever felt anything wrong at all. Had there been any reason to feel something was wrong? ■■■, and what of it.
 
 “■■■…”
 
-Why would it not become a sound? The frustration of it was unbearable.
-
-He needed it, the sound. To keep it in memory, to tell it to somebody. ■■■, ■■■, it was ■■■. ■■■! ■■■! ■■■—!
+Why would it not turn into sound? The frustration of it was more than he could stand. He needed it, the sound. To keep it in his memory, to tell it to someone. ■■■, ■■■, ■■■. ■■■! ■■■! ■■■—!!
 
 “■■■…!”
 
-*Remember. Hold it in your head. Don’t let it scatter anywhere.*
+Remember. Hold it in your head. Don’t let it scatter anywhere.
 
-Exactly like forgetting a dream on waking, his brain was trying to forget ■■■. If the brain was no use then he would carve it into his body, he thought, and before he could put strength into his fingernails, ■■■ lost her outline, and he could not remember what he had been trying to draw.
+Exactly the way a dream is forgotten on waking, his brain was trying to forget ■■■. If his brain was no use, then he would carve it into his body—but before he could put any force into his nails, ■■■ lost its outline, and he could no longer remember what it was he had meant to draw.
 
-Unnatural, unreasonable, absurd, incomprehensible, merciless, illogical.
+Unnatural, unjust, absurd, incomprehensible, merciless, unreasonable.
 
-Why could Subaru not keep ■■■ in his memory?
+Why could Subaru not keep ■■■ in his head?
 
-He ground his teeth and tried to fight the unnaturalness that wanted to forget ■■■.
+The sound in him broke off.
 
-■ and ■ and ■: even trying to split ■■■’s name up and hold the pieces in memory, the moment he recognized them as parts of ■■■’s name they were treated as the same thing, however he broke or scattered them.
+He ground his teeth and tried to fight the unnaturalness that wanted him to forget ■■■. ■ and ■ and ■: even when he split ■■■’s name apart to hold the pieces in memory, the moment he recognized them as parts of ■■■’s name, breaking them up or scattering them made no difference; they counted as the same thing. That ■■■ could not be spoken properly was a rule laid down by the world, and there was no defying it. And anything like ■■■, whose name could not be recognized properly, was forgotten by the world. Just as Subaru, who knew ■■■, who ought to have remembered ■■■, had not noticed until he laid eyes on ■■■ that he was not recognizing ■■■ properly. Surely, even if he forgot ■■■, he would go on with an innocent face, living another tomorrow in which he had forgotten ■■■.
 
-That ■■■ could not be correctly named was a rule laid down by the world, which could not be resisted. And a thing like ■■■, whose name could not be correctly recognized, was forgotten by the world.
+“don’ screw with me…”
 
-Exactly as Subaru, who knew ■■■ and ought to remember her, had failed to notice that he was not correctly recognizing ■■■ until he laid eyes on ■■■.
+How much did they think he had lost getting this far? Natsuki Subaru, and Beatrice: how much had they lost to get here? *My heart’s already halfway smashed. All cracks, the whole thing wrecked.* And still he was to forget ■■■, let go of ■■■, and live?
 
-He would surely forget ■■■ too, and live an innocent face and another tomorrow with ■■■ forgotten.
+“if tha’s how you wan’ it…”
 
-“Don’t screw with me…”
+Some stranger somewhere had laid down the rule while Subaru and Beatrice were gone. A world in which it naturally had force; if he had wanted to object he should have been present, and since he could not be, the rule was concluded without his knowing. Very well. Understood. Perfectly splendid.
 
-How much did they think he had lost already, getting this far?
+*Who the hell would follow a stupid rule like that, dummy.*
 
-How much had Natsuki Subaru, and Beatrice, had to lose to arrive here? His heart was already half wrecked. All cracks, an absolute mess.
+“■■■. ■■■. ■■■. ■■■. ■■■”
 
-And still, forget ■■■, let go of ■■■, and live?
+One second, one bare second: let him forget to think about ■■■ for that long and the one second would widen to two, the two to five, the five to ten, and the spreading blank would drive ■■■ out of his head. Making a man forget, making a thing never have happened, was Fate’s method. Then from here on Natsuki Subaru would not forget ■■■ for so much as a second. For the rest of his life, until he died, he would go on carving ■■■ into a corner of his head. A part of Natsuki Subaru’s heart, forever, offered up for ■■■.
 
-“If that’s how you want it…”
+■■■ had been there. She truly had. Even after she was called the Witch of Melancholy, was treated as a calamity by every person in the world, became something so outrageous that she was held as the trump card against the Mad Prince, reckoned the most terrifying thing in the world. ■■■ had appeared before Natsuki Subaru and Beatrice. She truly had.
 
-Somebody, some stranger, had laid down a rule while Subaru and Beatrice were not there. A world where the compulsion naturally took effect; if you wanted to object you should have been present, and because he could not be, the rule had been concluded without his knowledge. Right, understood. Very good.
+“i’ll, do it again, ■■■.”
 
-*Like hell anyone follows a stupid rule like that. Idiots.*
+Breaking again and again, forgetting again and again, throwing it down again and again, losing heart again and again. Resolving again and again, carving it in again and again, lifting his face again and again, standing up again and again. Even if it was a stupid, unlearning, ugly, graceless way of walking, he would do it again.
 
-“■■■. ■■■. ■■■. ■■■. ■■■.”
+“beatrice.”
 
-One second—forget to think about ■■■ for a single second, and that one second is expanded to two, and two to five, and five to ten, and the widening blank pushes ■■■ out of his head.
+Beatrice did not answer him yet.
 
-Making him forget like that, making it as though it had never been, is fate’s trick. Very well: from here on, Natsuki Subaru would not forget ■■■ for a single second.
+He had moved his lips for the first time in a long while. The dry skin, stuck fast, split, and blood ran. There was no pain yet. The wiring between his brain and his body still had not been reconnected. But he would do it again. He had decided to. This time truly, for all that it had taken so long.
 
-For the rest of his life, until he died, he would go on carving ■■■ into a corner of his mind.
+“■■■’s, alive. surely, emilia, too. so.”
 
-He would offer up a part of Natsuki Subaru’s heart, eternally, for ■■■.
+Again no word came from her.
 
-She had been there. ■■■ had.
+“so, i’m, gonna try. sorry, for makin’ you wait.”
 
-Even having been called the Witch of Melancholy, treated as a calamity by everyone in the world, and become something outrageous enough to be used as a trump card against a Mad Prince held to be the most terrifying thing alive.
-
-■■■ had certainly appeared in front of Natsuki Subaru and Beatrice.
-
-“I’ll do it again, ■■■.”
-
-Broken any number of times, forgetting any number of times, throwing it away any number of times, losing heart any number of times.
-
-Resolving any number of times, carving it in any number of times, lifting his face any number of times, standing up any number of times.
-
-Even in a stupid, unlearning, ugly, undignified way of walking, he would do it again.
-
-“Beatrice.”
-
-She said nothing.
-
-He moved his lips for the first time in a long while. The dried, stuck skin of his lips split and bled. There was no pain yet. The wiring between brain and body was still not reconnected.
-
-But he would do it again. He had decided to do it. This time, truly. It had taken a long time.
-
-“■■■’s alive. And Emilia must be too. So—”
-
-She said nothing.
-
-“So I’ll do my best. Sorry for making you wait.”
-
-Resolve and resignation, repeated and repeated: even to him it was an unconvincing resolution.
-
-And yet he said it. Without shame or reputation, he said it.
-
-Because—
+Resolve and surrender, over and over and over, a decision with no persuasive force in it even to him. Even so, he said it. With no shame and no regard for how it looked, he said it. Because—
 
 “Waiting is only natural, I suppose. Betty is Subaru’s partner, in fact.”
 
-—because he had known his finest partner would say exactly that.
-***
-
-God, Buddha, Od Laguna. I swear that as long as I live I will never push anyone forward.
+Because he had known that the finest partner Subaru had would say exactly that.
 
 ***
 
-12,622,788,800 seconds.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not push anyone forward.
 
-That was four hundred years converted into seconds.
+***
 
-Through the Authority of the ■■■ who had become the Witch of Melancholy, Subaru had tasted, for one brief spell, the terror of spending a long, long stretch of time to no purpose.
+12,622,780,800 seconds.
+
+That was four hundred years converted into seconds. Through the Authority of ■■■, who had become the Witch of Melancholy, Subaru had tasted for one brief moment the horror of spending a long, long stretch of time to no purpose.
 
 “A million times one second is a million seconds…”
 
-Roughly calculated, eleven and a half days. That was the million seconds Subaru had tasted.
-
-Converted into days it seemed like no great length of time, and that surprised him. It had felt so much like walking through a pitch-dark tunnel with no end in sight.
+Roughly calculated, eleven and a half days: that was the million seconds Subaru had tasted. Put into days it seemed like no great length of time at all, and that startled him, when it had felt so much like walking down a pitch-dark tunnel with no end to it.
 
 And the four hundred years ■■■ had spent were roughly twelve thousand times that million seconds.
 
-“…That. Twelve thousand times.”
+“…That. Twelve thousand times over.”
 
-Of course they would not have been empty days.
+They would not have been empty days, of course. The name of the Witch of Melancholy had spread across the whole world; people even Subaru knew had left it one after another; in the end a kingdom and a city-state had perished, and so things had come to now. It would be no exaggeration to say she had felt an age of upheaval in her own body.
 
-The name of the Witch of Melancholy had spread across the world; people she herself knew had left it one after another; at last even the Kingdom and the City-States had perished, and here they were.
+“But I get it. None of that has anything to do with it.”
 
-It would be no exaggeration to say she had lived through an era of upheaval in her own body.
+Even if events large enough to rewrite the world came one after another, if they were not the kind of thing that moved the heart, then whatever happened was no different from a high wind outside a window. Only when a thing is felt as one’s own, with heat and with a sense of its reality, does any experience at last become part of a person’s life. A life that cannot get that is hollow, the same as nothing existing at all. A hell on earth, exactly that.
 
-“But I get it. None of that matters.”
-
-Even if enormous events came one after another, enough to rewrite the world, if they did not move the heart, then whatever happened was no different from a high wind outside a window.
-
-Only when you feel a thing as your own, with heat and with the reality of it, does any experience become part of your life. A life that cannot obtain that is hollow, no different from nothing existing at all. Precisely this world’s hell.
-
-And ■■■ had spent that hell. With no dream and no hope, on inertia alone.
-
-A long, long stretch of empty time had taken every glittering thing away from her and built the ■■■ who was the Witch of Melancholy.
-
-Otherwise there was no explaining what she had become.
+That was the hell ■■■ had spent. With no dreams and no hopes, on nothing but inertia. A long, long stretch of empty time had stripped every shining thing out of her and built the ■■■ who was the Witch of Melancholy. Nothing else would explain the way she was now.
 
 And—
 
-“—and you’re all telling me to do something about it, aren’t you.”
+“So you’re all telling me I’m the one who has to do something about it.”
 
-Saying it, Subaru straightened the collar of clothes he had changed into with his own hands, and tied his laces tight.
+So saying, Subaru straightened the collar of the clothes he had changed into with his own hands, and pulled his bootlaces tight. Reconnecting the wiring between mind and body until he could speak, move his hands the way he meant to, stand and walk, had taken an outrageous amount of time. The length of the time he had spent rotting, and the time he had put into the rehabilitation. Even so, the time Subaru had spent, with a strong purpose and a goal he had to accomplish, had far more salvation in it than the four hundred years ■■■ would have spent.
 
-Talking, moving his hands as he intended them to move, standing and walking: reconnecting the wiring of mind and body far enough for that had taken an outrageous amount of time.
-
-The length of time he had spent rotting, and the time he had spent on rehabilitation.
-
-And even so, the time Subaru had spent with a strong purpose and a goal he had to accomplish was far more merciful than the four hundred years ■■■ must have spent.
-
-He wanted to deliver the mercy he had been given to ■■■ as well.
+That salvation he had been given, he wanted to carry to ■■■ as well.
 
 “Natsuki-san, are you ready?”
 
-Fully equipped, gazing with some feeling around a room he had lived in a very long time, Subaru heard Nicola’s thoroughly familiar voice at his back.
+Everything was in order, and Subaru was looking around the room he had lived in so long with a full heart, when the voice at his back reached him, long since familiar to his ear: Nicola’s. He turned, and there stood the same man as on the day they met, mild and somehow unreliable-looking and yet a man who got large work done, standing tall and easy on a prosthetic leg he had long since mastered. The man who, all through the time Subaru spent rotting, had steadily kept his own life moving forward.
 
-Turning, there stood the same soft-featured, faintly unreliable man he had met at the beginning, a man who nonetheless got large things done, standing squarely on a prosthetic leg he had long since mastered.
+“I’m ready. Honestly, you’ve looked after me from one end to the other. This debt of mine…”
 
-A man who had gone on advancing his own life steadily while Subaru rotted.
+“I told you a good while ago that I’d rather you didn’t. The moment we managed to haul you and Beatrice-chan up, I was saved quite enough, myself. So debts and repayments, really…”
 
-“I’m ready. Honestly, I’ve been in your care from start to finish. This debt—”
+“No, I’m paying it back. Even if you turn me down, your grandad’s grandad’s grandad—anyway, my buddy would never let me leave a debt unpaid. Or rather, I’ve worked it out.”
 
-“I told you a good while ago I didn’t need repayment, didn’t I. From the moment we scooped you and Beatrice-chan up, I was saved plenty. So loans and debts—”
+“Worked what out?”
 
-“No, I’m paying it back. Even if you refuse, your grandfather’s grandfather’s grandfather; anyway, my mates don’t get to refuse repayment. Anyway—I worked it out.”
+“Why that guy left an outrageous instruction to be handed down through his children and his children’s children, telling them to pull me and Beako up.”
 
-“Worked out what?”
+Was his failure to set the concrete reason down in writing an oversight on his part, or was there some other reason for it? He had been surprisingly scatterbrained in places, so the former could not be ruled out; but given the circumstances surrounding that purpose, it might be that he had not even been able to put it into letters. All the same, there are times when action carries an intention more clearly than words do. What Otto Suwen had entrusted to Natsuki Subaru, with his descendants standing in between, was this.
 
-“Why he left his children and his children’s children an outrageous piece of lore telling them to haul me and Beako up.”
+“‘Natsuki-san, please save ■■■-chan.’ That was it.”
 
-Whether he had failed to set the concrete reason down in writing through an oversight of his, or for some other reason.
+From Nicola, silence.
 
-He had had his careless side, so the former was not impossible; but considering the phenomena surrounding that purpose, it might have been that he could not so much as commit it to letters.
+“Put it that way and all sorts of gears clatter into place. Sure, everybody busting a gut to save me is a hell of a story on its own. But they must have thought of the chance that the me who came out afterwards, once they were all gone, would be a hollow shell with the soul knocked out of him. Still…”
 
-Even so, there are times when action tells intent more clearly than words do. What Otto Suwen had entrusted to Natsuki Subaru with his descendants interposed between them.
+Nobody did that. Every last one of them refused to give up on hauling Natsuki Subaru back up. Because there was something Natsuki Subaru had to come back and do for them. ■■■, whom they had not been able to save themselves, Subaru had to save. That was why everyone who lived in that age had put Subaru so deeply in their debt. Surely, more than for anyone else at all, for the sake of ■■■, who had offered up the price.
 
-“—Natsuki-san, please save ■■■-chan. That’s it.”
+“Even so, it’s a nasty piece of machinery. A curse, a system, a garbage rule. Nobody can leave anything of ■■■ behind. Can’t record it. Can’t tell the memory.”
 
-He said nothing.
+“But you remember, Natsuki-san. And Beatrice-chan does too.”
 
-“With that, all kinds of gears clunk into place. Sure, the story where everyone tried to save me is super hot on its own. But they’d have thought of the possibility that after they were gone, the me who came out would be a hollowed-out shell with the soul gone. Even so—”
+“Course. I mean, one girl’s whole life got twisted out of shape and turned into something ridiculous, a Witch of all things. I’ve gotta take responsibility.”
 
-None of them had done that.
+Enough that nothing short of offering up a life would balance the scales. At that answer, at Subaru’s resolve, Nicola stroked the beard he had grown on his chin, which did not suit him, and laughed. It was directly after that exchange.
 
-Not one of them had given up on hauling Natsuki Subaru back up. Because Natsuki Subaru had to come back, and there was something he had to do.
+“Natsuki-Subaru-sama! Preparations at this end are complete to a rolling boil, if you please! Beatrice-sama and I are both, like white heat itself, in! Top! Form! I do declare!!”
 
-Subaru had to save the ■■■ they had been unable to save.
+“Enough, you are far too loud, I suppose! And why is it your business to explain Betty’s condition without leave, in fact! And learn to regulate your temperature already, I suppose! It is hot, in fact!”
 
-Because for that, everyone who had lived in that era had built up an enormous debt for Subaru to owe.
+Two shapes, one large and one small, came bursting in with a great deal of noise, and Subaru caught Nicola’s eye and then could not keep from smiling. Then Lumela noticed the two men in the room, put a hand to her mouth with an “Oh my,” and said:
 
-For no one so much as for the ■■■ who had offered up the price.
+“Nicola-sama! Have you been in good form today, if you please? I had heard that of late you were not going out very much, I do declare.”
 
-“All the same, what a nasty piece of machinery. A curse, a system, a garbage rule. Nobody can leave anything of ■■■ behind. Can’t record her. Can’t tell the memory.”
+“That’s true enough, but not coming to see them off today would be a lie. ‘One who cannot see a chance to win cannot seize a chance to sell.’ The Hoshin Sayings. Quite out of fashion these days, mind you.”
 
-“But Natsuki-san remembers. Beatrice-chan too.”
+“A good word is a good word, if you please. My blazingly splendid Master-sama treasured such words from the one he served, I do declare.”
 
-“Obviously. We twisted one girl’s life out of shape and turned her into something outrageous like a Witch. I’ve got to take responsibility.”
+The Hoshin Sayings had gone out of fashion, and here were two people who treasured the out-of-fashion thing anyway; listening to them, the old scenes and the people who had been in them came back into his mind of their own accord. But that nostalgic, sentimental feeling was sealed away for now.
 
-Enough responsibility that nothing short of offering up his life would balance it.
+“Still, Lumela, are you really coming with us? This is going to be a nasty fight, no question about it.”
 
-At Subaru’s answer of resolve, Nicola stroked the beard that did not suit the chin he had grown it on, and laughed.
+“Oh my, oh my, oh my—are you worrying about me, Natsuki-Subaru-sama, if you please? If so, then all the more reason I should be there, I do declare. Because…”
 
-It was directly after that exchange.
+“Revenge for your sisters?”
 
-“Natsuki Subaru-sama! Preparations on our side are complete to the point of boiling over, I wonder! Beatrice-sama and I are both in! Splen! Did! Form, like white heat, I wonder!”
+“No, that is not it, if you please. Master-sama would surely have fought here at Natsuki-Subaru-sama’s side, without fail. And so I shall do the same, I do declare.”
 
-“Enough, you’re too noisy, I suppose! And why are you explaining Betty’s condition for her, in fact! And learn some temperature control at last, I suppose! It’s hot!”
+“…Damn it. That bastard went on ahead where I can’t complain to his face or lay a hand on him.”
 
-At the two shadows, one large and one small, bursting noisily in, Subaru exchanged a look with Nicola, and then could not hold back a smile.
+“Fufufu, that is what the Finest is, if you please!”
 
-Catching sight of the two of them inside the room, Lumela put a hand to her mouth and said, “Oh my.”
+She thumped her ample chest and took more pride than anyone in a man who was not there, and it was a strange feeling to draw from Lumela, whose shape and character and manner and everything else were different, exactly as much reassurance as from the Finest of Knights she never stopped calling her master.
 
-“Nicola-sama! Were you in good form today, I wonder? I had heard you have not been getting out much lately, I wonder.”
+“Truly, having Lumela along is a following wind, I suppose. And in any case, once the collision everyone expects happens, that man is certain to butt in, in fact.”
 
-“That’s true enough, but not coming to see you off today would be a lie. ‘One who cannot see the winning odds cannot grasp the business odds.’ The Hoshin Sayings. Completely out of fashion now, mind you.”
+“So an all-out fight is better for everybody, huh. Geez. We want to concentrate on the important job we’ve been handed, and it’s all because my Beako’s too popular.”
 
-“A good saying is good, I wonder. My splendid, blazing Master-sama treasured just such sayings of the person he served, I wonder.”
+“Do not fret. That man has Subaru, who won Betty, locked on nice and tight as well, I suppose. Being hunted is a matching pair, in fact.”
 
-At the exchange between two people treasuring the Hoshin Sayings even though they had gone out of fashion, scenes from before and the people in them came naturally back into his head.
+“That’s great. If we get hunted together, I don’t have to suspect Beako of cheating on me, do I!”
 
-But that nostalgic, sentimental feeling was sealed away for now.
+“Nkya!” Beatrice yelped, hoisted up without warning and settled on his shoulders. But she put a hand on Subaru’s head at once, and at how far Subaru’s body had come back to him, that he could do such a thing at all, she let out a breath full of feeling.
 
-“Still, Lumela, are you really coming with us? This is going to be a bad fight, no question.”
+She put no words after the breath.
 
-“Oh my, my, my, are you concerned for me, I wonder, Natsuki Subaru-sama? If so, then all the more should I be there, I wonder. Because—”
+Subaru did not remark on it, that breath landing on the crown of his head. He had gone on giving Beatrice so much worry and so much trouble that no amount of gratitude would be enough, and no words of gratitude, however many he spent, could ever be spent enough. He had kept her waiting a very long time, and at last it began here. Here.
 
-“Vengeance for your sisters?”
+“What is this, all so damp? The air has the humidity of people setting out for a place to die. Do you lot understand what it means that I lend you my Nine Divine Generals? Well? What say you?”
 
-“No, that is not it, I wonder. Master-sama would certainly have fought here alongside Natsuki Subaru-sama, I wonder. So I shall do the same, I wonder.”
+Subaru carried Beatrice out on his shoulders with Nicola and Lumela in tow, and outside the house, waiting for them, was Her Excellency the Unified Emperor of the Vollachian Empire. She had left the royal palace and come all this way in person; Subaru’s eyes went round, and with an “Oh,” he said:
 
-“…Damn it. That bastard went on ahead to somewhere I can’t complain at him or lay a hand on him.”
+“Should you be out here? I heard you were pretty busy. It was something like—you’d found the stronghold of the guys plotting to bring the Empire down, wasn’t it?”
 
-“Ho ho ho, that is what it means to be the Finest of Knights, I wonder!”
+“Fool. Once matters are known that far, there can be no trouble at all so long as I direct it. Rely too heavily on the same few, and one risks losing the hearts of one’s subordinates instead. Vincent Vollachia was inattentive on that point, and it is set down in the records that the Empress Consort covered for him again and again.”
 
-She struck that ample chest and took more pride than anyone in a man who was not here. Feeling in Lumela the same reliability as the Finest of Knights she never stopped calling master—when her appearance and character and manner were nothing whatsoever like his—was a strange sensation.
+“That’s amazing. What got handed down about that guy is that he was cold-blooded and that Medium-san had him under her thumb. If he knew, that crease between his eyebrows would never smooth out.”
 
-“In fact, having Lumela along is a following wind, I suppose. And besides, if the collision we expect happens, that man is absolutely going to stick his lance in, in fact.”
+Whatever the case, leaving aside whether he was an object of respect, if he was of some use to his descendants’ reigns even as an example of what not to do, then Abel could probably rest easy. Subaru could picture him with a “Hmph,” arms folded in that sour-faced way of his, looking entirely unimpressed. To the left and right of the young Emperor who had just aired the previous Emperor’s shame stood the two she had spoken of a moment ago, the ones relied on too heavily: Arakiya and Madelline. The pair had often been made to come along to Subaru’s place before this, perhaps out of consideration, to show him faces he had known of old, but this time the circumstances were different.
 
-“So making it an all-out battle is better for everyone, then. Honestly, we want to concentrate on the important job we’ve been given, and it’s because my Beako is too popular.”
+“I asked without much hope, and here I am actually being lent the Nine Divine Generals.”
 
-“Don’t worry, that man has Subaru, who captured that Betty, thoroughly locked on too, I suppose. Being targeted is a matching set, in fact.”
+“Naturally there is profit in it for us as well. If you remove the problem of that Agzad Frozen Glacier, the road to the Holy Kingdom of Gusteko, a vexation of many years, opens up. With the Spirit Beast dead and the Gusteko Holy Church’s influence low, that country cannot be left as it stands.”
 
-“That’s fine, then. If we get targeted as a set, I don’t have to suspect Beako of having an affair, do I!”
+“And then the Super-Unified Vollachian Empire is born, having subjugated the whole world.”
 
-“Nkyah!” cried Beatrice, hoisted up suddenly and finding herself on his shoulders. But she put a hand on Subaru’s head at once and let out a breath with some feeling in it at his having recovered enough of his body’s condition to do that.
+“And there I leave my name in history as the Super-Emperor who achieved the unification of the world. Had there been no illness, that honour would have been my mother’s. Unlucky.”
 
-He said nothing.
+“…For someone who disliked damp talk, you are the one who brought it up, I suppose.”
 
-Subaru did not remark on the breath that landed on the crown of his head.
+“Hmph. Mind your tongue. Being adorable will not help you; I am not soft, as my mother was.”
 
-No amount of gratitude was enough, and no amount of words of gratitude could exhaust it; he had gone on causing Beatrice a great deal of worry and trouble.
+Said by someone who was not going to punish anyone in the end, it carried no weight. That was plain to Subaru and to Beatrice, and to the two of the Nine Divine Generals standing on either side of the Emperor herself.
 
-He had made her wait a truly long time, and now at last it began here, here.
+“I’m honestly grateful for the help, but you follow my orders, all right? Because I have no intention of killing ■■■. The Witch of Melancholy.”
 
-“What is this, so damp. Air with the humidity of people going out to a place of death. Do you people understand what it means for me to lend out my Nine Divine Generals? Hm? Well?”
-
-With Beatrice on his shoulders, when Subaru came out of the house with Nicola and Lumela in tow, the one waiting out there was the Unified Emperor of the Vollachia Empire.
-
-At the sight of her having left the palace and come in person, Subaru said, “Oh,” with his eyes gone round.
-
-“Should you be somewhere like this? I heard you were pretty busy. Wasn’t there something about—like, finding the lair of some people plotting to overthrow the Empire?”
-
-“Fool. Once it is understood that far, if I direct matters there can be no problem. Employing only a fixed few too heavily also risks the hearts of one’s subordinates turning away. Vincent Vollachia was not attentive on that point, and it is recorded that he was frequently covered for by his Empress.”
-
-“That’s amazing. What survives about him for posterity is that he was cold-blooded and that Medium-san had him under her thumb. If he knew, the crease between his eyebrows would never fill in.”
-
-Whether he was an object of respect or not, if he was of use to his descendants’ reign even as a bad example, then Abel could rest easy. Subaru could picture him folding his arms with that sour face and looking blank.
-
-To the left and right of the young Emperor who had aired her forebear’s disgrace stood the two she had just said were heavily employed: Arakiya and Madelline.
-
-The two had often been made to accompany her to Subaru’s place, perhaps as consideration in showing him familiar faces, but this time the circumstances were different from all the previous ones.
-
-“I asked without any hope at all, and I never expected to get the Nine Divine Generals on loan.”
-
-“Naturally there is profit in it for us. If you can remove the problem of that Agzad Frozen Glacier, the road to the Holy Kingdom of Gusteko—long a nuisance—opens up. With the Spirit Beast dead and the influence of the Gusteko faith low, that country cannot be left as it is.”
-
-“And then the mega-Unified Vollachian Empire that’s conquered the whole world is born.”
-
-“And there I shall leave my name in history as the super-Emperor who achieved the unification of the world. —Had there been no illness, it would have been my mother’s honor. Unlucky.”
-
-“…For someone who disliked damp talk, you brought it up yourself, I suppose.”
-
-“Hmph, mind your mouth. Cute you may be, but I am not soft, as my mother was.”
-
-Which had no persuasive force at all, since she never punished anyone in the end.
-
-That was obvious to Subaru and to Beatrice, and to the two Nine Divine Generals flanking the Emperor herself.
-
-“I’m honestly grateful for the cooperation, but you’ll be following my instructions. I’ve got no intention of killing ■■■—the Witch of Melancholy.”
-
-“I heard. Reckless and stupid. But I’ll follow.”
+“Heard it. Reckless and stupid. But, I follow.”
 
 “Because it’s an order?”
 
 “No. I don’t dislike that Witch either.”
 
-Arakiya promised her cooperation in few words and the best possible words.
-
-Returning a smile to that answer, Subaru looked at the other one, Madelline.
+Arakiya used few words, and the best words there were, to promise her cooperation. Subaru gave that answer a smile and looked to the other one, to Madelline.
 
 “Madelline, what about the thing I asked you for?”
 
-“You say nothing but unreasonable things to a dragon as well, mind. Did you seriously think it would be of use, mind?”
+“You are another one who asks the dragon for nothing but the impossible, mind. Did you seriously think it would be any use, mind?”
 
-“Use or not, I do think it won’t feel finished without him. This is a class reunion to pull ■■■ back. The more faces the better.”
+“Use or no use, I figure the thing doesn’t hold together without them there. This is a class reunion for hauling ■■■ back. The more faces, the better.”
 
-“Haah… it was hard work, but I found him, mind.”
+“Haah… It was a lot of work, but it’s found, mind.”
 
-“—! Seriously?! Amazing!”
+“—! Really! Amazing!”
 
-At the answer from a Madelline who put a hand on her hip and sighed enormously, Subaru jumped in spite of himself.
+Madelline had a hand on her hip and heaved a great sigh with her answer, and Subaru jumped on the spot before he could stop himself. Honestly, on this he had held out even less hope than for renting the Nine Divine Generals. More than that, he had had no certainty about it in the first place. It probably had to do with ■■■. Never clearly set down in any record, it was information written in a forbidden book that had been sealed away in a certain place in the Kingdom of Lugunica: the ruins of Roswaal L. Mathers’s mansion. It concerned the true nature of a certain person Subaru also knew, and the trail of that man, whose whereabouts now, four hundred years on, were unknown. Subaru had entrusted the search to Madelline, betting on the thread of possibility that she, standing in the same position, might be able to find him.
 
-Honestly, this had been an even longer shot than borrowing the Nine Divine Generals. He had not even been certain of it. It had presumably been ■■■-related. It had not been clearly set down even in the records; it was information written in a forbidden book that had been sealed in a certain place in the Kingdom of Lugunica: the ruins of Roswaal L. Mathers’s manor.
+“That is quite something, in fact. Betty will pat your head later, I suppose.”
 
-It concerned the true nature of a certain person Subaru knew, and Subaru had entrusted Madelline with the search for his tracks now that, four hundred years later, nobody knew where he was.
+“The dragon does not want that, mind! Do not treat the dragon like a child, mind! Neither the dragon nor you is a child or anything of the kind, mind!”
 
-Betting on the sliver of possibility that a woman in the same position might be able to find him.
+“Right. An eight-hundred-year-old drill-loli and a four-hundred-year-old horn-loli.”
 
-“That’s impressive, I suppose. Betty will pat your head afterward, in fact.”
+“That is another unpleasant way of putting it, mind… but it may be no use asking him, mind.”
 
-“I don’t want it, mind! Don’t treat a dragon like a child, mind! Neither the dragon nor you is a child in any sense, mind!”
+“Huh?”
 
-“True. An eight-hundred-year-old drill-loli and a four-hundred-year-old horn-loli.”
+“The dragon thinks he has gone hollow and is no use to anyone, mind.”
 
-“That is an unpleasant expression too, mind… but it may be no use asking him, mind.”
+Subaru had no reply for that.
 
-“Eh?”
+Madelline folded her arms and narrowed her golden eyes as she set that down first. Saying a hard thing plainly was the strength in her as dragonkin, and behind the consideration lay a thoughtfulness that had grown in her from living a long time in human society. At the same time, Subaru could guess something of how deep the despair must run in a man who had made Madelline go so far as to call him useless. No—
 
-“He’s gutted, and a dragon thinks he’s no use, mind.”
+“We’re the only ones who can know that. So me and Beako are going.”
 
-He said nothing.
-
-Madelline folded her arms and narrowed those golden eyes as she laid down the caveat.
-
-Saying a difficult thing plainly was the strength of a dragonkin, and behind the consideration was a thoughtfulness grown out of living long in human society.
-
-At the same time, Subaru had some idea of how deep a despair the person Madelline would go so far as to call useless must be in. No—
-
-“Only we can understand that. So Beako and I will go.”
-
-“We will, I suppose. Subaru and Betty are always together, in fact.”
+“We are going, in fact. Subaru and Betty are always together, I suppose.”
 
 “Yeah.”
 
-Beatrice on his shoulders and Subaru bumped both of their fists together.
+Beatrice, up on his shoulders, and Subaru bumped their fists together. Madelline saw it, shrugged, and offered no further objection.
 
-Seeing it, Madelline shrugged and offered no further objection.
+And Subaru answered that with a silence of his own.
 
-He said nothing.
-
-Confirming that, Subaru drew a large breath and let it out.
-
-Taking the still, cold, clear air into his lungs and cooling his heated body a little, he turned around slowly to the companions behind him.
-
-Four hundred years, a long, long stretch of time in which Subaru and Beatrice had done nothing but drift, and everyone who had pulled them out of it and given them the grace to offer everything they had to what had to be done.
+Then, with that settled, he drew a deep breath and let it out. He took the still, cold, clear air into his lungs, cooling his heated body a little, and turned slowly to look back at the companions behind him. Everyone who had pulled Subaru and Beatrice out, after four hundred years, a long, long time, of doing nothing but drift, and who had given them the grace to offer everything they had to the thing that had to be done.
 
 “Nicola.”
 
@@ -2338,11 +1942,11 @@ Four hundred years, a long, long stretch of time in which Subaru and Beatrice ha
 
 “Lumela.”
 
-“I wonder!”
+“If you please!”
 
 “Rosalind.”
 
-“I shall answer on her behalf.”
+“I shall answer in their stead.”
 
 “Arakiya.”
 
@@ -2350,231 +1954,227 @@ Four hundred years, a long, long stretch of time in which Subaru and Beatrice ha
 
 “Madelline.”
 
-“I’m listening, mind.”
+“Listening, mind.”
 
-“Beako… Beatrice.”
+“Beako. Beatrice.”
 
-“Of course I’m here, in fact.”
+“Of course. Right here, in fact.”
 
-Looking at everyone’s face in turn, hearing everyone’s answer in turn, storing the reliability of each of them in his chest in turn, Subaru let out a great breath.
+Looking at every face in turn, hearing every answer in turn, storing up in his chest the reliability of each of them in turn, Subaru let out a long breath. He had left a great many things behind. He had parted from a great many people. That was galling. It was sad. It still hurt. But hands that had once been emptied were not strong enough to stay empty.
 
-He had left a great many things behind. He had parted from a great many people.
+“No, that’s wrong. I was never alone. Not once.”
 
-It was galling. It was sad. It hurt even now. But a hand that had once been emptied was not strong enough to stay empty.
-
-“That’s wrong. I was never alone at all.”
-
-Subaru had only rotted, and felt as though he were alone.
-
-Beatrice was here, and Nicola and the others were here, and Emilia was surely waiting, and ■■■ was being kept waiting for someone to come and get her.
+Subaru had simply rotted, and got the feeling that he had been left alone. Because Beatrice was there, and Nicola and the others were there, and Emilia was surely waiting, and ■■■ was being kept waiting for someone to come and fetch her.
 
 “Let’s go. So that we can be us.”
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will not ■orget what I ■oved.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not ■■■■■■ that I ■■■■■.
 
 ***
 
-And so the story comes back around to the opening, to that moment in the zone of frozen ice.
+And so the story comes back around to its opening, to that moment in the frozen zone.
 
-“I’m taking you back, ■■■. Fate-sama—bring it on!”
+“I’m taking you back, ■■■. Fate-sama, bring it on!!”
 
-Against a cold wind blowing against them and the disquieting, poisonous swell of mana rising around them, Subaru shouted it as loudly, as loudly as he could, meaning it partly to blow those uneasy elements away.
+The cold wind blowing at them, the wave of mana swelling to a pitch so venomous it was ominous—meaning, among other things, to blow those uneasy elements clean away, Subaru shouted it loudly, loudly.
 
-Faced with that strong feeling, the Witch of Melancholy’s profile did not stir a hair.
+That strong feeling was turned full on her, and the profile of the Witch of Melancholy did not stir in the slightest.
 
-And as his opening declaration failed flatly—
+So his opening confession failed, flatly, and in the same moment the Mad Prince spoke.
 
-“Six seconds.”
+“—Six seconds.”
 
-—the Mad Prince stamped hard on the whitened ground, closed the distance in an instant, and swung both arms back. Two Cursed Blades in those arms, and the wind of the blades released a fraction of a second later would cut Subaru and ■■■ and everyone in half together.
+Stamping hard on the whitened ground, closing the distance in an instant, the Mad Prince swung both arms back. Two Cursed Blades were gripped in them, and the wind of the swords loosed a heartbeat later would try to cut Subaru and Beatrice and ■■■ and hers in two together.
 
-■■■ could handle it however she liked; for Subaru and Beatrice, having already used E.M.M., blocking it would be difficult.
+■■■ could handle it however she liked, but for Subaru and Beatrice, who had already used E.M.M., stopping it would be hard.
 
-Therefore—
+And so.
 
-“Unfortunately, we would like you to struggle a while longer. Request.”
+“Unfortunately, I would ask you to struggle a while longer yet. Request.”
 
-In that instant a thunderclap sounding on the ground became a lightning-blast from directly in front and struck the Mad Prince.
+In that instant a thunderclap sounded across the ground and became a lightning blast that took the Mad Prince head-on.
 
-The bursting light spread a shock wave in eight directions, and Subaru could see the frozen ground crack radially and shatter. For a moment he was concerned that it might reach as far as his own feet, and then decided at once that concern was unnecessary.
+Light burst, spreading a shockwave in eight directions, and Subaru could see the frozen earth crack and crumble in rays out from the point. For a second he was uneasy about the chance of it reaching his own feet, and just as quickly judged that there was no need for that.
 
-“Because there’s no way the all-purpose steward makes an oversight like that.”
+“Come on, there’s no way the all-purpose head butler makes a slip like that.”
 
-“A most honoring assessment, Subaru-sama. And my thanks again for it. Great debt.”
+“A most honoring assessment, Subaru-sama. And my thanks upon thanks for it. Great debt.”
 
-“Great debt is overstating it. I’m the one who’s grateful you came. —Clind-san.”
+“‘Great debt’ is laying it on too thick. I’m the one who’s grateful you came, Clind-san.”
 
-In Subaru’s field of view stood a man showing a slim, supple back: a blue-haired man with fine features. Clind.
+In Subaru’s field of view, showing him a slim and supple back, stood a blue-haired man with fine, handsome features. Clind.
 
-One of the people who knew the old days four hundred years ago, and an acquaintance who had survived into this era. And now, out of the head that carried that blue hair, two black horns grew. A dragonkin.
+One of the few who knew the past of four hundred years ago, an old acquaintance who had lived on into this era. And now, from the head that wore that blue hair, two black horns grew: dragonkin.
 
-The last piece, whose whereabouts had finally been found through the search by a Madelline in whom he had placed his hopes on the grounds that she was a dragonkin too, and who had vanished four hundred years ago.
+The last piece—the man who had vanished without trace four hundred years ago, and whose whereabouts had at last been found through the search by Madelline, in whom they had placed their hope because she was dragonkin herself.
 
-“I committed a great error. So badly did I long for that resolve and that future that I failed to notice the true intent of one moving to pay a great price. Bitter regret.”
+“I committed a great error. So set was I on longing after that resolve and that future that I failed to notice the true intent behind the great price someone meant to pay. Deepest regret.”
 
-Quietly, what Clind’s lips spun out was the reason a man of his caliber had spent four hundred years neither standing on any public stage nor, like Nicola and the others, cooperating in the search for Subaru: the reason he had spent a long time in despondency.
+Quietly, what was spun from Clind’s lips was the reason a man of his standing had spent four hundred years neither standing in public view nor helping in the search for Subaru as Nicola’s line had, and had passed that long time instead in dejection.
 
-Out of a memory that had also lost a great deal, Clind was still tormented by a strong regret that remained, and from his fragmentary testimony Subaru had seen through to the despair the man had tasted, and that it was intimately bound up with the present state in which ■■■ had become the Witch of Melancholy.
+Out of a memory with a great deal fallen away from it, and out of the strong remorse that had survived in it to torment him, Clind had given fragmentary testimony; and from it Subaru had seen through to this—that the despair the man had tasted was bound up closely with the present state of things, in which ■■■ had become the Witch of Melancholy.
 
-Perhaps he too had been resolved on death.
+Perhaps he too had resigned himself to death.
 
-But—
+But.
 
-“My regret and my grieving, I offer up to you. This time for certain.”
+“My remorse and my grief, I offer up to you. This time for certain.”
 
-Golden eyes with resolve in them, and violet lightning coursing over the whole of that body: a dragonkin who had carried his life into this era lent his strength to Subaru’s wish and Subaru’s prayer.
+Golden eyes with resolve lodged in them, violet lightning surging over his whole body: a dragonkin who had carried his life all the way into this era was lending his strength to Subaru’s wish and prayer.
 
-“…A dragonkin. You Dragons who wear dragonshell and dragon-halo are, in the broad sense, possessors of a mana body, as spirits are. But we do not think you a direct enemy, and do not.”
+“…Dragonkin. You Dragons, clad in dragon shell and dragon halo, are in the broad sense holders of a mana body, the same as spirits. But we do not think of you as a direct enemy, and we do not think it.”
 
-A flash of violet lightning; the Mad Prince took Clind’s lightning-clad blow head on, and caught it on the crossed grips of the Cursed Blades and did no more than fall well back.
+A flash of violet: the Mad Prince took Clind’s lightning-wreathed blow from the front, and yet caught it on the crossed hilts of the Cursed Blades and did no more than give a great deal of ground.
 
-That extraordinary ability surpassed even a dragonkin who possessed power outside the ordinary. And it was not out of any certainty about that gap in strength.
+That outrageous ability surpassed even a dragonkin who held power beyond the ordinary. It was probably not out of any such certainty about the gap in strength.
 
-The Mad Prince did not look at an opponent through easily read calculations and arrogance like that.
+The Mad Prince did not weigh an opponent by that kind of legible calculation or conceit.
 
-To a Subaru who, since a worst-possible first meeting, had had occasion again and again to collide with those vicious blades over the safety of Beatrice and Lumela and the rest, that was a self-evident fact.
+That was a plain and obvious fact to Subaru, who since that worst of first meetings had had occasion again and again to collide with those murderous blades over the safety of Beatrice and Lumela.
 
-As though to prove it, the Mad Prince checked the feel of the Cursed Blades in his hands and drew his brows together with the same expressionlessness he wore for anyone.
+As if to prove it, the Mad Prince tested the feel of the Cursed Blades in his hands and drew his brows together, with the expressionless face that did not change no matter who stood before him.
 
-“Even so, you fight?”
+“Even so, will you fight?”
 
 “It goes without saying. Well said.”
 
-“I see. A pity, and a pity. You shall be erased. Regrettably.”
+“I see. Regrettable, and regrettable. We shall have you vanish. Regrettably.”
 
-In that fraction of a second lightning-blast and light-blast collided on the ground, and a terrible explosive pressure in which even sound was blotted out swelled from within the Frozen Glacier that had become their battlefield, and changed the shape of a world that had been the same for several hundred years.
+In that instant the lightning blast and the light blast struck each other on the ground, and a tremendous blast pressure that erased even sound swelled the frozen glacier from within, changing the shape of a world that had stood as it was for hundreds of years.
 
-It was the raising of the curtain on a transcendent battle of a kind that shakes the world’s course, the first in several hundred years—
+It was the curtain-rise of a transcendent battle, the first in several hundred years to shake the course of the world.
 
-“Is that all right? Leaving that alone?”
+“Is that okay? Leaving that alone.”
 
-The one who suddenly asked it was ■■■, watching that fight from a distance.
+The one who asked it, offhandedly, was ■■■, watching the fight from a distance.
 
-Narrowing those blue-green eyes languidly, with a manner suggesting she was not greatly interested, she was asking Subaru about the fight between Clind and the Mad Prince.
+Narrowing her sea-green eyes languidly, with the air of someone not greatly interested, she was asking Subaru about the fight between Clind and the Mad Prince.
 
-For a moment Subaru was nearly struck dumb by her careless approach.
+For a second her careless nearness almost caught Subaru flat-footed.
 
-“It’s fine. All of it’s according to plan.”
+“It’s fine. All of this is going the way we planned.”
 
-“Is it? But that dragonkin-san can’t beat Mad Prince-san, can he? It’s only a matter of time before he’s finished off, I’d say.”
+“Is it? But that dragonkin-san can’t win against the Mad Prince-san, can he? I think it’s only a matter of time before he goes down.”
 
-“You’ve got a good eye, ■■■. But it’s fine. In a moment—”
+“You’ve got a good eye, ■■■, as expected. But it’s fine. Any moment now.”
 
-“—reinforcements arrive, I suppose.”
+“Reinforcements are coming, I suppose.”
 
-No sooner said than the fight of Clind and the Mad Prince on the ice was broken into fiercely from four directions by shadows: a red-haired Great Spirit wrapped in flames rising off her whole body; the Diamond Princess with the contradictory armament of glittering bands of diamond light stretching out of her body; and the Flying Dragon General, who had put the dragonshell of the Cloud Dragon into combat for the first time in an age and realized a coordination of herself with herself.
+No sooner said than shadows came tearing in from every side into the fight Clind and the Mad Prince were waging on the ice—a red-haired Great Spirit wrapped head to foot in rising flame; the Diamond Princess, with the contradictory armament of glittering diamond light-bands stretched out of her body; and the Flying Dragon General, throwing the Cloud Dragon’s dragon shell into real combat for the first time in a long while to realize a partnership of herself with herself.
 
-The strongest class in the present world lined up together, and the fight heated by a stage or two more.
+Those, the strongest class in the world as it now stood, assembled together, and the battle heated a stage further, and another.
 
-“…True, they might hold up a bit longer like that. But everyone over there looks like they’re on Mad Prince-san’s target list, don’t they. Mad Prince-san is the type who keeps getting stronger the longer he fights, so isn’t that a tactical mistake?”
+“…True, like that they might hold out a little longer. But the people over there all look like the Mad Prince-san’s targets, don’t they. The Mad Prince-san is the type who keeps getting stronger and stronger while he’s fighting, so isn’t that a mistake in the plan?”
 
-He said nothing.
+Subaru gave her nothing back.
 
 “…What? Am I saying something strange?”
 
-“No… hearing ‘target list’ and ‘type’ out of your mouth just went warm somewhere deep in my chest.”
+“No… hearing words like ‘target’ and ‘type’ come out of your mouth, it made something deep in my chest go warm.”
 
-To ■■■’s assessment Subaru gave his honest feeling. He was immediately given a look reserved for something disturbing, but that was fair. The feeling was genuine.
+Against ■■■’s assessment, Subaru put his honest feeling into words. He was promptly looked at as though he were something uncanny, but it could not be helped. The depth of the feeling was real.
 
-At the same time, ■■■’s tactical evaluation was correct. The Mad Prince was a monster not only in existence but in the talent he had been given, and it was outside all bounds.
+At the same time, ■■■’s tactical read was correct. To begin with, the Mad Prince was a monster not only in what he was but in the talent he had been given, out past all bounds.
 
-Not only did the Divine Protection of Adaptation adapt him to any situation or environment, but the Divine Protection of Solitude constantly raised his ability in single combat, the Divine Protection of Repetition made the same motion refine itself at an accelerating rate inside a fight, and the Divine Protection of Indomitability, which normally takes effect only at the point of death, was permanently active because of the one-of-a-kind bug of being a spiritkin whose heart does not beat.
+The Divine Protection of Adaptation adapted him to any situation and any environment; the Divine Protection of Solitude permanently raised his ability in solo combat; the Divine Protection of Repetition refined the same motion at an accelerating rate in the middle of a fight; and the Divine Protection of Indomitability, which by rights takes effect only at the point of death, was kept firing without a break by the one-and-only bug of his being a spiritkin whose heart did not beat.
 
-A possessor of multiple Divine Protections, with a synergy detonation of the ones that hit. That was part of the true nature of the Mad Prince’s overwhelming fighting strength.
+The owner of several Divine Protections, and an explosion of synergy where the lucky ones compounded each other. That was the identity of the Mad Prince’s overwhelming combat power, or part of it.
 
-“Reinhard was a hell of an idiot, and Sesshi and Halibel-san were pretty idiotic too, but that guy really is an idiot on the same level.”
+“Reinhard was a serious idiot, and Sesshi and Halibel-san were pretty much idiots too, but that guy really is an idiot on the exact same level, huh.”
 
-“What is with you? So you know you can’t win? Look, if you’re going to commit suicide, do it somewhere else. I live here, and I’m not free.”
+“What is with you? So you know you can’t win? Listen, if you want to kill yourself, do it somewhere else. I live here, and I’m not free.”
 
-“It isn’t suicide. I came to win. It’s true that as things stand we lose. But—”
+“It’s not suicide, I came here to win. Sure, at this rate we lose. But.”
 
 “But?”
 
-“—but if you lend your strength, ■■■, that’s another conversation, I suppose.”
+“■■■, if you lend your power, that is another story, in fact.”
 
-At the words of a Beatrice holding Subaru’s hand, ■■■ drew her brows together suspiciously.
+At those words from Beatrice, whose hand was joined with Subaru’s, ■■■ drew her brows together dubiously.
 
-Even with her brows drawn together, not a fragment of that beauty faded; the Witch murmured, “That makes no sense,” without emotion.
+Even with her brows drawn, the Witch’s beauty did not thin by a fraction; she murmured “Makes no sense” without any feeling in it.
 
-“Why would I do a thing like that? I’m the Witch of Melancholy. Do you know? Nobody can make me obey and nobody can give me orders. I’m that kind of being. Or else—”
+“Why would I do a thing like that? I’m the Witch of Melancholy. Do you know? Nobody can make me serve and nobody can order me. That’s the sort of thing I am. Or else—”
 
-■■■ broke off there, and sent him a sidelong look sensual enough to raise the hair on his arms.
+There ■■■ cut her words off and sent a sidelong look so voluptuous it was chilling.
 
-That the movement did not come from any positive feeling was clear from the Crimson Scorpion beside ■■■, which never left her side, exactly as Beatrice never left Subaru’s.
+That the movement was not motivated by any positive feeling was clear enough from the Red Scorpion at ■■■’s side, which never left her, exactly as Beatrice stayed close against Subaru.
 
-The Crimson Scorpion’s compound eyes glittered as though it meant to protect the Witch of Melancholy, whom nobody was supposed to be able to violate, from every calamity regardless.
+The Red Scorpion, as though it meant all the same to guard the Witch of Melancholy—whom no one should have been able to violate—from every calamity there was, kept its compound eyes shining fiercely.
 
 “Did somebody ask you to protect ■■■?”
 
 “…What is that?”
 
-“Nothing, it’s a guess. The memories are in tatters, but I thought it’d be nice if that was how it was.”
+“Nothing, it’s my imagination. My memories are in tatters, but I thought it’d be nice if that was how it went.”
 
-“Ever since you got here—no, from the very start, I haven’t understood one thing you’ve said. The child with you too. Weird old man.”
+“Since a while ago… no, from the very start, I haven’t understood a thing you say. The kid with you either. Weird old man.”
 
-Dissatisfaction, displeasure, incomprehension: perhaps all of it mixed together.
+Dissatisfaction, displeasure, incomprehension—perhaps all of it mixed together.
 
-Her energy was as low as ever, and the one line, with a faint amount of feeling in it, went into Subaru now like a spike.
+Low-tension as ever, and yet the one remark with a little feeling put into it was, to Subaru as he was now, a harsh thing that went in and stuck.
 
-Subaru stroked his own thoroughly whitened hair with the hand that was not holding Beatrice’s.
+With the hand that was not joined to Beatrice’s, Subaru stroked his own hair, gone entirely white.
 
-“Being treated as a weird old man is a blow. I still think of myself as young at heart, but no good? Even trimmed the beard, out of respect for my hero Wilhelm-san.”
+“Getting treated as a weird old man is a downer. I still figure I’m young at heart, but I guess that’s no good. The beard too, I trimmed it like this out of respect for Wilhelm-san, who I always looked up to.”
 
-“As far as Betty is concerned, every Subaru is a fine-looking man, full of a charm that is hard to sum up in a word and hard to call universally applicable, I suppose.”
+“As far as Betty is concerned, whichever Subaru he is he is handsome… or rather, he is full of an appeal that is hard to sum up in one word and hard to call universal, I suppose.”
 
-“Thanks for the follow-up that couldn’t follow through!”
+“Thanks for the follow-up that doesn’t follow through!”
 
-It was hardly a way of being described that he could take pleasure in honestly, but he did not doubt for a moment that there was no lie in it.
+It was hardly a way of being praised that he could take at face value, but that there was no lie in it he did not doubt for a moment.
 
-If there had been, she could never have spent the forty years of preparation it took to accomplish what had to be accomplished, never leaving his side, supporting him the whole way.
+Otherwise there was no way she could have spent the forty years of preparation it took to get what had to be done done, never leaving him for a moment, holding him up all the while.
 
-There was no answer to be found except love, and no need to find one.
+No answer but love could be found, and there was no need to find one.
 
-“Love, huh. Yeah. That’s it. There’s no other reason for trying hard.”
+“Love, huh. Yeah, that’s right. There’s nothing else for a reason to keep at it.”
 
-“You—”
+“You…”
 
-“It was long, forty years. But even that only comes to 1,262,278,080 seconds. A tenth of the time ■■■ spent. Really… really, honestly.”
+That was ■■■, and Subaru went on.
 
-The Witch of Melancholy’s Authority. Even with that power he and Beatrice had thought through and guessed at, the power of Compression, it could not crush out the time that had actually passed for the one who lived it.
+“It was long, forty years. But even that is only 1,262,278,080 seconds. A tenth of the time ■■■ spent. Really… really, you know.”
 
-Four hundred years of ■■■’s life; the hell of days in which Subaru was tormented by self-blame and self-punishment was a span you wanted to laugh at through your nose next to it, and it had ground ■■■’s heart down.
+The Authority of the Witch of Melancholy. Even with that power, which he and Beatrice had gone over and guessed at and settled on calling Compression, the time that passed for the one who actually tasted it could not be crushed away entirely.
 
-“Why did you grind yourself down that far, and pay everything you had as a price, and offer up every possibility there was, and arrive here anyway?”
+Four hundred years ■■■ had lived—a span of years beside which the hellish days Subaru had tasted, tormented by self-blame and self-punishment, were something he wanted to laugh at through his nose—that was what had worn ■■■’s heart down.
 
-“What are you—”
+“Why did you wear yourself down that far, pay away everything as the price this far, offer up possibility however far it went, and still get all the way to now?”
 
-“Why did you, ■■■… ■■■!”
+“What are you…”
 
-“Stop it! Don’t use that unhearable way of calling me!”
+“Why is it, ■■■… ■■■!”
 
-The Witch of Melancholy’s expression broke suddenly and she fell back a long way. Reflexively ■■■ set her right hand: preparation to snap her fingers and fire her Authority.
+“Stop it! Don’t use that way of calling me that I can’t hear!”
 
-The Witch of Melancholy’s never-killing Authority, which does not take a life but drives the other party away with the subjective time they pass through.
+The Witch of Melancholy’s expression broke abruptly, and she fell back a long way. ■■■ set her right hand ready by reflex as she did—the preparation to snap her fingers and invoke her Authority.
 
-“Do it. Try compressing me.”
+Not taking the other’s life, but driving them off with the felt time they were made to pass through: the Witch of Melancholy’s Authority, which never killed, which took no life.
 
-“—! Don’t say it so easily. You surely don’t think you can endure it? That’s impossible. Anyone who could endure this isn’t human. Four hundred years is long.”
+“Do it. Try Compressing me.”
 
-“Betty knows, I suppose.”
+“Don’t say it so easily. You don’t seriously think you can bear it? That’s impossible. Anyone who could bear this wouldn’t be human. Four hundred years is long.”
 
-She said nothing.
+“Betty knows, in fact.”
 
-“Betty knows. What ■■■ spent and the four hundred years Betty spent are different things, and even so, there is surely a loneliness in both with the same place in it, and Betty knows it, I suppose.”
+■■■ had no words for that.
 
-Beatrice, too, had had an unimaginable span of years in the Forbidden Library. And she knew that days so empty they seemed to have no ending do end, and that a day of release comes.
+“Betty knows. What ■■■ passed through and the four hundred years Betty passed through are different things, but even so, Betty knows a loneliness that surely has something of the same place in it, I suppose.”
 
-“And Betty wants ■■■ to understand that as well, I suppose. You have the right to receive it, in fact. …No. Betty wants you to receive it, I suppose.”
+Beatrice too had her own outrageous span of years, spent in the Forbidden Library. And she knew that those empty days, which had seemed to have no ending at all, could end, that a day of release could come.
+
+“That is what Betty wants ■■■ to understand too, in fact. You have the right to receive it, I suppose. …No, Betty wants you to receive it, in fact.”
 
 “…Why?”
 
-Wavering over whether to point her set fingers at Subaru or at Beatrice, the Witch of Melancholy asked it, letting an emotion she had never shown before be glimpsed.
+Wavering over which of the two, Subaru or Beatrice, to point her readied fingers at, the Witch of Melancholy asked it, letting the feeling she had never once shown come through.
 
-A sad Witch who, in the process of casting off everything, had had to let go even of her reasons.
+A sorrowful Witch who, in the process of casting off everything, had had to let go even of her reasons.
 
-“Because we want you to be happy. All of us think so.”
+“I want you to be happy. Because all of us think so.”
 
 “All of you…?”
 
@@ -2582,240 +2182,244 @@ A sad Witch who, in the process of casting off everything, had had to let go eve
 
 “Betty does. Beatrice does.”
 
-“Emilia does.” “Frederica does.” “Otto does.” “Garfiel does.” “Rem does.” “Ram does.” “Roswaal does.” “Ryuzu does.” “Meili does.” “Spica does.” “Annerose does.” “Clind does.” “The people of Earlham Village do.” “The people of Kostuul do.” “Your family does.” “Your friends do.” “We do.” “Betty and Subaru do.” “Everyone does.”
+“Emilia does.” “Frederica does.” “Otto does.” “Garfiel does.” “Rem does.” “Ram does.” “Roswaal does.” “Ryuzu does.” “Meili does.” “Spica does.” “Annerose does.” “Clind does.” “The people of Earlham Village do.” “The people of Kostuul do.” “Family does.” “Companions do.” “We do.” “Betty and hers do.” “Everyone does,” the two of them said at once.
 
-■■■’s breath caught and her cheeks went stiff.
+Something in ■■■ cut off short.
 
-Not one of those names would be familiar to ■■■. He knew why. Exactly as it had been for Subaru, ■■■ herself forgot everything about all the people connected to her by not thinking of them for a single second. Repeat that, and it all wore away entirely.
+Her breath caught, and ■■■’s cheeks went stiff.
 
-“Honestly, when Subaru started saying he should just keep thinking about ■■■ somewhere in his head forever, Betty did think it was unreasonable, I suppose.”
+Not one of them, surely, was a name ■■■ knew. The reason was plain. Exactly as it had been for Subaru, ■■■ herself forgot everything about the many people bound up with her by not thinking of them for a single second. In that repetition, all of it wore away to nothing.
 
-“Did you? It’s not a big deal. Just handing over one spot in my head for ■■■.”
+“Honestly, when Subaru first started saying he would keep thinking about ■■■ in some corner of his head forever, even Betty thought it was too much to ask, I suppose.”
 
-“In fact.”
+“Yeah? It’s not that big a deal. Offering up one spot in my head for ■■■.”
 
-They nodded at one another, and then looked again at a ■■■ whose eyes had gone hard.
+“It is, in fact.”
 
-They had answered the *why* she had put to them.
+They nodded to each other, and then looked again at ■■■, whose eyes had gone hard.
 
-That left—
+The “why” she had let out, Subaru and Beatrice had answered.
 
-“Now you answer. The why from before.”
+That left the rest.
 
-“The why from—”
+“You answer too. The why from before.”
 
-“Why did ■■■ go so far as to become a Witch, and to be called a calamity, and go on defending this place from a great many people, and get over four hundred years of emptiness, I suppose?”
+“The one from before…”
 
-She said nothing.
+“Why did ■■■ go so far as to become a Witch, so far as to be called a calamity, and hold this place against so many while she got through four hundred years of emptiness, I wonder.”
 
-At Beatrice’s broken-down question, ■■■ caught her breath and could say nothing.
+■■■ met the question with nothing.
 
-Facing that, Subaru took one step forward. Beatrice let go of his hand and pushed softly at Subaru’s back with her small one as he went.
+At Beatrice’s broken-down version of it, ■■■ caught her breath and could not say anything.
 
-One step, and another step forward. The distance to a ■■■ who had once fallen back closed.
+With that in front of him, Subaru took a step forward. Beatrice let go of the joined hand and pushed his back softly with her small one as he went.
 
-The Crimson Scorpion cut in between Subaru and ■■■.
+One step, then another. The distance to ■■■, opened once, closed again.
 
-As though it had resolved to protect ■■■, at the cost of itself, from every calamity there was that might hurt her.
+A strained shriek tore across the ice.
 
-But—
+Between Subaru and ■■■, the Red Scorpion had thrust itself.
+
+As though it had resolved that, out of every calamity there was that might hurt ■■■, it would protect ■■■ even at the cost of itself.
+
+And yet.
 
 “Thanks for doing the thing we couldn’t do all this time.”
 
-It said nothing.
+No sound came out of the Red Scorpion.
 
-When Subaru said it and stroked that carapace, the raised pincers of both arms came down, and with a slow, heavy motion the Crimson Scorpion gave Subaru the road.
+As Subaru said it and stroked its carapace, the claws it had held up came down, and with a sluggish motion the Red Scorpion gave Subaru the way.
 
-At the Crimson Scorpion’s action, ■■■’s eyes went wide with the face of someone betrayed. It was an honor. If she felt betrayed by the Crimson Scorpion standing aside here, then—
+At the Red Scorpion’s doing that, ■■■’s eyes went wide with the look of someone betrayed. It was an honor. If she felt betrayed by the Red Scorpion moving aside here, then—
 
-“Then me doing this means something to you, after all.”
+“Then me doing this means something real to you, doesn’t it.”
 
 “Ah…”
 
-At a Subaru standing directly in front of her, close enough to touch if he put out a hand, ■■■’s eyes wavered. She was beautiful; more grown-up than the girl in the memories of ■■■ that had faded and were nearly gone, with beauty standing out more than prettiness.
+At Subaru, standing right in front of her, close enough to touch if he put out a hand, ■■■’s eyes wavered. Beautiful. Compared with the girl who was there in Subaru’s frayed, near-vanished memories of ■■■, the woman in front of him had grown a great deal older, and beauty stood out in her more than daintiness did.
 
-The choice of dress and the way she wore it, and the set of her hair too: a mass of style, though there was nobody to show it to, and very ■■■.
+In her choice of dress and the way she wore it, in the set of her hair, she had a sense like a mass of style even though she showed it to no one, and it was very much ■■■.
 
-Four hundred years on and she had not changed that part of herself; unchanged, she was there.
+Four hundred years on, in those parts of her, unchanging, unchanged, she was there.
 
-That meant—
+And that was—
 
-“—it’s because you wanted to see us. To see me.”
+“Because you wanted to see us. Because you wanted to see me.”
 
 “…ah.”
 
-A hoarse breath was the last resistance the Witch of Melancholy, feared by the whole world, could put up.
+That frayed breath was the last resistance left to the Witch of Melancholy, whom the whole world feared.
 
-She said nothing.
+Nothing followed it.
 
-Reaching out, Subaru drew that slender body in and held ■■■ against his chest.
+With the hand he had put out he drew that thin body in, and Subaru held ■■■ against his chest.
 
-■■■’s body jumped and shook as though frightened. But ■■■, taking on heat, did not try to push away the old body of a Subaru who would crumble easily if pushed.
+■■■’s body shuddered as though in fear. But ■■■, gone warm, made no attempt to push away Subaru’s old body, which would shatter easily if it were pushed.
 
-Nor did she hold him back. That was not her refusal, but—
+Nor did she hold him in return. That was not her refusal, but—
 
-“I offered that up too, in fact.”
+“That, too, she offered up, in fact.”
 
-—even the right to hold and be held by someone, ■■■ had offered up in longing for this future.
+Offering up even the right to hold and be held by someone, ■■■ had longed for this future.
 
-Why? Why had she? The answer was one Natsuki Subaru could only press on her. That she had wanted to see Natsuki Subaru, and had endured four hundred years of emptiness for it.
+Why. Why had it been. That answer, Natsuki Subaru could only press upon her: that she had wanted to see Natsuki Subaru, and that for four hundred years ■■■ had borne the emptiness.
 
-And that the emptiness, the long four-hundred-year emptiness, was ending now.
+And that emptiness was ending now, the long four hundred years of emptiness was ending now.
 
-“I, I, am…”
+“I, I… am…”
 
-“It’s fine. If you can’t hold anyone, I’ll just hold you.”
+“It’s all right. If you can’t hold anybody, then I just have to be the one who holds you.”
 
-She said nothing.
+There was no answer from inside his arms.
 
-“If you can’t say a name, I’ll say your name. If you can’t cry in front of people, I’ll let you push your face into my chest like this. If you can’t eat anything you like, I’ll make you as many new things to like as it takes. If you can’t hold anyone’s hand, I’ll lay my hand over yours. If you can’t show anyone a weakness, I’ll praise your strength, four hundred years’ worth.”
+“If you can’t call a name, I’ll call yours. If you can’t cry in front of people, I’ll let you press your face into my chest like this. If you can’t eat what you like, I’ll make you as many new things to like as you want. If you can’t take anybody’s hand, I’ll lay mine over yours. If you can’t show anybody a weakness, I’ll praise your strength, four hundred years’ worth.”
 
-The things she could do, the things she wanted to do, futures, hopes, possibilities.
+What he could do, what he wanted to do, the future, hope, possibility.
 
-The qualification for becoming the Witch of Melancholy had stripped a great many things from ■■■. To obtain that possibility, to grasp it, ■■■ could not even wish for it herself.
+The qualification for becoming the Witch of Melancholy had carried a great many things away from ■■■. To gain that possibility, to take hold of it, ■■■ could not even wish for those things herself.
 
-But—
+And yet.
 
-“It’s all right, ■■■, I suppose. Subaru is a genius at caring about people without being asked, and imagining people’s feelings without being asked, and trying to make people happy without being asked, in fact.”
+“It will be all right, I suppose, ■■■. Subaru is a genius at caring about people without being asked, imagining people’s feelings without being asked, and trying to make people happy without being asked, in fact.”
 
-“Which is how he talked Beako round too. ■■■, you can be his prey as well.”
+“That’s how I won Beako over, too. ■■■, you go and be the next one caught.”
 
-Her breath caught.
+A small sound escaped ■■■.
 
-Subaru lifted the body he was holding gently and looked closely at her astonished face. Contrary to the emotion welling in those eyes, no tears rose in them.
+Subaru lifted the body he was holding gently, and saw her startled face up close. In those eyes, against all the feeling rising in her, no tears came.
 
-Even the right to shed tears in front of somebody was no longer in her hands. What remained of her possibilities, her hopes, her futures: what was there?
+The right to shed tears in front of anyone was no longer in her hands either. What was left of her possibility, her hope, her future—what was there?
 
-Only that at the very least she had not offered up the right to look at him with reddened cheeks and wet eyes.
+At the very least, though, the right to look at him with reddened cheeks and wet eyes she had not offered up.
 
-“It makes no sense. All of you make no sense.”
+“Makes no sense. All of you, every one of you, makes no sense.”
 
-In a shaking voice, a Witch of Melancholy caught by a mere human let that out.
+In a trembling voice, the Witch of Melancholy, caught by a mere human, let that spill.
 
-A Witch who could compress any calamity, any pain or hardship, down to an instant, trembled her lips as though praying not to lose or let go of this one moment.
+A Witch who could make any calamity, any pain or hardship, a thing of an instant by Compressing it, trembled her lips as though praying that this one instant she would never lose and never let go of.
 
-“It makes no sense… and yet.”
+“It makes no sense, and yet… and yet.”
 
-The Witch of Melancholy, the Witch, ■■■, smiled with those wet eyes.
+The Witch of Melancholy, the Witch, ■■■, smiled with wet eyes.
 
-As though checking the impulse rising inside her, the one thing she had not let go of.
+As though making sure of the feeling welling up inside her, the one she had not let go of.
 
-“—I think I love you. That’s weird, isn’t it.”
+“I think I love you. That’s strange, isn’t it.”
 
-“No? Not one bit.”
+“No? Not at all.”
 
-“In fact.”
+“I suppose.”
 
-Perhaps she had braced herself to be refused.
+Had she been braced to be refused?
 
-The love she had voiced was received without an instant’s hesitation, and ■■■’s eyes went round. On a face with nothing whatever Witch-like about it, the face of an ordinary village girl, a smile spilled out.
+The love she had put into words was taken up without an instant’s hesitation, and ■■■’s eyes went round. On that face with not a scrap of the Witch left in it, a face like an ordinary village girl’s, a smile spilled out.
 
-“Though you’re too pretty for a village girl, honestly.”
+“Though for a village girl she is too pretty, really.”
 
-“…You probably say that to everybody.”
+“…You probably say that to anybody.”
 
-“Even if I did, only to a village girl too pretty for a village girl. I don’t think there are all that many people who qualify. In my experience, exactly one.”
+“Even if I did, only to village girls too pretty for village girls. I don’t think that many qualify. In the range I know of, exactly one.”
 
-“Is that so. …Then it’s all right.”
+“Is that so. …Then it’s fine.”
 
-Hearing Subaru’s answer, ■■■ turned her face away with a sulky air. Finding a charm in it, Subaru let out a long breath.
+Hearing Subaru’s answer, ■■■ turned her face away in a sulky sort of way. Finding something endearing in that, Subaru let out a long breath.
 
-“So, listen, can I put you down? My back is in a bit of trouble.”
+“Hey, uh, can I put you down? My back’s in a bit of trouble.”
 
-“You’re not saying I’m heavy?”
+“Don’t tell me you’re saying I’m heavy?”
 
-“No! ■■■ isn’t heavy at all, you’re like thistledown! But I’m a sixty-year-old man! I’m not doddering, but even generously I’m halfway to doddering!”
+“No! ■■■ isn’t heavy at all, you’re like thistledown! But my side of it is a sixty-year-old geezer! I’m not doddery-doddery, but even seen generously I’m doddery!”
 
-“Mm… very well.”
+“Mmph… Understood.”
 
-With permission granted, he lowered ■■■ slowly to the ground. And instantly Beatrice came running and hopped into Subaru’s arms in her place.
+Having got her consent, he lowered ■■■ slowly to the spot. Whereupon Beatrice came running at once and hopped neatly into Subaru’s arms in her place.
 
-Seeing it, ■■■’s eyes went hard again.
+Seeing it, ■■■’s eyes went hard all over again.
 
-“I’m no good but that child is?”
+“I’m not allowed and that kid is?”
 
-“You can see why, ■■■. My Beako is a spirit and true thistledown.”
+“■■■, you can tell if you look. Our Beako is a spirit, so she’s true thistledown.”
 
 “Thistledown, in fact.”
 
-“Perfectly in sync… never mind.”
+“Perfectly in step… never mind, then.”
 
-Turning her face away from Subaru and Beatrice, ■■■ began walking slowly, stroked the back of the Crimson Scorpion that had stepped aside, and accused it quietly of being a traitor.
+Turning her face away from Subaru and Beatrice, ■■■ began to walk slowly off, and as she stroked the back of the Red Scorpion, which had drawn aside, she quietly leveled the charge: “Traitor.”
 
-Then she glanced over at the legendary battle that was still going on even through this exchange, and said:
+Then she flicked her eyes toward the legend-class battle that had gone on raging all the way through this exchange.
 
-“It’s gotten very dangerous somehow, but you wanted me to help, was it?”
+“It’s gotten really dangerous somewhere along the way, but you wanted me to help, was it?”
 
-“Yeah. I want Veig kept quiet around here for a good long while. And after that there are loads of things I want your strength for—”
+“Yeah. I want Veig kept quiet around here for a good long while. And after that there’s a whole lot I want to borrow your power for…”
 
-“So you’re going to use me conveniently. The type who doesn’t feed a fish once he’s caught it?”
+“So you mean to use me however it suits you? Are you the type who doesn’t feed the fish once he’s caught it?”
 
-“I’m the type who wants to say I love you as close to every day as possible.”
+“I’m the type who wants to say I love you every day if I can.”
 
 “Right. …Then I won’t get my hopes up.”
 
-Waving a hand, with the reddish-brown hair at her back and the large ribbon swinging, ■■■ set off with the Crimson Scorpion to throw herself into the battlefield.
+Waving her hand lightly, the reddish-brown hair down her back and the big ribbon swaying, ■■■ made to plunge into the battlefield with the Red Scorpion beside her.
 
-At that ribbon, so familiar-looking, so provoking to memory, Subaru narrowed his eyes.
+At that ribbon, which stirred his memory as though he were long used to the sight of it, Subaru narrowed his eyes.
 
-“Pe■■!”
+“—Pe■■!”
 
-She said nothing.
+The name went unanswered.
 
-“There’s another girl I love deep in this glacier, and could you help me dig her out afterward too?!”
+“There’s one more kid I love, way down deep in this glacier—will you help me dig her out later too?!”
 
-“Go die, idiot.”
+“Just die, dummy.”
 
-However much of it she meant, ■■■ threw that at him, pulled a face, and went to the battlefield.
+How much of it she meant was anyone’s guess; having flung that out, ■■■ pulled down an eyelid and stuck out her tongue, and went for the battlefield.
 
-Watching her go, Subaru scratched his head and let out a breath. And from inside his arms Beatrice poked his solar plexus with a fist.
+Scratching his head at the sight of it, Subaru let out a breath. And from inside his chest Beatrice poked his solar plexus with a fist.
 
-“Even for relaxing someone, that was far too clumsy, I suppose.”
+“Even as a way of getting someone to relax, that was far too clumsy, I suppose.”
 
-“It might’ve been. Is my famous banter getting left behind by the times?”
+“Maybe so. Is my prized banter getting left behind by the times, huh?”
 
-“Betty wouldn’t know, in fact. But—”
+“Betty would not know, in fact. But…”
 
-Subaru looked at her.
+Subaru’s question came without words.
 
-“You talked with ■■■. All of it starts here, I suppose. Betty won’t have it ruined, in fact.”
+“We got to talk to ■■■. All of it starts here, I suppose. Betty cannot let it be ruined, in fact.”
 
-At Beatrice’s words, carrying the heat of hope strongly, Subaru caught his breath and nodded.
+At Beatrice’s words, strong, carrying the heat of hope in them, Subaru held his breath and nodded.
 
-Yes. That was it. From here; all of it started from here.
+Yes, that was it. From here, all of it from here.
 
-At long last Subaru and Beatrice had done no more than reach the starting line.
+Subaru and the rest had at last done no more than reach the starting line.
 
-Across four hundred years of time and forty years of work, they had finally reached the starting line of the world as it was now.
+Crossing four hundred years of time, taking forty years over it, they had finally reached the starting line of the world as it was now.
 
-“Betty and Subaru will join in too, I suppose. Subaru, are you ready, in fact?”
+“Betty and the rest will lend a hand too, I suppose. Subaru, are you ready, in fact?”
 
-“Obviously! Forty years of ripening on our teamwork, and the twelve original spells we came up with, are about to erupt!”
+“Obviously! Our teamwork, matured over forty years, and the twelve original spells we worked out are about to blow!”
 
-“They will erupt, in fact!”
+“They will blow, I suppose!”
 
-Raising their voices with spirit, Subaru and Beatrice ran hard for the battlefield too.
+Raising spirited voices, Subaru and Beatrice went tearing for the battlefield in their turn.
 
-Thunder wrapped in violet lightning roared, flames with the firepower of the end of the world raged, a great storm of diamond ran wild as though the ground itself were furious, and the heaven’s-punishment of a Dragon dropping several hundred tons of cloud at will came down, and in that combat zone, the most terrifying monster on earth collided with a Witch of Melancholy attended by a mabeast.
+Thunder wreathed in violet lightning rolls and roars, flames with the firepower of the end of the world rage, a great storm of diamond that makes the ground itself run wild goes on the rampage, and the divine punishment of a Dragon comes down, dropping clouds of several hundred tons at will—and in the middle of it lies the battle zone where the most fearsome monster on earth and the Witch of Melancholy, her Witchbeast at her heel, collide.
 
-And into it ran an old man past sixty, carrying a small and lovely spirit.
+Into that runs an old man past sixty, holding a small and adorable spirit.
 
-It was without question a challenge with his life at stake, and yet.
+That has to be a challenge with his life on the line, and yet—
 
-“Next to those four hundred years of emptiness, offering up a life isn’t anything to be frightened of—!”
+“Next to those four hundred years of emptiness, offering up a life is nothing to be scared of—!!”
 
-He ran, and ran, and ran, and went on running.
+He runs, and runs, and runs, and goes on running.
 
-Not in order to leave behind the things he had left behind, or the things he had let go of.
+Not to leave behind the things he has left behind, the things he has let go of.
 
-He had been entrusted. He had been handed something. He had been expected of, and prayed for, and wished for.
+They were entrusted to him. Handed to him. Hoped for, prayed over, wished for.
 
-Together with everyone who had certainly been there, he ran through this irreplaceable now.
+Together with everyone who was surely there, through this irreplaceable now, he runs.
 
-Even if it was not the ideal future he had once hoped for—
+Even if it is not the ideal future he once wanted—
 
-Natsuki Subaru lives in this other world, together with the companions he loves.
+Natsuki Subaru lives in this other world, with the companions he loves.
 
 ***
 
-God, Buddha, Od Laguna. I swear that as long as I live I will not forget what I loved.
+—God, Buddha, Od Laguna-sama. I swear that as long as I live I will not forget that I loved.

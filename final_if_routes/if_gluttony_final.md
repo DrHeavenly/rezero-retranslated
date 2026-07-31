@@ -4,1484 +4,1331 @@ Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 Patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork, patchwork.
 
-Patchwork, patchwork, patched together, and patching still, and still unfinished—
+Patchwork, patchwork, patched together, and patching even now, still unfinished—
 
 ***
 
-“Hey. Do you know my name?”
+“Hey, do you know my name?”
 
-At the question the girl, Amyu Sears, caught her breath.
+At the question the girl, Amyu Sears, caught her breath in a small gasp.
 
-It was an unremarkable question, a scrap of nothing.
+It was a perfectly ordinary question, an idle one with nothing to it.
 
-It was a boring question that ought to need neither time nor resolve to answer.
+It should have been a dull question, one that needed no great time and no great resolve to answer.
 
-If you know, you know. If you don’t, you don’t. That was all it should take.
+If she knew, she knew. If she did not, she did not. That was all it took.
 
-She said nothing.
+No answer came.
 
-But at a question that on the page was only that much, Amyu could not produce a voice.
+And yet, at a question that on the page asked no more than that, Amyu had no voice.
 
 Life is a succession of choices.
 
-Even for an Amyu who had only just turned fourteen, that was a truth she had learned well enough as lived experience inside a short life.
+Even Amyu, only just turned fourteen, had been taught that truth thoroughly enough by what she had actually lived through in her short life.
 
-Life requires you to decide, in everything.
+Life demands a decision of you in everything.
 
-That runs from the trivia of ordinary days up to decisions that determine the shape of a life. And, size aside, a life is made entirely of decisions.
+It begins with the trivia of an ordinary day and runs all the way up to the great decisions that turn a life one way or another. But large or small, life is made of nothing but decisions.
 
-And what had just been put to Amyu Sears was the question that carried the greatest weight in the fourteen years of her life, and might well be the largest decision of it.
+And what had just been put to Amyu Sears was the question that carried the greatest weight of her fourteen years, and perhaps the greatest decision of her life.
 
-Which is to say: the boring, un-special question that had just been asked.
+That was exactly what it was: the dull question thrown at her a moment ago, with nothing much special about it.
 
-“Hey. Do you know my name?”
+“Hey, do you know my name?”
 
-The repeated question went on tightening around Amyu’s throat.
+The question, laid down a second time, tightened around Amyu’s throat.
 
-Only, the one who had asked it seemed to have no such intention. That he had repeated the question once more came out of kindness, and the consideration in that was somehow badly out of balance.
+The man who had asked it, though, seemed to intend nothing of the kind. He had repeated it out of kindness, and the consideration she could feel in that was strangely out of balance with everything else.
 
-If the questioner was the one tormenting Amyu, the questioner was also the one most concerned for her.
+If it was the questioner tormenting Amyu, it was also the questioner who was most concerned for her.
 
-He genuinely wanted nothing but the answer to the question. That much she could tell.
+He truly wanted nothing but the answer to the question. She could tell that much.
 
-Which was precisely why Amyu, with nothing to go on, had to grope for the correct option and find it in a conversation with herself.
+Which left her nothing to go on, groping after the right option, with nowhere to find it but in a conversation with herself.
 
-What answer would be the right one?
+What, then, was the correct thing to answer?
 
-Which came nearer to the questioner’s expectation—knowing, or not knowing?
+Knowing, or not knowing: which of the two suited what the questioner expected?
 
-Or if she did not know, was it better to say she did? If she did, was it better to say she did not? Amyu’s heart screamed at a two-way choice with no freedom in it.
+Or was it better to say she knew even if she did not? Better to say she did not even if she did? Amyu’s heart screamed under a choice of two that was no choice at all.
 
 “Hey. Do you. Know. My name?”
 
-As though he had grown impatient, the clauses of the repeated question were broken into finer pieces.
+As though he had grown impatient, the repeated question came broken into finer pieces.
 
-Perhaps he was worried the words were not getting through, and that worry clawed at the inside of Amyu’s chest. Honestly, she was certain of one thing: that being able to answer neither *yes* nor *no* could not possibly suit the questioner’s intent.
+Perhaps he was worried his words were not getting through; the thought clawed at Amyu’s chest. Honestly, she could be certain of one thing only: that answering neither *Yes* nor *No* could not possibly be what the questioner wanted.
 
-Saying nothing, producing no answer, making no decision, she could not end this.
+Saying nothing, producing no answer, making no decision—it could not end that way.
 
-She would not be released. Of that much there was no doubt.
+There would be no release. That much, at least, was beyond doubt.
 
-She said nothing.
+Amyu gave him nothing.
 
-Still unable to make a sound, looking back into the black eyes right in front of her, Amyu turned it over.
+Unable to make a sound, Amyu looked back into the black eyes directly in front of her and thought.
 
-Inside those black eyes, which looked empty, she could see her own haggard, terrible face.
+Inside those black eyes, which looked empty, she could see her own worn-out, terrible face.
 
-She would never have said it aloud, but she had been aware of being reasonably good-looking, and there was no trace of that left; she was only cowering, frozen, before the questioner’s power over her.
+She would never have said it aloud, but she had always known she was reasonably good to look at, and there was no trace of that left; there was only a girl cowering, frozen, before the power the questioner held over her.
 
-Amyu’s face was worn out, as though she had aged decades all at once.
+Amyu’s face was exhausted through, as though she had aged decades in a single stroke.
 
-Weak enough that the pressure of the question alone might kill her—
+So weak that the pressure of the question alone looked likely to kill her where she stood, if things went on—
 
-“Hey. Do you know my name?”
+“Hey, do you know my name?”
 
-And then, oddly, the crushing weight that suggested death gave Amyu hope instead.
+And then, without warning, the pressure that put her in mind of dying gave Amyu hope instead.
 
-Tasting an airlessness, a sensation of her chest being flattened, she was taken over by a premonition that answering the question might release her from it.
+Tasting that breathlessness, that sense of her chest being crushed, she was taken over by a premonition that answering the question might release her from it.
 
-The instant she thought so, she felt the heavy weight that had ruled her whole body thin out.
+The instant she thought it, she could feel the heavy weight that had held her whole body begin to thin away.
 
-The airlessness came from the pressure of not knowing what to answer. To be freed from that, she bit down on her fear of the original question.
+The breathlessness came from the pressure of not knowing what to answer. To be free of it, she bit down on her dread of the first question.
 
-Perhaps it was a kind of instinct of self-defense, but to the Amyu of that moment it seemed at least like a revelation from heaven. So she made her lips tremble and looked back into the black eyes again.
+It may have been a kind of instinct for self-preservation, but to Amyu in that moment it seemed at least like a revelation from heaven. So she made her lips move, trembling, and looked back into the black eyes once more.
 
-“Hey. Do you know my name?”
+“Hey, do you know my name?”
 
-Answering the question would release her from this airlessness.
+Answer the question, and be released from this suffocation.
 
-On that single thought, Amyu finally moved her spasming tongue and spun out words.
+With that one thought she finally worked her convulsing tongue and spun out a word.
 
-“N-no…”
+“N-No…”
 
-She did not know, Amyu answered, following her own heart.
+She did not know him, and she answered as her own heart told her.
 
-Setting her thinking aside from the options that had been going round and round in her head all that time, she answered the question out of a pure state of mind.
+She let go of the options that had gone circling and circling in her head all that time, and answered the question out of a pure state of mind.
 
-In fact she knew neither the name nor the face of the questioner in front of her.
+In fact she did not know the questioner in front of her—not his name, not his face.
 
-To a girl living in some out-of-the-way corner of the country, the sort of place people called the frontier, even a great affair of the Kingdom she had heard rumors of was an event happening somewhere far away.
+She lived in a remote scrap of countryside, the sort of place people call the fringes, and even the upheavals of the kingdom that reached her as rumor felt like events in some distant place.
 
-So however great a personage he was, to her he was a stranger—
+So however great a figure he might be, to her he was a stranger—
 
 “I see.”
 
-It was a short remark.
+It was a short reply.
 
-Whether what was in it was feeling or disappointment, she could not tell the two apart.
+Whether what it carried was feeling or disappointment, she could not tell the two apart.
 
-But Amyu’s decision was made. The rest was the questioner’s problem.
+But Amyu’s decision had been made. What came after it was the questioner’s problem.
 
-If life is a succession of choices and decisions, that is the same for everyone.
+If life is a succession of choices and decisions, that holds for everyone.
 
-Just as Amyu had chosen, the questioner would choose too.
+As Amyu had chosen, so the questioner would choose too.
 
-She said nothing.
+There was nothing left for her to say.
 
 Quietly, the fourteen-year-old girl waited for the questioner’s choice.
 
-Alone in the middle of a village where nobody but herself was left, she waited for the answer.
+Alone in the middle of a village where nobody but her was left now, she waited for his answer.
 
 ***
 
-“Hey, Subaru. Shouldn’t we break for lunch soon?”
+“*Hey, Subaru. Isn’t it about time for lunch?*”
 
-Natsuki Subaru stopped at the call and rubbed his own stomach.
+At the call Natsuki Subaru stopped walking and rubbed his stomach.
 
-It was already past noon, and now that she said it he did feel reasonably hungry. That he had not noticed until she said it was because he had been concentrating on walking, without a thought in his head.
+It was already past noon, and now that she said so he did feel a fair amount of hunger. He had not noticed it before she said so because he had been concentrating on walking with an empty mind.
 
-The highway went on and on and on, long enough that it demanded concentration to walk it. Thinking of what lay ahead, it was a road so absurdly long that it weighed on the spirit.
+The highway ran on and on, long enough that it took concentration to keep walking at all. Thinking of what lay ahead, it was a road so absurdly long that it weighed on him.
 
-“Still, rest is important. Sorry about that, Emilia-tan. Did I wear you out?”
+“Still, breaks matter. Sorry, Emilia-tan. Did I wear you out?”
 
-“No, I’m totally fine. I was just worried about you, since you’re the one who’s been walking the whole time. If nothing’s wrong, then that’s good…”
+“*Uh-uh, I’m perfectly fine. I was just worried about you, walking all this time. I’m glad if nothing’s wrong…*”
 
-“No, no, I was starving myself, right that second. My stomach was about to stick to my back. Phew. Close one, close one.”
+“Nah, nah, my stomach was empty too, just about. My belly and my back nearly stuck together there. Whew. Close one.”
 
-“Really? Then that was reaaally close, wasn’t it…”
+“*Really? So it was a so, so dangerous moment…*”
 
-Hearing Subaru’s answer as he clutched his stomach theatrically, the silver-haired girl—Emilia—put a hand to her mouth and laughed softly.
+Hearing Subaru’s answer, delivered with a hand clapped over his stomach in high melodrama, the silver-haired girl—Emilia—put a hand to her mouth and laughed softly.
 
-In a voice like a silver bell, the loveliest-faced girl in the world smiled. With that smile close at hand, Subaru scratched his head, and his own mouth loosened.
+In a voice like a silver bell, the girl with the loveliest face in this world smiled. With that smile close in front of him, Subaru scratched at his head, and his own lips loosened all the same.
 
 And then, from beside the pair of them—
 
-“Don’t tease Emilia so much, I suppose. However starving you are, a stomach sticking to a back is not a thing that happens, in fact.”
+“*Don’t tease Emilia so much, I suppose. However empty a stomach gets, a belly and a back cannot stick together, in fact.*”
 
 “Whoops.”
 
-Turning toward the voice, there was Beatrice with her short arms folded and a composed look on her face. At the observation from the girl in the gorgeous dress, Subaru narrowed his eyes.
+He turned toward the voice, and there stood Beatrice, short arms folded, her face composed. At the correction from the girl in the gorgeous dress, Subaru’s eyes narrowed a little.
 
-Seeing it, Beatrice sharpened her well-shaped brows and said, “What is it, I suppose.”
+Seeing it, Beatrice drew her shapely brows sharp. “*What is it, I suppose. There’s something about that face of yours, in fact. What’s the matter, I suppose.*”
 
-“That look on Subaru’s face bothers Betty somehow. What is it, in fact?”
+“It was cute, you saying ‘empty stomach.’ Say it one more time.”
 
-“You saying ‘starving’ was cute, that’s all. Say it again.”
+“*Nrrgh, in fact! Don’t latch onto strange things, I suppose!*”
 
-“Mukiiiii, in fact! Don’t catch on things in odd places, I suppose!”
+Red in the face, Beatrice snapped at Subaru’s useless banter. Watching her, Subaru and Emilia looked at each other and laughed together.
 
-Face reddening, Beatrice snapped at Subaru’s useless banter. At the sight of her, Subaru and Emilia exchanged a look and laughed together.
+Beatrice puffing her cheeks out further at that was adorable. That feeling was certainly no mistake. Nor was the fact that telling her so directly would put her out of temper.
 
-Seeing that, Beatrice puffed her cheeks out further, which was lovely. That sensation was certainly not mistaken. So was the certainty that telling her so directly would put her in a temper.
+Having confirmed as much, Subaru said, “Right,” and rolled up his sleeves.
 
-Having confirmed that, Subaru said, “Right,” and rolled up his sleeves.
+“So let’s take Emilia-tan up on her concern and make it mealtime. Today I’ll do the honors of showing off my skills. Requests?”
 
-“Then let’s take Emilia-tan’s kind suggestion and make it lunchtime. I’ll do the honors today. Requests?”
+“*Oh, then I’d like you to use mayonnaise. Look, Ram just made us a fresh batch, didn’t she?*”
 
-“Ah, then I want mayonnaise, please. Look, Ram made a fresh batch of mayonnaise, didn’t she?”
+“Yes, yes, an order from Emilia-tan and I’m delighted to! Lucky for us, thanks to Ram the stores are full. She’s finally come around to the charm of mayonnaise…”
 
-“Yes, yes, an order from Emilia-tan is a pleasure! Luckily, thanks to Ram, we’ve got plenty in reserve. She’s finally noticed the charm of mayonnaise too—”
+“*Stop saying idiotic things.*”
 
-“Stop saying stupid things.”
+“Whoa!?”
 
-“Whoa!”
+Subaru set down the pack he had been carrying and started making camp at the edge of the highway. A slender leg planted itself beside him, and a pair of pale pink eyes were looking down at his startled face.
 
-Setting down the pack he had been carrying, Subaru had started making camp at the edge of the highway. Seeing a pair of slender legs plant themselves beside him, he looked up in surprise into a pair of pale pink eyes.
+Arms folded across herself, a gallant way of standing. A girl wearing a maid’s uniform whose gaze had nothing whatsoever to do with hospitality—
 
-Arms folded across herself, a gallant stance. It was a girl in a maid’s uniform whose eyes had nothing whatever to do with hospitality—
+“A hell of a greeting, Ram. At least let me finish the sentence.”
 
-“That’s quite a greeting, Ram. At least let me finish the sentence.”
+“*Hah. Don’t make me laugh. I lent a hand with making the mayonnaise purely because I was ordered to as part of my duties. Do you imagine I’d open my heart to a condiment that’s nothing but white and sour? Ghastly.*”
 
-“Hah! Don’t make me laugh. I help make mayonnaise strictly because it is a work order. I would open my heart to a condiment that is nothing but white and sour? Repulsive.”
+“Ghastly’s going too far! And anyway, even you can’t deny the destructive power of mayonnaise on a steamed potato! Don’t tell me that taste is a lie!”
 
-“Repulsive is going too far! And anyway, even you can’t deny the destructive power of mayonnaise on a steamed potato! Don’t you dare call that flavor a lie!”
+The taste of a hot, floury, salted steamed potato with mayonnaise spread thickly into it.
 
-Fluffy salted steamed potato with mayonnaise worked generously into it.
+That sweet and forbidden taste taking over the tongue is a paradise anyone with a fondness for mayonnaise ought to taste at least once—between potato and mayonnaise there is a supreme compatibility that can never thin away.
 
-The sweet, forbidden flavor that seizes the tongue is a paradise that anyone with an appreciation of mayonnaise should taste once—between potato and mayonnaise there is a supreme compatibility that never thins.
+Remembering that splendid accord, that harmony of flavor, made Subaru’s throat work with appetite. Right beside him, Emilia’s and Beatrice’s eyes lit up; they had imagined the same taste, perhaps.
 
-Remembering that splendid harmony, that concord of taste, Subaru’s throat sounded. Right beside him, Emilia’s and Beatrice’s eyes shone, presumably having imagined the same flavor.
+“Look at the reaction from those two adorable gluttons! Can you still call mayonnaise heresy after that!”
 
-“Look at that! The reaction of those two adorable gluttons! Can you still slander mayonnaise as heresy?”
+“*…True. Barusu is right. The splendor of a steamed potato lends value even to that dubious condiment called mayonnaise.*”
 
-“…True. Barusu is right. The wonder of a steamed potato is such that it even lends value to that unidentifiable condiment, mayonnaise.”
+“That’s not it, that’s backwards! Well, it’s not a matter of backwards either, but you’re stubborn, nee-sama!”
 
-“That’s not it, that’s backwards! Well, not backwards exactly, but you’re stubborn, Nee-sama!”
+Ram would not give an inch: the great contribution was the steamed potato’s, not the mayonnaise’s.
 
-Ram would not budge from the position that the great contribution was the steamed potato’s, not the mayonnaise’s.
+Subaru’s fists trembled at the rigidity of it, and Emilia broke in between the two of them with a wry “*Now, now.*”
 
-Subaru shook a fist at that unbending stance, and Emilia broke in between them with a wry “Now, now.”
+“*Subaru, calm down. I like steamed potatoes, and I like mayonnaise, and I like the dish where you put mayonnaise on a steamed potato, both of them. And Ram just has a hard time being honest.*”
 
-“Subaru, calm down. I like steamed potatoes and I like mayonnaise and I like steamed potato with mayonnaise on it too. And Ram just can’t be honest about it.”
+“*…Emilia-sama, please stop feeling entitled to speak for what I think. The way you put it lowers my target age bracket.*”
 
-“…Emilia-sama, please stop acting as though you are speaking for Ram. The way Emilia-sama puts it lowers Ram’s target age bracket.”
+“*Eh, sorry. But, target age bracket…?*”
 
-“Eh, sorry. But target age…?”
+Emilia was baffled by Ram’s unreasonable, impenetrable way of putting things.
 
-Emilia was baffled by Ram’s unreasonable and difficult phrasing.
+What ran through the exchange between the two of them, though, was not ill feeling but a trust and affection neither could hide.
 
-But what came through in the exchange was not hostility; it was a trust and an affection neither of them could hide.
+Emilia and Ram had built an unexpectedly ideal relationship. To call it master and servant was a shade problematic, since Ram had far too little awareness of being the servant, but there was a bond between them beyond that.
 
-Emilia and Ram had built, unexpectedly, an ideal relationship. That Ram had far too little awareness of being the servant half made it subtly awkward as a master-and-servant thing, but there was a bond between them past that.
+Subaru, of all people, understood that well.
 
-Subaru of all people understood it perfectly well.
+In any case—
 
-At any rate—
+“Sorry, nee-sama, but Emilia-tan’s word takes priority over everything. That’s this party’s style. Which means today’s lunch is settled: mayonnaise all the way through!”
 
-“Sorry, Nee-sama, but Emilia-tan’s word takes precedence over everything. That’s the style of this party. Which means today’s lunch is decided: all mayonnaise, everything!”
+“*Yaaay!*”
 
-“Yaaay!”
+Emilia clapped her hands happily, and Ram sighed with distaste. Even so, she pressed it no further, which showed how thoroughly soft on Emilia she was.
 
-Emilia clapped her hands delightedly, and Ram sighed wearily. That she pressed the matter no further made it clear enough that Ram was plenty soft on Emilia too.
+Of course, Subaru being a mayoler to the bone, the menu was favoritism for the underdog.
 
-Of course Subaru was a mayonnaise fanatic to the bone, so the menu was favoritism.
+“Naturally, Beako loves mayonnaise as much as I do. You’re pleased, right?”
 
-“Naturally Beako’s like me and loves mayonnaise. Happy, aren’t you?”
+“*Betty will not deny it, in fact. But that knowing way of putting it is infuriating, I suppose. Betty’s anger will not clear up so easily, in fact. In compensation, Betty demands a delicious meal, I suppose.*”
 
-“Betty won’t deny it, I suppose. But being talked to as though you had seen through her is infuriating, in fact. This anger of Betty’s won’t be dispelled easily, I suppose. In return she requires a delicious meal, in fact.”
+“Heh-heh, as my lady commands.”
 
-“Heh heh, as my lady commands.”
+Beatrice threw out her flat chest and put in her cute order, and Subaru gave her a bow. He made sure the theatricality of it left Emilia and the others satisfied, then set about preparing the meal.
 
-Subaru bowed to Beatrice, who threw out her flat chest and put in a cute order. Seeing that theatrical business, and having confirmed that Emilia and the others looked satisfied, he set about preparing the food.
+That said, there was only so much elaboration a meal outdoors allowed. Of course, with the power of magic it was possible to make some use of fire and water, but—
 
-That said, there was only so much elaboration possible over an outdoor meal. Of course, using magic he could make some use of fire and water—
+“*Sorry, Subaru. That I can’t help you properly.*”
 
-“Sorry, Subaru. I can’t help you properly.”
+“No need to apologize. This is exactly where I get to show off my ingenuity, right? If anything, feel free to fall for me all over again when I come up with something you’d never expect.”
 
-“You don’t need to apologize. If anything, this is where I get to show off my ingenuity, right? On the contrary, feel free to fall in love with me all over again when I demonstrate unexpected creativity.”
+“*Honestly, you’re such an idiot.*”
 
-“Honestly, you’re such an idiot.”
+Subaru laughed back at Emilia’s faint smile and worked what invention he could into the meal from the ingredients he had.
 
-He laughed back at a faintly smiling Emilia, and Subaru put some flair into the meal with the ingredients he had.
+Food is the fuel of the day. He did not want to cut corners on it. He checked what was in the pack and took pains over a meal that answered as many of everyone’s requests as it could.
 
-Food is the fuel of the day. He did not want to cut corners on it. Checking the contents of the pack, Subaru took pains to prepare a meal that answered as many of everyone’s requests as possible.
+Every one of the party with him was the sort who ate a meal with obvious enjoyment.
 
-Every one of his companions was the sort who ate a meal with visible enjoyment.
+He had not thought about it much before, but having people enjoy the food you had cooked was a happy thing. For the one doing the cooking, it fed the motivation.
 
-He had not thought about it much before, but having a dish you made eaten with enjoyment is a happy thing. For the one making it, it turns into motivation.
+If something this simple was all it took, he should have told his mother his gladness more properly.
 
-If it was as easy a thing as that, he should have told his mother he was happy, properly.
+“*Hmm, hmm, hmm…*”
 
-“Hn-hn-hnnn…”
+With that thought set in a corner of his mind, Subaru’s cheeks loosened at the sight of Emilia and the others peering happily in at his hands as he cooked. He could hear humming as well. Off-key.
 
-Keeping that reflection at the back of his mind, Subaru let his cheeks loosen at the sight of Emilia and the others peering happily over his hands as he cooked. There was even humming. Out of tune.
+“*Oh my, so the cook today is Onii-san. That’s a li~ttle worrying.*”
 
-“Well, well, so onii-san is on food duty today. I’m a li~ttle worried.”
+As he went on with the preparations, Meili popped her face in. Twisting her deep blue braid around a finger, she turned on Subaru a look far too sultry for her age. Subaru returned that coquettish gaze with a suspicious one of his own.
 
-While he was preparing the meal Meili popped her face in. Toying with her own deep blue braid with a finger, she turned an eye on Subaru with a sultriness beyond her years. At that alluring look Subaru looked back at her dubiously.
+“Worrying? What do you mean, worrying? Say cheeky stuff like that and I won’t feed you.”
 
-“What do you mean, worried, worried. A cheeky kid like that doesn’t get fed.”
+“*No fai~r, that’s abuse. And besides, Onii-san, you try to soak absolutely anything in that mayonnaise stuff, don’t you? I don’t really like it very much.*”
 
-“Ehhh, that’s abuse. And onii-san tries to soak everything in that condiment, mayonnaise, doesn’t he? I don’t really li~ke that stuff.”
+“Wh-what did you say… you too… you don’t understand the charm of mayonnaise…!?”
 
-“Wh-what did you say… even you don’t understand the charm of mayonnaise…?!”
+“*Don’t make a face like it’s the end of the world.*”
 
-“Don’t make a face like it’s the end of the world.”
+Meili sighed in exasperation at Subaru’s thunderstruck face. But the shock her reply dealt him was past measuring.
 
-At Subaru’s stunned face Meili sighed in exasperation. But the shock Subaru had taken from her reply was immeasurable.
+Not the end of the world, maybe, but before he knew it he had taken a shock on the order of the end of the year.
 
-Perhaps not the end of the world, but by the time he came to, roughly the end of the year.
+“*Even so, you are receiving it rather too grandly. Lady Meili is only saying that she cannot keep pace with your habit of pairing mayonnaise with any ingredient whatsoever.*”
 
-“Even so, you are taking it a shade too grandly. Lady Meili is only saying she cannot keep step with your attitude of pairing every ingredient with mayonnaise.”
+“Mm…”
 
-“Nn…”
+The one who covered for Meili, who had shown herself a refuser of mayonnaise, was a handsome man whose very walk seemed elegant: Julius.
 
-The one who backed up Meili’s stated rejection of mayonnaise was Julius, a fine figure of a man whose very walk seemed graceful.
+Coming toward them, Julius gave Subaru a slight smile.
 
-Coming over, Julius gave Subaru a small smile.
+“*I will add that I am of Lady Meili’s opinion. Mayonnaise itself is not so bad a thing, but if it is put beside everything, the first impression of it fades. Do restrain yourself.*”
 
-“I will add that I agree with Lady Meili. Mayonnaise itself is not so bad a thing, but if it accompanies everything, the initial impact fades. Do restrain yourself.”
+“You’re a nagging bastard, aren’t you. This is a matter between me and Meili, so there’s really no need for you to go out of your way and stick your mouth in.”
 
-“You’re a nagging bastard, aren’t you. That was between me and Meili, so there’s no need for you to stick your oar in, thank you.”
+“*Maintaining a sound environment within a group is also a role that falls to a member of it, is it not? To overlook a seed of discord, and to have it bud and then flower, would be a thing one could never regret enough. To offer counsel before matters come to that I take to be my duty. Or do you receive it otherwise?*”
 
-“Maintaining a healthy environment within a group is also part of one’s role as a member of it. If I overlook a seed of discord and it becomes a bud and then flowers, no amount of regret would be enough. To advise before it comes to that is my duty, as I understand it.”
+“Whatever I say, you’ve got something to say back, you!”
 
-“You’ve always got an answer for everything, you!”
+Julius poked at Subaru’s shallow thinking with one roundabout phrase after another. On the point of being talked down by the way he spoke and acted, Subaru roughened his voice in irritation.
 
-Julius poked at Subaru’s shallowness with circumlocution every time. Nearly talked into a corner by his conduct, Subaru raised his voice irritably.
-
-And Emilia, who had been listening to the exchange, began to laugh softly.
+And Emilia, listening to the exchange between the two of them, began to laugh, “*Hee-hee,*” and—
 
 “Emilia-tan?”
 
-“Subaru and Julius are reaaally good friends, same as ever.”
+“*You and Julius are so, so close, just like always.*”
 
-At Emilia’s look, fixed on something she found endearing, Subaru’s shoulders slumped. Julius, in the same position, touched his own bangs and closed one eye.
+Under Emilia’s gaze, watching them as though the sight warmed her, Subaru’s shoulders sagged. Julius, in the same position, touched his own bangs and closed one eye.
 
-At this one moment Subaru’s and Julius’s opinions appeared to coincide, and between that opinion and how Emilia received it there seemed to be a considerable gap.
+At this one moment Subaru’s and Julius’s opinions seemed to be in agreement, though there looked to be a considerable gap between that opinion and the way Emilia received it.
 
-To her jewel-like violet eyes, the exchange between Subaru and Julius apparently looked like a scene of the best of friends.
+To her jewel-like violet eyes, the exchange the two of them had just had apparently looked like a scene of the best of friends.
 
-“Listen, Emilia-tan. I say this all the time, but that’s—”
+“Look, Emilia-tan. I say this all the time, but that’s…”
 
-“That’s?”
+“*That’s?*”
 
-That was, whatever else, a very great misunderstanding.
+That was, by any measure, a great misunderstanding.
 
-Subaru went to explain it to a tilt-headed Emilia—
+Subaru started to explain as much to Emilia, who tilted her head—
 
 “That’s…”
 
-She said nothing.
+Emilia waited on a sentence that did not arrive.
 
-The words of explanation he had gone to continue clogged, and Subaru’s tongue stiffened.
+The words of explanation he had meant to go on with jammed short, and Subaru’s tongue went stiff.
 
-At once, Emilia, smiling and tilting her head in front of him, stopped moving. No—it was not only Emilia who had stopped.
+At once, Emilia, smiling in front of him with her head tilted, stopped moving. No—Emilia was not the only one who had stopped.
 
-All around the cooking Subaru, the people who had been talking amiably until that instant stopped dead exactly as they had been an instant before, every one of them completely rigid.
+All around Subaru at his cooking, everyone who had been talking so amiably until a second ago had halted exactly in the state they had been in, every one of them entirely rigid.
 
-As though the world had stopped time for him and was waiting for Subaru’s next reaction.
+As though the world had stopped time for Subaru’s sake, waiting for his next response.
 
-But that this was not so was told him by the sound of the wind, the smell of the grass, the water coming to a boil.
+But that it had not was something the sound of the wind told him, and the smell of grass and trees, and the water coming to a boil.
 
 The world had not stopped. Only Emilia and the others had stopped.
 
-As though waiting for Subaru’s image of them, his attempt to reproduce them, to catch up.
+As though they were waiting for Subaru’s image of them, his attempt to reproduce them, to catch up.
 
 Only Emilia and the others, stopped—
 
-“Master-samaaa! I zipped on ahead and had a look, all the way up the road!”
+“Master-sama~! I gave everything up ahead a good look-over~!”
 
-He said nothing.
+Whatever Subaru had been about to say did not resume.
 
-Something foreign broke into that stilled, silent world.
+Into that stopped, silent world, something foreign came breaking in.
 
-Seated on a large rock, tending the fire, Subaru had a figure come flying in front of him in a bounding leap.
+A figure sprang up and came flying hard at Subaru where he sat on a large rock, tending the fire.
 
-“Shaula, back on the scene! Master-sama, praise me and hug me and love me!”
+“Shaula, back in style! Master-sama, praise me and hold me and love me!”
 
-The one who turned a beaming smile on Subaru as she said it was a tall woman with a beautiful face.
+The one who said it, turning a full-faced smile on Subaru, was a tall woman with a beautiful face.
 
-Long brown hair gathered into one tail, and a great deal of healthy white skin on display. Showing off a body richly endowed with feminine substance without the least reserve, she—Shaula—wore an unclouded grin.
+Her long brown hair was gathered into a single tail, and a great deal of healthy white skin was on show. Flaunting a body rich with feminine flesh without the least reserve, she—Shaula—wore a carefree smile.
 
-He said nothing.
+Her welcome met nothing at all.
 
-But Subaru’s response to this full-frontal outpouring of goodwill was poor. Which stood to reason: the spot she had come flying into was where Emilia had been smiling an instant before.
+Subaru’s response to that wholehearted outpouring of goodwill was poor, and no wonder: the place she had come flying into was where Emilia had been smiling a moment before.
 
-Her noisy, boisterous leap had scattered Emilia to nothing, and blown away the rest of the frozen company with her. At that fact Subaru drew his brows together.
+Her leap, noisy and extravagant, had scattered Emilia and blown away the rest of the frozen company along with her. Subaru’s brows drew together at the fact.
 
-“Uh, huh? Wh-what’s wrong, Master-sama? Did I go and do something again?”
+“Uh, huh? Wh-what’s the matter, Master-sama? Did I maybe go and do something again?”
 
 “…No, it’s nothing. Don’t worry about it. It isn’t your fault.”
 
-“Really? Then I won’t worry! Ah, more to the point, Master-sama, you’re making food, that’s the best! I was starving!”
+“Is that so? Then I won’t worry! Oh, never mind that, Master-sama, I’m so glad you’re getting food ready! I was starving~”
 
-For an instant Shaula’s face had clouded at Subaru’s expression, but she took his cover story at face value immediately and clung to Subaru’s arm with the earlier worry wiped off her face.
+Shaula’s face had begun to cloud over for an instant at Subaru’s expression, but she took his excuse at face value at once and clung to his arm, the worry of a moment ago wiped off her face.
 
-Feeling the ferocious softness of Shaula’s body pressed against his elbow and shoulder, Subaru nonetheless shook her off flatly with a “Right, get off.”
+Feeling Shaula’s body pressed against him, that ferocious softness at his elbow and his shoulder, Subaru shook it off flatly all the same with a “Bah, let go.”
 
-“Ahh! Master-sama, you’re so mean… but I won’t be discouraged. I’ll keep pushing hard just like this and shoot straight at Master-sama’s heart and dirty mind and manly pride.”
+“Ahn! Master-sama, you’re so mean… but I won’t be discouraged. I’ll keep pressing the attack at this rate and take aim at Master-sama’s heart, and his ulterior motives, and his man’s heart.”
 
-“That all sounds like it’s on the same center line… Also, don’t grab the arm of a man who’s cooking. What if I cut myself or get burned?”
+“Those targets all sound like they’re on the centerline… And don’t grab the arm of a man who’s cooking. What if I cut my hand or burned myself?”
 
-“Then I’ll lick the affected area gently! I’ll lick it and lick it all day and never let go!”
+“Then I’ll lick the sore place better for you! I’ll lick and lick and never let go, day and night!”
 
-“It’d go all soggy…”
+“That’d just get everything soggy…”
 
-Both hands up, Shaula asserted it with something less like momentum than momentum alone. At her manner Subaru’s shoulders dropped, and he laughed weakly.
+Shaula flung both hands up and made her case, not so much with momentum as with nothing but momentum. Subaru’s shoulders sagged at her manner, and he laughed weakly.
 
-Seeing it, Shaula raised her eyebrows with a “Hey, hey!”
+Seeing it, Shaula raised her eyebrows. “Oho!”
 
-“Did you just laugh, Master-sama? Was there something funny?”
+“Master-sama, did you just laugh? Was there something funny?”
 
-“You were the funny thing. You.”
+“The funny one was you. You.”
 
-“Eh, is that—a proposal?”
+“Eh, so that’s a proposal…?”
 
-“It is not!”
+“It is not!?”
 
-He did not know how the conversation had leapt so far, but Subaru fired off a forehead flick loaded with protest and denial at a Shaula who had colored and gone fidgety.
+He had no idea how the conversation had leaped so far, but Subaru fired off a finger-flick at the forehead of a blushing, fidgeting Shaula, with protest and denial packed into it.
 
-Taking it, Shaula groaned “Ow-w,” and said:
+Taking it, Shaula groaned, “Owww~”
 
-“But, but, ‘you’re a funny woman’ is the royal road of exchanges where a man and a woman fall in love! What comes after that has to be ‘be my woman’!”
+“Because, because, ‘You’re an interesting woman’—isn’t that the royal road of a man and a woman falling in love! And the only thing that can come after it is ‘Be my woman’!”
 
-“Where does your lopsided knowledge actually come from? That’s a pattern so worn out you barely see it back home anymore…”
+“Where does that skewed knowledge of yours really get broadcast from? A pattern that worn out is barely even used back home anymore…”
 
-There had probably been no shortage of male characters in shoujo manga or otome games who could work a first-meeting event like that, but whether it still passed muster now, Subaru had no idea.
+In shōjo manga and in games for women there might well have been no shortage of male characters who could work a first-meeting event like that, but whether it still went over now, Subaru did not know.
 
-At any rate, he had not found Shaula funny in order to chat her up.
+In any case, he had not found Shaula amusing in order to woo her.
 
-Only that Shaula’s reactions were, to Subaru—
+It was only that, for Subaru, her reactions were—
 
-“What you say is unpredictable. It’s refreshing.”
+“—The things you say are impossible to predict. It’s refreshing.”
 
-She said nothing.
+The compliment left Shaula without a word.
 
-“So talking to you is… not bad. That much I’m sure of.”
+“So talking with you is, what… not bad. That much is certain.”
 
-He would not say that talking to anyone but Shaula was actively painful.
+He was not going to say that talking with anyone but Shaula was painful in particular.
 
-Only that when he talked to anyone but Shaula, Subaru was naturally and frequently made conscious of his own shortfall, and that was painful.
+Only that talking with anyone but Shaula naturally made Subaru aware, over and over, of how far short he fell, and that was painful.
 
 It was nobody’s fault. The one at fault was always himself.
 
-“The one at fault is always me. So—”
+“The one at fault is always me. So…”
 
-“So this time it really is a proposal?!”
+“So this time it really is a proposal!?”
 
 “I told you it isn’t!”
 
-The atmosphere for a serious conversation lasted about a second, and at the shouting Subaru, Shaula detonated her discontent. She flailed her arms and legs with an “Ehhh.”
+The atmosphere for a serious conversation lasted only seconds, and Shaula’s dissatisfaction exploded at the shouting Subaru. Flailing her arms and legs with an “Eeeh~,” she said,
 
-“But, but—the development where somebody blows a fresh wind into your boring grey days, that really is the royal road of royal roads, isn’t it?”
+“But, but, the development where somebody blows a fresh wind into a stretch of dull, gray time and it turns out to be you—that’s the royal road of royal roads, isn’t it~”
 
-“No, seriously, where is the spring of that lopsided knowledge of yours…”
+“No, look, where exactly is that spring of skewed knowledge of yours welling up from…”
 
-He had meant it as a fairly serious conversation, and Shaula had broken the back of it entirely, so Subaru gave up.
+What he had meant as a fairly serious conversation had its back thoroughly broken by Shaula, and Subaru gave up.
 
-Letting his cheeks slacken vaguely, Subaru concentrated on the cooking.
+Cheeks vaguely slack, Subaru concentrated on the cooking.
 
-At Subaru’s hands as he cooked at the side of the highway, the meal being prepared was for two.
+At Subaru’s hands, cooking beside the highway, the food prepared came to two portions.
 
-Two portions, for Subaru and Shaula. There was none for Emilia or Beatrice, none for Ram or Meili or Julius, with whom he had been enjoying a conversation right up to that moment.
+Two portions, for Subaru and Shaula—there was none for Emilia or Beatrice, for Ram or Meili or Julius, who were supposed to have enjoyed the conversation up to now.
 
-Recognizing that fact again, Subaru’s chest went horribly hollow and complained of pain.
+Recognizing that fact again, Subaru’s chest went horribly hollow, and complained of the pain.
+
 ***
 
 Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
-Being made to understand, over and over, that you are an incomplete thing wears at the nerves.
-
-Merely imagining it makes the unhealthiness of the mentality obvious, and actually being placed in that environment lets you taste the sensation of a soul abrading, vividly.
-
-Put plainly, that was exactly the state of Natsuki Subaru’s mind.
+To be made to understand, over and over, that you are an incomplete thing wears the nerves away. Merely imagining it is plainly not a healthy state of mind, and set down inside those circumstances for real, you get to taste, vividly, the sensation of a soul being worn thin. Put plainly, that was exactly where Natsuki Subaru’s heart stood now.
 
 “Master-sama, Master-sama, where are we going next?”
 
 “Let’s see…”
 
-In high spirits, Shaula walked beside Subaru, humming.
+Shaula walked at his side in high spirits, humming to herself. Her question lifted his eyes, and Subaru thought about it while he looked off down the highway.
 
-At her question he raised his eyes and thought, looking up the highway.
+“*For now, west would be the thing to do. You’re aiming for somewhere people live, aren’t you? If you’d rather get further away from people, turn right around and throw yourself into the Great Waterfall.*”
 
-“Heading west would be best for now. You’re aiming for somewhere people live, aren’t you? If you want to get away from people, turn around and charge into the Great Waterfall.”
+“Nee-sama makes some incredible suggestions… I’ll take the sentiment and leave the rest.”
 
-“Nee-sama comes up with some outrageous suggestions… I’ll accept the thought and leave the rest.”
+Honest advice with poison folded into it—that was Ram’s way of saying a thing. Keeping it in mind, Subaru followed the advice and settled on west as his policy.
 
-That she folded poison in with the honest advice was very like Ram. Keeping it in mind, Subaru followed the counsel and settled on west as the policy.
+“I’m heading west from here. …But what about you?”
 
-“I’m heading west as I am. …But what are you going to do?”
+“Huh? Obviously I’m sticking to Master-sama like glue. We were apart for ages and ages, so I can’t stand being away from Master-sama for even one more second. From good-morning to good-morning, Shaula watches over your life—please take good care of her!”
 
-“Eh? Obviously I’m sticking to Master-sama like glue. We were apart for ages and ages, so I can’t stand being away from Master-sama for a single second. Please take good care of Shaula, who watches over your life from good morning to good morning.”
+“Good-morning to good-morning… that’s terrifying! That’s the whole day!”
 
-“From good morning to good morning… scary! That’s all day!”
+“Every day and every night, too.”
 
-“And every day and every night, too.”
+Shuddering at a fairly harrowing announcement of stalking, Subaru looked down with a difficult face. Honestly, being on the road in Shaula’s company was a strange feeling. Subaru, carrying a gloomy, furtive guilt, and Shaula, unrestrained and utterly open. As a combination the plus and minus of their moods might balance out, and whatever the case for Subaru, who was saved more than a little by the way she talked and behaved, he could not see what benefit there was in it for Shaula’s side.
 
-Shuddering at what was a fairly savage stalking notice, Subaru looked down with a difficult expression.
+“That Master-sama is Master-sama—that’s the number one thing for me.”
 
-Honestly, the situation of walking along in Shaula’s company was a strange sensation.
+“…Honestly, I don’t get it. You seriously gonna follow me the whole way?”
 
-A Subaru carrying a gloomy, blackened guilt, and a Shaula who behaved without restraint or reserve. As a combination, the plus and minus of their energy levels perhaps balanced out; but leaving aside Subaru, who was in no small part rescued by Shaula’s manner, he could not see any benefit in it for Shaula.
+“Of course! Till death do us part, that’s the one! Love raised on all the time we couldn’t meet doesn’t wither over something like this~. No matter what happens, I’m never leaving Master-sama’s side. I’ll bear you enough kids for a baseball team, too.”
 
-“Master-sama being Master-sama—that’s the number one thing for me.”
+“That’s one hell of a fastball you’re throwing, you…”
 
-“…Honestly, I don’t get it. Are you seriously going to follow me the whole way?”
+Shaula threw out her ample chest and looked at him with sparkling eyes. Blocking that gaze with his palm, Subaru sighed, and what was inside him was a strange, complicated thing. He did not really know whether this direct way Shaula had of talking and acting should be called courtship, but it was not as though Subaru, as a man, took no pleasure in it. Set her eccentric words and deeds to one side, and Shaula was a beauty, and attractive with it.
 
-“Of course! Till death do us part, that sort of thing! A love raised by time apart can’t be withered by anything on this scale. From here on, whatever happens, I’m never leaving Master-sama’s side. I’ll even bear enough children for a baseball team.”
+Subaru left the thought unanswered.
 
-“You throw one hell of a fastball…”
+But Natsuki Subaru’s heart was not shaken by that temptation of Shaula’s. Emotions like that, human ones, were permitted only to proper human beings. Which came down to this: it was a qualification he could never reach, not as he was now.
 
-Throwing out that generous chest, Shaula looked at him with sparkling eyes. Blocking that gaze with his palm, Subaru sighed, and what was inside him was strange and complicated.
+“*I think Subaru should be a little bit kinder to Shaula. She’s trying so hard, and it’s mean.*”
 
-Whether this direct manner of Shaula’s could properly be called courtship he was not sure, but it was not as though Subaru, as a man, took no pleasure in it.
+Into that hesitation of Subaru’s, a voice like a silver bell cut without warning. A glance to the side, and Emilia was there, peering up into his face. At that cute, sulking look, Subaru shut one eye.
 
-Setting her eccentric conduct aside, Shaula was beautiful, and attractive.
+“…Emilia-tan says that, but it’s a pretty cruel thing to say, y’know? When you know how I felt about Emilia-tan.”
 
-He said nothing.
-
-But Natsuki Subaru’s heart was not moved by Shaula’s temptation.
-
-Because emotions that human are permitted only to a proper human being. In short, they were a qualification that would never reach the man he was now.
-
-“I think Subaru should be a little kinder to Shaula. She’s trying so hard, and it’s mean.”
-
-A voice like a silver bell cut suddenly into Subaru’s hesitation. Glancing sideways, he saw Emilia peering into his face.
-
-At that cutely sulky expression Subaru closed one eye.
-
-“…Emilia-tan says that, but that’s fairly cruel, you know? When you know how I used to feel about you.”
-
-“Nn… I suppose. I suppose so. I’m sorry. Of course I’m lonely too, but I think it’s no good moping forever. Because—”
+“*Mm… you think so? Maybe so. I’m sorry. Of course I’m lonely too, but I think it’s no good to stay miserable forever. Because.*”
 
 “Because?”
 
-“Because I’m already—”
+“*Because I’m already—*”
 
-Narrowing those violet eyes, Emilia went to continue. Subaru immediately wanted to cut her off, not to hear it, and that was a difficult thing.
+Narrowing her violet eyes, Emilia went to carry the words further. Subaru’s immediate impulse was to cut her off, not wanting to hear it, but that was a hard thing to do. Refusing to listen to what Emilia said was harder than cutting off the word of God.
 
-Not listening to these words of Emilia’s was harder than cutting off the word of God.
+And yet.
 
-However—
+“Whoa.”
 
-“Whoops.”
-
-Cutting her off himself might be impossible, but being cut off by an external cause was permitted.
-
-Catching the noise closing from behind him, Subaru took his attention off Emilia and stepped aside to the edge of the highway. The approaching sound of wheels announced a dragon carriage on the move.
-
-He pulled Shaula’s arm at once and got the two of them out of its path.
+Interrupting her of his own will was impossible, but being interrupted by some outside factor was allowed. Catching a noise closing on him from behind, Subaru took his attention off Emilia and yielded the road, moving to the side of the highway. The wheels coming up announced a dragon carriage on the move. He pulled Shaula’s arm on reflex and got them both clear of its path.
 
 “Ohh, Master-sama, so forceful…”
 
 “Get off.”
 
-Shaula, taking the pulled arm as her cue, came in to cling, and Subaru dodged elegantly. Dodged, Shaula collided bodily with a tree at the side of the highway and let out a squawk.
-
-Leaving Shaula there with a reddening nose, Subaru waited for the dragon carriage to go past and made to step back onto the highway—
+Taking the pulled arm as permission, Shaula flung herself at him, and Subaru dodged with style. Dodged, she went bodily into a tree along the roadside and let out a shriek of “Gyafun!” Leaving her there with her banged nose reddening, Subaru waited for the carriage to pass and started back onto the highway—
 
 “Hm?”
 
-Up ahead, the carriage that had overtaken them came noisily to a stop.
+Up ahead, the carriage that had overtaken them came noisily to a stop. It did not look like trouble with the vehicle, and if it was not that, nothing came to mind as the cause except Subaru and Shaula themselves. The sun was still high, but the road was empty of people. Wondering for an instant whether they had run into bandits, Subaru’s guard went up.
 
-It did not look like trouble with the vehicle. In which case he could think of no cause for the stop other than themselves.
+“Might you be Natsuki Subaru-san?”
 
-The sun was still high, but this was a road with nobody on it. For an instant Subaru’s guard went up, in case they had run into bandits.
+That guard scattered again at once at the call from the person climbing down off the carriage’s driver’s seat. Hearing his name, Subaru let the wariness go, and what came toward him was the tall young man who ought to have been sitting up at the reins. Gray hair gathered into a single tie, of an age not much different from Subaru’s own. His gentle features made him look slight, but his build was solidly put together, unexpectedly so. Not the air of a man engaged in heavy labor, and yet perhaps not a trade with no connection to it either.
 
-“Excuse me—might you be Natsuki Subaru-san?”
+First impressions aside, what mattered to Subaru was that this young man recognized him and had called him by name.
 
-But that guard dispersed quickly at the call from the person who had climbed down from the driver’s box.
+“Ah, it really is you, Natsuki-san. It’s been a long time.”
 
-Having his name said, Subaru let his guard drop, and the one coming toward him was the tall young man who ought to have been sitting on that box.
+“Uh, um…”
 
-Grey hair gathered into one tail, and about the same age as Subaru.
+There was a slight distance in it, and still the young man spoke to him with the unmistakable air of an acquaintance. Hesitating over what to answer, Subaru let his eyes travel around him. Meeting them, Emilia and Beatrice and the rest shook their heads, telling him they had no idea who this was. If that was where Emilia and the others stood, Subaru was out of options, but he balked at putting on a knowing mouth and starting a knowing conversation. That was one of Subaru’s specialties, and for various reasons he did not want to use it now.
 
-His soft features made him look fine in the line, but his build was in fact reasonably solid. Not the atmosphere of a man engaged in heavy labor, though not the atmosphere of a man unconnected to it either.
+Seeing Subaru floundering in that state of mind, the young man drew his well-shaped brows together.
 
-Those first impressions aside, what mattered to Subaru was that this young man recognized him, and had said his name.
+“Oh—don’t tell me you’ve forgotten? It’s me, Regin Suwen… my elder brother, Otto Suwen, is in your care. We met once before, in the village.”
 
-“Ah, it is you after all, Natsuki-san. It’s been a while.”
+“Regin… oh, that Otto’s—!”
 
-“Ah, er…”
+“‘That Otto,’ you say. You make him sound like someone else’s business.”
 
-There was some distance in it, and still the young man spoke in a manner that made him unmistakably an acquaintance. Hesitating over how to respond, Subaru let his eyes travel over his surroundings.
+The young man—Regin—gave a wry smile at the unnatural phrasing, and in front of him Subaru clapped his hands as though it had all come clear. Unluckily he had no memory of Regin’s face, but Otto he knew. Now that it was said, Regin’s features and Otto’s did share a great many marks. That the two were brothers, and that Regin was an acquaintance of Subaru’s, were beyond doubt.
 
-Under that look, Emilia and Beatrice and the others shook their heads, telling Subaru they had no idea who he was. If even they were at a loss, Subaru had no cards left, and starting a knowing conversation in a knowing tone was something he balked at.
+“Sorry, sorry. My head’s a bit crowded with things at the moment. The name just wouldn’t come out on the spot—something like that.”
 
-It was his special skill, but for various reasons he did not want to do it now.
+“No, you must be a busy man, it can’t be helped. Even out here in the back country, news of the Royal Selection reaches my ears. …My brother isn’t causing you any trouble, is he?”
 
-Seeing Subaru dither in that state of mind, the young man drew his well-shaped brows together.
+“*Otto-kun, trouble? What an idea. Every one of us has been helped with all sorts of things thanks to Otto-kun.*”
 
-“Oh—have you forgotten me? It’s me, Regin Suwen. My brother, Otto Suwen, is in your care. We met once before, in the village.”
+“Yeah. The whole camp owes Otto a lot… is the situation. From what I hear, without him a lot more things would be rattling loose all over.”
 
-“Regin—ah, that Otto’s!”
+“Is that… so. Then that’s fine…”
 
-“Put like that, ‘that Otto,’ you make it sound like somebody else’s business.”
+Regin, who had been vaguely apologetic about it, seemed a little relieved to be told how his brother was doing. Then he looked from Subaru to Shaula, standing a short way off, and back again.
 
-Smiling wryly at the unnatural turn of phrase, Subaru clapped his hands in front of the young man—Regin—as though it had all come together. Unfortunately he had no recollection of Regin’s appearance, but he knew of Otto.
+“Still—what is Natsuki-san doing out in a place like this? Walking the highway without even a dragon carriage must be quite the labor…”
 
-Now that it was said, yes: Regin’s and Otto’s faces had a great deal in common. There was no doubt they were brothers, and none that he was an acquaintance of Subaru’s.
+“Ah, your opinion is entirely correct, and I’d use a carriage if I could, but circumstances make it difficult. And as for what I’m doing…”
 
-“Sorry, sorry. Things are a bit crowded in my head at the moment. The name just didn’t come out, sort of thing.”
+He broke off there and thought for a moment. Then he found the right words for it.
 
-“No, you must be a busy man; it can’t be helped. Even my ears, out in the sticks, have heard about the Royal Selection. …My brother isn’t being a nuisance, is he?”
-
-“Otto-kun, a nuisance? What a thing to say. All of us have been helped with all sorts of things thanks to Otto-kun.”
-
-“That’s right. The camp as a whole owes Otto a lot… is the situation. From what I hear, if he weren’t there, a lot more of it would be falling apart.”
-
-“Is that so. Well, if so, that’s good…”
-
-Regin had been faintly apologetic throughout, but he seemed slightly relieved to hear news of his brother. Then he looked from Subaru to Shaula, standing a little apart, and back.
-
-“Still—what are you doing out here, Natsuki-san? Walking the highway without even a carriage seems a rather punishing business…”
-
-“Ah, that opinion’s entirely fair; I’d like to use a carriage too, if I could, but circumstances make it difficult. And as for what I’m doing…”
-
-Subaru broke off there and thought for a moment.
-
-Then, finding the right words:
-
-“Right now I’m re-examining myself. A journey of self-discovery, that sort of thing.”
+“Right now I’m in the middle of taking a hard look at myself… *a journey of self-discovery*, you could call it.”
 
 “A journey of self-discovery?”
 
-“Yeah, that’s it. A journey of self-discovery… ha, hahaha.”
+“Yeah, that’s right. A journey of self-discovery… kuh, hahaha.”
 
-His own words struck him as funny, and Subaru laughed in spite of himself.
+His own words struck him as funny, and Subaru laughed in spite of himself. Self-discovery was a word that came attached to young people, but was there any other word so exactly right for Subaru as he was now? Once he thought that, he could not stop finding it funny.
 
-Self-discovery is a phrase that comes with being young, but was there any phrase in existence more apt for Subaru as he was now? Thinking so, he could not help finding it funny.
+Something in the way Subaru was behaving seemed off to Regin, and he made a show of concern with an “Are you all right?”
 
-Regin apparently felt something off about Subaru’s manner, because he showed concern with a “Are you all right?”
+“You really are unwell somewhere, aren’t you? That is precisely why I was slow to recognize Natsuki-san for a moment—you look so changed from before…”
 
-“There is something wrong with you physically, isn’t there? That’s exactly why I was slow to recognize you for a moment. You’ve changed a great deal since before…”
+“My health’s fine, that’s the truth. If we’re talking mood, one step short of the worst, maybe. But holding at that step is thanks to Regin. It was a relief to run into you here.”
 
-“My health is fine, honestly. If we’re talking about my mood, one step short of the worst. But that I managed to stop before that step is thanks to you, Regin. Meeting you here has been a relief.”
+Cutting Regin’s words off, Subaru bowed deeply and expressed his gratitude. Watching him hold that posture, Regin only grew more bewildered. Still, the attitude seemed to have convinced him that the Subaru in front of him was in no ordinary state. Regin set his face in resolve, called Subaru by name—“Natsuki-san”—and went on.
 
-Cutting Regin off, Subaru bowed deeply and expressed his gratitude. Seeing that posture of Subaru’s, Regin’s bafflement only deepened.
-
-But the attitude apparently convinced him that the Subaru in front of him was in an extraordinary state. Regin put on a resolved expression, said, “Natsuki-san,” and went on.
-
-“I don’t quite grasp the situation, but for the moment, please come to the village. Let’s talk in detail at my surgery. You need rest.”
+“I can’t quite swallow the situation, but for now, please come as far as the village. We can talk it over properly at my clinic. You need rest.”
 
 “You talk like a doctor.”
 
 “My patients are earth dragons and livestock, but I am a doctor. Have you forgotten that too?”
 
-“Forgotten. Ah, that’s right. Forgotten, is it.”
+“Forgot. Ah, that’s right. Forgot, huh.”
 
 “Natsuki-san?”
 
-If it had been merely forgetting, Natsuki Subaru would not have had to taste an isolation of this order.
+If it were only a matter of having forgotten, Natsuki Subaru would have been spared tasting this much separation from everything. But the sensation that tormented Natsuki Subaru was not even so mild a thing as forgetting.
 
-But the sensation that tormented Natsuki Subaru was not anything so gentle as forgetting.
+“Your village is up ahead? And I’ve stopped there before?”
 
-“Your village is up ahead, then? And I’ve been there before?”
+“Y-yes, of course. Some while ago, when there was a bit of a problem, you came with my brother and one other person…”
 
-“Y-yes, of course. Before, when there was a spot of trouble, you came with my brother and one other person—”
+“Got it. Thanks.”
 
-“Understood. Thanks.”
-
-He had, broadly, been able to hear what he wanted to hear.
-
-Turning to face a Regin taken aback by that remark of Subaru’s, he went on.
+He had been able to hear, roughly, what he wanted to hear. Regin was taken aback by that, and Subaru turned to face him and went on.
 
 “You talk exactly like your brother.”
 
-“Eh?”
+“What?”
 
-“If you’re this good a guy, then your brother must be a good guy too.”
+“You’re this good a guy. Your brother’s got to be a good guy too.”
 
-Which made the prospect of *meeting him again for the first time* frightening.
-
-Because there would never be any looking forward to it.
+Which made the thought of *reuniting for the first time* with him, later on, a frightening one. Because there would never be any looking forward to it, waiting for it gladly.
 
 “Shaula.”
 
 “Yes, what is it, Master-sama?”
 
-“Don’t make it hurt.”
+“Don’t make him suffer.”
 
-It was a short call and did not convey much.
-
-But as though only that much had carried the intent, Shaula nodded with an “Alrighty-hup!”
+It was short, and it explained nothing. But as though that alone were enough for her to catch his meaning, Shaula nodded with an “Alla-hora-sassa~.”
 
 And then—
 
 “Sorry.”
 
-Subaru apologized, in one word, to the Regin in front of him.
+One word, Subaru’s apology to the Regin in front of him. The true intent of this apology was far clearer than the vague one earlier. But its correct meaning was not something Regin would ever understand. Because faster than understanding, Regin’s head was swallowed in light and evaporated.
 
-The true meaning of this apology was far clearer than the vague one of a moment ago. But Regin would never understand its correct meaning.
+Regin’s answer never came.
 
-Because before understanding could arrive, Regin’s head had been swallowed by light and vaporized.
+Without so much as a groan of pain, the headless body went down onto the highway with a thud. Terrific heat had seared the wound; from the cut of the neck not even blood tried to flow. To praise a method of killing as deft was ethically the wrong thing to do, but the blow was polished enough to make a man want to call it that in spite of himself.
 
-He said nothing.
+“However many times I see it, it’s a masterpiece.”
 
-Without so much as a groan, the headless body of Regin fell to the highway. A tremendous heat had cauterized the wound, and not even blood tried to run from the cross-section of the neck.
+“Four hundred years with nothing much to do, sniping Witchbeasts you could see off in the distance from the top of the tower, day after day after day—that’s the technique I polished. Looking back, they were gray days you’d never think belonged to a maiden of marriageable age.”
 
-To praise a method of killing as clean is ethically wrong, but it was a stroke refined enough to make you want to say it.
+“You’ve lived four hundred years and you’re a maiden of marriageable age…?”
 
-“Impressive however many times I see it.”
+With no feeling at all for the carnage in front of him, Subaru tilted his head at Shaula’s words. Then he dragged Regin’s headless corpse over and started toward the carriage that had lost its master. But when it noticed them coming, the earth dragon set off running at once, about to leave the two of them behind on the highway. In that instant a white light shot past just beside Subaru, punched through the carriage bed, and drove on into the body of the earth dragon that had been pulling it, burning the organs, piercing the head, taking the life.
 
-“Four hundred years with nothing much to do, sniping mabeasts I could see in the distance from the top of the tower, day after day; that polished the technique. Thinking about it now, those were some grey days for a maiden in the flower of her youth.”
+Deft, and a blow he had not wanted her to make.
 
-“Four hundred years old and a maiden in the flower of her youth…?”
+“…Hey.”
 
-Unmoved by the atrocity in front of him, Subaru tilted his head at Shaula’s words. Then he dragged Regin’s headless corpse and approached the dragon carriage that had lost its master.
+“I-I didn’t mean anything by it! It was self-defense! That was the result of me digging in and trying to stop it my own way! I just couldn’t shake the killing machine habits for a second, that’s all!”
 
-But as they approached, the earth dragon set off at once, about to leave Subaru and the rest standing on the highway.
+“I’m not angry. I’m not angry, but that’s another dragon carriage we’ve failed to get hold of, isn’t it. When exactly does our method of travel evolve past walking…”
 
-In that instant a white light shot past just beside Subaru, punched through the carriage’s bed, and drove on into the body of the earth dragon pulling it, burning its organs and running through its head and taking its life.
+At this rate, having Shaula along meant no luck whatsoever where earth dragons were concerned. Thanks to which, for as long as she was his companion, Subaru was forced to go endlessly on foot.
 
-Clean, but a stroke he would rather she had not made.
+“Li-i-ike I keep telling you. It doesn’t have to be an emergency, I’ll carry Master-sama on my back any time~. And if your hands happen to land somewhere strange while I do, I’ll call it an accident and not mind at all! How about it!?”
 
-“…Oi.”
+“Feels like I’d get charged for it later.”
 
-“I-I didn’t mean anything by it! Self-defense! It was the result of me straining to stop it in my own way! It’s just that the killing-machine habits haven’t quite worn off!”
+Turning Shaula’s temptation aside with a curt line, Subaru hauled Regin’s corpse into the forcibly halted carriage. The earth dragon’s huge body lay on the highway as well, and right down to the loss of its head its end was exactly its master’s. Moving the dragon, at least, was beyond Subaru’s strength.
 
-“I’m not angry. I’m not angry, but we’ve missed out on a carriage again. When is our means of transport ever going to evolve past walking…”
+“For now, drag the earth dragon into some nearby woods, carriage and all. I’m going to head for that village Regin was talking about. You can tell where I am, right?”
 
-At this rate, traveling with Shaula meant no luck whatsoever with earth dragons. Thanks to which, so long as she was his companion, Subaru was condemned to walk everywhere.
+“Easy. I just have to make sure they don’t get found, right?”
 
-“Sooo, like I keep telling you. Even when it isn’t an emergency, I’ll give Master-sama a piggyback any time! And if you accidentally touch somewhere strange while we’re at it, I’ll call it an incident and not mind! How about it?!”
+“As long as they aren’t found for a little while, that’s fine. Two or three days hidden is enough.”
 
-“Feels like there’d be a bill afterward.”
-
-Dodging Shaula’s temptation with a flat remark, Subaru dragged Regin’s corpse into the forcibly halted carriage. The earth dragon’s great body lay on the highway too, having come to exactly the same end as its master down to the missing head. Subaru’s strength was not going to shift an earth dragon, though.
-
-“For now, drag the earth dragon and the carriage off into the woods somewhere. I’m going to head for the village Regin mentioned. You’ll be able to find me?”
-
-“Easy. As long as I don’t get spotted, right?”
-
-“As long as you’re not spotted for a while. Two or three days of hiding it is plenty.”
-
-Getting down from the carriage, he gave Shaula her instructions for concealing the carnage. Shaula accepted with a raised hand, took hold of the earth dragon’s great body, and lifted the corpse easily on those slender arms, and began hauling the carriage as well.
-
-While she was hiding the carriage in the woods, Subaru turned his eyes toward the village.
+He climbed down from the carriage and gave Shaula her instructions for concealing the slaughter. Raising a hand to accept them, Shaula took hold of the earth dragon’s huge body, hoisted the corpse up easily on those slender arms, and began hauling the carriage as well. While she went off to hide it in the forest, Subaru turned his eyes in the direction of the village.
 
 “Right, then.”
 
-Not aimlessly; Subaru set off with a purpose.
+Not aimlessly: with a purpose, Subaru started walking. Straight for the village Regin was supposed to have been going home to.
 
-Straight for the village Regin should have been going home to.
+How many people in that village knew *Natsuki Subaru*? Too many or too few, and either way it weighed on him. But avoiding a thing because it was unpleasant was no way to choose the right road. It was a heartless choice, and there was no helping it.
 
-How many people in that village knew *Natsuki Subaru*.
+It was fine. If he could only take back *Natsuki Subaru*, then all of it—
 
-Too many or too few, either way it weighed on him. But avoiding something because it is unpleasant means you cannot choose the right road.
+“It can all be put right, can’t it?”
 
-It was a merciless choice, and it could not be helped.
-
-It was all right. If he could only get *Natsuki Subaru* back, then everything—
-
-“—can be put right, can’t it?”
-
-And to that end, Subaru would take the options *Natsuki Subaru* could not take.
+And for that, Subaru would take the options *Natsuki Subaru* could not.
 
 ***
 
-“Hh, haah.”
+“—kh, haah.”
 
-The moment his mind returned to reality, Subaru dropped the book he had been holding in both hands.
+The moment his awareness came back to reality, Subaru had dropped the book he had been holding in both hands. His knees shook and his breath went ragged. Sitting flat on the ground as he was, what swung through him was an unbearable sensation like the dizziness of standing up too fast.
 
-His knees shook and his breathing went ragged. Despite sitting on the ground, what came over him was a lurch like an unbearable head-rush.
-
-This, at least, was not a thing he was going to get used to however many times he tasted it.
+This part, he felt, was not something you got used to however many times you tasted it.
 
 “Haah, haah…”
 
-Wiping the cold sweat off his forehead roughly with his sleeve, Subaru repeated deep breaths and settled the beat of his heart. The arrhythmic disorder of it presumably came from the confusion of a mind and a body out of alignment.
-
-With every book he took on, he could feel *himself* becoming vaguer inside the book.
-
-Or perhaps if a person kept repeating work like this, a sane human being would lose the boundary between himself and others and melt into them, and end by losing anything like a self.
+Wiping the cold sweat from his forehead roughly with his sleeve, Subaru drew one deep breath after another to settle the beat of his heart. The arrhythmic stumbling of it came, perhaps, from the confusion of a mind and a body that did not agree. Each time he took on another volume, he could feel *Self* going vague inside the book. Keep repeating work like this and perhaps a sane person would lose the border between himself and others, melt together with them, and end up losing sight of anything like an ego instead.
 
 “Master-sama, are you all right?”
 
-“…Yeah, fine, fine. Never mind that, did you find the next book?”
+“…Yeah, fine, I’m fine. More to the point, did you find the next book?”
 
-“Ahh, still looking. It’s like a matching game, it’s a nightmare to search. This kind of fiddly work really isn’t for me…”
+“Uhh, still searching. It’s like a matching game, it’s so hard to find them~. Fiddly work like this really isn’t my sort of thing…”
 
-Worried by Subaru’s ragged breathing, Shaula had called out, and now she pressed her fingertips together over her poor progress. But Subaru had no intention of blaming her feeble showing.
+Worried by his ragged breathing, Shaula had spoken up, and now she pressed her fingertips together over her poor showing. Subaru had no intention of blaming her for that weakness. As she was aware herself, the cause was that he was having her help with work she was not suited to. To blame the woman who kept him company on top of that, and for nothing, would be too much even for a creature that was not human. Subaru had been running full tilt down the road of the not-human for more than long enough, and even he had a line he ought to draw.
 
-Exactly as she was aware herself, the cause was that he had her helping with work she was unsuited to. And to blame someone who was keeping him company at that unpaid would be beyond even the limits of an inhuman man.
+“I know there’s things people are suited to and things they aren’t, but I’m counting on you, Shaula. You’re the only one who’ll lend me any strength.”
 
-Even Subaru, already running well down the road of the inhuman, had a line he ought not to cross.
+“‘For Master-sama there’s only me’… is how I’d like you to say it.”
 
-“I know some people are cut out for things and some aren’t, but please, Shaula. You’re the only one who’ll lend me a hand.”
+“…Right now, you’re the only one I can lean on.”
 
-“You could just say I’m the only one for Master-sama.”
+“Mufuu~, I’ll be satisfied with that for now.”
 
-“…Right now, you’re the only one I can rely on.”
+Nostrils flaring, Shaula dived back into the sea of books with a satisfied face. That good mood would probably not hold very long, but her eyes were indispensable to the search for the books. In the plain sense of manpower alone, whether he had her was a matter of life and death for Subaru.
 
-“Mm-hmm, I’ll be satisfied with that for now.”
+No words came to Subaru.
 
-Flaring her nostrils, Shaula dove back into the sea of books with a satisfied look. That good mood would probably not last long, but her eyes were indispensable to the search.
+He picked up the book he had let fall at his feet, the one he had been reading until a moment before, and traced the title on its spine with a finger. The black book’s title was a simple thing, and what it said was Regin Suwen. A young man who had encountered *Natsuki Subaru* in the past and who, by running into the present Natsuki Subaru, had unluckily lost his life—Subaru had relived that whole life by way of the book. And inside that reliving there had certainly been memories of encountering *Natsuki Subaru*.
 
-In the simple sense of extra hands, too, whether she was there was a life-or-death matter for Subaru.
+“…Not much of an acquaintance, was it. From where Regin stood, *Natsuki Subaru* was some guy he couldn’t make much sense of who came as a set with his brother.”
 
-He said nothing.
+Consulting memories that had become a part of him, Subaru sighed at the wasted effort. Honestly, the one with the most cause to sigh was Regin, who had been made the sacrifice, but there was no avoiding the sense of anticlimax, of labor spent for nothing.
 
-Picking up the book he had dropped at his feet, the one he had been reading a moment ago, Subaru traced the title written on the spine with a finger.
+“*Now really, that’s a bit much, isn’t it, Natsuki-san.*”
 
-The black book’s title was a plain one: *Regin Suwen*.
+“…Sorry. I did rake through the whole of your memories, for what it’s worth, but even so the relationship’s too thin, so the reproducibility comes out low. Doesn’t look like I’ll get many chances to keep you company.”
 
-A young man who had once met *Natsuki Subaru*, and who by ill luck had lost his life on encountering the present Natsuki Subaru. Subaru had lived that whole life over again through the book.
+Staring resentfully at the book with his own name on it, there on the shelf, Regin turned an expression of considerable depth on Subaru. Naturally, the color of reproach in that gaze was strong. Murdered, and then run down on the grounds that his death had not been much use—anyone would be put out by that. Subaru understood it, so he offered an honest “My bad” by way of apology, and then—
 
-There had certainly been a memory of meeting *Natsuki Subaru* inside that re-lived life, but—
+“*Well, what’s dead is dead, there’s no helping it. Besides, if Natsuki-san’s purpose is achieved, everything goes back to how it was, the whole lot of it, doesn’t it? Let’s put our hopes in that.*”
 
-“…Not much of an acquaintance. From Regin’s point of view, *Natsuki Subaru* was some guy he didn’t really understand who came along as a set with his brother.”
+“Oh, big of you. Bad of me to keep leaning on a generosity like that, but yeah, let’s go with it. When things are properly back the way they were, I’ll pay this debt back.”
 
-Referring to a memory that had become part of himself, Subaru sighed with a sense of wasted effort.
+“*Then let us say that I will wait for it without expecting it.*”
 
-Honestly, he thought the one with the most right to sigh was Regin, who had been sacrificed, but the sense of anticlimax and effort thrown away was unavoidable.
+Regin shrugged, waved a hand, and thinned out of Subaru’s sight like mist. Having seen him off, Subaru returned Regin’s Tome of the Dead to the shelf. Then he picked up the paper by his hand and drew a line across it with a quill. It was a roster with any number of names written on it, and the line had just now been drawn through Regin’s name.
 
-“Now really, that seems a bit much even from you, Natsuki-san.”
+“…Twenty-three people left, huh.”
 
-“…Sorry. I have gone over all your memories, for what it’s worth, but even so the relationship is too thin, so the reproduction quality comes out low. Doesn’t look like I’ll get many chances to keep you company.”
+Counting the numbers assigned to them, Subaru cracked his neck at how long the road ahead still was. The archive where the Tomes of the Dead were shelved—Taygeta’s unhelpfulness was as robust as ever, and however many times he had come here since, it had shown no sign of granting Subaru anything like a search function for the stacks. Given how frequently he was using the place, he did not think a small improvement in the service would bring the heavens down on anyone, and the whole business was infuriating.
 
-Inside the stacks, staring resentfully at the book with his own name on it, Regin was turning a truly rich expression on Subaru. Naturally the look was heavy with reproach.
+“*Betty’s Forbidden Library was quite something as well, but this place is beyond comparison, I suppose. Nobody would complain if you came back another day, in fact, Subaru.*”
 
-Being killed and then told your death had not been much use would put anyone in a bad mood.
+“*That is so. In an archive of this size, finding one particular book must be extremely difficult. Unless you settle in and take it slowly, pressing on blindly will only wear you out further.*”
 
-Subaru understood that, and so he apologized honestly with a “Sorry”—
+The instant the weak thought crossed his mind, Beatrice and Julius looked around the stacks and gave him their advice. What they said was kind to Subaru, and for exactly that reason he shook his head, stubbornly. Certainly, if he chose to spend the time the way they told him to, this futility and this strain might ease a little, but—
 
-“Well, what’s dead is dead. And if Natsuki-san’s aim is achieved, everything goes back to how it was, doesn’t it? Let’s put our hopes in that.”
+“Wanting to be eased at all is a luxury to begin with. There’s no free time anywhere for me to spend dawdling. I’ve got to reach the answer as fast as I possibly can…”
 
-“Oh, that’s a big heart. Sorry for leaning on that generosity all the time, but yeah, please. When it’s all back to normal I’ll pay this debt.”
+“*And if you don’t reach it, what then? Does anything change because Barusu hurries a little?*”
 
-“Then let us wait for it, and not get our hopes up.”
+“It changes. That’s exactly it—all of it changes.”
 
-Regin shrugged and waved and faded out of Subaru’s field of view like mist. Watching him go, Subaru put Regin’s Tome of the Dead back into the stacks.
+Subaru said it flat out with his fist clenched, and Ram watched him with cold pale-pink eyes. Turning his face away from that gaze, Subaru looked down hard at the roster in his hand. It was a roster with the names of Regin and the people of the same village. As far as Regin’s memories went, the chance that it would be any use in getting hold of something decisive was quite low. Low, but not zero.
 
-Then he picked up the paper at his hand and drew a line across it with a quill. It was a roster with any number of names on it, and Regin’s name had just had a line put through it.
+In that case—
 
-“…Twenty-three left.”
-
-Counting off the assigned numbers, Subaru cracked his neck at how much road there still was.
-
-The library where the Tomes of the Dead were shelved—Taygeta—retained its unhelpfulness in full; however many times he came back, it never once gave Subaru anything like a search function.
-
-Given how frequently he used the place, he did not think a small improvement in service would be punished, but there it was, infuriating.
-
-“Betty’s Forbidden Library was quite something, but this place is on another scale, I suppose. Nobody would complain if you took another day over it, in fact, Subaru.”
-
-“Just so. In a library this vast, finding one particular book will be next to impossible. Unless you settle in and address it properly, continuing blindly will only wear you out.”
-
-The moment the weak thought crossed his mind, Beatrice and Julius offered advice as they looked around the library. The content was kind to Subaru, which was exactly why he shook his head stubbornly.
-
-It was true that if he chose to take time as they told him, this weariness and this mental strain might ease a little—
-
-“Taking it easy is a luxury in the first place. I haven’t got anywhere to waste time lazing about. I have to reach the answer as soon as possible—”
-
-“And if you don’t reach it, what then? Does anything change if Barusu hurries a little?”
-
-“It changes. Everything changes.”
-
-Ram was watching Subaru with cold pale pink eyes as he clenched his fist and said it. Turning his face from that gaze, Subaru looked hard down at the roster in his hand.
-
-It was a roster with the names of Regin and of the people of his village on it. As far as Regin’s memories went, the odds of it producing anything decisive were fairly low. Low, but not zero.
-
-In which case—
-
-“If you read those people’s books, will what you want to do come true?”
+“*If you read those people’s books, will what Subaru wants to do come true?*”
 
 “Emilia-tan…”
 
-At the question from an Emilia with worried eyes Subaru hesitated for an instant. But Subaru nodded, telling Emilia—and above all telling himself.
+At the question from Emilia, her eyes full of worry, Subaru had a single instant of hesitation. Then he nodded, as though telling Emilia, and more than her himself.
 
-“Of course it will. Because I… because I forgot everything, I caused everyone unbelievable trouble. This is the only way to make up for it.”
+“Of course it will. Because I… because I forgot every last thing, I’ve caused everyone outrageous trouble. This is the only method I’ve got to recover from that.”
 
-“Making up for it, you don’t have to think about—”
+“*Recover—you don’t have to think about anything like that…*”
 
-“That isn’t good enough!”
+“That’s no good!”
 
-As though she could not bear to watch Subaru pushing himself, Emilia’s expression darkened, and Subaru’s voice rose before he could stop it.
+As if she could not stand to watch Subaru push himself so far, Emilia’s expression darkened, and Subaru’s voice had risen before he knew it. Emilia looked startled; holding those eyes straight on, Subaru went on.
 
-Looking straight into the eyes of a startled Emilia, Subaru went on.
+“I’m begging you, don’t say things like that. Whatever it takes, I’m going to take back *Natsuki Subaru*. And then…”
 
-“Please don’t say things like that. I’m going to get *Natsuki Subaru* back, whatever it takes. And then—”
+“*…And then?*”
 
-“…And then?”
+“And then I’m going to meet all of you one more time. …Meet you, and start over.”
 
-“And then I’ll meet all of you again. Meet you, and start over.”
+To notice, after everything is lost, that it had been precious is far too late. Why is it that people cannot see that what they held in their hands was irreplaceable until the load on their backs grows lighter? Why does it take spilling all of it, take reaching the point where nothing can be put right, why—
 
-To realize a thing was precious only after losing it is too late.
+Emilia did not speak.
 
-Why can people not see that what was in their hands was irreplaceable until the load on their backs gets lighter?
+Emilia watched him muttering as though wringing the words out, her eyes somehow fragile. The feeling held in those violet eyes was complicated, and even Subaru could not read all of it. When it came to her, he should have been able to see straight through everything, as plainly as if he held it in his hand, and that he could not tell what was in the heart of the her standing here stirred up a terrible unease in him.
 
-Why is it only after everything has slipped away and there is no putting it back—why—
+What did Emilia think, what did she feel, how did she take the Subaru he was now?
 
-She said nothing.
-
-Emilia was watching a Subaru who forced the words out with something fragile in her eyes. The feeling inside those violet eyes was complicated, and Subaru could not read all of it.
-
-Where she was concerned he ought to have seen everything as though holding it in his hand, and that he could not understand the mind of the her who was here stirred a terrible anxiety in him.
-
-What was Emilia thinking, what was she feeling, how did she take the Subaru of now?
-
-The answer to that was—
+The answer to that—
 
 “Master-sama! I found the next book! Praise me, praise me!”
 
-“Ah—yeah, well done. Good girl, Shaula.”
+“R-right, good work. Well done, Shaula.”
 
-“Heheheh.”
+“Ehehehe~.”
 
-Shaula came flying at him and forcibly ended the exchange with Emilia. When Subaru stroked her head, Shaula’s face went slack with pleasure.
+Shaula came flying at him, and the exchange with Emilia was forcibly ended. When Subaru stroked her head for her, her face went slack and loose with delight. On the volume in her hands was a name that did indeed match one on the roster.
 
-On the volume in her hand there was indeed a name matching the roster.
+“…How much of *Natsuki Subaru* is sleeping inside you?”
 
-“…How much of *Natsuki Subaru* is asleep inside you?”
+Taking the book from Shaula, Subaru threw the question at a book that had no way of answering. Naturally, no book gave him a neat reply to it. But the answer was inside the book. All of it—the savagery, the necessary sacrifices—was for that.
 
-Taking the book from Shaula, Subaru put the question to a book that was never going to answer. Naturally the book did not oblige him with a concise reply.
+“Objective information, fragmentary, that’s fine. Rake it together, and get closer to the completed form…”
 
-But the answer is in the books. All of it is barbarity toward that end, necessary sacrifice.
+Evaluation is decided by being measured with other people’s rulers. If that is so, then if you could confirm every human being’s ruler, if you could confirm the individual as measured by every one of those rulers, you ought to be able to reconstruct that person.
 
-“Objective, fragmentary information is enough. Gather it all up and get nearer to the finished form…”
+To take back *Natsuki Subaru*.
 
-An evaluation is a thing decided by being measured against other people’s yardsticks.
+That was the highest priority for Natsuki Subaru, and all of it was the process toward it. The sacrifices that had already been made, of course, and the sacrifices that would go on being made from here, all of it, were acts necessary for Natsuki Subaru to take back *Natsuki Subaru*. If *Natsuki Subaru* could be taken back, if only he would come back.
 
-Then, precisely because of that, if one could check every human being’s yardstick, if one could establish the individual as measured by every yardstick, it should be possible to reconstruct that human being.
+“…You’re the one who’s supposed to be able to do something about all of it.”
 
-To get *Natsuki Subaru* back.
+Emilia’s memories, Beatrice’s, Ram’s, Meili’s, Julius’s, and the memories of a great many people involved besides them, all wished for something of that kind. So *Natsuki Subaru* must have that power. So, with that power—
 
-That was Natsuki Subaru’s highest priority, and everything was a stage on the way to it.
+“Save me.”
 
-The sacrifices already made, and every one of the sacrifices still to be made, were acts necessary for Natsuki Subaru to get *Natsuki Subaru* back.
+I’m begging you, *Natsuki Subaru*. If you’re a hero, help me.
 
-If *Natsuki Subaru* could be got back—if only he would come back.
-
-“…You’d be able to do something about all of it.”
-
-Emilia’s memories, and Beatrice’s, and Ram’s, and Meili’s, and Julius’s, and the memories of a great many people connected to him besides, all wished for something of that kind.
-
-So *Natsuki Subaru* had to have that power.
-
-So with that power—
-
-“—save me.”
-
-Please, *Natsuki Subaru*. If you’re a hero, help me.
 ***
 
 Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
-“Murder is a habit.”
+*Murder becomes a habit.*
 
-That is one of the sayings the famous detective Hercule Poirot left to the world.
+It is one of the sayings the famous great detective Hercule Poirot left to the world. The meaning of the words is not that a person who has killed awakens to a taste for murder and goes on repeating the crime to satisfy his own appetite. It means that one who has once tried to settle a problem by murder will, when the next problem arises, think of breaking the situation open the same way, by murder.
 
-The meaning of it is not that a person who has killed awakens a taste for killing and goes on repeating the act to satisfy his own appetite.
+*Murder becomes a habit.*
 
-It means that a person who has once settled a problem by murder will, when the next problem arises, think of breaking the situation open by murder again in the same way.
+But if committing the murder truly does lead to the problem being solved, can that be called the result of murder becoming a habit? Might one not say that this is not murder having become a habit, but a matter of circumstances a man cannot help? It is not that murder is among the options because it has become a habit; and where there is no option other than to commit murder, surely you cannot say it has become a habit at all.
 
-“Murder is a habit.”
+*Murder becomes a—*
 
-But if committing murder genuinely does lead to the solution of the problem, can that be called the result of murder becoming a habit?
+And anyway, who is Hercule Poirot. A detective out of some story has no business talking down to anyone. I refuse to be talked at as though he sees straight through the whole of it. Every thing, every situation, has circumstances behind it, various and complicated and closely knotted and tangled together. To ignore all of that as well and try to fit it under one uniform phrase—don’t make a fool of me.
 
-Might one not say that this is not murder becoming a habit, but a matter of circumstances that leave no other course?
+*Murder—*
 
-If murder is not on the list of options because it has become a habit, but there is no option other than murder, then surely it cannot be called a habit at all.
+This is only that no other means exists. It is only that no other means exists that is the most rational and leads to the correct answer. So this is not a habit that was formed.
 
-“Murder is a—”
+*Only murder becomes the answer.*
 
-And who is Hercule Poirot, anyway. A detective in a made-up story has no business talking down to anyone.
+Yes. That’s it. That is how it is. That alone is the answer, that alone is correct. That alone is the last method of breaking open the despair of this dead end.
 
-Being told things as though you had seen through everything. Every thing and every situation has circumstances that are various and complicated and intimately tangled and knotted together.
+“*Subaru always helps me, and solves absolutely anything—he’s my knight.*”
 
-To ignore all that and fit it into one uniform phrase—don’t insult me.
+“*If Subaru hadn’t been there, Betty would still be alone in the Forbidden Library even now, I suppose.*”
 
-“Murder—”
+“*Barusu is, well… a man with good timing. Even I will grant him that much.*”
 
-This is only that no other means exists.
+“*If Onii-san hadn’t gotten in the wa~y, I’m su~re I wouldn’t have failed the jo~b.*”
 
-It is only that no other means exists that is the most rational and leads to the correct answer.
-
-So this is not a habit.
-
-“Only murder becomes an answer.”
-
-Yes. That is it. That is how it is. Only that is the answer, only that is correct.
-
-Only that is the last means of breaking open the despair of this dead end.
-
-“Subaru always helps me and solves anything at all. He’s my knight.”
-
-“If Subaru hadn’t been there, Betty would still be alone in the Forbidden Library, I suppose.”
-
-“Barusu is, well… a man with good timing. Ram will grant him that much.”
-
-“If onii-san hadn’t got in the way, the job wouldn’t have failed, would it.”
-
-“Subaru, you will not be aware of it, but I too was saved by you. Your way of being was, for me, a road of hope.”
+“*Subaru, you are surely not aware of it, but I too was saved by you. The way you are was, for me, a road of hope as well.*”
 
 “I know.”
 
-I know you all love *Natsuki Subaru*.
+I know that all of you love *Natsuki Subaru*. I know that all of you hold *Natsuki Subaru* dear. I know that the *Natsuki Subaru* who saved all of you was Superman. And I know that I ruined every single thing the *Natsuki Subaru* who was able to save you did.
 
-I know you all hold *Natsuki Subaru* precious.
-
-I know *Natsuki Subaru*, who saved you all, is Superman.
-
-And I am aware that I have ruined everything *Natsuki Subaru* was able to do for you.
-
-So it has to be got back.
-
-If only that, if only *Natsuki Subaru*, can be got back.
-
-If only that is done, then everything will go well. It will go well.
+So it has to be taken back. That—if only *Natsuki Subaru* can be taken back. If only that much is done, everything goes well. It will go well.
 
 It has to go well.
 
 ***
 
-“Natsuki Subaru lost his mind and killed Emilia and Julius and the others who were with him. I got away with my life by the skin of my teeth, and here I am.”
+“Natsuki Subaru went out of his mind and laid hands on Emilia and Julius and the others traveling with him. I got away with my life by the barest margin, and that is how I come to be standing here.”
 
-At the report Anastasia had brought back, the faces of the assembled company set alike. What that expression meant was simple.
+At the report Anastasia had carried back, the assembled faces creased as one. What that expression meant was simple enough.
 
-“That you judge it hard to believe is only natural. I regret bitterly having to bring back a report like this. But considering how dangerous he is, we have no room for escaping into denial.”
+“That you judge it hard to believe is only natural. I feel bitter regret myself at having to bring back a report like this. But weighing how dangerous he is, we cannot afford the luxury of running from reality.”
 
-“Anastasia-sama, even if you say that—”
+“Anastasia-sama, even if you tell us that…”
 
-“I am Echidna. Ana is still sleeping in the depths of this body. Though for her, perhaps this way is the happier.”
+“I am Echidna. Ana is still sleeping, deep down at the bottom of this body. Perhaps, for her, it is happier that she stays that way.”
 
-“…That is not a story easily believed.”
+“…That is not a story anyone can believe on the instant.”
 
-Facing Anastasia—no, Echidna—was the red-haired knight who answered with his eyes lowered: Reinhard van Astrea.
+Facing Anastasia—no, Echidna—the one answering with lowered eyes was the red-haired knight, Reinhard van Astrea.
 
-The place was the Water Gate City of Priestella, and those gathered there were people connected to the Royal Selection; the fighting in the city had ended some time ago, and they had been waiting eagerly for word of the return of Subaru and the others, who had gone east.
+The place was Priestella, the Water Gate City. Those gathered there were people bound up with the Royal Selection, and a while after the fighting in the city had ended, they had been waiting impatiently for word of the return of Subaru and the rest, who had gone east.
 
-The Witch Cult and the Sin Archbishops had done enormous damage in Priestella, and Emilia and the rest had gone east to borrow the Sage’s wisdom, seeking a means to undo it.
+The Witch Cult’s Sin Archbishops had inflicted enormous harm on Priestella, and Emilia and the others had gone east in search of a means to undo that harm, to borrow the wisdom of the Sage.
 
-There had been anxiety. But they would bring good news back.
+There had been unease. But they would bring back good news.
 
-There were grounds enough to make everyone believe that, and those grounds were Natsuki Subaru himself. That he should have lost his mind.
+There was ground enough in the makeup of the party that went east to make them believe that, and that ground was none other than Natsuki Subaru. And now, they were being told, he had gone out of his mind.
 
-“This is not a story I can nod and accept.”
+“This is not a thing I can nod at and say I understand.”
 
-“You may not believe it, but it is fact. The man he is now is not the man you know. Natsuki Subaru has lost his memories and is fixated on getting them back. And as a method for that, he has chosen the worst possible means.”
+“Even if you cannot believe it, it is fact. The man he is now is not the man you know. Natsuki Subaru has lost his memories, and he is fixed on taking them back. As his method for that, he chose the worst means available to him.”
 
-“The worst means being—”
+“The worst means…”
 
-“The Tomes of the Dead, which were inside the Pleiades Watchtower. Books that make it possible to read out a dead person’s memories and half-life. Unfortunately I have not read one, so I cannot speak to the extent of their effect.”
+“The Tomes of the Dead that were in the Pleiades Watchtower. Books that make it possible to read out a dead person’s memories and the life they lived up to their end. Unfortunately, I have not read a single one, so how far their power goes is beyond me.”
 
-Hearing Echidna’s reply, being told about books with a strange power, still did not make it sit right.
+Even with Echidna’s answer, even having been told of books with so strange a power, it would not go down.
 
-Of course the threat of memories being lost had already been demonstrated more than sufficiently. That, too, was one of the harms Subaru and the rest had set out to do something about.
+Of course, the threat of memories being lost had already been demonstrated more than sufficiently. That, after all, had been one of the injuries Subaru and the others had set out to do something about.
 
-But that a journey undertaken for that should bring on something like this—who could have foreseen it?
+But that the journey undertaken for that should produce a thing like this—who could have predicted it?
 
-“I cannot see Natsuki-san managing that alone. Granting that reading the Tomes of the Dead is the aim, how is he carrying it out?”
+“I cannot think Natsuki-san could carry that out on his own. Granting that reading the Tomes of the Dead is his purpose, how is he managing the doing of it?”
 
-“Otto. You believe it?”
+“Otto, do you believe it?”
 
-At the coolly delivered question, Reinhard turned with his eyes wide. Into those blue eyes of the Sword Saint, Otto nodded with a “Yes.”
+Reinhard’s eyes went wide and he turned back to Otto, who had let that coolly ringing question fly. To those blue eyes of the Sword Saint Otto nodded, said, “Yes,” and went on.
 
-“Anastasia-sama—Echidna-san now, was it. She has no reason to tell us a lie like this. It is far too outlandish, and pointless. In fact, the very fact that she has come back alone like this means something unforeseen has to have happened.”
+“Anastasia-sama—Echidna-san now, was it? She has no reason to tell us a lie like this. It is far too outlandish, and there is no point to it. And the fact that she has come back alone the way she has means we can only conclude that something no one foresaw took place.”
 
-“That is—but.”
+“That is… and yet.”
 
-“I don’t want to believe it either, you know.”
+“I don’t want to believe it either. Not a thing like that.”
 
-Fist clenched hard, Otto’s voice shook at a Reinhard who would not let it go. Hearing the shake in that voice made it clear how strong a feeling Otto was holding down in his gut.
+Otto’s fist balled tight, and his voice shook as he pressed against the persisting Reinhard. Hearing that shake in it, you could tell how strong a feeling Otto was crushing down in his gut.
 
-At the profile of his big brother’s frustration, Garfiel, standing beside him, said, “Otto-nii…” with concern.
+At the bitter profile of the man who stood to him as a big brother, Garfiel, lined up beside him, said, “Otto-nii…” in worry.
 
-“…Otto-kun’s reading is correct. Even if losing his memories changed the standard of Natsuki Subaru’s conduct, on that alone it should have been easy for Emilia or Julius to restrain him. What upset that expectation was his collaborator. Shaula.”
+“…Otto-kun’s reading is correct. Even with his memories gone and the rules governing Natsuki Subaru’s conduct changed, on that alone it should have been easy for Emilia and Julius to restrain him. What upset that calculation was his collaborator. Shaula.”
 
-“Shaula…? That’s th’ name o’ th’ Sage what’s supposed t’ be in the Watchtower, ain’t it. And she’s with the Cap’n—no, my head’s getting muddled. This’s what they call the Hesitation of Osmund…”
+“Shaula…? That’s the name’a the Sage what’s s’posed to be in the Watchtower, ain’t it? An’ she’s with the Captain… nah, m’head’s gettin’ scrambled up. This’s what they call ‘Ozmund’s hesitation’…”
 
-“Unfortunately I have no leisure to wait for your confusion to settle. As you guess, Shaula was the name of the observer in the Watchtower. To borrow her own words, the Sage is her master’s line, and she herself is not one.”
+“Unfortunately, I have no leisure to spare waiting for your confusion to settle. As you guess, Shaula is the name of the observer who was in the Watchtower. To borrow her own words, the Sage is strictly her master’s line, and she herself is not one.”
 
-“There is a great deal I want to ask… but that Shaula is helping Subaru?”
+“There are a great many things I would like to ask, but… this Shaula is helping Subaru?”
 
-Reinhard confirmed it, and Echidna nodded.
+When Reinhard sought confirmation, Echidna nodded.
 
 At her affirmation the room came close to an uproar.
 
-The hero who had tried to save the Water Gate City from the Sin Archbishops, an unimaginable turning, and the one keeping company with that change being one of the three great figures of history, the Sage.
+The hero who had meant to save the Water Gate City from the Sin Archbishops had turned in a way no one could have looked for, and the one keeping company with that change was the Sage, one of the Three Heroes long spoken of in history.
 
-In an environment cruel enough to be a nightmare within a nightmare, who could refrain from despairing of the world?
+In a circumstance as cruel as dreaming a second nightmare inside a nightmare, who could hold back from grieving over the world?
 
-“…I did not bring this fact back out of any wish for revenge.”
+“…I did not carry this fact back because I want vengeance.”
 
-In the middle of the chaos spreading through the report, Echidna looked down and murmured it.
+At the center of the confusion spreading out from her report, Echidna, her face turned down, murmured it suddenly, in a small voice.
 
-Catching the murmur, Reinhard raised his brows with an “Echidna?” Gathering his gaze and several others, Echidna let out a short breath.
+Catching that murmur, Reinhard raised an eyebrow. “Echidna?” Gathering his gaze and several others with it, Echidna let out a short breath.
 
-“Considering Ana’s feelings, and the time I spent with Julius myself, it would be proper to nurse my anger at the Natsuki Subaru who killed him. …But I am tired.”
+“Thinking of Ana’s feelings, and of the time I myself spent with Julius, it would be proper to let my anger swell at the Natsuki Subaru who laid hands on him. …But I am tired.”
 
 “Tired?”
 
-“Of hating and being hated, yes, and of the fact that what comes at me with a raised fist is only a child who is desperate. I am tired of it.”
+“Of hating and of being hated, yes. And of the fact that what comes at us with its fist raised is only a child being desperate. I am tired of that too.”
 
-Shaking her head weakly, Echidna stood slowly.
+She shook her head weakly and rose slowly to her feet.
 
-With Anastasia’s face and voice, but wearing an expression of a weakness Anastasia would never have worn, she said:
+She had Anastasia’s face and Anastasia’s voice, but the cast of the face was a feeble one Anastasia herself would surely never have worn.
 
-“I am leaving this stage. The cruelty of bringing Ana back onto it is more than I can bear. We made a mistake that cannot be undone.”
+“I am stepping down from this stage. The cruelty of putting Ana back on it is more than I can bear. We made a failure that cannot be taken back.”
 
-“That is not—”
+“That isn’t…”
 
-“I know you mean no harm by it. But when giving up is the best thing to do, being persuaded not to give up is nothing but pain. This is as far as I go.”
+“I know you mean no harm. But when giving up is the best course, being talked into not giving up is nothing but pain. This is as far as I go.”
 
-Nobody had the words to hold back a woman whose heart had broken so thoroughly. And Echidna, too, knew there was nobody to hold her back.
+And so no one had any words with which to hold back a woman whose spirit had been broken through and through. Echidna, for her part, had known there was no one to hold her back.
 
-Because she knew it, she turned her back on the assembly and left. That, exactly as she had said, was itself the act of leaving the stage of the Royal Selection.
+Because she knew it, she turned her back on the onlookers and took her leave. That, exactly as she had said, was itself a stepping down from the stage of the Royal Selection.
 
-“I wish you all well in the fight. Please—be careful.”
+“I pray you all fight well. And please—take care.”
 
-That was the last report left by the only member of the party that had set out for the Pleiades Watchtower to come back safely, and it was the whole of what stirred up a heavy, oppressive dread.
-
-***
-
-“…What do you intend to do from here?”
-
-Walking the road home, at the question from Ricardo beside her, Echidna closed her eyes.
-
-The injury of a lost arm was heavy, and where Ricardo had lost the limb there was no longer the thick, powerful arm of before. In its place a hook-like implement had been fitted, and that in itself was very like him, a posture of not giving up on fighting—
-
-“Exactly as I said. Give up. That is the sensible thing. I have no further wish to wear Ana’s body and impersonate her. …I will discharge the minimum responsibility toward the Hoshin Company, at least.”
-
-“An’ what’s the minimum responsibility…”
-
-“Dissolve the company and see the employees into their next work. The company itself, if I leave it to the vice-chairman, Chuden, will be managed well enough.”
-
-He said nothing.
-
-“I understand you’re dissatisfied. But it can’t be helped.”
-
-She had never disclosed her true nature, but Echidna’s acquaintance with Ricardo went back a suitably long way. The recognition was one-sided, but she understood the strong feeling Ricardo directed at Anastasia.
-
-Because it was of exactly the same quality as what Echidna felt for Anastasia.
-
-If Ricardo had held something like a father’s affection for Anastasia, then perhaps Echidna in the same way had held something like a mother’s.
-
-So—
-
-“I intend to let the Iron Fang go as well. From here on, Ricardo, do as you like.”
-
-“If I can do as I like, then I’m gonna go lookin’ for a way t’ wake the young miss up.”
-
-“…With the best possibility cut off, if you still mean to aim at that, there is nothing I can say. All the more so if the children of the Iron Fang follow you.”
-
-Echidna could not dismiss Ricardo’s stance as mere obstinacy.
-
-He, too, was in earnest about not yielding what he would not yield and protecting what he wanted to protect. There is nothing crueler than pronouncing a thing meaningless before the person has even begun it.
-
-Echidna having given up did not require Ricardo to give up.
-
-Only—
-
-“Whether Ana would be glad of that stance of yours, even I don’t know.”
-
-“…If I get told off, then that’s that. Like hell I could give up on it before I’ve even checked. I’m Ana-bou’s stand-in father, y’see.”
-
-He said nothing.
-
-“A father what abandons his daughter’s got no right t’ be a father. Whatever anyone says t’ me, I’m not givin’ up.”
-
-Ricardo’s flat declaration was in no sense sarcasm aimed at Echidna. That it lodged deep in her chest anyway was because Echidna was the one aware of her own weakness.
-
-So Echidna put on a dry smile and praised Ricardo’s strength.
-
-And—
-
-“Ricardo, you truly are—”
-
-*Strong, aren’t you*, Echidna went on to say.
-
-Or perhaps she wanted to ask in return whether, given time, she might have a chance of acquiring the same strength.
-
-But there was no time for it.
-
-He said nothing.
-
-A sensation like an earth tremor came up through her feet, and in that fraction of a second Echidna saw Ricardo reach out an arm. His thick arm, ending in a hook, caught her by the scruff of the neck, and her feet left the ground.
-
-Ricardo had picked her up; she got as far as noticing that, and it ended there.
-
-The next moment a torrent of water bearing down with explosive force swallowed Echidna, and Ricardo, and the city, and washed all of it away entirely.
-
-The flood the Witch Cult had failed to bring about struck a Water Gate City that had once escaped it, and this time did not miss.
+That was the last report left behind by the one member of the party that set out for the Pleiades Watchtower who came back safely, and it was everything needed to stir up a heavy, oppressive dread.
 
 ***
 
-Looking down at a city being swallowed by the flood, Subaru let out a short breath.
+“…So what is it you mean to do from here?”
 
-The design of the city, built in the shape of a mortar, did indeed prove that once water flowed in there was nowhere to run, and produced an overwhelming effect, like drowning an anthill.
+Walking the road home with Ricardo lined up beside her, Echidna closed her eyes at the question.
 
-“Just what you’d want from a city built for a decisive battle with mabeasts. The trap works brilliantly.”
+The wound that had cost him an arm was a grave one, and where the limb had gone from Ricardo there was no longer the thick, powerful arm of before. Something like a hooked claw had been fitted in its place, and even that—the posture of a man who would not give up fighting—could be called like him, and yet.
 
-Exactly as advertised in the knowledge that this was a city established to defeat mabeasts and Witches, the effect of opening the great water gates was enormous.
+“Just as I said. I give up. That is the wise course. I no longer feel able to go on wearing Ana’s body and playing at being her. …At the least, I will discharge the minimum of my responsibility to the Hoshin Company.”
 
-The violence of water dragged the city under in an instant and swallowed the residents before they had time to flee.
+“An’ what would this minimum responsibility be…”
 
-“Weeell now, isn’t that a fine piece of work. That clears away a great maaany of the people who know you in one go. …We may take it the self-discovery will proceed apace, I thiiink.”
+“The company has to be dissolved and the employees seen into their next work. The company itself will do well enough if it is left to Chuden, the vice-chairman.”
+
+Ricardo did not voice the objection.
+
+“I know you are not satisfied. But it cannot be helped.”
+
+She had never disclosed what she really was, but Echidna and Ricardo had known each other a fair while. The acquaintance ran one way only, and even so she understood the strength of the feeling Ricardo turned on Anastasia.
+
+Because it was exactly the same in kind as what Echidna held for Anastasia.
+
+If Ricardo held something like a father’s affection for Anastasia, then perhaps Echidna, in the same way, held something like a mother’s.
+
+And so.
+
+“I mean to let the Iron Fang go as well. From here on, Ricardo, do as you please with it.”
+
+“If I can do as I please, then I’m goin’ lookin’ for a way to wake the Lady up.”
+
+“…With the greatest possibility cut off, if you still mean to aim at that, there is nothing for me to say. All the more if the youngsters of the Iron Fang follow you.”
+
+Echidna could not throw Ricardo’s posture aside as mere stubbornness.
+
+He, too, was in earnest, refusing to give up what he would not give up, protecting what he wanted to protect. There is nothing crueler than pronouncing a thing meaningless before the man himself has even begun it.
+
+That Echidna had given up did not mean Ricardo had to give up.
+
+Only.
+
+“Whether Ana would be glad of that posture of yours, even I do not know.”
+
+“…If she scolds me for it, then that’s that. Givin’ up before I’ve even made sure of it—as if I could manage a thing like that. I’m a stand-in father to Ana-bou, after all.”
+
+Echidna had no answer to give him.
+
+“What right’s a father got to be called one if he abandons his daughter? Whatever’s said to me, I ain’t givin’ up. Not me.”
+
+Ricardo’s flat declaration was in no way meant as irony at Echidna’s expense. That it lodged itself deep in her chest anyway was because Echidna was the one who was aware of her own weakness.
+
+So Echidna wore a dry smile and praised Ricardo’s strength.
+
+And then.
+
+“Ricardo, you really are—”
+
+So strong, Echidna had been about to go on and say.
+
+Or perhaps what she had wanted was to ask back whether, given time, she might have a chance of obtaining that same strength herself.
+
+But it would not be in time.
+
+The sentence stopped there, half-made.
+
+A sensation like a rumbling of the earth came up through the ground underfoot, and in that instant Echidna saw Ricardo’s arm reach out. His thick arm, the one that ended in a claw, hooked her by the scruff of the neck, and her feet left the ground.
+
+Ricardo had plucked her up—she got that far, and that was the end of it.
+
+The next moment a current of water bearing down with explosive force swallowed Echidna, and Ricardo, and the city, and swept every last thing away.
+
+The flood the Witch Cult had bungled came for the Water Gate City that had escaped disaster once, and this time it did not miss.
+
+***
+
+Looking down at the city being swallowed by the great water, Subaru let out a short breath.
+
+The city had been designed in the shape of a mortar, and so, sure enough, once water flowed in there was no path out, and the effect it displayed was overwhelming, like drowning an ants’ nest.
+
+“Just what you’d expect out of a city built for a decisive battle against Witchbeasts. That trap works like a charm.”
+
+Exactly as the knowledge had it—a city that came into being in the first place in order to bring down Witchbeasts and Witches and their kind—the effect of opening the Great Water Gate was immense.
+
+The violence of the water dragged the city to the bottom in an instant and swallowed the residents before they had time to run.
+
+“*I see, I see. A splendid thing, is it noot. With this, a great many of the people who know you have been cleared away at a stroke. …Your self-discovery is coming along nicely, I should thiiink.*”
 
 “…Shut up.”
 
-Behind a Subaru looking down at the ruin, a tall figure in a clown’s dress let out an indecent observation.
+Behind Subaru as he looked down on the ruin, the tall figure in the jester’s costume let an unseemly remark fall.
 
-The expression on it was not quite gratified, but he seemed to have got a suitable response out of the result in front of him. It was a plan carried out on his knowledge and advice, so the thinking was at least comprehensible.
+The expression was not what you would call delighted, but he had plainly taken a fitting satisfaction in the result in front of him. It was a plan carried out with his knowledge and his advice, so the thought was not incomprehensible.
 
-“Master really is in horrible taste…”
+“*Master really does have the most awful taste…*”
 
-A girl in a maid’s uniform was watching that clownish master with contempt in her eyes. The girl, whose impression was lovely and bright, drew close to Subaru and quietly took his hand.
+A girl in a maid’s uniform was watching her jester-costumed master with contempt in her eyes. Lovely, and giving the impression of quick wits, she pressed close to Subaru and quietly took his hand.
 
-Squeezing that hand back, Subaru nodded at her.
+Subaru squeezed the hand back and nodded to her.
 
-“Petra, how does it look to you?”
+“Petra, how’s it looking?”
 
-“Um, it looks like Shaula-san did it properly. All four control towers moved, so I don’t think anyone got out. …The shelters too, probably.”
+“*Um, so—it seems Shaula-san did it properly. She got all four of the control towers moving, so I don’t think anyone escaped. …The shelters as well, probably.*”
 
-“…I see. Sorry to make you report something hard.”
+“…I see. Sorry to make you report something that hard.”
 
-Having asked for an objective opinion, Petra put on a plucky smile.
+He had asked for an objective opinion, and Petra put on a brave smile at it.
 
-The girl he knew had a strong core, but inside she was an entirely ordinary child, nothing special about her. It was not that dragging her into this gave him no guilt—
+The girl he knew was strong at the core, but what she was inside was an ordinary child with nothing in the least special about her. It was not that he felt no guilt at dragging her into this, and yet.
 
-“If you were going to entertain sentiment of that sort, you might have preferred not to begin any of this in the first place. Subaru-sama is a half-hearted man.”
+“*If you were going to hold sentiments of that kind, it would have been better not to begin any of this from the start. You are a half-hearted person, Subaru-sama.*”
 
-“Put like that, I haven’t got a word to say back.”
+“Put like that, I got nothing to say back.”
 
-The anger of Frederica, the blonde maid making the accusation, was not going to disperse easily.
+The blond maid arraigning him—Frederica’s anger was not going to clear easily.
 
-She gave more weight to tragedies that befell the people around her than to those that befell herself. In that sense she would surely never forgive what Subaru had done.
+She weighed the tragedies that befell the people around her more heavily than the tragedy that had befallen her herself. In that sense, she would surely never forgive what Subaru was doing.
 
-This in particular was not a matter of reasoning but of feeling. That she looked rational and was unexpectedly honest about her own emotions made you feel the blood tie with Garfiel.
+This one thing was not a matter of reason but of feeling. She looked rational, and was unexpectedly honest with her own emotions, which made a person feel the blood tie with Garfiel.
 
-“Though I only know Garfiel secondhand as well.”
+“Though Garfiel I only know from what other people tell me.”
 
-Muttering it with something like a sigh, Subaru slid his fingers into his own bangs. He scrubbed roughly at his head and let out a hard breath.
+Muttering it half in a sigh, Subaru slid his fingers gently into his own bangs. He scratched roughly at his head and blew out a hard breath.
 
-Switching his mind over, to concentrate on the fight.
+To switch himself over, and concentrate on the fight.
 
-“So? What do you intend to do neeext, Subaru-kun?”
+“*And? What do you mean to do neeext, Subaru-kun?*”
 
-Subaru clicked his tongue at a Roswaal who leaned in and peered into his face from right beside him. Then he threw out a “Obviously,” almost as an insult, and said:
+Roswaal leaned forward, peering into his face from right at his shoulder, and Subaru clicked his tongue. Then he flung out, “Isn’t it obvious,” the way a man swears.
 
-“We go as arranged. First, hitting the most troublesome one is the best play.”
+“We go by the plan. First off, the best move is to attack the most troublesome one.”
+
 ***
 
 Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
-“Gah, hah—!”
+“Guh—hakk—!”
 
-“Otto-nii, y’all right?! Bring the water up! All of it!”
+“Otto-nii, y’all right!? Spit the water out! All of it!”
 
-To get the water that had gone as far as his lungs out of him, Otto coughed enormously, weeping. Judging the state dangerous, Garfiel helped him along with the work of bringing it up, though being taken by the legs and shaken upside down was hard on body and mind alike.
+To get out the water that had worked its way down into his lungs, Otto coughed enormously, tears running. Garfiel judged the state a dangerous one and helped him with the work of bringing the water up, though being held by the legs and shaken upside down was hard on body and mind alike.
 
-Thanks to which he did succeed in bringing the water in his lungs back up.
+Thanks to which he did succeed in getting the water out of his lungs.
 
-“Damn it! What in hell happened…?!”
+“Damn it! What in the hell happened…!?”
 
-“…The city’s great water gates were opened, presumably. And the water swallowed the town. We fought desperately to hold the Witch Cult off, and all of it has come to nothing.”
+“…The city’s Great Water Gate must have been opened. And then the water swallowed the streets. After all that fighting to hold the Witch Cult back with everything we had—all of it, gone to nothing.”
 
-Watching the scene of the city going under all around them, Otto murmured it to a Garfiel whose fangs were shaking. Hearing it, seeing his little brother’s green eyes twist in grief, Otto looked down.
+Otto murmured it to Garfiel, whose fangs shook as he looked around at the sight of the city going under. Hearing him, Otto made sure of the grief twisting his little brother’s green eyes, and turned his own face down.
 
-One glance took in a city in a desperate state in every direction. Otto had been lucky enough to be carried by the Garfiel beside him and escape to a height the water barely reached, but how many people in that city had been able to do the same?
+A single glance was enough to make out, in every direction, a city fallen into a hopeless state. Otto had been lucky: Garfiel had been beside him and had carried him, and they had barely escaped to a height the water did not reach. But how many people in the city had managed the same?
 
 “All of it, under the water…”
 
-Eyes wide and fixed, Garfiel was flattened by the flood that had struck the city.
+Eyes wide and fixed, Garfiel stood crushed by the flood that had struck the city.
 
-Otto had not heard the details, but he had sensed that Garfiel had had some significant encounter in Priestella.
+Otto had not heard the details, but he had picked up that Garfiel seemed to have had some big encounter in Priestella.
 
-And that the person was, presumably, someone he liked, someone precious to him.
+And that whoever it was had probably been welcome to him, and precious.
 
-This flood had washed even those bonds of Garfiel’s mercilessly away.
+This great water had swept away without mercy even that bond of Garfiel’s.
 
-“…No. Not only that.”
+“…No. That isn’t all of it.”
 
-Garfiel’s state of mind worried him too, but what Otto had to be concerned about was the others.
+Garfiel’s state of mind was a worry, but what Otto had to be concerned with was the others involved.
 
-Anastasia—Echidna—who had brought back that unforeseen report, and everyone else who had gathered to hear it, the Royal Selection candidates among them, must all have been caught by this disaster.
+Beginning with the Anastasia—the Echidna—who had brought back that report no one expected, the faces who had gathered to hear it, the Royal Selection candidates among them, must have been caught in this disaster too.
 
-Having gathered them together intending to alert the people involved had turned into the very thing that killed them.
+Everyone concerned had been gathered together in order to call for caution, and instead it had taken the shape of backfiring on them.
 
-“I’m going to say something cruel. Garfiel, stand up. We have to deal with this situation. Exactly as we did the last time, with the Witch Cult.”
+“I’m going to say a cruel thing. Garfiel, stand up. We have to deal with this situation. Exactly the way we did last time, with the Witch Cult.”
 
 “O-Otto-nii… but, y’know…”
 
-“What happens if we sit here in a daze right now?! Natsuki-san isn’t here! Emilia-sama isn’t here! Stand up, Garfiel! There’s only us!”
+“And what happens if we stand here dazed now!? Natsuki-san isn’t here, and neither is Emilia-sama! Stand up, Garfiel! There’s only us left!”
 
-He said nothing.
+Whatever Garfiel had, none of it became words.
 
-Grabbing him by the collar, Otto shouted at his weak-faced little brother. He knew it was a cruel way to fire someone up, and in that moment he swallowed it and bit it down.
+Otto seized him by the collar and shouted down at the feeble-faced little brother. He knew it was a cruel way to light a fire under him, and in this moment he swallowed that and chewed it down.
 
-Scold the wilting heart, light it, get it on its feet.
+Berating a wilted heart, kindling it, hauling it to its feet.
 
-If doing that got him called heartless, he did not care. Even if Garfiel hated him for it afterward, it was far better than failing to fill the role he had to fill.
+For doing that he did not care if he was cursed as heartless. Even if Garfiel came to hate him for it later, it was far better than failing to fulfill the part he had to fulfill.
 
-“We search for survivors and join up with the Royal Selection candidates and the knights. If this is an attack by someone hostile to the city, we have to unite and stand against—”
+“We look for survivors, and we join up with the Royal Selection candidates and the knights. If this is an attack by someone hostile to the city, then unless we band together and stand against it…”
 
-“Otto-nii!”
+“Ngh—! Otto-nii!”
 
-Otto’s head came up.
+Otto had no time even for a sound.
 
-Otto had been talking himself into the merciless judgment and throwing himself into persuading Garfiel. Garfiel shoved him in the chest and roared.
+Otto was in the middle of impressing that pitiless judgment on him, pouring himself into persuading Garfiel. Garfiel shoved him in the chest and roared.
 
-Directly after, light shot past in front of an Otto who had landed on his backside on the rooftop, at a speed his eyes could not begin to follow.
+The moment after, light tore across the space directly in front of Otto, sitting where he had landed on the rooftop, at a speed his eyes could not begin to follow.
 
-“Gh, uuuugh!”
+“Gh, guuuuh!”
 
-For an instant, the light that had barely grazed his chest gave him a pain like his whole body burning. There was no bleeding. But the chest of Otto’s clothing was scorched black, and he saw that the skin beneath it had carbonized.
+For an instant the light had grazed his chest by the barest margin, and it made his whole body taste a searing pain. There was no bleeding. But the chest of Otto’s clothes was scorched black, and he saw that the skin beneath it had been charred to carbon.
 
-A tremendous quantity of heat. That was what that white light was.
+A terrific quantity of heat—that was what the white light really was.
 
-And that white light—
+And that white light was—
 
-“O-oooooooh—!”
+“O-oooooooh—!!”
 
-The white light closing at superhuman speed, a white death that came, terrifyingly, in continuous succession, Garfiel roared and beat away by main force.
+The white light bearing down at superspeed, the white death that came on—terrifyingly—in an unbroken series, Garfiel roared and beat aside by main force.
 
-With a silver shield fitted to his arm, Garfiel took on an overwhelming volume too fast for the eye from the front. Combat of a transcendent order unfolded, and Otto’s eyes could not begin to follow it.
+With a silver shield fixed to his arm, Garfiel took on head-on a sheer volume of it that gave the eye nothing to hold. A battle of another dimension unfolded, and Otto’s eyes could not follow it at all.
 
-Still, he could form some slight idea of what was happening.
+Only, he could put together the faintest guess at what was happening.
 
 “From where…”
 
-Enduring the pain, Otto ran his eyes over his surroundings and strained to find the point the white light was fired from.
+Bearing the pain, Otto swept his gaze around and strained his eyes for the point the white light was launched from.
 
-The attack was picking Otto and Garfiel out, and whoever was doing it was also whoever had opened the great water gates. The obvious suspects were Witch Cultists and—
+The attack sniping at Otto and Garfiel, and the hand that had opened the Great Water Gate, were one and the same. The enemy that came to mind was of course the Witch Cult, and—
 
-“From that far?!”
+“Ngh, from a distance like that!?”
 
-At the edge of his vision, the control tower of the great water gate, far in the distance—he could see the peak of a tower positioned almost at the opposite pole of the city from where Otto and Garfiel were, and it was glowing.
+At the edge of his sight, far away, the control tower of the Great Water Gate. From where Otto and Garfiel stood, almost at the opposite pole of the city, he could see the top of that tower flash.
 
-An instant after his vision flashed, the light came pouring straight at them. For now Garfiel was somehow blocking it—
+He thought his vision had flickered for an instant, and immediately after, the light came streaking this way. For now Garfiel was somehow blocking it, but—
 
-“We’re bleedin’ out at this rate! Otto-nii, find somewhere t’ hide! ’m gonna smash this bastard!”
+“We’re bleedin’ out at this rate! Otto-nii, find somewhere t’hide! I’m gonna smash this bastard!”
 
-“Garfiel! Is it all right to close the distance?!”
+“Garfiel! Is it all right to close the distance!?”
 
-Garfiel roared, but the position was in no sense favorable.
+Garfiel was roaring, but his position could hardly be called an advantageous one.
 
-The speed of the incoming white light was abnormal, and only the distance between them let Garfiel’s defense arrive in time. Close the distance and the time available to deal with the light shrank by that much. Even if the difference were the width of a blink, in combat at that level it was fatal.
+The speed of the oncoming white light was beyond ordinary, and it was only the distance between them that let Garfiel’s guard be in time for it. As the distance shrank, the time he had to deal with the light shrank with it. Even if the difference were no more than a blink, in a battle at this level it was fatal.
 
-“Even so, we just gotta do it! There’s only us! Right?!”
+“Even so, we gotta do it anyway! There’s only us left! Ain’t that right!?”
 
-“Exactly so. Garfiel!”
+“That’s exactly right. Garfiel!”
 
-“Rightooo!”
+“Yeah!!”
 
-Repeating Otto’s earlier line, Garfiel leapt with a powerful push off. Using the buildings that could barely serve as footing in a city being swallowed by water, Garfiel advanced fiercely and drove boldly toward the control tower that was the origin of the white light.
+Repeating what Otto had said before, Garfiel leapt with a powerful stamp of his foot. Using the buildings that could barely still serve as footholds in the city being swallowed by the great water, Garfiel drove furiously forward and threw himself at the city’s control tower, the launch point of the white light.
 
-“O-ooh, oooooooh—!”
+“O-ooh, ooooooh—!!”
 
-Tasting a shock with every single strike that numbed him to the marrow, Garfiel braced a body that was on the point of being blown off its feet and clung to victory on treacherous footing.
+Tasting, with every single shot, an impact that numbed him to the marrow, Garfiel braced a body on the verge of being blown away and clawed at victory from bad footing.
 
-The opponent was a terrifying article.
+It was a terrifying opponent.
 
-Never mind the ability to land an attack accurately from that kind of range; the mana capacity to hammer in attacks of that force with hardly a breath between them was outside all ordinary bounds.
+The skill to land attacks accurately from that kind of range was one thing, but the quantity of mana needed to drive in attacks of that force with almost no interval between them was outside all reason as well.
 
-Considering the fact of having been kept at a distance from the start, the situation was overwhelmingly in the enemy’s favor.
+Considering the position of having had the distance taken from the start, the situation was overwhelmingly in the other side’s favor.
 
 “Even so…”
 
-He was not so reasonable a man as to give up and say the other side had been better.
+He was not so understanding as to give it up and say the other side had simply been better.
 
-More than that, what the other side had done was far, far heavier, and unforgivable.
+More than that, what the other side had done was far, far, far heavier, and past forgiving.
 
-The Water Gate City of Priestella had sunk to the bottom, and presumably more people than he could imagine had died.
+Priestella, the Water Gate City, had sunk to the bottom of the water, and in all likelihood more people had been sacrificed than he could imagine.
 
-The scars of the previous Witch Cult assault had not yet healed, and here was a tragedy piling straight on top of it. And among the dead was Garfiel’s own blood family.
+The scars left by the Witch Cult’s attack before had not even finished healing, and now a tragedy had come down over the city on top of it, blow upon blow. And among them was family, of Garfiel’s own blood.
 
-He must not think about it, Garfiel told himself, biting his back teeth and shaking his head desperately.
+A sound came out of him, and it was not a word.
 
-But straining not to think about a thing is, in the end, no different from thinking about it. Deep in his chest, grief and rage mixed together, and Garfiel’s heart was swallowed by a blackened fury and went raw.
+He must not think about it—Garfiel bit down on his back teeth and shook his head desperately.
 
-If he put that blackened fury into his claws and his fangs and drove it into this enemy—
+But straining to keep from thinking about a thing is, in the end, no different at all from thinking about it. Deep in his chest grief and rage mixed together, and Garfiel’s heart was swallowed by a black, muddy passion and left ragged.
+
+If he loaded that black passion into his claws, into his fangs, and slammed it into this enemy—
 
 “Garfiel.”
 
-A voice reached a skull ruled by that fury.
+A voice reached the skull that passion had taken over, out of nowhere.
 
-Only his name being called. If it had been only that, Garfiel would not have spared it a glance.
+Only his name, called. If it had been no more than that, Garfiel would not have given it a second thought.
 
-But—
+But.
 
-“Cap’n?”
+“Captain?”
 
-If the voice belonged to the one whose return he had been longing for, that was another matter.
+If the voice belonged to the man whose return he had been longing for, that was another matter.
 
-Turning his green eyes, Garfiel looked for the owner of the voice in the middle of a high-speed exchange.
+Turning his green eyes, Garfiel searched inside the superspeed exchange for the owner of the voice.
 
-The information Echidna had brought back, Garfiel did not believe from the top.
+The information Echidna had brought back, Garfiel had not believed from the first.
 
-Garfiel was not a man who could trust anything with a name like Echidna in the first place. He had of course appealed to Subaru about the danger of the thing bearing that name, and then been forced to accept the journey to the Pleiades Watchtower.
+Garfiel was not the sort of man who could trust a being with a name like Echidna to begin with. He had of course appealed to Subaru about how dangerous a being calling itself that name was, and on top of that had forced himself to accept their going to the Pleiades Watchtower.
 
-And even so, seeing an Echidna in Anastasia’s shape come back, Garfiel had regretted how shallow and soft and green his thinking had been.
+Even so, when in the end the Echidna wearing Anastasia’s shape came back, Garfiel regretted how shallow, how soft, how green his own thinking had been.
 
-He had thought they should follow at once to look for Subaru and Emilia and the rest.
+He had thought they should go after them at once, to look for Subaru and Emilia and the rest.
 
-The flood had come pouring into the city directly after he raised that proposal with Otto. Otto had had his own thinking, but Garfiel put his strength into his fangs and flatly refused to accept such mistaken reasoning.
+The great water had come flooding into the city immediately after he put that proposal to Otto. Otto had had thinking of his own, it seemed, but Garfiel set his fangs and refused outright to accept a mistaken idea like that.
 
-Garfiel could not believe Subaru would fail.
+That Subaru could fail was not a thing Garfiel could believe.
 
-So when Natsuki Subaru’s voice reached him in this situation, Garfiel let himself find hope in it. Something to change a state of affairs that had been swallowed whole by a dead end.
+So the fact that Natsuki Subaru’s voice could be heard in this situation was something Garfiel found hope in. That it might change a situation in which everything had been swallowed by a dead end.
 
-Clinging to a convenient illusion like that, searching for the shape of him—
+Clutching at that convenient illusion, hunting for the shape of him—
 
-“He can’t cut it loose at the crucial moment. His own people do have an accurate eye.”
+“Can’t cut it clean at the most crucial point of all. Sure enough, the eyes of a man’s own people are accurate.”
 
-The instant the owner of the voice came into view, Garfiel deepened the crease between his brows in bafflement.
+The moment the owner of the voice came into his sight, Garfiel deepened the crease between his brows in confusion.
 
-Not because the murmur had reached his ears. He had not heard the murmur. Purely, the astonishment at what his eyes saw was what changed Garfiel’s expression.
+It was not that the murmur had reached his ears. He had not heard the murmur. It was purely surprise at what his eyes had seen that produced the change in Garfiel’s face.
 
-He said nothing.
+No word came for what he was looking at.
 
-Below, looking up at a Garfiel flying toward the white light, was a figure looking back at him.
+Below, there was a figure looking up at Garfiel as he flew toward the white light, looking this way.
 
-The shape and form certainly looked identical to someone he knew, but—
+Its shape and its form certainly seemed the same as a being he knew, but—
 
-“Who the hell are you.”
+“Who’re you, bastard?”
 
-Concentrating on his nose, a smell he was used to slid into his nostrils.
+When he gathered his attention in his nose, a smell he was used to slid into his nostrils.
 
-But it was instinct, not the five senses, that tried to deny that this was somebody he knew.
+And still it was not his five senses but his instinct that tried to deny that this was someone he knew.
 
-A blank of less than an instant born in his thinking.
+A blank arose in his thinking, one that did not last even an instant.
 
 But a fatal blank.
 
 And into it—
 
-“Right—boom!”
+“Okay, boo-oom!”
 
-“Wha—”
+“Wh—”
 
-From the front, along with a call of the sort that lets the tension out of you, a black-haired woman came charging in and drove a kick into him. He caught it on the shield reflexively and killed a force like a carriage’s charge with both arms.
+Head-on, along with that deflating little cry, a black-haired woman came charging in and drove a kick into him. He caught it on his shield on reflex and killed the force of it—like the charge of a dragon carriage—with both arms.
 
-But she was not an enemy he could handle with his attention split in two directions, ahead and below.
+But with his awareness split in two directions, in front of him and below him, this was not an enemy he could handle.
 
-“Not bad, but my love for Master-sama is about a hundred cuts better.”
+“That wasn’t bad, but my love for Master-sama’s a hundred notches better, y’know.”
 
-The woman’s palm, with a broad grin on her face, was held up in front of Garfiel’s face. In that instant the hair rose all over Garfiel’s body, and he hardened and jerked his face back on reflex—
+The woman grinned broadly and held her palm up in front of Garfiel’s face. In that instant, at a presence that stood every hair on his body up, Garfiel went stiff and threw his face back on reflex, and—
 
-“Guh—”
+“Bh—”
 
 An impact punched through Garfiel’s belly and spilled his organs out of his back.
 
 ***
 
-Watching a flower of blood open in mid-air, Otto had his head turning.
+Watching a flower of blood open in mid-air, Otto had his mind racing.
 
-He set his back teeth and swore at the coldly rational part of himself.
+The sound Otto made was bitten off before it was anything.
 
-That there was a part of him trying to grasp the situation calmly under these conditions was hateful. His little brother blown apart in front of him, and he still could not become fully emotional.
+Clenching the roots of his teeth, Otto flung abuse at the cold-blooded part of himself.
 
-Even in an overwhelmingly unfavorable state, Otto’s attention was going out around him as though looking for a way through.
+That there was a self in him trying to grasp the situation calmly under these circumstances was hateful past saying. His little brother had been blown apart in front of him, and even so he could not go entirely to pieces.
 
-Applying his Divine Protection of Soul Language, he could leave a thread of hope in any situation whatever. He had believed in that thinking and got through every crisis so far.
+As though hunting for a way through even in a hopelessly disadvantageous state, Otto’s attention was out on his surroundings.
 
-So—
+If he applied his Divine Protection of Soul Language, he could leave a thread of hope in any situation at all. He had believed in that idea, and it had carried him through every hard place until now.
 
-“Sorry, but it’s soaked so evenly that even a rat would drown. There won’t be anyone anywhere to keep you company.”
+And so—
 
-He said nothing.
+“Sorry, but it’s soaked evenly enough that even the rats will drown. There’s nobody anywhere left who’ll go along with your talking.”
 
-The voice, accompanied by footsteps, struck Otto’s eardrums quietly.
+Nothing in Otto answered it.
 
-In a world that seemed terribly, utterly still, footsteps approached slowly. Turning, looking toward them, Otto caught his breath briefly.
+The voice, with footsteps behind it, struck Otto’s eardrums quietly.
 
-Then, letting the held breath out, he said:
+In a world that seemed terrifyingly hushed, the footsteps came slowly nearer. Otto turned and looked toward them, and his breath caught short.
+
+Then, letting that caught breath out again, short—
 
 “…You’ve changed a great deal, Natsuki-san.”
 
-“Have I? From the inside it’s hard to tell, that sort of thing…”
+“Have I? It’s the sort of thing you don’t much notice about yourself…”
 
-“It would be perfectly clear if you looked in a mirror. Ah, of course. According to Echidna-san you lost your memories. Is that why you don’t know?”
+“It would be clear enough if you looked in a mirror. Ah—of course. According to Echidna-san’s account, you’d lost your memories. Is that why you don’t know?”
 
-“Ha, maybe so. If I’d changed more clearly, in every respect, I could resign myself to it, but—”
+“Haha, could be. If I’d come out clearly different in every last respect, I could at least make my peace with it…”
 
-Scratching his cheek, the other man laughed at Otto’s provoking way of speaking.
+Scratching his cheek, the other party laughed at Otto’s provoking way of speaking.
 
-The other man—what name he should call him by; inside Otto’s head the cool part and the detonating part shouted at once. They shouted, hesitating to name that correctly, hesitating that there was no other way to name it.
+The other party—what he ought to call him by, calm and eruption screamed at once inside Otto’s head. Balking at calling that thing by its right name, balking because there was no other way to call it, they screamed.
 
-“You are—”
+“You are…”
 
-“You know it without being told. My name’s Natsuki Subaru. Deathless under heaven and flat broke.”
+“You know it without me saying it. My name is Natsuki Subaru. Undying under heaven, and dead broke.”
 
-He said nothing.
+The name, in that voice, took whatever he had been about to say.
 
-“I’ve heard plenty about you too. Your reputation precedes you. Good to finally meet you, Otto.”
+“I’ve heard plenty about you, too. Your reputation precedes you. Good to finally meet you, Otto.”
 
-Saying it, the person—the one who looked like Natsuki Subaru but was decisively different from the man Otto knew—laughed.
+So saying, that person—a person with Natsuki Subaru’s appearance, and yet decisively different from the man Otto knew—laughed.
 
-A left eye clouded and without light in it, and hair gone entirely white from whatever had happened; wearing a smile with something come loose in it, Natsuki Subaru was grinning.
+A clouded left eye with no light in it, hair gone entirely white from something or other, a smile on him as though some restraint had come off somewhere: Natsuki Subaru was laughing, and there was a jeer in it.
 
 ***
 
@@ -1489,440 +1336,345 @@ Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
-He said nothing.
+Subaru did not speak yet.
 
-With a wary Otto in front of him, Subaru let out a long breath.
+With Otto’s wariness full in his face, Subaru let out a long breath. *You’ve changed a great deal*—the man had a real gift for putting his finger on the thing you least wanted said. Of course, in Subaru’s present state of mind, being told he had not changed would only have come across as sarcasm, but being told to his face that he was a different person was hard to take. Nobody had ever put it to him that straight: not the people who had been inside the tower, and not the faces he had run into since and added to the patchwork.
 
-*You’ve changed a great deal* was a precise way of saying the thing he least wanted to hear. Of course, being told he had not changed would only register as sarcasm in Subaru’s present frame of mind, but being told *you are a different person* head on was fairly hard to take.
-
-Because that direct a formulation had come from none of the people in the tower, nor from any of the faces he had met and added to the patchwork afterward.
-
-“Honestly, I’m having a lot of trouble with it.”
+“Honestly, I’m having a real hard time with it.”
 
 “…With what?”
 
-“You’ve heard my aim from Echidna, haven’t you? My memories got blown away and I lost my mind and I’m rampaging around—that sort of thing.”
+“Didn’t you hear my objective from Echidna? I lost my memories, I went out of my head, and now I’m rampaging around… something along those lines.”
 
-“On that matter, more or less. And that you’re fixated on getting your own memories back.”
+“I heard as much, more or less. And that you are fixated on taking back your own memories.”
 
-“I don’t remember saying that much, but—well, a reasonable inference. Every one of you really is capable. The only incompetent waste of a human being here is me.”
+“I don’t remember telling her that much… well, it’s a fair guess. Every last one of you really is capable. The one incompetent waste of a human being around here is me, and only me.”
 
-Stroking his left eye quietly with a hand, Subaru murmured it self-mockingly. Watching the gesture, Otto swallowed and said:
+Stroking his left eye softly with one hand, Subaru murmured it in self-mockery. Watching the gesture, Otto swallowed, and then asked.
 
-“Might I ask what happened to that eye?”
+“May I ask what happened to that eye?”
 
-“The eye… ah, the left one. It’s a bit blurry, but it’s nothing. I just hit my head too many times when the shocking business started. The hair, I didn’t do anything to it either; it went like this on its own. Funny, isn’t it.”
+“Eye… ah, the left one. It looks a bit hazy, but it’s nothing. It’s just that back when the first shocking thing happened, seems I banged my head too much. The hair’s the same. I didn’t do anything to it, it went like this on its own. Funny, right?”
 
-“Hahahaha, hilarious. Are you satisfied?”
+“Ha ha ha ha. Very funny. Are you satisfied now?”
 
-“Satisfaction’s a long way off. Before I’m satisfied there’s a long, long way to go. Far enough to weigh on the spirit.”
+“Satisfied is a long way off. I’ve got a long way to go before I’m satisfied. Far enough that it weighs on me.”
 
-Subaru answered a dry smile from Otto with a dry smile of his own.
+Otto gave him back a dry smile, and Subaru answered it with a dry smile of his own. Subaru and Otto had been good friends to begin with, by all accounts, and yes, he could see how. Not only through the eyes of Emilia and Beatrice and everyone in the camp—he understood it now as something felt.
 
-Subaru and Otto had originally been good friends, apparently, and yes, that was easy to accept. Not only from the eyes of Emilia and Beatrice and everyone in the camp; he understood it as a felt thing.
+“*You and Otto-kun were always getting along and making a racket together. It was reeeally sweet to watch.*”
 
-“Subaru and Otto-kun were always messing about together, and it was reaaally nice to see.”
+“*Though mostly it was Subaru dragging Otto around by the nose, in fact. It doesn’t feel like that part has changed much even now, I suppose.*”
 
-“Well, fundamentally it was usually Subaru dragging Otto about. And on that point Betty doesn’t think much has changed even now, I suppose.”
+Flanking Otto on the left and the right, Emilia and Beatrice each explained it in her own words. Nodding along with them, Subaru said, “Right, then,” and wet his lips with his tongue.
 
-Framing Otto on either side, Emilia and Beatrice each supplied their own explanations. Nodding at them, Subaru said “Right, then” and wetted his lips with his tongue.
+“I’ve been looking forward to a nice long *first reunion* with you, but I know you’re the kind of dangerous bastard who gets more dangerous the more time you’re given. Sorry, but we’re making this quick.”
 
-“I’ve been looking forward to *meeting you again for the first time* for a good while, but I know that giving you time is giving a dangerous bastard time. Sorry, but I’m going to finish this quickly.”
-
-“‘Meeting again for the first time’ is a fairly distinctive turn of phrase, but leaving me aside, considering your aim, wasn’t this a failure?”
+“*First reunion* is quite a distinctive turn of phrase. But leaving me out of it, considering your objective, wasn’t this a failure?”
 
 “What?”
 
-Head tilted, Subaru drew his brows together.
+Subaru tilted his head and knit his brows. Otto picked it up with, “What I mean is,” and went on.
 
-Then Otto continued with an “It’s just.”
+“It was an effective move, certainly. You waited until everyone concerned had gathered in one place, and then came to finish them all at once with a suppressing attack they had nowhere to run from… I take my hat off to you. When the opponent is a natural disaster, neither a master of the sword nor a mercenary company could ever turn it back.”
 
-“In practice it was an effective move. Waiting until everyone involved had gathered in one place, then going for the kill at once with a suppressing attack that leaves nowhere to run—my hat is off. If the opponent is a natural disaster, then neither a master swordsman nor a mercenary company can turn it back.”
+Subaru offered no correction.
 
-He said nothing.
-
-“At this rate, I suppose letting Echidna-san alone escape the Watchtower was also part of the plan? Let her go and have her make the report, and you gather the people who know you in one place. In that case the likely gathering point is Priestella, where the trouble was centered. And here there are water gates.”
+“Going by this, letting Echidna-san alone escape the Watchtower was part of the plan too, wasn’t it? You let her go and had her make her report, and in that way you gathered everyone who knows you in a single stroke. And in that case, the likeliest place for them to gather is Priestella, which sits at the center of the matter. Here, there is the water gate.”
 
 “…I’m honored by the praise.”
 
-Taking the posture of accepting the praise, Subaru was inwardly impressed. If anything, it was Otto who deserved praise.
+Even while he made a show of accepting the compliment, inwardly Subaru marveled. If anything, the one who deserved praise was Otto. Including the part about letting Echidna get away, Otto had named the facts almost exactly. Though—
 
-Including the matter of letting Echidna escape, Otto had guessed the facts almost exactly.
+“The truth is, Echidna slipping away at the start was an accident, and I only noticed after she’d gone that she could be useful, which is why I didn’t chase her.”
 
-Though—
+“I see. If you had seen through even that, I really would have been surprised. A man becoming more capable for having lost his memories is more than merely troublesome. But.”
 
-“The truth is Echidna getting away at the start was an accident, and I only stopped chasing after I realized she’d be useful once she was gone.”
+He cut himself off there and looked straight at Subaru, glaring. Taking the strength of will packed into that stare, Subaru put strength behind his own eyes. To Subaru standing braced like that, Otto continued.
 
-“I see. If you’d seen that far ahead I’d be genuinely alarmed. Losing your memories making you more competent is beyond troublesome. However—”
+“At the very last, in the closing move, you botched it.”
 
-Breaking off there, Otto glared straight at Subaru. Taking the strength of the intent in that gaze, Subaru put strength behind his own eyes.
+“Botched it? Me? And what’s the heart of it?”
 
-To a Subaru bracing himself like that, Otto went on.
+“…Another turn of phrase I don’t follow, but there is no heart to it, or anything else. An opening to strike unawares in a form this perfect does not come along twice. If you were serious, you should have carried your first resolve through.”
 
-“At the very last, at the finish, you fumbled it.”
+“First resolve…”
 
-“Fumbled? Me? And the heart of that is?”
+“You should not have gotten greedy. You should have gone straight for Reinhard-san.”
 
-“…Another turn of phrase I don’t understand, but there’s no heart to it. An opportunity to strike this perfectly is not one you get often. If you were serious, you should have carried through on your original intent.”
+Otto leveled a finger and said it to Subaru without a shred of hedging. Subaru’s eyes widened at the assertion, and to that open surprise Otto pressed on.
 
-“Original intent…”
+“The thing you have is a Tome of the Dead, that lets you read another person’s memories? If you are scheming to take yourself back by using it, then the greatest enemy you have is Reinhard-san. And if you mean to go for him, there is no possibility other than the first strike. After that he will be on his guard. You will never reach him again.”
 
-“You shouldn’t have got greedy. You should have gone straight for Reinhard-san.”
+“So I shouldn’t have let go of the moment my first fang could reach him. That’s what you’re telling me?”
 
-Pointing a finger, Otto said it to Subaru flatly. At that declaration Subaru’s eyes went wide, and Otto pressed on toward an openly astonished Subaru.
-
-“Those Tomes of the Dead, was it, that let you read other people’s memories? If you are scheming to use them to take yourself back, the greatest enemy is Reinhard-san. And if you are going to go for him, there is no possibility but the first strike. Afterward he will be on his guard. You will never reach him again.”
-
-“So I shouldn’t have let go of the moment my first fang could reach him. That’s what you’re saying?”
-
-“Yes, exactly. And so—”
+“Yes, exactly. And that is why…”
 
 “Kh.”
 
-Otto broke off.
+Otto had a question and no words for it.
 
-At the strange sound that came suddenly out of Subaru’s throat, Otto raised his brows. The reaction was astonishment, and bafflement, and confusion.
+The strange sound that had come out of Subaru’s throat made Otto raise an eyebrow. It was surprise, and bewilderment, and confusion as well. It was not acting or artifice; it had come out of Otto himself, naturally. And in a sense, perhaps it was only to be expected, that he should react that way. To have read the situation right up to that point, and then to have played the very last move wrong—
 
-It was not acting or trickery; it had come out of Otto himself, naturally.
+“It’s you, Otto. You’re the one who has it wrong.”
 
-That it should be that sort of reaction was, in a sense, only to be expected.
+“That is…”
 
-To read the situation this far and then, at the very last, misjudge the finish.
+“Reinhard isn’t who I was aiming at. Sure, if he’d been kind enough to die in the confusion of this flood it would’ve saved me the trouble, but I don’t do things that lean on a coincidence like that.”
 
-“It’s you, Otto. You’re the one who’s got it wrong.”
+Just how far outside the standard Reinhard was had been driven into him by warnings from every single person. The Sword Saint was still only someone he had heard about in rumors, but killing him outright would be a feat of extreme difficulty. It would take stacking up measures meant for nothing but killing him, stacking them up, and going on stacking them up. Dying to a chance lucky punch was not a death you could expect of a hero.
 
-“That is—”
+“So if I’m going to kill him, I’ll go looking for the means. Wear him down, catch him unawares, put him in a trap, take a hostage—any of them. If killing him is necessary, that’s what I’ll do. …But he’s low priority.”
 
-“What I was aiming at wasn’t Reinhard. Obviously it’d save me trouble if he happened to die in the confusion of this flood, but I don’t do things that rely on that kind of coincidence.”
+“Then the flood was simply to dispose of everyone who knows you in one go? It is true that since the incident the other day, the number of people in this city who know you has explosively…”
 
-Reinhard’s abnormality had been driven home to him by warnings from every human being he had met.
+Otto was about to go on with *increased*, and Subaru held out a palm to him. Subaru knew what he was about to talk about. The Witch Cult’s outrage in Priestella, the Water Gate City—he had already viewed that event from any number of angles. Certainly, using the city in that sense had been one of his purposes. But set against the greatest reason, it was a trivial thing.
 
-The Sword Saint was only a rumor to him, but killing him outright would be a formidable business—it would need methods stacked and stacked and stacked and stacked, dedicated to killing him and nothing else.
-
-Dying to a lucky punch that happened to land is not a death you can expect of a hero.
-
-“So if I’m going to kill him, I’ll look for the means. Weaken him, ambush him, trap him, take a hostage—anything. If he has to be killed I’ll do it. …But the priority is low.”
-
-“Then the flood was simply to clear away the people who know you in one go? True enough, after the recent incident, the number of people in this city who know you exploded—”
-
-Otto was going to say *exploded*, and Subaru held out a palm.
-
-He knew what Otto was about to talk about. The Witch Cult’s outrage in the Water Gate City of Priestella; he had viewed that event from a variety of angles.
-
-Certainly, using the city in that sense had been one of the aims. But next to the largest reason it was a trifle.
-
-Subaru’s purpose in staging a flood on the ground of the Water Gate City was one thing.
+Subaru’s purpose in staging this on the Water Gate City and producing the damage of a flood was a single one.
 
 The greatest purpose was—
 
 “Otto. It was you.”
 
-“…What?”
+“…Huh?”
 
-“It’s a scheme set up to kill you for certain. The other dead are, well, a bonus.”
+“It’s a scheme I put together to make sure of killing you. The rest of the dead are, well, a bonus.”
 
-He said nothing.
+Otto did not answer that.
 
-At the purpose set in front of him, Otto froze as though he could not grasp its meaning.
-
-Closing one eye at a thunderstruck Otto, Subaru let the world be reflected in a blurred left eye and swung his neck round to take in the view from the rooftop.
+Otto went rigid, as though the meaning of the purpose thrust at him would not come. And to the stunned Otto, Subaru closed one eye, and, taking the world in through the left eye that showed him everything blurred, turned his head in a slow circle over the rooftop.
 
 “…Why me?”
 
-“Why go to this scale of trouble for you alone? That’s the expression of my maximum caution about you. Including the fact of Garfiel being beside you, the truth is I stacked safety measures on top of prudence.”
+“Why I went to all this trouble for your sake alone? It’s an expression of the maximum caution I have where you’re concerned. Counting the fact that Garfiel was at your side, the truth of it is that I laid a careful plan on top of a safe one.”
 
-He said nothing.
+Otto gave him nothing back.
 
-“For the record, this isn’t only my thinking. I don’t trust my own ideas. Whatever I squeeze out of a head I can’t use and wits I haven’t got is bound to be feeble.”
+“I’ll tell you this much, it isn’t only my idea. I don’t trust my own ideas, see. Me using a head that’s no use and squeezing out wisdom I haven’t got only gets so far.”
 
-Yes—Subaru’s low cunning was a feeble thing.
+Yes—Subaru’s low cunning only ever got so far. Weak on his grasp of this world’s rules, a stranger to this world’s loopholes, ignorant of this world’s laws, Subaru could never come up with a decent plan on his own.
 
-Weak on grasping this world’s rules, unacquainted with this world’s loopholes, ignorant of this world’s laws: no decent idea was ever going to come out of Subaru.
+And so—
 
-Which is why—
+“I consulted them properly.”
 
-“I consulted properly.”
+Otto had no question left to ask.
 
-He said nothing.
+Around Otto, silent and beaten down, stood the reliable companions who would never show in Otto’s eyes at all, who were visible only to Subaru’s left eye. Emilia, Beatrice, Ram, Roswaal, Petra, Frederica—the companions who had stood together as one as the Emilia camp—had Otto surrounded.
 
-Around a silent, flattened Otto stood the reliable companions who would never appear to Otto’s eyes—the ones visible only to Subaru’s left eye.
+Looking at each of their faces one by one, Subaru shrugged and said, “Right?”
 
-Emilia, and Beatrice, and Ram, and Roswaal, and Petra, and Frederica, the companions who had been one body as the Emilia camp, standing around Otto.
+“Of the people who know me, who’s the most troublesome?”
 
-Looking at each of their faces, Subaru shrugged with a “Right?”
+“*Otto-kun.*”
 
-“Out of the people who know me, who’s the most troublesome?”
+Emilia answered.
 
-“Otto-kun.”
+“Of the people I know, who’s the most troublesome?”
 
-Emilia answers.
+“*Otto, I suppose.*”
 
-“Out of the people I know, who’s the most troublesome?”
+Beatrice answered.
 
-“Otto, I suppose.”
+“Of the people I know, who’s the most troublesome?”
 
-Beatrice answers.
+“*Otto, I’d say. Galling as that is.*”
 
-“Out of the people I know, who’s the most troublesome?”
+Ram answered.
 
-“Otto, presumably. Galling as it is.”
+“Of the people I know, who’s the most troublesome?”
 
-Ram answers.
+“*Ottooo-kun, I’d saaay.*”
 
-“Out of the people I know, who’s the most troublesome?”
+Roswaal answered.
 
-“Otto-kun, I shoould saaay.”
+“Of the people I know, who’s the most troublesome?”
 
-Roswaal answers.
+“*Otto-san.*”
 
-“Out of the people I know, who’s the most troublesome?”
+Petra answered.
 
-“Otto-san.”
+“Of the people I know, who’s the most troublesome?”
 
-Petra answers.
+“*It would be Otto-sama.*”
 
-“Out of the people I know, who’s the most troublesome?”
+Frederica answered.
 
-“Otto-sama, of course.”
+“Unanimous. If Garfiel were standing in this line too, he’d surely have said the same thing.”
 
-Frederica answers.
+“Who on earth are you talking…”
 
-“Unanimous. If Garfiel were in this line too, he’d have said the same thing.”
+“Stalling for time won’t do you any good. I told you already. I put this city under water in order to kill you. In a place without so much as one rat, even you can’t find a way out.”
 
-“Who on earth are you talking—”
+That was why Subaru had opened the Great Water Gate and sunk the city to the bottom of the water. No water dragon, no rat, not even a crawling insect could get near Otto Suwen. And by taking him off the soil of the ground, Subaru had made sure the magic he was so good at could not be used either. Using the knowledge of his own people to the full, Subaru had brought all of this off. And every last part of it was—
 
-“No point trying to buy time. I told you. The city was flooded in order to kill you. In a place without one rat left, even you won’t find a way out.”
+“I don’t underestimate you. I don’t underestimate anyone other than myself. You’re amazing people, all of you. So I’ll kill you without holding anything back.”
 
-That was why Subaru had opened the great water gates and sunk the city to the bottom.
-
-Not a water dragon, not a rat, not an insect could come near Otto Suwen. Separating him from earthen ground meant his favored magic could not be used either.
-
-Using the knowledge of his own people to the full, Subaru had brought all this off.
-
-And all of it was—
-
-“I don’t underestimate you. I don’t underestimate anyone but me. You lot are incredible. So I’ll kill you without cutting a single corner.”
-
-“You—”
+“You are…”
 
 “Master-sama.”
 
-Receiving Subaru’s full-strength declaration of war, Otto was cut off as he went to continue. Landing lightly on the rooftop was Shaula, one half of her stained bright red with blood.
+Otto had taken Subaru’s full-strength declaration of war and started to say something more, and a voice cut him off. What came down lightly onto the rooftop was Shaula, one half of her dyed bright red with blood. Stroking a hand over the chest of her clothes where the blood lay thickest, she spoke.
 
-Stroking the blood-smeared area of her chest with a hand, she said:
+“Finally finished. Whew~, he was stubborn, so stubborn. Getting the insides of his belly blown out like that and still moving—I honestly wondered if he was immortal.”
 
-“Finally done. Wow, that was stubborn, so stubborn. I honestly thought he was immortal, still moving with that much of his insides blown out.”
+“No wonder it took you a while. …Did you finish it properly?”
 
-“No wonder it took you a while. …You finished it properly?”
+“I crushed the head too, so probably. Humans die when you crush their heads, right? Everyone except Master-sama, I mean.”
 
-“Crushed the head, so probably. Humans do die when you crush the head, don’t they, apart from Master-sama?”
+“I don’t get why you’re leaving me out. Crush my head and I’d die too.”
 
-“I don’t understand why I’m excluded. Crush my head and I’ll die too.”
+“Suuure you would~”
 
-“Suuure you will.”
+Shaula laughed loosely and pushed at his shoulder as if she did not believe a word of it. From where Subaru stood, her way of thinking was far harder to understand, but poking holes in Shaula’s values was an unrefined thing to do. More than anything, she had carried out the role assigned to her. For now, that was enough.
 
-Shaula laughed loosely and pushed at his shoulder as though she did not believe a word of it. From Subaru’s point of view her thinking was far harder to understand, but picking at Shaula’s values would be tasteless.
+“Good work, Shaula. Now all that’s left…”
 
-Above all, she had discharged the role given her. For now that was enough.
+“Is finishing off the main event, right? But but, was he really an opponent worth going this far for? He sure doesn’t look it to me…”
 
-“Good work, Shaula. That leaves—”
+“If it’s purely a question of who’s strong and who’s weak, you could wring me out one-handed too.”
 
-“Just finishing off the main prize. But, but—was he really an opponent that needed all this? He doesn’t look like—”
+Otto’s strength lay in a part of him that was hard to measure with Shaula’s ruler. That was the conclusion Subaru had reached, putting together everything he had heard from Emilia and the rest. Hearing Subaru’s answer, Shaula went, “Ohhh, true enough,” and was satisfied. Otto, meanwhile, watched that exchange between Subaru and Shaula with loathing from the bottom of his heart.
 
-“If you’re talking about strength alone, you could crush me one-handed too.”
+“To think that the highest evaluation of my life would come back to bite me. This is the worst feeling imaginable.”
 
-Otto’s strength lay somewhere that was hard to measure on Shaula’s yardstick. That was the conclusion Subaru had drawn after collating everything he had heard from Emilia and the rest.
+“The highest evaluation of your life? That’s a misunderstanding, that is.”
 
-Hearing Subaru’s answer, Shaula said, “Ohhh, true,” and accepted it.
+There was no irony in what Subaru said to that, only what he honestly felt. It was the truth as seen by a Subaru who had read the books of every single member of the Emilia camp. There was no mistaking it.
 
-Otto, meanwhile, watched that exchange between Subaru and Shaula with the deepest possible loathing.
+“You’ve always had the highest evaluation from everyone in the camp, Otto!”
 
-“To think the highest evaluation of my life would backfire on me—it’s the worst feeling imaginable.”
+“Drop dead, fake.”
 
-“The highest evaluation of your life? That’s a misunderstanding on your part.”
+Subaru had bared his teeth in a smile, and Otto bared his teeth as well, in a savage one. Those few words drove themselves into Subaru’s chest, and yet—
 
-Subaru delivered it in reply to Otto’s words not as sarcasm but from the heart.
+There was nothing in Subaru to answer them with.
 
-It was the truth as seen by a Subaru who had read every one of the Emilia camp’s books. There was no mistake in it.
+—And in the next instant, white light drove itself through the whole of Otto’s body, and the conversation was severed by force.
 
-“You always had the highest evaluation from every single person in the camp, Otto!”
-
-“Drop dead, you fake.”
-
-At a Subaru smiling with his teeth bared, Otto also bared his teeth and smiled savagely.
-
-That one line lodged in Subaru’s chest, hard—
-
-He said nothing.
-
-The next moment white light drove through the whole of Otto’s body and the conversation was cut off by force.
 ***
 
 Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
 “That’s far enough.”
 
-The instant those words reached him, Natsuki Subaru slowly opened the eyelids he had closed.
+The moment those words reached him, Natsuki Subaru slowly opened the eyelids he had closed. Before him, at his feet, lay Otto’s corpse with its upper body blown away, and a little distance off, on the surface of the water, the defeated Garfiel would be bobbing. What Subaru had been doing under those circumstances—a dreadfully hypocritical thing—was praying in silence.
 
-In front of him, at his feet, lay Otto’s corpse with the upper body blown away, and on the water a little distance off Garfiel would be floating, killed in defeat.
+It was not that Subaru had held a grudge against Otto or Garfiel. There was not one reason for Subaru to hold a grudge against anyone whose life he had taken so far. No—he did think that the original Subaru ought reasonably to have kept some resentment and bitterness toward Roswaal, who had after all done a fair amount, but what the man truly felt about that was beyond the present Subaru. Setting aside that one delicate catch, Subaru held a grudge against no one.
 
-What Subaru had been doing in the middle of that was, hypocritically enough, offering a silent prayer.
+The one to be hated was always himself. The one who deserved to be hated was the self that was not *Natsuki Subaru*. The *fake* self, needed by nobody. Only the ridiculous Natsuki Subaru who gathered the fragments of *Natsuki Subaru*, made a *patchwork* of them, and tried somehow to shape a patchwork self out of it.
 
-Subaru held no grudge against Otto or Garfiel.
+And so—
 
-There was not one reason for Subaru to hold a grudge against anyone whose life he had taken so far. No—Roswaal had done quite enough that the original Subaru ought reasonably to have kept some resentment against him, but that particular sentiment was not something the present Subaru could know.
-
-Setting that fine snag aside, Subaru held a grudge against nobody.
-
-The one to hate was always himself. The one to be hated was the self that was not *Natsuki Subaru*.
-
-The self nobody needed, the fake.
-
-Only a ridiculous Natsuki Subaru who gathered up fragments of *Natsuki Subaru*, patchworked them, and tried somehow to form a patchwork self.
-
-So—
-
-“All I’ve got toward you is ‘sorry’ too, you know.”
+“Toward you, too, all I’ve got is the feeling that I’m sorry.”
 
 “…Subaru.”
 
-Turning, Subaru looked head on at Reinhard, standing at the edge of the roof.
+Subaru turned and looked straight at Reinhard, standing at the edge of the roof. It was a figure he had seen inside a great many memories, but there was not a speck of cloud on that composed stance. In point of fact there was not so much as a trace of wet at the edges of his clothes—however had he managed it?
 
-It was a figure he had seen inside a great many memories, and there was not one cloud on that orderly stance. In fact there was not so much as a trace of wet anywhere on his clothes, and how he had managed that was a mystery.
+“Outside the standard, all right.”
 
-“Yes, abnormal.”
+“Subaru, is this something you did? …Otto, and Garfiel.”
 
-“Subaru, is this something you did? …Otto and Garfiel.”
+“If you mean that I had them killed, then yes. And not just those two. A great many people in the city fell victim to this flood. …That’s my doing as well.”
 
-“If you mean *had them killed*, then yes. And not just these two. A great many people in this city died in the flood. …That was me too.”
+“Why… why!? You came here to save the people of this town…”
 
-“Why—why is it?! You went to save the people of this town—”
+“And then went to the Watchtower, right? I know. I know it verrry well. It’s still short on any real feeling, but I’ve got the vague knowledge of it, like reading a summary of a manga.”
 
-“—and went to the Watchtower, right? I know. I know it very well. It’s still short on any actual feeling, but I’ve got the vague knowledge of somebody who’s read a plot summary of a manga.”
+Bathed in Reinhard’s accusation, Subaru spread both arms and gestured at the city. It had suffered the misfortune of drowning, but he knew it had been through a wretched time before this flood too. The scars carved by the rampage of the Witch Cult, or whatever it was called, were warped more than they were deep. Stealing people’s memories, changing their shape into something that was not human, forcing whatever would not comply into obedience with overwhelming power, pressing warped ideas onto people and making them share the feeling. In the sense of trampling on human dignity, they had been the worst sort going, and that went without saying. But at the same time, he had been made to think this as well.
 
-Taking Reinhard’s accusation, Subaru spread both arms and gestured at the city.
+“Their plan was full of holes. It’s because they think there’s no way they can lose that they figure it’s fine to charge in with an addled plan like that.”
 
-The city had suffered the misfortune of being drowned, but he knew it had been through a terrible time before this flood as well. The scar cut by the rampage of the Witch Cult was less deep than warped.
+The Sin Archbishops, who seemed to possess supernatural power, were every one of them sitting back on their abilities. Had nobody ever taught them? However powerful the power a person holds, if he uses it wrongly, any human being at all will be defeated. By wits, by numbers, by a stronger talent, by whatever it may be—defeated without fail.
 
-Stripping people’s memories, changing their shapes into things that were not human, forcing anyone who did not comply into obedience by overwhelming power, forcing a warped idea on people and making them share it.
+“I don’t take on a match with half-baked resolve. I make sure of a way to win, and I only move at the timing that says now. That’s what I consult for.”
 
-In the sense of trampling human nature, they had been the worst sort, and that goes without saying.
+“Consult… Was it the woman beside you who led you astray?”
 
-But at the same time it made him think this:
+“Huh, me?”
 
-“Their plans were full of holes. It’s because they’re certain they can’t lose that they think of charging in with a lunatic plan like that.”
+Brought into it out of nowhere, Shaula, standing at Subaru’s side, made her eyes round. Pointing at herself, she looked hard at Reinhard.
 
-The Sin Archbishops, who apparently held preternatural power, were every one of them resting on that power.
+“Me, lead Master-sama astray? If I could pull off a wicked-woman move like that I’d have done it ages ago! Master-sama never once falls for my seductions… even though I go at him like this, sexy! Sexy!”
 
-Had nobody ever taught them? However powerful the strength you hold, use it wrongly and any human being will be defeated.
-
-By wit, or by numbers, or by greater talent—whatever it is, defeat comes without fail.
-
-“I don’t take on a contest with half a resolve. I work out the way to win and only make a move at the moment that says *now*. And for that, I consult.”
-
-“Consult… is it the woman beside you who has led you astray?”
-
-“Eh, me?”
-
-Brought up out of nowhere, the Shaula beside Subaru went round-eyed. Pointing at herself, she looked hard at Reinhard.
-
-“Me leading Master-sama astray—if I could pull off femme fatale moves like that I’d have done it ages ago! Master-sama doesn’t fall for my seduction at all… I’m out here going all *sexy*, *sexy* and everything.”
-
-“This one beside me is in the position of collaborator, but she hasn’t got the head to get in on a scheme. Nobody’s led me astray… or, if I have to say, an inner voice.”
+“This one next to me is in the collaborator position, but she hasn’t got the head to get on board with a scheme. Nobody led me astray… no, if I had to name something, an inner voice, maybe.”
 
 “An inner… voice?”
 
-“The sleeping lion inside me rampages, seeking the hour of its release.”
+“The sleeping lion inside me thrashes around demanding the hour of its release.”
 
-Reinhard listened seriously to Subaru’s reply and immediately recognized it for nonsense. Watching Reinhard’s eyes visibly fill with disappointment, Subaru felt Shaula prod him in the side with an elbow, saying, “Master-sama, Master-sama.”
+Reinhard listened to that answer of Subaru’s seriously, and immediately realized it was nonsense. Watching Reinhard’s eyes visibly fill with disappointment, Subaru felt Shaula’s elbow poke him in the flank, with a “Master-sama, Master-sama.”
 
-“That thing there—he gives off a seriously Reid-ish feeling. Isn’t that bad?”
+“About him, though, I’m getting a seriously Reid-ish feel off him. Isn’t that bad news?”
 
-“Well spotted. It’s seriously bad. That guy’s Reid’s descendant.”
+“Good catch. It’s seriously bad news. He’s Reid’s descendant.”
 
-“De-scen—”
+“De-scen…”
 
-“His kid’s kid’s kid, roughly that nuance.”
+“It’s got the nuance of a child’s child’s child.”
 
-“Ughhh! Then he really is a relation of Reid’s! Nobody told me!”
+“Ugh! Then he really is one of Reid’s people! Nobody told me that!”
 
-Shaula appealed to Subaru about the odds with the face of somebody who had walked into one of Kongming’s traps. In fact Subaru and the rest had a vivid memory of being beaten to a pulp by Reid.
+With the face of someone who had walked into a Kongming trap, Shaula appealed to Subaru about the odds. And in fact the memory of being beaten to a pulp by Reid was vivid for the two of them. Naturally, there was no chance of taking on Reinhard, a blood relative of his, head-on and winning.
 
-Naturally there was no beating his blood relation Reinhard in a straight fight.
+“I regret this, but your barbarity ends here. That is the proof of friendship I am able to give you.”
 
-“I’m sorry, but your barbarity ends here. That is the proof of friendship I am able to offer you.”
+“We’re supposed to be the guys who crashed a wedding together, and you say something that sad. I’m the one who made you say it, sure, but man, Emilia-tan was so happy about it…”
 
-“That’s a sad thing to say to a guy you crashed a wedding with. I made you do it, mind, and Emilia-tan was delighted about it too—”
+“Subaru, please stop this. —Please, stop.”
 
-“Subaru, please stop. Please—stop.”
+Subaru let that stand.
 
-He said nothing.
-
-At Reinhard’s plea and the grief in the sound of it, Subaru shut his mouth.
-
-Reinhard’s expression, his face twisted painfully, gave Subaru a sharp pain like his chest being torn open.
-
-It was the same as having no grudge against Otto and Garfiel.
-
-Subaru held no grudge against Reinhard either. He understood that the man was at no fault whatever, that he was a benefactor with no cause to be blamed, and had been a good friend.
+At Reinhard’s plea, at the grief in the sound of it, Subaru closed his mouth. From Reinhard’s face, screwed up in pain, what came to Subaru was a sharp pain like something tearing his chest open. It was the same as having no grudge against Otto and Garfiel. Subaru held no grudge against Reinhard either. He knew there was no fault in the man, no ground on which to blame him, and that he was a benefactor and had been a good friend.
 
 Even so—
 
-“To get *Natsuki Subaru* back, I need the piece of him inside you too. So sooner or later I’m coming to kill you.”
+“To take back *Natsuki Subaru*, I need the piece of him that’s inside you too. So sooner or later I’ll come to kill you.”
 
-He said nothing.
+Reinhard did not deny it.
 
-“But it isn’t now. It isn’t today. It’s a matter for tomorrow’s tomorrow.”
+“But that isn’t now. It isn’t today. That’s a matter for tomorrow, or the day after.”
 
-Hearing Subaru’s declaration, Reinhard’s eyes clouded with a small bafflement.
+Hearing Subaru’s declaration, Reinhard let a faint bewilderment cloud his eyes. Here and now, Reinhard meant to settle it. In point of fact, if Reinhard wished it, Subaru stood at a distance he could close in a single step, and could be finished in an instant. Even if Shaula turned to his defense, it would not greatly affect the result. And yet Subaru could speak in that way, because—
 
-Reinhard was trying to settle this here and now. In fact, if Reinhard wished it, a Subaru standing where a single step would close the distance could be finished in an instant.
+“*In a mess like this, if Felt’s gone anywhere to hide, it’ll be over yonder at the edge of the city, I’d say.*”
 
-Even if Shaula turned to defense, it would not greatly affect the result.
+—Yes. Toward the direction the bald-headed giant pointed, Shaula loosed a white light.
 
-That Subaru could speak like this anyway was because—
+Reinhard’s answer was not a word.
 
-“In this situation, if Felt were to run somewhere, it would be that area at the edge of the city.”
+In that instant Reinhard caught his breath and, chasing a strike that flew at what was very nearly the speed of light itself, sprang backward. Not to finish the Subaru in front of him, but to shoot the white light down before it reached, far off in the distance, the building where Reinhard’s mistress—Felt, who had survived the flood—was hiding.
 
-—because Shaula fired a white light in the direction the bald giant pointed.
+“*Keep what is precious to you near at hand and naturally it amounts to laying your weak point bare. And that is the saaame even for Reinhard, the Sword Saint, isn’t iiit.*”
 
-He said nothing.
+Roswaal, whose counsel it had been, wore a mean-spirited smile and steeped himself in the satisfaction of outmaneuvering the Sword Saint. Watching him out of the corner of his eye, Subaru let out a short breath.
 
-In that instant Reinhard caught his breath and, at what was very nearly the speed of light itself, chased the shot and leapt away backward.
+“Shaula, we’re withdrawing. This is as far as we go today.”
 
-Not to finish the Subaru in front of him, but to shoot down a white light aimed far away, at the building where his mistress—Felt, who had survived the flood—was hiding.
+“Okaaay!”
 
-“Keep something precious at hand and naturally you expose a weak point. That is the same even for Reinhard the Sword Saaaint.”
+Raising a hand cheerfully, Shaula put an arm around Subaru’s waist. Then, with a strength that was unbelievable in such slender arms, she lifted him, bent her knees lightly, and made to leap out of the city. Just before that first jump began, Subaru turned his eyes toward Reinhard.
 
-Roswaal, who had provided the plan, wore a nasty smile and steeped himself in the satisfaction of having outmaneuvered the Sword Saint. Watching him sidelong, Subaru let out a short breath.
+“You’re not as much of a superman as you think you are, and you’re not almighty either.”
 
-“Shaula, we’re pulling out. Today ends here.”
+And so—
 
-“Yes, sir!”
-
-Raising a hand cheerfully, Shaula put an arm around Subaru’s waist. Then she lifted him with a strength unbelievable from those slender arms, bent her knees slightly, and made to jump for the outside of the city.
-
-An instant before that first leap, Subaru turned his eyes toward Reinhard.
-
-“You aren’t as superhuman or as all-powerful as you think you are.”
-
-So—
-
-“I’ll kill you too, without fail, Reinhard.”
+“I’ll definitely kill you too, Reinhard.”
 
 ***
 
@@ -1930,199 +1682,177 @@ Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
 ***
 
-“Let me ask you again. What is your name?”
+“Let me ask you once more. What is your name?”
 
 “A-Amyu. Amyu Sears…”
 
-“I see. That’s a good name, Amyu. …This must have been very hard on you.”
+“I see. That is a good name, Amyu. …This has been hard for you.”
 
-“Hguh…”
+“Hgh…”
 
-The red-haired knight had knelt to bring his eyes level with Amyu’s when he said it. The instant she heard the words, the emotion that had been rigid inside the girl broke its banks.
+The red-haired knight had gone down on one knee to bring his eyes level with Amyu’s as he said it to her. The moment she heard those words, the girl’s stiffened feelings gave way. Tears came in messy floods, and Amyu began to shake with a terror that had come back to life belatedly. Watching the sobbing girl, the knight—Reinhard—looked around him, and his heart ached at the devastation, and he bit his lip.
 
-Tears came pouring, and Amyu began to shake with a terror that had come back to her late.
+Reinhard found nothing to say over it.
 
-Looking at the sobbing girl, the knight—Reinhard—glanced around and, at the state of the place, ached in the chest and bit his lip.
-
-He said nothing.
-
-The incident had happened two days ago, in a small village in the north of the Kingdom of Lugunica.
-
-Because it was a frontier place far from the royal capital and from the five great cities, discovery was late, and dispatching Reinhard and the knights had ended up taking several days.
-
-In the meantime Amyu, the village’s only survivor, had had nothing to do but sit hugging her knees in isolation. And all of it beside the corpses of her family and the neighbors she had known.
+The incident had happened two days earlier, in a small village in the north of the Kingdom of Lugunica. Because it was a remote place at some distance from both the Royal Capital and the Five Great Cities, its discovery was delayed, and the dispatch of the knights’ order, Reinhard among them, ended up several days late. Through all of that, Amyu, left as the village’s only survivor, had had nothing to do but sit with her arms around her knees in solitude. And all of it with the bodies of her family and the neighbors close to her right beside her.
 
 “Subaru…”
 
-Touching the grip of the Dragon Sword at his waist, Reinhard murmured with a heavy heart.
+Touching the hilt of the Dragon Sword at his waist, Reinhard murmured it as if troubled. Given the nature of the incident, there was every possibility that it was an atrocity committed by Witch Cultists. But Reinhard’s intuition had already made out, of its own accord, whose hand this ruin belonged to.
 
-Considering the nature of the incident, there was every possibility this was an outrage by Witch Cultists. But Reinhard’s intuition had naturally worked out whose hand had done this.
-
-“The ones who did this were definitely a pair, a man and a woman? Both young?”
+“You are certain that the ones who did this were a man and a woman, a pair? A young pair.”
 
 “Y-yes… that’s right. Ah, but…”
 
 “But?”
 
-At Reinhard’s question Amyu hiccupped and the words clogged. Seeking the rest of the interrupted sentence, Reinhard drew his well-shaped brows together, and Amyu hesitated.
+At Reinhard’s question, Amyu hiccupped and her words caught. Reinhard drew his shapely brows together, wanting the end of the sentence she had broken off, and Amyu hesitated.
 
-“I don’t know about the woman, but the man—”
+“I don’t know about the woman, but the man…”
 
 “The man?”
 
-“I didn’t notice at the time, but it seemed like he was talking to somebody…”
+“I didn’t notice at the time, but it was like he was talking to someone…”
 
-He said nothing.
+Reinhard did not ask her anything further.
 
-There was hesitancy in her about passing on vague information, and Amyu’s explanation had no strength in it. But at Amyu’s words Reinhard closed his eyes and let out a long breath.
+Perhaps she felt some hesitation about passing on information so vague; there was no strength in Amyu’s account. But at those words of hers, Reinhard shut his eyes and let out a long breath. Amyu’s insight was sound. That man and woman—no, Natsuki Subaru had surely been doing exactly what Amyu had seen, holding a conversation with someone other than the woman traveling with him. Which of the people Reinhard knew that someone might be, he could not tell, but—
 
-Amyu’s observation was accurate. That man and woman—no, Natsuki Subaru had certainly, exactly as Amyu had seen, been talking to someone other than the woman with him.
+“Thank you for the information. Men from the knights’ order should be seeing to things shortly. Besides your family, do you have any relatives who…”
 
-Who that someone was, whether it was anyone Reinhard knew, he did not know—
+“Ah…”
 
-“Thank you for the information. Knights will be here to help you shortly. Do you have relatives besides your family—”
+She had begun to nod, and as Reinhard spoke gently to her, Amyu’s fingers took hold of the hem of his coat. As though she were afraid of his going away. Amyu wore the face of someone who could not believe what she had just done. But considering her state of mind, it was no more than natural. She had lost her family, lost her home, and how much hardship lay ahead of her from here. If it was of any use in distracting her from the unease of the moment—
 
-“Ah.”
+“Very well. I will stay with you until your safety is secured. So please, set your mind at rest. Nothing that would hurt you will be allowed near you again.”
 
-Reinhard had gone to nod, speaking gently, and Amyu’s fingers took hold of his hem quietly. As though afraid of him drawing away, Amyu wore a face that could not believe her own action.
+“Uh, uhh… I-I’m sorry. I’m sorry…”
 
-But considering her state of mind, that was hardly unreasonable.
+“There is nothing for you to apologize for. —You have done nothing wrong at all.”
 
-She had lost her family and lost her home, and how much hardship lay ahead of her.
+Holding her hand, watching Amyu begin to spill tears again, Reinhard quietly, inwardly, addressed the one who had brought this ruin about.
 
-If it helped to blunt the fear in the middle of that—
+“With this… with this, are you satisfied? Are you filled? What in the world is it that your eyes see? I do not understand it. —Subaru.”
 
-“Very well. I’ll stay with you until your safety is assured. So please be easy. I won’t let anyone come near enough to hurt you again.”
+Murmuring the name of a presence that was not there, Reinhard closed his eyes. The figure projected on the backs of his eyelids was a friend who would one day appear in order to kill him. A friend who, for that end, would spare no method whatsoever.
 
-“Uu, uuh… I-I’m sorry. I’m sorry…”
-
-“There’s nothing to apologize for. You haven’t done anything wrong.”
-
-Holding her hand, watching Amyu begin to weep in fat drops again, Reinhard quietly, inwardly, addressed the one who had caused this ruin.
-
-“Does this—does this satisfy you? Does it fill you? What is it that your eyes are seeing? I don’t understand it. Subaru.”
-
-Murmuring the name of someone not present, Reinhard closed his eyes.
-
-The figure projected on the inside of his eyelids was a friend who would one day appear in order to kill Reinhard. A friend who would spare no means for it.
-
-A friend whom, one day without fail, Reinhard would have to cut down with his own hand.
+A friend whom Reinhard would one day, without fail, have to cut down with this hand.
 
 ***
 
-“That Amyu girl will be somewhere around when Reinhard-san picked her up, I imagine.”
+“*That Amyu girl—right about now she would be at the point of being taken in by Reinhard-san, wouldn’t she?*”
 
-“The only survivor of a burned village, huh. A girl that age looking at Reinhard would be so relieved she’d never let him go. And that puts the pursuit out of reach.”
+“The only survivor of a burned village, huh. A kid that age gets one look at Reinhard and she’s gonna be so relieved she can’t let go of him. So that’s the pursuit not catching us in time.”
 
-“Low cunning, or shrewdness, or—well, it isn’t for me to say.”
+“*Low cunning, or should I say devious… well, I am hardly the one who can say it.*”
 
-“Ain’t that the truth. Cap’n an’ Otto-nii, times like this yer breathin’s in step for real.”
+“*’Zactly. Captain an’ Otto-nii, times like this you two’re really in step, ain’tcha.*”
 
-“Ugh.”
+“Ugh.” “*Ugh.*”
 
-“Oh, there they go, in unison.”
+“*Oh-ho, they went an’ matched.*”
 
-Pushing through the undergrowth with a branch in his hand, walking a road that was not a road, Subaru grimaced. Beside him the Otto treading the same forest wore a similar face, and Garfiel, seeing both faces, clapped his hands and clacked his fangs and laughed the whole situation off.
+Pushing the undergrowth apart with a branch in his hand, Subaru made a face as he went along the trackless way. Beside him Otto, treading the same forest, was wearing much the same face, and Garfiel, catching sight of the pair of them, clapped his hands and clicked his fangs and laughed the whole thing off.
 
-“Heehee, but it’s nice that everyone’s finally all together, isn’t it. It’s reaaally lively now… and it’s thanks to Subaru working so hard.”
+“*Hehe. But it’s reaaally nice that everyone’s finally together, isn’t it. It’s made things sooo lively… and that’s all because Subaru worked so hard.*”
 
-“When you put it like that, all my effort feels worthwhile, so I can rest easy. And if we’ve properly gotten somewhere, I’d like Emilia-tan to reward me in all sorts of ways—”
+“Hearing you say that makes all the effort worth it. My soul can rest easy. And if that means I’ve properly gone and done it, what I’d want is for Emilia-tan to reward me in all sorts of ways, but…”
 
-“In all sorts of ways?”
+“*You’d want…?*”
 
-“…Well, being the pure-hearted boy that I am, that’s the sort of manly desire I can’t bring myself to say out loud.”
+“…Well, being the pure-hearted young lad that I am, it’s the kind of manly feeling I can’t bring myself to say out loud.”
 
-Watching Emilia tilt her head innocently, Subaru scratched his cheek and turned his face away. Where he turned it, his eyes ran into Ram’s, contemptuous.
+Emilia tilted her head at him in all innocence, and Subaru scratched his cheek and turned his face away. Where he turned it, his eyes collided with Ram’s, and hers were full of contempt.
 
-“Disgusting.”
+“*Lewd.*”
 
-“Don’t cut me down flat! Anyway, I didn’t say it! I want credit for having the decency not to say the embarrassing part out loud!”
+“Don’t just cut me down like that! Anyway, I didn’t say it, did I! I want some credit for how I felt, not saying my embarrassing wish out loud!”
 
-“Ram? Give Barusu credit? Heaven and earth swapping places would be preferable.”
+“*Me? Give Barusu credit? I would sooner heaven and earth turned over.*”
 
-“You’d rank me below a natural disaster?!”
+“I rank below a natural disaster?!”
 
-Shrugging, Ram turned her back on him and set off at a brisk walk. Subaru’s shoulders slumped at her attitude, and two small hands took his hands quietly from either side.
+Ram shrugged, turned her back on him, and set off at a brisk stride. Subaru’s shoulders dropped in dismay at that, and then small hands took his own, gently, one from either side.
 
-“Honestly, don’t sink so visibly, I suppose. If the one who’s Betty’s partner is like this, the road ahead looks worrying, in fact.”
+“*Honestly, do not go moping where everyone can see it, in fact. For someone who is Betty’s partner to carry on like that—it makes me despair of what lies ahead, I suppose.*”
 
-“Right, right. Ram-neesama being brusque isn’t exactly new. I’ll be nice to Subaru-sama instead. There, there.”
+“*That’s right. Ram nee-sama being blunt isn’t anything new, y’know. So I’ll be extra nice to Subaru-sama to make up for it. Good boy, good boy.*”
 
-“Oi, oi, an unexpected little-girl sandwich—except Petra isn’t little anymore, is she. Good grief, time passes cruelly and leaves only Beako a little girl…”
+“Hey now, is this a little-girl sandwich…? Except Petra isn’t that little anymore. Good grief. Time goes by so cruelly, leaving only Beako a little girl…”
 
-“Little girl, little girl, that’s enough, I suppose! It’s rude to a lady, in fact!”
+“*Little girl, little girl—that is quite enough of that, in fact! It is rude to a lady, I suppose!*”
 
-Petra, graduated from being treated as a child, threw out her chest happily, and Beatrice’s fortunes went the other way. Though as Beatrice was apparently a little girl by nature, it could not be helped.
+Graduated out of being treated as a girl, Petra puffed out her chest happily, and Beatrice’s fortunes went the other way. That said, Beatrice seemed to be a little girl by nature, so there was no helping it.
 
-“Fathers and mothers everywhere apparently wish their kids would stop growing at the cutest moment, and in that sense you’re a dream come true, Beako.”
+“They say fathers and mothers everywhere wish their kids would stop growing at the point where they’re cutest, so in that sense you’re a dream come true, Beako.”
 
-“Nn… that is implicitly saying Betty is the cutest in the world, I suppose?”
+“*Mm… that is an indirect way of saying Betty is the cutest thing in the world, in fact?*”
 
-“For cutest in the world I’d want to hold a contest and gather up the candidates, but for prettiest in the world, that’s you. I’ll award you the medal.”
+“The seat of cutest in the world I’d want to settle by gathering candidates and running a contest, but the prettiest in the world is you. I’ll award you the medal myself.”
 
-“What about me? Hey, hey, Subaru-sama, what about me?”
+“*What about me? Hey, hey, Subaru-sama, what about me?*”
 
-“Hmm, Petra’s the world’s number one cutie.”
+“Hmm. Petra’s the number one cutie in the world.”
 
-“Yes!”
+“*Yesss!*”
 
-Petra squealed with delight and took Beatrice’s hand and bounced. Swept along by the energy, Beatrice did not appear entirely displeased either.
+Squealing with delight, Petra took Beatrice’s hands and bounced. Swept along by all that momentum, Beatrice did not look entirely displeased either.
 
-And into it—
+And then—
 
-“Weeell, well, what a bout of high spirits. Appearances aside, in actual years you should be running away with it in this company, and yet how charming you aaare.”
+“*Weeell, well. What a great deal of excitement thiiis is. Appearances aside, by actual age she ought to be far and away the oldest one here, and yet how chaaarming she is.*”
 
-“Ugh, I suppose…”
+“*Ugh, I suppose…*”
 
-At Roswaal, who took one large stride on those long legs and showed his face, Beatrice pulled a sour one. Incidentally, the Petra holding hands with her pulled a sour face as well, so this master’s standing in the camp was of a thoroughly ingrained badness. Which, considering what he had done, was fair enough.
+Roswaal took one long, unhurried stride and showed his face, and Beatrice’s expression soured. Incidentally, Petra, hand in hand with her, made a sour face as well, so this master’s standing in the camp was rock-bottom in the truest sense. Well, considering what he had done, it was thoroughly deserved.
 
-“Beatrice-sama, Petra, you should not make such unpleasant faces.”
+“*Beatrice-sama, Petra, you should not make such unpleasant faces.*”
 
-“Yes, yes—splendid as ever, Frederica. Tell them properly, and—”
+“*Quite so, quite so. As eeexpected of you, Frederica. Give the two of them a proper talking-to…*”
 
-“The more you make faces like that, the more it pleases Master, as you are aware? Because Master is that sort of person.”
+“*The more you make faces like that, the more you delight Master—surely you understand that? Master is that sort of person.*”
 
-“I withdraw that reeemark.”
+“*I retract my previous remaaark.*”
 
-Taking Frederica’s sharp cut, Roswaal was left with nothing.
+Taking Frederica’s sharp blow, even Roswaal was left with nothing.
 
-Beatrice and Petra, meanwhile, accepted Frederica’s words meekly with a “Yes” and a “Understood, in fact,” which was obedient of them.
+Beatrice and Petra, meanwhile, meekly accepted what Frederica had said, an obedient “*Okaaay*” and “*Understood, in fact,*” between them.
 
-“…Well, it feels a bit too noisy, but I suppose the noise is a page of ordinary life too.”
+“…Well, it does feel a bit too noisy, but I guess noise like this is a page of everyday life too.”
 
-“A page of ordinary life is fine, but do not forget Lady Meili and myself either.”
+“*A page of everyday life is all very well, but do not forget about myself and Lady Meili, would you?*”
 
 “Mm…”
 
-Ahead of him the Emilia camp walked along talking over each other, and a little apart from them, behind Subaru, walked Julius, who had said it.
+Up ahead, the Emilia camp walked along bickering back and forth; a little apart from them, walking behind Subaru, was Julius, and it was he who had spoken.
 
-He closed one eye and let those yellow eyes take Subaru in.
+He shut one eye, and with Subaru reflected in that yellow gaze,
 
-“In facing Reinhard, I flatter myself my advice was of use to you?”
+“*In facing Reinhard, I flatter myself that my advice was of use to you. Was it not?*”
 
-“I won’t say it wasn’t useful, but your evaluation of Reinhard is a bit fangirl-brained, so the credibility’s shaky. Do something about the hero worship.”
+“I won’t say it wasn’t useful, but your read on Reinhard has a bit of the dream-boy in it, so the credibility’s shaky. Go easy on the hero syndrome.”
 
-“An answer that makes lending strength rather thankless. Perhaps I should revise my attitude a little in future.”
+“*What an unrewarding answer for the strength I lent. Perhaps I should revise my attitude somewhat from here on.*”
 
-“Now, now, you shouldn’t say that, Julius. We’ve gotta put Natsuki-kun properly in our debt. Even without a written contract, it should work just fine.”
+“*Now, now, ya can’t be sayin’ that, Julius. We’ve gotta make sure Natsuki-kun’s properly in our debt. Even without a written contract, it ought to work just fine.*”
 
-An exchange of words for words, and it was on the way to becoming a proper argument when Anastasia broke gently in between Subaru and Julius.
+One sharp word answering another, the exchange between Subaru and Julius was in danger of developing into a quarrel, and Anastasia cut in with a mild note in her voice.
 
-Having entirely recovered the manner of a merchant, Anastasia fixed those pale blue eyes on Subaru, made him falter slightly, and then said:
+Her merchant’s bearing fully recovered now, Anastasia fixed those pale blue-green eyes on Subaru, made him flinch a little, and then,
 
-“Natsuki-kun, you haven’t forgotten, have you? If we cooperate properly, then when Natsuki-kun goes back to how he was—”
+“*Natsuki-kun, ya haven’t forgotten, have ya? If we cooperate properly, then when Natsuki-kun is back the way he was…*”
 
-“Yeah, I remember. Once I get *Natsuki Subaru* back, and go back far enough to make all of it up properly, then—”
+“Yeah, I remember. Once I take back *Natsuki Subaru*, once I go back to a time where I can properly make all of it right again, then…”
 
-Breaking off there, Subaru took a deep breath and continued.
+There he broke off, and after a deep breath, Subaru went on.
 
-“Then, finally, I can make the time to atone to every single person I killed.”
+“Then I can finally make a chance to atone to every single person I killed.”
 
 ***
 
@@ -2130,223 +1860,219 @@ Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
-Brought nearer to finished, and if this time the patchwork is finished.
+Drawing nearer to completion, and if this time the patchwork is finished.
 
-If the patchwork can be patched back to how it was, then surely.
+If the patchwork can be patched together back the way it was, then surely.
 
-Surely, all of it can be done over.
+Surely, all of it, can be done over again.
 
 ***
 
-*Natsuki Subaru* has the power to do fate over.
+*Natsuki Subaru* had the power to do fate over again.
 
 That was Natsuki Subaru’s conclusion.
 
-Emilia’s life, and Beatrice’s, and Ram’s, and Julius’s, and Meili’s, and Petra’s, and Frederica’s, and Roswaal’s, and Old Man Rom’s, and Garfiel’s, and Otto’s, and Anastasia’s, and Ricardo’s, and Hetaro’s, and Tivey’s, and Mimi’s, and Kiritaka’s, and Liliana’s, all of them could be got back.
+Emilia’s, Beatrice’s, Ram’s, Julius’s, Meili’s, Petra’s, Frederica’s, Roswaal’s, Old Man Rom’s, Garfiel’s, Otto’s, Anastasia’s, Ricardo’s, Hetaro’s, Tivey’s, Mimi’s, Kiritaka’s, Liliana’s lives—he could take them back.
 
-For *Natsuki Subaru* it had to be possible.
+If he were *Natsuki Subaru*, it ought to be possible.
 
 Because *Natsuki Subaru* was—
 
-“My knight.” “Betty’s partner, I suppose.” “A man whose timing alone is good.” “A good friend, and I consider him so.” “Well, I might admit he isn’t so bad.” “Subaru’s the reason I could decide to try my best!” “Subaru-sama has saved me any number of times, and I am grateful.” “Subaru-kun, you are precisely the one I have waited so many years for—“ “I never dreamed the young whelp had it in him, I’ll say that.”
+“*My knight.*” “*Betty’s partner, I suppose.*” “*The one thing that man has is timing.*” “*A good friend—that is how I think of him.*” “*Well, maaaybe I could give him a liiittle credit.*” “*I was able to think I’d try my best, all because of Subaru!*” “*Subaru-sama has saved me any number of times, and I am grateful.*” “*Subaru-kun, you are the very one I have waaaited so many long years for…*” “*Never did think that young pup had it in ’im, that I didn’t.*” “*Captain! Anythin’ comes up, ya say the word anytime! Anythin’ that c’n be sorted out with muscle, I’ll do it!*” “*And then the cleaning up afterward comes around to me, which is frightening, so I would appreciate a little moderation.*” “*Mm-hm, lively’s a good thing. Maybe I’ll stretch my wings a bit more with Mimi an’ the rest, too.*” “*Oh, that’d be a fine change for Ana-bou! That’s right, that’s right, ya work too much! Restin’ too much is about right!*” “*If the Lady’s taking a rest, I can help with the work…*” “*When Natsuki-san wants help, I’ll make sure the Lady can give it everything, yes yes.*” “*Ooh, that! I know, I know! Mimi too, Mimi too! Mimi’ll work super hard together with Garf!*” “*To repay the debt for having our city saved… though thinking about how it turned out afterward, I cannot say that so easily.*” “*Oh, come o~n, Kiritaka-san, you hold a grudge waaay too much. Because, because, once Natsuki Subaru-sama is put allll the way back the way he was, he’ll take everything back, won’t he!*”
 
-“Cap’n! Anythin’ comes up, y’say the word! If brute strength’ll fix it, I’ll do anythin’ at all!” “And then the consequences of the mopping up come round to me, which frightens me, so I’d appreciate some moderation.” “Mm-hm, lively is a good thing. I might stretch my legs a little more with Mimi and the rest myself.” “Oh, that’d be a fine change for Ana-bou! That’s right, that’s right, she works too much! Resting too much is about the right amount!”
+In a surging rush, the companions ringing Subaru poured their expectations onto *Natsuki Subaru*.
 
-“If the young miss is resting, I can help with the work…” “When Natsuki-san wants a hand, I’ll make sure the young miss can go all out, yep, yep.” “Ooh, that! I know, I know! Mimi too, Mimi too! I’ll do my very best together with Garf!” “In order to repay the debt of having the city saved for us… though considering what came after, I cannot say it so simply.” “Oh, come now, Kiritaka-san, you do hold a grudge. Because, because, if Natsuki Subaru-sama goes aaall the way back to how he was, then everything will be got back, won’t it!”
+Listening to it awkwardly, with the feeling that it was somebody else’s business, Subaru nodded.
 
-In a furious rush the companions surrounding Subaru heaped their expectations on *Natsuki Subaru*.
+“Yeah, that’s right. That’s how it is. For me it’s completely impossible. It was impossible.”
 
-Listening to it with embarrassment, with the feeling of it being someone else’s business, Subaru nodded.
+“*But if it’s Subaru, he can do it?*”
 
-“Yeah, that’s right. That’s how it is. I could never do it, I couldn’t manage it, but—”
+“Surely… no. Definitely. Because that’s how it is, right?”
 
-“But Subaru could do it?”
+Subaru clenched his fist hard and said it flat out, and a cheer went up from his companions. With that clamor in front of him, Subaru raised an eyebrow at Emilia, who had come walking over.
 
-“Surely—no. Definitely. Because that’s how it is, isn’t it?”
+She beckoned him with a small motion of her hand, then pointed off in a direction a little away from the circle of companions. Standing where that white finger pointed was—
 
-At a Subaru who clenched his fist hard and said it flatly, a cheer went up from his companions. With that clamor in front of him, Subaru raised his brows at an Emilia coming toward him.
+“*Shaula’s looking lonely. You can’t do that, Subaru. It’s mean.*”
 
-She beckoned him with a small motion, and then pointed a finger in a direction a little away from the circle of companions. Standing where that white finger pointed was—
+“She’s…”
 
-“Shaula’s looking lonely. That’s no good, Subaru. It’s mean.”
+“*No excuses. All of us want to work hard alongside Subaru too. But the one working hardest is Subaru, and the one after that is Shaula, right? So…*”
 
-“She’s—”
+Subaru had no answer to put in the gap.
 
-“No excuses. We want to work hard on all sorts of things with you too. But the one working hardest is you, and after you it’s Shaula, isn’t it? So—”
+“*So you have to treasure her. Promise.*”
 
-He said nothing.
+Promise—when Emilia said that word to Subaru, it carried a very, very heavy meaning between the two of them.
 
-“So you have to treasure her. Promise.”
+No—in point of fact, what *Natsuki Subaru* had thought of that weight was something Subaru, who was not *Natsuki Subaru*, could not know.
 
-*Promise*, when Emilia said it to Subaru, carried a very, very heavy meaning between them.
-
-No—in truth, how *Natsuki Subaru* had regarded that weight was something the Subaru who was not *Natsuki Subaru* could not know.
-
-Only that, not understanding *Natsuki Subaru*, he understood Emilia’s trust—her willingness to exchange a promise with *Natsuki Subaru*—painfully well.
+Only, even if he did not understand *Natsuki Subaru*, he understood painfully well Emilia’s trust as she went about exchanging a promise with *Natsuki Subaru*.
 
 “…All right. It’s a promise.”
 
-“Mm, that’s good. Then—off you go, Subaru.”
+“*Mm, that’s good. Well then, off you go, Subaru.*”
 
-Saying it, Emilia smiled and waved.
+With that, Emilia smiled and waved.
 
-The instant he recognized it, inside Subaru’s clouding left eye the figures of the great many companions in his view blinked out.
+The instant he took it in, inside Subaru’s clouding left eye, every one of the many companions in his sight was wiped away.
 
-What was left behind was a quiet, empty stillness, as though everything but Subaru had been cut away.
+What remained was a quiet, empty stillness, as though everything but Subaru had been cut out of the world.
 
-There was not only no one there to have exchanged the promise with; there was not even the promise they were supposed to have exchanged.
+Not only was the one he had exchanged the promise with gone—the promise they were supposed to have exchanged was nowhere either.
 
-“Shaula, come here.”
+“Shaula, get over here.”
 
-Throwing that dry thought away, Subaru called to a Shaula walking some way off. Hearing the call, Shaula’s face lit up at once, and she came flying to Subaru’s side.
+Throwing that parched thought aside, Subaru called to Shaula, walking some way off. At the call her face lit up at once, and she came to him as though flying.
 
-“What is it, Master-sama? Erm, is your happy-fun-time of muttering to yourself all cheerful like that over?”
+“What is it, Master-sama! Um, is fun time over already, the one where you mutter to yourself and look like you’re enjoying it?!”
 
-“You say that unbelievably straight, don’t you. Don’t just tell somebody whose mind is gone that their mind is gone, out loud. That’s past hurting.”
+“You say it insanely straight, you know that. Don’t just come right out and tell a guy whose mind is gone that his mind is gone. That’s way past hurting his feelings.”
 
-“Teehee, oops.”
+“Teheh-pero.”
 
-Knocking her own head with a fist, Shaula stuck her tongue out and apologized for the slip. Was she apologizing? He had a feeling she was not, but never mind.
+Rapping her own head with her fist and sticking out her tongue, Shaula apologized for the slip. Was she apologizing? It did not feel like it, but never mind.
 
-At any rate, Shaula had followed Subaru without a break since the tower in the sand. Not to borrow Emilia’s words, but she really was the greatest contributor to Subaru’s aim.
+In any case, ever since the tower in the sand Shaula had followed at Subaru’s side the whole way. Not to borrow Emilia’s words, but she truly was the greatest contributor to Subaru’s purpose.
 
-For directions of action, for drawing up plans, he borrowed the wisdom and the knowledge and the ideas of a great many companions. But what all of it required was the ability to execute; put plainly, fighting strength.
+For his course of action and for drawing up plans he borrowed the wisdom and knowledge and ideas of a great many companions. But every one of them needed the power to carry it out—put plainly, fighting power.
 
-For that, Shaula’s presence was indispensable. And even so, Subaru had come this far having done almost nothing for Shaula, nothing to repay her.
+To make any of that possible, Shaula was indispensable. And yet Subaru had come all this way having done almost nothing for Shaula, nothing to repay her.
 
-As though she were a well you could draw from any time.
+As though she were a well he could draw from whenever he pleased.
 
-As though, being a self that was not *Natsuki Subaru*, he could do anything he liked.
+As though a self who was not *Natsuki Subaru* were permitted to do anything at all.
 
-He said nothing.
+The debt stood there with nothing to pay it.
 
 “Master-sama?”
 
-At a Subaru who had fallen silent in spite of himself, Shaula tilted her head curiously. As she did, long black hair slid slowly down over her bared white shoulder.
+Subaru had gone quiet without meaning to, and Shaula tilted her head at him, puzzled. As she did, her long black hair slid slowly down over her bare white shoulder.
 
-Noting that, Subaru swallowed, ordered his thinking, and said:
+Watching it, Subaru swallowed, put his thoughts in order, and—
 
-“Shaula. In the end, what is it you want?”
+“Shaula. In the end, what is it you want, all the way to the end?”
 
-“Hmm, what’s what?”
+“Hmm~, what do you mean?”
 
-“What do you mean, what’s what. Even you must know what my aim is.”
+“Don’t give me ‘what do you mean.’ Even you have to know what I’m after, right?”
 
-Ignoring what he had been thinking a moment ago about repaying her, Subaru found he had opened with an attitude very like an insult.
+Ignoring everything he had been thinking a moment earlier about repaying Shaula, Subaru found he had started with something close to an insult.
 
-At the words Shaula drew her brows together with a face that had not caught on. She brought that frowning face in close, and Subaru held her forehead off with his palm.
+Shaula’s brows drew together, her face saying that none of it had landed. She brought that frowning face closer, so Subaru put his palm against her forehead and held it there.
 
-Holding it there, he said:
+Holding it there,
 
-“I’m going to kill everyone who knows me and read every one of their Tomes of the Dead. When everyone I can think of is gone, the last one is you. And then I read your book. Even then—”
+“I’m going to kill every single person who knows me, and read all of their Tomes of the Dead. When everyone I can think of is wiped out, the last one is you. And then I read your book. Even so…”
 
-The most important part was gaping and missing, and unable to fill that great hole by his own strength, Subaru had no choice but to gather *Natsuki Subaru* from everyone who knew *Natsuki Subaru*, a little at a time, a little at a time, and build a *Natsuki Subaru* patchworked back into his original shape.
+The most important part was gaping open and missing, and Subaru could not fill a hole that large with his own strength; all that was left to him was to gather *Natsuki Subaru* from every person who knew *Natsuki Subaru*, a little at a time, a little at a time, and build a *Natsuki Subaru* patched together back into the original shape.
 
-That finished form required the memories of every single person who had been close to *Natsuki Subaru*. As it was for Emilia and Beatrice, so for Shaula; she was no exception.
+That finished form needed the memories of every person who had been close to *Natsuki Subaru*. As it had been with Emilia and Beatrice, Shaula was no exception.
 
-So, exactly as he had promised Reinhard that he would kill him one day.
+And so, just as he had promised Reinhard he would kill him someday.
 
-The woman in front of him, laughing openly, helping his aim without hesitation, and going on treating him without a shadow on her—she had to be killed.
+The girl in front of him, who laughed with nothing held back, who helped his purpose along without a moment’s hesitation, and who went on treating him with an untroubled openness—he had to kill her.
 
-“Even then, are you going to follow me? Shaula.”
+“Even so, are you coming with me? Shaula.”
 
-“Are you worried about me, Master-sama? Is that because you love me?”
+“You’re worried about me? Is that because you love me?”
 
-“Don’t joke. I’m asking seriously.”
+“Don’t make a joke of it. I’m asking you seriously.”
 
-Shaula’s answer to a question from the heart came in her usual tone, and it rubbed Subaru’s nerves the wrong way, so he asked back a little roughly.
+The question had come from the heart, and Shaula’s answer came in exactly the same tone as always, which rubbed Subaru’s nerves the wrong way, so his asking again came out a little rough.
 
-But taking Subaru’s words, Shaula said, “Master-sama,” back to him.
+But taking those words of his, Shaula called back, “Master-sama,” and,
 
-“I’m not asking as a joke either. Because being loved by Master-sama is my reason for living. So that’s the most important thing.”
+“I’m not asking as a joke either. Being loved by Master-sama is what my life means, so that’s the most important thing there is.”
 
-He said nothing.
+Nothing came back out of Subaru.
 
-“If Master-sama loves me, then use me however much you like. My life is Master-sama’s. To be used up and thrown away for Master-sama’s sake—that’s my wish.”
+“If Master-sama will love me, you can use me as much as you like. My life belongs to Master-sama. Being used up and worn out for Master-sama’s sake—that’s what I want.”
 
-In the usual tone, with the same manner of physical affection that got shaken off flatly, in the same light atmosphere that could be earnest or a joke, Shaula stroked her own generous chest.
+In her usual tone, in the manner of the clinging that always got brushed coldly aside, with the same flippant air that made it impossible to tell earnest from joking, Shaula stroked a hand down over her ample chest.
 
-Stroked it, and turned those black eyes on Subaru, and smiled faintly.
+Having stroked it down, she turned those black eyes on Subaru and smiled faintly.
 
-There was in it her genuine posture, one she lived by every day without a scrap of falsehood, in earnest.
+In it was her earnestness, the way she lived every ordinary day of her life in earnest, without one particle of falsehood.
 
 Shaula was always in earnest. And because she was in earnest, she had no need to lie.
 
-“Use me up all you want, use me until I die disgracefully. In exchange, love me, and cry when I die. That’s all I… honestly, that’s all I need.”
+“Use me up all you like, work me until I die some pathetic death. In exchange, love me, and cry when I’m dead. Just that, and I… really, just that is enough for me.”
 
-“…Why are you this devoted to me? I’m not *Natsuki Subaru*—”
+“…Why do you do so much for me? I mean, I’m not *Natsuki Subaru*, I’m—”
 
-“Doesn’t matter.”
+“That’s got nothing to do with it.”
 
-He said nothing.
+Subaru could find no crack in that.
 
-“Master-sama being Master-sama or whatever, I don’t care about that either. I want to love the thing I want to love the way I want to love it as much as I want. And if that person loves me back, that’s the best there is. Am I saying something strange?”
+“Master-sama being Master-sama, all that, none of it matters either. I love what I want to love, the way I want to love it, as much as I want to love it. And if that person loves me back, that’s the best there is. Am I saying something strange?”
 
-Head tilted, Shaula appeared to have no doubt whatsoever about her own statement.
+She tilted her head, plainly holding not the slightest doubt about what she had just said.
 
-Watching it, Subaru let out a small “Hah.” Let it out, and it stopped being merely a breath, and caught in his throat a little at a time, and turned into laughter.
+Watching her, Subaru let out a small breath, a “ha.” The breath stopped being merely breath, catching in his throat little by little, turning into laughter.
 
 Subaru laughed.
 
-Not as *Natsuki Subaru*, and not performing *Natsuki Subaru* in front of Emilia and the rest; he laughed as a hollow Natsuki Subaru who had forgotten everything about living in another world.
+Not as *Natsuki Subaru*, and not playing *Natsuki Subaru* in front of Emilia and the rest—he laughed as the hollow Natsuki Subaru who had forgotten everything about his life in the other world.
 
-“Ah, honestly, you—here’s a man agonizing over this self-discovery business, and you toss that off like it’s nothing. Idiot.”
+“Ah, honestly, you… here’s a guy agonizing over this self-discovery thing, and you just say it like it’s nothing. Idiot.”
 
-“Eh?! Master-sama, are you angry?! Did I say something strange?! Can I be put out as burnable rubbish on Mondays, Thursdays and Fridays?!”
+“Eh?! Master-sama, don’t tell me you’re angry?! Did I say something weird?! Am I going to get thrown out with the burnable garbage on Mondays, Thursdays and Fridays?!”
 
-“I’m not angry. I’m astounded. Astounded past speech.”
+“I’m not angry. I’m dumbfounded. Dumbfounded, and, yeah, lost for words.”
 
-Letting out a breath, Subaru shook his head lightly and started walking. Shaula watched his back go, uncharacteristically timid.
+With a sigh Subaru shook his head lightly and started walking. Shaula watched his back, hesitant in a way that was not like her at all.
 
-At the lingering regret in that gaze, Subaru sighed at length again.
+At how much that gaze clung to him, Subaru let out another long sigh.
 
-“Do what you like. Just hurry up.”
+“Do what you want, so hurry up.”
 
-“Do what I like—does that mean you won’t be angry if I hang off your arm?”
+“Do what I want… does that mean you won’t get mad if I hug your arm?”
 
-“So long as you don’t put your weight on it.”
+“As long as you don’t put your weight on it.”
 
-Face brightening, Shaula flew at him and hugged Subaru’s arm to her chest. Careless as she was in general, only when touching Subaru like this was Shaula’s judgment of force exquisite.
+Her face brightened at once, and Shaula flung herself over and hugged Subaru’s arm against her chest. She was careless about everything else, and yet only when she touched Subaru like this was her control of her strength exquisite.
 
-As though handling something breakable, as though not to break something precious.
+As though she were handling something breakable, as though she were making certain not to break something precious.
 
-Because that got driven home to him whether he liked it or not, Subaru disliked being clung to by Shaula—no, could not deal with it. Being treated gently was uncomfortable.
+Since that was forced on him whether he liked it or not, Subaru hated being clung to by Shaula—no, he was bad at it. Being treated gently made him uncomfortable.
 
-Because the one Shaula wanted to be gentle with was *Natsuki Subaru*, and because he had believed nobody had any interest at all in a Natsuki Subaru who was not *Natsuki Subaru*.
+Because the one Shaula wanted to be gentle with was *Natsuki Subaru*, and he had believed that nobody had any interest or concern at all in a Natsuki Subaru who was not *Natsuki Subaru*.
 
-“Master-sama, Master-samaaa.”
+“Master-sama, Master-sama~”
 
-“Hah?”
+“Huh?”
 
 “I love you, Master-sama. Love is over.”
 
 “Is that right. I don’t love you, though.”
 
-“Ugh! M-Master-sama, so mean—”
+“Ugiii! M-Master-sama, you’re so meeean…”
 
 “But.”
 
 “But?”
 
-“…I’ll kill you after Reinhard, and last of all. You’ll be the last one I kill—me, the one who isn’t *Natsuki Subaru*.”
+“…You. I’ll kill Reinhard, and then, last of all, I’ll kill you. The last one I kill—me, the one who isn’t *Natsuki Subaru*—I’ll make it you.”
 
-He said nothing.
+Shaula, for a moment, had nothing at all.
 
-“That much I’ll promise you.”
+“That much, I promise you.”
 
-“Ah, ahah, ahahah! Master-sama, Master-sama, really? Me, last? I get to be Master-sama’s last woman?”
+“A—aha, ahaha! Master-sama, Master-sama, really? I’m the last? I get to be Master-sama’s last woman?”
 
-“Put that way, I already want to break the promise.”
+“Put it that way and I already want to break the promise.”
 
-“Ehh! No! It’s a promise! Absolutely, absolutely a promise!”
+“Eh~! No! It’s a promise! Absolutely, absolutely, it’s a promise!”
 
 “I’m joking.”
 
-“Whaaat?! Joking—which part is the joke?! Master-sama, Master-samaaa!”
+“Ehh?! Joking—which part is the joke?! Master-sama, Master-sama~!”
 
 ***
 
@@ -2354,14 +2080,14 @@ Patchwork, patchwork, taking shape.
 
 Patchwork, patchwork, being formed.
 
-Patchwork, patchwork, taking color.
+Patchwork, patchwork, taking on color.
 
-Patchwork, patchwork, patched together, brought nearer to finished.
+Patchwork, patchwork, patched together, drawing nearer to completion.
 
-Patchwork, patchwork, patched together, and patched so many times that the original shape is unrecognizable, and even when the new shape has been patched, still.
+Patchwork, patchwork, patched together, too much patchwork, patched together until the original shape cannot be made out, and even when a new shape has been patched together, still.
 
-Patching together, and going on living.
+Patched together, living on.
 
-Patching, and going on living.
+Patched together, living on.
 
-Until he dies one day, patching, and living, on—
+Until someday he dies, patched together, living, on—

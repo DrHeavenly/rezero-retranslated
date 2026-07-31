@@ -1,2131 +1,2007 @@
 # Wrath IF — Drowning From Zero in Another World
 
-I heard a voice filled with hatred.
+I heard a voice full of hatred.
 
-I cannot get it out of my ears.
+That is what will not leave my ears.
 
-A voice steeped in rage pursued me.
+A voice steeped in wrath came after me.
 
-I am so afraid of it, so terribly afraid, I cannot bear it.
+That is what frightens me, frightens me past bearing.
 
-A voice stripped bare with murderous intent bore down upon me.
+A voice with its murderous intent laid bare bore down on top of me.
 
-It has seized my soul in its talons and will not let go.
+That is what has my soul in its grip and will not let go.
 
-The more desperately I clung to life, the more I hurt someone else.
+The harder I clung to life, the more there was a self of mine that hurt someone.
 
-And more than anything, I am so, so sorry for that. Even now, I go on drowning.
+That, above all else, is what I am sorry for, so sorry for, and even now I go on drowning.
 
 ***
 
-His neck was being squeezed, tighter and tighter.
+His throat was being wrung tighter.
 
-The woman straddling him was light, yet her weight pinned him down. Her slender knees held his shoulders to the ground and robbed his struggling body of all freedom. The white arms choking him bore a scatter of raw red abrasions. At the time, absurdly, he thought they looked like flowers in bloom.
+Straddled, a light body bearing down on him, he had been robbed of movement. Both legs, and thin knees pinning his shoulders, took away the freedom of a body trying to struggle. Right in front of his eyes, the white arms crushing his throat had any number of red scrapes on them, and he thought, out of all keeping with the place, that they looked like flowers in bloom.
 
-Tighter, tighter, tighter. His throat was being crushed.
+Tighter, tighter, tighter, his throat was being wrung.
 
-The woman said nothing.
+He could not make a sound.
 
-Eyes brimming with violent emotion stared into his from scarcely inches away. Large and round, they held fathomless anger and a hollow despair, both spreading deeper and deeper. He dimly thought he might be drawn into the emptiness at their center.
+Directly before him were eyes brimming with violent feeling. In those large, round eyes an endless anger and a hollow despair spread deeply, deeply out. He thought vaguely that he might be sucked in behind that emptiness.
 
-“Ah…kh…,” the man choked out.
+“A, kh… gh.”
 
-His legs kicked, kicked, kicked in an ugly thrashing.
+Thrashing, thrashing, thrashing, his legs kicked, graceless.
 
-He was not struggling to escape. He had long since given up any intention of that. His legs did not betray some will to live; his body was merely crying out against the pain. A mind starved of oxygen, a spirit bereft of the will to live, and a body that fought on in spite of both. Everything had come apart. The imbalance of his existence struck him as ugly.
+He was not struggling in an attempt to get free. He had given up any intention of getting free long ago. His legs still kicked, and it was not the sign of a will to live; it was purely his flesh complaining that this hurt. A head starved of oxygen, a spirit with no appetite left for living, and against them both a body that meant to keep clawing. Everything in him had come apart, and this badly balanced way of being of his struck him as ugly.
 
-He could not die quietly. He wanted to die quietly.
+He could not die quietly. He wanted to die quietly. To go as mildly, as decently as possible, to die the way one falls asleep—that would have been best of all. But a wish like that would not be granted. Far from being granted, his last days were ending in the exact opposite.
 
-The best death would have been a peaceful, gentle one, like sinking into sleep. That wish would not be granted. Far from it: the end of his life had taken precisely the opposite shape.
+“Bu, ku, ku.”
 
-“Bgh…kh…”
+Foam at the corners of his mouth, eyes stretched so wide the balls looked ready to come out of his head, a body gone stick-thin in only a few days twisting on itself, and out of it a groaning like an animal’s.
 
-Foam ran from the corner of his mouth. His eyes bulged as though they might burst from their sockets. He twisted a body reduced in mere days to something like a bundle of sticks, and an animal moan rose out of him.
+A fitting end, one might say.
 
-A fitting end, perhaps.
+A fitting fate, one might say.
 
-A fitting fate.
+How, by what road, out of what, does anyone come to arrive in a place like this?
 
-What had happened, and how, to bring him to a place like this?
+“What is it that’s so funny.”
 
-“What do you find so funny?” the woman asked.
+A voice came down at him without warning. Not the animal groaning—a different voice, cold, and yet clear and carrying. Still crushing his throat, the owner of those wrath-stained eyes was spinning words out of thin lips.
 
-The voice fell upon him without warning. Not the animal moaning but a cold, clear voice that carried well. Still throttling him, the owner of those rage-stained eyes formed the words with pale lips.
+He did not answer.
 
-He gave no answer.
+Asked what was so funny, he could find no words to answer with. There was nothing funny in the first place. There was not, and so what was he being asked? The question was unreasonable. It had the shape of a riddle, unkind and absurd. He could not answer it however hard it was pressed on him. And even so the silent stretch of time was uncomfortable. Unreason and absurdity and the order of things had knocked him about and left him behind—how many times did this make?
 
-Asked what was funny, he could find no words. Nothing was funny to begin with. If nothing was funny, then what was she even asking him? The question was unreasonable. A riddle, unkind and absurd. He had no answer to give, and yet the silence between them was unbearable.
+“What is it that’s so funny.”
 
-How many times had he been thrown about by the unreasonable, the absurd, by the very laws of the world, and left behind?
+There was nothing funny.
 
-“What do you find so funny?”
+“Hu, he, hehe.”
 
-Nothing was funny.
+Then was the one asking the one in the wrong? Or was he, without having noticed it himself, enjoying this moment? Straddled by a woman, his throat being crushed—was he enjoying that? If so, that was unpleasant, came the rational thought, leaking out of him.
 
-“Huh…heh-heh.”
+“What is it that’s so funny.”
 
-Then was the person asking him wrong? Or was he enjoying this moment without realizing it himself? Was he taking pleasure in being straddled and strangled by a woman?
+There was nothing funny at all. Nothing at all, and still the question was thrown at him again. Thrown—it was not even thrown. At this distance. It was not even thrown. At a distance where they touched each other, where breath carried, looking up at the beautiful face of the woman above him, he was having the voice painted onto him. Smeared over him. It was not even a word of reproach, not even abuse meant to degrade him; the voice lived inside a clear, unclouded hatred, and—
 
-If so, he thought with surprising reason, that was awful.
+“What is it that’s so—”
 
-“What do you find so funny?”
+—funny, she was saying.
 
-Nothing. Nothing at all. Still, she asked the question again and again. Asked was not even the right word at this distance. Their bodies touched; their breath reached each other. He looked up into the woman’s beautiful face while she smeared her voice over him, coating him in it.
+The question, put again, that ought to have been demanding an answer, thinned away partway through like mist.
 
-The voice did not dwell in words of blame or degrading abuse, but in hatred, lucid and pure.
+“Kh.”
 
-“What do you find so—”
+Unsteadily, the face in front of him swayed to the left. She could not right the leaning of her body. Still in that broken posture, the woman’s body toppled onto the white snow. Of course the arms at his throat came away with her, and the road to suffocation was cut off halfway along.
 
-Her question, meant to demand its answer again, suddenly dissolved halfway through like mist.
+“Ze, ah.”
 
-“Gh.”
+A bitter taste of blood came up from his coughing throat. His shrunken lungs swelled and shrank again, and the oxygen he had gone without was driven into his body one draught after another. That too was a reflex of the survival instinct. Refusing to breathe and dying of it is not a thing a normal human being can do.
 
-The face before him swayed left. She could not recover her balance. Her body toppled sideways onto the white snow, her arms slipping free of his throat and cutting short his march toward suffocation.
+Whether he himself was normal was not something he wanted to argue here and now.
 
-“Hgh…ah…”
+No words came.
 
-He coughed, and the bitter taste of blood rose in his throat. His collapsed lungs swelled, emptied, and swelled again as oxygen poured into his body. That too was survival instinct. No ordinary human being could refuse to breathe until death came.
+The state of mind of a moment before, which had somehow accepted death with composure, was wiped away, and now he could not let go of the attachment to life that goes by the name of oxygen. Desperately, frantically, greedily enough to be shameful, he gorged on it. And then, after filling his lungs with cold air over and over again, he noticed.
 
-Not that he cared to debate whether he was ordinary.
+He was silent.
 
-The strange composure with which he had accepted death vanished. Now he could not release his hold on life in the form of oxygen. He devoured it desperately, earnestly, with hideous greed. Only after filling his lungs with cold air again and again did he notice her.
+While the white snow came steadily down and settled, the woman lay toppled on the thin snow. The bloodlessness of her face and her lips lifted her outrageous beauty into something more beautiful still. Her rasping breath clouded white, and the signs of a life running down burned themselves into his eyes with an odd glitter.
 
-Snow fell steadily all around them. The woman lay on her side in its shallow drift. Her bloodless face and lips seemed only to elevate her impossible beauty. Her ragged breath clouded white, and the signs of her life fading away glittered strangely enough to burn themselves into his eyes.
+Now that he looked, she was dressed in a way terribly unsuited to a snowfield. The uniform that left her shoulders and thighs bare had nothing like enough thickness of cloth against the cold. Her throat, her ears, the parts that chill fastest, were out in the wind, and the sight of it gave the one watching a pain like being cut open.
 
-Her clothing was grotesquely ill suited to the snow. The uniform exposed her shoulders and thighs, and its cloth was nowhere near thick enough to keep out the cold. Her neck and ears, places where warmth was easily lost, lay open to the wind. The sight alone brought a cutting pain to the observer’s skin.
+In nothing but what she stood up in—though that was not true of the woman alone; he was under the same conditions.
 
-She had come with nothing but the clothes she wore. Then again, so had he.
+He said nothing.
 
-His teeth chattered, chattered, chattered without meeting. Whether from the cold or from the murky thing lodged in his chest, he could not tell. At this moment, though, the change in his own body mattered less than the woman before him.
+Chattering, chattering, chattering, the roots of his teeth shook, refusing to meet.
+
+Whether the cause of that was the cold or the sullen, clotted thing lodged in his chest, he could not say for certain. Only, in this moment he could not take his eyes off the woman in front of him, whatever was going wrong with his own body.
 
 “Rem…”
 
-Half her face buried in the snow, she was still beautiful.
+Fallen on the snow, half her face buried in it, the woman was beautiful even so. It seemed impossible that anything but inexhaustible hatred and blazing wrath had lit a fire in that slender body and was keeping it alive. That was how covered in wounds the woman was, in a state where it was strange that she lived at all.
 
-Only her endless hatred and incandescent wrath could be lighting a flame within that frail body and keeping her alive. She was so badly wounded that her continued life seemed a wonder.
+Still he did not speak.
 
-Countless corpses lay around the two of them in the white snowscape. The filthy beasts had gathered to eat their lives, gorge themselves, violate their souls, and every one of them had fallen before the woman’s wind. Thus, only two living people remained here: the woman and himself.
+In the white snowfield, countless corpses lay strewn around him and the woman. The base beasts that had gathered to devour life, to glut themselves on it, to violate souls, had every one of them been laid out as corpses before the woman’s wind. So the only living things in this place were two. Him and the woman, the two of them and no more.
 
-Soon there might be one. Or none.
+And that, perhaps, would soon be one, or zero.
 
-He slowly stood beside the fallen woman, who whispered something too faint to make out. His numbed fingers had turned a blackish red. His body temperature had fallen sharply, and no feeling remained in them. Only a faint itching proved the fingers were still attached.
+Silence.
 
-With those unreliable fingers trembling, he somehow lifted a stone the size of a person’s head. It had no history, no distinguishing feature, no significance at all. It was simply a convenient stone that had happened to lie there. He felt a secret relief when he managed to raise it.
+He rose slowly to his feet beside the woman, who was murmuring something in a thin voice.
 
-He looked from the stone in his hands to the woman on the ground.
+The fingers of both hands, stiff with cold, had turned a blackish red. His body heat had dropped badly and there was no feeling in the cold fingers. A faint itch was the only proof he had, such as it was, that the fingers were still attached to his body.
 
-For an instant, the stone seemed to bear the face of a woman who looked very much like her. Perhaps that woman had smiled once. Yet the last expression burned into his heart was nothing but a demon’s ferocity, hurling murder and hostility at him.
+Making those unreliable fingers tremble, he somehow lifted a stone as big as a man’s head. A stone with nothing remarkable about it and no story to it, one that had simply been lying there and happened to be the right size. That it had come up at all relieved him, though no one knew of it.
 
-As though to drive that image away, he raised the stone overhead.
+He looked from the stone in his hands to the fallen woman and back. For an instant the stone he was holding seemed to him to be the face of a woman who looked very much like the woman lying there. There might have been times when she smiled. But the last look burned into this heart of his was nothing but the one that struck murder and hostility at him, fierce as a demon, and—
 
-Pale pink eyes looked up at him. The woman’s voice was weak, but he heard every word.
+As if to shake it off, he swung the stone up in both arms.
 
-“I swear I’ll kill you.”
+The pale-pink eyes that looked up at that motion said, in a faint voice, but a voice he certainly heard:
 
-The stone struck something hard, and the dull sound rang and rang through the snowy forest.
+“I will kill you. Absolutely.”
+
+The sound of the stone being brought down on something hard rang out through the snowy forest, dully, dully.
+
+Rang out.
 
 ***
 
-That day, the manor of Margrave Roswaal L. Mathers quietly collapsed.
+That day, the mansion of Margrave Roswaal L. Mathers quietly collapsed.
 
-Ironically, the first to perceive its approach was the woman who had struggled more desperately than anyone to preserve the manor. That was precisely what made the act so cruel.
+Ironically, the first to catch the sign of that collapse was the woman who had struggled harder than anyone to keep the house standing, and it was precisely that which made the act a vicious one.
 
-She owed its master, Roswaal, a debt she could never repay. The maid sisters who had maintained the manor were gone, and the instant she learned no one remained to care for its master, she hastened to his side.
+She made no sound.
 
-The transformation in him thrust a terrible ache into her breast. Roswaal’s mismatched eyes, always shining mysteriously and brimming with confidence; the thin coat of clown paint that, to be charitable, was eccentric and, to be frank, the pinnacle of bizarre bad taste; even his choice of clothes, which seemed to rake its nails across everyone else’s sense of beauty—all of them had lost their light.
+From the beginning she had owed Roswaal, the master of the house, a great debt she could hardly repay. So when she learned that the maid sisters who had kept the house running were gone and there was no one left to look after the master, she hurried to his side at once.
 
-Faced with him again, Frederica clenched her fists.
+The sight of how utterly her master had changed drove something terribly, terribly painful into her chest. Those mismatched eyes that had shone with something uncanny and always seemed brimming with confidence; the clown’s light makeup that sounded well enough called eccentric and was, put plainly, the height of strangeness and bad taste; even the choice of costume that seemed made to claw at other people’s sense of beauty—Roswaal had lost the light in every part of it.
 
-“It cannot end like this,” Frederica said. “For those girls’ sake as well, I must…”
+Meeting him again like that, she—Frederica—clenched her fists tight.
 
-She meant to protect the place they belonged. She could not say what she was capable of, but she wanted to do something, and so she acted. She labored tirelessly to restore the manor, took the hand of the girl who helped despite understanding so little, pulled along the master who had sunk into lethargy and apathy, and spent each day in a breathless rush.
+“It cannot be allowed to end like this. For those children’s sakes, I—”
 
-Frederica had no time to stop.
+She meant to throw herself into protecting the place where they belonged. There was nothing in particular she could do, but she wished to do something, and she acted for the sake of it. She worked tirelessly to put the house back on its feet, took the hand of the girl who helped as well as she could without understanding, pulled at the arm of a master sunk in lethargy and apathy, and ran herself off her feet every day.
 
-Whenever the pain nearly buckled her legs, she forced her face up. If she broke here, she would never be able to face the people she loved. Before long she forgot to smile. Before long she forgot how to greet the night with a full heart.
+Frederica had no leisure to stop walking.
 
-Even so, Frederica fought to shield what she loved with desperate hands, like trying to cup bubbles before they scattered across water.
+Now and then, when the state of her heart grew hard enough that her legs threatened to give, she made herself lift her face. If she broke down in a place like this, she could not face the people who mattered to her. Before she knew it, she had forgotten how to laugh. Before she knew it, she had forgotten how to come to a night with any richness in it.
+
+And still Frederica strove, cupping her hands desperately around what she loved and trying to guard it, the way one keeps bubbles scattering on the surface of the water from getting away—
 
 And yet—
-
-“Ah…”
-
-By the time she realized, everything in the manor had gone past saving.
-
-The soles of her shoes froze to a whitening corridor, and she lost all sense of where she was. The manor she had known had plainly become something else. The hallway she had cleaned so diligently, the kitchen where she had fretted over each day’s meals, the daily life in which she had raced after so many demanding people—all were taken before Frederica’s eyes by a world clouding white.
-
-And the one who had done it was—
-
-“Great Spirit…”
-
-“I’m sorry, Frederica,” Puck said. “You didn’t do anything wrong. But if I’m going to protect what matters most to me, this is the right choice.”
-
-The gray cat washed his face in midair as he spoke. Small enough to fit in a palm, he was nevertheless a supernatural being who contained tremendous power: the Great Spirit Puck.
-
-She did not want to believe it. There was no longer room for doubt. He was the one who had wrapped the manor in its white ending and transformed it.
-
-“Why would you do such a thing…?”
-
-“I told you, didn’t I? Everything I do is for Lia. I agreed to let her leave the forest because it was what she wanted and because I thought it would keep her safe. But this place has lost its worth. I wonder where it got dropped.”
-
-Frederica had no answer.
-
-“I misjudged Roswaal. He’s a pitiful, ordinary man.”
-
-Puck shook his head and delivered the words without feeling. Frederica’s breath caught. Then her sharp fangs clicked together.
-
-“As a maid, I will not permit you to insult the head of this house, my master.”
-
-“You’re a pitiful girl too. You were the only one fighting to protect this place after it was already finished.”
-
-“Please do not speak of it in the past tense. It is not over yet.”
-
-She threw out the declaration in defiance of a Great Spirit she had no hope of defeating. The cat narrowed his round eyes at her resistance, pity in his gaze. Every gesture and expression was strikingly human. Frederica leaned forward.
-
-“Emilia-sama will grieve.”
-
-She prayed those words would sow a moment’s hesitation in the Great Spirit and give her the slightest opening.
-
-“I’m afraid I spoil Lia rotten. I’m a father cat who hasn’t learned to let go.”
-
-Not a trace of hesitation appeared, and not a shred of opportunity.
-
-Frederica ground her back teeth at the gulf between the world she saw and the one they saw. There was no time for it to become regret, grief, or any other feeling. A white wind blew.
-
-That alone froze the woman called Frederica.
-
-It marked the beginning of Roswaal Manor’s end.
-
-***
-
-By the time the warlock noticed the signs of collapse, everything had gone past saving.
-
-He wandered through his own manor with the steps of a ghost. Frozen clumps of air crumbled beneath his shoes, and a chilly breeze played along his neck. He hunched his shoulders, then found it strange that the cold still drew a bodily response from him.
-
-Lately he had left the choice of his clothes and the paint on his face entirely to Frederica. That devoted, earnest girl had kept trying to repay her debt in this place where nothing could be saved. The heart that should have felt nothing ached faintly at the thought.
-
-At some point, Roswaal’s dearest wish had quietly lost its path.
-
-“Ram, Rem…,” Roswaal murmured.
-
-The loss of the oni sisters had most likely been the cause. Both were indispensable keys in the plan that would lead to his wish. He had let them slip away, and when he looked again, Roswaal was alone.
-
-When he understood that the road of prayer he had followed for four hundred years had been severed, his legs no longer held him upright.
-
-“Ram…”
-
-That murmured name led to his greatest regret.
-
-He had always accounted for the possibility of this outcome. More than that, he had known the odds of his attempt were poor, and that this result was far likelier. For that very reason, Roswaal had taken out insurance on his existence. When his end came, he had wanted someone who would gladly receive it.
-
-That person had been lost before him, and the last cog in Roswaal’s design had gone astray.
-
-It was strange, then, that he was walking these frozen halls now. He had lost the energy to rise and the reason to move.
-
-*Master, please return to yourself. If you stay this way, those two will…*
-
-Frederica had called to him like that many times. She had tended to the dispirited Roswaal, sunk in mental exhaustion, and devoted herself patiently to rousing her listless master. That was why he retained the strength to walk these frozen corridors. Why the scene beyond a window caught his eye as he wandered without destination. Why he saw a blonde girl struggling in the white, frozen world.
-
-He thought he had to protect her.
-
-Or perhaps his body simply moved on reflex. Enough feeling remained in him for his body to judge that it must.
-
-Roswaal slowly raised one arm to unleash a tremendous mass of mana.
-
-His breath caught.
-
-At that instant, he barely evaded the brilliant flash of a sword aimed at his neck.
-
-“My, I did not expect you to dodge that,” Cecilus said. “Don’t tell me the Chief Court Mage has dabbled in martial arts as well as magic?”
-
-A buoyant voice called from behind him. Dark blue hair whipped around as a young man slid over the frozen hall on *zori* fast enough to scorch the ice.
-
-“That movement was no minor character’s feat. I am sincerely impressed.”
-
-He wore a blue kimono and *zori*, wildly out of place in the manor. Two swords hung at his waist; one was drawn, and he tapped its blade lightly against his shoulder. His features were fine, his smile suited him well, and mischief and boyishness gleamed in his eyes. With his long hair tied back, he gave others a strangely androgynous impression.
-
-But his clear and impossible sword aura made any mild appraisal inconceivable. Merely to bathe in it conjured a thousand, ten thousand images of one’s own body being cut down.
-
-“If you are more confident in your arms than your magic, that makes my task much less dispiriting. Something too one-sided offends my aesthetics. Of course, if I am told to do it, I will, but I prefer to avoid being cast as the villain.”
-
-“Just as they saaay, you talk a great deal…”
-
-“Oh! You have heard rumors about me? Dear me, to think I was famous even here. Heh-heh, I hope none of them were too peculiar.”
-
-The young man scratched his head with an embarrassed laugh, words pouring fluently out of him. Roswaal forced heat into his torpid thoughts and began to unravel what had befallen him. The searing sensation in his left arm helped wake his mind.
-
-“Incidentally,” the young man said, “if you do not treat that arm quickly, you may bleed to death.”
-
-“I’m indebted to you for the warning.”
-
-Roswaal’s bloodless lips curled. His left arm had been severed neatly at the upper arm and lay on the hallway like a doll’s limb, the cut so perfect as to seem unreal. He had lost it evading the first stroke at his neck.
-
-Roswaal pressed his hand to the wound and burned it closed with an instant burst of flame. Appalling pain tore through his brain. Only a slight hardening of his cheek betrayed it.
-
-The young man’s eyes widened. “I thought magicians were more cowardly. Anya and the like certainly are. Ah, Anya is an acquaintance of mine—”
-
-“I know, Cecilus Segmunt-kun.”
-
-He fell silent.
-
-“The Sacred Vollachia Empire’s strongest warrior, first among the Nine Divine Generals. The name of the First General, the Blue Lightning, is famous even in Lugunica.”
-
-“What an honor.”
-
-Cecilus Segmunt bowed with elegant ease. He made no show of concealing his identity, conducting himself with the refreshing openness of one who saw no need to lie about his name.
-
-“Still,” Roswaal said, “what is the meaning of this? I can hardly believe Vollachia would violate the treaty now, just as Lugunica prepares to decide its next sovereign.”
-
-“Ah, that is a misunderstanding. At present I am on leave from the Nine Divine Generals—or perhaps unemployed. In any case, I am entirely unaffiliated with the Empire. A private individual, you might say. A wandering invincible swordsman.”
-
-Roswaal stared.
-
-“I am not joking. The Empire has no involvement whatsoever in my actions. My loyalty to His Excellency remains here in my breast, naturally, but I have reasons of my own.”
-
-Cecilus emphasized his independence with extravagant gestures. It was difficult to believe him outright, but Roswaal agreed that imperial policy could not explain this.
-
-“Then my question only deepens. You came here even at the cost of your seat as First General. What could possibly drive you so faaar?”
-
-“That is simple. I was promised a foothold on the road to the Heavenly Sword.”
-
-“The Heavenly Sword.”
-
-Roswaal drew his well-shaped brows together. Cecilus nodded gravely. The smile remained on his face, but the feeling in his eyes had changed decisively. The Blue Lightning cut people down with joy and delight. What stood in Vollachia’s strongest warrior’s eyes now was hotter and deeper than either.
-
-“It is a cherished ambition I have never shared with the living. When someone named it and even boasted that he could help, I had little choice but to accept the occasion.”
-
-“How unexpected. You don’t strike me as a man who would become another’s puppet.”
-
-“Is being manipulated by someone and accepting the stage destiny has prepared not merely a difference of perspective? I am the leading man, the star of this world, and I accept the script. Adding lines and performances that aren’t written there is where an actor displays his art, surely?”
-
-Cecilus shrugged, emotion returning to his eyes. Roswaal nodded. The strength at the heart of that conviction impressed even him. Cecilus had built his philosophy out of accumulated victories. Roswaal, who had lived four hundred years in obsession, could never bend it. To a man who prized the unchanging, that philosophy was almost sweet nectar.
-
-“I probably do not dislike you either,” Cecilus said. “I might even like you. But this is my role. Roswaal L. Mathers, Margrave of the Kingdom of Lugunica and Chief Court Mage, I shall take your head.”
-
-Perhaps as a mark of respect, Cecilus returned his sword to its sheath. He clicked the guard of the other, and a beautiful blade emerged into the world. Its beauty was nothing short of demonic, one enchanted sword containing power beyond reason.
-
-“First Blade, Dream Sword Masayume.”
-
-“One of the fiend swords that devour their owner’s soul. Cecilus-kun, may I ask one thing?”
-
-Roswaal raised a finger easily before the overflowing killing aura. One armed, reeking of blood, frozen air all around, and an unrivaled swordsman before him—yet Cecilus tilted his head with equal lightness.
-
-“What might that be? My weaknesses? I don’t listen to people and I still haven’t settled down despite being over twenty. Both came up often in the imperial assembly.”
-
-“The name of your employer.”
-
-Cecilus lifted his brows. Then he lowered the blade, drew back his rear foot, and slowly inclined his upper body.
-
-“The foulmouthed call him villain, fiend, and, after his methods, the Purge King. But I was told to give you his proper name.”
-
-He moistened his lips and, after savoring the delay to its fullest, spoke.
-
-The name became words and reached Roswaal’s eardrums. In that same instant, the floor exploded and Cecilus vanished, so fast that it seemed he had ceased to exist in the world. The Blue Lightning approached true lightning, and thus their crossing lasted a single instant.
-
-Yet within that sliver of time, Roswaal smiled faintly.
-
-“So it was you after all.”
-
-Dream Sword’s path moved faster than the words could truly become sound. Before everything vanished into the distance, Roswaal thought of the girls who had lived in his manor. They had been caught in his dearest wish, and he had left not one of them any happiness.
-
-*I have neither the right nor the time to apologize.*
-
-With that last thought, everything disappeared.
-
-***
-
-The principle of Door Crossing was simple: it connected the Forbidden Library’s door to another door.
-
-Its very simplicity made it adaptable, and Beatrice took pride in its excellence as magic. Yet like all magic, Door Crossing was not omnipotent. Once its workings were exposed, utility could become weakness. For that reason the Forbidden Library and Door Crossing’s effects had to remain secret from outsiders.
-
-Outsiders must never know.
-
-Therefore, she thought, this was inevitable.
-
-“What bitter irony, I suppose,” Beatrice murmured.
-
-The instant Beatrice touched the Forbidden Library door, she knew she was being lured. Countless doors lay throughout the manor, yet she had no choice among them. She was being guided to one particular door.
-
-The method was simple: make every other door impossible to open. Deprive Door Crossing of the doors it might connect to.
-
-Someone had carried it out with steady thoroughness, leaving only one door in the entire manor that would open. Beatrice half understood that her precious brother had helped make it possible.
-
-The balance tipping one way could not be helped. It was the unwritten law of their existence: when the choice came, the scale must favor the one held most precious, whatever the other side lost. Resenting her brother for obeying it would be misplaced. Beatrice held no grievance against him. She quietly opened the door and went to face what awaited her.
-
-“Hey, Beatrice,” Subaru said.
-
-The figure beyond the open door greeted her casually with one raised hand. She remembered the voice and the manner. That was exactly why her body trembled with revulsion.
-
-The face in her memory and the face before her agreed in none of their details. As a broad reproduction of what she recalled, it was correct. Yet it had become the face of another person.
-
-“What has happened to your eyes, in fact?”
-
-Beatrice shook her head before that dark, dark gaze. Rejection and denial came first, with a disgust she wanted to add to both. The unusual black hair and eyes were unchanged, but the hair had lost its luster and the eyes glimmered dully with pitch-black emotion. Shadow-dark circles rimmed them. His wasted cheeks and the slivers of skin visible at his hands were pale as a corpse.
-
-He wore a long black coat that covered nearly all his skin. Only the orange scarf at his throat stood out, savagely betraying the gloom of his appearance.
-
-Some years had passed since then. Even so, this change was too great. Could a human alter so completely?
-
-“You appear to have changed a very great deal, I suppose.”
-
-“You haven’t changed at all. Did you leave your growth spurt lying around somewhere? Most people look a little more adult after two years.”
-
-His hoarse voice answered her with a quip. Two years, then. If he said so, that was probably how much time had gone by. To Beatrice, two years passed in a blink. To a human, and particularly to this human, they must have meant far more.
-
-Enough for a half-dead man to return seeking vengeance.
-
-“Remember, Beatrice? We ate here together once.”
-
-“No. Betty has no such memory, in fact. Betty never shared a meal with you.”
-
-Beatrice frowned. They faced each other in the manor’s ground-floor dining room. The human sat in the center chair at the white-draped table and asked her a question she did not understand.
-
-He traced the circles beneath his eyes. “…Right. Of course you don’t know about that. Yes, that was my fault. It’s always my fault. Every time.”
-
-“What happened to you… No. There is no point asking that now, I suppose.”
-
-Hesitation crossed Beatrice’s breast for one instant. She killed it with a blink, sealed away the choice she did not need, and pointed a small palm toward the suspicious human. Within it lay her pride as custodian of the Forbidden Library—or perhaps the frail purpose that let her die in service to a role no one desired.
-
-“Perhaps your desire for revenge is a rightful one. Even so, Betty has a duty of her own, in fact. To fulfill it…”
-
-Beatrice fixed him with a powerful glare, resolved to her duty and to stopping his outrage. His expression stiffened faintly, as though he were trying to endure some unbearable feeling. Beatrice moved to step into that opening.
-
-“Give me a break, Beatrice. You made a contract to protect me, remember?”
-
-The fatal pause belonged to Beatrice.
-
-“Ah…”
-
-The word *contract* drove a shock through her entire body and left it rigid. It did not release her, no matter what she willed. The cause was not in her mind. Something physical had taken her movement away.
-
-“Beg pardon,” Halibel said. “But ya can’t move now.”
-
-A figure had emerged beside her as if welling out of the shadows. He was a tall beastman with a wolf’s head, clad loosely in a black kimono, a golden *kiseru* held between rows of sharp fangs. Thread-thin eyes looked down at Beatrice, who barely reached his waist. She could make out no feeling within them, and her throat constricted.
-
-“What is…?”
-
-“He bound your shadow. Think of it as a *shinobi*’s mysterious art, a ninjutsu. Don’t worry, it won’t last long. You’re the one who saved my life, after all.”
-
-Frozen and robbed of freedom, Beatrice could do nothing but listen. His words did not tremble; there was no falsehood in the memories they shared. Slowly he rose from his chair and walked toward her. His eyes were dark, but held no menace.
-
-She had decided revenge was his purpose here. Yet she could no longer see the eyes of an avenger in his. Something within their dark light raked painfully at her breast.
-
-“I’m here today because you let me escape back then. I always wanted to tell you that.”
-
-“If this is how you choose to tell Betty… then you are a troublesome man, I suppose. Truly… troublesome.”
-
-“Sorry. But I figured it out, Beatrice.”
-
-He cut across her bitter words with a slow shake of his head. His lips shaped a smile as he looked down at her.
-
-Had she ever seen him smile like this during the few hours she had permitted him to spend in the Forbidden Library?
-
-He extended a hand toward the remembering Beatrice.
-
-“You and I are the same.”
-
-Only then did his eyes return to those of the boy from the very beginning, from those few days in the manor, before everything went wrong.
-
-“I’d given up, decided dying was the only thing left, but I still couldn’t throw it away. You saved me then. I remember that sunset, over and over.”
-
-“You…”
-
-“Thank you, Beatrice. I think I probably loved you. You were the only person who really stayed beside me then. So why didn’t you kill me?”
-
-Was that gratitude, or was it reproach? Whatever it was, Beatrice could only stare at the words delivered through a smile that seemed ready to cry. And then she accepted the consequences of what she had done, accepted the despair that had eaten through his heart.
-
-The rigidity left her body, and the arm she had held out fell limply to her side. Yet even with her freedom returned, no will to resist remained.
-
-Cause and consequence had come round to find her. The thought settled into place with dreadful ease.
-
-“Beatrice, I’m grateful to you. I think I loved you. In all that time, you were the only person who really stood with me.”
-
-“That is the worst confession Betty has ever heard, in fact.”
-
-“You got that right.”
-
-Beatrice answered with an empty heart. In the dark eyes of the faintly smiling boy, she saw the truth. She finally understood that the feeling within them was terribly familiar: the loathsome disease that nested in so many hearts and devoured hope in the end.
-
-The disease called despair lived inside him, just as it lived inside her.
-
-“Halibel, the *kunai*.”
-
-The beastman beside Beatrice raised a brow. Silent until now as he watched their exchange, he worked the kiseru up and down between his teeth.
-
-“Ya sure?”
-
-“The kunai.”
-
-At the repeated command, Halibel snapped his left arm down. A black mass of steel struck the floor and buried itself with a sharp sound. The boy crouched, pulled it free, and tested its heavy weight in his palm. Dull black iron had been shaped to harvest life.
-
-“I was glad you remembered our contract.”
-
-*After you used it against Betty,* she might have said. But his voice truly sounded as though he were gazing wistfully at some distant joy. She could not bring herself to condemn him.
-
-“You have color. You’re beautiful…”
-
-Beatrice’s eyes widened, and large tears welled in them.
-
-His figure watched her gently through the blur. She blinked and the tears ran down her cheeks. She wanted to keep weeping, if it meant she could look at him until the end.
-
-He had said they were the same. Then the person before her must be the image of what she was now. Perhaps what she had done that day had twisted his life beyond recognition. If the consequences had wound their way back to her now, if he was trying to save Beatrice—
-
-“Y-you…”
-
-Beatrice worked her numb, stiff tongue and spun the word out. Its breath-thin sound stopped his movement faintly. He was giving her time. His resolve showed that he would receive anything, even a curse.
-
-“Are you the one… Are you Betty’s That Person, in fact?”
-
-He could not possibly understand the meaning of the question. Beatrice expected no answer. But if it was to come to her in the final instant, she had to ask.
-
-“Yes.”
-
-He smiled and nodded, and Beatrice’s heart shattered.
-
-There was affection in his smile, gentleness in his voice, blessing in the blade he raised.
-
-“I’m your That Person.”
-
-An especially large tear rolled down the little girl’s flushed cheek.
-
-***
-
-“Where I come from,” the Purge King began, “there’s a saying: ‘A drowning man will clutch at a straw.’”
-
-The man listened to the voice while staring down at the red carpet spread beneath him. The carpet was close to his face. His breaths came close together too. His heart rang like a frantic bell, and he panted as though he had just run across the fields at full speed.
-
-The man was approaching sixty. Not only his sons but his grandchildren had reached adulthood, and he prided himself on the years of life he had accumulated. His position had required him to speak and contend with many people. It was a record he could boast of, and he trusted his eye for character. He would not presume to call himself a singular genius, but he had been blessed with more talent than most and had worked to enrich his life.
-
-That was why his present circumstances might as well have been a dream or an illusion.
-
-He had been made to kneel before someone no older than his own grandchildren.
-
-“You understand what straw is? I think you’ve probably got it here. It’s the stalks of wheat and stuff. So a drowning man is crazy desperate, and even though grabbing one can’t save him, he grabs it anyway.”
-
-The man gave no answer.
-
-“Put simply, it means someone close to death will do anything to live. It’s not quite the same as finding strength you never knew you had. That one gives you a chance to turn things around. The straw is just a last, useless struggle.”
-
-The voice above his head spilled fluently on. Most of its words sounded pointless, but he could not afford to miss a single one. There were more than enough horrific rumors about what happened to those who displeased the speaker.
-
-Two years had passed since his sudden rise, and the cruel, sordid stories had never ceased. He pursued enemies, their families, and everyone connected to them by every means, made examples of them, and expanded with irresistible momentum as head of the organization Pleiades.
-
-In tribute to his hideous achievements and incomparable viciousness, people had given the nameless man a title: the Purge King.
-
-The old man knelt at the headquarters of an organization that had emerged in the shadows of the Four Great Nations and begun to control the underworld. He had been invited here as a prospective business partner, to a reception room crammed with magnificent furniture, paintings, and every luxury in positively vulgar abundance.
-
-The king himself sat on a throne at the far end, looking down upon his guest. Supreme and worthy of being called a treasure in its own right, the throne’s magnificence and extravagance made the cost of it dizzying. A thousand or two thousand lifetimes could never have earned enough. It was as though the violence of wealth itself struck one’s eyes.
-
-Even a dull man would understand at a glance that this was a display of the organization’s power—no, the king’s. Anyone too dull to understand would never see the light of day after entering this room.
-
-And the display was not limited to material wealth.
-
-More than a dozen men stood along the walls, every one of them a renowned fighter or mercenary. Even if money could bring them to heel, what fortune must it cost? Maintaining this many would take a staggering sum.
-
-Yet the two presences flanking the throne were stranger still, enough to leave the kneeling man almost intoxicated.
-
-Halibel the Admirer and Cecilus Segmunt, the Blue Lightning: transcendent beings who broke every human measure. The strongest warriors, respectively, of Kararagi and the Sacred Vollachia Empire, stood one at either side. No clearer reason could be given for why this sudden organization and the outrageous acts of the young man leading it were tolerated.
-
-“Sigrum-san?”
-
-Sigrum’s consciousness had drifted for a moment. The sound of his name froze his heart.
-
-The Purge King rested his cheek on one hand, his smile gone, dark eyes fixed on Sigrum. It felt exactly as though those eyes had closed around his heart. His lips shook in search of oxygen, desperate to make some excuse.
-
-“Ah, sorry for boring you,” the king said, shrugging. “Wandering off topic is a bad habit of mine. I’ve always had trouble getting to the point unless I take the long way around.”
-
-“No, I…,” Sigrum began.
-
-“I’m talking.”
-
-The king placed the fingers of his right hand against his own lips, while his left pointed at Sigrum. That quiet correction cut off every excuse. Greasy sweat flooded the old man’s back.
-
-The silence that followed lasted little more than ten seconds. It felt eternal.
-
-“…I’m sorry. I didn’t mean to frighten you. It’s just, see, these two and the men around us do what I say because I pay them. You’re different, aren’t you? So, I suppose I wanted… reassurance. I’m sorry.”
-
-The words were polite, the tone quiet, and that only sharpened the wrongness.
-
-The Purge King treated those before him with courtesy and respect, then wielded violence without hesitation. His tone and his words seemed to contain completely different intentions. The young man looked timid and unsure of himself, but his eyes narrowed as though to see straight through Sigrum’s heart, every nerve intent on observing his slightest gesture.
-
-Those dim black eyes asked one question alone.
-
-*Are you my ally, or my enemy?*
-
-Of course Sigrum must insist he was no enemy. Yet his voice had been forbidden. If he spoke, if he answered with his eyes or showed it in his manner, might that too displease the king? Fear bound the old man’s heart and turned the longest ten seconds of his life into eternity.
-
-No one who laughed at that fear as an exaggeration had survived.
-
-The organization was merciless. Its hand had reached most of the centers of the underworld across the Four Great Nations and become a lesion that could no longer be cut away. Survival meant either never contracting the disease or overcoming it. And there was only one cure: complete surrender, under the name of obedience.
-
-The incurable illness was not to be touched. Sigrum had finally failed to escape it and come here. He had prepared every answer in advance and arrived resolved to submit.
-
-Only now did he understand that even this had been naive.
-
-His breathing tightened as though he had been thrown into water with his arms and legs tied. His lips gasped for air. Here on dry land, in this room, a gaze made him drown.
-
-No, it was not a disease. It was a curse.
-
-An indelible curse ruled the Purge King. Pathological fear clouded his eyes, and suspicion that would never fade ate through his heart. He feared human beings. Feared, doubted, and hated others. It was because he himself held the greatest fear that he was driven to discover whether it infected anyone else—and infected others with the same sickness in the search.
-
-The king had begun by speaking of the drowning. He had been right. To live, Sigrum would clutch at straw or anything else.
-
-“So, yes…we were talking about straw. About being desperate to live. And I understand, Sigrum-san. I know coming here to speak with us is the result of your trying to do things properly and show respect.”
-
-Sigrum remained silent.
-
-“I like people who do things properly. Someone who wants to talk is a lot more trustworthy than someone who starts by swinging. I don’t know how many ugly rumors you’ve heard about us, but please don’t judge me by rumors. I’d like to avoid trouble as much as I can.”
-
-As he spoke, the Purge King opened the hand directed at Sigrum and gently offered the floor.
-
-“Ah…”
-
-The old man’s stiff lips released a ragged breath. For a moment he feared even that might grate on the king, but the young man showed no reaction. His patient silence seemed to guide Sigrum back into the world.
-
-“Sigrum-san?”
-
-“No…forgive me. My offer is as stated in the letter I sent. I hope to enjoy a long and fruitful relationship with your organization.”
-
-Sigrum chose his words carefully and declared his position without debasing himself excessively. The Purge King narrowed his eyes, considered for a time, and smiled.
-
-That smile abruptly made him look his age, startling Sigrum. The king gave the surprised old man a deep nod.
-
-“Let’s have a good relationship, Sigrum-san. You can discuss the details later with the person responsible. This is the wisest choice.”
-
-“Ah…”
-
-“You have my thanks for your continued support of the organization.”
-
-The Purge King raised one hand and closed the negotiation with his smile still in place. Sigrum slowly rose. Kneeling had locked his body rigid, and he nearly lost his balance, but managed to steady himself and exhale at length.
-
-“Thank you very much. We look forward to doing business with you as well.”
-
-“Mm.”
-
-He hid the numbness of his tongue and completed the final greeting. Then he bowed to the king’s dismissive nod and backed away.
-
-Relief and accomplishment stormed through his breast. The leaden tension that had shackled his body only seconds ago dissolved. His steps naturally grew light, and one by one he pictured the faces and names of the family waiting for him.
-
-He had weathered the rough sea. He had somehow preserved their hope.
-
-A faint, light sound came from behind him.
-
-It was deeply familiar: the sound of a coin slipping from a palm and striking the floor.
-
-“Tails.”
-
-Before Sigrum could understand that single, curt verdict, his field of view tipped parallel to the floor.
-
-The carpet was closer than when he had knelt.
-
-That was the last thing he knew.
-
-***
-
-Halibel watched through narrowed eyes as the beheaded man’s corpse fell.
-
-The work was immaculate. The old man’s limbs did not convulse, and the head on the carpet had not realized it was dead. Apart from the theft of life, none of the conditions that made a corpse appear a corpse had been met. The result was almost artistic.
-
-Still, a corpse was only a corpse. Halibel had no taste for calling one beautiful.
-
-“Ogh…uegh…,” the boy gagged.
-
-Blood fountained from it, and the boy on the throne covered his mouth. He had seen corpses, and people becoming corpses, many times by now. Yet his nerves remained delicate and showed no sign of growing used to it.
-
-“After ordering it yourself,” Cecilus said, “that reaction is almost disrespectful to the dead. I won’t ask you to grow accustomed to corpses, but you might at least try not to make them.”
-
-“It’s not like I kill people because I enjoy it… I don’t. Even if I can’t look straight at it, I make sure I’m there. It’s the least I can…”
-
-“Self-deception.”
-
-Cecilus showed no mercy to his employer, who pressed a cloth to his mouth and fought nausea. In this case, he was plainly correct. That the boy did not grow angry at him proved he knew his conduct for what it was.
-
-“Your contradictions are more than a little astonishing, boss. The discussion ended so peaceably, yet you suddenly ordered his death. Even His Excellency would be startled by that change of heart.”
-
-Cecilus puffed his cheeks in dissatisfaction. It was hardly a gesture for a man in his twenties, but his immaturity made such gestures suit him absurdly well. His human beauty and everyday behavior must have made them forgivable.
-
-The boy twisted his mouth at the nearly abusive observation.
-
-“I’ve told you already. I didn’t want to kill him. I told him the truth: I wanted to believe him if I could. He didn’t look like he was lying.”
-
-“Then why?”
-
-“Because people who don’t look like liars tell lies.”
-
-The boy drew up one knee on the throne and bit his lip. No one could shake that desiccated view of life. Neither Halibel nor Cecilus knew what had happened in his past. Whatever it had been, it had taught him this.
-
-Someone had smiled, approached with warmth, and hidden calculation and suspicion in the breast. The same fingers and lips that offered kindness had poured out hatred and murder.
-
-“Pull up the shoots before they grow. Cut off the branches. I will never, ever be deceived again.”
-
-The boy gripped his shoulder and drove his nails into it through the fabric. They plainly broke the skin and drew blood. His lieutenants and the subordinates who had survived long in his service all knew he needed this self-inflicted pain as a ritual to remain himself. No one stopped him.
-
-When the pain had satisfied him, he rose slowly from the throne.
-
-“Please clean up the body and bury it. Send a messenger to his shop too. We’ll confiscate everything, but if they obey, they won’t be treated badly. If they resist, kill the entire household and burn the shop down. Once the transfer is finished, have the next manager come introduce himself. I’ll decide then whether to preserve it or destroy it.”
-
-He gave the instructions in a flat voice loud enough for everyone in the room. They were directed not at one person but at whoever would carry them out. That careless demand for results, rather than process, ultimately kept the organization moving. No individual claimed the achievement; everyone focused on securing the result, and the organization preserved an airtight system.
-
-Every member had both a reason and a weakness compelling him to act. Rather than risk losing everything because someone else stood by, all of them gave each task their utmost effort. In its way, it was an ideal workplace.
-
-Family. Lovers. Property. Life. All these and more served as insurance. Keeping his safety measures always in hand was the principle by which the organization’s chief fought: the cowardly boy feared as the Purge King.
-
-If even one person waited for someone else to act and the result failed, everything that person valued might be taken. So no one waited. The structure demanded no loyalty and trusted no goodwill; it made terror itself perform the work of discipline.
-
-“Boss, ya forgot your coat,” Halibel said.
-
-“Ah, thank you.”
-
-As the boy turned toward the door, Halibel gently laid a black coat over his shoulders. The boy added a word of thanks. The next instant, a faint brush of murderous intent made Halibel’s whiskers tingle. There was no need to wonder where it came from.
-
-Probably because Halibel had stood behind him.
-
-“…Halibel-san, I don’t want to kill you.”
-
-“Ha-ha. Then just don’t. Make goo~d use of me.”
-
-“But failing because I couldn’t handle one of my own tools would be the worst. Dying because I held back would be a garbage way to lose.”
-
-The boy put his arms into his coat, muttering all the while about how to kill the lieutenant directly behind him. Halibel let the words pass lightly, but they were no joke. The boy would kill Halibel if he could.
-
-For now, the trouble of killing him, the inadequate preparations for killing him, and the trouble and inadequate preparations for afterward all tipped the scale toward leaving him alive.
-
-“Boss, boss,” Cecilus called. “Where shall we take this gentleman’s tribute?”
-
-“Tribute… What was it?”
-
-“Let me see. Ah, magic ore. I wonder where he heard about your preferences. All this consideration, only to be beheaded. The poor fellow grows more pitiful by the moment.”
-
-“You chose to take his head yourself, Cecilus-san.”
-
-Cecilus’s insouciance made the boy scowl. “Please take the magic ore to my room. You can all divide the rest among yourselves.”
-
-“Very good. One more thing, boss.”
-
-“…What?”
-
-Cecilus drew a finger beneath his eye. “Those circles are getting severe. Perhaps it is time you took a nap with the princess?”
-
-The boy clicked his tongue spectacularly. Cecilus laughed. The other men in the room stiffened, wondering if irritation might bring an order to kill Cecilus next.
-
-Killing him would be no ordinary feat. It would cost every fighting man in the building and probably require Halibel to seek a mutual death.
-
-“…I’ll think about it.”
-
-Fortunately, the boy did not erupt. He left them with the single answer and turned away. Relief spread through the room as everyone watched the chief depart. Cecilus alone waved easily, which was a headache even for Halibel.
-
-“I’m not much for group work either, ya know…”
-
-Working his kiseru between his teeth, Halibel followed the boy. As the lieutenant who had served him longest, he filled the role of personal guard. But few people were likely to harm the boy inside the estate or out. Fear checked the former; few people knew his face among the latter.
-
-Halibel watched the boy appraise everything with his narrow eyes. Beyond the reception room, paintings and works of art filled the building, flaunting his violent wealth and maintaining the posture of entrenched defense. Authority and force were advertised with money to avoid making needless enemies. The boy called it winning without fighting, and it was an admirable ideal.
-
-Naturally, excessive wealth itself provoked envy. Ultimately, anything a person did bred enemies. The boy’s method at least reduced their absolute number. Once there were fewer, superior violence handled the rest.
-
-“Halibel-san, keep an eye on Cecilus-san and stop him from running wild.”
-
-“Sure, leave it ta me. You headin’ ta the princess?”
-
-“Mm.”
-
-As though accepting Cecilus’s suggestion were humiliating, the boy distorted his cheek. They came to the deepest reaches of the organization’s headquarters, the farthest room inside the building named Pandemonium. Before its door, they stopped.
-
-So many locks and padlocks covered that door that the sight struck terror into the beholder. Close to fifty keys would be needed, showing the gravity of what lay hidden behind it and the thoroughness, tenacity, and obsession of the person responsible.
-
-Yet the owner’s greatest obsession was this: not one key in the world fit those keyholes.
-
-The door could never be opened by ordinary means.
-
-“Puck,” the boy said.
-
-“You called, and nyah-nyah-nyah-nyah, here I am!” Puck announced.
-
-A gray cat appeared in midair amid an absurd display of light, his voice enough to deflate any tension. Beneath that foolish manner and adorable shape lay the tremendous power of a Great Spirit. Puck floated down onto the boy’s shoulder.
-
-“Oh, it’s been a while. Here to see Lia?”
-
-“Open the door.”
-
-“Mrrr, what kind of request is that? If you upset her father, he might refuse to let you see his daughter. You need to show a little more sympathy for the heart of a father with a young daughter—”
-
-“Puck.”
-
-The cat mimed stroking an imperial mustache. Then he examined the dark-ringed face beneath him and sighed.
-
-“You pushed yourself to the limit again, didn’t you? Fine. I’ll reward the effort.”
-
-After making a great show of his reluctance, Puck held both short paws toward the door. Pale light poured into the many keyholes without keys.
-
-“Click!”
-
-The lights became keys of ice, and sounds of release rang inside the locks. It was the secret to opening an unopenable door: create the keys that did not exist.
-
-“Clever way ta use the blind spot,” Halibel said. “When ya see a keyhole, only human ta go looking for the right key. Be a problem if someone copied ya, though.”
-
-“The magic has a particular wavelength. If someone else tried the same thing, you and I would know at once. Besides, I’m with Lia all the time.”
-
-“True enough.”
-
-Leaving the two behind him, the boy took the unlocked door in hand, then stopped. He looked up at Halibel’s innocent face.
-
-“You can go now.”
-
-“Yeah? Thought I might greet the princess for once…”
-
-“You can go.”
-
-The flat repetition was an absolute refusal. It was nothing worth pressing, so Halibel bit down on his kiseru and stepped back.
-
-“Call whenever ya like, if something happens.”
-
-The boy stared at him warily with one hand on the door. His gaze remained lodged in Halibel’s back until the beastman rounded the corner and vanished from view.
-
-An employer and benefactor whose guard never fell, cowardly more than cautious.
-
-“Even if something did happen, he’d never call.”
-
-Halibel breathed purple smoke toward the ceiling. It struck above and dispersed with nowhere to go.
-
-Somehow it seemed an omen of where all of them were headed.
-
-***
-
-The boy’s sleeping face was so still that Emilia wondered if he had died.
-
-His head lay in her lap as he slept at the edge of death. Coal-black circles ringed his eyelids, testament to his grave lack of sleep and the brutal circumstances that made it unavoidable.
-
-“It looks like he hasn’t been sleeping again,” Emilia said.
-
-“He can’t help it,” Puck replied. “In his position, there’s no time when his guard can come down. Probably only when he comes to be spoiled by Lia once in a while.”
-
-Emilia stroked his forehead and traced his lashes with a finger, doing as she pleased with the sleeping face. Puck floated nearby, his long tail curled over his stomach as he sighed and surveyed Emilia’s private room.
-
-It was white.
-
-White walls, white floor, white ceiling and bed, white furniture and curtains—everything in the room was white. Even Emilia wore a thin white nightgown. The effect bordered on illness.
-
-This room marked the bounds of her freedom: a cage in which she had been confined like a bird.
-
-Though Emilia herself still did not know whether *confined* was the right word.
-
-“Are you still angry at him, Lia?”
-
-“…I don’t know.”
-
-She hesitated, not because the answer was difficult to voice but because she did not understand the location of her own heart. At first, of course she had been furious, and even now they had not made up. Neither of them had been given the chance to apologize or receive an apology. They had left the matter untouched while time went flatly on and an undefined daily life settled over them.
-
-“But I’m angry with you, Puck. You made preparations to take me away and didn’t tell me.”
-
-“I’m sorry. But I didn’t have a choice. I couldn’t leave Lia with Roswaal in that condition. He dragged you into a dangerous position and then let himself become that. It was irresponsible. If we only care about keeping Lia safe, nowhere beats this place.”
-
-Emilia was silent.
-
-“I don’t want Lia in danger. He and I agree on that.”
-
-That was why Puck had accepted the secret proposal to take Emilia from Roswaal Manor, withdrawn her from the Royal Selection without hesitation, and offered his full cooperation to the organization.
-
-Emilia alone had known nothing. By the time she understood, she was a caged bird imprisoned in this white room.
-
-Yet Emilia knew she lacked the right to blame Puck’s judgment.
-
-“In the end, I couldn’t do anything…”
-
-In the Royal Selection to decide Lugunica’s next sovereign, Emilia had suffered a miserable defeat by default. She refused to attend the gathering of candidates and was consequently denied entry. That also meant the fall of her sponsor, Margrave Roswaal L. Mathers, and his personal collapse.
-
-Put simply, Emilia failed to declare her participation; Roswaal lost the qualifications of a sponsor; and Emilia’s camp disintegrated before it could function as a camp even once. Left without support, Emilia was defeated without ever taking the field. She had never presented her wish, never asked anyone to judge it, and still the contest had ended around her. The slow days at the manor had continued without giving her another road. She neither returned to the forest nor found a new shelter for the hopes left there.
-
-“…My wish…”
-
-She had wanted to create a world without discrimination, a place where being a half-elf or the station of one’s birth did not determine the value of one’s whole life. Awkward though its form might have been, that was meant to be Emilia’s wish.
-
-It vanished into dreams before she could even speak it.
-
-Beyond it lay the release of her homeland, the rescue of her companions who still slept as ice statues in Elior Forest. That too had become impossible.
-
-“If you were going to drift along in a manor with no protection, going back to the forest would have been better,” Puck said. “But Lia couldn’t even do that. I was surprised when the secret messenger first contacted me, though.”
-
-“…I was reaaally surprised. Because…”
-
-When they reunited here, Emilia had believed the boy dead.
-
-A servant girl’s death had decided their absence from the Royal Selection. Rem had been the first victim of an incident involving Witchbeasts, and suspicion fell upon the outsider boy staying at the manor. Unable to bear the accusation, he fled. Ram, Rem’s sister, chased after him and never returned.
-
-The collapse had most likely begun there.
-
-The cause of Rem’s death was identified as a Witchbeast curse only after the damage spread to the neighboring village and one irreparable failure had followed another. Roswaal lost his standing when he failed to redeem the situation. Emilia was denied the chance to declare herself and suffered the humiliation of defeat by default. Day by day the manor approached an end no one desired.
-
-Then, as Emilia languished in helplessness, the boy who had vanished that day came back for her.
-
-Just as she had told Puck, Emilia had been angry with him. He ignored her circumstances, offered no explanation, said nothing when he disappeared or returned, and took her away so suddenly. He might have been the reason the world around her had begun to collapse.
-
-And yet—
-
-“The way he was…”
-
-When he found Emilia again, his face was weak, exhausted by fear and unease, worse even than now. He clung to her, sobbed, and begged her to save him. At the sight of the boy crying like a child, Emilia forgot to be angry.
-
-Perhaps she was naive. Perhaps she was cheap.
-
-But Emilia did not believe herself so admirable that she could berate a sobbing child who finally showed her the sleeping face of an infant.
-
-After that, he came to Emilia only when he was seeking salvation. He never told her what he had done beyond the room. He haltingly shared only the pain in his heart, then entrusted his life to her lap. Whether Emilia received that as wholehearted trust or an insult born of taking her for granted was hers to decide.
-
-She had decided neither.
-
-“This must be reaaally unhealthy…”
-
-Even sheltered Emilia knew their condition was not normal. But only by receiving the tears of the boy who clung to her and watching him sink into brief peace could she prove what she herself was.
-
-He came once every ten days. The rest of the time, he must be fighting so desperately that he begrudged even the hours needed for sleep. They exchanged few words.
-
-Yet Emilia waited for the boy who visited her, for their meeting once every ten days.
-
-“…Subaru, you numbskull.”
-
-She was probably looking forward to it.
-
-***
-
-If the tossed gold coin showed tails, its master killed someone. That alone.
-
-Frederica could not hide her loathing for such an abnormal man.
-
-She removed the headless corpse from the reception room, replaced the stained carpet, then prepared food for the mercenaries inside Pandemonium.
-
-“Casting another’s life upon chance in the most literal sense… Does he think himself a god?” Frederica muttered.
-
-At the thought of how the man had become a corpse, Frederica clicked the sharp fangs that were the root of her own sense of inferiority and forced down the anger trembling inside her.
-
-Frederica Baumann had been hired by the organization at the desperate request of Emilia, who was rumored to be the Purge King’s mistress.
-
-On the day the manor filled with freezing white air, Frederica had been certain the traitorous Great Spirit killed her. Yet for reasons she could not know, she awoke here. Ever since, she had worn a collar and served as a maid, forced to devote herself to someone she despised.
-
-How badly must she have failed to deserve something this unreasonable?
-
-“Master, forgive the intrusion.”
-
-Frederica alone carried the master’s meals to his room. He entrusted the task to no one else and ate nothing she had not prepared. She felt no honor in it. Neither taste nor trust was the reason. He was simply certain Frederica would not do anything foolish.
-
-Locks opened one after another.
-
-“Come in,” the Purge King said.
-
-The brusque command granted her entry. Frederica pushed the serving cart into the room.
-
-In contrast to the luxury of the building’s interior and decoration, the master’s room was very plain apart from its size. It was a dull, inhuman place. Great numbers of books from every conceivable field were stuffed haphazardly into its four corners, an arrangement intolerable to fastidious Frederica. But her master fiercely rejected every offer to clean.
-
-Most likely, he feared she would place something in the room. He knew she could not, yet he feared it anyway. It was cowardice rather than caution, an ugly display worthy of contempt.
-
-“Master, shall I deal with these papers on the floor in the usual way?”
-
-“Mm… Yeah, please. Show them to someone who might understand.”
-
-He gestured without interest at pages scattered across the floor, each covered in filthy scrawls. At first glance they looked like nothing but spoiled drafts. In truth they were the source of the organization’s wealth: beginnings of the mysteries brought by the Purge King.
-
-“Those probably aren’t much use. I don’t understand how engines and stuff work at all. Food-related things are the easiest, after all…”
-
-He muttered while looking at somewhere other than this place. The things he named were hints and destinations for knowledge and culture that no one had ever seen, discovered, or imagined.
-
-The black-haired boy made one merciless decision after another whenever he met people. Yet some trick of fate had also given him the gifts of a cultural pioneer, carrying countless extraordinary ideas.
-
-Fragments of his knowledge set fire to thinkers who had lain forgotten in obscurity. The boy’s ravings leapt in a single bound to destinations ordinary minds could not comprehend. Scholars earnestly tested them, debated them, and at last established theories.
-
-Those theories made enormous profits and raised a boy with nothing into a great criminal.
-
-“So now I finally get the standard otherworld knowledge power fantasy,” he had once muttered when praised for the achievement. “You have to laugh.”
-
-Frederica knew he had not laughed at all.
-
-While he made multitudes unhappy, he also brought happiness to multitudes. That was one more vicious difficulty of the black-haired master. As a human being he deserved disgust, but his mind had undeniable value.
-
-Surely no second person in the world could be this troublesome to handle. On that point, perhaps he and Roswaal might have understood each other.
-
-“Frederica. The food. Take a bite first.”
-
-She prepared the meal efficiently as her thoughts moved. The boy was all skin and bone. It was not that he ate little; the cause must be mental. For all the people he had injured and robbed and turned against him, his stomach was delicate. She often saw him vomit. It did not please the person responsible for his meals, but he could hardly be vomiting by choice.
-
-“As you wish, Master.”
-
-There were two servings for some reason. Every dish was divided between two plates and set upon the table. Frederica then took one bite from each. That was her duty.
-
-She had never considered actually poisoning him. She had wished to, but only that far.
-
-A maid’s work occupied much of Frederica’s life and mattered deeply to her. When she thought of those who taught her and those with whom she had served, she could not bring herself to outrage.
-
-“I will wait outside, then. Please call if you need anything.”
-
-“Mm.”
-
-The master would not permit anyone to watch him eat. Frederica always left once the meal was ready and returned when he was likely finished. This day too, she meant to step outside.
-
-Something on his desk caught her eye.
-
-It appeared to be a register containing the names of members of the organization. Beside it lay a gold coin.
-
-Understanding struck her, and she could not hide the shudder that climbed her back.
-
-“Mas—”
-
-“Frederica.”
-
-Empty black eyes met hers as she turned to call him. Frederica caught her breath before that hollow darkness.
-
-The master slowly approached the desk and closed the open register. Then he picked up the coin beside it, balanced it on his thumb, and tossed it.
-
-“Heads.”
-
-The coin fell into his left hand with a light sound. He checked its face and smiled at Frederica.
-
-“Heads, Frederica. Your brother and grandmother are safe.”
-
-“Ah…”
-
-“Get out. Don’t come in until I say you can.”
-
-Frederica did not answer. She nodded like a doll. Hot tears streamed down her cheeks as she left, no longer able to hide them. The instant the door closed, she covered her face and ran.
-
-“Uh…uuugh…!”
-
-She could tell no one. She was permitted to confide in no one.
-
-How had this happened?
-
-Why had this happened?
-
-The days in that manor, spent with her insolent junior, her sweet junior, and her troublesome master, were far, far away.
-
-Where had those days gone?
-
-***
-
-Cecilus closed one eye and looked up at the moon after receiving the secret messenger’s report.
-
-“Hmm. Hmmm, hmm-hmm-hmmmm,” Cecilus hummed.
-
-He twisted his neck, then his waist, leaning so far that his long hair brushed the ground. Thinking had never been his strength. He had no learning and had spent a life—admittedly only some twenty years—with no intention of gaining any. He had devoted himself to one thing alone.
-
-Being a swordsman was his sole pride. He had spent year upon year swinging a blade.
-
-That had been his life, and his sincerest desire was to be spared anything complicated.
-
-He had never needed scholarship to decide the course of his days. A sword gave plain answers, and the accumulation of those answers was the only education he had ever sought.
-
-“Now then, what should I do? Personally…”
-
-Cecilus straightened, dusted off the hair that had brushed the floor, and clicked the guards of his swords. Then he spun as though dancing.
-
-“What do you think, Halibel-san?”
-
-“If ya call me out that openly, I feel silly for hidin’ mah breath,” Halibel said.
-
-They stood on a balcony of Pandemonium beneath the moonlit sky. A beastman shinobi appeared as though seeping from the faintest shadow. Caught in concealment, Halibel scratched his head and approached Cecilus without embarrassment. He took the kiseru from his breast, lit its tip, and drew in purple smoke.
-
-“Who was that sneaky messenger just now?”
-
-“That one? Technically, he is one of the Nine Divine Generals. Still, if the strongest shinobi, Halibel-san himself, is present, discovery is only to be expected.”
-
-“Ce-san, you really ain’t suited for secrets. Ya just let me know ya never cut ties with Vollachia at all, didn’tcha?”
-
-“But you already knew that, did you not?”
-
-Halibel’s troubled smile deepened. Cecilus understood readily that this was no denial.
-
-“His Excellency’s orders were the reason I began helping the boss. Naturally, it is also true that the boss’s invitation lured me here. I merely followed it.”
-
-“An imperial hound. Well, I can see why they’d like Su-san’s movements guided toward their own benefit. Whatever strange place he gets that knowledge from, Kararagi and Vollachia were better suited ta accept it than Lugunica or Gusteko.”
-
-“Precisely.”
-
-Cecilus tucked his hands into his kimono sleeves and acknowledged that he was an agent. His cooperation with the organization followed the Vollachian emperor’s command, just as he had stated. The emperor understood Cecilus’s disposition and gave him no detailed instructions. Even if he had, Cecilus could not have remembered them.
-
-His role was simple.
-
-“Excepting His Excellency, kill anyone the boss tells me to kill. The same as always.”
-
-“Ce-san, aren’t ya more of an assassin than a shinobi like me?”
-
-“Not at all. I cannot remain underwater for ages, hide poison all through my body, or spring out of shadows.”
-
-Cecilus waved his head and hands in modesty, freely admitting the difference in their fields. As shinobi and assassin, Cecilus was far inferior to Halibel. In a head-on battle, Halibel was inferior to Cecilus.
-
-“You have discovered me meeting an imperial messenger. What will you do? Shall you and I try a match to the death?”
-
-“Depends what the message said.”
-
-“And what would that be?”
-
-“If the message meant ta kill Su-san, I’d have ta fight ya to stop it.”
-
-Halibel held his kiseru between two fingers and breathed purple smoke. Cold night wind stirred his hair. His casual declaration that he would risk his life for his master made Cecilus nod.
-
-“I have wondered about this before. Why do you serve the boss? I am under His Excellency’s orders, so mine is hardly heartfelt loyalty.”
-
-“Repaying a debt.”
-
-“He did something that left even you indebted?”
-
-Cecilus asked out of candid surprise, with an impudence some might have condemned. Halibel did not take it that way. He looked up at the broken moon.
-
-“Around when I met Su-san, there was a little trouble at the edge of Kararagi. Involved one of the Four Great Spirits. Su-san settled it for us.”
-
-“One of the Four Great Spirits! I know one myself, but conversation rarely gets very far with those. To subdue one… Could the boss be stronger than I believed?”
-
-“Nah, nah. Don’t take it in such a combative direction. Hard ta say what the decisive factor was, but ya know that strange way Su-san sees what’s comin’ sometimes? Something like that.”
-
-Cecilus returned the sword whose guard he had clicked and closed one eye at the explanation. It felt both convincing and not, because his own appraisal of their boss differed slightly.
-
-Halibel called it strange foresight. Cecilus believed it a coward’s weapon, the result of preparing for everything. Cecilus respected and liked the strong. However they fought, he recognized anyone greedy enough to struggle for victory as a warrior.
-
-“Although I am a swordsman, so blades against blades excite me most.”
-
-“Ce-san, Ce-san, are ya done with my story already?”
-
-“Yes, I have heard enough. In any event, I have never considered doubting you. Unlike the Empire, the city-states are a tangle of their leaders’ intentions. Being told you follow one person’s will would be far less trustworthy.”
-
-Halibel’s shoulders fell, strangely deflated. Cecilus tilted his head, then clapped his hands in recollection.
-
-“Ah, yes, I forgot. The report from that messenger.”
-
-“Sure ya oughta tell me?”
-
-“It could create various difficulties if I do not. The situation is this.”
-
-Cecilus beamed.
-
-“The former margrave’s murder has come to light, and the Kingdom means to destroy the organization in earnest.”
-
-***
-
-Thus the ending arrived with quiet simplicity.
-
-“I am truly grateful that you have granted me an audience today,” said the young envoy.
-
-The young man admitted to the reception room as a guest spoke with confidence before the Purge King.
-
-The king had killed many, held many lives in his hands, and grasped countless weaknesses. Plenty of people had tried to preserve their calm before him or bluff through fear.
-
-“You’re awfully composed,” the Purge King said. “You can’t be much older than me.”
-
-The young man in a black suit and matching necktie bowed. His features were mild, but faint darkness showed deep in his eyes. The smile he wore was probably false, and he plainly expected its falseness to be seen. There was neither bravado nor any appeal for trust in it; he presented the mask openly as another tool of his work.
-
-He was not reckless, yet his nerves were settled. A mismatched impression, and one difficult to place.
-
-“Your praise, so early in our meeting, is humbling.”
-
-“Er, you were…?”
-
-“In fact, I hope to conduct a variety of business in this region in the near future. I wished first to have the opportunity to greet your organization and offer a gift.”
-
-“I see. That’s, ah, very considerate.”
-
-His efficient dedication to his role made a good impression. The boy followed his example and attended to business with equal calm.
-
-“Here is the tribute. I was told it was something you desired.”
-
-“Oh.”
-
-A servant carried in the offering and opened its lid. The contents captured the king’s eyes. A great quantity of magic ore filled the chest, and the concentration of mana in the room rose, proving its purity.
-
-“What colors are there?”
-
-The messenger hesitated.
-
-“I see plenty of red and blue,” Cecilus answered. “Looking deeper, yellow and green too. It appears to be a fairly complete selection. How thoughtful.”
-
-The Purge King nodded solemnly at the report. “I see. You have my thanks. I gladly accept your kindness. Er…”
-
-“I am an envoy of Russell Fellow.”
-
-“Mm. All right. From Russell Fellow. I understand. If you have any difficulties, you can—”
-
-The Purge King broke off when the messenger spread a hand to interrupt him.
-
-Unease moved through the room. The guards stirred, wondering how the king would answer the interruption. Only Halibel, Cecilus, and the messenger himself remained calm.
-
-“Please wait. The gift is not limited to this.”
-
-“Oh. More and more impressive.”
-
-The reply loosened a little of the tension. The young man nodded deeply.
-
-“The Kingdom of Lugunica sends this in return for the Purge King’s outrages.”
-
-White light engulfed the reception room and shattered it.
-
-A terrific flood of radiance swallowed the magnificent chamber and the demon castle Pandemonium, reducing them to white dust as though purifying the world. Eighteen people evaporated without understanding what had happened. Every one of them was a famous and accomplished warrior, but this belonged to another order entirely.
-
-Even if there had been a way to tell the vanished dead the truth, none would have believed it.
-
-The blow that erased them had been no more than one swing of a sword.
-
-The organization’s headquarters collapsed. Light reigned over the place where its leaders had gathered.
-
-The Purge King had committed countless evils and at last been judged an enemy of the world. The Dragonfriend Kingdom sent an assassin to destroy him.
-
-“Reinhard van Astrea, of the line of the Sword Saint.”
-
-The unreasonable hammer of a god had descended to make all their efforts meaningless.
-
-***
-
-The man stood calmly in the wreckage of the reception room.
-
-His hair burned red, his blue eyes reflected the sky, and not a speck of dirt touched the white uniform of the royal guard. The knight of knights stood as though painted onto a canvas.
-
-The holy sword in his hand broke apart.
-
-One swing had reduced the steel of a famed master to powder, the price paid to destroy at once a man responsible for innumerable outrages and every member of his gang.
-
-“Surely you understand they are hardly agreeable enough to be caught that easily?” Cecilus called.
-
-A sword stroke burst through the smoke at lightning speed and crashed against Reinhard. The impact rang like thunder and hurled his tall body backward. Yet the slash never reached his flesh. He had received it with the scabbard of his beloved sword.
-
-Without holding it, Reinhard twisted and caught the blow on the scabbard at his waist. Cecilus whistled at the acrobatics.
-
-“My, my. Inhuman as ever. It delights me to find you unchanged, Reinhard-san.”
-
-Cecilus kicked off the dust-covered floor in his zori, Fiend Sword Murasame drawn and resting on one shoulder.
-
-Reinhard frowned. “I fear this reunion gives me little joy, Cecilus-dono.”
-
-He peered into the room as the smoke thinned.
-
-“…I failed to reach him.”
-
-“Indeed, the boss remains untouched. But an attack against a place guarded by Halibel-san and myself faces unfavorable odds. To be candid, I made no move at all to defend him, so Halibel-san deserves the entirety of the credit.”
-
-Cecilus gestured blithely toward the far side of the room. There the Purge King sat with his cheek on one hand, while the wolfman Halibel stood protecting him from behind. Purple smoke flowed from Halibel’s kiseru.
-
-“Correction, Ce-san,” Halibel said. “Wasn’t my achievement.”
-
-“What! Then could it have been the awakening of my hidden power?”
-
-“Not that either. Su-san did this. Looks like this throne has some powerful protection. News ta both of us.”
-
-Cecilus stared at his trembling hands, and Halibel shook his head. Behind the beastman, the Purge King rose and clutched the orange scarf around his neck.
-
-“I saw what you did in the Loot House,” Subaru said. “Of course I prepared for it.”
-
-His cheek twisted into a smile full of pain.
-
-Thus the Purge King—Natsuki Subaru—met Reinhard again.
-
-“Subaru…!”
-
-“You drew the losing ticket, Reinhard. If you hadn’t saved me at the Loot House, none of this would’ve happened. Though if you hadn’t, you’d never have met your precious mistress, so maybe you don’t think you lost.”
-
-Peering around Halibel’s back, Subaru stuck out his tongue. Reinhard’s cheek stiffened as though the vicious expression hurt him. Subaru stared at the sorrow trembling in his blue eyes with a hateful face like a demon’s.
-
-Then his expression vanished.
-
-“So you’re still black and white.”
-
-“Black and white? What do you—”
-
-“Shut up, liar. I won’t let somebody like you kill me.”
-
-Interest gone, Subaru looked away in a voice frozen free of feeling. He patted Halibel’s shoulder, then turned to Cecilus, who faced Reinhard.
-
-“Cecilus, do as you please. I’m not interested anymore.”
-
-“I do not quite understand, but it appears the boss and I see different things. I shall gladly accept my worthy opponent.”
-
-“See different things… Ha! Of course we do. You made me laugh to the very end.”
-
-Something in Cecilus’s words sent Subaru slapping one knee with delight. The smile vanished just as quickly.
-
-“I had a decent time, Cecilus. You have no weaknesses, and I hated that about you.”
-
-“I do have one. Mayonnaise is scary.”
-
-Subaru barked a laugh, genuinely amused by Cecilus’s shameless claim. Then Halibel gathered him up and sank with him into the shadows, carrying them both away from danger.
-
-“Wait! We haven’t spoken yet—”
-
-“It is over, Sword Saint. If you do not wish it to end, catch up and begin again. But first, a servant of the Purge King who is faithful, in his fashion, bars your way.”
-
-Reinhard tried to pursue them. A slash passed before his feet.
-
-It cut a straight line across the floor without ever showing the instant it left the sheath. This was supreme sword speed, an impossible flash from one who had attained the height of the blade.
-
-“Regrettably, it is too early to grant me that appraisal. I am still climbing the mountain. One more step should bring me to my destination.”
-
-“What destination?”
-
-“The Heavenly Sword, of course.”
-
-The air drew taut, split, and foretold death.
-
-Cecilus’s transparent sword aura had passed into the demonic realm. The embodiment of the blade standing there needed only touch his sword to kill even the invisible.
-
-Ordinary measure no longer applied to the phenomena his sword could cause. The pressure came not merely from the speed or weight of a stroke, but from a swordsman who had refined killing until even things without shape lay within its reach.
-
-“I have awaited this moment: the moment when you and I cross blades.”
-
-“…Cecilus-dono, we have fought once before. That match carried great meaning for me as well. Why would you now—?”
-
-“Naturally, one who wields the sword must meet his opponent upon the boundary of death.”
-
-Second Blade, Fiend Sword Murasame, emerged with a sinister gleam.
-
-First Blade, Dream Sword Masayume, exposed a blade so beautiful it invited the beholder to be cut.
-
-Of the world’s ten fiend swords, renowned swords, and holy swords, two now faced—
-
-“Dragon Sword Reid.”
-
-The sword that always rested at the Sword Saint’s side, yet refused to be drawn for any foe unworthy of him, revealed its white shining blade. If a sound seemed to rise from the naked steel, it could only be the Dragon Sword’s applause.
-
-“You know there is a wall before us, Reinhard-san. Those who reach a certain realm find the road beyond barred. Some may accept that they cannot cross it and turn away. I cannot. Unless I pass that wall, I can no longer be myself.”
-
-Holy swords, fiend swords, and the Dragon Sword stood in the hands of transcendent men. The distance between them narrowed by fractions, and the world recoiled from their collision as the air began to warp.
-
-“Then came the boss’s invitation. He would show me a way over the wall. In short, he would arrange for you and me to cross blades at the boundary of death and truly fight to take each other’s life. I was, precisely, clutching at a straw.”
-
-“A straw…?”
-
-“As a drowning man would.”
-
-That was Cecilus Segmunt’s single road to this place. Perhaps it had become inevitable the instant someone named the swordsman’s desire.
-
-His lips dampened as the Sword Saint stared. Smiling, the Blue Lightning who cut men down with a smile spoke.
-
-“I am drowning, Reinhard van Astrea-dono. My employer says everyone who desires something fiercely is drowning. We all drown in the ‘Great Wide Sea’ he speaks of, though I have never beheld such a thing.”
-
-Reinhard’s breath caught.
-
-Cecilus lowered himself, held both swords ready, and kicked off his zori.
-
-“Swordsman Cecilus Segmunt.”
-
-Vollachia’s First General, the Blue Lightning—he needed none of those excess titles. He was one swordsman who sought the road to the Heavenly Sword.
-
-Lightning and thunder tore through Pandemonium.
-
-Blood sprayed.
-
-***
-
-Pandemonium continued to shake.
-
-The echoes of battle reached Emilia’s room as violent tremors and impacts. The light hanging from the ceiling swung wildly, and dust sifted down around her. Curled on the bed, Emilia had to make a choice.
-
-She had been told to remain here.
-
-Perhaps it had almost been a plea: *Please stay here.*
-
-Should she trust him and wait, or ignore him and rush outside? Confused by her position and her own heart, she postponed the choice again and again.
-
-“Lia, it’s about to be decided,” Puck said.
-
-Emilia gasped and looked up from the bed. Puck floated with his short arms folded and gave a sniff of his little nose.
-
-The word *decided* stopped her breath.
-
-She had failed to do anything again. By postponing her choice, she accepted the outcome without ever making one. She half understood the cowardice of it and was about to reserve judgment on her feelings toward Subaru one more time.
-
-“Reinhard is here. Subaru has lost.”
-
-Emilia’s thoughts froze.
-
-“What?”
-
-She had been certain a decision meant Subaru’s victory. Only in that moment did she realize she had never doubted it once.
-
-Natsuki Subaru did not lose.
-
-No matter who opposed him, he always won with his arbitrary logic and invincible distrust. He used everything as a piece, controlled every force he could conceive of, and crushed any enemy. Then, exhausted from thinking, he came to Emilia for a brief moment of peace.
-
-She had believed Subaru would always come back.
-
-“I’ve never hurried Lia’s choice before, but this time I have to. The moment has come. You need to choose.”
-
-“Choose what…?”
-
-“Whether to stay here or leave.”
-
-Puck spoke with quiet certainty, though she did not know how much he understood. Emilia clutched the sheet. The usual easygoing manner had vanished from his face. He looked upon his beloved girl with pity, a parent worried for a child lost on the road.
-
-Until today he had allowed her to remain lost. Now the road itself was ending, and his gaze told her there would be no more time in which refusing to choose could masquerade as patience.
-
-This result would decide not only where Emilia lived, but what she admitted about the life she had already accepted.
-
-“It seems Subaru controlled the information carefully. There’s no trace that Lia took part in the organization’s work. Of course you really didn’t, but you were with him a long time. Some people would assume the worst, so it was a necessary precaution.”
-
-“If I wasn’t involved, then what was I here?”
-
-“Someone abducted from Roswaal’s manor and held prisoner. The people destroying Pandemonium are apparently a rescue party here to save you too.”
-
-Emilia stared, stunned by the unexpected explanation.
-
-It was true that she had been taken from Roswaal without regard for her will, and that she had been furious with Subaru and resented him. It was also true that she had not rejected Subaru when he clung to her for salvation, and that she had looked away from how desperately he fought to preserve his time with Emilia.
-
-Could she call herself uninvolved even now?
-
-Would insisting on that not be the greatest shamelessness of all?
-
-“If you wait quietly, Lia, the rescue party will save you as a pitiful princess. But…”
-
-Puck landed on her slender shoulder and pressed his cheek to hers. Emilia understood the words he left unsaid painfully well.
-
-If she waited, she would be rescued as a victim.
-
-If she left the room of her own will, she would become an offender with freedom of choice.
-
-Faced with that truth, Emilia did not hesitate for even a second.
-
-She stood and touched the only door in the white room. Opening it from outside required a complex magical recognition of the individual; only Subaru and Frederica, who cared for Emilia, were allowed to enter.
-
-The instant Emilia touched it from inside, the spell shattered without a trace.
-
-“Subaru, you numbskull…”
-
-She searched her palm for the remnants of the spell and whispered. From the beginning, it had been designed so that Emilia alone could break it easily. Subaru had allowed her to escape at any time if that was what she desired.
-
-The cage door had always been ready to break at the caged bird’s decision.
-
-Had Subaru merely assumed Emilia would never leave? Or was it his own kindness, respecting her desire if she chose to go?
-
-She wanted to hear the answer from Subaru himself.
-
-After all the time in which she had chosen nothing, that was Emilia’s choice.
-
-***
-
-The Purge King, the boy, the boss, the master—Natsuki Subaru—laughed softly as Halibel carried him through the castle.
-
-“Maybe I should have taken Felt or someone hostage properly,” Subaru murmured.
-
-Would that have restrained Reinhard? No. It was likelier to anger him, make the Sword Saint even stronger, and force Subaru to fight that.
-
-Everything had followed the simulation. He had always sensed Pandemonium would fall this way.
-
-“Playing the big underworld boss was a little fun, I guess…”
-
-He looked back upon the road here. How hard had he worked? He had taken the weaknesses of so many people, made them hate him, controlled their lives, and taken those lives on a whim. He had learned to measure a household by what could be threatened, a business by what could be confiscated, a warrior by what loss could bring him to heel.
-
-No. Never on a whim.
-
-If anyone thought it was a game, that was an enormous misunderstanding. There had been no reason to correct it, so he had never tried.
-
-Human beings terrified Subaru. They were revolting.
-
-They greeted him with smiles while hiding ulterior motives. The human capacity to conceal the truth and act according to countless designs terrified him. Considering whether the people around him could be trusted was simply foolish.
-
-Any offered hand could close around his throat. Any gentle voice could carry hatred beneath it. Since no expression proved what lay behind it, every exchange demanded an answer he could never obtain, and every unanswered doubt became another place where death might be waiting.
-
-Subaru had decided to simplify human relationships.
-
-Every human being lied.
-
-He would establish a world in which it did not matter if every human being hated him. Everyone had a weakness: family, lover, property, dream, hope.
-
-“If only I could hold the weakness of everyone in the world…”
-
-Then Subaru would finally be free to doubt no one. He could rest in a monochrome world with no trustworthy color, feeding on hatred.
-
-Halibel fled beside him. Subaru could not see the beastman’s true form. He saw Halibel in monochrome, reduced to black and white.
-
-Halibel was not alone.
-
-Everything Subaru could see had lost its color and become two shades. People, objects, paintings, furnishings, gems, magic ore, fresh blood, water—all white and black. Blood was indistinguishable from water, soup from poison.
-
-Everything was monochrome.
-
-There were several things in that world that still appeared in color. Subaru believed those things were real. He believed everything else false.
-
-The distinction was not figurative. A painting’s pigments, the gleam of jewels, fresh blood spilled across stone, even the ore he collected because it ought to blaze in different hues—all reached him as the same dead arrangement of light and dark. Color was proof, and the world had withdrawn it.
-
-Beatrice had been one.
-
-Emilia still was.
-
-There was one other. One alone.
-
-He could trust nothing else. Everything it brought him was faded in the most literal sense. Only the real, the things that could not become lies, held the right to decide whether Natsuki Subaru lived or died.
-
-“…I expected a little better of Reinhard.”
-
-He had hoped someone connected to his life before the incident that stripped away color might remain vivid. Yet even strangers appeared monochrome to him. It had been a frail hope. The once-vivid Reinhard now looked like a mass of gray, filthy and faded.
-
-He too was only human.
-
-He too must live telling lies. Whatever honest impulse had once brought Reinhard to the Loot House had not survived as something Subaru could see. The friendliest memory in the world could not force color back into that figure.
-
-“Master!”
-
-A high voice called to them from the side. A tall maid with long hair ran down the opposite hall: Frederica. Subaru could not distinguish her colors, but people with striking faces were easy to remember.
-
-He was secretly fond of Frederica. Therefore—
-
-“Prepare yourself!”
-
-—he even found something charming in the proper way she declared her intention before lunging to take his life.
-
-Naturally, Kararagi’s strongest warrior did not overlook her act.
-
-“Ah!”
-
-Halibel took the dagger from her, twisted her arm, and pinned her against the wall. Frederica turned only her head toward him.
-
-“Why, Halibel-sama? In this confusion, that man could be—!”
-
-“Killed. I understand why ya think so. Everyone he holds by a weakness must want Su-san dead so they can be free. But…”
-
-Halibel opened his narrow eyes and glared at her. Under that gaze from so close, Frederica’s slender throat worked.
-
-“Sorry, but no weakness holds me. I follow Su-san out of gratitude.”
-
-“Gratitude? To this man? Do not mock me!”
-
-Her bloodshot eyes fixed on Subaru. Her already sharp fangs grew, her slender fingers becoming the massive limbs of a beast.
-
-“I swear I will—”
-
-“Su-san?”
-
-At some point, Subaru had stepped beside the desperately writhing Frederica. Her eyes widened and Halibel called to stop him, but Subaru did not. Frederica’s painfully lifted hand raked his neck.
-
-The cloth at his throat fluttered to the floor.
-
-“Ah…”
-
-Frederica’s throat constricted at the sight. Even Halibel showed faint surprise before something he had never seen.
-
-Finger marks stood out unmistakably around Natsuki Subaru’s neck.
-
-“No, Frederica. You’re black and white. I won’t let you kill me.”
-
-Subaru brought his face close to the frozen woman and declared it clearly. He had hoped, perhaps, that Frederica would take on color. Yet even at this decisive instant she remained black and white.
-
-“Halibel-san. Take Frederica and get her out.”
-
-“Su-san. The informer who brought in the Sword Saint was prolly—”
-
-“I know.”
-
-Subaru cut him off while looking at the immobilized maid. Of course he understood that her treatment would drive Frederica to work against him in secret. If not her, it would have been someone else.
-
-Everyone but her had merely failed his expectations.
-
-“Don’t come back, Halibel-san. I’ll settle this my way.”
-
-Neither man spoke.
-
-“If you want to repay your debt to me, this is enough. You never had to feel grateful for that in the first place. I cheated, that’s all.”
-
-Subaru shook his head and offered a thin smile. Halibel had probably been sincere with him. Even so, he had never gained color.
-
-Perhaps color, once lost, could never return. Perhaps Subaru had lost the right to believe anything. If the world would color nothing for him now, only one thing remained to cling to.
-
-“I wanted ta become real friends with ya, Su-san.”
-
-“…If I hadn’t run away, maybe we could have.”
-
-Halibel accepted his decision and made the short words their farewell. Subaru felt anything more would be graceless. At the end, he wanted to look impressive for someone who might have become his friend.
-
-“Frederica.”
-
-She slowly turned her face toward him. Her will to fight was gone. Subaru hesitated to say it, but someone had asked him to tell her.
-
-“He wanted me to say your food was always delicious.”
-
-Frederica probably did not understand the strange choice of words.
-
-Until the end, Natsuki Subaru must have looked like a monster to her. That was fine. He had behaved to make her see him that way and carried it through. He had failed to obtain the result he wanted.
-
-Halibel took Frederica and sank from sight into the shadows.
-
-Natsuki Subaru remained alone amid the remains of his dream. Pandemonium still trembled, proof of Reinhard and Cecilus’s ferocious battle. Multiple voices reached him in the distance. Reinhard had not come alone; latent enemies must have seized their chance to attack.
-
-The strength he had amassed to discourage attack now drew every grudge toward the same collapsing point. Once the certainty of his defenses cracked, enemies who had hidden from one another could all recognize the same moment of opportunity.
-
-Enemies, enemies, enemies. Nothing but enemies.
-
-He had lived to make them. It could not be helped.
-
-“Now where should I go?”
-
-At a fork in the corridor, Subaru hesitated.
-
-The right led to Emilia’s bedchamber, the haven of his weakness.
-
-The left led to the haven of his weakness, to *her*.
-
-“Eh…”
-
-As he raised his head between the choices, someone rushing toward him drove a sharp blade into his left side.
-
-***
-
-Barefoot, Emilia ran through unknown halls in an unknown castle.
-
-She had lived in Pandemonium for nearly a year, but the white private room was the only part of it she knew. Everything outside that room and the building itself remained beyond her consideration.
-
-That had not changed now. Emilia had no interest in the world.
-
-Her only concern was the boy who had gone on needing her.
-
-“Emilia-sama!” Reinhard called.
-
-Her name stopped her with a start.
-
-Pandemonium was collapsing and losing its shape. In a white corridor with cracked windows and a sloping floor, a blue-eyed young man with burning red hair had called to her.
-
-“Reinhard…”
-
-“You are unharmed. I am glad to see you again, Emilia-sama.”
-
-Even here, his adherence to a knight’s courtesy was brave and far too noble. Reinhard van Astrea hurried to her and bowed his head. Emilia’s violet eyes wavered at the sight.
-
-“Reinhard, you’re badly hurt. Are you all right?”
-
-“You need not worry. I cannot call the wounds slight, but…”
-
-He softened his lips, but his condition was one of appalling injury, unimaginable for this man. Countless slashes ran across his body, and drops of blood still fell upon the white hall. Disordered red hair clung to his finely shaped cheek, and unmistakable exhaustion lay in the profile that Emilia had never even seen short of breath.
-
-His white uniform was soaked with his own blood and another’s. Most astonishing of all was—
-
-“Your sword…”
-
-“The blade judged this to be a moment when Dragon Sword Reid should leave its sheath.”
-
-The Astrea family’s holy sword, said never to be drawn, gleamed white. Emilia swallowed at the beautiful, brilliant blade. Against whom had it been swung inside this castle? Against whom did he mean to swing it now?
-
-“What matters is that you are safe. Please leave with me. A dragon carriage waits outside, and it will take you to Lugunica.”
-
-“Lugunica… Where are we?”
-
-“A hidden castle on Girar Red Hill at the edge of Kararagi. Locating it was difficult, but we succeeded with the aid of a skilled intelligence operative and someone inside.”
-
-Reinhard watched their surroundings as he answered. The continued shaking proved battle still raged elsewhere. He must have wished to hurry to his allies’ aid.
-
-Injured or not, he remained the Kingdom’s strongest—no, the strongest man in the world. With him here, Pandemonium’s fall was only a matter of time.
-
-If only he were gone.
-
-“Emilia-sama, for now, we must—”
-
-He likely meant to urge her away. The words ended abruptly because Emilia acted while his back was turned.
-
-In a single instant, a sword of ice drove through Reinhard’s abdomen from behind. Blood ran down its pale blue blade as his organs were destroyed and frozen. The Sword Saint spat blood in unprecedented shock.
-
-“Emilia…sama…”
 
 “Ah.”
 
-Reinhard dropped to one knee, unable to grasp what had happened. Emilia stared blankly at her white fingers. She was stunned by what she had done, as if the act truly had come from nowhere.
+By the time Frederica noticed, everything about the house had gone past saving.
 
-Had this been a betrayal born of Emilia’s true intent, Reinhard would have stopped it. If hostility or murder had filled her attack, his intuition would never have let it through. And if his Divine Protections had functioned normally, they too would have kept his defenses whole.
+The soles of her shoes were caught by a white, freezing corridor, and she lost track of where she was. The sight of a house she should have known by heart had turned into something plainly other than the one she knew. The corridors she had cleaned so carefully, the kitchen where she had puzzled over each day’s meals, the daily round of running about after people who took a great deal of looking after—all of it was being taken, in front of Frederica’s eyes, into a world clouding white.
 
-But this was Pandemonium, and Emilia herself had failed to command her heart. Together, they made a fatal opening in Reinhard.
+And the one who had done it—
 
-The castle denied him the protections upon which the world ordinarily insisted. Emilia’s hand moved before conscious purpose could warn him. Neither circumstance would have sufficed alone; joined together, they placed a blade where no deliberate enemy could have put one.
+“Great Spirit… sama…”
 
-“No… No, you can’t. You can’t have Subaru, Reinhard. I won’t let you hurt him. Subaru needs me…”
+“Sorry, Frederica. None of this is your fault. It’s just that if I’m going to protect the thing that matters most to me, making this decision is the most correct answer there is.”
 
-Shaking her head, Emilia found the truth of her action as she spoke. She had attacked Reinhard because instinct told her his presence would destroy Pandemonium and corner Natsuki Subaru. That same instinct had told her she must stop him.
+The one who said it, washing his face in midair, was a kitten with gray fur. No bigger than would sit on a palm, and yet a supernatural being with an immense power hidden in that small body—the Great Spirit, Puck.
 
-To protect Subaru, Emilia had unconsciously decided she could do nothing but kill Reinhard.
+She did not want to believe it. But there was no longer any room for doubt. He was the very one who had wrapped the house in a white ending and changed it out of recognition.
 
-“Subaru is mine to…”
+“Why would you do such a thing…”
 
-At last, Emilia understood her heart.
+“I told you, didn’t I? Everything I do is for Lia. I agreed to Lia leaving the forest because it was what she wanted to do, and because I thought it was for her safety. But this place doesn’t have that value anymore. I wonder where it got dropped.”
 
-Time after time, Subaru had come to her and sought peace. As she watched him and shared those hours, Emilia too had been saved.
+Frederica had no answer.
 
-Just as Subaru needed Emilia, Emilia needed Subaru.
+“Roswaal was a mistake in my judgment. He’s just a pitiful, ordinary person.”
 
-“I’ll protect him. I have to protect Subaru…”
+Shaking his head, Puck flung the words out in a voice with no feeling in it. At those words Frederica held her breath. Then at once she ground her sharp fangs together.
 
-“Emilia-sama, that is…”
+“As a maid, I will not permit the master of this house, my Master, to be insulted.”
 
-“Puck! Please!”
+“You’re a pitiful child too. You were the only one desperate to protect a place that was already finished.”
 
-A tremendous freezing gale surged forth and spread Emilia’s silver hair through the white corridor. Reinhard leapt far back through murderous cold sharp enough to cut flesh, tracing a line of blood through the air. He coughed blood, then held his sword ready.
+“Please stop putting it in the past tense. It has not finished yet.”
 
-The Witch of Glaciation and the Beast of the End stood together in his sky-blue eyes.
+She spat her defiance. At a Great Spirit, against whom she had no hope of winning.
 
-“Sorry, Reinhard,” Puck said. “Lia’s wish is my wish. As weak as you are now, we may have a chance. Feline cruelty, you might call it.”
+Faced with Frederica’s resistance, the kitten narrowed his round eyes and let pity come into them. In his gestures and in his expressions alike, an utterly human sort of being—and Frederica leaned forward.
 
-“Please, Reinhard,” Emilia said. “Go home. Leave Subaru and me alone.”
+“Emilia-sama would grieve.”
 
-“I cannot,” Reinhard said.
+Praying that that one line would give rise to some slight hesitation in the Great Spirit, and to a chance of winning for her.
 
-She still sought a peaceful resolution, even now. Reinhard shook his head.
+And yet—
 
-Negotiation had already failed when she ambushed him from behind. Or perhaps Reinhard himself would have ignored the wound and accepted reconciliation if circumstances allowed it.
+“Sorry to say it, but I’m terribly soft on Lia. I’m a parent cat who can’t let his child go.”
 
-His conviction no longer permitted that.
+Not a fragment of hesitation, not a speck of a chance, appeared before that Great Spirit. At the difference between the world she saw and the world they saw, Frederica bit down on her back teeth. Whether that was regret or grief, there was no time for it to turn into any emotion at all.
 
-“Natsuki Subaru, head of Pleiades and known as the Purge King, has already caused the deaths of 126,702 people: subjects of the Kingdom, including the former margrave Roswaal L. Mathers; citizens of the Sacred Vollachia Empire and Kararagi; and subjects of the Holy Kingdom of Gusteko.”
+Only, a white wind blew, and with that alone the woman called Frederica was freezing.
 
-Emilia stood silent.
-
-“That is only the direct loss of life. If indirect harm and victims of losses other than life are included, the number rises further. It is an evil that cannot be overlooked.”
-
-Sincerity and entreaty sounded in his words. Reinhard hoped knowledge of Natsuki Subaru’s crimes might turn Emilia’s heart.
-
-She was shocked. Shut in her room, charged only with watching Subaru’s sleeping face, she had known nothing of his evils. She had dimly understood that Roswaal died and that Subaru took her away, but no more.
-
-The shock bowed her head. Yet it was not the weight and number of Subaru’s crimes that staggered her.
-
-“I’m sorry, Reinhard. Even so, Subaru is precious to me.”
-
-She was shocked at herself because even after learning his crimes, her attachment to Natsuki Subaru had not weakened.
-
-Emilia would not abandon the position she had chosen.
-
-Reinhard bit his lip. Then he raised his face and held Dragon Sword Reid before him.
-
-“Reinhard van Astrea, of the line of the Sword Saint.”
-
-“I’m Emilia. Just Emilia.”
-
-They exchanged names. In the next instant, a white shock wave demolished Pandemonium’s uppermost floor.
-
-The captive princess who should have been saved fought to the death against the sword knight who had come to save her.
+That was the beginning of the collapse of the Roswaal manor.
 
 ***
 
-“Damn it…damn…that damned bastard…!” Subaru cursed.
+By the time the sorcerer noticed the signs of the collapse, everything had already gone past saving.
 
-“That black-and-white bastard… If there’s a next time, I swear I’ll kill him…!”
+The sorcerer made no sound.
 
-Subaru stumbled through the collapsing castle, cursing.
+With the gait of a ghost, the sorcerer walked through his own mansion. Under his shoes, clots of chilled air crumbled with a sound, and a cold draft tickled the nape of his neck. He hunched his neck, and it struck him at once as funny that he still had a physical reaction to the chill.
 
-His feet wavered, and fresh blood pattered after him. The knife remained buried in his left side, and pain performed an endless Dempsey roll through his brain. Sweat slicked his body as he leaned on the corridor wall and forced himself onward.
+Of late he had left both the choice of clothes and the paint on his face entirely to Frederica. That brave, hard-working girl was still labouring to repay a debt in a place where everything had gone past saving, and a chest that ought to feel nothing ached faintly.
 
-He pictured the assassin who had delivered that final blow and fled without finishing him: the man who should have disappeared in the reception room.
+Roswaal’s dearest wish had, at some point, quietly run out of road.
 
-*Anything beyond this lies outside the scope of my work. Natsuki-san, please mind your step.*
+“Ram, Rem…”
 
-Striking the enemy commander in his own stronghold, then escaping with that parting line, was magnificent work. Subaru had no habit of complimenting his enemies.
+Probably the trigger had been losing the oni sisters. The existence of those two had been an indispensable key to the plan that led to Roswaal’s dearest wish. It had slipped through his hands, and before he knew it Roswaal was alone. When he realized that the path of the prayer he had gone on wishing over four hundred long years had been cut off, Roswaal found himself unable to stand on his own legs.
 
-The man had known precisely what would be most unwelcome. Humiliation and disappointment in Subaru’s own carelessness became rage.
+“Ram.”
 
-Even that violent emotion was unlikely to find an outlet now.
+A name murmured to himself, and the name that led to his greatest regret.
 
-“A fitting end for me. A fitting fate…”
+He had, from the beginning, taken into account the possibility that it would come to this. More than that: he had been aware that the odds on the attempt were bad, and that the possibility of its coming to this was far the higher of the two. Which was exactly why Roswaal had taken out insurance on his own existence. He had wanted a being who, when his end came, would gladly accept it.
 
-He pressed one hand to his side, where the wound ached like a burn, and muttered darkly.
+That she had been lost before he was threw Roswaal’s last gear out of true.
 
-He had always known his actions would earn punishment. Ideally, he would have postponed the day of judgment until he reached hell. But ordinary cunning had its limits. To fail less than three years after beginning was pathetic.
+He did not speak.
 
-This was the end dictators met.
+So it was strange to Roswaal now, this self of his walking through a freezing house. He should already have lost the will to stand up and the reason to start walking.
 
-His excesses, born of suspicion, had surely sped his destruction. Yet he had no regrets. There was no obvious correction he could name, nothing as simple as wishing he had done one thing or another.
+*“Master, please go back to how you were. At this rate, the two of them—”*
 
-He had known from the beginning that he was wrong and had never considered correcting himself. He had only struggled to find a way to live while remaining wrong.
+Many times over, Frederica had called out to him that way. Tending to a Roswaal whose spirit had withered and sunk into a lethargy of the mind, Frederica had worked patiently and devotedly to rouse her listless master.
 
-He had only been drowning, fighting desperately for each breath.
+So there was strength left in him now to walk through a house like this, freezing over. So now, partway along a corridor he was walking with no destination in mind, his eye caught on the view beyond a window. So now he saw a world freezing white, and in it the figure of a blonde girl trying to resist.
 
-“Subaru.”
+He was silent.
 
-Someone called to him as he crawled through the hall, leaving a trail of blood. At first he frowned, unable to place the voice. It was not that he did not know it. He did not know why he would hear it here.
+That he had to protect it was, probably, what he thought—or so one supposes. Or perhaps it was a reflexive action. There was enough residue of feeling left in him that his body judged, reflexively, that it had to be done—
 
-Her room lay on the opposite side of the castle. If she wanted to escape, she had no reason to come this way.
+So now Roswaal raised his arm slowly, meaning to loose an enormous quantity of mana—
 
-“Whoa!”
+He caught his breath.
 
-“Thank goodness, Subaru. I found you…”
+In that instant Roswaal barely dodged a brilliant flash of a sword that came surging for his neck.
 
-“Emilia…?”
+“Oh dear. I did not expect that to be avoided. Might it be that the Chief Court Mage-dono has nibbled at the body arts as well as at magic?”
 
-Emilia ran to him, flung herself into his arms, and knocked him down. Only when he saw that beautiful face so close did he accept that it was real.
+A light voice was thrown at him from behind Roswaal. It belonged to a young man with dark navy hair, who had slid his *zori* along the frozen corridor at a speed that seemed to scorch it and turned to face this way.
 
-Silver, violet, cherry-pink lips—color filled her figure, as though to tell him Emilia alone existed in all the world.
+“That movement just now is not something a bit player could manage. I was honestly full of admiration.”
 
-“But why…?”
+The figure in a blue kimono with zori on his feet, dressed with terrible unsuitability for the place, wore two swords at his hip. He had drawn one of them and was tapping his own shoulder with it. His features were well arranged and a smile suited him. The eyes shining with something childlike and mischievous made an impression, and with his long hair grown out and tied back he gave others a somewhat androgynous impression. Except that with the absurdly transparent killing air pouring off him—a ferocity in which merely standing raised a thousand, ten thousand images of one’s own body cut down—no calm impression was going to form at all.
 
-Even before her vivid shape, Subaru could not understand. She gave him certain warmth and an embrace so tight it hurt.
+“If you are a man with skill in his arms beyond his magic, then that helps me; my heart doesn’t grow heavy. Anything too one-sided goes against my aesthetics, after all. No, if I am told to do it I do it, but where I can I would rather avoid being treated as the villain.”
 
-Subaru was always the one who needed Emilia. Why would she come to him now?
+“Just as the rumors say, you’re quiiite the taaalker…”
 
-“Emilia, those wounds…”
+“Eh! Rumors about me? Oh dear, this is embarrassing. Am I a famous person even in a place like this? Heheh, I do hope they aren’t strange rumors.”
 
-“It’s all right. Really. They’re nothing. I’m reaaally fine.”
+Rattling on fluently, the young man scratched his head with a bashful laugh. Watching it happen in front of him, Roswaal set fire to his sluggish thinking and shook it awake, trying to unpick the situation that had come down on him. One thing playing its part in raising that heat was the scorching sensation that had arisen in his left arm.
 
-Looking at her again, he saw that the bravely smiling Emilia was covered in injuries. Her beautiful silver hair was disordered and one section had been cut away, leaving it uneven. Her thin white nightgown was torn and stained with blood, and painful cuts crossed her bare feet.
+Roswaal said nothing.
 
-He had placed countless defenses around her room precisely so this could never happen. And a spirit who would never allow Emilia to suffer like this should have been with her.
+“By the way, that arm—if you do not treat it soon, will you not bleed to death?”
 
-“What was Puck doing?”
+“I am much obliged for the advice.”
 
-“Puck… No, we don’t need to talk about that now. Not now.”
+At the young man’s remark, Roswaal let his bloodless lips soften. That left arm of his had been severed around the upper arm so cleanly that it lay on the corridor floor like a doll’s, with almost no reality to it. When he had evaded the first strike aimed at his neck, the arm had been taken.
 
-Hesitation crossed her eyes for one instant and vanished beneath closed lids. Subaru found the reaction strange, but when she opened her eyes again, none of it remained.
+Told to treat it, Roswaal put his hand to the wound and seared it shut with a moment of flame. A frightful agony split through the marrow of his brain, and he got through it with nothing more than a slight hardening of his cheek. Watching that forcible first aid, the young man opened his eyes a little.
 
-“Subaru, let’s escape together. No one can follow us now.”
+“I had thought magic users were more timid than this. Anya is that sort, for one… ah, and by the way, Anya is an acquaintance of mine—”
 
-“You want to run away with me?”
+“I know, Cecilus Segmunt-kun.”
 
-“Of course. Who else would I mean? Don’t be silly.”
+The young man had no reply.
 
-Mildly angry, Emilia tapped one finger against his nose. The gesture was so wildly out of place that question marks continued to tumble through his head.
+“The strongest warrior of the Vollachia Empire, the head of the Nine Divine Generals, yes? The name of the Blue Lightning, given the rank of First General, is famous even in Lugunica.”
 
-Emilia was supposed to resent him.
+“Well, well. The height of honor.”
 
-“You were kind, and I took advantage of it. That’s all…”
+At Roswaal’s low voice, the young man—Cecilus Segmunt—made an elegant bow. He made no attempt to hide his station; indeed, as though there were no reason whatever to give a false name, his bearing was bold to the point of being refreshing.
 
-“…I wonder if it was. I thought so too at first.”
+Watching that theatrical gesture through, Roswaal let out a breath.
 
-“Emilia?”
+“Still, what exaaactly is the meaning of this? To think that at just this time, when the Kingdom of Lugunica is about to settle its next throne, the Vollachia Empire would break the treaty with an outrage like this.”
 
-She placed a hand over her breast and lowered the corners of her eyes, lonely and frail. Was she remembering the days since Subaru had taken her away, the time she had no choice but to spend watching the sleeping face of the man she hated?
+“Ah, that is a misunderstanding. At present I am on leave from the Nine Divine Generals—or perhaps out of work, one might say. At any rate I have nothing whatever to do with the Empire; I am a private citizen… billed as the wandering strongest swordsman.”
 
-Those hours had saved Subaru. For Emilia, they must have been humiliation.
+Roswaal did not answer.
 
-“I think I was angry with you, Subaru. But only at the very beginning. After that, I think you were saving me the whole time.”
+“It is not a prank. The Empire has no knowledge at all of what I am doing. My loyalty to His Excellency lives in this chest of mine still, of course, but… I have reasons of my own.”
 
-“I saved you…?”
+With grand gestures of hand and body, Cecilus stressed that he had nothing to do with the Empire. It was hard to believe that from the top, but it was a fact that as an intention of the Empire’s it made no sense. That being so, Roswaal narrowed his mismatched eyes and put a question to Cecilus.
 
-“Because you needed me. I’d given up and decided no one would ever need me, but it felt like you forgave me. So…”
+“If that is so, the question only grows. You came here at the cost of throwing away the seat of a First General of the Empire. What on earth could have driven you thaaat far?”
 
-The word *codependency* rose in Subaru’s mind.
+“It is simple. I was promised a path leading to the Heavenly Sword, and a foothold on it.”
 
-Just as Subaru required Emilia’s existence to keep his heart stable, Emilia had searched within herself for a reason those hours were necessary. This was where she arrived.
+“The Heavenly Sword.”
 
-They had fallen into a codependent relationship, each requiring the other.
+At the sound of it, Roswaal drew his shapely brows together. Catching that, Cecilus said “Yes,” and nodded deeply. His expression was still a smile, but what was decisively different was the feeling dwelling in his eyes.
 
-“I want to be with you, Subaru. So let’s run away.”
+Of joy, anger, sorrow and pleasure, it was with the joy and the pleasure that the Blue Lightning cut people down. And yet what was in the eyes of Vollachia’s strongest in this moment was not joy or pleasure but something of a far denser color and heat, to put it plainly—
 
-“…I’m glad to hear you say it, but…”
+“It is a dearest wish I have never told a living soul. To have it named for me, and then to be told airily on top of that that they could help me with it… I thought there was nothing for it but to take that as my opening and accept.”
 
-Subaru answered haltingly, still unable to accept her confession. Shock battered his heart while his thoughts produced a practical conclusion.
+“You surprise me. You do not look like the sort to become another man’s puppet.”
 
-It was impossible to escape with Emilia.
+“Is being manipulated by another and accepting a stage that fate has prepared merely a difference of viewpoint? I am the star of this world, and as its leading actor I accept the script. And after that, putting in lines and business that are not in the script is where an actor shows his skill, is it not?”
 
-Reinhard was here. Even if Cecilus delayed him, the enemies clamoring for the Purge King’s destruction must surround the castle. Subaru had no allies left outside its walls. The countless methods he had used to suppress potential enemies would not work now. Potential enemies had become actual ones and stood in his path.
+Roswaal nodded at Cecilus’s eyes, into which, as he shrugged, the feeling had returned. I see, he thought, humbled by the strength at the core of the man’s claim. That solid thing was a philosophy Cecilus had built up while stacking one victory on another. Bending it was exactly what Roswaal, who had lived four hundred years inside one obsession, could not do. To Roswaal, who held not changing to be a good, the man’s philosophy was very nearly nectar.
 
-Every hostage, threat, and bargain belonged to a structure that assumed his organization still had hands to carry out its promises. With Pandemonium falling, that structure was only words. No hidden contingency could clear a road through the people waiting outside.
+“I probably do not dislike you either. I rather like you. But this too is my role, so… Kingdom of Lugunica, Chief Court Mage, Margrave Roswaal L. Mathers, I will be receiving that head.”
 
-Every route was another blocked calculation. No clever reversal remained, no surviving force could be moved into place, and no time was left to rebuild the terror that had kept his enemies apart.
+Perhaps it was respect of his own kind: Cecilus returned the sword in his hand to its scabbard once. Then he rang the guard of his other sword, and the blade of a beautiful sword was bared to the world. The beauty of that sword was demonic in the exact sense, one demon sword with an extraordinary power hidden inside it—
 
-Escaping with Emilia was not realistic.
+“First Blade, Dream Sword Masayume.”
 
-Natsuki Subaru ended here.
+“One of the demon swords that eat away at their owner’s soul. Cecilus-kun, may I ask you one thing?”
 
-“Then I’ll die with you.”
+With that overflowing ferocity in front of him, Roswaal raised a finger in an easy tone. One arm gone, the smell of blood, a swordsman without equal in any age standing before him in freezing air—and to a question asked in that situation Cecilus, too, tipped his head with a lightness out of all keeping with the place.
 
-Subaru stared more blankly than when the knife entered him, more than when Reinhard appeared, more than when he understood the end had come.
+“What might it be? My weak point? If it is my weak points, they are that I do not listen to what people say, and that I have not settled down even past twenty. They came up as items of business in the Empire’s council quite often.”
 
-Emilia smiled at him with tenderness and unmistakable affection.
+“Your employer’s name?”
 
-“I’ll end here with you. I don’t want to live in a place where you don’t need me.”
+Asked that, Cecilus raised his eyebrows slightly. Then he set the sword in a low stance and drew his back foot away. Slowly he leaned his upper body forward.
+
+“Loose tongues call him a villain, a fiend; from the way he goes about things he is even whispered about as the Purge King. But I have been told to give you the correct name.”
+
+Having laid that down first, Cecilus wet his lips with his tongue. Then, having drawn it out to the full, he told him.
+
+A name, spoken aloud.
+
+In the instant the name became a word given voice and reached his eardrums, the floor of the mansion burst and Cecilus vanished. Fast enough for the illusion that he had disappeared out of the world. In this moment the Blue Lightning, true to that second name, came close to lightning itself.
+
+So the crossing took an instant.
+
+But in the gap of that instant, Roswaal let his lips break faintly open and murmured.
+
+“So it was you after all.”
+
+The track of the Dream Sword was faster than those words could truly give sound to the world. Only, before everything vanished into the distance, Roswaal’s consciousness thought. Of whether the girls who had been in the mansion were safe. Of the girls who had been caught up in his dearest wish and, in the end, been left no happiness at all.
+
+He had neither the standing nor the time to apologize—and with that, last of all, everything vanished.
+
+***
+
+The mechanism of Door Crossing was in itself a simple thing: it joined the door of the Forbidden Library to another door. Because its effect was so simple, Door Crossing had a wide range of application, and she took pride in it as an excellent piece of magic. Still, as is true of any magic, Door Crossing was not all-powerful.
+
+If the mechanism were laid bare, its usefulness could become a weakness just as easily. That was why the existence of the Forbidden Library and the workings of Door Crossing had to be kept hidden from anyone outside. Yes—people outside were never to know of them.
+
+And so, she supposed, this had been inevitable.
+
+“What an irony it is, I suppose.”
+
+The moment she touched the door of the Forbidden Library, Beatrice had understood that she was being lured. In that wide manor, with countless doors standing there as choices, Beatrice had no right of choice at all, and was guided to one door and one door only.
+
+The method was simple, too. The other doors need only be in a state where they could not be opened. To seal Door Crossing, one had only to take away the choice of doors it could join to. That had been carried out without a wasted move, and the places the manor’s doors could open onto had been narrowed to a single one. And she half understood, too, that the one who had lent his strength to make that possible was her precious brother.
+
+That the scales tipped was not to be helped. That was the unwritten law of what they were—
+
+To hold it against her brother for that was beside the point. So Beatrice held no word of reproach for him, and only to face what waited there, quietly, she threw the door open.
+
+“Yo, Beatrice.”
+
+Beyond the opened door, it called to her without ceremony, one hand raised.
+
+She knew that voice, and that manner. Which was exactly why Beatrice’s body shook with dread. The face in her memory and the face in front of her did not agree in a single detail. As a rough reproduction of the memory it was correct, and even so it was by now like another person entirely.
+
+“You. What sort of eyes are those.”
+
+Faced with that dark, dark gaze, Beatrice shook her head. Rejection and denial—it had changed so utterly that she wanted to add revulsion to them. The rare black hair and black eyes were as they had been, but the hair had lost its gloss, and the eyes shone dully with a muddy black feeling. Around them lay shadows dark enough to call up darkness itself, and the face was wasted, the cheeks hollow, and the little color to be seen in his fingers was as pale as a dead man’s.
+
+He was wrapped in a long black coat, the least possible skin showing—and in that costume held all to one color, the thing that stood out would be the orange scarf. That alone betrayed the gloom of him, savagely.
+
+Some years had passed since then. But even so, this change went too far. Could a human alter this much?
+
+“You seem to have changed a great deal in the air about you, I suppose.”
+
+“You’re the same as ever, though. Did you drop your growth spurt somewhere? Normally two years go by and you’d be a little more grown up.”
+
+A hoarse voice met Beatrice’s words with a joke.
+
+Two years, was it. If the man himself said so, then that was about how much time had passed. Two years, to Beatrice, was a span as short as a blink. What sort of years had they been to a human—to this human in front of her in particular?
+
+Enough of a span, at least, that a man who had been all but dead could come back like this for revenge?
+
+“You remember, Beatrice? We ate together here.”
+
+“…There is no such memory, in fact. There should have been no occasion of Betty eating with you, I suppose.”
+
+Beatrice frowned at the words of the human facing her. The place where the two of them faced each other was the dining hall on the manor’s ground floor. Seated in the middle chair at a table draped with white cloth, the human had thrown Beatrice a question she could make no sense of.
+
+At that answer of hers, the other traced the shadows under his own eyes with a finger, and—
+
+“…Ah, right. You wouldn’t know about that. Yeah, that one’s my fault. It’s always my fault. Always, me—”
+
+“What happened to you… No. There’s no use asking such a thing now, in fact.”
+
+For an instant, hesitation crossed Beatrice’s breast. But the girl killed it with a blink and at once sealed that unneeded choice away, with a warning to herself. Then she turned her own small palm on the human, who was watching her dubiously. In it lived her pride as the librarian who guarded the Forbidden Library—or else a frail sense of mission, of dying in the service of a role no one wanted of her, and—
+
+“That you would want revenge may be your rightful due, I suppose. Even so, Betty has Betty’s role, in fact. And for that reason…”
+
+He did not answer.
+
+Beatrice held hard to her role and glared, meaning to stop his outrage. Seeing it, his expression stiffened faintly. It looked like a man trying to hold down some unbearable feeling, and into that gap Beatrice moved to step—
+
+“Give me a break, Beatrice. You made a contract to protect me, didn’t you?”
+
+In that instant, the one to falter fatally was Beatrice.
+
+“…Ah.”
+
+Contract. At the sound of the word, shock ran through Beatrice’s whole body and it locked. And that locking, with nothing to do with Beatrice’s will, held fast and did not come undone.
+
+The cause was not anything of the mind. Physically, her movement had been sealed. It was—
+
+“Beg pardon. Ya can’t move no more now.”
+
+At Beatrice’s side, a figure had risen up out of the shadows. It was a beastman in a black kimono worn slovenly, a golden *kiseru* clamped in a mouth lined with sharp fangs—a tall, wolf-faced man. With eyes narrow as threads he was looking down at Beatrice, who came up to about his waist. She could find no feeling at all in those hard-to-see eyes, and a thin sound came from her throat.
+
+“Wh-what is this…”
+
+“It’s like your shadow’s been tied down, one of those weird *shinobi* tricks. Think of it as a ninja art. Don’t worry, I’m not putting it on you for long. …You’re the one I owe,” said the human at the table.
+
+Locked rigid, robbed of the freedom of her body, Beatrice could do nothing but hear the voice out. There was no tremor in the words he spoke to her, and no error in the memories he shared. He rose slowly from his seat and came toward her, and his eyes were dark, but there was no shade of menace in them.
+
+Revenge: Beatrice had decided that was the reason he had come here. But the look in that human’s eyes was one she could not, however she tried, take for a revenger’s. Because in those black eyes, filled with dark light, she had found something that tore at her chest.
+
+“I’m what I am now because you let me get away back then. I’ve wanted to tell you that this whole time.”
+
+“If this is the way you go about it… then you are a nuisance of a man, I suppose. …Truly, a nuisance—”
+
+“Sorry. But I figured it out, Beatrice.”
+
+He cut across the words Beatrice ground out through her teeth and shook his head slowly. His lips drew the shape of a smile, and he looked gently down at her.
+
+Now that she thought of it, had she ever seen him smile like this? In that time, the mere few hours she had permitted him to spend in the Forbidden Library.
+
+To Beatrice, remembering that, he held out a hand and told her—
+
+“—That you and me are the same thing.”
+
+Beatrice had no words for it.
+
+The corners of his eyes came down, and for this moment alone his eyes went back to the very first boy, the truly first one. Back to who he had been in those few days in the manor, before he went wrong.
+
+“Back then I gave up, figured there was nothing left but dying, and I still couldn’t throw it away—and you saved me. Even now I think about that sunset over and over and over.”
+
+“You…”
+
+“I’m grateful, Beatrice. …Why didn’t you kill me back then?”
+
+Her breath caught in her throat.
+
+Had that been gratitude, in the end, or had it been reproach? Either way, at words spoken with a face somewhere between weeping and laughing, Beatrice could only stare. And so she accepted the effect of what she had done, the despair that had eaten into his heart.
+
+The stiffness went naturally out of her bound body, and the arm she had thrust out fell limp. But with the freedom she had gotten back, there was no will to resist left anywhere in her. Cause and effect had come around to her—she could accept that, terribly easily.
+
+“Beatrice, I’m grateful to you. I think I probably loved you. In all that time, you were the only one who really stayed close to me.”
+
+“…That is the worst confession there is, in fact.”
+
+“No arguing that.”
+
+It was with an empty heart that Beatrice had answered him.
+
+And in the black eyes of that faintly smiling man, Beatrice saw the truth. She understood that it—that the dark feeling living there—was something she knew very well. It was an accursed lesion, nesting in the breasts of a great many and devouring hope in the end.
+
+The disease called despair was nesting in him, and in her.
+
+“Halibel. A *kunai*.”
+
+At the call, the beastman standing at Beatrice’s side raised an eyebrow. Silent, a bystander to the exchange between the two of them, he bobbed the kiseru in his mouth up and down.
+
+“…Ya sure?”
+
+“A kunai.”
+
+Ordered a second time, the beastman swung his left arm down. An instant later a lump of black steel struck the dining-hall floor with a sound and stood buried there. The human crouched, drew it out of the boards at his feet, and tested in his palm the feel of it, heavy as it looked. The dully shining black iron was shaped for reaping lives.
+
+“It made me happy, that you remembered the contract.”
+
+And you used it, she could not help thinking. But it was truly said in a voice like a man gazing frailly at some distant joy. However she tried, she could not bring herself to blame him.
+
+“You’ve still got color on you. You’re beautiful…”
+
+Beatrice made no reply.
+
+Only, Beatrice’s eyes went wide, and great tears welled up in them. In her blurred sight stood the figure of him, watching them calmly. She blinked, and the tears ran down her cheeks. Weeping like that, she wished to keep looking at him to the very end.
+
+He and she were the same thing—so he had told her.
+
+If that was so, then surely what stood there was herself as she was now.
+
+What she had done back then might have twisted his life badly out of shape. If that had come around and around and rebounded on her like this. If he was, now, trying to save Beatrice—
+
+“Y-you’re—”
+
+He stayed silent.
+
+Trembling a numbed, locked tongue, Beatrice spun the words out. Hoarse as an exhalation, they halted for a moment the movement of the man standing right in front of her.
+
+He was giving her time. She could see his resolve to take it, reproach or whatever else it might be. And to that resolve, Beatrice—
+
+“—Are you Betty’s That Person?”
+
+The meaning of the question was surely lost on him. That there might be an answer to it was not something Beatrice had hoped for either. Only, at the very last of the last, if it was coming to her, then she had to ask.
+
+“Yeah.”
+
+And so, at the sight of him smiling and nodding, Beatrice’s heart split and broke apart.
+
+In the smile was affection, in the words kindness, and in the blade he raised, a blessing.
+
+“I’m your That Person.”
+
+A single tear, larger than the rest, ran down the girl’s reddened cheek.
+
+***
+
+“Back where I’m from there’s a saying. A drowning man will clutch at a straw.”
+
+Staring at the red carpet laid over the floor, the man listened to the voice.
+
+The distance between the carpet and the man’s face was short. Short, too, were the intervals of his breathing. His heart went on tolling like an alarm bell, and his breath heaved as though he had just run flat out across a field.
+
+The man was old, coming up on sixty years of age. Not only his sons but his grandchildren had come of age, and he took a certain pride in the rings of life he had laid down. His position had required him to trade words with a great many people and hold his own against them. That record of battles was fine enough to boast of, and he had confidence in his eye for people. He had no intention of crowing that he was one of a kind, but he had been blessed with better than ordinary ability, and he believed he had driven himself hard to make his life a rich one.
+
+Which was exactly why the man could not tell whether his present situation was a dream or an illusion.
+
+That he had been made to kneel before someone hardly older than his own grandchildren.
+
+“Do you know what straw is? I think you probably have straw here… well, it’s the wheat sort of thing. So, a drowning person is desperate as hell, and grabbing it isn’t going to save them, but they grab at it anyway. Like that.”
+
+The kneeling man said nothing.
+
+“Put simply, it’s a saying about how a person who’s dying is desperate to live. Different from the strength you get in a burning house, I guess. That one’s got a chance of turning things around, and the straw is just flailing.”
+
+Glibly, fluently, the voice from overhead threw its words down at him.
+
+Most of it sounded like talk of no use whatever, but he could not afford to miss a syllable of it. As to what became of those who did and soured that mood, there were hideous rumors by the mountainful. In the two years since he had risen like this, the cruel and grisly rumors had never once let up.
+
+The head of the organization Pleiades, who ran down anyone who opposed him, and their families, and anyone connected with them, by every means available, made examples of them, and went on spreading with unstoppable momentum.
+
+Weighing his hideous achievements and his rare and vicious skill, people had a name for the man who gave none himself.
+
+The Purge King.
+
+The man stayed silent.
+
+The place where he knelt was the headquarters of the organization that had, at some point, hidden itself in the shadow of the Four Great Nations and begun to rule the underworld. In a building where gorgeous furnishings and paintings and every kind of extravagance had been gathered to the point of vulgarity, it was the reception room he had been shown into as a party to a business deal.
+
+The king who was its head sat at the back of the room on a throne—a supreme throne that deserved the name of treasure—and looked down at his visitor. The splendor of its appearance and the luxury of its making made the head swim when one thought of the sums laid out on it. A thousand human lives, two thousand, would never reach it; the violence of wealth came slamming against the eyeballs. Even the slowest of understandings could see at a glance that it was a display of the organization’s—no, of the king’s—power. And if there happened to be someone who could not, then once he had entered this room he would never look on the light outside again.
+
+A display of power, that is, a proof of financial power, was not a matter confined to objects. The dozen-odd men ranged along the walls were every one of them warriors or mercenaries of some name. It might be possible to make them obey with money, but how much would it cost to do it? At a dozen and more, the upkeep alone would demand enormous sums.
+
+And when one thought that the very highest of those who move for money had been gathered here, the strangeness of the presences holding the left and right of the throne was enough to leave the kneeling man drunk.
+
+Transcendents outside the ordinary: the Admirer, Halibel, and the Blue Lightning, Cecilus Segmunt.
+
+The Kararagi City States, and the Sacred Vollachia Empire.
+
+Two warriors, each of whom had taken for himself the name of strongest in his own country, held the flanks. As to why the outrages of this suddenly risen organization and of the stripling who led it were permitted, there could be no better reason than that.
+
+“Sigrum-san?”
+
+The man could not answer.
+
+His name, called just as his awareness had gone faint for an instant, froze the heart of the man—of Sigrum. He looked, and there was the Purge King with his chin propped on the arm of the throne, the smile gone from his face, his dark black eyes turned on Sigrum.
+
+It was exactly the feeling of a hand closing on his heart, and Sigrum gasped. He had to say something in his own defense; his lips trembled, hunting for oxygen. But at that pitiful reaction of Sigrum’s, the Purge King only shrugged.
+
+“Ah—sorry for boring you. Going off the subject is a bad habit of mine. I’ve always been like that. Unless I come at it the long way round, I have trouble getting to the point.”
+
+“N-no… that is, I—”
+
+“I’m talking.”
+
+Sigrum said nothing.
+
+The fingers of the king’s right hand rested against his own lips, and his left hand was pointing at the man. His defense cut off by that quiet correction, greasy sweat soaked the man’s back all at once. A silence cold enough to freeze the body went on like that for a dozen-odd seconds, a stretch of time that felt as long as forever, and—
+
+“…Sorry. I didn’t mean to scare you. It’s just, look, these two here and the rest of them around us obey me because I’m paying them, but you aren’t like that, are you? So it’s, how do I put it… I wanted some reassurance. Sorry.”
+
+Sigrum found no answer to that.
+
+Polite speech, in a quiet tone, and for that very reason the abnormality of it stood out. The Purge King was courteous, paid respect to whoever faced him, and on top of that used violence without hesitation.
+
+To the one listening, the king’s tone and the words he chose could not help but sound as though they carried an entirely different intent inside them. The eyes of this young man, timid and seemingly without confidence, were narrowed as though to see clean through into your breast, and every nerve in him was observing the least movement of the other’s hand or foot.
+
+What those dim black eyes of his asked was one single question.
+
+Are you my ally, or my enemy?
+
+Sigrum did not speak.
+
+Of course he ought to insist that he was no enemy. But Sigrum’s words were sealed, and answering with his voice was forbidden him. If he made a sound, if he answered with his eyes, if he showed it in his bearing—might that not sour the king’s mood?
+
+That fear tangled up the old man’s heart and made the longest dozen-odd seconds of his life into forever. Of those who had laughed this off as an exaggeration, not one was left alive.
+
+The organization’s way of being was ferocious. Its hand had reached into the cores of the underworld in the Four Great Nations, into the greater part of them, and it had become a lesion that would never be peeled away again. To survive, there was nothing for it but never to take the disease, or else to overcome it. And the one method of overcoming it was nothing but total surrender, under the name of submission.
+
+An incurable illness one must never come near, and in the end, unable to outrun it, the old man had come here. He had come with every answer prepared in advance, resolved to obey. But even that thinking had been naive, as Sigrum finally understood here.
+
+As though he had been thrown into water with his hands and feet bound and no way to move, his breathing came hard, and his lips gasped for oxygen. On dry land, in a room, under a gaze, he was being made to drown.
+
+Sigrum made no sound.
+
+It was not an illness. This was a curse. The Purge King was ruled by a curse that would not go away. A fear so strong it was pathological clouded his eyes, and an unfading suspicion ate at his heart.
+
+He was afraid of people. He feared other people, doubted them, hated them. Because he himself held the strongest fear of all, he grew frantic to make sure whether the same thing was not eating at others, and so infected others with the same disease.
+
+A drowning man, the king had said at the start. It was exactly so.
+
+If it would save him now, Sigrum would try to cling to a straw or to anything at all.
+
+“So… right, the straw. It was about people being desperate to live… yeah, so I do understand. That you came to us to put the matter through properly like this, Sigrum-san—that it came out of trying to do things by the proper form.”
+
+Sigrum kept silent.
+
+“I like people who keep to the proper form. Someone who wants to talk things over is a lot more trustworthy than a guy who comes at you swinging out of nowhere. I don’t know how much of the bad rumor about us you’ve heard, but please don’t judge me by rumor. …I’d rather not make waves, if I can help it.”
+
+As he spoke, the Purge King opened the left hand he had aimed at him. And, as though to show that he was yielding the turn to speak, he made a gesture of holding the hand gently out.
+
+“Ah.”
+
+At once, as though the locking had come loose, a hoarse breath escaped Sigrum’s lips. For an instant he feared that it might grate on the king’s nerves, but the young man in front of him did not react. Patient silence had, it seemed, barely managed to guide Sigrum back into the world.
+
+“Sigrum-san?”
+
+“N-no… my apologies. For my part, my offer stands as written in the letter I sent. If I might be permitted a long association with all of you in the organization, from here onward.”
+
+Choosing his words with care, and without abasing himself unduly, Sigrum declared his position. Taking it in, the Purge King narrowed his eyes, thought for a while, then smiled.
+
+No word came with the smile.
+
+The face wearing it looked, all at once, like a face of the age it actually was, and Sigrum was startled. And to the startled Sigrum the king gave a deep nod, and—
+
+“Let’s have a good association, Sigrum-san. Please go over the details afterward with the man in charge. This is the wisest choice there is.”
 
 “Ah…”
 
-“Please, Subaru. I need you. I want you to stay with me.”
+“Please go on looking kindly on the organization.”
 
-She clung to his breast. Hot tears and breath touched him, and in this contact, the reverse of everything they had shared before, Subaru felt with painful force that someone needed him.
+Hand raised, the smile still there, the Purge King closed the deal. At those words Sigrum lifted himself slowly. His kneeling body had locked, and he nearly lost his balance, but he barely held it, and let out a long breath.
 
-Just as he had clung to Emilia, she now clung to him.
+“Thank you, very much. And from here onward, I ask for your favor as well.”
 
-He had always needed Emilia. She had saved him.
+“Mm.”
 
-Now she needed him and was asking him to save her.
+Somehow he hid the numbness of his tongue and got through to the last of the greetings. Then, bowing his head to the Purge King, who nodded as if the business were done, Sigrum stepped back.
 
-Now Emilia needed him and was asking him for salvation.
+Sigrum said nothing more.
 
-Now, now—never had he imagined a moment like this could—
+What blew through his breast was a storm of relief and accomplishment. The leaden tension that until seconds ago had bound his whole body heavily thinned away, and with a step that had grown lighter of itself the man called up, one by one, the faces and names of the family waiting for him at home, and nodded.
+
+He had ridden out the rough waves and somehow kept hope alive, and—
+
+A question, without words.
+
+It was then. Behind him there was a very faint, light sound. Familiar to the ear, it was the sound of a coin. Very like the sound a coin makes slipping from a palm and dropping to the floor.
+
+“Tails.”
+
+One short word, in a voice he heard.
+
+Before Sigrum’s understanding could reach what it was—
+
+No sound came from him.
+
+The old man’s field of vision tilted and came level with the floor.
+
+The carpet was closer than when he had knelt. And that was the last of it.
+
+***
+
+Halibel said nothing.
+
+Through narrowed eyes he watched the corpse of the beheaded man topple over.
+
+Brilliant handiwork. There was no twitching in the old man’s arms or legs, and the head that had dropped onto the carpet had not noticed its own death. Because it met none of the conditions that make a corpse a corpse except the taking of the life, the body had something of an art object about it. Not that a corpse was anything but a corpse; he had no taste for calling such a thing beautiful.
+
+“Uh—hurrgh…”
+
+Watching the blood jet out of that corpse, the boy sitting on the throne clapped a hand to his mouth. By now he should have seen corpses any number of times, and seen people turn into corpses, but his nerves stayed thin and he never grew the least bit used to it.
+
+“To order it and then do that—surely that is rather a desecration of the dead? I do not ask you to get used to corpses, but how about making some effort to avoid producing them?”
+
+“It’s not as though I kill because I want to… I mean, it is not, sir. I can’t look at it head on, but I make a point of being there where it happens. That’s the least I can…”
+
+“Deceit, that is.”
+
+The colleague’s words showed no mercy to the employer, who had a hand towel pressed to his mouth and was fighting his nausea. Of course, in this instance the one in the right was the colleague—Cecilus. That the employer did not lose his temper over it was proof, no doubt, that he was aware his own conduct was deceit.
+
+Then, to the boy whose pale complexion had come a shade nearer a dead man’s, Cecilus said, “Even so,” and went on. His gaze had turned toward the fallen body, the pitiable old man.
+
+“Your contradictions leave me rather more than a little appalled, boss. You brought the talk to such a peaceable close, and then all at once, kill him. A change of heart to startle even His Excellency.”
+
+As he spoke, Cecilus puffed out his cheeks in discontent. It was not a gesture permitted to a man in his twenties, but combined with the immaturity of his spirit that sort of gesture suited Cecilus absurdly well. Being beautiful as humans went, and his ordinary conduct, were presumably what made it allowable.
+
+At any rate, at Cecilus’s near-abusive observation even the boy twisted his cheek.
+
+“That’s what I keep telling you. It isn’t as if I wanted to kill him. Like I said to him myself, I wanted to believe him if I could. He didn’t look like a face that lies, either.”
+
+“Then why?”
+
+“Because even if a guy doesn’t look like he’s lying, a guy who lies lies.”
+
+Cecilus’s face went puzzled, and on the throne the boy drew up one knee and bit his lip. In that one thing alone, that terribly parched view of life, a strong will no one could shake was glimpsed.
+
+Neither Halibel nor Cecilus knew what had happened in his past. Only that in his past there had been, presumably, some event enough to make him believe it. Some experience where people who smiled and came to him in friendliness had calculation and suspicion stored up in their hearts, and with the same fingers, the same lips that had been kind to him, spat out hatred and murderous intent. Some experience of that kind had taught this boy.
+
+“Take the bud off early. Cut the branch down. I am absolutely never going to be fooled again.”
+
+The boy gripped his own shoulder hard, driving his nails into the skin through the cloth. From the mercilessness of the nails sinking in, it was plain that the skin had split and blood was seeping out. That self-harm was a ritual he needed in order to keep hold of himself, and because the aides who knew him and the subordinates who had in the event managed a long association with him knew that, no one stopped him.
+
+At length, satisfied perhaps by the pain, the boy rose slowly from the throne.
+
+“Clear the body away and bury it, please. And send a messenger to that man’s shop. Everything is confiscated, but tell them that if they comply nothing bad will come of it. If they resist, kill the household to the last one and burn the shop, please. Once the handover is done, have the next person in charge come and pay their respects. Then I’ll judge whether to keep it or crush it.”
+
+In a flat, level delivery, the boy gave his instructions so that everyone in the room could hear. Not to anyone in particular—a rough instruction that someone was to do it.
+
+That call, which asked not for the process but only for the result, was in the end what kept the organization running well. Not one person’s achievement, but every one of them concentrating on the achievement, was how the organization went on holding a flawless structure. All of them had a reason to do so, and a weak point that left them no choice. And rather than run the risk that someone’s fence-sitting would end in everything being taken from them, all of them threw their full strength at the work.—In a certain sense, an ideal working environment.
+
+—For instance family, for instance a lover, for instance property, for instance life and all the rest.
+
+To hold those as insurance, to go on keeping hold of the safety measure, was the principle of the man who was head of the organization. It was the way of fighting of a timid boy, feared under the name of the Purge King.
+
+“Boss, yer forgettin’ yer coat.”
+
+“Ah—thank you.”
+
+The boy had stood and was making for the door, and Halibel laid a black coat softly over his shoulders. Only draped there. With a word of thanks added, too.—And immediately after, Halibel’s whiskers caught a faint murderous intent and tingled. It was a strong one, and Halibel lowered the eyes behind his narrow slits.
+
+Where the killing intent came from needed no thinking about. It was the boy in front of him.
+
+Probably because he had stood behind him.
+
+“…Halibel-san, I really don’t wanna kill you.”
+
+“Hahaha, well then, don’ kill me, is all. Jus’ use me neat an’ proper, an’ tha’d be grand.”
+
+“But having a tool I can’t handle and wrecking myself with it, that’s the worst, isn’t it. …Dying because I went easy on somebody, that’s way too crap a way to lose.”
+
+Muttering away, working out how to kill the aide standing right at his back, the boy put his arms through the sleeves of the coat. The grumbling was let past lightly, but the boy’s words were not a joke. If it were possible, he would try to kill Halibel. It was simply that for now he had weighed the trouble of killing, and the insufficiency of the preparations for killing, and the trouble after the killing and the insufficiency of the preparations for that, and was leaning toward not killing.
+
+“Boss, boss. The tribute this gentleman brought—where shall I have it carried?”
+
+“The tribute… what was in it?”
+
+“The contents are… ah, magic ore. Wherever did he hear what you like, I wonder. To be beheaded after all that consideration—it makes this gentleman more pitiable and more pitiable.”
+
+“Taking his head off was your own doing, Cecilus-san…”
+
+Called to a halt at the entrance of the room, the boy twisted his cheek hatefully. Then he sighed at Cecilus’s airy manner.
+
+“The magic ore goes to my room, please. Anything else, all of you do as you like with.”
+
+“Yes, yes, understood. And, boss.”
+
+“…What is it.”
+
+The boy’s voice came out sullen, and to that sullen boy Cecilus traced a finger beneath his own eye.
+
+“Those circles are quite dreadful. Isn’t it about time you had a sleep at the princess’s?”
+
+At Cecilus’s words the boy clicked his tongue magnificently.
+
+Cecilus laughed it off, but the other men around him went stiff with tension. Perhaps here, with his bad temper for a reason, an order to subjugate Cecilus would come. Of course, in that event, killing Cecilus would be no ordinary business. It would mean spending every fighting asset in the building and Halibel going for mutual destruction, at best.
+
+“I’ll think about it.”
+
+Fortunately the boy did not fly into that short temper; he left one word behind and turned his back. And so, in a room where a mood of relief spread, the men saw off the departing back of the head of the organization. The one man waving a hand about breezily—Cecilus—was a source of worry for Halibel too.
+
+“An’ me, I’m not so good at workin’ in a group either…”
+
+Rocking the kiseru in his mouth up and down, Halibel followed the back of the boy walking ahead. As the aide with the longest association, it fell to Halibel to play something like the role of a bodyguard. In any case, whether inside the building or out of it, there were hardly any who would do the boy harm. The former from fear, the latter because many did not know of his existence.
+
+The boy said nothing.
+
+Halibel kept his narrow eyes fixed steadily on him as he appraised everything, carefully. In the building he had made his headquarters, works of art and paintings of every kind hung outside the reception room as well, showing off his violent financial power and keeping up the appearance of pure defense. To display authority through wealth and flaunt strength was a desperate measure for avoiding unnecessary enemies. Winning without fighting, the boy had said, and that could certainly be called the ideal.
+
+Of course, that aside, excessive wealth becomes an object of other people’s envy and spite. Ultimately, whatever one did, enemies increased. The boy’s way was a good policy so far as reducing their absolute number went. And once the number of enemies was small, all that remained was to answer them with the quality of one’s violence.
+
+“Halibel-san… keep a suitable eye on Cecilus-san so he doesn’t go off, please.”
+
+“Righty-o, leave it ta me. You off ta the princess, boss?”
+
+“Mm.”
+
+Perhaps accepting Cecilus’s suggestion was humiliating; the boy answered with his cheek twisted. And so the feet of the two of them arrived at the innermost part of the organization’s headquarters—the deepest place in the building that had been named Pandemonium, before the door of a strictly guarded room.
+
+—On that door hung so many keys and so many locks that anyone who saw them shuddered.
+
+The quantity of keys, coming on for fifty, vividly impressed on the eye the gravity of what was hidden beyond this door, and the thoroughness and the persistence and the obsessive way of being of the person who had prepared them. But what was most obsessive about the owner of this door was that not one key answering to the keyholes that would open it existed anywhere in the world. Which meant that this door could never be opened by ordinary methods.
+
+To open it—
+
+“Puck.”
+
+“Called and out I pop, nya-nya-nya-nyaaan.”
+
+At the boy’s call, along with a voice that took the air out of the moment and an excess of light for effect, a small cat with grey fur appeared in midair. The manner was doltish and the shape adorable, but in truth it was a Great Spirit with immense power hidden inside it—the being called Puck—that came drifting down onto the boy’s shoulder.
+
+“Hey, it’s been a while since you came. Business with Lia?”
+
+“Open the door.”
+
+“Mmm, mmm, what kind of way to ask is that? Put Daddy in a bad mood and you might not be allowed to see his daughter. Try a little harder to sit alongside the feelings of a father with a daughter of a certain age…”
+
+“Puck.”
+
+Up on his shoulder, Puck was making the motion of smoothing a kaiser moustache, and the boy said his name. Looking at that face of his, covered in deep dark circles, Puck sighed, “Good grief.”
+
+“You held out right to the limit again, didn’t you. Well, nothing for it. I’ll grant it in view of the effort.”
+
+Saying so, having milked the moment thoroughly, Puck aimed his two short arms at the door. And into the countless keyholes with no keys, a pale light came pouring down.
+
+“Cli-i-ick.”
+
+Immediately after, the pale light turned into a key of ice, and deep inside the keyhole it played the sound of opening. How to open a door that could not be opened—the trick of manufacturing a key that did not exist.
+
+“Tha’s a neat poke at a blind spot. When there’s a keyhole, human nature says ya go huntin’ for the key that fits it. Though it’d be a bother if somebody copied it an’ got it open.”
+
+“There’s the wavelength of the magic, too. If anyone but me did the same thing, word would go to me and to all of you right away. Besides, I’m with Lia the whole time.”
+
+“Aye, tha’s true enough.”
+
+At Puck’s words, Halibel nodded, satisfied.
+
+Watching that exchange out of the corner of his eye, the boy put his hand to the unlocked door and stopped. Behind him Halibel stood with an innocent face, and the boy looked up at it.
+
+“Halibel-san, you can go.”
+
+“Oh? I’d kinda like ta pay my respects ta the princess once in a while myself…”
+
+“You can go.”
+
+The offhand offer was turned down in a flat, level statement. That it was an absolute refusal, Halibel too received quite clearly. Judging it not worth pressing, Halibel bit down on the kiseru and stepped back.
+
+“If anythin’ comes up, feel free ta call me, all right.”
+
+The boy did not answer.
+
+His hand still on the door, the boy turned a wary gaze on Halibel, who turned his back on it. Until he had rounded the corner and passed out of sight, the boy’s eyes stayed stuck in his back.
+
+Wary through and through, timid rather than careful—his employer, and his benefactor.
+
+“Even though I said that, he’ll absolutely never call on me, will he.”
+
+Along with that languid mutter, Halibel breathed out purple smoke and looked up overhead. The smoke struck the ceiling, lost anywhere to go, and dispersed.
+
+—And that somehow seemed like an omen of where they themselves were going.
+
+***
+
+The boy’s sleeping face was quiet enough to make one think he had died.
+
+Emilia said nothing.
+
+She only watched the boy as he laid his head on her knees and sank into sleep on the brink of death. Around his eyelids were circles so dark they might have been painted on with charcoal, and they told of his serious lack of sleep, and of the harsh conditions that left it no other way.
+
+“It seems like he hasn’t been able to sleep again, for ages.”
+
+“It can’t be helped. In the position this kid’s in now, there’s probably no time for his mind to rest. About the only time would be when he comes to be spoiled by Lia once in a while.”
+
+She stroked his forehead, traced his lashes with a finger. To Emilia, doing as she pleased with that sleeping face, Puck, floating there, wound his long tail around his belly and sighed. Then he looked all the way around Emilia’s *private room*.
+
+A white room.
+
+White walls, a white floor. A white ceiling and a white bed, white furniture and white curtains—everything in the room unified in white. And in the midst of that, the thin nightclothes Emilia wore were white as well, so that it was almost sickly.
+
+This room was the extent of the freedom given to Emilia.—Confined, inside a birdcage. Though whether a word like confinement was one she was allowed to use, Emilia herself was still unsure.
+
+“Even now, are you angry at this kid, Lia?”
+
+“…I wonder.”
+
+At Puck’s question Emilia hesitated to answer. It was not that it was hard to say. It was only that she did not really know where her own heart was. At first, of course, she had been angry, and even now they had not made up. They had not set aside any time for apologizing to each other either. Without touching on it, the time alone passed blandly by, and a vague, unsettled daily life simply went on.
+
+“But I am angry at you, Puck. Getting everything ready to carry me off, behind my back, without asking me.”
+
+“Sorry. But there was nothing else for it. I couldn’t leave Lia with Roswaal in a state like that, could I? Dragging you all the way out to a dangerous place and a dangerous position, and then going to pieces himself—that’s irresponsible. On that score, if it’s only Lia’s safety we’re talking about, this place is first-rate.”
+
+Emilia had no answer.
+
+“The thought of not wanting Lia put in danger—that’s the same for me and for this kid.”
+
+So Puck had agreed to the secret offer to take Emilia away from the Roswaal mansion, had carried out the withdrawal from the Royal Selection without hesitation, and had spared no cooperation with the organization. And Emilia alone knew nothing, and before she noticed it, in this white room, a caged bird held captive—
+
+Only, Emilia understood that she had no right to blame Puck for that judgment.
+
+“In the end, I couldn’t do anything at all…”
+
+The Royal Selection, which would decide the next king of the Kingdom of Lugunica—in that contest Emilia had submitted to a defeat wretched to look at, and a defeat by default at that.
+
+The greatest cause of it was that she had refused to attend the gathering where the candidates for the Royal Selection were assembled, and as a result had not been recognized as a participant in the Royal Selection at all. That meant, at the same time, the fall of Margrave Roswaal L. Mathers, Emilia’s patron, and his own collapse. Put simply, Emilia could not show her intent to take part in the Royal Selection, her patron Roswaal lost his qualification, and the Emilia camp fell apart before it could perform its first function as a camp.
+
+As a result, the ladder was taken out from under Emilia, and she was ruled to have lost by default without being able to do anything.
+
+“…My wish, was—”
+
+To make a world without discrimination.
+
+A place where being a half-elf, or where one was born, would not be the absolute measure of the life that came after—building an environment like that was supposed to be Emilia’s wish, clumsy as it was. But that wish disappeared beyond a pipe dream without her even managing to say it aloud. And the liberation of Emilia’s homeland that lay past such a wish—rescuing the companions who slept on as ice statues in the earth of Elior Forest—that too she had been unable to do.
+
+“If it was a choice between dragging along in that mansion with no protection at all, going back to the forest would have been better, but Lia couldn’t do that either. Even so, when the secret envoy first got in touch, I have to admit even I was surprised.”
+
+“…I was reaaally surprised. Because—”
+
+Because Emilia had believed the boy she was reunited with here to be dead.
+
+—Her non-participation in the Royal Selection: what settled that fate was the death of a girl, one of the mansion’s servants.
+
+The girl who became the first victim of the disturbance that began with witchbeasts, Rem. The one suspected of involvement in her death was the outsider boy who happened to be staying at the mansion. The boy, with suspicion turned on him, could not bear it and ran. Chasing that boy, Ram, Rem’s elder sister, flew out of the mansion as well—and did not come back.
+
+The collapse, probably, began there.
+
+That the cause of Rem’s death lay in a witchbeast’s curse was only understood after the damage had spread to the neighboring villages and irrecoverable blunders had piled one on another. Taking the results of the witchbeast affair, Roswaal could not make use of his chance to recover, and fell. Emilia too was made to bear the humiliation of defeat by default, unable to declare her participation in the Royal Selection, and the mansion went day by day toward the worse and the worse, walking steadily nearer a collapse nobody wanted.
+
+It was at just such a time that the boy who was supposed to be gone came for Emilia, on that day, as she lay crushed by the helplessness of being able to change nothing and piled up one sluggish day on another.
+
+Emilia was silent.
+
+It was as she had answered Puck. Emilia had felt anger toward the boy. He had given no thought to her circumstances, offered no explanation, and to begin with had said nothing to her either when he disappeared or when he came back, and then carried her off like this, all at once. Even though the world around Emilia might have begun to crumble because he was the trigger.
+
+And yet—
+
+“Looking like that…”
+
+To the Emilia he met again, the boy had shown a feeble face, a face worn out with anxiety and fear, a face far worse than the one he had now, and clung to her, and sobbed, and begged to be saved. And at the boy crying and wailing like a child, Emilia forgot to be angry.
+
+Soft, perhaps. Cheap, perhaps.
+
+Even so, Emilia could not think her own way of being fine enough to scold a boy who sobbed like a child and in the end showed a sleeping face like an infant’s.
+
+And so the boy came to Emilia only when he came seeking rescue. He would come to her and, without one word about what he had been doing outside the room, only tell her haltingly of his own painful feelings, and put his life in Emilia’s lap. Whether to take that as receiving his whole trust, or as the humiliation of being taken lightly from the bottom of his heart, was up to Emilia, and Emilia had produced neither answer.
+
+“This is probably reaaally unhealthy, isn’t it…”
+
+That this was not a normal state of things, even Emilia, who knew nothing of the world, understood. But here, apart from taking in the tears of the boy who clung to her and going on watching him as he sank into a moment’s peace, Emilia had no way to prove her own way of being.
+
+Emilia did not speak.
+
+The boy came to Emilia, in frequency, once every ten days. The rest of the time he was surely struggling on desperately, grudging even the hours he slept. They did not exchange many words. Only that the boy who came to her like this, this meeting once every ten days, Emilia—
+
+“…Subaru, you numbskull.”
+
+—was probably looking forward to it, and Emilia had that much awareness of herself.
+
+***
+
+—If the flicked gold coin showed tails, then on that alone he would kill anyone at all.
+
+At that abnormal way of being in her master, Frederica could not hide her feeling of loathing. She cleared away the headless corpse that had rolled about the reception room, changed the fouled carpet, and then set about preparing meals for the mercenaries inside Pandemonium.
+
+“To throw another person’s fate to luck, and literal luck at that… Does he suppose he has become a god, then?”
+
+Taking in the circumstances by which the corpse had become a corpse, Frederica ground together the sharp fangs that were also the cause of her own sense of inferiority, and held down a heart trembling with anger.
+
+That Frederica Baumann was employed by the organization was, so she had been told, because Emilia—rumored to be the mistress of the Purge King, the head of the organization—had pleaded strongly for it. That day, when the mansion filled with a white, freezing cold and Frederica too was certain that her life had been taken by the Great Spirit who had betrayed them, she had all the same, by some chain of cause, woken up here. Since then, fitted with a collar, her position had been to be used here as a maid, to serve the one she hated.
+
+Just how much mishandling must a person do to be met with something this unreasonable?
+
+“Master. Forgive the intrusion.”
+
+Meals for the master were, by rule, carried to his room by Frederica in person. It was entrusted to no one but Frederica, and the head of the organization put nothing in his mouth but the food Frederica made. She had no frame of mind at all for thinking of that as an honor. To begin with, taste and trust were not the reason it had been left to Frederica. It was only that there was a conviction that Frederica would do nothing stupid.
+
+“Come in.”
+
+The sound of any number of locks being undone, and a brusque order, gave Frederica leave to enter. Following the instruction, Frederica stepped into her master’s room with the cart that carried the meal.
+
+The master’s room, in complete contrast to the building’s lavish interior and its ornaments, was, size aside, extremely plain—or to put it another way, a dull room with nothing human about it. In the four corners of the room great quantities of books, books gathered in disorder with no regard for their field, had been stuffed in anyhow, a space unbearable to the meticulous Frederica. And yet this master violently disliked any offer to clean the room.
+
+Probably he was wary of something being set up in it.
+
+To know that no such thing could be done and still to be wary of it was the expression not of caution but of cowardice—a terribly contemptible sight.
+
+“Master, these papers here on the floor, as usual?”
+
+“…Mm. Ah, please. Just show them to whoever looks like they’ll understand.”
+
+What the master indicated as he spoke, with a wave of the hand that showed no interest, were any number of texts scrawled in filthy handwriting, scattered across the floor of the room. At a glance they were scraps of paper one would clear away as mere spoiled drafts, but in truth they were this organization’s source of income—the beginning of the many marvels the Purge King brought.
+
+“That lot’s probably not much use. …I don’t get how engines and stuff like that work at all. Yeah, food things are always the easiest…”
+
+Grumbling to himself, the master was looking at somewhere that was not here. What he spoke of was knowledge and culture no one had ever seen, ever discovered, ever noticed—sometimes the thread-end of it, sometimes the destination. A black-haired boy who, when he met people, went on and on repeating pitiless decisions—and yet, by some trick of fate, he had been given the talent of a pioneer of culture, carrying any number of extraordinary ideas.
+
+The many scraps of knowledge he let fall set fire to wise men smouldering in obscurity. The boy’s nonsense, which showed at one bound a destination ordinary people could not grasp, the wise men verified with foolish honesty, debated among themselves, and finally established as a single theory. The result produced enormous profit, and raised a boy who had nothing into a great villain.
+
+*“Busting out the stock modern-knowledge power fantasy at this late stage—it starts to get funny.”*
+
+Frederica knew that her master had let that mutter fall once, when he was praised for those achievements. And that when he said it, he had not been laughing at all.
+
+At any rate, that while making a great many people unhappy he also produced a great deal of happiness was the wicked thing about this black-haired master. Even in a being to be spat upon as a human, that brain had a certain value. There could surely not be two beings this hard to handle anywhere in the world.—Though on that point he might, perhaps, have got on well with Roswaal.
+
+Frederica held her tongue.
+
+“Frederica, the food. Take a bite of it first.”
+
+Even while she was lost in thought, Frederica had been briskly getting the meal ready. This boy had the figure of skin and bone, all gaunt. It was not that his appetite was small; the cause was largely mental, presumably. For all that he had hurt a great many people and taken from them and earned their resentment he was faint-hearted, and she often came upon him bringing it back up. As the one in charge of his meals it did not make her feel good, but it was not as though he vomited because he wanted to.
+
+“Master, if you please.”
+
+The meal she had prepared was, for some reason, two portions.
+
+Every dish in double portions, plated onto twice as many plates, laid out on the table. And then Frederica taking one bite from the food on every plate and making a demonstration of tasting for poison—that was as far as her duty went. She had never thought of putting poison in it. Wanting to, yes; that far she had gone. Only, for Frederica, work as a maid was an important thing that had taken up the greater part of her life. Thinking of the people who taught her, the people she had been involved with, she did not want to commit an outrage.
+
+“Then I shall be outside; if anything is needed—”
+
+“Mm.”
+
+While he ate, the master did not permit his figure to be seen. So Frederica, once the preparation was finished, would leave the room and judge the moment when he had done.
+
+On this day too she left the room like that and thought to wait outside—and then something caught her eye. Spread out on the desk, it looked like a roster with the names of the organization’s members lined up on it. And beside that roster, she saw, a gold coin had been set down. In that instant Frederica understood what it meant, and could not hide the dread that ran up her spine.
+
+“Mast—”
+
+“Frederica.”
+
+As Frederica turned back and made to call to her master, empty black eyes were looking at her. At that vacant darkness Frederica caught her breath. In front of her, the master walked slowly to the desk and closed the open roster. Then he lifted the gold coin lying right beside it, set it on his thumb.
+
+“Heads.”
+
+With a light sound the flicked coin fell into his left hand. Catching it and checking the two faces, the boy smiled at Frederica.
+
+“Heads, Frederica. Your younger brother and your grandmother are safe.”
+
+“…Ah.”
+
+“Get out. Don’t come back in until you’re told you can.”
+
+At her master’s words Frederica no longer even replied, and nodded like a doll. And then, unable to hide the tears welling up in her, wetting her cheeks with hot drops, she left the room. Right after that Frederica covered her face and broke into a run.
+
+“Uh, uhhh… uuuuugh!”
+
+To no one, and nothing, could she speak. To confide it was not permitted.
+
+How had it come to this?
+
+Why had it come to this?
+
+Those days in that mansion, the days spent together with the junior who was not cute and the junior who was cute and the master who was such trouble, were far away, far away—where had that time disappeared to?
+
+***
+
+Word came in from the secret envoy, and Cecilus closed one eye and looked up at the moon.
+
+“Hmm. Hmm-hmm. Hmm-hmm-hmmmm.”
+
+He cocked his head, twisted at the waist, and tipped his body over until his long hair swept the ground.
+
+Thinking had never been his strong suit to begin with. Cecilus had no learning, and there had never been the slightest intention of acquiring any in his life; over that whole life—some twenty years of it—he had spent himself on one thing and one thing only. He took pride in nothing but being a swordsman, and had swung a katana through long ages of stars. That was the entire shape of his life, and so the honest truth, the very honest truth, was that he would rather be excused from anything difficult.
+
+“Well now, what to do about it? Speaking for myself.”
+
+He straightened up out of his lean and brushed off the hair that had dragged along the floor. Then he clicked the guard of the sword at his hip, spun around to look behind him as though dancing, and—
+
+“Say, Halibel-san. What do you make of it?”
+
+“Well, now. When you carry on that boldly, I’m the one left embarrassed for holdin’ mah breath.”
+
+On a balcony of the castle—of Pandemonium—a space looked down upon by a sky with the moon peering through it, the beast shinobi seeped out of a sliver of shadow and stood there. His concealment seen through, Halibel scratched his head and walked over to Cecilus, whose face carried no shame at all. He drew a kiseru from inside his robe, dropped fire onto the tip clamped in his teeth, pulled the purple smoke in, and let it out.
+
+“That sneaky little errand-runner just now. Who was that?”
+
+“Oh, that one? Nominally one of the Nine Divine Generals… well, up against Halibel-san, who is a shinobi of the very strongest class, being found out can hardly be helped, can it.”
+
+“Ce-san, you’re just not built for keepin’ secrets, are ya. That right there let me find out you haven’t cut ties with the Vollachia Empire at all, didn’t it?”
+
+“But Halibel-san knew that ages ago, surely?”
+
+Halibel did not answer.
+
+The troubled sort of smile he wore only deepened at Cecilus’s remark. That it was not meant as a denial, even Cecilus understood plainly.
+
+“Cooperating with the boss was His Excellency’s instruction from the start, after all. Though of course it is no lie either that I was reeled in by the boss’s sales pitch and came wandering over here.”
+
+“Collared by the empire… mah, if Su-san’s movements can be steered moderately, that makes them easy enough to turn to your own country’s profit. And that knowledge of his, that nobody knows where he brings it in from—Kararagi and Vollachia’d swallow it easier than Lugunica and Gusteko would.”
+
+“Quite so, quite so.”
+
+Hands tucked into the sleeves of his kimono, Cecilus affirmed the fact that he was a spy. His cooperation with the organization’s schemes was, exactly as he had declared, undertaken on the instructions of the Vollachian Emperor. That said, the Emperor understood Cecilus’s temperament, so he had been given no detailed orders to speak of. He would not have been able to remember them even if he heard them.
+
+The role he had been assigned, put plainly, was—
+
+“Anyone who is not His Excellency, if the boss orders them killed, I kill. The same as always.”
+
+“Ce-san, don’t you sound more like an assassin than me, and I’m the shinobi?”
+
+“No, no, surely not. After all, I cannot stay under the water forever, or plant poison all through my body, or well up out of shadows. I can do none of that.”
+
+Waving a hand and shaking his head in modesty, Cecilus readily acknowledged the difference in their fields. As a shinobi, as an assassin, he fell far short of Halibel. In exchange, if it came to a straight, head-on contest, Halibel fell short of Cecilus.
+
+“So, you have caught me in the very act of meeting a secret envoy. What will you do? Shall the two of us have a bout to the death here and now?”
+
+“Well, that’d depend on what the envoy had ta say.”
+
+“Hmm. And that would be?”
+
+“If it were somethin’ like ‘kill Su-san if you can,’ then I’d have ta fight ya to stop it.”
+
+The kiseru held between his fingers, Halibel breathed out purple smoke, his hair stirring in the cold night wind. Told so blithely that the man would fight at the risk of his life for his lord, Cecilus nodded and said, “I see.”
+
+“I have been curious for a while now. Why does Halibel-san do it for the boss? I, you see, am under His Excellency’s orders, so it is not as though I have any serious loyalty in the matter.”
+
+“Repayin’ a debt.”
+
+“…That gentleman did something that left Halibel-san in his debt?”
+
+An unexpected word had come flying out, and Cecilus asked back in honest surprise. It was the kind of brazenness that some men would have cursed as rude, but Halibel did not take it that way. He only looked up at the waning moon in the night sky, and—
+
+“Round about when I met Su-san, there was a little incident out at the edge of Kararagi. Turned out to be an incident tangled up with the Four Great Spirits… and Su-san settled it for us.”
+
+“Ohh, the Four Great Spirits! I am acquainted with one of them myself, and there is not much conversation to be had with the things, is there. To quiet one down… oh dear, is the boss stronger than I gave him credit for…”
+
+“Nah, nah. No need ta take it so warlike. How to put it… mah, I don’t know what the direct clincher was, but it’s that, you know. That uncanny way Su-san has of reading ahead of things now and then. It was like that. That sort of thing.”
+
+Cecilus set back the sword whose guard he had clicked and closed one eye at Halibel’s account. The air about him of being subtly convinced and subtly unconvinced came of the fact that Cecilus, in a certain respect, rated the boy who was his boss. Halibel had called it uncanny reading ahead; Cecilus did not take it that way. He considered it a weapon born of preparing for every eventuality, a weapon born of cowardice. And Cecilus honored the strong, and was fond of them. Whatever the manner of the fighting, he acknowledged anyone who could be greedy for victory as a warrior.
+
+“Well, among those, I am a swordsman, so if I may choose, blade against blade is what fires me up most.”
+
+“Ce-san, Ce-san. Are you done with mah story already?”
+
+“Yes, that is quite enough. In any case, doubting Halibel-san is not a thing I have ever once thought of doing. Unlike the empire, in the city states the calculations of the heads are all tangled up in one another… that is far more to be trusted than being told a man moves at somebody’s will.”
+
+At that answer, Halibel let his shoulders drop, drained of something. Cecilus tilted his head at the gesture, and then clapped his hands with an “Ah,” as though remembering.
+
+“Yes, yes, I had forgotten. That word from the secret envoy just now.”
+
+“That somethin’ you can go tellin’ me?”
+
+“I thought that not telling you might cause all sorts of trouble. The fact is—”
+
+There Cecilus broke into a beaming smile, and told Halibel:
+
+“The killing of the former margrave has come to light, so it seems the Kingdom means to destroy the organization in earnest.”
+
+***
+
+And so, without ceremony, the moment of the end arrived.
+
+“Thank you most sincerely for granting me an audience today.”
+
+So saying, the young man who had been shown into the reception room as a guest faced the Purge King squarely.
+
+The Purge King did not answer.
+
+He was a man said to have killed many, to hold many lives in his hand, to hold many people’s weak points. There had been a great number who, standing before him, tried to keep their composure, who put on a brave front—
+
+“You’re—kind of amazing, standing there like that. You can’t be all that different from me.”
+
+“…Praise, and so suddenly. I am much obliged.”
+
+The one bowing his head was a slim young man in a matched black suit and tie. His features were mild, but somewhere at the back of his eyes a dim darkness could be glimpsed. The smile he wore was probably a false one as well, and moreover he took it for granted that it would be seen through. Not slapdash, but with his nerve well settled. A young man who left a mismatched impression.
+
+“Erm, you would be…”
+
+“The fact is that shortly we hope to be doing business here on a rather broad scale. So first of all, I hoped we might be given the chance to pay our respects to the organization, and to offer it a gift.”
+
+“I see. That’s—well. Thanks for the consideration.”
+
+The brisk way he pressed ahead with his own part of the business made a good impression, and taking his lead from it, the boy tried to keep to the plain work as well.
+
+“The tribute is here. We had heard that the head desired this.”
+
+“Huh.”
+
+The tribute the young man presented was carried in by attendants, and when the lid was opened, it took the eye. Packed inside was a great mass of stones—magic ore—and as though to prove how high the purity was, the density of the mana filling the room grew a degree thicker. Gazing at the tribute, the Purge King murmured.
+
+“What color is there most of?”
+
+The young man’s silence was a question.
+
+“Red and blue, I would say. But if you look further in there is yellow and green as well… it rather has the look of a full set. My, how thoughtful.”
+
+At a question he could make no sense of, the young man had hesitated for the first time. The one who answered in his place was Cecilus, standing at the king’s side, and taking Cecilus’s report, the king nodded gravely.
+
+“I see. That’s very welcome. Your consideration is received, certainly. Erm…”
+
+“I come as the messenger of Russell Fellow.”
+
+“Mm, understood. That Russell Fellow’s, is it. Understood very well. If ever anything troubles you…”
+
+There the Purge King cut off his words. The reason was that the young envoy had spread a hand as though to interrupt. For an instant a stir spread through the room; the guards bristled at the act of cutting across the king’s words, wondering what response the Purge King would return for it. But in the middle of it, only Halibel and Cecilus, and the young man at the center of it, stayed calm.
+
+“Please wait. The fact is, the gift is not only this.”
+
+“Huh. More and more impressive.”
+
+The king gave that answer to the young man’s continued words, and the tension thinned a little. And then, in a room where the tension had eased somewhat, the young man nodded deeply.
+
+And then—
+
+“From the Kingdom of Lugunica, in return for the Purge King’s savagery. Or so I am told.”
+
+In the next instant, a white light broke out and swallowed the reception room whole and shattered it. A terrible torrent of light swallowed the sumptuous reception room, swallowed the demon castle Pandemonium, as though purifying them, and turned them into white dust.
+
+Those evaporated by the white light without ever knowing what had happened numbered eighteen—every one of them confident in his own arm, a warrior with a name to him, but this was of a wholly different order. Even had there been some means of telling the evaporated men the truth, not one of them would have believed it.
+
+That the single blow which evaporated them had been the work of nothing more than one swing of a sword.
+
+The organization’s headquarters, collapsing.
+
+A radiant being that blew apart the place where its principal members had gathered, and reigned over it.
+
+The Purge King, who had stained his hands with countless evils and had at last been certified an enemy of the world.
+
+The assassin sent out by the Dragonfriend Kingdom to strike that existence down—that was—
+
+“The bloodline of the Sword Saint. Reinhard van Astrea.”
+
+The unreasonable hammer of God, which ruins every effort, had made itself manifest.
+
+***
+
+In the ruined reception room, the man stood at his ease.
+
+Burning red hair, blue eyes that had copied the sky into themselves, not a single defilement left upon the white uniform of the Royal Guard—the knight among knights stood there like a painting. In that knight’s hand, the holy sword he had been gripping shattered into fragments.
+
+With one swing alone, steel forged by a master smith whose name had outlived him turned easily to dust. And in exchange, the man who had piled up countless savageries and his whole band would be taken in a single net—
+
+“—if we were an endearing enough sort for that to work. You know better than that, surely?”
+
+Reinhard did not answer.
+
+At the speed of lightning something ripped through the billowing smoke, and a terrible sword blow slammed into Reinhard. An impact truly like a thunderclap rang out, and the Sword Saint’s tall body was flung far backward. He had not taken the cut upon himself, though. He had caught it on the scabbard of his beloved sword.
+
+Rather than take the sword into his hand, Reinhard had twisted his body and caught the blow on the scabbard, and at that acrobatic performance the young man who had launched the strike—Cecilus—whistled.
+
+“My, my, truly, as far past human as ever… I am glad to find you unchanged, Reinhard-san.”
+
+“I am afraid I cannot be very glad of this reunion, Cecilus-dono.”
+
+Cecilus kicked off the floor where the dust swirled, in his zori, and shouldered the drawn Fiend Sword Murasame. At the blow that had stood in for a greeting, and at the greeting itself, Reinhard drew his brows together. Then he strained his eyes toward the far end of the room, where the smoke was thinning.
+
+“…It did not reach.”
+
+“Ah, no, it did not reach the boss. Well, it was a strike into a place Halibel-san and I were guarding, so it was a fairly tough spot. To be blunt, I did not make one single move to guard the boss, so the credit is ten parts in ten Halibel-san’s.”
+
+At the far end of the room, where Cecilus jerked his chin so airily—on the throne, with the smoke cleared from around it—were the Purge King, his cheek propped on one hand, and the wolfman Halibel, shielding him from behind. Halibel breathed purple smoke from the kiseru clamped in his mouth.
+
+“Ce-san. Correction. This isn’t mah credit.”
+
+“Eh! Then—surely, could my own hidden power have…”
+
+“It isn’t that either. This is Su-san’s doing. …This throne seems to be guarded by some absurdly strong power. Neither of us had ever heard of it.”
+
+Halibel shook his head at Cecilus, who was staring at his own hands with a tremble in them. And behind Halibel, the Purge King, who had been seated on the throne, stood up. He took hold of the orange scarf wound around his neck.
+
+“I saw what one of your shots does back at the Loot House. Course I came prepared.”
+
+His cheek twisted, and he wore a terribly pitiful smile.
+
+That was the reunion of the Purge King—no, of Natsuki Subaru—and Reinhard.
+
+“Subaru…!”
+
+“You drew a losing ticket, Reinhard. If you hadn’t saved me in the Loot House, none of this would’ve come about. Though in that case you’d never have met your precious mistress either, so maybe it’s not so bad for you?”
+
+Reinhard’s breath caught.
+
+Peering out from behind Halibel, Subaru stuck his tongue out at Reinhard. At that vicious look, Reinhard’s cheek stiffened as though he felt pain. Staring into the blue eyes that wavered with sorrow, Subaru had built his face into a mask of hatred like a demon’s.
+
+Then, abruptly, the expression was wiped away.
+
+“What. You’re still black and white after all.”
+
+“Black and white? What is that supposed to…”
+
+“Shut up, you lying bastard. In that state, I can’t let you be the one who kills me.”
+
+In a voice frozen of feeling, Subaru turned his eyes from Reinhard like a man whose interest had gone elsewhere. Then he clapped Halibel’s shoulder, looked at Cecilus, who stood facing Reinhard, and—
+
+“Cecilus, you may do as you like. I have lost interest.”
+
+“…I do not quite follow, but it seems that what the boss sees and what I see are different things. Gratefully, then, I shall take the worthy rival off your hands.”
+
+“What we see is different… hah, that tracks. You’ll keep me laughing right to the end.”
+
+Whatever it was in Cecilus’s words that struck him as funny, Subaru slapped his knee in delight. Then the smile vanished at once.
+
+“It was fun enough, Cecilus. You had no weak point, and I was never good with that.”
+
+“I have one. Mayonnaise is scary.”
+
+“Hah!”
+
+Cecilus threw it out with brazen calm, and Subaru laughed as though it were the most delightful thing in the world. Then that figure of his sank down into the shadow, held in Halibel’s arms. And so, faced with a desperate corner, Subaru and Halibel withdrew from the situation—
+
+“Wait! We have not finished talking…”
+
+“It is over, Sword Saint. If you would rather it were not over, then catch up and begin it again. Before you can, a subordinate of the Purge King’s—loyal, if loyal is the word—will stand in your way.”
+
+“Ngh…”
+
+Reinhard moved to pursue the vanished pair, and a sword stroke passed through the ground at his feet. The blow that cut a level line across the floor had not shown even the instant of the draw: an extraordinary flash born of overwhelming sword-speed, the swing of one who had reached the summit of the sword.
+
+“Unfortunately, it is too early for me to be granted that appraisal. I am still partway up the mountain. One more step—if I could get over it, I think I would arrive.”
+
+“Arrive where?”
+
+“The Heavenly Sword, of course.”
+
+In that instant the air made the sound of drawing taut, and one could feel it being cut apart, and dying. It was the clear sword-aura given off by a swordfighter—no, a swordsman—who had truly reached the summit of the single blade. It had by now reached the realm of the demonic, and could bring about events beyond all measuring by common sense. The incarnation of the sword standing there could kill even things unseen, merely by laying a hand on his katana.
+
+“I have been waiting for this moment. For this moment of crossing swords with you.”
+
+“…Cecilus-dono, you and I have already had our match once before. That bout held great meaning for me as well. Why, then, would you—”
+
+“Naturally. Because this body is one that swings a sword. On the line between life and death, we meet, and nothing more.”
+
+The Second Blade, Fiend Sword Murasame, was drawn free with an eerie gleam.
+
+The First Blade, Dream Sword Masayume, bared a blade so beautiful it made one wish to be cut by it.
+
+Of the ten demon swords, famed swords, and holy swords in existence in the world, two of them—no.
+
+“Dragon Sword Reid.”
+
+The sword that was forever at the Sword Saint’s side, and that was never drawn for any but an enemy worthy of the Sword Saint, bared its white shining blade to the air. If one felt a sound in the drawn edge, it could only be because the Dragon Sword was applauding.
+
+“You know it already, do you not, Reinhard-san. There is a wall in front of us.”
+
+Holy sword, demon sword, dragon sword in their hands, beings of the highest order faced one another. The distance closed as though the two were inching toward each other, and the world feared the collision, and the air began to warp.
+
+“Those who reach a certain domain find the road onward blocked by a wall. There are surely those who can resign themselves without climbing that wall, which cannot be crossed by any means. But for me that is impossible. If I do not cross that wall, I cannot remain myself.”
+
+Reinhard kept his silence.
+
+“And there the boss’s invitation came. A way over the wall… well, in the end, a way to cross swords with you on the line between life and death—he would set the table for a true taking of lives. It was exactly what they call clutching at a straw.”
+
+“At a straw…?”
+
+“A drowning man, is how it goes, apparently.”
+
+That was the one and only solution by which Cecilus Segmunt had come to this place. Or perhaps, from the moment his desire as a swordsman was named aloud, it had been inevitable.
+
+At the Sword Saint’s widened eyes, Cecilus wet his lips. And laughing, the Blue Lightning, who cuts men down with a smile on his face, declared:
+
+“You are drowning, Reinhard van Astrea-dono. To hear my employer-dono tell it, we—all of us who want something badly—every last one of us is drowning. Drowning on and on in some ‘Great Wide Sea’ that none of us has ever laid eyes on.”
+
+Reinhard said nothing.
+
+A breath caught—Reinhard’s.
+
+Into that, Cecilus lowered his body, set both katana, and stepped out of his zori.
+
+“Swordsman. Cecilus Segmunt.”
+
+The Vollachia Empire, First General, the Blue Lightning—surplus titles were unnecessary.
+
+This body was one single swordsman, and one who desired the road to the Heavenly Sword.
+
+Lightning, and thunder, tore through Pandemonium.
+
+A spray of blood danced.
+
+***
+
+The violent shaking went on through Pandemonium.
+
+The aftershocks of the battle, the fierce tremors and impacts, came roaring all the way to Emilia’s room. Watching the lights that hung from the ceiling swing wide and the dust scatter down, Emilia, curled up on the bed, was being pressed to choose.
+
+Emilia said nothing.
+
+Stay here—that was what she had been told. Or perhaps it had been almost a plea: *stay here, please*. Should she believe it and wait, or ignore it and rush out? Torn between the position she had been put in and the way her own heart was, she kept putting the choice off.
+
+But—
+
+“Lia. It’s going to be decided.”
+
+“Huh…”
+
+As the shaking of the fierce battle went on, Puck spoke to Emilia on the bed. When she looked up into the air with trembling violet eyes, Puck had his short arms folded and was snorting through his little nose.
+
+Hearing that it would be decided, Emilia caught her breath.
+
+Once again, she had not been able to do anything. Putting the choice off, accepting the outcome by not choosing. Half knowing it for a cowardly thing to do, once again she was—
+
+Once again she would hold her stance toward him, toward Subaru, in reserve—
+
+“Reinhard is here. Subaru loses.”
+
+Emilia had nothing to say.
+
+Those thoughts of hers froze at the words Puck went on to speak.
+
+“Huh.”
+
+Spilling a thought that would not take shape, a voice that would not become words, Emilia opened her eyes wide. Hearing that it would be decided, Emilia had been certain of Subaru’s victory. That she had never once doubted it, she understood for the first time in this moment.
+
+Natsuki Subaru did not lose.
+
+Whoever came against him, with his self-serving logic and his hard distrust of people for weapons, he would win without fail. He made game pieces of everything, moved every force that could be conceived of, and annihilated any enemy at all. And then, worn out with thinking, he would come to Emilia in search of a moment’s peace—
+
+Subaru would come to her without fail. Emilia had believed it through and through.
+
+“Up until today I’ve never hurried Lia into a choice, but this time that won’t do. The time when you have to choose has come.”
+
+“Choose, you mean…”
+
+“Whether you stay here, or whether you leave here.”
+
+However much he knew, there was certainty in Puck’s level words. Puck was looking down at Emilia as she clenched the sheets tight. There was not a speck of his usual airy manner in his face, only a strong shade of pity for a dear beloved child. It was a parent’s gaze, uneasy about the road ahead of a beloved child who had lost her way.
+
+“Subaru seems to have kept the information well under control. There’s no trace at all of Lia having any part in the organization’s activities. Well, Lia really hasn’t had any part in it, but you were together a good long while, so people who read something into that will turn up. It was a necessary precaution.”
+
+“No part in it… then what was my position supposed to be?”
+
+“You’re being treated as someone carried off from Roswaal’s place and shut away. And the kids trying to break Pandemonium right now seem to be a rescue party who came to save you, too.”
+
+At the explanation she had not expected, Emilia could only be dumbfounded.
+
+That Emilia had been taken out from under Roswaal’s roof with no reference to her own will was a fact. And it was also a fact that there had been times when she was angry about that and shunned Subaru. But it was equally a fact that she had not refused Subaru when he clung to her seeking rescue, and that she had let pass, without looking, how desperately he worked to protect his time with her.
+
+With all of that taken in, could Emilia say she had nothing to do with the way he was?
+
+To insist upon it would be the very height of shamelessness, would it not?
+
+“Lia, if you wait here quietly, the rescue party will save you as a poor pitiful princess. But…”
+
+Speaking as though in a whisper, Puck landed on Emilia’s slender shoulder. And the rest of the words the cat spirit did not say, as he rubbed his cheek against hers, Emilia understood painfully well.
+
+If she waited, she would be pulled out as a victim.
+
+But if Emilia left this place of her own accord, she was a perpetrator who had been granted free will.
+
+Faced with that fact, there was not one second of hesitation.
+
+Emilia chose.
+
+She rose to her feet and touched the only door of the white room. To open it from outside required the authentication of an individual by a complex spell formula, and by its rule no one but Subaru and Frederica, who looked after her, could enter or leave. The instant Emilia laid her hand on it from the inside, that formula shattered without leaving a trace.
+
+“Subaru, you numbskull…”
+
+Searching her palm for the traces of the broken formula, Emilia murmured in a thin voice. From the beginning, this formula had been set so that Emilia alone could break it easily. Which meant that Subaru had arranged it so that whenever Emilia wanted to run, she could run.
+
+The door of the birdcage had always been made to break at nothing more than the resolve of the bird inside it.
+
+Was that only Subaru taking it for granted that Emilia would not run?
+
+Or was it kindness in Subaru’s own fashion, respecting Emilia’s wish to run if she wished it?
+
+She wanted to hear the answer to that from Subaru’s own mouth.
+
+That, at the end of all the time she had spent unable to choose anything, was the answer Emilia chose.
+
+***
+
+Taken out of the reception room, running through the castle together with Halibel, the Purge King, the boy, the boss, the master, he—Natsuki Subaru was laughing, low in his throat.
+
+“Maybe I should’ve made sure I had someone like Felt as a hostage…”
+
+Would that have bound Reinhard’s movements? No—more likely he would have earned Reinhard’s anger and ended up fighting a Sword Saint powered up by it. The whole thing had run exactly to simulation. Probably he had had a premonition that this was how it would go when Pandemonium fell.
+
+“Playing at being the big boss of the underworld was kind of fun, I guess…”
+
+He looked back. Over the road that had brought him here. How much trouble it had all been. Taking hold of so many people’s weak points, having their hatred turned on him, ruling their lives, and taking those lives on a whim—
+
+No—it had never once been a whim. If anyone had thought it was play, that was a vast misunderstanding. Though he had never made the effort to clear it up, and since there was no meaning in the effort, had never even thought about it.
+
+Subaru was afraid of human beings. They were hideous to him. They met you with a smile on the surface while they carried something in their gut. That way of being human, human beings who could hide the truth and move as any of a countless number of calculations directed—that was what terrified him. Weighing whether the person beside you could be believed came to seem idiotic.
+
+So Subaru had decided to boil human relations down to something simple.
+
+Every human being lies.
+
+And on top of that, the establishment of a world in which it was no problem at all if every human being hated Subaru. Every human being has a weak point. Family, a lover, property, dreams, hopes.
+
+And so—
+
+“—if I could just get hold of the weak point of every human being in the world.”
+
+Then Subaru would finally be free of having to doubt anyone. In a monochrome world, in a world with no *colorful* one he could believe in, he could feed on hatred and be at peace.
+
+He said nothing more.
+
+Halibel, who had taken Subaru with him and was fleeing at his side for his sake. And Halibel’s figure did not appear to Subaru in its true form. To Subaru, that figure looked monochrome. White and black, just two colors—that was how it looked.
+
+Again, nothing.
+
+It was not only Halibel who looked monochrome. By now, everything in the world Subaru could see had lost its color and shifted over into two. People, things, paintings, furnishings, jewels, magic ore, fresh blood, water—white and black. He could not tell blood from water, and he could not tell soup from poison.
+
+It was all monochrome. Monochrome, all of it.
+
+In a world like that, there were a few things that looked *colorful* to Subaru. Those were real, Subaru believed. Everything else was fake—that was what Subaru believed.
+
+Beatrice had been one.
+
+Emilia was one.
+
+And then, the only other, and then.
+
+In any case, everything besides those, Subaru could not believe. Anything brought to him by anything else looked, literally, faded. Only what was real, what would not turn out to be a lie. Whether Natsuki Subaru lived or died, the only thing that held the deciding voice was what was real.
+
+“…I had a little hope for Reinhard, though.”
+
+He had hoped that maybe someone from before those days—someone involved from before the thing that had really triggered the loss of color—might go on existing without fading. But this was a Subaru to whom even people he was meeting for the first time looked monochrome. That hope was thin, and Reinhard, who had once been so vivid, looked to Subaru like a lump of grey. Looked grubby.
+
+In the end Reinhard, too, was a child of man. Surely he as well went on living by going on lying. That was all it was.
+
+“Master—!”
+
+A high voice called suddenly from the side at Subaru and the rest of them as they ran through the castle. Looking, he saw that the one coming down the corridor toward them was a tall maid with long hair: Frederica. He could not sort people by color, but a guy with a face that makes a strong claim is easy to remember.
+
+Subaru had secretly been fond of Frederica. And so—
+
+“Prepare yourself—!”
+
+The way she stepped in and dutifully shouted that she would have his life struck him as endearing too. Of course, that action of Frederica’s got no free pass from Kararagi’s strongest.
+
+“A—ugh!”
+
+The short blade in her hand was stripped away, her arm locked, and Frederica was pressed against the wall. Turning only her head back toward the Halibel who had done it—
+
+“Why, Halibel-sama? If we use the confusion now, that man could be…!”
+
+“Killed. Yeah, I understand well enough why ya’d think it. The kids who’ve got their weak points held, they prolly can’t stand not killin’ Su-san an’ gettin’ free. But…”
+
+There Halibel opened his narrowed eyes and glared at Frederica. Taking that gaze at close range, Frederica’s slender throat made a sound.
+
+“Sorry to say, I’m not the one followin’ him over a weak point. What I follow Su-san for is a debt.”
+
+“A debt?! To this man, a debt? Do not make sport of me, if you please…!”
+
+Still pinned to the wall, Frederica glared at Subaru with bloodshot eyes. Fangs already sharp swelled larger, and that woman’s slender fingers were turning into the thick, mighty ones of a beast.
+
+“I will absolutely…—?!”
+
+“Su-san?”
+
+At the side of Frederica as she twisted desperately, Subaru was standing, without anyone noticing when. Frederica’s eyes went wide and Halibel called out to stop him, but Subaru did not stop. And so the arm Frederica had lifted desperately grazed Subaru’s neck.
+
+In that instant, softly, the scarf Subaru had wound around his neck came fluttering down—
+
+“—Hih.”
+
+Frederica saw it, and her throat seized.
+
+Halibel too, faced with something he was seeing for the first time, let a faint surprise show.
+
+On Natsuki Subaru’s neck, left there in sharp outline—the marks of fingers.
+
+“No good, Frederica. I’m not letting myself be killed by you, black and white as you are.”
+
+Frederica had nothing to say to that.
+
+Subaru brought his face close to the rigid Frederica and stated it plainly. Maybe Frederica, of all people, would take on color—he had had that hope. But in this moment, even at the decisive moment, Frederica stayed black and white.
+
+“Halibel-san… take Frederica with you and get her out.”
+
+“…Su-san. The informant who let the Sword Saint in, prolly—”
+
+“I know.”
+
+Looking at the immobilized Frederica, Subaru cut Halibel’s words off. He knew without being told. That Frederica would likely have done that kind of work behind his back was, at the end of treatment like hers, a feeling he could understand.
+
+No—it was not limited to Frederica. If not her, then someone else would simply have done it. It was only that every single one but her had been a misjudgment.
+
+“You don’t have to come back, Halibel-san. I’ll settle this my own way.”
+
+Halibel said nothing.
+
+“If you’re paying back what you owe me, this is far enough. There was never any need to feel indebted for that in the first place. …All I did was cheat.”
+
+Shaking his head, Subaru gave Halibel a thin smile. Probably Halibel had dealt with him in good faith—he had that feeling, anyway. Even so, no color came to Halibel either.
+
+Maybe color, once lost, never came back. Because Subaru had lost the right to believe in anything. Was that why the world would no longer color itself for Subaru, not in one single thing? If so, then what was left, what there was to cling to—
+
+“I’d have liked to be proper friends with ya, Su-san.”
+
+“…If I hadn’t run away, maybe we could’ve been.”
+
+Accepting Subaru’s will, Halibel made only those few words his farewell. Subaru, too, felt that trading anything more than that with him would be graceless. At least at the end, he wanted to look good in front of someone he might have been friends with.
+
+“Frederica.”
+
+Frederica made no sound.
+
+At the call, Frederica turned slowly toward him. She had already lost the will to fight, and Subaru wavered over whether he ought to tell her. But he had been asked to pass it on, so—
+
+“The food was always good—somebody said to tell you.”
+
+Probably that strange way of putting it made no sense to Frederica. To the very end, Frederica must have seen Natsuki Subaru as a monster.
+
+That was fine. That was perfectly all right. He had behaved so as to look that way, and he had carried it through. Though the result he ought to have wanted to see was not one he had been able to get.
+
+“Well then. Where should I go?”
+
+Halibel took Frederica and vanished, sinking away into shadow. And so, alone, Natsuki Subaru was left behind in the ruins of a dream.
+
+Pandemonium went on shaking—probably proof that the fierce fight between Reinhard and Cecilus was still unfolding—but from the several voices audible in the distance he could judge that it was not Reinhard alone who had attacked, that there were likely potential enemies taking advantage of the moment as well.
+
+Enemies, enemies, enemies. Nothing but enemies. Having lived so as to make it turn out that way, he could hardly complain.
+
+Subaru was silent.
+
+Subaru reached a fork ahead of him and hesitated a moment over which way to go. To the right, Emilia’s bedchamber, where his weak self had made its refuge. To the left, what his weak self had also made its refuge, her—
+
+“—Eh.”
+
+It was the instant he lifted his face at that choice. That someone who had come running up drove a sharp blade into Subaru’s left side.
+
+***
+
+Through an unfamiliar castle, through unfamiliar scenery, Emilia ran barefoot. She had spent about a year in Pandemonium, but the only sight of the castle Emilia knew was her white room. What lay outside the room, what lay outside the building—all of it was beyond her reckoning.
+
+And that had not changed even now. Emilia’s interest was not in the world. What Emilia’s interest turned toward now was one person alone: the boy who had gone on wanting her.
+
+“—Emilia-sama!”
+
+Her name called, Emilia stopped, her face startled.
+
+Pandemonium was collapsing here and there, losing its original shape. In a white corridor with cracked windows and a tilting floor, the one who had called Emilia to a halt was a blue-eyed young man crowned with burning red hair.
+
+“Reinhard…”
+
+“Were you unharmed, Emilia-sama? Nothing could be better than to be able to see you again.”
+
+Even in a place like this, the bearing that carried a knight’s courtesy through to the end was gallant, and far too noble. At the sight of the young man who had run to the Emilia he had found and bowed his head, Reinhard van Astrea, Emilia’s violet eyes wavered with confusion.
+
+“Reinhard, those are terrible wounds. Are you all right?”
+
+“There is no need for concern. Though I cannot, admittedly, call them light wounds.”
+
+So saying, Reinhard let his lips soften at Emilia’s words. But that figure of Reinhard’s was in a state of wounds from head to foot that no one could have imagined of him. Sword cuts from countless flashing blades ran over his body, and blood that still would not stop was dropping in beads along the white corridor. Disordered red hair clung to the cheek of that keen face, and on a profile no one had ever seen with its breathing disturbed there was a distinct color of fatigue.
+
+The white uniform of a knight was smeared with his own blood and other men’s, and what was most astonishing of all—
+
+“Your sword…”
+
+“The sword judged that this was a scene in which the Dragon Sword ought to be drawn.”
+
+The holy sword that is never drawn, the Dragon Sword Reid handed down in House Astrea, shone white. Seeing that vivid, beautiful blade, Emilia swallowed hard. Against whom in this castle had that edge been swung, and against whom did he mean to swing it now?
+
+“In any case, I am glad Emilia-sama is unharmed. …Leave here with me. There is a dragon carriage outside the castle. We will take it to Lugunica.”
+
+“To Lugunica… where is this?”
+
+“This is a hidden castle on Girar Red Hill, at the far edge of the Kararagi City States… It was difficult to pin down the location, but thanks to a skilled intelligence agent and an informant, we managed it.”
+
+While answering Emilia’s question, Reinhard was keeping watch on their surroundings. That the shaking still continued was proof that a fight was going on somewhere in this castle. From where Reinhard stood, he would surely want to go and support his allies.
+
+However covered in wounds he was, he was still the strongest man in the Kingdom—no, the strongest man in the world. With him at it, bringing Pandemonium down was only a matter of time. If only he were not here—
+
+“Emilia-sama, for the moment, this place—”
+
+Let us leave it quickly: was that how Reinhard had meant to go on? But those words were abruptly cut off by the action of Emilia, who had her back turned.
+
+Neither of them spoke.
+
+It was over in an instant. A sword of ice ran through Reinhard’s abdomen from behind. Blood traced the pale blue blade of ice, his organs invaded by destruction and freezing, and the Sword Saint vomited blood at a shock like nothing he had known.
+
+“Emilia… sama.”
+
+“Ah.”
+
+Unable to understand what had happened, Reinhard went down on one knee. Watching it, Emilia stared blankly at her own white fingers. Dumbfounded at what she had done, at how truly unintended the action had been.
+
+Had this been a betrayal from Emilia’s true heart, Reinhard would have blocked it. An attack loaded with hostility or killing intent could not have slipped past Reinhard’s intuition. Or if his Divine Protection had been working properly, it still could not have pierced Reinhard’s guard. But that this was Pandemonium, and that Emilia herself had not been able to govern her own heart—that gave Reinhard a fatal opening.
+
+“N-no… No. Subaru—no. Reinhard, no. I won’t let you hurt Subaru. Subaru needs me…”
+
+Shaking her head in refusal, Emilia went on confirming the true meaning of her own action. The reflex, the reason she had attacked Reinhard on reflex, was that she had understood by instinct that his existence would break Pandemonium and corner Natsuki Subaru. And because, out of that understanding, she had come to think by instinct that she had to stop it. Unconsciously, in order to protect Subaru, Emilia had had no choice but to kill Reinhard.
+
+“Subaru—I’m the one who…”
+
+Only now, at this point, did Emilia finally understand her own heart. Again and again, watching Subaru come to her and try to find peace, in the course of spending that time, Emilia too had been saved.
+
+Just as Subaru needed Emilia, Emilia needed Subaru.
+
+“I’ll protect him. I’m the one who has to protect Subaru…”
+
+“Emilia-sama, that is…”
+
+“—Puck! Please!”
+
+With a roar a tremendous cold wind came pouring out, and silver hair streamed beautifully in the white corridor. Taking that flesh-cutting arctic wind, sublimated into killing intent, Reinhard sprang far back, drawing a line of blood through the air. And then, blood mixed into his coughing, he brought his sword up.
+
+In the blue eyes that reflected the sky, the Witch of Glaciation and the Beast of the End stood side by side.
+
+“Sorry about this, Reinhard. Lia’s wish is my desire,” said Puck. “—And if you’re weakened that far, we even have a chance to win. Fairly feline sort of cruelty, wouldn’t you say?”
+
+“Please, Reinhard. Just go home like this. Leave me and Subaru alone.”
+
+“—That, I cannot do.”
+
+At this late stage, to the Emilia still trying to find a peaceable solution, Reinhard shook his head. Negotiations had already broken down, from the moment she struck him unawares from behind—no, or rather, Reinhard himself might have agreed to a reconciliation, giving no thought to his wounds, if the situation had allowed it. But Reinhard’s convictions had already come to a place that would not permit it.
+
+“The head of the organization Pleiades, the Purge King, Natsuki Subaru, has already caused the deaths of subjects of the Kingdom, beginning with Roswaal L. Mathers, former margrave, together with subjects of the Vollachia Empire, the Kararagi City States, and the Holy Kingdom of Gusteko—126,702 people in all.”
+
+Emilia did not answer.
+
+“That number is direct harm alone. Include indirect harm, count the victims who lost something other than their lives, and the number swells further still. This is by no means an evil that can be overlooked.”
+
+There was a sincere note in Reinhard’s words, and an entreaty. A note that seemed to wish that by hearing him, by learning of Natsuki Subaru’s crimes, Emilia would change her mind.
+
+In fact, Emilia had taken a shock. Shut in her room, her role never more than gazing at Subaru’s sleeping face, Emilia had not known a single one of his crimes. Though she had dimly suspected that he had caused Roswaal’s death and carried her away.
+
+And having passed through that shock, Emilia looked down. Shock—there had certainly been shock. But the shock Emilia held was not disappointment at the weight and the number of the sins Subaru had committed—
+
+“—I’m sorry, Reinhard. Even so, Subaru is precious to me.”
+
+It was a shock at herself: that even now, knowing those crimes, her attachment to Natsuki Subaru had not thinned. Emilia’s standing place would not move, even having learned the truth.
+
+Reinhard had no words for that.
+
+At the Emilia who had said it, Reinhard bit his lip. Then he lifted his face at once, brought the drawn Dragon Sword up before him, and—
+
+“—Of the Sword Saint’s line, Reinhard van Astrea.”
+
+“I’m Emilia. Just Emilia.”
+
+They named themselves to each other, and in the next moment a white shockwave destroyed the topmost level of Pandemonium.
+
+The captive princess who was supposed to be saved, with the knight of the sword who had come to save her, carrying a killing between them to its end—
+
+***
+
+“Sh—shit… goddamn it… that, fucking, moron…!”
+
+Subaru ran through the collapsing castle in a stagger, cursing as he went. His feet would not hold a line, and fresh blood went dripping down after him—in his left side the knife was still buried where the assassin had put it, and the pain went on and on through his brain like a Dempsey roll.
+
+“That black-and-white bastard… if there’s a next time, I’ll kill him, absolutely…!”
+
+Greasy with sweat, keeping on with the corridor wall for support, Subaru called to mind the assassin who had gone so far as to deal him that last clinching blow and then fled without finishing him—the man who was supposed to have vanished from the reception room.
+
+*“Anything past this is outside the scope of my work. Natsuki-san, mind your step.”*
+
+To cut the commander down in the middle of the enemy’s own ground, and then that turn of heel, and the tale it would make of him—splendid, in a word. Subaru had no taste for praising an enemy that way. He was a man who accurately kept doing the things you would hate to have done to you. Pure humiliation, and disappointment in his own carelessness at having overlooked so difficult a foe, turned into fury. But there was no discharging that violence, not in this situation.
+
+“A fitting end, a fitting fate…”
+
+With a hand laid on his left side, where the pain throbbed wet and raw as a burn, Subaru muttered it gloomily.
+
+Thinking of what he had done, he had known for certain that the reckoning would come for him one day. Even so, the ideal had been to put the moment of that reckoning off until hell itself, and in the end it was only an ordinary man’s shallow cleverness—to reach his limit less than three years from the day he began was pathetic. That was the kind of fate a dictator met. And his going too far, at the end of all that suspicion and dread, had without doubt spurred the ruin on.
+
+But there was no regret. Nor could he find any convenient point of correction, no if I had done that, if I had done this.
+
+That he was in the wrong he had known from the very beginning, and he had never once thought of putting it right. There would be a way of living that suited being in the wrong—that was all Subaru had been scrabbling for.
+
+He had only been drowning. He had only been a thing that was drowning, working desperately at catching a breath.
+
+Just that, and—
+
+“Subaru.”
+
+He did not answer.
+
+Someone had called out to Subaru as he went along the corridor at a crawl, leaving a trail of blood.
+
+For an instant he could not place whose voice it was, and his brows drew together. It was not that he had no idea. He simply could not see why that voice should be heard here. Because her own room lay on the exact opposite side of the castle, and if she meant to escape outside, there was no reason at all to come to a place like this.
+
+And so—
+
+“Wh—whoa!”
+
+“Thank goodness, Subaru… I really did get to you…”
+
+“Emilia…?”
+
+She had come running and thrown herself at him, and he went down on the corridor floor under her, and only when he saw that beautiful face at point-blank range did Subaru accept that it was real.
+
+Into the black-and-white world, silver, and violet, and cherry-pink lips, and color, came on.
+
+Emilia alone took on color, as though to teach him that she was the only one in the world.
+
+“But… why.”
+
+For all the color coming into her, Subaru could not understand the situation. A certain warmth, an embrace tight enough to hurt, was given from Emilia to Subaru. It had always been Subaru who wanted Emilia, one-sidedly, from his side—so why would she, of all people, come down to him at a time like this—
+
+“…Emilia, that wound of yours—”
+
+“…I’m all right, so. Really, nothing is the matter at all. It doesn’t bother me a bit.”
+
+Looking properly at the Emilia clinging to him, he saw that the girl smiling and putting on her brave face was covered in wounds. Her beautiful silver hair was disordered, part of it cut away so that it hung uneven. Her thin white nightclothes were frayed and fouled with blood, and there were several cruel gashes on her bare feet.
+
+So that she would never end up like this, he had laid countless defenses on her room—that was how it was supposed to be. And besides, the spirit who would not allow her to meet anything like this was supposed to be with her.
+
+“What the hell was Puck doing…”
+
+“Puck is… no. Let’s not talk about that, not now. Not now, please…”
+
+Subaru’s silence was a question.
+
+For an instant hesitation crossed Emilia’s eyes, but it was hidden at once behind closed lids. Subaru found the reaction strange, and yet when she opened them again, the hesitation he had glimpsed was nowhere at all.
+
+“Subaru, let’s run away together. Right now, nobody can come after us.”
+
+“Run away… with me?”
+
+“Of course. Who else is there? Don’t say strange things.”
+
+A little angry, Emilia poked Subaru’s nose with a finger. The gesture seemed so wildly out of place that the question marks went on flying around above his head.
+
+In the first place, Emilia was supposed to shun him.
+
+“Even so, you’re kind, and I was just leaning on that…”
+
+“Was that… how it was, I wonder. I’d been thinking I wished that were so, too.”
+
+“Emilia?”
+
+With a hand at her chest, Emilia let the corners of her eyes soften, lonely, fragile.
+
+What crossed that chest, crossed her mind—was it the days spent here after Subaru carried her off? Was it the hours in which she had had nothing to do but go on looking at the sleeping face of the hateful man who came to her so often? In those hours Subaru had been saved, and for Emilia they were supposed to have been a humiliation, and—
+
+“I was angry at you, Subaru. I think I was. But that was really only at the very start… and after that, I think you were helping me the whole time.”
+
+“Helped… by me…?”
+
+“Because you needed me. I’d given up, I’d decided nobody would ever need me, and it felt like you forgave me for that, so…”
+
+Codependency—the word floated up in Subaru’s mind.
+
+Just as Subaru had needed Emilia’s existence to keep his heart steady. Emilia too, while looking inside herself for why those hours had to be, had arrived at the same conclusion. And so the two of them had fallen into a codependent relationship, each needing the other.
+
+“I want to be with you, Subaru. So let’s run away, all right?”
+
+“…It makes me happy, that you’d say that, but—”
+
+Answering haltingly, Subaru still could not take in Emilia’s confession.
+
+Inside a heart beaten flat by the shock, apart from all of it, his thinking drew out the realistic answer. Running with her, the way Emilia offered it, was impossible. Reinhard had come. Even if Cecilus was holding him, outside the castle there had to be a great many enemies pressed shoulder to shoulder, demanding the destruction of the Purge King.
+
+Outside the castle, Subaru had no allies left. The many devices he used to keep potential enemies in check would not function in this situation either. Potential enemies would become certain enemies, and stand in his way.
+
+Taking Emilia and running was not remotely realistic.
+
+Natsuki Subaru ended here. Ended, here, and—
+
+“Then I’ll die with you.”
+
+Nothing came out of him.
+
+In that instant, more than when the knife went into his belly, more than when Reinhard appeared, more than when he understood it was the end, Subaru went blank.
+
+Smiling, Emilia looked at Subaru, and with tenderness, and with unmistakable affection, she said it.
+
+If Natsuki Subaru ended, then Emilia too, here—
+
+“I’ll end together with you. I don’t want to be anywhere you don’t need me.”
+
+“…Ah.”
+
+“Please, Subaru. I need you. I want you to be with me.”
+
+Emilia clung to his chest. Feeling the hot drops and her breath, in a contact that was the exact reverse of the usual, Subaru felt strongly that he was needed.
+
+Just as he clung to Emilia, Emilia was clinging to him.
+
+All along, Subaru had needed Emilia. He had been saved by her.
+
+And so now, with Emilia needing Subaru, asking him for salvation.
+
+Emilia, needing Subaru, asking him for salvation—now.
+
+Now, now, that such a moment would come, he had never once even thought—
 
 “Subaru…?”
 
-Subaru seized her shoulders and pushed her away. Before Emilia’s stunned, staring eyes, he climbed to his feet and backed away.
+Subaru took the shoulders of the clinging Emilia and pushed her away. Then, in front of her rigid, wide-open eyes, he got to his feet and backed off.
 
-Emilia looked up at him.
+Emilia was looking up at him.
 
-His lips trembled.
+And to that Emilia, with trembling lips, Subaru said it.
 
-“That’s a lie…”
+“Th—that’s a lie…”
 
-He shook his head again and again. He was looking at Emilia with terror.
+Shaking his head in refusal, Subaru looked at Emilia—with eyes of fear.
 
-“Suba—”
+“Suba…”
 
-“No. Stop, please stop. Why me? Why now?! Stop! Stop, stop, stop! Please stop!”
+“No. Stop. Stop it. Why—me, why now, after everything, why! Stop! Stop stop stop! Just stop iiit!!”
 
-Terror. Terror was there. There was nothing but terror. Terror alone remained. Terror alone existed.
+Fear. It was fear.
 
-Fear, fear, fear, fear, \
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear\
-fear—
+There was fear. There was nothing except fear. Fear alone was there. It was fear and nothing else.
 
-*You carry so much of the Witch’s stink.*
+Fear, fear, fear, fear, fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear fear—
+
+*“Giving off that much of the Witch’s stench.”*
 
 He covered his ears.
 
 He clutched his head.
 
-He screamed and tried to flee from the voice.
+He raised his voice, raised a scream, and tried to flee the voice he could hear.
 
-*There’s a limit to how shamelessly you can claim you’re uninvolved.*
+*“There is a limit to how brazenly you can claim to have nothing to do with it.”*
 
-He covered his ears,
+Though he covered his ears,
 
-clutched his head,
+though he clutched his head,
 
-screamed and tried to flee, but there was no escape.
+though he raised his voice, raised a scream, though he tried to flee, he could not get away.
 
-*Sister is far too kind.*
+*“Nee-sama is far too kind.”*
 
-“How the hell should I know?!”
+“How should I know about something like thaaaaat—!!”
 
-He screamed until blood came up, staggering backward.
+Screaming until he nearly brought up blood, Subaru backed away.
 
-Emilia stood and called something to him. He could not hear. She tried to stay beside him with sweet, sweet, gentle words. He could not hear.
+Emilia stood up and said something to him. He could not hear it. With sweet, sweet, gentle words she tried to come close to him. He could not hear. Her words, her voice, would not reach him. He did not want to hear them.
 
-Her words and voice did not reach him. He did not want to hear them. They might have been the very words for which he had once begged, but spoken now they no longer promised rescue. They threatened the one fixed thing in which he had hidden.
+Don’t coddle him. Don’t treat him gently. Why try to come close now, after everything.
 
-Do not indulge me. Do not be kind.
+That was supposed to be impossible. Just how much evil did she think he had piled up? Emilia was not supposed to be someone who could forgive that.
 
-Why stand beside me now?
+She was not supposed to be.
 
-It should be impossible. Did she know how many evils he had committed? Emilia should never be able to forgive them.
-
-She should not.
-
-Had he changed her? Had Natsuki Subaru’s foolishness changed Emilia because he clung to her, snot running like a child, and survived sleepless nights by relying upon her?
+Had he changed it? By clinging to her, by dribbling snot pathetically, by getting through the sleepless nights on Emilia—had Natsuki Subaru’s own foolishness changed Emilia?
 
 Would Emilia change too?
 
-“I wanted you to keep hating me! I wanted you to resent me!”
+“You should have—you should have just gone on hating me! You should have just gone on shunning me!”
 
-Emilia began to fade.
+Emilia said nothing.
 
-Color drained from her and sank into the monochrome world. It was a lie. She had lied. Deceit made Subaru’s world pale. Silver and violet, the colors that made the beautiful Emilia he believed in, left her as she became part of fraudulent black and white.
+Emilia was losing her color.
 
-He could not accept it. Emilia was noble and unchanging.
+The color fell away from Emilia, and she sank down into the black-and-white world.
 
-Even when she hated someone, she could not turn away if he clung to her. Subaru had believed her kindness expressed that heart, believed she would never forgive him. That was why he had been able to drown in Emilia.
+It’s a lie. It was a lie. The deception was fading the color out of Subaru’s world. Silver, violet, the colors that made up Emilia, that made up the beautiful Emilia Subaru believed in, drained away, and she was dyed the black and white of deception.
 
-But if Emilia too could change—
+He could not accept that reality. Emilia was supposed to be precious, and unchanging. However much she hated a man, she could not push him away when he clung to her.
+
+Because he had believed her kindness was the expression of a heart like that, because he had been able to believe she would never forgive him, Subaru had been able to drown in Emilia.
+
+But once he understood that Emilia, too, would change—
 
 “Don’t be kind to me…!”
 
-“You’ll hate me eventually. You’ll doubt me, won’t you? I’ll get in your way, and you’ll want me dead, hate me, curse me, betray me!”
+“You’ll end up hating me anyway, won’t you. You’ll doubt me, right? I’ll get in your way, and you’ll want to kill me, and hate me, and curse me, and betray me, won’t you!?”
 
-“Then hate me from the beginning! If you could stay the same, never changing, that’s all I wanted! Once you hate someone, keep hating them. Keep hating them…!”
+“Then just stay hating me, the way you did at the start! Unchanging—if you’d stayed just as you were, that would have been enough! If you hate, it stays that way. If you hate, it stays…!”
 
-Anger welled up.
+Anger, welling up in him.
 
-He drowned in fury at a world where nothing went as it should.
+Anger at a world in which nothing at all went right, and he was drowning in it.
 
-He had fought desperately to save his drowning self, snatching one breath after another. In the end, even Emilia had betrayed him.
+He had scrabbled desperately to save himself from drowning, snatching breath after breath, and here at the last, even Emilia had betrayed Subaru.
 
-Anything that changed would someday betray him. It was as good as betrayal now.
+Whatever changes will betray you one day, and so it was the same as having been betrayed now.
 
-“You’ll betray me someday, so don’t pretend you love me!”
+“You’re going to betray me someday, so don’t—don’t pretend to love meee!!”
 
-Emilia, monochrome now, reached toward him. Subaru shoved her with all his strength. With nothing to support her, she fell to the corridor floor. Hesitation crossed his breast. Terror painted over it.
+Emilia’s breath caught.
 
-Even Emilia was no longer a refuge.
+Unsteadily, the monochrome Emilia reached a hand toward Subaru, and he shoved her away. He shoved her back with everything he had, and with nothing to hold her Emilia went down on the corridor floor. For an instant hesitation crossed his chest, and Subaru painted over it with fear.
 
-He had considered this as the last possible outcome, the one he had feared might come someday. He had never imagined she might need him. Hatred could remain still, while affection made demands, changed shape, and one day turned into its opposite. Her love was terrifying because it carried a future.
+Even Emilia was no peace to him any longer.
 
-Someday, Emilia might forgive Subaru.
+The situation he had held in mind as something that might come one day, as truly the last of the possibilities, had come. Though he had not thought as far as being needed.
 
-He had prayed that day would never come. It had arrived after all.
+Emilia might, someday, forgive Subaru.
 
-So in a world of only white and black, Subaru clung to his final measure.
+He had wished that day would never come, and it had come after all.
 
-Emilia shouted something from the floor.
+And so, in this world with only the two colors of white and black left in it, Subaru clutched at his last resort.
 
-He turned his back on her and ran.
+A wordless cry.
 
-The wound in his side no longer hurt. He no longer cared about anything of the kind. The will to end remained alone. All color had vanished from Subaru’s world.
+The fallen Emilia was shouting something.
 
-Only one thing remained.
+He put it behind his back and broke into a run. He did not feel the pain in his side. He no longer paid any attention even to that. What he had was only the will toward the end. Subaru’s colored world had all been wiped out, and—
 
-The final straw the drowning Natsuki Subaru could clutch.
+What remained was only that. The last straw the drowning Natsuki Subaru could clutch at was that alone—
 
-Something that would never change: a hatred that would never forgive him.
+The one thing that would never change; the hatred that would never forgive Subaru.
 
-Emilia’s frantic voice did not reach the frantic Subaru.
+Another wordless cry.
 
-The demon castle’s collapse accelerated with the collapse of its master’s heart. Through a world breaking and losing its color, Subaru reached his destination.
+The voice of a half-mad Emilia did not reach a half-mad Subaru.
 
-His study had not yet been destroyed.
+The demon realm, the collapse of Pandemonium, went forward at an accelerating rate, exactly like the collapse of its master’s heart.
 
-Defenses as strong as those around Emilia’s room guarded it, because this room too contained something that must never be broken. Emilia had been kept far away because he did not want her hurt.
+In a world breaking apart, in a world losing its color, Subaru arrived.
 
-This other thing he had kept close at hand for precisely the opposite reason.
+He made no sound.
 
-Subaru released it.
+It was Natsuki Subaru’s study, not yet broken through.
 
-Only he could open the door concealed behind the bookshelves. Slowly, he did.
+A room fitted with defenses no less solid than those on Emilia’s own room—because, as with Emilia, there was something in this room that must absolutely never be broken. The exact reverse of Emilia, whom he had kept at a distance because he did not want her hurt.
 
-Chains rang beyond it, the chains that bound someone to the wall.
+The thing he had gone on keeping in the place nearest to himself of all—that was what Subaru opened.
 
-Pale pink eyes looked at Subaru over their music.
+The door hidden behind the bookshelf was, truly, a door that no one but Subaru could open. Subaru opened it slowly.
 
-“Finally ready to die, Barusu?”
+Beyond the opened door, the sound of chains, of chains fastened to the wall, rang out.
+
+And then, playing that sound of chains, *pale-pink* eyes looked at Subaru, and said:
+
+“So you’ve finally come to want to die, Barusu.”
 
 The smile of the woman who would kill him for hatred alone was the color of blood.

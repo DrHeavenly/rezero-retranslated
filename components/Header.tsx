@@ -44,9 +44,6 @@ export default function Header() {
             className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 sm:inline-flex"
           >
             IF Routes
-            <span className="rounded-sm border border-amber-400/50 bg-amber-400/10 px-1 py-px text-[0.5625rem] font-semibold tracking-[0.12em] text-amber-300">
-              WIP
-            </span>
           </Link>
         )}
         <Link

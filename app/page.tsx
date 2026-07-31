@@ -96,12 +96,7 @@ export default function LibraryPage() {
       {ifStories.length > 0 && (
         <section className="mt-16">
           <div className="mb-1 flex items-baseline justify-between gap-4">
-            <h2 className="eyebrow flex items-center gap-2">
-              IF Routes
-              <span className="rounded-sm border border-amber-400/50 bg-amber-400/10 px-1 py-px text-[0.5625rem] font-semibold tracking-[0.12em] text-amber-300">
-                WIP
-              </span>
-            </h2>
+            <h2 className="eyebrow">IF Routes</h2>
             <Link
               href="/if"
               className="font-sans text-[0.6875rem] tracking-wide text-stone-600 transition-colors hover:text-stone-400"

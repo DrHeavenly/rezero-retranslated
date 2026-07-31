@@ -9,7 +9,7 @@ Three stages: **translate** from the Japanese, **render** to novel quality, then
 
 ---
 
-> ## ⚑ THE THREE RULES
+> ## ⚑ THE FIVE RULES
 >
 > **1. Invent nothing. Drop nothing.**
 > Every sentence in your English must come from the Japanese, and every meaning-bearing piece of the Japanese must reach the English. Do not add a summarizing or emotion-naming sentence at the end of a paragraph. Do not close a loop the author left open, explain a beat the author left implicit, or restate what a paragraph just showed. **When the Japanese stops, you stop.** This is the single most common way a render fails.
@@ -19,6 +19,12 @@ Three stages: **translate** from the Japanese, **render** to novel quality, then
 >
 > **3. The reader always knows who is speaking.**
 > Unclear dialogue is a hard defect, not a style nit. Re-read every exchange as a first-time reader: if anyone could be confused who says a line, fix it. The only speaker that may stay unknown is one the Japanese itself withholds — preserve that exactly, and never create new ambiguity. Mechanics: § Dialogue attribution.
+>
+> **4. A withheld name stays withheld.**
+> Where the raw refuses a name — for a paragraph, a scene, or a thousand lines — the English refuses it too, in narration **and in dialogue attribution tags**. The tag is where this breaks, because English wants a subject and `said` wants a name. Use an action beat, an epithet the raw itself uses, or an untagged line in a clean volley. Before you write a name, know the line the raw first supplies it on. This is a Class A error, not a nicety: one render named Natsuki Subaru roughly 1,200 lines before the narration does, inside an attribution tag, and destroyed the reveal the whole story is built on.
+>
+> **5. Repeated devices are individuated, never formulaic.**
+> When the raw uses the same typographic device many times — a wordless beat, a refrain, a pause — each occurrence renders as *what that occurrence does*, not as a house sentence stamped out N times. One reusable formula is a defect twice over: it flattens the layer, and it **hides errors inside itself**, because when every silence reads alike a misattributed one is invisible. See DL-0044.
 
 ---
 
@@ -38,7 +44,7 @@ Read the whole raw first — scene structure, who is in the room, who knows what
 - **Counts are content.** Where the raw runs a token to a fixed count, reproduce it **exactly** — count it in the raw, by script if it is long (DL-0030). Seven stacked adjectives stay seven; a parallel construction recurring later is rendered *identically* both times.
 - **Self-reference** follows DL-0005, and the three differ: **Ram** converts to first person; **Rem** stays third person as "Rem"; **Beatrice** stays third person as "Betty." How others address them is untouched.
 - **Honorifics and address forms** carry over exactly as attached (`-sama`, `-kun`, `onii-san`, `お師様` → "Master-sama"), never localized. A shift in how one character addresses another (`エミリアたん` → `エミリアちゃん`) is plot; preserve it.
-- **Typographic apparatus is not prose — convert it:** divider rows (`※　※　※`, `◆◆◆`) → `***` where a real break belongs, else drop. `『』` → proper nouns/Authorities/place names roman Title Case per glossary; conceptual/emphatic ones italic (*Self*, *death*, and *Natsuki Subaru* when it means the pre-amnesia man). `「――――」`/`「――っ」` → narration beats, never empty quotes — and where two stack, they are **one turn per speaker**, so render them as two distinct beats, never the same sentence twice. Turning such a beat into a short narration fragment is **conversion, not invention** (rule 1 does not forbid it): the typography carries a wordless moment and English has to carry it with words. Keep the fragment minimal and let it say only what the silence says — do not use it to smuggle in gesture, motive or business the raw does not have. `――` → prune hard. Full-width indents and tool scaffolding → delete.
+- **Typographic apparatus is not prose — convert it:** divider rows (`※　※　※`, `◆◆◆`) → `***` where a real break belongs, else drop. `『』` → proper nouns/Authorities/place names roman Title Case per glossary; conceptual/emphatic ones italic (*Self*, *death*, and *Natsuki Subaru* when it means the pre-amnesia man). `「――――」`/`「――っ」` → narration beats, never empty quotes — and where two stack, they are **one turn per speaker**, so render them as two distinct beats, never the same sentence twice. Turning such a beat into a short narration fragment is **conversion, not invention** (rule 1 does not forbid it): the typography carries a wordless moment and English has to carry it with words. Keep the fragment minimal and let it say only what the silence says — do not use it to smuggle in gesture, motive or business the raw does not have. **Then obey DL-0044: each beat is worded for the silence it actually is, and no sentence is reused for two of them.** A story can carry 30–70 of these; before shipping, list every one with its owner and read the list, because a repeated frame both flattens the layer and conceals a wrong speaker inside it. A beat must also never paraphrase the sentence that follows it — if the next line already says "he did not answer," this beat says something else or the pair reads as an editing stutter. Some `「――…」` lines are **voiced** (`「――か」`, `「――レム」`, a cut-off cry) and stay dialogue; only genuinely wordless ones convert. `――` → prune hard. Full-width indents and tool scaffolding → delete.
 - **Titles:** translate the Japanese title yourself. If a `legacy_wct/` title is a fair reading of the same Japanese, prefer keeping it so the app's index stays stable; log the call.
 - **Forced ambiguity:** where Japanese is open and English demands a choice, take the reading the scene supports and log it in `GLOSSARY.md`.
 - **WCT's one permitted use:** *after* your translation is finished, consult `legacy_wct/` or `chapters/` as a comprehension cross-check only. Never before, never for phrasing. WCT differing is not evidence you are wrong — re-derive from the Japanese.
@@ -105,9 +111,11 @@ More than ~2 chapters → **`render-batch` skill**, then **`review-batch` skill*
 - `python3 check_render.py [paths]` — the mechanical checks. Run on every final before shipping and again after review edits; exit 0 means clean.
 
 ## Before shipping
-1. **Invention/omission audit** (§ THE THREE RULES, 1) — walk the raw against your English and confirm nothing was added at any paragraph end and nothing was dropped.
+1. **Invention/omission audit** (§ THE FIVE RULES, 1) — walk the raw against your English and confirm nothing was added at any paragraph end and nothing was dropped.
 2. **Voice audit** (rule 2) — each character's tics present at every occurrence; Subaru's narration still sounds like him.
 3. **Speaker-clarity audit** (rule 3) — every run of 3+ consecutive dialogue paragraphs, every point a third voice enters.
+3b. **Withheld-name audit** (rule 4) — for every name the raw stages, grep your final for it and confirm the first occurrence is at or after the raw's own reveal line. Check attribution tags, not just narration.
+3c. **Repeated-device audit** (rule 5) — list every wordless beat with the character it belongs to, then read the list as a list. If two entries are the same sentence, or if one restates the line that follows it, fix them. Count them against the raw: a beat that has silently vanished is as much a defect as one that repeats.
 4. **Coverage check:** scene-break counts match the raw's dividers; every real quoted line accounted for; counted runs verified against the raw; English-to-Japanese character ratio ~2.2–3.0 per scene with no outlier (measured English-with-spaces against Japanese-without — the shipped finals sit at 2.42–2.63).
 5. **`python3 check_render.py`** — it does the mechanical half (quotes, punctuation, CJK residue, paragraph length, repeated paragraphs, break counts, ratio). It cannot see speaker clarity, voice, or invention, which is what 1–4 are for.
 6. Log new names, terms, voices and calls to `GLOSSARY.md`.

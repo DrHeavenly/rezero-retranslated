@@ -1,441 +1,453 @@
 # Rem IF — Natsuki Rem
 
-Beneath a cloudless sky, Subaru narrowed his eyes against the pouring sunlight.
+Beneath a clear, wide-open sky, Subaru narrowed his eyes against the pouring sunlight.
 
-A child was crying.
+A crying voice reached him.
 
-A little girl, by the sound of it. She was giving the task everything she had, crying at the top of her lungs, putting every inch of her tiny body into it with all her might.
+A little girl’s crying. And what crying it was—full-strength, fully committed, that small body thrown into it with everything she had.
 
-Watching a child express every last feeling in her whole being like that, Subaru wondered vaguely how children could have so much energy. Then he realized just how thoroughly devoid of youth that thought sounded and was appalled with himself.
+Watching her put her whole soul into expressing every last one of her feelings, he thought, vaguely, that children—where did they get all that energy? And having thought it, he was appalled at himself for how thoroughly unyoung a thought it had been.
 
-“I’ve always known I was kinda old for my age, but it really gets me down when it slips out without me even noticing. And here I thought I was still a fresh young man in the prime of life.”
+“I’ve always sort of known I was old before my time, but noticing it unconsciously instead of consciously is a real downer. And here I was figuring I was still a fresh, springy young man.”
 
-“Fresh, my ass,” a boy shot back from beside him. “Can’t you look at yourself objectively for once?”
+“Fresh and springy how? Can’t you look at yourself objectively for even a second, hey?”
 
-Subaru had been studying his empty palm and reflecting on how he still had plenty of life left in him when the abuse came flying in from the side. He sighed at the familiar insult and slowly turned toward its source.
+Still very much in the game, Subaru had been thinking, gazing at his own free hand, when the abuse came at him from the side. He let a sigh escape at the familiar name-calling and slowly turned his eyes that way.
 
-The boy standing beside Subaru’s chair was just tall enough to meet his eyes while Subaru was seated. Under Subaru’s silent stare, the boy twisted his lips. “More importantly, do something about Spica bawling her head off. I seriously can’t handle her.”
+Beside Subaru, who was sitting in a chair, stood a boy whose line of sight was level with the seated Subaru’s. Under the wordless attention the boy twisted his lips, and went on with a “More to the point—”
 
-“It’s too late for me. One heartless remark has shattered my delicate heart into a million pieces. I’m gonna go back to being a little kid and start bawling just like Spica. Forgive your useless old man.”
+“Do something about Spica bawling her head off. She’s seriously more than I can handle.”
 
-“Like hell I will! You’re a grown man! You can’t throw a tantrum in the middle of the street!”
+“I’m finished. My naive heart got smashed to pieces by one heartless remark and now it’s in tatters. I’m going back to being a kid like Spica and screaming my lungs out too. Forgive me for being hopeless.”
 
-The boy flung his whole body into his vigorous objection to Subaru’s childish sulking. That sudden movement made the baby in Subaru’s arms—the little girl called Spica—draw another breath. The two men managed one useless sound apiece, “Ah” and “Uh,” before her feelings exploded.
+“A grown adult getting into that state on a public thoroughfare, I can’t forgive that!”
 
-“Aaaah!”
+At Subaru’s less-than-adult sulking the boy swung his whole body around in a grand, energetic retort. And at that motion the baby cradled in Subaru’s arms—the girl called Spica—drew breath again, the two men managed one useless syllable apiece, “Ah” and “Uh,” and the feeling detonated.
 
-“Whoa! She’s crying! Spica’s crying! Hey, Rigel, you little punk, do something! You’re her big brother!”
+“Aaah—!!”
 
-“If you’re gonna play that card, it’s way worse that *you* can’t do anything!”
+“Whoa! She’s crying! Spica’s crying! Hey, Rigel, you do something about it, you’re her big brother, aren’t you!”
 
-On one corner of a busy avenue, the two of them circled around and around with the baby in Subaru’s arms, each trying to shove responsibility onto the other.
+“If you’re going to go there, isn’t it way worse that *you* can’t do anything about it!”
 
-People passing along the street looked up to see what all the commotion was. One glance at the pair dashing about was enough for them to dismiss it with faces that said, *Oh, it’s just the usual*, and keep walking.
+On a busy stretch of street, in one corner of the main road, two men went round and round in circles with a baby in their arms, shoving the responsibility back and forth.
 
-And so the tableau remained unchanged: one baby girl crying and two men making her cry. It ran the narrow line between heartwarming and a public nuisance of the highest order.
+Passersby lifted their heads at the noisy three to see what was the matter, took in the sight of the two of them scrambling about, and passed smoothly on with a look that said, oh, the usual.
 
-“A little girl’s right here crying her whole heart out, and nobody comes over to lend a hand… Dammit, what a world!” Subaru lamented. “Has the human heart fallen this far?”
+The result being that the tableau of one crying baby girl and the two men making her cry continued exactly as it was. Heartwarming, you might call it; also barreling along a paper-thin line between a public-disorder charge and outright nuisance. And then—
 
-“This isn’t the time to despair over society! If we can’t get Spica to stop crying before she comes back, what’s she gonna say to us…?”
+“A little girl out here shrieking her heart out with every bit of her body and soul, and not one person steps forward to lend a hand… damn, what a world! Have people’s hearts gone this barren?”
 
-“Who is going to say what when she comes back?” a woman asked.
+“This isn’t the time to be lamenting the world! If we can’t get Spica to stop crying, think what she’s going to say to us when she gets back…”
 
-“Who do you think—”
+“Who gets back, and then what?”
 
-Rigel turned around with his arms folded, nodding as though the answer were obvious. His face went blank. His mouth fell open.
+“That’s obvious, it’s…”
 
-Subaru followed the boy’s stare and saw the same person. He raised his brows. “Oh. Done shopping?”
+The boy Subaru had called Rigel folded his arms and turned around, nodding as he went. And then his face froze in astonishment and his mouth fell blankly open. Following Rigel’s gaze, Subaru brought the same person into view, raised an eyebrow with an “Oh,” and said:
 
-“Yes, without any trouble.” The woman glanced at the baby. “It appears things have been rather more difficult for you.”
+“Shopping all done?”
 
-“Nah, Spica’s just bursting with energy. Once she can walk and run around, she’s gonna grow into the kind of girl who has men wrapped around her little finger. The thought of her future as a femme fatale has me all excited!”
+“Yes, without a hitch. …You seem to be having a hard time of it, dear.”
 
-Spica opened her swollen eyes vaguely at Subaru’s foolish chatter. When she noticed the woman standing in front of them, she spread her tiny maple-leaf hand and reached out. She did not yet have the strength in her upper body to sit herself up, but the way she tried looked an awful lot like a distant demand to swap out the person holding her because he was no good at it. That wounded a man’s heart.
+“Nah, Spica’s super lively. Once she can walk and run around she’s going to grow up into the type that jerks men around. A future as a wicked woman—I’m getting all fluttery here!”
 
-“Then again, if I ignore the request and she starts crying again, we’re right back where we started. Here, she’s all yours.”
+In the arms of the wisecracking Subaru, Spica opened eyes swollen from crying, vaguely, and on noticing the woman standing in front of her spread those small maple-leaf hands and stretched out her arms. She had nowhere near enough strength in her upper body for it, and the sight of her trying to lever herself up anyway felt rather like being informed, politely and at a distance, that she was uncomfortable where she was and would like a change—a lonely thing for a man’s heart.
 
-“Leave her to me.”
+“Still, ignoring the demand and getting cried at again puts us right back where we started. Right, she’s left to you.”
 
-His words were casual and rough, but Subaru’s movements as he passed over the baby were exceedingly gentle. The woman receiving her smiled faintly at the care in his fingertips, as though he were handling a fragile treasure.
+“She is duly entrusted.”
 
-She settled Spica firmly against her breast and rocked her lightly. “My, what a hopeless father and big brother you have. You must hurry and grow up, Spica, so you can scold the two of them.”
+His tone was light and rough, but the way Subaru moved as he passed the baby across was terribly gentle. At those fingertips handling a fragile treasure, the woman receiving her carved a small smile.
 
-“Hey, don’t start brainwashing her with that stuff before she can even understand words.”
+And once she had her, she gathered Spica firmly in against her chest, rocking that little body lightly as she spoke.
 
-Subaru imagined himself sandwiched between the pair after some act of idiocy, both of them standing with hands on hips and fuming at him. The picture of Rigel being scolded right alongside him was…
+“There, now. What a hopeless papa and big brother we have. Spica had better hurry up and get big, so she can scold the two of them for us.”
 
-“Huh. That’s not nearly as bad as I expected. Actually, it’s such a happy vision of the future that it might bring tears to my eyes.”
+“Hey, hey, can we not do the imprinting thing while she doesn’t even understand words yet?”
 
-“Not me,” Rigel said. “Getting told off by my little sister would ruin my dignity as her big brother.”
+He pictured himself after some idiotic deed or remark, sandwiched between mother and grown-up daughter, both with their hands on their hips, puffing with anger. That vision of being scolded together with Rigel—
 
-“Whatever dignity you had is already toast if you were running around in a panic with me. I can see it. I can see your future… You’ll dote on your sister so much that you spoil her rotten, and she’ll have you under her thumb.”
+“Huh, that’s not as bad as I thought. If anything it’s too happy a picture of the future. I might tear right up.”
 
-“Don’t push that on me just ’cause Mom’s got *you* under her thumb! I’m never gonna end up like that!”
+“I don’t want it. Getting yelled at by my little sister? That’s my big-brother dignity totally crushed.”
 
-Subaru crooked his fingers into an incomprehensibly complicated taunt. Rigel took the bait beautifully, a vein standing out on his forehead as he argued back. But it was not Subaru who frowned at his shouting.
+“The second you’re out here flailing around with me there’s no dignity left to crush. I see it, I see it now… you loving your sister too much, spoiling her rotten, kept right under her thumb.”
 
-The blue-haired woman had been watching their exchange with a fond smile. Now she called the boy’s name in a gentle but unmistakably firm voice.
+“Just because *you’re* under the thumb don’t push it onto me! I am absolutely never going to end up like that.”
 
-“Rigel. What sort of way is that to speak outdoors? I have heard quite enough.”
+Subaru waggled his fingers in weird, elaborate patterns to needle him, and Rigel took the bait, popped a vein, and shot back. But the one who frowned at Rigel’s shouting was not Subaru.
 
-“Uh, but…”
+It was the blue-haired woman, who was supposed to have been watching the two of them go at it with a fond smile. Calmly, but in a clear voice, she spoke the boy’s name—“Rigel”—and went on.
 
-“No buts or excuses. Your mother does not like them. And what you said before was wrong too.” She scolded the faltering Rigel without mercy, then smiled down at Spica, who had gone quiet in her arms. “Your mother does not have your father under her thumb. Your father will always be number one in her heart.”
+“What kind of language have you been using out here in public this whole time? It is more than can be overlooked.”
 
-Her cheeks reddened as she made a declaration more embarrassing than bawling in the middle of a busy street.
+“Ugh, but— but I mean…”
 
-Faced with a mother who proclaimed it so proudly, Rigel raised both hands in surrender for good.
+“Mama does not like *but* or *but I mean*. And what you said before that was wrong, too.”
 
-Subaru laughed through the pleasant tickle in his chest. The woman watching her family so happily reached up and gently held her hair in place.
+She scolded the mumbling Rigel without mercy, and then, turning a smile down at the Spica who had gone quiet in her arms, she said:
 
-Rem’s beautiful long blue hair, as clear as the sky, swayed softly beneath the touch of the breeze.
+“Mama does not keep Papa under her thumb. Papa is always, always Mama’s number one.”
+
+Cheeks dyed red, a declaration more embarrassing than screaming in the middle of a public thoroughfare.
+
+Faced with a mother who said it outright and did not flinch, Rigel this time clearly raised both hands, the gesture of a man throwing in the towel.
+
+Subaru laughed, aware of something like an itch he could not scratch, and she, watching over her family with a happy look on her face, put a hand softly to her hair.
+
+Rem’s beautiful long blue hair, as though it reflected the sky, swayed gently under the stroking of the breeze.
 
 ***
 
-Subaru sat in a local city in Kararagi, staring idly into space from a bench set in a place that might have been called a park, though it looked more like a simple square.
+In a corner of a provincial city in Kararagi—in a plaza-like place that left some doubt as to whether it could properly be called a park—Subaru sat on one of the installed benches with a vacant look on his face.
 
-In front of him, Rigel raced this way and that with a gang of little troublemakers, his short blue hair standing on end. The way he spoke to his father left a great deal to be desired, but watching him like this, Subaru could almost admit there was something endearing about the boy.
+In front of him Rigel, his short blue hair spiked up, had formed a bad-kids’ coalition with his friends and was tearing about left and right. The way he spoke to his father was inexcusable, but watching him like this, it was not impossible to find something endearing in him.
 
-“Now if we could just do something about those nasty eyes that make him look like he’s killed somebody.”
+“If we could just do something about those eyes that look like they’ve killed a man.”
 
-“No, we cannot. That nasty look is part of who Rigel is. He can be having that much fun, he can be happier than he has ever been, and anyone seeing him for the first time will still think he is sulking and plotting something wicked. That is our Rigel.”
+“That won’t do. Those bad eyes are part of what makes Rigel Rigel. However much fun he’s having, however delighted he is, a stranger seeing that face for the first time will read it as a sulk over some wicked scheme. That is Rigel.”
 
-“I can hear you! Mom, your defense hurt way worse!”
+“I can hear you, and Mom’s defense hurt way more!”
 
-Rigel had been completely absorbed in the game of freeze tag Subaru had taught the children and made popular among them. Though frozen after being caught by the child who was It, he shouted his complaint anyway. Subaru waved vaguely back. Rem also gave him a tiny wave, careful not to wake the sleeping Spica.
+Rigel had been utterly absorbed in the game of freeze tag that Subaru had taught them and made popular, and now, caught by the It and frozen solid where he stood, he shouted something over. Subaru waved back at him vaguely, and Rem waved too, so slightly the sleeping Spica would not notice.
 
-Rigel sharpened his sanpaku eyes in displeasure and pouted. He looked so much like Subaru at the same age in the old photo albums that it was almost unbearable.
+Rigel pushed out his lips and sharpened those sanpaku eyes in dissatisfaction. And that was so exactly like the young Subaru preserved in photo albums and the like that it was unbearable.
 
-“In other words, it’s already guaranteed he’ll end up like this. Gives me chills just imagining myself in his shoes… Being told I’d turn into me in twenty years.”
+“Which means his future’s already locked in to come out this way. It makes me shudder to imagine being him… being told that twenty years from now, you turn into me.”
 
-“Would that not mean he will marry a wonderful, ideal wife who is an excellent cook, perfect at housework, devoted to caring for her husband, and always lets him shine?”
+“A fine cook, capable at every household task, devotedly attentive to her husband and careful of his standing—meaning he gets an ideal, wonderful bride. Doesn’t it come out to that?”
 
-“What kind of normie gets a life that perfect? Go explode. Oh, wait, that’s me!”
+“What is that normie, go explode. Oh, wait, that’s me!”
 
-Subaru put a hand to his head and stuck out his tongue, making Rem burst into a quiet laugh.
+Subaru put a hand to his head and stuck out his tongue, and Rem let out a small snort of laughter.
 
-She covered her mouth as her throat shook and glanced at Subaru from the corner of her eye. “If you overwhelm me with praise instead of denying any of it, you will make me conceited.”
+Her hand at her mouth, a sound purring in her throat, she looked at his face out of the corner of her eye.
 
-“Did any of that really count as me overwhelming you with praise? Seemed more like you praised yourself and I chose not to disagree. Though it’s an undeniable fact that there’s nothing in there to disagree with.”
+“If you don’t deny any of it and flatter Rem to death like that, Rem is going to get carried away, you know?”
 
-If Subaru were made to speak about Rem without the slightest embarrassment or reserve, far more praise would fly and the resulting scene would be intolerable. The park was full of families and neighbors at midday, when the children competed for supremacy. Once he began bragging about his wife, everyone would pry out every last detail, and tomorrow’s gossip around the well would belong to them alone.
+“Does that flow really count as flattering you to death? All I did was pointedly not deny your self-praise, right? Well, that there’s nothing in it to deny is an unmistakable fact.”
 
-The fact that he thought that might not be so bad showed how thoroughly he had been poisoned. Subaru deliberately ignored that point and sank into the warmth of his family’s company.
+If anything, strip the embarrassment and the restraint out of Subaru’s mouth entirely and let him talk about Rem, and the praise would fly thick enough to cause a real incident. This being a midday park where children contended for supremacy, there were plenty of families and neighbors about as well. Once he started gushing about his wife they would dig every last detail out of him and he would monopolize tomorrow’s gossip at the well.
 
-He closed his eyes and surrendered himself to the sunshine. Its warmth gave him the illusion that his body was floating. Too many late nights had left him at the mercy of his drowsiness; his head felt unusually heavy and began to sway.
+That the thought *well, that wouldn’t be so bad either* occurred to him showed how far the poison had spread, but Subaru consciously ignored all of that and let his mind soak in the warm family circle.
 
-“Oh.”
+He shut his eyes and gave himself over to the sunlight, and out of the warmth of it sprouted the illusion that his body was floating. A body running on one late night after another had its awareness dragged along on the current of drowsiness; his head felt terribly heavy and swayed unsteadily. And then—
 
-“If you are tired, you may rest your head on my shoulder,” Rem told him. “Spica has a monopoly on my arms right now.”
+“Huh.”
 
-Subaru cracked one eye open. At some point, Rem had moved close enough to support him. There was a slight difference between their seated heights, and if he tilted his head, it would settle snugly onto her shoulder.
+“If you’re sleepy, please, use Rem’s shoulder. Rem’s arms are under Spica’s exclusive occupation just now.”
 
-Feeling self-conscious, he looked at Spica sleeping peacefully in Rem’s arms. Her black hair came from her father, her lovely features from her mother. She knew nothing of the world yet, living each innocent day as a precious new life.
+He opened one eye and found that Rem had drawn close beside him at some point, her body holding him up. There was a slight difference in their seated heights. If Subaru tipped his head, it would settle neatly onto her shoulder.
 
-“Hmph, you little rascal. My own beloved daughter, and you’ve occupied my sacred ground. I’ll sentence you to a tickling later.”
+Feeling self-conscious, Subaru looked at Spica sleeping soundly in her arms. Black hair from her father, lovely features from her mother. A beloved life that knew nothing of the world yet and lived out its days in innocence.
 
-“Please wait until tonight before you claim a monopoly on my bosom.”
+“Mm, that Spica. Beloved daughter or not, occupying my sanctuary makes you a bad girl. I’m sentencing you to the tickle punishment later.”
 
-“We’re in a park in the middle of the day! Watch what you say!”
+“Please wait until tonight to monopolize Rem’s chest.”
 
-Subaru swung his upper body around in an exaggerated reaction to Rem’s bold remark. When he stole a glance at her profile, the person who had said it was bright red herself. Really, there was only one thing to say.
+“We are in a park in the middle of the day right now, so let’s be careful what we say!”
 
-“My wife is way too cute.”
+Subaru swung his upper body around in reaction to Rem’s bold remark. A glance at her profile found the cheeks of the woman who had said it bright red. Really, how to put it—
 
-“Because she is loved every day.”
+“My wife is super cute.”
 
-Rem answered his bragging with bragging of her own, and the two exchanged smiles. Rem’s smile was a sweet little curve, whereas Subaru’s was more of a silly grin.
+“Because Rem is loved, day after day.”
 
-It became embarrassing to go on staring at each other, so Subaru scratched his cheek. “Well then, I’ll take you up on that.” He settled his head properly against Rem’s shoulder.
+Subaru gushed, and Rem gushed straight back at him, and the two of them exchanged smiles. Rem’s a tidy little *nikori*, Subaru’s a slack *nihera*—smiles best described by the sound they made.
 
-Her silken blue hair brushed his cheek as it stirred in the wind, feeling absurdly pleasant. He sniffed at its fragrance and rubbed his cheek against her shoulder.
+Sitting there gazing at each other was embarrassing too, so Subaru scratched his cheek with a finger, gathered himself, said, “Well then, I’ll take you up on it,” and laid his head on Rem’s shoulder after all.
+
+Blue hair swaying in the wind brushed silkily against his cheek, and it felt abnormally good. He stayed like that, sniffing away at the smell of her, rubbing his cheek against Rem’s shoulder.
 
 “That tickles, dear.”
 
-“Oh, sorry. It felt so good I got carried away. I’m gonna learn from Spica and calm down. I’ll leave being restless to Rigel. Wow, what a kiiid.”
+“Ah, sorry. It just felt so ridiculously good my mood went right up. I’ll follow Spica’s example and settle down. I’ll leave the not-settling-down to Rigel. Whoa, Rigel’s such a ki~id.”
 
-“I can hear you, you stupid old man!” Rigel yelled from where he stood frozen. “Stop dragging me into every single thing!”
+“I can hear you, stupid old man! Quit dragging me into it every single time!”
 
-“Rigel. Your sister is sleeping. Please show more consideration.”
+“Rigel. Your sister is sleeping, so please be more considerate.”
 
-“How is that fair?!”
+“That doesn’t sit right with me!”
 
-The frozen Rigel shouted at the injustice, but not one member of his family defended him. For that matter, none of the other children came to unfreeze him. He had well and truly secured the role of everybody’s favorite target.
+Still frozen, Rigel cried out against the unreasonableness of it, but no one in the family came to back him up. To which one might add that no one came to unfreeze him either. He was, thoroughly and completely, the one who got teased.
 
-His personality, the things he said, and his patterns of behavior were all frighteningly similar to Subaru’s. The fact that the other children had not excluded him was the one respect in which he might have been better off than his father. Then again, Subaru seemed to remember fitting in reasonably well with the other children at that age too, so Rigel’s future was not quite as bright as one might imagine.
+For all that his personality, his speech, and his patterns of behavior resembled Subaru’s own so closely, the single point on which he seemed better off than Subaru was that the children around him did not shut him out—or so Subaru thought. Though come to that, he had the sense that he had been reasonably well inside the community himself in his childhood days, which made Rigel’s future rather less bright than one would imagine.
 
-“We’ve gotta make sure Spica doesn’t turn out that way. Rigel’s already a lost cause, but since you take after your mother, the future’s bright for you. Now we just have to pray you don’t get caught by some loser like me.”
+“We’ve got to make sure Spica doesn’t turn out that way. Rigel’s a lost cause like that, but you take after your mother, so your future’s bright. All that’s left is praying you don’t get caught by a hopeless man like me.”
 
-“There is no one who could ever take your place,” Rem said. “My Subaru is the only one in the world.”
+“There is no substitute for you anywhere. Rem’s dear is the only one in the world.”
 
-His wife’s ringing endorsement brought a quiet laugh from Subaru. Then a brief silence settled between them.
+Handed his wife’s seal of guarantee, he laughed a little, and then a silence fell between the two of them for a while.
 
-The soft breeze tickled him as Rem’s warmth seeped into his skin. He drifted toward a thoughtless daze.
+Tickled by the soft wind, feeling Rem’s warmth against his skin, Subaru drifted and came close to slipping into a world with no thoughts in it at all.
 
-His body had accumulated a respectable fatigue from the work he put in day after day. This was a rare day spent with the family, enjoying the happy life they had made. He was bathed in gentle sunlight, watching his son get picked on by a gang of friends in the distance, dozing as he leaned against his wife while she held their daughter.
+It was a body with a fair amount of fatigue built up in it from applying himself to his labor day after day. An occasional stretch of family time, and he was celebrating a happy ordinary life. Bathed in balmy sunlight, watching from a distance as his son was tormented by his crowd of friends, nestled against a wife holding their daughter, dozing off.
 
-What a sweet, happy time it was.
+What a happy, sweet stretch of time this was.
 
-“Subaru-kun…”
+“Subaru-kun—”
 
-At the sudden sound of his name, Subaru opened his eyes.
+Called by name, Subaru opened his closed eyelids.
 
-He glanced toward the voice and found Rem tilting her head slightly toward him. Her clear, pale-blue eyes held his reflection, and her lips trembled as though there were something she wanted to say.
+He flicked his eyes toward the voice and there was Rem, her head tilted slightly his way. Her clear pale blue eyes held his reflection, and her lips trembled as though she wanted to say something.
 
-“…That name.”
+“…That way of calling me.”
 
 Rem said nothing.
 
-“It’s been a long time. Lately, it’s always been ‘dear’ or ‘Father.’”
+“Been a while. Even though lately it’s been nothing but ‘dear’ or ‘Papa.’”
 
-Subaru closed one eye and let his lips relax. Rem’s lips tightened instead.
+Subaru shut one eye and let his mouth relax, and in exchange Rem pressed her lips into a line.
 
-Her manner reminded him of years before. When they had first run away, she had often looked like that. She had probably tried to keep him from noticing, but Subaru had watched her far more closely than she realized.
+That manner of hers called back a few years, to *the days just after they fled here*, when she had done it often. She had presumably been trying not to let Subaru notice, but Subaru had been watching her far more closely than she supposed.
 
 He closed his eyes and felt the wind.
 
-Rem had been the one to suggest that they go shopping together as a family today. Subaru had a fair idea of what she intended. After all—
+It was Rem who had invited them all out shopping as a family today. Where her intention lay in it, he had a rough idea. Because—
 
-“It’s been eight years today since that day.”
+“That day was eight years ago as of today, isn’t it.”
 
-“You noticed…”
+“So you did notice…”
 
-“Of course I did. For me… No, for both of us, it was a huge turning point. Of course I’d notice. Of course I remember. There’s no way I could forget.”
+“Well, yeah. For me… no, for us, it’s the day everything turned. Course I notice, and I remember—or rather, I don’t forget. I *can’t* forget.”
 
-The day he had yielded to fate. The day he had thrown everything away and fled.
+The day he bowed to fate. The day he threw everything aside and ran.
 
-The day he had meant to give up everything, yet found there was one thing he could not give up.
+The day he meant to give up on every single thing, and yet found there was one thing only he could not give up.
 
-The choice he had made that day, and her love—those were the reason Subaru was here now.
+That day’s decision, and her love—because he had those, Subaru could be here like this now.
 
 “Subaru-kun…”
 
-It was the old form of address she had deliberately stopped using after they had been in Kararagi for a while. Perhaps it had been meant to show them and everyone around them that they were husband and wife. Perhaps she had also wanted at least one part of their lives to take a different shape from the past.
+That nostalgic way of calling him was the one she had consciously stopped using a while after the two of them fled to Kararagi. Part of it, he thought, had been to show themselves and everyone around them the shape of a married couple, and there had probably also been a wish to have some part of it, any part, come out differently shaped from the past.
 
-Subaru had never chosen to mention it before today, nor had Rem ever told him why.
+Up to this day he had never deliberately raised the subject, and Rem for her part had never told Subaru the reason.
 
-Now she called Subaru by the name she had used in the days they had left behind. Complex emotions churned in her eyes.
+Calling Subaru by the name that had belonged to the days they had left behind, Rem, with a whirl of complicated feeling rising in her eyes, asked:
 
-“Do you have any regrets?”
+“Do you… have any regrets?”
 
 “Regrets?”
 
-“Yes. Running away. Giving up. Abandoning everything. Choosing…me…”
+“Yes. That you fled here. That you gave up. That you threw it away. That you… Rem…”
 
-“If you finish that sentence, I’m gonna get super mad. I’ll take Rigel and Spica and go back to my parents’ house! Actually, forget Rigel. I’ll leave him here.”
+“Say ‘chose Rem’ and I’m going to get seriously mad. I will be taking Rigel and Spica and returning to my mother’s house! Ah, no, Rigel’s fine where he is. Leaving him.”
 
-Subaru saw Rigel make a vicious face in the distance, but he cast his son into the deepest valley with a breezy, “We’re talking about something important right now.”
+Over the way he could see Rigel pull a villainous face, but Subaru said, “We’re having an important conversation right now,” kicked his son off into the thousand-fathom ravine, and kept an innocent face about it. He turned back to Rem, went on with a “So, listen,” and said:
 
-He turned to Rem again. “Listen. Eight years have passed, so this is *super* late, and honestly, I’ve said this again and again, dozens of times, hundreds of times. I dunno how much good it’ll do, but…”
+“Eight whole years on, it’s super late for this, and honestly I’ve said this kind of thing times and dozens of times and hundreds of times, so I don’t know how much of an effect it still has, but.”
 
-“Yes?”
+“Yes.”
 
-“I love you more than anyone else in the world. You’re my one and only wife, and I’m your one and only man. You’re not some cheap woman a guy like me could get by settling.”
+“I love you more than anything in the world. You’re the only wife I’ve got, and I’m the only man you’ve got. You’re not some cheap woman a guy like me could get his hands on by settling.”
 
-Subaru sat up and lightly flicked Rem’s forehead. She put a hand to it, eyes wide in surprise, and Subaru brought his face right up to hers.
+Subaru straightened up and flicked Rem lightly on the forehead with a fingertip. She put a hand to the spot, surprised, and Subaru pushed his face right up against hers.
 
-“Just like I swore that day, everything I am belongs to you. I’ll devote myself to you, give myself to you, live for you alone.” He glanced at their children. “Though these days, I live for our kids too.”
+“Just like I swore that day, everything of mine is yours. I’ll serve you, I’ll devote myself to you, I’ll live for your sake alone.—These days there’s also the children you and I made.”
 
-He brought his lips to the tip of her nose, then took the lips of the woman who had closed her eyes.
+He brought his lips close enough to touch her nose, and took the lips of the woman who had closed her eyes.
 
-They exchanged a kiss, no more than a touch. At a distance close enough for their breath to mingle, Subaru wore the same mischievous boy’s grin that even the passing years had not changed.
+They exchanged a kiss that was no more than a touch, and from near enough for his breath to reach her Subaru made the grin of a mischievous boy, the one thing about him the years had not changed.
 
-“Still not enough to make you feel safe?”
+“So—doesn’t that put you at ease?”
 
-“…I am sorry. I am always afraid. Because I only love you more and more, Subaru-kun. I think there can be no happier time than this, yet you keep making me happier. I am happy, and I love you, and that is why I am afraid.”
+“…Sorry. Rem is uneasy all the time. Because Rem keeps liking Subaru-kun more and more. Even though Rem thinks there could be no time happier than this one, Rem is made happier and happier still. Happy, and in love, and that is why Rem is uneasy.”
 
-With tears in her eyes, Rem shook her head faintly even as she insisted that she was happy. She pressed her forehead to Subaru’s, and they shared each other’s warmth.
+Tears welled in her eyes, and even as she declared herself happy Rem gave a small shake of her head. She shook her head, put her forehead against Subaru’s, and as they traded each other’s heat, she said:
 
-“I am afraid that someday, I will lose the man I am touching now.”
+“That one day you will be gone, even though Rem can touch you like this.”
 
-“You’ve got nothing to worry about. I’m never letting you go, and I’m not going anywhere. As long as you don’t get sick of me, we’ll never be apart.”
+“Put your mind at ease. I’m not letting go of you and I’m not disappearing. As long as you don’t get sick of me, there’s no way we end up separated.”
 
-“I could never get sick of you—”
+“There will never be a time when Rem gets sick of Subaru-kun—”
 
-“Then we’ll be together forever. I love you, Rem.”
+“Then we’re together forever. I love you, Rem.”
 
-Overwhelmed by the feelings inside her, Rem was kissed again.
+Rem was left with more feeling inside her than she could handle, and Subaru kissed her again.
 
-Subaru caught her soft lips between his teeth. Rem froze in surprise as he pressed deeper. Their soft tongues entwined, hot saliva touching their tips.
+He set his teeth to her soft lips and pushed further, deeper into her as she froze in surprise. Their soft organs twined together, and he felt hot saliva on the tip of his tongue.
 
-At last, their lips parted. Rem exhaled lightly, her breathing a little deeper and longer than before. Subaru raised a finger.
+Only then did their lips part. Rem let out a light breath, her breathing running somewhat deeper and longer. Subaru raised a finger at her with a “To begin with,” and went on.
 
-“Besides, don’t say something as stupid as me settling. What, are you saying Rigel and Spica were made out of pity instead of love? Spica is the culmination of our very carefully planned love, and Rigel was the result of our burning passion and youthful recklessness.”
+“Don’t say stupid things like ‘settling.’ What’s this supposed to be, then? That Rigel and Spica are kids made out of pity instead of love? Spica is the crystallization of a love between you and me that was full of careful planning, and Rigel is a kid born as the result of blazing love running wild through sheer youth.”
 
-“…Things were difficult when Rigel was born.”
+“…It was hard when Rigel was born, wasn’t it.”
 
-Rem’s lips curved into a smile as Subaru adopted a lecturing pose, one hand planted on his hip.
+Subaru had his hands on his hips in a lecturing posture, and as Rem answered him her lips carved themselves into a smile.
 
-Her thoughts wandered fondly through those memories, her fingertips tracing the past.
+Casting her thoughts back over it all, she traced her memories of the past fondly with her fingertips.
 
-“We had only just found a place to live and work after moving to Kararagi. We needed to take our time and slowly build the foundation of our life together.”
+“We had moved to Kararagi and finally found a place to live and work to do, and we were supposed to take our time and slowly build up the foundations of a life, and yet…”
 
-“Well, y’know, we were young, and I couldn’t hold back.”
+“Well, y’know, we were young, so I couldn’t hold back.”
 
-“You must have been tired after work, Subaru-kun, yet you became extremely energetic every night at bedtime.”
+“Subaru-kun must have been tired after work, and yet when it came time for bed he would get terribly energetic.”
 
-“Well, y’know, we were young, and I had energy to spare.”
+“Well, y’know, we were young, so I had stamina to spare.”
 
-“You were formally hired almost exactly when I became pregnant. I went completely pale when I realized.”
+“Getting hired on properly and getting pregnant happened almost at the same time—so back then Rem’s face went pale as well.”
 
-“A man never wants to admit to the mistakes of his youth…”
+“It is a thing one does not wish to admit… a mistake born of one’s own youth…”
 
-Under the relentless assault, Subaru gazed into the distance and muttered with profound emotion. Rigel, who had just been called a mistake from afar, made a sour face as though he had something to say, but apparently managed to read the mood and restrain himself. He was turning into a fine son.
+At Rem’s raging offensive Subaru murmured it with a faraway look and a great deal of feeling. Over the way, Rigel, having just been classified by Subaru as a mistake, pulled a sour face like a boy with something to say, but he read the room and apparently managed to restrain himself. Quite the accomplished son.
 
-Subaru nodded at the boy’s growth. Beside him, Rem looked at their frozen and scowling son in the same way. “Still,” she continued quietly, “I truly was overjoyed when I learned I was carrying Rigel.”
+Subaru nodded at his son’s growth. Beside him Rem looked the same way at the son still frozen there with his sour face, took a small breath with a “But,” and said:
 
-“So was I. When you first told me, my nose ran, I peed myself a little, and I asked you to hit me so I could check if I was dreaming. Then things got bloody.”
+“When Rem was carrying Rigel, Rem was truly, terribly happy.”
 
-Rem had been in a considerable panic herself. She hit him with a full swing and sent him crashing into the wall hard enough to make their temporary home lean. If he had failed to break his fall, he might actually have died.
+“Well, sure, I was happy too. When I first heard it my nose ran and I wet myself a little, and then I had you hit me to check whether it was a dream and it turned into a bloodbath.”
 
-Leaving that memory aside, Subaru could recall in perfect detail the moment Rem told him she was pregnant. He remembered every warm feeling that had welled up in his chest.
+Part of it was surely that Rem had been in a fair panic herself, but she had swung at him full force and slammed him into the wall hard enough to make their temporary lodgings lean. If he had not managed to break the impact on reflex, it would not have been strange if he had died.
 
-But Rem shook her head at his answer. He tilted his head, unable to understand what she meant. A slight shadow touched her smile.
+Setting that particular memory aside, he could recall the moment Rem reported the pregnancy to him in vivid detail. All of it, including the warm feeling that had welled up in his own chest then.
 
-“My happiness must have been different from the pure happiness you felt, Subaru-kun. What made me happy was the thought that now I would not have to lose you.”
+But Rem shook her head at that answer of his. Subaru tilted his head, not understanding what the reaction meant, and a faint shadow fell across her smile.
 
-Subaru was silent.
+“Rem’s happiness is surely not the same as Subaru-kun’s pure kind. The happiness Rem felt was… the joy that now Rem would not have to lose Subaru-kun.”
 
-“Rigel is a bond between you and me, born into the world in a definite form. It is a terrible way to put it, but when I conceived a child, it bound you and me with something certain that could never be severed.” Rem lowered her eyes. “That was what made me happy.”
+Subaru had no words for that.
 
-Perhaps those days of uncertainty had weighed on her all along.
+“Rigel is a bond born in a definite shape between Rem and Subaru-kun. This is a very ugly way to put it, but with a baby coming, something certain was tied between Rem and Subaru-kun that could never be cut apart. …And that was what made Rem happy.”
 
-They had thrown away every last thing they had built and fled to a new land with nothing but themselves. In those days when each had no one to rely on but the other, Rem must have lived in constant fear that Subaru might disappear from her again.
+Perhaps uneasy days had been pressing down on her all along.
 
-Her lack of confidence could give Subaru’s a serious contest.
+They had thrown away everything they had built up until then and fled into a new land with only the two of them, herself and him. In days where there was nothing left to cling to but each other, Rem had been unable, all along, to bear the fear that she might lose Subaru again at any time.
 
-For Rem, who underestimated herself beyond all reason, life with Subaru had been like an endless wearing away beneath the greatest happiness and the greatest fear imaginable.
+Her lack of confidence was at a level that could give Subaru a very good match.
 
-What ended that time was the new life they had made between them.
+For a Rem who underestimated herself to such an extreme degree, life with Subaru amounted to time spent being ground away between ultimate happiness and ultimate terror.
 
-“You couldn’t believe in me?” Subaru asked.
+What put a full stop to that time was the new life made between the two of them.
 
-“No. I believe in you more than anyone in this world.”
+“You couldn’t bring yourself to believe?”
 
-“That’s not what I mean. You didn’t doubt me… You couldn’t believe in *yourself*, could you?”
+“No. Rem believes in Subaru-kun more than anyone else in this world.”
 
-Rem drew a quiet breath at Subaru’s correction, then nodded.
+“That’s not it. Not that you couldn’t believe in me… you couldn’t believe in yourself, could you?”
 
-In her mind, Subaru’s presence loomed beyond all proportion. Standing opposite it, her own shadow must have seemed especially small and uncertain.
+At Subaru’s denial Rem drew a small breath, and then she nodded.
 
-Did she not realize that Subaru always felt exactly the same? He had always thought Rem was far too good a girl for someone like him.
+Inside her, Subaru’s presence loomed disproportionately large. Set against it, her own shadow must have seemed to her especially small, and there the unease came from.
 
-It made him laugh. Rem saw him bare his teeth in a grin and puffed out her cheeks, plainly offended.
+Did she never notice that Subaru carried exactly the same feeling, always? Even though Subaru, too, always thought that Rem was far too good a girl for him.
 
-“Fine. I was foolish. Foolish enough that I cannot blame you for laughing…”
+It made him laugh. Seeing Subaru show his teeth and let his mouth go slack, Rem puffed her cheeks out as though she had been insulted, and said:
 
-“No, no, that’s not it. It just hit me all over again that you and I are exactly alike deep down, and that my wife really is the cutest woman in the world.”
+“It is all right. Rem was the fool. Enough of one that being laughed at can’t be helped…”
 
-Rem froze for a moment at Subaru’s unexpected words, then her entire face flushed bright red. Seeing her react like that made Subaru feel all over again how much he loved her.
+“No, no. I was just thinking it over again, that’s all. You and me are exactly alike down at the root, and on top of that my wife really is the cutest in the world.”
 
-He loved Rem more than anyone in the world. He could shout that love at the top of his lungs. In fact, he sometimes did. They were famous throughout the neighborhood as a hopelessly lovestruck couple.
+Rem froze in surprise for an instant at Subaru’s ambush of a line, then went red in a rush. Watching that reaction, he could feel for certain that he did love her after all.
+
+He liked Rem more than anyone in the world. He loved her. He could shout it out at the top of his lungs. In fact, he did, now and then. They were the famously red-hot couple of the neighborhood.
 
 “Rigel, Spica.”
 
 “Hm?”
 
-Rem suddenly spoke their children’s names with affection. Subaru cocked his head. She said, “It is nothing,” then looked up at him through her lashes.
+Rem spoke their children’s names fondly, out of nowhere. Subaru tilted his head, and Rem said, “It’s nothing,” and looked up at him from under her lashes.
 
-“Both are the names of stars, are they not? The names those stars had where you used to live.”
+“They are both names of stars, aren’t they. What stars are called in the place Subaru-kun used to live.”
 
-“Yup. My dad is basically nuts and the kind of hopeless guy who’d read ‘common sense’ as ‘everlasting,’ but naming me Subaru was the one good call he made. I like my name. Subaru’s the name of a group of stars.”
+“Yep. My old man was basically out of his head, a sad case who’d read ‘epitome’ as ‘epi-tome,’ but naming me Subaru is the one good call I’ll give him. I like it, my name. Subaru’s a star name too.”
 
-It must have been in elementary school. An assignment to look into the origin of his name had led Subaru to learn its history. When he found out that one of the lights adorning the night sky had given him his name, he had become delighted in spite of himself.
+It had been in elementary school, he thought, for some assignment about finding out where your own name came from, that Subaru came to learn his name’s history. When he learned that one of the stars that decorated the night sky was his name, he had, quite out of character for him, gotten giddy with delight.
 
-No hobby ever held his attention for long, but the habit of paging through books about the stars had lasted for years and years. He knew nearly all their names, and if he ever had the chance to name something, the natural choice would be—
+Ever since, though he was the sort whose hobbies never lasted at anything, poring over star guides was the one thing that continued as a habit for a long, long time. He knew star names across the board, and if a chance to name something ever came around, the option was naturally—
 
-“A star. Even my online handle was a star’s name. If I ever needed an alias, I’d probably borrow one from the sky too. Does that make it a star-studded name?!”
+“Take it from a star, see. My handle online was a star name, and if I had to give a fake name I’d probably take that from a star too. Which in a way makes it a star-studded name, huh?”
 
-“I do not understand what you mean, but I think taking names from the stars is lovely. When our third child is born, let us be sure to do it again.”
+“Rem isn’t sure what that means, but taking names from stars is lovely. Even if a third one is born, let’s be sure to do the same.”
 
-“Isn’t it a little early to talk about number three? Spica’s still a baby.”
+“Isn’t talking about a third one already jumping the gun? Spica’s still a nursing baby.”
 
-“I believe we can leave her with Rigel except when she needs to nurse. Why do you think I was so careful not to have our next child until Rigel was older?”
+“Outside of feedings, Rem thinks it would be fine to leave her to Rigel. Why do you think Rem was careful not to have the next child until Rigel was big enough?”
 
-“I overshadow you, but you go pretty hard on Rigel too!”
+“It doesn’t stand out with me in front of you, but you go pretty hard at Rigel yourself, don’t you!”
 
-Subaru gave a wry smile at their son’s daily treatment, dusted off his backside, and stood. As Rem looked up at him, he arched his back and rolled his hips.
+Wry about the way his son got treated day to day, Subaru dusted off his backside and stood. In front of Rem, who looked up at him, he arched his back and rolled his hips.
 
-“We should get home. We’ve gotta put the shopping away, and out here I can’t flirt with you to my heart’s content because everyone’s watching.”
+“About time we went home—I want to put the shopping down, too. Out here you’ve got people’s eyes on you and can’t get lovey-dovey to your heart’s content.”
 
-“Yes. It has been a long time since I felt quite so eager to flirt with you with all my might.”
+“That’s true. Right now Rem is in the mood to get lovey-dovey at full power for the first time in a while.”
 
-“Ooh, does my current libido have what it takes to keep up with an oni’s stamina…?”
+“Uh oh, can my current libido handle keeping up with oni stamina…”
 
-Subaru muttered apprehensively, then held out a hand to Rem on the bench. She took it slowly. He pulled her to her feet, and when she cried, “Oh,” drew her into his arms.
+He muttered it fearfully, and then held out a hand to Rem where she sat on the long bench. When Rem slowly took it he pulled her up onto her feet, and gathered the woman who let out a small “Wah” into his arms.
 
-He embraced both her and Spica and fully savored their warmth before letting go.
+He held her, Spica and all, and savored that warmth thoroughly.
 
-“Okay, let’s go home. Back to *our* house.”
+“Right, let’s go home. To our house.”
 
 “Yes, dear.”
 
-Subaru took the shopping bag in one hand and Rem’s offered hand in the other. She walked half a step behind him, holding his hand and nestling close as they went.
+A shopping bag in one hand, he took with the other the hand Rem held out to him. Subaru walked in front, and half a step behind him, hand in his, Rem walked nestled close.
 
-They crossed the center of the square to where their son was still frozen.
+And so they came to the middle of the plaza, over to the son who was still frozen where he stood.
 
-“Hey, son in the middle of the Sapporo Snow Festival. This freeze tag game hasn’t moved in so long that it’s become unbelievably boring to watch, so your mother, your sister, and I are going home. Go sleep at a friend’s house or something.”
+“Hey there, son in the middle of his Sapporo Snow Festival. There’s so little progress in this freeze tag that watching it is maximum boring, so your mother and our daughter and me are going home. You go stay at a friend’s house or something.”
 
-“You’re blatantly trying to throw me out! And what about my parents openly making out and kissing in the middle of the park in broad daylight?”
+“You are straight-up throwing me out! And also, there’s the matter of my parents openly kissing and canoodling in the middle of a park in broad daylight.”
 
-“Cry more, jealous loser. Sorry, Rigel, but this Rem is for my exclusive use.”
+“Sucks to be you, thanks for the jealousy. Sorry, Rigel. This Rem here is for my exclusive use.”
 
-“You’re so annoying!”
+“So annoying!!”
 
-Subaru threw back his head in laughter, nostrils flared, while Rigel’s sanpaku eyes sharpened and he shouted. But the more his son reacted, the more delighted Subaru looked. Rigel let out a long, deep sigh and shook his head.
+Subaru flared his nostrils and laughed loudly, and Rigel sharpened his sanpaku eyes and yelled at him. But the more he did it the more delighted Subaru looked, and seeing that, Rigel let out a long, deep breath and shook his head.
 
-“Calm down, calm down. Don’t let Dad drag you along at his pace. Calm down, keep calm… Okay, I’m calm. So what were you and Mom talking about?”
+“Calm down, calm down, me. Don’t get dragged along at the old man’s pace. Calm down, caaalm down. Right, calmed down. So, what were you talking to Mom about?”
 
-“Huh? We were talking about how your name came from a star. Vega was actually the first candidate for your name…”
+“Huh? About how your name came from a star’s name, that kind of thing. The first candidate for your name was actually Vega, but…”
 
-“That sounds strong! Why’d you change it?”
+“That sounds strong! Why’d you drop it?”
 
-“Sounds strong, right? You’d grow up strong, which meant your rebellious phase would be a real handful, so I scrapped it. A father’s heart whispered to me that even if I know my son’ll surpass me one day, I still don’t wanna lose to him.”
+“Right, it sounds strong. Sounded like you’d grow up strong and be a real handful in your rebellious phase, so I dropped it. Even knowing you’d overtake me eventually, the fatherly heart that doesn’t want to lose to its son whispered as much to me.”
 
-“You thought that far ahead when I was only a few days old?!”
+“You were projecting a future that far ahead at a baby only a few days old!”
 
-Rigel sprang into the air as he delivered his comeback to Subaru’s unflagging banter.
+Rigel jumped up and threw in his retort at Subaru’s brilliantly sharp banter. And then—
 
-“Hey, Rigel’s moving!” one of the local children called. “You’re not allowed to move in freeze tag!”
+“Ah, Rigel’s movin’, would ya look at that! Ya can’t go breakin’ the rules of freeze tag!”
 
-“Oh!”
+“Ah!”
 
-The child who was It, having apparently excluded Rigel on purpose until now, immediately accused him of moving. Rigel choked and froze. Subaru clapped a hand onto his shoulder.
+The It, who up to that point could only have been leaving Rigel out on purpose, seized the moment to denounce him for having moved. Rigel choked and went rigid. Subaru clapped him on the shoulder.
 
-“There’s a penalty for anyone who breaks the rules of freeze tag. You get tickled by the kid who’s It until you can’t laugh or cry anymore.” Subaru gave him a grave look. “Good luck.”
+“Anybody who breaks the law of freeze tag gets a penalty game. The It tickles you until you can’t laugh or cry anymore. Good luck.”
 
-“Why’re you saying something so insane with a straight face…? Hey, what’s with you guys? Wait! Don’t take this man seriously! Hold on— Aaah!”
+“What outrageous thing to say with a straight face— hey, what, you guys! Hold on a second! Don’t take this man’s word seriously! Wai— waaaaaaah—!!”
 
-The children emerged one after another and chased Rigel down. Rigel tried to flee, but they cut him off. They grabbed all four limbs, pinned him to the ground, and despite his resistance, countless pale fingertips descended upon him.
+Children came trooping out and chased Rigel down. Rigel fled. But he was cut off. His limbs were seized and he was pressed to the ground, and his resistance came to nothing as any number of pale fingertips fell on his body.
 
-“Farewell, my son. You were a good boy, but your father was to blame.”
+“Farewell, my son. You were a good son. But it is your honored father who is at fault.”
 
-“Rigel,” Rem added, “your father and mother have something important to discuss, so you are to stay at a friend’s house tonight. You are also forbidden from using your horn. And do not tear your clothes.”
+“Rigel. Papa and Mama have an important discussion to have, so today you will be staying at a friend’s house. Also, use of your horn is prohibited. Try not to tear your clothes.”
 
-“I-I’ll remember this, you heartless parents!”
+“Y-you’ll pay for this, you heartless parents—!!”
 
-The mountain of grasping hands toyed with Rigel’s body, and helpless laughter burst out around him. Spica watched her brother’s humiliation through half-open eyes and gave a delighted cry.
+A mountain of devil’s hands toyed with his body, and forced laughter burst out with Rigel at the center of it. Watching her brother’s disgrace through half-open eyes, Spica raised a delighted voice.
 
-She had promising sensibilities. Her future rise would surely make Rigel’s position in the Natsuki household more secure than ever.
+Quite a promising sensibility on her. Surely her advance would remake Rigel’s standing in the Natsuki household into something still more unshakable.
 
-Having expressed his love for his precious son in a slightly twisted fashion, Subaru took Rem’s hand and began walking.
+Having shown his dearly beloved son affection in a slightly twisted form, Subaru took Rem by the hand and started walking.
 
-Toward their home, full of peace and happiness, where his beloved family lived.
+Toward home, filled with peace and happiness, where his precious family lived.
 
 “Subaru-kun.”
 
 “Hm?”
 
-The tug on his hand stopped him, and Subaru looked back.
+Pulled back by the hand, Subaru stopped and turned around.
 
-A strong wind suddenly swept between them. He instinctively closed his eyes and opened them slowly once the sound had passed.
+Just then a strong wind blew suddenly between the two of them. He shut his eyes without meaning to, and once the sound of the wind stopped he slowly opened them.
 
-Rem’s long blue hair streamed in the gust, shimmering as though it might dissolve into the sunlight.
+Rem’s long blue hair was stroked broadly by the wind, glittering as though it were dissolving into the sunlight.
 
-Rem had begun growing her hair long. Subaru had some idea now who she had been competing with. But when he thought of a girl with long hair, the first person who came to mind was already the woman before him, the most precious in all the world.
+Rem had taken to growing her hair long. Who it was she had been setting herself against in doing it, Subaru now had some vague idea. And also that when he thought of a long-haired girl, the first to come to mind now was the woman in front of him, the most precious in all the world.
 
-Her blue hair settled quietly. Holding their beloved daughter in her arms, Rem smiled at Subaru.
+The blue hair streamed quietly, and Rem, holding their beloved daughter in her arms, smiled at Subaru.
 
-More than anything else, it was the smile of the person he loved most, and it stirred in Subaru a feeling of immeasurable tenderness.
+It was, beyond anything else, the smile of the most beloved existence there was, the one that called up in Subaru the feeling of love.
 
-“Right now, I am the happiest person in the world.”
+“Rem is, right now, in all the world—the happiest.”

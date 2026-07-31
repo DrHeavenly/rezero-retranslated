@@ -1,2339 +1,2153 @@
 # Azamuku IF — Deceiving From Zero in Another World
 
-It was a button done up in the wrong hole, and it could have happened.
+It was a misfastened button that might have been.
 
-One gear slipped out of true and the story bent enormously out of shape; the rails of fate changed where they ran with the greatest ease.
+One gear slipping out of true, and the story is twisted far out of shape; the rails of fate change their route without effort. When the flow that ought to have happened changes, the torrent of destiny tosses a man about like a leaf on the water.
 
-Let the current that ought to have flowed be altered, and the torrent of destiny tosses a person about like a leaf on water.
+And if, even so, unsubmitting to the last, he should still arrive at the same far shore, unchanged—
 
-And if, unsubmitting the whole way, a man should nevertheless arrive at the same far shore anyway—
-
-then it could only be because a wish too solid to be shaken had deceived his heaven-appointed lot, and deceived it utterly.
+Then it will surely be only because a wish that never once wavered has deceived heaven’s mandate through to the end.
 
 That lie, the one lie of a lifetime, is the meaning of the man’s life.
 
 ***
 
-“Haah… haah…!”
+“Haa, haa…!”
 
-Breath coming in bursts, running as hard as she was able to run, the girl pulled the small child along by the hand.
+Breath heaving, straining and straining, the girl ran with the small child’s hand in hers.
 
-Desperate, at full strength, and still too slow. One of the girl’s legs did not work properly, and this was unfamiliar ground. No—if it came to that, this was an unfamiliar world.
+Frantic, with everything she had, and still too slow. One of the girl’s legs did not work properly, and this was unfamiliar country. No—if it came to that, to the girl this was an unfamiliar world.
 
-Not one landmark she recognized, not one circumstance she understood, not one thing she knew about her own position.
+Not one thing about this place she had seen before, not one thing about her circumstances she understood, not one thing about her own standing she knew.
 
 And—
 
-“Uu! Uu, aa-uu!”
+“Uu—! Uu, ah-uu!”
 
-She did not even know the name of the small child whose hand she held, who kept making sounds that never became words.
+Of the small child pulled along by the hand beside her, going on and on in sounds that never became words, she did not even know the name.
 
-The girl caught herself.
+Her breath caught.
 
-She bit her lip hard, drove out the faintheartedness that had slipped into her mind, and faced front.
+She bit down hard on her lip, drove off the weakness that had slipped into the back of her mind, and faced forward. It was true that there was nothing at all she understood now. But there were things she did understand. That she must not let go of this child’s hand, and that she had to keep running.
 
-It was true that at present she understood nothing at all. But there were things she did understand. That she must not let go of this child’s hand. That she must keep running.
+In the middle of all that not-understanding, it was the impulse to flee that her instincts pressed on her. Fleeing, and only fleeing, was the means left to her now of declaring that she meant to resist.
 
-That was the will to flee that her instincts pressed on her in the middle of all the not-knowing. Running, and only running, was the means left to her of declaring that she had any will to resist at all.
+“That… person…”
 
-“That person…”
+Tasting the pain of her labouring lungs, the girl drew one figure in the chaos of her heart. A presence in the shape of a black-haired boy with an ugly set to his eyes, bringing with him a negative impulse and a strange rush of feeling—
 
-Tasting the pain of her failing lungs, the girl held one figure in the chaos of her mind. A boy with black hair and an unpleasant set to his eyes, a presence that brought her a negative impulse and a strange, tugging feeling—
+“Ah. An oni after all. Unusual.”
 
-“Ah. So it really is an *oni*. You don’t see that often.”
+A sharp, bitten-off sound escaped her.
 
-Something went through the girl like a wire pulled tight.
+The carefree voice had cut into her thoughts without warning, and the shock of it went through her; the girl whipped her head around.
 
-An easygoing voice had cut into her thinking. She whipped around.
+Reflected in the girl’s pale blue eyes was a one-eyed woman with an eyepatch, running alongside her—no, flying alongside her. A beautiful woman with much of her brown skin bared to the wind, and the beast ears particular to dogkin. At the appearance of a woman flying through the air with a long tree branch in one hand, the small child whose hand the girl held screamed as well.
 
-Reflected in her pale blue eyes was a woman running alongside her—no, flying alongside her, one eye covered by an eyepatch. Much of her brown skin was bare to the wind, and she had the beast ears particular to the dog-people. A beautiful woman. At the sight of her sailing along with a long tree branch in one hand, the child holding the girl’s hand shrieked as well.
-
-The instant she heard that shriek, the girl swung her free hand up to strike the woman away.
+The instant she heard that scream, the girl swung her free hand reflexively to strike the woman away.
 
 But—
 
-“…? It won’t land. That’s a shame.”
+“…? It will not reach. A shame.”
 
-The badly balanced swing was caught without the least effort, and she was pulled in instead.
+The one swing of her arm, thrown from a broken posture, was caught without the least trouble, and she was pulled in instead.
 
-Their faces came close enough that the tips of their noses nearly touched, and in the woman’s uncovered red eye the girl saw her own face reflected back.
+Their faces came so close that the tips of their noses nearly touched, and in the red eye the eyepatch did not cover, the girl saw her own face reflected. A face she had never seen before. It was not the world alone she did not know—the face was hers, and she did not know it either.
 
-A face she did not recognize. Not the world alone; the girl did not know herself, either.
+“I was told to come and catch you.”
 
-“I’ve been told to bring you in.”
+The air went out of her in a thin sound.
 
-Directly after she recognized her own face, a finger tapped the center of the girl’s chest, and she felt a thin shock run out of the fingertip and through her whole body.
-
-It took the strength out of her arms and legs with insulting ease, and folded her knees under her where she stood.
+The instant she recognized her own face, the woman’s finger came to rest against the centre of her chest with a light tap, and the girl felt a narrow shock run out of the fingertip and race through her body. With perfect ease it took the strength out of her arms and legs and folded her knees under her where she stood.
 
 “Uu!”
 
-“You too.”
+“That one too.”
 
-Beside the crumpling girl, the gallant little child had thrown itself at the woman.
+Beside the collapsing girl, the small child had thrown itself gallantly at the woman. But the woman caught that as easily as twisting a baby’s arm, and the child took the same shock to the forehead and went down flat and limp with an “Ah-uu?”
 
-The woman caught the child as easily as twisting a baby’s arm, delivered the same shock to its forehead, and with an “aa-uu?” it went limp and dropped flat.
+And so the flight of the girl and the small child came to an anticlimactic close.
 
-And so the girl and the child’s flight came to a very quick end.
+“You… are…”
 
-“You… who are…”
+“Don’t worry. Nothing bad will happen to… I don’t know. Sorry.”
 
-“Don’t worry, it isn’t going to go badly for you… I don’t know. Sorry.”
+Dragging herself toward the small child, whose eyes had rolled back, the girl forced the words out, and the woman apologized to her. But it was in no way said to make her feel better, and there was nothing in the apology that saved her.
 
-Dragging herself toward the child, whose eyes were rolling loose, the girl forced the words out, and the woman apologized. It was not consolation, and there was no comfort in being apologized to.
+Whether to take it as sincerity or as clumsiness, the girl could choose neither. Only that slowly, the same as the small child who had lost consciousness first, reality was going away from her.
 
-Whether to take it for sincerity or for clumsiness, the girl could choose neither.
+“We’re going, oni child.”
 
-Only, slowly, exactly as it had for the child who had lost consciousness first, reality drew away from her.
+“I… am…”
 
-“Let’s go, oni girl.”
+There was a sensation of her body being scooped up by the woman, but she could not resist. Alongside a consciousness whitening out by degrees, the girl’s lips trembled feebly.
 
-“I’m… I…”
-
-There was a sensation of her body being scooped up and carried, but she could not resist. As her mind went slowly white, the girl’s lips trembled weakly.
-
-*Oni.* Being called that produced nothing in her. But if not that, then what else was there to be called—
+Oni, she was called, and nothing in her answered to it. And yet, any other way of being called—
 
 “Rem.”
 
-It was the name spoken by the black-haired boy who had been wrapped in that horribly foul smell.
+It was a name spoken by a black-haired boy wrapped in a horribly foul stench.
 
-Some sort of trick of the mind, probably. That out of the whole of her empty, nothing-filled self, that one word should have sounded like something her ears already knew.
-
-***
-
-*This has gone badly.*
-
-Dread and alarm resonated through his mind like lightning, and Natsuki Subaru was driven on.
-
-Why, why, why: there was not one second to spare on standing still over questions like that.
-
-Sorting his thoughts on what had just happened; the arrival of the reunion he had longed for, and the sorrow of it not coming in the best of the forms he had wished for. He would bury that grief, think of the precious people he had been separated from, and steady himself to fight the absurd, unreasonable dead end he had been dropped into. That had been the plan.
-
-Except that—
-
-“Ka-ka-kakka! Youth is a terrifyin’ thing, ain’t it! Even I never saw recklessness the like of that before. Impressive, real impressive.”
-
-The cracked voice roaring with laughter had a hand of steel driven through his heart to keep it company.
-
-Watching his own heart drawn out of his chest by the spear-hand that had entered from his back, Subaru died instantly, in agony and shock.
+Probably it was some trick of the mind. That to a self that was empty, with nothing in it at all, that name of all the names there were should have sounded somehow familiar to the ear.
 
 ***
 
-“How does a human like you slip past the eyes of dragons, mind? I don’t know, and not knowing is the height of disrespect, mind.”
+*Things have gone bad.*
 
-The tantrum of a destructive thing wearing a lovely little shape came wrapped in a gale, in one swing of an arm.
+Dread and alarm ran through the back of his mind like lightning, resonating, and the sound of them drove Natsuki Subaru on. Why, why, why—there was not a scrap of time to stop his feet over questions like that.
 
-Without ever touching that slender arm directly, Subaru was carried off his feet by the storm it raised, slammed the length of his body into a castle wall, tasted every bone in him breaking, and died instantly.
+Sorting out his thoughts about what had happened just before; the arrival of the reunion he had waited for, and the grief that it had not come true in the best shape he had hoped for. He had meant to push that grief down, to think of the precious people he had been separated from, and so to steel himself against this unreasonable, absurd blind alley. That was what he had meant to do.
 
-***
+But—
 
-“You deceived them. My eyes. I don’t know how. I’m frightened.”
+“Ka-ka-kakka! Youth is a fearsome thing, ain’t it! Even this old man’s never seen this much recklessness unreason foolhardiness before, that he ain’t. Amazin’ amazin’.”
 
-The shifting stone statue of the beautiful garden gave voice to its fear and brought down an arm like a marble pillar.
+Attending the hoarse voice laughing its head off was a steel hand-blade run through his heart.
 
-Once, and a second time, he leapt clear. It was not the sort of thing that could go on. The third blow grazed his leg and he stopped being able to move; the fourth landed square, and Subaru, compressed to something like a tenth of his proper size, died instantly.
-
-***
-
-“Who goes there! Whose castle do you take this for, you fool!”
-
-Gallant, inflexible, entirely justified anger, and in it sharp thorns flashing like blades.
-
-Purple briars covered in those thorns caught up the whole of him and tore the flesh from him piece by piece, and while the blood ran out of him and the thorns writhed as though the briars had a will of their own and ate at the wounds, Subaru’s mind broke under pain past bearing, and he died.
+Pierced clean through from the back, watching his own heart drawn out of his chest in front of him, Subaru died instantly in the middle of the agony and the shock.
 
 ***
 
-“There he is! Don’t let him get away!”
+“How did a Human like you slip past the eyes of the dragons, mind? It makes no sense, mind, and that it makes no sense is the height of insolence, mind.”
+
+The tantrum of a destructive thing got up in a sweet, pretty shape came with a gale wrapped around the swing of an arm.
+
+Without the thin arm ever touching him directly, the storm it raised carried his body off and slammed all of him against the castle wall, and Subaru tasted the pain of every bone in him breaking, and died instantly.
+
+***
+
+“Deceived, my eyes. How, I do not understand. Frightening.”
+
+The shifting stone statue in the beautiful garden cried out its terror and brought down an arm like a marble pillar.
+
+Once, twice, he sprang back and dodged, but that was not a thing that could go on for long. The third blow grazed his leg and left him unable to move, the fourth struck him head-on, and Subaru was compressed to about a tenth of his proper size, and died instantly.
+
+***
+
+“—! Who goes there! Whose castle do you take this for, you fool!”
+
+Gallant, inflexible, righteous anger, and with it sharp thorns flashing like blades.
+
+Bound head to foot in purple briars covered in those thorns, every scrap of flesh that was flesh torn open, Subaru had his wounds eaten deeper by the blood leaving him and by thorns that writhed as though they had a will of their own, and with his consciousness broken by unbearable pain, he expired.
+
+***
+
+“There he is! Don’t let him get away!!”
 
 “Insolent wretch!”
 
-“You think you can run!”
+“You think you can run from us!”
 
-Honed fighting spirit, bearers of steel driving their quarry ahead of them, and Subaru cornered.
+He was run down by bearers of steel with a honed will to fight in them, men who drive the quarry before them.
 
-Surrounded on four sides with nowhere to go, and no ear given to anything he tried to say, he was run through the whole body by thrusting blades, took mortal wound upon mortal wound, and fell, and died.
+Surrounded on four sides with nowhere to go, with no ear lent to anything he said, he was pierced through by the blades thrust out at him, and taking every mortal wound that was a mortal wound, Subaru fell, and expired.
 
 ***
 
-“The very first—”
+“The whole thing, from the start—”
 
-Had he been wrong from the very first choice? Five *deaths* over, Subaru ground his teeth.
+Had the first choice been the wrong one? Five *deaths* repeated over, and Subaru ground his teeth.
 
-At the new starting point of Return by Death, Subaru was already alone. Being made alone here might have been the mistake at the root of everything.
+At the new starting point of Return by Death, Subaru was already alone. That he had ended up alone here might have been the mistake at the root of it all. Even at this very moment she might be going through the same thing he had, and the thought by itself shook him enough to crack his heart and very nearly shatter it.
 
-The thought that at this very moment she might be meeting the same end he had kept meeting cracked something in his chest and shook him hard enough to break it apart.
-
-What was it he needed?
+What was needed?
 
 What was the possibility he had to get hold of?
 
 Where was the checkpoint he had to reach?
 
-He was walking a rope far too thin and unreliable, and he had to get to the other side of it no matter what. What was it he had to reach in order to do that?
+Walking a rope far too thin and far too unreliable, having to arrive at the far bank whatever it took, what was it that Subaru needed to be able to reach?
 
-He said nothing.
+Nothing came back to him.
 
-The situation demanded that he draw attention to himself, and yet the moment he moved carelessly some champion Subaru had no hope of handling at his level of strength blocked him and took his life without ceremony.
+He was in a situation where he had to draw people’s eyes, and yet, if he moved carelessly, he was stopped by fighters that Subaru’s ability could do nothing whatever against, and his life was taken from him without ceremony. There were many enemies. And not one of them showed him any mercy. Those who felt not the slightest hesitation about killing a man were blocking Subaru’s road.
 
-There were a great many enemies. Not one of them showed mercy. Men and women with no hesitation whatsoever about killing were standing in Subaru’s road.
+To break that open, to get over it, a thin, small gap of possibility—
 
-To break that, to get over it, to find the narrow, small gap in the possibilities—
+He could not find it.
 
-Nothing came.
+Running over carefully tended lawn, Subaru went in a direction unlike any of the roads that had been closed to him so far, and found there a lavish detached palace. Showy and beautiful, and yet, set beside the castle where he had been trying one thing after another until moments ago, not showy at all: he could hope that the guard on it would be somewhat looser.
 
-He ran across neatly kept lawn, heading in a direction none of the roads that had closed on him had led, and found a magnificent detached palace there.
-
-It was showy and beautiful, and yet next to the castle Subaru had been trying and failing against until a moment ago it was not showy at all, which gave him grounds to hope the guard on it was a degree slacker.
-
-If he could get one piece of information out of it, that would be enough. With that intention, Subaru broke a window in a spot out of everyone’s sight, unlatched it, and tumbled into the palace.
+If he could get even one piece of information there, that would do. With that in mind, Subaru broke a window at a spot where there was nobody about, turned the catch, and tumbled inside the detached palace.
 
 The next instant—
 
 “Fool.”
 
-He had gone over the sill; his toes had barely found the floor.
+He was over the window frame, at the point where his toes were about to touch the floor or not. Directly after that heavy, severe voice reached him, Subaru’s legs were swept from the side, and he was slammed head first onto the floor without mercy.
 
-Directly after that heavy, severe voice, Subaru’s legs were swept out from under him sideways and his head was driven into the floor without mercy.
+“Ghogah—!”
 
-“Ngoah!”
-
-A cry of pain leaked out of him, and in the moment his vision flashed red, the worst of the imaginable outcomes crossed his mind.
-
-He had, after all, in the space of about ten minutes, repeated an ending in which a different opponent took his life by a different method every time.
-
-That he should have braced himself, inside the pain, for the same waste of effort here was hardly unreasonable.
+A groan of pain leaked out of him, and in the instant his vision flashed red, the worst imaginable thing crossed his mind. In the ten minutes or so up to this point, Subaru had repeated an ending in which his life was taken by an entirely different opponent in an entirely different way, every single time. It was no wonder that, in the middle of the pain, he braced himself for it coming to the same nothing here as well.
 
 But—
 
-“You. How did you slip the guard and force your way in this far?”
+“You. How did you slip past the guard and get all the way in here?”
 
-The shock of the *death* he had expected did not come down on him. What came instead was a question.
+The shock of the *death* he had expected did not come down on him; what came instead was a question. Grimacing at the pain, Subaru, sprawled flat on the floor, looked at the one throwing that question at him—the one who had met and struck down the Subaru who had crept into the detached palace.
 
-Grimacing at the pain, spread flat on the floor where he had rolled, Subaru looked up at the one throwing that question at him, the one who had met and struck down the intruder in the palace.
+He gave no answer.
 
-Standing there was a man of terrible, keen-edged beauty, black-haired and black-eyed, his features arranged with a frightening precision. He wore crimson whose quality was obvious at a glance, and he was looking down at Subaru with the sharp, unrelaxing gaze of a bird of prey.
+Standing there was a handsome man, black of hair and black of eye, his features arranged into an impression of frightening keenness. The figure, wearing crimson clothing whose quality was evident at a glance, looked down at Subaru with a gaze as sharp as a bird of prey’s, and with no opening in it.
 
-That gaze took Subaru’s attention and pinned him where he lay. But it was not only the beautiful man’s gaze that had stopped Subaru from moving.
+That glare took his attention and Subaru stopped moving, as though pinned where he lay. But it was not the handsome man’s gaze alone that had sealed his movement.
 
-“Did my question not reach you? To return not one answer is impertinence.”
+“Did my question not reach you? To return not one word in answer is disrespect, is it not.”
 
-In a solemn voice and solemn phrasing, the beautiful man set about deciding Subaru’s fate without warmth.
+In solemn voice and solemn wording, the handsome man was preparing to settle Subaru’s fate coldly. But Subaru’s attention was held less by that cruel fact than by the strangeness in front of him—beside the handsome man looking down at him, in the standing mirror set there, something past all understanding.
 
-And yet what held Subaru’s attention was not that cruel fact but the strangeness in front of him. Beside the man looking down at him stood a full-length mirror, and what was inside the mirror was impossible.
+In the mirror, the figure of the black-haired handsome man reflected there was different. What was reflected was a man taller than the black-haired handsome man beside him, with white hair, white clothes, and a white mask.
 
-Reflected in the glass, the black-haired man’s figure was wrong. What stood in the mirror was a taller man than the black-haired one: white hair, white clothes, a white face.
+At Subaru drawing his breath in at the strangeness of it, the handsome man in reality closed one eye and clicked his toe against the floor. And then, like a final ultimatum, he put his question once more.
 
-As Subaru caught his breath at the strangeness of it, the man in the real world closed one eye and tapped the floor with his toe.
+“There is no third time. Mind yourself, and answer my question.”
 
-Then, like a final ultimatum, he put the question once more.
+At that repetition Subaru blinked, and his attention was dragged back to reality. By then the white man in the standing mirror, visible only a moment ago, was nowhere to be seen; there was only the handsome man, fixing him with a frightfully oppressive air.
 
-“There will not be a third time. Mind yourself, and answer me.”
-
-The repetition made Subaru blink, and dragged his mind back into the room.
-
-By then the white man in the mirror was nowhere at all, and there was only the beautiful man fixing him with a terribly overbearing stare.
-
-Facing that, Subaru caught his breath, and then he said it.
+Faced with that, Subaru drew a breath, and then he spoke.
 
 “My name is Natsuki Subaru.”
 
-It was an unsuitable answer to any of the questions the man had asked.
+It was an answer unsuited to any of the questions the handsome man had asked. Even Subaru himself, thinking back on it afterwards, could not produce a sound reason why he had given his name here, and given it without falsifying it. Only that it had been a fit, a reflex, an intuitive answer produced by a head made a mess of by unreasonable, absurd *deaths* piled one on another in so short a span.
 
-Subaru himself, thinking back on it afterward, could never come up with a decent reason for why he had given his own name there, and given it without falsifying it.
+Hearing that answer of Subaru’s, which might well have rubbed the man’s nerves the wrong way, the handsome man—
 
-Only that it must have been a fit, a reflex, the intuitive answer produced by a head turned to slurry by repeating a short, unreasonable, absurd series of *deaths*.
+“The Lolimancer, of Lugunica?”
 
-Hearing an answer of the kind that ought to have grated on the man’s nerves, the beautiful man—
+—drew his well-shaped brows together and murmured it, an ill-suited confusion showing on a face that was one solid mass of arrogance, as though every event in this world were laid out on his palm.
 
-“The Lolimancer. Of Lugunica?”
+That, precisely, was the first misfastened button.
 
-—drew his well-shaped brows together and, on a face that was one solid mass of arrogance, the face of someone who kept every event in the world in the palm of his hand, wore an ill-fitting shade of bafflement as he said it.
+Natsuki Subaru, thrown into the Sacred Vollachia Empire in a form nobody had foreseen, and Vincent Vollachia, the summit of the land of sword wolves—it was the meeting of two who had entwined destinies never meant to cross, two who deceive fate alike.
 
-That was the first button done up in the wrong hole.
-
-Natsuki Subaru, thrown into the Sacred Vollachia Empire in a form no one had foreseen, and Vincent Vollachia, the summit of the nation of sword wolves: it was the meeting of two whose karma should never have crossed, two deceivers of fate.
 ***
 
 “Brought them.”
 
-The one who said it, walking into the palace study without the least hesitation, was a girl carrying an outrageous overload of attributes: brown skin, an alarming amount of it bare, dog ears, and an eyepatch over her left eye.
+The one who said so and walked boldly into the study of the detached palace was a girl of brown skin, with an abnormal amount of it showing, an eyepatch over her left eye and dog ears above—a girl overloaded with attributes.
 
-Subaru was startled by her appearance, but then he saw Rem slung over her narrow shoulder and one surplus person tucked under her arm, and he ran to her shouting, “Rem!”
+Subaru was startled by her appearance, but when he saw Rem carried on one thin shoulder and one unnecessary extra tucked under her arm, he hurried over with a cry of “Rem!”
 
-“Are you hurt anywhe—opossummm—”
+“Are you hurt anywhere… ohpossum!”
 
-“It startles people. Don’t do it all at once.”
+“It startles me. Nothing sudden.”
 
-The moment he tried to check her over, a bare toe was screwed into his unprotected solar plexus, and Subaru went down writhing.
+The moment he tried to check that she was unharmed, a toe was screwed into his defenceless solar plexus, and Subaru writhed. The eyepatched girl had done nothing more than casually raise a bare foot, but it was not leg strength; it was technique, gouging the vital point exactly—no, it was a vicious natural footwork with no such calculation in it at all.
 
-The eyepatched girl had done nothing but casually raise a foot, and it was not the strength of the leg but the precision of the technique that gouged the vital point—no, there had been no calculation in it at all. It was a filthy natural talent for kicking.
+Still, with his insides gouged out by the shock, Subaru tottered over to Rem on the girl’s shoulder, checked the color in her cheeks and her breathing, and let out a breath of relief.
 
-Even with his insides scooped out by the impact, Subaru staggered over to Rem where she hung on the girl’s shoulder, checked the color in her cheeks and her breathing, and let out a long breath of relief.
+“…She doesn’t seem to be hurt at all. She’ll wake up properly, won’t she?”
 
-“…Nothing wrong with her, by the look of it. She’s going to wake up properly, right?”
+“Only put her to sleep. She wakes soon. This one too.”
 
-“I only put her to sleep. She’ll wake soon. This one too.”
+“That one doesn’t matter. If anything, that one can stay asleep forever for all I care.”
 
-“That one doesn’t matter. If anything, that one can sleep forever, as far as I’m concerned.”
+“…Relationship. Complicated?”
 
-“…Complicated? Your relationship.”
+“Not really. Rem matters, that one doesn’t. That’s all,” said Subaru, turning a hard look on the blonde girl tucked under the other arm, opposite Rem.
 
-“Not really. Rem matters. That one doesn’t. That’s all.”
-
-Subaru turned a hard look on the blonde girl tucked under the eyepatched girl’s other arm.
-
-At the flatness of it the girl’s single red eye went round, and her mouth bent. Apparently Subaru’s answer had not been to her taste, and he was sorry about that, but it was the truth.
-
-He could not dress it up. Unlike Rem—brave, harmless, hardworking, kind—the other one was a great criminal who had piled up sins there was no forgiving.
+At that flat declaration the girl’s single red eye went round, and her lips bent. Subaru’s answer seemed not to have been to her liking, but it was how he honestly felt, so he was sorry. There was no smoothing it over, either. Unlike Rem, who was brave and harmless and hard-working and kind, that girl was a great criminal who had piled up too many unforgivable sins.
 
 “Louis Arneb.”
 
-The name Subaru muttered belonged to the girl who was the Sin Archbishop of Gluttony.
+What Subaru muttered under his breath was the girl’s name—the name of the Sin Archbishop of Gluttony.
 
-She seemed to be asleep now, but she was one of the enemies who had tormented him half to death in the battle at the Pleiades Watchtower and let him taste hell. How a thing that should have had no body of her own had come to be manifest here in real flesh was a mystery, but there could hardly be anything decent behind it.
+She seemed to be asleep for now, but she was one of the enemies who had tormented Subaru through the battle at the Pleiades Watchtower and given him a taste of hell. Why a being who ought to have had no substance had manifested here with a real body was a mystery, but there was no chance it was anything but a wicked scheme.
 
-Either way—
+In any case—
 
-“Thank you for not hurting Rem. You’re—”
+“Thank you for not hurting Rem. And you’re…”
 
 “Arakiya.”
 
-“Thank you, Arakiya-chan! I owe you one!”
+“Thank you, Arakiya-chan! I’m in your debt!”
 
-Subaru bowed deeply and told the girl, Arakiya, that he was grateful.
+Bowing deeply, Subaru told the girl—Arakiya—how grateful he was. She could hardly have taken a liking to him after the business with Louis a moment ago, but from Subaru’s side he felt a strong gratitude and obligation toward Arakiya.
 
-She would not have taken to him, after the way he had just talked about Louis, but Subaru felt a strong debt and a strong gratitude toward Arakiya all the same.
+And the one who had ordered Arakiya to do it was—
 
-And the one who had ordered her to do it—
-
-“You saved us. Er…”
+“You were a great help. Um…”
 
 “Vincent Vollachia.”
 
-Subaru said nothing.
+The name meant nothing to him yet.
 
-“Vincent Vollachia, seventy-seventh Emperor of the Sacred Vollachia Empire.”
+“The Sacred Vollachia Empire, seventy-seventh Emperor, Vincent Vollachia.”
 
-The one who gave Subaru his name a second time was the black-haired beauty seated behind an ebony desk.
-
-The man who had met the intruder in the palace and come within a step of cutting him down for insolence; and, if what he had just said was true, the supreme power in the Empire.
+The one who named himself to Subaru a second time was the black-haired handsome man, seated on the far side of an ebony desk. The person who had met and struck down the Subaru who crept into the detached palace, and had come within a step of cutting him down for insolence; and if what he had just declared was fact, the highest authority in the Empire.
 
 “Arakiya-chan?”
 
-“It’s true. …A little bit of a lie?”
+“True. …A little false?”
 
-“A little bit of a lie?”
+“A little false?”
 
-“Arakiya. Do not run your mouth. If you genuinely intend to take back the thing you want, contrive not to spoil my temper.”
+“Arakiya, do not wag your tongue needlessly. —If you desire to take back what you truly want, then conduct yourself so as not to spoil my humour.”
 
 “…Mm.”
 
-Arakiya, answering the look Subaru had shot her, took the reproof from the beautiful man, from Vincent, and nodded with a faintly dissatisfied face.
+Arakiya, answering the confirmation Subaru had asked her for, was reproved in this way by the handsome man—by Vincent—and nodded with a faintly dissatisfied look on her face.
 
-She went on to set Rem and Louis down on the sofa meant for guests and lay them out. Subaru would have liked the two sleepers as far apart as possible, but the atmosphere did not permit the argument and neither did his position, so he balled his fists and swallowed it.
+Then she lowered Rem and Louis onto the couch kept for receiving guests and laid them down. Subaru would have liked the two sleepers as far apart as possible, but neither the air in the room nor his own position allowed him to say so, and he endured it by tightening his fists.
 
-This was, after all, the Sacred Vollachia Empire.
+This was, after all, the Sacred Vollachia Empire. The culture and common sense of another world that Subaru had spent a year learning grew from different soil here; this was the imperial capital of the country next to the Kingdom of Lugunica, where a personage of the most exalted standing resided.
 
-The culture and common sense of another world Subaru had spent a year learning were grown in a different soil here; this was the imperial capital of Lugunica’s neighbor, and a personage of the very highest station was sitting in it.
+“Well? Lolimancer. Explain yourself to me once more.”
 
-“Well? Lolimancer. Explain yourself once more.”
+“…Instead of that one, would you go with Natsuki Subaru? As you can see, there’s no lovely charmy pretty girl at my side just now to make the title fit.”
 
-“…Could you go with Natsuki Subaru instead of the other one? As you can see, I’m currently short of the lovely, charming, pretty girl the title calls for.”
+“What about this one?”
 
-“This one?”
+“A girl who is not lovely, not charmy, and not pretty.”
 
-“That’s a girl who is not lovely and not charming and not pretty.”
-
-Subaru answered Arakiya flatly as she pointed at Louis. Then he turned back to Vincent, and the Emperor closed one black eye.
+Subaru answered flatly as Arakiya pointed at Louis and asked. Then he turned his eyes to Vincent again, and the Emperor closed one black eye.
 
 “Speak, Natsuki Subaru.”
 
-“…However many times you ask, it doesn’t change much. We were in the Sage’s tower, out at the eastern edge of Lugunica. A lot happened in the tower, but skip that—at the end, part of the Witch of Envy came spilling out of a shrine near the Great Waterfall and swallowed us. Then I came to and I’d been dropped inside this castle’s grounds.”
+“…However many times you ask, it doesn’t change much. We were in the Sage’s tower at the eastern edge of Lugunica. A lot of things happened in the tower, but I’ll skip those… at the end, part of the Witch of Envy overflowed out of the shrine near the Great Waterfall and swallowed us. And then when I came to, we’d been thrown onto the grounds of this castle…”
 
-“…Sounds like a lie. Is it a lie?”
+“…Sounds like a lie. Lie?”
 
-“I think it’s incredibly suspicious myself while I’m saying it, but look at it the other way—there’s no reason I’d say something that’s nothing but lies, so please believe me…!”
+“Even saying it myself I think it sounds massively suspicious, but the other way round, there’s no reason for me to say something that’s nothing but lies, is there—so believe me…!”
 
-He had set out nothing but facts, and Arakiya doubted him for it, quite reasonably.
+He had lined up the facts, and had ended up honestly doubted by Arakiya for it.
 
-But if anyone wanted an explanation of the circumstances, it was Subaru, the person they were happening to. The fight with the Gluttonys at the Pleiades Watchtower had ended; he had lost the one he had least wanted to lose, under the name of a Trial; and his raw, snagged heart had just begun to show signs of settling when this happened.
+The one who wanted the situation explained to him, though, was rather Subaru, the person it was happening to. The fight with the Gluttonies at the Pleiades Watchtower had ended, he had lost someone he had not wanted to lose under the name of the Examination, and his raw, frayed heart had just begun to show signs of settling when this happened.
 
-“Emilia-tan and Beako and the rest of them must be worried out of their minds by now… like I’d suddenly turn up in the Empire, and in the grounds of the imperial castle on top of it.”
+“Emilia-tan and Beako and the rest are probably worried sick by now… never mind that I’m in the Empire before I even noticed, and on the grounds of the castle in the imperial capital at that.”
 
-“That the quality of the excuse falls so far short of the quality of the infiltration makes ‘spy’ the leading theory at present. If there is anything of merit in you, it is that you named yourself Natsuki Subaru.”
+“Set against the skill of the infiltration, the poor grade of the excuses makes a spy the strongest reading at present. If there is anything to commend, it is that you named yourself Natsuki Subaru, is it not.”
 
-“…It isn’t a lie, it’s true, but was that really such a big deal?”
+“…It’s the truth and not a lie, but was that so meaningful?”
 
-“That the Lolimancer is the first knight of a candidate in the Royal Selection is known even in the Empire. The Witch Cult and the Three Great Mabeasts are not somebody else’s problem to Vollachia either.”
+“That the Lolimancer is the First Knight of a candidate in the Royal Selection is a story known in the Empire as well. The Witch Cult and the threat of the Three Great Witchbeasts are not matters on the far bank for Vollachia either.”
 
 “I see…”
 
-“A non-aggression accord stands between the Empire and the Kingdom. I could insist that your presence alone constitutes the Kingdom’s breach of it—”
+“Between the Empire and the Kingdom there is a non-aggression pact. On the strength of your presence alone, I could insist that your side has broken it…”
 
-“No, that—please, spare me that.”
+“No, that—please, I’d like you to spare me that.”
 
-Two nations sliding into a state of war because Subaru had carelessly given his name was not something he could stomach. This whole thing was a genuinely unfortunate misstep, an accident nobody had planned.
+Two nations plunging into a state of war because Subaru had carelessly given his name was more than he could stand. And in the first place, this whole thing was a genuinely unlucky misunderstanding, an accident nobody had expected. He had no means of explaining that, and no recourse except to insist desperately that a fact which sounded like a lie was true, which was pathetic of him—
 
-He had no means of explaining that, and nothing to fall back on except desperately insisting that a fact which sounded like a lie was true, which was pathetic—
+“Ohh my my, is that not threatening him a little too much, Your Excellency? Myself, I cannot think there is room just now for picking a quarrel with the Kingdom.”
 
-“Ohh my, my, isn’t that laying it on a bit thick, Your Excellency? Myself, I can’t see we’ve the leisure just now for a quarrel with the Kingdom.”
+“—! Wh-who’s there!?”
 
-“Wh-who’s there?!”
+At the sudden voice of a third party Subaru’s shoulders jumped and he turned. The door of the study stood open by a crack, and through the gap he met the eyes of a suspicious person peering in.
 
-Subaru’s shoulders jumped at the sudden third voice and he spun around. The study door had come open a crack, and his eyes met those of a suspicious character peering through the gap.
+The suspicious person waved a hand at him and, with the smile of a man who had given up pretending otherwise, pushed the door open. Then he came tramping boldly into the study.
 
-The suspicious character waved a hand at Subaru, gave up on hiding, smiled, and opened the door. Then he came tramping into the study as though he owned it.
+“In obedience to heaven’s mandate, I have presumed to come, Your Excellency.”
 
-“In obedience to heaven’s decree, I have presumed to attend, Your Excellency.”
+“I have no memory of summoning you.”
 
-“I do not recall summoning you.”
+“But I did tell you, did I nooot. In obedience to heaven’s mandate. Myself, I so seldom have the turn come round to me, so on the rare occasion I do get one, I have to be allowed to conduct myself properly as the Stargazer.”
 
-“Didn’t I say? In obedience to heaven’s decree. Myself, the plate comes round to me so rarely that when the occasion does come I have to let myself behave properly as a Stargazer.”
+The one answering Vincent, the Emperor, with a loose smile on his face was a mild-featured, pleasant sort of man with long gray hair. He had an air about him unlike the soldiers Subaru had seen inside the castle and unlike any of the transcendents he had run into; so far as Subaru could see, he did not look like a man who could fight.
 
-The one meeting the Emperor Vincent’s eye with a loose, easy smile was a soft-featured, pleasant sort of man with long grey hair.
+“Um, this person is…”
 
-His atmosphere was unlike the soldiers Subaru had seen in the castle and unlike any of the several transcendent beings he had run into; as far as Subaru could tell, this was not a man who fought.
+“Dislike.”
 
-“Er, and this person is…”
+“Not likes and dislikes—I want to know where he stands.”
 
-“Don’t like him.”
+“Ah, sorry, sorry. Myself, I am not quick on the uptake at times like these. I am the man they allow to do the Stargazing here in the Crystal Palace, Ubilluk by name. Do keep me in mind, Kingdom’s Stargazer-san.”
 
-“Not asking about like and dislike. I want to know his position.”
+“The Kingdom’s… Stargazer?”
 
-“Ah, sorry, sorry. Myself, I’ve no head for the courtesies at moments like this. I’m one Ubilluk, permitted to do a little Stargazing in this Crystal Palace. Pleased to make your acquaintance, Stargazer of the Kingdom.”
+Called that by the pleasant man—by the man who had named himself Ubilluk—with the loose smile still on his face, Subaru cocked his head at a ring he could not place. But before Subaru could establish what it meant,
 
-“Stargazer… of the Kingdom?”
+“Natsuki Subaru is a Stargazer? Is that certain?”
 
-Called that by the soft-featured man, by Ubilluk, whose smile had not slipped an inch—Subaru tilted his head at a phrase that meant nothing to him.
+“Asked whether it is certain, well—the Kingdom is outside my remit, so I have no way of confirming it… but on that point, myself, I have my eye on the notion that Your Excellency had arrived at a near enough inference of his own.”
 
-But before he could ask what it meant—
+“A puppet of the stars such as you can measure my intentions?”
 
-“Natsuki Subaru, a Stargazer? Are you certain?”
+“Nooo no no, I would not hope so high as to measure the thoughts of His Excellency Emperor Vincent Vollachia. …Only, a word in his favour.”
 
-“If you ask me whether I’m certain, well, the Kingdom isn’t my patch and I’ve no way to check. But on that point myself, I’d wager Your Excellency had already reasoned his way somewhere close.”
+A beat of silence. “Say it, then.”
 
-“You are a puppet on the stars’ strings. You imagine you can take the measure of my thinking?”
+“I have read the stars. —He will beee of use to Your Excellency.”
 
-“Nooo, no, no. Take the measure of the thoughts of His Excellency Emperor Vincent Vollachia—myself, I don’t aim that high. …Only, a word in your ear.”
+Jerking his chin, Ubilluk delivered that assessment of Subaru lightly. Receiving it, Subaru pointed at himself and said “Me?” before he could stop himself. Honestly, along with being treated as a Stargazer whose particulars were unknown to him, he had thought the talk—talk about Subaru—was being carried on over Subaru’s head.
 
-“Say it.”
+“Considering relations with the Kingdom, what is meant to cut off trouble at your back could well breed a grudge that never goes away. In that case, myself, I would say the clever thing is to add him to your hand. And there is a conveniently sized hostage right here, is there nooot. It is quick work for both sides, is it not?”
 
-“I have read the stars. He’ll be of use to you, Your Excellency.”
+“A conveniently sized hostage… don’t tell me you mean Rem? Like hell!”
 
-Jerking his chin, Ubilluk delivered that appraisal of Subaru in the lightest of tones. Subaru, hearing it, pointed at himself and said, “Me?” before he could stop it.
+“Ha-haa-ha, what an honest man you are. If you had insisted here that the young lady with you had no value as a hostage, the talk might have gone a little differently.”
 
-Frankly, between that and being treated as a Stargazer of no defined description, he had thought this was a conversation about him being conducted over the top of his head.
+“Guh, nn…”
 
-“Considering the relations with the Kingdom, cutting away a worry behind you risks making a grudge you can’t cut away at all. Better then to add him to your hand—myself, I’d call that the clever course. And there’s a conveniently sized hostage lying right there, isn’t there. Saves us all a great deal of talk, doesn’t it?”
+“Oor would you like to rephrase it now? That the young lady with you is a being of no value to Natsuki Subaru-san…”
 
-“Conveniently sized hostage—hang on, are you talking about Rem? Don’t you—!”
+“Huh? Rem is precious enough that I wouldn’t grudge my own life for her, thanks?”
 
-“Ha-haa, an honest man. If you’d stood there insisting the young lady you came with had no value as a hostage, the conversation might have gone a little differently.”
+Having answered exactly as invited, and watching Ubilluk’s smile deepen, Subaru put a hand to his forehead: he had fallen completely into the man’s trap. Even so, he could not say here that Rem was worthless to him, not even as a lie.
 
-“Gh, ngh…!”
+“I’m not Otto. I couldn’t say something I don’t mean to save my life.”
 
-“Ooor would you like to try rephrasing it now? That the young lady you came with is a thing of no value to Natsuki Subaru-san—”
+“I really cannot accept having a bit of bargaining in an emergency talked about as though it were bad character!”
 
-“What? Rem is precious enough that I wouldn’t count my own life too high a price for her, actually?”
-
-He walked straight into it, and watching Ubilluk’s smile deepen, Subaru put a hand to his forehead in the knowledge that he was completely inside the man’s technique.
-
-Even so, he could not say Rem was worthless to him. Not as a lie, not for anything.
-
-“I’m not Otto. I can’t say something I don’t mean like that.”
-
-In the corner of Subaru’s mind, Imaginary Otto shouted at the top of his voice: “I really can’t accept having my crisis-time bargaining talked about as though it were a defect of character!”
-
-Subaru sighed and waved him away, and looked over at Vincent.
-
-Vincent had a finger against his narrow chin and appeared to be weighing Ubilluk’s proposal. Though from the look on his face it was easy enough to tell that the answer had already come.
+In a corner of the head of the sighing Subaru, an imaginary Otto was shouting at the top of his voice. Waving him away with one hand, Subaru looked over at Vincent. Vincent had a finger against his narrow chin and appeared to be weighing Ubilluk’s proposal. Though from his expression, it was easy to guess that the answer had already come out.
 
 And sure enough—
 
-“Natsuki Subaru. The position you are in is not a bright one. Whatever the truth of that low-grade account of your circumstances, it is a fact that you have set foot in my country. And that you have done so in the middle of a national crisis without precedent, with the Empire about to enter a state of war.”
+“Natsuki Subaru. The situation you are placed in is by no means bright. Whatever the truth of that poor-grade account of your circumstances, it is a fact that you have set foot in my country. And that at a time of unmatched national crisis, with the Empire about to come under a state of war.”
 
-“State of war… you mean there’s going to be a war?! With who—with where?!”
+“A state of war… that means it’s going to be a war!? With who… with where!?”
 
 “Here.”
 
-Vincent did not rebuke Subaru for panicking his honorifics away; he tapped the floor with his toe. For a moment Subaru failed to connect that to his own question, and blinked.
+Vincent did not reproach the flustered Subaru for dropping his polite speech; he struck the floor with his toe. For a moment it did not connect to the answer to his own question, and Subaru blinked. But the sense of it reached his understanding at once.
 
-Then the sense of it arrived.
+“Here… don’t tell me, an internal conflict, in the Empire?”
 
-“Here means—don’t tell me. A civil war? In the Empire?”
+“Just so. Over the throne of this Empire, the Emperor and the traitors are to fight one another.”
 
-“Yes. The Emperor and the traitors will contend with one another over this Empire’s throne.”
+The silence ran on past the answer.
 
-Subaru lost his voice entirely.
+Having war, and civil war at that, confirmed as fact, Subaru was struck dumb in spite of himself. To that wordless Subaru, Vincent held out a hand and spoke. With the glare and the face of a bird of prey, an absolute predator, the Emperor of Vollachia spoke.
 
-He was given the fact of a war, a civil war at that, confirmed to his face. Vincent extended a hand to the speechless Subaru and spoke.
+“Whatever the circumstances, if you wish to survive, you will keep me company, Natsuki Subaru. —So that the Empire as it ought to be may be left in the hand of Vincent Vollachia and no other.”
 
-With the eyes and the face of a bird of prey, of an absolute superior, the Emperor of Vollachia spoke.
+*Things have seriously gone bad.*
 
-“Whatever the road that brought you, if you wish to survive you will keep me company, Natsuki Subaru. So that the Empire as it ought to be is left in the hand of Vincent Vollachia, and no other.”
+Not a sound came out of him.
 
-*This has really gone badly.*
+At Vincent Vollachia’s declaration, Subaru was detonating inside his chest the largest anger at the absurdity of fate that he had felt since being summoned to another world.
 
-Subaru said nothing.
+He had run into unreasonable situations many times before now. The hardships at the Pleiades Watchtower just before this could be called a beating at the hands of the greatest number of unreasonable things yet. Even so, those had had continuity. It could be said that there had been a road, a gradual worsening, leading up to being driven into an absurd situation.
 
-At Vincent Vollachia’s declaration, the greatest rage at the absurdity of fate that he had felt since being summoned to another world was detonating inside his chest.
+And yet this time there was none of that.
 
-He had run into plenty of unreasonable situations before this. The ordeal at the Pleiades Watchtower just now could fairly be described as being beaten senseless by the largest number of unreasonable things at once.
+Subaru coming to the Vollachia Empire had been sheer absurdity with no warning of any kind. It would not have been strange if it had not been Vollachia’s imperial capital but somewhere far more remote, or if he had been thrown to the Kararagi City-States or the Holy Kingdom of Gusteko—and yet, of all places, here.
 
-Even so, those had had continuity to them. There had been a line of reasoning, a gradual worsening, that led into the absurd position.
-
-This one had none of that.
-
-Subaru’s arrival in the Vollachia Empire was pure, unheralded absurdity. There would have been nothing strange about it dropping him somewhere in the provinces rather than the imperial capital of Vollachia, or into Kararagi, or into the Holy Kingdom of Gusteko—and instead it had chosen this.
-
-If that was not to be called absurd, then what—
+If this was not to be called absurd, what was—
 
 “Ah.”
 
-“Nn…”
+“Uh, nn…”
 
-Arakiya noticed something and made a sound, and then Rem stirred on the sofa.
+Arakiya noticed something and made a sound, and then Rem stirred on the couch.
 
-Understanding that as the sign of her waking, Subaru whipped around to her as though flicked. He knelt at the sofa beside her and waited for the lashed eyelids to open slowly. When he saw himself vaguely reflected in the pale blue eyes—
+Realizing that this was a sign of waking, Subaru turned to Rem as though flicked around. He knelt at her side by the couch and waited for the lash-fringed eyelids to open slowly. Pale blue eyes, and in them, faintly, he could make out himself reflected.
 
-“Rem! Thank god, are you all right? Does anything hurt? Are you injured, is anything wrong? If anything at all feels off, we’ll get it—”
+“Rem! Thank god, are you all right? Does anything hurt? Any injuries, anywhere you feel bad? If there’s anything wrong anywhere, right away we’ll…”
 
-“Why are *you* here?!”
+“—! Why are you here!”
 
-“Gwoah!”
+“Gwoargh!”
 
-His concern for her condition lasted an instant before the woken Rem shoved him away on reflex. Subaru was launched by a blow with no restraint in it at all, and Ubilluk was on the trajectory.
+His worrying over her condition lasted no time at all: the moment she woke, Rem shoved Subaru away. He was blown back by force that held nothing in reserve, and Ubilluk was in his flight path.
 
-“Ohh dear?” Ubilluk said, eyes going round as he was taken out by the incoming Subaru, and the two of them rolled entangled to the far corner of the room.
+“Ohh dear-me?” Ubilluk’s eyes went round as he was caught up in the incoming Subaru, and the two of them went rolling, tangled together, to the far end of the room.
 
-Ignoring them, Rem sat up on the sofa and looked around her.
+Leaving Subaru and the rest of it aside, Rem sat up on the couch and looked around her.
 
-“Wh-where is she—wait, you! From before!”
+“Wh-where is that child… wait, you! You’re the one from before!”
 
 “…Your Excellency?”
 
-“This is the Emperor’s palace. I will not have it be noisy.”
+“…This is the detached palace of the Emperor. The clamor is more than I can stand.”
 
-Rem’s guard went up sharply at the sight of Arakiya. Under Rem’s stare Arakiya turned sleepy eyes toward Vincent, and the Emperor sighed the words out quietly.
+Confronted with the sight of Arakiya, Rem’s guard went up. Under Rem’s stare, Arakiya turned her sleepy eyes on Vincent, and the Emperor sighed that out quietly.
 
-The Emperor was right that the situation was badly short on tension—
+The Emperor was right that the situation was somehow lacking in tension, but—
 
 “Uu?”
 
-—but Louis, waking late and rubbing her eyes and tipping her head as though puzzled, was easily the least tense thing in the room.
+Louis, waking late, rubbing her eyes and tilting her head as though she found it all strange, was the sight most lacking in tension of all.
 
 ***
 
-Unlawful entry into the palace of His Excellency Emperor Vincent Vollachia, in the Crystal Palace at the northern end of Lupugana, imperial capital of the Sacred Vollachia Empire.
+Unlawful entry into the detached palace where His Excellency Emperor Vincent Vollachia resided, inside the Crystal Palace that stood at the northern edge of Lupugana, imperial capital of the Sacred Vollachia Empire.
 
-That, worth about seven executions without any question, was the charge Subaru and Rem had committed.
+That, a thing worth being executed for about seven times over, was the charge Subaru and Rem stood guilty of.
 
-Measured against imperial law they were convicted criminals, and what spared them execution was of course not some elegant piece of mercy from a compassionate and warm-hearted Emperor.
+Set against imperial law they were criminals and that was that, and the reason they had not been executed was the elegant clemency of a merciful, deeply compassionate Emperor—which of course it was not.
 
-“For this servant’s part, I would prefer that a piece of manpower as awkward to handle as yourself be confined until the matters of highest priority are settled, so as to remove the option of putting you on the agenda at all.”
+“As far as this servant is concerned, personnel as awkward to handle as you ought to be kept under house arrest until the problems that come first are settled, so that the very option of putting you on the agenda is removed.”
 
-“You call me a nuisance really clearly, don’t you.”
+“You call a guy a nuisance about as bluntly as it can be done, huh.”
 
-“Are you not aware of it yourself? That in this situation, to give the name of a knight involved in Lugunica’s Royal Selection—whether or not it is true—invites calamities nobody needs.”
+“Have you not some awareness of it yourself? That under these circumstances, to give the name of a knight involved in Lugunica’s Royal Selection, true or false, invites needless calamity.”
 
-“…Unfortunately I’m famous enough back in the Kingdom that people wave at me in the street.”
+“…Unhappily, back in the Kingdom I’m well enough known that people wave at me in the street.”
 
-He said it, but Subaru was not entirely without regret about how carelessly he had given his name. Only, if he had done anything in that room other than say Natsuki Subaru, there was a real chance Vincent would have cut him down without discussion.
+He said it, and even so, Subaru was not entirely without regret that giving his name so freely had been careless. Only, if he had done anything at all in that room other than produce the name Natsuki Subaru, there was every chance Vincent would have finished him where he stood, no discussion offered.
 
-Given that the man had at least been willing to listen, facing Vincent had to have been the correct answer.
+Since the man had at least shown himself willing to listen, facing Vincent had to have been the right answer.
 
-“Everybody else came straight for my life, so…”
+“The others came for my life with no discussion at all…”
 
-“If anything, I am impressed that your head remains so well attached to your body. …Though the fact that you went straight to the palace where His Excellency was does its part in sustaining this servant’s suspicions.”
+“If anything, this servant is impressed that your head is still so well joined to your body. …That you went straight for the detached palace where His Excellency resides also does its part in feeding this servant’s doubts.”
 
-On that point, the answer was that every other route had led directly to a bad ending and he had eliminated them one by one, and it was perfectly obvious that this narrow-eyed old man was not going to be satisfied by that explanation.
+On that point the truth was simple elimination—every other route led straight down a bad route—and it was plain to see that no such explanation would satisfy this thread-eyed old man.
 
-Berstetz Fondalfon, Chancellor of the Empire. That was the old man’s name and title, and an easily understood reason to be wary of an outsider like Subaru.
+Imperial Chancellor, Berstetz Fondalfon. That was the name and the title of the thread-eyed old man, and an easy enough reason for him to keep his guard up against Subaru, who was an outsider.
 
-“I know it won’t matter what I say, but I don’t have any scheme or design. Honestly, what I want is to go home to Lugunica soon.”
+“I figure it doesn’t matter what I say, but I’ve got no schemes and no designs. If I’m honest, what I want is to gooo home to Lugunica, fast.”
 
-“Just as you say, it does not matter what you say. With crossings already restricted as they are, it would also be difficult to do anything so rash as sending a man still under suspicion of espionage back to that country.”
+“As you say, it does not matter what is said. With border crossings already restricted as they now are, it would also be difficult to act so lightly as to send you back to that land while the suspicion of your being an agent remains.”
 
-“He just keeps setting out sound arguments…”
+“Sound arguments, delivered in a flood…”
 
-Berstetz’s words had no give in them, and Subaru sighed and let his shoulders drop.
+There was no softness in what Berstetz said, and Subaru let his shoulders drop and sighed.
 
-The place was a corner of the imperial capital, Lupugana, in the manor Berstetz kept there. Having received a merciful sentence for the crime of breaking into the palace, Subaru’s person was currently lodged with the Chancellor.
+The place was one corner of the imperial capital Lupugana, the mansion Berstetz kept there. Having received a merciful judgement for the crime of trespassing in the detached palace, Subaru’s person was at present lodged at the Chancellor’s mansion.
 
-Berstetz stood high in the Emperor’s favor, and although he never relaxed his guard against Subaru by one degree, he was discharging the duty of holding him correctly. Subaru, for his part, felt the prickle in Berstetz’s undisguised suspicion, but had no great complaint about how he was being treated.
+Berstetz stood high in the regard of Vincent, the Emperor, and while he did not slacken his wariness of Subaru in the least, he had taken proper charge of him. Subaru, for his part, found something barbed in the way Berstetz made no secret of his suspicion, but had no great complaint about how he was treated.
 
-If he had one, it was the frustration of having been neatly maneuvered onto Vincent’s board and being unable to make any active move toward getting home to the Kingdom.
+If he had to name one thing, it was galling that he had been played neatly into the shape of Vincent’s calculations and could not take any forward action toward getting back to the Kingdom.
 
-Or else there was the largest reason of all for Subaru and the others to be lodged in Berstetz’s manor, which had heavier security on it than the Crystal Palace or its detached palace—
+Or else, the greatest reason Subaru and the others had been placed in Berstetz’s mansion, guarded more heavily even than the Crystal Palace or its detached palace, was this—
 
 “Back, mind.”
 
-Coming away from Berstetz’s interrogation and heading for the room he had been given, Subaru saw a flying dragon come down into the manor’s garden on a whirl of wind, and a small figure drop from its back.
+On his way from the end of Berstetz’s questioning to the room he had been given, Subaru caught sight of a flying dragon coming down into the mansion’s garden on a whirl of wind, and a small figure climbing down from its back.
 
-Standing there was a girl in charming clothes, with sky-blue hair and two black horns, a dragonkin whose fighting strength, contrary to all that charm, was hard to believe in.
+Standing there was a girl in charming clothes with sky-blue hair and two black horns, and, against all that charm, a dragonkin with a fighting strength that beggared belief.
 
 “Madelline-chan.”
 
-“…So it’s you, mind, human. Don’t go sticking *-chan* on a dragon so familiarly, mind.”
+“…So it is you, mind, Human. Don’t go putting a -chan on a dragon so freely, mind.”
 
-The returned dragonkin girl, Madelline, noticed Subaru calling her name and gave a small snort.
+The dragonkin girl who had come back, Madelline, noticed the Subaru who had called her name and snorted a little.
 
-Madelline was apparently under Berstetz’s protection in the same way Subaru and the others were, and they passed each other and met in the manor fairly often. Not that her attitude was ever anything but prickly like this, which was why he did not call it a good relationship.
+Madelline, who like Subaru and the others seemed to be under Berstetz’s protection, was someone he passed and met in this mansion fairly often. Every time, though, her manner was barbed in just this way, so it could not be said that they had built any good relationship.
 
-She was prickly with everyone in the manor, not only with Subaru—
+She was barbed with more than Subaru; she was barbed with everyone in the mansion, but—
 
-“General Madelline, how did it go? The ones petitioning for General Goz’s release—”
+“First General Madelline, how did it go? The ones petitioning for First General Goz’s release…”
 
-“Scattered them, mind. Let me say this: a dragon owes you people no obligation to give weight to your petty circumstances, mind, so I scattered them in the literal sense, mind.”
+“Kicked them apart, mind. Let it be said, the dragon has no obligation to take your petty circumstances into account, mind, so the dragon really did kick them apart, literally, mind.”
 
-“That is acceptable. If His Excellency ordered you to put them down, and you judged what you did to be necessary to that end, then it is the Empire’s correct answer.”
+“That is quite all right. If His Excellency the Emperor commanded you to put them down, and you did what you judged necessary for that, then it is the Empire’s correct answer.”
 
-“Hmph. Tedious old wreck, mind.”
+“Hmph. Boring old relic, mind.”
 
-Madelline shrugged at Berstetz’s reply. Slung across her back was a weapon nearly as large as she was: a boomerang.
+Madelline shrugged at Berstetz’s reply, and slung across that back of hers was a weapon nearly as big as she was—a boomerang.
 
-There was blood on it in places, blood that had not been wiped away cleanly, and there was no doubt at all what it had to do with the “putting down” the two of them were discussing.
+There was blood stuck to it here and there, and what had not been wiped away had certainly been involved in the “putting down” the two of them were discussing.
 
-“General Madelline Eschart, and General Goz Ralphon…”
+“First General Madelline Eschart and First General Goz Ralphon…”
 
-Muttering it, Subaru thought of the far side of the wall that ringed the manor, the orderly rows of buildings of the imperial capital, and sorted the various values swirling out there into some order in his head.
+Muttering that under his breath, Subaru thought of the far side of the wall around the mansion—the streets of the imperial capital with their buildings in orderly rows—and set the various relationship values swirling there in order in his head.
 
-When he had first been thrown here he had known almost nothing about the Vollachia Empire and could only stagger about in it, but a few days of living in this manor had taught him some things.
+When he was first thrown here, with almost no knowledge of the Vollachia Empire, Subaru had been able to do nothing but flounder, but thanks to these last few days of living in the mansion there were some things he understood.
 
-For example, that the Madelline in front of him was one of the Nine Divine Generals, the Empire’s highest fighting strength, holders of the rank of First General, which was given only to those of the very greatest power in the Empire.
+For example, that the Madelline in front of him had been given the rank of First General, which was granted only to beings of the Empire’s very strongest class, and was a member of the Nine Divine Generals, its supreme fighting force.
 
-Also that a man named Goz Ralphon, another of the Nine Divine Generals and famous as the Lion Knight, had risen against the Emperor and was currently chained in the Crystal Palace’s dungeon; that Goz had been deeply trusted by the men under him, and confusion was spreading through the soldiery over his outrage. That sort of thing.
+And then, that a member of those same Nine Divine Generals, a man of great renown called the Lion Knight, Goz Ralphon, had rebelled against the Emperor and was at present chained in the Crystal Palace’s prison, and that confusion was spreading through the soldiers at the outrage committed by a Goz whose subordinates had trusted him deeply—that sort of thing.
 
-What Madelline had just scattered was, apparently, a body of soldiers appealing directly for a pardon or a release for the imprisoned Goz. To stand with Goz, who had turned a blade on the Emperor, made them men qualified to become part of the rebellion themselves, so the handling of it was comprehensible, as far as comprehensible went.
+What Madelline had just been kicking apart was, it seemed, a body of soldiers directly petitioning for the imprisoned Goz’s pardon or release. To stand beside a Goz who had turned a blade on the Emperor was to hold the qualifications to become one of the rebels yourself, so if you asked whether that response made sense, it made sense.
 
-“I think it every day, but the culture is too different…”
+“I think it every day, but the culture is way too different…”
 
-That the Kingdom of Lugunica was as safe and peaceful as modern Japan was something Subaru, who had died there any number of times, would not say if his mouth were torn open. But the Vollachia Empire ran on visibly different rules from the Kingdom, and finding the line between sense and nonsense took a great deal of work.
+That the Kingdom of Lugunica was as safe and peaceful as modern Japan—Subaru, who had lost his life any number of times in the Kingdom, would not say that if his mouth were torn open, but the Vollachia Empire clearly ran on different rules from the Kingdom’s, and he struggled enormously to make out where sense ended and nonsense began.
 
-Still, he was not in a position to complain.
+Still, he was in no position to whine.
 
-“If I fall apart, Rem’s in trouble. For Rem’s sake if nothing else—”
+“If I fold, Rem’s in trouble. For Rem’s sake too…”
 
-“I’m what?”
+“What about me?”
 
-“Wo-hyoh-hoy?!”
+“Whoo-hyoo-hoiii!?”
 
-He had just slapped his own cheeks to put some fight into himself when the voice came from behind him, and Subaru leapt straight up with both hands still clamped to his face, squashing it into a cartoon, and turned around. Something hit him in the waist from the front with an “Uu!” and clung on, and he nearly went over backward.
+He had just slapped his own cheeks to put some fight into himself when the voice came from behind, and Subaru sprang into the air with both palms still clamped to his face, in full *acchonburike*, and turned. And a shock hit him in the waist from the front with an “Uu—!” and clung on, and he nearly went over.
 
-“Louis-chan, you shouldn’t get too close. He’ll say unkind things to you again.”
+“Louis-chan, you mustn’t go so close. He will say horrible things to you again.”
 
-“Uu-au?”
+“Uu-ah-uu?”
 
-“That’s right. Rem’s right. I say unkind things to you. Don’t stick to me.”
+“That’s right. Rem’s right. I say horrible things to you. Don’t stick to me.”
 
-“Aah, au-aa-u.”
+“Ah—, ah-uu ah-uu.”
 
-Subaru got his footing, peeled the girl clinging to his waist, Louis, off him, and tossed her sideways. Louis twisted out of it with a cat’s lightness, made a face like an abandoned kitten, and went back to Rem, who was standing with her arms open.
+Subaru held his ground, peeled the girl clinging to his waist—Louis—off him, and tossed her aside. Spinning, Louis slipped out of it with a cat’s lightness, made a face like an abandoned kitten, and went back to Rem, who had spread both arms for her.
 
-Catching Louis’s return in an embrace, Rem turned a reproachful look on Subaru.
+Rem caught Louis’s return in an embrace, and, turning a reproachful look on Subaru,
 
-“How can you be so cold to a child this small? I don’t understand it.”
+“How can you be so cold to a child this small. I do not understand it.”
 
-“Rem, I keep telling you, that thing is a bomb dressed up as a kid. She’s quiet now, but there’s no telling when she’ll go off. So please trust me on—”
+“Rem, I keep telling you, that thing is a bomb got up to look like a kid. It’s quiet now, but there’s no telling when it goes off. Here, just trust me…”
 
-“…Trust *you*, smelling like this? Out of the question.”
+“…Someone who stinks like you? Out of the question.”
 
-Subaru went quiet.
+Subaru took that one without a word.
 
-“What is that look on your face? You look moved.”
+“What is that look for. As though something touched you.”
 
-“No, it’s just, being told I stink over and over takes me back. I got a bit choked up.”
+“No, it’s just, having you say stinky stinky at me takes me back, and it got to me a little.”
 
 “What?”
 
-Rem, holding Louis, kept him at arm’s length, and by and large Subaru’s feelings were not being received in any forward-facing spirit.
+The response from the Rem holding Louis was distant, and by and large Subaru’s feelings were not being received in any very positive way.
 
-Rem had no *memories*, and had a nose that could pick up nothing about Subaru except the miasma he wore; he knew perfectly well how hard it was to ask her to believe him from the top down, so however much it hurt, he swallowed it.
+Rem had no *memories*, and had a nose that could pick up nothing about Subaru except the Witch’s Lingering Scent on him, so he knew it was hard to tell her to believe him without question, and however much it hurt, he swallowed it.
 
-“Compared to when we couldn’t even have an exchange like this, honestly, it’s night and day…”
+“Compared to when we couldn’t even talk like this, it’s a difference of clouds and mud, seriously…”
 
-“…I truly do not understand you.”
+“…I really do not understand you.”
 
-Being brushed off produced more happiness than pain in Subaru, and Rem seemed to be at a complicated loss for what to make of the reaction.
+Faced with a Subaru whose reaction, even when he was rebuffed, held more gladness than pain, Rem seemed to be in some complicated state of mind she could not put a name to.
 
-That she did not try to shut Subaru out completely on the grounds of the miasma was because of what had happened first, at the Crystal Palace: Subaru, realizing he had been dropped somewhere dangerous, had volunteered as bait to let Rem and Louis—strictly, only Rem—get away, and she had received that devotion properly and was making an effort to understand it.
+Even so, the reason she did not try to keep Subaru entirely away on account of the Witch’s Lingering Scent was the first thing that had happened at the Crystal Palace—that Subaru, realizing they had been thrown somewhere terrible, had made himself the decoy and tried to let Rem and Louis, or strictly speaking only Rem, escape—and because she had properly received that devotion and was making an effort to understand it.
 
-In fact Subaru had ended up going through Return by Death any number of times, and he was more relieved than he could say that the threat had not come down on Rem.
+In fact, Subaru had ended up having to use Return by Death any number of times, so he was really really relieved that that threat had never come down on Rem.
 
-He would be happier if she would meet him a little further along the way, though. For example—
+That said, he would be happy if they could close the distance a little more. For example—
 
-“Oni girl. The dragon is back, mind. Help with the bath, mind.”
+“Oni girl, the dragon is back, mind. Help the dragon bathe, mind.”
 
-“Yes, Madelline-san, of course.”
+“Yes, Madelline-san, understood.”
 
-—as far along as that, where she could answer a fairly high-handed demand without turning a hair. The relationship between Rem and Madelline.
+To about the level of the relationship between Rem and Madelline, where even a fairly high-handed demand was answered calmly like that.
 
-“General Madelline and Rem-dono have grown a good deal closer.”
+“First General Madelline and Rem-dono have grown considerably closer.”
 
-Berstetz said aloud the exact thing Subaru had been thinking. A glance at the old man’s profile told him nothing; the eyes were slitted too narrow to show.
+Berstetz said aloud the very thing Subaru had been thinking at that moment. A glance at the old man’s profile gave him nothing; those eyes were slitted too thin to show the pupils, and nothing could be read out of them.
 
-Not even whether he welcomed the closeness between those two or disliked it.
+Not even whether he welcomed the relationship between those two or disliked it.
 
-“Berstetz-san, you’re not a demihuman collector by any chance, are you?”
+“Berstetz-san, you aren’t a demi-human collector or anything, are you?”
 
-“If you mean a collector of valuable bloodlines, in the broad sense I cannot deny it. Powerful species are weak at preserving their blood in inverse proportion to individual strength. With the Empire’s future in mind, they should be handled with care, so that they are not cut off.”
+“If that means a collector of valuable bloodlines, then in the broad sense this servant cannot deny it. Powerful species, contrary to the strength of the individual, are weak in the power to preserve their blood. Thinking of the Empire’s future, they should be handled with care so that they do not die out.”
 
-“When you say the Empire’s future—”
+“The Empire’s future, meaning…”
 
-“Are you interested in the detail? Lolimancer-dono of the Kingdom?”
+“Do you take a detailed interest? Lolimancer-dono of the Kingdom.”
 
-“Need. Not. To. Know.”
+“Need-not-know (things there is no need to know)…”
 
-Subaru put both hands up to signal that he was withdrawing his ill-advised curiosity.
+Subaru raised both hands, making a show of withdrawing his ill-considered curiosity.
 
-Curiosity killed the cat, they said, and in the Empire that went through in earnest. A country with no mercy even for a cute cat would not hesitate over an uncute Subaru.
+Curiosity killed the cat, they said, and in the Empire that was a rule that genuinely held. An Empire that showed no mercy even to cute cats would hardly hesitate over an uncute Subaru.
 
-Only—
+However—
 
-“Madelline-chan being a dragonkin is one thing, but valuable or not, the oni are the oni—Rem is my Rem.”
+“Madelline-chan the dragonkin aside, valuable or whatever the oni may be, Rem is my Rem.”
 
-“What? Please don’t say whatever you like. I can hear you.”
+“What? Do not say selfish things. I can hear you.”
 
-“I didn’t say it so you couldn’t hear it.”
+“I’m not saying it so you can’t hear it.”
 
 “Uu!”
 
-Rem, whose ears were sharp enough to have caught the conversation, made a difficult face at Subaru’s answer. Louis, clinging to her waist, was beaming and in high spirits over whatever it was that pleased her. Being clung to by Louis was a nuisance; watching her play at being attached to Rem like that was hard on him in a different way.
+Rem, sharp-eared, had caught what was being said over here, and Subaru’s answer put a difficult look on her face. Louis, clinging to her waist, was beaming and in high spirits over something or other. Being clung to by her himself was a nuisance, but having her act attached to Rem like that was hard on him mentally.
 
-Subaru was on the point of peeling Louis off Rem by force when—
+And just as Subaru was thinking of prying Louis off Rem by force—
 
-“Natsuki Subaru-dono! Are you present!”
+“Natsuki Subaru-dono, are you here!”
 
-—his name was called at that volume, and his eyes went round.
+His name was called at that volume, and Subaru’s eyes went round wondering what it was about.
 
-He turned to see a tall figure standing at the manor’s entrance, and made it out as a keen-faced young man with short green hair, and bent his mouth.
+Turning, he saw a tall figure standing at the mansion’s entrance, made out that it was a young man with short green hair and a keen, hard-featured face, and bent his lips.
 
-Not clearly, but he had seen the young man’s face before. They had been killer and killed, once.
+Not very clearly, but he recognized the young man’s face. They had a killing between them, once.
 
-“I’m Natsuki Subaru.”
+“Natsuki Subaru would be me.”
 
-“I am Cufman Iluluks, granted the rank of Second General of the glorious Vollachia Empire. Natsuki Subaru-dono, His Excellency the Emperor summons you.”
+“This one is Cufman Iluluks, granted the rank of Second General of the glorious Vollachia Empire. Natsuki Subaru-dono, His Excellency the Emperor summons you, sir.”
 
-The young man, Cufman, came to stand before Subaru’s raised hand and delivered it with a courteous bow.
+The young man—Cufman—came and stood before Subaru, whose hand was up, and told him so with a courteous bow.
 
-Hearing that he had been summoned by the Emperor, Subaru caught his breath. The Emperor, for the first time in days; a man who must be spending his time at a run would not be calling Subaru in for nothing.
+Told that the Emperor had sent for him, Subaru caught his breath. The Emperor, for the first time in days, a man who must be spending his time busily, would not be calling for Subaru to no purpose.
 
 Which meant—
 
-“Cufman-san, do you know why His Excellency’s called me in?”
+“Cufman, -san, do you know why His Excellency the Emperor called for me?”
 
-“I have no authority to convey His Excellency’s words ahead of him. What you need, His Excellency will disclose to you without error.”
+“This one does not hold the authority to convey His Excellency’s words ahead of him. Whatever is necessary for you, sir, His Excellency will disclose without error, this one expects.”
 
-Of everyone he had spoken with, Cufman’s answer had the most of the soldier about it. His whole bearing of total faith and loyalty toward the Emperor made him look like the only knight in a country without knights, now that the man they had called the Lion Knight was imprisoned as a traitor.
+It was the most soldierly answer of any soldier Subaru had spoken to yet. The way Cufman turned his whole trust and loyalty on the Emperor made him seem almost like the one knight of an Empire with no knights, now that the man they called the Lion Knight was imprisoned as a traitor.
 
-At any rate—
+In any case—
 
-“Rem, I’m heading out for a bit. Might be late, so go ahead and eat dinner without me.”
+“Rem, I’m going out for a bit. I might be late, so go ahead and eat dinner without me.”
 
-“Please don’t say ridiculous things. …Take care.”
+“Do not say worthless things. …Take care.”
 
-It was reluctant, and hesitant, and tacked on at the end, and that one line gave him an unbelievable amount of fuel, enough to feel he could keep going as far as it took, and Subaru grinned like an idiot.
+That one phrase added at the end, grudgingly and with hesitation, gave him an unbelievable amount of strength, and Subaru smiled shyly at the thought that he could keep going as far as it took.
+
 ***
 
-“…It is true that I thoughtlessly believed I could keep going as far as it took.”
+“…That I rashly thought I could keep going as far as it took is true enough, but.”
 
 “What. Have you some complaint?”
 
-“Of course I have a complaint. How could I possibly not?”
+“But of course I have, have I not.”
 
-Sitting in the seat of a dragon carriage fitted out at considerable expense, chin propped on one hand against her own knee, Subaru answered the pitiless Emperor who had asked a question with an obvious answer.
+Seated on the cushion of a dragon carriage fitted out at great expense, chin propped on his own knee, Subaru answered back to the unmatched cold-hearted Emperor who had asked him a thing that answered itself.
 
-At that retort the black-haired Emperor gave a small shrug.
+At that objection of Subaru’s, the black-haired Emperor gave a small shrug.
 
-“You should be conscious of your own circumstances, which are not merely complicated but very nearly loathsome.”
+“You are surely aware of your own circumstances, which are not merely complicated but even loathsome.”
 
-“Loathsome is going too far. I am conscious that my position is complicated, and since you have been kind enough to overlook a great deal, I do feel I must repay it somehow. However—”
+“Loathsome is putting it too strongly, I do assure you. I am aware that my position is complicated, and since I am being overlooked, I do think I must answer for it with something. Only…”
 
-Vincent said nothing.
+The Emperor let the complaint run on and did not answer it.
 
-“—being separated from Rem and hauled off this far is another matter entirely!”
+“Being torn away from Rem and brought this far out is another matter entirely!”
 
-The Subaru whose discontent detonated there was currently attached to Vincent’s expedition.
+The Subaru whose grievance was going off like that was, at present, being made to accompany Vincent on a campaign.
 
-Fetched from Berstetz’s manor by Cufman and brought to the castle, Subaru had been told very little before Vincent commanded him imperiously to attend the expedition.
+Led away by the Cufman who had come to Berstetz’s mansion, Subaru had visited the castle, and without being told much of anything, Vincent had ordered him imperiously, “Accompany the campaign.”
 
-And then it had been one thing after another, carried along on the current, and here he was in a dragon carriage.
+And so, one thing after another, carried along by the flow, he had been put into a dragon carriage, and here he was.
 
-“Cufman-san told me that His Excellency the Emperor would tell me what was necessary without hiding any of it.”
+“Cufman-san told me that His Excellency the Emperor would tell me whatever was necessary without concealing any of it.”
 
-“Cufman Iluluks spoke correctly. I do not hesitate to disclose the information you require.”
+“What Cufman Iluluks says is correct. I do not hesitate to disclose the information you require.”
 
-“Then why has nothing reached my ears except that we are going to a city called Chaos Flame?”
+“For someone who does not hesitate, nothing has reached my ears beyond the fact that the destination is a town called Chaos Flame.”
 
-“Is more than that required?”
+“Is it required? Any more than that.”
 
 “It is required!”
 
-An expedition where nothing but the destination was disclosed was a variety show from a bygone era. It would be impossible now, on compliance grounds, and factoring in the risk of being made to do brutal labor overseas at the end of it, the modern black-market job advert might be the closer comparison.
+A campaign where nothing but the destination was disclosed belonged in a variety show from an earlier era. It would be impossible in this day and age, a compliance violation, and given the danger of being put straight to brutal labour overseas, a modern shady side job might be the closer comparison.
 
-Either way, it was ethically out of bounds.
+Either way, measured against ethics, it was out.
 
-The man responsible only gave a small snort.
+But the Emperor, the very man who had set it up, gave a small snort.
 
-“Looking at you as you are, I find it hard indeed to see someone carrying anxieties about her prospects.”
+“Looking at the figure you cut now, I could hardly take you for someone carrying anxiety about what lies ahead.”
 
-—which he delivered flatly and without the least shame.
+And said it flatly, without a trace of shame.
 
-Subaru knew what Vincent was getting at. He was talking about the Subaru reflected in those black eyes—no, about Natsumi Schwartz.
+Subaru understood what Vincent was getting at. What he meant was the Subaru reflected in those black eyes at present—no, Natsumi Schwartz.
 
-A wig of long, beautiful black hair; a military coat, red-based, cut to conceal the shape of the body. Makeup done to perfection. From any angle you cared to look, a finished lady.
+A wig of long, beautiful black hair, and military dress in reds chosen to hide the shape of the body. Makeup done to perfection, a lady’s form complete from whatever angle it was looked at.
 
-“I do dislike having pointed remarks made about her, though.”
+“Only, I do not care to have that self of mine pointed at and spoken of in loaded terms.”
 
-“…Is there a meaning in maintaining the costume before me, who knows what you are?”
+“…Is there meaning in going on with the disguise before me, who knows what you are?”
 
-“There is no telling where a seam will show. Do you see? They say God is in the details, and that is what it is to give a thing your full sincerity.”
+“There is no telling where the seams will show. Do you see? It is said that God is in the details, and that is what it is to do a thing in good faith.”
 
-Vincent said nothing.
+Vincent did not dispute it.
 
-“To begin with, my accompanying you as Natsumi Schwartz is done in accordance with His Excellency’s own wishes. Circumstances being what they are, one still cannot leave a record lying about that says I involved myself in the Empire’s internal strife.”
+“Besides, my accompanying you like this as Natsumi Schwartz is in order to meet His Excellency the Emperor’s own wishes. Circumstances being what they are, it will hardly do to leave a record lying about that says I took part in the Empire’s internal strife.”
 
-Subaru-Schwartz was not an expert on friction between nations, but she knew that cooperation which vaulted the borders of a state—interference in internal affairs, in the phrase—could summon evil consequences out of a good act, depending on the case.
+Subaru-Schwartz was no expert on friction between nations either, but he knew that cooperation which leapt the fences between states, the interference-in-internal-affairs kind, could call down an evil cause depending on the case, however good the deed.
 
-That a knight connected to the Kingdom simply lent his hand in the Empire’s hour of need was not a fine story anyone would leave at that, and the difference between fairy tales and real ones was exactly there.
+That a knight connected to the Kingdom had simply lent a hand in the Empire’s hour of crisis was not a tale that ended as a fine story, and that was the difference between a fairy tale and a story in the real world.
 
 “Hence, Natsumi Schwartz.”
 
-“If you have no doubts about yourself, I do not mind. So long as the work is sound, I have no intention of putting fetters on any individual’s tastes and inclinations.”
+“…If you hold no doubts about yourself, I do not mind. So long as your work is sure, I have no thought of setting shackles on any individual’s tastes and preferences.”
 
 “Tastes…?”
 
-“I have no intention of a worthless exchange. It was you who demanded the explanation. That fool Ubilluk would need nothing said to him, but you, it seems, are not the same.”
+“I have no intention of a worthless exchange. It was you who asked for an explanation. That Ubilluk fool would ask nothing, but you, it seems, are not the same.”
 
-“I would rather not be lumped in with that gentleman of the unclear job description. What *is* he, in fact? A professional jester standing beside a medieval king to relieve the tedium?”
+“It troubles me to be lumped in with that person of unknown office. Or rather, what in the world is that person? A professional clown beside a medieval king, there to stave off the boredom?”
 
-“That he is a fool is certain, but his role is not the relief of my tedium. Nor, of course, is that the role expected of you. It was that creature who recommended you for this expedition.”
+“That he is a clownish thing is certain, but his role is not the killing of my boredom. Nor, of course, is the role expected of you. It was that thing which recommended you for this campaign.”
 
-“…Ubilluk-san recommended me.”
+“…Ubilluk-san did, for me.”
 
-Bringing that loose-smiling, soft-featured face to mind, Subaru-Schwartz tilted her head.
+Calling up the face of that grinning, soft-featured man, Subaru-Schwartz tilted his head.
 
-From the very first, Ubilluk had approached Subaru-Schwartz across a strange distance. Stranger still were the reactions of Vincent and the other pillars of the Empire, who allowed the man’s word real weight. A Stargazer, they had called him. If that post was the prophet-like position Subaru-Schwartz vaguely guessed at, it was a setting that came standard with a fantasy.
+From the very first moment, Ubilluk had dealt with Subaru-Schwartz at a strange distance. More inexplicable still was the response of Vincent and the other great figures, who granted Ubilluk a voice. The Stargazer—that was how Ubilluk was called. If that office was the prophet-shaped position Subaru-Schwartz vaguely guessed at, it was in a way a setting that came as standard with fantasy.
 
-The problem was that in this world there was every chance the prophets were real, and if the possible prophet was to be believed, Subaru-Schwartz was suspected of being one of them.
+The problem was that there was every possibility a genuine prophet existed in this world, and that, by the account of the soft-featured man under suspicion of being one, there was a risk of Subaru-Schwartz being eyed as one too.
 
-“I cannot think we are the same thing, and it is maddening that I cannot explain why.”
+“I cannot think we are the same, though it is vexing that I cannot explain the reason.”
 
 Subaru-Schwartz’s Return by Death could, put another way, be called taking the future in advance.
 
-Subaru-Schwartz tended to think of it simply as cheating off the future’s answer sheet, but there was nothing at all strange about someone looking at a man who learned of an approaching threat through Return by Death and arranged the means of avoiding it, and calling him prophet-like.
+There was a tendency in Subaru-Schwartz to think of it simply as cheating off the future, but if a figure learned of an approaching threat through Return by Death and worked out the means to avoid it, there was nothing strange in that figure being taken for something like a prophet.
 
-“An alluring beauty who has wormed her way in with a man of power as his prophet really is the standard of standards. But I would rather not be misunderstood. …Least of all now, when Return by Death is behaving oddly.”
+“In fact, a suspicious beauty who worms her way in with the powerful as a prophet is the standard of standards. But it will not do to be misunderstood. …Least of all when Return by Death is already behaving strangely.”
 
-The worry Subaru-Schwartz was grumbling about was the change coming over Return by Death.
+The worry Subaru-Schwartz was grumbling over was the change coming over Return by Death.
 
-Before she met Vincent in the Crystal Palace, Subaru-Schwartz had gone through Return by Death over and over. Part of the reason was a national character with far too little hesitation about killing, but more than that it was the narrowness of the interval between the point of death and the point of the restart.
+Until he met Vincent at the Crystal Palace, Subaru-Schwartz had repeated Return by Death any number of times, and the background to that was partly the national character of an Empire far too unhesitant about killing, but more than that it lay in how narrow the interval of time was between the point of death and the point of restart.
 
-Obviously, the closer the restart lay to the *death*, the fewer options there were and the less room to prepare a countermeasure. Because of it Subaru-Schwartz had tasted a great many terrible *deaths*. That inexplicable change in Return by Death—Subaru-Schwartz guessed it had something to do with this being the Vollachia Empire and not the Kingdom of Lugunica.
+Naturally, the nearer the restart point stood to *death*, the fewer the options that could be taken and the less the leeway for arranging countermeasures. Because of it, Subaru-Schwartz had tasted terrible *death* over and over. That inexplicable change arising in Return by Death—Subaru-Schwartz guessed that it might have something to do with this being not the Kingdom of Lugunica but the Vollachia Empire.
 
-“I would rather not put much faith in Echidna’s opinions. That ill-natured witch.”
+“I would rather not lean too hard on what Echidna, that ill-natured witch, pointed out, but.”
 
-If it was the Witch of Envy who made Subaru-Schwartz return by death, then there was physical distance between the Witch sealed at the eastern end of the Kingdom and the Subaru who was in the Empire. Put simply, one might say the Witch’s Authority was having more trouble reaching him.
+If it was the Witch of Envy who was making Subaru-Schwartz use Return by Death, then between the Witch sealed away at the eastern end of the Kingdom and the Subaru who was in the Empire, a physical distance had opened up. Thinking of it simply, might it not be said that the Witch’s Authority was having a harder time reaching him?
 
-If so, then what would happen to Subaru-Schwartz’s Return by Death if he lost his life at, say, the western edge of the great western nation of Kararagi? There was no way to test it, and no desire to.
+If so, then supposing he lost his life at the western end of, say, the Kararagi City States, that great nation in the west, what would happen to Subaru-Schwartz’s Return by Death—there was no way to test it, and no wish to verify it either.
 
-“In any case, I have been dragged along at the price of being separated from Rem. Then I should at least like to do the work. Tedious as it may be, you will have to explain it to me.”
+“At any rate, I have been dragged out here at the cost of being separated from Rem. Then at the least I should like to do the work. Tiresome as it is, you must give me the explanation.”
 
-“You know me for the Emperor and give me orders. It was I who said I had no use for ugly, dressed-up deference, but you switch over remarkably fast.”
+“You know me for the Emperor and still you give me orders. It was I who said that patched-up, ill-made respect was unnecessary, but you change over remarkably quickly.”
 
-“For the moment it does not look as though I shall be vanishing as dew on a scaffold, does it?”
+“For the moment it does not look as though I shall be vanishing as dew on the guillotine, does it?”
 
-“A scaffold. To be made to think of the Magritza Guillotine here is ironic.”
+“The guillotine, is it.—That you should call the Magritza Guillotine to mind here is an irony.”
 
-Subaru-Schwartz looked back at him without understanding.
+“—?”
 
-“An unnecessary remark. The purpose of taking you to the demon city is not a difficult matter. It is to exchange words with Yorna Mishigure, one of the Nine Divine Generals.”
+“That was one word too many.—The purpose in having you accompany me to the demon city is not a difficult matter. It is to exchange words with one of the Nine Divine Generals, Yorna Mishigure.”
 
-“Yorna Mishigure… the one whose byname is the Polychrome, I believe?”
+“Yorna Mishigure… that would be the one whose byname is the Polychrome, I believe.”
 
-Subaru-Schwartz produced the fruits of her information-gathering as evidence that she had not been idling. Vincent gave her a face with nothing in it and drew his chin down, silently.
+Subaru-Schwartz said it to show he had not been idling, the fruit of applying himself to gathering information. To that, Vincent, with no feeling in his face at all, silently and quietly drew in his chin.
 
-Looking at an Emperor so conspicuously bad at satisfying his subordinates’ need for acknowledgment, Subaru-Schwartz thought that a man like Goz probably rose against him for reasons somewhere in that region.
+Watching an Emperor so plainly bad at satisfying a subordinate’s need for approval, Subaru-Schwartz thought that the cause of a person called Goz raising a rebellion probably lay somewhere in that region.
 
-Ignoring her suspicions, Vincent began to speak flatly.
+Leaving Subaru’s suspicions aside, Vincent began to speak, flatly.
 
-It was this.
+It was this—
 
-“Arakiya, whom I sent to put down the rebels, has not returned. It is proper to assume she has been killed or taken.”
+“Arakiya, whom I sent to put down the rebels, has not returned. It should most likely be taken that she was killed, or that she has been taken into custody.”
 
-“Arakiya-chan has?!”
+“—! Arakiya-chan has?!”
 
-At the unexpected information Subaru-Schwartz’s carefully lashed eyes went wide.
+Handed information he had not expected, Subaru-Schwartz opened his lash-groomed eyes wide in shock.
 
-She had not once had the chance to see Arakiya since the first day, but Subaru-Schwartz felt a one-sided debt to her. When Subaru-Schwartz met Vincent and gave her own name and was given a table to talk across, it was Arakiya who had been asked, through Vincent, to secure Rem’s safety, and who had carried it off beautifully.
+He had not had a single chance to see her face since the first day, but Subaru-Schwartz felt a one-sided debt to Arakiya. When Subaru-Schwartz had run into Vincent, given his own name and had a table for talking prepared for him, it was Arakiya who had been asked, through Vincent, to secure Rem’s safety, and who had carried it off magnificently.
 
-If Rem had been found by any of the people who had taken Subaru-Schwartz’s life without ceremony, an unforgivable misfortune might have fallen on her by now.
+If Rem had been found by any one of that lineup who had taken Subaru-Schwartz’s life without mercy, an unforgivable misfortune might have fallen on her by now.
 
-So Subaru-Schwartz thought of Arakiya as someone she owed—
+So she was a benefactor, Subaru-Schwartz had thought of Arakiya, and yet—
 
-“Why did you not tell me!”
+“Why did you not tell me!?”
 
-“Of course I would not tell you. She is a First General of the Empire; her movements are a state secret. Consider it exceptional that I am telling you now, like this.”
+“There is no reason I should have. She is a First General of the Empire, and her movements are a state secret. Consider it exceptional that I am telling you like this at all.”
 
-Subaru-Schwartz said nothing.
+Nothing came back from Subaru-Schwartz.
 
-“With the One unusable for reasons of its own, Arakiya, who was the Two, was the Empire’s greatest strength. If Arakiya cannot be used, then together with the matter of Goz Ralphon, the Nine Divine Generals must be made to declare their positions with care.”
+“There are reasons for it; with the One unusable as things stand, Arakiya, who was the Two, was the Empire’s greatest fighting strength. If that Arakiya is unusable, then including the matter of Goz Ralphon, the Nine Divine Generals must be made to declare a careful position.”
 
-“And that is why—”
+“And that is why…”
 
-“Yes.”
+“It is.”
 
-Vincent folded his arms and nodded, and Subaru-Schwartz looked down.
+At Vincent, arms folded, nodding, Subaru-Schwartz lowered his eyes.
 
-Inside her chest, the heart beating out its cold rhythm was giving off pain. She had still not processed the misfortune that had come to Arakiya.
+Inside his chest the heart beating out its cold rhythm was giving off pain; even now he had not finished processing the misfortune that had befallen Arakiya.
 
-She understood Vincent’s reasoning. But if Vincent had shared the fact with her the moment something happened to Arakiya—
+He understood Vincent’s argument. But if Vincent had shared the fact with him as soon as something happened to Arakiya, then.
 
 “With Return by Death…”
 
-She might have been able to save Arakiya.
+He might have been able to save Arakiya.
 
-Since the girl’s safety was unknown, she knew the thought was premature, and still the possibility flickered in Subaru-Schwartz’s head and would not leave.
+She was still of unknown fate, and Subaru-Schwartz knew perfectly well that the thought was premature, but the possibility flickered in his head all the same.
 
-“Besides, this Yorna Mishigure, as far as I know—”
+“Besides, this Yorna Mishigure, as far as I know…”
 
-“Has twice in the past risen against me.”
+“Has raised rebellion against me twice in the past.”
 
-“She has, hasn’t she! In this situation, is it quite all right to go and call on a person like that head-on?”
+“Just so! In this situation, is it all right to go and visit such a person head-on?”
 
-Vincent Vollachia’s reign already ran to eight years, and it was apparently an exceptionally peaceful era even by the Empire’s history; Subaru-Schwartz had learned in these few days that the people called Vincent the Wise Emperor and backed him.
+Vincent Vollachia’s rule already ran to eight years, and that in itself had apparently been an era of exceptional calm in the Empire’s history to date; Vincent was called the Wise Emperor by the common people and had their support, as Subaru-Schwartz had learned these last few days.
 
-And in the middle of a reign like that, the one who had raised a rebellion in the proper sense of the word, no windblown trifle, and clashed with him repeatedly, was Yorna Mishigure the Polychrome.
+And the one who, within that reign of Vincent’s, had raised rebellion in the proper sense of the word—not the sort you could blow away with a breath—and had clashed with him again and again, was the Polychrome, Yorna Mishigure.
 
-“So far as one can think it through, she is unmistakably not a person who fails to seize an opportunity like this.”
+“By any reckoning, she is without question the sort of person who will seize on this chance, is she not.”
 
-“To ascertain that, I go in person. That is the whole of it.”
+“I go in person to confirm that. It is no more than that.”
 
-“The one man who cannot be replaced takes the lead… the Vollachian spirit is a fearsome thing…”
+“The one man who cannot be replaced going first… imperial spirits, how fearsome…”
 
-Subaru-Schwartz’s shoulders dropped, and Vincent said, “Sperit?”, snagged on the unfamiliar word.
+Subaru-Schwartz let his shoulders sink in dejection, and Vincent snagged on an unfamiliar word with a “Spirits?”
 
-Deciding that as her one small revenge she would translate no more modern speech unless asked, Subaru-Schwartz looked out the window of the running carriage and fixed in her chest the work that would be expected of her in the demon city.
+Deciding, as a small revenge, that he would not translate modern words unless asked, Subaru-Schwartz looked out the window of the running dragon carriage and fixed firmly in his chest the work expected of him in the demon city.
 
-Leaving aside whatever Ubilluk’s recommendation had been for, what Vincent expected of Subaru-Schwartz was, roughly speaking, a walking stick to lean on before the fall.
+Setting aside the calculations of Ubilluk, who had recommended him, what Vincent expected of Subaru-Schwartz was, roughly put, something along the lines of a staff to lean on before you fall.
 
-How much of Subaru-Schwartz’s record in the Kingdom of Lugunica was known in the Vollachia Empire, she did not know, but whatever rumors with fins and tails attached had spread, anyone who looked at the actual article would have understood, with disappointment, that this was not a very impressive human being.
+How much of Subaru-Schwartz’s achievements in the Kingdom of Lugunica was known in the Vollachia Empire he had no idea, but whatever tail-and-fin-embellished rumours had spread, anyone who looked at the actual Subaru-Schwartz would have understood, with disappointment, that he was not much of a person at all.
 
-On the other hand, if the fact that she was connected to that record could not be ignored, then the stick before the fall really was the best of the roles that might be expected.
+On the other hand, if the fact that he was connected to those achievements could not be ignored, then a staff to lean on before you fall really was the highest of the roles that might be expected of him.
 
-So Subaru-Schwartz went to slap her own cheeks, feared for her makeup, and stopped. Instead she swept her long, lustrous black hair back in the manner of a woman who knows she is one.
+And so Subaru-Schwartz went to slap his cheeks, feared for the possibility of his makeup coming apart, and stopped. Instead he swept his own long, glossy black hair back in the manner of a fine woman, and,
 
-“Understood, Your Excellency. For now, whatever may come, I shall do my utmost to see that you return safely to the imperial capital. I am very good with sticks!”
+“I understand, Your Excellency. For the time being I shall do my utmost to see you returned safely to the imperial capital whatever happens. I am rather good with staffs!”
 
-“I do not know what it is that has fired your enthusiasm, but exert yourself entirely. Do not forget that the thing you value is a hostage in that fool Berstetz’s manor.”
+Vincent let a beat pass. “What exactly you are burning with enthusiasm over I do not know, but put your whole soul into it. Do not forget that in that fool Berstetz’s mansion, what you hold dear is a hostage.”
 
-“You need not go to the trouble of threatening me. Emilia-tan and Beako and Rem live in a corner of my mind around the clock as it is!”
+“There is no need to go to the trouble of threatening me. Emilia-tan and Beako and Rem are all in a corner of my head at every hour of the day and night!”
 
-She had just found some motivation entirely unrelated to that sort of threat, and here was His Excellency the Emperor knocking it out of her from an unnecessary direction. If he could enrage a man as well-loved as Goz Ralphon, surely the fault was Vincent’s after all.
+He had just, for once, produced some motivation entirely unrelated to threats of that kind, and here was His Excellency the Emperor knocking it down in a place where he need not have. He angered a Goz Ralphon that well loved by his people, after all—surely Vincent was the one at fault.
 
-Carrying that faint unease in her chest, Subaru-Schwartz worked through the road to Chaos Flame, the demon city, without incident.
+Carrying that trace of unease in his chest, Subaru-Schwartz worked steadily through the journey to his destination, Chaos Flame, the demon city.
 
 And then—
 
 ***
 
-“Slayer of my dead elder sister—black hair, black eyes, traveler!”
+“Foe of my late elder sister—black of hair, black of eye, the traveler!!”
 
-It was a woman with the ends of her black hair dyed blue and a fierce, gallant hatred in her eyes.
+She was a woman with the ends of her black hair dyed blue, and a hatred at once valiant and savage lodged in her eyes.
 
-The string of the bow she drew back bent, and directly after the sound of air being cut, Subaru-Schwartz had shoved the Emperor at her side out of the way and had her flank blown open by the arrow.
+The bowstring she hauled back bent, and in the instant after the sound of air being cut reached him, Subaru-Schwartz shoved the shoulder of the Emperor beside him and had his flank gouged away by the arrow.
 
-“Gh.”
+“—Kah.”
 
-Blood rose and blocked her throat, and Subaru-Schwartz fell with the sensation of drowning.
+Blood surged up and blocked his throat, and Subaru-Schwartz went down with the taste of drowning in him. Seeing that sight in front of him, the Emperor who had been shielded—Vincent Vollachia—set his face hard and ran to Subaru-Schwartz, whose blood was spreading across the ground.
 
-Seeing it, the Emperor she had shielded, Vincent Vollachia, set his cheek hard and ran to Subaru-Schwartz where her blood was spreading over the ground.
+“Natsumi Schwartz! You, doing something so unlike you…!”
 
-“Natsumi Schwartz! You. That was not like you—!”
+“Unlike me, is it… What a thing to say to a lady… I do make it my motto, one good deed a day…”
 
-“Not like me. What a thing to say. My motto is one good deed a day…”
+“Your mouth does not slow even at a moment like this… Tch. A deep wound.”
 
-“Your mouth does not slow even now. Tch. It is deep.”
+He put a hand to the wound to stop the blood running out of it, and felt how much of the flesh of the flank he touched was simply gone, and Subaru-Schwartz regretted having let himself know what the wound was. Half his belly had been blown away. However he looked at it, a fatal wound; there was no way he could be saved. And yet Vincent gathered up Subaru-Schwartz’s body and began to move.
 
-Putting a hand to the wound to stop the blood, feeling how much of the flesh of that flank was simply gone, Subaru-Schwartz regretted becoming aware of the injury.
+“What… are you about… You must, flee…”
 
-Half her side was blown away. It was a mortal wound however you looked at it; there was no surviving it. Yet Vincent lifted her body up and began to move.
+“I have no objection. Hence I am doing precisely that. You may as well look at the sky.”
 
-“What are you doing… you have to run…”
+“The sky… That will only make me feel the worse…”
 
-“I have no objection. Which is why I am doing it. You may look at the sky.”
+Answering in a hollow voice, Subaru-Schwartz looked up at the sky of Chaos Flame. The demon city where every sort of race made its home had the building styles of all those races tangled together as though the spirit of giving way had been forgotten, achieving a townscape stewed together like a dark hotpot, and that was one of the distinguishing features of the city called Chaos Flame. And now there was not a trace of it left. What swept the city now was no vista of liberty piling freedom upon freedom, but a battle beyond human understanding between transcendents, who broke and warped and shattered those streets as they fought.
 
-“The sky… that will only make me feel worse…”
+“Ka-ka-kakka! Never figured we’d clash in a shape like this, Araki!”
 
-Answering in a hollow voice, Subaru-Schwartz looked up at the sky over Chaos Flame.
+“If you don’t like it, back off.”
 
-The demon city, home to every kind of race, was built out of the architectural styles of all of them tangled together as though the spirit of yielding had been forgotten, a hotchpotch stew of a city, and that was Chaos Flame’s one distinguishing feature. And now there was no trace of it left.
+“Do you give orders in this city as though it were your own? And who, pray, do you take the mistress of this place to be?”
 
-What swept the city today was not a spectacle of liberty piled on liberty but a battle of transcendent beings beyond human understanding, breaking that skyline, twisting it, smashing it apart.
+Countless bursts of flame spread in the empty air, and the shadow of a monstrous old man leapt about using the roofs of buildings for footholds. Flying through the sky in pursuit of him was a dogkin girl whose legs below the knee had been replaced with fire. And breaking in between the two as they clashed was a foxkin in courtesan’s dress, remaking the streets with a writhing iron tower for her foothold—
 
-“Ka-ka-kakka! Never thought we’d run into each other in this shape, Araki!”
+—Olbart Dunkelken, the Wicked Elder.
 
-“If you don’t like it, get back.”
+—Arakiya, the Spirit Eater.
 
-“Giving orders in this city as though it were your own, are you? Whom do you take for the mistress of this place?”
+—Yorna Mishigure, the Polychrome.
 
-Countless bursts of flame spread through the middle air, and the shadow of a monstrous old man leapt about using rooftops as his footing. Chasing him through the sky was a dog-girl whose legs below the knee had been replaced with fire. And cutting in between the two of them, remaking the city from the footing of a writhing iron tower, was a fox-woman in courtesan’s dress—
+Warriors known for martial prowess in which not one of them was inferior to another, whose names stood at the summit of the Vollachia Empire as the Nine Divine Generals. All three of them, in three different camps, waging their struggle with Chaos Flame for a stage.
 
-Olbart Dunkelken, the Wicked Elder.
+“That Arakiya should side with them, of all things. —Was it my own failing, that I did not read her entry into the fight?”
 
-Arakiya, the Spirit Eater.
+Bathed in the heat and the shockwaves, in the backwash of it churning the air, Vincent kicked off along the wrecked street with Subaru-Schwartz in his arms, working to get clear of the battlefield. The greatest fighting strength Vincent had brought with him to the demon city was Olbart, who had no room to spare a thought in their direction, laughing as he kept after the lives of the two women. Yorna, meanwhile, mistress of the demon city, was moving to discharge a duty of pure defense. And Arakiya, who had been sent out to put down the rebels and was held to have become one who would not return—
 
-Yorna Mishigure, the Polychrome.
+“—Vincent Vollachia!”
 
-Champions of the Nine Divine Generals, all famed for a valor that ceded nothing to the others, all named among the Vollachia Empire’s summit.
+Vincent gave the name no answer.
 
-Three of them, in three different camps, waging a war with Chaos Flame for a stage.
+Called by name, he stopped and turned. At the end of his gaze, the owner of the voice stood atop the rubble of a collapsed building. It was, oddly enough, a slender man with black hair dressed in red, exactly as Vincent was. Except that his face wore a mask modeled after an oni, hiding who he was: the leader of the rebels.
 
-“That Arakiya should go to their side. Failing to see her entry was my oversight.”
+The masked man, said to have conspired in First General Goz Ralphon’s revolt and to have set his sights on Vincent’s throne, had come calling on Yorna at the very same time as Vincent and Subaru-Schwartz and the rest, who had come to Chaos Flame to hear the thoughts of Yorna, who is the Seven. He had meant to invite her to join the war for the country he himself commanded, as a comrade. Naturally, needless to say, the talks between Yorna and the masked men could not be allowed to succeed. Subaru-Schwartz and the others had forced their way into the place of the parley in order to stop it, and—
 
-Taking the heat and the shock waves and the churned air of it, Vincent carried Subaru-Schwartz at a run along the ruined streets, trying to get away from the battle.
+“Bandit. What name do you give?”
 
-The greatest strength Vincent had brought with him to the demon city was Olbart, who had no attention to spare for them and went on laughing while he hunted the lives of two women.
+“—Abel. What I am now is Abel.”
 
-The demon city’s mistress, Yorna, was moving to discharge the duty of a strictly defensive war.
-
-And Arakiya, sent out to put down the rebels and presumed never to return—
-
-“Vincent Vollachia!”
-
-Vincent stopped at the call of his name and turned.
-
-At the end of his line of sight the owner of the voice stood on the rubble of a collapsed building: a slim man who, oddly enough, had black hair and red clothes exactly as Vincent did. Except that he wore a mask made in the likeness of an oni over his face, hiding who he was: the head of the rebellion.
-
-The masked man, said to have conspired with First General Goz Ralphon’s mutiny and to be after Vincent’s throne, had come to visit Yorna at the same time as Vincent and Subaru-Schwartz, who had traveled to Chaos Flame to hear the thinking of the Seven.
-
-He had come to invite her into the war for the country he was commanding.
-
-There was of course no allowing the negotiation between Yorna and the masked man to succeed. Subaru-Schwartz and the others had gone straight into the room where they were talking to stop it—
-
-“Bandit. What do you name yourself?”
-
-“Abel. What I am now is Abel.”
-
-That was how the masked man, Abel, had named himself to the Vincent facing him, and the air had caught fire.
-
-The taut air lying between them had taken on heat and given off a scorched smell, and the fighting spirit of Abel, who had brought the vanished Arakiya with him, had brought down the demon city.
-
-If Yorna Mishigure, who stood on no fixed side, would not declare whether she would side with the Emperor or the rebels, the better play was to see that her existence did not pass to the other party.
-
-By the moment that possibility crossed anyone’s mind, the battle of the transcendents had already begun.
+Facing Vincent across the ground between them, the oni-masked man—Abel—gave that name, and the air burned. The taut air lying between the two of them took on heat and drifted a scorched smell, and Abel’s will to fight, with the Arakiya who was supposed to have gone missing at his side, brought down the demon city. If Yorna Mishigure, whose position floated free, would not declare which of the two she favored, emperor or rebel, then the best policy was to see that her presence did not pass into the other side’s hands. In the instant that possibility crossed anyone’s mind, the battle of those transcendents had already begun.
 
 “Abel…”
 
-Vincent narrowed his eyes and said the name as though testing it.
+Narrowing his eyes, Vincent spoke the name as though confirming it. Having lost so much blood, with his life a breath from spilling out of him, Subaru-Schwartz had no means of measuring what was in Vincent’s heart at that moment. Only, Abel’s other companion did not let that instant’s stall go by.
 
-Subaru-Schwartz, having lost a great deal of blood and being a moment from having her life spill out of her, had no means of guessing what was in Vincent’s mind then.
+Someone took the moment, and took it without a word.
 
-But that instant of stalling was not missed by another of Abel’s companions.
+With Vincent turned toward Abel, what sprang out from the shadow of the scrap timber behind him was a merciless killer stealing in without sound and without presence. It aimed an axe at the neck of the motionless Vincent, from directly behind—
 
-Out of the shadow of the wreckage behind Vincent, who was turned toward Abel, came a merciless killer’s hand, creeping without sound or presence.
+“—Your Excellency!!”
 
-An axe, aimed at the standing Vincent’s neck from directly behind—
-
-“Your Excellency!”
-
-—was stopped, a breath before it took that slim neck, by purple briars that came surging in.
-
-The one who shouted and saved the Emperor from the ambush was Cufman, bleeding from everywhere at once. Cufman, the last of Vincent’s companions, used the traits of the Insect Cage clan and the insects he had taken into his body to pursue the man who had tried to kill the Emperor.
+A hair before the axe cut through Vincent’s slender neck, it was blocked by purple thorns surging in with terrific force. The one who raised that shout and saved the Emperor from the ambush was Cufman, blood pouring from his whole body. Cufman, the last of Vincent’s companions, drew on the traits of the Insect Cage Tribe and, using the insects he had taken into his body, moved to run down the enemy who had tried to murder the Emperor.
 
 But—
 
-“Oooraaaah!”
+“Ooooraaah!!”
 
-The enemy sprang back from the whip of the extending briar, and a new shadow came down beside him, swung the two long swords in his hands, cut the briar down from the front, and swept the threat away.
+The enemy sprang back and slipped the lash of the extending thorns, and a new shadow that came down beside him swung the two long swords in his hands, cut the thorns away head-on, and swept the threat aside. It was the man with the bandana and the axe, and a coarse-looking twin-sword user with a patch over his right eye—both of them among the traitors who had come with Abel.
 
-It was the man in the bandana with the axe, and a coarse-looking twin-sword user with an eyepatch over his right eye, both of them part of the mutiny that had come with Abel.
+“—Failed, failed.”
 
-“Failed, failed.”
+“Tch! Oi, don’t go botching the one and only thing you’re good at!”
 
-“Tch! Oi, don’t fumble the one skill you’ve got!”
+“‘The one and only thing you’re good at’ is harsh. But the cover helped. May I still lean on you?”
 
-“The one skill is harsh. But the cover helped. Can I keep relying on you?”
+“Hopeless bastard. —Second General Cufman Iluluks, I’ll not want for an opponent.”
 
-“You hopeless bastard. Second General Cufman Iluluks—no complaints about the opponent.”
+The twin-sword user cracked the bones of his neck and laughed, and the bandana man beside him turned cold eyes on Vincent and Subaru-Schwartz. As though to cut that gaze off, the battered Cufman placed himself between the two enemies and Vincent’s party.
 
-The twin-sword man cracked his neck and laughed, and the bandana man beside him turned cold eyes on Vincent and Subaru-Schwartz. Cufman, in tatters, stepped between that stare and the pair of them.
+“Leave this place to this one! Your Excellency, take Miss Schwartz!”
 
-“Leave this to me! Your Excellency, take Lady Schwartz!”
+“I forbid you to pursue too far. This is a situation in which that Olbart’s hand is unavailable. There are the eyes of the Shudrak as well.”
 
-“You will not pursue too far. Olbart’s hand is unavailable. There are Shudrak eyes as well.”
+“Understood, sir! …His Excellency Vincent goes without saying, but this life that Miss Schwartz saved, this one will never let it scatter to no purpose!”
 
-“Understood! …The life saved for me by His Excellency Vincent, and by Lady Schwartz as well, I will not scatter to no purpose!”
-
-Cufman, wounded from head to foot, took it on with strength in his voice, and Vincent left the place to him and ran.
-
-Whatever Abel might say now, he would not stop; sensing that resolve, perhaps, Abel on the rubble spoke no further, and the two enemies contesting a throne parted.
+Cufman, wounded from head to foot, gave his word with force, and Vincent left the place to him and broke into a run. This time he was resolved not to stop whatever Abel said to him, and perhaps because he sensed as much, Abel on the rubble spoke no further word, and the enemies contending for the throne parted from the place.
 
 And then—
 
-“Natsuki Subaru, Stargazer of the Kingdom. If you die on me, even I cannot read what would fill the hole. Therefore.”
+“—Natsuki Subaru, Stargazer of the Kingdom. If you die on me, not even I can read out what would fill the hole. Therefore.”
 
-“Ah.”
+“—Nngh.”
 
-The battlefield far off, listening to a ringing in his ears loud enough to be a nuisance and, against it, a heartbeat far too weak, Subaru-Schwartz watched Vincent put a hand to his own face.
+The battlefield far behind them now, listening to a ringing in his ears loud enough to be a nuisance and, against it, a heartbeat far too feeble, Subaru-Schwartz watched Vincent lay a hand over his own face. At Vincent, who then shut his eyes, Subaru-Schwartz, his awareness whitening out, suddenly noticed something. —That not once until now had he seen Vincent close both eyes. Not that such an impression survived; the strangeness that came next scattered it at once.
 
-Vincent closed his eyes then, and Subaru-Schwartz, her mind going white, noticed something. That never once until now had she seen Vincent close both eyes at the same time.
+“—The Blue mask.”
 
-The observation scattered instantly under what came next.
+The face of the Vincent who murmured that peeled away in front of Subaru-Schwartz’s eyes. With a sound like flesh being stripped from bone, like skin being stripped from flesh, the kind of sound that makes a listener grimace to hear it, Vincent’s face came away. And the face of Vincent, peeled off the way a mask is peeled, unravelled slowly in his hand and turned to dust.
 
-“The Blue mask.”
+Subaru-Schwartz’s eyes did not leave the hand that held it.
 
-At the murmur, Vincent’s face came away in front of Subaru-Schwartz’s eyes.
+It was a sight like a nightmare on a sweltering night, or a bug in a brain with *death* in front of it. But the Emperor whose face had been stripped away laid his other hand over that face and put on the next mask. In the next instant Vincent’s body made a sound, the frame of him thinned, his height began to shrink. Not that alone: the hair color, the hair’s shape, the whole make of him were remade wholesale, and—
 
-It came away with a sound like flesh being stripped from bone, like skin being stripped from flesh, a sound that made you grimace to hear it.
+“…Felix?”
 
-And the face peeled off like a Noh mask unraveled slowly in Vincent’s hand and turned to dust.
+A beat later, what stood there was a face he knew, marked by lovely features and cat ears—there was the figure of Felix, who ought to have been at his lord’s side in the Kingdom of Lugunica and never away from it.
 
-Subaru-Schwartz said nothing.
+Subaru-Schwartz did not ask again.
 
-It was like a nightmare on a sleepless night, or a glitch in a brain with *death* in front of it. But the faceless Emperor put his other hand to his face, and put on the next mask.
+—Vincent had turned into Felix. At a sight that could be put no other way, Subaru-Schwartz was struck dumb. But the other party ignored Subaru-Schwartz’s confusion and held that white hand over the wound. A pale light spilled out at once and began to heal the belly that had been blown out of Subaru-Schwartz. —That transcendent power of healing, as though it were winding time backward, was unmistakably Felix’s. The flesh of the vanished wound swelled up, and the mending of organs and muscle fibers began. The blood that had run out did not come back, but the body, driven into activity, went over to making blood, and the circulation of it changed markedly.
 
-The next moment Vincent’s body sounded, and the frame narrowed and the height began to shrink. Not only that: the hair color, the hairstyle, the whole build reformed themselves entirely—
+The awareness that ought to have been receding began, little by little, to take on color again, and Subaru-Schwartz—no, Natsuki Subaru, still in the guise of a woman, reached for the shoulder in front of him. Taking hold of that slender shoulder and pulling it close, glaring from arm’s length at the one healing him,
 
-“…Ferris?”
+“You… are you Capella?”
 
-A beat later, what stood there was a face he knew, its charming features and cat ears unmistakable: Ferris, who ought to have been at his mistress’s side in the Kingdom of Lugunica.
+“For what reason such a doubt should arise, I do not know… No.”
 
-Vincent had turned into Ferris.
+The face was Felix’s and the voice was Felix’s, and yet the words that came out of it were Vincent through and through. Subaru caught his breath at the wrongness of it, and the false Felix shook his head slowly from side to side. In that instant, cracks broke out without warning across the downcast face of Felix.
 
-There was no other way to describe it, and Subaru-Schwartz lost her voice. The other party ignored Subaru-Schwartz’s confusion and held a white hand over the wound.
+“—Kh.”
 
-Directly after, a spilling pale light began to heal the blown-open stomach. That transcendent healing power, as though it rewound time itself, was Ferris’s beyond any question.
+The cracks that began at the cheek widened their reach little by little, and the ruin spread slowly over Felix’s pretty face.
 
-The flesh at the vanished wound rose; the repair of organs and muscle fiber began. The blood that had run out did not come back, but the body, pushed into activity, went into blood-making, and the circulation changed dramatically.
+“I shall make use of the mana stagnating inside you with nowhere to go. As you are, you were due to burst from a faulty stopper in any case. I will hear no complaints.”
 
-The consciousness that ought to have receded began to take color again, and Subaru-Schwartz—no, Natsuki Subaru—reached a hand, still dressed as a woman, for the shoulder in front of him.
+But perhaps there was no pain in it, for the false Felix paid no mind to the reaction of Subaru, who was astonished at the sight, and left the cracks in his face alone and went on treating Subaru’s flank. The pale light of healing healed the wound, and healed, and healed, and at length—
 
-Taking that slim shoulder and pulling it in, glaring from close range at the one healing him, he said:
+“It is done.”
 
-“You—are you Capella?”
+He said so, and in the same moment the cracks reached the whole of the false Felix’s face. Exactly as Vincent’s peeled-off face had turned to dust before, the false Felix’s face crumbled from the edges too and went sifting away into dust. His wound healed, his life held on to, and still facing a nightmare hardly different from the one he had faced with his life in danger, Subaru, laid out on the ground, could not move.
 
-“I do not know what raised that suspicion in you. …No.”
+From under that fallen-away face of the false Felix a new face appeared—neither Vincent’s nor the false Felix’s, a face he did not know. No, it was not that he did not know it. Subaru had once before caught sight of that face for a moment. The face in the standing mirror of the detached palace, which he had put down to a trick of the eye in an emergency and had not pursued any further. Long white hair and white skin, as though the color had drained out of them, a tall figure made up entirely in a single white, and in all of it only the eyes shining gold—that person was—
 
-The face and the voice were Ferris’s, and the phrasing was Vincent’s own. Subaru caught his breath at the wrongness of it, and the false Ferris shook her head slowly.
+“—Chisha Gold.”
 
-In that instant a crack appeared, suddenly, on the face of the downcast Ferris.
+“Huh?”
 
-It began at the cheek and spread its range a little at a time, and the damage crept slowly over Ferris’s lovely face.
+“You appeared to be confusing this one with some other person, so this one answered, such is the case.”
 
-“I will use the mana stalled inside you with nowhere to go. As things stand you would burst from the fault in the stopper regardless. I will hear no complaints.”
+At the words of the man who had appeared all in white—the person who had named himself Chisha Gold—Subaru realized, belatedly, that this was the answer to his having brought up Capella’s name a moment ago. The power that had changed his own figure into another’s before Subaru’s eyes, and had gone on to heal even a fatal wound in Felix’s shape, was on no level with mimicry or disguise.
 
-There seemed to be no pain in it; ignoring Subaru’s astonishment entirely, the false Ferris left the cracks alone and went on treating his flank.
+“Hold on, Chisha Gold, that’s one of the Nine Divine Generals, if I remember right…”
 
-The pale light of healing healed, and healed, and healed, and at last—
+“This one shall affirm it, I should say. Among the Nine Divine Generals this one is granted the seat of the Four, and unworthy as this one is, is permitted to serve as a First General of the Empire, such is the case.”
 
-“Finished.”
+“…The Emperor’s… body double?”
 
-The word and the arrival of the cracks across the whole of the false Ferris’s face came at the same moment.
+“In times of emergency, yes. But as things stand that would not be correct. The most fitting thing to describe this one as now, that would be—”
 
-Just as Vincent’s stripped face had turned to dust, the false Ferris’s face collapsed from the edges and went sifting away into dust.
+Before Subaru, whose eyes were fixed wide open, Chisha—still wearing the Emperor’s clothing and nothing else of him, his expression hard to read for feeling—narrowed his golden eyes and told him.
 
-His wound healed and his life held together, Subaru still lay where he had been set down, unable to move, watching a nightmare hardly different from the one he had watched while dying.
+“—A traitor who has usurped the throne of the Vollachia Empire and laughs at the sword wolves.”
 
-And from under the fallen face of the false Ferris a new face came up, neither Vincent’s nor the false Ferris’s, a face he did not know. No; not one he did not know.
+That was the real meeting of Natsuki Subaru and Chisha Gold, the White Spider. —The true meeting of two who had entwined destinies never meant to cross, two who deceive fate alike.
 
-Subaru had seen that face once before, for an instant.
-
-The face in the standing mirror in the palace, which he had put down to a trick of the eyes in an emergency and had not pursued.
-
-Long white hair and white skin, as though the color had drained out of them; a tall figure composed entirely of white, in which only the eyes shone gold. That person was—
-
-“Chisha Gold.”
-
-“Eh?”
-
-“You appeared to be confusing this one with some other party, so this one answered you, such is the case.”
-
-At the words of the man in white, the man who had given the name Chisha Gold, Subaru realized belatedly that this was the answer to his having said Capella’s name.
-
-The power that had changed its own shape in front of Subaru’s eyes and then healed a mortal wound in Ferris’s shape was not on the level of mimicry or a disguise.
-
-“Wait, Chisha Gold, that’s one of the Nine Divine—”
-
-“This one affirms it, I should say. This one holds the rank of the Fourth among the Nine Divine Generals and serves, unworthily, as a First General of the Empire; such is the case.”
-
-“…The Emperor’s body double?”
-
-“In emergencies. But at present that would not be correct. The most fitting way to express this one now would be—”
-
-Before Subaru’s fixed and staring eyes, still dressed in the Emperor’s clothes, Chisha narrowed his golden eyes in a face from which nothing could easily be read and said it.
-
-“—the traitor who has usurped the throne of the Vollachia Empire and laughs at the sword wolves.”
-
-That was the true meeting of Natsuki Subaru and Chisha Gold, the White Spider: the true meeting of two whose karma should never have crossed, two deceivers of fate.
 ***
 
-Chisha explained that he called the power to change his own shape and form the Art.
+Chisha explained that he called the power to change his shape and form the Art. The detailed principle of it was hard to explain, he said, but by stealing the color of the target he wished to become, and wearing the mask made that way, he could take the place of that being’s existence entirely. Using it, Chisha had passed himself off as Vincent Vollachia and played the Emperor, and had used the mask of Felix, with whom he had had a connection before, to heal even Subaru’s wound completely.
 
-The detailed principle was apparently difficult to explain, but he stole the colors of whatever he wished to become, and by wearing the mask made out of them he could take that thing’s existence over entirely.
+Taking that explanation in, Subaru, relieved that for the moment it had been established that Chisha was not Capella, the Sin Archbishop of Lust, also thought this:
 
-Using it, Chisha had impersonated Vincent Vollachia and passed himself off as the Emperor, and had used the mask of Ferris, with whom he had some prior connection, to heal even Subaru’s wound completely.
+“Don’t tell me—this Goz Ralphon guy who’s been arrested as a traitor. He got in the way because he noticed you’d taken the Emperor’s place, didn’t he?”
 
-Having heard the explanation, and being relieved to have confirmed for the moment that Chisha was not Capella, the Sin Archbishop of Lust, Subaru also thought this:
+“This one affirms it, I should say. First General Goz possesses the foremost loyalty and valor in the Empire, and whatever this one might have said to him, once he knew it meant working harm to His Excellency the Emperor he would lend this one no ear, such is the case. Therefore there was no course but to remove him from the board for a time, in the present manner.”
 
-“Wait—that Goz Ralphon guy who’s locked up as a traitor. Did he get in the way because he worked out you’d taken the Emperor’s place?”
+“Right? I knew it! No wonder however much information I gathered, the only conclusion I could reach was that there was no way this Goz guy would betray the Emperor. He actually hadn’t!”
 
-“This one affirms it, I should say. General Goz possesses the foremost loyalty and courage in the Empire, and whatever this one said, once he knew this one meant harm to His Excellency he would not lend an ear; such is the case. Therefore there was nothing for it but to remove him from the board for a time in the present manner.”
+Subaru snapped his fingers, a triumphant smile on him at his own thinking having been right. But that smile could not be kept up either, after a moment’s delight. Because Chisha had told Subaru plainly: that he was the usurper of the throne, the ringleader of the rebels throwing the Vollachia Empire into needless confusion.
 
-“Right, I knew it! No wonder that however much information I gathered, the only conclusion I ever got to was that the Goz guy would never betray the Emperor. He hadn’t betrayed him!”
+“…If the way of the Empire is that the strong eat the weak, then the reason you’re challenging the Emperor, challenging Vincent Vollachia, is ambition, the kind a man of the Empire has. That it?”
 
-Subaru snapped his fingers and gave a triumphant smile at having been right, which lasted only the instant of that pleasure and then could not be sustained.
+“Hm, what do you think, I should say? Is this one’s design ambition?”
 
-Chisha had, after all, said it to him plainly. That he was the usurper of the throne, the head of a rebellion that was throwing the Vollachia Empire into pointless chaos.
-
-“…If the Empire’s way is that the strong eat the weak, then you challenging the Emperor, challenging Vincent Vollachia—is the reason just ambition? Being a man of the Empire?”
-
-“Hm. What do you think, yourself? Is this one’s intention ambition?”
+Subaru let a beat go by before he answered.
 
 “Probably not, I think.”
 
-If you laid Vollachia’s imperial custom underneath it in the first place, the system was defective enough that if Chisha struck Vincent down with his own hand, the summit of the nation of sword wolves simply changed hands. Even so, Chisha had taken Vincent’s shape, concealed the Emperor’s absence, and kept the situation running.
+To begin with, if one took Vollachia’s imperial way for a foundation, it was a defective system in which, if Chisha could strike Vincent down with his own hand, the summit of the land of sword wolves would change hands. And in spite of that, Chisha had taken on Vincent’s figure, concealed the Emperor’s absence, and kept the situation running. There was no earnestness there toward the plain aim of usurping the throne.
 
-There was no sincerity in that toward the plain aim of usurping a throne.
+“Which means the throne isn’t what you’re after. …Everything else, I’ve got no idea.”
 
-“Which means what you’re after isn’t the throne. …I’ve got no idea about the rest of it.”
+“Is that the result of lending an ear to the words of the spectators above—the Star? This one asks, such is the case.”
 
-“This one asks whether that is the result of listening to the words of the observers on high, the Stars.”
+“Star? …Nah, I like stars, but I’ve never managed to talk with one. What I just said is a rule of thumb, plus idealism with some wishing mixed in.”
 
-“Stars? …No, I like stars, but I’ve never talked to one. That was empirical rule and idealism with wishful thinking baked in.”
+“Wishing, is it, I should say.”
 
-“Wishful thinking, I should say.”
+“That’s right, wishing. The hope that the guy I got my flank blown off shielding isn’t some grand villain, and the wish that the guy who fixed the gut that got blown off probably isn’t a total monster.”
 
-“That’s right, wishful thinking. The hope that the guy I shielded to the point of getting my flank blown off isn’t a total villain, and the wish that the guy who fixed my blown-off stomach probably isn’t a total monster.”
+Both of them were, he knew perfectly well, rather thin ropes to trust his whole weight to. But he had it in him to believe that Chisha, who had gone as far as revealing a top secret in order to save Subaru, would not make a turn as pointless as changing on the spot here and coming at him. Taking that convenient question of Subaru’s, Chisha quietly drew in his chin, and,
 
-He knew both were threads too thin to hang his weight from. But there was some trust in it: that Chisha, who had gone as far as revealing a top secret in order to save Subaru, would not now turn on him and attack, because that would be a pointless shape for the thing to take.
+“This one is taking the measures required to save the Empire from a future of ruin, such is the case.”
 
-Receiving that convenient question, Chisha quietly drew his chin down.
+“…That’s exactly the sort of thing you should be doing together with the Emperor, isn’t it?”
 
-“This one is taking the measures necessary to save the Empire from a future of ruin; such is the case.”
+“His Excellency Vincent is an exceedingly wise personage, but he is a person who does not know how to alter a thing once he has concluded it. And since there is no mistaking that it is the most efficient hand, the one costing the least, no one is able to go against His Excellency, such is the case.”
 
-“…Isn’t that exactly the thing to do together with the Emperor?”
-
-“His Excellency Vincent is an extremely intelligent gentleman, but a gentleman who does not know how to change a thing once he has concluded it. As that is beyond question the most efficient course and the one costing the least, nobody is able to go against His Excellency; such is the case.”
-
-“But you—Chisha Gold’s different?”
+“But you… Chisha Gold is different, is that it?”
 
 “Just so, I should say.”
 
-At the nod, Subaru touched his own flank and thought.
+Chisha nodded, and Subaru touched his own flank and sank into thought. Chisha had played his trump card to save Subaru and had gone on to lay out his own design like this. Subaru could not be mean-spirited enough to suspect a lie or a scheme in it. Nowhere in Subaru was there worth enough to justify going to such elaborate lengths to trap him. From first to last, what Chisha found worth in, what he had settled on saving, were the Emperor and the Empire. Two firm pillars stood under his deeds, which no one would ever understand.
 
-Chisha had played his trump card to save Subaru, and had disclosed his design like this. Subaru could not be sour-hearted enough to suspect a lie or a trick in it. There was nothing anywhere in Subaru worth that much elaborate work to trap.
+“There’s just one thing I want to check.”
 
-From beginning to end, what Chisha found value in and had decided to save were the Emperor and the Empire.
+“If it is a thing this one can answer, that is no trouble, I should say.”
 
-There were two solid pillars standing under acts that nobody would ever understand.
+“That Art of yours, the power to take somebody else’s place—is it something you can use any time, as many times as you want?”
 
-“There’s one thing I want to check.”
+“—A denial, such is the case.”
 
-“If it is something this one can answer, that is acceptable, I should say.”
+Chisha dropped the pitch of his voice as he said it, and Subaru sighed, “Figures.” Vincent’s peeled-off mask and Felix’s cracked mask had both ended by becoming dust. That was a sensation that ought to be called disappearance, or loss, and he had somehow guessed that it was not the sort of thing that could be used over and over, again and again. Chisha’s purpose required the existence of Vincent Vollachia. Chisha, who had been wearing Vincent’s mask for the sake of that purpose, had put on the mask of Felix, who could heal even a fatal wound with that enormous power, and had let go of two masks. The one he could not do without for his purpose, and the one that could serve as a trump card in an emergency: one of each.
 
-“This Art, this power to take someone else’s place. Can you use it any time, as many times as you want?”
+Having his life saved at that price, Natsuki Subaru cannot do it. —Feel no obligation at all toward the one who did it for him.
 
-“This one must deny it; such is the case.”
+“Talk to me a bit more, in detail, Chisha-san.”
 
-The drop in Chisha’s voice made Subaru sigh, “Thought so.”
+Chisha let the request sit.
 
-Vincent’s peeled mask and Ferris’s cracked mask had both ended by turning to dust. That was a sensation that ought to be called vanishing, or losing, and Subaru had had some intuition that it was not the sort of thing that could be used over and over again.
+“I don’t think you pulled a thing like this on a whim or for show. —If a future of ruin is closing in, then it’s not somebody else’s problem to me either. My Rem’s being held hostage in this country, after all. That makes me one of the people with a reason to do something about the Empire.”
 
-Chisha’s purpose required Vincent Vollachia’s existence.
+Knowing full well the logic was unreasonable, Subaru declared it to Chisha. If a ruin that Vincent Vollachia, famed as the Wise Emperor, and the visibly clever Chisha Gold were setting themselves against was in front of them, then there would surely be a chance for Subaru’s slight strength to be of use. —No, that chance was one Subaru would take hold of with these hands, with these feet.
 
-And Chisha, who had been wearing Vincent’s mask for exactly that, had put on Ferris’s instead, the one with healing power vast enough to close a mortal wound, and had let go of two masks.
+And so—
 
-A sheet he could not do without for his purpose, and a sheet that could be a trump card in a crisis. One of each.
+“—The Great Disaster.”
 
-Having his life saved at that price, Natsuki Subaru could not do it. Could not feel no obligation whatsoever to the man who had done it.
+“Taisai… a great… disaster?”
 
-“Talk to me a bit more. In detail. Chisha-san.”
+At Subaru, chewing over the murmur, Chisha nodded a “Yes” in affirmation. A great disaster—as an expression for whatever future of ruin lay in wait for the Vollachia Empire, no name could be more fitting. Chisha, having spoken it, went on with his eyes fixed straight on Subaru, his face without color, his voice with a certain heat in it.
 
-Chisha said nothing.
-
-“I don’t think you pulled this off for show or for a lark. If a future of ruin is coming, that isn’t somebody else’s business to me either. My Rem is a hostage in this country, for one thing. That makes me one of the people with a reason to do something about the Empire.”
-
-Knowing it was an unreasonable argument, Subaru declared it to Chisha.
-
-If Vincent Vollachia, famed as the Wise Emperor, and Chisha Gold, visibly intelligent, were both trying to fight a ruin, and it was standing right in front of them, then there would be some occasion where Subaru’s small strength was useful. No—he would go and take hold of that occasion himself, with these hands and these feet.
-
-So—
-
-“The Great Disaster.”
-
-“Taisai… the great… disaster?”
-
-Subaru repeated it back, and Chisha nodded and said, “Yes.”
-
-A great disaster. As an expression for whatever future of ruin was waiting for the Vollachia Empire, no better name existed.
-
-Having said it, Chisha looked straight at Subaru and went on.
-
-In a colorless face, but in a voice carrying a definite heat.
-
-“This one is contriving the means to save this Vollachia Empire from that Great Disaster. And to that end there is a board this one must construct; such is the case.”
+“This one will take the measures to save this Vollachia Empire from that Great Disaster. And to that end there is a board this one must build up, such is the case.”
 
 “Got it.”
 
-His footing was decided. As it happened, the road taken to confirm where Yorna Mishigure’s heart lay had brought Subaru his own opportunity for the same kind of decision.
+He had decided where he stood. As it happened, the journey to make certain where Yorna Mishigure’s heart lay had, arriving here, brought Subaru his own chance at the same kind of decision. His feelings for Emilia and Beatrice and the rest in the Kingdom, his worry for them, were strong. He wanted to see everyone again soon. Even without her *memories*, he wanted Rem, awake now, to meet them. But no matter how he turned it over, he could not abandon the Vollachia Empire, could not abandon Chisha.
 
-His feelings for Emilia and Beatrice and the others in the Kingdom were strong. He wanted to see everyone again soon. He wanted to bring Rem, awake now if without *memories*, to meet them.
-
-But he could not, whatever he did, abandon the Vollachia Empire, or Chisha.
-
-“‘Can’t’ isn’t on the list of options. I’ll help. Fate-sama—bring it on.”
+“There’s no option where I can’t, so I’m helping too. —Fate-sama, bring it on.”
 
 ***
 
-“Governor, must I really keep saying this? These are direct orders from His Excellency Emperor Vincent Vollachia!”
+“Now see here, Governor, would you be so good as to stop making me say it again and again? This is a command laid down directly by His Excellency Emperor Vincent Vollachia!”
 
-“I understand your claim. But this officer was likewise placed under strict orders when he accepted the post of governor of this island. He cannot lightly decide to bend an enacted custom out of shape.”
+“Your argument is understood. But this officer was placed under strict orders as well, and took up the post of governor of this island on that footing. Bending a custom already in force is not a thing to be decided lightly.”
 
-“Eeeeegh! You blockhead! You great swollen head! Who do you suppose I am?! I am the woman who will become His Excellency Emperor Vincent Vollachia’s consort!”
+“Kee—! You stone-head! You swell-head! Who do you take me for!? I am the woman who is to become consort to His Excellency Emperor Vincent Vollachia!”
 
-*Bang*, went a manufactured chest under a striking hand, and Natsuki Subaru—no, Subaru-Schwartz, who was Natsumi Schwartz once again—broadcast that piece of false information with total confidence.
+Thumping his false bosom with a great thud, Natsuki Subaru—no, Subaru-Schwartz, who had become Natsumi Schwartz once again—proclaimed that piece of false information with magnificent composure.
 
-In front of the shamelessly lying Subaru-Schwartz, a person whose face was frightening enough to stop a child who remembered it at night from getting to the toilet, Gustav Morello, closed a mouth with tusks protruding from it and folded four powerful arms across a forbidding face.
+Before Subaru-Schwartz, who deployed his convenient lies without the flicker of a blush, stood a man whose face was frightening enough that a child who remembered it at night would not be able to go to the toilet: Gustav Morello closed his mouth over its protruding fangs and, with a grim set to his features, folded four brawny arms.
 
-Built like a professional wrestler, blue-skinned, and possessed of more arms than the usual two, Gustav belonged to the demihuman race called the Multi-Armed.
+With a build like a professional wrestler, blue skin, and more arms than the two a person normally has, Gustav came of a demi-human people called the Multi-Armed Tribe. But the standing of his that mattered most to Subaru-Schwartz was this—
 
-But the most important thing about his position, so far as Subaru-Schwartz was concerned, was—
+“The governor of Ginunhive, the Gladiator Island. Gustav Morello-dono.”
 
-“Gustav Morello-dono, governor of Ginunhive, the Gladiator Island.”
+“That is precisely this officer’s title. My thanks for the reminder. First General Chisha Gold.”
 
-“That is precisely this officer’s title. I am grateful to be reminded of it, General Chisha Gold.”
+“No, that is this one’s line, I should say. Rather, it is the companion this one has brought along who most needs to understand it, and so this one used the title deliberately, such is the case.”
 
-“No, that is this one’s line, I should say. If anything, this one called on you deliberately in the hope that the party this one has brought would come to understand it.”
+“Mm. And what is that supposed to mean, First General Chisha? Surely you, who are no more than one General among the rest, are not reproaching me, who am favoured with His Excellency’s affection? Rather above yourself, are you not?”
 
-“Hm. And what is that supposed to mean, General Chisha? Surely a mere General does not presume to reproach me, who enjoys His Excellency’s favor? How very ignorant of your place.”
+Snapping his fan shut with a crack, Subaru-Schwartz glared at the profile of the white face seated beside him—Chisha—and flung that out with lofty arrogance. Gustav drew the browless space above his eyes into a frown at the words, but Chisha himself only shrugged, cool-faced,
 
-Snapping a fan shut with a crack, Subaru-Schwartz glared sidelong at the white face seated beside her, at Chisha, and delivered that with the full arrogance of it. Gustav’s brow-less brow creased at the words, but Chisha himself only shrugged with a cool face.
+“Reproach, you say. Only, Governor Gustav’s posture is the expression of a man striving in earnest to carry out His Excellency the Emperor’s command… which is to say, it is nothing other than loyalty toward the Excellency whom Natsumi-sama so reveres. This one humbly submits that whoever cannot see as much is the one further from His Excellency’s heart, such is the case.”
 
-“Reproach, hardly. It is only that Governor Gustav’s posture is the outward form of an earnest attempt to carry out His Excellency’s orders, which is to say, nothing other than loyalty to the very Excellency whom Lady Natsumi reveres. This one humbly submits that whoever fails to understand that is a good deal further from His Excellency’s heart.”
+“Wh…!”
 
-“Wh—!”
+Face flaring red, Subaru-Schwartz let his lips tremble. At the sight, Chisha closed one eye and looked to Gustav, and the governor, who had made two fists on top of his folded arms, put them behind his back to hide them and coughed quietly.
 
-Subaru-Schwartz’s face went hot and her lips trembled violently. Watching her, Chisha closed one eye and looked at Gustav, and the governor, who had made two fists on top of his folded arms, put them behind his back to hide them and gave a small cough.
+If he thought that served Natsumi right, then Gustav had an unexpectedly mean streak in him. —Which meant there was some point in Subaru-Schwartz throwing himself into the part of a hateful villainess.
 
-If he had thought it served her right, then Gustav had a nastier streak in him than expected. All the more worth the effort Subaru-Schwartz was putting into playing a thoroughly unpleasant villainess.
+Chisha, who set himself sincerely beside the hearts of the soldiers in the field, and Subaru-Schwartz, the Empress-Candidate with no feel for the field at all. With this carrot (Chisha) and stick (Subaru-Schwartz) operation they had to put a brake on the steadily expanding strength of the rebel forces and raise the Emperor’s side’s odds of victory.
 
-Chisha, who took the feelings of the men on the ground seriously; Subaru-Schwartz, an empress-candidate with no feel for the ground at all. It was a carrot-and-stick campaign—Chisha the carrot, Subaru-Schwartz the stick—and they had to use it to put a brake on the rebellion’s steadily expanding strength and raise the Emperor’s side’s odds.
+Some time had passed since the alliance against the Great Disaster was struck between Subaru and Chisha.
 
-It had been some time since the alliance against the Great Disaster was struck between Subaru and Chisha.
+The commotion in Chaos Flame, the demon city, had settled, and Olbart and Cufman had somehow come back alive. Arakiya and the two men led by Abel had withdrawn as well, and the fight had ended with wounds shared out on both sides. However, Yorna Mishigure, whose base was Chaos Flame, declared that she would take neither the Emperor’s side nor the rebels’, and chose to build a defensive line in the collapsed demon city and shut herself inside it.
 
-The uproar in the demon city of Chaos Flame had settled, and Olbart and Cufman had somehow survived. Arakiya and the two men Abel led had withdrawn as well, and the battle had ended in mutual damage.
+In the end, with Subaru having had half his flank blown away and Chisha having lost the mask of Vincent that his plan could not do without, it would not be untrue to say the whole thing had come to labour wasted.
 
-However, Yorna Mishigure, whose base was Chaos Flame, declared that she would take neither the Emperor’s side nor the rebels’, and chose to build a defensive line around the ruined demon city and shut herself inside it.
+“On top of that, Berstetz-san went and had Madelline-chan attack that fortress city place on his own say-so, didn’t he. …If Berstetz-san knows Chisha-san was disguised as the Emperor, shouldn’t the two of you be keeping better in step?”
 
-In the end it could fairly be said that Subaru getting half his side blown away, and Chisha losing the Vincent mask his plan could not do without, had both been effort thrown away.
+“Unfortunately, while Chancellor Berstetz and this one are agreed on policy, there is a problem at the root that will not be reconciled, I should say. Ultimately that old gentleman is nothing whatever but a sword wolf of the Empire, and for that reason there is a danger that his end and this one’s will decisively fail to match, such is the case. In that event…”
 
-“And on top of that, Berstetz-san went and had Madelline-chan attack that fortified city on his own initiative, didn’t he. …If Berstetz-san knows you were pretending to be the Emperor, shouldn’t you two be keeping in step better?”
+“You’d rather keep quiet about the misfastening that’s definitely waiting at the end, and go on as we are?”
 
-“Unfortunately, while this one and Chancellor Berstetz are in agreement on policy, there is a problem at the root that cannot be reconciled, I should say. Ultimately that old gentleman is nothing whatsoever but a sword wolf of the Empire, and for that reason there is a danger that his end and this one’s diverge decisively. Therefore—”
+“At present this one is fully occupied in answering the swelling momentum of the rebels, such is the case. For a while yet you may take it that Chancellor Berstetz has no room to notice this one or you, I should say.”
 
-“So we just bury the fact that there’s definitely a wrong button at the end of it, and go on like this?”
+It was Chisha’s assessment, though in a situation where so little hope was in sight it could hardly be dignified as wishful thinking.
 
-“At present he is fully occupied responding to the growth of the rebellion’s momentum; such is the case. For some while yet, one may assume Chancellor Berstetz has no room to notice this one or yourself.”
+Berstetz, who for all his look and manner ran surprisingly hot-blooded, had no sooner caught wind of the trouble at Chaos Flame than he launched an early attack on the fortress city, the rebels’ stronghold. Under the one-sided assault from the air by the flock of flying dragons Madelline led, the fortress city was all but destroyed. There was talk that the rebels had abandoned their base and scattered, but the man drawing them together was Abel, and by Chisha’s account, the real Emperor did not go down without taking something with him.
 
-Optimism, though the situation offered too little to be optimistic about, was Chisha’s assessment.
+Abel and his people put about the rumour that the Emperor in the imperial capital was a fake, and threw the hearts of the people into confusion. The ideal means of denying it would be for Vincent Vollachia himself to appear before the populace, but Chisha, having lost the Emperor’s mask, could not do it. And so they were reduced to treating the symptoms: denying the rebels’ rumour in words, and seizing anyone who spread it.
 
-Berstetz, unexpectedly hot-blooded for that face and manner, had launched an attack on the rebels’ base, the fortified city, the moment word of the trouble at Chaos Flame reached him.
+On top of that, the gap in strength between the imperial army and the rebels was becoming something of a problem as well.
 
-Under a one-sided aerial assault by the flock of flying dragons Madelline led, the fortified city was all but destroyed. There was word that the rebels had abandoned their base and scattered, but the man holding them together was Abel, and by Chisha’s account, the genuine Emperor never fell for nothing.
-
-Abel’s people had put about the rumor that the Emperor in the imperial capital was a fake and thrown the public mind into confusion. The ideal way to refute it was for Vincent Vollachia himself to appear before the populace, and Chisha, having lost the Emperor’s mask, could not do it.
-
-So they were reduced to denying the rebels’ rumor in words and arresting the people spreading it: symptomatic treatment, and nothing better.
-
-On top of that, the gap in strength between the imperial army and the rebels was becoming something of a problem.
-
-“Second General Cufman survived, but his return to the line is expected to take a while yet. General Olbart also lost an arm, and failing to bring General Yorna over was a blow, I should say.”
+“He did come back alive, but Second General Cufman’s return to the front is expected to take a while yet. First General Olbart lost an arm, too, and failing to bring First General Yorna over to our side was a blow, I should say.”
 
 “Olbart-san, huh…”
 
-“There is no need to look so dark, this one submits. Without your quick thinking and your advice, General Olbart would not have gotten off with one arm, and there is a high probability Second General Cufman would have lost his life. And if those two had fallen, whether this one and yourself would have come back at all is another question.”
+“This one does not think you need to pull so dark a face, such is the case. Without your quick thinking and your advice, First General Olbart would not have got off with one arm, and there is a high likelihood that Second General Cufman would have lost his life. Had the two of them fallen, whether this one’s own party would have come back safely is another question.”
 
-Chisha offered that as consolation to a darkening Subaru, but complicated was complicated.
+Chisha offered that comfort to Subaru, whose expression had darkened, but complicated was complicated.
 
-In the unforeseen death-fight at Chaos Flame, caught in a battle between transcendents who knew nothing of restraint, Subaru too had ended up piling Return by Death on Return by Death.
+In the unlooked-for death struggle at Chaos Flame, caught up in a fight among transcendents who knew nothing of holding back, Subaru had ended up piling one Return by Death on another. The greatest shock of all was that Olbart—the Three, who ought to have been the Empire’s third-strongest—had lost his life any number of times to a surprise attack in the middle of his battle with Arakiya. The same crisis came down on Cufman as well, and Subaru had gone at it again and again to prevent it.
 
-The greatest shock of all had been that Olbart, who was supposed to be the Empire’s third-ranked power as the Three, had lost his life any number of times to an ambush in the middle of his fight with Arakiya. The same crisis fell on Cufman, and Subaru had gone at preventing it again and again.
+“All of it, every bit of it, that bandana bastard…”
 
-“And all of it because of that bandana bastard…”
+At the end it was Arakiya’s blow that most often took the life, Olbart’s or Cufman’s. But the decisive stroke that created the situation was always that bandana bastard.
 
-At the end it was usually Arakiya’s blow that took the life, Olbart’s or Cufman’s. But the one who created the decisive move that produced the situation was always the bandana bastard.
+The only way he could name him was like an insult, and that was because, though Return by Death had made them collide over and over, the man kept every scrap of information about himself to himself. Not even to the coarse twin-sword user who was surely his partner would the bandana bastard let his own name be spoken.
 
-The reason Subaru could only call him something that sounded like an insult was that despite running into him repeatedly through Return by Death, the man had absolutely refused to give out any information about himself. He would not even let the coarse twin-sword user who was presumably his partner say his name.
+Honestly, it was a shock that Arakiya, whom he had marked down as someone he owed, had come around to the enemy’s side, and he could not hide his shudder at the terrible power of the Empire’s second-strongest. Even so, strangely, Subaru was more afraid of that bandana bastard than of Arakiya.
 
-Honestly, it was a shock that Arakiya, whom he had classed as somebody he owed, had gone over to the enemy, and he could not hide his horror at the strength of the Empire’s second-ranked power.
-
-Even so, Subaru was, oddly, more afraid of that bandana bastard than of Arakiya.
-
-Thorough killing intent and a gaze with an abnormal absence of heat in it. Where had the Emperor, driven from his throne by Chisha and reduced to a rebel, picked up a man like that?
+A thoroughgoing intent to kill, and a gaze abnormally empty of heat—where had the Emperor, driven from his throne by Chisha and reduced to a rebel, drawn a man like that into his ranks?
 
 At any rate—
 
-“With Arakiya alone on the enemy’s side, there is a danger that numbers on the field are nullified; such is the case.”
+“With Arakiya alone on the enemy’s side, there is a danger that numbers on the field are nullified, such is the case.”
 
-“That’s ridic—no, having watched Chaos Flame I’m not going to say that. Where does Arakiya-chan even get power like that…”
+“‘That’s ridiculous’ is what I’d say, except after watching the fight at Chaos Flame I can’t. What is Arakiya-chan doing with power that outrageous…”
 
-“One can only call it a matter of origin, but the seat of the Two is not for show; such is the case. To add to it—information is scarce—but the rebels are said to have gained a powerful reinforcement.”
+“There is nothing for it but to say that such is her birth; the seat of the Two is no idle ornament, such is the case. To add to it, information is scarce, but it seems the rebels had powerful reinforcements.”
 
-“Arakiya-chan by herself is already too much trouble. …Isn’t Emperor Vincent a little too hated? Is it going to be all right, giving the throne back?”
+“Arakiya-chan on her own is already too much to handle. …Hey, isn’t Emperor Vincent-san a bit too hated? Is it really going to be fine to hand the throne back?”
 
-“This one calculates that the accounts balance in the end, I should say.”
+“In the final accounting the books will balance, is this one’s calculation, I should say.”
 
-If a calculating man like Chisha said so, Subaru wanted to believe it, but why did he keep sliding away from Subaru’s questions about the Emperor’s character?
+Since it was that calculating Chisha who said it, Subaru wanted to believe it, but why was it that he so often fudged his answers to Subaru’s questions about the Emperor’s humanity?
 
-If Chisha’s speech and manner while wearing the Emperor’s mask were the actual Emperor, then the reluctance to discuss it was, in a sense, comprehensible. Vincent Vollachia was probably the type who, being far too excellent, said far too little. The people under him would suffer.
+If Chisha’s words and conduct while he wore the Emperor’s mask were the real Emperor exactly, then the reason he did not care to talk about it was, in a way, understandable. Probably Vincent Vollachia was the type who, being too excellent himself, gave far too few words. The people under him looked to have a hard time of it.
 
-“So what do we do? Put out some cool proclamation, tighten the soldiers up, stop the defections… or just go and tell the imprisoned Goz-san everything.”
+“So what do we do? Put out some cool proclamation to tighten up the soldiers and stop defections… or just go all the way and tell the imprisoned Goz-san everything.”
 
-“There is a strong element of gambling in that, I should say. Nevertheless, a countermeasure for Arakiya is a vexing matter; such is the case.”
+“There is a strong element of the wager in that, I should say. Even so, a countermeasure for Arakiya is a vexing matter, such is the case.”
 
-“A champion who can hold Arakiya-chan down, huh. Incidentally, you’re one of the Nine Divine Generals too, Chisha-san, so how good are you—”
+“Somebody tough enough to hold Arakiya-chan down, huh. Incidentally, Chisha-san, you’re one of the Nine Divine Generals yourself, so how’s your skill…”
 
-“This one has some small ability, but facing Arakiya, this one would be dust in a matter of seconds, I should say.”
+“This one has some small acquaintance with it, but set face to face with Arakiya this one would be dust in a matter of seconds, I should say.”
 
-“You’re obviously the strategy type. Fair enough. …Which reminds me, speaking of the Nine Divine Generals, the ones who aren’t in the capital and aren’t helping Abel either. What’s happened to the rest of them besides Yorna-san?”
+“You’re obviously the strategist type. Yeah, of course you are. …Wait, speaking of the Nine Divine Generals—if you take the ones who aren’t in the capital and aren’t helping Abel either, what’s happened to everybody besides Yorna-san?”
 
-The standing of the Nine Divine Generals suddenly interested him, and Subaru tilted his head.
+The standing of the Nine Divine Generals in the first place had suddenly begun to bother him, and Subaru tilted his head.
 
-They were called the Nine Divine Generals, so naturally there were nine. There were partial exceptions among the Generals, like Cufman, but as a rule only a First General could handle a First General. Every one of them was a match for a thousand men, and if the topic was countering Arakiya, that was where to start.
+They were called the Nine Divine Generals, so of course there were nine of them all told. Among the Generals there were partial exceptions like Cufman, but as a rule only a First General could serve as another First General’s match. Every one of them was a transcendent worth a thousand riders, and if it was measures against Arakiya, that was the first place to look.
 
-“The Nine, Madelline Eschart, is under Chancellor Berstetz. The Eight, Moguro Hagane, cannot leave the capital’s defense for reasons of his own; such is the case. The Seven, Yorna Mishigure, has shut herself in the demon city, and the Six, Groovy Gamlet, is on campaign in the west, having been entrusted with an important matter, I should say.”
+“The Nine, Madelline Eschart, is under Chancellor Berstetz. The Eight, Moguro Hagane, cannot leave the defence of the imperial capital, for reasons of his own, such is the case. The Seven, Yorna Mishigure, has shut herself in the demon city, and the Six, Groovy Gamlet, is away on campaign in the west, since there is a great matter to entrust to him, I should say.”
 
-“And the Five, Goz Ralphon-san, is jailed on a false charge, the Four is Chisha Gold-san, who’s a traitor, and the Three, Olbart Dunkelken-san, is wounded. The Two, Arakiya-chan, has defected and can’t be handled. …Hang on. The One?”
+“And the Five, Goz Ralphon-san, is imprisoned on a false charge, the Four is Chisha Gold-san who’s a traitor, and the Three, Olbart Dunkelken-san, is wounded. The Two, Arakiya-chan, turned traitor and can’t be handled on top of it. …Huh? What about the One?”
 
-Chisha said nothing.
+From Chisha, no answer came.
 
-“Come to think of it, the One hasn’t come up. That’s, er—Cecilus Segmunt-san?”
+“The One hasn’t come up, has he. It was, er, Cecilus Segmunt-san?”
 
-“The subject of Cecilus, well. Let it be.”
+“The matter of Cecilus, well, we may leave that.”
 
-“It can’t be let be! I mean, if we’re talking about stopping Arakiya-chan, that’s a guy whose name should have come up first! Throw the One at the Two! I’ve thrown the Strongest at the Invincible before! I know about this!”
+“We may not leave that! I mean, if we’re talking about stopping Arakiya-chan, he’s the guy whose name has to come up first! Throw the One at the Two! I’ve thrown *the Strongest* at *the Invincible* before! I know about this stuff!”
 
-Why hadn’t he thought of it? Surely the finest of fine ideas. Subaru slapped his own knee.
+Why had it not occurred to him—was it not the best of all good ideas? Subaru slapped his knee.
 
-At the very least, Subaru’s ears had heard no rumor that the Empire’s first-ranked had betrayed the Emperor, meaning Chisha, and gone over to the rebels, meaning Abel.
+At the very least, no rumour had reached Subaru’s ears that the Empire’s first had betrayed the Emperor—Chisha—and gone over to the rebels—Abel.
 
-Then he had to be there. Vollachia’s Blue Lightning, the strongest in the Empire.
+Then he must be there. The Empire’s strongest, Vollachia’s Blue Lightning.
 
-“I hear he’s a bit of a problem child, but if it’s for holding Arakiya-chan down, that’s a risk we’ve got to steel ourselves for—”
+“I hear he’s a bit of a problem child, but if it’s for holding Arakiya-chan down, that’s a risk we’ve got to be ready for…”
 
-“A bit. Of. A problem child. That is not an understanding of it this one can accept, I should say.”
+“A bit of? A problem child? Against that, such an understanding will not do, I should say.”
 
-“Er? Sorry? Chisha-san?”
+“Huh? Hey? Chisha-san?”
 
-Chisha went on with the clause breaks placed like that, and Subaru’s eyes rolled at whatever it was about his thinking that had displeased him. Chisha pushed his face in close, and in that colorless, narrow face there was unmistakable hardship and unmistakable suffering.
+Something in Subaru’s thinking had failed to please him, and at Chisha, who went on with each phrase clipped off separately, Subaru’s eyes rolled about in confusion. Chisha pushed his face close to Subaru’s, unmistakable toil and torment showing through the color-drained narrow features,
 
-“This one would very much like to hear the ‘bit of a problem’ that has reached Natsuki-dono’s ears, given how much this one has agonized to keep Cecilus tied to the position of a First General until now; such is the case.”
+“This one should like to hear this ‘bit of a problem’ that has reached Natsuki-dono’s ears, measured against how much this one has laboured until now to keep Cecilus bound to the post of First General, such is the case.”
 
-“Bad, I’ve flipped some weird switch! Sorry, sorry! Outsider’s opinion!”
+“Bad, a weird switch just got flipped! Sorry, sorry! Peanut-gallery opinion!”
 
-“No. Having opened our breasts to one another, this one and Natsuki-dono share one fate. Aligning our understandings is a necessity, one may say. Then, this one first. The account of Cecilus this one ought to give would not remotely be covered by the fingers of both hands and both feet doubled, but—”
+“No. Once we have opened our bosoms to one another, this one and Natsuki-dono share a single fate. An alignment of our understandings must be called inevitable, I should say. Then, this one first. The tale of Cecilus that this one ought to tell would not begin to be covered if every finger and toe on both hands and both feet were added together and then doubled, such is the case, but—”
 
-“Help! Heeelp!”
+“Help! Heeelp!!”
 
-—and having had everything Chisha Gold carried on the subject of Cecilus poured over him like a waterfall, Subaru concluded nonetheless that they needed the man.
+And having had the whole flood of Chisha’s assorted feelings about Cecilus poured over him, Subaru nevertheless concluded in the end that the man was needed after all.
 
-After that, Subaru and Chisha laid a plan: they announced that Vincent Vollachia, who could no longer show his face, had fallen ill, left Berstetz to handle a citizenry that heated up in directions no sane mind would take—“anyone who collapses in the middle of a civil war has no qualification to be Emperor,” “if he was struck down by disease, is the next Emperor the disease?”—and flew off in all directions.
+After that, Subaru and Chisha hit on a scheme. They announced that Vincent Vollachia, who could no longer show his face in public, had fallen ill; they left Berstetz to handle the citizens of the Empire, who heated up in directions no sane mind could credit—“a man who collapses in the middle of a civil war has no right to be Emperor,” or “if illness laid him low, is illness the next Emperor?”—and they flew off to every corner of the country.
 
-“Rem! Were you all right while I was gone? Any injuries, anything you couldn’t get? It’s unbelievably frustrating that I can’t take you with me, but if anything happens, tell me all of it. Anything you want to say to me while you’ve got the chance?”
+“Rem! Were you all right while I was gone? No injuries, nothing you needed? It’s unbelievably frustrating that I can’t take you out with me, but if anything happens, tell me without hiding a thing. Anything you want to say to me while you’ve got the chance?”
 
-“You come back with tremendous suddenness. What is all this? And in the first place, the errand is over, so why are you still dressed as a woman?”
+“You come back all of a sudden, and what is this? To begin with, your business should have been finished by now, so why are you still dressed as a woman?”
 
-“The situation where it’d be a problem for people to find out I’m involved in the Empire’s mess is ongoing, so Natsumi Schwartz has to go on stage. Forced by necessity, that’s all.”
+“The situation where it’d be bad for people to find out I’m mixed up in the Empire’s troubles is still going on, so Natsumi Schwartz’s turn on stage is a necessity too. Driven by need, that’s what it is.”
 
-“—. ——. ————. I see.”
+“—. ——. ————. Is that so.”
 
-“That is not the pause of someone who sees!”
+“That’s a pause that says you don’t get it!”
 
-“It is nothing. In any case, I am glad you are safe.”
+“It is nothing. At any rate, that you are unhurt was the best of it.”
 
-“Yeah! Well, half my stomach did get blown off and I nearly died.”
+“Yeah! Well, half my gut did get blown off and I nearly died, though.”
 
 “What?”
 
-“Uau!”
+“Uu-ah!”
 
-Of course, calling on Rem whenever he got back to the capital and confirming that nothing about her had changed was not a thing he skipped.
+Of course, whenever he got back to the imperial capital, showing his face at Rem’s side and confirming that nothing about her had changed was not to be neglected.
 
-She still had some numbness in the leg, but Rem had apparently become quite mobile, and putting her natural attentiveness to work she seemed to be moving fairly freely around Berstetz’s manor. Seeing the pieces of Rem that showed through even without her *memories*, Subaru’s chest could only go warm.
+Some numbness still remained in her legs, but Rem had apparently become able to move a good deal, and putting her natural fussing-over-others character to work, she seemed to be living rather freely in Berstetz’s mansion. At the glimpses of Rem visible even without her *memories*, Subaru’s chest could only grow warm. The situation in which Louis went on scurrying about her, unchanged, was infuriating, though.
 
-That Louis was still forever darting about around her was infuriating.
+“Now that I think of it, about that Natsumi Schwartz…”
 
-“Speaking of which. This Natsumi Schwartz.”
+“Ah. Eh, what, what? You’ve got something to say to Natsumi Schwartz? Like that she’s cute?”
 
-“Ah. What, what? Something to say to Natsumi Schwartz? Like she’s cute?”
+“I have not. …I heard a rumour. That she is to become Empress, something of that kind.”
 
-“No. …I heard a rumor. That she is to become the Emperor’s consort.”
+“That one. Not that she’ll become it—we’re putting the rumour about that she’s likely to. Part of the strategy. His Excellency the Emperor has trouble moving for various reasons, so a proxy… strictly a proxy for a proxy, I guess, but I do that.”
 
-“That. Not ‘is to’—we’re putting the rumor about that she looks likely to. Part of the strategy. His Excellency is finding it hard to move for various reasons, so I’m the proxy. Strictly the proxy’s proxy, but that’s the job.”
+“…Isn’t that dangerous?”
 
-“Isn’t it dangerous?”
+“I won’t say there’s no danger. But for outsiders like me and Rem, the Empire is one long ‘nothing ventured’ tiger’s den. If it means walking out of the tiger’s den with our arms swinging, I’ll take the danger. Fighting in the way with the best odds I can manage, as much as possible!”
 
-“I won’t say it isn’t dangerous. But for outsiders like me and you, the Empire is the tiger’s den you have to enter, the whole way through. To walk out of the tiger’s den in broad daylight I’ll take risks. Fighting the way with the best odds I can find, obviously!”
+“And this way of fighting with the best odds is dressing as a woman?”
 
-“And the way with the best odds is dressing as a woman?”
+“That’s right. …Eh, not cute?”
 
-“Exactly. …What, not cute?”
+“—. ——. ————. Please do this seriously.”
 
-“—. ——. ————. Please take this seriously.”
+Buoyed by Rem’s cheering, Subaru-Schwartz set out on his pilgrimage to secure fighting strength.
 
-Sent off with cheering like that, Subaru-Schwartz went out on her pilgrimage to secure fighting strength.
+The purpose along the way was to soothe and hearten the imperial soldiers garrisoned in each region, and for that, Natsumi Schwartz—Empress-Candidate to a Wise Emperor who had never yet taken a single wife—was enormously useful. Bearing herself with total confidence, declaring herself the Emperor’s proxy, and with Chisha Gold of the Nine Divine Generals travelling at her side to make up the persuasive weight she lacked, it was quite enough.
 
-The point of the journey was to soothe and hearten the imperial soldiers garrisoned in various places, and for that, Natsumi Schwartz, the consort-candidate of a Wise Emperor who had never taken a single wife, was of enormous use.
+And so, smoothly, Subaru-Schwartz and Chisha made for their destination—
 
-She carried herself with total confidence, declared herself the Emperor’s proxy, and had Chisha Gold of the Nine Divine Generals at her side to supply the persuasiveness she lacked. It was enough.
+“Oh my, oh my, oh my, a guest from outside come calling on me how rare! I shouldn’t have taken part in the island’s shows in earnest yet and even so the word spreads which is only what one expects of me! Truly the shine of this world’s star leading player is a hard thing to keep hidden!”
 
-Steadily, Subaru-Schwartz and Chisha traveled toward their destination—
+Yes: it was on the Gladiator Island that they came face to face with a boy as noisy as a lit string of firecrackers, yapping away—Cecilus Segmunt, younger-looking than the rumours had him.
 
-“Well, well, well, a visitor from outside coming to call on me is a rare thing! I shouldn’t have properly joined the island’s programs yet and even so the rumor gets out, which is only to be expected of me! The shine of this world’s leading player is a difficult thing to keep hidden after all!”
-
-—and so came face to face, on the gladiator island, with a boy as loud and yapping as a lit string of firecrackers: Cecilus Segmunt, younger-looking than the rumors had him.
-
-Chisha had shown considerable resistance to calling Cecilus in as the means of covering their missing decisive blow, but a thing that is the strongest has nothing that can be put in its place.
-
-So Subaru-Schwartz threw herself into wooing Cecilus, into adding his one sword-stroke to the effort to stop the Great Disaster coming to the Empire, and then—
+Chisha had shown considerable resistance to calling in Cecilus as the means of making up the decisive blow they lacked, but for a being who was the strongest there is no substitute. So Subaru-Schwartz set to work at wooing Cecilus with a will, eager to add one swing of his sword to the prevention of the Great Disaster coming to the Empire, and then—
 
 ***
 
-“Now then, now then, now then—the great bout! Those far off, hear me by report! Those near at hand, come close and see with your own eyes! The leading player, Cecilus Segmunt, makes his entrance!”
+“Now then, now then, now then, the great match! Let those far off hear it by report! Let those near come close and see it with their eyes! The star player Cecilus Segmunt makes his appearance!!”
 
-Wind roaring, standing at the island end of the drawbridge that joined the island to the mainland, an empty-handed Cecilus struck his pose with tremendous spirit, against the mass of black shadow bearing down on the gladiator island.
+Wind howling and roaring, Cecilus stood empty-handed at the island end of the drawbridge that joined the island to the mainland and struck his pose with high spirits. —Against the mass of black shadow surging in upon the Gladiator Island.
 
-Subaru-Schwartz, who knew in her bones what that thing was and how dangerous, could only catch her breath and be overwhelmed by Cecilus’s nerve on the stage.
+Just what that thing was, and how dangerous, Subaru-Schwartz knew in his bones; he caught his breath, and could only be overwhelmed by Cecilus’s stage nerve.
 
-Getting Cecilus Segmunt, the One of the Nine Divine Generals, off the gladiator island had been enormously, enormously difficult.
+The plan to take Cecilus Segmunt, the One of the Nine Divine Generals, off the Gladiator Island had gone enormously, enormously hard.
 
-Gustav Morello, the governor charged with the island’s administration, was extraordinarily stubborn and inflexible, and had refused flatly to nod even to Subaru-Schwartz’s appeals with a solid mass of persuasion like Chisha standing beside her.
+Gustav Morello, the governor entrusted with the island’s management, was extraordinarily stubborn and inflexible, and even to the appeals of Subaru-Schwartz, who had brought that concentrated mass of persuasiveness named Chisha with him, he obstinately refused to nod. Ordered by the real Vincent not to let the criminals on the island, the gladiators, out, he showed resistance even to the formal procedures, and made things hard for Subaru-Schwartz and his party.
 
-Ordered by the real Vincent not to let the criminals on the island—the gladiators—out, he showed resistance even to formal procedure, and made Subaru-Schwartz’s life very difficult.
+The most troublesome thing of all was the Curse Rule, which killed any gladiator who attempted a forced escape from the island. Mediated by a cursed implement in Gustav’s keeping, the law of the curse took the whole island into its range, and it applied to Subaru-Schwartz’s party as well, who had come onto the island without knowing, and barred their escape.
 
-Worst of all was the Curse Rule, which killed any gladiator who tried to force his way off the island.
+Thanks to that, Subaru-Schwartz ended up forced into unplanned hard fights over and over, but the difficulties of the Gladiator Island did not stop at Gustav. Cecilus Segmunt, their objective, was likewise a difficult article who would not comply easily.
 
-Using a cursed implement in Gustav’s keeping as its medium, the law of the curse took the whole island into its range, and it applied to Subaru-Schwartz and Chisha, who had come onto the island in ignorance of it, and blocked their escape.
+“For all that I do not hold freedom to be unconditionally good. On paper with no ruled border you are free to draw a picture or write letters but the odds that things set down aimlessly and without direction become a great book or a great painting are remarkably low. Any masterpiece needs passion and a set direction.”
 
-Thanks to which Subaru-Schwartz had been forced through several unscheduled struggles, and Gustav was not the only obstacle on the gladiator island.
+“You mean a client’s demands, or the deadline for delivery?”
 
-Cecilus Segmunt himself, the object of the exercise, was another difficult article who would not simply comply.
+“Very nice! Talking with Madam Empress-Candidate strikes my inspiration again and again with words I do not know and my spirits go up! And most likely what Madam Empress-Candidate says is correct! A story requires it. A destination.”
 
-“For all that, I don’t unconditionally approve of being free! On paper with no ruled lines you’re free to draw pictures and free to write letters but the chance that something written that recklessly and directionlessly becomes a great book or a great painting is remarkably low. Every masterpiece needs passion and a certain amount of direction.”
+“In that case, if you would come with us…”
 
-“You mean a client’s requirements, or a delivery deadline?”
+“Whether I can accompany Madam Empress-Candidate in that I still cannot decide! After all I am a star player in great demand… even now the words of encouragement from all those who never cease to expect great things of me go on striking this heart like falling rain!”
 
-“Wonderful! Talking with Madam Empress-Candidate is one unfamiliar word after another slapping my inspiration awake and my spirits go up! And Madam Empress-Candidate is probably correct! A story needs one. A destination.”
+So he appeared to be lending an ear to Subaru-Schwartz’s persuasion and had no intention of lending it.
 
-“Then with us, you would—”
+Cecilus was a size or two younger than they had been told beforehand, but the unmanageability at his root was alive and well, and there was as much hard labour in it as in Gustav.
 
-“Whether I can go with Madam Empress-Candidate is still undecided! I am after all a leading player with more offers than hands. Even now the words of encouragement from all the people who cannot stop expecting great things of me keep striking this heart like rain off the eaves!”
+Even so, Subaru-Schwartz worked together with Chisha and took pains to get past both of the obstacles to conquering the Gladiator Island, Gustav and Cecilus, at once.
 
-—and so on: appearing to listen to Subaru-Schwartz’s persuasion while making no attempt to listen at all.
+And at the end of all that—
 
-Cecilus was a size or two younger than she had been told, but the fundamental difficulty of handling him was intact, and the hardship was on a level with Gustav’s.
+“Is that the Witch?”
 
-Even so, Subaru-Schwartz worked with Chisha and labored to get over both obstacles to taking the gladiator island, Gustav and Cecilus, together.
+The rolling billows of the lake surged in, and behind Cecilus as the spray broke over him, Gustav, standing beside Subaru-Schwartz to watch the shadow, let that fall in a voice with the astonishment crushed down inside it.
 
-And at the end of it—
+The Witch. Yes, the Witch. Exceptionally powerful, past all handling, a threat of the greatest order, and it had appeared on the Gladiator Island and stood in the way of Subaru-Schwartz and the rest.
 
-“Is that a Witch?”
+Cecilus laughing; Subaru-Schwartz and Gustav shuddering.
 
-The lake’s waves came surging in, and behind Cecilus in the spray of them, Gustav, watching the shadow beside Subaru-Schwartz, let that out in a voice with the astonishment pressed out of it.
+And Chisha, collapsed into Subaru-Schwartz’s arms, shedding tears of blood, showing the most anguished face he had shown yet—the White Spider, who a moment before had put on Subaru-Schwartz’s mask.
 
-A Witch. Yes—a Witch. The strongest and most unmanageable threat there was, and it had appeared on the gladiator island and stood in Subaru-Schwartz’s road.
+“Surely it cannot be because he put on my mask…?”
 
-Cecilus laughing, and Subaru-Schwartz and Gustav shaking.
+From long before, the Witch of Envy had made it a taboo for Subaru to speak of Return by Death to anyone outside. Knowing how terrible the penalty was when that taboo was broken, Subaru had given up on revealing Return by Death, and had taken pains to keep the victims of that Authority from spreading beyond himself.
 
-And Chisha, collapsing into Subaru-Schwartz’s arms with tears of blood on his face, showing the most agonized expression yet, the White Spider, who a moment earlier had put on Subaru-Schwartz’s mask.
+Never imagining that the taboo would be applied even to Chisha, who had put on the mask.
 
-“Don’t tell me it’s because you wore my mask…?”
+Subaru’s breath caught.
 
-The Witch of Envy had long made it taboo for Subaru to speak of Return by Death to anyone.
+Strictly speaking, the Chisha who was shedding tears of blood had not been able to wear Subaru’s mask. He had tried to wear it, but in the instant of invoking the Art it had refused Chisha, and the mask had shattered to pieces. However, the Witch was not broad-minded enough to overlook it on the grounds that it had only been attempted. By the time they noticed, the color of the sky had changed, an ominous wind had begun to blow, and the world had started to break.
 
-Subaru, who knew how terrible the penalty for breaking that taboo was, had given up on revealing Return by Death and had labored to keep the victims of that Authority from spreading beyond himself.
+And so, slowly, as the messenger of the end, the Witch was coming to the island—
 
-It had not occurred to him that the taboo would extend to a Chisha who wore his mask.
+“The world is wide and grand and full of nothing but the unexpected. —This is getting enjoyable, everyone.”
 
-Chisha, weeping blood, had not strictly managed to put Subaru’s mask on. He had tried; at the instant the Art activated it had rejected Chisha, and the mask had shattered.
+To Subaru-Schwartz, whose body was being struck from the inside by a throbbing, hammering heart, Cecilus declared it grandly, in a voice without one shade of bluff or bravado in it.
 
-But the Witch was not broad-minded enough to overlook an attempt. By the time they noticed, the color of the sky had changed, an ominous wind had begun to blow, and the world had started to break.
+This desperate strait, this extremity, this ending pressing up before their eyes—Cecilus Segmunt met it laughing. At that, Subaru-Schwartz was shaken to the core. —Whether it was fear, or an impulse closer to yearning, he could not even tell the two apart.
 
-And slowly, as the messenger of an ending, the Witch was coming to the island.
-
-“The world is wide and grand and full of nothing but the unexpected. This is getting fun, everyone.”
-
-To Subaru-Schwartz, whose thudding heart was punching her from the inside, Cecilus said it magnificently, with not one shade of bluff or bravado in his voice.
-
-This dire pass, this desperate state, this ending closing in on them: Cecilus Segmunt met it laughing. It shook Subaru-Schwartz to the marrow. Whether that was fear or an impulse nearer to admiration, she could not even tell.
-
-“A threat, without question, but… this one sees a certain wavering in it… such is the case…”
+“A threat, there appears to be no doubt of that, but… a slight wavering is visible, such is the case…”
 
 “Chisha-san!”
 
-“This one alarmed you. Deeply embarrassing, I should say. …Being looked down on by a Cecilus of that size is also a thing this one would prefer to avoid.”
+“To have alarmed you—the shame is entirely this one’s, I should say. …Being looked down upon by a Cecilus of that size is also a thing this one would rather avoid, such is the case.”
 
-That, unmistakably, was a bluff and bravado in the voice, and Chisha, propped up by Subaru-Schwartz, pushed himself up and stood.
+That, in a voice plainly recognizable as bluff and bravado, he let fall, and Chisha, who had been held up by Subaru-Schwartz, raised his body and got to his feet.
 
-Wiping the blood tears away with a finger, leaving the traces of blood on his white cheek, Chisha struck the standing Gustav on the back and brought the governor of the gladiator island back to himself.
+Wiping the bloody tears away with a finger, leaving traces of blood on his white cheek, Chisha struck the back of Gustav, who was rooted where he stood, and brought the governor of the Gladiator Island back to his senses.
 
-“General Chisha Gold… this officer—”
+“First General Chisha Gold… as for this officer—”
 
-“You have a role that only you can perform, I should say. What did His Excellency Emperor Vincent Vollachia order you to do?”
+“You must have a part that only you can perform, I should say. What did His Excellency Emperor Vincent Vollachia command of you?”
 
 “That is—”
 
-“This place is ours. You will discharge your duty, Gustav Morello!”
+“This one and the rest will hold here. —You, fulfil your duty, Gustav Morello!”
 
-Told it with that much force, Gustav caught his breath, set his tusked mouth, and then turned violently and ran off into the island’s interior.
+Told it with force, Gustav caught his breath, set his fang-crowded mouth, and then wheeled fiercely about and ran off into the heart of the island.
 
-There were a great many gladiators on the gladiator island, and the people who managed them. Gustav was the only one who could move all of them properly so that the harm did not reach them.
+On the Gladiator Island there were a great many gladiators, and the people who managed them. So that the harm did not reach them, only Gustav could move every one of them properly.
 
 And—
 
-“This one submits that you would also do better to withdraw somewhere safe?”
+“This one would submit that you too had better withdraw somewhere safe, such is the case, but?”
 
-“Somewhere safe. Where on this island is that?”
+“Somewhere safe… and where on this island is that?”
 
-Subaru-Schwartz shook her head at Chisha’s suggestion, and stood up as well to answer him.
+Shaking his head at Chisha’s proposal, Subaru-Schwartz too got to his feet and answered.
 
-Swelling as though it had drunk up the black water of the lake, the shadow of the Witch bearing down on them was the size of a small mountain, large enough to swallow everything whole wherever on the island you stood.
+The shadow of the Witch, bearing down as large as a small mountain, as though it had drunk up the black water of the lake, was of a size to swallow everything whole no matter where on the island one stood.
 
-As a penalty for touching the taboo it was near to the way everything had been swallowed when he told Echidna about Return by Death in the tomb of the Sanctuary. That time, without the handkerchief of Petra’s that Echidna had put light into, it had been a corner where even suicide was not permitted.
+As a penalty for one who had touched the taboo, it was near to the way everything had been swallowed up when he confessed Return by Death to Echidna at the tomb in the Sanctuary. That time, without Petra’s handkerchief with the light Echidna had set into it, it would have been a plight in which even taking his own life was not permitted.
 
 But at this moment—
 
-“If it is the same wherever I stand, I shall see it through. However many times it takes.”
+“If it is the same wherever I stand, then I shall see it through. —However many times it takes.”
 
-“An inscrutable turn of phrase, and yet it lands cleanly, which is a curious thing, I should say.”
+“An unintelligible turn of phrase, yet it settles into place, strangely enough, I should say.”
 
-Holding her own elbows, Subaru-Schwartz set herself not to move from the spot.
+Holding his own elbows, Subaru-Schwartz settled his resolve not to move from that spot.
 
-There was, in fact, nowhere to run. And if the ones with the power to resist that Witch could not resist it, Subaru-Schwartz would make an opportunity and prepare the means to break the situation open. That was all.
+In fact there was nowhere to run. And if those with the power to resist that Witch could not resist it to the end, then Subaru-Schwartz would simply make his opening and prepare the means to break the situation open.
 
-In front of a Subaru-Schwartz who had steeled herself even for Return by Death, Chisha stepped forward and drew level with the blue-haired boy at the front line—
+Before Subaru-Schwartz, who had steeled himself for Return by Death as well, Chisha stepped forward and drew level with the blue-haired boy standing at the very front—
 
-“The long-awaited showpiece, the great stage, the stage of glory! For you to stand beside me, the lightning of the earth that shines when it counts—may I take it your resolve is made?”
+“The showpiece, the grand stage, the big stage I have waited for! To be standing alongside me the lightning of the earth who shines when it counts most may I take it your resolve is made?”
 
-“Your mouth does not slow even at that size, I should say. …Resolve about what?”
+“Even at that size your mouth does not run short, I should say. …Resolve, you say?”
 
-“Ha ha ha, there’s no need to be evasive! You’ve been avoiding me ever since you came to the gladiator island, haven’t you? Madam Empress-Candidate tried every art and device to win me over, but you drew my interest by not making contact with me at all! Whether you aimed at it I couldn’t say! And given that premise, in a situation like this, I cannot help expecting things!”
+“Hahaha there is no need to play innocent! You have been avoiding me ever since you came to the Gladiator Island have you not? Madam Empress-Candidate tried to win me over with every trick and technique but you drew my interest by not making contact with me at all! Whether you aimed at it I could not say! On that footing and in this situation I cannot help expecting things!”
 
-“Expecting. Coming from you, that is a hateful thing and a good deal besides.”
+“Expecting. —That it should come from your side is hateful, or something of the sort.”
 
-Cecilus, made a child again and having forgotten his connection with Chisha. That Chisha accepted this as a matter of course meant that he was probably deeply involved in Cecilus’s present state.
+Cecilus had become a child in form and had forgotten his connection with Chisha. Chisha, who took that fact as a matter of course, was probably deeply involved in Cecilus’s present condition.
 
-Subaru-Schwartz thought that, and thought something else about the pair standing there.
+Subaru-Schwartz thought that, and about the two standing side by side he thought this as well.
 
-“…I can rely on them.”
+“…Dependable.”
 
-This was what Vincent Vollachia had been looking at.
+This was the sight Vincent Vollachia had been looking at.
 
-However enormous the enemy blocking the road, if Chisha and Cecilus stood in front of him, there was a strength there that let him believe the enemy would be broken, wrestled down, and the road opened.
+However mighty the enemy standing in his way, if Chisha and Cecilus lined up in front of him, there was a power there that let him believe it could be smashed, wrenched down, a path cut through.
 
-While Subaru-Schwartz’s pulse was making her certain of that, Chisha moved first.
+Before Subaru-Schwartz, made certain of that by his own heartbeat, Chisha moved first. Slowly, Chisha reached a hand to his own white face and put on a mask—
 
-Slowly, Chisha reached a hand to his own white face and put on a mask.
+“—The Lightning mask.”
 
-“The Lightning mask.”
+Bone creaked audibly, and his build, the thickness of his flesh, the make of his body changed.
 
-Bone creaked audibly, and the frame, the thickness of the flesh, the make of the body all changed.
+Watching that change of the Art, grotesque after its fashion, what was in Subaru-Schwartz’s mind was nevertheless the transformation sequence of a hero of justice. In the sense of making you expect something to happen, it was unmistakably a transformation sequence. And when the transformation sequence lifted, there stood—
 
-Watching that grotesque transformation of the Art, what was in Subaru-Schwartz’s mind was a hero’s transformation sequence.
+“Hey, hey, hey! Well now, a beautiful young man handsome enough to catch the eye by accident! There is a taste in him of the face of somebody I know from somewhere and how is that?”
 
-In the sense of making you expect something to happen, it was unmistakably a transformation sequence. And when it ended, standing there was—
+“That your impressions do not waver, this one admires, such is the case.”
 
-“Hey, hey, hey! Well, well, a beautiful young man handsome enough to catch me staring! There’s a flavor about him that reminds me somehow of somebody I know—how can this be?”
+Beside Cecilus, whose voice had gone up, the figure of Chisha standing there had changed into that of a young man with long blue hair. Who it was, thanks to the object of comparison standing right beside him, even Subaru-Schwartz behind the two of them could tell at a glance.
 
-“Your impressions do not waver. This one is impressed.”
+The form reproduced by the Art was the true shape of Cecilus Segmunt. The presence of the Blue Lightning, Vollachia’s strongest, as he had been before he shrank.
 
-Beside a Cecilus whose voice had gone up, the Chisha standing there had changed into a young man with long blue hair. Even to Subaru-Schwartz behind them it was obvious at one glance who it was, thanks to the comparison standing right beside him.
+“This one will attack the seam, such is the case. Can you keep up, I should say?”
 
-This, reproduced by the Art, was Cecilus Segmunt’s true shape: the presence of Vollachia’s strongest, the Blue Lightning, before he shrank.
+“Oho, now that is a thing to say! Do not imagine that being a beauty who catches the eye a little and is engraved on the heart lets you leave me behind. And no blinking from the Empress-Candidate either!”
 
-“This one will attack the seam. Can you keep up, I should say.”
+Answering the provocation from the Chisha who wore his own true form, and showing the consideration of throwing one word to Subaru-Schwartz at the end as well, Cecilus poked at the ground of the island with his *zori*.
 
-“Oho, listen to you! Don’t imagine that being a beauty who catches the eye a little and stays in the heart lets you leave me behind. Madam Empress-Candidate, blinking is forbidden!”
+Beside him, Chisha made exactly the same gesture—the two Cecilus, large and small, exchanged a glance, and in that instant two bolts of lightning drew lines of levin across the island and sprang upon the imperfectly manifested Witch.
 
-Answering the provocation from a Chisha wearing his own true shape, and showing the consideration to call out to Subaru-Schwartz at the end as well, Cecilus poked the island’s ground with a *zori*.
+It was precisely a legendary scene, one that ought to be told at length and in grandeur in a picture tale.
 
-Beside him Chisha made exactly the same gesture: two Cecilus, one large and one small, exchanged a look, and in that instant two bolts of lightning drew their lines across the island and flew at the incompletely manifested Witch.
+Two streaking bolts of lightning colliding with the horror of the black shadow—a monstrous performance on a grand stage that comes once in a lifetime.
 
-It was precisely the kind of scene that ought to be told at length and in grandeur in a picture-book epic.
-
-Two streaming bolts of lightning colliding with a black shadow of a monstrosity: the once-in-a-lifetime bravura performance of a great stage.
 ***
 
-“By tomorrow the collision proper will likely begin, I should say.”
+“By tomorrow the fighting will begin in earnest, I should say.”
 
-Looking out from the palace balcony at the glittering Crystal Palace, wine cup in hand, Chisha murmured it.
+Chisha murmured it from the balcony of the detached palace, a wine cup in his hand and his eyes on the glittering Crystal Palace.
 
-Lit by the lights of the night, the castle scattered a dazzling, beautiful light back at them from a distance, and Subaru, with a cup of his own—milk, in his case—stood beside Chisha and let out a breath. “So it is.”
+Watching from a distance the same castle as it caught the light of the night and threw back a dazzling, beautiful glare, Subaru had a cup of his own—milk, in his case—and with it in hand he came to stand beside Chisha and let the words “Is that so…” escape along with his breath.
 
-Neither of them spoke.
+He added nothing to it.
 
-A silence formed itself, and Subaru had trouble keeping the complicated feeling in his chest fed and penned. But this was not an enemy to be handled by anything so slight.
+A silence of no particular kind arose, and Subaru had trouble keeping the tangled feeling in his chest penned and starving. But this was no enemy you could clear with a bit of sleight of hand, no difficulty a little effort would handle.
 
-It was the difficulty that had been forcing Subaru into self-interrogation ever since Chaos Flame, ever since he saved Chisha and was saved by Chisha and shook hands on helping him with his purpose and decided to intervene in the Empire’s troubles: a lump that would not dissolve.
+It was the hard enemy that had been forcing Subaru into an endless argument with himself ever since Chaos Flame, ever since he saved Chisha and was saved by Chisha, joined hands with him and agreed to help his aim and decided to put himself into the Empire’s troubles. A knot in him that would not dissolve.
 
-While Subaru and that difficulty were whittling away at each other’s endurance, Chisha lifted the cup to his mouth, wet his tongue with the wine, and said, “Natsuki-dono.”
+Beside Subaru, who was whittling away at that hard enemy’s stamina while it whittled away at his in small prickling increments, Chisha lifted his cup, wet his tongue with the wine, and called over to him, “Natsuki-dono.”
 
-“You have helped this one a great deal. This one wishes to convey his thanks again.”
+“You have been of no small help to this one. This one offers its thanks anew. Such is the case.”
 
-“Oi, oi, sentimental. Guys who start putting their affairs in order right before the decisive battle are setting a flag for screwing it up when it counts.”
+“Hey now, that’s sentimental. A guy who starts putting his affairs in order right before the decisive battle is building himself a flag for screwing up when it counts.”
 
-“Flag… that was what Cecilus calls foreshadowing, I take it.”
+“A flag… That would be what Cecilus calls *foreshadowing*, was it.”
 
-“That’s the one. Sesshi’s word.”
+“That’s it, that’s it. Sesshy’s thing.”
 
-Cecilus’s particular turns of phrase were hard to parse, but decoded they caught the heart of the matter surprisingly often, and the sense underneath them often impressed Subaru.
+Cecilus’s own particular turns of phrase were hard to parse, but once you worked them out they caught the heart of the matter more often than you would expect, and Subaru had often been impressed by how far into the core the thinking behind them bit.
 
-Cecilus, who had driven off the Witch that attacked the gladiator island alongside Chisha—an incomplete manifestation, but still—had flown off the island shouting about the stage of glory he had waited for, and was in the capital now, waiting for his cue and stretching his legs for better and worse.
+Incomplete manifestation or not, Cecilus had driven off the Witch that attacked Ginunhive, the Gladiator Island, alongside Chisha, and had gone tearing off the island in enormous high spirits with a cry of “The big stage I have waited and waited for!”, and was now in the imperial capital, for better or worse entirely at his ease, waiting for his turn.
 
-Nobody knew exactly how Cecilus had come to be a child, but if his thinking and his feeling had gone young along with his appearance, then when he returned to his own shape, would this fresh way of taking the world be lost? If so, that seemed a waste in its own way.
+The precise circumstances by which Cecilus had come to have a child’s body were not known to Subaru, but if his thinking and his feeling had been made young along with his looks, then when he eventually returned to his original form, would the freshness he had now be lost? If so, that would be its own kind of shame.
 
-“There is no need to worry. Cecilus has always been in that vein, I should say.”
+“You need not trouble yourself. Cecilus has been like that at any and all times, I should say.”
 
-“Seriously. Then I can rest ea— no, I can’t, I’m worried in the opposite direction. Sesshi is the One and Arakiya-chan is the Two, and Vollachia was still turning over. Amazing.”
+“Seriously? Then that’s a relief… no, it isn’t, it worries me the other way round. The One is Sesshy being like that and the Two is Arakiya-chan being like that—how did Vollachia keep running at all?”
 
-“That is all owing to His Excellency Emperor Vincent Vollachia’s management. Which is why, in this attempt alone, even this one has no certainty of success or failure; such is the case. In fact it has been nothing but the unforeseen, I should say.”
+“All of it rests on the disposition of His Excellency the Emperor Vincent Vollachia. Which is why, in this attempt of all attempts, even this one has no certainty of success or failure. Such is the case. In practice it has been nothing but the unforeseen, I should say.”
 
-“Like me turning up.”
+“Like me showing up.”
 
-“To say it of yourself.”
+“That you should say it yourself.”
 
-Chisha’s mouth loosened at the corner and he gave a small laugh at Subaru’s words.
+The corner of Chisha’s mouth loosened, and he laughed a little at Subaru’s words.
 
-If they were going to talk about the unforeseen, Subaru was not losing to Chisha. Nothing at all had gone as expected from the moment he was thrown into the Vollachia Empire.
+If they were talking about the unforeseen, Subaru was not about to lose to Chisha there. From the moment he was flung into the Vollachian Empire in the first place, not one single thing had gone the way it was supposed to.
 
-“If I had to name something—the fact that the real existence of Natsumi Schwartz has now been proved in the Empire as well as the Kingdom, maybe.”
+“If I had to name something, it’d be that the existence of Natsumi Schwartz got proved in the Empire as well as the Kingdom, I guess.”
 
-“…This one, who has exploited them thoroughly, hardly has the standing to say it, but this one doubts those techniques were acquired in the Kingdom; such is the case.”
+“…This one, having made thorough use of them, hardly seems entitled to say so, but whether those techniques were acquired in the Kingdom, this one doubts. Such is the case.”
 
-“Ah—the leveling was done in Lugunica, but the skill acquisition was elsewhere. Back home, out past the Great Waterfall, so to spea—damn it. Beako’s yelled at me about how that phrasing gets misunderstood and I’ve gone and done it again.”
+“Ahh, the skill grinding was Lugunica-trained, but the skill acquisition was somewhere else. Back home, what you’d call beyond the Great Waterfall… oops. Beako chewed me out over and over about how putting it that way gets me misunderstood, and I’ve gone and done it again.”
 
-“Past the Great Waterfall. I see; that squares the account, such is the case.”
+“Beyond the Great Waterfall. Ah—then it falls into place, such is the case.”
 
-Subaru felt his fingertips tremble with Beatromin deficiency, and beside him Chisha nodded as though something in what he had just heard had reached him. From the way the conversation had run, it was not Subaru-Schwartz he meant but the part after: the Great Waterfall.
+Feeling the tremor in his fingertips that came of running short on Beatromin, Subaru watched Chisha nod beside him as though something in what had just been said had touched him. From the flow of the conversation it was not Subaru-Schwartz he was struck by, but the topic that came after it—the Great Waterfall, presumably.
 
-“This one had been carrying some doubts from the start, I should say. That Natsuki-dono’s values, though naturally different from ours in the Empire, being a Kingdom man, are separated from ours by too wide a gap.”
+“This one has held a certain doubt from the beginning, I should say. That Natsuki-dono, being a subject of the Kingdom, should hold values different from those of this one and the rest of the Empire is natural enough. But the gap is too wide.”
 
-“The gap is—wide?”
+“The gap is… wide?”
 
-“Bluntly, you price life too highly; such is the case. To put it more accurately, one should perhaps say the price of other people’s lives, I should say.”
+“Put plainly, you value life too highly. Such is the case. Or, to say it more precisely, the value of other people’s lives; that would be the better way to put it, I should say.”
 
-Chisha traced his narrow chin with a finger as he said it, and Subaru blinked.
+Chisha traced his own thin jaw with a finger as he said it, and Subaru blinked at him.
 
-The value of a life obviously carried enormous meaning. There was only one of each. Perhaps there were exceptions, but leaving special cases aside, that was an absolute principle.
+The value of a life, that it should mean a great deal, was surely a matter of course. There was only one of it. There might be exceptions; ignore those special cases, and it was an absolute law.
 
-Which was exactly why he did not want any life whatsoever to have its chances taken from it.
+That was exactly why he did not want any life, whosever it was, to have its chances taken from it.
 
-“You saved me at Chaos Flame too, Chisha-san. That time, peeling off the Emperor’s mask to put Ferris’s on kicked off an unforeseen-of-unforeseens chain reaction, didn’t it.”
+“You saved me at Chaos Flame yourself, Chisha-san. Back then you peeled off the Emperor’s mask and put Felix’s on, and that set off a whole chain of unforeseen-of-unforeseens, right?”
 
-“That was for no other reason than that Natsuki-dono had exploitable value; such is the case. By this one’s own value standard, the loss of letting you die in that spot simply felt considerably greater. But you do not view things by profit and loss like that. The reason for it would be the values at your root, I should say.”
+“That was nothing other than because Natsuki-dono had value as a resource. Such is the case. By this one’s standard of value, the loss in letting you die there simply felt the greater by far. But you do not look at things by that sort of profit and loss. The reason for that would be the values at your root, I should say.”
 
-“…I get that how you think changes with the soil and water you grew in. I hate the Empire, for instance.”
+“…I get that the soil and the water you grow up in change how you think. I don’t like the Empire, after all.”
 
-“Ha. You say it pleasingly plainly, I should say.”
+“Hmhm. You say it plainly enough to be pleasant, I should say.”
 
-“I hate the Empire. I hate it, but that doesn’t mean I can manage to hate every one of the people standing on that soil. That’s about all my value standard amounts to.”
+“I don’t like the Empire. I don’t like it, but that doesn’t mean I can go all the way to disliking every last person standing on that soil. That’s about all my standard of value amounts to, though.”
 
-It was not a special way of seeing things, or so at least Subaru thought.
+It was not a special way of seeing things—that, at least, was what Subaru thought.
 
-Never mind Vollachia, harsh and severe; measured even against the Kingdom of Lugunica’s values, he knew his thinking was sugar-soft. He had been living in another world for over a year and he still felt he would never in his life get used to trading in lives.
+Held up against the fierce, unforgiving values of the Vollachian Empire, that went without saying, and held up even against the values of the Lugunica Kingdom, he knew perfectly well his own thinking was soft, soft to the core. More than a year of living in another world, and he felt he would never in all eternity get used to the trading of lives.
 
-To be despised for it was, in a sense, something he could shrug off. But to be praised for it made him feel the opposite: that it was nothing so grand.
+Having that be the reason someone was disappointed in him, he could accept as unavoidable, in a sense. But the other way round, having it be the reason he was thought well of, made him feel it was nothing so grand as that.
 
-“For that matter, are you actually believing me? That I came from beyond the Great Waterfall?”
+“Anyway, you actually believe me, Chisha-san? That I came from the other side of the Great Waterfall.”
 
-“Words and ways of thinking this one has never seen or heard, several techniques, and those values. A Witch Cultist raised in an environment outside all common sense who nevertheless acquired a social sense and social graces—if the alternative is a definition as frightening as that, this one’s peace of mind is better preserved by taking you for a visitor from past the Great Waterfall; such is the case.”
+“Words and ways of thinking this one has never heard nor seen, several techniques, and those values. A Witch Cultist raised in an environment outside all common sense who nonetheless acquired sociability and social graces—if the alternative is to settle on so dreadful a definition, this one’s peace of mind is better preserved by taking you for a visitor from beyond the Great Waterfall. Such is the case.”
 
-“Seriously. That’s the level of persuasion the scales need to balance…? I really should have listened to Beako more carefully…”
+“Seriously? So it’s the kind of information where the scales won’t balance unless you talk yourself round at that level… I really should have listened to Beako more seriously…”
 
-Apparently, so far as Chisha was concerned, it was better to believe it than to think him a Witch Cultist.
+Even Chisha, it seemed, believed it only at the level of it beating the alternative of thinking him a Witch Cultist.
 
-Subaru’s own history was the kind of thing that got half tuned out even in the Emilia camp, so he was grateful Chisha would believe it even on a technicality, but from now on he would have to take considerable care over how he opened the subject.
+Subaru’s origins were the sort of thing that got let through in one ear and out the other even in the Emilia camp, so having Chisha believe him, if only on a technicality, was welcome; but from here on he wanted to be very careful how he raised the subject.
 
-“Good thing it wasn’t before I carelessly told Rem about my past. My reputation with her is climbing at a microscopic rate and that would have knocked it back down. It’s only just reached the bottom of the earth.”
+“Good thing this came before I carelessly told Rem my old life story. My affection rating, which I’ve been earning back at a microscopic rate, was about to drop again. And it’s only just made it to the bottom of the earth.”
 
-“This one thinks the level up to now has been abnormally low, I should say.”
+“This one thinks it has been abnormally low up to now, I should say.”
 
-Chisha’s comment on Rem’s affections—a hard variable to measure—was sympathetic.
+Rem’s feelings were a value whose fluctuations were hard to measure, and Chisha’s comment on them was sympathetic.
 
-In the course of opening their breasts to one another, Subaru had told Chisha that Rem had been a victim of the Sin Archbishop of Gluttony, and had as a result forgotten her connection with him.
+In the course of opening their hearts to each other, Subaru had told Chisha that Rem had fallen victim to the Sin Archbishop of Gluttony, and that as a result she had forgotten her relationship with him.
 
-Though, given how the Great Waterfall business had been received, it was possible this too was better than thinking Subaru an evil stalker with a twisted fixation on Rem.
+Though, going by how the man had taken the Great Waterfall business a moment ago, there was a possibility that this too was only because it beat thinking Subaru a wicked stalker nursing a twisted fixation on Rem.
 
-“This one originally had no intention of calling Cecilus back.”
+“From the beginning, this one had no intention of calling Cecilus back.”
 
-“Eh?”
+“Huh?”
 
-The atmosphere of the conversation turned, and Subaru, caught off guard, opened his eyes wide.
+The mood of the conversation shifted, and it caught Subaru off guard; his eyes went round.
 
-Chisha had set his cup on the balcony rail and was opening and closing his emptied hand, looking with those golden eyes at the Crystal Palace—no, at the imperial capital itself.
+Chisha, he saw, had set his cup on the balcony rail and was opening and closing his emptied hand, his golden eyes on the Crystal Palace. No—on the imperial capital itself.
 
-Feeling the change, Subaru put down his own cup and looked at the same view.
+At that change in the air Subaru set down his own cup as well and turned his eyes to the same view.
 
-“You will have understood this already, but the one who made him a child was this one’s Art, I should say. There was reason enough, and he was sent to the gladiator island in that manner. And all of it was—”
+“You have surely grasped it already, but it was this one’s Art that changed him into that child’s form, I should say. There were reasons enough, and so he was sent off to Ginunhive, the Gladiator Island. And all of it was—”
 
-“To prepare for the coming Great Disaster, right? I don’t get what you gain by shrinking Sesshi and dumping him on an island, but—ah, no, hang on. Same as Goz-san, maybe?”
+“To prepare for the Great Disaster that’s coming, right? I don’t get what you gain by shrinking Sesshy and dumping him on the island, but… ah, no, hang on—maybe it’s the same as with Goz-san?”
 
-“This one will leave it at not wide of the mark; such is the case. Nobody, after all, can stand at the same height as Cecilus Segmunt, I should say. Save for the Sword Saint and the Admirer and their like.”
+“Not on the mark, though not far from it—this one shall leave it at that, such is the case. For nobody can stand level at the same height as Cecilus Segmunt, I should say. Nobody outside the likes of the Sword Saint and the Admirer.”
 
-“…His name comes up even here. Truly worldwide, Reinhard.”
+“…Your name comes up even here. That’s worldwide for you, Reinhard.”
 
-In point of fact, Subaru had seen with his own eyes that Cecilus’s fighting strength was outside the ordinary run of things.
+As a matter of fact, Subaru had seen with his own eyes that Cecilus’s fighting strength was off the rails of the ordinary.
 
-In the great turn against the Witch the true worth of the Blue Lightning had certainly been on display. Except that the one displaying it had not been the child Cecilus himself but Chisha, wearing his mask, playing the adult Cecilus.
+In the great melee played out against the Witch, the true worth of the Blue Lightning had certainly been shown. Though the one showing it had not been the young Cecilus himself, but Chisha, who had put on the mask of him and taken the shape of the grown Cecilus.
 
-To Subaru’s eyes, having twice watched Reinhard’s transcendent fighting up close, the adult Cecilus’s ability was certainly of a caliber to be put in the same bracket.
+To Subaru, who had twice watched Reinhard’s transcendent fighting from close at hand, the grown Cecilus’s ability did seem fit to be put in the same bracket of transcendents.
 
 But—
 
-“That’s true if we’re talking about strength, but the qualification for standing beside someone isn’t only that, is it.”
+“If we’re talking strength, sure, but strength isn’t the only qualification you need to stand alongside someone.”
 
-“Meaning?”
+“…And that would mean?”
 
-“No, when Chisha-san and Sesshi went at that huge shadow at Ginunhive—part of it was me being in Natsumi Schwartz heroine headspace, I think—but I felt it. Those two standing there, that’s the strongest thing in the Empire.”
+“I mean, back at Ginunhive, when you and Sesshy went at that huge shadow—part of it was that I was Natsumi Schwartz with the heroine mentality at the time, I guess, but I felt it. That these two, standing side by side, are the strongest in the Empire.”
 
-Chisha said nothing.
+Beside him, Chisha took that in and gave nothing back.
 
-“Not because you could turn into adult Sesshi, all right? What I felt then, the reliability of it, wasn’t that. It isn’t strong so it wins, it’s on a different level than that, sort of—argh, I can’t say it right!”
+“It’s not because you could turn into grown-up Sesshy, okay? What I felt back then, that sense of being able to count on you, it wasn’t that. It’s not that you win because you’re strong; it’s a different dimension from that, or… agh, I can’t say it right!”
 
-Subaru scratched furiously at his head, hunting for a way to convey the heat of that moment.
+Subaru scratched furiously at his head, hunting for some way to get across the heat of that moment.
 
-Not strong because strong, and not standing level because equally strong: one plus one making not two but some much, much larger number. That kind of specialness.
+Not simply strong because they were strong, and not able to stand together because their strength matched—the sense of something special, as if the answer to one plus one were not two but a bigger, bigger number.
 
-“Honestly, I’ve had my own way an awful lot here. Maybe even if the Emperor learns what you really meant by it he’ll be absolutely furious and never forgive you. But I think Emperor Vincent is a lucky man.”
+“Honestly, we’ve done exactly as we pleased on this scale. Maybe even when he learns what you really meant by it, His Excellency the Emperor will blow his top and never forgive you. But me, I think Emperor Vincent is a lucky man.”
 
-“His Excellency, a lucky man. This one is of the same opinion, I should say.”
+“His Excellency, a lucky man. On that this one is of the same opinion, I should say.”
 
-“Huh, you don’t get modest about that one?”
+“Oh, you’re not being modest here?”
 
-“Grasping one’s own abilities correctly is a given; grasping others’ correctly is an indispensable measure for this one’s role in the Empire; such is the case. Above all, in this nation of sword wolves, anyone with no intention of making his own strength known is simply eaten, I should say.”
+“Grasping one’s own abilities correctly goes without saying, and grasping the abilities of others correctly is an indispensable measure for this one’s role within the Empire. Such is the case. Above all, in this land of sword wolves, one who has no intent of making his own strength known is only eaten, I should say.”
 
-“Hyper-meritocracy, hyper-ability-worship, hyper-competition… I get it, but I take a bit of hope from the fact that Vollachia isn’t only that.”
+“Ultra-meritocracy, ultra-ability-ism, ultra-competition… I get it, but I’ve got a little hope in the fact that Vollachia isn’t only that.”
 
-Saying it, Subaru turned around and set his back against the rail and looked up at the night sky.
+With that Subaru spun round, leaned his back against the rail, and looked up at the night sky.
 
-Above Lupugana, the star-shaped fortress capital with the glittering Crystal Palace at its northern point, a whole sky’s worth of stars was burning, and Subaru narrowed his eyes at stars whose names he did not know.
+Above the imperial capital Lupugana, shaped as a star-formed fortress with the glittering Crystal Palace at its northern point, the whole sky was alight with stars, and Subaru narrowed his eyes at ones whose names he did not know.
 
-Nameless stars, stars he had no acquaintance or connection with, a night sky he was never supposed to have seen: they seemed exactly like the people he had met in Vollachia.
+Stars whose names he did not know, that he had never laid eyes on and had no connection to; a sky of stars he should never have been able to see at all. They seemed to him exactly like the people he had met in Vollachia.
 
-“Berstetz-san is surprisingly hot-blooded for all that. You rate him as a hyper-imperialist, but I think that man’s passionate. Probably the type who keeps promises quietly. Madelline-chan doesn’t open up much, but I bet she’s actually good at looking after people. Whoever was next to her must have been a good person. Right now she just seems lost about where to spend the kindness.”
+“Berstetz-san, for what he is, is unexpectedly hot-blooded. You rated him an ultra-imperialist, Chisha-san, but I thought the man was a man of passion. Probably the type who quietly holds promises important. Madelline-chan won’t open her heart to me at all, but I bet she’s pretty good at looking after people. I think whoever was beside her was a good person. Right now she just seems lost about where to spend the consideration?”
 
-“That is a somewhat too soft way of seeing it, this one feels… but it is interesting enough that this one would like to hear the rest, I should say.”
+“My, my. A view this one feels to be somewhat too soft; such is the case. Yet it is interesting enough that this one would like to hear the rest, I should say.”
 
-“It’s nothing that grand. Olbart-san lost a whole arm and doesn’t let one drop of tragedy show, which might be age. He plays at being a villain, but he’s got unexpected feeling for the young ones. I still haven’t properly talked to Moguro-chi, but honestly I’m holding out hope he’s the most decent human being in the Empire.”
+“It’s nothing so grand as that. Olbart-san lost a whole arm and doesn’t give off the slightest air of tragedy about it—is that what age does for you? He plays at being wicked, but he seems to have more feeling for the young ones than you’d expect. I still haven’t managed a proper talk with Moguro-cchi, but there’s a possibility he’s actually the most decent human being in the Empire. I’ve got my hopes up.”
 
-After the trip to Chaos Flame, Olbart had asked whether he ought to fit a weapon to the arm he had lost, apparently in consideration of Subaru’s guilt over it. Subaru, who had been outside the city most of the time, had had little contact with Moguro, who was charged with guarding the Crystal Palace, but there was concern in his few words, and he worried a great deal about the departed Arakiya and the imprisoned Goz.
+After the trip to Chaos Flame, Olbart had asked whether he ought to fit a weapon to the arm he had lost, which seemed to be consideration for Subaru’s guilt. With Moguro, whose duty was the guarding of the Crystal Palace, Subaru had had little contact, since he was so often outside the city; but there was care inside those few words, and Moguro often had thought to spare for Arakiya, who had left their side, and for Goz in his cell.
 
-“Cufman-san turned into Rem’s number one hardcore fan because the healing magic she remembered how to use worked on him, and honestly it makes me laugh. But with me running around all the time, having people who look out for Rem—him, and Madelline-chan—is something I’m grateful for. And then Ubilluk is… ah, er, how to put this. He functions as a kind of organizational lubricant—”
+“Cufman-san got hit by the healing magic Rem remembered how to use, so now he’s Rem’s number one hardcore fan, which honestly cracks me up. Still, with how much I’m running around, having people who look out for Rem—Madelline-chan too—is something I’m grateful for. And then Ubilluk is… ahh, um, how do I put it. He does a sort of lubricating-the-organization kind of job…”
 
-“If nothing comes to mind, this one submits there is no need to force yourself to find good points.”
+“If nothing comes to you, this one thinks there is no need to force yourself to hunt for a good point. Such is the case.”
 
-“And Sesshi is Sesshi so we’ll skip him… and then there’s you, Chisha-san.”
+“And Sesshy is Sesshy, so we’ll skip him… which leaves you, Chisha-san.”
 
-Chisha said nothing.
+No answer came from the man himself.
 
-“One way or another, ever since I got thrown into the Empire, you’ve been helping me the whole time—or dragging me around? Roping me in—”
+“One way and another, ever since I got flung into the Empire, you’ve been helping me all along… jerking me around? Roping me in…”
 
-“Wherever it settles, this one does not get out from under a sense of injury, I should say.”
+“Whichever of them it settles on, for this one’s part it does not get out of the realm of the objectionable, I should say.”
 
-Chisha said it with a sigh, in response to Subaru’s failure to land on an assessment.
+Chisha said it with a sigh, to a Subaru whose assessment refused to settle.
 
-Dragging around and roping in were one thing; that even “helping” was treated as an injury was the difficulty of the person called Chisha Gold, in full.
+Jerking him around and roping him in, set those aside—that he treated even being credited with helping as something to take exception to was exactly the difficult streak in the person called Chisha Gold.
 
-Only, that part included, this was somebody he had spent a great deal of time beside in a short span.
+Still, that part of him included, this was someone he had spent a great deal of a short time with.
 
-“For better or worse, eighty percent of my Empire episode has you in it. As far as I’m concerned, the Vollachia Empire equals Chisha Gold.”
+“For better or worse, you’re mixed up in eighty percent of my Empire episodes, Chisha-san. For me, Vollachian Empire equals Chisha Gold.”
 
-“You honor this one too far. This is the nation of sword wolves, and the Vollachia Empire is nothing other than His Excellency Emperor Vincent Vollachia’s country, so this one would like that thinking revised, I should say.”
+“That is more than this one deserves. This is the land of sword wolves, and the Vollachian Empire is nothing other than the country of His Excellency the Emperor Vincent Vollachia, so this one would like you to revise that notion, I should say.”
 
-He shrugged and made a joke of it, the traitor who had chased that same Emperor Vincent Vollachia off the throne and stirred the Empire up exactly as he pleased.
+He shrugged and made a joke of it—the traitor who had chased that same Emperor Vincent Vollachia off his throne and stirred the Empire up exactly as he pleased, saying a thing like that.
 
-Subaru praised it with “Nice joke,” and the two of them laughed together for a while.
+Subaru saluted it with a “Nice joke,” and for a while the two of them laughed together.
 
 And then—
 
-“This might turn into a flag or foreshadowing too, so I’m torn about saying it, but—after your plan comes off. What are you going to do?”
+“This might turn into a flag or foreshadowing itself, so I’m torn on whether to say it, but… this aim of yours, after it works out, what will you do?”
 
-“What, meaning?”
+“Do? Meaning?”
 
-“Well, what you’ve done is what you’ve done, so even if you tell him everything, there’s no knowing whether Emperor Vincent forgives you, right? So… you know. If you end up with nowhere to be in the Empire, I’ll show you around the Kingdom this time!”
+“I mean, what you’ve pulled off is what you’ve pulled off, so even if you confessed the whole thing, there’s no telling whether Emperor Vincent would forgive you, right? So… you know. If there’s no place left for you in the Empire, then this time I’ll show you around the Kingdom!”
 
-“Ho. The Kingdom of Lugunica, shown by a Natsuki-dono who came from past the Great Waterfall?”
+“Oh? The Kingdom of Lugunica, shown to this one by a Natsuki-dono who came from beyond the Great Waterfall?”
 
-“I’ve lived in the Kingdom over a year, so I can at least show you the local stuff!”
+“I’ve lived in the Kingdom over a year now, so I can at least show you the nearby bits!”
 
-Either way, once he had brought Rem back to the Kingdom of Lugunica he did not want to make recovering her *memories* the only goal, but he did want to take a trip around the places she had known.
+Either way, if he managed to bring Rem home to the Kingdom of Lugunica, he did not want to make reviving her *memories* the only object, but he did want to make a journey around the places she had known.
 
-Of course, with Emilia’s Royal Selection there would not be much free time. Still, a white sword wolf driven out of the Empire showing up in one act of a trip like that, along with Emilia and Beatrice and everyone, was not a bad feeling as far as Subaru was concerned.
+Of course, with Emilia’s Royal Selection to think of, he would not be able to take much free time. And if one scene of a journey like that had Emilia and Beatrice and the others in it, and a white sword wolf driven out of the Empire besides, that struck Subaru as not half bad.
 
-“Given that you are in the position of supporting a person who already carries the problem of being a half-elf, spreading your hands that wide seems somewhat too undisciplined; such is the case. At that rate the person coordinating the camp you belong to is doubtless accumulating a very great deal of hardship, I should say.”
+“You are already in the position of supporting a person who carries the problem of being a half-elf; spreading your hands that wide seems to this one somewhat too lacking in restraint. Such is the case. At that rate, whoever coordinates the camp Natsuki-dono belongs to must be piling up no end of hardship, I should say.”
 
-“Gh… it’s fine! He’s got a nature that wants to shoulder hardship, and he told me I don’t have to put on a face, I can say whatever I like, so there!”
+“Ngh… It’s fine! He’s the type who wants to shoulder hardship anyway, and he told me to stop putting on a face and say whatever I want, so there!”
 
-“‘So there.’”
+“‘So there,’ is it.”
 
-Handed a fairly sound objection, Subaru bent his mouth into a hard line.
+Handed back a fairly reasonable point, Subaru twisted his lips into a sour line.
 
-That way of turning the subject aside amounted, in the end, to being turned down. Obviously, offering a man straining for the Empire’s tomorrow a prospectus for after his expulsion from the Empire was well past insensitive, and he had known that.
+That way of dodging the subject came down, in the end, to being turned down, presumably. Of course, he understood well enough that offering a man digging in for the Empire’s tomorrow a prospect of life after being thrown out of the Empire was well past merely insensitive.
 
-“Nowhere left to go home to, nowhere left to be—settling into that kind of tragic last-stand and trying to force something out of it. I don’t like it. So the hands I want to put out, I put out.”
+“Having nowhere left to go home to, having no place left to belong—laying out that kind of tragic last stand with your back to the water and trying to force things through, I don’t like it. So the hand I want to hold out, I hold out.”
 
 “Natsuki-dono…”
 
-“There! Flag construction on the eve of the decisive battle is complete! Everything I wanted to say is—ah, thanks for looking after Rem’s living situation. You’ve treated her well and it’s genuinely helped. …It’s incredibly complicated, but thanks for Louis while I’m at it.”
+“There! Flag construction on the eve of the decisive battle is complete! That’s everything I wanted to say… ah, and thanks for looking after Rem’s living arrangements. You treated her well and it really helped. …It’s incredibly complicated, but thanks for Louis while we’re at it.”
 
-While Subaru had been away from the capital, Louis had apparently deepened her relationship with Rem still further.
+While Subaru was away from the imperial capital, Louis had apparently deepened her relationship with Rem still further.
 
-So far she had not done one single Sin Archbishop-ish thing, and if anything appeared to be serving Rem devotedly, but there was no knowing what was at the root of her. And even leaving that aside, what to do with her when Rem was taken back to the Kingdom was a headache in the making.
+So far she had not worked one single piece of wickedness worthy of a Sin Archbishop, and if anything seemed devoted in her service to Rem, but what she was at the root, he did not know. And even setting that aside, what to do with her when he took Rem home to the Kingdom was a seed of headaches.
 
-How to grow that headache was probably another matter for Otto.
+How to raise that seed of headaches was probably another matter to consult Otto about.
 
-Chisha said nothing.
+Something began, and stopped.
 
-Beside Subaru, who was in the middle of planning the increase of Otto’s stomach pain, Chisha unusually drew his brows together and opened his lips to say something, and shut them. Opened, and shut. Three times.
+Beside a Subaru busy planning the escalation of Otto’s stomach pains, Chisha, unusually for him, drew his brows together and opened his lips to say something, and closed them. Opened them, and closed them. Three times over.
 
-It looked like something produced by some kind of hesitation, and Subaru tipped his head.
+It looked like something born of some hesitation, and Subaru tilted his head.
 
-“Chisha-san, have you got a flag to raise?”
+“Chisha-san, did you have a flag to raise?”
 
-“No, the reverse, I should say. This one came dangerously close to a remark that could have become foreshadowing, and restrained himself; such is the case. Cecilus and Natsuki-dono were on the point of infecting this one.”
+There was a pause. “No, the reverse, if anything, I should say. This one came near to making a remark that could well have become foreshadowing, and so restrained itself. Such is the case. This one was on the verge of being infected by Cecilus and Natsuki-dono.”
 
-“I’m in the same category as Sesshi?! Seriously?!”
+“I’m in the same slot as Sesshy?! Seriously?!”
 
-Chisha laughed under his breath as he said it, and Subaru’s eyes went round in astonishment. Chisha said nothing more about the reaction, took up the cup he had set on the rail, and drank the wine off.
+Chisha said it with a laugh held behind his lips, and Subaru’s eyes went wide with astonishment. To that reaction Chisha said little; he took the cup back off the rail and threw the wine down.
 
-Unknown to anyone, a man was contriving a strategy to turn back a Great Disaster that would shake the Empire, and might be forced to live the rest of his life pointed at even after the facts came out, a man who had deceived even the master he had given his loyalty to. The fruit of his fight was coming close.
+A man who had laid plans, without a soul knowing, to drive off the Great Disaster that would shake the Empire, and who might have no choice but to live with fingers pointed at his back even after the facts came out; a man who had deceived even the master to whom he had offered his loyalty. The fruit of his fight was drawing close.
 
-Subaru prayed his hope would arrive at success, and at the same time, with a clear path home to the Kingdom of Lugunica finally beginning to show, he tightened his fist.
+Praying that hope of his would arrive at success, and on the other side of it seeing at last a clear road beginning to open back to the Kingdom of Lugunica, Subaru clenched his fist as well.
 
-Then, as the rising heat told him to, he thrust that fist up at the sky.
+And then, as the heat welling up in him demanded, he thrust that fist at the sky.
 
-“Let’s do it, Chisha-san. This fight is ours!”
+“Let’s do it, Chisha-san. This fight—the victory is ours!”
 
-“This one has not the temperament to get that hot, but… the spirit this one is prepared to buy, such is the case.”
+“This one is not of a disposition that can get so hot… but this one would like to buy the spirit. Such is the case.”
 
-Saying it, without the momentum but with intent, Chisha raised the cup into the night and touched it to Subaru’s fist.
+And with that Chisha, not carried away on momentum, raised his cup to the night and brought it against Subaru’s fist.
 
-Neither of them had wished for the absurdity this joint fight had started from—no, this partnership in crime. It was a night of certain vows between great liars deceiving the Vollachia Empire.
+For both of them, a joint fight begun out of an absurdity neither had wished for. No—an accomplices’ pact. For the great liars deceiving the Vollachian Empire, it was a night of certain vows.
 
-And it was the last night of Natsuki Subaru and Chisha Gold.
+And that was the last night of Natsuki Subaru and Chisha Gold.
 
 ***
 
-Shaken by the shoulder, slapped on the cheek, guided up into consciousness, Natsuki Subaru was astonished to find that where he had woken was not his bedroom at Berstetz’s manor but the inside of a cramped box.
+Shaken by the shoulder, slapped on the cheek, his consciousness led up into waking, Natsuki Subaru was appalled to find that the place he woke in was not the bedroom of Berstetz’s mansion but the inside of a cramped box.
 
-“Uu!”
+“Uu—!”
 
-The high voice that had done its part in waking Subaru belonged to Louis Arneb, packed into the cramped box beside him in the same wedged-in way.
+The one who had played her part in waking him with that high voice was Louis Arneb, packed into the crush of that cramped box exactly as Subaru was.
 
-Past the beaming Louis he caught sight of Rem, and Subaru shot upright. He ground the top of his head violently against the ceiling of the box and screamed, “Gyaow!” at the pain and the heat.
+Past Louis’s beaming face he caught sight of Rem, and Subaru sprang up. He scraped his head hard against the lid of the box and shrieked at the pain and the heat: “Gyaow!”
 
 And then—
 
-“We are in a dragon carriage going to the Kingdom of Lugunica. I heard them saying so.”
+“We are inside a dragon carriage bound for the Kingdom of Lugunica,” Rem said. “I heard them talking about it.”
 
-“H-huh? How does that happen? Because—no, because! The rebel army’s already—!”
+“Huh…? How does that happen? But… no, but! The rebel army’s already—!”
 
-“I don’t understand it either! It happened suddenly. We were forced into a carriage—though you didn’t wake up at all.”
+“I do not know either! It happened all at once. We were forced into the dragon carriage… though you did not wake up in the slightest.”
 
-“Don’t be ridiculous, I’m a light sleeper, with a commotion like that I’d have—”
+“Don’t be stupid, I’m a good waker, if there was a commotion like that I’d have been up immediately…”
 
-—woken up, he started to say, and set it against the fact that he had not. And when he did, what came into his mind was the milk he had drunk the night before.
+He started to say he should have woken, and set that against the fact that he had not, in fact, woken. And when he did, what crossed his mind was the milk he had drunk the night before.
 
-The milk he had drunk on the palace balcony while talking with Chisha; Chisha had prepared it for him, and Subaru had a memory of a violent sleepiness taking him the moment the talk was over. He had staggered back to the room he had been given and slept there like mud, and—
+The milk he had drunk while talking with Chisha on the balcony of the detached palace. Chisha had prepared it for him, and he remembered that from the moment they finished talking a violent drowsiness had come over him. He had wobbled back to the room he had been given and slept there like the dead—
 
-“Chisha-san set me up…! What was he—what an idiot I am. No, I *am* an idiot. Working out what Chisha-san’s thinking is a one-shot job.”
+“Chisha-san set me up…! What was he thinking… am I an idiot? No, I’m an idiot. What Chisha-san is thinking, that’s obvious in one shot.”
 
-It was obvious. The aim of the man who had built this situation was plain.
+It was decided. The aim of the Chisha who had assembled this situation was plain.
 
-Chisha meant to do it alone. Having borrowed Subaru’s hands this far and arranged the board, at the very end, exactly as he had done to the Emperor, he had decided to remove Subaru from the board too and start the last fight against the Great Disaster on his own.
+Chisha meant to do it alone. Having borrowed Subaru’s hand this far and set the board in order, at the very last he had made his decision: to remove Subaru from the board as well, exactly as he had done with the Emperor, and to begin the final fight with the Great Disaster on his own.
 
-Whether he had meant to from the beginning, from what point he had been lied to—those weak, unrecoverable complaints raged through Subaru’s head, and he shut them out.
+Had he intended it from the start; from what point had he been deceived—whining of that unmanly, irretrievable kind raged through his head, and he shut it out.
 
-Lamenting how bad it was at this exact moment was no help.
+There was no use, at this exact moment, in wailing that it was hopeless, hopeless.
 
-“Some way to get out—”
+“Somehow, out of here…”
 
-“I think it will be difficult. I tried several times. It is a solid box, it doesn’t move at all. We are to be released once we cross the border with the Kingdom, apparently.”
+“I think that will be difficult. I tried several times, but the box is sturdy and does not budge at all. Once we cross the border into the Kingdom, we are to be released… it seems.”
 
-“Then we won’t make the decisive battle at the capital! Hey! Heeey! Somebody! Open this! Open it at once! I am Natsumi Schwartz, consort-candidate of His Excellency Emperor Vincent Vollachia!”
+“Then we won’t make the decisive battle at the capital! Hey! Heeey! Somebody! Open this! Open it at once! I am the Empress-Candidate of His Excellency the Emperor Vincent Vollachia, Natsumi Schwartz, I will have you knoow!!”
 
-He hammered on the box wall and shouted in his Natsumi Schwartz voice, and nothing at all happened from the carriage’s side. Naturally, whoever had arranged this on Chisha’s instruction had been told to give no ear to anything Subaru and the others said once they woke.
+He hammered on the wall of the box and shouted it in his Natsumi Schwartz manner, but no action of any kind came from the dragon carriage’s side. Naturally enough: they had presumably been instructed by Chisha, who had arranged all this, to lend no ear to whatever Subaru and the others said once they woke.
 
-“Invisible Providence.”
+“Ngh—Invisible Providence.”
 
-Grinding his back teeth, Subaru activated the unseeable arm inside himself, Invisible Providence, and set out to break the box.
+He clamped his back teeth together and invoked the invisible arm inside him, Invisible Providence, meaning to break the box.
 
-But unlike the original owner, the Sin Archbishop of Sloth, Subaru’s version was, apart from being invisible, not appreciably different from a third arm belonging to Subaru. If Subaru’s two arms could not break the wall, then one more of them could not do the impossible either.
+But unlike the Sin Archbishop of Sloth it had originally belonged to, Subaru’s version, invisibility aside, ranked as little more than a third arm for Subaru. If the walls could not be broken with his own two arms, then adding that one changed nothing: what was impossible stayed impossible.
 
-“If only the box’s lock were a simple one, I could’ve popped it with Invi-Pro…”
+“If the box’s lock were at least a simple one, I could have opened it with Invi-Pro…”
 
-Tasting nothing for it but the recoil grinding through his body, Subaru gnashed his teeth at the failure.
+Tasting nothing for it but the recoil grinding through his body, Subaru gnashed his teeth at the failure of the plan.
 
-Beside the struggling Subaru, Rem, who had already been through the same fight and put dents the size of a little fingertip into the wall in several places, wore a strained expression. She too did not think it right to be leaving the Empire at a moment like this.
+Beside Subaru’s struggling, Rem, who had already been through the same hard fight over and over and had left a number of dents in the wall about the size of a little fingertip, wore a taut expression. She too did not think it good to be leaving the Empire at this of all moments.
 
-Rem had been placed in Berstetz’s manor as Subaru’s hostage, but in the course of living there she had remembered how to use healing arts, and had been treated as a valuable person in an Empire where they were scarce.
+Rem had been kept at Berstetz’s mansion as a hostage for Subaru, but in the course of that life she had remembered how to use her healing arts, and in the Empire she had been prized as a precious presence.
 
-She had found fulfillment in the work, and had built friendships of her own inside the Empire. He had heard she had made friends.
+She had found fulfilment in the work, and in her own way she had built relationships within the Empire. She had even made friends—he had heard as much.
 
-“Madelline-san and Katya-san are still in the capital, and I—”
+“Madelline-san and Kachua-san are both still in the imperial capital, and I…”
 
-They would not even have been allowed to say goodbye.
+She would not even have been allowed to say her goodbyes.
 
-Subaru had the horrible feeling that the last words he had exchanged with Chisha were something like “I’d better go to the toilet before bed.” Sleepy as he had been, what a way to disgrace himself.
+Subaru, for his part, could not shake the feeling that the last words he had exchanged with Chisha were “Gotta hit the toilet before bed.” His drowsiness may have been at its limit, but what a sorry state.
 
-“Damn it! Let me out! At least talk to me about it! Deciding everything on your own!”
+“Damn it! Let us out! At least—at least talk it over with me! Going ahead on your own like that!”
 
-“Aah, u?”
+“Ah-uu?”
 
-“Shut up! It’s always true, but right now I especially haven’t got time for you!”
+“Shut up! It’s always true, but right now especially I haven’t got time to deal with you!”
 
-He roared at Louis, who was peering around at him from the side with what looked like a worried face, as he pounded the wall. He was perfectly aware it was nothing but taking it out on her, and even with a Sin Archbishop for a target he was disgusted with himself for pointing the eruption there.
+He bellowed it at Louis, who had leaned in from the side to peer at him hammering the wall, wearing a face that looked like worry. He was aware it was nothing but taking it out on her, and Sin Archbishop or not, he was disgusted with himself for pointing the outburst at her.
 
-In place of the pathetic Subaru, Rem quietly took the scolded Louis into her arms from behind.
+In place of that pathetic Subaru, Rem gently put her arms around the scolded Louis from behind.
 
-And—
+And then—
 
-“Uu?”
+“Uu—?”
 
-“…I’m not all right. I want to insist that I’m all right, because I don’t want to worry you, Louis-chan, but not now. Neither of us is.”
+“…All right—no, we are not. I do not want to worry you, Louis-chan, so I would like to insist that we are all right, but not now. Not me, and not this person either.”
 
-“Uau, eu. Aah, u.”
+“Uu-ah, eh-uu. Ah, uu.”
 
-Held tight, Louis blinked at the words of a Rem with tears standing in her eyes, and then her expression firmed slightly and she put out her hand and touched Subaru.
+Held tight in her arms, Louis blinked at the words of a Rem whose eyes had filled with tears, and then her face tightened a little, and she reached out her hand and touched Subaru.
 
-At the contact Subaru ground his back teeth. And directly after—
+At that touch Subaru clenched his back teeth. And immediately after—
 
-“Ah?”
+“…Ah?”
 
-The next instant, in the moment his vision seemed to blur, Subaru was sitting on a highway.
+The next moment, in the instant he thought his vision had blurred, Subaru was sitting on the highway.
 
-“Eh, ah, eh? Outside—and far too outside!”
+“Wha—ah, huh? Outside… and even for outside, this is way too far outside!”
 
-Making some incomprehensible noise, Subaru got up in a fluster. He was not the only one astounded by the sudden phenomenon; Rem, holding Louis, was sitting there too.
+He made a noise that meant nothing and got to his feet in a fluster. And Subaru was not the only one astounded by the sudden phenomenon. Rem, holding Louis, was sitting there too.
 
-The three of them, in the same arrangement they had been in inside the box, out on the highway.
+The three of them, in the same arrangement they had been in inside the box, out on the highway—
 
-“That was a teleport—a transfer? Don’t tell me—”
+“That just now, a teleport… a transfer? No way.”
 
 “Uu!”
 
-In front of a Subaru whose intuition had reached the answer, it was Louis who threw her hand up with great energy.
+In front of a Subaru whose intuition had caught the answer, the one who threw a hand up with vigour was Louis.
 
-It was Louis’s own power—no, the Authority she held as a Sin Archbishop of Gluttony. The Gluttony at the Pleiades Watchtower had devoured from someone the ability to teleport short distances. Using it, Louis had taken Subaru and Rem out of the carriage.
+It was a power Louis held—no, the power of her Authority as the Sin Archbishop of Gluttony. The Gluttony who had been in the Pleiades Watchtower had eaten from somebody the ability to teleport short distances. Using it, Louis had taken Subaru and Rem and escaped outside the dragon carriage.
 
-“Louis-chan, that’s amazing…”
+“Louis-chan, that is amazing…”
 
-“Amazing—which grates to say to her face, but you did well this time! Can you use that teleport to get us all the way back to the capital in one go?”
+“‘Amazing’—it galls me to praise you to your face, but you did well here! You, can’t you use that teleport to take us all the way back to the capital in one go?!”
 
-“Uu? Au, uu-auu.”
+“Uu—? Ah-uu, uu-ah-uu.”
 
-Subaru gripped her shoulders in his eagerness and shook her head back and forth, and Louis, her eyes rolling, shook it side to side. Recognizing the shape of a no, Subaru swore.
+Subaru seized her shoulders in his eagerness and rocked her head back and forth, and Louis, her eyes swimming, shook her head from side to side. He read the nuance as a refusal, and it galled him.
 
-Escaping the carriage was something to be grateful for, but they had probably been carried a considerable distance from the capital. On foot from here, with a Rem whose legs had not fully recovered, how long would getting back take?
+Escaping the dragon carriage was welcome, but they had probably been carried a considerable distance from the imperial capital. On foot from here, and with Rem, whose legs had not fully recovered, how long would getting back to the capital take?
 
-He might have to ask Rem to make for the border on her own—apologies to her—while Subaru got himself back to the capital under his own power. He was thinking exactly that when—
+He was sorry for Rem, but there was the option of simply having her make for the far side of the border while Subaru alone got himself back to the capital under his own power—and it was as he was thinking it.
 
-Suddenly a high sound came out of Rem, and Subaru whipped around, startled. The source of the mysterious note, when he looked, was something like a small whistle that Rem had put to her lips.
+A thin, high note.
 
-At Subaru’s round eyes, Rem said, “A dragon bone whistle,” and went on.
+It went up without warning, out of Rem, and Subaru whipped round with a jolt. What had produced the strange high sound, he saw, was something like a small whistle that Rem had set to her lips.
 
-“Madelline-san gave it to me. When I mended a piece of her clothing, she said it was very important to her and she would repay me. If I blow this whistle—”
+To a Subaru whose eyes went round at what it might be, Rem said, “It is a dragon-bone whistle,” and went on.
 
-“If you blow it—whoa!”
+“Madelline-san gave it to me. Before, when I mended Madelline-san’s clothes, she said they were very important clothes, so she would repay me. If I blow this whistle—”
 
-The result of blowing the dragon bone whistle Madelline had handed over came down out of the sky.
+“If you blow the whistle… whoa!?”
 
-Presumably one of the flying dragons the dragonkin Madelline kept in numbers. Flying dragons had a savage nature and took to nobody except under a particular kind of raising, and this one knelt in front of Rem with the whistle and lowered its head, showing its will to obey.
+The dragon-bone whistle Madelline was said to have handed over—the result of blowing it came down out of the sky.
 
-It had been instructed by Madelline, no doubt, and ordered to follow Rem.
+Presumably it was one of the many flying dragons that Madelline, being dragonkin, kept under her command. Flying dragons are said to be savage by nature and to take to no human at all unless raised in some special way, and this one knelt before Rem with the whistle in her hand and bowed its head, showing its will to obey.
 
-“If this thing will carry us, then the capital too—!”
+Probably Madelline had spoken to it, had ordered it to obey Rem.
 
-“Weren’t you just working out an arrangement where you left me and Louis-chan and went back to the capital alone?”
+“If this guy’ll carry us, then we can get to the capital too!”
 
-“I’m sorry! But there was no malice in it! It’s only that you’re precious and beloved to me!”
+“A moment ago, were you not making arrangements to leave Louis-chan and me behind and go back to the capital alone?”
 
-“What? I won’t be carrying you.”
+“I’m sorry! But I didn’t mean any harm by it! It’s just that you’re precious to me and I love you!”
 
-“I’ll say as little as I possibly can! Carry me!”
+“Excuse me? Then you are not getting on.”
 
-Caught out in his internal conflict by his own panic and excitement, Subaru flailed and begged. Rem sighed at his words, drew Louis in with an offered hand, and said:
+“I won’t say it any more than I have to! Let me on!”
 
-“There’s no telling what speed it will make. Hold on tightly.”
+His panic and excitement had let her see straight through his conflict, and Subaru flailed and pleaded with Rem. Rem sighed at his words, drew Louis in with an outstretched hand, and spoke.
 
-“Yeah! Whatever else, it’s actually my first time riding a flying dragon, and I don’t have room to enjoy it.”
+“I do not know what sort of speed it can manage. Please hold on tightly.”
 
-Riding on the back of a living thing that flies and beating your way freely through the sky was not an experience easily come by. The only time Subaru had flown under those conditions so far had been with Roswaal.
+“Yeah! Say what you like, this is my first chance to ride a flying dragon too, but this is no time for that.”
 
-Carrying that useless reflection, Subaru put his arms around Rem’s and Louis’s waists from behind, lifted the two of them up, and vaulted onto the flying dragon’s back.
+Riding on the back of a creature that flies and beating freely through the open sky is not an experience one comes by easily. So far, the only time Subaru had flown under those same conditions was with Roswaal.
 
-Then, apologizing to a protesting Rem, he said it.
+Carrying that useless little reflection with him, Subaru took Rem and Louis about the waist from behind, lifted the two of them lightly, and sprang up onto the flying dragon’s back.
 
-“Back to the capital! Don’t imagine we’re closing this story by dropping out of it!”
+And then, apologizing to a Rem who protested “Hey!”, he shouted.
 
-***
-
-“Chisha-san, the hour is upon us.”
-
-Ubilluk had visited Chisha immediately before the decisive battle for the capital began, delivered that revelation, and left.
-
-He was a Stargazer, and to Chisha the contact from the observers on high they called the Stars, the beings who had built this world’s principles and approved of an absolute separation, was nauseating.
-
-“Contact. Natsuki-dono’s influence, I should say.”
-
-Aware of the word he had used inside his own chest, Chisha let his lips loosen.
-
-Subaru, put to sleep and carried out of the capital during the night, together with Rem and Louis, was being sent straight toward the border between the Empire and the Kingdom. The soldiers of high loyalty to Chisha had accepted that with no explanation and followed an order that took them away from the battlefield without hesitation.
-
-He was, Chisha thought with some feeling, unexpectedly blessed in the people around him.
-
-“Well, well, of course you are! After all it’s me who has come along with you, so on that point there’s no room for doubt!”
-
-“…This one is certain he assigned you a position. Why are you here, I should say.”
-
-Chisha frowned at the child-shaped Blue Lightning he had run into in a Crystal Palace corridor. Cecilus, treating the question as beneath answering, put out a hand and cried, “Nonsense!”
-
-“You understand about me, don’t you? Since I intend to be the world’s leading player it is guaranteed that I will make it to the stage of glory without fail. And indeed here I am duly present at the scene of a great war that shakes the Empire.”
-
-“Is that not because this one and Lady Natsumi Schwartz went to collect you?”
-
-“That! Is! Exactly the guidance that comes to me when I need it. Suppose. Just suppose that the ones who came to collect me had not been Mum and yourselves! Or suppose no one had been sent for me at all! I would certainly have found myself on this battlefield. Whatever mischief of fate it took.”
-
-“As ever… even the Stargazers convey the stars’ communications with rather more modesty, but with you nothing said makes any difference, I should say.”
-
-“Obviously. How does a human being whose character bends and warps at the slightest push get loved as a compelling leading man? A blade one may go without; conviction everyone possesses. That is not limited to me—you and Mum are the same.”
-
-Cecilus jabbed a finger at him and said it in his usual manner. It was so exactly his usual manner that for an instant Chisha forgot he was small.
-
-Natsumi Schwartz, whom Cecilus called Mum—by extension Natsuki Subaru—certainly did have a conviction, of the kind Cecilus would call *softness*.
-
-Then did Chisha Gold have one? A conviction?
-
-“You do. Since you are one of the players I have approved of.”
-
-“It was not you who selected this one. This one will say at least that much.”
-
-“Oh dear, harsh. Ah—ah—ah, the smell of the opening is about us now.”
-
-Sniffing at the air and looking out the window, Cecilus narrowed those blue eyes.
-
-Whether it was merely part of the gesture or whether he had genuinely scented the coming battle, Chisha had no way to confirm.
-
-Only, as Cecilus turned on his heel and set off at last for the battlefield he had been assigned, Chisha called after him, “Cecilus”—
-
-“This one has already said once what he wished to say, so it is presumptuous, but since the opportunity is here, one thing more.”
-
-“Ho ho, what is it? Something rousing for a leading player going to war, if you please.”
-
-“Driving a dragon carriage along with you and laying wheel-ruts was, unexpectedly, a pleasant way to spend one’s days. This one prays for your fortune in war, Cecilus Segmunt.”
-
-Cecilus said nothing.
-
-The voice that came out was calmer than even Chisha had expected, and he digested the surprise quietly. At the same words Cecilus’s eyes widened slightly, and then he made the smile Chisha knew well.
-
-“Perfect!”
+“We’re going back, capital! Don’t think we’re letting the story close with us dropping out like this!”
 
 ***
 
-He had cheated, falsified, lied, plotted, trapped, snared, deceived and deceived and deceived.
+“Chisha-san, the hour is right before you.”
 
-He had not liked deceiving. But it was the field he was good at.
+Just before the decisive battle for the imperial capital began, Ubilluk had come to Chisha and left that oracle with him.
 
-That the Art had settled on Chisha Gold was accidental, but thinking of what it had gone on to produce, he could not help feeling it had been inevitable—no, foreshadowing.
+He held the office of the Stargazer, and what he brought was contact from the spectators above, the ones they called the Star, the beings who had raised up the laws of this world and held an absolute divide to be proper. Contact from such as those turned Chisha’s stomach.
 
-Perhaps thinking that way was too much of a story-brain.
+“‘Contact,’ is it. The influence of Natsuki-dono, I should say.”
 
-“But it cannot be helped. Consider how long this one spent with Cecilus, exposed to that unfenced, high-spirited wave of language.”
+Aware of the word muttered inside his own breast, Chisha let his lips soften.
 
-You did not have to sympathize with the way of thinking to be influenced by parts of it.
+Subaru, put to sleep and carried out of the imperial capital during the night, and Rem and Louis who were with him, had been sent straight for the border between the Empire and the Kingdom. The soldiers whose loyalty to Chisha ran high had accepted the thing without a word of explanation, and had obeyed without hesitation an order that would take them far from the battlefield.
 
-Not everything Cecilus said could be thrown out as absurd, either. There were parts of what he said with unexpected substance in them.
+More than he would have expected, he was blessed in the people around him. Chisha thought it with feeling.
 
-Above all, Chisha had understanding for the way of thinking that could state flatly that everyone is a player, with a part to fulfill on a stage. Then what was Chisha Gold’s part?
+“Indeed indeed of course that is so! After all it is I myself who have come along with you so on that point there is not the smallest room for doubt!”
 
-“There is less feeling in it than one expected. To look up at the throne one was driven from, from below.”
+“…Your posting was ordered already, or so it ought to have been. Why is it, then, that you are here, I should say?”
 
-Neither of them said anything.
+So Chisha said, knitting his brows at the childish figure of the Blue Lightning he had run into in a corridor of the Crystal Palace. Cecilus thrust out a hand as though the question were beneath answering, cried, “Nonsense!” and went on.
 
-Bearing himself as though he owned it, treading the laid red carpet, a man came, and Chisha met him from the throne and narrowed his golden eyes.
+“You know how I am do you not? I mean to be the star player of the world so it is a guaranteed certainty that I will make the big stage in time. And in fact here I stand present and correct at the very scene of the great war that is shaking the Empire.”
 
-What appeared was a black-haired beauty with an oni mask over his face. Facing Chisha, whose trade was ironically the wearing of masks, was the head of the rebellion that had closed on the capital—no, the genuine and only Emperor of this Sacred Vollachia Empire, Vincent Vollachia himself.
+“Is that not because this one and Natsumi Schwartz-dono went to fetch you?”
 
-“Did joining with Berstetz and expelling me fulfill your wish?”
+“Th-at! Is! exactly the guidance that comes to me at the hour I need it that is what I am telling you. Suppose for a moment! Suppose the ones who came for me had not been Ma’am and the rest of you! Or suppose no escort had been sent at all! I would surely have been standing on this battlefield regardless. However fate chose to play its tricks.”
 
-Turning many things aside and meeting a great many hardships, Vincent had come back to his own castle.
+“The same as ever… Even the Stargazer passes on what comes down from the Star with rather more reserve than that, but with you it has never mattered what one says, I should say.”
 
-He was in no way physically gifted, and in the position of a man driven from his throne he had nobody to rely on; his intellect and the power of his words had genuinely been his only weapons. This was that Emperor’s triumphal return.
+“Naturally. How is a man whose character bends and buckles at the first push ever to be loved as a compelling leading player? One may carry no sword but everyone alive carries a conviction. And that is not merely me it is the same for you and for Ma’am.”
 
-The summit of the Empire, Chisha Gold’s master, was asking whether the wish had been fulfilled.
+Cecilus jabbed a finger at him and said it in his usual manner. It was so entirely his usual manner that for one instant Chisha came near to forgetting that he was small.
 
-“Regrettably it is still difficult to call it fulfilled; such is the case. Therefore this one has a matter in which he would ask Your Excellency’s cooperation a while longer, I should say.”
+Ma’am, as Cecilus called Natsumi Schwartz, and so also Natsuki Subaru, did indeed have a conviction of the sort that could be called *softness*, exactly as he said.
 
-“Having stripped me this thoroughly, you would still want something of me. You have a greedier side than I estimated. But it is deceit.”
+Then, in the end, did Chisha Gold have one? A conviction.
 
-Chisha said nothing.
+“You do. And you are also one of the players I have acknowledged.”
 
-“What you thought to gain by shifting me off the throne is a haze with no substance in it. You have expanded the fires of war to no purpose, and the Empire is burning in a fire that was never needed. Though there is a way to put it out at once.”
+“It was not you who chose this one, I should say. That much this one shall be permitted to state, such is the case.”
 
-Saying it, Vincent put a hand to his own face and removed the oni mask.
+“Oh my, how severe. Ah, ah, ah, that has the feel of the fighting about to open.”
 
-The face exposed was without question the face of the master whom Chisha, having lost that mask, could no longer meet even in a mirror. He would have accumulated a proportionate amount of hardship; the color of his face was slightly worse than in his days on the throne, and the cheekbones stood thinly out.
+Cecilus sniffed at the air, looked out through the window, and narrowed his blue eyes.
 
-Even so, that the fatigue of the days spent running about to retake a throne was comparable to the fatigue of an Emperor’s crushing workload meant that Vincent’s way of being neglected himself far too much.
+Whether that was no more than one piece of his ordinary play-acting, or whether he had genuinely caught the scent of battle in his nose, Chisha had no way of confirming.
 
-Yes, this Excellency neglected himself far too much.
+He only turned smartly on his heel, and as he set off at last for the battlefield he had been assigned to, Chisha called after him, “Cecilus,” and went on.
+
+“It is presumptuous, since what this one wished to tell you was told to you once already, but as we are here, one thing more.”
+
+“Ho, ho, and what would that be. Make it a rousing one, for a star player on his way to the field.”
+
+“Driving the dragon carriage on with you, cutting wheel-ruts along the road, made for unexpectedly agreeable days. I pray for your fortune in war, Cecilus Segmunt.”
+
+For once, Cecilus had nothing to say.
+
+The voice that had come out was calmer than even Chisha had expected, and he quietly digested his own surprise. At the same words Cecilus widened his eyes a little, and then he made the smile Chisha knew so well, and—
+
+“—Perfect!!”
+
+***
+
+He had tricked, dissembled, lied, plotted, snared, entrapped, and deceived and deceived and deceived.
+
+Deceiving was not something he liked. But it was the field he was good at.
+
+That the Art had lodged in Chisha Gold had been an accident, and yet, thinking of the results it had gone on to bring about, he could not help feeling it had been inevitable. No: that it had been *foreshadowing*.
+
+To find himself thinking in such terms—was that a somewhat excessive case of story-brain?
+
+“But it cannot be helped. Consider how long this one has spent at Cecilus’s side, exposed to that unrestrained, high-spirited wave of words.”
+
+One might feel no sympathy at all for that way of thinking and still take its influence in a great many places.
+
+It was not as though every one of Cecilus’s opinions could be thrown out as ridiculous. For all that he was as he was, there were parts of what Cecilus said that were not without a surprising depth to them.
+
+The one he understood best was the way of thinking that could state flatly that all people were players, and that each had a role to fulfil upon the stage. Then what was the role of Chisha Gold?
+
+“Less feeling wells up in me than one would expect. Even looking up from below like this at the throne I was driven off.”
+
+Chisha, on the throne, did not answer.
+
+The man came on with all the assurance of an owner, treading the red carpet laid the length of the hall, and Chisha received him from the throne and narrowed his golden eyes.
+
+What had appeared was a handsome black-haired man, a mask modelled on an oni over his face, and the one now standing opposite Chisha, who ironically made his trade of wearing masks, was the leader of the rebels closing on the imperial capital. No. He was the true and only Emperor of this Sacred Vollachia Empire, Vincent Vollachia himself.
+
+“You bound yourself to Berstetz and drove me out. Is your wish granted?”
+
+Vincent had turned back a great many things, had been visited by no end of hardships, and had returned to his own castle.
+
+He was in no way physically gifted, and driven from the throne he had nothing to lean on; his own wits and the power of his words should have been the only weapons he truly held. This was that Emperor’s triumphal return.
+
+The summit of the Empire, the master of Chisha Gold, was asking whether his wish had been granted.
+
+“Regrettably, it is still difficult to call it granted, such is the case. Which is why there is something further this one would have Your Excellency’s cooperation in, a while longer yet, I should say.”
+
+“Having stripped me of this much, you would still want something more out of me. There was a greedier side to you than my estimation allowed. But it is deceit.”
+
+No denial came from the throne.
+
+“What you thought to obtain by moving me off the throne is no more than a mist with no substance to it. You spread the fires of war to no purpose, and the Empire is being scorched by flames it has no need of. Though there is a means to put them out this instant.”
+
+As he spoke, Vincent put a hand to his own face and took off the oni mask.
+
+The bare face laid open by it was beyond question his master’s—the master whom Chisha, having lost the mask, could no longer so much as meet in a mirror. Presumably it was from hardship duly heaped on hardship. His color was a shade worse than in his days on the throne, and the cheekbones stood faintly out.
+
+All the same, for the weariness of days spent running himself ragged to take back the throne to be even comparable with the weariness of the murderous labor he had carried as Emperor: on that point alone, the way Vincent held himself slighted himself far too much.
+
+Yes. This Emperor, His Excellency, slighted himself. Far too much.
 
 “I—”
 
 “Your Excellency.”
 
-Chisha cut across Vincent as he began to continue, and called his master’s name.
+Cutting off Vincent as he tried to go on with something, Chisha called his master’s name.
 
-In that moment, without his eyelids even closing, a number of faces crossed his mind. All of them, all of the ones who had crossed it; and with the guilt of having deceived every one of them in his chest, Chisha let out a breath.
+In that instant, though his eyelids were not even shut, any number of faces crossed the back of his mind. Every one that crossed it, all of them—with the guilt of having deceived them all in his chest, Chisha let out a breath.
 
-“Taking too wide a view of the board is your great defect, I should say.”
+“Surveying the board from too far above it is your one great failing, I should say.”
 
-In that instant Chisha brought the hand he had been holding behind his back over his own face and put on a mask. Chisha’s body altered with the sound of grinding; the height shrank, the sinewy body deformed, the chest swelled. And so, manifesting in front of Vincent, the trump card—
+In that moment Chisha brought the hand he had kept behind his back up over his own face and put on a mask. With a sound of creaking, a change came over Chisha’s body: his height shrank, his sinewy frame deformed, his chest swelled. And so, manifesting before Vincent, the trump card—
 
-“The Sun mask.”
+“—The Sun mask.”
 
 Priska Benedict.
 
-Wearing the mask of the woman who had been called by that name then, and who was now numbered among the Royal Selection candidates in neighboring Lugunica, the mask of Vincent Vollachia’s greatest weakness—Chisha smiled.
+She had been called by that name in those days, and now her name stood among the Royal Selection candidates in neighbouring Lugunica. Wearing the mask of the greatest weakness Vincent Vollachia had, Chisha smiled.
 
-At Vincent, who had caught his breath at that impossible meeting, Chisha kicked off the floor and flew. Dancing lightly, Chisha put out a hand toward the face of a frozen Vincent, and then—
+Vincent caught his breath at that impossible reunion, and Chisha kicked off the floor and flew at him. Lightly, like a dancer, Chisha reached a hand toward the rigid Vincent’s face, and then—
 
-“The Wise Emperor mask.”
+“—The Wise Emperor mask.”
 
-Swiftly he formed a new Vincent mask with the Art, cast off the Priska mask he had only just put on, and put the new one on instead.
+Swiftly, with the Art, he shaped a new mask of Vincent, cast off the Priska mask he had only just put on, and put the new one on in its place.
 
-While the sound of another substitution rang out, Chisha bore the changes running through his body and did one further thing to the frozen Vincent.
+While the sound of another substitution rang out, Chisha endured his own changing body and took one further action against the rigid Vincent.
 
-He took the oni mask Vincent had removed and hid the Emperor’s true face with it again.
+He seized the oni mask Vincent had removed, and with it hid the Emperor’s bare face once more.
 
 “You—”
 
-For what, for whom, why.
+For what. For whom. Why.
 
-Faced with what had happened, an Emperor too intelligent by far let his voice shake as though demanding an answer. But without Chisha’s words, the Emperor would surely never arrive at that answer.
+The far too clever Emperor let his voice shake, as though demanding an answer to what had happened. But without a word from Chisha, the Emperor would surely never arrive at that answer.
 
-It was exactly as he had told Vincent a moment ago.
+It was exactly as he had told Vincent a moment before.
 
-He took a wide view of the board, thought about matters efficiently, and defined the value of every piece on one uniform scale.
+Survey the board from above, think of everything in terms of efficiency, define the value of every piece by one uniform measure.
 
-To a Vincent who lacked the awareness that he was himself one of the players on the stage, the true meaning of Chisha’s action could never be conveyed.
+To a Vincent who lacked, on top of that, any awareness that he was himself one of the players upon the stage, the true meaning of what Chisha had done could never possibly get through.
 
-But that was fine. The true meaning did not need to be conveyed.
+But that was fine. The true meaning did not need to reach him.
 
 What he wanted was the result.
 
-Whether the thing that a nobody bit-player called Chesha Trim had put on the mask of Chisha Gold and deceived everything he had in order to want could be obtained. The result.
+A negligible bit player, a nobody by the name of Chesha Trim, had put on the mask called Chisha Gold, and the thing he had sought so badly that he deceived even everything he had gained by wearing it could either be obtained or it could not. The result of that.
 
-He would not be there to see it. But he had a conviction.
+He would not be able to see it through to the end himself, but he was certain.
 
-If he could deceive the observers, snare the Great Disaster, and deceive Vincent Vollachia utterly, the thing Chisha wanted would shine without fail.
+If he could trick the spectators, snare the Great Disaster, and deceive Vincent Vollachia through to the very end, then what Chisha wanted would give off its light without fail.
 
-So—
+And so—
 
-Shoved away, Vincent set his cheek very faintly, and even through the oni mask Chisha could tell.
+Chisha spent no words on it.
 
-An expression a great many people would surely take the wrong way. Being too intelligent, the Emperor frequently omitted words that should not have been omitted, and even his expressions were sparing with them.
+Shoved back, Vincent hardened his cheek very faintly; that much was plain even through the oni mask.
 
-Probably the only one who could receive the meaning of this expression correctly was Chisha, who had worked alongside this Emperor for years.
+It was an expression whose true meaning many would surely misread. Being too clever, the Emperor often left out words that should not have been left out, and even his expressions were sparing of speech.
 
-“Ah—but—”
+Probably the only one who could take the meaning of this expression correctly was himself, who had come along at this Emperor’s side for so many years.
 
-Perhaps, possibly, just conceivably, he let himself hope.
+“Ah, but—”
 
-That there might be someone who would look straight at this splendidly intelligent Emperor, this Vincent Vollachia, this far too foolish man with far too low an estimate of himself.
+Perhaps, or possibly, or it might just be. He could not help hoping.
 
-It could not be helped that he thought so.
+There might be someone who would look straight at this man, Vincent Vollachia, a marvellously wise Emperor and at the same time a man far too foolish and far too low in his estimate of himself.
 
-Neither of them said anything.
+That he should have let himself think so was, no doubt, unavoidable.
 
-When the castle wall was broken through, and the chest of the Chisha wearing the Emperor’s mask was pierced with light in a way that spared the shoved-aside Vincent, he saw it outside the window.
+Whatever went through him then, he did not say it.
 
-The accomplice he had sent away, riding on a flying dragon’s back, flinging himself down onto this place.
+It broke through the castle wall, and, in a line that curved away from the Vincent he had shoved clear, light ran through the chest of Chisha, who wore the Emperor’s mask, and in that moment he saw it outside the window.
 
-Nobody lives with the heart pierced.
+The accomplice he was supposed to have sent far away, riding on the back of a flying dragon, driving in to this very place.
 
-Therefore it was an inevitable event, an arrival of fate that had always been going to arrive.
+Nothing lives with its heart run through.
 
-Nobody said anything.
+So it was an inevitable event, the terminus of a fate that had come as it was bound to come.
+
+And after that there was nothing.
 
 The man died.
 
-Being Chesha Trim, and having become Chisha Gold, and then as Vincent Vollachia, the man died.
+As Chesha Trim, having become Chisha Gold, and then as Vincent Vollachia, the man died.
 
-He died in the sight of the master to whom he had given his loyalty, and of the accomplice who had helped him deceive that master.
+Before the eyes of the master to whom he had given his loyalty, and of the accomplice who had helped him deceive that master, he died.
 
-That was the whole of what happened in that moment.
+And that was all of what happened in that moment.
 
 ***
 
-And so the story converged on the shape it was always supposed to have, and the hour of the Great Disaster came.
+And so the story converged upon the shape it was always meant to have, and the hour of the Great Disaster came.
 
-The risen ranks of the dead, led by a Witch who wanted the Empire’s ruin, burned the world.
+The horde of the risen dead, led by the Witch who wished for the Empire’s ruin, burned the world.
 
-The gathered Nine Divine Generals took up positions different from the true history, some of them changing even the ending of their own lives, and burned their lives in spending the utmost of their martial power.
+The Nine Divine Generals, gathered in, took up positions other than the ones the true history gave them, some of them changing even whether they lived or died, and to spend their martial power to its very utmost, they burned their lives.
 
-The women who had crossed into the neighboring country to look for the precious boy they had been separated from stood witness to the fierce turning point come upon the Empire, and even inside it did not lose hope, and burned their bonds.
+The girls who had crossed into the neighbouring country to search for the precious boy they had been parted from stood present at the terrible turning point that came upon the Empire, and even in the middle of it they did not lose hope, and they burned their bonds.
 
-And the woman like the sun, who held one half of a pair of Yang Swords that should never have existed, in order to answer a Witch venting her anger at herself upon a rank of dead whose being had been twisted out of true, let a beauty as arrogant as ever shine, and burned her soul.
+And the woman like the sun, who held one half of a pair of Yang Swords that ought never to have existed, in answer to the horde of dead whose very way of being had been twisted, in answer to the Witch venting her rage at herself, let her unchanged and arrogant beauty shine, and burned her soul.
 
-At the center of that story colored by fire and fire and fire, those who had seen the death of the man who deceived everything wore their voices out, wept tears of blood, cracked their souls, and burned fate.
+At the center of that story, colored with flame and flame and flame, those who had seen through to the end the death of the man who had deceived every last thing shouted their voices hoarse, wept tears of blood, and with their souls cracking apart, burned fate.
 
-“Get up! Don’t give up! Giving up is the one thing I will absolutely not allow! What he told that lie for—you understood it a long time ago!”
+“Stand up! Don’t give up! Giving up’s the one thing I’m never gonna allow! You’ve gotta already know what he told that lie for!!”
 
-“Silence, fool. What of me can you possibly speak? I am—”
+“Silence, mediocrity. What of me do you imagine you can tell? I am—”
 
-“You are—!”
+“You are!!”
 
-“—Vincent Vollachia, seventy-seventh Emperor of the Sacred Vollachia Empire.”
+“—The Sacred Vollachia Empire, seventy-seventh Emperor, Vincent Vollachia.” The man and the boy said it together, one voice out of the two of them.
 
-Shaking knees that had begun to give, the man stood.
+His knees on the point of buckling, shaking under him, the man stood up.
 
-Holding a heart on the edge of sobbing desperately together, the boy clenched a fist.
+Holding on desperately to a heart about to break into sobs, the boy closed his fist.
 
-Blaming herself for the strength she had not had, the girl lifted her face saying there was still something she could do, and the small child at that girl’s side pointed at the Great Disaster shaking the capital, and howled.
+Blaming herself for the strength she had not had, the girl lifted her face on the thought that there was still something she could do, and the small child pressed close against her pointed at the Great Disaster shaking the imperial capital and howled.
 
-At the great hole in the broken castle wall, looking down on the streets from it, the men stood side by side.
+In the great hole smashed through the castle wall, looking down over the streets from it, the men stood side by side.
 
-Standing there and exchanging a look, Natsuki Subaru and Vincent Vollachia, two whose karma should properly have crossed a great deal sooner, two entrusted with something by a man who had deceived fate utterly, faced forward, to destroy the oncoming Great Disaster and take hold of the future that man had wanted.
+Standing there and trading a look, Natsuki Subaru and Vincent Vollachia, two who had crossed a karma that by rights should have crossed far sooner, two entrusted with it all by the man who had deceived fate through to the very end, faced forward, to strike down the Great Disaster bearing in on them and to take hold of the future that man had wanted.
 
-“I am your Emperor, Vincent Vollachia. One head among the sword wolves of the Empire.”
+“I am your Emperor, Vincent Vollachia. A sword wolf of the Empire, one head among them.”
 
-“My name is Natsuki Subaru—a heaven-shaking thunderclap of a passerby, and the accomplice of a colossal liar called Chisha Gold!”
+“My name’s Natsuki Subaru, just a passing stranger under heaven’s roaring thunder—but I’m the accomplice of that great liar Chisha Gold!”
 
-The two of them declared their positions, loud and strong, and sounded themselves through the sky over the imperial capital.
+The two of them declared where they stood, loud and strong, and made themselves ring out into the sky over the imperial capital.
 
-The coming Great Disaster, the ranks of terrible enemies: he had built the board so that when they came surging in, the greatest possible fighting strength would be concentrated in the capital. Natsuki Subaru bent his cheek at the thought.
+The Great Disaster on its way, that dreadful horde of enemies: the man had built the board so that when they came surging in, the greatest possible force would be concentrated in the imperial capital. Natsuki Subaru’s cheek twisted.
 
 And then—
 
-“I’ve taken the baton you shoved at me. Fate-sama—bring it on!”
+“I took the baton you handed off without asking me. Fate-sama, bring it on!!”
 
 ***
 
-This was a button done up in the wrong hole, and it could have happened.
+This is a misfastening of the buttons that could have been.
 
-One gear slipped out of true and the story bent enormously out of shape; the rails of fate changed where they ran with the greatest ease.
+One cog running out of true and the story warps far out of its shape; the rails of fate change where they run without effort.
 
-Let the current that ought never to have flowed be altered, and the torrent of destiny tosses a person about like a leaf on water.
+If the flow that should never have happened changes, the torrent of destiny tosses a person about like a leaf on the water.
 
-And even so.
+Even so.
 
-And if, unsubmitting the whole way, a man should nevertheless arrive at the same far shore anyway—
+If, even so, one still holds out unsubmitting and reaches the unchanging far shore.
 
-then it could only be because a wish too solid to be shaken had deceived his heaven-appointed lot, and deceived it utterly.
+Then surely it is only when a wish so firm it never wavers has deceived the mandate of heaven through to the very end.
 
-That lie, the one lie of a lifetime, is the meaning of the man’s life, and—
+That once-in-a-lifetime lie is the meaning of the man’s life, and—
 
-“—this one’s one and only stage of glory. And with that, this one begs leave to bring down the curtain.”
+“This one’s one and only turn upon the big stage, and this one begs leave to bring the curtain down on it as that, such is the case.”
