@@ -64,7 +64,7 @@ About that much was right. The true ideal was not a single insult and ten thousa
 
 “Anyway, about Shaula. Before that, do you remember the rules inside the tower? The things we’re not allowed to break, there was an explanation about them.”
 
-“Yes, there was. Leaving the Trial unfinished, not keeping to the Trial’s rules, showing no respect to the archive, not damaging the tower… those were the violations of the rules, weren’t they.”
+“Yes, there was. Leaving the Examination unfinished, not keeping to the Examination’s rules, showing no respect to the archive, not damaging the tower… those were the violations of the rules, weren’t they.”
 
 “Exactly that.”
 

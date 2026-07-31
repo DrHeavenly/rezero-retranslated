@@ -258,7 +258,7 @@ That aside—
 
 “When I think about it calmly, I don’t really see any reason for me to get up and go to sleep to match all you onee-sans~. It’s not like this tower has anything to do with me anywa~y.”
 
-“This girl says such ill-natured things, I suppose. Besides, unless Betty and the others finish the Trial for getting out of this tower, you cannot get out of it either, in fact.”
+“This girl says such ill-natured things, I suppose. Besides, unless Betty and the others finish the exam for getting out of this tower, you cannot get out of it either, in fact.”
 
 “Well, that’s true, I gue~ss… ah.”
 

@@ -102,7 +102,7 @@ Julius’s clear voice rang out, and Subaru raised his face, his breath gone rag
 
 He had no words.
 
-Round, bored straight through so that it took up the whole of the floor, a layout at the opposite pole from the fourth level with its many rooms. This was level two, Electra, which had committed the entire value of its existence to the Trial. And in the Electra that the three of them, Subaru, Beatrice and Julius, had reached, the first-generation Sword Saint Reid and the Sin Archbishop representing Gluttony were—
+Round, bored straight through so that it took up the whole of the floor, a layout at the opposite pole from the fourth level with its many rooms. This was level two, Electra, which had committed the entire value of its existence to the Examination. And in the Electra that the three of them, Subaru, Beatrice and Julius, had reached, the first-generation Sword Saint Reid and the Sin Archbishop representing Gluttony were—
 
 “Oi, you. This all you got, you? You gotta be kidding me, you. Weren’t you s’posed to come here and entertain me, you? Ain’t enough, you. Don’t make me laugh, you. Nah, at least make me laugh, you. Ain’t interesting in the slightest, you.”
 
@@ -138,7 +138,7 @@ Only, that department store of techniques had been smashed to splinters by the n
 
 “Earthquake, lightning, fire, and every one of them’s Reid…”
 
-“So what’re you doing, you lot? Gonna take the Trial? You, the one with a halfway better mug on him than before, you can go ahead. But not you, small fry. Nah. No good.”
+“So what’re you doing, you lot? Gonna take the Examination? You, the one with a halfway better mug on him than before, you can go ahead. But not you, small fry. Nah. No good.”
 
 “And why is Subaru the exception?”
 

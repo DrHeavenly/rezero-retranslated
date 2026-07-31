@@ -32,7 +32,7 @@ Ram merely narrowed her pale pink eyes at Beatrice’s strained excuse. Her deep
 
 Meanwhile, Subaru cocked his head. “Sorry, sounds like another thing nobody told me. What are these prohibitions?”
 
-“Oh, sorry. I guess we never properly explained.” Emilia held up a finger. “There are a few rules in this tower, things we mustn’t do. Um, we can’t leave the tower without finishing the Trial, we can’t do bad things in the archive, and we can’t destroy the tower. Things like that.”
+“Oh, sorry. I guess we never properly explained.” Emilia held up a finger. “There are a few rules in this tower, things we mustn’t do. Um, we can’t leave the tower without finishing the Examination, we can’t do bad things in the archive, and we can’t destroy the tower. Things like that.”
 
 “Got it. So leaving books on the floor counts as doing bad things in the archive. By the way, who decides when somebody’s broken a rule?”
 
@@ -42,7 +42,7 @@ Meanwhile, Subaru cocked his head. “Sorry, sounds like another thing nobody to
 
 Subaru snorted. Whether or not he believed Shaula’s loose talk, he could not imagine this lively, noisy girl becoming a merciless murder machine. Then again, this was a fantasy world with magic, so perhaps a woman’s slender arms meant nothing.
 
-And Shaula was not really Subaru and Emilia’s ally. She was, he had been told, the Star Keeper of the Pleiades Watchtower, its overseer. Like Meili, she held an unusual position, though hers was to keep the tower’s Trials moving smoothly. It was hard to believe, looking at her.
+And Shaula was not really Subaru and Emilia’s ally. She was, he had been told, the Star Keeper of the Pleiades Watchtower, its overseer. Like Meili, she held an unusual position, though hers was to keep the tower’s Examinations moving smoothly. It was hard to believe, looking at her.
 
 “If your position’s really that important, do me a favor and overlook a few things for an old friend.”
 
@@ -86,17 +86,17 @@ She stopped, raised the fingers of her right hand from her cheek, and pointed at
 
 Emilia’s eyes widened at that favorable response. “Wait. I want to hurry too. But we can’t leave Subaru like this.”
 
-“I understand what you mean. There is no question that I, Julius, and everyone else hope Natsuki-kun’s memories return. But perhaps we can consider the present situation this way, mhm? What if Natsuki-kun losing his memories is part of the tower’s Trial?”
+“I understand what you mean. There is no question that I, Julius, and everyone else hope Natsuki-kun’s memories return. But perhaps we can consider the present situation this way, mhm? What if Natsuki-kun losing his memories is part of the tower’s Examination?”
 
-“Subaru’s memories are part of the Trial?”
+“Subaru’s memories are part of the Examination?”
 
 Not only Emilia but everyone else tilted their heads at Echidna’s unexpected words. Echidna alone closed one eye.
 
 “There can no longer be any doubt that ordinary sense does not apply in this tower. It is difficult to think what happened to Natsuki-kun is unrelated to it; that is why we came all the way to Taygeta. Broadly speaking, we may say that the tower took his memories.”
 
-“‘The tower took my memories’ has a cool, eighth-grader sort of ring to it. If it weren’t happening to me, I’d be getting excited and jumping aboard. But I heard Taygeta’s Trial was already over. Isn’t it weird to get my memories sucked out here?”
+“‘The tower took my memories’ has a cool, eighth-grader sort of ring to it. If it weren’t happening to me, I’d be getting excited and jumping aboard. But I heard Taygeta’s Examination was already over. Isn’t it weird to get my memories sucked out here?”
 
-“Yes. That is why I do not think the direct cause was the Trial. I suspect it may have been touching a prohibition. Taygeta’s Trial may be complete, but the tower as a whole is still functioning. One cannot take books out or disrespect the archive, after all.”
+“Yes. That is why I do not think the direct cause was the Examination. I suspect it may have been touching a prohibition. Taygeta’s Examination may be complete, but the tower as a whole is still functioning. One cannot take books out or disrespect the archive, after all.”
 
 Subaru twisted his head and thought it over. In short, Echidna meant this.
 
@@ -138,11 +138,11 @@ In any case, whether Echidna and Julius’s reasoning was fact or not, it was a 
 
 “Is there any basis for that statement?” Ram asked.
 
-“It’s a feeling. And if this really is part of the Trial, maybe clearing the tower’s Trial from top to bottom will make my memories pop back up.”
+“It’s a feeling. And if this really is part of the Examination, maybe clearing the tower’s Examination from top to bottom will make my memories pop back up.”
 
 The others looked at one another as Subaru waved his raised finger from side to side. It was not the negative reaction of distrust. It was the opposite: surprise, as though they had found a seed of hope.
 
-Emilia clenched a fist before her chest and nodded again and again. “That’s right. If the tower swallowed Subaru’s memories, then maybe it’ll give them back once we finish its Trial.”
+Emilia clenched a fist before her chest and nodded again and again. “That’s right. If the tower swallowed Subaru’s memories, then maybe it’ll give them back once we finish its Examination.”
 
 “‘Swallowed’ is maybe a little too cute a way to put it, but that’s the spirit.”
 
@@ -156,7 +156,7 @@ A gloomy face did not suit her. She sincerely worried for him, too. It hurt to b
 
 “And thus I make my moves toward an unattainable flower…”
 
-“Betty does not understand what you are saying, but we shall set Subaru’s memories aside for now, I suppose. If we are to finish the tower’s Trial, we have no choice but to go up, as Meili says.”
+“Betty does not understand what you are saying, but we shall set Subaru’s memories aside for now, I suppose. If we are to finish the tower’s Examination, we have no choice but to go up, as Meili says.”
 
 “Up, huh? This is the third floor, right? So the next floor is the second.”
 
@@ -180,13 +180,13 @@ Julius and Ram exchanged bitter expressions. Almost everyone present shared the 
 
 Reid Astrea, the first Sword Saint.
 
-That was the name of the examiner stationed on the second floor of the Pleiades Watchtower. Subaru had never heard the title Sword Saint before, and adding first to it gave his subculture-trained mind nothing but the feeling of an absurdly strong character. His expectation was not disappointed. The Sword Saint was, in fact, overwhelmingly strong.
+That was the name of the Examiner stationed on the second floor of the Pleiades Watchtower. Subaru had never heard the title Sword Saint before, and adding first to it gave his subculture-trained mind nothing but the feeling of an absurdly strong character. His expectation was not disappointed. The Sword Saint was, in fact, overwhelmingly strong.
 
 The party that had challenged Reid yesterday had apparently felt the difference in strength between an adult and a child. Emilia had somehow won, through skill and luck, which was impressive, but—
 
 “The problem is that I, with no memories, am showing up to be completely useless.”
 
-At breakfast, he had boasted that all sorts of fresh ideas for clearing the tower would come pouring out of him, to ease everyone’s worries. But by the sound of it, the second floor’s Trial was a straight contest of strength. There was no place for dirty tricks or modern-knowledge domination.
+At breakfast, he had boasted that all sorts of fresh ideas for clearing the tower would come pouring out of him, to ease everyone’s worries. But by the sound of it, the second floor’s Examination was a straight contest of strength. There was no place for dirty tricks or modern-knowledge domination.
 
 “Could we scatter flour everywhere and beat him with a dust explosion…?”
 
@@ -244,7 +244,7 @@ Natsuki Subaru, always receiving and always consuming, had not changed even in a
 
 “Not that I can do anything on the second floor…”
 
-That was why his heart refused to be left behind, refused to stay and watch the place. After they explained the second floor’s guardian, Reid Astrea, the group had disagreed over whether Subaru should accompany them to the Trial.
+That was why his heart refused to be left behind, refused to stay and watch the place. After they explained the second floor’s guardian, Reid Astrea, the group had disagreed over whether Subaru should accompany them to the Examination.
 
 Emilia had argued most strongly that bringing him was too dangerous. The others, if not as strongly as Emilia, also seemed against him coming. They thought Subaru was unlikely to be useful in overcoming the second floor, and that the temperament they had described in Reid Astrea would be poison to the Subaru he was now.
 

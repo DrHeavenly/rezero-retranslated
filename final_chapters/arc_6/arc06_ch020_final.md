@@ -228,7 +228,7 @@ At any rate, even after learning that the white light had been Shaula’s doing,
 
 Subaru’s brows drew together at the word. Ignoring the change in his manner, Shaula gave an easy nod.
 
-“That’s right. From Floor Three, Taygeta, upward, there are trials and an archive corresponding to each one. Once you meet the condition to enter an archive, you can read whatever books you want inside.”
+“That’s right. From Floor Three, Taygeta, upward, there are Examinations and an archive corresponding to each one. Once you meet the condition to enter an archive, you can read whatever books you want inside.”
 
 “What’s written in them?”
 
@@ -262,7 +262,7 @@ She shook her head, and her long drills swayed with the motion. Subaru found his
 
 ***
 
-“So Floor Three gives access to beginner information, Floor Two to intermediate, and Floor One to advanced. The trials are qualification tests for obtaining clearance. Is that about right?” Subaru asked.
+“So Floor Three gives access to beginner information, Floor Two to intermediate, and Floor One to advanced. The Examinations are qualification tests for obtaining clearance. Is that about right?” Subaru asked.
 
 “Ooh, that’s Master for you!” Shaula said. “Even I’ve finally got no idea what you’re sayin’! But yeah, I think that explanation’s okay!”
 

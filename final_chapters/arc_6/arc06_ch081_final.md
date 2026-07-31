@@ -10,17 +10,17 @@ The Divine Dragon Volcanica, through long years of being left alone, had met the
 
 Emilia slapped at his foreleg and called to him desperately, but what came back was the feel of hard scales, and a mental barrier called forgetting that seemed sturdier still.
 
-A trial like Reid’s, where the dead revived in the state they had been in, had been a hard enough problem too, and yet looking back on it now, that one seemed a good deal cuter. That she should find that violent brute Reid cute was like a joke, and still—
+An Examination like Reid’s, where the dead revived in the state they had been in, had been a hard enough problem too, and yet looking back on it now, that one seemed a good deal cuter. That she should find that violent brute Reid cute was like a joke, and still—
 
 “Reid could hold a conversation, at least, and he told me what I had to do…”
 
-Volcanica was not like that. For Emilia, who had to break through the first floor’s trial, having the examiner go senile was about as bad as it could possibly get. And she had to carry good news back to Subaru and the others as fast as she possibly could.
+Volcanica was not like that. For Emilia, who had to break through the first floor’s Examination, having the examiner go senile was about as bad as it could possibly get. And she had to carry good news back to Subaru and the others as fast as she possibly could.
 
 “Ugh… what do I do, what do I do, what am I supposed to do… It can’t be that I just have to beat Volcanica the way I did Reid…”
 
-Even supposing that were so, it promised to be a dreadful trial, but the difference between the third floor’s trial and the second floor’s put a halt to that thought. The trial of the third floor, Taygeta, had required using your head to solve the question it posed. Fortunately they had managed to solve it thanks to Subaru holding knowledge from beyond the Great Waterfall; without that it would have been terribly hard.
+Even supposing that were so, it promised to be a dreadful Examination, but the difference between the third floor’s exam and the second floor’s put a halt to that thought. The exam of the third floor, Taygeta, had required using your head to solve the question it posed. Fortunately they had managed to solve it thanks to Subaru holding knowledge from beyond the Great Waterfall; without that it would have been terribly hard.
 
-And the trial of the second floor, Electra, had, as everyone knew, Reid Astrea for its obstacle. Even that, Emilia had won only because she had worked hard enough to land a knock on Reid’s head, and there was a case to be made that it had worked because it was her first attempt. Either way, there was no doubting that the third floor and the second floor alike had been narrow, hard-won victories.
+And the exam of the second floor, Electra, had, as everyone knew, Reid Astrea for its obstacle. Even that, Emilia had won only because she had worked hard enough to land a knock on Reid’s head, and there was a case to be made that it had worked because it was her first attempt. Either way, there was no doubting that the third floor and the second floor alike had been narrow, hard-won victories.
 
 So challenging one in the ordinary way was hard enough, and yet—
 
@@ -32,7 +32,7 @@ So challenging one in the ordinary way was hard enough, and yet—
 
 She kept hoping that if she tried a few more times he might tell her what came next, but the time to test it was time she could not spare. Holding back the urge to stamp her feet, Emilia let her eyes travel around her.
 
-The third floor’s trial had been in a white room, and there had been a black stone slab that posed the question—the thing Subaru and Julius had cheerfully taken to calling a Monolith. Perhaps something like that was hidden on this first floor too. Since Volcanica could not be relied on, the wise move was to hunt down the question herself.
+The third floor’s Examination had been in a white room, and there had been a black stone slab that posed the question—the thing Subaru and Julius had cheerfully taken to calling a Monolith. Perhaps something like that was hidden on this first floor too. Since Volcanica could not be relied on, the wise move was to hunt down the question herself.
 
 “I have to do everything I can do right now…!”
 
@@ -50,7 +50,7 @@ Gripping one of the pillars that ringed the first floor’s edge, Emilia checked
 
 She liked to think her reflexes were not bad, but Emilia also liked to think she knew how high up clouds and sky were. When she was little, she had reached out and could not catch a cloud, and when she was not little she had tried and it was the same. Someone on Reinhard’s level might possibly be able to leap all the way to the clouds, but Emilia could do nothing of the kind. So some strange power must have worked to bring her to the top of the tower.
 
-“Then the trial has to be in this place, or it doesn’t make sense!”
+“Then the Examination has to be in this place, or it doesn’t make sense!”
 
 Encouraged by her own reasoning, Emilia made a round of the six pillars, striking them, trying to climb them. But she found nothing that looked like a phenomenon or a word written anywhere. If there was any possibility left—
 
@@ -64,9 +64,9 @@ To examine that pillar, there was no getting around Volcanica, repeating the sam
 
 Emilia said nothing.
 
-She had made up her mind to challenge the first floor’s trial, but challenging Volcanica was another matter entirely. Holding on to that tension, Emilia went toward the central pillar, toward Volcanica.
+She had made up her mind to challenge the first floor’s Examination, but challenging Volcanica was another matter entirely. Holding on to that tension, Emilia went toward the central pillar, toward Volcanica.
 
-“Volcanica, what do I have to do for the trial?”
+“Volcanica, what do I have to do for the Examination?”
 
 “I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
@@ -96,7 +96,7 @@ Understanding that fact, a chill, cold sweat traced the nape of Emilia’s neck 
 
 Volcanica said nothing.
 
-“You’re here for the sake of the trial. And even now, when you’ve forgotten all about the trial, you haven’t forgotten that. That’s why you keep explaining the same thing over and over.”
+“You’re here for the sake of the Examination. And even now, when you’ve forgotten all about the Examination, you haven’t forgotten that. That’s why you keep explaining the same thing over and over.”
 
 Volcanica looked as though he had forgotten what he was supposed to do. Even so, that the Divine Dragon went on sitting here was proof of how firm his will was to keep the promise he had exchanged before his mind met its *death*.
 

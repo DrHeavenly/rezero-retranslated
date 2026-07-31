@@ -496,7 +496,7 @@ But wait as she might, there was no sign of any recoil coming for Louis.
 
 In fact a new *Memory* was certainly flowing into her.
 
-“There’s the Sage’s watchtower, and companions, and a Trial…”
+“There’s the Sage’s watchtower, and companions, and an Examination…”
 
 Mm-hm, mm-hm—as though deciphering a book that had been born inside her head, Louis threw herself into digging up the new *Memory*.
 

@@ -16,7 +16,7 @@ Floor Two: Reid Astrea, who had stolen Roy Alphard’s body, defeated.
 
 Floor Four: the blasphemer he had a score to settle with, the hated Sin Archbishop Lye Batenkaitos, defeated.
 
-Floor One: the still-unseen, unknown Trial, broken through by Emilia’s brave fight.
+Floor One: the still-unseen, unknown Examination, broken through by Emilia’s brave fight.
 
 In the conquest of the Pleiades Watchtower, the several hard problems laid out for them were being cleared one after another. That, too, was the result of his companions banding together as one, trusting each other and putting their strength together. To say it the way Emilia would, it was the result of *everyone getting along* coming true. Thanks to that, they had made it this far. Which meant, all that was left—
 

@@ -16,7 +16,7 @@ Probably because he simply swung it faster than it could burn.
 
 The stick was not scorched because he swung it faster than it could be scorched. He deflected the flaming sword by applying the smallest necessary force with the wind of his stick, shifting the blade’s path. He looked happy in the space surrounded by killing intent made into heat because the man was insane.
 
-Reid had resumed the Trial, reveling in a mad situation as though it were spring at its height.
+Reid had resumed the Examination, reveling in a mad situation as though it were spring at its height.
 
 “There, there, there, there, there, there, there, there! What’s wrong, you? You gonna play, you? It ain’t like last time. This is your chance, you! Use your friends around you and pay me back a little! C’mon, c’mon, c’mon, c’mon, c’mon, c’mon, c’mon, c’mon!”
 
@@ -328,7 +328,7 @@ If he had the freedom to choose, if he had time to choose, who would ever think 
 
 Who would ever wish to become *Natsuki Subaru*?
 
-“You all don’t know a damn thing! Who am I!? I lost everything! I was coming home from the convenience store! The only person I remember speaking to today was a clerk! Then suddenly another world? A tower in the sand? Corpses! A Trial! A fake! *Natsuki Subaru*! Don’t screw with me! Don’t screw with me!”
+“You all don’t know a damn thing! Who am I!? I lost everything! I was coming home from the convenience store! The only person I remember speaking to today was a clerk! Then suddenly another world? A tower in the sand? Corpses! An Examination! A fake! *Natsuki Subaru*! Don’t screw with me! Don’t screw with me!”
 
 Beatrice and Echidna stared at Subaru’s exploding feelings, frozen wide-eyed. They could not understand. They could not understand his pain.
 

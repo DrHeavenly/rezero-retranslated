@@ -98,7 +98,7 @@ With the pressure at close range squeezing his heart, Subaru’s eyes went round
 
 “I’m getting out of here, but I’ll need food, and I’ll need water, and I’ll need booze. Throw a woman in and there’s nothing left to ask for. Out of your companions, the gorgeous babe and the woman dressed all sexy are the candidates. Putting the moves on the gorgeous babe would come with a guilty conscience, so the sexy one’s got the edge.”
 
-“Getting… out? Out of this tower? But then, you… what about the Trial, no, there’s a whole lot more than that, isn’t there? This situation, all of it, what are you going to do about it?!”
+“Getting… out? Out of this tower? But then, you… what about the Examination, no, there’s a whole lot more than that, isn’t there? This situation, all of it, what are you going to do about it?!”
 
 “Nah, I don’t know anything about your ‘all of it.’ Settle your own people’s business yourself, you. It’s got nothing to do with me. Ah, hold on. There is one thing it’d turn my stomach to leave lying around.”
 
@@ -232,4 +232,4 @@ Breaking off there, Reid gave the chopsticks a couple of twitches with his finge
 
 But the man who had brought it about kept his smile intact and turned his murder weapon, the chopsticks, without a drop of blood on them, this time not toward a Witchbeast but toward Julius. And perhaps it was that he sensed in those chopsticks a dread beyond their appearance, for Julius’s yellow eyes went wide, and watching that, Reid bared his teeth.
 
-“There. The Trial continues. Try and wrest it off me before I get bored, you.”
+“There. The Examination continues. Try and wrest it off me before I get bored, you.”

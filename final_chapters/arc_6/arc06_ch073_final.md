@@ -78,7 +78,7 @@ The Natsuki Subaru before him had not died when he lost his memories; perhaps *N
 
 Or would it follow the memories of the Subaru who had lost them and awakened inside the tower? In that case, which death would be selected as its end?
 
-Or perhaps, as with Reid’s Tome of the Dead, it would contain only the remnants of memories reduced to blanks. Reid’s recorded memories had been removed from his book, apparently because they were being used to reproduce him as the tower’s examiner. Perhaps *Natsuki Subaru*’s memories had been removed as well.
+Or perhaps, as with Reid’s Tome of the Dead, it would contain only the remnants of memories reduced to blanks. Reid’s recorded memories had been removed from his book, apparently because they were being used to reproduce him as the tower’s Examiner. Perhaps *Natsuki Subaru*’s memories had been removed as well.
 
 Perhaps what waited inside was not *Natsuki Subaru*’s memories at all—
 

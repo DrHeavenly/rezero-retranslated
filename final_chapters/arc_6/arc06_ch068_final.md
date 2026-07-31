@@ -458,7 +458,7 @@ Reid at the front gate, Gluttony and the giant scorpion at the rear gate. It was
 
 “It might be useless to say it, but what’s happening in the tower right now…” Subaru began.
 
-“Yeah, I know it’s a big mess. Ain’t got anything to do with me. If the people who came in get in my way, I’ll cut ’em. If they open the way, I ain’t chasing them down to cut ’em. But people taking the Trial are a different story. They picked a fight with me once, that’s for damn sure.”
+“Yeah, I know it’s a big mess. Ain’t got anything to do with me. If the people who came in get in my way, I’ll cut ’em. If they open the way, I ain’t chasing them down to cut ’em. But people taking the Examination are a different story. They picked a fight with me once, that’s for damn sure.”
 
 “Then…”
 

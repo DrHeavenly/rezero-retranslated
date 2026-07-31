@@ -26,7 +26,7 @@ Subaru scratched his head, but Emilia only tilted hers, unable to follow.
 
 He wondered how he might explain it, though the method itself would be a little troublesome to lay out in detail.
 
-The Trial on Taygeta had been modeled after the legend of the constellation Orion, just as Subaru had explained while solving it. That alone made him want to ask, with an impressive lack of self-awareness, whether its creator had been some kind of stargazing romantic. The real problem was that knowledge related to Orion could not be obtained in this world.
+The Examination on Taygeta had been modeled after the legend of the constellation Orion, just as Subaru had explained while solving it. That alone made him want to ask, with an impressive lack of self-awareness, whether its creator had been some kind of stargazing romantic. The real problem was that knowledge related to Orion could not be obtained in this world.
 
 Orion, the fact that Shaula was the name of a star, and even the stars’ arrangement were all celestial knowledge from Subaru’s original world.
 
@@ -38,7 +38,7 @@ If enough time had passed for Orion to disappear from the night sky, its legend 
 
 Whoever devised this problem knew the same stars Subaru did.
 
-Put less charitably, the creator was a warped bastard who called something a Trial when no one without knowledge of another world’s stars could solve it.
+Put less charitably, the creator was a warped bastard who called something an Examination when no one without knowledge of another world’s stars could solve it.
 
 And from everything they had discussed so far, there could be little doubt that its creator was Flugel the Sage.
 
@@ -56,7 +56,7 @@ Given the company, perhaps being tested on knowledge from another world had been
 
 Subaru sighed at Shaula’s defense, which had defended nothing, and it was Anastasia, until then surveying their surroundings, who had broken in. Restlessly touching the scarf at her neck, she looked over one bookcase after another, all packed tight with books.
 
-“Thanks to Natsuki-kun, we cleared the Trial… That’s all well and good, but what purpose does this archive serve? I’m mighty curious what sort of books it holds.”
+“Thanks to Natsuki-kun, we cleared the Examination… That’s all well and good, but what purpose does this archive serve? I’m mighty curious what sort of books it holds.”
 
 “Miss Shaula described it as a treasury of knowledge from which one could learn anything one wished to know,” Julius said, nodding at Anastasia’s question and glancing toward Shaula.
 

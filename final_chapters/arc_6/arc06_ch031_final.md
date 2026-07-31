@@ -10,7 +10,7 @@ Just as the conversation stalled, his stomach gave a magnificent howl. Only then
 
 “Honestly, part of me’s glad it decided to speak up…”
 
-Never mind a solution to the second floor: they had begun to see a general pattern in the Trials of the Watchtower, and the malice of whoever had set them. At the same time, Shaula’s dangerous side had become faintly apparent. Her fighting ability had always deserved wariness, but her empty-headed behavior and overfamiliar attitude toward Subaru had allowed that tension to fade.
+Never mind a solution to the second floor: they had begun to see a general pattern in the Examinations of the Watchtower, and the malice of whoever had set them. At the same time, Shaula’s dangerous side had become faintly apparent. Her fighting ability had always deserved wariness, but her empty-headed behavior and overfamiliar attitude toward Subaru had allowed that tension to fade.
 
 “You oughta just have a grand old time livin’ here with me!” Shaula had declared.
 
@@ -20,7 +20,7 @@ Only when Shaula declared that without a trace of shame had Subaru finally remem
 
 “Looks like there’s a rule that if we ever give up on clearing the tower and try to leave, she’s guaranteed to turn against us… Not that I’m planning to.”
 
-The several rules Shaula had given them for conquering the Pleiades Watchtower passed through his mind. Abandoning the Trials partway through. Breaking the rules of a Trial. Showing disrespect toward the archive. Damaging the tower. If they violated any one of them, Shaula would become their enemy again, just as she had when she barred their entrance to the Watchtower.
+The several rules Shaula had given them for conquering the Pleiades Watchtower passed through his mind. Abandoning the Examinations partway through. Breaking the rules of an Examination. Showing disrespect toward the archive. Damaging the tower. If they violated any one of them, Shaula would become their enemy again, just as she had when she barred their entrance to the Watchtower.
 
 He wanted to avoid that, for reasons both military and personal.
 
@@ -28,7 +28,7 @@ He wanted to avoid that, for reasons both military and personal.
 
 Once he turned his mind toward clearing the tower, worries naturally raised their heads from every direction.
 
-They had already spent more than a month on the journey to the Pleiades Watchtower. Even if they breezed through the Trials and finished with the tower, the return to Priestella would take just as long. At the absolute minimum, this expedition would occupy nearly three months.
+They had already spent more than a month on the journey to the Pleiades Watchtower. Even if they breezed through the Examinations and finished with the tower, the return to Priestella would take just as long. At the absolute minimum, this expedition would occupy nearly three months.
 
 Of course, they had no intention of withdrawing midway merely because it was taking too long, quite apart from the problem of making an enemy of Shaula. But the Royal Selection, in which Emilia and Anastasia were competing, had a deadline. Three years in all. A little more than one had already passed, leaving them less than two.
 
@@ -56,7 +56,7 @@ They held hands periodically so that Beatrice, his contracted spirit, could draw
 
 Beatrice puffed out her chest at the claim that it had nothing to do with collecting mana. Subaru chose not to point out that this answer was both more endearing and more embarrassing.
 
-Regardless, he agreed with her thinking wholeheartedly. There was the second-floor Trial to consider. He did not want to believe the Trial on the floor above would require fighting ability too, but they could not discard the possibility. Besides, the strength of Subaru and Beatrice as a pair was not limited to combat. If they needed to resort to some trick outside battle, he wanted Beatrice in perfect condition for that as well.
+Regardless, he agreed with her thinking wholeheartedly. There was the second-floor Examination to consider. He did not want to believe the exam on the floor above would require fighting ability too, but they could not discard the possibility. Besides, the strength of Subaru and Beatrice as a pair was not limited to combat. If they needed to resort to some trick outside battle, he wanted Beatrice in perfect condition for that as well.
 
 “All right, Beako. Forget about me. Gorge yourself on my mana. Suck it down and grow fat…!”
 
@@ -140,7 +140,7 @@ Nobody spoke for a moment.
 
 Subaru smiled at Emilia when worry flickered in her eyes. They had a deadline and no shortage of hard problems, but flinching from them would get them nowhere.
 
-“After all, in just one day… Well, I got a late start, so technically it’s our third day at the tower. But we’ve already cleared the first Trial, and Emilia-tan sailed right through the second one.”
+“After all, in just one day… Well, I got a late start, so technically it’s our third day at the tower. But we’ve already cleared the first Examination, and Emilia-tan sailed right through the second one.”
 
 “I wouldn’t say I sailed through…”
 
@@ -238,7 +238,7 @@ That said, the place was called a Watchtower. No one could have expected its hab
 
 “Hard to say without a map, but if we had one, this layout would definitely make me sick,” Subaru said. “I really hate buildings that were a mess from the design stage onward…”
 
-“What are you even saying, I suppose?” Beatrice replied. “The Trials themselves are already that malicious. It is far too late to concern yourself with the warped personality of the person who made this tower. Far too late, in fact.”
+“What are you even saying, I suppose?” Beatrice replied. “The Examinations themselves are already that malicious. It is far too late to concern yourself with the warped personality of the person who made this tower. Far too late, in fact.”
 
 “Hey! That was an insult to Master-sama!” Shaula cried. “This little squirt just insulted Master-sama, the guy who built the tower! You gonna stand for that, Master-sama?! Letting her off easy ’cause she’s a runt’ll only make her get cocky! You oughta chew her out with a truly childish lack of restraint! Then you can give me all the spoiling you’ve got left over! Bring it on!”
 
@@ -476,9 +476,9 @@ Leaving tomorrow’s problems to tomorrow’s self might have been a little too 
 
 “It’s not the kind of problem where a solution’s gonna pop out of thin air. We need time to think.”
 
-The Trial was what it was. At worst, they might have to challenge the second floor again tomorrow with no plan. The strategy of trying first and worrying afterward—though they would be in trouble if anyone was actually broken—seemed possible because, for the moment at least, the examiner, the first Sword Saint, did not seem to intend to kill them.
+The Examination was what it was. At worst, they might have to challenge the second floor again tomorrow with no plan. The strategy of trying first and worrying afterward—though they would be in trouble if anyone was actually broken—seemed possible because, for the moment at least, the Examiner, the first Sword Saint, did not seem to intend to kill them.
 
-Perhaps they might find a clue to clearing the Trial in conversation. Emilia, after all, had managed to draw a concession out of him by talking.
+Perhaps they might find a clue to clearing the Examination in conversation. Emilia, after all, had managed to draw a concession out of him by talking.
 
 “But if we’re going to do that, we need enough room in our heads to work with. So we eat properly, rest properly, and go in fully prepared.”
 
@@ -548,7 +548,7 @@ His answer had been reasonably earnest, but apparently it had failed to please J
 
 Julius raised a hand over his shoulder as he walked away.
 
-Whether he had recovered enough to refer obliquely to the Trial as *a little tiring*, or whether it was merely bravado, remained hard for Subaru to tell.
+Whether he had recovered enough to refer obliquely to the Examination as *a little tiring*, or whether it was merely bravado, remained hard for Subaru to tell.
 
 Hard to tell, and yet—
 
@@ -582,7 +582,7 @@ Three days of treatment had greatly healed the injuries she sustained in the bat
 
 He would never call Patrasche’s injuries fortunate, but it was true that they had crossed the Augria Sand Dunes with minimal losses. Only two members of their party had been injured, Subaru and Patrasche, and both were within the range the Green Room could restore safely. The result was better than excellent.
 
-Including its treatment of Julius and Anastasia after the second-floor Trial, the Green Room had saved them at every turn. Almost as though someone had prepared it expressly for this purpose.
+Including its treatment of Julius and Anastasia after the second-floor Examination, the Green Room had saved them at every turn. Almost as though someone had prepared it expressly for this purpose.
 
 “All right.”
 
@@ -640,7 +640,7 @@ No. That was not the only problem.
 
 His surprise did not come from expecting to be asked along to the bathroom. It came from Anastasia—or rather, Echidna, to be precise—leaving the Green Room alone without saying a word to the sleeping Subaru.
 
-So soon after the second-floor Trial, she had vanished. Surely she had not gone to challenge Reid a second time, just as Julius had.
+So soon after the second-floor Examination, she had vanished. Surely she had not gone to challenge Reid a second time, just as Julius had.
 
 “The bed’s still a little warm… I’ve gotta find her.”
 

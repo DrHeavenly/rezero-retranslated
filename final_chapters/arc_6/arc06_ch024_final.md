@@ -152,7 +152,7 @@ What were they searching for? That was perfectly simple.
 
 “Not a clue so far…” Subaru tilted his own head the other way and sighed.
 
-The problem currently vexing all of them was how to get past the Trial on Taygeta and face the next question—or rather, where to find the stairs that would let them challenge the second floor at all.
+The problem currently vexing all of them was how to get past the Examination on Taygeta and face the next question—or rather, where to find the stairs that would let them challenge the second floor at all.
 
 The white space created by the monolith had vanished, opening the great archive of Taygeta. They had managed to reach a place employing a technique that allowed them to touch the memories of the dead, something certain people would have coveted desperately, but—
 
@@ -276,7 +276,7 @@ No one answered.
 
 “Put ourselves in someone else’s shoes?” Emilia asked. “But whose?”
 
-“The person who built this tower, prepared the Trials, and left Shaula-san here. Think like that person, and it starts to look clear, don’t it?”
+“The person who built this tower, prepared the Examinations, and left Shaula-san here. Think like that person, and it starts to look clear, don’t it?”
 
 Subaru twisted his lips. “You mean his personality’s warped?”
 
@@ -452,7 +452,7 @@ Shaula clapped her hands in delight as Subaru closed in on her with a pathetic e
 
 “We’re screwed right out of the gate.”
 
-“Don’t worry! There’s a way around it! Buuut only if you properly finish all the Great Library’s Trials and make it to Maia on the first floor. Then there’s no problem. All systems go.”
+“Don’t worry! There’s a way around it! Buuut only if you properly finish all the Great Library’s Examinations and make it to Maia on the first floor. Then there’s no problem. All systems go.”
 
 Shaula thrust up a thumb in an emphatic gesture of approval.
 
@@ -468,21 +468,21 @@ Shaula thrust up a thumb in an emphatic gesture of approval.
 
 After their sharp exchange, Shaula raised a second finger and waved the two upright fingers rhythmically.
 
-“Moving right along! I’m bored already, so I’ll make it snappy. One: leaving before the Trials are completed is forbidden. Two: violating the rules of the Trials is forbidden. Three: showing disrespect to the archive is forbidden. Four: damaging the tower itself is forbidden. Five… Uh, five is… Oh, there isn’t one.”
+“Moving right along! I’m bored already, so I’ll make it snappy. One: leaving before the Examinations are completed is forbidden. Two: violating the rules of the Examinations is forbidden. Three: showing disrespect to the archive is forbidden. Four: damaging the tower itself is forbidden. Five… Uh, five is… Oh, there isn’t one.”
 
 “Four rules in all… but…” Emilia picked up where Shaula’s evasive mumbling had trailed off and turned to the others, concern on her face.
 
 Subaru nodded, sharing her unease. Most of Shaula’s conditions were manageable, but several points concerned him. The most pressing was—
 
-“‘Violating the rules of the Trials is forbidden.’ That worries me.”
+“‘Violating the rules of the Examinations is forbidden.’ That worries me.”
 
 “It implies the existence of rules we have not been told,” Julius agreed.
 
-At least for the Trial on Taygeta, the group had never been informed of any rules that seemed relevant to the asterism question presented through the monolith. The closest thing was that touching the wrong monolith had instantly counted as failure, but—
+At least for the Examination on Taygeta, the group had never been informed of any rules that seemed relevant to the asterism question presented through the monolith. The closest thing was that touching the wrong monolith had instantly counted as failure, but—
 
 “Rules, conditions… There’s somethin’ downright unpleasant about the sound of that,” Anastasia said.
 
-Emilia bit her lip, hesitating before she spoke. “If you failed the Trial in the tomb, you couldn’t attempt it again until the next day. That’s a little like how we had to start the last Trial over. So maybe…”
+Emilia bit her lip, hesitating before she spoke. “If you failed the Trial in the tomb, you couldn’t attempt it again until the next day. That’s a little like how we had to start the last Examination over. So maybe…”
 
 She broke off. Her trembling violet eyes darted toward Subaru, and he nodded back to her.
 
@@ -556,7 +556,7 @@ At Anastasia’s confirmation, Shaula stated her position with plenty of unwante
 
 On the condition, of course, that none of the rules were broken.
 
-“Still, if we can’t get outside until we finish the Trials…” Emilia sighed. “This is starting to sound more and more like the Trial in the tomb.”
+“Still, if we can’t get outside until we finish the Examinations…” Emilia sighed. “This is starting to sound more and more like the Trial in the tomb.”
 
 “Worst case, we just have to beat this girl when she turns against us and then we can go home, right? That’s more forgiving than the tomb.”
 
@@ -628,7 +628,7 @@ If she had something troubling her, he would find another opportunity to draw it
 
 He looked faintly dispirited. Shaula’s commands had halfway scuttled his conclusion that they needed more people.
 
-Until they had completed the Trials, they were not permitted to leave the tower. Naturally, that meant they could not return to the dunes to summon help.
+Until they had completed the Examinations, they were not permitted to leave the tower. Naturally, that meant they could not return to the dunes to summon help.
 
 Their only option was to continue the search with the people they already had.
 

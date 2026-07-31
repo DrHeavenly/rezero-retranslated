@@ -154,7 +154,7 @@ To win big, he had to bet big.
 
 Therefore—
 
-“Shaula, sorry it’s nothing but questions, but there’s something I want to ask. From what I’ve heard, this Pleiades Watchtower’s Trial has a few rules to it. Right?”
+“Shaula, sorry it’s nothing but questions, but there’s something I want to ask. From what I’ve heard, this Pleiades Watchtower’s Examination has a few rules to it. Right?”
 
 “You’re asking me that when I’m all flushed?! …Well, sure there are. I told you before Master-sama went and cracked his head on the toilet, but…”
 
@@ -162,7 +162,7 @@ Therefore—
 
 Not troubling to hide how sulky Subaru’s demand had left her, Shaula pressed her fingertips softly together in front of her chest. But she straightened those fingers at once, murmured, “Let’s see,” and began.
 
-“One. Leaving without finishing the Trial is forbidden. Two. Acting against the rules of the Trial is forbidden. Three. Disrespect toward the archive is forbidden. Four. Acts of destruction against the tower itself are forbidden. That’s the lot.”
+“One. Leaving without finishing the Examination is forbidden. Two. Acting against the rules of the Examination is forbidden. Three. Disrespect toward the archive is forbidden. Four. Acts of destruction against the tower itself are forbidden. That’s the lot.”
 
 Folding down her fingers as she went, Shaula gave the explanation in an oddly fluent voice.
 
@@ -206,7 +206,7 @@ No, no. She shook her head again.
 
 “N.G. I don’t want to, I don’t want to talk about it. The fifth rule? Who cares about a thing like that. It’s got nothing to do with my honeymoon with Master-sama—”
 
-“Like hell it’s got nothing to do with it. Me, all of us, we’re taking on this tower’s Trial. I can’t be optimistic and say it’s fine not to know the rules of the Trial. So, Shaula.”
+“Like hell it’s got nothing to do with it. Me, all of us, we’re taking on this tower’s Examination. I can’t be optimistic and say it’s fine not to know the rules of the Examination. So, Shaula.”
 
 “…I don’t want to.”
 
@@ -250,7 +250,7 @@ Four hundred years. That was a phrase Subaru had grasped only as letters on a pa
 
 She could not finish it at once.
 
-“If I tell you this, Master-sama will work out how to clear the Trial. So if I tell you this, if I go and tell you… my time with Master-sama ends.”
+“If I tell you this, Master-sama will work out how to clear the Examination. So if I tell you this, if I go and tell you… my time with Master-sama ends.”
 
 Desperately, holding her own body, Shaula laid her heart bare in front of him. Her voice, like something coughed up with blood—no, like something held down under sobs—stabbed into Subaru’s heart.
 
@@ -380,7 +380,7 @@ Smiling faintly, Shaula gently laid her own hand over the hand gripping her shou
 
 And then—
 
-“Five. Destroying the Trial is not forbidden.”
+“Five. Destroying the Examination is not forbidden.”
 
 Subaru had nothing to say.
 
@@ -400,7 +400,7 @@ He did not give her the order.
 
 “Say it, please… tell me to die! If Master-sama says it, then I…”
 
-With the same mouth that had begged him because she could not bear the Trial ending and Subaru and the others leaving the tower, Shaula was showing him the road that would put out her own life and spare Subaru and the others—no, spare Subaru—from being killed by her.
+With the same mouth that had begged him because she could not bear the Examination ending and Subaru and the others leaving the tower, Shaula was showing him the road that would put out her own life and spare Subaru and the others—no, spare Subaru—from being killed by her.
 
 Hearing that desperate voice of hers, Subaru let out a breath.
 

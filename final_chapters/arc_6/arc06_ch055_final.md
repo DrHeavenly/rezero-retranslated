@@ -308,7 +308,7 @@ Made to hear it straight, she broke off and narrowed her eyes. What dwelled at t
 
 “Stop it, Barusu. Anything further—”
 
-“I know we came to this tower to take back a lot of things that were stolen. That we’re in the middle of the Trial. But that’s all. My reason for it, my—”
+“I know we came to this tower to take back a lot of things that were stolen. That we’re in the middle of the Examination. But that’s all. My reason for it, my—”
 
 “Barusu. No further.”
 
@@ -516,7 +516,7 @@ But take that filter of suspicion off, and what appeared at every edge of their 
 
 Telling himself so, Subaru stared hard at his own palm.
 
-There was a high chance the cause of his memory loss lay in Taygeta. Clearing the Trial mattered, but running down that cause was urgent as well. It had not happened yet, but if people besides Subaru began losing their memories one after another, they could end up in the ridiculous situation of everyone saying *nice to meet you* at once. And there was probably no room to be leisurely about any of it either.
+There was a high chance the cause of his memory loss lay in Taygeta. Clearing the Examination mattered, but running down that cause was urgent as well. It had not happened yet, but if people besides Subaru began losing their memories one after another, they could end up in the ridiculous situation of everyone saying *nice to meet you* at once. And there was probably no room to be leisurely about any of it either.
 
 “Last loop, and the one before it, the inside of this tower was a complete mess.”
 

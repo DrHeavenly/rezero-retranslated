@@ -60,9 +60,9 @@ And so the Witch of Gluttony gave birth to a horde of Witchbeasts, all the while
 
 ***
 
-The Trial on Electra, the second floor of the Pleiades Watchtower, began.
+The Examination on Electra, the second floor of the Pleiades Watchtower, began.
 
-Its stage was a chalk-white expanse on the tower’s second floor. The examiner stood at ease at the far end of the room: a red-haired man with a shark’s grin. He called himself a mere *stick-swinger*, yet the sword aura pouring from his entire body was anything but ordinary.
+Its stage was a chalk-white expanse on the tower’s second floor. The Examiner stood at ease at the far end of the room: a red-haired man with a shark’s grin. He called himself a mere *stick-swinger*, yet the sword aura pouring from his entire body was anything but ordinary.
 
 The circumstances of his appearance were no less extraordinary. Shaula, supposedly the Watchtower’s custodian, had fainted at the very sight of him. He was plainly no common man.
 
@@ -302,7 +302,7 @@ His battle with Julius had gone well beyond merely flying all around the room.
 
 Even as she poured her full strength into readying for battle, Emilia made the declaration without shame. The *stick-swinger* stared at her in surprise, and Subaru, still frozen, managed to squeeze her name from his throat.
 
-“Sorry, Subaru,” Emilia said. Then she faced the man again. “You look reaaally strong. I could tell that just from watching you. But we have to overcome the Trial. So please give us a way to win.”
+“Sorry, Subaru,” Emilia said. Then she faced the man again. “You look reaaally strong. I could tell that just from watching you. But we have to overcome the Examination. So please give us a way to win.”
 
 The man said nothing.
 
@@ -320,7 +320,7 @@ Then he gave a short laugh as though snapping his teeth together, opened his blu
 
 “I like it. Don’t hate that at all, you. Takes guts to say that much to me. You’re the biggest damn fool since Trisha. I like ya.”
 
-“So we pass the Trial?”
+“So we pass the Examination?”
 
 “I ain’t that generous, you! But fine. Went and showed off in front of a good woman, didn’t I? Once a man starts showin’ off, he’s gotta see it through, or he couldn’t rest even if he died. I’ll do it your way.”
 
@@ -498,9 +498,9 @@ It was plain to every eye. Unless the man chose to quibble, it should count.
 
 “What are you gonna do?” Subaru asked.
 
-He hated to doubt Emilia’s unquestioning delight in her victory and the completion of the Trial, but he did not trust the man before him to lose gracefully. Their exchanges so far made it self-evident that expecting good sportsmanship from him would be difficult.
+He hated to doubt Emilia’s unquestioning delight in her victory and the completion of the Examination, but he did not trust the man before him to lose gracefully. Their exchanges so far made it self-evident that expecting good sportsmanship from him would be difficult.
 
-It would hardly be surprising if he flew into a rage over the loss, threw away every restriction, attacked them, and pretended the whole Trial had never happened.
+It would hardly be surprising if he flew into a rage over the loss, threw away every restriction, attacked them, and pretended the whole Examination had never happened.
 
 Sweat ran from Subaru’s brow and down his cheek as he braced for the answer.
 
@@ -520,7 +520,7 @@ Whether that was graceful or not, Subaru could not make heads or tails of the sp
 
 Julius and Anastasia had both fallen in the clash, but their injuries seemed well within what the Green Room could heal.
 
-For the second Trial, it had almost seemed too easy.
+For the second Examination, it had almost seemed too easy.
 
 “So, minnow, you goin’ next? Or one of the two brats?”
 
@@ -540,7 +540,7 @@ No one answered.
 
 “Who’s gonna get past me next? Well, you?”
 
-The Trial of the Great Library Pleiades, on Electra, the second floor.
+The Examination of the Great Library Pleiades, on Electra, the second floor.
 
 Time limit: *conditionally unlimited*. Number of attempts: *conditionally unlimited*. Challengers: *conditionally unlimited*.
 
@@ -548,4 +548,4 @@ Successful: Emilia.
 
 Unsuccessful: Subaru, Beatrice, Julius, Anastasia, Meili, Ram.
 
-The Trial continued.
+The Examination continued.

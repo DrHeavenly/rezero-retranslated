@@ -36,7 +36,7 @@ In an instant, perhaps sensing the soldier’s intent to reach the pillar, the b
 
 “Sorry! But now we know it’ll target someone even if it isn’t me.”
 
-She felt bad for using the ice soldier as a test, but Volcanica’s aim was clear. The Divine Dragon had gone senile and forgotten the Trial, yet its will to intercept anyone plainly trying to approach the pillar remained. It did not matter whether they were alive. Then there was a way to do this.
+She felt bad for using the ice soldier as a test, but Volcanica’s aim was clear. The Divine Dragon had gone senile and forgotten the Examination, yet its will to intercept anyone plainly trying to approach the pillar remained. It did not matter whether they were alive. Then there was a way to do this.
 
 “Soldiers, please!”
 
@@ -342,11 +342,11 @@ Thrown from Volcanica’s back, she had arrived at the highest floor of Pleiades
 
 Her reaction was modest for such an achievement. Emilia clapped her hands before her chest, then immediately ran to the center of the highest floor. She could not dawdle; Volcanica, still writhing, would come back.
 
-Before it did, she had to find the Trial that would save Subaru and the others.
+Before it did, she had to find the Examination that would save Subaru and the others.
 
 “Please give me a question I can understand too…”
 
-Volcanica having forgotten the Trial was a serious problem, but Emilia also feared whether she could solve the first floor’s Trial at all. With that fear, she reached the center of the highest floor and the base of the pillar stretching from it toward heaven. There, she opened her eyes wide.
+Volcanica having forgotten the Examination was a serious problem, but Emilia also feared whether she could solve the first floor’s Examination at all. With that fear, she reached the center of the highest floor and the base of the pillar stretching from it toward heaven. There, she opened her eyes wide.
 
 There was something the six pillars a level below did not have, a curious feature only the central pillar on the highest floor had.
 

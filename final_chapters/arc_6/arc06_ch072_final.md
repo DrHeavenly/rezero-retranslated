@@ -280,15 +280,15 @@ Looking back over them like this, he could not shake the feeling that the cause 
 
 Still, if he could lure the Witchbeasts, Shaula, and the jet-black shadow outside the watchtower, some means of breaking the deadlock might just be born.
 
-“…Destroying the Trial is not forbidden, huh.”
+“…Destroying the Examination is not forbidden, huh.”
 
 The fifth rule in conquering the Pleiades Watchtower.
 
 It hurt his chest to think of what had been in Shaula’s ■ as she hid it, but the rule he had finally gotten from her own mouth gave him a new way of seeing this place, the Pleiades Watchtower. Knowing it had not opened the road ahead of him in some revolutionary fashion. But being handed a yardstick he had never thought of widened the way the world looked enormously. What is not there cannot be obtained. That was the world’s basic law.
 
-Leaving without finishing the Trial, acting against the rules of the Trial: forbidden.
+Leaving without finishing the Examination, acting against the rules of the Examination: forbidden.
 
-And yet destroying the Trial itself was not forbidden. What did that mean?
+And yet destroying the Examination itself was not forbidden. What did that mean?
 
 What—
 
@@ -600,7 +600,7 @@ Three people’s worth of it, and that he was conscious at all was the product o
 
 “Reid, why do you target Betty and the rest… why Subaru, in fact?”
 
-“’Cause the Trial’s still runnin’—that one’s mostly tacked on after. My original aim, if we’re talkin’ about that, was takin’ on the beauty over there, but…”
+“’Cause the Examination’s still runnin’—that one’s mostly tacked on after. My original aim, if we’re talkin’ about that, was takin’ on the beauty over there, but…”
 
 “But what, I suppose?”
 
@@ -886,6 +886,6 @@ A single book, black-covered, nothing on it but a title, dreadfully curt and dry
 
 Because—
 
-“*Natsuki Subaru*.”
+“Natsuki Subaru.” The title, in kanji.
 
 —there, a Tome of the Dead that should not have existed.

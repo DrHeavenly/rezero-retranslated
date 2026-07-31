@@ -170,7 +170,7 @@ Echidna had recovered herself enough to introduce a trace of levity into her ton
 
 He was referring to what had happened on the second floor. The reckless act he meant could only be—
 
-“While I was fighting Reid Astrea, the examiner of the second-floor Trial, Anastasia-sama… You, entrusted with Anastasia-sama’s body, cast magic and intervened on my behalf.”
+“While I was fighting Reid Astrea, the Examiner of the second floor, Anastasia-sama… You, entrusted with Anastasia-sama’s body, cast magic and intervened on my behalf.”
 
 He meant Julius and Reid’s first clash.
 
@@ -194,7 +194,7 @@ But faced with Subaru’s doubts and Julius’s question, Echidna bowed deeply.
 
 “Strategy?”
 
-“At that point, we did not know whether the examiner of the second floor intended to kill. Had matters gone badly, we might have lost Julius as a combat asset, and I wanted to avoid that. For Ana’s sake as well, of course. And Reid Astrea had his back to me. To my eyes, that appeared to be an opportunity. Instead of succeeding, I only made trouble for all of you.”
+“At that point, we did not know whether the Examiner of the second floor intended to kill. Had matters gone badly, we might have lost Julius as a combat asset, and I wanted to avoid that. For Ana’s sake as well, of course. And Reid Astrea had his back to me. To my eyes, that appeared to be an opportunity. Instead of succeeding, I only made trouble for all of you.”
 
 “I am sorry,” Echidna added one last time before slowly straightening.
 
@@ -458,13 +458,13 @@ The rift already seemed deep enough that Subaru was not sure it could be repaire
 
 Ram was unlikely to be satisfied, but she let the matter drop in the face of his timidity.
 
-“In any event, dealing with the second-floor Trial—and with Reid—will require time and effort. It would have helped if Shaula knew anything even slightly useful.”
+“In any event, dealing with the second-floor Examination—and with Reid—will require time and effort. It would have helped if Shaula knew anything even slightly useful.”
 
 “Yeah, she’s been no help on that front, but don’t be too hard on her. If she hadn’t helped us in the first place, we’d all be charred black under the sand.”
 
-Without Shaula, they would never have reached the second-floor Trial at all. That being the case, Subaru thought they could overlook the disappointing excuse for a sage she had become since they entered the tower.
+Without Shaula, they would never have reached the second-floor Examination at all. That being the case, Subaru thought they could overlook the disappointing excuse for a sage she had become since they entered the tower.
 
-After all, overcoming a Trial with the examiner’s help would be the far greater exception.
+After all, overcoming an Examination with the Examiner’s help would be the far greater exception.
 
 “A point will surely come when lining up pretty words brings you to a dead end.”
 

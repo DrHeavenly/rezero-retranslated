@@ -244,7 +244,7 @@ Even so, the spirit of the Green Room spared no care in tending to the sleeping 
 
 “…If you want to change them, we’ll have to accomplish what we came to the tower to do.”
 
-“The Trial of the Great Library Pleiades.”
+“The Examination of the Great Library Pleiades.”
 
 Their original purpose had been to make contact with Shaula, the Sage said to inhabit the Pleiades Watchtower, and borrow her purportedly omniscient wisdom to save Rem and the victims of Gluttony and Lust left behind in Priestella.
 
@@ -260,7 +260,7 @@ Subaru rolled his shoulders in a light stretch, and Ram lowered her eyes. She sa
 
 He closed one eye at her manner, then pointed toward the ceiling.
 
-“I’m going to challenge the Trial upstairs. What about you?”
+“I’m going to challenge the Examination upstairs. What about you?”
 
 “Surely someone should keep an eye on Rem. In that case, I’ll take the role. I only insisted that Roswaal-sama let me accompany you because I wanted to watch over Rem in the first place.”
 
@@ -334,7 +334,7 @@ And in the current situation, there was another strong contender for the title.
 
 “Shut it.”
 
-Shaula sniffed as she sidled closer, and Subaru pushed her away and stared toward the floor above. The members still with him on the fourth floor, who would challenge the Trial upstairs, were everyone except Ram and Rem.
+Shaula sniffed as she sidled closer, and Subaru pushed her away and stared toward the floor above. The members still with him on the fourth floor, who would challenge the Examination upstairs, were everyone except Ram and Rem.
 
 “What about you? Coming with us?”
 
@@ -344,7 +344,7 @@ The sorrowful admission came with such an open, friendly smile that even Subaru 
 
 “I like this onee-san, so I wa~nt her to come too,” Meili said.
 
-“If we are to challenge the Trial, it is only natural that its examiner should be present,” Julius added. “Her accompanying us is appropriate, if only to ensure there is no cheating.”
+“If we are to challenge the Examination, it is only natural that its Examiner should be present,” Julius added. “Her accompanying us is appropriate, if only to ensure there is no cheating.”
 
 Support came from Meili and Julius as well, in unexpectedly different forms. That meant a majority of the party already favored taking Shaula.
 
@@ -354,9 +354,9 @@ To make their decision unanimous, Subaru finally looked at Anastasia, the only o
 
 “Besides?”
 
-“That girl’s taken an awful shine to ya, Natsuki-kun. Take her into the Trial and she might accidentally let somethin’ slip about what it involves. Her carelessness could work in our favor.”
+“That girl’s taken an awful shine to ya, Natsuki-kun. Take her into the exam and she might accidentally let somethin’ slip about what it involves. Her carelessness could work in our favor.”
 
-“Sorry, but I don’t know a thing about the Trial, so that idea’s gonna let ya down,” Shaula said.
+“Sorry, but I don’t know a thing about the exam, so that idea’s gonna let ya down,” Shaula said.
 
 “Well, that’s what she says.”
 
@@ -382,7 +382,7 @@ Shaula pursed her lips as though a subject that could not possibly concern her h
 
 Writing Shaula off as useless already, Subaru looked to Julius. The others had apparently challenged the third floor while Subaru slept. He expected the knight to have some useful information, but Julius merely gave an easy shrug.
 
-“I regret disappointing you, but there is almost nothing we understand either. Immediately upon ascending to the third floor, one encounters the room called the Trial, but…”
+“I regret disappointing you, but there is almost nothing we understand either. Immediately upon ascending to the third floor, one encounters the room called the Examination, but…”
 
 “But?”
 
@@ -398,7 +398,7 @@ Julius’s answer gave him little to work with. Subaru looked up the stairs. The
 
 Both agreed with Julius’s assessment.
 
-It was called a Trial, but everyone who had challenged it remained present and accounted for. Subaru had probably grown wary only because it sounded so much like the Sanctuary’s Trials.
+It was called an Examination, but everyone who had challenged it remained present and accounted for. Subaru had probably grown wary only because it sounded so much like the Sanctuary’s Trials.
 
 “No helping it. Nothing ventured, nothing gained. Let’s go.”
 
@@ -500,10 +500,10 @@ He turned to find Julius there. Supporting Subaru with his right hand, the knigh
 
 Subaru’s protest rang through the room and deepened Julius’s faint smile.
 
-At any rate, the Trial had now begun in earnest.
+At any rate, the Examination had now begun in earnest.
 
-The Trial of Taygeta, the third floor of the Great Library Pleiades.
+The Examination of Taygeta, the third floor of the Great Library Pleiades.
 
 Time limit: *unlimited*. Number of attempts: *unlimited*. Number of challengers: *unlimited*.
 
-The Trial began.
+The Examination began.

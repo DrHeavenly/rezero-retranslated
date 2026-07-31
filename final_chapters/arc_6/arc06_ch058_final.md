@@ -20,7 +20,7 @@ Emilia’s brows went up at his reaction, and she got angry with her cute cheeks
 
 Emilia tilted her head at the proposal, and Julius took up the second half of what she was saying. With everyone’s eyes on him now, he looked up at the ceiling through those long lashes, as though peering past it to the second floor beyond.
 
-“It is hard to believe, but a hero of recorded history, Reid Astrea, waits on the second floor for our challenge in the name of the Trial. That he was a real man four hundred years ago, and that this is the same man, are beyond doubt. But his death, at present, leaves me room for a question.”
+“It is hard to believe, but a hero of recorded history, Reid Astrea, waits on the second floor for our challenge in the name of the Examination. That he was a real man four hundred years ago, and that this is the same man, are beyond doubt. But his death, at present, leaves me room for a question.”
 
 “You see him bouncing around like that and start wondering whether he ever actually died? Hadn’t given that one much thought, but I guess it’s not impossible…”
 
@@ -74,7 +74,7 @@ Subaru let out a sound that was agreement and resignation together at her shrug.
 
 “That is the impression I get. Does it satisfy you, Julius?”
 
-“I can hardly refuse to be satisfied. Certainly, judging by the real Reid Astrea, he is not a figure who would consent to stay long in one place. And the reason he cannot leave should probably be taken as this: that the tower’s Trial and his present existence are bound to one another.”
+“I can hardly refuse to be satisfied. Certainly, judging by the real Reid Astrea, he is not a figure who would consent to stay long in one place. And the reason he cannot leave should probably be taken as this: that the tower’s Examination and his present existence are bound to one another.”
 
 “Existence bound to the tower, huh.”
 
@@ -118,7 +118,7 @@ Put simply, a Tome of the Dead was a record of a person’s life and at the same
 
 “So read the Tome of the Dead and you learn what killed him. That’s a perfectly respectable strategy. Maybe the Tomes of the Dead are there for that in a roundabout way, y’know?”
 
-“That was… a blind spot. And yet, said aloud, it holds. They have gone to the trouble of stationing a dead man as the Trial’s examiner. It would not be strange if the aim lay exactly there,” Echidna said.
+“That was… a blind spot. And yet, said aloud, it holds. They have gone to the trouble of stationing a dead man as the Examination’s Examiner. It would not be strange if the aim lay exactly there,” Echidna said.
 
 “No, you don’t have to take it that seriously…”
 

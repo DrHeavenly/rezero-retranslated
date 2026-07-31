@@ -208,15 +208,15 @@ Meili, astride her Starving Horse King, drew up beside the shivering pair. To he
 
 He nodded to a dubious Meili and thrust his palm out at her. Five fingers raised. Those were the rules imposed, in this Pleiades Watchtower, on Subaru and the rest as challengers.
 
-“You can’t leave without finishing the Trial. You can’t break the Trial’s rules. Disrespect toward the archive isn’t permitted. The tower must not be destroyed. And…”
+“You can’t leave without finishing the Examination. You can’t break the Examination’s rules. Disrespect toward the archive isn’t permitted. The tower must not be destroyed. And…”
 
 “And?”
 
 Meili should have heard as far as the fourth rule. But the fifth she did not know either. Shaula had tried to hide it, so the only ones who had managed to learn it were Shaula herself and the Subaru who had used Return by Death. The fifth rule Shaula had held her tongue on and refused to teach. It was this:
 
-“Breaking the Trial is not forbidden. This tower’s rules can be broken.”
+“Breaking the Examination is not forbidden. This tower’s rules can be broken.”
 
-The Trial bound the actions of the challengers, of Subaru and the others. But at the same time it was a rule that bound the actions of Shaula, the examiner. Shaula was bound by the tower’s rules. Which was why, however little she wanted to kill Subaru and the others, she could not escape the causality that turned her into a giant scorpion and set her to killing them. If that was the wedge that had held her fast for more than four hundred years—
+The Examination bound the actions of the challengers, of Subaru and the others. But at the same time it was a rule that bound the actions of Shaula, the Examiner. Shaula was bound by the tower’s rules. Which was why, however little she wanted to kill Subaru and the others, she could not escape the causality that turned her into a giant scorpion and set her to killing them. If that was the wedge that had held her fast for more than four hundred years—
 
 “—Ngh! It is coming, I suppose!”
 
@@ -270,11 +270,11 @@ What she ought to do: Echidna could not produce the answer inside herself. So mu
 
 “Echidna?”
 
-“…It is nothing. More to the point, is it true? That you cleared the second floor’s Trial… that you got past Reid Astrea’s violence, once?”
+“…It is nothing. More to the point, is it true? That you cleared the second floor’s Examination… that you got past Reid Astrea’s violence, once?”
 
 “Mm, it’s true. Honestly, having even that forgotten makes it reaaally hard to explain.”
 
-Emilia puffed her cheeks out prettily, and Echidna was struck with awe at the fact that this girl had cleared the Trial of that man, who was *violence* walking around in clothes. It was inconceivable that she would lie in this situation, and even on short acquaintance one could tell her character was unsuited to lying, so it must all be fact. And from the way she had handled herself against the giant scorpion on the balcony, for a moment only, there was no doubt she was a considerable talent. So the question that remained was—
+Emilia puffed her cheeks out prettily, and Echidna was struck with awe at the fact that this girl had cleared the Examination of that man, who was *violence* walking around in clothes. It was inconceivable that she would lie in this situation, and even on short acquaintance one could tell her character was unsuited to lying, so it must all be fact. And from the way she had handled herself against the giant scorpion on the balcony, for a moment only, there was no doubt she was a considerable talent. So the question that remained was—
 
 “Climb to the top of the tower and the situation can be broken open. On what basis?”
 
@@ -396,7 +396,7 @@ Taking the sharp attacks, Julius reestablished his footing and kept up a despera
 
 As he said it, Reid suddenly cocked his head. Head still tilted, he touched the pointing finger to the eyepatch over his left eye and spat out an irritated “Hey, hey.”
 
-“The hell, you. For some reason my hand won’t move to stop you. If it ain’t that I’ve fallen for you all of a sudden, then this is— you, you cleared the Trial, didn’t you!”
+“The hell, you. For some reason my hand won’t move to stop you. If it ain’t that I’ve fallen for you all of a sudden, then this is— you, you cleared the Examination, didn’t you!”
 
 “Yes, that’s right! You lost by touching my chest with your chopstick!”
 

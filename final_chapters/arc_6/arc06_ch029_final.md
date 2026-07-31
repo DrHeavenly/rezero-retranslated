@@ -156,9 +156,9 @@ Julius claimed there had been room to notice, but Subaru thought that was far to
 
 Reid Astrea, the man regarded as the first Sword Saint, was supposed to have died four hundred years ago. Even if the traits matched, no one could easily leap to the conclusion that he had met some great figure out of legend or a fairy tale.
 
-If anyone could have imagined that possibility, it ought to have been Subaru. He and Emilia had agreed that the Trial taking place in the Watchtower had something in common with the Trial they had undergone at Echidna’s tomb.
+If anyone could have imagined that possibility, it ought to have been Subaru. He and Emilia had agreed that the Examination taking place in the Watchtower had something in common with the Trial they had undergone at Echidna’s tomb.
 
-Then Subaru should have thought more deeply about the nature of the Trial here and listed every possibility he could imagine. His failure to do so had led to their retreat from Electra, the second floor.
+Then Subaru should have thought more deeply about the nature of the Examination here and listed every possibility he could imagine. His failure to do so had led to their retreat from Electra, the second floor.
 
 “Hah. By some unknown principle, I have encountered a legendary swordsman resurrected from the past. Ordinarily, I suppose I ought to rejoice at such a miraculous meeting, but…”
 
@@ -204,7 +204,7 @@ Any excuse about having spotted an opening while observing Reid would be seen th
 
 Julius called his name once, and Subaru gave in.
 
-“…After you and Anastasia collapsed, Emilia cleared the Trial.”
+“…After you and Anastasia collapsed, Emilia cleared the Examination.”
 
 Julius said nothing.
 
@@ -212,13 +212,13 @@ Julius said nothing.
 
 It was difficult to call the result a straightforward victory.
 
-As a Trial, Emilia had made the examiner Reid acknowledge her resolve and ability, but the truth of what happened would be difficult to explain to anyone who had not witnessed it. No one but Emilia could have won the same way.
+As an Examination, Emilia had made the Examiner Reid acknowledge her resolve and ability, but the truth of what happened would be difficult to explain to anyone who had not witnessed it. No one but Emilia could have won the same way.
 
-“Anyway, a bunch of complicated factors came together, and Emilia cleared the Trial. But he says only the person who passes gets to go through. If all of us are going up, we all still have to beat him. If anything, it’s downright nasty.”
+“Anyway, a bunch of complicated factors came together, and Emilia cleared the Examination. But he says only the person who passes gets to go through. If all of us are going up, we all still have to beat him. If anything, it’s downright nasty.”
 
 No answer came.
 
-“So we need a plan. Setting aside the people who can fight, I can’t even begin unless I make him allow me to take the Trial as a pair with Beatrice. And Meili’s got no reason to challenge it at all. We’ll have to talk him into accepting things like that… Just thinking about it makes me sick, though.”
+“So we need a plan. Setting aside the people who can fight, I can’t even begin unless I make him allow me to take the Examination as a pair with Beatrice. And Meili’s got no reason to challenge it at all. We’ll have to talk him into accepting things like that… Just thinking about it makes me sick, though.”
 
 Still Julius did not respond.
 
@@ -232,13 +232,13 @@ Growing suspicious when Julius made no response throughout the hurried explanati
 
 “Ah, yes. I am all right. I am listening. So Emilia-sama…”
 
-“That was a few lines back, but… yeah. And since she managed it, this isn’t a Trial with no hope of being cleared. Don’t get too worked up, okay?”
+“That was a few lines back, but… yeah. And since she managed it, this isn’t an exam with no hope of being cleared. Don’t get too worked up, okay?”
 
-“Worked up? No, you need not worry. Everything is exactly as you have said. If Emilia-sama overcame the Trial, then he… then Reid, the Sword Saint, is by no means an insurmountable obstacle. Learning that is a great gain.”
+“Worked up? No, you need not worry. Everything is exactly as you have said. If Emilia-sama overcame the Examination, then he… then Reid, the Sword Saint, is by no means an insurmountable obstacle. Learning that is a great gain.”
 
 “R-right, yeah. That’s it. As long as you get that.”
 
-Julius had accepted the news that Emilia cleared the Trial with more flexibility than expected, and Subaru, who had explained it so cautiously, felt as though he had swung at empty air. No—this was good.
+Julius had accepted the news that Emilia cleared the Examination with more flexibility than expected, and Subaru, who had explained it so cautiously, felt as though he had swung at empty air. No—this was good.
 
 To be told someone else had already cleared the obstacle on which he himself had stumbled.
 

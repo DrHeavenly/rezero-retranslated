@@ -402,7 +402,7 @@ Subaru broke off once. Then Subaru and *Subaru* spoke together.
 
 “The Sage, Flugel.”
 
-He was the likeliest candidate for the title of rotten bastard. He had helped build the Pleiades Watchtower, established Trials that included putting Reid in place, and burdened Shaula with four hundred years of hardship, with no end in sight.
+He was the likeliest candidate for the title of rotten bastard. He had helped build the Pleiades Watchtower, established Examinations that included putting Reid in place, and burdened Shaula with four hundred years of hardship, with no end in sight.
 
 Honestly, Subaru felt sorry for Shaula. If he could, he wanted to take her away from this so-called master.
 

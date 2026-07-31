@@ -260,7 +260,7 @@ There was no trace of the inexplicable hatred that had tormented him underground
 
 “Maybe getting away from the miasma fixed it. I don’t like leaving something that frightening alone when we don’t know the cause or the cure, but…”
 
-“Subaru, if you still feel ill or are worried about your condition, you may stay in bed, I suppose. There is no need to hurry and get up. Betty and the others will manage the Trial on their own, in fact.”
+“Subaru, if you still feel ill or are worried about your condition, you may stay in bed, I suppose. There is no need to hurry and get up. Betty and the others will manage the exam on their own, in fact.”
 
 “…What?”
 
@@ -270,7 +270,7 @@ Beatrice showed concern when Subaru lowered his head with a hand to his forehead
 
 “Betty said you may rest, I suppose. This is not shirking. Betty will not be angry when you stay in bed because you are truly ill, in fact.”
 
-“That sounds like a low-fever lecture I’ve heard before, but that’s not the part I mean. After that… Did you say the Trial?”
+“That sounds like a low-fever lecture I’ve heard before, but that’s not the part I mean. After that… Did you say the exam?”
 
 “Ah… Yes, Betty did, I suppose.”
 
@@ -388,7 +388,7 @@ At the unexpected news, Subaru lunged toward Beatrice. His vehemence startled he
 
 Subaru’s head drooped, his earlier force gone. Beatrice’s expression turned pained at the sight. But the little girl clenched her fist.
 
-“Come now, this is no time to be discouraged, I suppose. There must be a way to help them. Everyone is challenging the Watchtower’s Trial now so we can find out, in fact.”
+“Come now, this is no time to be discouraged, I suppose. There must be a way to help them. Everyone is challenging the Watchtower’s Examination now so we can find out, in fact.”
 
 Subaru remained silent.
 
@@ -404,7 +404,7 @@ Touched by Beatrice’s concern, Subaru tousled her hair in thanks. Her hairstyl
 
 “So this is the sixth floor… Either way, we need to go up, right?”
 
-“Julius and the others are likely in the middle of the Trial now, I suppose. For the moment, you should meet the Sage first and hear a detailed account.”
+“Julius and the others are likely in the middle of the exam now, I suppose. For the moment, you should meet the Sage first and hear a detailed account.”
 
 “The Sage… Oh, now that you mention it.”
 

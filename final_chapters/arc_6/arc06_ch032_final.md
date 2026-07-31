@@ -126,13 +126,13 @@ Subaru remained silent.
 
 Hit squarely on the mark, Subaru’s cheeks stiffened a fraction. Anastasia laughed. “Easy to read, aren’tcha?”
 
-“Relax. I’m not plannin’ anythin’ that roundabout, and I bear you no hostility, Natsuki-kun. Nor anybody else in this tower… Ah, aside from the examiners.”
+“Relax. I’m not plannin’ anythin’ that roundabout, and I bear you no hostility, Natsuki-kun. Nor anybody else in this tower… Ah, aside from the Examiners.”
 
 “Shaula and Reid.”
 
 At the names, Anastasia fell silent, her expression bitter. Subaru let out an “Ah” when he saw her reaction.
 
-“You were asleep, so you didn’t hear, did you? The new guy who showed up in the second-level Trial… He’s Reid Astrea, the first Sword Saint. Seems like the tower calls him out of the past, or something along those lines.”
+“You were asleep, so you didn’t hear, did you? The new guy who showed up in the second-level Examination… He’s Reid Astrea, the first Sword Saint. Seems like the tower calls him out of the past, or something along those lines.”
 
 “Just hearin’ about this tower’s design is absurd… What could its creator possibly have been thinking?”
 
@@ -270,7 +270,7 @@ Instead of answering him, Echidna returned a question.
 
 “I met Shaula for the first time here. I know nothing about her.”
 
-“Was it a coincidence that you solved the third-level Trial so quickly?”
+“Was it a coincidence that you solved the third-level Examination so quickly?”
 
 “…Yes.”
 
@@ -398,7 +398,7 @@ Echidna answered Subaru’s feeble voice with complete faith in Anastasia. Then 
 
 At some point Echidna had risen and walked toward him. She faced Subaru in the center of the balcony and looked straight into his black eyes. The words delivered by her pale blue-green gaze left him unable to move.
 
-Another weight settled upon him, unlike that of the Pleiades Watchtower or its Trials.
+Another weight settled upon him, unlike that of the Pleiades Watchtower or its Examinations.
 
 Subaru could not move, could not speak. Echidna said nothing either.
 

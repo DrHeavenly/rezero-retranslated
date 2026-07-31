@@ -152,7 +152,7 @@ He jogged from the room and headed for the spiral stair by the map in his head. 
 
 At the stairs, he was caught for an instant by the sight below, then immediately spun around and searched carefully for an assassin behind him. Fortunately, perhaps because the timing had changed or because they did not know where he was, no arm stretched out to push his back.
 
-By now, they might have gone to the library where the memories of the dead slept, or upstairs to the arrogant examiner. The memory of his guts being torn out returned, and nausea rose in his throat.
+By now, they might have gone to the library where the memories of the dead slept, or upstairs to the arrogant Examiner. The memory of his guts being torn out returned, and nausea rose in his throat.
 
 “Like hell I can take on someone like that…”
 

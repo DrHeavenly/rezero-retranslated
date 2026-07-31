@@ -146,7 +146,7 @@ And then—
 
 “That bastard upstairs.”
 
-Subaru turned his thoughts to removing the red-haired man who occupied the tower’s upper floor under the title of examiner, then immediately shook his head.
+Subaru turned his thoughts to removing the red-haired man who occupied the tower’s upper floor under the title of Examiner, then immediately shook his head.
 
 Removing him was impossible. That man was a transcendent being who lived by rules beyond the ordinary, someone no one should lay hands on.
 

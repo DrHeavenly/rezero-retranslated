@@ -1,10 +1,10 @@
 # Chapter 22 — Asterism of the White Starry Sky
 
-Shaking off Julius’s arm and making a show of standing on his own, Subaru turned back to face the Trial.
+Shaking off Julius’s arm and making a show of standing on his own, Subaru turned back to face the Examination.
 
 Before him, countless copies of the monolith he had touched had spread through the white space, centered on the original. There were honestly so many that the thought of counting them was exhausting.
 
-“So this is the Trial… That’s what I’m supposed to take from this, right, Shaula?” Subaru asked.
+“So this is the Examination… That’s what I’m supposed to take from this, right, Shaula?” Subaru asked.
 
 Shaula pumped him up. “Sounds good to me! Let’s see what Master-sama’s got!”
 
@@ -68,13 +68,13 @@ He turned toward the front of the stairs—the place where the first monolith ha
 
 “Meaning… what, exactly?”
 
-“It has returned to its initial state. In other words, you were judged to have failed the Trial. Naturally…”
+“It has returned to its initial state. In other words, you were judged to have failed the Examination. Naturally…”
 
 Julius walked past the sullen Subaru and approached the original monolith without caution. The instant he reached out and touched its surface, that same voice rang through their minds.
 
 > Touch the brightest of the hero destroyed by Shaula.
 
-As the question was posed again, the first monolith sent forth copy after copy. They scattered throughout the room with the same momentum as before, distributing the Trial once more.
+As the question was posed again, the first monolith sent forth copy after copy. They scattered throughout the room with the same momentum as before, distributing the Examination once more.
 
 In other words, it was a retest.
 
@@ -88,7 +88,7 @@ Subaru stripped the euphemism from Julius’s mild wording. Emilia and Meili bas
 
 *Why not touch all of them and see?* certainly sounded like the sort of strategy those two would try. The fact it had failed meant—
 
-“They call it a Trial. We have to solve the problem before we answer it.”
+“They call it an Examination. We have to solve the problem before we answer it.”
 
 “It appears the one who set the question is displeased by anyone who merely offers answers at random.”
 
@@ -110,7 +110,7 @@ Since they all said the same thing, he took the liberty of condensing it:
 
 *It’s Subaru’s job to ask about the hero Shaula destroyed.*
 
-“We tried the Trial over and over before you woke up,” Emilia explained. “But this girl wouldn’t even tell us whether she was Shaula.”
+“We tried the Examination over and over before you woke up,” Emilia explained. “But this girl wouldn’t even tell us whether she was Shaula.”
 
 “Betty and the others believed Shaula was the Sage, I suppose. We imagined the person engraved on the silver coin, so we had no way to connect that person with this girl, in fact.”
 
@@ -134,7 +134,7 @@ It was exactly the empty-headed answer he had expected and feared. Her manner an
 
 “Even if ya say that, all I did was Hell’s Snipe anybody who came near the tower, and the Witchbeasts outside cleaned up the bodies.”
 
-“Hmm, but doesn’t that sound strange?” Anastasia asked. “This Trial decides whether to reveal the tower’s knowledge, doesn’t it? Then it’d make no chronological sense for its question to refer to something after Shaula-san started guardin’ the tower.”
+“Hmm, but doesn’t that sound strange?” Anastasia asked. “This Examination decides whether to reveal the tower’s knowledge, doesn’t it? Then it’d make no chronological sense for its question to refer to something after Shaula-san started guardin’ the tower.”
 
 Shaula pouted and claimed to have no idea, but Anastasia pointed out the contradiction in her statement. Everyone but Shaula nodded.
 
@@ -176,7 +176,7 @@ Everyone fell silent at Meili’s words, which in a sense spoiled the entire end
 
 “Nothing. Just thinking you’re right. This place is all sand, and scary Witchbeasts are roaming around outside. Let’s finish this up, solve all the problems, wake Rem, collect every way we can help the people in trouble, and get out of here as soon as we can.”
 
-Wasting precious time by standing still in worry before they had even tried would play straight into the hands of whatever malicious person had prepared this Trial.
+Wasting precious time by standing still in worry before they had even tried would play straight into the hands of whatever malicious person had prepared this Examination.
 
 “Master-sama, Master-sama. Just so ya know, there’s another easy-to-pat head right beside the little one.”
 
@@ -316,11 +316,11 @@ Emilia gave him a wounded look, and Subaru cut the unnecessary remark short. The
 
 “Yeah, no kidding.”
 
-Despite calling itself a Trial, its answer effectively depended on outside help—and on the very being stationed here as guardian of the tower. That was patently unfair.
+Despite calling itself an Examination, its answer effectively depended on outside help—and on the very being stationed here as guardian of the tower. That was patently unfair.
 
 Subaru’s party had made friendly contact with Shaula—unintentionally, but they had ultimately entered the tower without becoming her enemies. Otherwise, their encounter would have turned into a hopeless battle to the death. Even if a party made it into the tower, circumstances might have forced them to defeat Shaula.
 
-“Then passing the Trial would be impossible forever,” Emilia said.
+“Then passing the Examination would be impossible forever,” Emilia said.
 
 “If the point is to keep anyone from solving it, that works. Put a strong guardian on defense, then set a nasty checkpoint you can’t pass if you kill that guardian…”
 
@@ -340,7 +340,7 @@ Emilia tilted her head.
 
 Bluster did not work on people who saw through Subaru to the bottom. Naturally, it was precisely because he had companions who looked at him that way that he was saved.
 
-Returning the problem to the form of a Trial—
+Returning the problem to the form of an Examination—
 
 “Except in special cases, problems are basically made to be solved. If you really wanna hide something, the smart move is not to leave any chance of it being found.”
 
@@ -350,7 +350,7 @@ Returning the problem to the form of a Trial—
 
 The further they pursued that line of possibility, the more unnatural their present situation became.
 
-The creator of the Great Library Pleiades must have intended the building to fulfill its purpose. He had left behind Shaula and the Trial as the conditions for sifting through those who came.
+The creator of the Great Library Pleiades must have intended the building to fulfill its purpose. He had left behind Shaula and the Examination as the conditions for sifting through those who came.
 
 “So nobody could use it unless they befriended Shaula first?”
 
@@ -418,11 +418,11 @@ The one fact the two of them shared was that Echidna had an ugly personality. Em
 
 “Whether ‘strange’ is enough of an answer can wait till later,” Subaru said. “So this is like the Trials.”
 
-He had thought the Trial here sounded similar from the moment he heard about it. If even the way it began resembled the Trials, perhaps some or most of its system was modeled after the tomb.
+He had thought the Examination here sounded similar from the moment he heard about it. If even the way it began resembled the Trials, perhaps some or most of its system was modeled after the tomb.
 
 “Come to think of it, we technically had unlimited attempts at those Trials too.”
 
-“And there are Trials here on the third floor, the second, and the first,” Emilia said. “Three altogether.”
+“And there are Examinations here on the third floor, the second, and the first,” Emilia said. “Three altogether.”
 
 Subaru and Emilia traded looks. Again and again, the evidence pointed the same way.
 
@@ -430,7 +430,7 @@ The name of the Sage, and the span of four hundred years. Looking back that far 
 
 “But I’m sorry,” Emilia said hurriedly, cutting off the discussion. “Even if we know that, it doesn’t answer this question.”
 
-As she had concluded, even if the tower might not be wholly unrelated to the tomb, it bore no connection to this Trial in Taygeta.
+As she had concluded, even if the tower might not be wholly unrelated to the tomb, it bore no connection to this Examination in Taygeta.
 
 The name of the hero destroyed by Shaula still depended on Shaula.
 
@@ -438,13 +438,13 @@ The name of the hero destroyed by Shaula still depended on Shaula.
 
 “Subaru?”
 
-“If this place was built with the expectation that the Trial would be solved, then you can’t clear the tower unless you deal with Shaula. What if that assumption itself is wrong?”
+“If this place was built with the expectation that the Examination would be solved, then you can’t clear the tower unless you deal with Shaula. What if that assumption itself is wrong?”
 
 This was the Sage’s tower, while the other place had been the Witch’s tomb.
 
 The authors of both shared a malicious streak. If that was not their only common feature, then another possibility existed.
 
-The Witch had tested people with her Trials, but she had not given them a hardship that could yield no result. If the Sage tested people with his Trial, then he should not give them a hardship that could yield no result either.
+The Witch had tested people with her Trials, but she had not given them a hardship that could yield no result. If the Sage tested people with his Examination, then he should not give them a hardship that could yield no result either.
 
 “A way to clear the tower without Shaula’s presence…”
 
@@ -456,7 +456,7 @@ Subaru put a hand to his chin and closed one eye, sinking into thought. Seeing a
 
 Oblivious to Emilia’s hopes, Subaru’s mind spun.
 
-For this Trial, whether Shaula herself was present could not matter. A challenger might even defeat the attacking Shaula without ever learning her name. If so—
+For this Examination, whether Shaula herself was present could not matter. A challenger might even defeat the attacking Shaula without ever learning her name. If so—
 
 “What if there can be a Shaula without knowing Shaula is Shaula?”
 
@@ -532,7 +532,7 @@ Their voices reached the others, who had been absorbed in their conversation, an
 
 “You figured it out, onii-san?”
 
-“Solved it. And I think I’ve got the nasty examiner’s idea too, for now.”
+“Solved it. And I think I’ve got the nasty Examiner’s idea too, for now.”
 
 “That’s Master-sama! You electrify me! I look up to ya!”
 

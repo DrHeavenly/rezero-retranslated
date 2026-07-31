@@ -460,7 +460,7 @@ Her horn had broken, she had lost the strength of the return of the Oni God, and
 
 But from this moment onward, it had changed. The day Ram’s horn had broken had been for this—
 
-“So that today, here, I could understand that I am Rem’s Nee-sama.”
+“So that today, here, I could know myself as Rem’s Nee-sama.”
 
 Through Synesthesia, through the touch of soul and soul, Ram had realized that they were twins who shared one world, irreplaceable older and younger sisters.
 

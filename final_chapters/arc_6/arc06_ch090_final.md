@@ -16,7 +16,7 @@ At the very last of the last, there had been words Subaru exchanged with Shaula.
 
 Shaula was lost.
 
-Her existence was bound up with the rules of the Pleiades Watchtower itself, and ultimately, like Reid, or like the Monolith on the third floor, she was a stage device for carrying the Trial forward. So once the Watchtower had finished the role it had held until then, she too had to leave the stage. To the very end she had died in the service of that role as a *stage device*. Leaving behind in Subaru’s chest a hole that no mere *stage device* could ever have opened.
+Her existence was bound up with the rules of the Pleiades Watchtower itself, and ultimately, like Reid, or like the Monolith on the third floor, she was a stage device for carrying the Examination forward. So once the Watchtower had finished the role it had held until then, she too had to leave the stage. To the very end she had died in the service of that role as a *stage device*. Leaving behind in Subaru’s chest a hole that no mere *stage device* could ever have opened.
 
 He could not speak.
 
@@ -72,7 +72,7 @@ Having heard the account of what had happened, and the explanation for Shaula be
 
 Softly, a white finger touched the little Red Scorpion on top of Meili’s head. Commanded by Meili not to thrash about it might be, but the manner in which the little Red Scorpion accepted Emilia’s finger looked—for all that its expression and its gestures could not be read—as though it were enjoying itself.
 
-“Emilia-sama, how did matters go on the first floor?” Julius asked. “You brought the Trial safely to an end, did you not?”
+“Emilia-sama, how did matters go on the first floor?” Julius asked. “You brought the Examination safely to an end, did you not?”
 
 Her explanation about Shaula finished, Emilia had turned troubled eyes on the downcast Subaru. But the one who chose to carry the conversation forward anyway was Julius. To his prompting, Emilia nodded, “Yes.”
 
@@ -364,7 +364,7 @@ Whether that function as a great library meant the Tome of the Dead, or whether 
 
 “…Would that have anything to do with the first floor, I suppose?”
 
-Emilia had gone up to the first floor and broken through the last Trial. That much Beatrice and the others knew. The problem was what came after, which she had not told them yet. Specifically, what was on the first floor, whom she had met there, and what Emilia had done. It was outlandish and transcendent, an event awfully hard to put into words, and so—
+Emilia had gone up to the first floor and broken through the last Examination. That much Beatrice and the others knew. The problem was what came after, which she had not told them yet. Specifically, what was on the first floor, whom she had met there, and what Emilia had done. It was outlandish and transcendent, an event awfully hard to put into words, and so—
 
 “It doesn’t take long to tell, but it’s complicated, so would you come and meet him for yourselves?”
 
@@ -430,7 +430,7 @@ Hearing the repeated words, Anastasia was the first to feel a suspicion. But the
 
 “About Volcanica—it looks like he waited here so long that he’s gone senile. His body’s fine, so he can go reaaally wild, but…”
 
-The dementia in Volcanica had advanced. The dragon’s strength was the genuine article, but that his head had been done in by the long passage of time was true as well. Perhaps because of the first floor’s Trial, the Divine Dragon had shown tremendous power in obstructing Emilia as she went for the pillar; but once he judged that Emilia had reached the Monolith and overcome the Trial, he reverted to his former vague state. On top of which, though the Trial was over, he was still going on about the Trial.
+The dementia in Volcanica had advanced. The dragon’s strength was the genuine article, but that his head had been done in by the long passage of time was true as well. Perhaps because of the first floor’s Examination, the Divine Dragon had shown tremendous power in obstructing Emilia as she went for the pillar; but once he judged that Emilia had reached the Monolith and overcome the Examination, he reverted to his former vague state. On top of which, though the Examination was over, he was still going on about the Examination.
 
 “The great Divine Dragon has gone senile…?”
 
@@ -610,7 +610,7 @@ No answer came.
 
 “Volcanica?”
 
-Half in expectation and half in resignation, thinking there would be more of the Trial refrain out of Volcanica, Emilia had spoken to him, and at his reaction she raised her eyebrows. Volcanica had gone back to his first posture on the first floor, leaning against the pillar, and now that Divine Dragon slowly lifted his neck and turned his gaze outside the tower. An attitude neither of speaking to the arriving Emilia and the others, nor of mounting an attack on them. That it was clearly a strange attitude, at least Emilia sensed.
+Half in expectation and half in resignation, thinking there would be more of the Examination refrain out of Volcanica, Emilia had spoken to him, and at his reaction she raised her eyebrows. Volcanica had gone back to his first posture on the first floor, leaning against the pillar, and now that Divine Dragon slowly lifted his neck and turned his gaze outside the tower. An attitude neither of speaking to the arriving Emilia and the others, nor of mounting an attack on them. That it was clearly a strange attitude, at least Emilia sensed.
 
 And at the same time—
 
@@ -692,7 +692,7 @@ Pressing his fist hard into his palm, Subaru chewed on the bitterness of it. A r
 
 “A senile old man at the top of the Watchtower is absolutely a key character…”
 
-Told at this stage that there was a new figure on the scene, Subaru knit his brow. The person Ram had summed up as a senile old man—what was he? Or if he were an examiner, the way Reid had been on the second floor—
+Told at this stage that there was a new figure on the scene, Subaru knit his brow. The person Ram had summed up as a senile old man—what was he? Or if he were an Examiner, the way Reid had been on the second floor—
 
 “—It’s not Flugel, is it.”
 
@@ -782,9 +782,9 @@ And to begin with—
 
 That place existed without physical bodies, as a thing of the mind. Going by the ideas in manga and games, perhaps a death of the mind applied; but did a death of the mind amount to releasing the Witch Factor? That place, and the Louis who remained in that place, were entirely unclear. And even supposing he could produce an answer to that—
 
-“Julius beat Reid, so his role as the Trial is over. Doesn’t that mean the blank pages in Reid’s Tome of the Dead have gone back to the way they were?”
+“Julius beat Reid, so his role as the Examination is over. Doesn’t that mean the blank pages in Reid’s Tome of the Dead have gone back to the way they were?”
 
-The reason Subaru had been able to go to the Corridor of Memories, the place they called the cradle of Od Laguna, was precisely that an emptied Tome of the Dead leading to it existed. Reid Astrea’s soul had been used for the Trial, and because of that a blank had opened in his Tome of the Dead, and that had connected to the Corridor of Memories. If it were gone, Natsuki Subaru might even have lost his chance to bring Louis Arneb down.
+The reason Subaru had been able to go to the Corridor of Memories, the place they called the cradle of Od Laguna, was precisely that an emptied Tome of the Dead leading to it existed. Reid Astrea’s soul had been used for the Examination, and because of that a blank had opened in his Tome of the Dead, and that had connected to the Corridor of Memories. If it were gone, Natsuki Subaru might even have lost his chance to bring Louis Arneb down.
 
 He said nothing for a while.
 

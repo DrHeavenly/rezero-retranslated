@@ -166,9 +166,9 @@ Emilia tried to break through it with an ice shield born from every bit of her s
 
 Layer upon layer of ice shield melted at once. The attack pouring toward Emilia was so immense that it would be a blessing if its power was reduced even slightly.
 
-For an instant, the black Monolith she had shielded behind her crossed Emilia’s mind. It might be sturdy enough not to so much as tremble at the Dragon’s breath. But if it were lost, she had a feeling the Trial would fail.
+For an instant, the black Monolith she had shielded behind her crossed Emilia’s mind. It might be sturdy enough not to so much as tremble at the Dragon’s breath. But if it were lost, she had a feeling the Examination would fail.
 
-That had nothing to do with clearing the Trial, but…
+That had nothing to do with clearing the Examination, but…
 
 “If that gets destroyed, I’ll be reaaally sad…”
 

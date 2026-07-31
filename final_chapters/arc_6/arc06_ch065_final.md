@@ -48,11 +48,11 @@ The mad Sin Archbishop stood in the middle of the frozen corridor, exactly betwe
 
 “Yeah? What, runt? …You’re a filthy little runt. What is it, dirty runt?”
 
-Ignoring the humiliating name, Gluttony asked, “You’re the first Sword Saint, right? So why are you here? From the memories we have, you’re an examiner who can’t come down from the upper floors.”
+Ignoring the humiliating name, Gluttony asked, “You’re the first Sword Saint, right? So why are you here? From the memories we have, you’re an Examiner who can’t come down from the upper floors.”
 
 It was maddening that the memories he spoke of were plainly Subaru’s. But his question was the same one they all had.
 
-Reid Astrea was the examiner of the second floor, yet he had reached the fourth. Subaru had seen it in the prior loop, and counted it among the five obstacles he had to clear.
+Reid Astrea was the Examiner of the second floor, yet he had reached the fourth. Subaru had seen it in the prior loop, and counted it among the five obstacles he had to clear.
 
 He did not understand the mechanism behind Reid’s ability to wander the tower at will. But this phenomenon had not happened except at this juncture. Unless Reid had always been able to wander and simply had not bothered, which would be an unbearable answer.
 

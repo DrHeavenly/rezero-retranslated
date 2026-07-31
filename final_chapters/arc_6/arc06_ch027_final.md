@@ -72,7 +72,7 @@ The unrestrained force of the man’s sword aura stabbed into Subaru and the oth
 
 The man wore a crimson kimono, both sleeves shrugged off to expose a bandage-wrapped torso. The *stick-swinger* fixed them with a mad stare and delivered his crushing declaration.
 
-The condition for the Trial on the second floor was to convince its examiner, the *stick-swinger*, that they were worthy to proceed upward. The man’s preposterous skill had already put two of them out of the fight. Even under those circumstances, Emilia had somehow seized a victory with her innate courage, her pleading, and the combat strength afforded by an overwhelming volume of attacks, but—
+The condition for the Examination on the second floor was to convince its Examiner, the *stick-swinger*, that they were worthy to proceed upward. The man’s preposterous skill had already put two of them out of the fight. Even under those circumstances, Emilia had somehow seized a victory with her innate courage, her pleading, and the combat strength afforded by an overwhelming volume of attacks, but—
 
 “Wasn’t the condition that just one of us had to clear it?!” Subaru demanded.
 
@@ -82,9 +82,9 @@ The condition for the Trial on the second floor was to convince its examiner, th
 
 The man slapped together the pair of chopsticks he held, one in either hand. Subaru groaned at the undeniable logic.
 
-In truth, they were the ones who had jumped to a conclusion about the Trial’s condition. The Trial on the third floor had been a riddle, and the chamber itself had changed the instant they solved it. That had only encouraged their assumption. They had taken for granted that if one person cleared the second-floor Trial, a new archive would open for them all.
+In truth, they were the ones who had jumped to a conclusion about the Examination’s condition. The Examination on the third floor had been a riddle, and the chamber itself had changed the instant they solved it. That had only encouraged their assumption. They had taken for granted that if one person cleared the second-floor Examination, a new archive would open for them all.
 
-With that premise overturned, and every person required to possess the strength to clear it, overcoming this Trial seemed hopeless.
+With that premise overturned, and every person required to possess the strength to clear it, overcoming this Examination seemed hopeless.
 
 Emilia had drawn out the condition that she need only make the man take a single step. Despite how simple it sounded, they had just witnessed the extraordinary difficulty of achieving it. She had won only after launching that tremendous assault and receiving the slightest stroke of good fortune.
 
@@ -118,7 +118,7 @@ Under his gaze, Emilia put a hand to her mouth and said, “Oh.”
 
 It had been an accident. Pure E.M.T.
 
-“That’s right!” Emilia cried. “I did say it! I said *we*! Well? Wouldn’t that mean all of us overcame your Trial together?”
+“That’s right!” Emilia cried. “I did say it! I said *we*! Well? Wouldn’t that mean all of us overcame your Examination together?”
 
 “That’s just how ya phrased it. Doesn’t count.”
 
@@ -136,13 +136,13 @@ That only showed how desperately he wanted to cling to any possibility before th
 
 “Dunno what that means. Use words I can understand. Quit talkin’ like some white-haired brat.”
 
-The man’s mood spun from good to foul and back again. Nodding vaguely at his words, Subaru formed a theory about the *stick-swinger*’s true nature—or rather, about the workings of the Trial itself.
+The man’s mood spun from good to foul and back again. Nodding vaguely at his words, Subaru formed a theory about the *stick-swinger*’s true nature—or rather, about the workings of the Examination itself.
 
-The Trials on the third and second floors. The seemingly deranged things the man had said just after appearing, and everything he had said and done since. The oddness glimpsed in each of those details joined together into a single conclusion.
+The Examinations on the third and second floors. The seemingly deranged things the man had said just after appearing, and everything he had said and done since. The oddness glimpsed in each of those details joined together into a single conclusion.
 
-In short, there was a fatal discrepancy between the Trial as it had originally been and the Trial they now faced.
+In short, there was a fatal discrepancy between the Examination as it had originally been and the Examination they now faced.
 
-“The real Trial only required all of us to work together and meet the condition. But because you ‘woke up,’ now we each have to meet a condition on our own?”
+“The real Examination only required all of us to work together and meet the condition. But because you ‘woke up,’ now we each have to meet a condition on our own?”
 
 “Kah! So ya do get it. Don’t know which woulda been easier, though. Everyone gangin’ up and killin’ me, or lettin’ me grope her tits and then hittin’ me once—could go either… Whoop!”
 
@@ -194,13 +194,13 @@ He had been honorable enough to acknowledge Emilia’s success, though it could 
 
 Even to act on Meili’s sensible judgment, they could not avoid a battle unless their opponent allowed them to retreat. Until now, he had shown restraint enough not to kill them. But he had acted as though he were shifting gears, and there was no assurance the next challenger would leave with their life.
 
-If it came to that, there would be no question of continuing the Trial. They would need all their strength simply to withdraw.
+If it came to that, there would be no question of continuing the attempt. They would need all their strength simply to withdraw.
 
 Without exaggeration, the *stick-swinger*’s ability had reached a catastrophic level.
 
 He had defeated Julius with two bits of wood, fought Emilia, and plainly still possessed strength to spare. No exaggeration: he might be in Reinhard’s class. What had the keeper of this tower been thinking, stationing a monster like this here?
 
-Taken together with the constellation riddle on the third floor, it was as though the Trials had never been meant to be cleared.
+Taken together with the constellation riddle on the third floor, it was as though the Examinations had never been meant to be cleared.
 
 “Well?”
 
@@ -216,13 +216,13 @@ If the *stick-swinger* bared his fangs, Emilia would invoke Icicle Line again wh
 
 The abrupt declaration struck Subaru and the others just as they had braced body and soul for an all-out retreat. Their eyes widened at the childish display. The man slipped his arm back into the left sleeve he had shrugged off and restored his kimono to how he had worn it at the outset.
 
-He set off in a foul mood, moving away from the wary group and toward the sword of selection he had so pitilessly kicked aside. He stepped on the fallen weapon to flip it up, caught it with ease, and drove its point into the white floor, returning it to its position before the Trial.
+He set off in a foul mood, moving away from the wary group and toward the sword of selection he had so pitilessly kicked aside. He stepped on the fallen weapon to flip it up, caught it with ease, and drove its point into the white floor, returning it to its position before the Examination.
 
 Then he dropped heavily to the floor and sat with one knee raised.
 
 “Shop’s closed. Get lost. I’m bored, so I ain’t doin’ it.”
 
-“W-wait, wait, wait! You can’t be that free! What the hell is that supposed to mean?! You get to decide everything about the Trial based on your mood?!”
+“W-wait, wait, wait! You can’t be that free! What the hell is that supposed to mean?! You get to decide everything about the Examination based on your mood?!”
 
 “Shut it. This place was left to my discretion in the first place. If I say I ain’t doin’ it, then I ain’t doin’ it.”
 
@@ -260,11 +260,11 @@ They waited a while, and soon the man’s snores rose, obnoxiously loud even in 
 
 “Let’s go ba~ck. Quickly.”
 
-Meili obeyed the instinct that demanded she leave this place as soon as possible. At her urging, Subaru and the others slowly gathered the wounded and were forced to retreat from the Trial.
+Meili obeyed the instinct that demanded she leave this place as soon as possible. At her urging, Subaru and the others slowly gathered the wounded and were forced to retreat from the Examination.
 
 ***
 
-“I see. So that’s why you came slinking back from the second Trial,” Ram said.
+“I see. So that’s why you came slinking back from the second Examination,” Ram said.
 
 “…That’s harsh, Nee-sama,” Subaru muttered, aping Shaula’s way of talking.
 
@@ -280,7 +280,7 @@ After descending that seemingly endless staircase and fleeing the second floor, 
 
 They had left the two in the beds, then moved rooms because of the Green Room’s limit on occupants, bringing Ram along so they could explain what had happened.
 
-“The examiner sounds absurd beyond belief,” Ram said, “but Emilia-sama did meet his approval, correct? Could she not have gone to inspect the archive alone?”
+“The Examiner sounds absurd beyond belief,” Ram said, “but Emilia-sama did meet his approval, correct? Could she not have gone to inspect the archive alone?”
 
 “That’s…”
 
@@ -298,13 +298,13 @@ They had left the two in the beds, then moved rooms because of the Green Room’
 
 The three of them dashed Emilia’s resolve at once. Emilia wilted beneath the weight of their concern, but it was not mere overprotectiveness that made them discourage her.
 
-They could not afford to provoke the *stick-swinger* carelessly. That was an undeniable fact. Subaru truly did want to object to the man’s lawless behavior, but whatever the timing of the Trial’s resumption, challenging him while he was in a foul mood would be nothing short of suicide.
+They could not afford to provoke the *stick-swinger* carelessly. That was an undeniable fact. Subaru truly did want to object to the man’s lawless behavior, but whatever the timing of the Examination’s resumption, challenging him while he was in a foul mood would be nothing short of suicide.
 
 After all, none of them had even seen what he could do with a sword in his hand.
 
 And even if Emilia alone could pass him—
 
-“We don’t know whether the second floor has only one Trial. It seemed stupidly easy… No, maybe it only seemed that way because Emilia-tan sailed through it. But I’m worried that might not really be the end.”
+“We don’t know whether the second floor has only one Examination. It seemed stupidly easy… No, maybe it only seemed that way because Emilia-tan sailed through it. But I’m worried that might not really be the end.”
 
 “I think you’re overthinking it. That man was rough, and some of what he said was strange, but he didn’t seem like a liar. No, more like he wasn’t capable of lying.”
 
@@ -312,7 +312,7 @@ And even if Emilia alone could pass him—
 
 At any rate, Subaru had no grounds to reject Emilia’s assessment. In fact, his own opinion of the *stick-swinger* largely agreed with hers.
 
-The Trial had appeared easy to clear, but it could just as readily be said that Emilia, their strongest fighter, had only barely managed it. Julius had in fact been defeated.
+The Examination had appeared easy to clear, but it could just as readily be said that Emilia, their strongest fighter, had only barely managed it. Julius had in fact been defeated.
 
 “Hope he doesn’t take it too hard…”
 
@@ -384,7 +384,7 @@ Did Echidna herself feel that way about Julius? Or was even that the power of hi
 
 “The *stick-swinger*.”
 
-“Yes. It may sound heartless, but to me, what becomes of the Trial is more important. If we cannot overcome it, we cannot reach the means of restoring Rem.”
+“Yes. It may sound heartless, but to me, what becomes of the Examination is more important. If we cannot overcome it, we cannot reach the means of restoring Rem.”
 
 Ram’s opinion cut into Subaru’s thoughts and was, in one sense, coldhearted. As she herself acknowledged, her words lacked a measure of consideration. But Subaru could not blame her for that.
 
@@ -446,13 +446,13 @@ Meili had diligently lent Shaula her lap for a pillow. Just as the girl said, Sh
 
 Shaula kicked her long legs upward and swung them down to spring lightly to her feet. Her tied-back hair—her “scorpion tail,” as she called it—swayed as she peered around the room. “Huh?” she said, tilting her head.
 
-“Wait, why are we here? I thought we cleared the Trial with Master-sama’s brilliant flash of insight and headed upstairs…”
+“Wait, why are we here? I thought we cleared the Examination with Master-sama’s brilliant flash of insight and headed upstairs…”
 
 “That part wasn’t a dream. It happened.”
 
 “And then Master-sama hugged me, smiled, and swore he’d never let me go…”
 
-“*That* was a dream! You fainted the moment the second Trial started!”
+“*That* was a dream! You fainted the moment the second Examination started!”
 
 Subaru shouted down her alarming dream and tried to remind her what had happened just before she lost consciousness. For some reason, Shaula snorted at him as though the idea were ridiculous.
 

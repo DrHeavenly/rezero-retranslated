@@ -52,7 +52,7 @@ Subaru had no words at all.
 
 The possibility had seemed absurd, and Julius had affirmed it, and Subaru was dumbfounded. Could such a thing happen—and it was not only Subaru. Every one of them, Emilia and Beatrice, even Ram included, had their eyes wide open.
 
-Certainly, Julius’s explanation made all of it hang together. Here was the truth behind Reid, who as the examiner of the Pleiades Watchtower’s Trial should never have been able to leave the second floor, and who had gone roaming the tower as though he owned the place. In the many worlds Subaru had repeated, Reid had won his freedom only amid the Watchtower’s final chaos, and that was because he had seized it by riding on Gluttony’s movements.
+Certainly, Julius’s explanation made all of it hang together. Here was the truth behind Reid, who as the Examiner of the Pleiades Watchtower’s Examination should never have been able to leave the second floor, and who had gone roaming the tower as though he owned the place. In the many worlds Subaru had repeated, Reid had won his freedom only amid the Watchtower’s final chaos, and that was because he had seized it by riding on Gluttony’s movements.
 
 Yes. Yes, that was it. With this, every inexplicable thing surrounding Reid fell into line.
 
@@ -78,13 +78,13 @@ Julius had said it having sensed Subaru’s doubt, and now he closed one eye. He
 
 “Doubtful how?”
 
-“Because Reid offered no resistance. In all likelihood, for some reason, Gluttony fell outside the scope of the Trial. And so he, as its examiner, was unable to attack them.”
+“Because Reid offered no resistance. In all likelihood, for some reason, Gluttony fell outside the scope of the Examination. And so he, as its Examiner, was unable to attack them.”
 
 “Hah! You there, that’s half right and half wrong.”
 
 It was Reid himself who called a halt to Julius’s conjecture. Cracking the bones of his thick neck, he set his nails against his own chest.
 
-“Sure, those guys weren’t entrants in the Trial. But if I’d wanted to do it, I could’ve, couldn’t I? Only, if I had, the me standing here wouldn’t exist.”
+“Sure, those guys weren’t entrants in the Examination. But if I’d wanted to do it, I could’ve, couldn’t I? Only, if I had, the me standing here wouldn’t exist.”
 
 “That you could seize control of his ego. You are saying you were certain of it?”
 
@@ -134,7 +134,7 @@ Spitting the words out, Reid grabbed at the cloth bound around his belly in disg
 
 Subaru said nothing.
 
-His attempt to avoid the fight and improve the situation had ended in failure. Probably the same proposal from anyone but Subaru would not have gotten through either. In the end, freedom or no freedom, Reid meant to see out his role as examiner. Or perhaps it was not attachment to a title like examiner at all, but that he would not let go of an opponent he had once decided to cross swords with—a kind of warrior’s pride.
+His attempt to avoid the fight and improve the situation had ended in failure. Probably the same proposal from anyone but Subaru would not have gotten through either. In the end, freedom or no freedom, Reid meant to see out his role as Examiner. Or perhaps it was not attachment to a title like Examiner at all, but that he would not let go of an opponent he had once decided to cross swords with—a kind of warrior’s pride.
 
 Either way—
 
@@ -162,7 +162,7 @@ Subaru shouted, afraid for Emilia against Reid’s abnormal power with a sword. 
 
 All the while Emilia went on switching out ice weapons as the chopsticks shattered or cut them, continuing a sword dance like a fairy dancing in glittering diamond dust. Batting it all aside at his leisure, Reid laughed, “Hahah!”—a shark’s laugh.
 
-“Hah! Quick on the uptake, aren’t you, hot babe! But you, do you get it? Your Trial’s already finished.”
+“Hah! Quick on the uptake, aren’t you, hot babe! But you, do you get it? Your Examination’s already finished.”
 
 “Then pass everybody else too!”
 
@@ -292,7 +292,7 @@ To cut what could not be seen. Or to cut a thread that did not exist. Was pullin
 
 “But when I hit you hard upstairs, you acted like it hurt…!”
 
-“The conditions were different then, hot babe. Right now I came for a brawl, not the Trial. And in a brawl you go at it harder than in a Trial, don’t you. Am I wrong, you?”
+“The conditions were different then, hot babe. Right now I came for a brawl, not the Examination. And in a brawl you go at it harder than in an Examination, don’t you. Am I wrong, you?”
 
 Brushing Emilia’s protest aside, Reid snorted and set his chopsticks. It was the grip a man takes for an ordinary meal; he pointed their tips at Julius, and his blue eyes blazed.
 

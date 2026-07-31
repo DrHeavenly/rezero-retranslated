@@ -316,9 +316,9 @@ His thick forelegs and hindlegs bore black claws like rock. His face resembled a
 
 The Divine Dragon’s body was perhaps fifteen or sixteen meters long. Because he crouched there without standing, wings and tail folded, Emilia could not judge precisely. But he was this large even like that, so it was only natural he could not fit inside the tower. The first floor must have been made in an open space for Volcanica’s sake.
 
-“…The Sage is on the third floor, Reid is on the second, and Volcanica is on the first. Does that mean all three great heroes of long ago are involved in the Watchtower’s trials?”
+“…The Sage is on the third floor, Reid is on the second, and Volcanica is on the first. Does that mean all three great heroes of long ago are involved in the Watchtower’s Examinations?”
 
-Thinking back on the trials so far, Emilia found the common point.
+Thinking back on the Examinations so far, Emilia found the common point.
 
 The three great heroes were the three people who had worked to seal the Witch of Envy, heroes whose names remained in Lugunica’s history. Shaula, Reid, and Volcanica.
 
@@ -338,11 +338,11 @@ What would she do if Beatrice started copying him?
 
 Emilia did not want to scold both Subaru and Beatrice for breaking promises.
 
-“Oh, no. This isn’t the time to be thinking about that. Um, Volcanica! I came to take the trial! The first floor’s trial! I’m going to challenge it!”
+“Oh, no. This isn’t the time to be thinking about that. Um, Volcanica! I came to take the Examination! The first floor’s Examination! I’m going to challenge it!”
 
 Volcanica said nothing.
 
-“I do not know what sort of difficult trial it will be, but… please make it quick! If I don’t do my best, Subaru and the others will be in trouble. Bring on anything you’ve got!”
+“I do not know what sort of difficult Examination it will be, but… please make it quick! If I don’t do my best, Subaru and the others will be in trouble. Bring on anything you’ve got!”
 
 Emilia clapped both hands against her cheeks and steadied her wavering heart. Thinking of Subaru and Beatrice had, by accident, given her the push she needed. Even if the two of them broke promises and Emilia scolded them, that was a matter for tomorrow and beyond.
 
@@ -392,7 +392,7 @@ Volcanica said nothing.
 
 Maybe skipping the greeting had offended him. But even after she introduced herself again, Volcanica’s response was not encouraging.
 
-If Subaru had been there, he would have despaired that missing the first greeting had disqualified him from taking the first-floor trial. Emilia did not think that way.
+If Subaru had been there, he would have despaired that missing the first greeting had disqualified him from taking the first-floor Examination. Emilia did not think that way.
 
 Even when something bad happened, Emilia believed that if she apologized, the other person would not be so heartless. So even then, she did not think her rudeness had bought Volcanica’s silence.
 
@@ -424,14 +424,14 @@ Volcanica’s eyes, which seemed to gaze into profound depths, looked as though 
 
 The reason was clear.
 
-“Could it be that you’re so old you forgot about the trial…?”
+“Could it be that you’re so old you forgot about the Examination…?”
 
 Not death of the body, but death of the mind had struck even the long-lived dragon.
 
-And for Emilia, who had to overcome the first-floor trial, it fell upon her as a harder problem than perhaps even the trial’s true substance.
+And for Emilia, who had to overcome the first-floor Examination, it fell upon her as a harder problem than perhaps even the Examination’s true substance.
 
-The trial of Maia, the first floor of the Great Library Pleiades.
+The Examination of Maia, the first floor of the Great Library Pleiades.
 
-Time limit: the survival time of her companions. Number of attempts: unknown. Challenger: one. Trial details: unknown.
+Time limit: the survival time of her companions. Number of attempts: unknown. Challenger: one. Examination details: unknown.
 
-The trial began.
+The Examination began.

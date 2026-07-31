@@ -72,7 +72,7 @@ Even Julius thought it a preposterous line of reasoning: an argument without a s
 
 As he said it, Reid flung away the chopsticks in his hand and, before the eyes of a wide-eyed Julius, sprang a great distance backward. Then he stretched his hand slowly out to the side. What that great palm seized was the sword of selection, standing driven into the floor of the white level.
 
-By rights, Reid Astrea should have done nothing but lend his existence to the tower as its examiner. By some working of fate he had torn himself free of the tower’s mechanism with the sheer force of his self-awareness, and had at last achieved something like a resurrection by overwriting the body of the Sin Archbishop of Gluttony who came to attack. Having reached that state, having reached a position where he no longer needed to obey the tower’s Trial at all, only then did Reid draw the sword of selection in accordance with its proper role. Which was to say—
+By rights, Reid Astrea should have done nothing but lend his existence to the tower as its Examiner. By some working of fate he had torn himself free of the tower’s mechanism with the sheer force of his self-awareness, and had at last achieved something like a resurrection by overwriting the body of the Sin Archbishop of Gluttony who came to attack. Having reached that state, having reached a position where he no longer needed to obey the tower’s Examination at all, only then did Reid draw the sword of selection in accordance with its proper role. Which was to say—
 
 “Win the approval of the fool who reached the Heavenly Sword.”
 
@@ -242,11 +242,11 @@ Whether she had shown him that consideration because Anastasia was precious to h
 
 In silence, he lifted the knight’s sword toward the heavens. The residue of the aurora still clinging to it glittered, and the sword’s track drew, literally, a rainbow. It was exactly as though it were blessing the knight named Julius Juukulius—
 
-“If this were that damn Trial, this’d be your win right here, you.”
+“If this were that damn Examination, this’d be your win right here, you.”
 
 As he said it, the great man planted his zori firmly on the floor. There was no wound on the face Reid turned toward him. What the point of Julius’s sword had reached was precisely and only his eyepatch. But Reid was not shameless enough to pretend it had failed to reach him. Above all, the remark he had just made was not sour grapes. It was the truth.
 
-If this were a continuation of the Trial of the second level, Electra, of the Pleiades Watchtower, then the moment a blow landed Julius would have passed and earned the right to challenge the levels above. But the fight between Julius and Reid was no longer a matter of the tower’s Trial. A knight and a swordsman, man against man, were fighting to settle it between them.
+If this were a continuation of the Examination of the second level, Electra, of the Pleiades Watchtower, then the moment a blow landed Julius would have passed and earned the right to challenge the levels above. But the fight between Julius and Reid was no longer a matter of the tower’s Examination. A knight and a swordsman, man against man, were fighting to settle it between them.
 
 Not a word passed between them.
 
@@ -350,7 +350,7 @@ But the voice struck Julius all the same.
 
 Perhaps it had reached not his eardrums but somewhere far deeper, the innermost part of his chest. Having settled it in his heart that he would go on wearing the shell of a knight, there was no possibility of his failing to answer it. So Julius, having heard a voice he could not have heard, turned toward a person he could not have seen and met those pale blue eyes. The light in those large, round eyes was plainly different from what it had been a moment before—
 
-“Go get ’em, my knight.”
+“Go on an’ get ’em, knight o’ mine.”
 
 In that one line lodged the last push of sword power he had needed.
 
@@ -486,4 +486,4 @@ There, close in front of him, were the eyes of the mistress he had gone on seeki
 
 The bond of *master and servant* that had been stolen was reborn, there on the second level, Electra. It was the removal, accomplished, of one of the five obstacles Natsuki Subaru had laid out.
 
-The Great Library Pleiades, the second Trial—curtain.
+The Great Library Pleiades, the second Examination—curtain.

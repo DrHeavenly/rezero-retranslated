@@ -164,7 +164,7 @@ Whether his character was worthy of worship as a legendary hero was another matt
 
 “For now, our discussion should—”
 
-“We must discover a way through this so-called second Trial before Knight Julius’s wounds heal. Isn’t that right?”
+“We must discover a way through this so-called second Examination before Knight Julius’s wounds heal. Isn’t that right?”
 
 A cold voice cut into Subaru and Emilia’s conversation. Ram was leaning against the corridor wall, waiting for them to return. The Green Room’s occupancy limit had kept her outside.
 
@@ -224,11 +224,11 @@ Subaru cleared his throat.
 
 Subaru had tried to take command and move the discussion along, but discord had already sprung up between Emilia and Ram.
 
-At Emilia’s surprise, Ram raised one finger. “Listen carefully. According to your report, everyone who came to the tower must pass the second Trial. In spite of that, Knight Julius independently made a second attempt. One wrong move could have put a crack in our cooperation with Anastasia-sama’s camp.”
+At Emilia’s surprise, Ram raised one finger. “Listen carefully. According to your report, everyone who came to the tower must pass the second Examination. In spite of that, Knight Julius independently made a second attempt. One wrong move could have put a crack in our cooperation with Anastasia-sama’s camp.”
 
-“Because Julius acting alone might’ve made everyone fail the Trial?”
+“Because Julius acting alone might’ve made everyone fail the Examination?”
 
-“Had that happened, the entire journey here would have been wasted. It is doubtful whether the examiner on the second floor would even allow us to return safely.” Ram’s eyes slid toward Shaula. “…And that includes the false Sage over there.”
+“Had that happened, the entire journey here would have been wasted. It is doubtful whether the Examiner on the second floor would even allow us to return safely.” Ram’s eyes slid toward Shaula. “…And that includes the false Sage over there.”
 
 Shaula pointed at herself, apparently never having imagined the attack would turn her way. “Me? You callin’ me a false Sage? That’s seriously offensive! I never called myself a Sage! The only name I claim is the one Master-sama gave me: Shaula! I’m devoted to Master-sama and nobody else!”
 
@@ -238,7 +238,7 @@ Shaula pointed at herself, apparently never having imagined the attack would tur
 
 Perhaps she had gone a little too far, but if they accounted for the worst case, her prediction was not mistaken. Julius’s actions had placed every member of their party at risk.
 
-Even allowing for the fact that he had not properly understood the nature of the second Trial—or rather, precisely because of that—his decision could be called rash.
+Even allowing for the fact that he had not properly understood the nature of the second Examination—or rather, precisely because of that—his decision could be called rash.
 
 “I know too little about Knight Julius to say it was unlike him,” Ram said. “Even accounting for Gluttony, I had thought he was not a man who would act that way.”
 
@@ -282,7 +282,7 @@ Nestled against Shaula and playing with one of her own braids, Meili swept a lis
 
 At Subaru’s gratitude, Meili smiled with the innocence of a young girl. But there was something almost seductive in the smile, a faint indication of the danger in her nature.
 
-Even so, Subaru meant every word about the value of her remark. Looking back, their retreat from the earlier Trial had also come at Meili’s suggestion. They had escaped a crisis that could easily have endangered every one of them, and they owed it to the contribution of a companion who traveled with them and yet kept her gaze one step removed.
+Even so, Subaru meant every word about the value of her remark. Looking back, their retreat from the earlier Examination had also come at Meili’s suggestion. They had escaped a crisis that could easily have endangered every one of them, and they owed it to the contribution of a companion who traveled with them and yet kept her gaze one step removed.
 
 “Keep it up. Having somebody coolheaded watching things matters.”
 
@@ -320,7 +320,7 @@ Subaru cleared his throat and faced Shaula again.
 
 Shaula twisted her lips and remembered the dead man with an expression no beautiful girl ought to make. Setting aside the fact that said dead man was upstairs in the same building, there was no doubt her memories of him were unpleasant. Naturally so, given that the sight of his face had made her foam at the mouth and faint.
 
-“No matter what, we have to get past him,” Subaru continued. “We want every last hint we can get for passing the second-floor Trial.”
+“No matter what, we have to get past him,” Subaru continued. “We want every last hint we can get for passing the second-floor Examination.”
 
 “Tell us whatever comes to mind,” Ram demanded. “The Sword Saint Reid’s personality, habits, relationships, things he likes, things he hates, weaknesses. Yes, his weaknesses. Speak.”
 
@@ -342,7 +342,7 @@ The soft pressure against his back made Subaru restless. He caught Shaula by the
 
 The questioning resumed.
 
-“Um…” Emilia began. “So in the end, Shaula, you don’t know anything about the Trial?”
+“Um…” Emilia began. “So in the end, Shaula, you don’t know anything about the Examination?”
 
 “It’s not that I don’t know. It’s just that now ain’t yet the time to speak of it. All answers will probably be revealed when the tower’s mysteries are solved.”
 
@@ -356,7 +356,7 @@ The questioning resumed.
 
 “That just means he was screwing with you…”
 
-“The trouble is that the condition for passing the Trial is itself unclear, I suppose,” Beatrice put in. “Emilia was unquestionably accepted, but there must be some other condition—some basis on which he accepts a challenger, in fact.”
+“The trouble is that the condition for passing the Examination is itself unclear, I suppose,” Beatrice put in. “Emilia was unquestionably accepted, but there must be some other condition—some basis on which he accepts a challenger, in fact.”
 
 “He’s probably weak against beautiful women. My guess is pretty women get to pass.”
 
@@ -390,11 +390,11 @@ Delighted by both Beatrice’s conclusion and the praise that followed from it, 
 
 Subaru caught Ram’s thoughtful murmur and knit his brows. “We can’t make him serious?”
 
-“Precisely.” Ram remained deep in thought. “Emilia-sama was accepted by the examiner because she drew a concession from him and then met the condition on top of that. The requirements for passing this Trial are remarkably fluid.”
+“Precisely.” Ram remained deep in thought. “Emilia-sama was accepted by the Examiner because she drew a concession from him and then met the condition on top of that. The requirements for passing this Examination are remarkably fluid.”
 
-“Agreed about the fuzzy requirements. They reflect the examiner’s temperament.”
+“Agreed about the fuzzy requirements. They reflect the Examiner’s temperament.”
 
-“Therefore, we must entertain the examiner while proposing a condition that can still stand as a Trial. Then we must defeat him under that condition. That is how we will pass the second floor.”
+“Therefore, we must entertain the Examiner while proposing a condition that can still stand as an Examination. Then we must defeat him under that condition. That is how we will pass the second floor.”
 
 Subaru received her words and mentally clapped his hands in understanding.
 
@@ -402,13 +402,13 @@ Emilia had imposed the condition that Reid would lose if he moved even one step.
 
 “Not like we can say we pass if we beat him at rock-paper-scissors, though…”
 
-“We find a condition Reid will accept, and then do our best under it…” Emilia said. “So this Trial is another difficult one where we have to think about that part first.”
+“We find a condition Reid will accept, and then do our best under it…” Emilia said. “So this Examination is another difficult one where we have to think about that part first.”
 
 “More than difficult, I’d call it nasty in a different way from the third floor.”
 
-After having their intelligence tested—or rather, their knowledge of another world—they had expected the next Trial to test their strength against one of the mightiest fighters in existence. Instead, it seemed the real question lay elsewhere.
+After having their intelligence tested—or rather, their knowledge of another world—they had expected the next Examination to test their strength against one of the mightiest fighters in existence. Instead, it seemed the real question lay elsewhere.
 
-In other words, the second-floor Trial differed in nature from the third, but it was undoubtedly another display of the Sage’s malicious disposition, the same one that had built the Watchtower.
+In other words, the second-floor Examination differed in nature from the third, but it was undoubtedly another display of the Sage’s malicious disposition, the same one that had built the Watchtower.
 
 One thing remained.
 
@@ -420,13 +420,13 @@ Shaula surveyed the pensive group and spoke lightly, rocking from side to side w
 
 “That’s…”
 
-“Take all the time you need and clear the Trials in order. I’ll keep watchin’ the whole time. Days, years, hundreds of years.”
+“Take all the time you need and clear the Examinations in order. I’ll keep watchin’ the whole time. Days, years, hundreds of years.”
 
 The words carried a weight that could not be laughed off as a thoughtless joke.
 
 Shaula spoke lightly, smiling, her attitude toward Subaru and the others—no, toward Subaru—holding nothing but affection. Yet the weight of the centuries she had lived lay in those words. The weight of the guardian who had remained here all that time, obeying the Sage’s command and protecting the Watchtower.
 
-Shaula had told them they were forbidden to leave without finishing the Trials. And if they broke that rule, she would show no mercy, even to the Subaru she adored as Master-sama.
+Shaula had told them they were forbidden to leave without finishing the Examinations. And if they broke that rule, she would show no mercy, even to the Subaru she adored as Master-sama.
 
 Affection and intimacy did not necessarily make someone an ally.
 

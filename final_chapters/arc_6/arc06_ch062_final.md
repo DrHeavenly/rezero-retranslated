@@ -264,7 +264,7 @@ Meili shoved at the pressing Subaru with one hand and sought Beatrice’s confir
 
 “Uh, meaning?”
 
-“We could not look into Reid’s past through the Tome of the Dead,” Echidna said, “because the book does not now contain Reid Astrea’s record. His record is currently being used in another form. To reproduce Reid Astrea in this tower as an examiner.”
+“We could not look into Reid’s past through the Tome of the Dead,” Echidna said, “because the book does not now contain Reid Astrea’s record. His record is currently being used in another form. To reproduce Reid Astrea in this tower as an Examiner.”
 
 “Oh!”
 

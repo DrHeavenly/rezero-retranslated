@@ -128,13 +128,13 @@ Emilia tilted her head, unable to understand him. Yet she had been the one whose
 
 Whether one called the building the Pleiades Watchtower or the Great Library Pleiades, it was riddled with deeply malicious contraptions that reflected the mind of its designer. Emilia was proving reliable by solving one after another, but Subaru wanted her to enjoy wholesome days, and the possibility that all this might warp her personality was a source of concern.
 
-“Still, we’re not making bad time. You could say I cleared the Third Floor’s Trial on the first try, and we’ve finished a third of the tower in three days.”
+“Still, we’re not making bad time. You could say I cleared the Third Floor’s Examination on the first try, and we’ve finished a third of the tower in three days.”
 
 “When one considers that there had been no progress for more than four hundred years, our pace is extraordinary, I suppose.”
 
 “Put like that, yeah, it is pretty nuts. Then again… I’m the kind of guy who gets centuries of frozen history moving. *A man who moves history* has one hell of a power-phrase ring to it.”
 
-Looking back, he had helped bring down the White Whale, defeated the Sin Archbishop representing Sloth, and destroyed the Great Rabbit. He had played a part in overcoming the Trial at the Witch of Greed’s tomb, defeated the Sin Archbishop representing Greed, reached the Pleiades Watchtower where no human had ever set foot, and cleared one Trial no one had ever challenged. Now he was about to face the second.
+Looking back, he had helped bring down the White Whale, defeated the Sin Archbishop representing Sloth, and destroyed the Great Rabbit. He had played a part in overcoming the Trial at the Witch of Greed’s tomb, defeated the Sin Archbishop representing Greed, reached the Pleiades Watchtower where no human had ever set foot, and cleared one Examination no one had ever challenged. Now he was about to face the second.
 
 “When I skip the process and list only the achievements, I sound ridiculous…”
 
@@ -172,9 +172,9 @@ In any event, much of the exchange between Emilia and Anastasia left Subaru puzz
 
 “Honestly, if it’s as nasty as the one on the Third Floor, I’m not so confident.”
 
-To put it plainly, Subaru had cleared the Trial on Taygeta only because it happened to concern stars and constellations and landed squarely within his knowledge. It had been a difficult question that required knowledge of the constellations from Subaru’s original world. That fact had led him to suspect that Flugel, the designer of the tower, was a modern person summoned from another world just as Subaru had been.
+To put it plainly, Subaru had cleared the Examination on Taygeta only because it happened to concern stars and constellations and landed squarely within his knowledge. It had been a difficult question that required knowledge of the constellations from Subaru’s original world. That fact had led him to suspect that Flugel, the designer of the tower, was a modern person summoned from another world just as Subaru had been.
 
-In that respect, there was a good chance the Second Floor’s Trial would also require modern knowledge, which might make Subaru useful. But—
+In that respect, there was a good chance the Second Floor’s Examination would also require modern knowledge, which might make Subaru useful. But—
 
 “Unlike the Third Floor, if it asks for knowledge I don’t have, we’re in trouble… It’s Flugel we’re dealing with—tell me to explain German history and I’m stumped.”
 
@@ -238,11 +238,11 @@ Subaru stopped and carefully lowered Beatrice from his arms. The staircase had b
 
 Beatrice stroked his back and tapped one toe against the floor as she surveyed the room. Following her gaze, Subaru swallowed.
 
-The white space they had reached at the top of the stairs looked exactly like the setting where the Trial on Taygeta had taken place. Floor and ceiling seemed to spread without end, a baffling structure that fundamentally distorted all sense of perspective. As on the Third Floor, the only feature that made this white space feel fixed as a place was the yawning opening of the staircase that connected it to the floor below.
+The white space they had reached at the top of the stairs looked exactly like the setting where the Examination on Taygeta had taken place. Floor and ceiling seemed to spread without end, a baffling structure that fundamentally distorted all sense of perspective. As on the Third Floor, the only feature that made this white space feel fixed as a place was the yawning opening of the staircase that connected it to the floor below.
 
 “Oh, this room again?” Emilia emerged from the opening after them, followed one by one by the others. They showed the same surprise at the white vista that welcomed them, then drooped their shoulders as one.
 
-It felt as though they had been given the clearest possible announcement that another Trial was about to begin.
+It felt as though they had been given the clearest possible announcement that another Examination was about to begin.
 
 “Any chance we accidentally came up to the Third Floor?” Subaru asked.
 
@@ -258,11 +258,11 @@ Subaru and the others took turns stroking the head of Emilia, who had so proudly
 
 “A-anyway, you’ve done great, Emilia-tan. Thanks to you, we know we climbed about ten times as far as we did to the Third Floor. There’s still the low-key possibility that we skipped the Second and came straight to the First, but assuming this is the Second Floor…”
 
-“The Trial should begin, I suppose. That is likely the trigger.”
+“The Examination should begin, I suppose. That is likely the trigger.”
 
 Setting Emilia’s doubts aside, Subaru looked in the direction Beatrice indicated. Directly ahead of the stairs stood an object that asserted its presence.
 
-Something similar had occupied the center of Taygeta. Touching it had begun the Trial. If the conditions here were the same, then that object was probably—
+Something similar had occupied the center of Taygeta. Touching it had begun the Examination. If the conditions here were the same, then that object was probably—
 
 “It is not a monolith,” Julius said, narrowing his yellow eyes at the thing planted in the center of the room. “It is a sword.”
 
@@ -312,7 +312,7 @@ Then it came.
 
 > Win the approval of the fool who reached the Heavenly Sword.
 
-The voice declared the substance of the Trial, seeming to resound directly in his brain without passing through his eardrums.
+The voice declared the substance of the Examination, seeming to resound directly in his brain without passing through his eardrums.
 
 Subaru had expected something of the kind, so he did not disgrace himself by dropping the sword in his hand. Even so, the uncanny phenomenon left him uncomfortable. The voice echoing inside his mind sounded very much like his own again.
 
@@ -398,11 +398,11 @@ Concentrating every nerve on his retreat, Subaru reached Shaula, still sitting h
 
 Could they take the two of them and withdraw? Subaru’s arms, his fingers gripping the sword and Beatrice’s hand, were locked so rigidly that they showed no sign of coming loose. He could not imagine managing to grab Shaula and Meili by the arms and pull them upright.
 
-More importantly, would the man allow it? What did he want? Why had he come here? What was this Trial for? What was the sword for?
+More importantly, would the man allow it? What did he want? Why had he come here? What was this Examination for? What was the sword for?
 
 “Win the approval of the fool who reached the Heavenly Sword.”
 
-Those repeated words were the proposition of the Trial on the Second Floor, Electra. What purpose was there in the man repeating them? What connected the substance of the Trial he had heard when he drew the sword, the repeating man, the fool, and that approval?
+Those repeated words were the proposition of the Examination on the Second Floor, Electra. What purpose was there in the man repeating them? What connected the substance of the Examination he had heard when he drew the sword, the repeating man, the fool, and that approval?
 
 “Win the approval of the fool who reached… his appro… val…”
 
@@ -450,7 +450,7 @@ She had lost her mental equilibrium and fainted.
 
 Ever conscientious, Shaula supplied an unmistakable report of her condition. “Bubble bubble bubble…”
 
-She had left the field entirely. As an examiner, there had been little hope that she would help them conquer the tower, but such an extreme reaction had been completely unexpected.
+She had left the field entirely. As an Examiner, there had been little hope that she would help them conquer the tower, but such an extreme reaction had been completely unexpected.
 
 After all, her strength in battle was beyond question. For Shaula to be this terrified meant—
 
@@ -524,7 +524,7 @@ Only Shaula remained completely unconscious.
 
 “Dazzling…?” Emilia echoed.
 
-“You’re the examiner here!” Subaru thrust himself between Emilia and the lustful gleam that had entered the man’s eye and pointed at him. “That’s what this means, right?”
+“You’re the Examiner here!” Subaru thrust himself between Emilia and the lustful gleam that had entered the man’s eye and pointed at him. “That’s what this means, right?”
 
 The man’s sharklike grin deepened at the question.
 
@@ -532,7 +532,7 @@ The man’s sharklike grin deepened at the question.
 
 The man simply stood there, defenseless and at ease.
 
-No one could laugh off the condition he had presented. They accepted without resistance that it was difficult enough to deserve the name of Trial.
+No one could laugh off the condition he had presented. They accepted without resistance that it was difficult enough to deserve the name of Examination.
 
 *Win the approval of the fool who reached the Heavenly Sword.*
 
@@ -540,14 +540,14 @@ If the man before them was that fool, they had now learned how to win his approv
 
 “Julius Juukulius, a member of the Royal Guard of the Kingdom of Lugunica,” the knight declared.
 
-Before the battle—before the Trial—began, Julius introduced himself with proper courtesy. It was the minimum respect owed to an equal with whom he was about to determine victory or defeat.
+Before the battle—before the Examination—began, Julius introduced himself with proper courtesy. It was the minimum respect owed to an equal with whom he was about to determine victory or defeat.
 
 The man narrowed his lone blue eye with delight. An abnormal sword aura poured from him.
 
 “Ain’t got a name to give. I’m just a *stick-swinger*.”
 
-The Trial of Electra, the Second Floor of the Great Library Pleiades.
+The Examination of Electra, the Second Floor of the Great Library Pleiades.
 
 Time limit: conditionally unlimited. Number of attempts: conditionally unlimited. Number of challengers: conditionally unlimited.
 
-The Trial began.
+The Examination began.

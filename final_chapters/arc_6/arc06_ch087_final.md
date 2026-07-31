@@ -254,7 +254,7 @@ But just like her companions fighting for their lives, Emilia had endured a fier
 
 At the uppermost level of the Pleiades Watchtower, higher even than the first floor, she had reached its true summit. There, won at the cost of many ice soldiers, Emilia saw a black Monolith set at the foot of the central pillar.
 
-The Monolith itself looked the same as the ones she had seen during the Trial on the third floor. The difference was that this one was not floating, and its once-perfectly flat surface bore a striking feature.
+The Monolith itself looked the same as the ones she had seen during the Examination on the third floor. The difference was that this one was not floating, and its once-perfectly flat surface bore a striking feature.
 
 “Someone’s… handprints?”
 
@@ -350,9 +350,9 @@ But what confused Emilia more was—
 
 Volcanica did not reply.
 
-“Did you come to your senses? If you did, can we talk about lots of things? The Trial, how I want to change the Watchtower’s rules—I have so much to discuss…”
+“Did you come to your senses? If you did, can we talk about lots of things? The Examination, how I want to change the Watchtower’s rules—I have so much to discuss…”
 
-Hopeful at Volcanica’s condition, Emilia spoke quickly. If the Divine Dragon she had thought senile had recovered, they could speak about the Trial again. Then she would not need to resort to force.
+Hopeful at Volcanica’s condition, Emilia spoke quickly. If the Divine Dragon she had thought senile had recovered, they could speak about the Examination again. Then she would not need to resort to force.
 
 “Please! Let’s talk properly—”
 
@@ -396,7 +396,7 @@ Could Emilia have wandered here before, pressed her handprint on the Monolith, a
 
 “Ah, um, I’m okay. Thank you for worrying about me. Thank you, but…”
 
-In the end, Emilia was troubled because it still felt doubtful that they were actually conversing. It was much better than being struck without warning by his tail or foreleg, but she remained at an impasse over the Trial.
+In the end, Emilia was troubled because it still felt doubtful that they were actually conversing. It was much better than being struck without warning by his tail or foreleg, but she remained at an impasse over the Examination.
 
 As she wondered what to do—
 
