@@ -26,7 +26,7 @@ So challenging one in the ordinary way was hard enough, and yet—
 
 “And now I can’t even get the question asked…”
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 “Honestly! I heard you the first time! I want you to tell me what comes after that!”
 
@@ -68,7 +68,7 @@ She had made up her mind to challenge the first floor’s trial, but challenging
 
 “Volcanica, what do I have to do for the trial?”
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 Volcanica’s answer did not change. Rather than dejection or disappointment at that, what Emilia felt instead was relief. If Volcanica’s reaction did not change, then he must be as indifferent to her as when she had touched his foreleg. Believing that, she circled around to the side away from him and was about to examine that thick pillar—
 

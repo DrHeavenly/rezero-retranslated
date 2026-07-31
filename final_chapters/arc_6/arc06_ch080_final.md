@@ -30,7 +30,7 @@ Long before Louis, he had thought of him, more strongly and deeply than she ever
 
 That was why—
 
-“Big sister understands too, riiight?”
+“Nee-sama understands too, riiight?”
 
 The cause of the sweet ache in his chest was deeply connected to the girl looking down at him. No, deeply was not enough. They were one body and soul, irreplaceable, two halves of one whole.
 
@@ -44,7 +44,7 @@ Certain of it, hoping for it, he split his mouth into a crescent and spoke—
 
 In the next instant, Ram kicked off the stairs and came down at him first, sending Batenkaitos leaping far backward. He had barely pulled away, but the tip of her outstretched staff had aimed precisely for his right eye. Had he been slower to draw back his head, it would have churned his brain through the socket.
 
-“You’re merciless, big sister! If that had hit, I wouldn’t have been able to imitate a pig, or do anything at all, before I died!”
+“You’re merciless, Nee-sama! If that had hit, I wouldn’t have been able to imitate a pig, or do anything at all, before I died!”
 
 “I reconsidered. If someone beneath a pig imitated one, even the pig would be inconvenienced.”
 
@@ -56,7 +56,7 @@ Evading the attacks that came without hesitation, Batenkaitos laughed. It was no
 
 Ram’s hand-to-hand fighting was impressive. She showed no mercy and no hesitation about killing. Yet Batenkaitos could still evade her at ease. Why? It was simple.
 
-“Because I knooow big sister can do much more than this.”
+“Because I knooow Nee-sama can do much more than this.”
 
 Countless Memories were stored inside Batenkaitos. Among them was a passionate one that adored Ram as its elder sister and burned for her limitless potential.
 
@@ -64,11 +64,11 @@ The inexhaustible trust and expectation for Ram held by that Memory conveyed, wi
 
 Put simply—
 
-“A big sister without her horn is nothing but a fake that even Rem can substitute for, riiight?”
+“A Nee-sama without her horn is nothing but a fake that even Rem can substitute for, riiight?”
 
 Ram said nothing.
 
-“Oh, did that make you mad? Did it? You can get mad if you want, big sister. Come to think of it, we never had a proper sisterly quarrel even once, you knooow.”
+“Oh, did that make you mad? Did it? You can get mad if you want, Nee-sama. Come to think of it, we never had a proper sisterly quarrel even once, you knooow.”
 
 Batenkaitos flaunted the memories as his own. Ram’s cheeks stiffened at his words, but her attacks did not ease.
 
@@ -86,7 +86,7 @@ He did not know whom he ought to thank for allowing him to witness the moment wh
 
 What a miracle, to come upon such gourmet fare. He was overwhelmed with gratitude.
 
-“Really! Big sister is wonderful!!”
+“Really! Nee-sama is wonderful!!”
 
 The dance of killing intent, love and hatred intermingled, unfolded on the spiral stair. Tasting it to the full, Batenkaitos blessed Ram’s existence.
 
@@ -110,7 +110,7 @@ And yet—
 
 “I told you to squeal disgracefully, but the voice of something ugly is unpleasant to hear as well. I cannot keep you company any longer, so I will kill you.”
 
-“Big sister, this is…”
+“Nee-sama, this is…”
 
 “If you were judging me by relying on Memories, then your assessment is still far too shallow.”
 
@@ -120,7 +120,7 @@ Ram looked at Batenkaitos, his cheek smeared thickly with blood, and stroked her
 
 Batenkaitos fell silent.
 
-“—I am Rem’s elder sister.”
+“—I am Rem’s Nee-sama.”
 
 It was an assertion with no basis, yet it rang with extraordinary persuasive force because the Memory within Batenkaitos itself regarded its elder sister that way.
 
@@ -128,7 +128,7 @@ Recognizing that fact, he lost his smile and twisted his face in irritation.
 
 It was not fun. It was not interesting. She did not understand.
 
-“Anger and hatred are spices for a finer meal. But if the spice is too strong or asserts itself too much, it ruins the whole dish. Was that an example too hard for a big sister who never cooks to understand?”
+“Anger and hatred are spices for a finer meal. But if the spice is too strong or asserts itself too much, it ruins the whole dish. Was that an example too hard for a Nee-sama who never cooks to understand?”
 
 “Not at all. As it happens, my specialty is steamed potatoes.”
 
@@ -138,7 +138,7 @@ Ram had not yet shown the true value of her strength. In other words, she had no
 
 Which meant—
 
-“Big sister is the ultimate individualist, who can’t even trust her little sister, riiight?”
+“Nee-sama is the ultimate individualist, who can’t even trust her little sister, riiight?”
 
 “…That is a shallow way of looking at things. I do not know how many people’s lives you have tasted, but those people are pitiful as well. Though everything besides Rem is trivial.”
 
@@ -212,7 +212,7 @@ That applied to people fighting difficult battles, like Emilia and Julius, of co
 
 Subaru said nothing.
 
-He was confident he had placed everyone in the best possible location, yet from the beginning he had known Ram’s battle would be harsh. Her opponent was Lye Batenkaitos, the very man who had made Rem a Sleeping Beauty, and Ram’s condition was a factor as well.
+He was confident he had placed everyone in the best possible location, yet from the beginning he had known Ram’s battle would be harsh. Her opponent was Lye Batenkaitos, the very man who had made Rem a Sleeping Princess, and Ram’s condition was a factor as well.
 
 Ram could not stand against Lye Batenkaitos unless she was at full strength. And Subaru wanted her to beat Batenkaitos to her heart’s content. For that, he had to take on the burden that tormented her every day.
 
@@ -374,7 +374,7 @@ Emilia clenched her fist and made her violet eyes shine bravely. Bathed in her g
 
 Emilia held her breath.
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 “…Huh?”
 
@@ -416,7 +416,7 @@ That did not mean biological death. It was not only the vigor of the body that l
 
 Emilia was silent.
 
-“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who has reached the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 Looking down at Emilia touching his foreleg, Volcanica repeated himself once again. The welcoming words had been repeated often enough to call it more than once or twice. They were not meant to reproach Emilia for failing to greet him.
 

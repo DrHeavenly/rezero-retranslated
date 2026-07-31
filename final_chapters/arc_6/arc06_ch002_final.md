@@ -206,7 +206,7 @@ The latter half of that reflection was not clearly audible to anyone but Roswaal
 
 “Same as I put in the letter. The Confinement Room, and…”
 
-“And you are taking the Sleeping Beauty out with you. That was it. Bold of you. After you were so set against anyone laying a hand on that girl, of all thiiings.”
+“And you are taking the Sleeping Princess out with you. That was it. Bold of you. After you were so set against anyone laying a hand on that girl, of all thiiings.”
 
 “There might be a way to wake her up. So I’m going to try it. Obviously.”
 

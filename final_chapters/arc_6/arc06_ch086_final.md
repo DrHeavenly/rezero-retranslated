@@ -90,7 +90,7 @@ Without the least concern for such sentiment, she kept her three fingers raised 
 
 There was no particular reason to reject her offer. He did not even consider it might be a trap. Ram was not a girl who would make such a proposal without purpose. Still, he had to sincerely tell her that excessive confidence could destroy her. If he took her into the same great pot, perhaps he would learn something as well.
 
-“Big sister, here I come.”
+“Nee-sama, here I come.”
 
 He explosively kicked off with his coiled hind leg and drove the requested blow forward. It held the Fist King’s consummate technique and destructive strength, a strike of far too much force to destroy a single girl, and it flew toward her finely formed face—
 
@@ -174,7 +174,7 @@ It was Ram herself who ought to have been valued, not such a thing. Therefore, i
 
 Even if the child were an infant, Ram would not care what means she used to protect that bond. To protect her, cherish her, treasure her, love her, Ram would give everything.
 
-“Forgive me. Forgive this bad big sister who makes you bear a burden even now.”
+“Forgive me. Forgive this bad Nee-sama who makes you bear a burden even now.”
 
 Through their Synesthesia, Ram shared the strain laid upon her body with her sleeping sister. Having experienced Subaru’s Authority herself once, Ram could generally reproduce anything once she had seen it.
 
@@ -300,7 +300,7 @@ His blood-smeared face twisted horribly as Batenkaitos begged through tears. At 
 
 “I will consider—”
 
-“Big sister, you are too kind.”
+“Nee-sama, you are too kind.”
 
 At the instant her gaze turned away, Batenkaitos left only those words and vanished. Dolkel the Leaper’s spatial jump. Without leaving even a trace, the blasphemer disappeared from sight.
 
@@ -350,7 +350,7 @@ Why had he thought anything other than that wonderful? Why had he praised it? Wh
 
 Rising appetite, hunger that would be satisfied, and the heartfelt cry that begged for what he wanted. If appetite took an external existence into oneself to become one, to mingle together, then the Gluttony that drove Batenkaitos was the ultimate love.
 
-“I love you, I love you… Yes! I love you! Big sister… no, Ram! We love you—”
+“I love you, I love you… Yes! I love you! Nee-sama… no, Ram! We love you—”
 
 The words in which he tried to shout the enormous feeling born within him abruptly broke off. Pain was the cause: a new agony had appeared.
 
@@ -460,7 +460,7 @@ Her horn had broken, she had lost the strength of the return of the Oni God, and
 
 But from this moment onward, it had changed. The day Ram’s horn had broken had been for this—
 
-“So that today, here, I could understand that I am Rem’s big sister.”
+“So that today, here, I could understand that I am Rem’s Nee-sama.”
 
 Through Synesthesia, through the touch of soul and soul, Ram had realized that they were twins who shared one world, irreplaceable older and younger sisters.
 

@@ -402,7 +402,7 @@ The dragon gave no reply.
 
 Julius knelt where he stood, unfastened the sword at his waist and laid it on the floor: the deepest salute there was. And as a knight in the service of the Dragonfriend Kingdom he paid the sacred dragon a wholehearted courtesy. Receiving it, Volcanica narrowed his golden eyes.
 
-“I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 “Sir! My person and the whole of my faith are dedicated to Anastasia Hoshin-sama, who stands here. The monarch of the next age, the next covenant, shall without fail be Anastasia-sama’s… nngh.”
 
@@ -808,7 +808,7 @@ That this was no exaggeration was conveyed clearly enough to Subaru, who had tak
 
 That she had laid that burden on Rem: Ram closed the eyes framed by her long lashes. But she took up her words again with, “Listen.”
 
-“Rem may resent me for it when she wakes. But I will not regret it. I am Rem’s big sister. Whether this girl loathes me or resents me, that is the same. …So all I will do is reach out to her, to make what comes after better.”
+“Rem may resent me for it when she wakes. But I will not regret it. I am Rem’s Nee-sama. Whether this girl loathes me or resents me, that is the same. …So all I will do is reach out to her, to make what comes after better.”
 
 “—. Rem wouldn’t resent you.”
 
@@ -1024,7 +1024,7 @@ He would not be crushed by that word, repeated over and over. Sorry, but if it w
 
 “I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I lo—”
 
-“I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 The next instant, a tremendous blue light pouring down from directly above struck the darkness that wrapped the world. And the fierce light devoured the darkness whole, and the world changed color all at once—
 

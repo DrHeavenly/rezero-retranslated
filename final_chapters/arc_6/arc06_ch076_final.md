@@ -620,4 +620,4 @@ Because—
 
 “My name is Natsuki Subaru. Emilia-tan’s First Knight!”
 
-At that moment, Emilia’s heart beat hot, hot in her chest.
+At that moment, *Emilia*’s heart beat hot, hot in her chest.

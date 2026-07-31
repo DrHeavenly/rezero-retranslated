@@ -322,7 +322,7 @@ That was likely thanks to the magic lamps placed throughout the space and the fa
 
 Subaru’s eyes widened as he surveyed the circular space, and Beatrice explained. Her explanation was not quite coming together for him, probably because he knew nothing at all about the Watchtower’s interior or construction.
 
-As far as he could see, the interior was an enormously vast space. The place Beatrice called the sixth floor had a stone floor throughout, with the dragon carriage sitting alone at its very center. The circular chamber spread out around it for what looked like two or three hundred yards in every direction.
+As far as he could see, the interior was an enormously vast space. The place Beatrice called the sixth floor had a stone floor throughout, with the dragon carriage sitting alone at its very center. The circular chamber spread out around it for what looked like two or three hundred meters in every direction.
 
 If the tower had been built as a perfect circle rather than an oval, the precision and the staggering labor expended on it left Subaru gaping.
 

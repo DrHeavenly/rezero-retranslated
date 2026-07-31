@@ -492,7 +492,7 @@ Subaru raised a hand to her slender, receding back, though he knew she could not
 
 “Night, Nee-sama. See you tomorrow.”
 
-“…I am not Barusu’s big sister. Stop calling me that.”
+“…I am not Barusu’s Nee-sama. Stop calling me that.”
 
 Lately even her objections lacked force. It was resistance offered only because she refused to let the name become accepted by sheer momentum.
 

@@ -48,7 +48,7 @@ Sensing the approaching ice soldiers, the Divine Dragon recited its declaration 
 
 Even in that state, Volcanica was trying to protect *something*. She did not know to whom, with what, or for what purpose it had made that promise, but—
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 Its tail swung. Two ice soldiers with weapons raised were smashed apart in a blink. Each had tried to defend itself; one lost everything below the waist, the other its right half, and both collapsed, unable to move properly.
 
@@ -80,7 +80,7 @@ She had nearly been fooled into thinking it was feeble.
 
 “If your tail and limbs work fine… honestly! Why is only your important head blank?!”
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 “I get it, so—!”
 
@@ -124,7 +124,7 @@ Emilia sensed the ice soldiers spread across the first floor vanish. The one tha
 
 Neither Volcanica’s tail nor its foreleg had done it.
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 From that mouth, which had lost none of its solemnity, came the death cry of burning air. When the repeated words reached her ears again, Emilia understood that sound had come back to life. At the same time, her fingers caught the upper pillar.
 
@@ -138,7 +138,7 @@ Desperately fixing herself there, she looked down. The first floor had been scor
 
 Her answer was not nearly tragic enough for what had happened, but Emilia’s eyes widened halfway through it. Slowly, the Divine Dragon’s golden eyes lifted and reflected her.
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 As it spoke, Volcanica spread its blue wings and stood.
 
@@ -170,7 +170,7 @@ The only thing that betrayed that image was—
 
 “Me! I’m planning to go above the first floor, so maybe I’m not your enemy!”
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 As though it had no intention of listening, it overlaid her words with its own. Volcanica’s might descended on Emilia as she clung to the pillar. She held her breath, clenched her back teeth, and borrowed the power of a foothold that had not existed to leap over its slamming tail.
 
@@ -224,7 +224,7 @@ All that remained was Volcanica’s interference—
 
 In a moment’s lapse of attention, fate’s mischief slipped in.
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 The violent shaking came from Volcanica’s tail striking the pillar hard as it spoke. The impact ran through the whole pillar, cracking every upper-body-only ice soldier growing from it and smashing them all at once. The soldier on the outward curve whose hand Emilia had meant to take was no exception.
 
@@ -274,7 +274,7 @@ Blue ruled every direction: above, below, left, and right. Emilia was higher tha
 
 So what Emilia’s awareness caught was not the world outside the blue.
 
-“I am Volcanica. By the ancient covenant, I shall question the resolve of one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 Volcanica flew while twisting and writhing its body. Emilia seemed to be clinging near the root of one wing. Strangely, the dragon did not beat its wings all that often. Birds and insects needed to flap to fly, but a dragon’s flight seemed to work differently.
 

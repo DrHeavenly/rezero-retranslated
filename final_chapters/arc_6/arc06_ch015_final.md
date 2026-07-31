@@ -130,7 +130,7 @@ That was her answer. Her chance at forgiveness had been lost forever.
 
 “You heard her. Stay out of the way. I’ll make sure there’s only one face like Rem’s left in this world.”
 
-Anastasia said nothing.
+Ram said nothing.
 
 “What? Lost your voice?”
 

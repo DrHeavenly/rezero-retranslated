@@ -290,6 +290,8 @@ But even if they were to Ram—
 
 “Ram! Subaru is saying this! There must be a reason after all!”
 
+“Are you serious, Emilia-sama?!” Ram said. “There’s no value in believing something like this…!”
+
 Emilia stood with both arms spread before Ram and took Subaru’s side. If Subaru had thought she was merely seizing on an absurd claim for convenience, he might have given up speaking further.
 
 But in contrast to Ram, who dismissed him at once, Emilia kept facing forward firmly.
@@ -394,11 +396,7 @@ But—
 
 *Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 
-*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
-
-*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
-
-*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
+*Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here. Natsuki Subaru was here.*
 
 “Ah…”
 

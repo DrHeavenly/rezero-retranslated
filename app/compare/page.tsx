@@ -1,24 +1,41 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { comparisons, type Comparison } from "@/lib/comparisons";
+import { comparisons, sourceFor, type Comparison, type ComparisonKind } from "@/lib/comparisons";
 
 export const metadata: Metadata = {
   title: "Comparisons",
   description:
-    "Side-by-side excerpts of this translation against the Witch Cult Translations version, with the Japanese source and a note on what differs.",
+    "Over a hundred passages from Arc 6 set against the existing fan translation, with the Japanese source and a note on what differs.",
 };
 
-const KIND_LABEL: Record<Comparison["kind"], string> = {
-  random: "Randomly selected",
-  standout: "Notable improvement",
-};
-
-const KIND_BLURB: Record<Comparison["kind"], string> = {
-  random:
-    "Picked by position in the chapter rather than chosen for effect, so the differences here are typical rather than best-case.",
-  standout:
-    "A passage where the difference is unusually large — a reversed meaning, a dropped clause, or a sentence that does not parse.",
-};
+const SECTIONS: {
+  kind: ComparisonKind;
+  slug: string;
+  label: string;
+  blurb: string;
+}[] = [
+  {
+    kind: "significant",
+    slug: "significant",
+    label: "Moments that matter",
+    blurb:
+      "The scenes from this arc that readers remember and return to — the emotional peaks, the reveals, the farewells. Where the existing translation held up as well as ours, the scene was left off this list rather than argued over.",
+  },
+  {
+    kind: "notable",
+    slug: "notable",
+    label: "Notable improvements",
+    blurb:
+      "Passages where the difference is large and has a name: a reversed meaning, a dropped clause, a flattened voice, a sentence that does not parse.",
+  },
+  {
+    kind: "random",
+    slug: "random",
+    label: "Randomly selected",
+    blurb:
+      "Chosen by position in the chapter rather than picked for effect, so these show what the typical difference looks like. Several notes point out where the other translation is closer than ours.",
+  },
+];
 
 function Panel({
   label,
@@ -35,8 +52,8 @@ function Panel({
       : "border-[var(--rule)] bg-white/[0.015]";
   const bodyClass =
     tone === "jp"
-      ? "font-sans text-[0.9375rem] leading-[1.9] text-stone-400"
-      : "font-serif text-[1rem] leading-[1.75] text-stone-200";
+      ? "font-sans text-[0.875rem] leading-[1.95] text-stone-400"
+      : "font-serif text-[0.9375rem] leading-[1.75] text-stone-200";
 
   return (
     <div className={`rounded-sm border px-4 py-3.5 ${toneClass}`}>
@@ -52,34 +69,28 @@ function Panel({
 
 function ComparisonCard({ c }: { c: Comparison }) {
   return (
-    <article className="border-t border-[var(--rule)] pt-8">
-      <header className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+    <article className="border-t border-[var(--rule)] pt-7">
+      <header className="mb-4">
+        {c.moment && (
+          <p className="mb-1.5 font-serif text-base text-amber-200/90">{c.moment}</p>
+        )}
         <Link
           href={`/arc/06/ch${String(c.chapter).padStart(3, "0")}`}
-          className="font-serif text-lg text-stone-100 transition-colors hover:text-amber-200/90"
+          className="font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-500 transition-colors hover:text-amber-200/80"
         >
           Chapter {c.chapter} — {c.chapterTitle}
         </Link>
-        <span
-          className={`rounded-sm border px-1.5 py-px font-sans text-[0.5625rem] uppercase tracking-[0.14em] ${
-            c.kind === "standout"
-              ? "border-amber-400/50 bg-amber-400/10 text-amber-300"
-              : "border-[var(--rule-strong)] text-stone-500"
-          }`}
-        >
-          {KIND_LABEL[c.kind]}
-        </span>
       </header>
 
       <div className="space-y-3">
         <Panel label="Japanese source" text={c.japanese} tone="jp" />
         <div className="grid gap-3 md:grid-cols-2">
-          <Panel label="Witch Cult Translations" text={c.wct} tone="wct" />
+          <Panel label={sourceFor(c.chapter)} text={c.wct} tone="wct" />
           <Panel label="This translation" text={c.ours} tone="ours" />
         </div>
       </div>
 
-      <p className="mt-4 max-w-[68ch] font-sans text-[0.9375rem] leading-relaxed text-stone-400">
+      <p className="mt-4 max-w-[72ch] font-sans text-[0.875rem] leading-relaxed text-stone-400">
         {c.note}
       </p>
     </article>
@@ -87,8 +98,9 @@ function ComparisonCard({ c }: { c: Comparison }) {
 }
 
 export default function ComparePage() {
-  const random = comparisons.filter((c) => c.kind === "random");
-  const standout = comparisons.filter((c) => c.kind === "standout");
+  const counts = Object.fromEntries(
+    SECTIONS.map((s) => [s.kind, comparisons.filter((c) => c.kind === s.kind).length]),
+  ) as Record<ComparisonKind, number>;
 
   return (
     <main className="mx-auto max-w-4xl px-5 pb-20 sm:px-6">
@@ -100,37 +112,68 @@ export default function ComparePage() {
 
       <header className="border-b border-[var(--rule)] pb-10 pt-6 text-center">
         <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">Comparisons</h1>
-        <p className="mx-auto mt-4 max-w-[60ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
-          The same passage in three forms: the Japanese it comes from, the long-standing Witch Cult
-          Translations rendering, and this one. Excerpts are short and quoted exactly as each version
-          has them.
+        <p className="mx-auto mt-4 max-w-[62ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
+          {comparisons.length} passages in three forms: the Japanese they come from, the existing
+          fan translation, and this one. Excerpts are short and quoted exactly as each version has
+          them — neither side is tidied up.
+        </p>
+        <p className="mx-auto mt-3 max-w-[62ch] text-pretty font-sans text-xs leading-relaxed text-stone-600">
+          These cover Arc 6 only, because Arc 6 is the only arc translated so far. More will follow
+          as other arcs are finished.
         </p>
       </header>
 
-      {[
-        { key: "random" as const, items: random },
-        { key: "standout" as const, items: standout },
-      ].map(({ key, items }) =>
-        items.length === 0 ? null : (
-          <section key={key} className="mt-14">
-            <h2 className="eyebrow">{KIND_LABEL[key]}</h2>
+      {/* Point readers at the scenes they actually came for. */}
+      <nav aria-label="Sections" className="mt-10 grid gap-3 sm:grid-cols-3">
+        {SECTIONS.map((s) => (
+          <a
+            key={s.slug}
+            href={`#${s.slug}`}
+            className={`rounded-sm border px-4 py-3 transition-colors ${
+              s.kind === "significant"
+                ? "border-amber-400/40 bg-amber-400/[0.06] hover:border-amber-400/70"
+                : "border-[var(--rule)] hover:border-[var(--rule-strong)]"
+            }`}
+          >
+            <span
+              className={`block font-serif text-[0.9375rem] ${
+                s.kind === "significant" ? "text-amber-200/90" : "text-stone-200"
+              }`}
+            >
+              {s.label}
+            </span>
+            <span className="mt-0.5 block font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
+              {counts[s.kind]} passages
+            </span>
+          </a>
+        ))}
+      </nav>
+
+      {SECTIONS.map(({ kind, slug, label, blurb }) => {
+        const items = comparisons.filter((c) => c.kind === kind);
+        if (items.length === 0) return null;
+        return (
+          <section key={slug} id={slug} className="mt-16 scroll-mt-[calc(var(--header-h)+1rem)]">
+            <h2 className="eyebrow">{label}</h2>
             <hr className="rule-accent mb-1" />
-            <p className="max-w-[64ch] py-4 font-sans text-sm leading-relaxed text-stone-500">
-              {KIND_BLURB[key]}
+            <p className="max-w-[68ch] py-4 font-sans text-sm leading-relaxed text-stone-500">
+              {blurb}
             </p>
-            <div className="mt-4 space-y-10">
+            <div className="mt-4 space-y-9">
               {items.map((c) => (
                 <ComparisonCard key={c.id} c={c} />
               ))}
             </div>
           </section>
-        ),
-      )}
+        );
+      })}
 
       <p className="mt-16 border-t border-[var(--rule)] pt-6 font-sans text-xs leading-relaxed text-stone-600">
-        Witch Cult Translations is the long-running fan translation of the Re:Zero web novel. Its
-        work is quoted here only in short excerpts, for comparison. Differences are described as
-        concretely as possible; where this version&rsquo;s advantage is small, the note says so.
+        Witch Cult Translations is the long-running fan translation of the Re:Zero web novel; a few
+        Arc 6 chapters were handled by Translation Chicken and Eminent Translations, and each excerpt
+        is labelled with its translator. Their work is quoted here only in short excerpts, for
+        comparison. Differences are described as concretely as possible, and where this
+        version&rsquo;s advantage is small or absent, the note says so.
       </p>
     </main>
   );

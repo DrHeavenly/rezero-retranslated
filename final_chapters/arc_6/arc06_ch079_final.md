@@ -536,7 +536,7 @@ Emilia, who had had her eyes on where she was standing and the height of the clo
 
 A voice came, heavy, roaring directly into the soul, and Emilia became aware of the trembling in her own. Who could disparage such an Emilia as weak-hearted? No one could. Such a thing was impossible. Because every existence there is can do nothing but prostrate itself before this one. The name of that existence was—
 
-“—I am Volcanica. By the ancient covenant, I shall ask the purpose of the one who reaches the summit.”
+“—I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 A vast body clad in blue-shining scales, the Divine Dragon Volcanica, looked down at Emilia and flung those words at her with a presence that could blow a soul out like a flame.
 

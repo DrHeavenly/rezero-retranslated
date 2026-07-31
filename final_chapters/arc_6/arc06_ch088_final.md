@@ -332,7 +332,7 @@ Volcanica descended on beating wings toward Emilia at the Monolith. Though he st
 
 Yet it did not feel like the first time, when it had emerged from utter oblivion. It felt as though the questioning was truly about to begin.
 
-“I am Volcanica. By the ancient covenant, I shall ask the will of the one who reaches the summit.”
+“I am Volcanica. By the ancient covenant, I shall ask the resolve of the one who reaches the summit.”
 
 He had asked those words countless times. He would ask the will of the one who reached the summit. In other words, he wanted to know the heart of the person who got to the top.
 
