@@ -288,7 +288,7 @@ Ram’s voice, sharp-edged, hauled Subaru out of his thoughts and back to realit
 
 In place of Subaru as he picked his words, it was Beatrice who answered Ram. Sitting properly at his side, she had been Subaru’s ally without reserve ever since she had accepted the circumstances in the Green Room.
 
-“Beatrice-sama…”
+“Beatrice-sama…” said Ram.
 
 “And Emilia’s words are hardly a lie either, you know. The one made most anxious by losing his memories is Subaru, I suppose. That’s why he even cried, spilling over like a child, in fact.”
 
@@ -312,7 +312,7 @@ The guilt of leaning on her trust without knowing the answer. He admonished hims
 
 “Honestly, kicking a delicate subject like lost memories through on the logic that there’s no reason to lie about it here is rough handling, but I’ll ask you to swallow that part.”
 
-“Swallow it, he says…”
+“Swallow it, he says…” said Ram.
 
 “And on that basis, let’s talk about something constructive. Luckily, the me here now is forward-looking. Talk that moves us forward is more than welcome… and if there’s something you want to say, I’ll hear that out properly too.”
 
@@ -360,7 +360,7 @@ Meili had narrowed her eyes, the pitch of her voice dropping slightly. At her qu
 
 He could probably have wriggled out with some labored excuse, but he did not. He had decided he would not. —As far as it was possible, Subaru would deal honestly with them.
 
-“—Yesterday, included. That is… that is… so, then.”
+“—Yesterday too, is it. That is… that is… so, then.”
 
 “————”
 
@@ -374,7 +374,7 @@ But leaving their reactions aside—
 
 Up through the last run, Shaula’s nonsense had been easy to let slide. But by this point, the impression was strong that this was a remark he could not quite let flow past.
 
-“Feels weird, me digging into your tall tales, but—did this Master-sama of yours really have his memory skipping out on him that much?”
+“Feels weird, me digging into your tall tales, but—did this Master-sama of yours really have his memory skipping out on him that much?” Subaru asked.
 
 “—? Yeah, it skipped out pretty often! Morning would come, I’d say hi, and it’d be ‘Who were you again? Don’t remember ya. Don’t know ya’—I got treated like an old flame of his all the time!”
 
@@ -656,7 +656,7 @@ Hearing that answer, the pressure radiating from Ram winked out.
 
 Sensing it go, Subaru, still cross-legged on the floor, asked, “You’re sure?”
 
-“I’m the one who asked, but—really, that’s enough for you?”
+“I’m the one who asked, but—really, that’s enough for you?” Subaru said.
 
 “You’re a man, aren’t you. Take it graciously. I have heard Barusu’s resolve. And on top of that, I was told that if you give up I may boil you, roast you, shave you, gouge you, pluck you, or punch you, exactly as I like. If I refused to lend an ear even to that, it would cast doubt on Ram’s heart—the heart of a merciful mother.”
 

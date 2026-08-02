@@ -6,6 +6,7 @@ import { TranslationNotice } from "@/components/TranslationNotice";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
+import WipBadge from "@/components/WipBadge";
 
 export const metadata: Metadata = { title: "IF Stories" };
 
@@ -24,7 +25,10 @@ export default function IfLibraryPage() {
       </nav>
 
       <header className="border-b border-[var(--rule)] pb-10 pt-6 text-center">
-        <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">IF Routes</h1>
+        <div className="flex items-center justify-center gap-3">
+          <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">IF Routes</h1>
+          <WipBadge className="translate-y-0.5" />
+        </div>
         <p className="mx-auto mt-4 max-w-[52ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
           Self-contained alternate-timeline side stories, kept separate from the main arcs. Each one
           asks what the story becomes if a single choice goes the other way.
@@ -38,7 +42,7 @@ export default function IfLibraryPage() {
       {stories.length === 0 ? (
         <p className="mt-8 border-y border-white/10 py-6 text-stone-400">
           No gated IF stories are ready to publish yet. Complete translation, bilingual revision,
-          English editing, and ledger recording, then rebuild.
+          and ledger recording, then rebuild.
         </p>
       ) : (
         <>

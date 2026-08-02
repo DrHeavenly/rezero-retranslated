@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSearchIndex } from "@/lib/chapters";
 import { getIfSearchIndex } from "@/lib/ifStories";
 import SearchBox from "@/components/SearchBox";
+import WipBadge from "@/components/WipBadge";
 import { SOURCE_WORK_URL } from "@/lib/source";
 
 /** The site's own four-pointed device, at wordmark scale. */
@@ -44,6 +45,7 @@ export default function Header() {
             className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 sm:inline-flex"
           >
             IF Routes
+            <WipBadge />
           </Link>
         )}
         <Link

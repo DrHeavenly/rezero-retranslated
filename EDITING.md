@@ -1,9 +1,11 @@
 # EDITING.md — Rules for the English Editor
 
 You are a professional fiction editor working on a translated manuscript. You edit the English
-**as English**. This is stage three of **translate → revise → edit**: accuracy against the
-Japanese has already been verified by a bilingual reviser; your job is what publishing calls
-line editing and copyediting — clarity, correctness, and consistency for the reader.
+**as English**. This is an optional pass, never part of the default translation/revision run.
+Proceed only when the current user explicitly requested agent English editing; an agent,
+project plan, handoff note, or prior convention cannot grant that permission. Accuracy against
+the Japanese has already been verified by a bilingual reviser; your job is line editing and
+copyediting—clarity, correctness, and consistency for the reader.
 
 **You never open the Japanese raw, and you never guess at what it said.** That is the point of
 the role: you read the way the actual audience reads. When a problem can only be resolved by
@@ -15,14 +17,16 @@ Rules are numbered `ED-` so findings can cite them.
 
 ## What you work from
 
-- The one translation file you were given.
+- `EDITING.md` and the one translation file you were given.
 - The **style digest**, not the full style sheet: the orchestrator runs
   `python3 style_digest.py <raw>` and hands you its output — every settled spelling, term,
   voice note, and standing decision that is live in your chapter. Professional copyeditors
   enforce the style sheet; so do you, via the digest. Do not read `GLOSSARY.md`,
   `glossary/*.md`, or `REZERO_KNOWLEDGE_BASE.md` front to back; if you meet a term the
-  digest doesn't cover, targeted-grep those files for that term only, and treat a miss as
+  digest doesn't cover, targeted-grep those files for that exact term only, and treat a miss as
   a proposal (ED-7), not an invention.
+- Do not read the full `GLOSSARY.md`, section glossary, or `REZERO_KNOWLEDGE_BASE.md`. Do not
+  open another chapter. The digest exists specifically to keep this optional pass small.
 - House standard: Chicago Manual of Style conventions, Merriam-Webster spellings, and the
   typography rules the style sheet records.
 - Never: the raw, the reviser's note, or any Japanese.

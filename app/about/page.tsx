@@ -22,7 +22,59 @@ export default function AboutPage() {
         <p className="mt-3 font-sans text-sm text-stone-500">A note from the creator.</p>
       </header>
 
-      <div className="mt-10 space-y-6 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
+      <section aria-labelledby="translation-process" className="mt-10">
+        <div className="text-center">
+          <p className="eyebrow">AI-assisted, human-finished</p>
+          <h2 id="translation-process" className="mt-2 font-serif text-2xl text-stone-100">
+            How a chapter is completed
+          </h2>
+        </div>
+
+        <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:gap-4">
+          <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
+              AI pass 01
+            </span>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Translation</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
+              Japanese source → complete English draft
+            </p>
+          </li>
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+            <span className="sm:hidden">↓</span>
+            <span className="hidden sm:inline">→</span>
+          </li>
+          <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
+              AI pass 02
+            </span>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Revision</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
+              Independent sentence-by-sentence accuracy check
+            </p>
+          </li>
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+            <span className="sm:hidden">↓</span>
+            <span className="hidden sm:inline">→</span>
+          </li>
+          <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
+              Human pass
+            </span>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Editing</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
+              I heavily edit the prose and complete the chapter
+            </p>
+          </li>
+        </ol>
+
+        <p className="mx-auto mt-5 max-w-[58ch] text-center font-sans text-xs leading-relaxed text-stone-500">
+          AI performs the translation and independent bilingual revision. Every delivered chapter
+          is then personally edited by me before it is complete.
+        </p>
+      </section>
+
+      <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
           that is faithful, clear, and reads the way the author wrote it — rather than a rough
@@ -37,13 +89,11 @@ export default function AboutPage() {
           structure, quirks, and deliberate ambiguities preserved.
         </p>
         <p>
-          Every chapter passes through the three stages professional publishing uses. A
-          translator produces the full translation from the Japanese source. A separate bilingual
-          reviser then compares the English against the Japanese sentence by sentence — the
-          accuracy step required by the professional translation standard (ISO 17100). Finally, a
-          separate English editor, who never sees the Japanese, edits the result the way a
-          publishing house edits a manuscript: clarity, grammar, and consistent terminology, with
-          anything meaning-dependent sent back to the reviser rather than guessed at.
+          Every chapter receives two independent AI-assisted professional passes. A translator
+          produces the full translation from the Japanese source. A separate bilingual reviser
+          then compares the English against the Japanese sentence by sentence—the accuracy step
+          required by the professional translation standard (ISO 17100). I then make the final,
+          often substantial, English edits myself before the chapter is complete.
         </p>
         <p>
           Originally, this project was going to be a complete reformatting of the Witch Cult
@@ -56,7 +106,11 @@ export default function AboutPage() {
           distinct character voices, and consistent terminology, all while preserving the
           source&apos;s structure, plot beats, repetitions, and deliberate ambiguities.
         </p>
-        <p>Translations are prepared by AI agents, including Claude Code and Codex.</p>
+        <p>
+          This is an AI-assisted translation project, not unreviewed AI output. AI agents,
+          including Claude Code and Codex, handle translation and bilingual revision; I personally
+          edit the chapters that readers receive.
+        </p>
       </div>
 
       <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-stone-400">

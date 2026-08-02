@@ -4,6 +4,7 @@ import { comparisons } from "@/lib/comparisons";
 import { ifComparisons, IF_ROUTES_WITH_FAN_TRANSLATION } from "@/lib/ifComparisons";
 import { resolveFeatured } from "@/lib/featuredComparisons";
 import { ComparisonCard } from "@/components/ComparisonCard";
+import WipBadge from "@/components/WipBadge";
 
 export const metadata: Metadata = {
   title: "Comparisons",
@@ -15,6 +16,7 @@ const MORE = [
   {
     href: "/compare/arc-6",
     label: "Arc 6",
+    wip: false,
     count: comparisons.length,
     blurb:
       "The arc translated end to end, sampled three ways: the scenes readers return to, the passages where the difference has a name, and a set chosen by position rather than picked for effect.",
@@ -22,6 +24,7 @@ const MORE = [
   {
     href: "/compare/if-routes",
     label: "IF Routes",
+    wip: true,
     count: ifComparisons.length,
     blurb:
       "The alternate-timeline side stories, narrowed to the moments the fandom actually cites — the declaration, the ending, the wall of one repeated word. Four of the eight routes have an English fan translation, and those are the ones here.",
@@ -86,7 +89,10 @@ export default function ComparePage() {
               href={s.href}
               className="flex flex-col rounded-sm border border-[var(--rule)] px-5 py-5 transition-colors hover:border-amber-400/50"
             >
-              <span className="font-serif text-xl text-stone-100">{s.label}</span>
+              <span className="flex items-center gap-2 font-serif text-xl text-stone-100">
+                {s.label}
+                {s.wip && <WipBadge />}
+              </span>
               <span className="mt-1 font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
                 {s.count} passages
               </span>

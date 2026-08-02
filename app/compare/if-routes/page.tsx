@@ -7,6 +7,7 @@ import {
   IF_ROUTES_TOTAL,
 } from "@/lib/ifComparisons";
 import { ComparisonCard } from "@/components/ComparisonCard";
+import WipBadge from "@/components/WipBadge";
 
 export const metadata: Metadata = {
   title: "IF route comparisons",
@@ -30,7 +31,10 @@ export default function CompareIfRoutesPage() {
       </nav>
 
       <header className="border-b border-[var(--rule)] pb-10 pt-6 text-center">
-        <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">IF Routes</h1>
+        <div className="flex items-center justify-center gap-3">
+          <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">IF Routes</h1>
+          <WipBadge className="translate-y-0.5" />
+        </div>
         <p className="mx-auto mt-4 max-w-[62ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
           {ifComparisons.length} passages, chosen rather than sampled. The Arc 6 list works through
           the arc systematically; this one goes only to the scenes the fandom actually cites — the

@@ -5,6 +5,7 @@ import { TranslationNotice } from "@/components/TranslationNotice";
 import { ArcSigil, Crest } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
+import WipBadge from "@/components/WipBadge";
 import { arcAccent, ifAccent } from "@/lib/palette";
 
 export default function LibraryPage() {
@@ -46,7 +47,7 @@ export default function LibraryPage() {
         {arcs.length === 0 ? (
           <p className="border-y border-white/10 py-6 text-stone-400">
             No gated chapters are ready to publish yet. Complete translation, bilingual revision,
-            English editing, and ledger recording, then rebuild.
+            and ledger recording, then rebuild.
           </p>
         ) : (
           <ul>
@@ -95,7 +96,10 @@ export default function LibraryPage() {
       {ifStories.length > 0 && (
         <section className="mt-16">
           <div className="mb-1 flex items-baseline justify-between gap-4">
-            <h2 className="eyebrow">IF Routes</h2>
+            <h2 className="eyebrow flex items-center gap-2">
+              IF Routes
+              <WipBadge />
+            </h2>
             <Link
               href="/if"
               className="font-sans text-[0.6875rem] tracking-wide text-stone-600 transition-colors hover:text-stone-400"

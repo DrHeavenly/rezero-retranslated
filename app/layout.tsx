@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s · Re:Zero Re:Translated",
   },
   description:
-    "An independent, unofficial fan project: the Re:Zero web novel AI-translated from the original Japanese and restructured into natural English prose.",
+    "An independent, unofficial fan project: an AI-assisted, human-edited translation of the Re:Zero web novel from the original Japanese.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -58,7 +58,7 @@ In truth, there was no malice in it running quite that deep—but that Subaru ha
 
 Still, there was one thing he could say outright. And that was—
 
-“So, how exactly do you mean to dispose of me~? While you’re at it, want to push me off from here as payba~ck? With the bad animal-chans not around right no~w, even Onii-san alone could finish off little old me, easy as anythi~ng?”
+“So, how exactly do you mean to dispose of me~?” Meili asked. “While you’re at it, want to push me off from here as payba~ck? With the bad animal-chans not around right no~w, even Onii-san alone could finish off little old me, easy as anythi~ng?”
 
 “Don’t get the wrong idea, Meili. My memory loss isn’t some lie cooked up to trick you. It’s the truth, which makes it just plain serious.”
 
@@ -72,7 +72,7 @@ For an instant, the display sent Subaru’s heart slamming hard in his chest. Bu
 
 Looked at that way, she was a shorty of an assassin with a gift for landing critical hits square on Subaru’s feelings every single time. And so Subaru, too—not that he meant it as payback in kind—
 
-“I wouldn’t recommend a way of killing me that drags o~n. Partly because I’d rather not suffer, bu~t… Onii-san seems like he’d be bad at keeping secrets…”
+“I wouldn’t recommend a way of killing me that drags o~n,” Meili said. “Partly because I’d rather not suffer, bu~t… Onii-san seems like he’d be bad at keeping secrets…”
 
 “—I don’t intend to kill you, and I don’t intend to hurt you. After this, and from tomorrow on, I intend to keep dealing with you exactly the way we have all along.”
 
@@ -344,7 +344,7 @@ Meili was a child who had no need whatsoever to die. And—
 
 Petted by Subaru, her body refusing to move, Meili was gathered from behind into Emilia’s embrace. Wrapped gently in her arms, Meili bit down faintly on her lip, and Emilia laid a cheek against hers.
 
-“This sand tower is much too small a place for you to be deciding anything so big.”
+“This sand tower is much too small a place for you to be deciding anything so big,” Emilia said.
 
 “————”
 

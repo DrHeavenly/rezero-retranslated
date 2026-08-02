@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Which translated finals still need the revise/edit gate — and record completed gates.
+"""Which translated finals still need the revision gate — and record completed gates.
 
-The gate is bookkept by content hash, not by a flag: a final changed after revision/editing
+The gate is bookkept by content hash, not by a flag: a final changed after revision
 goes back to `stale` automatically, so a translation can never smuggle itself past the gate.
 Only existing finals appear here; what still needs translating is
 `batch_status.py`.
@@ -10,9 +10,12 @@ Run:  python3 review_status.py              # every arc + the IF routes, totals 
       python3 review_status.py 6            # arc 6, listing the finals still to gate
       python3 review_status.py --paths 6    # just the paths, one per line, for dispatch
       python3 review_status.py --record final_chapters/arc_6/arc06_ch012_final.md ...
+      python3 review_status.py --record --edited <finals>  # validate authorized editor queries
       python3 review_status.py --stale-only 6
 
-`--record` requires the revision note, the editor query file, and resolved queries.
+`--record` requires a complete revision note. Agent editing is optional and must have been
+explicitly requested by the user; `--edited` additionally requires the editor query file and
+resolved queries. Existing query files never opt a regular revision gate into editing.
 Exit 0 for status queries; invalid or incomplete `--record` requests exit 1.
 """
 
@@ -112,7 +115,7 @@ def selected(args: list) -> list:
             if group_of(r) in arcs or (want_if and group_of(r) == "if")]
 
 
-def record(paths: list) -> int:
+def record(paths: list, edited: bool = False) -> int:
     if not paths:
         print("error: --record requires at least one final path")
         return 1
@@ -137,8 +140,7 @@ def record(paths: list) -> int:
             return 1
         note_text = open(note, encoding="utf-8").read()
         required = ("## Corrections applied", "## Declined / observed", "## Raw defects",
-                    "## Glossary proposals", "## Re-translation brief",
-                    "## Handoff notes for the editor")
+                    "## Glossary proposals", "## Re-translation brief")
         missing = [heading for heading in required if heading not in note_text]
         if missing:
             print(f"error: incomplete revision note for {rel}: missing {', '.join(missing)}")
@@ -148,26 +150,28 @@ def record(paths: list) -> int:
         if not brief or "not needed" not in brief.group(1).lower():
             print(f"error: {rel} has an active re-translation brief; do not record it")
             return 1
-        query = query_for(rel)
-        if not os.path.exists(query):
-            print(f"error: no editor query file for {rel}: {os.path.relpath(query, ROOT)}")
-            return 1
-        query_lines = [line.strip() for line in open(query, encoding="utf-8")
-                       if line.strip()]
-        if not query_lines:
-            print(f"error: empty editor query file for {rel}: {os.path.relpath(query, ROOT)}")
-            return 1
-        clean = query_lines == ["- none"]
-        if not clean:
-            malformed = [line for line in query_lines
-                         if not re.match(r"^-?\s*L\d+\s+—\s+\S", line)]
-            if malformed:
-                print(f"error: malformed editor query file for {rel}: "
-                      f"{os.path.relpath(query, ROOT)}")
+        if edited:
+            query = query_for(rel)
+            if not os.path.exists(query):
+                print(f"error: no editor query file for {rel}: {os.path.relpath(query, ROOT)}")
                 return 1
-            if "## Queries" not in note_text:
-                print(f"error: unresolved editor queries for {rel}: revision note has no ## Queries")
+            query_lines = [line.strip() for line in open(query, encoding="utf-8")
+                           if line.strip()]
+            if not query_lines:
+                print(f"error: empty editor query file for {rel}: {os.path.relpath(query, ROOT)}")
                 return 1
+            clean = query_lines == ["- none"]
+            if not clean:
+                malformed = [line for line in query_lines
+                             if not re.match(r"^-?\s*L\d+\s+—\s+\S", line)]
+                if malformed:
+                    print(f"error: malformed editor query file for {rel}: "
+                          f"{os.path.relpath(query, ROOT)}")
+                    return 1
+                if "## Queries" not in note_text:
+                    print(f"error: unresolved editor queries for {rel}: "
+                          "revision note has no ## Queries")
+                    return 1
         new.append(f"{rel}\t{digest(full)}\t{today}\t{os.path.relpath(note, ROOT)}")
     fresh = not os.path.exists(LEDGER)
     with open(LEDGER, "a", encoding="utf-8") as fh:
@@ -181,7 +185,11 @@ def record(paths: list) -> int:
 def main() -> int:
     argv = sys.argv[1:]
     if "--record" in argv:
-        return record([a for a in argv if a != "--record"])
+        edited = "--edited" in argv
+        return record([a for a in argv if a not in ("--record", "--edited")], edited=edited)
+    if "--edited" in argv:
+        print("error: --edited is valid only with --record")
+        return 1
 
     paths_only = "--paths" in argv
     stale_only = "--stale-only" in argv

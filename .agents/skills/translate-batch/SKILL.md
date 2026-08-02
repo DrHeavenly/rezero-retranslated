@@ -3,7 +3,7 @@ name: translate-batch
 description: Translate many Re:Zero chapters in one prompt without exhausting the session. Use whenever the ask is for more than ~2 chapters, a chapter range, or a whole arc ("translate arc 7", "do ch 20-40", "do the IF routes").
 ---
 
-# Batch translating (stage one of translate → revise → edit)
+# Batch translating (stage one of translate → revise)
 
 **The rule that makes this work: the orchestrator never reads a raw and never reads a final.**
 Reading one chapter pair costs ~15k tokens of session context; an arc costs more than the
@@ -39,11 +39,12 @@ session has. Subagents read and write; the session plans, dispatches, and checks
    Append the source-grounded ruling, then have a small subagent enforce it across the affected
    finals, verifying every occurrence against the raw, before the next wave dispatches.
 5. **Gate the wave before translating the next.** Hand this wave's chapters to the
-   **`revise-edit-batch`** skill (revise → edit → queries → record) now — never translate a
+   **`revise-batch`** skill (revise → record) now — never translate a
    whole batch before revising any of it; a systematic defect must be caught after one wave.
    The next wave's translation may start while this wave is in revision, but only after this
-   wave's glossary lines are appended. A translation is not finished until revision and
-   editing are complete — never report a batch as done while it is ungated.
+   wave's glossary lines are appended. A translation is not finished until revision is
+   complete—never report a batch as done while it is ungated. Do not dispatch an English
+   editor unless the current user explicitly requested agent editing.
 
 ## The translator prompt
 
@@ -104,7 +105,7 @@ Fill in the two paths and both reading-notes placeholders, change nothing else.
 
 ## Re-translating a rejected chapter
 
-A chapter arriving from `revise-edit-batch` with a `## Re-translation brief` is dispatched
+A chapter arriving from `revise-batch` with a `## Re-translation brief` is dispatched
 with the prompt above **plus**:
 
 > A previous translation of this chapter was rejected at revision. Read

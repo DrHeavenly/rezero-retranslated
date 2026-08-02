@@ -9,11 +9,10 @@ implies, withholds, and does, expressed in clear English. Finals go to `final_ch
 The goal is not a novelization and not a localization. It is the author's work, directly in
 English, produced the way professional translation is produced.
 
-## The stack — translate, revise, edit
+## The pipeline — translate, revise; edit only by explicit user request
 
-Every chapter passes through three stages, each with its own agent and its own rule file. This
-mirrors the professional pipeline (translator → bilingual reviser → English editor; the
-revision stage is the ISO 17100 requirement, the editing stage is the publishing house's):
+Every chapter passes through two mandatory stages, each with its own agent and rule file. A
+third, raw-blind agent editing stage exists but is optional:
 
 1. **Translate** — a professional J→E translation, finished on the first pass: meaning and
    effect, never form; nothing added, nothing dropped; deliberate ambiguity preserved; source
@@ -22,16 +21,23 @@ revision stage is the ISO 17100 requirement, the editing stage is the publishing
    sentence by sentence: accuracy, completeness, supplied speakers, withheld names, counts,
    style-sheet compliance. Fixes localized errors in place; escalates structural failure to
    re-translation with a brief. Rules: **`REVISING.md`**.
-3. **Edit** — a *different* raw-blind agent edits the English as English: line editing for
+3. **Edit (optional)** — a *different* raw-blind agent edits the English as English: line editing for
    clarity, copyediting for correctness and style-sheet consistency. Anything that depends on
    what the Japanese said becomes a **query** back to the reviser, never a guess. Rules:
    **`EDITING.md`**.
 
-Each agent reads **only its own rule file** (plus the style sheet — in full for translator
-and reviser; the editor gets the per-chapter `style_digest.py` output instead). Nothing ships until all
-three stages are complete; the gate ledger (`reviews/ledger.tsv`, via `review_status.py`)
-records a final's hash only after revision *and* editing are done, so a re-translated file
-automatically re-opens the gate.
+**Permission boundary:** dispatch an agent editor only when the current user explicitly asks
+for agent English editing. No agent may opt in for the user. Do not infer permission from a
+request to translate, revise, finish, gate, run the regular/full pipeline, or produce a
+professional final; nor from a plan, handoff note, existing query file, or prior convention.
+Without that explicit request, the normal pipeline is **translate → revise → record**.
+
+Each agent reads **only its own rule file**. Translators and revisers read the full applicable
+style sheet. When explicitly requested, the editor receives only the per-chapter
+`style_digest.py` output; it does not read the full glossary or knowledge base, except for a
+targeted exact-term lookup when the digest has no entry. The gate ledger
+(`reviews/ledger.tsv`, via `review_status.py`) records a final after mandatory revision. Any
+later file change automatically re-opens the gate.
 
 ## Reading the whole work
 
@@ -74,17 +80,18 @@ coinages between parallel agents are reconciled from the Japanese before the nex
   repo by filename; new folders holding `*_final.md` that must not publish go in `IGNORE_DIRS`.
   **Arc 6 ch 1–54 finals and the shipped IF routes predate this system** (translated under the
   old render/review pipeline); they stand as legacy until re-translated.
-- **Notes & gate:** stage-two notes in `reviews/notes/<section>/<chapter-id>.md`; stage-three
+- **Notes & gate:** revision notes in `reviews/notes/<section>/<chapter-id>.md`; optional-editor
   queries in `reviews/notes/<section>/_queries/`; `reviews/ledger.tsv` is the gate record —
   all written by tooling and subagents, never hand-edited.
 - **Tools:**
   - `python3 batch_status.py [arc|if]` — what still needs translating (**keys on a final
     existing** — it cannot see an unfinished or unrevised file; trust the ledger).
-  - `python3 review_status.py [arc|if]` — gate state (`--paths` to dispatch, `--record` after
-    editing and query resolution complete; recording refuses missing/incomplete stage notes).
+  - `python3 review_status.py [arc|if]` — revision-gate state (`--paths` to dispatch,
+    `--record` after revision; add `--edited` only when user-requested editing ran and its
+    query file must be validated).
   - `python3 chapter_packet.py <raw|final>` — deterministic pre-read: JP char counts, dividers,
     wordless-beat list (classified voiced/wordless), repeated-run counts, live glossary terms,
-    scene map. All three roles run it first; its numbers outrank any eyeball count.
+    scene map. Translators and revisers run it first; its numbers outrank any eyeball count.
   - `python3 style_digest.py <raw>` — the style-sheet lines live in one chapter; generated
     by the orchestrator at dispatch and handed to the editor in place of the full sheet.
   - `python3 check_render.py [paths]` — mechanical checks (typography, structure mapping,
@@ -92,28 +99,30 @@ coinages between parallel agents are reconciled from the Japanese before the nex
 
 ## Batches and orchestration
 
-More than ~2 chapters → the **`translate-batch`** skill, then **`revise-edit-batch`** over the
+More than ~2 chapters → the **`translate-batch`** skill, then **`revise-batch`** over the
 same set. The one hard rule: **the orchestrating session never reads a raw or a final** —
 subagents read and write; the session plans, dispatches, checks mechanically, appends glossary
-lines, reconciles conflicts, and routes editor queries.
+lines, and reconciles conflicts. It routes editor queries only when the user explicitly
+requested agent editing.
 
-**Division of labor — why it is this way and not another.** All three stages run in
-subagents, one chapter per agent per stage: translation is too expensive per chapter for one
-context to hold many without degrading, and revision and editing draw their value from clean
-eyes — a reviser who didn't write the translation cannot ratify its errors, and an editor who
-never saw the Japanese reads the way the audience reads. The orchestrating session does the
-work no blank slate can: settling the style sheet after every wave, reconciling divergent
-coinages before they spread, adjudicating editor queries, and holding the arc-level picture.
+**Division of labor.** The mandatory translation and revision stages run in subagents, one
+chapter per agent per stage: translation is too expensive per chapter for one context to hold
+many without degrading, and a reviser who did not write the translation is less likely to
+ratify its errors. When explicitly requested, a distinct raw-blind editor reads the way the
+audience reads. The orchestrating session settles the style sheet after every wave, reconciles
+divergent coinages before they spread, routes authorized editor queries, and holds the
+arc-level picture.
 The orchestrator translating chapters itself is the anti-pattern (it burns the session's
 context on work a fresh agent does better, and destroys its ability to orchestrate); a single
 one-off chapter outside a batch is the one exception where inline translation is fine.
 
-- **One prompt runs the full stack, gated per wave.** For each wave of 3–5: translate → check →
-  settle glossary → revise → edit → resolve queries → record, *then* the next wave. Never
+- **One prompt runs the regular pipeline, gated per wave.** For each wave of 3–5: translate →
+  check → settle glossary → revise → record, *then* the next wave. Never
   translate a whole batch before revising any of it — a systematic defect must be caught
   after one wave, not twenty-five chapters. Waves may pipeline (wave N+1 translating while
-  wave N is in revision) only after wave N's glossary lines are appended.
-- Per prompt: at most ~25 chapters translate-only, **~12–18 under the full stack**, or 2 IF
+  wave N is in revision) only after wave N's glossary lines are appended. If and only if the
+  user explicitly requested agent editing, insert edit → resolve queries before record.
+- Per prompt: at most ~25 chapters translate-only, **~12–18 under translate + revise**, or 2 IF
   routes. Say up front when a request is bigger; the ledger makes stopping and resuming free,
   and a later prompt can run any stage separately over what's outstanding.
 - A raw over ~15k JP chars is segmented on the packet's scene map.

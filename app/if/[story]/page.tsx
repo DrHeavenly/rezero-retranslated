@@ -9,6 +9,7 @@ import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
+import WipBadge from "@/components/WipBadge";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -44,8 +45,9 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         <Link href="/" className="transition-colors hover:text-stone-300">
           Library
         </Link>
-        <Link href="/if" className="transition-colors hover:text-stone-300">
+        <Link href="/if" className="inline-flex items-center gap-2 transition-colors hover:text-stone-300">
           IF Routes
+          <WipBadge />
         </Link>
       </nav>
 
@@ -74,8 +76,9 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
       <ChapterProse markdown={story.body} />
 
       <div className="mt-20 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
-        <Link href="/if" className="text-stone-500 transition-colors hover:text-stone-200">
+        <Link href="/if" className="inline-flex items-center gap-2 text-stone-500 transition-colors hover:text-stone-200">
           ← All IF Routes
+          <WipBadge />
         </Link>
       </div>
     </main>
