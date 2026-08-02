@@ -45,14 +45,13 @@ export default function LibraryPage() {
 
         {arcs.length === 0 ? (
           <p className="border-y border-white/10 py-6 text-stone-400">
-            No chapters found yet. Drop <code className="text-stone-300">*_final.md</code> files
-            anywhere in this repo (flat or under an <code className="text-stone-300">arcNN/</code>{" "}
-            folder) and rebuild.
+            No gated chapters are ready to publish yet. Complete translation, bilingual revision,
+            English editing, and ledger recording, then rebuild.
           </p>
         ) : (
           <ul>
             {arcs.map((arc) => {
-              // Only part of an arc is rendered at any given time, so show which
+              // Only part of an arc is published at any given time, so show which
               // chapters are actually here rather than a bare count.
               const numbers = arc.entries.map((e) => e.number);
               const first = Math.min(...numbers);

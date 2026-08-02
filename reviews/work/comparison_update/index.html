@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Re:Zero Arc 6 ch. 55–57 — model and WCT comparison</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f5f1; --panel: #fffdfa; --ink: #211f1c; --muted: #746f68;
+      --line: #ddd7cf; --active: #1e6655; --missing: #9a4f3c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #151513; --panel: #1d1d1a; --ink: #ebe7df; --muted: #aaa39a;
+        --line: #3b3934; --active: #73c7b1; --missing: #e29a86;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 Georgia, serif; }
+    header { position: sticky; top: 0; z-index: 5; padding: 16px 20px 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 10px; font: 650 19px/1.3 system-ui, sans-serif; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font: 13px/1.4 system-ui, sans-serif; }
+    .group { display: flex; gap: 5px; align-items: center; }
+    button { border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); padding: 5px 11px; cursor: pointer; }
+    button.active { border-color: var(--active); color: var(--active); font-weight: 700; }
+    label { white-space: nowrap; cursor: pointer; }
+    main { padding: 20px 20px 70px; }
+    .status { margin: 0 0 14px; color: var(--muted); font: 13px/1.5 system-ui, sans-serif; }
+    .grid { display: grid; grid-template-columns: repeat(5, minmax(340px, 1fr)); gap: 16px; overflow-x: auto; align-items: start; }
+    article { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+    article[hidden] { display: none; }
+    .model-head { position: sticky; top: 103px; z-index: 2; padding: 10px 14px; background: var(--panel); border-bottom: 1px solid var(--line); font: 600 14px/1.35 system-ui, sans-serif; }
+    .model-head small { display: block; color: var(--muted); font-weight: 400; }
+    .render { padding: 16px 18px 28px; }
+    .render h1 { font: 700 22px/1.35 Georgia, serif; }
+    .render h2 { margin-top: 1.6em; font-size: 18px; }
+    .render p { margin: 0 0 .95em; }
+    .render blockquote { margin: 1em 0; padding-left: 1em; border-left: 3px solid var(--line); color: var(--muted); }
+    .render hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+    .missing { color: var(--missing); font: 14px/1.55 system-ui, sans-serif; }
+    code { font-family: ui-monospace, monospace; font-size: .9em; }
+    body.compact .render { font-size: 14px; line-height: 1.5; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; overflow: visible; }
+      .model-head { top: 143px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Re:Zero Arc 6, Chapters 55–57 — independent translate/revise/edit comparison</h1>
+    <div class="controls">
+      <div class="group" id="chapters" aria-label="Chapter"></div>
+      <div class="group" id="stages" aria-label="Stage"></div>
+      <label><input id="compact" type="checkbox"> compact text</label>
+      <span id="modelToggles" class="group"></span>
+    </div>
+  </header>
+  <main>
+    <p class="status" id="status"></p>
+    <section class="grid" id="grid"></section>
+  </main>
+  <script src="comparison-data.js"></script>
+  <script>
+    const data = window.REZERO_COMPARISON;
+    const colors = {sol:'#3d78c5', luna:'#8a62c7', opus:'#d07831', fable:'#be4f76', wct:'#6f746f'};
+    let chapter = 55;
+    let stage = 'edit';
+
+    function escapeHtml(value) {
+      return value.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    }
+
+    function markdown(value) {
+      const safe = escapeHtml(value).replace(/\r\n/g, '\n');
+      return safe.split(/\n{2,}/).map(block => {
+        const text = block.trim();
+        if (!text) return '';
+        if (/^\*{3}$/.test(text)) return '<hr>';
+        if (/^# /.test(text)) return `<h1>${text.slice(2)}</h1>`;
+        if (/^## /.test(text)) return `<h2>${text.slice(3)}</h2>`;
+        if (/^&gt; /.test(text)) return `<blockquote>${text.replace(/^&gt; ?/gm, '').replace(/\n/g, '<br>')}</blockquote>`;
+        return `<p>${text.replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>')}</p>`;
+      }).join('');
+    }
+
+    function makeButtons(target, values, current, onClick, labeler = String) {
+      const root = document.getElementById(target);
+      root.innerHTML = '';
+      values.forEach(value => {
+        const button = document.createElement('button');
+        button.textContent = labeler(value);
+        button.className = value === current ? 'active' : '';
+        button.onclick = () => onClick(value);
+        root.appendChild(button);
+      });
+    }
+
+    function render() {
+      makeButtons('chapters', data.chapters, chapter, value => { chapter = value; render(); }, value => `Ch. ${value}`);
+      makeButtons('stages', data.stages, stage, value => { stage = value; render(); }, value => value[0].toUpperCase() + value.slice(1));
+
+      const grid = document.getElementById('grid');
+      grid.innerHTML = '';
+      let present = 0;
+      data.models.forEach(model => {
+        const entry = data.renders?.[model.id]?.[String(chapter)]?.[stage];
+        if (entry?.present) present += 1;
+        const article = document.createElement('article');
+        article.dataset.model = model.id;
+        article.style.setProperty('--accent', colors[model.id]);
+        article.innerHTML = `
+          <div class="model-head">${model.name}<small>${model.id === 'wct' ? 'legacy reference translation' : `${model.effort || 'default effort'} · ${stage}`}</small></div>
+          <div class="render">${entry?.present
+            ? markdown(entry.text)
+            : `<p class="missing">Waiting for <code>${entry?.path || `${model.directory}/arc06_ch${String(chapter).padStart(3,'0')}_${stage}.md`}</code></p>`}
+          </div>`;
+        grid.appendChild(article);
+      });
+      document.getElementById('status').textContent = `${present}/${data.models.length} comparison entries present for chapter ${chapter} · ${stage} view.`;
+      applyVisibility();
+    }
+
+    function applyVisibility() {
+      document.querySelectorAll('[data-model]').forEach(card => {
+        const toggle = document.querySelector(`input[data-toggle="${card.dataset.model}"]`);
+        card.hidden = toggle ? !toggle.checked : false;
+      });
+    }
+
+    data.models.forEach(model => {
+      const label = document.createElement('label');
+      label.innerHTML = `<input type="checkbox" checked data-toggle="${model.id}"> ${model.name}`;
+      label.querySelector('input').addEventListener('change', applyVisibility);
+      document.getElementById('modelToggles').appendChild(label);
+    });
+    document.getElementById('compact').addEventListener('change', event => document.body.classList.toggle('compact', event.target.checked));
+    render();
+  </script>
+</body>
+</html>

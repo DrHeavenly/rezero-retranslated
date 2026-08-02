@@ -24,15 +24,26 @@ export default function AboutPage() {
 
       <div className="mt-10 space-y-6 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
-          The purpose of this site is to create an English translation of the Re:Zero web novel that
-          reads more like the light novel, or an actual novel, rather than a rough draft or a
-          screenplay.
+          The purpose of this site is to create an English translation of the Re:Zero web novel
+          that is faithful, clear, and reads the way the author wrote it — rather than a rough
+          draft or a screenplay.
         </p>
         <p>
-          AI is trained with a list of objective rules to convert the original Japanese into
-          novel-standard English structure. Absolutely none of the plot, character&rsquo;s
-          intentions, author&rsquo;s original meaning, etc, are changed. Sentences are simply meant
-          to read better for English readers.
+          The translation follows a professional translation system: AI works under the same
+          objective rules and methods that professional Japanese-to-English literary translators
+          commit themselves to. Absolutely none of the plot, character&rsquo;s intentions,
+          author&rsquo;s original meaning, etc, are changed. The Japanese is carried into clear
+          English — meaning and effect, never word-by-word form — with the author&apos;s
+          structure, quirks, and deliberate ambiguities preserved.
+        </p>
+        <p>
+          Every chapter passes through the three stages professional publishing uses. A
+          translator produces the full translation from the Japanese source. A separate bilingual
+          reviser then compares the English against the Japanese sentence by sentence — the
+          accuracy step required by the professional translation standard (ISO 17100). Finally, a
+          separate English editor, who never sees the Japanese, edits the result the way a
+          publishing house edits a manuscript: clarity, grammar, and consistent terminology, with
+          anything meaning-dependent sent back to the reviser rather than guessed at.
         </p>
         <p>
           Originally, this project was going to be a complete reformatting of the Witch Cult
@@ -40,13 +51,10 @@ export default function AboutPage() {
           word-by-word translation to English without an extensive editing process (of course, I do
           not know how much work they put in, this is just based on my observations of what they
           have). However, after experimenting with rules and restraints, I found that AI can do a
-          lot better than just reformatting when given the actual Japanese source. Similar to how
-          full-length novels are translated with editing that specifically considers literary
-          English and English sentence structure, AI follows the same rules when translating the
-          Japanese web novel. The main differences you&apos;ll notice in this rendition are more
-          natural literary English, clearer dialogue attribution, distinct character voices,
-          novel-style paragraphing, and consistent terminology, all while preserving the
-          source&apos;s plot beats, repetitions, and deliberate ambiguities.
+          lot better than just reformatting when given the actual Japanese source. The main
+          differences you&apos;ll notice in this rendition are natural English, clear dialogue,
+          distinct character voices, and consistent terminology, all while preserving the
+          source&apos;s structure, plot beats, repetitions, and deliberate ambiguities.
         </p>
         <p>Translations are prepared by AI agents, including Claude Code and Codex.</p>
       </div>
@@ -69,7 +77,7 @@ export default function AboutPage() {
             <span aria-hidden="true">↗</span>
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
-          . Every chapter and IF route on this site links back to the exact episode it was rendered
+          . Every chapter and IF route on this site links back to the exact episode it was translated
           from, where that episode is known. Please support the official releases.
         </p>
       </div>

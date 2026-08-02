@@ -17,14 +17,14 @@ Canonical English spellings for names, titles, places, and terms. **The KB spell
 - **Ryuzu** — the Ryuzu clones/original (Ryuzu Bilma, Ryuzu Meyer) tied to the Sanctuary.
 
 ## Other Royal Selection Camps
-- **Felt** — blonde thief from the Capital slums; fifth candidate, of secret royal blood.
+- **Felt** — blonde thief from the Capital slums; fifth candidate. **Suspected** of royal blood — the raw keeps this an unproven 疑惑 through Arc 10 (arc10 ch003 l.305–339 calls it あくまで疑い; ch005 stakes the arc's contest on it staying open). Never state it as fact in a render.
 - **Reinhard van Astrea** — Felt's knight; **the Sword Saint**, the Kingdom's strongest. *(var.: Reinhardt.)*
 - **Rom** — "Old Man Rom," giant proprietor of the slum Loot House; Felt's guardian.
 - **Crusch Karsten** — Duchess of House Karsten; wields wind blades. Later devoured by Gluttony.
 - **Felix Argyle** — "Ferris/Ferri," Crusch's knight; the Kingdom's finest healer. *(var.: Ferris Argyle.)*
 - **Wilhelm van Astrea** — **the Sword Devil**, Crusch's aged retainer; Reinhard's grandfather.
 - **Anastasia Hoshin** — Kararagi merchant magnate; Kansai-flavored dialect. Later hosts the artificial spirit **Echidna**.
-- **Julius Juukulius** — Anastasia's knight; **the Finest of Knights** (『最優』), also **the Blue Lightning**; Spirit Knight of six spirits. *(var.: Julius Euclius; "the Impeccable" — do not use.)*
+- **Julius Juukulius** — Anastasia's knight; **the Finest of Knights** (『最優』); Spirit Knight of six spirits. *(var.: Julius Euclius; "the Impeccable" — do not use. Never "the Blue Lightning" — 『青き雷光』 is Cecilus Segmunt's epithet, all 64 corpus uses.)*
 - **Priscilla Barielle** — haughty candidate. **Aldebaran** ("Al") — her one-armed helmeted knight, also from another world.
 - **Ricardo Welkin**, **Mimi / Hetaro / Tivey Pearlbaton** — Anastasia's beastman mercenaries (the Iron Fang).
 
@@ -44,7 +44,7 @@ Nine witches, active 400 years ago, six killed by Satella; asteroid-derived name
 - **Echidna** — **Greed**; scheming intellectual; later persists as an artificial spirit.
 - **Minerva** — **Wrath**; healing brawler. **Sekhmet** — **Sloth**; languid, immensely powerful.
 - **Daphne** — **Gluttony**; creator of the Three Great Mabeasts. **Typhon** — **Pride**; child-like judge.
-- **Carmilla** — **Lust**; timid. **Pandora** — **Vainglory**; serene manipulator. **Hector** — **Melancholy/Gloom**.
+- **Carmilla** — **Lust**; timid. **Pandora** — **Vainglory**; serene manipulator. **Hector** — the **Melancholy Devil** (『憂鬱の魔人』, 7 corpus uses incl. 魔人ヘクトール). Never "Witch of Melancholy": 『憂鬱の魔女』 (125 uses) is a **different, later character** — `glossary/if_routes.md` l.37 already distinguishes them; keep both files as written.
 
 ## Other Figures
 - **Elsa Granhiert** — **the Bowel Hunter** (腸狩り), black-clad assassin with kukris. *(var.: Guthunter.)*

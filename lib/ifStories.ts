@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { SearchItem } from "@/lib/chapters";
+import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
 /**
@@ -155,8 +156,8 @@ let cached: IfStory[] | null = null;
 export function getIfStories(): IfStory[] {
   if (cached) return cached;
   const files: string[] = [];
-  walk(REPO_ROOT, files);
-  cached = files.map(parseFile).sort((a, b) => a.story.localeCompare(b.story));
+  walk(path.join(REPO_ROOT, "final_if_routes"), files);
+  cached = files.filter(isGatedFinal).map(parseFile).sort((a, b) => a.story.localeCompare(b.story));
   return cached;
 }
 

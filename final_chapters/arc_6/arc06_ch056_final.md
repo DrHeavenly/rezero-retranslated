@@ -1,247 +1,373 @@
 # Chapter 56 — A Talk About What Comes Next
 
-No sound came out of her.
+“————”
 
-Caught just short of pitching down the spiral staircase, the girl—Meili—had her eyes wide with surprise. With those big round eyes right in front of him, Subaru could not help the complicated turn his feelings took now that a situation he had half been certain of had come true. He had made Return by Death work, and the tragedy had been headed off before it happened, and that was worth being glad of. It also proved that this small girl had twice already, on other timelines, put her hands to his back and pushed.
+Caught and held on the very edge of plunging down the spiral staircase, the girl—Meili—had her eyes wide open in astonishment.
 
-The culprit who shoved Natsuki Subaru from a height and killed him in the fall was Meili Portroute. The same girl who, last loop, had been taken out of the picture early on by *Natsuki Subaru*’s own hand.
+With those big, round eyes so close to his own, Subaru could not help a tangle of feelings at seeing the situation he had been half certain of actually come to pass.
 
-“…‘Answer for killing me,’ he says. You do come out with the strangest things, onii-san~.”
+That he had put Return by Death to work and, in the end, headed off a tragedy before it happened—that was worth being glad about. But it also stood proven that this small girl had, twice in the past, on another axis of time, pushed Subaru from behind.
 
-For an instant something like panic flickered in those wide eyes, but Meili’s lips loosened again at once. She traced a finger along the arm Subaru still had around her waist, gave him a bewitching smile, then took a step back, putting distance between herself and the staircase to face him.
+The culprit who had shoved Subaru’s back and killed him with a fall from a height—it had been Meili Portroute, the girl who, last time around, had been removed early on by the hand of *Natsuki Subaru*.
 
-“Maybe when you lost your memories, all so~rts of other things fell out along with them. Otherwise you wouldn’t be making a misunderstanding like this~.”
+“…‘The responsibility for killing me’? You’re saying weird things agai~n, Onii-san.”
 
-“Misunderstanding?”
+For an instant a flicker of dismay crossed those wide-open eyes, but Meili’s lips softened at once; she traced a finger along Subaru’s arm where it was wrapped around her middle, and smiled bewitchingly.
 
-“Mm-hm, of course~. Me, trying to kill onii-san? That’s a terrible misunderstanding~.”
+Then she took one step back, put distance between herself and the spiral staircase, and faced Subaru.
 
-Hands clasped behind her back, Meili declared it with a smile without a trace of guilt in it. Even Subaru was caught off balance by the sheer nerve of playing dumb like that. He had not expected her to keep talking her way out of it after being caught in the act. But that resistance was exactly like *Me*—no. Exactly like Meili.
+“Maybe when your memories fell out, all sorts of other things came loose along with the~m. Otherwise you’d never fall into a misunderstanding like thi~s.”
 
-She acted shrewdly, if you wanted to be kind about it; at random, if you did not. Choosing whatever looked to her like the best answer in the moment she was standing in: that was the signpost of the way she lived. Put plainly, it was the way of a *beast*, exactly that.
+“A misunderstanding?”
 
-“Being suspected is just hu~rtful. I mean, if I really wanted to kill onii-san and the others, wouldn’t it have been much easier out in the dunes than inside a tower~? Oh, but onii-san doesn’t remember, so maybe you wouldn’t know~.”
+“That’s right, isn’t i~t? —Me, trying to kill Onii-san? What an awful misunderstandi~ng.”
 
-“Yeah. It doesn’t add up. If you’d been out to kill us all along, you had any number of chances. And you never took one.”
+Hands linked behind her back, Meili declared it with a smile free of any hint of guilt. Even Subaru was caught off guard by that brazen, barefaced act of playing dumb.
 
-“Ri~ght? So then—”
+He had not imagined she would attempt to talk her way out after being caught red-handed at the scene of the crime. But that resistance, coming from *watashi*—no, coming from Meili—made a kind of sense.
 
-“But it’s a different story if the motive to kill me only sprouted this morning. Or not this morning. More like a chain reaction that started last night, right?”
+Put kindly, she acted with tenacity; put unkindly, she improvised on the spot.
 
-She had no answer.
+Choosing her own best answer for each moment as it came—that was the signpost by which she lived her life.
 
-Her expression changed as he spoke. The easy smile went out of it, her lips pressed flat, and she let out a long sigh. Then she shrugged, with a world-weariness that did not suit the look of her at all.
+To put it baldly, it was the way of being of a *beast*, no more and no less.
 
-“So maybe I’m the one who got set up~?”
+“I’m hurt that you’d suspect me~. I mean, if I really wanted to kill Onii-san and the others, wouldn’t the dunes have been so much easier than inside this tower~? Ah, but Onii-san doesn’t remember, so maybe you can’t tell~.”
 
-“Set up how?”
+“Yeah. It’s a strange story, sure enough. If you’d been out to kill us from way back, you had all the chances you could want. But you didn’t take them.”
 
-“You were testing me, weren’t you~? Telling a lie about losing your memories to see whether I’d push onii-san off the edge… If there’s a troublesome element among your allies, smoking it out is the standard move~. And now that we’ve reached the tower there’s no use left in me, is there~? …It’s the perfect moment to cut me loose~.”
+“Ri~ght? So then…”
 
-Ticking her situation off on her fingers, laying out every point that stood against her one by one: it made a sad sight of the girl. And in fact, malice aside, it was true that Subaru had tested how Meili would act. Denying it would change nothing about how she saw him. Still, there was one thing he could say plainly, and that was—
+“But if the motive to kill me sprang up all of a sudden this morning, that’s another story. Or not this morning so much—closer to call it a chain reaction that started last night?”
 
-“So how exactly are you going to dispose of me, I wonder~? Since we’re here, want to push me off in return? With none of my bad animal-chans around, even onii-san on his own could get rid of someone like me easily~.”
+“————”
 
-“Don’t get the wrong idea, Meili. The amnesia isn’t a lie to trick you with. It’s the truth, so it’s plain serious.”
+When Subaru had laid out that much, Meili’s expression changed. She pressed her lips together, the easy smile gone, and heaved a long, deep sigh.
 
-“Which is its own kind of what-am-I-supposed-to-do-with-that~… So what does onii-san actually want~? Do you think getting even doesn’t sink in unless you can feel it in your hands~?”
+Then, with a world-weariness that sat all wrong on her looks, she shrugged.
 
-“Kh—”
+“Don’t tell me—I’ve been set u~p?”
 
-Meili wrapped a hand around her own thin neck as she made the sound and let her tongue loll out. For an instant it made Subaru’s heart kick hard in his chest. But it was not Meili teasing him with a memory of how she had died; it was only sarcasm, a figure of speech for being killed. Looked at that way, the little assassin landed a critical hit on his feelings every single time. Which was why Subaru, with no intention of paying her back for it—
+“Set up—in what sense, exactly?”
 
-“I wouldn’t recommend a drawn-out way of killing me~. Partly because I’d rather not suffer, but also, onii-san looks like he’d be bad at keeping a secret…”
+“You were testing me, weren’t yo~u? Lying about having lost your memories, to see whether I’d try to push you off… If there’s a dangerous element among your allies, smoking them out is the standard mo~ve. And now that we’ve reached the tower, my usefulness is all used up, isn’t i~t? …It’s the perfect moment to cut me loo~se.”
 
-“I’m not going to kill you, and I’m not going to hurt you. After this, and starting tomorrow, I intend to go on dealing with you exactly the way I have been.”
+Fluently, as if ticking the pieces off on her fingers, the girl confirmed the position she had been placed in and lined up everything that told against her—and the sight of it was sad.
+
+In truth, there was no malice in it running quite that deep—but that Subaru had tested Meili’s conduct was a fact. Denying the finer point would change nothing about how it looked to her.
+
+Still, there was one thing he could say outright. And that was—
+
+“So, how exactly do you mean to dispose of me~? While you’re at it, want to push me off from here as payba~ck? With the bad animal-chans not around right no~w, even Onii-san alone could finish off little old me, easy as anythi~ng?”
+
+“Don’t get the wrong idea, Meili. My memory loss isn’t some lie cooked up to trick you. It’s the truth, which makes it just plain serious.”
+
+“Which is its own kind of ye~esh, if true… So in the end, what does Onii-san want to do~? Thinking revenge doesn’t feel real unless you feel it in your own ha~nds?”
+
+“—Urk.”
+
+As she said it, the girl wrapped a hand around her own thin neck and stuck out her tongue.
+
+For an instant, the display sent Subaru’s heart slamming hard in his chest. But it was no taunt from a Meili who remembered the way she died—only sarcasm, a figure of speech for plain killing.
+
+Looked at that way, she was a shorty of an assassin with a gift for landing critical hits square on Subaru’s feelings every single time. And so Subaru, too—not that he meant it as payback in kind—
+
+“I wouldn’t recommend a way of killing me that drags o~n. Partly because I’d rather not suffer, bu~t… Onii-san seems like he’d be bad at keeping secrets…”
+
+“—I don’t intend to kill you, and I don’t intend to hurt you. After this, and from tomorrow on, I intend to keep dealing with you exactly the way we have all along.”
 
 “…Huh?”
 
-That answer changed Meili’s expression again. But this was different at its root from the change before, the one where she had instantly picked out the next best answer. Open dismay ran across her face, and she looked at Subaru with eyes that understood nothing at all. He nodded back at that look.
+At that answer from Subaru, Meili’s expression changed once more.
 
-“Lucky for us, your attempt got stopped before it went anywhere, so if the two of us involved keep it between ourselves, we can make it into a thing that never happened. If I’d only dodged, you might’ve gone off and thought up some other way to kill me, so I did have to catch you in the act. If that’s in poor taste, I can’t argue. Sorry.”
+But it was nothing like the change of a moment ago, that instant seizing of the next-best answer. Naked dismay ran across Meili’s face, and she looked at Subaru with incomprehension pooled in her eyes.
+
+Subaru nodded back into that gaze.
+
+“Lucky for us, your crime got stopped before it happened, so as long as those of us involved keep it to ourselves, we can treat it as if nothing ever occurred. If I’d just dodged you, you might only have gone looking for some other way to kill me, so I did need to catch you properly in the act. If you want to call that tasteless of me, I can’t argue. Sorry.”
 
 “Ah… wh-what are you…”
 
-“But you get it now, right? Trying to do something about me is pretty risky for you too. And if you still want to, then—look. At least let’s talk it out properly. If you’ve got complaints, I’ll hear as much of them as I—”
+“But hey, you got the point this time, right? Trying to do something about me is a pretty risky business for you too. If you’re set on it even so, then—well. At least talk it through with me first. If you’ve got grievances, I’ll do everything I can to lend an…”
 
-“Complaints? Complaints, he says…”
+“Grievances? Grievances…”
 
-The murmur came out of her small and shaking. Then she pressed her lips tight together.
+It came from Meili in a small voice, a trembling voice, a murmur.
 
-“If you want a complaint, this, right now, this is one~! I can’t believe this!”
+Then she pressed her lips tight together, and—
 
-Subaru had spent every word he had trying to find some peaceable end to it. What came back was Meili turning on him the eyes of someone looking at something impossible, and howling.
+“If I’ve got a grievance, it’s this! This situation, right no~w! I can’t believe it!”
 
-“I can’t believe it, I can’t believe it, I can’t believe it~…”
+Subaru’s persuasion had spent every word it had in search of some peaceable settlement. In answer to it, Meili turned on him the eyes of someone beholding the unbelievable, and howled.
 
-Even while she howled, her hands moved restlessly over her own braids. Subaru could read it for what it was: a mind in disarray defending itself, the mark of her dependence on someone who had worn her hair the same way.
+“I can’t believe it, I can’t believe it, I can’t believe i~t…”
 
-“Onii-san doesn’t understand what I was about to do just now~! If you did, this would be strange. If you did…”
+Even as she howled, her hands worked restlessly at her own braid.
 
-Her words came out halting; desperately, Meili argued that this was unnatural. It was the first time Subaru had seen her come apart like this—no. He had seen it once, and clearly, inside the Tome of the Dead.
+That, Subaru could read, was the self-defense of a mind tipped into confusion—the surfacing of her dependence on a certain someone who had worn the same hairstyle.
 
-Last night she had run into Subaru in Taygeta and been thrown badly off balance, and afterward, by way of a conversation with *Natsuki Subaru*, she had settled on killing the Natsuki Subaru who had lost his memories. But that hastily built plan must have been a double-edged blade for her as well. Subaru, pushed off and dead at the bottom of the drop, had no way of knowing, and still: after his death, how had she meant to talk her way out of being the suspect?
+“Onii-san doesn’t understand what I just tried to do~! Because otherwise, this is just stra~nge. Otherwise…”
 
-There was every chance it would have been written off as an accident, of course. No—was there? Knowing Emilia and Beatrice and Ram as he did now, Subaru was certain none of them would let his *death*, or the truth behind it, be smoothed over. In that case Meili’s crime coming to light was unavoidable. Ram, Julius, Echidna: any of them would dig the truth out far more neatly than Subaru, and without dying once to do it. It was hard to believe her mind failed to reach that.
+Her words came out in stumbles as Meili desperately pressed how unnatural it all was.
 
-Which meant this was—
+Subaru had never once seen Meili lose her composure this badly—no. Once, inside the Tome of the Dead, he had seen it for certain.
 
-“—a sudden impulse on your part,” Subaru said. “You’ve just got killing as a habit. When you go looking for options to fix something, nothing else comes up. And that isn’t your fault.”
+Her movements last night: running into Subaru in Taygeta had thrown her into a panic, and afterward, by way of a conversation with *Natsuki Subaru*, she had resolved to murder the Natsuki Subaru who had lost his memories.
 
-“Don’t talk like you understand~! What does onii-san… what do you understand about me?!”
+But that improvised murder plan should have been a double-edged sword for her as well.
 
-“I understand.”
+Shoved off and killed by the fall, Subaru himself had no way of knowing—but after his death, how exactly had she meant to talk herself clear of suspicion for the killing?
 
-Nothing came back.
+Of course, there was every chance it would have been written off as death by accident. —No; would it, though?
 
-Meili had flared up and bitten at him, and now she stood frozen as though cold water had been thrown over her. Subaru looked straight at her and said it again, hard, and with no room left in it for argument.
+Knowing Emilia and Beatrice, Ram and the others as he did now, Subaru could be certain: they would never have let his *death*, or the truth behind it, be waved off and left half-settled.
 
-“Meili. I understand you. It might creep you out to hear it, but there might not be another person alive who understands you better than I do.”
+In which case, the exposure of Meili’s crime could not have been avoided.
 
-Her face turned badly frightened at the shrugging way he said it. Subaru thought that only fair, and at the same time he was struggling with how to hand over something that was simply true. Struggling with this warped *self-love* at the bottom of his chest.
+Ram or Julius or Echidna would have dug the truth out far more cleanly than Subaru, without dying even once. And it was hard to believe Meili’s head couldn’t reach that far.
 
-What came back to him was the temptation of *Me*, repeated over and over. It had shown up as a voice whispering at every turn Natsuki Subaru took, trying again and again to steer him toward the solution called murder, toward the worst move available and the one that left nothing behind. A temptation from the ghost of the dead Meili Portroute, made one with him inside himself by his reading of the Tome of the Dead—
+So this had been—
 
-“No. That’s not it.”
+“Your own impulse, out of nowhere. It’s just that for you, murder has become a habit. When something needs solving, no other option floats up for you, that’s all. And that isn’t your fault.”
 
-Subaru shook his head, and by shaking it condemned the way he was shifting the blame onto a girl he had killed. Madness, at this stage. Look at the confusion in the girl in front of him, and the desperation. Above all, remember Meili’s Tome of the Dead, which he had seen with his own eyes. Think of the anguish she carried, and there was no room in her for a personality that would conveniently talk a man into murder.
+“—! Don’t talk like you understand! Onii-san… you! What could you possibly understand about me!?”
 
-That had not been the Meili he was made one with in the Tome of the Dead. It was a sham his own weak heart had shown him. The proof of it: not once, ever, had the girl of that voice appeared in front of him.
+“—I understand.”
 
-Neither of them spoke.
+“————”
 
-In a terribly abrupt, terribly one-sided way, Subaru had lived Meili’s life through in the Tome of the Dead. Her days from the first time she knew herself, the establishing of who she was, the settling of how she would be, and a life nobody could call long being closed on her for no reason at all. In those days there was an emptiness no one else could see the bottom of, and an experience of *fear* given her on a scale to match that oversized hollow, and one attachment, the only thing in all of it that shone.
+Meili, who had flared up and snapped at him, went rigid as though doused in cold water.
+
+Looking her dead in the eye, Subaru spoke, strong and categorical.
+
+“Meili. I understand you. It might creep you out, but it could just be there’s not one other soul in this world who understands you better than I do, you know?”
+
+At that pronouncement, delivered with a shrug, Meili’s expression turned terribly frightened.
+
+He thought that was only natural—and at the same time, Subaru was agonizing over how to convey that it was nonetheless the unvarnished truth. Agonizing over this warped *self-love*, lodged deep in his chest.
+
+It rose up in memory: the temptation of *watashi*, repeated over and over, times beyond counting.
+
+The killing temptation that had appeared as a whisper one step ahead of Natsuki Subaru’s every move, trying again and again to lure him toward the problem-solving called murder—toward the worst of all courses, the one that left the fewest loose ends.
+
+The temptation of the ghost of the dead Meili Portroute, merged into Subaru through the reading of the Tome of the Dead—
+
+“—No. That’s not what it was.”
+
+Shaking his head, Subaru denounced it—this shifting of blame onto the girl he had killed.
+
+It was outrageous, at this stage of things. Look at the confusion, the desperation, of the girl in front of him. Above all, think back to Meili’s Tome of the Dead, which Subaru had seen for himself.
+
+Given the anguish Meili had carried, no personality that would conveniently incite a man to murder could ever have been part of her.
+
+That thing had not been any Meili merged into him through the Tome of the Dead.
+
+That thing was a trick shown to him by Subaru’s own weak heart.
+
+The proof of it: not once had the girl behind that voice shown herself before Subaru’s eyes.
+
+“————”
+
+It had been a brutally curt and one-sided way to do it, but through the Tome of the Dead, Subaru had relived Meili’s life. He had witnessed her days from the first dawning of her awareness—watched her build a self of her own, fix a way of being, and have a life that could never be called a long one slammed shut on her without reason or justice.
+
+Within those days lay an emptiness no outsider could have guessed at; an experience of *terror* dealt out to her on a scale to match that too-vast hollow; and a single, solitary attachment that shone.
 
 And the name of that attachment was—
 
 “—Elsa Granhiert.”
 
-Her breath caught.
+“——”
 
-“That’s why you tried to kill me. Isn’t it.”
+“That’s the reason you tried to kill me. Isn’t it?”
 
-At the question, Meili’s face twisted bitterly. It was anger at being stepped in on where she did not want anyone touching. No: at having someone walk into a place she would never permit another person to enter with their shoes on. But Subaru did it deliberately, because—
+At the question, Meili’s expression warped and twisted with bitterness.
 
-“Take your shoes off when you go into somebody’s house, then tramp straight into somebody’s heart with them on. That’s the Natsuki family style.”
+It was anger—at having a place she wanted no one to touch stepped into; no, at having someone walk, shoes still on, into the one situation she would never, ever permit another person to enter.
 
-And as a member in good standing of that family, Natsuki Subaru walked up into the young assassin’s heart.
+But Subaru did it deliberately. Because—
 
-The factor rooted at the very bottom of her, the one that sent her running to violence on impulse. A black-clad slaughterer Natsuki Subaru had never met and yet felt tremendously close to. When he thought of her, what rose in him was relief and longing, grief and blazing anger, and a blank. What Meili had felt for her looked complicated and was in fact as simple as anything could be.
+“We take our shoes off when we go up into someone’s house, but we tramp shoes-on straight into other people’s hearts. That’s the Natsuki family way.”
 
-Meili had adored Elsa, and loved her, and looked up to her. So when Elsa was taken from her she grieved, and suffered, and hated, and raged, and held on to murderous intent and to despair. That she had traveled with Subaru and the others without letting a scrap of it show, all of it an act for the sake of revenge—she was nowhere near deft enough for that. If anything, her clumsiness was total. A sad girl so ignorant of her own feelings that she did not even know how deep the wound in her went. A farmed killer, grown in the conditions she was raised in: that was Meili Portroute.
+And as one of its members, Natsuki Subaru boldly walked right up into the heart of the young assassin.
+
+The thing rooted at the bottom of her heart, the factor that drove her running into impulsive atrocity—.
+
+A black slaughterer Natsuki Subaru did not know—and yet who felt impossibly close at hand.
+
+When Meili thought of her, what welled up in her heart was relief and yearning, grief and burning fury, and blankness—the feelings Meili had held toward her were exactly that tangled-seeming, and that utterly simple.
+
+—Meili had adored Elsa, and loved her, and looked up to her.
+
+And so, robbed of her, Meili had grieved, suffered, hated, raged, and carried both a will to kill and despair.
+
+As for the idea that she had traveled with Subaru’s party without letting a breath of it show, that it had all been theater in the service of revenge—she was nowhere near deft enough for that.
+
+If anything, Meili’s clumsiness ran to the absolute extreme.
+
+A sad girl, so unschooled in feeling that she could not so much as gauge the depth of the wounds to her own heart.
+
+—A farm-raised killer, built by her environment: that was Meili Portroute.
 
 “Did you want revenge?”
 
-“…I don’t know~.”
+“…I don’t kno~w.”
 
-“Even if you did, Elsa wouldn’t have—”
+“Even supposing you did, Elsa…”
 
-“She wouldn’t have wanted that. I know that~.”
+“She never wanted that. That much I kno~w.”
 
-Meili shook her head twice in a row. Subaru understood how she felt, and Meili understood that what Subaru said hit the mark. In this, the two of them stood equal.
+To Subaru’s questions, Meili shook her head twice over.
 
-Which was why she was a sad thing to him: a girl with more feeling than she could carry, wandering into a dead end with no idea what the right answer was, holding no way to clear that confusion away except *murder*. And at the same time he felt something close to hatred for a world that had handed Meili no other option. Not even the way Elsa had been, the thing Meili ached for, could overturn it. Elsa may have been a light to Meili, but the road that light lit was far too harsh for an ordinary person to walk.
+Subaru understood how Meili felt. And Meili understood, too, that Subaru’s words had struck home.
 
-“I know you’ve got more feeling in you than you can handle. But the answer to it isn’t the kind of thing you can put together right here, on the spot. So.”
+In this situation, Meili and Subaru stood as equals.
 
-Meili said nothing. Subaru went on.
+And so it was sad—that a girl with feelings too big for her to hold, strayed into a dead end with no idea of the right answer, had no means of clearing away that confusion except *murder*.
 
-“Leave this one to me. I won’t do you wrong. At the least, I’ll work at not letting it go wrong. If you’d want that too.”
+At the same time, he felt hatred, even, for a world that had given Meili no options but that.
 
-“…I can’t… believe that~. Onii-san can say anything at all, if it’s only his mouth doing it~.”
+Not even the way Elsa lived—the way Meili burned for—could overturn it.
 
-Even after hearing him out, Meili kept her face down and would not simply nod. Naturally. What he was asking was that she find a way of being that did not exist anywhere in the dictionary of the life she had built. And the one proposing it was a Natsuki Subaru who, for reasons she could not begin to guess at, was lecturing her with the face of a man who knew everything. A man who had lured her out to a place like this fully prepared to be shoved off it, at that. Even Subaru was startled by how shady that was.
+Elsa may have been a light to Meili, but the road that light shone upon was far too harsh for an ordinary person to walk.
 
-Which was why, expecting to be told exactly this, he had a second-best plan ready.
+“I know your own feelings are more than you can carry. But the answer to them probably isn’t the kind you can turn out right here on the spot. So.”
 
-“Getting told my word can’t be trusted, yeah, that one’s on me. Apparently the me up through yesterday was a repeat offender when it came to breaking promises. So.”
+“————”
 
-“So~?”
+“Leave this one to me. I won’t let it turn out badly for you. At the very least, I’ll work to keep it from going bad. If you can find it in you to want that too.”
+
+“…I can’t… believe it. If it’s only Onii-san’s word, you can say whatever you wa~nt.”
+
+Even after hearing Subaru’s persuasion out, Meili kept her face down and would not simply nod.
+
+Of course she wouldn’t. What he was asking of her was that she find a way of being that appeared nowhere in the dictionary of the way of living she had spent her whole life building.
+
+And on top of that, the one proposing it was a Natsuki Subaru who—for reasons she could not begin to fathom—kept dispensing sermons with an oddly knowing look on his face.
+
+A character, at that, who had lured her out to a place like this braced from the start to be shoved—the sheer shadiness of it startled even Subaru himself.
+
+Which was why, having known she would say just that, he had a second-best measure ready for this point as well.
+
+“Getting told my word can’t be trusted—honestly, that part I’ll have to sit with. Seems the me up through yesterday was a repeat offender where breaking promises is concerned. So.”
+
+“So?”
 
 “Let’s not make it a promise between me and you. Let’s make it a promise between us and you.”
 
-There was no answer at first. Meili frowned, not following what he meant. But the answer to her doubt came clear at once, and it was—
+“————”
 
-“Mm, it’s all right. I was listening the whole time, so I’ll be a witness to the promise,” Emilia said.
+When Subaru declared it, Meili knit her brows, unable to follow what he meant.
 
-Meili’s shoulders jumped at the voice, and she turned, rigid, to look. What appeared at the end of her gaze was a face so lovely it made you doubt it belonged to anything real, worn without the least self-consciousness: a beauty of a kind an age rarely produces. Meili’s eyes went wide, and her lips trembled.
+But the answer to the doubt she held became clear right away.
 
-“Onee-san… you were listening?”
+Namely—
 
-“Subaru asked me to be here for it. …He said if Meili was ever in danger, he wanted me to stop it.”
+“—Mm, it’s all right. I was listening properly too, so I’m the witness to the promise.”
 
-As she spoke she walked toward the two of them, silver hair swaying with the shimmer of moonlight, standing there like a line out of a myth. Hearing her, Meili tilted her head, still not over her surprise.
+“——”
 
-“If I was in danger…? Not onii-san…?”
+At the voice, Meili’s shoulders jumped and she whirled around, frozen. There, appearing where her gaze fell, was a once-in-an-age beauty of a girl, unstintingly displaying features so lovely they cast doubt on her being real—.
 
-“Yes. If Meili was in danger. That was right, wasn’t it, Subaru?”
+Her eyes flew wide at that appearance, and Meili’s lips trembled, stunned.
 
-“…Yeah. That’s right. That part was honestly the one thing worrying me.”
+“Onee-san… you were… listening?”
 
-“…? Why are you turning your face away? Subaru, is something the matter?”
+“Subaru asked me to be present for this. …He said if Meili looked to be in danger, he wanted me to stop it.”
 
-“No, it’s, uh. You’re too cute to look straight at…”
+With those words, the one who came walking out toward the two of them was Emilia, her silver hair swaying with a shimmer like moonlight, her figure standing there like a passage out of myth.
 
-Subaru mumbled his answer to Emilia’s tilted head in a very small voice. Unable to catch a word of it, Emilia tipped her head further over, and Subaru covered his shame with a cough and turned back to the bewildered Meili.
+Hearing what Emilia had said, Meili—astonishment still on her—tilted her head.
 
-If he knew a shove was coming, Subaru had confidence enough to stop it. The problem was what came after: what *Natsuki Subaru* would do. Suppose that in the loop where Meili had died, *Natsuki Subaru*’s purpose had been to defend himself against a Meili who was trying to kill him. Then there was no guarantee that, the moment she was caught in the act, *Natsuki Subaru* would not do something Subaru had no wish to do. So Subaru had handed that problem to someone clearly stronger than himself, trusting that even if his own awareness went out and *Natsuki Subaru* surfaced, Emilia—no, his companions—would manage it somehow.
+“If I was in danger…? Not… if Onii-san was…?”
 
-“Listen, Meili. I believe what Subaru said. If you can’t believe it, then you and I can watch him together, staaaring right at him. And if he does break the promise, I’ll be angry right alongside you.”
+“Yes, if Meili was in danger. That was right, wasn’t it, Subaru?”
 
-“Watch… onii-san…? That’s strange~. That isn’t right. Onii-san and onee-san are supposed to be the ones watching me…”
+“—. Ah, right. That was the one thing that honestly had me a little worried.”
 
-“If Meili’s going to do something bad, it would be after Subaru broke his promise to Meili. So what we watch is whether Subaru keeps it. That’s the proper order, isn’t it?”
+“—? Why are you turning your face away? Subaru, is something the matter?”
 
-Meili could not answer.
+“No, it’s, uh… looking at you head-on, you’re too cute…”
 
-Emilia had bent at the waist to bring her eyes level with Meili’s, and Meili was lost. Inside her head, fact and situation and response and answer were tangling into a hopeless mess.
+Subaru answered Emilia’s puzzled tilt of the head in a low mumble. Unable to catch it, Emilia only deepened the angle of her neck, but Subaru papered over his shame with a cough and turned back to the still-bewildered Meili.
 
-“You were about to do the wrong thing, but me and Emilia-chan made a nice save and it got stopped before it happened,” said Subaru. “Which means you get a chance to learn what you should’ve done instead. Whether you can use that chance to find some road that isn’t killing me… that’s our contest.”
+So long as he knew she would come to shove him, Subaru had had at least the confidence to stop Meili’s attempt himself. The problem was what came after—the movements of *Natsuki Subaru*.
+
+Speaking hypothetically: if the aim of the *Natsuki Subaru* of the run in which Meili was killed had been self-defense against a Meili who was trying to kill him, then there was no guarantee that, the moment her crime was caught in the act, *Natsuki Subaru* wouldn’t move in ways that ran against Subaru’s own intent.
+
+And so Subaru had entrusted that problem to someone unambiguously stronger than himself.
+
+Even if his consciousness cut out, even if *Natsuki Subaru* came to the surface—surely Emilia—no, surely his companions—would find some way to handle it. He had trusted in that.
+
+“Listen, Meili. I believe what Subaru said. If Meili can’t bring herself to believe it, then we can watch him together—just staaare at Subaru the whole time. And then, if he ever looks like breaking the promise, I’ll get angry at him right beside you.”
+
+“Keep watch… on Onii-san? That’s just stra~nge. It doesn’t make sense. The ones Onii-san and Onee-san should be watching, it’s supposed to be… me…”
+
+“If Meili ever tries to do something bad, it will be because Subaru broke his promise to Meili. In that case, what needs watching is whether Subaru keeps his promise. That’s the proper order, isn’t it?”
+
+“————”
+
+At the words of Emilia, who had bent down to bring their eyes level, Meili floundered.
+
+Inside her head, facts and circumstances, responses and solutions all churned into a hopeless tangle.
+
+“You came this close to doing something wrong, but a nice save from me and Emilia-chan managed to stop it before it happened. Which means you’ve got a chance to learn what you should’ve done instead. Whether you can use that chance to find some road that doesn’t run through killing me… it’s a contest, you could say.”
 
 “A contest…?”
 
-“When you’ve finally got that jumbled-up mess of feelings sorted out, will you still think you have to kill me, or will you be able to think something else? …I’ll work hard on the ethics lessons at my end.”
+“When the jumbled-up mess of feelings inside you finally gets itself sorted—whether you still think you’ve got to kill me then, or find you can think something else… For my part, I’ll do my best with the ethics classes.”
 
-Scratching his head, Subaru laid that road out in front of her confusion. Honestly, if you wanted to call it meddling, it was meddling. Meili had a way of living she had built up over her whole life, and Subaru was splicing a new possibility onto it without being asked. But if she refused, her road ended here in this tower of sand. The way of being she had built could not carry her over this tower of sand with the rest of them.
+Scratching his head, Subaru held that road out to her bewilderment.
+
+Honestly, as meddling went, this was probably meddling of the first order. Meili had the way of living she had built up until now, and Subaru was presuming, uninvited, to splice a new possibility onto it.
+
+But if she refused it, her road would close here in this sand tower. With the way of being she had cultivated so far, she could not cross this sand tower together with them.
 
 And—
 
-“I’m not letting you get off partway. I don’t know how old you are exactly, but… when I was around your age, the adults around me helped me out plenty.”
+“I won’t let you get off this ride halfway. I don’t know the details—not even how old you are, exactly… but when I was around your age, I got bailed out by the adults around me more times than I could count.”
 
-She only looked up at him.
+“————”
 
-“So even if you hate it, I’m going to try to help you. You’re still way too lovely to say you don’t know what to do and shove away the hands reaching for you.”
+“So I’m going to try to help you, even if you hate it. Not knowing what you’re supposed to do—you’re still far too lovely to be turning away the hands around you over that.”
 
-As he spoke, Subaru closed the distance between them by a step. Meili’s shoulders jerked as it shrank. She looked up at him with anxious eyes, and he put his hand on her head, without asking, and stroked it.
+With the words, Subaru closed the distance to Meili by one step.
 
-He would not wring that thin neck. He would put a different answer than that in front of *Natsuki Subaru*. Meili was a child who did not have to die. And—
+Watching that distance shrink, Meili flinched at the shoulders. She stayed as she was, looking up at him with unease in her eyes—and Subaru, without a shred of ceremony, stroked her head.
 
-“Please. Believe in Subaru… believe in us, Meili.”
+He would not wring that slender neck. He would put a different solution before *Natsuki Subaru*.
 
-A small sound slipped out of her.
+Meili was a child who had no need whatsoever to die. And—
 
-Emilia had come around behind the Meili who stood frozen under Subaru’s hand and put her arms around her. Wrapped gently up in her, Meili bit faintly at her own lip, and Emilia laid a cheek against hers.
+“Please—believe Subaru… believe us, Meili.”
 
-“This tower of sand is much too narrow a place for you to decide anything big in.”
+“—Ah.”
 
-Meili said nothing.
+Petted by Subaru, her body refusing to move, Meili was gathered from behind into Emilia’s embrace. Wrapped gently in her arms, Meili bit down faintly on her lip, and Emilia laid a cheek against hers.
 
-“Get out of here first, and find your answer somewhere wider. We’ll try reaaally hard too.”
+“This sand tower is much too small a place for you to be deciding anything so big.”
 
-Nursing feelings with nowhere to go inside a closed space like this one was no good for a child. However he picked his words, Subaru could only have put it the way he had put it; Emilia said it to Meili in gentle words, with everything sincere in her behind them.
+“————”
 
-The silence went on.
+“Get out of here, and give your answer somewhere wider. Because we’ll be working reaaally hard too.”
 
-Taking it in, Meili let her eyes wander several times, as though thinking it through.
+Letting feelings with nowhere to go fester in a shut-in place like this was, educationally speaking, no good at all.
 
-“Elsa… I don’t want to forget about her~.”
+However he chose his words, that was the only way of putting it Subaru could come up with; and Emilia had said it to Meili in gentle words, with an earnest heart behind them.
 
-“Yeah, that’s fine. There’s no need to forget someone you love. It’s just, well…”
+“————”
 
-He broke off there, thinking of the beautiful woman in black he had seen in the Tome of the Dead. A strange impression, all told. There was no connection between them, and still she felt near to him, known. Remembering her, Subaru found his hand moving over his own stomach without his meaning it to.
+Taking it in, Meili let her gaze wander, over and over, as if thinking it through.
 
-“Even if you love her, I’d rather you didn’t copy her methods.”
+“Elsa… I don’t want to… forget he~r.”
 
-There was no strength at all in the way he asked it.
+“Yeah, that’s fine. There’s no need to forget someone you love. Only, well…”
 
-Meili, with no strength of her own and hesitation still in her, nodded to him all the same. It took a full silence, tens of seconds long, before she did.
+There Subaru cut off, and thought of the beauty in black he had seen in the Tome of the Dead.
+
+A thoroughly strange impression, hers. No point of contact between them, and yet the sense of knowing her from somewhere near at hand. And with the memory of that woman before him, Subaru, unaware he was doing it and with no idea why, rubbed a hand over his own stomach.
+
+“—Even if you love her, the way she did things is the one thing I’d ask you not to copy.”
+
+So he asked of her, without strength.
+
+—It was only after a long silence, fully some tens of seconds of it, that Meili—weakly, with hesitation still in her—nodded to them all the same.

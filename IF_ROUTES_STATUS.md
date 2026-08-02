@@ -83,7 +83,7 @@ recommending a second re-render** — 12–26 sentence-level edits each, against
 
 Azamuku raw L1465 and L1499 stack dashes **inside one utterance**, at increasing length:
 `「――。――――。――――――――。そうですか」`. That is one speaker pausing three times, each pause longer,
-before speaking — not three turns and not a scene of silence. `AGENTS.md` § Typographic apparatus
+before speaking — not three turns and not a scene of silence. `AGENTS.md` T-15
 covers stacked beats across *speakers*; this within-turn case is unrecorded. Worth a glossary entry.
 
 ## Outstanding

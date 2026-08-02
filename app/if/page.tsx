@@ -37,8 +37,8 @@ export default function IfLibraryPage() {
 
       {stories.length === 0 ? (
         <p className="mt-8 border-y border-white/10 py-6 text-stone-400">
-          No IF stories found yet. Drop <code className="text-stone-300">if_&lt;story&gt;_final.md</code>{" "}
-          files anywhere in this repo and rebuild.
+          No gated IF stories are ready to publish yet. Complete translation, bilingual revision,
+          English editing, and ledger recording, then rebuild.
         </p>
       ) : (
         <>

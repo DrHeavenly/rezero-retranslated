@@ -1,537 +1,783 @@
-# Chapter 55 — You Who Awaits the Snowmelt
+# Chapter 55 — You, Waiting for the Thaw
 
-There is a darkness. Black, dark, distant, deep, long, heavy, bitter.
+—Black, dark, distant, deep, long, heavy, bitter—there is a darkness.
 
-Silence.
+“————”
 
-It was as though every foul thing in the world had been stirred together into a single mass, a heavy, suffocating darkness clinging to him from head to foot. His face, his body, his arms and legs, every scrap of skin he had was fouled by it, and with the fouling came an endless discomfort: a raw seeping, blood welling up, a thirst nothing would answer.
+A darkness as if every bad thing in this world had been mixed together into one mass, oppressive and suffocating—and there was the sensation of it clinging thick and wet to the whole body.
 
-Could anyone imagine it? The sensation of being covered everywhere, with nothing left out, in scabs. The skin pulled tight, and what it gave back to a touch was nothing anyone would call human skin, and the fingertips doing the touching were scabbed over too, so that the true shape of his own *Self* could not be made out.
+Face, body, arms and legs, every inch of skin contaminated by that darkness; and trailing endlessly behind it, a discomfort as of blood oozing raw, crying out its thirst.
 
-No. It was not only the outward shape he could not make out.
+Can it be imagined? The sensation of the entire body, with not one spot spared, being covered over in scabs.
 
-No sound came.
+The skin pulls taut; touch it, and what answers does not feel like human skin; and the very fingertips touching the scabs are themselves covered in scabs, so that the true shape of the *self* cannot be made out.
 
-Something deeper. Call it his essence, then. Or perhaps the word for it was *Soul*. He had lost sight of the shape of his own *Soul*, of the way it was meant to be, and after wandering, hopelessly, uselessly, over and over, his fingers had finally caught on one fragment of it. That was the sensation. And what those caught fingers found was the scabbing already described, so if the effort had not been wasted exactly, the dread and the revulsion were doubled. Was this really something he ought to be hauling in?
+—No. What truly cannot be made out is not the outward shape alone.
 
-Nothing.
+“————”
 
-Was the *Self* he wanted really at the other end of it? When he had hauled it all the way in and arrived, might something else begin instead, someone else entirely? A strange thing to imagine, but not impossible. What had already happened to him had come with much the same abruptness, the same unreality. To take it as his own, to accept it as a trial that had come to him, to want the sight waiting on the far side of it—how much time had he spent on nothing more than that?
+Something further in—call it the essence, rather.
 
-Still nothing.
+Or perhaps it should be given the name *soul*.
 
-So the fear in him was strong. Was this really the right way? Was the place he had taken up, accepted, wanted, actually there? The *Self* that had been entrusted, believed in, forgiven, wished for. The self he had been trying to be. There.
+The feeling of having lost sight of the form of one’s own *soul*, of its state of being; of having repeated hopeless, useless wandering over and over until at long last a finger has caught on one small fragment of it.
 
-“I love you.”
+And since what answers that catching finger is the scabs described above, then even if the labor is not wasted, the unease and the disgust are all the keener. Is this truly something that should be hauled in?
 
-And that fear, past all comparison, dissolved in a voice that seemed to be guiding him, and thinned away.
+“————”
 
-Still no voice of his own.
+Is the *self* one seeks truly there, past this?
 
-Toward a light. White, bright, high, holy, beautiful, sweet.
+When the end of the line is finally reached, will a wholly different self not simply begin? A strange thing to imagine, but not an impossible one. In fact, what befell this very self carried a suddenness, an unreality, close to exactly that.
 
-That soul, Natsuki Subaru—
+To take that in as one’s own affair, to accept it as an ordeal visited on oneself, and to seek the view that waits beyond overcoming it. —For just that much, how much time has been spent?
+
+“————”
+
+And so there is a strong unease.
+
+Is this truly the right way forward? Is the place one took in, accepted, and sought truly there?
+
+Is the *self* one tried to be—entrusted, believed in, forgiven, wished for—there?
+
+“—I love you.”
+
+—And that unease past all likening is melted by the voice, as if it were leading the way, and thins.
+
+“————”
+
+—White, bright, high, noble, beautiful, sweet—toward the light.
+
+That soul—Natsuki Subaru—.
 
 ***
 
-In that instant, dragging his awareness up out of the edge of a slow, deep sleep, Natsuki Subaru woke.
+In an instant, hauling his consciousness up from the brink of a loose, deep sleep, Natsuki Subaru awoke.
 
-“…Ah.”
+“—Ah.”
 
-The first breath leaked out of his lips, feeble. Badly cracked, with almost no life in it, but unmistakably his own voice, which told him he had not been reincarnated as some single-celled organism incapable of speech. One step forward, then. Now if he could just establish, quickly, that he had not woken up as a being with an entirely new set of values—
+Feebly, the first breath escaped his lips.
 
-“Subaru, are you awake?”
+It was badly hoarse and poor in vitality, but it was unmistakably his own voice. By that much, he knew he had not been reincarnated as some single-celled organism incapable of speech.
 
-He could not answer.
+That made one step forward. Now, if he could just quickly confirm that he had not become a being with an entirely new set of values—
 
-What shook his eardrums, from very close by, was a voice like a silver bell: cool and kind, calm and strong at the core, bright, and dear to him. A voice he had been listening to, until just before this, in a truly terrible state. Hearing it made his heart leap. His chest ached, and bearing the pounding of it, Subaru turned his eyes slowly to the side.
+“—Subaru, are you awake?”
 
-For a moment he made no sound at all.
+“————”
 
-And there, waiting, was a violet gleam, its eyes brimming with gentle worry.
+What shook Subaru’s eardrums, from very near, was a voice like a silver bell.
 
-“…Emi… lia?”
+Cool and gentle, calm and strong at the core, radiant, and dear—that voice.
 
-“Yes, that’s right. Subaru, are you all right? Can you sit up? Can you talk properly?”
+A voice he was sure he had been hearing until just before this, in a truly terrible state.
+
+Hearing it made his heart leap. His chest ached, and Subaru, bearing up under the pounding, slowly turned his gaze to the side.
+
+“————”
+
+—There, its eyes filled with gentle concern, a deep-violet radiance was waiting.
+
+“…Emi…lia?”
+
+“Yes, that’s right. Subaru, are you okay? Can you get up? Can you talk properly?”
 
 “Um…”
 
-Her name came out of him in halting pieces, and the owner of those violet eyes—Emilia—let her lips soften and tilted her head. Long, beautiful silver hair spilled down over white, sloping shoulders. It looked like the shimmer of the moon swimming gracefully through the light, and a fierce beauty burned itself into Subaru’s heart.
+Called falteringly by name, the owner of the deep-violet eyes—Emilia—relaxed her lips and tilted her head. Long, beautiful silver hair spilled down over white, gently sloping shoulders. It looked like nothing so much as moonlight swimming gracefully through radiance, and the sheer force of her beauty scorched Subaru’s heart.
 
-To put it plainly, there was a girl there too beautiful to belong to this world.
+—To put it simply, there was a beautiful girl there who did not seem to belong to this world.
 
-“Guh, ah…”
+“U-uh…”
 
-The moment he registered that, blood filled Subaru’s cheeks with terrific force. His face went hot, his face went red, his eyes swam, his voice quit on him. His ears flushed until they hurt, and what leaked out of him was, “Awawa, awawa…”
+The moment he became conscious of it, blood flooded Subaru’s cheeks at tremendous speed.
+
+His face went hot, his face went red, his eyes swam and his voice failed. He flushed until his ears hurt, and an “Awawa, awawa…” leaked out of him.
 
 “Awawa…?”
 
-Emilia knit her shapely brows at how violently he was coming apart. Even that very slight change of expression moved him differently, the way two masterworks by an artist without equal move a viewer differently. He was seeing it at point-blank range, close enough to feel her breath, and the pounding he could not separate from the ache climbed higher and harder, and it hurt him.
+At the sight of his violent fluster, Emilia knit her shapely brows. Even in that faintest of gestures there was a wholly different kind of wonder, like a pair of masterpieces painted by a once-in-an-age artist.
 
-He could not get a word out.
+Witnessing it this close, at a distance where her breath reached him, the heartbeat he could not untangle from pain rose higher and stronger, and tormented him.
 
-*What is this. What the hell is this.*
+“————”
 
-Was it real? Wasn’t it some hallucination with mass to it? A mirage in the desert meant an oasis, which was to say the rule was that you saw whatever you wanted most at that moment. Follow that rule and this had to be a mirage. What an extravagant one—
+What is this. What in the world is this.
 
-“A-are you all right, Subaru? I knew it, something’s wrong with you somewhere. You did collapse.”
+Is this reality? Is it not some hallucination with mass to it? Speak of mirages in the desert and it’s oases—in other words, the rule is that you see whatever you want most in that moment.
 
-“Hyah!”
+Reasoning by that rule, wasn’t this a mirage? What an extravagant phantom—
 
-“See? You just went hyah!”
+“A-are you okay, Subaru? Something really is wrong somewhere, isn’t it. You were lying there collapsed, after all.”
 
-Subaru was at the very height of his confusion, but the smooth palm laid against his forehead made his shoulders jump. Emilia saw it and blinked, certain now that he was unwell, while Subaru, for his part, had just watched his Emilia-is-a-mirage theory refuted and felt rather like a scholar whose geocentric model had been overturned. But there had definitely been the sensation of being touched. Reality was affirming that she existed. And so long as a real Emilia was calling out to him, the fact that he was Natsuki Subaru was affirmed as well.
+“Hyau!”
 
-And more than that—
+“See, just now! You went hyau!”
 
-“You have been carrying on this whole time with no regard whatsoever for Betty, I suppose. Honestly. Emilia was not the only one who was worried.”
+Subaru was at the very peak of confusion, but the smooth palm laid against his forehead made his shoulders jump.
 
-His breath caught.
+Seeing that, Emilia blinked, now certain something was wrong with him—while Subaru, for his part, was tasting the state of mind of a scholar whose geocentric model had just been overturned, his *Emilia Mirage Theory* disproven.
 
-From Emilia’s opposite side came a childish voice registering a complaint, and he turned toward it. What leapt into his turning field of vision was a little girl with her cheeks adorably puffed out.
+Still, there had certainly been the sensation of touch. Her existence was affirmed by reality itself.
+
+And so long as a real, existing Emilia was calling out to him, then it was affirmed in turn that he was Natsuki Subaru.
+
+And more than anything—
+
+“—Don’t just go on talking like you have been, treating Betty like an afterthought, I suppose. Honestly, Emilia wasn’t the only one who was worried, you know.”
+
+“——”
+
+From Emilia’s other side came a young voice raised in complaint, and he turned.
+
+And what leapt into his turning vision was a little girl puffing out her cheeks adorably—
 
 “Beatrice…”
 
-“That is a very sulky sort of voice to be making again, I suppose. You have the look of someone who cannot believe adorable Betty is right here in front of him.”
+“And now what a squashed little croak that was, I suppose… You’re making a face like you can’t believe the adorable Betty is right here, you know.”
 
-Taking that feeble greeting, Beatrice let the ends of her brows drop in worry. The content of her words was scolding, but what came through in them was worry and relief, thickly. Relief that Subaru had woken. Worry that he had lost consciousness at all. Beatrice’s manner made him feel both of them—no, it was her being here at all that moved Subaru’s heart.
+At his feeble call, Beatrice let her brows droop as if in sorrow. The content of her words was scolding, but their ring was thick with worry and relief.
+
+Relief that Subaru had woken; worry that he had lost consciousness in the first place. At that attitude of hers—no, at her very existence—Subaru’s heart moved.
 
 Which is to say—
 
-“Nya?!”
+“—Nyah?!”
 
-Subaru grabbed Beatrice, prim and composed as she was, and hauled that light body against his chest in one motion. Light. It really was a light body. She could put up no resistance at all against the suddenness of it and went, eyes rolling, entirely into his arms. There on the green bed woven out of vines, Subaru confirmed with all his strength that she was there.
+Seizing the primly composed Beatrice, Subaru hauled her light body into his chest in one motion. Light. It was a truly light body.
+
+At the sudden move Beatrice could offer no resistance at all, and eyes spinning, she fit snugly into Subaru’s arms. On the green bed woven of vines, Subaru confirmed her existence with all his strength.
 
 “Beatrice, Beatrice, Beatriiiice!”
 
-“Wh-wh-wh-what is this, I suppose?! What has gotten into you?! This is far too sudden, I suppose!”
+“Wh-wh-wh-what is going on, I suppose?! What’s the matter with you?! This is far too sudden, I suppose!”
 
-“You— you… you’ve really got a face that settles a guy right down! You’re cute like coming home to my parents’ place. I could just gaze at you.”
+“You, you… you really do have a face that puts a guy at ease! A cuteness like coming home to the old family house. I could gaze at you forever.”
 
-“I should very much like to believe you do not intend any of that as praise!”
+“I want to believe you don’t actually mean that as praise, you know?!”
 
-Subaru held Beatrice and gazed at her face and delivered all of it with deep feeling. Red-faced at both the act and the content of it, Beatrice clamped her small palms hard on either side of his face. Her small fingers snagged on his cheeks and his ears, and tasting that adorable pain, Subaru felt for certain that in this place the girl called Beatrice really did exist.
+Hugging Beatrice, gazing at her face, Subaru delivered this with deep feeling. Face reddening at both the act and its content, Beatrice clamped her small palms hard against Subaru’s face.
 
-“Honestly! Subaru, don’t start fooling around the second you wake up! We still don’t know why you collapsed…”
+The girl’s little fingers snagged on his cheeks and ears, and tasting the adorable pain, Subaru felt as solid fact that here, in this place, the girl called Beatrice existed.
 
-That was Emilia cutting in, feeling somewhat left out by the sight of Subaru whooping and clutching Beatrice. Worried for him, she reached to take his shoulder gently, and stopped.
+“Honestly! Subaru, no fooling around the second you wake up! We still don’t know why you collapsed…”
 
-“Subaru?”
+At the sight of Subaru romping with Beatrice in his arms, Emilia—tasting a slight sense of being left out—put in a word.
 
-There had been more worry than anger in her before. Now the feeling mixed into her voice turned to worry and nothing else. Her eyes, wide with surprise, stared at the shoulder she had been about to touch. At Subaru’s shoulder, faintly shaking. Shaking with sobs.
+Worried for him, Emilia went to lay a gentle hand on Subaru’s shoulder—and stopped.
 
-“…Uh. Kh.”
+“—Subaru?”
 
-“Subaru? Subaru, whatever is the matter, I suppose. Betty is right here. It is all right. It is all right, I suppose. There is no need to cry.”
+Emilia, in whom worry had run deeper than anger. The feeling mixed into her voice now changed to worry alone. Her eyes, widening in surprise, stared at the shoulder she had been about to touch.
 
-Noticing the voice choking in his throat, noticing the sobbing, Beatrice wiped the confusion off her face and gently stroked his tear-wet cheek. His finely trembling hands refused to let go of her small child’s body, and Beatrice understood that this came from fear and from dread. So she called out gently, conversationally, to Subaru’s heart. There was no need to cry. She was here. Subaru was going to be all right.
+At Subaru’s shoulder—trembling faintly, shaking with sobs.
 
-“Don’t cry, Subaru. There’s no need to rush. Slowly, take a deep breath, calm down. Beatrice is right here with you, and so am I.”
+“…Ngh, kh.”
 
-Like Beatrice, Emilia comforted the Subaru on the bed. The hand that had hesitated a moment ago touched his shoulder without hesitating now, and that silver-bell voice of hers gave Natsuki Subaru’s actions and his decisions their due respect.
+“Subaru? Subaru, whatever is the matter, I suppose. Betty is right here, you know. It’s all right, it’s all right, I suppose. You don’t have to cry, you know.”
 
-Subaru had no words.
+Noticing Subaru choking on his voice and sobbing, Beatrice—the confusion gone from her face—softly stroked his tear-wet cheek.
 
-The two of them, both that they were here and the way they were, unchanged. In a world where everything had collapsed and been lost and gone past saving, the two who had still put others before themselves, who had put Subaru first, who had stayed noble even in a place of death, were unchanged. To confirm that. To want that. And this time, to see it through. For Natsuki Subaru, as *Natsuki Subaru*, to take everything back—
+His finely trembling hands refused to let go of Beatrice’s small, young body. That unease and fear were at the root of it—Beatrice understood that.
 
-“I’m… back.”
+So Beatrice called out to Subaru’s heart, gently, as if telling him a story.
 
-It came out mixed with sobs, in a bearing and a voice with no dignity left in either of them, in about as pathetic and unsightly a situation as could be arranged.
+There is no need to cry. Beatrice is here. Subaru will be all right.
 
-And with that, Natsuki Subaru began a new loop, one to win it all back.
+“Don’t cry, Subaru. You don’t have to rush. Slowly, now—take a deep breath, and calm down. Beatrice is here with you, and so am I, properly, the whole time.”
+
+Just as Beatrice had, Emilia too comforted the Subaru on the bed.
+
+With the hand she had hesitated to touch him with before, she now touched his shoulder without hesitating, and Emilia’s silver-bell voice honored Natsuki Subaru’s actions, his decisions.
+
+“————”
+
+The two of them—their existence, their way of being—unchanged.
+
+In a world where everything had crumbled, been lost, become irrecoverable, these two had still put others—had put Subaru—before themselves, and had stayed noble even in the jaws of death. They were unchanged.
+
+To confirm that; to seek that; and this time, to carry it through to the end.
+
+Natsuki Subaru, as *Natsuki Subaru*, in order to take everything back—
+
+“I’m… back…”
+
+Mixed with sobbing, in a manner and a voice with no dignity left in them—as pathetic, as unsightly a situation as there could be, but.
+
+—Natsuki Subaru begins a new loop to recapture everything.
 
 ***
 
-“So that’s the deal. Apparently I went and dropped my memories somewhere in the Taygeta archive. I might cause you all kinds of trouble, conversations not lining up and so on, so I’d appreciate it if you could bear with me on that.”
+“So, the thing is—it seems I went and dropped my memories somewhere in the Taygeta archive. I might cause everybody all kinds of trouble, conversations not lining up and so on, but I’d ask you to bear with me on that.”
 
-Nobody answered him.
+“————”
 
-At the breakfast table, right in front of his companions seated in a ring, Subaru said that and bowed politely. Reactions to the bombshell—or rather, to the carpet-bombing—varied. That said, the thickest of them was confusion. Bewilderment and grief were apparently being held for later.
+At the breakfast circle, square in front of his assembled companions, Subaru said it and bowed his head, politely and properly.
 
-“I think everyone’s reaaally worried about Subaru. But if we don’t hold ourselves together for him, well, Subaru’s the one who’s most afraid…”
+To this bombshell of an announcement from Subaru—this carpet bombing of announcements, rather—the reactions around the circle were various. The thickest color among them, though, was confusion; dismay and grief seemed to have been put on hold.
 
-“…Emilia-sama says as much,” Ram said.
+“I think everyone is reaaally worried about Subaru. But we have to keep ourselves together for him—because the one who’s most scared is Subaru…”
 
-That was Emilia backing him up, standing at the side of the bowing Subaru, her expression pensive. But the one whose eyes went skeptical at Emilia’s words was Ram. Arms folded, she narrowed her pale pink eyes and glared at him.
+“…So Emilia-sama says, but.”
 
-“I don’t see Barusu himself, the one it supposedly matters to, looking like the one who is most afraid. Or rather, what is this farce, Barusu?”
+Thus, beside the bowing Subaru, Emilia had put in her support, a thoughtful expression on her face.
 
-“It’s not a farce. I’m being super honest with you about the facts and about being scared. If I dug my heels in and said nothing, I can just about see the tragedy that’d come of it, and it makes my chest feel like it’s splitting open.”
+But the one turning a skeptical eye on those words of hers was Ram. Hugging her own arms, narrowing her pale-pink eyes in a glare at Subaru, she said,
 
-Ram’s gaze grew more doubtful still at the sour-faced way he answered.
+“To Ram, the all-important Barusu does not appear to be the most frightened one here at all. Or rather—what is this farce, Barusu?”
 
-Emilia fluttered at the harshness passing between the two of them. She had been told the situation ahead of the others, in the Green Room. Being told about the *amnesia*, Emilia and Beatrice were shaken and accepted it anyway out of concern for him, and that much was as it had been every time. This loop had followed the same shape, which was exactly why he had asked her to back him up at this table.
+“It ain’t a farce. I’m being incredibly honest here, laying out my fears and the facts. I can practically see the tragedies that’d come from clamming up out of stubbornness, and my chest’s about ready to split just picturing them.”
 
-Having retired halfway through that horrifying loop, Natsuki Subaru had plunged into a new one.
+“————”
 
-Put in a cool way, he had resolved to start life in another world from zero all over again. Of course, the reality of it was nothing so splendid. Resolve was all well and good, but in the moment he faced *death*, it could simply have ended. It hadn’t, and he honestly could not help feeling relief and gratitude at being given this chance to start over through Return by Death. But he had not the slightest intention of leaning on it entirely.
+At Subaru’s sour-faced answers, Ram’s gaze grew more doubtful still.
 
-The Return by Death lodged in Subaru’s body was an enormous power, one that bent fate out of shape. That the trigger was *death* was hard on Subaru, who had to use it, but if you thought of that as one of the prices for bending fate, then something on this order was only to be expected. One of the prices. Yes, Subaru thought of *death* as no more than one of them.
+And at this prickly exchange between the two, Emilia—who had heard the circumstances a step ahead of the rest, in the Green Room—was reacting in a fluster. Told the story of his *memory loss*, Emilia and Beatrice had been shaken, and had still accepted it out of worry for his sake, just as it had gone every time before—this time too the pattern held, and he had asked her to back him up at this confession.
 
-It was natural to assume a powerful ability came with a price to match, and naturally Subaru assumed his Return by Death was no exception to the rule. There was a good chance it came with a limited number of uses, or that something was being sacrificed every time he repeated. He was not so conceited as to believe the goddess of fate doted on him enough to grant infinite attempts. As for being loved by anyone, the only case he could name with his chest out was his parents.
+—Retiring midway from that harrowing run, Natsuki Subaru had plunged into a new one.
 
-Which took trial and error aimed at learning the limits of Return by Death—piling up *deaths* on purpose—naturally off the list of options. There would be nothing strange about this being the last chance he got.
+Put impressively, he had steeled himself to start his life in another world over again from zero—though of course, the reality was nothing so lovely.
 
-If it was the pattern where something was sacrificed, the usual candidates would be a precious person or an important memory, traded away. Unfortunately, for a Subaru with no memories, the only people who could qualify as precious, setting aside his family back in his old world, were Emilia and the others he had contact with in the tower. And thinking that far, what occurred to him was—
+Steeling himself was all well and good, but in the instant he faced *death*, it could simply have ended.
 
-“Don’t tell me my memories being gone is the price for Return by Death…”
+It had not; instead, through Return by Death, he had been given the chance to start over—and honestly, he could not suppress his relief and gratitude at that. —But he had not the slightest intention of leaning his whole weight on it, either.
 
-Horrifying just to imagine, but a real enough possibility. Offering up memories as the price of a return. A vicious design, though Return by Death was in poor taste to begin with. The most frightening part was that even if it were true, there was no way to check.
+The power of Return by Death lodged in Subaru’s body was a mighty power, one that bent fate itself.
 
-In fact, the connection between Subaru’s amnesia and Return by Death was unknown. For the moment, Subaru, who had already died four times since becoming aware of the *amnesia*, had confirmed no missing memories, at least not within the range he could grasp himself. Everything from the start, waking up in the tower on his way home from the convenience store, was vivid.
+That its trigger was *death* was hard on Subaru as its user, but if he took that as one of the prices paid for bending fate, then this much was probably only to be expected.
 
-He would very much like to hope there weren’t countless loops in between that he had no memory of.
+One of the prices—yes. Subaru assumed that *death* was no more than one of the prices.
 
-“Hey. Are you listening, Barusu?”
+It was natural to think a powerful ability came with a cost to match. Naturally, Subaru assumed his own Return by Death was no exception to that rule.
 
-Ram’s voice, with an edge on it, hauled Subaru out of his thoughts and back into reality. Under her stare he let an “Mm…” escape from the back of his throat.
+Most likely it came with a limited number of uses, or else sacrificed something with every repetition.
 
-“Yeah, I’m listening. I get that I’ve surprised you. It came out of nowhere, and I get not being able to just take it on faith, but…”
+Subaru did not flatter himself that the goddess of fate doted on him enough to grant him unlimited attempts. As for the experience of being loved by someone, the only case he could claim with his chest out was his parents.
 
-“But you get it, and?”
+That being so, trial and error to learn Return by Death’s limits—deliberately stacking up *deaths*—naturally dropped out of the options. If this were his last chance, it would be no surprise at all.
 
-“There’s no reason for me to—”
+Supposing it was the pattern where something was being sacrificed, the classic versions would be trading away a precious person, or an important memory—that sort of thing.
 
-“—for Subaru to tell a lie in such poor taste,” Beatrice said. “Even Ram ought to place that much trust in the way Subaru thinks, I suppose.”
+Unfortunately, for a Subaru without memories, the only candidates for a precious person, setting aside his family in his original world, were Emilia and the others he had come into contact with in this tower.
 
-She had answered in place of the Subaru still choosing his words. Sitting primly at his side, Beatrice had been his ally without reservation ever since she accepted the situation in the Green Room.
+And having thought that far, what occurred to him was—
 
-“Beatrice-sama…” Ram said.
+“Don’t tell me the reason my memory’s gone… is that it’s the price of Return by Death…”
 
-“What Emilia said is not entirely false, either. The one most frightened at losing his memories is Subaru, I suppose. Which is why he went and cried great fat tears like a child.”
+It was terrifying even to imagine, but it was an entirely possible possibility. Offering up memories as the price of Return by Death: a vicious bit of taste, but then Return by Death was in poor taste to begin with.
 
-“That anecdote’s embarrassing when you say it out loud.”
+What was most terrifying of all was that, supposing it were so, he had no way to verify it.
 
-At the unexpected disclosure Subaru scratched his cheek, and let *that* stand as the reason for his tears. The actual reasons: that Return by Death had worked, that the reunion had happened, that he had been given a chance to do it over. Tears from all sorts of overlapping causes, but tears were tears. There was no point digging into a man’s reasons for crying.
+In fact, the connection between Subaru’s memory loss and Return by Death was unknown. For now: since becoming aware of his *memory loss*, Subaru had already died four times, and at least within the range he could check for himself, he had confirmed no further gaps in his memory.
 
-In any case, he could not stop feeling grateful to Beatrice for taking his side like this. Like Emilia, she had been confused when she first heard it in the Green Room, but for all the extra time she took swallowing the situation, she had promised to support him with a capacity for thought and forbearance that did not match her appearance.
+His memories from that starting point on—waking in the tower on the way home from the convenience store—were vivid.
 
-Which was precisely why the fleeting relief Beatrice had shown at the end of the last loop, and the words *took me out*, came back to him now, and Subaru felt a pain in his chest like a chain drawing tight. Just what had *Natsuki Subaru* done for Beatrice? The guilt of relying on her trust without knowing. He warned himself not to accept it sweetly, as though it were his by right.
+—He could only pray there weren’t, say, countless runs in between that he had no memory of.
 
-“Honestly, kicking a delicate subject like losing your memories aside with ‘he’s got no reason to lie’ is pretty rough. But I want you to swallow it anyway.”
+“—Hey. Are you listening, Barusu?”
 
-“Swallow it, he says…” Ram echoed.
+Ram’s voice, sharp-edged, hauled Subaru out of his thoughts and back to reality. Under her stare, Subaru let an “Mn…” escape the back of his throat,
 
-“And then let’s talk constructively. Luckily, the me you’ve got in front of you is facing forward. Any talk about moving ahead is more than welcome, and if you’ve got something you want to say to me, I’ll hear that properly too.”
+“Yeah, I’m listening. I know I shocked you. It’s out of nowhere, and I get not being able to just believe it, but…”
 
-Building on Beatrice’s point, Subaru said that and bowed again. To back him up, Emilia bowed too, saying, “Please. Believe him.”
+“You get it, but?”
 
-Nobody spoke for a moment.
+“There’s no…”
 
-Seeing the meek posture of Emilia and Beatrice and Subaru all together, even Ram appeared to run out of counterarguments. And once the reflexive pushback against the first shock was done with, what arrived late was the ordinary bewilderment.
+“There is no reason for Subaru to tell a lie in such poor taste, you know. Surely Ram, too, has at least that much trust in the way Subaru thinks, I suppose.”
 
-Of course, Ram was not the only one shocked by Subaru’s *amnesia*. She had simply shown the most conspicuous reaction. The responses of the rest—Echidna, Julius, Shaula—matched the flow Subaru had been through twice already.
+In place of Subaru as he picked his words, it was Beatrice who answered Ram. Sitting properly at his side, she had been Subaru’s ally without reserve ever since she had accepted the circumstances in the Green Room.
 
-Honestly, reuniting with Emilia and Beatrice had already hit him hard, but the moment he got the reunion with everyone else all at once, Subaru’s heart was shaken to its foundations. Julius, left on a lower floor with Reid. Echidna, both legs blown off, apologizing for having doubted him as her life ran out. Shaula, nowhere to be found inside the tower in the middle of all that chaos. And Ram, who had turned the strongest suspicion of all on him, and whom he had never met again afterward. All of them. Every one of them was here, and he had been given the chance to exchange words with every one of them again.
+“Beatrice-sama…”
 
-And above all, the one Subaru was most conscious of at this table was—
+“And Emilia’s words are hardly a lie either, you know. The one made most anxious by losing his memories is Subaru, I suppose. That’s why he even cried, spilling over like a child, in fact.”
 
-“Sti~ll, onii-san really is a handful of a person, isn’t he~,” said Meili.
+“Havin’ that episode told out loud is embarrassing.”
 
-Subaru’s breath caught in his throat.
+At the unexpected disclosure Subaru scratched his cheek, and let the reason for his tears officially become *that*.
 
-“What’s with that reaction? You’re making a face like you’ve met somebody who died. That’s re~ally rude, you know~?”
+In truth, they were tears of having made it through Return by Death, of the reunion being granted, of being given his chance to redo it all—tears with many causes stacked together. But tears are tears.
 
-So the girl declared, with the air of someone who had listened to Subaru’s story and gotten no great surprise out of it. Deep blue hair worked into braids, black clothes never without their one point of ornament: the child assassin. Meili Portroute, moving and talking, unmistakably there.
+There is little point digging into the fine detail of why a man cries.
+
+In any case, his gratitude toward Beatrice for taking his side like this knew no end.
+
+Like Emilia, Beatrice had been confused at first when she heard the story in the Green Room; but having taken that much longer than Emilia to swallow the circumstances, she had promised Subaru her support with a power of thought, a breadth of embrace, that belied her appearance.
+
+—And for exactly that reason, the fleeting relief Beatrice had shown at the very end of the last run, and that phrase of hers—*took her out of there*—rose up in him again, and Subaru felt the pain of chains winding tight around his chest.
+
+What in the world had *Natsuki Subaru* done for Beatrice?
+
+The guilt of leaning on her trust without knowing the answer. He admonished himself: he must not accept this sweetly, as though it were only natural.
+
+“Honestly, kicking a delicate subject like lost memories through on the logic that there’s no reason to lie about it here is rough handling, but I’ll ask you to swallow that part.”
+
+“Swallow it, he says…”
+
+“And on that basis, let’s talk about something constructive. Luckily, the me here now is forward-looking. Talk that moves us forward is more than welcome… and if there’s something you want to say, I’ll hear that out properly too.”
+
+With Beatrice’s argument as his footing, Subaru bowed his head once more. And to cover for him, Emilia bowed hers as well—“Please, believe him.”
+
+“————”
+
+Looking at Emilia and Beatrice, and at Subaru’s earnest bearing, even Ram seemed unable to produce a rebuttal. And once the reflexive pushback against the first shock had run its course, what arrived behind it, in due order, was plain bewilderment.
+
+Of course, Ram was not the only one shocked by Subaru’s declaration of *memory loss*. She was merely the one showing the most conspicuous reaction; the rest of them—Echidna, Julius, Shaula—matched, in their reactions, the flow Subaru had experienced twice before.
+
+“————”
+
+Honestly, the reunion with Emilia and Beatrice had already hit him hard—but the moment this room granted him his reunion with all the others at once, Subaru’s heart was shaken to its foundations.
+
+Julius, left behind in the lower floors with Reid. Echidna, both legs blown away, who had lost her life apologizing for doubting him. Shaula, nowhere to be seen in the tower through all that chaos. And Ram, who had turned the strongest suspicion of all on him, and whom he had never met again after.
+
+All of them. All of them were here together. He had been given the chance to trade words with every one of them again.
+
+And above all, the one Subaru was most intensely aware of in this room was—
+
+“—Sti~ll, Onii-san, you really are such a hopeless person, aren’t you~?”
+
+“——”
+
+“Wha~t’s with that reaction? Making a face like you just met somebody who died—that’s suuuper rude, isn’t it~?”
+
+So the girl declaimed, in the attitude of someone who had heard Subaru’s story and taken no great surprise from it.
+
+Her deep-blue hair in a braid, her black outfit never without its single accent of fashion—the young killer. Meili.
+
+Meili Portroute, moving, talking, unmistakably there.
 
 “Meili…”
 
-“Oh~? So you do remember my name~. Although, I can’t tell what’s different about onii-san from usual at all, so what is it you forgot~?”
+“Oh my~? So you do remember my name. …Actually, I can’t even tell what’s supposed to be different about you from usual, Onii-san. Wha~t did you forget?”
 
-“…Yeah, it’s kind of complicated. Might look like conversation’s no problem right now, but dig in a little and it falls apart pretty fast. It’s what they call loss of episodic memory. I remember the names of things okay, but memories that involve people are shaky as hell.”
+“—. Ah, it’s a little tangled, yeah. Right now it might look like conversation’s no problem, but dig down a bit and things get pretty mushy. The so-called loss of episodic memory: I remember the names of things well enough, but my memories with people are on real thin ice.”
 
-“…Does that include, say, yesterday, to~o?”
+“…And does that include, sa~y, what happened yesterday?”
 
-“That’s right.”
+“—It does.”
 
-Meili narrowed her eyes, and the pitch of her voice dropped a little. Subaru hesitated for just an instant at the question, then gave in to the feeling and answered without laying out any of the comfortable excuses. He probably could have talked his way clear with a strained one. He didn’t. He had decided not to. As far as he possibly could, Subaru was going to deal with these people honestly.
+Meili had narrowed her eyes, the pitch of her voice dropping slightly. At her question Subaru hesitated for just an instant—then gave in to that feeling, quit lining up comfortable evasions, and answered.
 
-“Yesterday’s events, is it. That… that would be so, yes,” Julius murmured.
+He could probably have wriggled out with some labored excuse, but he did not. He had decided he would not. —As far as it was possible, Subaru would deal honestly with them.
 
-The ones who took a shock from Subaru’s answer that in a sense exceeded the *amnesia* announcement itself were Julius and Echidna, the latter supposedly party to some suspicious secret meeting. Off to the side of their reactions, though—
+“—Yesterday, included. That is… that is… so, then.”
 
-“Master-sama, did you lose your memory again? How many times you gotta forget me before you’re satisfied? I’m Maicching~”
+“————”
 
-So said Shaula, squashing her own ample chest flat, pushing her lips out in dissatisfaction. Up through the last loop her nonsense had been easy enough to let slide, but at this point the impression was strong that it was not quite the sort of remark you could let pass.
+Hearing that answer of Subaru’s, the ones who took a shock in some ways greater than the *memory loss* declaration itself were Julius, murmuring those words, and Echidna, she of the alleged suspicious secret meeting.
 
-“Feels weird digging into your tall tales, but does this Master-sama of yours really lose his memory that easily?”
+But leaving their reactions aside—
 
-“Huh? Yeah, it went pretty easy. I’d wake up in the morning and say hello and get treated like some woman from his past. ‘Who’re you again? Don’t remember. Don’t know you.’”
+“Master-sama, did you lose your memories again? How many times do you gotta forget me before you’ve had enough? I’m Maicching~.”
 
-“Hmm. At that level I can’t tell whether it’s a bad joke or the real thing…”
+—said Shaula, squashing her own ample chest, lips pushed out in complaint.
 
-Hypothetically, in daily life after Subaru had gotten friendlier with Shaula, he could absolutely see himself trading that kind of banter just to tease her. Then again, he was aware there was a version of himself who, having lost his memories, would choose to hide it from Emilia and the others and say nothing at all. Pretending to joke in order to cover up a real memory loss was not out of the question as a move. Even he thought that was troublesome enough to die of. In fact he had died four times, so it did not even work as a joke.
+Up through the last run, Shaula’s nonsense had been easy to let slide. But by this point, the impression was strong that this was a remark he could not quite let flow past.
 
-“The matter of the amnesia, I understand,” Echidna said. “Honestly, I must say it is content that will take time to accept. But it seems wiser to act on the assumption that there is something in this tower capable of causing such a phenomenon. A trap of some kind, mhm?”
+“Feels weird, me digging into your tall tales, but—did this Master-sama of yours really have his memory skipping out on him that much?”
 
-“The likeliest crime scene is the Taygeta archive, where Emilia-chan and the rest of you found me passed out. It’s a place with a history to begin with.”
+“—? Yeah, it skipped out pretty often! Morning would come, I’d say hi, and it’d be ‘Who were you again? Don’t remember ya. Don’t know ya’—I got treated like an old flame of his all the time!”
 
-“Chan…” Emilia murmured, and something forlorn was in it.
+“Hmm… at that level, I can’t judge whether it was a gag or the real thing…”
 
-Subaru glanced over, not understanding.
+Speaking hypothetically: in some daily life after Subaru and Shaula had grown much closer, trading jabs at about that level to tease her was something he could absolutely see himself doing.
 
-He had nodded and offered his own view to the Echidna who had begun considering it in earnest, but partway through, that little murmur of hers had stood out. In the previous loop too, she had shown that expression and that reaction several times while talking with him, and in the end what caused it still had not come clear. Was there some fatal thing he was overlooking? That was the frightening part.
+But Subaru was also aware there was a version of himself who, having lost his memories, would choose not to say so—would hide it from Emilia and the others. A move where you pretend it’s all a gag while covering for the memory that is really gone—that was not out of the question either.
 
-“Anyway, everyone, sorry for the shock. I don’t think you can take this in all at once and then just carry on talking like nothing happened. Let’s break for a bit. I’ll go fetch water with Ram in the meantime.”
+Even by his own reckoning, he was tiresome enough to kill a man. And seeing as he had in fact died four times, it did not even work as a joke.
 
-With that proposal Subaru sprang up in the middle of the ring. Ram’s eyebrow twitched up at it, and Emilia and Beatrice looked at him with concern. But Subaru nodded to the two of them and turned his black eyes on Ram.
+“The matter of the memory loss, understood. Frankly, I’m compelled to say it will take time to accept, but… it seems best to act on the assumption that this tower holds something—a trap of sorts—with the potential to cause such a phenomenon, hm?”
 
-“Let’s go, Ram. You had exactly the face of someone who wanted to invite me down to the water.”
+“The likeliest scene of the crime is the Taygeta archive, where Emilia-chan and the others found me collapsed. It was a place with a reputation to begin with, after all.”
 
-“…How lewd,” Ram murmured at the invitation, looking away.
+“Chan…”
+
+“——?”
+
+Echidna had begun weighing it with a serious expression, and Subaru nodded along, laying out his own views. But partway through, one thing left its mark on him: Emilia, murmuring something forlornly.
+
+In the previous run too, she had shown this expression, this reaction, several times mid-conversation with him. And the true cause of it remained unclear even now.
+
+Was there some fatal thing he was overlooking? —The thought frightened him, but.
+
+“—Everyone, first of all, I’m sorry for the shock. Being asked to catch all this out of nowhere and then carry the discussion straight on—I don’t think that’s doable. Let’s take a break. I’ll go draw some water with Ram in the meantime.”
+
+With that proposal, Subaru sprang to his feet in the center of the circle. At his words Ram’s eyebrow gave a twitch, and Emilia and Beatrice looked at him with concern.
+
+But Subaru nodded to the two of them, then turned his black eyes on Ram,
+
+“Let’s go, Ram. —You had exactly the face of someone dying to invite me to the watering hole.”
+
+“—Indecent.”
+
+—murmured Ram, averting her gaze from his invitation.
 
 ***
 
-“So. What exactly was that farce back there meant to be? Since you’ve dragged me out here, that means you intend to tell me, doesn’t it?”
+“So? What was the meaning of that farce back there? If you’ve drawn Ram out here like this, it means you intend to explain it—doesn’t it?”
 
-Buckets in hand, Subaru and Ram left the meeting place for the water. Somewhere along the way, judging she had put enough distance between them and the others, Ram opened with that.
+Buckets in hand, Subaru and Ram left the meeting room for the watering place. On the way—judging, perhaps, that they had put enough distance between themselves and Emilia’s group—Ram opened with that.
 
-That she took his *amnesia* completely un-seriously happened every time. This was not a matter of evidence, or of stubbornness. There was a more important reason.
+That she took Subaru’s declaration of *memory loss* at nothing like face value was a constant, every single time. And it was no matter of evidence, or of stubbornness; there was a far more important reason.
 
-Rem. Ram’s beloved sister, who went on sleeping.
+—The existence of Rem. Ram’s beloved little sister, who slept on and on.
 
-Because she feared for her sister, Ram could not acknowledge Subaru’s *amnesia*. Which was why she denied it so stubbornly. He did not know the details of how it had come about, but surely Subaru had had some connection with Rem from when she was awake, and that had been a large part of what held Ram up as an older sister. So—
+It was because she feared for Rem that Ram could not acknowledge Subaru’s *memory loss*.
 
-“Stop handing Emilia-sama and Beatrice-sama such large roles. Beatrice-sama aside, it is still too heavy a load for Emilia-sama. So I will give you credit for deciding to involve me here. Now, the details—”
+That was why she denied it so adamantly. The detailed history of it he did not know. But surely Subaru had had a bond with Rem from the days she was awake.
 
-“Ram. It’s true that I don’t have my memories. It’s not a lie, it’s not a con, it’s not a strategy.”
+And that bond had been a great pillar holding up Ram’s own existence as an older sister.
 
-Ram was clutching at a thin thread, trying to lean on it, and Subaru had to be the one to take it from her.
+And so—
 
-Made to hear it straight, she broke off and narrowed her eyes. What dwelled at the back of the pale pink was bewilderment and fear, and the ember of a strong anger. The ember would gather strength and spread into a blaze that meant to burn his soul to nothing, and what had made it do so was nothing other than Natsuki Subaru’s own suspicious, insincere conduct, piece by piece. A textbook case of a man’s deeds destroying him.
+“Stop assigning such heavy roles to Emilia-sama and Beatrice-sama. Beatrice-sama aside, for Emilia-sama the load is still too much. So, for thinking to rope Ram in here—that much, I will give you credit for. The details, then…”
 
-“My memories are gone. I’ve got a handle on everyone’s names in the tower and roughly how they all fit together, but past that it’s unsteady all over. That’s true too.”
+“—Ram. My memories really are gone. It’s not a lie, not a con, not a stratagem.”
 
-“Stop.”
+Ram clung to that thin thread, tried to lean her weight on it—and Subaru had no choice but to deny her.
 
-“I told Emilia and Beatrice first, that’s all. I told them the same thing and nothing more. There’s nothing more I can tell. Right now my hands are empty.”
+“————”
 
-“Stop it, Barusu. Anything further—”
+Hearing Subaru’s words, straight and unbending, Ram broke off and narrowed her eyes. What dwelled deep in the pale pink of them was bewilderment, unease—and the kindling ember of a great anger.
 
-“I know we came to this tower to take back a lot of things that were stolen. That we’re in the middle of the Examination. But that’s all. My reason for it, my—”
+In time the ember would gather force, spreading into a blaze bent on burning Subaru’s soul to nothing. And what had made it so was none other than Natsuki Subaru’s own long tally of suspicious, insincere acts.
 
-“Barusu. No further.”
+It was, precisely, a case in point of one’s own conduct bringing one’s own ruin.
 
-“Rem too. I—”
+“My memories are gone. I have a grip on everyone’s names, and how we’re all connected, here in the tower—but past that, whole stretches are shaky. That’s true too.”
+
+“Stop this.”
+
+“Emilia and Beatrice only heard it first; I told them nothing but this same thing. There’s nothing more I could tell. Right now, my hands are empty.”
+
+“Stop this, Barusu. Any further…”
+
+“I know we came to this tower to take back a great many stolen things. And that we’re in the middle of the Examination. But that’s all. My motive, my…”
+
+“Barusu, no further—”
+
+“—Rem, too. I—”
 
 “Barusu—!!”
 
-Didn’t remember her. That was what Subaru told Ram, and it tore his insides out to do it. She had been showing with her whole bearing that she did not want to lend his words an ear, and now, hearing the apology in them, she came at him with fury on her face.
+He did not remember her. That was what Subaru told Ram, and telling it tore his guts out.
+
+Ram, who had shown with her whole bearing how little she wished to listen—no, and no—heard that apology of his, and came at him with fury in her face, grabbing hold.
 
 “Guh!”
 
-She had him by the collar and slammed his back into the wall. Where those thin arms kept that kind of strength was a mystery. With unbelievable force Ram pinned him and glared from inches away, and behind the pale pink eyes the fire that had been an ember burned high, and he could see it meant to consume him—and to consume Ram herself. When this flame burned Subaru, no, burned Ram, down to nothing, the tragedy would repeat.
+Seized by the collar, he was slammed back-first into the wall. Where in those slender arms was such strength hiding? With unbelievable force Ram pinned Subaru in place and glared at him from point-blank range.
 
-“What do you think you’re doing? This… this worthless lie!”
+Deep in her pale-pink eyes, the fire that had been an ember blazed up hard, and he could see it meaning to burn Subaru—and Ram herself—to nothing.
 
-“It’s not a lie… you of all people, me telling you a lie like that…”
+When this flame burned Subaru—no, burned Ram—to nothing, the tragedy would repeat.
 
-“You wouldn’t, is that it? Then what am I supposed to do? Am I to believe it? That Barusu forgot Rem. That, that ridiculous—”
+“What are you playing at? Such a… such a worthless lie!”
+
+“It’s not… a lie… To you, of all people—me, tell a lie like…”
+
+“Like you wouldn’t? Then what would you have me do? Have Ram believe it? That Barusu forgot Rem… What an absurd, absurd story!”
 
 “Ram…”
 
-The corners of her eyes sharpened further, and she glared at him from close enough that their lips might have touched. The flame blazing there came less from anger than from grief, Subaru finally realized. The conflict she carried had deep roots, far more complicated than he had ever imagined.
+Her glare sharpened further, at a distance where their lips might have brushed. The flame burned brilliant—and Subaru finally understood that it rose less from anger than from grief.
 
-Four repetitions in, he had finally touched one edge of it. To truly understand the feelings another person held in their chest, and the wounds, how thoughtful would a man have to become? What Subaru, wielding the foul play of repetition, needed four attempts to notice, Emilia and the others drove straight through on a single pass. It was dazzling. And he could not go on being scorched by that brightness forever, so Subaru—
+The conflict she carried ran deep at the root, tangled far past anything Subaru could imagine.
 
-“Rem. I’ll get her back, without fail.”
+Four times through, and Subaru had finally touched one edge of it. To understand, in the true sense, the feelings—the wounds—another person carries in their chest: how deep would one’s thinking have to go?
 
-Her breath caught.
+Subaru, wielding the cheat of repetition, had needed four passes to notice what Emilia and the others drove straight through on a single try—and that was blinding.
 
-Looking back into the pale pink so close to his own eyes, he gathered what strength his throat had and said it clearly. Ram’s eyes went wide with surprise again, and anger covered the surprise over at once.
+And because he could not go on merely being scorched by that brightness, Subaru—
 
-“With what mouth… get her back, indeed. You forgot her, didn’t you. Barusu forgot Rem!”
+“—Rem. I will get her back. Without fail.”
 
-“Even so, I’m getting her back. Rem, my memories, whatever we came to this tower for. All of it, every last piece, and then we all go home together. A reward on that scale is only fair.”
+“——!”
 
-“Barusu?”
+Staring back into the pale pink so near his own eyes, Subaru scraped together the strength in his throat and told her, clear and unmistakable.
 
-“Only fair… when you think about what’s happened in this tower.”
+Hearing it, Ram’s eyes flew open once more in surprise—and anger promptly hid it away.
 
-Part of it was that he could not breathe. But for another reason entirely, Subaru’s cheek twisted bitterly, and Ram frowned at the reaction, and a little of the strength went out of the hand at his collar. He took that hand in both of his and pulled it away, and then he swapped their positions.
+“The nerve of that mouth… Get her back? You forgot her, didn’t you—Barusu forgot Rem!”
 
-“…How lewd. Let go.”
+“Even so, I’ll get her back. Rem, my memories, the reason we came to this tower—all of it, the whole lot, carried through to the end, and everyone goes home together. —That much reward is only fair.”
 
-Pressed to the wall in the exchange, eye to eye with him at point-blank range, Ram flung that at him. But the words came out weak, with no force behind them, and Subaru did not flinch.
+“—Barusu?”
 
-“Ram. I’m going to get my memories back, and Rem too. Lend me your strength for it.”
+“It’s only fair… when you think of what happened, in this tower.”
 
-She said nothing.
+Part of it was the struggle to breathe. But it was a different cause that twisted Subaru’s cheek so bitterly. Ram frowned at that reaction of his, and the hand gripping his collar lost a fraction of its force.
 
-“I need everyone’s strength. The *Natsuki Subaru* you all knew, the one up through yesterday, maybe he’d never have said anything this pathetic. But the me that’s standing here—”
+That hand Subaru now took in both of his and pried away. And in the same motion, he switched their places.
 
-Julius had entrusted. Beatrice had believed. Echidna had forgiven. Emilia had wished. The *Natsuki Subaru* everyone expected might, just possibly, have been able to change this deadlock on his own. But the Natsuki Subaru who was here could not. And to sulk about that, to give up, to throw a fit about being able to do nothing, the people in this tower were far too easy to love.
+“—Indecent. Let go.”
 
-“I get that you can’t believe me or forgive me for forgetting Rem. But put that anger aside for now. In exchange, I’ll make you a promise.”
+Pressed to the wall in his stead, gazing at him from up close, Ram flung it at him.
+
+But the words were weak, empty of fight, and Subaru did not flinch.
+
+“Ram. My memories, and Rem—I’m going to take them both back. Lend me your strength for that.”
+
+“————”
+
+“It’ll take everyone’s strength. The *Natsuki Subaru* you all knew, the one up through yesterday—maybe he’d never have said anything this pathetic. But the me here now—”
+
+Julius had entrusted, Beatrice had believed, Echidna had forgiven, Emilia had wished.
+
+The *Natsuki Subaru* who carried everyone’s hopes like that might, just possibly, have turned this dead-end situation around even alone.
+
+But the Natsuki Subaru here now cannot do that. And as for sulking over it, giving up, whining that there is nothing he can do—the people in this tower are far too easy to love for that.
+
+“I forgot Rem—you can’t believe me, and you can’t forgive me, and I get that. But put that anger on hold for now. In exchange, I’ll make you a promise.”
 
 “A promise…?”
 
-“I’ll see it through, without fail. However many times it takes, I’ll sink my teeth back in. And if I break this promise, if I give up in front of you, then boil me or roast me, do whatever you like.”
+“I will see it through, without fail. However many times it takes, I’ll sink my teeth in. If I break this promise—if I give up in front of you—then boil me or roast me, do as you like.”
 
-The silence stretched.
+“————”
 
-Ram’s eyes widened, and the heat of anger drained out of them. What naturally appeared as the heat receded was the other feeling anger had been hiding all along. Watching it, Subaru drew his head back and stayed square with her, at exactly the distance from which their eyes had met across the cage of ice, and went on.
+Ram’s eyes went wide, and the heat of anger drained out of them. And with the heat gone, what surfaced, naturally, was the other feeling the anger had been hiding.
+
+Watching it steadily, Subaru drew his head back and, still facing her dead-on—at, of all things, the very distance at which their eyes had crossed through the ice cage—continued.
 
 “That’s my resolve.”
 
-“…Why go that far? If Barusu really has forgotten Rem, he shouldn’t be capable of wanting her back that badly.”
+“…Why go that far? If Barusu truly forgot Rem, you shouldn’t be able to want her back this badly.”
 
-He had no answer ready.
+“————”
 
-“When you forget, it’s empty. There’s a blank sitting there, wide open, and the feeling for whatever used to be there is lost. It disappears. Love and hatred, warmth and loneliness, all of it.”
+“When you forget, it’s empty. A hole opens there, a blank—and the feelings for what filled it are lost. They vanish. Love and hatred, warmth and loneliness. All of it.”
 
-Her quiet tone was wearing a cold hardness like a costume. The words carried far too much lived weight in them; the blank was probably one she had known herself. Which was why his resolve was hard for her to believe. You cannot hold a wish that strong toward a blank. That was what she was asking him.
+Ram’s quiet voice wore a cold hardness over itself.
 
-“You’re right, actually. My memory’s empty, and whatever the me up through yesterday felt about Rem already spilled out between my fingers, but…”
+Words that carried so much lived truth—perhaps that blank was one she herself had experienced. Which was why she found Subaru’s resolve so hard to believe.
+
+No one should be able to hold a wish that strong toward a blank: that was what she was asking him.
+
+“Honestly—you’re right. My memory’s empty, and whatever the me before yesterday felt about Rem has already slipped through my fingers and gone, but…”
 
 “Then why?”
 
-“But I know that you treasure Rem, and that you’re desperate to have her back.”
+“But I know that you treasure Rem, and that you’re wishing, desperately, to get her back.”
 
-He had seen Ram wish for the return of Rem, her beloved sister, and seen her thrash for it. A wish, a love, held that firmly, and Subaru had watched it up close and been overwhelmed. And the Ram who fought that desperately was one of the people Subaru wanted saved, so—
+He had seen Ram—wishing to take back Rem, her beloved little sister—clawing and struggling for her.
 
-“Right now, I want Rem back for *Natsuki Subaru*’s sake, and for yours.”
+A wish held that fiercely, a love that strong: Subaru had seen it with his own eyes and been overwhelmed by it. And Ram, desperate like that, was one of the people Subaru had wished would be saved—so—
 
-Ram did not answer that at all.
+“Right now, the reason I want Rem back is for *Natsuki Subaru*—and for you.”
 
-“So if I do give up, what happens to me then is up to you. That’s my atonement for dropping the contents of my own head to suit myself and making you cry.”
+“————”
 
-“I am not crying. Don’t be absurd.”
+“So if I give up, what to do with me is yours to decide. Call it my atonement—for dropping the contents of my own head for my own convenience, and making you cry.”
 
-“Ow?!”
+“I am not crying. Don’t be ridiculous.”
 
-She backhanded him across the side of the face with tremendous force, and Subaru crumpled where he stood. Hand pressed to the reddened cheek, he looked up at her as though he had seen something unbelievable.
+“Oww?!”
 
-“Y-you… I just said something that took a fair amount of courage—”
+Slapped across the face with terrific force, Subaru crumpled on the spot.
 
-“Working yourself up all on your own. What courage was there in that? And a promise, from Barusu? Don’t make me laugh. You had the nerve to volunteer the least trustworthy condition in this world.”
+Hand to his reddening cheek, he stared at Ram as if at something he could not believe.
 
-“Emilia-chan said the exact same thing to me. How many promises did the me up through yesterday break?!”
+“Y-you… I was just saying something that took, y’know, real courage…”
 
-“When was there ever one he kept?”
+“Working yourself up all on your own—what about that took courage? And honestly: Barusu, making promises? Don’t make me laugh. You certainly volunteered the least trustworthy terms in this whole world.”
+
+“Emilia-chan told me the same thing—exactly how many promises did the me before yesterday break?!”
+
+“When did you ever keep one?”
 
 “It’s that bad?!”
 
-Abused in a thoroughly chilled voice, Subaru revised his assessment of *Natsuki Subaru* yet again. The share price swung wildly in both directions, but breaking promises was a considerable downward factor. At minimum, if you made a promise, running yourself ragged to keep it was the least you owed. Even with nobody watching, it is because people believe a promise made will be kept that they can willingly take a loss. Evidence that the spirit of the thing was missing.
+Reviled in a voice gone icy cold, Subaru revised his appraisal of *Natsuki Subaru* yet again. The man’s stock price swung violently in both directions, but promise-breaking was a steep plunge.
 
-“Yeah, *Natsuki Subaru* really isn’t a decent guy at all…”
+If you make a promise, running yourself ragged to keep it is the bare minimum of duty.
 
-“No, he isn’t. You seem to have been under a misapprehension, but the Barusu up through yesterday was not a capable enough man to handle things alone either. If anything, he was a halfwit with a real talent for trying to manage alone and widening the damage in the end. I was put to nothing but trouble by him.”
+It is because people believe a promise, once exchanged, will be kept even with no one watching, that they can willingly take a loss. That spirit, evidently, was missing. Here was the proof.
+
+“Yeah, this *Natsuki Subaru* really is nothing but bad news…”
+
+“Yes, quite. You seem to have the wrong idea, though—the Barusu before yesterday was hardly a man capable enough to manage things on his own either. If anything, he was a dimwit whose specialty was trying to handle everything alone and spreading the damage in the end. Ram was forever being put out by him.”
 
 “Seriously? Then why’d you bring a guy like that to the tower…”
 
-“He pushed his way in. And he was a man whose tongue, at least, ran smoothly. Reasonably handy in small ways, suited to being handed the odd jobs. He was also good at soothing Emilia-sama and Beatrice-sama. And…”
+“He was a meddler, that’s why. And a man whose one fluent part was his tongue. Passably deft in small ways—suited to being handed the odd jobs. Oh, and he was good at soothing Emilia-sama and Beatrice-sama. And also…”
 
-Trashed that thoroughly, Subaru, sitting cross-legged on the floor, was thoroughly uncomfortable. It was not about him, and he was being scolded about himself. Hearing Emilia and the others speak well of *Natsuki Subaru* came with a fairly complicated pain, and having Ram spend this many words abusing *Natsuki Subaru* was, well, complicated too. Deciding that while he was at it he would hear everything there was to hear, he gave up on shame entirely.
+Torn to shreds, Subaru sat cross-legged on the floor in acute discomfort.
 
-“And what else? Short legs, bad memory, picky eater, no good at giving up?”
+It was not about him, and yet he was the one being scolded. Hearing Emilia and the others speak well of *Natsuki Subaru* had carried its own complicated pain—and having Ram spend this many words running *Natsuki Subaru* down was, well, complicated too.
 
-“Short legs, bad memory, picky eater, no good at giving up.”
+While she was at it, he might as well hear everything there was to hear—so Subaru, brazening it out entirely,
 
-“Yeah, figured.”
+“And also what? Legs too short, memory too poor, a picky eater, and never knowing when to quit?”
 
-“And he treasured Rem.”
+“Legs too short, memory too poor, a picky eater—and he never knew when to quit.”
 
-Subaru did not say anything to that.
+“Riiight, thought so.”
 
-The pitch of her voice had shifted, and color had come into the frozen tone of it. A warm color. If a voice could have one, this was a soft pale pink, a faint, enfolding shade. Tenderness in the voice that thought of Rem, of her sister, and glimpsed through it, as she pictured the times when *Natsuki Subaru* had stood at her sister’s side, a soft affection that still had not gone out. Enough that Subaru mistook pale pink for the color of kindness.
+“—And, he took good care of Rem.”
 
-“Barusu. Have you really forgotten Rem?”
+“————”
+
+All at once the pitch of her voice changed, and color entered Ram’s frozen tone.
+
+A warm color—if a voice can be said to have one, then this was a soft pale pink, a faint shade that wrapped around whatever it held.
+
+In the voice with which she thought of Rem, of her sister, there was tenderness; and glimpsed within it, as she pictured the days *Natsuki Subaru* had been at her sister’s side, was a soft affection that even now had not faded.
+
+Enough that Subaru could have believed, mistakenly, that pale pink was the very color of gentleness.
+
+“Barusu. —You truly have forgotten Rem?”
 
 “…Yeah.”
 
-Ram’s eyes held his reflection and would not let it go. Incredible. He respected her for it. In a scene like this, hearing words he did not want to hear, Subaru would have looked away. And yet she never once tried to.
+Ram’s eyes held Subaru’s reflection and did not let go. Incredible. He respected it.
 
-“Barusu. Will you really remember Rem?”
+In a scene like this, hearing words he did not want to hear, Subaru would have looked away. And yet she—Ram—never once tried to avert her eyes.
 
-“Yeah, I will. Not just Rem. Everything else too.”
+“Barusu. —You truly will remember Rem?”
 
-“I don’t care in the least if everything else stays missing. Remember Rem, at least.”
+“Yeah, I’ll remember. Not just Rem—all the rest of it too.”
 
-“Don’t ask the impossible. Let me take all of it back…”
+“If all the rest stays missing, at worst I don’t care. Rem alone—remember her.”
 
-“I will repeat myself. Remember Rem, at least, if it kills you.”
+“Don’t be crazy. Let me take all of it back…”
 
-“Yeah, that I can swear to. If it kills me, I’ll remember all of it.”
+“I will say it again. Rem alone—remember her, even if it kills you.”
 
-Literally. Even if it killed him, he would remember all of it. What *Natsuki Subaru* had seen in this other world, what he had heard, what he had felt, what he had built, how he had come this far. Natsuki Subaru would take every last piece of it back.
+“Yeah, that I can swear. —Even if it kills me, I’ll remember. All of it.”
 
-“…Fine. I’ll let it go, for now.”
+Literally: even if he died, he would remember it all.
 
-At that answer, the pressure coming off Ram vanished all at once. Feeling it, Subaru, still sitting cross-legged on the floor, asked, “That’s it? I’m the one who asked for it, but really, that’s all?”
+What *Natsuki Subaru* had seen in this other world, what he had heard, what he had felt, what he had built up, how he had come this far—all of it, Natsuki Subaru would take back.
 
-“You’re a man, aren’t you. Take it gracefully. I heard your resolve, and on top of that I was told that if you gave up I could boil you or roast you or shave you or gouge you or tear pieces off you or beat you, whatever I liked. If I refused to listen after that, my motherly heart would be called into question.”
+“…Very well. This once, I will let it pass.”
 
-“I don’t recall any steps after boiling and roasting…”
+Hearing that answer, the pressure radiating from Ram winked out.
+
+Sensing it go, Subaru, still cross-legged on the floor, asked, “You’re sure?”
+
+“I’m the one who asked, but—really, that’s enough for you?”
+
+“You’re a man, aren’t you. Take it graciously. I have heard Barusu’s resolve. And on top of that, I was told that if you give up I may boil you, roast you, shave you, gouge you, pluck you, or punch you, exactly as I like. If I refused to lend an ear even to that, it would cast doubt on Ram’s heart—the heart of a merciful mother.”
+
+“I don’t recall any of the steps after ‘boil’ and ‘roast’…”
 
 “Did you say something?”
 
-“I did not.”
+“Nothing, ma’am.”
 
-Shaking his head slowly, Subaru answered her in his politest register. A motherly heart was quite a boast to strike, but going by the proverb that even the Buddha’s face lasts only three times, Subaru had already entered a fifth attempt that not even the Buddha could forgive. If he could cling to neither god nor Buddha, leaving judgment to a motherly heart had a certain appeal.
+Shaking his head slowly from side to side, Subaru answered Ram in his politest language.
 
-“Stand up, Barusu. I will not permit you to give up, or to go down on your knees.”
+A merciful mother—quite the grand pose to strike; but considering the proverb that even the Buddha’s face endures only three offenses, Subaru was already charging into a fifth attempt that not even the Buddha could pardon.
 
-“Don’t lump sitting on the ground in with those two… whoop.”
+If he could cling to neither god nor Buddha, then leaving his judgment to a merciful mother had a certain appeal of its own.
 
-He hopped up, dusted off his backside, and turned to face her again. Back against the wall, straightening her disordered clothes, arms folded, Ram was already back to normal. She stood in a way that made you believe this *was* Ram’s normal, and she looked back at him.
+“Stand up, Barusu. Giving up, and going down on your knees—Ram permits neither.”
 
-“…Did you say the same thing to Emilia-sama and Beatrice-sama?”
+“Don’t lump sitting on the ground in with those… hup.”
 
-“Those two… the thought of me giving up didn’t look like it had ever crossed their minds.”
+Springing to his feet, Subaru brushed off his backside and faced Ram straight on.
 
-“That would be so. Something bad from Barusu has rubbed off on them.”
+Back against the wall, straightening her rumpled clothes and hugging her own arms, Ram was by now her usual self—hers was a way of standing that said this was Ram’s *usual self*—and she met his gaze in return.
 
-“Which is why I can’t ask those two. Julius and Echidna either. Emotionally speaking.”
+“…Did you say the same to Emilia-sama and Beatrice-sama?”
 
-And besides. Emilia and Beatrice, Julius and Echidna. He thought he had already heard those four’s answers in the previous loop, in the course of his contact with them. So the answers that remained were the ones he would go and confirm from here.
+“Those two… didn’t seem to have even considered that I might give up.”
 
-“Still, you know. Going by what you say, the me up through yesterday wasn’t much of anything either.”
+“True enough. —The bad Barusu has rubbed off on them.”
 
-“Whether or not you have your memories of Rem changes your value to me drastically. Mind how you speak.”
+“Which is why I couldn’t ask them. And not Julius or Echidna either—for reasons of the heart.”
 
-Discarding that coldly, Ram turned her back on him and started walking. They had spent a long time standing still in the middle of fetching water, and coming back empty-handed was exactly the sort of thing that would worry Emilia and the others in the wrong way. Bucket in one hand, Subaru chased after her and drew level. And then:
+And besides: Emilia and Beatrice, Julius and Echidna.
 
-“I… *Natsuki Subaru* really was here, wasn’t he?”
+Those four’s answers, he believed he had already heard—in the last run, in his contact with each of them.
 
-Quietly, he put the question to the side of her face. It was less a confirmation than something close to an anxious whine, and coming right after he had sworn not to give up, it was surely the wrong thing to say. It would have been no surprise to be punished for it, with the words not yet dry on his tongue.
+So the answer that remained, he would go and confirm from here on.
 
-“You fool.”
+“Still, though… Going by what you say, the me before yesterday wasn’t such a big deal either, huh.”
 
-But Ram did no such thing, and did not stop walking, and abused him tenderly.
+“Your value to Ram swings drastically on whether the memories of Rem are there or not. Watch how you speak.”
 
-“It’s only out of sight for a little while. So much has piled up on top of it that it’s hidden away underneath, and that makes it feel lost. Like a flower buried under cold snow, it will show itself when the season of the thaw comes. Surely it’s nothing more than that.”
+Dropping that coldly, Ram turned her back on him and started walking.
 
-To a Ram who would not show her face, Subaru could not show the face he was making. Right after putting on that much of a front, he could not let a face this pathetic be seen. And so the way Ram was, saying nothing, not even trying to look at him, seemed to Subaru in that moment truly like a mother’s mercy.
+The two of them had spent a long while stopped in the middle of a water run; if they came back empty-handed, they might well give Emilia and the others something strange to worry about.
+
+Bucket in one hand, Subaru chased after Ram and fell in beside her.
+
+And then—
+
+“I… *Natsuki Subaru*—he really was here, wasn’t he?”
+
+Quietly, Subaru put the question to Ram’s profile.
+
+It was less a confirmation than something close to an anxious moment of weakness. Spoken right after he had sworn not to give up, it was, no doubt, out of place.
+
+Indeed, it would have been no surprise had Ram punished him for it—the words barely off his tongue.
+
+“—Fool.”
+
+But Ram did not, and did not stop walking either; she reviled Subaru tenderly, and—
+
+“It’s only for this brief little while that it’s out of sight. So much has piled up, and it’s hidden away at the bottom of it all—that’s the only reason it feels lost. Like a flower buried under cold snow, it will show itself when the season of the thaw comes around. —Surely, that’s all this is.”
+
+To Ram, who did not show him her face, Subaru could not show the face he was making now.
+
+Right after all that posturing, he could not let her see anything so pathetic.
+
+And so, saying nothing—Ram’s way of being, not even trying to look at him, seemed to Subaru in this moment truly like that of a merciful mother.
 
 ***
 
-The situation was changing in a big way. He would like to think so, but it really was not. This was not the first time Subaru had disclosed the loss of his memories, and everyone taking the shock on the surface while the confusion stayed underneath was a sight he had already seen.
+The situation was changing, greatly—or so he wanted to think. In truth, not so much.
 
-Still, when the way he set his heart changed, when the way he held himself changed, so did the way he saw each of them. Last loop he had suspected Emilia and the others so badly, doubting every edge of their behavior, their manner, their remarks, from every angle he could find, having decided in advance that they must be plotting something.
+This was not the first time Subaru had confessed the loss of his memories, and everyone absorbing the shock on the surface, confusion notwithstanding, was likewise a sight he had seen before.
 
-But take that filter of suspicion off, and what appeared at every edge of their behavior, their manner, their remarks, from every angle, was consideration for Subaru and, underneath it, reproach aimed at themselves. In the end they had deliberately held themselves in check so as not to frighten him. That he had felt their behavior to be suspicious and unnatural had been a problem on Subaru’s side and nowhere else.
+But when the set of the heart changes—the stance—the way each of them appears changes too.
 
-“Do this properly. Do it properly, Natsuki Subaru…”
+Last time, Subaru had doubted Emilia and the others to that extraordinary degree: every corner of their conduct, their attitudes, their remarks, suspected from every angle. Convinced, flat out, that they had to be scheming something.
+
+But with that filter of suspicion removed, what showed in every corner of their conduct, their attitudes, their remarks, from every angle, was consideration for Subaru—and, at bottom, each of them scolding themselves.
+
+In short: they had consciously held themselves in check, trying not to frighten him.
+
+That he had found their behavior suspicious, unnatural—that had been a problem on Subaru’s side, nothing more.
+
+“Let’s do it right. Do it right, Natsuki Subaru…”
 
 Telling himself so, Subaru stared hard at his own palm.
 
-There was a high chance the cause of his memory loss lay in Taygeta. Clearing the Examination mattered, but running down that cause was urgent as well. It had not happened yet, but if people besides Subaru began losing their memories one after another, they could end up in the ridiculous situation of everyone saying *nice to meet you* at once. And there was probably no room to be leisurely about any of it either.
+The odds were high that the cause of his lost memories lay in Taygeta. Completing the Examination mattered, but getting to the bottom of the memory loss was just as urgent.
 
-“Last loop, and the one before it, the inside of this tower was a complete mess.”
+It had not happened so far—but supposing others besides Subaru started losing their memories one after the next, they could end up in the absurd situation of the whole party exchanging a round of “nice to meet you.”
 
-Two loops ago, inside the tower, Subaru had found the *bodies* of Emilia and the others—no, of the companions in the tower excluding Emilia and Beatrice—one after another. Last loop was different. That time he had watched his companions’ *deaths* happen one after another, and his heart had been left ravaged and raw. Either way, these abnormal events were disasters that would occur inside the tower before long, and as the one who knew the worst of the tragedy, Subaru had to keep them from happening. He would do everything he could to that end.
+And besides—was there really any room to take things slowly? Perhaps not.
 
-And so, first of all, Subaru stood and waited.
+“Last time, and the time before, the inside of the tower was utter chaos.”
 
-Behind him, as he stood conspicuously at the edge of a long drop, came the faintest sound of breathing. It was a moderate job of killing a presence, enough that if you were paying attention you could catch the edge of it. He picked it up with foreknowledge, which was cheating, and spun aside at the last possible instant.
+Two runs ago, inside the tower, Subaru had discovered, one after another, the *corpses* of Emilia and the others—no, of the tower’s companions excluding Emilia and Beatrice.
 
-A startled breath went out behind him.
+Last time had been different: that time he had watched his companions’ *deaths* arrive one after another, and his heart was left ravaged and raw from it.
 
-“Whoa there, careful. Don’t go falling in my place.”
+But both of those abnormal events were calamities that would erupt inside the tower before much longer.
 
-Her thrust-out hands swung through empty air, and as the momentum pitched her forward, Subaru’s hand shot out, caught her, and pulled her back so she would not fall. The body was light. Not light in the ominous sense he had met in various other situations, but light in a way appropriate to the girl’s appearance. Yes: appropriate to this girl.
+As the one who knew the worst of the tragedy, Subaru had to keep them from coming to pass.
 
-“Right, let’s talk. You’re going to answer for killing me.”
+He would spare nothing toward that end. —And so, first of all, Subaru—
 
-And with that Subaru smiled at the girl whose arm he held, at Meili, and flung his climactic deduction at the culprit who had twice pushed him off the edge.
+“————”
+
+Behind Subaru, who stood conspicuously at the brink of a high drop, there came the faintest sound of breathing.
+
+A presence killed to just the right degree—enough that, if he was paying attention, its edges could be caught. Sensing it in advance, half cheating on foreknowledge, he spun aside at the last instant.
+
+“——”
+
+“Whoa, careful there. —Don’t you go falling in my place.”
+
+The two outthrust hands cut empty air, and as their owner pitched forward with the momentum, Subaru’s hand shot out on reflex to steady the figure and pull it back before it could fall.
+
+That body was light. Not light in the ill-omened sense he had met in situation after situation—light in a way appropriate to the girl’s appearance. Yes: appropriate, for this girl.
+
+“Now then, let’s have us a talk. —Because you’re going to take responsibility for killing me.”
+
+With those words, Subaru smiled at the girl whose arm he held—Meili—and slammed his climax deduction down on the culprit who had, twice in the past, pushed him off the edge.

@@ -1,10 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { arcFullTitle, arcName, arcShortTitle } from "@/lib/arcs";
+import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
 /**
- * Static data layer: reads the repo's *_final.md files at build time only.
+ * Static data layer: reads ledger-gated *_final.md files at build time only.
  * Nothing here runs at request time in production — every consumer is a
  * statically generated page (see generateStaticParams in app/**).
  */
@@ -58,7 +59,8 @@ export interface SearchItem {
 }
 
 const REPO_ROOT = process.cwd();
-const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+)_final\.md$/i;
+const READING_ORDER_PATH = path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md");
+const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+[a-z]?)_final\.md$/i;
 /** `legacy_wct` holds the retired WCT-derived renders; they are kept for reference, never served. */
 const IGNORE_DIRS = new Set([
   "node_modules",
@@ -86,6 +88,27 @@ function walk(dir: string, out: string[]): void {
       out.push(full);
     }
   }
+}
+
+function loadPublicationOrder(): Map<string, number> {
+  const order = new Map<string, number>();
+  let text = "";
+  try {
+    text = fs.readFileSync(READING_ORDER_PATH, "utf-8");
+  } catch {
+    return order;
+  }
+
+  let index = 0;
+  for (const match of text.matchAll(/`([^`]+_jp\.md)`/g)) {
+    const basename = path.basename(match[1]);
+    const chapter = basename.match(/^(arc\d+)_ch(\d+[a-z]?)_jp\.md$/i);
+    const extra = basename.match(/^(arc\d+)_ext(\d+)_.*_jp\.md$/i);
+    if (chapter) order.set(`${chapter[1]}_ch${chapter[2]}_final.md`.toLowerCase(), index);
+    if (extra) order.set(`${extra[1]}_int${extra[2]}_final.md`.toLowerCase(), index);
+    index += 1;
+  }
+  return order;
 }
 
 function splitHeading(heading: string): { kindLabel: string; title: string } {
@@ -154,12 +177,16 @@ export function getAllChapters(): ChapterEntry[] {
   if (cachedEntries) return cachedEntries;
 
   const files: string[] = [];
-  walk(REPO_ROOT, files);
+  walk(path.join(REPO_ROOT, "final_chapters"), files);
 
-  const entries = files.map(parseFile);
+  const entries = files.filter(isGatedFinal).map(parseFile);
+  const publicationOrder = loadPublicationOrder();
 
   entries.sort((a, b) => {
     if (a.arc !== b.arc) return a.arc - b.arc;
+    const aOrder = publicationOrder.get(path.basename(a.filePath).toLowerCase());
+    const bOrder = publicationOrder.get(path.basename(b.filePath).toLowerCase());
+    if (aOrder !== undefined && bOrder !== undefined) return aOrder - bOrder;
     if (a.number !== b.number) return a.number - b.number;
     if (a.kind !== b.kind) return a.kind === "chapter" ? -1 : 1;
     return a.filePath.localeCompare(b.filePath);

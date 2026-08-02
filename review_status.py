@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Which rendered finals still need a fidelity review — and recording the ones that got one.
+"""Which translated finals still need the revise/edit gate — and record completed gates.
 
-The review gate is bookkept by content hash, not by a flag: a final that is re-rendered or
-edited after its review goes back to `stale` automatically, so a render can never smuggle
-itself past the gate. Only rendered files appear here; what still needs *rendering* is
+The gate is bookkept by content hash, not by a flag: a final changed after revision/editing
+goes back to `stale` automatically, so a translation can never smuggle itself past the gate.
+Only existing finals appear here; what still needs translating is
 `batch_status.py`.
 
 Run:  python3 review_status.py              # every arc + the IF routes, totals only
-      python3 review_status.py 6            # arc 6, listing the finals still to review
+      python3 review_status.py 6            # arc 6, listing the finals still to gate
       python3 review_status.py --paths 6    # just the paths, one per line, for dispatch
       python3 review_status.py --record final_chapters/arc_6/arc06_ch012_final.md ...
       python3 review_status.py --stale-only 6
 
-Exit 0 always, except `--record` on a missing file.
+`--record` requires the revision note, the editor query file, and resolved queries.
+Exit 0 for status queries; invalid or incomplete `--record` requests exit 1.
 """
 
 import datetime
@@ -27,7 +28,7 @@ LEDGER = os.path.join(ROOT, "reviews", "ledger.tsv")
 NOTES = os.path.join(ROOT, "reviews", "notes")
 HEADER = "# final\tsha256-16\tdate\tnote\n"
 
-TODO, STALE, DONE = "todo", "stale", "reviewed"
+TODO, STALE, DONE = "todo", "stale", "gated"
 
 
 def note_for(rel: str) -> str:
@@ -38,6 +39,12 @@ def note_for(rel: str) -> str:
     parent = os.path.basename(os.path.dirname(rel))
     section = parent if parent.startswith("arc_") else "if"
     return os.path.join(NOTES, section, name)
+
+
+def query_for(rel: str) -> str:
+    """Stage-three query path paired with a final."""
+    return os.path.join(os.path.dirname(note_for(rel)), "_queries",
+                        os.path.basename(note_for(rel)))
 
 
 def digest(path: str) -> str:
@@ -106,6 +113,9 @@ def selected(args: list) -> list:
 
 
 def record(paths: list) -> int:
+    if not paths:
+        print("error: --record requires at least one final path")
+        return 1
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     os.makedirs(NOTES, exist_ok=True)
     today = datetime.date.today().isoformat()
@@ -116,17 +126,55 @@ def record(paths: list) -> int:
         if not os.path.exists(full):
             print(f"error: no such final: {rel}")
             return 1
+        if (not rel.endswith("_final.md") or
+                not (rel.startswith("final_chapters" + os.sep) or
+                     rel.startswith("final_if_routes" + os.sep))):
+            print(f"error: not a publishable final path: {rel}")
+            return 1
         note = note_for(rel)
-        os.makedirs(os.path.dirname(note), exist_ok=True)
         if not os.path.exists(note):
-            print(f"warn  {rel}: no note file at {os.path.relpath(note, ROOT)} - recording anyway")
+            print(f"error: no revision note for {rel}: {os.path.relpath(note, ROOT)}")
+            return 1
+        note_text = open(note, encoding="utf-8").read()
+        required = ("## Corrections applied", "## Declined / observed", "## Raw defects",
+                    "## Glossary proposals", "## Re-translation brief",
+                    "## Handoff notes for the editor")
+        missing = [heading for heading in required if heading not in note_text]
+        if missing:
+            print(f"error: incomplete revision note for {rel}: missing {', '.join(missing)}")
+            return 1
+        brief = re.search(r"## Re-translation brief\s*\n(.*?)(?=\n## |\Z)",
+                          note_text, re.DOTALL)
+        if not brief or "not needed" not in brief.group(1).lower():
+            print(f"error: {rel} has an active re-translation brief; do not record it")
+            return 1
+        query = query_for(rel)
+        if not os.path.exists(query):
+            print(f"error: no editor query file for {rel}: {os.path.relpath(query, ROOT)}")
+            return 1
+        query_lines = [line.strip() for line in open(query, encoding="utf-8")
+                       if line.strip()]
+        if not query_lines:
+            print(f"error: empty editor query file for {rel}: {os.path.relpath(query, ROOT)}")
+            return 1
+        clean = query_lines == ["- none"]
+        if not clean:
+            malformed = [line for line in query_lines
+                         if not re.match(r"^-?\s*L\d+\s+—\s+\S", line)]
+            if malformed:
+                print(f"error: malformed editor query file for {rel}: "
+                      f"{os.path.relpath(query, ROOT)}")
+                return 1
+            if "## Queries" not in note_text:
+                print(f"error: unresolved editor queries for {rel}: revision note has no ## Queries")
+                return 1
         new.append(f"{rel}\t{digest(full)}\t{today}\t{os.path.relpath(note, ROOT)}")
     fresh = not os.path.exists(LEDGER)
     with open(LEDGER, "a", encoding="utf-8") as fh:
         if fresh:
             fh.write(HEADER)
         fh.write("\n".join(new) + "\n")
-    print(f"recorded {len(new)} review(s) in {os.path.relpath(LEDGER, ROOT)}")
+    print(f"recorded {len(new)} completed gate(s) in {os.path.relpath(LEDGER, ROOT)}")
     return 0
 
 
@@ -160,7 +208,7 @@ def main() -> int:
         stale = [r for r in members if states[r] == STALE]
         done = len(members) - len(todo) - len(stale)
         extra = f", {len(stale)} stale" if stale else ""
-        print(f"{group:6}: {done:3}/{len(members):3} reviewed, {len(todo):3} to go{extra}")
+        print(f"{group:6}: {done:3}/{len(members):3} gated, {len(todo):3} to go{extra}")
         if detail:
             for tag, group_rows in (("todo ", todo), ("stale", stale)):
                 ids = [label(r) for r in group_rows]
@@ -168,9 +216,9 @@ def main() -> int:
                     print(f"  {tag if i == 0 else '     '}  " + " ".join(ids[i:i + 12]))
 
     n = len(pending)
-    print(f"\n{n} final(s) still to review{'' if n else ' - nothing to do'}.")
+    print(f"\n{n} final(s) still to gate{'' if n else ' - nothing to do'}.")
     if n:
-        print(f"~{-(-n // 6)} wave(s) of 6.")
+        print(f"~{-(-n // 4)} wave(s) of 4 (dispatch 3–5 at a time).")
     return 0
 
 
