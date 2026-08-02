@@ -8,6 +8,7 @@ import {
 } from "@/lib/ifComparisons";
 import { ComparisonCard } from "@/components/ComparisonCard";
 import WipBadge from "@/components/WipBadge";
+import IfWipNotice from "@/components/IfWipNotice";
 
 export const metadata: Metadata = {
   title: "IF route comparisons",
@@ -47,6 +48,10 @@ export default function CompareIfRoutesPage() {
           nothing to set beside them, and a one-sided panel is not a comparison.
         </p>
       </header>
+
+      <div className="mt-8">
+        <IfWipNotice />
+      </div>
 
       {/* Jump list: routes are ordered by how much they are actually discussed. */}
       <nav aria-label="Routes" className="mt-10 grid gap-2.5 sm:grid-cols-4">

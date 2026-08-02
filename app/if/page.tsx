@@ -7,6 +7,7 @@ import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
 import WipBadge from "@/components/WipBadge";
+import IfWipNotice from "@/components/IfWipNotice";
 
 export const metadata: Metadata = { title: "IF Stories" };
 
@@ -34,6 +35,10 @@ export default function IfLibraryPage() {
           asks what the story becomes if a single choice goes the other way.
         </p>
       </header>
+
+      <div className="mt-8">
+        <IfWipNotice />
+      </div>
 
       <div className="mt-8">
         <TranslationNotice />

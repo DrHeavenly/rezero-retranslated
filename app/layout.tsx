@@ -3,6 +3,8 @@ import "./globals.css";
 import Header from "@/components/Header";
 
 export const metadata: Metadata = {
+  authors: [{ name: "DrHeavenly" }],
+  creator: "DrHeavenly",
   title: {
     default: "Re:Zero Re:Translated",
     template: "%s · Re:Zero Re:Translated",

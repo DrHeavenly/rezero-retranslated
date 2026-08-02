@@ -6,6 +6,7 @@ import { ArcSigil, Crest } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import WipBadge from "@/components/WipBadge";
+import IfWipNotice from "@/components/IfWipNotice";
 import { arcAccent, ifAccent } from "@/lib/palette";
 
 export default function LibraryPage() {
@@ -112,6 +113,7 @@ export default function LibraryPage() {
             Self-contained alternate timelines, each asking what the story becomes if one choice
             goes the other way.
           </p>
+          <IfWipNotice compact />
           {/* Single column on purpose: a grid's last row would only close its
               last cell, leaving the run's bottom rule half-drawn. */}
           <ul>

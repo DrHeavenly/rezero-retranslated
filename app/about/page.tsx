@@ -19,7 +19,9 @@ export default function AboutPage() {
 
       <header className="border-b border-[var(--rule)] pb-8 pt-6">
         <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">About This Project</h1>
-        <p className="mt-3 font-sans text-sm text-stone-500">A note from the creator.</p>
+        <p className="mt-3 font-sans text-sm text-stone-500">
+          A note from DrHeavenly, the site&rsquo;s creator and editor.
+        </p>
       </header>
 
       <section aria-labelledby="translation-process" className="mt-10">
@@ -77,16 +79,15 @@ export default function AboutPage() {
       <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
-          that is faithful, clear, and reads the way the author wrote it — rather than a rough
-          draft or a screenplay.
+          that is faithful, clear, and entertaining. In creating this translation, I aim to preserve the meaning and effect of the original Japanese, while also making it read less like a rough draft and more like a real novel.
         </p>
         <p>
           The translation follows a professional translation system: AI works under the same
           objective rules and methods that professional Japanese-to-English literary translators
           commit themselves to. Absolutely none of the plot, character&rsquo;s intentions,
           author&rsquo;s original meaning, etc, are changed. The Japanese is carried into clear
-          English — meaning and effect, never word-by-word form — with the author&apos;s
-          structure, quirks, and deliberate ambiguities preserved.
+          English, considering meaning and effect, not necessarily word-by-word form. The author&apos;s
+          structure, quirks, and deliberate ambiguities are preserved.
         </p>
         <p>
           Every chapter receives two independent AI-assisted professional passes. A translator
@@ -97,10 +98,9 @@ export default function AboutPage() {
         </p>
         <p>
           Originally, this project was going to be a complete reformatting of the Witch Cult
-          Translations, as I felt the way it read on their website was rough and more of a raw,
-          word-by-word translation to English without an extensive editing process (of course, I do
+          Translations, as I felt the way it read on their website was rough and lacked polish (of course, I do
           not know how much work they put in, this is just based on my observations of what they
-          have). However, after experimenting with rules and restraints, I found that AI can do a
+          have. I'm not trying to pass on a judgment, just making it clear why I began this project). However, after experimenting around, I found that AI can do a
           lot better than just reformatting when given the actual Japanese source. The main
           differences you&apos;ll notice in this rendition are natural English, clear dialogue,
           distinct character voices, and consistent terminology, all while preserving the
@@ -112,6 +112,34 @@ export default function AboutPage() {
           edit the chapters that readers receive.
         </p>
       </div>
+
+      <section className="mt-14 border-t border-[var(--rule)] pt-8">
+        <p className="eyebrow">Creator</p>
+        <h2 className="mt-2 font-serif text-2xl text-stone-100">DrHeavenly</h2>
+        <p className="mt-3 max-w-[58ch] font-sans text-sm leading-relaxed text-stone-400">
+          I created and maintain this website, direct the translation process, and personally edit
+          the finished chapters.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 font-sans text-sm">
+          <a
+            href="https://www.youtube.com/@DrHeavenly"
+            target="_blank"
+            rel="me noopener noreferrer"
+            className="text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+          >
+            YouTube: @DrHeavenly ↗
+          </a>
+          <span className="text-stone-400">Discord: DrHeavenly</span>
+          <a
+            href="https://twitter.com/crap_humans"
+            target="_blank"
+            rel="me noopener noreferrer"
+            className="text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+          >
+            Twitter: @crap_humans ↗
+          </a>
+        </div>
+      </section>
 
       <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-stone-400">
         <p>

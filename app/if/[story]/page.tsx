@@ -10,6 +10,7 @@ import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
 import WipBadge from "@/components/WipBadge";
+import IfWipNotice from "@/components/IfWipNotice";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -50,6 +51,10 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           <WipBadge />
         </Link>
       </nav>
+
+      <div className="mt-6">
+        <IfWipNotice />
+      </div>
 
       <div className="mt-6">
         <TranslationNoticeLine sourceUrl={sourceUrl} />
