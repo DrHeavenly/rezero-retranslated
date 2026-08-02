@@ -9,7 +9,7 @@ export default function IfWipNotice({ compact = false }: { compact?: boolean }) 
       }
     >
       <strong className="font-semibold text-amber-200/90">These translations are unfinished.</strong>{" "}
-      The IF routes have not received my human editing pass, and some or all of them may be
+      The IF routes have not received a human editing pass, and some or all of them may be
       completely retranslated in the future.
     </aside>
   );
