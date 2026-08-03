@@ -64,21 +64,21 @@ const STORY_LABELS: Record<string, string> = {
  */
 const STORY_BLURBS: Record<string, string> = {
   azamuku:
-    "Branches from Arc 7, at the start of Subaru's time in the Vollachian Empire — from the moment he is stranded there, with deception rather than force as the way through.",
+    "Branches at the very end of Arc 6, in the crossing into the Empire: the shadow sets Subaru, Rem and Louis down inside the grounds of the Crystal Palace rather than out in the countryside, so the first man he throws in with is the one seated on the imperial throne.",
   gluttony:
-    "Branches from the close of Arc 6, in the aftermath of the Pleiades Watchtower, and opens on the memory loss Subaru carries out of it.",
+    "Branches inside Arc 6, at the Pleiades Watchtower: Subaru loses his name and his memories exactly as he does in the main line, and this time never recovers them—and never accepts the loss.",
   greed:
-    "Branches from Arc 4, at Echidna's tea party in the Sanctuary — from the moment Subaru takes the hand she offers instead of refusing it.",
+    "Branches from Arc 4, at the second tea party in the Sanctuary: Subaru takes the hand Echidna offers him and signs her contract instead of refusing it.",
   mimagau:
-    "Branches from the very first moment of Arc 1, at the summoning itself: Subaru arrives in Lugunica as a girl, and the roles of that first meeting are reversed.",
+    "Not a branch but a retelling: Arcs 1 and 2 run again from the first minute with every role's gender turned around. Subaru is summoned to Lugunica as a girl, and the silver-haired half-elf she meets in the capital is a young man.",
   pride:
-    "Branches from Arc 1, during Subaru's first days in the capital — from the point where he turns down the help offered to him.",
+    "Branches inside Arc 1 and never rejoins: the clean escape from the loot house never comes, and by his eighty-eighth return to the checkpoint Subaru has stopped looking for one and started working the loop for himself.",
   sasageru:
-    "Stands apart from the main arcs entirely: an alternate world where Subaru and Beatrice travel under a vow that no name may be spoken aloud.",
+    "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice: it succeeds. The two are shut inside the black sphere, dropped into the Mogorade Great Vent, and dug out again four hundred years later.",
   sloth:
-    "Branches from Arc 3, before the return to the capital — from the moment Subaru asks Rem to leave everything behind and run away with him.",
+    "Branches from Arc 3, on the day Subaru and Rem give up the fight and flee the Kingdom together. The story never shows that day or says what they left behind; it opens eight years on, in a provincial Kararagi town.",
   wrath:
-    "Branches from Arc 2, at Roswaal's mansion — from the point where Subaru flees instead of reaching out to Rem.",
+    "Branches from Arc 2, at Roswaal's mansion: Rem dies of the witchbeast's curse, Subaru is held to blame for it and runs rather than stay to answer, Ram goes after him, and neither of them returns.",
 };
 
 function storyLabel(story: string): string {
