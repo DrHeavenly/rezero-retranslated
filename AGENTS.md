@@ -39,6 +39,15 @@ targeted exact-term lookup when the digest has no entry. The gate ledger
 (`reviews/ledger.tsv`, via `review_status.py`) records a final after mandatory revision. Any
 later file change automatically re-opens the gate.
 
+**Dialogue Assist is not a pipeline stage.** Speaker maps (`dialogue_speakers/`, built by
+`dialogue_speaker_map.py`) are presentation metadata added *after* the user has finished
+editing a final, on explicit request — never by a translator, reviser, or editor, and never as
+part of producing or gating a final. Each map is pinned to its final's SHA-256, so any later
+change to the prose makes it stale by design; the map is rebuilt after the edit, not defended
+during it. No agent may alter a final to make it easier to map: withheld and deliberately
+unplaced speakers stay withheld in the text (TR-19, TR-20, ED-5), because the labels live
+outside the prose precisely so the prose does not have to carry them.
+
 ## Reading the whole work
 
 Professional rule one is reading the entire work before translating any of it. No single
