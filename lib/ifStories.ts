@@ -81,6 +81,28 @@ const STORY_BLURBS: Record<string, string> = {
     "Branches from Arc 2, at Roswaal's mansion: Rem dies of the witchbeast's curse, Subaru is held to blame for it and runs rather than stay to answer, Ram goes after him, and neither of them returns.",
 };
 
+/**
+ * Display order for the index: chronological by where each route leaves the
+ * main line, not alphabetical. `mimagau` re-runs Arcs 1–2 from the summoning
+ * itself, so it sits ahead of the Arc 1 branch. Unknown slugs sort last,
+ * alphabetically among themselves.
+ */
+const STORY_ORDER = [
+  "mimagau",
+  "pride",
+  "wrath",
+  "sloth",
+  "greed",
+  "gluttony",
+  "azamuku",
+  "sasageru",
+];
+
+function storyRank(story: string): number {
+  const idx = STORY_ORDER.indexOf(story);
+  return idx === -1 ? STORY_ORDER.length : idx;
+}
+
 function storyLabel(story: string): string {
   return STORY_LABELS[story.toLowerCase()] ?? `${story.charAt(0).toUpperCase()}${story.slice(1)} IF`;
 }
@@ -157,7 +179,10 @@ export function getIfStories(): IfStory[] {
   if (cached) return cached;
   const files: string[] = [];
   walk(path.join(REPO_ROOT, "final_if_routes"), files);
-  cached = files.filter(isGatedFinal).map(parseFile).sort((a, b) => a.story.localeCompare(b.story));
+  cached = files
+    .filter(isGatedFinal)
+    .map(parseFile)
+    .sort((a, b) => storyRank(a.story) - storyRank(b.story) || a.story.localeCompare(b.story));
   return cached;
 }
 
