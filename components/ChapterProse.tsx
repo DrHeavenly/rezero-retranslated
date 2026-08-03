@@ -60,7 +60,7 @@ function proseComponents(enabled: boolean): Components {
       return (
         <p className="mb-6 leading-[1.78] [hanging-punctuation:first_last] last:mb-0">
           {enabled && typeof speaker === "string" && (
-            <span className="mr-[0.4em] tracking-[0.05em] text-stone-500 [font-variant-caps:all-small-caps]">
+            <span className="mr-[0.4em] text-[1.08em] font-medium tracking-[0.06em] text-amber-100/75 [font-variant-caps:all-small-caps]">
               {speaker}:
             </span>
           )}
