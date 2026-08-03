@@ -72,14 +72,14 @@ export default function AboutPage() {
 
         <p className="mx-auto mt-5 max-w-[58ch] text-center font-sans text-xs leading-relaxed text-stone-500">
           AI performs the translation and independent bilingual revision. Every delivered chapter
-          is then personally edited by me before it is complete. To be clear: I do take some *minor* creative liberties when editing translations. It is for the sake of natural flow and readability, not to erase or change Tappei's intentions. I cannot guarantee for 100% certain that final edits will match Tappei's voice and intent perfectly. I do not speak Japanese, so I can't compare them side by side myself.
+          is then personally edited by me before it is complete.
         </p>
       </section>
 
       <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
-          that is faithful, clear, and entertaining. In creating this translation, I aim to preserve the meaning and effect of the original Japanese, while also making it read less like a rough draft and more like a real novel.
+          that is faithful, clear, and entertaining. In creating this translation, I aim to preserve the meaning and effect of the original Japanese, while also making it read less like a rough draft and more like a real novel.  To be clear: I do take some *minor* creative liberties when editing translations. It is for the sake of natural flow and readability, not to erase or change Tappei's intentions. I cannot guarantee for 100% certain that final edits will match Tappei's voice and intent perfectly. I do not speak Japanese, so I can't compare them side by side myself.
         </p>
         <p>
           The translation follows a professional translation system: AI works under the same
