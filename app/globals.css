@@ -28,6 +28,9 @@ html {
   color-scheme: dark;
   /* Keep in-page anchors clear of the sticky header. */
   scroll-padding-top: calc(var(--header-h) + 1rem);
+  /* Stop mobile Safari inflating body text when a phone is turned landscape. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 html,
@@ -40,18 +43,27 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   background-color: var(--paper);
-  /* A faint warm bloom at the top of the page, so the background reads as a
-     lit surface rather than a flat fill. Fixed, so it does not scroll away. */
+}
+
+/* A faint warm bloom at the top of the page, so the background reads as a lit
+   surface rather than a flat fill. Painted by a fixed layer rather than by
+   `background-attachment: fixed`, which mobile Safari sizes to the document
+   instead of the viewport — on a long chapter the bloom lands far off-screen. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
   background-image:
     radial-gradient(80rem 40rem at 50% -18rem, rgba(212, 175, 130, 0.07), transparent 70%),
     radial-gradient(50rem 30rem at 100% 0%, rgba(150, 170, 200, 0.04), transparent 70%);
-  background-attachment: fixed;
   background-repeat: no-repeat;
 }
 
-/* Paper grain. One tiling SVG of fractal noise, held at very low opacity —
-   enough to break up the flat black without ever being seen as texture. */
-body::before {
+/* Paper grain, over the bloom. One tiling SVG of fractal noise, held at very low
+   opacity — enough to break up the flat black without ever being seen as texture. */
+body::after {
   content: "";
   position: fixed;
   inset: 0;
@@ -61,10 +73,17 @@ body::before {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
 }
 
-/* Everything real sits above the grain. */
+/* Everything real sits above the grain. This rule is unlayered, so it outranks
+   Tailwind's utilities — the header has to restate its own stacking below. */
 body > * {
   position: relative;
   z-index: 1;
+}
+/* The header stays stuck to the top and paints above the page, so its search
+   results and menu are clickable rather than sitting under `#content`. */
+body > header {
+  position: sticky;
+  z-index: 40;
 }
 
 ::selection {
@@ -100,6 +119,13 @@ h3 {
    These replace the bordered, rounded, tinted cards the site used to build
    every list out of. A row is now defined by a hairline rule and the space
    around it; hovering warms the row rather than inflating a box. */
+
+/* A thumb-sized hit area for a small inline link. Vertical padding on an inline
+   box is hit-tested but does not grow the line, so these rows keep their
+   spacing while becoming tappable on a phone. */
+.tap {
+  padding-block: 0.6rem;
+}
 
 /* Small caps run: the site's label voice. */
 .eyebrow {

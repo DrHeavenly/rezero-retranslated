@@ -49,12 +49,12 @@ export default async function ChapterPage({
         aria-label="Breadcrumb"
         className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500"
       >
-        <Link href="/" className="transition-colors hover:text-stone-300">
+        <Link href="/" className="tap transition-colors hover:text-stone-300">
           Library
         </Link>
         <Link
           href={`/arc/${entry.arcSlug}`}
-          className="transition-colors hover:text-stone-300"
+          className="tap transition-colors hover:text-stone-300"
         >
           Arc {entry.arc}
         </Link>

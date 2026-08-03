@@ -103,7 +103,7 @@ export default function LibraryPage() {
             </h2>
             <Link
               href="/if"
-              className="font-sans text-[0.6875rem] tracking-wide text-stone-600 transition-colors hover:text-stone-400"
+              className="tap font-sans text-[0.6875rem] tracking-wide text-stone-600 transition-colors hover:text-stone-400"
             >
               All routes →
             </Link>

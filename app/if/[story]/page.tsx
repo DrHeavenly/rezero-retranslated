@@ -46,10 +46,10 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         aria-label="Breadcrumb"
         className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500"
       >
-        <Link href="/" className="transition-colors hover:text-stone-300">
+        <Link href="/" className="tap transition-colors hover:text-stone-300">
           Library
         </Link>
-        <Link href="/if" className="inline-flex items-center gap-2 transition-colors hover:text-stone-300">
+        <Link href="/if" className="tap inline-flex items-center gap-2 transition-colors hover:text-stone-300">
           IF Routes
           <WipBadge />
         </Link>

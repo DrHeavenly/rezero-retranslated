@@ -37,7 +37,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
       style={{ "--accent": accent } as React.CSSProperties}
     >
       <nav aria-label="Breadcrumb" className="pt-8">
-        <Link href="/" className="eyebrow transition-colors hover:text-stone-300">
+        <Link href="/" className="eyebrow tap transition-colors hover:text-stone-300">
           ← Library
         </Link>
       </nav>
@@ -88,7 +88,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         {prevArc ? (
           <Link
             href={`/arc/${prevArc.arcSlug}`}
-            className="text-stone-500 transition-colors hover:text-stone-200"
+            className="tap text-stone-500 transition-colors hover:text-stone-200"
           >
             ← {prevArc.shortTitle}
           </Link>
@@ -98,7 +98,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         {nextArc ? (
           <Link
             href={`/arc/${nextArc.arcSlug}`}
-            className="text-stone-500 transition-colors hover:text-stone-200"
+            className="tap text-stone-500 transition-colors hover:text-stone-200"
           >
             {nextArc.shortTitle} →
           </Link>

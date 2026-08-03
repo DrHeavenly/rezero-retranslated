@@ -12,7 +12,7 @@ export default function AboutPage() {
   return (
     <main className="mx-auto max-w-2xl px-5 pb-20 sm:px-6">
       <nav aria-label="Breadcrumb" className="pt-8">
-        <Link href="/" className="eyebrow transition-colors hover:text-stone-300">
+        <Link href="/" className="eyebrow tap transition-colors hover:text-stone-300">
           ← Library
         </Link>
       </nav>
@@ -125,7 +125,7 @@ export default function AboutPage() {
             href="https://www.youtube.com/@DrHeavenly"
             target="_blank"
             rel="me noopener noreferrer"
-            className="text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+            className="tap text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
           >
             YouTube: @DrHeavenly ↗
           </a>
@@ -134,7 +134,7 @@ export default function AboutPage() {
             href="https://twitter.com/crap_humans"
             target="_blank"
             rel="me noopener noreferrer"
-            className="text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+            className="tap text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
           >
             Twitter: @crap_humans ↗
           </a>
@@ -165,7 +165,7 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-14 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
-        <Link href="/" className="text-stone-500 transition-colors hover:text-stone-200">
+        <Link href="/" className="tap text-stone-500 transition-colors hover:text-stone-200">
           ← Back to the library
         </Link>
       </div>

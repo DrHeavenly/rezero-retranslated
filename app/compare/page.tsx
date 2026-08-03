@@ -37,7 +37,7 @@ export default function ComparePage() {
   return (
     <main className="mx-auto max-w-4xl px-5 pb-20 sm:px-6">
       <nav aria-label="Breadcrumb" className="pt-8">
-        <Link href="/" className="eyebrow transition-colors hover:text-stone-300">
+        <Link href="/" className="eyebrow tap transition-colors hover:text-stone-300">
           ← Library
         </Link>
       </nav>

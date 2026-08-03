@@ -44,6 +44,7 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
   const [open, setOpen] = useState(false);
   const [activeIdx, setActiveIdx] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
 
   const results = useMemo(() => {
     if (!query.trim()) return [];
@@ -54,6 +55,23 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
       .slice(0, 8)
       .map((r) => r.item);
   }, [index, query]);
+
+  // The full placeholder does not fit the field on the narrowest phones, where
+  // it would sit clipped mid-word. Resolved after mount, so the markup this
+  // renders on the server matches what hydrates.
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 380px)");
+    const sync = () => setNarrow(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+
+  // Keep the keyboard-selected row inside the scrollable panel.
+  useEffect(() => {
+    listRef.current?.children[activeIdx]?.scrollIntoView({ block: "nearest" });
+  }, [activeIdx]);
 
   // "/" and ⌘K/Ctrl-K jump to the search field from anywhere, so a reader deep
   // in a chapter can look one up without reaching for the mouse.
@@ -86,10 +104,21 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
     router.push(item.href);
   }
 
+  const typed = query.trim().length > 0;
   const expanded = open && results.length > 0;
+  // The panel also shows the empty state, so a query that matches nothing reads
+  // as "no matches" rather than as the dropdown flickering out.
+  const showPanel = open && typed;
 
   return (
-    <div className="relative ml-auto w-full max-w-xs">
+    <div
+      className="relative ml-auto w-full max-w-xs"
+      // Closing on focus leaving the whole widget — rather than on a timeout
+      // after the input blurs — means a click on a result is never a race.
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setOpen(false);
+      }}
+    >
       <input
         ref={inputRef}
         id="chapter-search"
@@ -101,14 +130,13 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
           setOpen(true);
         }}
         onFocus={() => setOpen(true)}
-        onBlur={() => setTimeout(() => setOpen(false), 120)}
         onKeyDown={(e) => {
-          if (e.key === "ArrowDown") {
+          if (e.key === "ArrowDown" && results.length) {
             e.preventDefault();
-            setActiveIdx((i) => Math.min(i + 1, results.length - 1));
-          } else if (e.key === "ArrowUp") {
+            setActiveIdx((i) => (i + 1) % results.length);
+          } else if (e.key === "ArrowUp" && results.length) {
             e.preventDefault();
-            setActiveIdx((i) => Math.max(i - 1, 0));
+            setActiveIdx((i) => (i - 1 + results.length) % results.length);
           } else if (e.key === "Enter" && results[activeIdx]) {
             goTo(results[activeIdx]);
           } else if (e.key === "Escape") {
@@ -116,15 +144,18 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
             inputRef.current?.blur();
           }
         }}
-        placeholder="Search chapters…"
+        placeholder={narrow ? "Search…" : "Search chapters…"}
         aria-label="Search chapters"
         role="combobox"
-        aria-expanded={expanded}
+        aria-expanded={showPanel}
         aria-controls="chapter-search-results"
         aria-autocomplete="list"
         aria-activedescendant={expanded ? `chapter-search-option-${activeIdx}` : undefined}
         autoComplete="off"
-        className="w-full border-0 border-b border-[var(--rule)] bg-transparent py-1.5 pl-1 pr-9 text-sm text-stone-200 transition-colors placeholder:text-stone-600 hover:border-[var(--rule-strong)] focus:border-amber-200/60 focus:outline-none"
+        // `text-base` below the sm breakpoint on purpose: iOS Safari zooms the
+        // whole page in when a focused field is under 16px, which is what made
+        // the layout jump out of the viewport on a phone.
+        className="w-full border-0 border-b border-[var(--rule)] bg-transparent py-2 pl-1 pr-9 text-base text-stone-200 transition-colors placeholder:text-stone-600 hover:border-[var(--rule-strong)] focus:border-amber-200/60 focus:outline-none sm:py-1.5 sm:text-sm"
       />
       {/* Shortcut hint, hidden once the field is in use so it never overlaps text. */}
       {!query && (
@@ -135,28 +166,36 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
           /
         </kbd>
       )}
-      {expanded && (
+      {showPanel && (
         <ul
+          ref={listRef}
           id="chapter-search-results"
           role="listbox"
           aria-label="Search results"
-          className="absolute right-0 z-30 mt-2 max-h-80 w-[min(21rem,calc(100vw-2rem))] overflow-y-auto border border-[var(--rule-strong)] bg-[#191712] shadow-2xl shadow-black/60"
+          className="absolute right-0 top-[calc(100%+0.5rem)] z-30 max-h-[min(24rem,60vh)] w-[max(100%,min(22rem,calc(100vw-2rem)))] overflow-y-auto overscroll-contain border border-[var(--rule-strong)] bg-[var(--paper-raised)] shadow-2xl shadow-black/60"
         >
+          {results.length === 0 && (
+            <li className="px-3 py-3 text-sm text-stone-500">No chapters match “{query.trim()}”.</li>
+          )}
           {results.map((item, i) => (
-            <li key={item.href}>
+            <li key={item.href} className="border-t border-[var(--rule)] first:border-t-0">
               <button
                 type="button"
                 id={`chapter-search-option-${i}`}
                 role="option"
                 aria-selected={i === activeIdx}
-                onMouseDown={(e) => e.preventDefault()}
+                // Select on press rather than on click: the row commits the
+                // moment the pointer goes down, including on touch.
+                onPointerDown={(e) => {
+                  e.preventDefault();
+                  goTo(item);
+                }}
                 onMouseEnter={() => setActiveIdx(i)}
-                onClick={() => goTo(item)}
-                className={`block w-full px-3 py-2 text-left text-sm ${
-                  i === activeIdx ? "bg-white/10 text-white" : "text-stone-300"
+                className={`block w-full cursor-pointer px-3 py-2.5 text-left text-sm transition-colors ${
+                  i === activeIdx ? "bg-white/[0.07] text-white" : "text-stone-300"
                 }`}
               >
-                <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-stone-500">
+                <div className="flex items-center gap-2 text-[0.625rem] uppercase tracking-[0.14em] text-stone-500">
                   {item.context}
                   {item.context === "IF Story" && <WipBadge />}
                 </div>

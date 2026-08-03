@@ -50,7 +50,9 @@ export default function DialogueAssistToggle() {
         aria-checked={enabled}
         disabled={!mounted}
         onClick={() => savePreference(!enabled)}
-        className="inline-flex shrink-0 items-center gap-2 text-xs font-medium text-stone-400 transition-colors hover:text-stone-100 disabled:opacity-50"
+        // `-my-2 py-2` keeps the row's height while giving the switch a
+        // thumb-sized hit area on a phone.
+        className="-my-2 inline-flex shrink-0 items-center gap-2 py-2 text-xs font-medium text-stone-400 transition-colors hover:text-stone-100 disabled:opacity-50"
       >
         <span
           aria-hidden="true"

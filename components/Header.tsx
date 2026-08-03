@@ -29,7 +29,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-[var(--rule)] bg-[#14130f]/92 backdrop-blur-sm">
       <nav
         aria-label="Primary"
-        className="mx-auto flex h-[var(--header-h)] max-w-5xl items-center gap-3 px-4 sm:gap-5 sm:px-6"
+        className="relative mx-auto flex h-[var(--header-h)] max-w-5xl items-center gap-2.5 px-4 sm:gap-5 sm:px-6"
       >
         <Link
           href="/"
@@ -42,7 +42,7 @@ export default function Header() {
         {ifIndex.length > 0 && (
           <Link
             href="/if"
-            className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 sm:inline-flex"
+            className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 lg:inline-flex"
           >
             IF Routes
             <WipBadge />
@@ -50,13 +50,13 @@ export default function Header() {
         )}
         <Link
           href="/compare"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 md:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 lg:inline"
         >
           Comparisons
         </Link>
         <Link
           href="/about"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 sm:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 lg:inline"
         >
           About
         </Link>
@@ -66,32 +66,34 @@ export default function Header() {
           target="_blank"
           rel="noopener noreferrer"
           title="Read the original Japanese web novel on 小説家になろう"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 md:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500 transition-colors hover:text-amber-200/80 lg:inline"
         >
           Japanese Source ↗
         </a>
-        <details className="relative shrink-0 sm:hidden">
-          <summary className="cursor-pointer list-none font-sans text-[0.625rem] uppercase tracking-[0.14em] text-stone-500 marker:content-none [&::-webkit-details-marker]:hidden">
+        {/* Not `relative`: the panel below anchors to the nav instead, so on a
+            phone it spans the screen rather than hanging off the left edge. */}
+        <details className="shrink-0 lg:hidden">
+          <summary className="-my-2 flex cursor-pointer list-none items-center py-2 font-sans text-[0.625rem] uppercase tracking-[0.14em] text-stone-500 marker:content-none [&::-webkit-details-marker]:hidden">
             Menu
           </summary>
-          <div className="absolute right-0 top-[calc(100%+1rem)] z-40 w-48 border border-[var(--rule-strong)] bg-[#191712] py-1.5 shadow-2xl shadow-black/60">
+          <div className="absolute left-0 top-[calc(100%+0.5rem)] z-40 w-full max-w-sm border border-[var(--rule-strong)] bg-[var(--paper-raised)] py-1.5 shadow-2xl shadow-black/60">
             {ifIndex.length > 0 && (
-              <Link href="/if" className="flex items-center justify-between gap-2 px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+              <Link href="/if" className="flex items-center justify-between gap-2 px-4 py-3 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
                 IF Routes
                 <WipBadge />
               </Link>
             )}
-            <Link href="/compare" className="block px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+            <Link href="/compare" className="block px-4 py-3 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
               Comparisons
             </Link>
-            <Link href="/about" className="block px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+            <Link href="/about" className="block px-4 py-3 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
               About
             </Link>
             <a
               href={SOURCE_WORK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="block border-t border-[var(--rule)] px-3 py-2.5 text-xs text-stone-400 hover:bg-white/5 hover:text-amber-200"
+              className="block border-t border-[var(--rule)] px-4 py-3 text-xs text-stone-400 hover:bg-white/5 hover:text-amber-200"
             >
               Japanese Source ↗
             </a>

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#161514] font-sans text-stone-300 antialiased">
+      <body className="min-h-dvh bg-[#161514] font-sans text-stone-300 antialiased">
         <a
           href="#content"
           className="sr-only bg-stone-100 px-4 py-2 font-sans text-sm font-semibold text-stone-900 focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50"

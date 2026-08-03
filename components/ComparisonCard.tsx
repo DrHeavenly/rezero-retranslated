@@ -63,7 +63,7 @@ export function ComparisonCard({
         {moment && <p className="mb-1.5 font-serif text-base text-amber-200/90">{moment}</p>}
         <Link
           href={contextHref}
-          className="font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-500 transition-colors hover:text-amber-200/80"
+          className="tap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-500 transition-colors hover:text-amber-200/80"
         >
           {contextLabel}
         </Link>

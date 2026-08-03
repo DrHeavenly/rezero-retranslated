@@ -19,7 +19,7 @@ export default function IfLibraryPage() {
       <nav aria-label="Breadcrumb" className="pt-8">
         <Link
           href="/"
-          className="eyebrow transition-colors hover:text-stone-300"
+          className="eyebrow tap transition-colors hover:text-stone-300"
         >
           ← Library
         </Link>
