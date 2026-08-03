@@ -10,6 +10,7 @@
     "validate:dialogue": "python3 dialogue_speaker_map.py validate"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "16.2.11",
     "react": "19.2.8",
     "react-dom": "19.2.8",
