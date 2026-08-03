@@ -41,7 +41,7 @@ export default function DialogueAssistToggle() {
       <div className="min-w-0">
         <p className="text-sm font-medium text-stone-200">Dialogue Assist</p>
         <p className="mt-0.5 text-xs leading-relaxed text-stone-500">
-          Shows who is speaking without changing the text.
+          Shows the speaker with every quote WCT-style.
         </p>
       </div>
       <button
@@ -61,12 +61,12 @@ export default function DialogueAssistToggle() {
           }`}
         >
           <span
-            className={`absolute top-0.5 h-3.5 w-3.5 rounded-full bg-stone-200 transition-transform ${
-              enabled ? "translate-x-[1.05rem]" : "translate-x-0.5"
+            className={`absolute left-0.5 top-0.5 h-3.5 w-3.5 rounded-full bg-stone-200 transition-transform ${
+              enabled ? "translate-x-4" : "translate-x-0"
             }`}
           />
         </span>
-        {enabled ? "On" : "Off"}
+        <span className="w-6 text-left">{enabled ? "On" : "Off"}</span>
       </button>
     </div>
   );
