@@ -70,6 +70,33 @@ export default function Header() {
         >
           Japanese Source ↗
         </a>
+        <details className="relative shrink-0 sm:hidden">
+          <summary className="cursor-pointer list-none font-sans text-[0.625rem] uppercase tracking-[0.14em] text-stone-500 marker:content-none [&::-webkit-details-marker]:hidden">
+            Menu
+          </summary>
+          <div className="absolute right-0 top-[calc(100%+1rem)] z-40 w-48 border border-[var(--rule-strong)] bg-[#191712] py-1.5 shadow-2xl shadow-black/60">
+            {ifIndex.length > 0 && (
+              <Link href="/if" className="flex items-center justify-between gap-2 px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+                IF Routes
+                <WipBadge />
+              </Link>
+            )}
+            <Link href="/compare" className="block px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+              Comparisons
+            </Link>
+            <Link href="/about" className="block px-3 py-2.5 text-xs text-stone-300 hover:bg-white/5 hover:text-amber-200">
+              About
+            </Link>
+            <a
+              href={SOURCE_WORK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block border-t border-[var(--rule)] px-3 py-2.5 text-xs text-stone-400 hover:bg-white/5 hover:text-amber-200"
+            >
+              Japanese Source ↗
+            </a>
+          </div>
+        </details>
         <div className="ml-auto min-w-0 flex-1">
           <SearchBox index={index} />
         </div>

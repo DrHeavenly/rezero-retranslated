@@ -27,11 +27,11 @@ export function Panel({
       : "font-serif text-[0.9375rem] leading-[1.75] text-stone-200";
 
   return (
-    <div className={`rounded-sm border px-4 py-3.5 ${toneClass}`}>
+    <div className={`min-w-0 rounded-sm border px-4 py-3.5 ${toneClass}`}>
       <p className="mb-2 font-sans text-[0.625rem] uppercase tracking-[0.16em] text-stone-500">
         {label}
       </p>
-      <p className={bodyClass} lang={tone === "jp" ? "ja" : "en"}>
+      <p className={`${bodyClass} whitespace-pre-wrap [overflow-wrap:anywhere]`} lang={tone === "jp" ? "ja" : "en"}>
         {text}
       </p>
     </div>
@@ -58,7 +58,7 @@ export function ComparisonCard({
   note: string;
 }) {
   return (
-    <article className="border-t border-[var(--rule)] pt-7">
+    <article className="min-w-0 border-t border-[var(--rule)] pt-7">
       <header className="mb-4">
         {moment && <p className="mb-1.5 font-serif text-base text-amber-200/90">{moment}</p>}
         <Link

@@ -8,6 +8,8 @@ import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { TranslationNoticeLine } from "@/components/TranslationNotice";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
+import { getDialogueSpeakers } from "@/lib/dialogueAssist";
+import DialogueAssistToggle from "@/components/DialogueAssistToggle";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -36,10 +38,11 @@ export default async function ChapterPage({
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
 
   const accent = arcAccent(entry.arc);
+  const speakers = getDialogueSpeakers(entry.filePath);
 
   return (
     <main
-      className="mx-auto max-w-[70ch] px-6 pb-20 sm:px-8"
+      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
       style={{ "--accent": accent } as React.CSSProperties}
     >
       <nav
@@ -61,6 +64,8 @@ export default async function ChapterPage({
         <TranslationNoticeLine sourceUrl={sourceUrl} />
       </div>
 
+      <DialogueAssistToggle />
+
       {/* Chapter plate. The rule carries the arc's accent, which is the only
           place colour identifies where you are while reading. */}
       <header className="pb-2 pt-8 text-center">
@@ -73,7 +78,7 @@ export default async function ChapterPage({
 
       <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
 
-      <ChapterProse markdown={entry.body} />
+      <ChapterProse markdown={entry.body} speakers={speakers} />
 
       <div className="mt-20 flex items-start justify-between gap-6 border-t border-[var(--rule)] pt-8 font-sans text-sm">
         {prev ? (

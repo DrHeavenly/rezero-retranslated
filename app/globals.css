@@ -30,6 +30,12 @@ html {
   scroll-padding-top: calc(var(--header-h) + 1rem);
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -78,6 +84,16 @@ h1,
 h2,
 h3 {
   text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+/* Long cries and repeated-word passages are legitimate prose. Let them wrap
+   on narrow screens instead of making the reading surface wider than the device. */
+.prose-body,
+.prose-body p,
+.prose-body blockquote {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* ---- Editorial primitives -------------------------------------------------

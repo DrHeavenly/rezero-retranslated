@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "validate:dialogue": "python3 dialogue_speaker_map.py validate"
   },
   "dependencies": {
     "next": "16.2.11",

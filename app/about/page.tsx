@@ -72,7 +72,7 @@ export default function AboutPage() {
 
         <p className="mx-auto mt-5 max-w-[58ch] text-center font-sans text-xs leading-relaxed text-stone-500">
           AI performs the translation and independent bilingual revision. Every delivered chapter
-          is then personally edited by me before it is complete.
+          is then personally edited by me before it is complete. To be clear: I do take some *minor* creative liberties when editing translations. It is for the sake of natural flow and readability, not to erase or change Tappei's intentions. I cannot guarantee for 100% certain that final edits will match Tappei's voice and intent perfectly. I do not speak Japanese, so I can't compare them side by side myself.
         </p>
       </section>
 

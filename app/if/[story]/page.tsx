@@ -11,6 +11,8 @@ import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
 import WipBadge from "@/components/WipBadge";
 import IfWipNotice from "@/components/IfWipNotice";
+import { getDialogueSpeakers } from "@/lib/dialogueAssist";
+import DialogueAssistToggle from "@/components/DialogueAssistToggle";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -33,10 +35,11 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
   const sourceUrl = ifSourceUrl(story.story) ?? SOURCE_WORK_URL;
   const accent = ifAccent(story.story);
+  const speakers = getDialogueSpeakers(story.filePath);
 
   return (
     <main
-      className="mx-auto max-w-[70ch] px-6 pb-20 sm:px-8"
+      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
       style={{ "--accent": accent } as React.CSSProperties}
     >
       <nav
@@ -60,6 +63,8 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         <TranslationNoticeLine sourceUrl={sourceUrl} />
       </div>
 
+      <DialogueAssistToggle />
+
       {/* Title plate, with the route's own broken seal. */}
       <header className="pb-2 pt-6 text-center">
         <IfSigil
@@ -78,7 +83,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         wordCount={story.wordCount}
       />
 
-      <ChapterProse markdown={story.body} />
+      <ChapterProse markdown={story.body} speakers={speakers} />
 
       <div className="mt-20 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
         <Link href="/if" className="inline-flex items-center gap-2 text-stone-500 transition-colors hover:text-stone-200">
