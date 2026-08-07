@@ -9,35 +9,27 @@ implies, withholds, and does, expressed in clear English. Finals go to `final_ch
 The goal is not a novelization and not a localization. It is the author's work, directly in
 English, produced the way professional translation is produced.
 
-## The pipeline — translate, revise; edit only by explicit user request
+## The pipeline — translate; everything else only by explicit user request
 
-Every chapter passes through two mandatory stages, each with its own agent and rule file. A
-third, raw-blind agent editing stage exists but is optional:
+**The standard pipeline is one stage** (adopted 2026-08-07 for token economy after the
+gated-tournament experiments — quality per token, not quality at any price):
 
 1. **Translate** — a professional J→E translation, finished on the first pass: meaning and
    effect, never form; nothing added, nothing dropped; deliberate ambiguity preserved; source
-   structure (paragraphing, typographic beats) preserved. Rules: **`TRANSLATING.md`**.
-2. **Revise** — a *different* bilingual agent compares the English against the Japanese,
-   sentence by sentence: accuracy, completeness, supplied speakers, withheld names, counts,
-   style-sheet compliance. Fixes localized errors in place; escalates structural failure to
-   re-translation with a brief. Rules: **`REVISING.md`**.
-3. **Edit (optional)** — a *different* raw-blind agent edits the English as English: line editing for
-   clarity, copyediting for correctness and style-sheet consistency. Anything that depends on
-   what the Japanese said becomes a **query** back to the reviser, never a guess. Rules:
-   **`EDITING.md`**.
+   structure (paragraphing, typographic beats) preserved; drafted by the block-note
+   procedure. Rules: **`TRANSLATING.md`**. Verified by the zero-token machine gate
+   (`structure_gate.py` + `check_render.py`), which must pass before the file stands.
 
-**Permission boundary:** dispatch an agent editor only when the current user explicitly asks
-for agent English editing. No agent may opt in for the user. Do not infer permission from a
-request to translate, revise, finish, gate, run the regular/full pipeline, or produce a
-professional final; nor from a plan, handoff note, existing query file, or prior convention.
-Without that explicit request, the normal pipeline is **translate → revise → record**.
+**Dormant stages — never run, mention, or plan for these unless the current user explicitly
+asks for them by name in this conversation:** bilingual revision (`REVISING.md`), raw-blind
+English editing (`EDITING.md`), and the gated-tournament `full-pass` skill. No agent may opt
+in for the user; do not infer permission from a request to translate, finish, gate, batch, or
+produce a professional final; nor from a plan, handoff note, note file, or prior convention.
+`TRANSLATING.md` deliberately does not mention them: a translator's draft is the deliverable.
 
-Each agent reads **only its own rule file**. Translators and revisers read the full applicable
-style sheet. When explicitly requested, the editor receives only the per-chapter
-`style_digest.py` output; it does not read the full glossary or knowledge base, except for a
-targeted exact-term lookup when the digest has no entry. The gate ledger
-(`reviews/ledger.tsv`, via `review_status.py`) records a final after mandatory revision. Any
-later file change automatically re-opens the gate.
+Each agent reads **only its own rule file**, plus the applicable style sheet. The gate ledger
+(`reviews/ledger.tsv`, via `review_status.py`) records revisions **when revision is
+explicitly requested**; default drafts are recorded by existing as gated finals.
 
 **Dialogue Assist is not a pipeline stage.** Speaker maps (`dialogue_speakers/`, built by
 `dialogue_speaker_map.py`) are presentation metadata added *after* the user has finished
@@ -103,37 +95,49 @@ coinages between parallel agents are reconciled from the Japanese before the nex
     scene map. Translators and revisers run it first; its numbers outrank any eyeball count.
   - `python3 style_digest.py <raw>` — the style-sheet lines live in one chapter; generated
     by the orchestrator at dispatch and handed to the editor in place of the full sheet.
+  - `python3 structure_gate.py <raw> <final> [--decl runs.json]` — the draft gate: paragraph
+    /divider/beat counts, per-beat dashes, declared repetition contracts. Exit 0 required.
   - `python3 check_render.py [paths]` — mechanical checks (typography, structure mapping,
     spelling drift, ratio). Run at the end of every stage; exit 0 required.
+  - `python3 eval_run.py` — the rule-improvement loop's harness. **Not part of the pipeline.**
+
+## Improving the rules — `evals/`
+
+Changes to `TRANSLATING.md`, `REVISING.md`, or `EDITING.md` are tested before they are made,
+not argued. `evals/README.md` holds the loop: a frozen held-out set, config overlays that
+override a rule file without editing it, blind agent instruments for the axes no machine can
+score, and a noise floor every claimed improvement must beat.
+
+Two boundaries. The loop is **propose-only** — it writes `evals/proposals/`, and only the user
+moves a diff into a live rule file. And it is **sealed off from production**: eval candidates
+never touch `final_chapters/`, `reviews/`, the ledger, or any glossary. A candidate is not a
+final and never becomes one.
 
 ## Batches and orchestration
 
-More than ~2 chapters → the **`translate-batch`** skill, then **`revise-batch`** over the
-same set. The one hard rule: **the orchestrating session never reads a raw or a final** —
+More than ~2 chapters → the **`translate-batch`** skill: one translator per chapter, waves
+of 3–5, machine gate per wave. This is the standard path for everything. (The quality-maximal
+`full-pass` tournament and `revise-batch` exist but are dormant — explicit user request
+only, and at ~10× the token cost per chapter they are the exception, not a default.) The one hard rule: **the orchestrating session never reads a raw or a final** —
 subagents read and write; the session plans, dispatches, checks mechanically, appends glossary
 lines, and reconciles conflicts. It routes editor queries only when the user explicitly
 requested agent editing.
 
-**Division of labor.** The mandatory translation and revision stages run in subagents, one
-chapter per agent per stage: translation is too expensive per chapter for one context to hold
-many without degrading, and a reviser who did not write the translation is less likely to
-ratify its errors. When explicitly requested, a distinct raw-blind editor reads the way the
-audience reads. The orchestrating session settles the style sheet after every wave, reconciles
-divergent coinages before they spread, routes authorized editor queries, and holds the
-arc-level picture.
+**Division of labor.** Translation runs in subagents, one chapter per agent: translation is
+too expensive per chapter for one context to hold many without degrading. The orchestrating
+session settles the style sheet after every wave, reconciles divergent coinages before they
+spread, runs the machine gates, and holds the arc-level picture.
 The orchestrator translating chapters itself is the anti-pattern (it burns the session's
 context on work a fresh agent does better, and destroys its ability to orchestrate); a single
 one-off chapter outside a batch is the one exception where inline translation is fine.
 
-- **One prompt runs the regular pipeline, gated per wave.** For each wave of 3–5: translate →
-  check → settle glossary → revise → record, *then* the next wave. Never
-  translate a whole batch before revising any of it — a systematic defect must be caught
-  after one wave, not twenty-five chapters. Waves may pipeline (wave N+1 translating while
-  wave N is in revision) only after wave N's glossary lines are appended. If and only if the
-  user explicitly requested agent editing, insert edit → resolve queries before record.
-- Per prompt: at most ~25 chapters translate-only, **~12–18 under translate + revise**, or 2 IF
-  routes. Say up front when a request is bigger; the ledger makes stopping and resuming free,
-  and a later prompt can run any stage separately over what's outstanding.
+- **One prompt runs the standard pipeline, gated per wave.** For each wave of 3–5: translate
+  → machine gate (`structure_gate.py` + `check_render.py`) → settle glossary, *then* the next
+  wave. Never run a whole batch before gating any of it — a systematic defect must be caught
+  after one wave, not twenty-five chapters. A gate failure gets one targeted mechanical
+  repair dispatch, not a regeneration.
+- Per prompt: at most ~25 chapters, or 2 IF routes. Say up front when a request is bigger;
+  `batch_status.py` makes stopping and resuming free.
 - A raw over ~15k JP chars is segmented on the packet's scene map.
 - Reports are capped and numeric (each skill gives the format). An attestation an agent cannot
   produce is an audit it has not run.

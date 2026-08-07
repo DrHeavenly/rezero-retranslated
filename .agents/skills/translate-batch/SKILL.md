@@ -3,7 +3,7 @@ name: translate-batch
 description: Translate many Re:Zero chapters in one prompt without exhausting the session. Use whenever the ask is for more than ~2 chapters, a chapter range, or a whole arc ("translate arc 7", "do ch 20-40", "do the IF routes").
 ---
 
-# Batch translating (stage one of translate → revise)
+# Batch translating (the standard pipeline — drafts are the deliverable)
 
 **The rule that makes this work: the orchestrator never reads a raw and never reads a final.**
 Reading one chapter pair costs ~15k tokens of session context; an arc costs more than the
@@ -22,15 +22,16 @@ session has. Subagents read and write; the session plans, dispatches, and checks
 ## Loop
 
 1. **Plan (no file reads).** Resolve the request to a chapter list with `batch_status.py`.
-   Skip chapters that already have a final unless revision rejected it **and** the retry has a
-   stated information delta (DL-0042).
+   Skip chapters that already have a final unless a user-requested audit rejected it **and**
+   the retry has a stated information delta (DL-0042).
 2. **Dispatch a wave** — all subagents in one message, prompt below verbatim. Resolve each
    chapter's own-arc context from `reading_notes/SPANS.json`: give the translator only the
    relevant detailed-note sections that end before its raw, never notes for the target chapter
    or later chapters.
-3. **Check the wave:** `python3 check_render.py <the wave's finals>`. Exit 0 → next step.
-   Failures → send the failing file back to a **new** subagent with the checker output; never
-   fix a final in the session.
+3. **Gate the wave:** `python3 structure_gate.py <raw> <final>` per chapter (with `--decl`
+   if run declarations were returned) plus `python3 check_render.py <the wave's finals>`.
+   Exit 0 both → next step. Failures → one targeted mechanical-repair dispatch to a **new**
+   subagent with the gate output; never fix a final in the session.
 4. **Append glossary proposals after every wave** — section-scoped lines to the section
    glossary, global ones to `GLOSSARY.md`, in one edit. **Reconcile conflicts now:** when two
    parallel translators coined the same new name or term differently, adjudicate it from the
@@ -38,13 +39,10 @@ session has. Subagents read and write; the session plans, dispatches, and checks
    spelling; the wiki is a romanization tie-break only. Agent majority is never evidence.
    Append the source-grounded ruling, then have a small subagent enforce it across the affected
    finals, verifying every occurrence against the raw, before the next wave dispatches.
-5. **Gate the wave before translating the next.** Hand this wave's chapters to the
-   **`revise-batch`** skill (revise → record) now — never translate a
-   whole batch before revising any of it; a systematic defect must be caught after one wave.
-   The next wave's translation may start while this wave is in revision, but only after this
-   wave's glossary lines are appended. A translation is not finished until revision is
-   complete—never report a batch as done while it is ungated. Do not dispatch an English
-   editor unless the current user explicitly requested agent editing.
+5. **Only then the next wave.** A gated wave with its glossary lines appended is finished —
+   the draft is the deliverable. Do not dispatch any further stage (bilingual revision,
+   English editing, full-pass machinery) unless the current user explicitly asked for it by
+   name in this conversation.
 
 ## The translator prompt
 
@@ -59,8 +57,9 @@ Fill in the two paths and both reading-notes placeholders, change nothing else.
 > PROFESSIONAL CORE is the headline), `GLOSSARY.md` plus the section glossary for this chapter
 > (`glossary/arc_7.md` — settled names, voices, and standing decisions, all binding),
 > `REZERO_KNOWLEDGE_BASE.md` (canonical spellings for established referents; the raw wins any
-> conflict in meaning, withholding, person, tense, register, or deliberate variation), then these prior-arc
-> digests: `<explicit digest paths for every prior arc>`. Finally read only this targeted
+> conflict in meaning, withholding, person, tense, register, or deliberate variation), then the digest of the
+> immediately preceding arc only: `<digest path>` (earlier arcs and the KB by targeted
+> lookup, never end-to-end — token economy is part of the job). Finally read only this targeted
 > own-arc context: `<explicit segment path plus the chapter sections ending immediately before
 > this raw>`. Do not read the target chapter's notes or any later notes. Reading notes are your
 > stand-in for having read the whole novel; they are spoiler-bearing, so never quote them
@@ -82,7 +81,7 @@ Fill in the two paths and both reading-notes placeholders, change nothing else.
 >    n/n, ratio. Numbers only — never quote your prose.
 > 3. checker: pass | the remaining failures
 > 4. supplied speakers: the attributions you added that the raw carries only implicitly, as
->    `L<line>: <name>` — the reviser verifies each (or "none")
+>    `L<line>: <name>` with the raw evidence (or "none")
 > 5. any name/term/voice you had to decide, as a glossary line to append (or "none") — and
 >    anything the raw itself gets wrong (or "raw clean")
 > 6. any ambiguity you resolved and how (or "none")
@@ -100,12 +99,13 @@ Fill in the two paths and both reading-notes placeholders, change nothing else.
    translated H1; reconciles names, voice, refrains, supplied speakers, paragraph boundaries,
    and divider ownership across seams; then performs the complete "Before handoff" self-check
    and runs `check_render.py`. Stitching is a translation judgment pass, never concatenation.
-4. The stitcher's capped report is the chapter-level translator report passed into revision;
-   it must consolidate every segment's supplied-speaker log and glossary proposals.
+4. The stitcher's capped report is the chapter-level translator report; it must consolidate
+   every segment's supplied-speaker log and glossary proposals.
 
-## Re-translating a rejected chapter
+## Re-translating a rejected chapter (only exists when the user requested an audit)
 
-A chapter arriving from `revise-batch` with a `## Re-translation brief` is dispatched
+A chapter arriving from a user-requested `revise-batch` run with a `## Re-translation brief`
+is dispatched
 with the prompt above **plus**:
 
 > A previous translation of this chapter was rejected at revision. Read

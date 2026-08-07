@@ -1,0 +1,13 @@
+{
+  "item": "H-arc07_ch044",
+  "candidate": "X029",
+  "stumbles": 0,
+  "unplaced_speakers": 1,
+  "two_way_parses": 1,
+  "findings": [
+    "unplaced — L9 'You ain't exactly in a spot to be believed, old man' — on first read I took this as Subaru (he is the one just described as suspicious); L13 then reveals Subaru was tight-lipped silent and the line was Al's follow-up jab, forcing a backward re-attribution. The delayed placement may be a deliberate name-a-beat-later device — I cannot tell — but the misread happened on first pass.",
+    "two_way — L39 'catching Subaru in a spare moment as he worried over the profile of Taritta' — 'he' can attach to Al (the catcher) or Subaru (the caught); the two readings are different events (who is doing the worrying). Context eventually favors Subaru, but only after a re-read of the clause.",
+    "possibly-deliberate — L29 'behind the eyelids' reads as a cryptic non-answer for a hiding place; it appears to be the character's riddle-hint rather than a translation fault, but I cannot tell.",
+    "possibly-deliberate — L23 'The same point Subaru had raised last time, Abel raised now' — fronted-object inversion is slightly formal/marked but parses cleanly on first read; noting it only as marked phrasing, not a stumble."
+  ]
+}

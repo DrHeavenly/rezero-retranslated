@@ -1,0 +1,12 @@
+{
+  "item": "H-arc06_ch081",
+  "candidate": "X838",
+  "stumbles": 1,
+  "unplaced_speakers": 0,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L27 'Albeit with the fact that it was one-sided as unshaken as ever' — the sentence does not parse on first read; 'with the fact that... as unshaken as ever' stacks a preposition, a fact-clause, and a postposed 'as...as' comparison with no verb to hang on, and I had to reread twice to extract 'the fight remained as one-sided as ever'",
+    "possibly-deliberate — L17 Volcanica addresses 'Thou who hast attained the tower's summit' and 'who treads the first floor' in archaic diction that is confusing as a description of one person; may be the dragon's senile haze speaking, cannot tell",
+    "possibly-deliberate — L9 ends mid-sentence on an em dash before the dialogue line; reads as an intentional interrupted-narration device, cannot tell"
+  ]
+}

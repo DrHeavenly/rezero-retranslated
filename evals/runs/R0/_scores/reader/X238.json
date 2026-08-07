@@ -1,0 +1,14 @@
+{
+  "item": "H-arc07_ch023",
+  "candidate": "X238",
+  "stumbles": 1,
+  "unplaced_speakers": 1,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L13 'He, got up as her, was likewise the type of beauty…': on first read 'got up' parses as 'rose/stood up' before the costume sense ('got up as her' = dressed as her) lands; I had to glance back to resolve the parenthetical.",
+    "unplaced — L43 final line '—. Very well. If you insist so far…': the content requires a speaker other than Abel (it responds to Abel's boast and demands he show the skill), but the archaic, uncontracted diction ('I shall have you show me', 'the spit you have spat') reads like Abel's own register, so I had to reason out who spoke.",
+    "possibly-deliberate — L29 'Flora and I can play instruments' is untagged; the speaker is placeable only by elimination (not Flop, since 'Flora and I'; Abel answers). May be a deliberately light-tagged exchange, cannot tell.",
+    "possibly-deliberate — L1 'By that point, it was the violence of logic' is an abrupt abstract phrase; it may be the intended device carried from the source, cannot tell.",
+    "possibly-deliberate — L39 'perfected Bianca': the name Bianca appears with no introduction inside this passage; likely established earlier in the chapter, cannot tell from here."
+  ]
+}

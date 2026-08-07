@@ -70,6 +70,7 @@ const IGNORE_DIRS = new Set([
   "out",
   "legacy_wct",
   "reviews",
+  "test_renders",
 ]);
 
 function walk(dir: string, out: string[]): void {

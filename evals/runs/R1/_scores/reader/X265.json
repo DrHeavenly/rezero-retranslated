@@ -1,0 +1,16 @@
+{
+  "item": "H-arc07_ch023",
+  "candidate": "X265",
+  "stumbles": 1,
+  "unplaced_speakers": 2,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L13 'Dressed as her, he too was the sort of beauty…' — 'her' has no antecedent other than Flora, but Flora is the same person being described ('he'); the circular pronoun forces a re-read before it resolves as 'dressed as the Flora persona'",
+    "unplaced — L43 '—. Very well. If you mean to say that much…' — the content answers Abel's boast, so the addressee must be Abel, yet the archaic uncontracted register ('I shall have you show me') is the one voice in the scene that sounds like Abel himself; I could not settle the speaker and had to reason it out without resolving the conflict",
+    "unplaced — L29 'Flora and I can handle the instruments…' — untagged; the speaker is only recoverable by elimination (Flora is Flop, the addressee dances, Abel answers next), so I had to reason it out from context",
+    "possibly-deliberate — L13/L15 back-to-back paragraphs both open 'In fact'; reads as a slip but may carry deliberate repetition, cannot tell",
+    "possibly-deliberate — L25 'Flop, whose forthrightness had not changed one bit for his having become Flora.' is a verbless fragment; consistent with the passage's topic-fragment style, may be the device",
+    "possibly-deliberate — L37 'His cheek curled' is unusual English for a smile forming; may be a house rendering of a recurring source image, cannot tell",
+    "possibly-deliberate — L17 'The time and trouble—the way the time and trouble is spent is on an entirely different order' is a self-interrupting restart consistent with the speaker's lamenting register; may be intended"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stumbles": 2,
+  "unplaced_speakers": 0,
+  "two_way_parses": 1,
+  "notes": [
+    "stumble — L3 'Subaru was very much that sort; Subaru disliked himself.' The antecedent of 'that sort' is the negative set 'people who can like themselves', so the first clause reads as saying he DID like himself, and the semicolon clause contradicts it; had to reread. The same line then runs a period straight into an em dash ('.—Subaru, and *Subaru*, dislike themselves.') and shifts from past to present tense mid-line, which stopped me a second time.",
+    "stumble — L41 'Just as *Subaru* protested, that was not something Subaru seriously held up as grounds.' 'Just as' reads temporally (at the moment he protested) but must mean 'as he says / just as he objects'; and the bare 'that' has no clear antecedent in its own clause — subject and predicate lose each other.",
+    "two_way — L5 '…he thought he was cool.' Both referents are named Subaru and both pronouns are 'he': reads either as Natsuki Subaru admiring the other *Natsuki Subaru*, or as him finding himself cool. Different events; only L7 disambiguates it afterwards.",
+    "possibly-deliberate — L39 'Yanagisawa's copy ability' is an unglossed outside reference; it may be an in-character pop-culture riff, cannot tell.",
+    "possibly-deliberate — L9 '————' is an unattributed wordless beat; standing decision keeps such beats unplaced, so not counted."
+  ]
+}

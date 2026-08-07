@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "H-arc07_ch026": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc06_ch074": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch031": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch083": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch023": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch044": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc06_ch081": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch101": {
+      "fails": [],
+      "warns": []
+    }
+  },
+  "C1-block-note": {
+    "H-arc07_ch026": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc06_ch074": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch031": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch083": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch023": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch044": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc06_ch081": {
+      "fails": [],
+      "warns": []
+    },
+    "H-arc07_ch101": {
+      "fails": [],
+      "warns": []
+    }
+  }
+}

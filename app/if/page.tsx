@@ -46,8 +46,8 @@ export default function IfLibraryPage() {
 
       {stories.length === 0 ? (
         <p className="mt-8 border-y border-white/10 py-6 text-stone-400">
-          No gated IF stories are ready to publish yet. Complete translation, bilingual revision,
-          and ledger recording, then rebuild.
+          No IF stories are ready to publish yet. Complete translation and the machine
+          gate, then rebuild.
         </p>
       ) : (
         <>

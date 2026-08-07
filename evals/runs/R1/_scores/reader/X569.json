@@ -1,0 +1,13 @@
+{
+  "item": "H-arc06_ch074",
+  "candidate": "X569",
+  "stumbles": 1,
+  "unplaced_speakers": 0,
+  "two_way_parses": 1,
+  "findings": [
+    "stumble — L41 'Just as *Subaru* protested, Subaru wasn't seriously resting his case on that' — the connective 'Just as' promises a simultaneous action but attaches to a stative negative ('wasn't seriously resting'), so the clause relationship does not parse on first read; I had to reread to get 'even as he protested, Subaru had not actually been relying on that argument'",
+    "two_way — L5 'he had thought he was cool' — the two pronouns can take either referent: Subaru thought *Natsuki Subaru* was cool (supported by the following dialogue), or Subaru had once thought himself cool; the readings are different events and the sentence itself does not disambiguate",
+    "possibly-deliberate — L3 'Subaru was very much that breed, and Subaru hated himself' followed by the roman/italic pairing reads as circling repetition; the roman-vs-italic name device appears intentional and I cannot tell whether the density here is the device or noise",
+    "possibly-deliberate — L17 'To know that *Natsuki Subaru* was just a human being, and to acknowledge his deeds, his path.' is a verbless fragment completing the preceding 'not for X, nor Y' structure; it reads as a rhetorical beat, cannot tell if intended"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item": "H-arc07_ch044",
+  "candidate": "X993",
+  "stumbles": 1,
+  "unplaced_speakers": 1,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L41 'this time it was Subaru's pallor' — the clause has no predicate linking it back to 'pressing his complaints'; I had to go back and supply an elided 'that prompted his remark' before the sentence resolved. The '—no,' self-correction that follows reads as a deliberate narratorial device, but the elliptical 'it was X' before it is what stopped me.",
+    "unplaced — L27 'So, where are you planning to hide first, old man?' — no attribution before or after; I placed it as Al only by matching 'old man' to his earlier tagged jab at L9. Reasoned out from context, not given.",
+    "possibly-deliberate — L29 'close by this inn—Behind the Eyelids, we'll say' — momentarily unclear whether 'Behind the Eyelids' names the inn or is the riddle-hint itself; since the line is a hiding-place hint, the teasing vagueness may be the point. Cannot tell.",
+    "possibly-deliberate — L13 'brazenly delivered that reply' — narration retroactively mapping onto the already-shown dialogue block (shrug → L7, grin at the jab → L11); the backward reference resolves cleanly and reads as the passage's standing dialogue-then-narration structure."
+  ]
+}

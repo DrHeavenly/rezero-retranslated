@@ -1,10 +1,9 @@
-# Arc 8 — translation plan (translate → revise pipeline)
+# Arc 8 — translation plan (draft-only standard, 2026-08-07)
 
-First-time translation under the new stack (no legacy finals exist). Units as in
-`ARC7_PLAN.md`: a **Prompt** is one orchestrating session (~15 chapters here), a **Batch** is
-4–5 chapters run through translation and revision before the next batch starts. Agent English
-editing is excluded unless the current user explicitly requests it. Batch boundaries may
-shift at dispatch on packet char counts.
+First-time translation (no legacy finals exist). Units as in `ARC7_PLAN.md`: a **Prompt** is
+one orchestrating session of **10 chapters by default, 10 at most**; a **Wave** is 3–5
+chapters run through translate → machine gate → glossary settle. No other stage runs unless
+the user explicitly asks for it by name.
 
 ## Scope
 
@@ -14,27 +13,24 @@ shift at dispatch on packet char counts.
 
 ## Prompts
 
-### Prompt 1 — ch 001–015 (15)
-Batches: 001–005 · 006–010 · 011–015
+| # | Chapters | Default waves |
+| --- | --- | --- |
+| 1 | 001–010 (10) | 001–005 · 006–010 |
+| 2 | 011–020 (10) | 011–015 · 016–020 |
+| 3 | 021–030 (10) | 021–025 · 026–030 |
+| 4 | 031–040 (10) | 031–035 · 036–040 |
+| 5 | 041–050 (10) | 041–045 · 046–050 |
+| 6 | 051–060 (10) | 051–055 · 056–060 |
+| 7 | 061–070 (10) | 061–065 · 066–070 |
+| 8 | 071–074 (4) | 071–074 |
 
-### Prompt 2 — ch 016–030 (15)
-Batches: 016–020 · 021–025 · 026–030
-
-### Prompt 3 — ch 031–045 (15)
-Batches: 031–035 · 036–040 · 041–045
-
-### Prompt 4 — ch 046–060 (15)
-Batches: 046–050 · 051–055 · 056–060
-
-### Prompt 5 — ch 061–074 (14)
-Batches: 061–065 · 066–070 · 071–074
+No chapter titles indicate a multi-part continuous unit; no ⚠ wave constraints.
 
 ## Standing notes
 
-- **Sequencing:** run after Arc 7 (translators read `reading_notes/` for their arc and the
-  arcs before it; Arc 8's terminology builds on Arc 7's settled glossary).
+- **Sequencing:** run after Arc 7 (translators read `reading_notes/` per P-1's economy rule;
+  Arc 8's terminology builds on Arc 7's settled glossary).
 - **Glossary:** `glossary/arc_8.md` does not exist yet — Prompt 1 creates it, seeding carried
-  terms from `glossary/arc_7.md`; settle after every batch as usual.
-- No chapter titles indicate a multi-part continuous unit; no ⚠ batch constraints.
-- Finals go to `final_chapters/arc_8/arc08_chNNN_final.md`; gate via the ledger
-  (`review_status.py`), which is the only truthful progress view mid-batch.
+  terms from `glossary/arc_7.md`; settle after every wave as usual.
+- Finals go to `final_chapters/arc_8/arc08_chNNN_final.md`; `batch_status.py` is the progress
+  view.

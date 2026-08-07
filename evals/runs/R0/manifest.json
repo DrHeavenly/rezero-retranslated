@@ -1,0 +1,21 @@
+{
+  "run_id": "R0",
+  "configs": [
+    "baseline",
+    "baseline-prime"
+  ],
+  "tiers": [
+    "heldout"
+  ],
+  "seed": "rezero-eval-2026-08-05",
+  "items": [
+    "H-arc07_ch026",
+    "H-arc06_ch074",
+    "H-arc07_ch031",
+    "H-arc07_ch083",
+    "H-arc07_ch023",
+    "H-arc07_ch044",
+    "H-arc06_ch081",
+    "H-arc07_ch101"
+  ]
+}

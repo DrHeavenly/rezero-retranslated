@@ -1,0 +1,14 @@
+{
+  "item": "X548",
+  "candidate": "X548",
+  "stumbles": 3,
+  "unplaced_speakers": 0,
+  "two_way_parses": 0,
+  "notes": [
+    "stumble — L1 'Abel added that for Subaru, who had…' : 'added that' garden-paths as a complementizer, so I waited for a that-clause that never arrives; only on reread does 'that' resolve as a demonstrative object standing in for something said off-page",
+    "stumble — L19 'Even to haul him up as he dangled there, with only one arm on the other end, the options he could pick were limited as well' : the infinitive 'to haul him up' has no subject in the main clause (the subject is 'the options'), and the paragraph's running subject is Al, so 'the options he could pick' first reads as Al's options when it must be Subaru's",
+    "stumble — L43 'Medium, in an attitude of apology for having been unable to be of help during Arakiya's attack.' : subjectless fragment with no predicate, arriving immediately after L41 has already stated she apologized, so I stopped to check whether a verb had been dropped",
+    "possibly-deliberate — L13 'And Subaru too, to bring reality even a little closer to the bloodless surrender he had pictured.' reads as an elliptical fragment that breaks the parallel set up by L11 (a thing focused on vs. a person acting); may be an intended lyrical fragment pair, cannot tell",
+    "possibly-deliberate — L25 'tore up the curtain' immediately followed by 'made a loop of it' briefly reads as destroying the thing he then uses; recoverable as tearing it into a strip, may be the intended image, cannot tell"
+  ]
+}

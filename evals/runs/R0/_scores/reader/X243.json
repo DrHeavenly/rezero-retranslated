@@ -1,0 +1,12 @@
+{
+  "item": "H-arc07_ch101",
+  "candidate": "X243",
+  "stumbles": 1,
+  "unplaced_speakers": 0,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L13 'Her fingertips brushed gently at the rim of her eye, but they would not have been able to sense anything amiss': the conditional-perfect 'would not have been able to' clashes with the completed action 'brushed' — I stopped to work out whether she actually touched it and felt nothing, or the sensing is hypothetical",
+    "possibly-deliberate — L39 'permitted the resolve of the Yorna who drew up beside her': the article in 'the Yorna who' and the collocation 'permitted the resolve' read oddly, but this may mirror a deliberate formal construction; cannot tell",
+    "possibly-deliberate — L43 the sentence is a verbless fragment ('The Soul Marriage Art, ... — two of its users, each fulfilling the other's conditions, each soul complementing the other's.') before the dash resolution; reads as intentional cadence, cannot tell"
+  ]
+}

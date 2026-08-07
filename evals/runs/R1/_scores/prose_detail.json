@@ -1,0 +1,122 @@
+[
+  {
+    "slot": "H-arc06_ch074-J1",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc06_ch074-J2",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc06_ch074-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc06_ch081-J1",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc06_ch081-J2",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc06_ch081-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch023-J1",
+    "winner": "baseline",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch023-J2",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch023-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch026-J1",
+    "winner": "C1-block-note",
+    "confidence": "clear"
+  },
+  {
+    "slot": "H-arc07_ch026-J2",
+    "winner": "C1-block-note",
+    "confidence": "clear"
+  },
+  {
+    "slot": "H-arc07_ch026-J3",
+    "winner": "C1-block-note",
+    "confidence": "clear"
+  },
+  {
+    "slot": "H-arc07_ch031-J1",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch031-J2",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch031-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch044-J1",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch044-J2",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch044-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch083-J1",
+    "winner": "baseline",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch083-J2",
+    "winner": "baseline",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch083-J3",
+    "winner": "baseline",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch101-J1",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch101-J2",
+    "winner": "baseline",
+    "confidence": "slight"
+  },
+  {
+    "slot": "H-arc07_ch101-J3",
+    "winner": "C1-block-note",
+    "confidence": "slight"
+  }
+]

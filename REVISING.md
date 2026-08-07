@@ -76,8 +76,13 @@ Rules are numbered `RV-` so findings can cite them.
 - **RV-11 — Never re-translate inside a revision.** Sentence-level corrections only — no
   paragraph rewrites, no restructuring, no style improvements. If a fix would ripple past the
   sentence, it is not seamless: log it and escalate.
-- **RV-12 — No clarity or style edits.** Awkward-but-accurate is not yours to touch. You may
-  log it under declined/observed, but it does not authorize or trigger an editing pass.
+- **RV-12 — No clarity or style edits, with one bounded exception.** Awkward-but-accurate is
+  not yours to touch on your own judgment. You may log it under declined/observed, but it
+  does not authorize or trigger an editing pass. **Exception (full-pass reader loop only):**
+  when a raw-blind reader's report flags a specific line, you may make a minimal clarity fix
+  at that line — only where the fix preserves the semantic inventory, register, tense, and
+  every counted device — and you log each one. A flagged line that is authorial difficulty
+  is declined and logged as such. You never initiate a prose change the reader did not flag.
 - **RV-13 — Escalate to re-translation** when the divergence is structural: whole passages
   paraphrased, a scene compressed, a sustained misreading of who is doing what, or you are past
   ~10 corrections and still finding more. Revert your edits, leave the file as found, and write

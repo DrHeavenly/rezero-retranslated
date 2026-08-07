@@ -1,10 +1,10 @@
-# Arc 9 — translation plan (translate → revise pipeline)
+# Arc 9 — translation plan (draft-only standard, 2026-08-07)
 
-First-time translation under the new stack (no legacy finals exist). Units as in
-`ARC7_PLAN.md`: a **Prompt** is one orchestrating session (~15 chapters here), a **Batch** is
-4–5 chapters run through translation and revision before the next batch starts. Agent English
-editing is excluded unless the current user explicitly requests it. Batch boundaries may
-shift at dispatch on packet char counts, except across the marked ⚠ constraint.
+First-time translation (no legacy finals exist). Units as in `ARC7_PLAN.md`: a **Prompt** is
+one orchestrating session of **10 chapters by default, 10 at most**; a **Wave** is 3–5
+chapters run through translate → machine gate → glossary settle. No other stage runs unless
+the user explicitly asks for it by name. Wave boundaries may shift at dispatch on packet
+char counts, except across the marked ⚠ constraint.
 
 ## Scope
 
@@ -15,25 +15,19 @@ their position.
 
 ## Prompts
 
-### Prompt 1 — ch 001–015 (15)
-Batches: 001–005 · 006–010 · 011–015
-
-### Prompt 2 — ch 016–030 (15)
-Batches: 016–020 · 021–025 · 026–030
-
-### Prompt 3 — ch 031–045 (15)
-Batches: 031–035 · 036–040 · 041–045
-
-### Prompt 4 — ch 046–059 (14)
-Batches: 046–050 · 051–055 · 056–059
-⚠ 052–053 (『アルデバランⅠ』/『アルデバランⅡ』) are a numbered two-part unit — keep them in
-one batch, in order.
+| # | Chapters | Default waves | Notes |
+| --- | --- | --- | --- |
+| 1 | 001–010 (10) | 001–005 · 006–010 | |
+| 2 | 011–020 (10) | 011–015 · 016–020 | |
+| 3 | 021–030 (10) | 021–025 · 026–030 | |
+| 4 | 031–040 (10) | 031–035 · 036–040 | |
+| 5 | 041–050 (10) | 041–045 · 046–050 | |
+| 6 | 051–059 (9) | 051–055 · 056–059 | ⚠ 052–053 (『アルデバランⅠ』/『アルデバランⅡ』) are a numbered two-part unit — same wave, in order |
 
 ## Standing notes
 
-- **Sequencing:** run after Arc 8 (translators read `reading_notes/` for their arc and the
-  arcs before it; Arc 9 continues Arc 8's cast and terminology).
+- **Sequencing:** run after Arc 8 (Arc 9 continues Arc 8's cast and terminology).
 - **Glossary:** `glossary/arc_9.md` does not exist yet — Prompt 1 creates it, seeding carried
-  terms from `glossary/arc_8.md`; settle after every batch as usual.
-- Finals go to `final_chapters/arc_9/arc09_chNNN_final.md`; gate via the ledger
-  (`review_status.py`), which is the only truthful progress view mid-batch.
+  terms from `glossary/arc_8.md`; settle after every wave as usual.
+- Finals go to `final_chapters/arc_9/arc09_chNNN_final.md`; `batch_status.py` is the progress
+  view.

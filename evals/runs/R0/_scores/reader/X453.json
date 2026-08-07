@@ -1,0 +1,13 @@
+{
+  "stumbles": 3,
+  "unplaced_speakers": 1,
+  "two_way_parses": 0,
+  "notes": [
+    "stumble — L7 'Counting the exchange just before it, this Al he did not know, shown to him in so short a span, left Subaru at a loss.': the opening participle has no subject it can attach to (the one counting is Subaru, but the sentence's subject is 'this Al'), and two stacked modifiers separate that subject from 'left'. Had to re-read to find the verb.",
+    "stumble — L33 'the reaction people have when the memory of one of the two drops away was something Subaru had had driven painfully home': subject and verb lose each other across the long relative clause, and 'had had driven' stalls the parse.",
+    "stumble — L35 'Roswaal and Frederica, who had known her for years, had forgotten her existence completely until they saw the real Rem': 'her' has no antecedent yet at the point it appears — the only names in the prior line are 'Ram and Rem' — so on first read it is unclear which sister they knew for years; 'the real Rem' also implies a not-real Rem that the passage never introduced. Also 'she was a twin sister' does not say whose.",
+    "unplaced_speaker — L43 '“But that’s the first I’ve heard about you and Ram knowing each other.”' is untagged and follows two paragraphs of Subaru's narration rather than a dialogue turn, so alternation does not place it; I had to work back from 'you and Ram' to conclude Subaru is speaking to Al.",
+    "possibly-deliberate — L19/L21 back-fill the reactions to L13 and L15 after L17 has already been spoken, so the action order runs backwards for two paragraphs; may be the source's retrospective narration, cannot tell.",
+    "possibly-deliberate — L9 is a verbless fragment and L11 ends on a comma into dialogue; reads as a deliberate suspended construction, cannot tell."
+  ]
+}

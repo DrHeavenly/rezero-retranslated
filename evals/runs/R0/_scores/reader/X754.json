@@ -1,0 +1,13 @@
+{
+  "item": "H-arc06_ch081",
+  "candidate": "X754",
+  "stumbles": 1,
+  "unplaced_speakers": 0,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L25 'One floor down from Emilia and her battle with the senile Divine Dragon, on the second floor, Electra, the clash between swordsmen underway there was likewise growing fiercer' — the stacked openers plus the bare appositive 'Electra' leave the subject ('the clash') stranded; I had to go back to find what the sentence was about.",
+    "possibly-deliberate — L27 'Albeit, that is, with the fact of its one-sidedness left entirely unshaken' reads as stilted, doubly-hedged narration; may be the narrator's sardonic register, cannot tell.",
+    "possibly-deliberate — L9 the sentence breaks off on a terminal em dash and never completes; reads as narration deliberately cut off by the dialogue that follows, cannot tell.",
+    "possibly-deliberate — L45 'Lavishly' opening the sentence attaches oddly to 'glared', 'the swordsman of an age' is an unusual noun phrase, and the passage ends on a comma; all three may be carried from the source's shape, cannot tell."
+  ]
+}

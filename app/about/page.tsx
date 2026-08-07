@@ -8,6 +8,33 @@ export const metadata: Metadata = {
     "Why this translation exists, how it is produced, and what is and is not changed from the original Japanese.",
 };
 
+const RULES = [
+  {
+    title: "Read the whole work first",
+    detail: "The translator reads the entire chapter and the story's accumulated notes before writing a word.",
+  },
+  {
+    title: "Meaning and effect, never form",
+    detail: "What each sentence does — asserts, implies, withholds — is carried into real English, not word-shape.",
+  },
+  {
+    title: "Nothing added, nothing dropped",
+    detail: "Every image, claim, and hedge comes from the Japanese. No invented similes, no summarized beats.",
+  },
+  {
+    title: "Structure is preserved 1:1",
+    detail: "Paragraph rhythm, scene breaks, wordless beats, and repetition counts match the source exactly.",
+  },
+  {
+    title: "Ambiguity stays ambiguous",
+    detail: "A withheld name, an unplaced voice, a line with two live readings — what the author leaves open stays open.",
+  },
+  {
+    title: "Voices stay individuated",
+    detail: "A shared glossary binds names, terms, honorifics, and each character's register across every chapter.",
+  },
+];
+
 export default function AboutPage() {
   return (
     <main className="mx-auto max-w-2xl px-5 pb-20 sm:px-6">
@@ -20,96 +47,90 @@ export default function AboutPage() {
       <header className="border-b border-[var(--rule)] pb-8 pt-6">
         <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">About This Project</h1>
         <p className="mt-3 font-sans text-sm text-stone-500">
-          A note from DrHeavenly, the site&rsquo;s creator and editor.
+          A note from DrHeavenly, the site&rsquo;s creator.
         </p>
       </header>
 
       <section aria-labelledby="translation-process" className="mt-10">
         <div className="text-center">
-          <p className="eyebrow">AI-assisted, human-finished</p>
+          <p className="eyebrow">AI-translated, machine-verified</p>
           <h2 id="translation-process" className="mt-2 font-serif text-2xl text-stone-100">
             How a chapter is completed
           </h2>
         </div>
 
-        <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:gap-4">
-          <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
-              AI pass 01
-            </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Translation</h3>
-            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
-              Japanese source → complete English draft
-            </p>
-          </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
-            <span className="sm:hidden">↓</span>
-            <span className="hidden sm:inline">→</span>
-          </li>
-          <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
-              AI pass 02
-            </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Revision</h3>
-            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
-              Independent sentence-by-sentence accuracy check
-            </p>
-          </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
-            <span className="sm:hidden">↓</span>
-            <span className="hidden sm:inline">→</span>
-          </li>
+        <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr] sm:gap-4">
           <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
             <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
-              Human pass
+              AI pass
             </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Editing</h3>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Translation</h3>
             <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
-              I heavily edit the prose and complete the chapter
+              One translator works the Japanese scene by scene — first a note on what each
+              passage asserts, implies, and withholds, then English composed from that
+              understanding, then a clause-by-clause check back against the source.
+            </p>
+          </li>
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+            <span className="sm:hidden">↓</span>
+            <span className="hidden sm:inline">→</span>
+          </li>
+          <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
+              Machine gate
+            </span>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Verification</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
+              Scripts count the chapter against the source — paragraphs, scene breaks,
+              typographic beats, deliberate repetitions, typography. Any mismatch and the
+              chapter does not publish.
             </p>
           </li>
         </ol>
 
-        <p className="mx-auto mt-5 max-w-[58ch] text-center font-sans text-xs leading-relaxed text-stone-500">
-          AI performs the translation and independent bilingual revision. Every delivered chapter
-          is then personally edited by me before it is complete.
-        </p>
+        <div className="mt-8">
+          <p className="eyebrow text-center">The rules the translator is bound by</p>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {RULES.map((r) => (
+              <li key={r.title} className="border-l-2 border-amber-300/25 py-1 pl-4">
+                <h3 className="font-serif text-base text-stone-200">{r.title}</h3>
+                <p className="mt-1 font-sans text-xs leading-relaxed text-stone-500">{r.detail}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
-          that is faithful, clear, and entertaining. In creating this translation, I aim to preserve the meaning and effect of the original Japanese, while also making it read less like a rough draft and more like a real novel.  To be clear: I do take some *minor* creative liberties when editing translations. It is for the sake of natural flow and readability, not to erase or change Tappei's intentions. I cannot guarantee for 100% certain that final edits will match Tappei's voice and intent perfectly. I do not speak Japanese, so I can't compare them side by side myself.
+          that is faithful, clear, and entertaining — the meaning and effect of the original
+          Japanese, reading like a real novel rather than a rough draft.
         </p>
         <p>
           The translation follows a professional translation system: AI works under the same
           objective rules and methods that professional Japanese-to-English literary translators
-          commit themselves to. Absolutely none of the plot, character&rsquo;s intentions,
-          author&rsquo;s original meaning, etc, are changed. The Japanese is carried into clear
-          English, considering meaning and effect, not necessarily word-by-word form. The author&apos;s
-          structure, quirks, and deliberate ambiguities are preserved.
-        </p>
-        <p>
-          Every chapter receives two independent AI-assisted professional passes. A translator
-          produces the full translation from the Japanese source. A separate bilingual reviser
-          then compares the English against the Japanese sentence by sentence—the accuracy step
-          required by the professional translation standard (ISO 17100). I then make the final,
-          often substantial, English edits myself before the chapter is complete.
+          commit themselves to, written down and binding, with the structural rules enforced by
+          machine rather than by promise. None of the plot, the characters&rsquo; intentions, or
+          the author&rsquo;s meaning is changed. The author&apos;s structure, quirks, and
+          deliberate ambiguities are preserved. Where a chapter warrants it, additional
+          review passes are applied selectively.
         </p>
         <p>
           Originally, this project was going to be a complete reformatting of the Witch Cult
-          Translations, as I felt the way it read on their website was rough and lacked polish (of course, I do
-          not know how much work they put in, this is just based on my observations of what they
-          have. I'm not trying to pass on a judgment, just making it clear why I began this project). However, after experimenting around, I found that AI can do a
-          lot better than just reformatting when given the actual Japanese source. The main
+          Translations, as I felt the way it read on their website was rough and lacked polish (of
+          course, I do not know how much work they put in — I&apos;m not trying to pass judgment,
+          just making it clear why I began this project). After experimenting, I found that AI can
+          do a lot better than reformatting when given the actual Japanese source. The main
           differences you&apos;ll notice in this rendition are natural English, clear dialogue,
           distinct character voices, and consistent terminology, all while preserving the
           source&apos;s structure, plot beats, repetitions, and deliberate ambiguities.
         </p>
         <p>
-          This is an AI-assisted translation project, not unreviewed AI output. AI agents,
-          including Claude Code and Codex, handle translation and bilingual revision; I personally
-          edit the chapters that readers receive.
+          This is an AI translation project, produced by AI agents under a rule system I direct
+          and spot-check. I do not speak Japanese, so the system is built so that the things a
+          reader cannot verify — structure, counts, consistency — are verified by machine
+          instead.
         </p>
       </div>
 
@@ -117,8 +138,7 @@ export default function AboutPage() {
         <p className="eyebrow">Creator</p>
         <h2 className="mt-2 font-serif text-2xl text-stone-100">DrHeavenly</h2>
         <p className="mt-3 max-w-[58ch] font-sans text-sm leading-relaxed text-stone-400">
-          I created and maintain this website, direct the translation process, and personally edit
-          the finished chapters.
+          I created and maintain this website and direct the translation process.
         </p>
         <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 font-sans text-sm">
           <a
@@ -143,8 +163,8 @@ export default function AboutPage() {
 
       <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-stone-400">
         <p>
-          This is an unofficial, independent fan project. It has no affiliation with the author, the
-          publishers, or any official English release, and it is not a professional human
+          This is an unofficial, independent fan project. It has no affiliation with the author,
+          the publishers, or any official English release, and it is not a professional human
           translation.
         </p>
         <p>
@@ -159,8 +179,8 @@ export default function AboutPage() {
             <span aria-hidden="true">↗</span>
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
-          . Every chapter and IF route on this site links back to the exact episode it was translated
-          from, where that episode is known. Please support the official releases.
+          . Every chapter and IF route on this site links back to the exact episode it was
+          translated from, where that episode is known. Please support the official releases.
         </p>
       </div>
 

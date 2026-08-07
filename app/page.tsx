@@ -47,8 +47,8 @@ export default function LibraryPage() {
 
         {arcs.length === 0 ? (
           <p className="border-y border-white/10 py-6 text-stone-400">
-            No gated chapters are ready to publish yet. Complete translation, bilingual revision,
-            and ledger recording, then rebuild.
+            No chapters are ready to publish yet. Complete translation and the machine
+            gate, then rebuild.
           </p>
         ) : (
           <ul>

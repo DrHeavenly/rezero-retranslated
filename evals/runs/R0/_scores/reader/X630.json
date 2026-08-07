@@ -1,0 +1,13 @@
+{
+  "stumbles": 3,
+  "unplaced_speakers": 0,
+  "two_way_parses": 1,
+  "notes": [
+    "stumble — L3 clause pile-up plus a mid-sentence referent shift: 'He didn't much like… so he registered his objection… and then Subaru immediately set off'; the pronoun chain switches to the name inside one sentence and 'registered his objection' has no addressee in view, so I had to reread to see who was objecting to whom",
+    "stumble — L19 dangling modifier: 'Even trying to haul him up as he dangled there, with a one-armed man on the other end, the options you could pick from were limited' — the participle wants Subaru as its subject but the main clause subject is 'the options'; also unclear which 'end' the one-armed man is on",
+    "stumble — L43 'Medium, holding the posture of apologizing for having been unable to help when Arakiya attacked.' has a subject and no finite verb; I stopped looking for the predicate",
+    "two_way — L25 'tore up the curtain Abel had been dangling from' reads first as shredding the curtain, but the next clause has him make a loop of it, so it must mean tearing it down; two different events",
+    "possibly-deliberate — L27 narration ends on a comma ('Subaru pulled on the curtain,') and the next paragraph is a different speaker's dialogue; the sentence never completes. Reads as a Japanese continuative carried across, but I cannot tell",
+    "possibly-deliberate — L13 'And Subaru too, to bring reality even a little closer to the *bloodless surrender* he had pictured.' is a verbless fragment paralleling L11; the parallel does not quite line up (Rem's fighting vs. Subaru's purpose), but it looks like an intended fragment run"
+  ]
+}

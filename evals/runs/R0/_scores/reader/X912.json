@@ -1,0 +1,13 @@
+{
+  "stumbles": 2,
+  "unplaced_speakers": 1,
+  "two_way_parses": 0,
+  "notes": [
+    "stumble — L41 'Just as *Subaru* protested, that was not something Subaru was seriously treating as grounds.' — 'Just as' reads temporally ('at the moment he protested'), but the sentence only makes sense as concessive ('as he rightly objected'); had to reread to work out whose position 'that' belongs to and who is conceding what.",
+    "stumble — L15 'the superhuman Natsuki Subaru' set in roman, while L5 and L17 set the same referent as italic *Natsuki Subaru* against roman Natsuki Subaru. The passage teaches the reader that the roman/italic contrast distinguishes the two Subarus, so the roman here reads as a switch to the other one and stops the sentence.",
+    "unplaced — L29 'Better than the heroine having my mom's name, right? …No, that's not it.' Untagged; only recoverable by strict alternation off the tagged line above, and since both speakers share the same mother the content gives no independent cue.",
+    "possibly-deliberate — L3 shifts from past ('Subaru hated himself') to present ('—Subaru, and *Subaru*, hate themselves.') mid-line; reads as an aphoristic aside rather than an error, but I cannot tell.",
+    "possibly-deliberate — L39 'That only makes you change back if it's Yanagisawa's copy ability, so…' — the referent of 'That' and the unglossed proper name left me briefly adrift; may be an in-joke reference the audience is meant to catch, cannot tell.",
+    "possibly-deliberate — L17 is a bare infinitive fragment ('To know that… and to acknowledge…'), but it completes the 'not… nor…' run above it, so the fragment reads as the intended shape."
+  ]
+}

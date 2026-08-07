@@ -1,0 +1,12 @@
+{
+  "item": "H-arc07_ch026",
+  "candidate": "X688",
+  "stumbles": 1,
+  "unplaced_speakers": 0,
+  "two_way_parses": 0,
+  "findings": [
+    "stumble — L25 'the curtain Abel had been dangling from': the passage has established Al as the one dangling (hooked on the exterior lamp, L3/L17), and no curtain-dangling by Abel appears anywhere in the passage, so on first read I went back to check whether 'Abel' was meant to be 'Al'. This may be a true fact from earlier in the chapter that a full-chapter reader would already hold — I cannot tell from the passage alone — but within this text it reads as a contradiction of the established situation.",
+    "possibly-deliberate — L5 the wordless quoted dash beat is unattributed; reads as an intentional silent beat, not a defect.",
+    "possibly-deliberate — L29 Al's 'cheated death there' line lands before the narration confirms he was hauled up (L31); the slight time-fold reads as the line being spoken mid/at the end of the haul and did not stop me, noted only for completeness."
+  ]
+}
