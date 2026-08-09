@@ -1,4 +1,4 @@
-# Arc 7 — translation plan (draft-only standard, 2026-08-07)
+# Arc 7 — translation plan (draft-only standard, 2026-08-07; trailing revision, 2026-08-09)
 
 All Arc 7 output from the pre-2026-08-01 system was deleted; the arc starts clean under
 `AGENTS.md` and `TRANSLATING.md`. Units:
@@ -7,9 +7,41 @@ All Arc 7 output from the pre-2026-08-01 system was deleted; the arc starts clea
   (short tail prompts are fine). One block-note translator per chapter; drafts are the
   deliverable.
 - **Wave** — 3–5 chapters: translate → machine gate (`structure_gate.py` +
-  `check_render.py`) → settle glossary, then the next wave. No other stage runs unless the
-  user explicitly asks for it by name. Wave boundaries may shift at dispatch on packet char
-  counts, but never across a hard constraint marked ⚠.
+  `check_render.py`) → settle glossary, then the next wave. Editing (`EDITING.md`) stays
+  dormant unless the user explicitly asks for it by name. Wave boundaries may shift at
+  dispatch on packet char counts, but never across a hard constraint marked ⚠.
+
+## Trailing revision (reinstated 2026-08-09)
+
+Revision (`REVISING.md`) runs as a **second track** that trails translation — decided after
+the arc07 ch001 audit (pipeline final: 3 flipped subjects + 11 lesser findings; a blind
+reviser running `REVISING.md` caught all of them; WCT's EMTL of the same chapter: 188 errors).
+
+- **Pairing rule.** Each translation **wave dispatch** is paired with revision of the
+  **oldest un-gated translated wave**, provided translation stays ≥3 waves ahead; until the
+  lead is ≥3 waves, translation waves run alone. A standard 10-chapter prompt therefore
+  carries 2 translation waves + up to 2 revision waves, run as sequential paired dispatches
+  (one translation wave + one revision wave in flight at a time — never the whole prompt at
+  once). Never more than one revision wave per translation wave, even if backlog exists;
+  backlog persists to the next dispatch. Matching per-wave throughput (not per-prompt) is
+  what keeps the lag fixed at ~3 waves instead of growing by half a prompt every prompt.
+- **Same boundaries.** Revision waves reuse the translation wave boundaries in the table
+  below, including every ⚠ constraint (104–106 revises as one unit, in order, etc.).
+- **Revisers are self-contained.** Each reviser: full comparison per `REVISING.md`
+  (packet first), fixes in place per RV-10, writes the revision note to
+  `reviews/notes/arc_7/arc07_chNNN.md` (all five required headings — `review_status.py`
+  rejects incomplete notes), and re-runs `check_render.py` itself. The orchestrator never
+  ingests findings logs — it reads one status line per chapter and runs
+  `review_status.py --record` on the finals whose notes verify.
+- **State lives on disk, not in the session.** What needs translating: `batch_status.py`.
+  What needs revising (and what went stale after a later edit — the ledger is content-hash
+  keyed): `review_status.py 7`. Both are run at the start and end of every prompt; the
+  end-of-prompt output is the session's closing report. No progress fact is ever carried
+  in conversation memory alone.
+- **Calibration wave.** The first revision wave is ch 001–005 (001 gated 2026-08-09). Its
+  finding rates — especially supplied-subject errors (RV-1/RV-3), the known drafting blind
+  spot — decide whether revision stays full-coverage for the arc or thins to sampling.
+  Record the verdict here and in `evals/CHANGELOG.md` when the wave closes.
 
 ## Scope
 

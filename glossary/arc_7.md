@@ -61,6 +61,13 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - *shatranj* (シャトランジ), *shonen manga*, **taiga drama** (大河ドラマ, with the 大河 pun glossed inline) — roman/italic as listed.
 - 嬢ちゃん (Todd, of the archer girl) → **"little lady"**; "Long live Vollachia!" for ヴォラキア万歳.
 - **Beako Lovely Diary** (ベア子ラブリーダイアリー) — ch. 5.
+- Clind's terminal evaluative tags (ch. 4 renderings): お粗末→"Shoddy." お節介→"Meddlesome." 発奮→"Motivating." 歓喜→"Delight." 候補→"Candidates." 万能→"Omnipotent." 阻止→"Prevented." 無意味→"Meaningless." 警戒→"Vigilance." 必要→"Necessary." 理解→"Understanding." 立派→"Admirable." 必須→"Essential." 待望→"Long-awaited." 援護→"Support." 一目散→"Headlong." 唯一→"Only." 稚拙→"Clumsy." — reuse identical English if a tag recurs.
+- **daddy finger / mommy finger** (お父さん指／お母さん指) — Subaru's finger-naming, ch. 4; lowercase.
+- 「あべし！」／「おとばしらっ！」 → "abeshi!" / "Otobashira!" — Subaru's nonsense impact-cries, kept romanized (ch. 4 flashback).
+- Petra's ガーフさん for Garfiel → **"Garf-san"** (ch. 5; coexists with her "Garfiel nii-sama" note).
+- 無問題無問題 → **"No problemo, no problemo"** — Subaru's borrowed-catchphrase doubling, ch. 5.
+- Witchbeast shriek 「――――ッッ！！」 → **"————Kkh!!"** — voiced dash line, glottal ッッ carried as "Kkh" (ch. 5).
+- General rule for voiced glottal chokes: a lone 「――ッ」-type ッ always carries as **"Kh"** ("—Kh?!", "—Kh, Rem?!"), never dropped to a bare dash line — a dash pair with no letters is reserved for true wordless beats (ch. 1 revision, 2026-08-09).
 
 ## Voice notes
 - **Ryuzu** — slow, grandmotherly-archaic on a child's face: "dear me," "child," doubled tags; teasing since leaving the Sanctuary's leadership.
