@@ -41,7 +41,8 @@ export default function DialogueAssistToggle() {
       <div className="min-w-0">
         <p className="text-sm font-medium text-stone-200">Dialogue Assist</p>
         <p className="mt-0.5 text-xs leading-relaxed text-stone-500">
-          Shows the speaker with every quote WCT-style.
+          Shows the speaker with every quote WCT-style. I personally don&apos;t recommend
+          this if you want an authentic reading experience.
         </p>
       </div>
       <button

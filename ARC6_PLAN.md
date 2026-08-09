@@ -1,29 +1,33 @@
-# Arc 6 ch 58–90 — re-translation plan (draft-only standard, 2026-08-07)
+# Arc 6 ch 55–90 — translation plan (draft-only standard + trailing revision, 2026-08-09)
 
-Arc 6 ch 1–54 stay legacy permanently; ch 55–57 were re-translated 2026-08-01. This plan
-covers the remaining **33 legacy chapters, ch 058–090**. Units as in `ARC7_PLAN.md`: a
-**Prompt** is one orchestrating session of **10 chapters by default, 10 at most**; a **Wave**
-is 3–5 chapters run through translate → machine gate → glossary settle. No other stage runs
-unless the user explicitly asks for it by name.
+All old-system arc 6 finals (ch 001–090, including the 2026-08-01 re-translations of
+055–057) were archived to `final_chapters/archive/arc_6/` on 2026-08-09 — they no longer
+publish. Arc 6 restarts clean: **ch 055–090 (36 chapters) are translated under the current
+standard; nothing else in arc 6 is translated.** Ch 001–054 stay unpublished permanently.
+
+Units and the trailing-revision pairing rule are as in `ARC7_PLAN.md`: a **Prompt** is one
+orchestrating session of 10 chapters by default (10 at most); a **Wave** is 3–5 chapters run
+through translate → machine gate (`structure_gate.py` + `check_render.py`) → glossary
+settle, with revision (`REVISING.md`) trailing as paired waves once translation is ≥3 waves
+ahead. No other stage runs unless the user explicitly asks for it by name.
 
 ## Prompts
 
 | # | Chapters | Default waves | Notes |
 | --- | --- | --- | --- |
-| 1 | 058–067 (10) | 058–062 · 063–067 | |
-| 2 | 068–077 (10) | 068–071 · 072–074 · 075–077 | ⚠ 072–074 are a continuous unit (staged title sequence) — one wave, in order |
-| 3 | 078–087 (10) | 078–082 · 083–087 | |
-| 4 | 088–090 (3) | 088–090 | tail prompt |
+| 1 | 055–064 (10) | 055–059 · 060–064 | |
+| 2 | 065–074 (10) | 065–069 · 070–074 | ⚠ 072–074 are a continuous unit (staged title sequence) — same wave, in order, never split |
+| 3 | 075–084 (10) | 075–079 · 080–084 | |
+| 4 | 085–090 (6) | 085–087 · 088–090 | tail prompt |
 
 ## Standing notes
 
-- **Legacy finals:** the old-system finals for 058–090 still exist. At each wave's translate
-  step the new draft overwrites the legacy file in place. Do not bulk-delete 058–090 up
-  front — that unpublishes a third of the arc for the whole redo.
-- Progress view: the ledger and `batch_status.py` are both blind here (finals exist
-  throughout) — track re-translation by git status / the wave record in the session.
-- Until all of 058–090 are re-translated, the website's "legacy translation" note applies to
-  ch 1–54 **plus whatever part of 58–90 is not yet redone**; when the redo completes, the
-  note shrinks to ch 1–54 only.
-- Glossary: `glossary/arc_6.md` is seeded by ch 55–57 and the arc 7 conventions; settle after
-  every wave as usual.
+- **Archived finals:** the old renders in `final_chapters/archive/` are reference only —
+  never edit them, never move them back. New finals are written fresh to
+  `final_chapters/arc_6/`.
+- Progress views work again now that the arc is clean: `batch_status.py` for what needs
+  translating, `review_status.py 6` for what needs revising. Ch 001–054 showing as
+  untranslated there is expected and permanent.
+- Glossary: `glossary/arc_6.md` carries the arc 7 conventions and the (now archived) 55–57
+  seed lines; settle after every wave as usual.
+- Serving note: the site's arc 6 listing starts at ch 055 by design.

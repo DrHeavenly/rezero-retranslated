@@ -60,12 +60,6 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
           {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} published so far.
         </p>
         <ArtCredit artKey="arc-sigil" className="mt-8" />
-        {arc.arc === 6 && (
-          <p className="mx-auto mt-6 max-w-md rounded-md border border-[var(--rule)] px-4 py-3 font-sans text-xs leading-relaxed text-stone-500">
-            This arc was translated under this project&apos;s legacy system; it will be
-            re-translated under the current translation system in the future.
-          </p>
-        )}
       </header>
 
       <ul className="mt-10">

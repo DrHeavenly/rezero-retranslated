@@ -61,7 +61,10 @@ export interface SearchItem {
 const REPO_ROOT = process.cwd();
 const READING_ORDER_PATH = path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md");
 const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+[a-z]?)_final\.md$/i;
-/** `legacy_wct` holds the retired WCT-derived renders; they are kept for reference, never served. */
+/**
+ * `legacy_wct` holds the retired WCT-derived renders; `archive` holds finals retired from
+ * publication (e.g. old-system arc 6). Both are kept for reference, never served.
+ */
 const IGNORE_DIRS = new Set([
   "node_modules",
   ".next",
@@ -69,6 +72,7 @@ const IGNORE_DIRS = new Set([
   "public",
   "out",
   "legacy_wct",
+  "archive",
   "reviews",
   "test_renders",
 ]);

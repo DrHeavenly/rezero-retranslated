@@ -53,22 +53,37 @@ export default function AboutPage() {
 
       <section aria-labelledby="translation-process" className="mt-10">
         <div className="text-center">
-          <p className="eyebrow">AI-translated, machine-verified</p>
+          <p className="eyebrow">AI-translated and revised, machine-verified</p>
           <h2 id="translation-process" className="mt-2 font-serif text-2xl text-stone-100">
             How a chapter is completed
           </h2>
         </div>
 
-        <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr] sm:gap-4">
+        <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:gap-4">
           <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
             <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
-              AI pass
+              AI pass 01
             </span>
             <h3 className="mt-2 font-serif text-lg text-stone-100">Translation</h3>
             <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
               One translator works the Japanese scene by scene — first a note on what each
               passage asserts, implies, and withholds, then English composed from that
               understanding, then a clause-by-clause check back against the source.
+            </p>
+          </li>
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+            <span className="sm:hidden">↓</span>
+            <span className="hidden sm:inline">→</span>
+          </li>
+          <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
+              AI pass 02
+            </span>
+            <h3 className="mt-2 font-serif text-lg text-stone-100">Revision</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
+              A second translator, working independently from the first, compares the
+              English against the Japanese line by line and fixes anything the draft got
+              wrong.
             </p>
           </li>
           <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
@@ -104,17 +119,23 @@ export default function AboutPage() {
       <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
-          that is faithful, clear, and entertaining — the meaning and effect of the original
-          Japanese, reading like a real novel rather than a rough draft.
+          that is faithful, clear, and entertaining. In creating this translation, I aim to
+          preserve the meaning and effect of the original Japanese, while also making it read
+          less like a rough draft and more like a real novel.
         </p>
         <p>
           The translation follows a professional translation system: AI works under the same
           objective rules and methods that professional Japanese-to-English literary translators
-          commit themselves to, written down and binding, with the structural rules enforced by
-          machine rather than by promise. None of the plot, the characters&rsquo; intentions, or
-          the author&rsquo;s meaning is changed. The author&apos;s structure, quirks, and
-          deliberate ambiguities are preserved. Where a chapter warrants it, additional
-          review passes are applied selectively.
+          commit themselves to. The rules are written down and binding, and the structural ones
+          are checked by scripts, not by promise. Absolutely none of the plot, the
+          characters&rsquo; intentions, or the author&rsquo;s original meaning is changed. The
+          author&apos;s structure, quirks, and deliberate ambiguities are preserved.
+        </p>
+        <p>
+          Every chapter also gets a full revision pass. A separate AI reviser, working
+          independently from the translator, compares the English against the Japanese line by
+          line and fixes anything the first pass got wrong. A chapter is not published until it
+          has passed both revision and the machine checks.
         </p>
         <p>
           Originally, this project was going to be a complete reformatting of the Witch Cult
@@ -127,10 +148,12 @@ export default function AboutPage() {
           source&apos;s structure, plot beats, repetitions, and deliberate ambiguities.
         </p>
         <p>
-          This is an AI translation project, produced by AI agents under a rule system I direct
-          and spot-check. I do not speak Japanese, so the system is built so that the things a
-          reader cannot verify — structure, counts, consistency — are verified by machine
-          instead.
+          To be clear: this is an AI translation project, produced by AI agents under a rule
+          system that I direct and spot-check. I do not speak Japanese, so I can&apos;t compare
+          the translation against the source myself. That is exactly why the system is built the
+          way it is: the things a reader can&apos;t verify (structure, counts, consistency) are
+          verified by machine, and accuracy is checked by a second, independent revision pass
+          rather than by trusting a single translation.
         </p>
       </div>
 
