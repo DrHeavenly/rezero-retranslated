@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import { Ornament } from "@/components/art/Sigil";
-import { useDialogueAssist } from "@/components/DialogueAssistToggle";
+import { useDialogueAssist } from "@/lib/readingPrefs";
 
 type MarkdownNode = {
   type?: string;

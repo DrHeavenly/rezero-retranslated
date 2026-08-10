@@ -8,7 +8,7 @@ import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
-import DialogueAssistToggle from "@/components/DialogueAssistToggle";
+import ReadingOptions from "@/components/ReadingOptions";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -41,7 +41,7 @@ export default async function ChapterPage({
 
   return (
     <main
-      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
+      className="chapter-shell mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
       style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
@@ -59,7 +59,7 @@ export default async function ChapterPage({
         </Link>
       </nav>
 
-      <DialogueAssistToggle />
+      <ReadingOptions />
 
       {/* Chapter plate. The rule carries the arc's accent, which is the only
           place colour identifies where you are while reading. */}

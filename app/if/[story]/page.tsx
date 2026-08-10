@@ -11,7 +11,7 @@ import { ifAccent } from "@/lib/palette";
 import WipBadge from "@/components/WipBadge";
 import IfWipNotice from "@/components/IfWipNotice";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
-import DialogueAssistToggle from "@/components/DialogueAssistToggle";
+import ReadingOptions from "@/components/ReadingOptions";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -38,7 +38,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
   return (
     <main
-      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
+      className="chapter-shell mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
       style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
@@ -58,7 +58,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         <IfWipNotice />
       </div>
 
-      <DialogueAssistToggle />
+      <ReadingOptions />
 
       {/* Title plate, with the route's own broken seal. */}
       <header className="pb-2 pt-6 text-center">

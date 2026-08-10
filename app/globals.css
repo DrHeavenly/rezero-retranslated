@@ -90,6 +90,10 @@
   --inverse: #eef1f7;
   --inverse-ink: #0d111a;
 
+  /* Reader Mode sets its prose a step brighter than --body: the panel behind
+     it is lighter than the page, and the text has to keep the same contrast. */
+  --reader-ink: #e6ecf7;
+
   --grain-opacity: 0.17;
   --bloom-1: rgba(150, 120, 210, 0.14);
   --bloom-2: rgba(70, 155, 170, 0.085);
@@ -292,6 +296,129 @@ li:last-child > .row {
     color-mix(in oklab, var(--section-accent) 70%, transparent),
     transparent
   );
+}
+
+/* ---- Reader Mode ----------------------------------------------------------
+   The default column is a book page: narrow measure, generous leading, text
+   floating directly on the night. Reader Mode is the other way of reading a
+   long chapter — a wide framed panel, set tighter, so a screenful is a real
+   stretch of story rather than four paragraphs. It changes nothing about the
+   text; it is a second typesetting of the same file.
+
+   Every rule below is scoped to `.chapter-shell` / `.prose-body`, which exist
+   only on a chapter or IF page, so the class is harmless anywhere else. They
+   are unlayered, which is what lets them outrank the Tailwind utilities the
+   components set. */
+
+/* The room goes dark so the page can be the lit thing. The atmosphere the site
+   normally carries — three coloured blooms and a paper grain — is what a reader
+   is not looking at, so in Reader Mode it drops to almost nothing and the
+   ground drops to the darkest surface in the palette. */
+html.reader-mode {
+  --grain-opacity: 0.06;
+  --bloom-1: rgba(150, 120, 210, 0.05);
+  --bloom-2: rgba(70, 155, 170, 0.03);
+  --bloom-3: rgba(232, 175, 105, 0.022);
+}
+html.reader-mode body {
+  background-color: var(--sunken);
+}
+/* …and a vignette closes the edges of the screen around the panel. */
+html.reader-mode body::before {
+  background-image:
+    radial-gradient(70rem 34rem at 50% -16rem, var(--bloom-1), transparent 70%),
+    radial-gradient(130% 100% at 50% 42%, transparent 46%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+.reader-mode .chapter-shell {
+  /* Wide enough for ~95 characters of the serif at reading size — the point
+     at which a paragraph stops being a column and starts being a page. */
+  max-width: min(64rem, 100%);
+}
+
+/* Only the prose takes the extra width, and everything that is not the prose
+   recedes: breadcrumb, options, title plate, byline, the chapter-to-chapter
+   footer. They stay on the book measure and sit back at a third strength until
+   you actually go to one, at which point it comes up to full. Nothing is
+   hidden — it is just no longer competing with the text. */
+.reader-mode .chapter-shell > *:not(.prose-body) {
+  max-width: 70ch;
+  margin-inline: auto;
+  opacity: 0.34;
+  transition: opacity 320ms ease;
+}
+.reader-mode .chapter-shell > *:not(.prose-body):hover,
+.reader-mode .chapter-shell > *:not(.prose-body):focus-within {
+  opacity: 1;
+}
+
+/* The site header does the same. It stays exactly where it was — sticky,
+   searchable, one hover away — but stops being the brightest thing above the
+   first line of prose. */
+.reader-mode body > header {
+  opacity: 0.3;
+  transition: opacity 320ms ease;
+}
+.reader-mode body > header:hover,
+.reader-mode body > header:focus-within {
+  opacity: 1;
+}
+.reader-mode body > footer {
+  opacity: 0.34;
+  transition: opacity 320ms ease;
+}
+.reader-mode body > footer:hover,
+.reader-mode body > footer:focus-within {
+  opacity: 1;
+}
+
+.reader-mode .prose-body {
+  position: relative;
+  padding: clamp(1.75rem, 3.5vw, 3.25rem) clamp(1.25rem, 3.5vw, 3.5rem);
+  /* Sides carry the frame; top and bottom only close the panel. */
+  border: 1px solid var(--rule);
+  border-inline-color: var(--rule-strong);
+  background: var(--raised);
+  /* A deep, wide shadow is what makes the panel read as lifted off the dark
+     rather than as a lighter rectangle painted on it. */
+  box-shadow:
+    0 2rem 5rem rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(0, 0, 0, 0.3);
+  color: var(--reader-ink);
+  font-size: 1.03125rem;
+  line-height: 1.62;
+}
+
+@media (min-width: 640px) {
+  .reader-mode .prose-body {
+    font-size: 1.0625rem;
+  }
+}
+
+/* Tighter than the book column by about a third of a line — close enough to
+   read as one body of text, open enough to keep the paragraph breaks. */
+.reader-mode .prose-body p {
+  margin-bottom: 1.05em;
+  line-height: 1.62;
+}
+.reader-mode .prose-body p:last-child {
+  margin-bottom: 0;
+}
+
+.reader-mode .prose-body blockquote {
+  margin-block: 1.6em;
+}
+
+/* The scene-break ornament keeps its air, but stops costing a third of the
+   screen now that the screen holds more. */
+.reader-mode .prose-body [role="presentation"] {
+  margin-block: 2.25rem;
+}
+
+.reader-mode .prose-body h2,
+.reader-mode .prose-body h3 {
+  margin-top: 2.5rem;
+  margin-bottom: 1.25rem;
 }
 
 /* The cluster drifts the way a screensaver does: one slow continuous float for

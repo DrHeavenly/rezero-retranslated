@@ -17,7 +17,22 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    // The script below adds a class to <html> before React hydrates, which the
+    // server did not render — the one legitimate use of this attribute, and the
+    // standard way a pre-paint preference script is done.
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* Reader Mode is a whole different typesetting of the chapter, so it
+            has to be decided before the first paint — otherwise the page lays
+            out narrow and jumps wide on hydration. Kept in sync with
+            `lib/readingPrefs.ts` ("rezero-reader-mode"). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('rezero-reader-mode')==='true')document.documentElement.classList.add('reader-mode')}catch(e){}",
+          }}
+        />
+      </head>
       <body className="flex min-h-dvh flex-col bg-paper font-sans text-body antialiased">
         <a
           href="#content"
