@@ -37,7 +37,7 @@ KATAKANA_TOKEN = re.compile(r"[ァ-ヶー・]{3,}")
 # A quoted line whose content is only dashes (any width) with an optional glottal stop and
 # terminal punctuation is a wordless beat; anything else inside the quotes is voiced.
 QUOTE_LINE = re.compile(r"^[「『](.*)[」』]$")
-WORDLESS = re.compile(r"^[―ー—–─]+[っッ]?[。！？!?…]*$")
+WORDLESS = re.compile(r"^[―ー—–─]+[。！？!?…]*$")
 DASH_OPEN = re.compile(r"^[―ー—]")
 
 

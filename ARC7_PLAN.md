@@ -42,6 +42,11 @@ reviser running `REVISING.md` caught all of them; WCT's EMTL of the same chapter
   finding rates — especially supplied-subject errors (RV-1/RV-3), the known drafting blind
   spot — decide whether revision stays full-coverage for the arc or thins to sampling.
   Record the verdict here and in `evals/CHANGELOG.md` when the wave closes.
+  **Closed 2026-08-10 — verdict: full-coverage stays.** Ch 002–005 revised and gated:
+  4/3/7/8 corrections; RV-1 accuracy errors in 2 of 5 chapters (7 total, bursty — 4 in
+  ch 005 alone), plus an RV-2 completeness catch in every chapter. Sampling that skips
+  chapters would have missed the ch 005 cluster. Full rates in `evals/CHANGELOG.md`.
+  Revisit if a later full prompt closes with zero RV-1/RV-3 findings.
 
 ## Scope
 

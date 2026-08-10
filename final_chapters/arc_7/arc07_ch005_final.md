@@ -162,7 +162,7 @@ A slow, loose shake of her head—Subaru smiled wryly at Ryuzu’s ever-usual re
 
 Daily muscle training and jogging he could work into habit as routine; strangely, only the diary never lasted. Probably because what there was to write each day was never constant.
 
-That—and because in his shut-in-leaning days, every day looked like the last, and there had been nothing to write.
+That—and because in the days he had all but stopped attending school, every day looked like the last, and there had been nothing to write.
 
 “The Beako Lovely Diary keeps going, though…”
 
@@ -276,7 +276,7 @@ And—
 
 “Rem, give me a hand! We’re getting out while we can!”
 
-“—Is the girl unhurt?”
+“—Kh, is the girl unhurt?”
 
 “Yeah—infuriatingly, she’s sound asleep! Come on, hurry!”
 
@@ -344,7 +344,7 @@ Battered in body and in spirit, what he wanted—if he could have it—was to th
 
 “So hold out till then, body of mine—!!”
 
-“—Wait, please!”
+“—Kh, wait, please!”
 
 “Owowowow!? What!?”
 
@@ -368,7 +368,7 @@ And no wonder: the water he was hearing was a great river’s. What was more, it
 
 As if to sneer at the little thought of crossing over quick, erasing their traces.
 
-“This is… even for us, this is…”
+“This is… no matter how you look at it…”
 
 In his arms, Rem’s breath caught at the great river below.
 
@@ -408,7 +408,7 @@ But precisely because he wasn’t clever, an answer that needed no cleverness ca
 
 “—No. Not happening. I’m not leaving you behind.”
 
-“—Of all the stubborn…”
+“—Kh, of all the stubborn…”
 
 “Which of us is the stubborn one! You—I get it, you feel responsible! But you’re aiming that sense of responsibility at the wrong damn place! Who the hell could ever leave you behind!”
 
@@ -512,7 +512,7 @@ The water had him in a mauling, but he could feel them still—at his chest, his
 
 “Glub-glub.”
 
-With the shock of the plunge, he had spent most of the breath he was supposed to have drawn in.
+With the shock of the plunge, he had spent a good part of the breath he was supposed to have drawn in.
 
 It wasn’t that he was swimming, but keeping a grip on sanity took both stamina and oxygen. And with both on the brink of running dry, there was no room to take his time.
 
@@ -624,7 +624,7 @@ And on top of that, when he tried to rub his aching chest, his arms were bound b
 
 “Wh-what, is…”
 
-“Haah? You bastard, how long do you plan on playing ar—”
+“Haah? You bastard, how long do you plan on playing around…”
 
 “—Now, now, calm down, would you! He’s got no clue what’s going on! Can’t be helped! More to the point—here, look! The blindfold—let’s get that off him!”
 
@@ -644,7 +644,7 @@ And—
 
 “—What is this place?”
 
-In his recovered field of view spread any number of tents and cook-fires. And around them, crossing back and forth in restless, rough-edged spirits, men girded in swords and armor.
+In his recovered field of view spread any number of tents and campfires. And around them, crossing back and forth in restless, rough-edged spirits, men girded in swords and armor.
 
 In the mind of a Subaru robbed of words, the image that best fit the scene before him was—
 

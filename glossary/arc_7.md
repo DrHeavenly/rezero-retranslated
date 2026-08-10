@@ -25,7 +25,7 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - **Kuna** (クーナ) — Shudraq (wiki tie-break).
 - **Todd** (トッド) — imperial soldier. Voice: affable, chatty, contraction-heavy, folksy; お前さん → **"pal" every occurrence** (load-bearing for the name theme); courtesy with menace underneath, never raises his voice.
 - **Jamal** (ジャマル) — imperial soldier, Todd's brother-in-law-to-be; ジャマル義兄さん → "Jamal-nii-san" (TR-7).
-- **Vincent Abellux** (ヴィンセント・アベルクス) — the masked man's alias, revealed raw ch. 13 L469 / staged in ch. 12–13; "Abel" (アベル) thereafter. **Withheld before its reveal — never name the masked man early.** (KB proposal.)
+- **Vincent Abellux** (ヴィンセント・アベルクス) — the masked man's alias, revealed raw **ch. 12 L469** (narrated ch. 12 L739; recurs ch. 13 L409/L703) / staged in ch. 12–13; "Abel" (アベル) thereafter. **Withheld before its reveal — never name the masked man early.** (KB proposal.) *Line reference corrected 2026-08-10: the entry previously read "ch. 13 L469", pairing ch. 12's line number with ch. 13; flagged independently by the ch. 12 and ch. 13 revisers and verified against both raws.*
 - **Louis** (ルイ) — per KB "Louis Arneb"; she/her.
 - **Clind** (クリンド) — Roswaal-camp butler, Subaru's whip teacher; Subaru addresses him as "Master" (師匠). Voice: crisp formal register; where the raw appends a clipped one-word evaluative tag, preserve it as its own terminal sentence rather than adding tags to unmarked lines. Subaru's nickname for Frederica: "Delica-san."
 - **Zikr** (ズィクル) — = Zikr Osman; 『将』 → "General"; 三将/二将/一将 → Third/Second/First General; 『九神将』 → **the Nine Divine Generals**.
@@ -72,3 +72,66 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 ## Voice notes
 - **Ryuzu** — slow, grandmotherly-archaic on a child's face: "dear me," "child," doubled tags; teasing since leaving the Sanctuary's leadership.
 - **The masked man (Abel), pre-reveal** — archaic-imperious, zero contractions, "Fool"/"you" for 貴様; his one self-correction "in this one's… in my hands" (こちらの……俺の) is content.
+
+## Wave: ch 006–010 (settled 2026-08-10)
+- **the Sword Wolf** (剣狼／『剣狼』) — Vollachia's national crest, a black wolf run through by a sword; roman Title Case; 剣狼の短刀 → "a Sword Wolf dagger" (ch. 6/7 — proposed independently by both, identical form). The ch. 6 raw's inline gloss precedes the name — keep that order.
+- **the Corridor of Memories** (『記憶の回廊』) — roman Title Case (ch. 7; settles the form left open by the Arc 6 digest).
+- あどば？ → **"Ad-vuh?"** — Todd truncating アドバイス (ch. 7); third loanword-failure gag, matching "Jee-pee-ess…?" (ch. 1) and "Home-sick…" (ch. 5).
+- **treatment clinics** (治療院) — lowercase common noun; the institutions with healing-magic apprenticeships (ch. 7).
+- 『孤立無援のデクー高地』 → *stranded-and-friendless on the Dekuu Heights* — Garfiel invented proverb, italic conceptual 『』; **Dekuu** own romanization (ch. 6 flashback).
+- **Inabatake-kun** (稲畠くん) — Subaru's high-school classmate who brought him handouts (first appearance ch. 8; own romanization, no KB form).
+- 魔獣大国 → **"the great Witchbeast nation"** — Lugunica's epithet (ch. 8); render identically at every occurrence.
+- 『働かざるもの食うべからず』 → ***those who don't work don't eat*** — italic conceptual 『』; appears ch. 6 (×2) and ch. 8 — one rendering at every site.
+- Rank ladder: 兵卒 → **"foot soldier"**; 上等兵 → **"superior private"** (ch. 8; precede the settled Third/Second/First General entries).
+- お前さんたち (Todd, plural) → **"you pals"** — keeps the load-bearing "pal" token for group address (ch. 8).
+- 「ちょこびっ！？」 → **"Chokobi—?!"** — Subaru's nonsense waking yelp, kept romanized per the abeshi/otobashira precedent (ch. 9).
+- 『魔獣使い』 → ***Witchbeast-user*** — italic conceptual 『』; word matches the KB's "Witchbeast-user" for Meili (ch. 9, Subaru self-applied).
+- 「「――ヴォラキア万歳！」」 → **““—Long live Vollachia!””** — the choral troop response carries its doubled quote marks 1:1 (ch. 9).
+- 『シュドラクの集落』 (spoken) → **"the Shudraq settlement"** — lowercase settlement, brackets not carried (ch. 9; settles reading-notes open question 1).
+- **the Kremaldi Forest** (クレマルディの森) — the deep forest around the Sanctuary; own romanization (ch. 10).
+- Tooling note (2026-08-10): `chapter_packet.py`'s WORDLESS regex was aligned to the voiced-glottal-choke rule above — a lone 「――ッ」-type line now classifies VOICED. Ch. 1–4 finals pass the gate again unchanged; ch. 8–10's bare-dash workarounds at those lines were restored to "Kh" per the rule.
+- 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the archived arc06_ch090 final; KB pins only "the Dragon Kingdom" parenthetical, so recorded here to prevent drift (ch. 6 revision; KB proposal).
+- お前さんたち／お前さんら (Todd, plural) → **"you pals"** — both variants, same rendering (ch. 6/8).
+- Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Kh!"); a choke leading into further speech takes a single leading em dash ("—Kh, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.
+
+## Wave: ch 011–015 (settled 2026-08-10)
+- 同胞 → **"kin"** (sing. "kinsman"/"kinswoman") — Mizelda's and Abel's standing word for a rite-passed member/outsider; one word at every site, never rotated (ch. 11–14; proposed independently by ch. 13 and ch. 14 — identical form; settles reading-notes segment-2 conflict 9).
+- 英雄願望 → **"hero-craving"**; 英雄幻想 → **"hero-fantasy"** — Abel's deliberately escalated pair (ch. 11 l.269 → ch. 12 l.403); the shared "hero-" root stays visible at both sites. RECONCILED from the two translators' forms ("craving to be a hero" / "hero-dream"): 願望 keeps ch. 11's craving sense, the hyphenated pair keeps ch. 12's visible root; ch. 11's l.269 aligns at revision.
+- 背負子 → **"carrying frame"** — Subaru's hand-built pack frame; one fixed noun for all its jobs (carrier, chair, trade good, thrown weapon, ch. 15–18). RECONCILED over ch. 14's "pack-frame"; ch. 14 l.481 aligns at revision.
+- 泡沫の夢 → **"an *utakata* dream—foam on the water"** — Abel's ch. 13 pun on Utakata's name; narration's 言葉としての泡沫 → "*utakata* the word".
+- **the *oni mask*** (『鬼の面』) — Abel's red-and-white mask from ch. 13 on, italic conceptual 『』; carry the raw's own not-literally-an-oni's-mask disclaimer intact.
+- **Vincent Abellux — post-reveal ban** (ch. 13 addendum): from ch. 13 L421 speaking the name is a punishable offence with a stated no-third-time rule; dialogue and narration use "Abel" from ch. 13 L439 onward.
+- 悪運の強い男 → **"a man with the devil's own luck"** — Abel's repeated verdict on Subaru (ch. 12/13); identical at each site.
+- 「この世界を見下ろす邪悪な観覧者」 → **"that wicked spectator who looks down upon this world"** — Abel's unexplained third category beside god and hero (ch. 13 L689); translate plainly, never gloss, wording stable if it recurs.
+- 戦士の証を立てる → **"raise the proof of the warrior"** — the rite's recurring formula (ch. 11 l.395/467/623/841); identical at every occurrence.
+- **Lupugana** (帝都ルプガナ) — the imperial capital; matches the if_routes Azamuku form (first named ch. 12).
+- 勝利の凱歌 → **the song of victory**; 鎮魂の歌 → **the requiem** — the twinned pair sung by the same mouths in ch. 12 (l.351/655); each identical at any recurrence.
+- 惰弱死すべき、脆弱死すべき、弱卒死すべし → **"The feeble ought to die, the fragile ought to die, the weakling soldier shall die"** — the Empire's succession maxim (ch. 14 l.77); fixed formula for recurrences.
+- Utakata's clipped-name set gains **Ta** (ター = Taritta, ch. 14 l.399) — completes Su/Uu/Mi/Ho/Ta.
+- Holly tail variant: ch. 14 l.539 uses ノー (long vowel) where prior sites use ノ～ — carried as elongated vowels without the "~" at that line; logged, not normalized.
+- 一兵卒 → **"a mere foot soldier"** (ch. 14 l.205) — distinct from the rank 兵卒 → "foot soldier" (ch. 8 ladder).
+- **black stag** (『黒鹿』) — deer-like species; lowercase species per the farrow/liger precedent, quoted only at the ch. 15 naming site.
+- **fire-striking stone** (火付け石) — the Shudraq spark-striking fire tool, lowercase (ch. 15).
+- **Emiliase / Beatromin** (エミリアーゼ／ベアトロミン) — Subaru's matched vitamin-deficiency gag; "Beatromin" must match the if_routes glossary's settled form (ch. 15).
+
+## Wave: ch 011–015 revision proposals (settled 2026-08-10)
+- **Holly's ノー vs ノ～ — standing rule** (promotes the ch. 14 one-off log): **ノ～ → elongated vowels + trailing "~"; ノー → elongated vowels, no "~", sentence-final stop supplied.** The two spellings are distinguished at every site, never normalized to each other. Ch. 15 uses ノー exclusively (26×, 0 ノ～), so the variant is a durable shift from ch. 14 on, not incidental — check ch. 16+ against this.
+- 帝都 → **"the imperial capital"** at every occurrence — never bare "the capital", which collides with the Lugunican 王都 → "the Capital" (ch. 14).
+- 帝国万歳 → **"Long live the Empire"** — narration's variant of the troop cry ヴォラキア万歳 → "Long live Vollachia!"; the pair stays visibly parallel (ch. 14).
+- 神算鬼謀 → **"uncanny generalship"** — Subaru's epithet for Abel's strategy (ch. 14 L425); fixed rendering, expected to recur.
+- 「魔を封じた指輪」 → **"a ring with magic sealed in it"** (ch. 11 l.365) — the descriptive phrase on first handing over; **distinct** from the settled 魔封石の指輪 → "magic-sealing stone ring" (ch. 12). Both forms stand; never normalize one into the other.
+- Arc-6 back-reference cluster, bound here so Arc 7 does not drift: 『試験』 → **the Examinations**; 『死者の書』 → **the Tome of the Dead**; プレアデス監視塔 → **the Pleiades Watchtower** (KB form) (ch. 11 l.751/759).
+- ピット器官 → **pit organ**; サーモグラフィー → **thermography** — lowercase common nouns (ch. 11 narration aside).
+- 解体 (butchering game) → **"butchering"** — Shudraq hunting vocabulary, stable if it recurs (ch. 15).
+- **『幼女使い』 → *Lolimancer*, italic conceptual 『』** — SETTLED under DL-0018, matching arc07_ch009's 『魔獣使い』 → *Witchbeast-user*. The archived Arc 6 finals (arc06_ch001 l.245, arc06_ch003 l.141) use a roman form and are legacy — they are not re-cut for this; the italic form binds Arc 7 forward, including its recurrence at ch. 79 l.249.
+
+## Wave: ch 016 (settled 2026-08-10)
+- **Vincent Vollachia** (ヴィンセント・ヴォラキア) — the Emperor's **public** name as spoken by commoners; **kept visibly distinct** from the private alias ヴィンセント・アベルクス (see § Names). Never collapse or cross-substitute the two forms — the distinction is load-bearing for a later resolution. 閣下 → **"His Excellency"**; 皇帝閣下 → **"His Excellency the Emperor"** (matches ch. 8 finals) (ch. 16 l.675/679/683).
+- 『他力本願』 → ***Reliance on Others***; 百八の特技 → **"one hundred and eight special skills"** — Subaru's bracketed self-label plus the Buddhist-numbered joke; italic conceptual 『』, one fixed English for both halves at both sites (ch. 16 l.137/603). Settles reading-notes segment-3 conflict 15.
+- 『帝国民は精強たれ』 → ***let the people of the Empire be mighty*** — the imperial precept, italic conceptual 『』 (ch. 16 l.499).
+- 弱虫の羽音 → **"the wingbeat of a weak little bug"** — Flop's self-deprecating label for his own creed; the insect image is literal (弱虫 = weak bug), keep it (ch. 16 l.633).
+- **the O'Connell Company** (オコーネル商会) — the siblings' trading house (ch. 16 l.291).
+- **Kostuul** (コスツール) — the industrial city near the new Roswaal manor; own romanization, matching the arc05_ch001 and archived arc06_ch007 finals (ch. 16; KB proposal).
+- ゲンコ (Medium) → **"knuckle rap"** — lowercase common noun (ch. 16 l.585).
+- Holly's ノー rule — **confirmed durable**: ch. 16 is a second confirming data point (2 sites, both ノー, 0 ノ～), alongside ch. 15's exclusive use. The ch. 14→onward shift is not incidental; the standing rule above holds.
+- 目を光らせる → read as the **vigilance idiom** ("kept a sharp eye"), never a description of eye shape (ch. 16 l.17; recorded in case it recurs).

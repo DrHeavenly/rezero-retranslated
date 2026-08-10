@@ -72,7 +72,7 @@ He was in danger of losing track of whether his situation was blessed or he only
 
 “Agh, don’t go shelving your own faults, Natsuki Subaru. Never mind Nee-sama—all I’ve got to do is live up to what Rem expects of me. And I will! Right, Rem?!”
 
-“That’s the spirit, Subaru-kun! Rem is filled with admiration!”
+“As expected of you, Subaru-kun—that’s the spirit! Rem is filled with admiration!”
 
 “Heh. This forward-lookingness is part of my charm too. So—what should I start with?”
 
@@ -290,7 +290,7 @@ He tried sniffing his own arm: grit and sweat, yes, but nothing he would call sp
 
 He had heard before, from Rem and from Beatrice, that it faded with each passing day—but also that it swelled enormously just after a Return by Death, and with their frequency.
 
-And over this past half day, inside the watchtower, Subaru had stacked up round upon round of *Natsuki Subaru × 2*—and been flung to this place straight from it.
+And over this past half day, inside the Watchtower, Subaru had stacked up round upon round of *Natsuki Subaru × 2*—and been flung to this place straight from it.
 
 Which meant—
 
@@ -376,7 +376,7 @@ With that Subaru turned, and looked up at the bark-stripped tree.
 
 It was exactly then.
 
-“——!!”
+“—Kh!!”
 
 That Rem, teeth clenched hard, came flying at Subaru from the tree’s branch.
 

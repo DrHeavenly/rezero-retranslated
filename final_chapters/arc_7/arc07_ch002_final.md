@@ -158,7 +158,7 @@ With her legs beyond her control, Rem could hardly outrun it either. Whatever it
 
 Even if the Rem without her memories did not consider Subaru an ally.
 
-“Here we go, Natsuki Subaru. —Show them how amazing you are.”
+“Here we go, Natsuki Subaru. —Show how amazing you are.”
 
 He slapped his cheeks, setting aside for now the shock of his fresh *death* and the sorrow of being hated by a girl he treasured. Whether he could rejoin her even if he found her was unclear—but finding her came first.
 
@@ -264,7 +264,7 @@ Ram, missing Rem’s existence, had not changed in the slightest—a stability t
 
 A Rem who was not Ram’s sister, untouched by the pride and the inferiority of the oni, and who felt nothing at all toward Natsuki Subaru—that Rem—
 
-“——!”
+“—Kh!”
 
 The instant he imagined it, his chest seared as if burning, and Subaru strode hard forward.
 
@@ -464,7 +464,7 @@ To eyes that knew Reinhard and Garfiel, Wilhelm and Julius, he could only be cal
 
 “Or that I had used Concealment to become unseen—one of the two, you mean.”
 
-“——!?”
+“—Kh?!”
 
 The next moment, the man who should have been standing before him vanished from Subaru’s sight, and he was struck with astonishment.
 
@@ -686,7 +686,7 @@ He could catch up to Rem now—and, spirits surging, Subaru moved to follow the 
 
 The next instant.
 
-“——!?”
+“—Kh?!”
 
 At the feet of a Subaru intent on the muddy prints, a knotted vine was cut loose. It loosed the branch it had held back with all its pent recoil, and a ferocious blow slammed into his side from the flank.
 

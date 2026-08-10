@@ -284,3 +284,24 @@ simulating gated best-of-2 selection among the two identical-config arms, per it
   on a production chapter is the live confirm: watch its stage-3 repair count and stage-6
   stumble count against R0's floor rates (≈1 accuracy finding and ≈1.4 stumbles per
   22-paragraph passage, single-pass).
+
+## 2026-08-10 — Arc 7 calibration revision wave (ch 001–005) closed
+
+Trailing revision (reinstated 2026-08-09) completed its calibration wave. Per-chapter
+finding rates from the revision notes' status lines (ch 001 gated 2026-08-09; 002–005
+revised and gated today):
+
+| Chapter | Corrections | of which RV-1/RV-3 (accuracy/speaker) | Declined | check_render |
+| --- | --- | --- | --- | --- |
+| 001 | 14 | 3 flipped subjects | — | PASS |
+| 002 | 4 (RV-2: 1, RV-7: 3) | 0 | 6 | PASS |
+| 003 | 3 (RV-2: 1, RV-7: 2) | 0 | 4 | PASS |
+| 004 | 7 (RV-2: 1, RV-7: 6) | 0 | 5 | PASS |
+| 005 | 8 (RV-1: 4, RV-2: 1, RV-7: 3) | 4 | 7 | PASS |
+
+- Meaning-level errors (RV-1) surfaced in 2 of 5 chapters — 7 accuracy findings total,
+  clustered (0,0,0 then 4). The blind spot is real but bursty; sampling would have missed
+  ch 005 entirely at any thinning rate that skips whole chapters.
+- Every chapter also carried an RV-2 completeness catch and 2–6 RV-7 style-sheet drifts.
+- **Verdict: revision stays full-coverage for arc 7.** Revisit if a later 10-chapter
+  prompt closes with zero RV-1/RV-3 findings across all its waves.

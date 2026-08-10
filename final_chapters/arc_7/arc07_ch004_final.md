@@ -302,7 +302,7 @@ Both had come attacking Subaru, and the weapon was the same powerful bow. The qu
 
 Either way, why target Subaru at this exact moment—the questions had no end.
 
-It was true that Subaru had stood rooted, stunned by Rem’s rejection, but that had not made him any easier a mark than at any point before, as far as he could tell.
+It was true that Subaru and Rem had been facing off, and that Subaru had stood rooted at her rejection, but that had not made him any easier a mark than at any point before, as far as he could tell.
 
 On top of that, if the enemy was actively targeting them, the possibility surfaced that they had been tailed.
 
@@ -468,7 +468,7 @@ It was the instant Subaru, up out of the great pit, kicked off into his first st
 
 In terms of time, barely two seconds since the first shot had blown away the decoy log—but for a seasoned hunter, those two seconds were ample to loose the next.
 
-“——”
+“——Kh”
 
 An instant after Rem’s voice reached him, the ground behind Subaru blew apart.
 
@@ -522,7 +522,7 @@ An arch-traitor past all forgiving—
 
 “Don’t stop moving!!”
 
-“——!”
+“——Kh!”
 
 That flinch of hesitation was shattered by Rem’s urgent cry.
 
@@ -534,7 +534,7 @@ And there, before the eyes of Subaru as he burst out, a sudden black shadow barr
 
 The plan had been to return to the great pit by the same path. Nothing like this had been on the way here—so thinking, Subaru looked up at the shadow that had appeared out of nowhere. —And words failed him.
 
-“————Gh!!”
+“————Kkh!!”
 
 Slipping soundlessly through the forest, the enormous shadow that had planted itself before Subaru—its true form was a great serpent, close on ten meters from head to tail.
 
@@ -544,13 +544,13 @@ A great serpent sheathed all over in green scales, with yellow eyes. And seeing 
 
 Faced with that towering presence, Subaru regretted an idiotic oversight of his own.
 
-Subaru himself should have known the symptoms. That right now he was giving off the Witch’s lingering scent more strongly than at any time since being summoned to this other world.
+Subaru himself should have known the symptoms. That right now he was giving off the Witch’s Lingering Scent more strongly than at any time since being summoned to this other world.
 
 In which case—just as at the Augria Sand Dunes, just as in so many scenes before now—Witchbeasts being drawn to Subaru was a certainty.
 
 And a dark forest like this one, where humans seldom came or went—the perfect lair, indeed.
 
-“————Gh”
+“————Kkh”
 
 Its huge mouth gaping wide, the great serpent fixed its aim on Subaru.
 
@@ -568,7 +568,7 @@ A faint sliver of the moment was spent on those profitless thoughts, and Subaru 
 
 Cursing his own body for moving, on reflex, to shield Louis, he went headfirst toward the great serpent’s maw—
 
-“————Gh!?”
+“————Kkh!?”
 
 “Uah?”
 
