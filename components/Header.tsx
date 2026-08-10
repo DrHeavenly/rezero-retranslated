@@ -3,8 +3,23 @@ import { getSearchIndex } from "@/lib/chapters";
 import { getIfSearchIndex } from "@/lib/ifStories";
 import SearchBox from "@/components/SearchBox";
 import WipBadge from "@/components/WipBadge";
-import Pleiades from "@/components/art/Pleiades";
 import { SOURCE_WORK_URL } from "@/lib/source";
+
+/** The site's own four-pointed device, at wordmark scale. */
+function Mark() {
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      width={17}
+      height={17}
+      aria-hidden="true"
+      className="shrink-0 text-accent/80"
+      fill="currentColor"
+    >
+      <path d="M50 6 Q56 44 94 50 Q56 56 50 94 Q44 56 6 50 Q44 44 50 6 Z" />
+    </svg>
+  );
+}
 
 export default function Header() {
   const ifIndex = getIfSearchIndex();
@@ -20,7 +35,7 @@ export default function Header() {
           href="/"
           className="flex shrink-0 items-center gap-2 font-serif text-[0.9375rem] tracking-wide text-ink transition-colors hover:text-ink"
         >
-          <Pleiades size={22} className="shrink-0 text-accent" />
+          <Mark />
           <span className="hidden sm:inline">Re:Zero Re:Translated</span>
           <span className="sm:hidden">Re:Zero</span>
         </Link>

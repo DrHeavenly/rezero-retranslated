@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { getArcs } from "@/lib/chapters";
 import { getIfStories } from "@/lib/ifStories";
-import Pleiades from "@/components/art/Pleiades";
-import { ArcSigil } from "@/components/art/Sigil";
+import { ArcSigil, Crest } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
 import WipBadge from "@/components/WipBadge";
 import IfWipNotice from "@/components/IfWipNotice";
@@ -14,16 +13,12 @@ export default function LibraryPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 sm:px-6">
-      {/* Title plate. The mark carries the page; the type sits under it rather
+      {/* Title plate. The crest carries the page; the type sits under it rather
           than fighting it for the top of the screen. It does not move: this is a
           reading site, and a device turning in the corner of the eye is a cost
           with no reader-facing benefit. */}
       <header className="relative pt-14 pb-12 text-center sm:pt-20">
-        <Pleiades
-          size={168}
-          className="mx-auto text-accent sm:size-[200px]"
-          label="The Pleiades star cluster"
-        />
+        <Crest size={168} className="mx-auto text-accent/55 sm:size-[200px]" />
         <p className="eyebrow mt-8">A new English rendering</p>
         <h1 className="mx-auto mt-3 max-w-[18ch] font-serif text-[2rem] leading-[1.15] text-ink sm:text-[2.75rem]">
           Re:Zero

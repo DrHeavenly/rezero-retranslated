@@ -45,10 +45,6 @@ export const ARTWORK: Record<string, ArtCreditInfo> = {
     ...ORIGINAL,
     alt: "A heraldic seal: concentric rings around a four-pointed star, set with small orbiting marks.",
   },
-  pleiades: {
-    ...ORIGINAL,
-    alt: "The Pleiades star cluster, its nine named stars drawn at their true positions and scaled by brightness, wrapped in reflection nebulosity.",
-  },
   "arc-sigil": {
     ...ORIGINAL,
     alt: "An arc sigil: a ringed seal whose inner figure is unique to this arc.",

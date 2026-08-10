@@ -348,10 +348,9 @@ function InnerFigure({ variant, r }: { variant: number; r: number }) {
 /**
  * The four-pointed star device, drawn large enough to carry a page on its own.
  *
- * The site keeps two marks. This is the plain one — the star that reads at any
- * size and belongs to the edition rather than to the series — and it is what
- * the library page and the tab icon use. The Pleiades in `Pleiades.tsx` is the
- * other, and it carries the header wordmark.
+ * The star belongs to the edition rather than to the series, and reads at any
+ * size, so it carries the library page, the header wordmark and the tab icon
+ * alike.
  */
 export function Crest({ size = 160, className }: { size?: number; className?: string }) {
   const spokes = 24;
