@@ -520,7 +520,7 @@ At the pace of a Rem leaning on a staff, if Subaru ran, she couldn’t catch him
 
 That, and clearly, was the one point where the present Subaru outdid Rem. That nothing else sprang readily to mind was, he had to admit, a sorry state of affairs.
 
-“Uu—”
+“Uuh—”
 
 Then, before an agonizing Subaru, Louis pulled at Rem’s arm with a growl in her throat—trying, it seemed, to lead Rem out of the assembly hall.
 
@@ -528,7 +528,7 @@ Watching Louis do it, Rem laughed a small laugh,
 
 “I’m sorry. I’ve worried you, haven’t I. It’s only that I wanted to say something spiteful to this smelly person, that’s all.”
 
-“Auu.”
+“Auuh.”
 
 “‘Smelly person’…”
 

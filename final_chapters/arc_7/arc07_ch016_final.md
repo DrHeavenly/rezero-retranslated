@@ -58,7 +58,7 @@ The temperature of that breath sat right between exasperation with Subaru and in
 
 If someone told him his standards were low, he would have nothing to say back.
 
-“Uu, uu?”
+“Uuh, uuh?”
 
 “…I get it, so quit rushing me. You’re one of the things I’m worrying about, y’know.”
 
@@ -388,7 +388,7 @@ Partly out of that shock, Subaru had been stuck for an answer to their question.
 
 “You are the one who told me I have an older sister. Since you said we were twins, I can’t think she has a child this big… but I’ll turn a blind eye to that.”
 
-“Uu?”
+“Uuh?”
 
 Having her head stroked by Rem, Louis gave a small groan with a ticklish look on her face.
 
