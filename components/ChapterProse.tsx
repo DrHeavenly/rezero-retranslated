@@ -84,7 +84,9 @@ export default function ChapterProse({ markdown, speakers }: { markdown: string;
   const remarkPlugins = useMemo(() => [speakerPlugin(speakers)], [speakers]);
 
   return (
-    <div className="prose-body min-w-0 font-serif text-[1.0625rem] leading-relaxed text-body sm:text-[1.1875rem]">
+    // Size and colour belong to `.prose-body` in globals.css, which is where
+    // the reader's text-size preference multiplies in.
+    <div className="prose-body min-w-0 font-serif leading-relaxed">
       <ReactMarkdown components={components} remarkPlugins={remarkPlugins}>{markdown}</ReactMarkdown>
     </div>
   );

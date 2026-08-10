@@ -17,19 +17,24 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    // The script below adds a class to <html> before React hydrates, which the
-    // server did not render — the one legitimate use of this attribute, and the
-    // standard way a pre-paint preference script is done.
+    // The script below sets a custom property on <html> before React hydrates,
+    // which the server did not render — the one legitimate use of this
+    // attribute, and the standard way a pre-paint preference script is done.
     <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Reader Mode is a whole different typesetting of the chapter, so it
-            has to be decided before the first paint — otherwise the page lays
-            out narrow and jumps wide on hydration. Kept in sync with
-            `lib/readingPrefs.ts` ("rezero-reader-mode"). */}
+        {/* The reader's text size has to be decided before the first paint, or
+            the chapter is set at 100% for a frame and then resizes. This has to
+            be a bare inline <script> in the head: `next/script`'s
+            beforeInteractive queues inline code for the Next bootstrap, which
+            runs after the first paint, so the flash it exists to prevent comes
+            back. React logs a development-only notice about inline scripts in
+            a component tree; it is expected, and this script is meant to run
+            on the server-rendered document only. Kept in sync with
+            `lib/readingPrefs.ts` ("rezero-text-zoom", 0.9–1.8). */}
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{if(localStorage.getItem('rezero-reader-mode')==='true')document.documentElement.classList.add('reader-mode')}catch(e){}",
+              "try{var z=parseFloat(localStorage.getItem('rezero-text-zoom'));if(z>0)document.documentElement.style.setProperty('--text-zoom',String(Math.min(1.8,Math.max(0.9,z))))}catch(e){}",
           }}
         />
       </head>
