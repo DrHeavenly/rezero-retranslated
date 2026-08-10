@@ -39,8 +39,8 @@ export default function DialogueAssistToggle() {
   return (
     <div className="flex flex-wrap items-center justify-between gap-3 border-y border-[var(--rule)] py-3.5 font-sans">
       <div className="min-w-0">
-        <p className="text-sm font-medium text-stone-200">Dialogue Assist</p>
-        <p className="mt-0.5 text-xs leading-relaxed text-stone-500">
+        <p className="text-sm font-medium text-ink">Dialogue Assist</p>
+        <p className="mt-0.5 text-xs leading-relaxed text-faint">
           Shows the speaker with every quote WCT-style. I personally don&apos;t recommend
           this if you want an authentic reading experience.
         </p>
@@ -53,18 +53,18 @@ export default function DialogueAssistToggle() {
         onClick={() => savePreference(!enabled)}
         // `-my-2 py-2` keeps the row's height while giving the switch a
         // thumb-sized hit area on a phone.
-        className="-my-2 inline-flex shrink-0 items-center gap-2 py-2 text-xs font-medium text-stone-400 transition-colors hover:text-stone-100 disabled:opacity-50"
+        className="-my-2 inline-flex shrink-0 items-center gap-2 py-2 text-xs font-medium text-muted transition-colors hover:text-ink disabled:opacity-50"
       >
         <span
           aria-hidden="true"
           className={`relative h-5 w-9 rounded-full border transition-colors ${
             enabled
               ? "border-[var(--accent)] bg-[color-mix(in_oklab,var(--accent)_30%,transparent)]"
-              : "border-stone-700 bg-stone-900"
+              : "border-rule bg-sunken"
           }`}
         >
           <span
-            className={`absolute left-0.5 top-0.5 h-3.5 w-3.5 rounded-full bg-stone-200 transition-transform ${
+            className={`absolute left-0.5 top-0.5 h-3.5 w-3.5 rounded-full bg-inverse transition-transform ${
               enabled ? "translate-x-4" : "translate-x-0"
             }`}
           />

@@ -1,10 +1,9 @@
 import Link from "next/link";
 import { getArcs } from "@/lib/chapters";
 import { getIfStories } from "@/lib/ifStories";
-import { TranslationNotice } from "@/components/TranslationNotice";
-import { ArcSigil, Crest } from "@/components/art/Sigil";
+import Pleiades from "@/components/art/Pleiades";
+import { ArcSigil } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
-import ArtCredit from "@/components/ArtCredit";
 import WipBadge from "@/components/WipBadge";
 import IfWipNotice from "@/components/IfWipNotice";
 import { arcAccent, ifAccent } from "@/lib/palette";
@@ -15,38 +14,41 @@ export default function LibraryPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 sm:px-6">
-      {/* Title plate. The crest carries the page; the type sits under it rather
-          than fighting it for the top of the screen. */}
+      {/* Title plate. The mark carries the page; the type sits under it rather
+          than fighting it for the top of the screen. It does not move: this is a
+          reading site, and a device turning in the corner of the eye is a cost
+          with no reader-facing benefit. */}
       <header className="relative pt-14 pb-12 text-center sm:pt-20">
-        <Crest size={148} className="mx-auto text-amber-200/35 sm:size-[184px]" />
+        <Pleiades
+          size={168}
+          className="mx-auto text-accent sm:size-[200px]"
+          label="The Pleiades star cluster"
+        />
         <p className="eyebrow mt-8">A new English rendering</p>
-        <h1 className="mx-auto mt-3 max-w-[18ch] font-serif text-[2rem] leading-[1.15] text-stone-100 sm:text-[2.75rem]">
+        <h1 className="mx-auto mt-3 max-w-[18ch] font-serif text-[2rem] leading-[1.15] text-ink sm:text-[2.75rem]">
           Re:Zero
-          <span className="mt-1 block font-serif text-lg font-normal italic text-stone-400 sm:text-xl">
+          <span className="mt-1 block font-serif text-lg font-normal italic text-muted sm:text-xl">
             Starting Life in Another World
           </span>
         </h1>
-        <p className="mx-auto mt-6 max-w-[46ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
-          The web novel translated from the original Japanese and rendered to read the way the
-          published novels read.
+        <p className="mx-auto mt-6 max-w-[44ch] text-pretty font-sans text-sm leading-relaxed text-muted">
+          An English translation of the web novel that maximizes accuracy to the Japanese and to the
+          author&rsquo;s intent.
         </p>
-        <ArtCredit artKey="crest" className="mt-10" />
       </header>
-
-      <TranslationNotice />
 
       {/* Main story ------------------------------------------------------- */}
       <section className="mt-14">
         <div className="mb-1 flex items-baseline justify-between gap-4">
           <h2 className="eyebrow">Main Story</h2>
-          <span className="font-sans text-[0.6875rem] tracking-wide text-stone-600">
+          <span className="font-sans text-[0.6875rem] tracking-wide text-ghost">
             {arcs.length} {arcs.length === 1 ? "arc" : "arcs"}
           </span>
         </div>
         <hr className="rule-accent mb-1" />
 
         {arcs.length === 0 ? (
-          <p className="border-y border-white/10 py-6 text-stone-400">
+          <p className="border-y border-rule py-6 text-muted">
             No chapters are ready to publish yet. Complete translation and the machine
             gate, then rebuild.
           </p>
@@ -66,24 +68,24 @@ export default function LibraryPage() {
                   <Link
                     href={`/arc/${arc.arcSlug}`}
                     className="row group flex items-center gap-4 py-5 pl-4 pr-1 sm:gap-5 sm:pl-5"
-                    style={{ "--accent": accent } as React.CSSProperties}
+                    style={{ "--section-accent": accent } as React.CSSProperties}
                   >
                     <ArcSigil
                       arc={arc.arc}
                       size={44}
-                      className="shrink-0 opacity-55 transition-opacity duration-200 group-hover:opacity-95"
+                      className="shrink-0 opacity-60 transition-opacity duration-200 group-hover:opacity-100"
                     />
                     <span className="min-w-0 flex-1">
-                      <span className="block font-sans text-[0.6875rem] tracking-[0.18em] text-stone-600 uppercase">
+                      <span className="block font-sans text-[0.6875rem] tracking-[0.18em] text-ghost uppercase">
                         {arc.shortTitle}
                       </span>
-                      <span className="mt-0.5 block truncate font-serif text-lg text-stone-100 sm:text-xl">
+                      <span className="mt-0.5 block truncate font-serif text-lg text-ink sm:text-xl">
                         {arc.name ?? arc.shortTitle}
                       </span>
                     </span>
-                    <span className="shrink-0 text-right font-sans text-xs text-stone-500">
+                    <span className="shrink-0 text-right font-sans text-xs text-faint">
                       <span className="block tabular-nums">{arc.chapterCount}</span>
-                      <span className="mt-0.5 block text-[0.6875rem] text-stone-600">{range}</span>
+                      <span className="mt-0.5 block text-[0.6875rem] text-ghost">{range}</span>
                     </span>
                   </Link>
                 </li>
@@ -95,7 +97,10 @@ export default function LibraryPage() {
 
       {/* IF routes -------------------------------------------------------- */}
       {ifStories.length > 0 && (
-        <section className="mt-16">
+        <section
+          className="mt-16"
+          style={{ "--section-accent": "var(--verdigris)" } as React.CSSProperties}
+        >
           <div className="mb-1 flex items-baseline justify-between gap-4">
             <h2 className="eyebrow flex items-center gap-2">
               IF Routes
@@ -103,13 +108,13 @@ export default function LibraryPage() {
             </h2>
             <Link
               href="/if"
-              className="tap font-sans text-[0.6875rem] tracking-wide text-stone-600 transition-colors hover:text-stone-400"
+              className="tap font-sans text-[0.6875rem] tracking-wide text-ghost transition-colors hover:text-muted"
             >
               All routes →
             </Link>
           </div>
           <hr className="rule-accent mb-1" />
-          <p className="py-4 font-sans text-sm leading-relaxed text-stone-500">
+          <p className="py-4 font-sans text-sm leading-relaxed text-faint">
             Self-contained alternate timelines, each asking what the story becomes if one choice
             goes the other way.
           </p>
@@ -122,7 +127,7 @@ export default function LibraryPage() {
                 <Link
                   href={`/if/${story.story}`}
                   className="row group flex items-center gap-4 py-4 pl-4 pr-1 sm:pl-5"
-                  style={{ "--accent": ifAccent(story.story) } as React.CSSProperties}
+                  style={{ "--section-accent": ifAccent(story.story) } as React.CSSProperties}
                 >
                   <IfSigil
                     story={story.story}
@@ -130,10 +135,10 @@ export default function LibraryPage() {
                     className="shrink-0 opacity-55 transition-opacity duration-200 group-hover:opacity-95"
                   />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-serif text-base text-stone-100">
+                    <span className="block truncate font-serif text-base text-ink">
                       {story.label}
                     </span>
-                    <span className="mt-0.5 block truncate font-sans text-xs text-stone-500">
+                    <span className="mt-0.5 block truncate font-sans text-xs text-faint">
                       {story.title}
                     </span>
                   </span>
@@ -141,7 +146,6 @@ export default function LibraryPage() {
               </li>
             ))}
           </ul>
-          <ArtCredit artKey="if-sigil" className="mt-5 text-right" />
         </section>
       )}
     </main>

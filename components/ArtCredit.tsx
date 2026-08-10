@@ -24,7 +24,7 @@ export default function ArtCredit({
       href={info.href}
       target="_blank"
       rel="noopener noreferrer"
-      className="underline decoration-dotted underline-offset-2 transition hover:text-stone-400"
+      className="underline decoration-dotted underline-offset-2 transition hover:text-muted"
     >
       {text}
     </a>
@@ -34,7 +34,7 @@ export default function ArtCredit({
 
   return (
     <p
-      className={`font-sans text-[0.6875rem] tracking-wide text-stone-700 transition-colors hover:text-stone-500 ${className}`}
+      className={`font-sans text-[0.6875rem] tracking-wide text-ghost transition-colors hover:text-faint ${className}`}
     >
       {body}
     </p>

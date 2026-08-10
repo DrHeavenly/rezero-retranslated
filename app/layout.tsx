@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
@@ -11,21 +12,24 @@ export const metadata: Metadata = {
     template: "%s · Re:Zero Re:Translated",
   },
   description:
-    "An independent, unofficial fan project: an AI-translated, AI-revised, machine-verified translation of the Re:Zero web novel from the original Japanese.",
+    "An independent, unofficial fan project: a new English rendering of the Re:Zero web novel, translated and revised from the original Japanese.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="min-h-dvh bg-[#161514] font-sans text-stone-300 antialiased">
+      <body className="flex min-h-dvh flex-col bg-paper font-sans text-body antialiased">
         <a
           href="#content"
-          className="sr-only bg-stone-100 px-4 py-2 font-sans text-sm font-semibold text-stone-900 focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50"
+          className="sr-only bg-inverse px-4 py-2 font-sans text-sm font-semibold text-inverse-ink focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50"
         >
           Skip to content
         </a>
         <Header />
-        <div id="content">{children}</div>
+        <div id="content" className="flex-1">
+          {children}
+        </div>
+        <Footer />
         <Analytics />
       </body>
     </html>

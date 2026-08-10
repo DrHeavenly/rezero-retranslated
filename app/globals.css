@@ -1,5 +1,30 @@
 @import "tailwindcss";
 
+/* ---------------------------------------------------------------------------
+   Palette
+   ---------------------------------------------------------------------------
+   Built as a scheme rather than one hue tinted five ways. Amethyst is the
+   anchor — the Witch's sign, and the colour the series puts on most of its
+   covers. Around it:
+
+     · ember gold (~45°) is amethyst's near-complement, so it is the warm note
+       that makes the violet read as violet instead of as "the site colour";
+     · verdigris (~175°) is the split-complement on the cool side, and the only
+       accent that stays legible over a long block of body text;
+     · rose (~350°) sits analogous-adjacent to amethyst, close enough to belong
+       and far enough to register as a different signal;
+     · crimson is held apart for loss and error, so it never appears decoratively.
+
+   Each accent carries a -dim companion for fills and rules, because these hues
+   at full strength on a near-black ground vibrate.
+
+   The site is dark only: a cool midnight blue rather than a warm grey card.
+   This is a reading surface for long prose at night, and it is not asked to
+   double as a light theme.
+
+   Everything downstream uses the semantic names (ink/body/muted/…), never a
+   raw hex, so this one block re-skins the whole site. */
+
 @theme {
   --font-sans:
     ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
@@ -7,25 +32,78 @@
   --font-serif:
     Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman",
     ui-serif, serif;
+
+  /* Semantic colours, resolved from the theme variables set on :root below.
+     Declaring them here is what makes `text-ink`, `bg-paper`, `border-rule`
+     and friends exist as utilities. */
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-ghost: var(--ghost);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-ember: var(--ember);
+  --color-ember-dim: var(--ember-dim);
+  --color-verdigris: var(--verdigris);
+  --color-verdigris-dim: var(--verdigris-dim);
+  --color-rose: var(--rose);
+  --color-rose-dim: var(--rose-dim);
+  --color-crimson: var(--crimson);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-inverse: var(--inverse);
+  --color-inverse-ink: var(--inverse-ink);
+}
+
+:root {
+  color-scheme: dark;
+
+  --paper: #0d111a;
+  --raised: #141a26;
+  --sunken: #090c13;
+
+  --ink: #f3f6fb;
+  --body: #d0d8e6;
+  --muted: #a6b0c1;
+  --faint: #808b9e;
+  --ghost: #5a6478;
+
+  --accent: #c3a8f2; /* amethyst — the anchor */
+  --accent-dim: rgba(195, 168, 242, 0.18);
+  --ember: #f0b56e; /* lantern gold — near-complement */
+  --ember-dim: rgba(240, 181, 110, 0.18);
+  --verdigris: #7ed7c3; /* split-complement, cool side */
+  --verdigris-dim: rgba(126, 215, 195, 0.18);
+  --rose: #ee9db6; /* analogous-adjacent */
+  --rose-dim: rgba(238, 157, 182, 0.18);
+  --crimson: #ef7d74; /* reserved: loss and error */
+
+  --rule: rgba(195, 168, 242, 0.22);
+  --rule-strong: rgba(195, 168, 242, 0.42);
+  --hover: rgba(195, 168, 242, 0.085);
+  --selection: rgba(195, 168, 242, 0.34);
+
+  --inverse: #eef1f7;
+  --inverse-ink: #0d111a;
+
+  --grain-opacity: 0.17;
+  --bloom-1: rgba(150, 120, 210, 0.14);
+  --bloom-2: rgba(70, 155, 170, 0.085);
+  --bloom-3: rgba(232, 175, 105, 0.065);
 }
 
 :root {
   /* Height of the sticky header; in-page anchors offset themselves by it. */
   --header-h: 3.25rem;
-
-  /* Ink and paper. The page is a dark board, not a grey card. */
-  --paper: #14130f;
-  --paper-raised: #191712;
-  --rule: rgba(212, 175, 130, 0.16);
-  --rule-strong: rgba(212, 175, 130, 0.32);
-  --gold: #d4af82;
-
-  /* Per-section accent; pages override it inline. */
-  --accent: var(--gold);
+  /* Per-section accent; pages override it inline with an arc or route colour. */
+  --section-accent: var(--accent);
 }
 
 html {
-  color-scheme: dark;
   /* Keep in-page anchors clear of the sticky header. */
   scroll-padding-top: calc(var(--header-h) + 1rem);
   /* Stop mobile Safari inflating body text when a phone is turned landscape. */
@@ -43,9 +121,14 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   background-color: var(--paper);
+  color: var(--body);
+  /* Theme changes shouldn't snap; the surface fades between night and day. */
+  transition:
+    background-color 400ms ease,
+    color 400ms ease;
 }
 
-/* A faint warm bloom at the top of the page, so the background reads as a lit
+/* A faint bloom at the top of the page, so the background reads as a lit
    surface rather than a flat fill. Painted by a fixed layer rather than by
    `background-attachment: fixed`, which mobile Safari sizes to the document
    instead of the viewport — on a long chapter the bloom lands far off-screen. */
@@ -56,20 +139,23 @@ body::before {
   z-index: 0;
   pointer-events: none;
   background-image:
-    radial-gradient(80rem 40rem at 50% -18rem, rgba(212, 175, 130, 0.07), transparent 70%),
-    radial-gradient(50rem 30rem at 100% 0%, rgba(150, 170, 200, 0.04), transparent 70%);
+    radial-gradient(80rem 40rem at 50% -18rem, var(--bloom-1), transparent 70%),
+    radial-gradient(50rem 30rem at 100% 0%, var(--bloom-2), transparent 70%),
+    radial-gradient(44rem 26rem at 0% 12%, var(--bloom-3), transparent 72%);
   background-repeat: no-repeat;
 }
 
 /* Paper grain, over the bloom. One tiling SVG of fractal noise, held at very low
-   opacity — enough to break up the flat black without ever being seen as texture. */
+   opacity — enough to break up the flat fill without ever being seen as texture.
+   Light mode carries more of it, because parchment should feel like paper. */
 body::after {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.19;
+  opacity: var(--grain-opacity);
+  mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
 }
 
@@ -87,13 +173,13 @@ body > header {
 }
 
 ::selection {
-  background: rgba(212, 175, 130, 0.25);
+  background: var(--selection);
 }
 
 /* One visible focus treatment for every interactive element, in place of the
-   browser default that all but disappears against this background. */
+   browser default that all but disappears against either background. */
 :focus-visible {
-  outline: 2px solid rgba(252, 211, 77, 0.75);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 1px;
 }
@@ -133,7 +219,7 @@ h3 {
   font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #8a8178;
+  color: var(--faint);
 }
 
 /* A rule with the section accent bled into its left end. */
@@ -142,7 +228,7 @@ h3 {
   border: 0;
   background: linear-gradient(
     to right,
-    color-mix(in oklab, var(--accent) 55%, transparent),
+    color-mix(in oklab, var(--section-accent) 60%, transparent),
     var(--rule) 30%,
     transparent
   );
@@ -165,7 +251,7 @@ li:last-child > .row {
   border-bottom: 1px solid var(--rule);
 }
 .row:hover {
-  background-color: rgba(212, 175, 130, 0.045);
+  background-color: var(--hover);
 }
 /* A marker slides in at the left edge on hover, in place of a border lighting
    up around the whole box. */
@@ -176,16 +262,106 @@ li:last-child > .row {
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--accent);
+  background: var(--section-accent);
   opacity: 0;
   transition: opacity 200ms ease;
 }
 .row:hover::before,
 .row:focus-visible::before {
-  opacity: 0.8;
+  opacity: 0.85;
+}
+
+/* ---- Plate ----------------------------------------------------------------
+   The raised surface a banner or a title sits on. One hairline, one very slight
+   lift off the page, and the section accent bled across the top edge. */
+.plate {
+  position: relative;
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+.plate::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    color-mix(in oklab, var(--section-accent) 70%, transparent),
+    transparent
+  );
+}
+
+/* The cluster drifts the way a screensaver does: one slow continuous float for
+   the whole field, a second slower one for the haze behind it, and a long soft
+   shimmer on the stars. Nothing blinks and nothing is staggered per element —
+   the motion is meant to be felt rather than watched. */
+@keyframes cluster-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  25% {
+    transform: translate3d(1.2%, -1.4%, 0) scale(1.015);
+  }
+  50% {
+    transform: translate3d(2%, 0.8%, 0) scale(1.03);
+  }
+  75% {
+    transform: translate3d(0.6%, 1.6%, 0) scale(1.015);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+@keyframes haze-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate3d(-2.5%, 1.8%, 0) scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+    opacity: 0.75;
+  }
+}
+@keyframes shimmer {
+  0%,
+  100% {
+    opacity: 0.82;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.pl-field {
+  animation: cluster-float 34s ease-in-out infinite;
+  transform-box: view-box;
+  transform-origin: center;
+  will-change: transform;
+}
+.pl-haze {
+  animation: haze-float 42s ease-in-out infinite;
+  transform-box: view-box;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+.pl-shimmer {
+  animation: shimmer 9s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .pl-field,
+  .pl-haze,
+  .pl-shimmer {
+    animation: none;
+  }
+
   *,
   *::before,
   *::after {

@@ -25,19 +25,19 @@ export default function StoryMeta({
       aria-label="About this entry"
       className="mb-14 border-y border-[var(--rule)] py-5 text-center"
     >
-      <p className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500">
+      <p className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint">
         {context}
-        <span aria-hidden="true" className="text-stone-700">
+        <span aria-hidden="true" className="text-ghost">
           ·
         </span>
         {formatWords(wordCount)}
-        <span aria-hidden="true" className="text-stone-700">
+        <span aria-hidden="true" className="text-ghost">
           ·
         </span>
         {formatReadingTime(wordCount)}
       </p>
       {blurb && (
-        <p className="mx-auto mt-4 max-w-[54ch] text-pretty font-sans text-sm leading-relaxed text-stone-400">
+        <p className="mx-auto mt-4 max-w-[54ch] text-pretty font-sans text-sm leading-relaxed text-muted">
           {blurb}
         </p>
       )}

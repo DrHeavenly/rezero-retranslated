@@ -1,11 +1,16 @@
 import Link from "next/link";
+import type { Comparison, ComparisonCounts } from "@/lib/comparisons";
+import SeverityDialog from "@/components/SeverityDialog";
 
 /**
- * The three-panel comparison block shared by /compare, /compare/arc-6 and /compare/if-routes.
+ * One passage set three ways — the Japanese it comes from, the existing fan
+ * translation, and ours — followed by the whole chapter's audit figures.
  *
- * All three show the same thing — Japanese source, the existing fan translation, ours. They differ
- * only in what a card links back to (a numbered chapter vs. an IF route) and in which translator
- * is credited, since a few Arc 6 chapters were handled by other groups.
+ * The point of the figures is that the passage above them is not cherry-picked
+ * rhetoric: it is one instance of a rate that was counted across the entire
+ * chapter, and the reader can go and check it. Nothing here is framed as a
+ * verdict on the other translation; the Japanese is quoted so the claim is
+ * falsifiable rather than asserted.
  */
 
 export function Panel({
@@ -18,23 +23,120 @@ export function Panel({
   tone: "jp" | "wct" | "ours";
 }) {
   const toneClass =
-    tone === "ours"
-      ? "border-amber-400/30 bg-amber-400/[0.04]"
-      : "border-[var(--rule)] bg-white/[0.015]";
+    tone === "ours" ? "border-accent/30 bg-accent/[0.04]" : "border-[var(--rule)] bg-[var(--hover)]";
   const bodyClass =
     tone === "jp"
-      ? "font-sans text-[0.875rem] leading-[1.95] text-stone-400"
-      : "font-serif text-[0.9375rem] leading-[1.75] text-stone-200";
+      ? "font-sans text-[0.875rem] leading-[1.95] text-muted"
+      : "font-serif text-[0.9375rem] leading-[1.75] text-ink";
 
   return (
     <div className={`min-w-0 rounded-sm border px-4 py-3.5 ${toneClass}`}>
-      <p className="mb-2 font-sans text-[0.625rem] uppercase tracking-[0.16em] text-stone-500">
+      <p className="mb-2 font-sans text-[0.625rem] uppercase tracking-[0.16em] text-faint">
         {label}
       </p>
-      <p className={`${bodyClass} whitespace-pre-wrap [overflow-wrap:anywhere]`} lang={tone === "jp" ? "ja" : "en"}>
+      <p
+        className={`${bodyClass} whitespace-pre-wrap [overflow-wrap:anywhere]`}
+        lang={tone === "jp" ? "ja" : "en"}
+      >
         {text}
       </p>
     </div>
+  );
+}
+
+const BAND_TEXT: Record<string, string> = {
+  major: "Changes what happens, who does it, or what is revealed.",
+  medium: "Alters meaning or evidential force without changing events.",
+  minor: "Word choice and nuance; the sense survives.",
+  mechanical:
+    "Errors in the English itself — agreement, tense sequence, dialogue punctuation, typos. Not divergences from the Japanese.",
+};
+
+function Audit({
+  counts,
+  examples,
+  mechanicalExamples,
+  chapterLabel,
+}: {
+  counts: ComparisonCounts;
+  examples: Comparison["examples"];
+  mechanicalExamples: string[];
+  chapterLabel: string;
+}) {
+  return (
+    <div className="mt-6 border-t border-[var(--rule)] pt-5">
+      <p className="eyebrow mb-1">Counted across the whole chapter</p>
+      <p className="mb-4 font-sans text-xs text-faint">
+        Click a figure to see worked examples from that band.
+      </p>
+
+      <div className="grid grid-cols-3 gap-4 sm:grid-cols-5">
+        <SeverityDialog
+          n={counts.total}
+          label="Divergences"
+          tone="total"
+          chapterLabel={chapterLabel}
+          description="Every place the English departs from the Japanese, at any severity."
+          examples={[...examples.major, ...examples.medium, ...examples.minor]}
+        />
+        <SeverityDialog
+          n={counts.major}
+          label="Major"
+          tone="major"
+          chapterLabel={chapterLabel}
+          description={BAND_TEXT.major}
+          examples={examples.major}
+        />
+        <SeverityDialog
+          n={counts.medium}
+          label="Medium"
+          tone="medium"
+          chapterLabel={chapterLabel}
+          description={BAND_TEXT.medium}
+          examples={examples.medium}
+        />
+        <SeverityDialog
+          n={counts.minor}
+          label="Minor"
+          tone="minor"
+          chapterLabel={chapterLabel}
+          description={BAND_TEXT.minor}
+          examples={examples.minor}
+        />
+        <MechanicalFigure
+          n={counts.mechanical}
+          examples={mechanicalExamples}
+          chapterLabel={chapterLabel}
+        />
+      </div>
+    </div>
+  );
+}
+
+/** Mechanical errors are English-side, so they show one column, not three. */
+function MechanicalFigure({
+  n,
+  examples,
+  chapterLabel,
+}: {
+  n: number;
+  examples: string[];
+  chapterLabel: string;
+}) {
+  return (
+    <SeverityDialog
+      n={n}
+      label="Mechanical"
+      tone="mechanical"
+      chapterLabel={chapterLabel}
+      description={BAND_TEXT.mechanical}
+      examples={examples.map((ex) => ({
+        japanese: "—",
+        wct: ex,
+        ours: "—",
+        note: "Quoted from the fan translation as printed.",
+      }))}
+    />
   );
 }
 
@@ -47,6 +149,9 @@ export function ComparisonCard({
   wctLabel,
   ours,
   note,
+  counts,
+  examples,
+  mechanicalExamples = [],
 }: {
   moment?: string;
   contextLabel: string;
@@ -56,14 +161,17 @@ export function ComparisonCard({
   wctLabel?: string;
   ours: string;
   note: string;
+  counts?: ComparisonCounts;
+  examples?: Comparison["examples"];
+  mechanicalExamples?: string[];
 }) {
   return (
     <article className="min-w-0 border-t border-[var(--rule)] pt-7">
       <header className="mb-4">
-        {moment && <p className="mb-1.5 font-serif text-base text-amber-200/90">{moment}</p>}
+        {moment && <p className="mb-1.5 font-serif text-base text-accent/90">{moment}</p>}
         <Link
           href={contextHref}
-          className="tap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-500 transition-colors hover:text-amber-200/80"
+          className="tap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-faint transition-colors hover:text-accent/80"
         >
           {contextLabel}
         </Link>
@@ -77,9 +185,16 @@ export function ComparisonCard({
         </div>
       </div>
 
-      <p className="mt-4 max-w-[72ch] font-sans text-[0.875rem] leading-relaxed text-stone-400">
-        {note}
-      </p>
+      <p className="mt-4 max-w-[72ch] font-sans text-[0.875rem] leading-relaxed text-muted">{note}</p>
+
+      {counts && examples && (
+        <Audit
+          counts={counts}
+          examples={examples}
+          mechanicalExamples={mechanicalExamples}
+          chapterLabel={contextLabel}
+        />
+      )}
     </article>
   );
 }

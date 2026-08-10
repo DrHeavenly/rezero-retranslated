@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import { getIfStories, getIfStory } from "@/lib/ifStories";
 import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
-import { TranslationNoticeLine } from "@/components/TranslationNotice";
 import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
@@ -40,16 +39,16 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
   return (
     <main
       className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
-      style={{ "--accent": accent } as React.CSSProperties}
+      style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
         aria-label="Breadcrumb"
-        className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-stone-500"
+        className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint"
       >
-        <Link href="/" className="tap transition-colors hover:text-stone-300">
+        <Link href="/" className="tap transition-colors hover:text-body">
           Library
         </Link>
-        <Link href="/if" className="tap inline-flex items-center gap-2 transition-colors hover:text-stone-300">
+        <Link href="/if" className="tap inline-flex items-center gap-2 transition-colors hover:text-body">
           IF Routes
           <WipBadge />
         </Link>
@@ -57,10 +56,6 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
       <div className="mt-6">
         <IfWipNotice />
-      </div>
-
-      <div className="mt-6">
-        <TranslationNoticeLine sourceUrl={sourceUrl} />
       </div>
 
       <DialogueAssistToggle />
@@ -73,7 +68,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           className="mx-auto opacity-70"
           style={{ color: accent }}
         />
-        <h1 className="mt-6 font-serif text-2xl text-stone-100 sm:text-3xl">{story.heading}</h1>
+        <h1 className="mt-6 font-serif text-2xl text-ink sm:text-3xl">{story.heading}</h1>
         <ArtCredit artKey="if-sigil" className="mt-6" />
       </header>
 
@@ -85,8 +80,21 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
       <ChapterProse markdown={story.body} speakers={speakers} />
 
-      <div className="mt-20 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
-        <Link href="/if" className="inline-flex items-center gap-2 text-stone-500 transition-colors hover:text-stone-200">
+      <p className="mt-16 text-center font-sans text-xs text-ghost">
+        <a
+          href={sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-accent"
+        >
+          Read this route in the original Japanese
+          <span aria-hidden="true"> ↗</span>
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+      </p>
+
+      <div className="mt-12 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
+        <Link href="/if" className="inline-flex items-center gap-2 text-faint transition-colors hover:text-ink">
           ← All IF Routes
           <WipBadge />
         </Link>

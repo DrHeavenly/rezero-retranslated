@@ -346,8 +346,12 @@ function InnerFigure({ variant, r }: { variant: number; r: number }) {
 }
 
 /**
- * The library page's centrepiece: the same visual language as a seal, drawn
- * larger and with more courses so it can carry a page on its own.
+ * The four-pointed star device, drawn large enough to carry a page on its own.
+ *
+ * The site keeps two marks. This is the plain one — the star that reads at any
+ * size and belongs to the edition rather than to the series — and it is what
+ * the library page and the tab icon use. The Pleiades in `Pleiades.tsx` is the
+ * other, and it carries the header wordmark.
  */
 export function Crest({ size = 160, className }: { size?: number; className?: string }) {
   const spokes = 24;
@@ -377,7 +381,6 @@ export function Crest({ size = 160, className }: { size?: number; className?: st
       <polygon points={polygonPoints(50, 50, 34, 4, 0)} strokeWidth={0.6} opacity={0.35} />
       <polygon points={polygonPoints(50, 50, 34, 4, 45)} strokeWidth={0.6} opacity={0.35} />
       <circle cx={50} cy={50} r={26} strokeWidth={0.75} opacity={0.5} />
-      {/* Four-pointed star, the mark used as the site's own device. */}
       <path
         d="M50 22 Q54 46 78 50 Q54 54 50 78 Q46 54 22 50 Q46 46 50 22 Z"
         fill="currentColor"

@@ -155,13 +155,13 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
         // `text-base` below the sm breakpoint on purpose: iOS Safari zooms the
         // whole page in when a focused field is under 16px, which is what made
         // the layout jump out of the viewport on a phone.
-        className="w-full border-0 border-b border-[var(--rule)] bg-transparent py-2 pl-1 pr-9 text-base text-stone-200 transition-colors placeholder:text-stone-600 hover:border-[var(--rule-strong)] focus:border-amber-200/60 focus:outline-none sm:py-1.5 sm:text-sm"
+        className="w-full border-0 border-b border-[var(--rule)] bg-transparent py-2 pl-1 pr-9 text-base text-ink transition-colors placeholder:text-ghost hover:border-[var(--rule-strong)] focus:border-accent/60 focus:outline-none sm:py-1.5 sm:text-sm"
       />
       {/* Shortcut hint, hidden once the field is in use so it never overlaps text. */}
       {!query && (
         <kbd
           aria-hidden="true"
-          className="pointer-events-none absolute right-2 top-1/2 hidden -translate-y-1/2 border border-[var(--rule)] px-1.5 py-0.5 font-sans text-[0.625rem] text-stone-600 sm:block"
+          className="pointer-events-none absolute right-2 top-1/2 hidden -translate-y-1/2 border border-[var(--rule)] px-1.5 py-0.5 font-sans text-[0.625rem] text-ghost sm:block"
         >
           /
         </kbd>
@@ -172,10 +172,10 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
           id="chapter-search-results"
           role="listbox"
           aria-label="Search results"
-          className="absolute right-0 top-[calc(100%+0.5rem)] z-30 max-h-[min(24rem,60vh)] w-[max(100%,min(22rem,calc(100vw-2rem)))] overflow-y-auto overscroll-contain border border-[var(--rule-strong)] bg-[var(--paper-raised)] shadow-2xl shadow-black/60"
+          className="absolute right-0 top-[calc(100%+0.5rem)] z-30 max-h-[min(24rem,60vh)] w-[max(100%,min(22rem,calc(100vw-2rem)))] overflow-y-auto overscroll-contain border border-[var(--rule-strong)] bg-[var(--raised)] shadow-2xl shadow-black/30"
         >
           {results.length === 0 && (
-            <li className="px-3 py-3 text-sm text-stone-500">No chapters match “{query.trim()}”.</li>
+            <li className="px-3 py-3 text-sm text-faint">No chapters match “{query.trim()}”.</li>
           )}
           {results.map((item, i) => (
             <li key={item.href} className="border-t border-[var(--rule)] first:border-t-0">
@@ -192,10 +192,10 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
                 }}
                 onMouseEnter={() => setActiveIdx(i)}
                 className={`block w-full cursor-pointer px-3 py-2.5 text-left text-sm transition-colors ${
-                  i === activeIdx ? "bg-white/[0.07] text-white" : "text-stone-300"
+                  i === activeIdx ? "bg-verdigris/10 text-ink" : "text-body"
                 }`}
               >
-                <div className="flex items-center gap-2 text-[0.625rem] uppercase tracking-[0.14em] text-stone-500">
+                <div className="flex items-center gap-2 text-[0.625rem] uppercase tracking-[0.14em] text-faint">
                   {item.context}
                   {item.context === "IF Story" && <WipBadge />}
                 </div>

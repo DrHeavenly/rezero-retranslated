@@ -2,8 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
-import { ArcSigil } from "@/components/art/Sigil";
-import ArtCredit from "@/components/ArtCredit";
+import ArcBanner from "@/components/art/ArcBanner";
 import { arcAccent } from "@/lib/palette";
 
 export function generateStaticParams() {
@@ -34,32 +33,27 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
   return (
     <main
       className="mx-auto max-w-3xl px-5 pb-20 sm:px-6"
-      style={{ "--accent": accent } as React.CSSProperties}
+      style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav aria-label="Breadcrumb" className="pt-8">
-        <Link href="/" className="eyebrow tap transition-colors hover:text-stone-300">
+        <Link href="/" className="eyebrow tap transition-colors hover:text-body">
           ← Library
         </Link>
       </nav>
 
-      {/* Arc plate: the arc's own seal above its name. */}
-      <header className="pb-6 pt-8 text-center">
-        <ArcSigil
-          arc={arc.arc}
-          size={84}
-          className="mx-auto opacity-70"
-          label={`${arc.title} sigil`}
-        />
-        <p className="eyebrow mt-6" style={{ color: accent, opacity: 0.85 }}>
-          {arc.shortTitle}
-        </p>
-        <h1 className="mt-2 font-serif text-3xl text-stone-100 sm:text-4xl">
-          {arc.name ?? arc.shortTitle}
-        </h1>
-        <p className="mt-4 font-sans text-sm text-stone-500">
-          {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} published so far.
-        </p>
-        <ArtCredit artKey="arc-sigil" className="mt-8" />
+      {/* Arc plate: the arc's device standing on its own painted field. */}
+      <header className="pt-8">
+        <ArcBanner arc={arc.arc}>
+          <p className="eyebrow" style={{ color: accent, opacity: 0.95 }}>
+            {arc.shortTitle}
+          </p>
+          <h1 className="mt-1.5 font-serif text-2xl leading-tight text-ink sm:text-4xl">
+            {arc.name ?? arc.shortTitle}
+          </h1>
+          <p className="mt-3 font-sans text-xs text-faint sm:text-sm">
+            {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} published so far.
+          </p>
+        </ArcBanner>
       </header>
 
       <ul className="mt-10">
@@ -69,10 +63,10 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
               href={`/arc/${arc.arcSlug}/${entry.slug}`}
               className="row flex items-baseline gap-4 py-3.5 pl-4 pr-1 sm:gap-5 sm:pl-5"
             >
-              <span className="w-24 shrink-0 whitespace-nowrap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-stone-600">
+              <span className="w-24 shrink-0 whitespace-nowrap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-ghost">
                 {entry.kindLabel}
               </span>
-              <span className="min-w-0 flex-1 font-serif text-stone-200">{entry.title}</span>
+              <span className="min-w-0 flex-1 font-serif text-ink">{entry.title}</span>
             </Link>
           </li>
         ))}
@@ -82,7 +76,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         {prevArc ? (
           <Link
             href={`/arc/${prevArc.arcSlug}`}
-            className="tap text-stone-500 transition-colors hover:text-stone-200"
+            className="tap text-faint transition-colors hover:text-ink"
           >
             ← {prevArc.shortTitle}
           </Link>
@@ -92,7 +86,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         {nextArc ? (
           <Link
             href={`/arc/${nextArc.arcSlug}`}
-            className="tap text-stone-500 transition-colors hover:text-stone-200"
+            className="tap text-faint transition-colors hover:text-ink"
           >
             {nextArc.shortTitle} →
           </Link>

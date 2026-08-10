@@ -39,14 +39,14 @@ export default function AboutPage() {
   return (
     <main className="mx-auto max-w-2xl px-5 pb-20 sm:px-6">
       <nav aria-label="Breadcrumb" className="pt-8">
-        <Link href="/" className="eyebrow tap transition-colors hover:text-stone-300">
+        <Link href="/" className="eyebrow tap transition-colors hover:text-body">
           ← Library
         </Link>
       </nav>
 
       <header className="border-b border-[var(--rule)] pb-8 pt-6">
-        <h1 className="font-serif text-3xl text-stone-100 sm:text-4xl">About This Project</h1>
-        <p className="mt-3 font-sans text-sm text-stone-500">
+        <h1 className="font-serif text-3xl text-ink sm:text-4xl">About This Project</h1>
+        <p className="mt-3 font-sans text-sm text-faint">
           A note from DrHeavenly, the site&rsquo;s creator.
         </p>
       </header>
@@ -54,48 +54,48 @@ export default function AboutPage() {
       <section aria-labelledby="translation-process" className="mt-10">
         <div className="text-center">
           <p className="eyebrow">AI-translated and revised, machine-verified</p>
-          <h2 id="translation-process" className="mt-2 font-serif text-2xl text-stone-100">
+          <h2 id="translation-process" className="mt-2 font-serif text-2xl text-ink">
             How a chapter is completed
           </h2>
         </div>
 
         <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:gap-4">
-          <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
+          <li className="border-y border-accent/30 bg-accent/[0.035] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent">
               AI pass 01
             </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Translation</h3>
-            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
+            <h3 className="mt-2 font-serif text-lg text-ink">Translation</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-muted">
               One translator works the Japanese scene by scene — first a note on what each
               passage asserts, implies, and withholds, then English composed from that
               understanding, then a clause-by-clause check back against the source.
             </p>
           </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-accent/40">
             <span className="sm:hidden">↓</span>
             <span className="hidden sm:inline">→</span>
           </li>
-          <li className="border-y border-amber-300/30 bg-amber-300/[0.035] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-200">
+          <li className="border-y border-accent/30 bg-accent/[0.035] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent">
               AI pass 02
             </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Revision</h3>
-            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-400">
+            <h3 className="mt-2 font-serif text-lg text-ink">Revision</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-muted">
               A second translator, working independently from the first, compares the
               English against the Japanese line by line and fixes anything the draft got
               wrong.
             </p>
           </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-amber-200/40">
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-accent/40">
             <span className="sm:hidden">↓</span>
             <span className="hidden sm:inline">→</span>
           </li>
           <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-amber-300/80">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent/80">
               Machine gate
             </span>
-            <h3 className="mt-2 font-serif text-lg text-stone-100">Verification</h3>
-            <p className="mt-2 font-sans text-xs leading-relaxed text-stone-500">
+            <h3 className="mt-2 font-serif text-lg text-ink">Verification</h3>
+            <p className="mt-2 font-sans text-xs leading-relaxed text-faint">
               Scripts count the chapter against the source — paragraphs, scene breaks,
               typographic beats, deliberate repetitions, typography. Any mismatch and the
               chapter does not publish.
@@ -107,16 +107,16 @@ export default function AboutPage() {
           <p className="eyebrow text-center">The rules the translator is bound by</p>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {RULES.map((r) => (
-              <li key={r.title} className="border-l-2 border-amber-300/25 py-1 pl-4">
-                <h3 className="font-serif text-base text-stone-200">{r.title}</h3>
-                <p className="mt-1 font-sans text-xs leading-relaxed text-stone-500">{r.detail}</p>
+              <li key={r.title} className="border-l-2 border-accent/25 py-1 pl-4">
+                <h3 className="font-serif text-base text-ink">{r.title}</h3>
+                <p className="mt-1 font-sans text-xs leading-relaxed text-faint">{r.detail}</p>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-stone-300">
+      <div className="mt-12 space-y-6 border-t border-[var(--rule)] pt-10 font-serif text-[1.0625rem] leading-[1.78] text-body">
         <p>
           The purpose of this site is to create an English translation of the Re:Zero web novel
           that is faithful, clear, and entertaining. In creating this translation, I aim to
@@ -159,8 +159,8 @@ export default function AboutPage() {
 
       <section className="mt-14 border-t border-[var(--rule)] pt-8">
         <p className="eyebrow">Creator</p>
-        <h2 className="mt-2 font-serif text-2xl text-stone-100">DrHeavenly</h2>
-        <p className="mt-3 max-w-[58ch] font-sans text-sm leading-relaxed text-stone-400">
+        <h2 className="mt-2 font-serif text-2xl text-ink">DrHeavenly</h2>
+        <p className="mt-3 max-w-[58ch] font-sans text-sm leading-relaxed text-muted">
           I created and maintain this website and direct the translation process.
         </p>
         <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 font-sans text-sm">
@@ -168,23 +168,23 @@ export default function AboutPage() {
             href="https://www.youtube.com/@DrHeavenly"
             target="_blank"
             rel="me noopener noreferrer"
-            className="tap text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+            className="tap text-accent/90 underline decoration-accent/30 underline-offset-4 transition hover:text-accent hover:decoration-accent/70"
           >
             YouTube: @DrHeavenly ↗
           </a>
-          <span className="text-stone-400">Discord: DrHeavenly</span>
+          <span className="text-muted">Discord: DrHeavenly</span>
           <a
             href="https://twitter.com/crap_humans"
             target="_blank"
             rel="me noopener noreferrer"
-            className="tap text-amber-300/90 underline decoration-amber-300/30 underline-offset-4 transition hover:text-amber-200 hover:decoration-amber-300/70"
+            className="tap text-accent/90 underline decoration-accent/30 underline-offset-4 transition hover:text-accent hover:decoration-accent/70"
           >
             Twitter: @crap_humans ↗
           </a>
         </div>
       </section>
 
-      <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-stone-400">
+      <div className="mt-14 space-y-4 border-t border-[var(--rule)] pt-8 font-sans text-sm leading-relaxed text-muted">
         <p>
           This is an unofficial, independent fan project. It has no affiliation with the author,
           the publishers, or any official English release, and it is not a professional human
@@ -196,7 +196,7 @@ export default function AboutPage() {
             href={SOURCE_WORK_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-baseline gap-1 font-medium text-amber-300/90 underline decoration-amber-300/30 underline-offset-2 transition hover:text-amber-200 hover:decoration-amber-300/70"
+            className="inline-flex items-baseline gap-1 font-medium text-accent/90 underline decoration-accent/30 underline-offset-2 transition hover:text-accent hover:decoration-accent/70"
           >
             Re:ゼロから始める異世界生活
             <span aria-hidden="true">↗</span>
@@ -208,7 +208,7 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-14 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
-        <Link href="/" className="tap text-stone-500 transition-colors hover:text-stone-200">
+        <Link href="/" className="tap text-faint transition-colors hover:text-ink">
           ← Back to the library
         </Link>
       </div>
