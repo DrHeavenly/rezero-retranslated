@@ -50,9 +50,6 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
           <h1 className="mt-1.5 font-serif text-2xl leading-tight text-ink sm:text-4xl">
             {arc.name ?? arc.shortTitle}
           </h1>
-          <p className="mt-3 font-sans text-xs text-faint sm:text-sm">
-            {arc.chapterCount} {arc.chapterCount === 1 ? "entry" : "entries"} published so far.
-          </p>
         </ArcBanner>
       </header>
 
