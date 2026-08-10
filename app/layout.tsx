@@ -30,11 +30,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             back. React logs a development-only notice about inline scripts in
             a component tree; it is expected, and this script is meant to run
             on the server-rendered document only. Kept in sync with
-            `lib/readingPrefs.ts` ("rezero-text-zoom", 0.9–1.8). */}
+            `lib/readingPrefs.ts` ("rezero-text-zoom", 0.5–1.5). */}
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var z=parseFloat(localStorage.getItem('rezero-text-zoom'));if(z>0)document.documentElement.style.setProperty('--text-zoom',String(Math.min(1.8,Math.max(0.9,z))))}catch(e){}",
+              "try{var z=parseFloat(localStorage.getItem('rezero-text-zoom'));if(z>0)document.documentElement.style.setProperty('--text-zoom',String(Math.min(1.5,Math.max(0.5,z))))}catch(e){}",
           }}
         />
       </head>

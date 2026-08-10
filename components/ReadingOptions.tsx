@@ -32,7 +32,7 @@ export default function ReadingOptions() {
     <div className="border-y border-[var(--rule)] font-sans">
       <Row
         label="Text Size"
-        description="Sets the chapter's type, and nothing else on the page. Kept for every chapter you read after."
+        description="Sets the chapter's type."
       >
         <div className="flex items-center gap-1.5">
           <Step

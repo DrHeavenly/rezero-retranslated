@@ -92,9 +92,6 @@
   --inverse: #eef1f7;
   --inverse-ink: #0d111a;
 
-  /* Prose sits on the raised panel rather than straight on the page, so it is
-     set a step brighter than --body to keep the same contrast. */
-  --prose-ink: #e6ecf7;
 }
 
 :root {
@@ -102,12 +99,9 @@
   --header-h: 3.25rem;
   /* Per-section accent; pages override it inline with an arc or route colour. */
   --section-accent: var(--accent);
-  /* The reader's own text size, 0.9–1.8, set on <html> before first paint and
+  /* The reader's own text size, 0.5–1.5, set on <html> before first paint and
      multiplied into the prose. Everything else on the page is unaffected. */
   --text-zoom: 1;
-  /* The prose panel's inner gutter, added to the reading column so the measure
-     inside the panel stays the width the page always set. */
-  --prose-pad: clamp(1.25rem, 3.5vw, 2.75rem);
 }
 
 html {
@@ -183,29 +177,9 @@ h3 {
   overflow-wrap: anywhere;
 }
 
-/* ---- The reading panel ----------------------------------------------------
-   A chapter is set on its own surface: a lit panel, hairlined, with the sides
-   carrying the stronger rule so the column is bracketed. Text never sits
-   directly on the page ground.
-
-   The column is widened by exactly the panel's gutter, so the measure inside
-   is the same one the page has always set — the box costs the reader no
-   characters per line. */
-
-.chapter-shell {
-  max-width: calc(70ch + 2 * var(--prose-pad));
-}
-
+/* The chapter's type size, and the only place the reader's setting applies:
+   the prose scales, the page around it does not. */
 .prose-body {
-  padding: clamp(1.75rem, 4vw, 2.75rem) var(--prose-pad);
-  border: 1px solid var(--rule);
-  border-inline-color: var(--rule-strong);
-  background: var(--raised);
-  /* Deep and wide: what makes the panel read as lifted off the ground rather
-     than as a lighter rectangle painted on it. */
-  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.45);
-  color: var(--prose-ink);
-  /* The reader's zoom, and the only place it applies. */
   font-size: calc(1.0625rem * var(--text-zoom));
 }
 

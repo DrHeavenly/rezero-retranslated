@@ -38,11 +38,9 @@ function createPreference<T>(
   };
 }
 
-/* Text size. Out is held tight — the chapter is already set at a comfortable
-   size and there is nothing to gain from making it small — while in runs a long
-   way, for reading at a distance or with tired eyes. */
-export const TEXT_ZOOM_MIN = 0.9;
-export const TEXT_ZOOM_MAX = 1.8;
+/* Text size: half again as large, down to half. */
+export const TEXT_ZOOM_MIN = 0.5;
+export const TEXT_ZOOM_MAX = 1.5;
 export const TEXT_ZOOM_STEP = 0.1;
 
 export function clampTextZoom(value: number) {

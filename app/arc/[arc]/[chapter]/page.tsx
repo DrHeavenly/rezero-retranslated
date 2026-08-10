@@ -41,7 +41,7 @@ export default async function ChapterPage({
 
   return (
     <main
-      className="chapter-shell mx-auto min-w-0 px-4 pb-20 sm:px-8"
+      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
       style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
