@@ -38,7 +38,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
 
   return (
     <main
-      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
+      className="mx-auto min-w-0 max-w-[var(--measure)] px-4 pb-20 sm:px-8"
       style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
@@ -85,7 +85,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           href={sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-accent"
+          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-ink"
         >
           Read this route in the original Japanese
           <span aria-hidden="true"> ↗</span>

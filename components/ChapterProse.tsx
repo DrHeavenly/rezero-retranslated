@@ -42,11 +42,17 @@ function speakerPlugin(speakers: string[]) {
   };
 }
 
+/* The reading column is monochrome on purpose. A speaker label, a quoted block
+   and a scene break all still need to be told apart from the prose around them,
+   but they are told apart typographically — by small caps, by an indent, by a
+   mark in the gutter — the way they would be in a printed book. Colour inside a
+   column of text is one more thing the eye has to decide to ignore, and over a
+   four-thousand-word chapter it costs more than it marks. */
 function proseComponents(enabled: boolean): Components {
   return {
     hr: () => (
       <div role="presentation" aria-hidden="true" className="my-12 flex justify-center">
-        <Ornament className="h-4 w-[min(15rem,60%)] text-accent/40" />
+        <Ornament className="h-4 w-[min(15rem,60%)] text-faint/50" />
       </div>
     ),
     h1: ({ children }) => (
@@ -58,9 +64,15 @@ function proseComponents(enabled: boolean): Components {
     p: ({ children, node }) => {
       const speaker = node?.properties?.["data-dialogue-speaker"];
       return (
-        <p className="mb-6 leading-[1.78] [hanging-punctuation:first_last] last:mb-0">
+        <p className="mb-6 leading-[1.8] [hanging-punctuation:first_last] last:mb-0">
           {enabled && typeof speaker === "string" && (
-            <span className="mr-[0.4em] text-[1.08em] font-medium tracking-[0.06em] text-accent/75 [font-variant-caps:all-small-caps]">
+            /* Real capitals at a reduced size rather than `all-small-caps`:
+               Source Serif 4's Google build ships tnum but not smcp, so the
+               browser would synthesise small caps by scaling the outlines down,
+               and the thinned strokes are exactly what a dark ground loses
+               first. Set at 0.82em with the tracking capitals need, which keeps
+               the designed stroke weight. */
+            <span className="mr-[0.4em] text-[0.82em] font-medium uppercase tracking-[0.11em] text-muted">
               {speaker}:
             </span>
           )}
@@ -69,7 +81,7 @@ function proseComponents(enabled: boolean): Components {
       );
     },
     blockquote: ({ children }) => (
-      <blockquote className="my-9 border-l border-accent/25 pl-4 text-[0.97em] not-italic text-muted sm:pl-6">
+      <blockquote className="my-9 border-l border-[var(--rule-strong)] pl-4 text-[0.97em] not-italic text-muted sm:pl-6">
         {children}
       </blockquote>
     ),

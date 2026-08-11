@@ -60,8 +60,8 @@ export default function AboutPage() {
         </div>
 
         <ol className="mt-7 grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:gap-4">
-          <li className="border-y border-accent/30 bg-accent/[0.035] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent">
+          <li className="border-y border-[var(--rule-strong)] bg-[var(--hover)] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-ink">
               AI pass 01
             </span>
             <h3 className="mt-2 font-serif text-lg text-ink">Translation</h3>
@@ -71,12 +71,12 @@ export default function AboutPage() {
               understanding, then a clause-by-clause check back against the source.
             </p>
           </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-accent/40">
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-ghost">
             <span className="sm:hidden">↓</span>
             <span className="hidden sm:inline">→</span>
           </li>
-          <li className="border-y border-accent/30 bg-accent/[0.035] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent">
+          <li className="border-y border-[var(--rule-strong)] bg-[var(--hover)] px-4 py-5 text-center">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-ink">
               AI pass 02
             </span>
             <h3 className="mt-2 font-serif text-lg text-ink">Revision</h3>
@@ -86,12 +86,12 @@ export default function AboutPage() {
               wrong.
             </p>
           </li>
-          <li aria-hidden="true" className="flex items-center justify-center text-lg text-accent/40">
+          <li aria-hidden="true" className="flex items-center justify-center text-lg text-ghost">
             <span className="sm:hidden">↓</span>
             <span className="hidden sm:inline">→</span>
           </li>
           <li className="border-y border-[var(--rule)] px-4 py-5 text-center">
-            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-accent/80">
+            <span className="font-sans text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-muted">
               Machine gate
             </span>
             <h3 className="mt-2 font-serif text-lg text-ink">Verification</h3>
@@ -107,7 +107,7 @@ export default function AboutPage() {
           <p className="eyebrow text-center">The rules the translator is bound by</p>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {RULES.map((r) => (
-              <li key={r.title} className="border-l-2 border-accent/25 py-1 pl-4">
+              <li key={r.title} className="border-l-2 border-[var(--rule-strong)] py-1 pl-4">
                 <h3 className="font-serif text-base text-ink">{r.title}</h3>
                 <p className="mt-1 font-sans text-xs leading-relaxed text-faint">{r.detail}</p>
               </li>

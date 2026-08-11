@@ -10,7 +10,7 @@ export default function NotFound() {
       <p className="mt-4 font-sans text-sm text-faint">
         That arc, chapter, or route doesn&apos;t exist.
       </p>
-      <hr className="rule-accent mt-8 w-24" />
+      <hr className="rule-center mt-8 w-24" />
       <Link
         href="/"
         className="mt-8 font-sans text-sm text-muted transition-colors hover:text-ink"

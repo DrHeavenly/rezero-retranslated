@@ -352,7 +352,16 @@ function InnerFigure({ variant, r }: { variant: number; r: number }) {
  * size, so it carries the library page, the header wordmark and the tab icon
  * alike.
  */
-export function Crest({ size = 160, className }: { size?: number; className?: string }) {
+export function Crest({
+  size = 160,
+  className,
+  style,
+}: {
+  size?: number;
+  className?: string;
+  /** The crest draws in `currentColor`; callers set the hue here. */
+  style?: React.CSSProperties;
+}) {
   const spokes = 24;
   const ticks = Array.from({ length: spokes }, (_, i) => {
     const a = (360 / spokes) * i;
@@ -368,6 +377,7 @@ export function Crest({ size = 160, className }: { size?: number; className?: st
       width={size}
       height={size}
       className={className}
+      style={style}
       role="presentation"
       aria-hidden="true"
       fill="none"

@@ -42,7 +42,7 @@ export default function Header() {
         {ifIndex.length > 0 && (
           <Link
             href="/if"
-            className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-accent/80 lg:inline-flex"
+            className="hidden shrink-0 items-center gap-1.5 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-ink lg:inline-flex"
           >
             IF Routes
             <WipBadge />
@@ -50,13 +50,13 @@ export default function Header() {
         )}
         <Link
           href="/compare"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-accent/80 lg:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-ink lg:inline"
         >
           Comparisons
         </Link>
         <Link
           href="/about"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-accent/80 lg:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-ink lg:inline"
         >
           About
         </Link>
@@ -66,7 +66,7 @@ export default function Header() {
           target="_blank"
           rel="noopener noreferrer"
           title="Read the original Japanese web novel on 小説家になろう"
-          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-accent/80 lg:inline"
+          className="hidden shrink-0 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint transition-colors hover:text-ink lg:inline"
         >
           Japanese Source ↗
         </a>
@@ -76,24 +76,24 @@ export default function Header() {
           <summary className="-my-2 flex cursor-pointer list-none items-center py-2 font-sans text-[0.625rem] uppercase tracking-[0.14em] text-faint marker:content-none [&::-webkit-details-marker]:hidden">
             Menu
           </summary>
-          <div className="absolute left-0 top-[calc(100%+0.5rem)] z-40 w-full max-w-sm border border-[var(--rule-strong)] bg-[var(--raised)] py-1.5 shadow-2xl shadow-black/30">
+          <div className="absolute left-0 top-[calc(100%+0.5rem)] z-40 w-full max-w-sm border border-[var(--rule-strong)] bg-[var(--raised)] py-1.5 shadow-2xl shadow-black/50">
             {ifIndex.length > 0 && (
-              <Link href="/if" className="flex items-center justify-between gap-2 px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-accent">
+              <Link href="/if" className="flex items-center justify-between gap-2 px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-ink">
                 IF Routes
                 <WipBadge />
               </Link>
             )}
-            <Link href="/compare" className="block px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-accent">
+            <Link href="/compare" className="block px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-ink">
               Comparisons
             </Link>
-            <Link href="/about" className="block px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-accent">
+            <Link href="/about" className="block px-4 py-3 text-xs text-body hover:bg-[var(--hover)] hover:text-ink">
               About
             </Link>
             <a
               href={SOURCE_WORK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="block border-t border-[var(--rule)] px-4 py-3 text-xs text-muted hover:bg-[var(--hover)] hover:text-accent"
+              className="block border-t border-[var(--rule)] px-4 py-3 text-xs text-muted hover:bg-[var(--hover)] hover:text-ink"
             >
               Japanese Source ↗
             </a>

@@ -3,35 +3,43 @@
 /* ---------------------------------------------------------------------------
    Palette
    ---------------------------------------------------------------------------
-   Built as a scheme rather than one hue tinted five ways. Amethyst is the
-   anchor — the Witch's sign, and the colour the series puts on most of its
-   covers. Around it:
+   One governing rule: colour belongs to the things you deliberately look at —
+   an arc's sigil, a route's emblem — and never to the surface you read through.
 
-     · ember gold (~45°) is amethyst's near-complement, so it is the warm note
-       that makes the violet read as violet instead of as "the site colour";
-     · verdigris (~175°) is the split-complement on the cool side, and the only
-       accent that stays legible over a long block of body text;
-     · rose (~350°) sits analogous-adjacent to amethyst, close enough to belong
-       and far enough to register as a different signal;
-     · crimson is held apart for loss and error, so it never appears decoratively.
+   So the whole surface is achromatic. Page, panel, every hairline, every hover
+   and the type itself are one cool graphite ramp around hue 220°, held at very
+   low chroma. Nothing in the chrome changes hue as you move between arcs; the
+   arc colours live in `lib/palette.ts` and reach only the artwork.
 
-   Each accent carries a -dim companion for fills and rules, because these hues
-   at full strength on a near-black ground vibrate.
+   The ground is a slate rather than a black. Near-black under near-white runs
+   about 18:1 and halates — it reads as a lit screen instead of a lit page.
+   Body text is graded to roughly 9:1 and headings to about 11:1, which is where
+   long prose stops glaring. The site is dark only; it is not asked to double as
+   a light theme.
 
-   The site is dark only: a cool midnight blue rather than a warm grey card.
-   This is a reading surface for long prose at night, and it is not asked to
-   double as a light theme.
+   What colour remains is semantic, never decorative:
+
+     · accent    — interaction only: the focus ring, a link's hover, the search
+                   box's active row. Cool and quiet enough to sit next to prose.
+     · ember     — work in progress.
+     · crimson   — loss and error.
+     · verdigris
+       and rose  — held for the five-tone severity scale on /compare, which is
+                   data encoding rather than ornament.
 
    Everything downstream uses the semantic names (ink/body/muted/…), never a
    raw hex, so this one block re-skins the whole site. */
 
 @theme {
-  --font-sans:
-    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
-    sans-serif;
+  /* One face does prose, headings, labels and the interface, the way a printed
+     book has one voice. `--font-sans` is kept as an alias rather than removed:
+     twenty files still say `font-sans`, and pointing the token at the serif
+     collapses them all without a sweep. Self-hosted by next/font at build time,
+     so there is no runtime request and every reader sees the same book. */
   --font-serif:
-    Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman",
-    ui-serif, serif;
+    var(--font-source-serif), Charter, "Iowan Old Style", "Palatino Linotype",
+    Georgia, "Times New Roman", ui-serif, serif;
+  --font-sans: var(--font-serif);
 
   /* Semantic colours, resolved from the theme variables set on :root below.
      Declaring them here is what makes `text-ink`, `bg-paper`, `border-rule`
@@ -64,44 +72,62 @@
 
   /* Three flat surfaces, far enough apart to be told apart without a border:
      the page, the panel prose is set on, and an inset. */
-  --paper: #0a0e16;
-  --raised: #141a26;
-  --sunken: #05070d;
+  --paper: #22262e;
+  --raised: #2a2f38;
+  --sunken: #1b1f26;
 
-  --ink: #f3f6fb;
-  --body: #d0d8e6;
-  --muted: #a6b0c1;
-  --faint: #808b9e;
-  --ghost: #5a6478;
+  /* The type ramp. Contrast against --paper is the number that matters, and it
+     falls off deliberately: headings may run bright, prose sits where it can be
+     read for an hour, and the labels below it are meant to be looked past. */
+  /* Ratios are against --paper, with the figure on --raised in brackets, since
+     a label on a plate is the worst case and the one that has to hold up. */
+  --ink: #dde1e8; /* 11.6 [10.3] — headings and emphasis */
+  --body: #c3c9d3; /*  9.1  [8.1] — the prose itself */
+  --muted: #a6aeba; /*  6.8  [6.0] — secondary prose, speaker labels */
+  --faint: #969eac; /*  5.6  [5.0] — 11px eyebrows, so it clears 4.5 with room */
+  --ghost: #787f8d; /*  3.8  [3.3] — decorative: kbd hints, placeholders */
 
-  --accent: #c3a8f2; /* amethyst — the anchor */
-  --accent-dim: rgba(195, 168, 242, 0.18);
-  --ember: #f0b56e; /* lantern gold — near-complement */
-  --ember-dim: rgba(240, 181, 110, 0.18);
-  --verdigris: #7ed7c3; /* split-complement, cool side */
-  --verdigris-dim: rgba(126, 215, 195, 0.18);
-  --rose: #ee9db6; /* analogous-adjacent */
-  --rose-dim: rgba(238, 157, 182, 0.18);
-  --crimson: #ef7d74; /* reserved: loss and error */
+  /* Interaction, and nothing else. Cool and low-chroma so it can sit beside a
+     column of prose without being the first thing the eye finds. */
+  --accent: #9fb0cf;
+  --accent-dim: rgba(159, 176, 207, 0.16);
 
-  --rule: rgba(195, 168, 242, 0.22);
-  --rule-strong: rgba(195, 168, 242, 0.42);
-  --hover: rgba(195, 168, 242, 0.085);
-  --selection: rgba(195, 168, 242, 0.34);
+  /* Semantic holdouts. Graded for a slate ground rather than a black one — at
+     their old strength they fluoresce against #22262e. */
+  --ember: #dcae74; /* work in progress */
+  --ember-dim: rgba(220, 174, 116, 0.16);
+  --crimson: #d98a83; /* loss and error */
+  --verdigris: #85bfb2; /* /compare severity scale */
+  --verdigris-dim: rgba(133, 191, 178, 0.16);
+  --rose: #d69cae; /* /compare severity scale */
+  --rose-dim: rgba(214, 156, 174, 0.16);
+
+  /* Structure is achromatic. Every hairline, hover and inset on the site comes
+     from these four, which is what stops the chrome from carrying a hue. */
+  --rule: rgba(200, 210, 226, 0.13);
+  --rule-strong: rgba(200, 210, 226, 0.26);
+  --hover: rgba(200, 210, 226, 0.05);
+  --selection: rgba(140, 160, 195, 0.32);
 
   --inverse: #eef1f7;
-  --inverse-ink: #0d111a;
-
+  --inverse-ink: #22262e;
 }
 
 :root {
   /* Height of the sticky header; in-page anchors offset themselves by it. */
   --header-h: 3.25rem;
-  /* Per-section accent; pages override it inline with an arc or route colour. */
+  /* Per-section accent; pages still set it inline from an arc or route colour,
+     but nothing in the chrome reads it any more — the arc's colour reaches the
+     sigil and the banner and stops there. Kept as a hook, not a live token. */
   --section-accent: var(--accent);
   /* The reader's own text size, 0.5–1.5, set on <html> before first paint and
      multiplied into the prose. Everything else on the page is unaffected. */
   --text-zoom: 1;
+  /* The reading measure, shared by the chapter and IF pages: 600px of text —
+     the same width the work is set in on 小説家になろう — plus the 32px gutter
+     either side that the prose sits inside. Deliberately a fixed length rather
+     than `ch`: it is matching another site's box, not this font's own metrics. */
+  --measure: 41.5rem;
 }
 
 html {
@@ -178,15 +204,16 @@ h3 {
 }
 
 /* The chapter's type size, and the only place the reader's setting applies:
-   the prose scales, the page around it does not. */
-.prose-body {
-  font-size: calc(1.0625rem * var(--text-zoom));
-}
+   the prose scales, the page around it does not.
 
-@media (min-width: 640px) {
-  .prose-body {
-    font-size: calc(1.1875rem * var(--text-zoom));
-  }
+   16px is the size the work is set at on 小説家になろう, whose novel view is
+   `.p-novel__body { font-size: 16px; line-height: 1.8 }` inside a 730px column
+   inset 65px a side — a 600px measure, which `--measure` below matches. This is
+   a translation, and the reading shape it is read in should be the one the
+   original is read in. It is also the 100% the Text Size control steps from:
+   the reader's own setting multiplies this, so the default is the source's. */
+.prose-body {
+  font-size: calc(1rem * var(--text-zoom));
 }
 
 /* ---- Editorial primitives -------------------------------------------------
@@ -201,23 +228,40 @@ h3 {
   padding-block: 0.6rem;
 }
 
-/* Small caps run: the site's label voice. */
+/* Small caps run: the site's label voice. Serif capitals are wider than the
+   sans ones this used to be set in, and their serifs already fill the gaps, so
+   the tracking comes down to compensate. */
 .eyebrow {
-  font-family: var(--font-sans);
   font-size: 0.6875rem;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--faint);
 }
 
-/* A rule with the section accent bled into its left end. */
+/* A rule that fades out to the right, for the full-width one under a section
+   heading. It used to bleed the section accent into its left end; the shape was
+   doing the work, not the hue. */
 .rule-accent {
   height: 1px;
   border: 0;
   background: linear-gradient(
     to right,
-    color-mix(in oklab, var(--section-accent) 60%, transparent),
+    var(--rule-strong),
     var(--rule) 30%,
+    transparent
+  );
+}
+
+/* The same rule mirrored, for the short centred one under a title. A fade that
+   is anchored at one end reads as lopsided once it is only a few inches wide
+   and sitting under centred type. */
+.rule-center {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--rule-strong),
     transparent
   );
 }
@@ -242,7 +286,8 @@ li:last-child > .row {
   background-color: var(--hover);
 }
 /* A marker slides in at the left edge on hover, in place of a border lighting
-   up around the whole box. */
+   up around the whole box. The affordance is the movement; it used to carry the
+   arc's colour too, which made every list hue-shift from one arc to the next. */
 .row::before {
   content: "";
   position: absolute;
@@ -250,7 +295,7 @@ li:last-child > .row {
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--section-accent);
+  background: var(--rule-strong);
   opacity: 0;
   transition: opacity 200ms ease;
 }
@@ -260,26 +305,14 @@ li:last-child > .row {
 }
 
 /* ---- Plate ----------------------------------------------------------------
-   The raised surface a banner or a title sits on. One hairline, one very slight
-   lift off the page, and the section accent bled across the top edge. */
+   The raised surface a banner or a title sits on: one hairline and one very
+   slight lift off the page. It used to bleed the section accent across its top
+   edge as well, which on a slate ground reads as a glow rather than an edge. */
 .plate {
   position: relative;
   background: var(--raised);
   border: 1px solid var(--rule);
   overflow: hidden;
-}
-.plate::before {
-  content: "";
-  position: absolute;
-  inset-inline: 0;
-  top: 0;
-  height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    color-mix(in oklab, var(--section-accent) 70%, transparent),
-    transparent
-  );
 }
 
 /* The cluster drifts the way a screensaver does: one slow continuous float for

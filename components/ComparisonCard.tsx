@@ -168,10 +168,10 @@ export function ComparisonCard({
   return (
     <article className="min-w-0 border-t border-[var(--rule)] pt-7">
       <header className="mb-4">
-        {moment && <p className="mb-1.5 font-serif text-base text-accent/90">{moment}</p>}
+        {moment && <p className="mb-1.5 font-serif text-base text-ink">{moment}</p>}
         <Link
           href={contextHref}
-          className="tap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-faint transition-colors hover:text-accent/80"
+          className="tap font-sans text-[0.6875rem] uppercase tracking-[0.14em] text-faint transition-colors hover:text-ink"
         >
           {contextLabel}
         </Link>

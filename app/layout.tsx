@@ -1,8 +1,25 @@
 import type { Metadata } from "next";
+import { Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
+
+/* The whole site is set in this one face — prose, headings, labels, interface.
+   A low-contrast text serif is what survives a dark ground, where the hairlines
+   of a high-contrast face thin out and glitter; this one also holds together at
+   11px in tracked capitals, which is the other job it has to do here.
+   `next/font` self-hosts it at build time, so there is no runtime request and
+   the book does not change shape between a Mac, a PC and a phone.
+
+   Swapping faces is this declaration plus the `--font-serif` stack in
+   globals.css. Literata and Newsreader are the two obvious alternates. */
+const sourceSerif = Source_Serif_4({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  display: "swap",
+  variable: "--font-source-serif",
+});
 
 export const metadata: Metadata = {
   authors: [{ name: "DrHeavenly" }],
@@ -20,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     // The script below sets a custom property on <html> before React hydrates,
     // which the server did not render — the one legitimate use of this
     // attribute, and the standard way a pre-paint preference script is done.
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={sourceSerif.variable} suppressHydrationWarning>
       <head>
         {/* The reader's text size has to be decided before the first paint, or
             the chapter is set at 100% for a frame and then resizes. This has to

@@ -2,8 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
 import ReactMarkdown from "react-markdown";
+import { assertTestRendersViewable } from "@/lib/testRenders";
 
 const ROOT = path.join(process.cwd(), "test_renders");
 
@@ -29,12 +29,12 @@ export default async function TestRenderChapterPage({
 }: {
   params: Promise<{ model: string; chapter: string }>;
 }) {
+  assertTestRendersViewable();
   const { model, chapter } = await params;
   const entry = readRender(model, chapter);
   if (!entry) notFound();
   return (
     <>
-      <Header />
       <main className="mx-auto max-w-3xl px-4 py-10">
         <p className="text-xs uppercase tracking-wide opacity-60">
           <Link href="/test-renders" className="underline underline-offset-4">

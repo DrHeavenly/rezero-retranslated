@@ -41,12 +41,12 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         </Link>
       </nav>
 
-      {/* Arc plate: the arc's device standing on its own painted field. */}
+      {/* Arc plate. The arc's colour is carried by the device standing on it,
+          and by nothing else here — the label beside it is set in the same
+          grey every other label on the site uses. */}
       <header className="pt-8">
         <ArcBanner arc={arc.arc}>
-          <p className="eyebrow" style={{ color: accent, opacity: 0.95 }}>
-            {arc.shortTitle}
-          </p>
+          <p className="eyebrow">{arc.shortTitle}</p>
           <h1 className="mt-1.5 font-serif text-2xl leading-tight text-ink sm:text-4xl">
             {arc.name ?? arc.shortTitle}
           </h1>

@@ -5,7 +5,7 @@ import { ArcSigil, Crest } from "@/components/art/Sigil";
 import IfSigil from "@/components/art/IfSigil";
 import WipBadge from "@/components/WipBadge";
 import IfWipNotice from "@/components/IfWipNotice";
-import { arcAccent, ifAccent } from "@/lib/palette";
+import { DEFAULT_ACCENT, arcAccent, ifAccent } from "@/lib/palette";
 
 export default function LibraryPage() {
   const arcs = getArcs();
@@ -18,7 +18,14 @@ export default function LibraryPage() {
           reading site, and a device turning in the corner of the eye is a cost
           with no reader-facing benefit. */}
       <header className="relative pt-14 pb-12 text-center sm:pt-20">
-        <Crest size={168} className="mx-auto text-accent/55 sm:size-[200px]" />
+        {/* The crest is artwork, so it keeps a colour where the chrome around it
+            does not — and it takes the amethyst the arcs fall back to rather
+            than the interaction accent, which is reserved for things you click. */}
+        <Crest
+          size={168}
+          className="mx-auto opacity-55 sm:size-[200px]"
+          style={{ color: DEFAULT_ACCENT }}
+        />
         <p className="eyebrow mt-8">A new English rendering</p>
         <h1 className="mx-auto mt-3 max-w-[18ch] font-serif text-[2rem] leading-[1.15] text-ink sm:text-[2.75rem]">
           Re:Zero

@@ -41,7 +41,7 @@ export default async function ChapterPage({
 
   return (
     <main
-      className="mx-auto min-w-0 max-w-[70ch] px-4 pb-20 sm:px-8"
+      className="mx-auto min-w-0 max-w-[var(--measure)] px-4 pb-20 sm:px-8"
       style={{ "--section-accent": accent } as React.CSSProperties}
     >
       <nav
@@ -61,14 +61,13 @@ export default async function ChapterPage({
 
       <ReadingOptions />
 
-      {/* Chapter plate. The rule carries the arc's accent, which is the only
-          place colour identifies where you are while reading. */}
+      {/* Nothing in this header carries the arc's colour. Where you are is said
+          in words — the breadcrumb above, the arc title in the meta strip
+          below — and the arc's colour is left to the sigil on its own page. */}
       <header className="pb-2 pt-8 text-center">
-        <p className="eyebrow" style={{ color: accent, opacity: 0.8 }}>
-          {entry.kindLabel}
-        </p>
+        <p className="eyebrow">{entry.kindLabel}</p>
         <h1 className="mt-2.5 font-serif text-2xl text-ink sm:text-3xl">{entry.title}</h1>
-        <hr className="rule-accent mx-auto mt-6 w-24" />
+        <hr className="rule-center mx-auto mt-6 w-24" />
       </header>
 
       <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
@@ -82,7 +81,7 @@ export default async function ChapterPage({
           href={sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-accent"
+          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-ink"
         >
           Read this chapter in the original Japanese
           <span aria-hidden="true"> ↗</span>
