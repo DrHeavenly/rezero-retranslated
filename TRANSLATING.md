@@ -126,13 +126,37 @@ For each block, in this order, never out of it:
   content: carry it and log it in the glossary.
 - **TR-10 — `『』` splits two ways (DL-0018):** proper nouns/Authorities/places → roman Title
   Case per style sheet; conceptual/emphatic → italic.
-- **TR-11 — Voices stay individuated.** Translate each character's dialogue and focalized
-  narration against their voice note (`GLOSSARY.md` § Voice notes, plus your section glossary),
-  not against generic good English. A recurring character with no note: stay conservative and
-  propose one.
+- **TR-11 — Voices stay individuated, from a closed device list.** Translate each character's
+  dialogue and focalized narration against their voice note (`GLOSSARY.md` § Voice notes, plus
+  your section glossary), not against generic good English. A note's `Devices:` list is
+  **closed**: carry the voice using those devices and no others, and use nothing on its
+  `Excluded:` list. Every raw line carrying a listed marker gets at least one device **in that
+  same line**; a raw line carrying no marker gets none — absence is characterization, not an
+  omission to repair.
+- **TR-11a — A speaker with no voice note is a blocking condition, not a footnote.** If a
+  character speaks **8 or more lines** in your chapter and has no voice note, you must write a
+  proposed note — raw markers, a closed `Devices:` list, an `Excluded:` list — in your report,
+  specific enough that a different translator in a different chapter would produce the same
+  rendering. Do not invent a rendering silently and move on.
+  *Why this is binding rather than encouraged: across the 16 gated arc-7 chapters the previous
+  wording ("propose one") produced zero proposals in zero chapters, while eight characters
+  accumulated 709 dialogue lines — 29% of all dialogue — with no note to translate against.*
 - **TR-12 — Something genuinely wrong in the raw** (typo, continuity error, garbled text):
   translate the evident intent, **flag it in your report, never fix silently and never
   reproduce the error as English nonsense.** When unsure: do less.
+- **TR-12a — Render an idiom at the source's temperature, not its etymology.** A lexicalized
+  Japanese expression — a proverb, a 四字熟語, a dead metaphor — is processed by a Japanese
+  reader as plain meaning, with no picture attached. Translating its literal image revives a
+  picture the author did not put there, which **adds content**: it is an accuracy error under
+  TR-4, not a matter of style, and it is not the reviser's to wave through.
+  `焼け石に水` is "a drop in the bucket," never "water on a hot stone." `掛け値なし` is "honest,
+  unexaggerated," never a pricing metaphor. The reverse is equally an error: do not swap in an
+  English idiom whose imagery or register the raw lacks.
+  `glossary/idiom_register.md` is binding where it has an entry; `chapter_packet.py` reports
+  which entries are live in your chapter. For a set phrase with no entry: render at everyday-
+  English temperature and **propose it for the register**. Where the author deliberately
+  revives a dead idiom's image — playing on it, extending it across sentences — the picture is
+  content and survives; log that you kept it.
 
 ## Directness — preserve the author's form where form is content
 
@@ -157,17 +181,73 @@ For each block, in this order, never out of it:
   — that is P-2, not editing.
 - **TR-18 — Preserve the source's show/tell balance, psychic distance, and sentence-length
   pulse.** Never compress or summarize for tempo.
+- **TR-18a — Every modifier attaches to what it modifies.** A participial phrase, absolute,
+  relative clause, or fronted adverbial must attach to the noun it actually modifies. If a
+  fronted participle's implied subject differs from the main clause's subject, recast: put the
+  true subject where the participle can reach it, or make the participle a finite clause.
+  **This is never traded against fidelity — if you cannot attach it cleanly, you have not
+  finished parsing the Japanese.** A dangling modifier is usually a mis-parse leaving its
+  evidence in the text, not a stylistic slip.
+- **TR-18b — Put the agent the source already has into subject position, on a lexical finite
+  verb** — in preference to an existential, a copula plus abstract noun, or a periphrastic
+  verb phrase. **The constraint outranks the rule: promote an agent that exists; never invent
+  one.** Where the Japanese withholds the agent or experiencer — an agentless predicate, a
+  nominal predicate such as `…感覚があった`, a spontaneous construction — the English keeps it
+  agentless. `…感覚があった` stays "there was a sensation of," never "he felt." A `there was`
+  the source itself chose is correct and stays.
+  **Keeping the existential is not enough on its own** — check inside it. `…自信はある`
+  rendered "there was confidence that *he* would not look inferior" preserves the frame and
+  still supplies a person the raw withholds, and the supplied pronoun can silently attach to
+  the wrong character. If the source withholds the holder of a feeling, the English withholds
+  it too, all the way down.
+- **TR-18c — Marked source diction stays marked.** Do not smooth a strange metaphor, an odd
+  compound, or a technical borrowing into a fluent abstraction. A rendering that reads as
+  slightly strained while carrying the source's oddity is correct; fluency bought by
+  naturalising the oddity is not.
+
+  *Measured (R5): across 5 passages judged blind against an independent translation, every one
+  of 15 verdicts reduced to TR-18a and TR-18b. Correct attachment was never once scored as
+  costing accuracy. TR-18b's only two recorded failures were both agent-invention, which is why
+  the constraint outranks the rule.*
 
 ## Attribution — minimal, fidelity-only
 
-- **TR-19 — Supply the attribution the Japanese reader had — liberally.** The raw's `「…」`
-  lines carry no labels; register and particles did the work, and English lacks that
-  machinery. Supply a name or a plain tag (`said`/`asked`) freely: wherever a reader could
-  momentarily lose track, and as periodic re-anchoring in any extended exchange (as a guide,
-  an exchange should not run more than ~4–6 turns without an anchor). Err on the side of
-  tagging — an unneeded plain tag is invisible; a confused reader is not. Still no decorative
-  tone-verbs, no invented action business, no variety for its own sake — and TR-20 is
-  untouched: a speaker the author deliberately leaves unplaced NEVER gets a tag.
+- **TR-19 — Every dialogue line must be placeable on first read.** The raw's `「…」` lines carry
+  no labels; register and particles did the work, and English lacks that machinery — so the
+  English needs *more* explicit anchoring than the Japanese, not less. A line is **anchored**
+  when the speaker's name appears in the line itself or in the narration paragraph touching
+  it. Three conditions, each with a yes/no answer at every line:
+  1. **First line in a scene.** The first time a character speaks after a scene divider, that
+     line is anchored. No exceptions.
+  2. **Multi-party exchanges.** Where three or more characters speak in a scene, no more than
+     **four consecutive** dialogue lines pass without an anchor.
+  3. **Competing-name lines.** If a line is unanchored, the speaker has just changed, and a
+     *different* character's name sits in the touching narration, anchor it. The reader does
+     not merely fail to place that line — they place it on the wrong person. This is the
+     highest-cost attribution failure and it reads as flawless English.
+
+  Two-speaker exchanges are exempt from 2 and 3; alternation places them. Wordless dash lines
+  and pure vocalisations carry no attribution burden and are exempt from all three.
+
+  Supply a name or a plain tag (`said`/`asked`). **Never** a decorative tone-verb, **never**
+  invented action business to carry a name; if the anchor will not fit as a name or plain tag,
+  leave the line unanchored and log it. Anchors go inside existing paragraphs — structure
+  stays 1:1. Supplying a name the Japanese reader recovered from register is *restoring*
+  information, not adding it. **TR-20 outranks this rule at every point.**
+
+  **An anchor never goes in front of the opening quotation mark.** `“…,” Clind said.` and a
+  split run are both fine; `Clind said, “…”` is not. The dialogue paragraph must still *open*
+  with its quotation mark, because the speaker map — and every instrument that reads it — keys
+  on quote-opening paragraphs. A front tag silently drops that paragraph out of the dialogue
+  count, so the map's labels shift by one against the prose from that point on and every later
+  label is wrong. Observed 2026-08-12: one front tag inserted during an arc-7 repair pass
+  desynced a 121-label map against 120 counted paragraphs, and the mislabelling it caused
+  reads as flawless English.
+
+  *Measured (R2, 6 held-out passages, blind fidelity guard): anchor rate 42%→64%, unanchored
+  first lines 7→3, misread-risk sites 5→2, with 15 supplied attributions and zero wrong-speaker
+  errors, no content added, none dropped. A full standard revision moved these numbers by
+  exactly zero — verification cannot supply what is absent, so this rule is the translator's.*
 - **TR-20 — Preserve authorial delays (DL-0019/0027).** Where the Japanese names a speaker a
   beat late *because register already made it obvious*, you may name at first line. Where the
   delay is the content — a voice not yet placed, a reveal being staged — preserve it exactly.
@@ -204,8 +284,21 @@ For each block, in this order, never out of it:
 4. `python3 structure_gate.py <raw> <your file>` and `python3 check_render.py <your file>` —
    run once, fix what they report, done. The machine counts paragraphs, beats, dividers,
    dash counts, and declared runs; do not re-derive them by hand.
+4a. `python3 prose_gate.py <your file> --raw <raw> --speakers <your speakers.json>` — the
+   attribution, voice-coverage and idiom checks. Every finding is a **coordinate, not a
+   verdict**: it says "look at this line," and you decide against the raw. Fix what the raw
+   supports; where the raw licenses what you wrote, log it and move on. Do not silently
+   restructure a line to satisfy a counter.
 5. Report with numbers, not adjectives: paragraphs/beats/dividers in/out, counted-run
    declarations (`{token, n, line range, exact English instances}`), supplied speakers
-   (TR-21), glossary proposals.
+   (TR-21), voice-device declarations per marked-register speaker (`{speaker, raw marked
+   lines, device-carrying English lines}`), proposed voice notes (TR-11a), idiom-register
+   sites and any set phrase you are proposing (TR-12a), glossary proposals.
+6. Write the **speaker map** beside your output: one bare speaker label per dialogue
+   paragraph, in document order, counting every paragraph that opens with a quotation mark
+   including wordless beats. `???` **only** where the story deliberately withholds the
+   speaker (TR-20) — never where you are merely unsure. This is the artifact revision
+   re-derives under RV-3 and the gate scores TR-19 against; you already know every label from
+   translating the scene, so it costs you nothing and cannot be reconstructed later.
 
 Never edit any glossary, any raw, or any file other than your one output file.

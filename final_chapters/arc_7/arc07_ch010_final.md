@@ -8,7 +8,7 @@ This insolent man could be none other than the one who had shown Subaru the way 
 
 Inside a cage of wood, laid out on the bare, exposed earth, not just his limbs but his whole body in tatters, Subaru’s thread of fate, it seemed, still ran on uncut.
 
-He had entered the forest leading Todd and the other imperial soldiers, used his own miasma as a decoy to call in a Witchbeast, and tried to slip away in the opening its attack on them created—
+Subaru had entered the forest leading Todd and the other imperial soldiers, used his own miasma as a decoy to call in a Witchbeast, and tried to slip away in the opening its attack on them created—
 
 “And after that, I…”
 
@@ -64,7 +64,7 @@ The treatment was the barest minimum, meant to keep Subaru from dying, not to cl
 
 And thinking of the imperial camp, Subaru realized.
 
-There was a reason he had to get back to that imperial camp without losing a moment.
+There was a reason Subaru had to get back to that imperial camp without losing a moment.
 
 “Crap… how long has it been since I got brought here?!”
 
@@ -198,7 +198,7 @@ And ducking along behind her, half hidden as she followed, was the girl from bef
 
 “————”
 
-But at the sheer pressure of them, Subaru found himself overawed in spite of himself.
+But at the sheer pressure of them, Subaru was overawed in spite of himself.
 
 The group, wild in their air, were unlike the knights of the Kingdom of Lugunica, unlike the soldiers of the Vollachian Empire he had lately seen—there was a beauty to them, like a band of beasts governed by instinct.
 
@@ -250,7 +250,7 @@ Among his actual acquaintances there was a certain person who brandished exactly
 
 Were the high and mighty mostly of this breed, Subaru wondered, his head starting to swim—but—
 
-“Oi. What are you whispering about between you. Answer the question.”
+“Oi. What are you whispering about between you,” the woman at their head said. “Answer the question.”
 
 “Ah—ah, right, my name’s Natsuki Subaru. Just like you see: a pitiful, miserable, beat-up lost soul! And the guy behind me is… uh?”
 
@@ -292,9 +292,9 @@ True, if that could be done, there might be no fight between the imperial soldie
 
 As far as Todd and the rest knew, Subaru was the very man who had led them into a Witchbeast’s trap. There was no way they would trust him, and expecting them to was asking far too much.
 
-Subaru had, unmistakably, set Rem on one pan of the scale and Todd’s company on the other.
+Subaru had, unmistakably, weighed Rem against Todd and the rest.
 
-And to save Rem, he had chosen to bring harm on them. From the responsibility of that choice there was no escaping.
+And to save Rem, Subaru had chosen to bring harm on them. From the responsibility of that choice there was no escaping.
 
 “Sorry—I take back what I just said. It’s true that the soldiers are after all of you Shudraq. They’ve pitched camp in serious numbers, so even if you fight…”
 
@@ -310,7 +310,7 @@ The People of Shudraq were, in all likelihood, a hunting people.
 
 For women who honed their skill for exactly that, who kept their strength forever whetted, fight-and-you-lose was, as persuasion went, the landmine of landmines—an argument one must never make.
 
-“We know that Vollachia’s soldiers have come. But between them and us there stands an old pact. It will not come to strife.”
+“We know that Vollachia’s soldiers have come,” Mizelda said. “But between them and us there stands an old pact. It will not come to strife.”
 
 “—Kh, no, wait! I don’t know anything about that promise, but they’re serious—they’re really coming for you, they…”
 
@@ -368,7 +368,7 @@ Desperate, Subaru pressed his appeal.
 
 But the feet of the People of Shudraq, their chieftain’s decision already given, did not stop. The one exception, glancing back at Subaru again and again, was that young girl—but not enough to stop her feet either.
 
-His voice going hoarse, spitting phlegm that tasted of blood, Subaru pleaded on—and no one lent him an ear.
+His voice going hoarse, spitting phlegm that tasted of blood, Subaru pleaded on—and no one listened to him.
 
 “Ghack… dam…mit. Why does it always go like this…!”
 
@@ -404,7 +404,7 @@ But—
 
 “Told, and you still got caught, didn’t you. I’m brimming with helplessness over here. …Damn it, isn’t there anywhere loose on this thing?”
 
-He tried throwing his whole body against it, but the makeshift-looking wooden cell showed no holes. The log-like bars were each driven deep into the earth, set so solidly one would think heavy machinery had done the work.
+Subaru tried throwing his whole body against it, but the makeshift-looking wooden cell showed no holes. The log-like bars were each driven deep into the earth, set so solidly one would think heavy machinery had done the work.
 
 Of course, since no such thing as heavy machinery existed in this world, human hands must have built it. Either a great many of them—or someone with monstrous strength on the order of Emilia or Garfiel.
 
@@ -512,7 +512,7 @@ It sounded like words spilled from Abel’s true heart—different in flavor fro
 
 “————”
 
-“If they mean to burn the forest, I can hardly sit cross-legged forever.”
+“If they mean to burn the forest, I can hardly go on sitting idle.”
 
 With that, Abel unfolded his crossed arms and rose slowly to his feet where he was.
 
@@ -652,7 +652,7 @@ Even hearing Subaru’s answer, its true meaning did not reach the girl. Of cour
 
 And Subaru had no intention of making her understand it. Even the fact that any of it had happened was a thing the girl before him had no need of in her life.
 
-“—Are you satisfied? The leisure for long talk is a thing neither I nor you possess, I believe.”
+“—Are you satisfied?” Abel said. “The leisure for long talk is a thing neither I nor you possess, I believe.”
 
 “…Ah—yeah. Sorry.”
 

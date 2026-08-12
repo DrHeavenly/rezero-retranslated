@@ -46,7 +46,7 @@ With that smile turned on him, it pained him that the only answer he could give 
 
 “No, that isn’t true at all! When it comes to polishing up appearances, Subaru-kun is second to none. The finest in the Kingdom!”
 
-“That phrasing sounds like grounds for a defamation suit!”
+“That phrasing sounds like grounds for a defamation suit!” Subaru said.
 
 He knew Rem meant no harm by it, but the assessment stung deep all the same.
 
@@ -64,7 +64,7 @@ In standing and in power alike, the lowest ranked here was Natsuki Subaru.
 
 “Yes, of course. Rem would never say anything harsh to Subaru-kun. Rem believes that Subaru-kun will understand even without Rem saying anything unnecessary.”
 
-“Devoured from the inside out by kindness.”
+“Devoured from the inside out by kindness,” Subaru said.
 
 Carved up from without by the elder sister’s poison tongue, eaten ragged from within by Rem’s sweet venom.
 
@@ -404,7 +404,7 @@ In honesty, both that she could move this well on legs that would not obey her, 
 
 “W-wait, Rem, hear me out…”
 
-“You’ve said enough!”
+“You have said enough!”
 
 Her swinging arm caught him, and Subaru’s nose ran with blood. He made his appeal blood-dyed as it was, but a Rem in full fury would not hear it.
 
@@ -414,7 +414,7 @@ She lay pressed flat against the forest floor, glaring up at Subaru with those b
 
 “Hearing it put that simply hurts like hell, you know…”
 
-“My nose feels ready to twist right off! When you come near, I know it at once. And it has grown even stronger than back on that grassland…”
+“The stink is unbearable! When you come near, I know it at once. And it has grown even stronger than back on that grassland…”
 
 Pressing a hand to his blood-dripping nose, Subaru swayed to his feet.
 
@@ -510,11 +510,11 @@ Whichever he chose, he could not imagine it changing the distrust in the eyes of
 
 And that was already the settled result of Subaru’s own conduct, locked in place by Return by Death.
 
-“—You’ve stopped saying anything at all.”
+“—You have stopped saying anything at all.”
 
 His gaze swimming, his cheeks stiff, his words gone—and Rem lost patience with Subaru.
 
-She heaved her upper body up and moved to put distance between them. —It seemed she had no intention of striking Subaru down here and now to sever any trouble at her back.
+She heaved her upper body up and moved to put distance between them. —It seemed she had no intention of striking Subaru down here and now to leave nothing behind her to worry about.
 
 Perhaps she thought a Subaru beaten down this thoroughly would not come after them again.
 

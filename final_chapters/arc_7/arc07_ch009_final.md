@@ -26,7 +26,7 @@ But he didn’t know what had happened. More precisely, he couldn’t see. The p
 
 —No, it was not only his face that was bound. His hands and feet were restrained as well.
 
-And in that state, someone had shoved something into his mouth.
+And in that state, someone had shoved something into Subaru’s mouth.
 
 “Koff! Hack! Wh-why am I tied— ghah?!”
 
@@ -54,7 +54,7 @@ Suffering, frothing blood, hearing the voice of Rem as she rushed to him, trying
 
 “—ah.”
 
-His thoughts, swallowed in a whirl of chaos, were dragged back to reality by the conversation passing overhead.
+Subaru’s thoughts, swallowed in a whirl of chaos, were dragged back to reality by the conversation passing overhead.
 
 What he heard was two men talking. One voice was rough, crudeness and violence given form; the other was soft, with the amiable air of a man smoothing things over.
 
@@ -130,7 +130,7 @@ Right up until he backed the choice to burn down the forest, with Subaru’s wor
 
 “————”
 
-By his body’s clock not even ten minutes had passed; the memory of that guileless report still froze his spine.
+By his body’s clock not even ten minutes had passed; his blood still ran cold at that guileless report.
 
 The moment they judged it too difficult to enter the forest against the People of Shudraq—the objective their unit had been dispatched for—the imperial soldiers had burned it without mercy. And they had lavished praise on Subaru’s contribution, for furnishing the information that clinched the decision.
 
@@ -162,7 +162,7 @@ Even if Return by Death had cut him off from ever touching the events of that wo
 
 And so Subaru set his resolve not to repeat the same mistake.
 
-*Death* is heavy—his own or another’s, it must never be allowed to repeat. Seen that way, getting to redo his first meeting with Todd and Jamal here was a stroke of luck amid the misfortune.
+*Death* is heavy—his own or another’s, it must never be allowed to repeat. Seen that way, getting to redo his first meeting with Todd and Jamal here was a small mercy.
 
 The restart point of his Return by Death had changed: after Rem had knocked him out cold on the grassland, after he had escaped the forest hunter’s and the Witchbeast’s onslaught, he had come back to the moment just after the Empire’s camp picked him up.
 
@@ -228,7 +228,7 @@ And then—
 
 “Todd, that ain’t what we agreed! You’re the one said hands off these two, ’cause he was carryin’ a noble’s knife!”
 
-“Yeah, that was the plan while we didn’t know their background. On that point you’ve got a right to be sore—the story’s changed. My mistake, my mistake.”
+“Yeah, that was the plan while we didn’t know their background,” Todd said. “On that point you’ve got a right to be sore—the story’s changed. My mistake, my mistake.”
 
 “…Meaning what? You figured out who this guy is and where he’s from?”
 
@@ -264,7 +264,7 @@ Tears spilled from his eyes in fat drops, and he was not even allowed the mercy 
 
 “You… Doin’ this, and you’ve still got the nerve to go warnin’ me about my conduct…”
 
-“—? When you beat on prisoners or subordinates, pal, that’s you blowing off steam, no? So spare me the jokes about playing refined. I’m only doing what’s necessary.”
+“—? When you beat on prisoners or subordinates, pal, that’s you blowing off steam, no?” Todd said. “So spare me the jokes about playing refined. I’m only doing what’s necessary.”
 
 Meanwhile, ignoring Subaru’s degradation, the men carried on their conversation overhead.
 
@@ -306,7 +306,7 @@ To secure his own safety, Todd had simply made that judgment on the spot and car
 
 “Then what?”
 
-“Then he was deceiving us with the act while he planned out, in cold blood, how to manipulate me. That’s scarier still. Killing him is the right answer after all.”
+“Then he was deceiving us with the act while he planned out, in cold blood, how to manipulate me,” Todd said. “That’s scarier still. Killing him is the right answer after all.”
 
 Listening to that, fighting the pain, Subaru swallowed his breath in dread.
 
@@ -420,7 +420,7 @@ Holding a swaying consciousness and a spirit near snapping together, he had to k
 
 To return to Emilia and Beatrice and the others; to let Ram and Rem meet again.
 
-“That’d make your position, what, a scout? The clothes and that knife—things you got to blend in on our side, something like that.”
+“That’d make your position, what, a scout?” Todd said. “The clothes and that knife—things you got to blend in on our side, something like that.”
 
 “—. The knife I took off a traveler. The clothes the same. And…”
 
@@ -440,7 +440,7 @@ That silence was heavy, strangling Subaru’s life slowly, like a cord of soft s
 
 Honestly, whether his words carried any persuasive force, whether his face and delivery were doing enough to back that force up—the pain and the strain were too brutal for him to review any of it.
 
-For all he knew, it was a clown’s excuse: the kind dismissed as idiocy in the next moment, laughed off through the nose, with a split skull for the punchline.
+For all he knew, it was a clown’s excuse: the kind dismissed as idiocy in the next moment, scoffed at, with a split skull for the punchline.
 
 That he could not take Todd’s measure spurred the tension on harder still.
 
@@ -490,7 +490,7 @@ Actual rank or office meant nothing in this place. The imperial way, where the s
 
 And at last, to a Subaru holding the groveling expression in place by sheer effort, Todd said it.
 
-Hearing it, Subaru—wary of rejoicing too soon—felt his neck slip the noose by a skin. In the same moment, the one to react with displeasure was Jamal.
+Hearing it, Subaru—wary of rejoicing too soon—felt he’d bought himself a reprieve by a hair. In the same moment, the one to react with displeasure was Jamal.
 
 “Oi, Todd! You’re gonna trust this bastard? The word of scum who’d sell his own tribe to save his—”
 
@@ -548,9 +548,9 @@ From where she stood, Natsuki Subaru must look like evil’s own begotten child.
 
 And since he could find no meaning in correcting that impression—beyond sparing Subaru’s own feelings—there was not one move he could make here to clear the misunderstanding away.
 
-“…Quite the tangled relationship, eh? That little lady was supposed to be your companion, pal, and look at the state of her.”
+“…Quite the tangled relationship, eh?” Todd said. “That little lady was supposed to be your companion, pal, and look at the state of her.”
 
-“That girl… no. The two who were with me—”
+“That girl… no,” Subaru said. “The two who were with me—”
 
 “The two were?”
 
@@ -572,7 +572,7 @@ Todd scratched his cheek with a wry smile; Jamal clicked his tongue in disgust.
 
 With those two at their head, the party leaving the camp with Subaru numbered some twenty imperial soldiers. Subaru was now to lead them to the settlement of the People of Shudraq in the forest.
 
-Teach Todd’s side the location, and contribute to the Empire’s victory. Then, as his reward, have his life spared—putting into practice the proverb that ill weeds grow apace. That was the script.
+Teach Todd’s side the location, and contribute to the Empire’s victory. Then, as his reward, have his life spared—putting into practice the saying that it’s the hateful ones who get on in the world. That was the script.
 
 As success stories for groveling men went, it would probably rate a passing grade.
 
@@ -610,7 +610,7 @@ Subaru and the girls stood in an exceedingly delicate position—one that, misha
 
 “Right, then—moving out. Nobody slacks off.”
 
-“Giving the orders is my job!”
+“Giving the orders is my job!” Jamal said.
 
 Taking along a Subaru so bracing his mind, Todd called it out to his own side.
 
@@ -648,7 +648,7 @@ So if he took anyone out, Louis had to come out too. To the very end, there was 
 
 And then—
 
-“So, how long to the settlement?”
+“So, how long to the settlement?” Todd asked.
 
 “…Around two, three hours, I’d say.”
 
@@ -682,7 +682,7 @@ At Subaru’s question Todd shrugged—“No help for it”—and,
 
 “Besides?”
 
-“If this is your trap and we don’t come back, then our not coming back tells everyone at camp the forest’s too dangerous to enter. Ha—long live Vollachia.”
+“If this is your trap, pal, and we don’t come back, then our not coming back tells everyone at camp the forest’s too dangerous to enter. Ha—long live Vollachia.”
 
 ““—Long live Vollachia!””
 
@@ -692,13 +692,13 @@ Long live Vollachia—a cry to shake the air of the forest, and proof, it seemed
 
 Be that as it may—
 
-“You got room to worry about us, huh? Once this is over, there’s no promise your neck stays attached to your body. Best keep us sweet while you can.”
+“You got room to worry about us, huh?” Jamal said. “Once this is over, there’s no promise your neck stays attached to your body. Best keep us sweet while you can.”
 
 “Jamal-san…”
 
 “Don’t you go sayin’ my name, you gutter traitor. You we’ll carve up and throw away—and the women, let’s see… maybe we present ’em to that woman-lovin’ Second General Zikr. He’d be overjoyed, no doubt.”
 
-“Jamal… enough with the stupid talk, please. It’s tiring.”
+“Jamal… enough with the stupid talk, please,” Todd said. “It’s tiring.”
 
 Whether Subaru truly rankled him that much, the looks and words out of Jamal stayed poisonous through and through.
 
@@ -782,7 +782,7 @@ Feats enough that, once they were reunited, he and Meili would have to fight it 
 
 But there was no time to dwell on that now.
 
-“Right now—”
+“Right now—” Subaru said.
 
 Ride this opening, get back to the imperial camp, and set Rem free.
 

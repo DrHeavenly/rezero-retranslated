@@ -1,6 +1,6 @@
 # Chapter 11 — The Rite of Blood and Life
 
-“—So what is this Rite of Blood and Life?”
+“—So what is this Rite of Blood and Life?” Subaru asked.
 
 “For the People of Shudraq, who set a high price on pride and pacts, it is one custom they can never ignore. The particulars, that lot will tell you themselves. More to the point—”
 
@@ -22,7 +22,7 @@ Hearing that, Abel narrowed his eyes with a “Hm,” and, looking at Subaru’s
 
 “Ugh… and what does that have to do with anything?”
 
-“It stands as proof that you are a fool who lost his heart to a woman who breaks fingers.”
+“It stands as proof that you are a fool who lost his heart to a woman who breaks fingers,” Abel said.
 
 As a summary of what lay between Subaru and Rem, that could not be called apt. But there was no time to fuss over the point and recount the long particulars—and no duty to, either.
 
@@ -48,7 +48,7 @@ It was a gaze clothed in a barbed force to match the sovereign air of earlier, w
 
 “Where, exactly, did you learn of the Rite of Blood and Life? That rite should be handed down among none but us Shudraq.”
 
-“Do not make me laugh, young chieftain of the Shudraq. In this day and age, do you truly believe your lore is known to not one soul? Where two humans stand, secrets leak. Cease wishing for the pretty fiction that your own unity is one seamless stone.”
+“Do not make me laugh, young chieftain of the Shudraq. In this day and age, do you truly believe your lore is known to not one soul? Where two humans stand, secrets leak. Cease wishing for the pretty fiction that your own unity is a solid, unbroken front.”
 
 “————”
 
@@ -74,7 +74,7 @@ So, to head off any worse tangle, Subaru raised his voice—“Um!”
 
 A phrase like sacrifice anything and everything was licensed only to people of real power.
 
-Sadly, caught here by the People of Shudraq with neither hand nor foot to move, Subaru and Abel likely did not even rate the right to stand before so grand a choice.
+Sadly, caught here by the People of Shudraq and unable to do a thing, Subaru and Abel likely did not even rate the right to stand before so grand a choice.
 
 So the stake was only what lay in his own hand. At present: Natsuki Subaru, and nothing besides.
 
@@ -132,7 +132,7 @@ Buffeted along at that pace all the same, Subaru—to a Mizelda who asked him, �
 
 “Sister—then would Elgina not do?”
 
-To a Mizelda pondering the request of a Subaru now resolved to face the rite, Taritta held out a rescue. At her little sister’s counsel, Mizelda nodded deep—
+To a Mizelda pondering the request of a Subaru now resolved to face the rite, Taritta stepped in to help. At her little sister’s counsel, Mizelda nodded deep—
 
 “That will serve. For the Rite of Blood and Life, the greatest hardship of its hour is chosen.”
 
@@ -156,7 +156,7 @@ There was the debt of the one knife the man had handed over, but this exchange h
 
 “Far as I know, nobody who hides his face is ever any good!”
 
-“Though I have my reasons for it. —Irreverent; but I will not deny it.”
+“Though I have my reasons for it. —Irreverent; but I will not deny it,” Abel said.
 
 In stories, when someone shows up hiding his face, chances are high the character is connected to the protagonist. In this case the protagonist position belonged to Subaru, but—
 
@@ -206,7 +206,7 @@ Generous and kind, that sort of air—around her, Subaru’s heart eased of its 
 
 “Ah—no, I’m good. Not that I’m not hungry, but if I eat I won’t be able to move.”
 
-“Ahaha, that’s truuue~. And if your belly’s full, it hurts worse when you diiie~ too.”
+“Ahaha, that’s truuue~. And if your belly’s full, it hurts worse even when you diiie~.”
 
 “Haha…”
 
@@ -220,7 +220,7 @@ In other words, whatever came of the rite, the mending of their standing in thes
 
 At this rate, just possibly, even if the rite’s results came up short, they might be granted a seat at the negotiating table once more.
 
-“—Or so says the face busy thinking something that convenient.”
+“—Or so says the face busy thinking something that convenient,” Abel said.
 
 “…Stop reading whole trains of thought off a guy’s color and the set of his eyes. You’re one of them, but—is every imperial like this?”
 
@@ -252,9 +252,9 @@ The forest dark was deep; Subaru could not see through even the few meters ahead
 
 On top of which, every Shudraq around them stood far above a Subaru with both hands out of commission.
 
-“—? Is something the matterrr~?”
+“—? Is something the maaatter~?”
 
-“Taken with Ho, for sure. Ho, prettiest in the village.”
+“Taken with Ho, for sure. Ho, prettiest in the village,” Utakata said.
 
 “Wahya~, oh, I’m all flusteeered~.”
 
@@ -268,11 +268,11 @@ And more than anything—
 
 “—. I see. So that is the breed you are. A contemptible, worthless hero-craving.”
 
-“Say what?”
+“Say what?” Subaru said.
 
 Cutting his gaze away, Abel spat it like something foul.
 
-The words landed with a snap, and Subaru rounded on the profile hidden in that mask, ready to bite back. But faster than he could demand the man’s meaning, Mizelda, at the column’s head, stopped walking.
+That rankled, and Subaru rounded on the profile hidden in that mask, ready to bite back. But faster than he could demand the man’s meaning, Mizelda, at the column’s head, stopped walking.
 
 “Here.”
 
@@ -336,7 +336,7 @@ Neither Mizelda nor Taritta had raised a word at Utakata’s act. Help on this o
 
 And, in the same moment—
 
-“Weeell then, I’m hoping you do your beeest~!”
+“Well then, I’m hoping you do your beeest~!”
 
 “You’re kidding…”
 
@@ -416,7 +416,7 @@ Or perhaps that, too, was a name peculiar to the People of Shudraq.
 
 Either way, verifying it and contributing to the history of cultural anthropology could wait.
 
-“Right now, dealing with the enemy in front of me comes first—!”
+“Right now, dealing with the enemy in front of me comes first—!” Subaru said.
 
 The giant serpent lunged, maw gaping wide, sharp fangs bared. Its length ran better than ten meters—like a great tree possessed of a will, rampaging through the forest.
 
@@ -442,7 +442,7 @@ Over the fallen Subaru’s head the giant serpent’s fangs clamped shut without
 
 “Uwoooh—”
 
-Shoved along by that ferocious blast, Subaru rolled helplessly over the earth. But he could not lie there rolling forever. To catch the one life in nine deaths and then drop it was work for idiots.
+Shoved along by that ferocious blast, Subaru rolled helplessly over the earth. But he could not lie there rolling forever. To scrape through by a hair and then throw it away was work for idiots.
 
 He came up with the momentum and made to open distance from the giant serpent—
 
@@ -548,7 +548,7 @@ Its point lodged shallow in a scale, the stroke was refused all entry past that.
 
 And it had not gone through.
 
-“One more shooot!!”
+“One more shooot!!” Subaru said.
 
 The Witchbeast glared at the backpedaling Abel and made to loose its pursuit—and a ball of fire slammed into the side of its face.
 
@@ -600,7 +600,7 @@ What was needed: follow their rules, and win the Rite of Blood and Life.
 
 “The brain as the weak spot—that one’s common to every living thing, but… it’s probably a no-go too. So the win condition we’re aiming for sits juuust a smidge higher.”
 
-“—Higher.”
+“—Higher,” Abel said.
 
 Deal a mortal wound and wrest the victory—reckon that too difficult.
 
@@ -616,7 +616,7 @@ Then the only thing left to aim for was the weakness Witchbeasts held in common.
 
 “Shady? The only masked man here is a noble one.”
 
-Trading words with an Abel whose mouth never ran short, Subaru breathed in deep, and let it out.
+Trading words with an Abel who always had a comeback, Subaru breathed in deep, and let it out.
 
 The win condition was shared; what had to be done had hardened.
 
@@ -652,7 +652,7 @@ Chasing the sharply climbing Subaru, the serpent stretched itself long, jaws sur
 
 Had he not tucked his knees on instinct, Subaru’s body would have caught on those closing fangs, both legs torn away from the thigh down—no doubt of it.
 
-“—Kh, Sister! That man—he flees!!”
+“—Kh, Sister! That man—he flees!!” Taritta said.
 
 “No—”
 
@@ -738,7 +738,7 @@ Tossed by the impact, Abel’s slight frame was flung dead sideways. With no cha
 
 Toward an Abel crawling on the dirt, spitting blood, the giant serpent turned its face.
 
-The chance of a thousand ages, the one opening for reversal—its paired eyes glittering with savagery, the giant serpent slid in on Abel. Struck once by the tail, Abel could not rise; there was no margin left even to wrap himself in the Form-Hider.
+A once-in-a-lifetime chance, the one opening for reversal—its paired eyes glittering with savagery, the giant serpent slid in on Abel. Struck once by the tail, Abel could not rise; there was no margin left even to wrap himself in the Form-Hider.
 
 The great mouth opened, and a swallowing-whole worthy of a giant serpent came down at Abel.
 
@@ -760,7 +760,7 @@ It was a being of one substance with that vast mass of black shadow which had co
 
 “—I love you.”
 
-“…Yeah, yeah. Enough to wear calluses on my ears.”
+“…Yeah, yeah. I’ve heard it a thousand times.”
 
 To the brief single word, Subaru answered so in his turn.
 

@@ -305,3 +305,232 @@ revised and gated today):
 - Every chapter also carried an RV-2 completeness catch and 2–6 RV-7 style-sheet drifts.
 - **Verdict: revision stays full-coverage for arc 7.** Revisit if a later 10-chapter
   prompt closes with zero RV-1/RV-3 findings across all its waves.
+
+---
+
+## R2 — placeable-on-first-read attribution — ACCEPT, SHIPPED (2026-08-12)
+
+- **Blames:** TR-19's threshold, not its content. "Liberally" is a disposition and "4–6 turns"
+  a guideline with no failure condition. Corpus check: all 16 gated arc-7 chapters anchor the
+  English *below* the raw's own rate (median 44% vs 73%), zero exceptions.
+- **Predicts:** anchor rate ↑, unanchored first lines ↓, misread-risk ↓; accuracy flat.
+- **Config:** `configs/C2-attribution.md` vs a fresh baseline under current TRANSLATING.md.
+- **Tier:** 6 dialogue-dense held-out passages (the uniform draw is too dialogue-thin to test
+  attribution — R0 finding 3 applies).
+
+| Axis | baseline | C2 | floor | beyond floor? |
+| --- | --- | --- | --- | --- |
+| anchor rate | 42% | 64% | 0–3 (aggregate) | **yes** |
+| unanchored first lines | 7 | 3 | ~1 | **yes** |
+| misread-risk sites | 5 | 2 | ~1 | **yes** |
+| supplied attributions | 5 | 15 | — | as designed |
+| **wrong-speaker errors** | 0 | **0 of 15** | — | guard held |
+| unlicensed / dropped / inverted | 5 / 0 / 0 | 3 / 0 / 0 | 1 / 0 / 1 | flat ✓ |
+
+- **Verdict: ACCEPT.** Shipped as TR-19 + the speaker-map deliverable (P-4 step 6).
+- **What it did NOT improve:** longest unanchored run (6→5, at floor). Two residual first-line
+  misses are unnamed speakers ("the envoy"), which the metric under-credits.
+
+## R3 — where the attribution fix belongs — TRANSLATOR, not reviser (2026-08-12)
+
+- **Method:** the same 6 baseline candidates revised twice — once under REVISING.md as written,
+  once under `configs/RV1-cold-read.md`.
+
+| arm | anchor | 1st-line | misread | corrections |
+| --- | --- | --- | --- | --- |
+| baseline | 42% | 7 | 5 | — |
+| **+ standard revision** | **42%** | **7** | **5** | 10 |
+| + cold-read revision | 50% | 6 | 4 | **23** |
+| C2 (translator rule) | **64%** | **3** | **2** | — |
+
+- **Verdict:** a full competent revision moved attribution by **exactly zero** — RV-3 verifies
+  supplied attributions and cannot supply absent ones. Attribution is the translator's.
+- **Pass 0 accepted separately:** 42 flags / 6 passages → 7 source-restoring accuracy fixes,
+  9 bounded clarity fixes, **26 declined (62%)**. It found RV-1 errors the standard order
+  missed entirely (one passage: standard 0 corrections, cold-read 2 RV-1). Shipped as
+  REVISING.md method step 2 + step 5.
+
+## R4 — clause-linkage cap — REJECT, withdrawn (2026-08-12)
+
+- **Predicted:** fronted participials ↓, prose ↑. **Observed:** participials 4→0 (the rule
+  fired), and nothing else moved; baseline carried only 4 across 6 passages against a median
+  30 per full chapter, so the passage set cannot measure it.
+- **Killed by R5, not by its own numbers:** the one mechanism an independent translation did
+  better *for free* was keeping a three-clause chain whole where ours split it into four short
+  sentences. Our rhythm failure is **over-splitting**. C3 pushed the wrong way. Not shipped.
+
+## R5 — ours vs an independent translation, format held equal (2026-08-12)
+
+- **Method:** 5 matched first-scene passages, both sides normalised to the same surface (their
+  `Name: [line]` labels stripped to quoted prose) so neither is identifiable and attribution —
+  measured separately — is not re-measured as prose. 15 blind judges, 5 bilingual analysts.
+- **Result:** ours won prose in 5/5 chapters and won all 20 chapter×category accuracy
+  comparisons, carrying 45% of the other version's defect load.
+- **Confidence, stated correctly:** three judges on one passage are correlated, so effective
+  **n = 5, p ≈ 0.031** — not "15–0".
+- **The finding:** all 15 deciding verdicts reduce to two mechanisms — modifier attachment
+  (never once scored as costing accuracy) and agent-in-subject (free except when the agent is
+  invented). Shipped as TR-18a / TR-18b / TR-18c, pending R7.
+- **Method warning:** on register the blind judge is an *inverted* signal — two of three judges
+  penalised the faithful rendering for keeping a marked term. Judges may never arbitrate voice.
+  9 of 15 verdicts cite at least one accuracy-costing construction as a reason to prefer that
+  version, re-confirming SEL-0: gates before judges.
+
+## R6 — why voice register failed across the 16 gated chapters (2026-08-12)
+
+- 431 sites examined, 160 diagnosed, 5 characters. Collapsed to one upstream cause per site:
+  **62% "entry exists but names no English device", 34% "no entry at all", 3.4% "device was
+  pinned and the pipeline failed to enforce it".**
+- **96.6% of voice failure is an authorship problem, not an enforcement problem.** Writing
+  closed `Devices:`/`Excluded:` lists is the fix; a gate addresses the remaining 3%.
+- Natural experiment: one character, same 16-chapter window — 100% delivery on the spelling
+  that had a closed note, 38.5% on the one that did not. A 61.5-point gap.
+- **Shipped:** pinned notes for Anastasia, Rem, Holly, Kuna, Louis; TR-11 (closed device list)
+  and TR-11a (8+ lines with no note is blocking); RV-8 per-line device check.
+- **Predicted, unaudited:** Garfiel, Halibel and Mizelda carry the same
+  prohibition-without-substitute note shape that produced Anastasia's out-of-list
+  regionalisms. Flagged in GLOSSARY.md rather than guessed at.
+
+## R7 — syntax hygiene (attachment + agent-in-subject) — ACCEPT, SHIPPED (2026-08-12)
+
+- **Config:** `configs/C4-syntax-hygiene.md`, derived from R5's mechanism inventory.
+- **Predicts:** attachment failures ~0 and no rise in invented agents — the rule's one risk,
+  since R5 showed agent-invention was the only way agent-promotion ever cost accuracy.
+- **Translator self-reports (6 passages):** 3–7 attachment recasts and 3–7 agent promotions
+  each, **plus 2–5 agentless constructions explicitly declined per passage**, with reasoning
+  (わかっていた kept as "it had been clear", not "Subaru knew"; 戦慄が走る left without a
+  supplied experiencer). The constraint is self-policing in practice.
+- **Blind guard against the source (6 passages):**
+
+| | count |
+| --- | --- |
+| attachment failures | **0** |
+| invented agents | **1** |
+| unlicensed, other | 2 — both TR-19-licensed attribution tags |
+| dropped | 0 |
+
+- **Verdict: ACCEPT.** Shipped as TR-18a / TR-18b / TR-18c.
+- **The one failure taught the rule something.** The invented agent sat *inside* a correctly
+  preserved existential — "there was confidence that **he** would not look inferior" for
+  …自信はある — and the supplied pronoun resolved to the wrong character. TR-18b now carries
+  that case explicitly: keeping the existential frame is not enough; check inside it.
+- **What it did NOT improve:** nothing was claimed for readability here. Whether the rule
+  makes prose *read* better is untested — R5 established these mechanisms decide blind
+  judgments, but C4 itself was scored only for fidelity.
+
+## R8 — repair vs retranslate for the 16 gated arc-7 chapters (2026-08-12)
+
+- **Method:** 6 agents, ~3,837 paragraphs audited (64% of the corpus), counting TR-18a/b/c
+  violations and classifying repair depth per chapter, plus the deterministic counters.
+
+| | total |
+| --- | --- |
+| attachment failures | 29 |
+| invented agents | 11 |
+| flattened marked diction | 7 (one struck on re-check) |
+| unanchored first lines / misread-risk / idiom | 77 / 118 / 33 |
+| **chapters classified structural** | **0** |
+| **chapters classified sentence-local** | **16 of 16** |
+
+- **Verdict: repair all sixteen, retranslate none.** The test for retranslation is structural
+  divergence — paraphrase, compression, sustained misreading of agency. Found zero times.
+- **The decisive detail:** in 22 of the 29 attachment failures the raw topicalises a person
+  and the English demotes them to a possessive while keeping the fronted participle, so the
+  participle reaches for a subject no longer in the sentence. **None is a mis-parse** — the
+  surrounding English shows the Japanese was read correctly every time. TR-18a's own warning
+  ("usually a mis-parse leaving its evidence in the text") describes the condition that WOULD
+  force retranslation, and it was checked for and not found.
+- **Operational finding that changes how the work is dispatched → shipped as RV-15.** A normal
+  revision wave would deliver **zero** of the 195 attribution items: RV-3 verifies attributions
+  that exist and cannot supply absent ones, and RV-12 forbids clarity edits. The repair must be
+  a directed rule-delta pass with an extended remit and a pre-enumerated worklist.
+- **RV-13 conflict, resolved in RV-15.** 12 of 16 chapters exceed its "~10 corrections" trigger,
+  which is a proxy for *discovery*; a closed worklist has a known bottom. The trigger is scoped
+  out for worklist volume and replaced with a live clause: >2 NEW RV-1 errors outside the
+  worklist escalates that chapter.
+- **Coverage caveats, not verdict changes:** ch008 audited at 31% coverage and ch016 at 40%.
+  ch008 extrapolates to ~13 rule findings rather than 4 — denser, same shape. Re-audit ch008 at
+  full coverage before repairing it. ch016 carries two RV-1 slips outside the three new rules
+  (a 目つきの悪い rendering that reads as poor eyesight rather than a hard stare, and one garbled
+  calque with a floating subject); both are one-sentence fixes and belong on the worklist.
+
+---
+
+## I1 — instrument correction (not a rule run; no hypothesis, no verdict)
+
+- **Opened and closed:** 2026-08-12
+- **Blames:** `prose_gate.py`, not any rule.
+- **Config:** none. **Tier:** none. This entry records a change to the *measuring device*, so
+  it deliberately does not follow the run format above — there is nothing to accept or reject.
+
+### Why it is in this file
+
+`evals/score_prose.py` imports `attribution`, `calque`, `idiom` and `register` from
+`prose_gate`. All four were changed on 2026-08-12 during the arc-7 ch. 001–016 RV-15 repair.
+**Numbers produced by those functions before that date are not reproducible with the current
+instrument**, including the ones cited in the T1 audit above (77 / 118 / 33) and the anchor
+figures quoted inside TR-19 itself (42%→64%, first lines 7→3, misread 5→2, from R2).
+
+### What changed
+
+Ten faults, every one of which failed *silently toward "clean"* rather than erroring:
+
+1. **Apostrophe blindness, three sites.** The style files are typed with ASCII `'`; finals are
+   typographic per TR-23 and carry only U+2019 (measured: 3048 curly, 0 straight across the 16
+   gated finals). So Anastasia's pinned `-in'` device, the `couldn't help but` filler ban, the
+   `y'are`/`'tis` regionalism ban, and 30 of 280 idiom banned-renderings could never match.
+   Anastasia scored `delivery=0.0` on a chapter where 10 of her 20 lines carry the device.
+2. **`delivery_rate` was an aggregate**; RV-8 is a per-line rule. Added
+   `marked_lines_missing_device` / `device_on_unmarked_line`. The aggregate cannot see
+   front-loading — a voice established in scene 1 and dropped by scene 2 — which was the
+   originally reported defect.
+3. **Japanese marker list held ~half** the markers Anastasia's own note documents.
+4. **`voice_note_names()` read only `GLOSSARY.md`**, ignoring the section glossaries, and its
+   header parse missed descriptive and aliased entries. Reported 552 lines of TR-11a gap;
+   **452 were false** (Todd, Abel, Flop, Mizelda, Clind, Rowan all had notes).
+5. **Idiom JP side was a literal substring test.** Conjugation, particle swap, slash
+   alternatives, bracketed alternatives and the two irregular verbs (くる/する change *stem*)
+   were all invisible. Corpus detection went **33 hits / 55 present → 48 / 97**.
+6. **TR-19's two exemptions were applied to the wrong conditions.** Condition 1 (first line in
+   a scene, "no exceptions") was gated on multi-party; condition 2 (runs > 4) was *not*, though
+   TR-19 exempts two-speaker exchanges from 2 and 3. Runs now also reset at a scene divider.
+7. **`misread_sites[:12]` / `first_line_sites[:12]` truncated the worklist** while the count
+   beside them printed the true total — ch016 had 14 misread sites and lost two off the list.
+   These lists *are* the RV-15 worklist, so they are no longer capped.
+8. **Anchor matching was case-sensitive on the map label**, so collective labels
+   ("Imperial soldiers" vs the prose's "the imperial soldiers") and joint labels
+   ("Emilia & Ram") never matched.
+
+### Consequences for the loop
+
+- **R0's noise floor must be recomputed** for the attribution, register and idiom axes before
+  any future entry cites it. The calque axis is least affected (only `banned_filler` changed).
+- R2's recorded anchor deltas stand as a record of *that* run, but a re-run will not reproduce
+  them. TR-19's quoted figures should be re-measured before they are quoted again as evidence.
+- **This does not invalidate the rules.** Every change moves the instrument toward what the
+  rule text already says; none moves a rule. The T1 audit's verdict (repair 16, retranslate 0)
+  was re-confirmed by the repair itself — 0 chapters escalated, 0 re-translation briefs.
+
+### Repair outcome, for the record (arc 7 ch. 001–016, RV-15 + a narrow follow-up on 4)
+
+| | before | after |
+| --- | --- | --- |
+| median anchor rate | 44% | 50.4% (raw's own 73%) |
+| misread-risk sites | 118 | 33 |
+| unanchored first lines | 77 | 48 |
+| idiom hits | 33 (of 48 detectable) | 2 |
+| chapters at 0 idiom hits | — | 14 of 16 |
+| speaker-map labels corrected | — | 16 |
+
+All 16 pass `structure_gate` (paragraph-exact) and `check_render`; no paragraph boundary moved.
+Three style-sheet defects were found by revisers and corrected by the orchestrator: the Louis
+`あーうー` spelling conflict (ruled "Aah-uuh" on a corpus census), Petra's age (the note carried
+Garfiel's), and a self-contradiction in Rem's note where device (4)'s examples were contracted
+while device (1) and `Excluded:` banned contractions.
+
+- **What it did NOT improve:** nothing about translation quality — this is measurement only.
+  The register checker still knows **4 characters** (Anastasia, Meili, Beatrice, Emilia) out of
+  ~40 with voice notes, so Todd (183 lines), Abel (181), Mizelda, Flop, Kuna and Holly remain
+  **unaudited by machine**. That is now the largest hole in the instrument, and it is
+  mechanical work. Roughly twelve closed `Devices:`/`Excluded:` lists proposed by revisers are
+  sitting unapplied in `reviews/notes/arc_7/`.

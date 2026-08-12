@@ -18,7 +18,7 @@ In any case—
 
 “…‘Meat,’ she says. At least call it a black stag.”
 
-“Hm? What’d you say just now? Kuna’s voice is so small I caaan’t hear it.”
+“Hm? What’d you say just nooow? Kuna’s voice is so small I caaan’t hear it.”
 
 The one who had raised the cheer was Holly, who had loosed the strong bow.
 
@@ -26,7 +26,7 @@ She had been all sunny smiles; the mutter of the girl at her side—Kuna—did n
 
 But Kuna, seeing that, thrust out her lips in a pout and said,
 
-“It’s nothing! The blood-draining! We’re getting it done, quick!”
+“It’s nothing, jeez! The blood-draining! We’re getting it done, quick!”
 
 “Ah, wait for meee!”
 
@@ -34,7 +34,7 @@ Kuna went striding off, and Holly scrambled to follow at her back. But before sh
 
 There, ahead of Holly’s gaze, were the figures of their traveling companions—
 
-“Since we’re at it, let’s take a little break. Subaru’s fine with that too, riiight?”
+“Since we’re at it, let’s take a little breaaak. Subaru’s fine with that too, riiight?”
 
 “…Ah—yeah, no, it’s fine, I’m totally fine, go ahead.”
 
@@ -56,11 +56,11 @@ Bundling up the dead branches he had gathered, Subaru made his excuses in the co
 
 Rem listened with a jaded eye, and Louis with a vacant look that gave no hint of what she might be thinking. Even so, at the substance of it, Rem sighed as if appalled.
 
-“I don’t see the meaning. Does endurance even have anything to do with whether one has siblings in the first place?”
+“I do not see the meaning. Does endurance even have anything to do with whether one has siblings in the first place?”
 
 “That was what you’d call a classic stock gag—but honestly, I feel like there is some correlation between patience and having siblings. You know how they say the eldest gets raised strict and the youngest gets spoiled, right?”
 
-“Don’t ask me ‘right?’—I wouldn’t know. And if someone were an only child, it wouldn’t apply at all, would it?”
+“Do not ask me ‘right?’—I would not know. And if someone were an only child, it would not apply at all, would it?”
 
 “In that case, you wind up spoiled and strictly raised at the same time… which is exactly it—I’m a man who fits the only-child profile of being eldest son and youngest child in one.”
 
@@ -72,7 +72,7 @@ He was well aware he had monopolized his father’s and mother’s affection, so
 
 “————”
 
-“Aah, uah.”
+“Aah-uah.”
 
 Beside Subaru and his terrifying speculations, Louis was playing on the lap of Rem, whose eyes were lowered.
 
@@ -100,9 +100,9 @@ Only—
 
 “That’s a first. You, trying to ask me about your memories.”
 
-“Where this place is, who you are, who I am, what you intend to do, and what face you dare show me. …I believe I have asked questions plenty of times before now.”
+“Where this place is, who you are, who I am, what you intend to do, and what gall you have. …I believe I have asked questions plenty of times before now.”
 
-“Not the negative kind, I mean. Also, pretty sure ‘what face you dare show me’ hasn’t actually come up yet…”
+“Not the negative kind, I mean. Also, pretty sure ‘what gall you have’ hasn’t actually come up yet…”
 
 He smiled wryly at Rem’s needling way of putting things—and yet Subaru felt a faint relief.
 
@@ -124,7 +124,7 @@ As things stood, however, Rem was cooperative, and she had not plagued Subaru wi
 
 “No, no—wrong, wrong. That’s you jumping the gun. It’s just—look, things between me and Rem were awkward for a while, right?”
 
-“They still are. And it isn’t awkward so much as prickly.”
+“They still are. And it is not awkward so much as prickly.”
 
 “And that prickliness is what I’m telling you has eased up a little!”
 
@@ -140,11 +140,11 @@ With a short nod, Subaru stole a glance at Rem.
 
 She was combing Louis’s hair through her fingers, her brow knitted in thought. Then, after a little while, Rem met Subaru’s eyes again and said,
 
-“I don’t understand.”
+“I do not understand.”
 
 “Don’t understand… yourself, you mean?”
 
-“You. …What kind of person you are, I don’t understand in the least. Because what I feel and what I’ve seen don’t match.”
+“You. …What kind of person you are, I do not understand in the least. Because what I feel and what I have seen do not match.”
 
 Her lips pressed tight, and Rem’s gaze took on a cold heat.
 
@@ -174,21 +174,21 @@ Rem’s own preparation—precisely speaking, Rem’s readiness to believe Subar
 
 Perhaps Rem worried that if she heard him out now, in a state where she could not fully trust Subaru, the information would be more than she could manage.
 
-Honestly, it would be a lie to say he felt no impatience with Rem for worrying so—and yet.
+Honestly, it would be a lie to say Subaru felt no impatience with Rem for worrying so—and yet.
 
 “—Got it. I’ll wait for you to be ready.”
 
-“…Please don’t say that as if it were someone else’s problem. I think one could fairly say it also depends on how you conduct yourself day to day.”
+“…Please do not say that as if it were someone else’s problem. I think one could fairly say it also depends on how you conduct yourself day to day.”
 
 “I see… in other words, if I rack up Rem’s affection points and trust points at full blast, the route unlocks that much sooner. That’s the scheme.”
 
-“I don’t understand what that means, but I understand that you said something unpleasant.”
+“I do not understand what that means, but I understand that you said something unpleasant.”
 
 As Subaru accepted this, hand at his chin, the sound of Rem’s displeasure meter filling could be heard yet again.
 
 And then, toward Subaru and the others as they carried on that exchange—
 
-“Sorry for the waaait. The black stag’s all nicely butchered.”
+“Sorry for the waaait. The black stag’s all nicely buuutchered.”
 
 —came Holly, returning with a face-splitting smile.
 
@@ -196,7 +196,7 @@ She was thoroughly pleased with herself, the butchered black stag hung from the 
 
 “Why do I gotta do every bit of it…”
 
-“Becaaause it comes out better when Kuna does it. If that precious meat got ruined, I’d eat and eat and my tummy would still be empty.”
+“Becaaause it comes out better when Kuna does it. If that precious meat got ruined, I’d eat and eat and my tummy would still be emptyyy.”
 
 “How does that work?! What you eat, you keep packed in your gut like you’re supposed to, you little weirdo!”
 
@@ -204,21 +204,21 @@ Kuna bellowed at the carefree Holly, but Holly only laughed and let it wash past
 
 Then Holly’s eye went to the bundle of dead branches Subaru had been gathering.
 
-“Oh, you gathered them up all proper. Impressive, impressive.”
+“Oh, you gathered them up all proooper. Impressive, impreeessive.”
 
 “I can’t do the hunting. Least let me handle this much. …Mind if I get some studying in on how you light the fire?”
 
-“Stu-dy-ing? Never heard that word before.”
+“Stu-dy-ing? Never heard that word befooore.”
 
-“It means getting someone to teach you…”
+“It means gettin’ someone to teach you…”
 
-Holly, who had been cocking her head over it, took Kuna’s pointer and laughed in delight—“So that’s it.”
+Holly, who had been cocking her head over it, took Kuna’s pointer and laughed in delight—“So that’s iiit.”
 
 And then Holly took small black stones from her baggage, struck them smartly together where Subaru could see, and with the sparks lit the branches with ease.
 
 “Wh-whoa—that’s something. Artisan’s work.”
 
-“It’s a fire-striking stone. Once you’ve got the knack, it’s eeeasy. Subaru should try it too.”
+“It’s a fire-striking stooone. Once you’ve got the knack, it’s eeeasy. Subaru should try it tooo.”
 
 “You’ll let me? Then, if I may just borrow it…”
 
@@ -228,25 +228,25 @@ After that, do the same thing over the dead branches, and—
 
 “It caught!”
 
-“Well done! Now whenever meat comes along, you can grill it up and eat it any time!”
+“Well dooone! Now whenever meat comes along, you can grill it up and eat it any tiiime!”
 
 “The ‘meat’ she’s talking about means the animal from before it’s meat, so don’t take her at her word.”
 
 Holly and Kuna handed down their two polar-opposite verdicts on Subaru and his small sense of achievement.
 
-Keeping both of them in his chest, Subaru watched the black-stag meat roasting over the campfire, and—“Speaking of which”—broached a subject.
+Taking both of them to heart, Subaru watched the black-stag meat roasting over the campfire, and—“Speaking of which”—broached a subject.
 
 “When we spotted the deer herd, Holly, that quick work of yours was amazing. By the time I noticed, the arrow was already loosed.”
 
-“It’s thanks to Kuna finding the herd for us. That’s how we got to have fresh meat.”
+“It’s thanks to Kuna finding the herd for uuus. That’s how we got to have fresh meeeat.”
 
 “All I did was say there was a herd. …Quick-shooting aside, any Shudraq can at least manage a bow.”
 
-“Any Shudraq but Kuna, that is.”
+“Any Shudraq but Kuna, that iiis.”
 
 “Ngh.”
 
-Poked square in the sore spot, Kuna’s expression stiffened, bitter.
+At being poked square in the sore spot, Kuna’s expression stiffened, bitter.
 
 At Kuna’s reaction, Rem’s eyes went wide. “Is that true?”
 
@@ -254,7 +254,7 @@ At Kuna’s reaction, Rem’s eyes went wide. “Is that true?”
 
 “…Good eyes don’t come to anything if the arm’s no good.”
 
-“Kuna, losing at the bow to even Utakata—so cute.”
+“Kuna, losing at the bow to even Utakata—so cuuute.”
 
 “Shut up already!”
 
@@ -298,9 +298,9 @@ Only, at being told they were close, it was Holly alone who laughed; Kuna made a
 
 “What’s with that reaction, and that face? Neither one’s a thing a pretty girl should be doing,” Subaru said.
 
-“I just got reminded this is a bond I can’t cut loose. I’ve been put through the wringer without a break…”
+“I just got reminded this is a bond I can’t cut loose. I’ve been gettin’ put through the wringer without a break…”
 
-“Ahahaha, Kuna’s such a born sufferer.”
+“Ahahaha, Kuna’s such a born suuufferer.”
 
 “Whose. Fault. Is. That?!”
 
@@ -308,11 +308,11 @@ Boiling over, Kuna grabbed hold of Holly and rocked her back and forth by the sh
 
 In the end, Kuna—who had only tired herself out doing exactly as she pleased—let her shoulders drop, and the chagrined grind of her teeth, a “Daaamn it,” settled the matter.
 
-“Me and Kuna were born on the same day. We’re next-door neighbors, so we’re practically sisters.”
+“Me and Kuna were born on the same daaay. We’re next-door neighbors, so we’re practically siiisters,” Holly said.
 
-“Somebody like you, I’d turn down as an older sister or a younger one…”
+“Somebody like you, I’d turn down as an older sister or a younger one, jeez…”
 
-“Ah, it’s grilling up just about right.”
+“Ah, it’s grilling up just about riiight.”
 
 “Listen to me!!”
 
@@ -348,7 +348,7 @@ Hearing those words from Subaru, Rem’s round eyes opened wider still.
 
 Once it was out, Subaru asked himself whether he ought to have held back—then quickly settled on telling himself the decision had been right.
 
-He had only just said he would wait until Rem could trust him; it was conduct he could hardly have protested being reviled for—doing this before the words were even dry on his tongue.
+He had only just said he would wait until Rem could trust him; it was conduct he could hardly have protested being reviled for—doing this when the words were barely out of his mouth.
 
 But never mind Rem’s unease—Subaru, too, had been at his limit.
 
@@ -366,9 +366,9 @@ Staying just so, seeking the other half of herself, who had received life from t
 
 But—
 
-“…I can’t feel anything.”
+“…I cannot feel anything.”
 
-“I see. …Guess it really is rough when you can’t picture her, huh.”
+“I see. …Guess it really is rough when you can’t picture her, huh,” Subaru said.
 
 Shaking her head in slow strokes, Rem reported the Synesthesia’s failure.
 
@@ -390,7 +390,7 @@ The reason was the hand laid over the hand Rem held to her chest—Louis’s. He
 
 At that gesture from Louis, Rem’s lips gently softened, and—
 
-“Thank you. I’m all right.”
+“Thank you. I am all right.”
 
 “Aah.”
 
@@ -400,7 +400,7 @@ Watching the mellow air between the two of them, Subaru ground his back teeth at
 
 “Damn it… So you really are my enemy after all…!”
 
-“Again—how does it come to that? Doesn’t it strike you as childish?”
+“Again—how does it come to that? Does it not strike you as childish?”
 
 Seeing Subaru glare at Louis, Rem lowered her estimation of him yet again.
 
@@ -408,7 +408,7 @@ Knowing nothing of that, Louis, on the receiving end of Subaru’s gaze, flapped
 
 And then, leaving the prickly relations of Subaru and company to themselves—
 
-“It’s grilled!”
+“It’s griiilled!”
 
 “It’s still raw in the middle!!”
 
@@ -426,7 +426,7 @@ Against the picture that “the nearest town” had led him to expect, the sight
 
 “Awfully grim atmosphere for a town… Are giants coming or something?”
 
-“The giantfolk? Those, I hear, all but died out a good long while back.”
+“The giantfolk? I hear they all but died out a good long while back,” Kuna said.
 
 “Really? Then maybe the old guy I know is the last of the giantfolk…”
 
@@ -448,7 +448,7 @@ In all seriousness, the mental fatigue of anxiety and tension sustained this lon
 
 “I miss Ram’s voice, and Petra’s, and Frederica’s and the rest… At this point, even Roswaal’s would do.”
 
-“Excuse me—could you please give the meaningless agonizing a rest?”
+“Excuse me—could you please give the meaningless agonizing a rest?” Rem said.
 
 “Ah—sorry.”
 
@@ -458,17 +458,17 @@ Through the whole journey, Subaru had carried Rem on the carrying frame admirabl
 
 “By now, nobody outdoes me at carrying Rem on my back.”
 
-“Please don’t compete over anything so disgraceful. Also—Holly-san and the others.”
+“Please do not compete over anything so disgraceful. Also—Holly-san and the others.”
 
 Their posture was back-to-back, so what Rem was pointing out lay behind Subaru. Obeying her words, Subaru spun around to find the two of them, Holly and Kuna.
 
 And beside Kuna, who was scratching her head listlessly, Holly took one step forward toward Subaru and the others.
 
-“Well then, you’ve arrived safe, so this is where we say goodbye.”
+“Well then, you’ve arrived safe, so this is where we say gooodbye.”
 
 “Ah… you two aren’t going into the town?”
 
-“No point in going in, is there. Our job was to see you all delivered.”
+“No point in goin’ in, is there. Our job was to see you all delivered.”
 
 “Right. …You two really did save us.”
 
@@ -496,7 +496,7 @@ He had simply assumed it was some necessity of their travels.
 
 “Come to think of it, I don’t think this was ever opened once… What is it?”
 
-“It’s Subaru’s. The chieftain told us—once you’ve seen them safely to a town, hand it over.”
+“It’s Subaru’s. The chieftain told us—once you’ve seen them safely to a town, hand it ooover.”
 
 “Mine, and once we reached a town…?”
 
@@ -516,9 +516,9 @@ It was a thing he had seen before. Seen twice—seen clearly at the Rite of Bloo
 
 “Hold on—is this Elgina’s horn?”
 
-“That’s right. Subaru’s the one who broke it off, so it’s Subaru’s.”
+“That’s riiight. Subaru’s the one who broke it off, so it’s Subaru’s.”
 
-“It’s a valuable. Big as that, it’ll sell high.”
+“It’s a valuable. Big as that, it’ll sell high,” Kuna said.
 
 “——Kh!”
 
@@ -532,7 +532,7 @@ And they had carried the baggage for that purpose without ever saying that was w
 
 “And you carried Rem on your back the whole way, didn’t you.”
 
-“And besides, besides, I’m suuuper strong. So it was nothing at all.”
+“And besides, besides, I’m suuuper strong. So it was nothing at aaall.”
 
 While Subaru’s voice trembled at the intent behind it, Kuna and Holly both wore faces that said it was no great matter.
 
@@ -566,7 +566,7 @@ As one of the Shudraq, she held it a matter of course to fight alongside Abel.
 
 “Don’t you go dawdling around. My eyes are good. You pull something stupid, I’ll see it right away.”
 
-“And if Kuna tells me, I’ll go ka-boom on you with my bow and arrow!”
+“And if Kuna tells me, I’ll go ka-boom on you with my bow and aaarrow!”
 
 “…Yeah, that’s scary.”
 
@@ -580,11 +580,11 @@ Honoring the two girls’ intent, Subaru swallowed down the feelings that had co
 
 At that, Holly and Kuna—each in her own fashion—nodded to him.
 
-“Holly-san, Kuna-san, thank you for everything along the way. My gratitude to you both, and to all the People of Shudraq—I will not forget it.”
+“Holly-san, Kuna-san, thank you for everything along the way,” Rem said. “My gratitude to you both, and to all the People of Shudraq—I will not forget it.”
 
 “See that you don’t. Word has it you’re one to forget an awful lot of things.”
 
-“I think that’s putting it too strongly.”
+“I think that’s putting it too strooongly,” Holly said.
 
 Wanting at least to give her farewells, Rem had come down off the carrying frame and lingered over the parting with the two.
 

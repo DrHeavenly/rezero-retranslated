@@ -12,7 +12,7 @@ It seemed Petra had just thrown water out the second-floor window.
 
 Of course, she was not so ill-mannered as to fling water all over the garden. She would have tipped it out at the edge of the flowerbed, where there shouldn’t have been anyone to catch it.
 
-“And yet, as luck would have it, there I was, grubbing in the dirt right there…”
+“And yet, as luck would have it, there I was, grubbing in the dirt right there…” Subaru said.
 
 “I-I’m sorry, Subaru-sama! I’ll bring you a change of clothes right away, so…”
 
@@ -46,7 +46,7 @@ She looked over at a Subaru hiding his bare upper body behind the shirt hugged t
 
 “Nothing there to be embarrassed about. Besides, Su-bou, that’s not at all a bad build you have. A feast for the eyes, a feast for the eyes.”
 
-“That makes it worse!? Ryuzu-san, isn’t this off-character for you!?”
+“That makes it worse!? Ryuzu-san, isn’t this off-character for you!?” Subaru said.
 
 That leisurely, settled way of speaking—conduct so unbalanced against her appearance—was what marked Ryuzu out; but past her looks, the impression she mostly gave was of someone faithful to whatever role she was handed.
 
@@ -64,7 +64,7 @@ Garfiel and Frederica had finished making up, and Garfiel had been released from
 
 “Ryuzu-san, living apart from Garfiel and Frederica—don’t you get lonely?”
 
-“Hm…? What’s this all of a sudden, Su-bou?”
+“Hm…? What’s this all of a sudden, Su-bou?” Ryuzu asked.
 
 “Was it sudden? I just got to thinking. Sure, for Emilia-tan’s Royal Selection, having the two of them at the mansion is a real help. But…”
 
@@ -86,7 +86,7 @@ The Roswaal mansion, as it now stood, permitted only those who held a role and c
 
 “Well, yeah. …Me, when I was fourteen, I was an absolute snot-nosed shitty brat. I’m still a shitty brat now, that hasn’t changed, but back then, way more so. If I’d been pulled away from my parents, I’d probably have gotten sick of my own useless self.”
 
-Of course, held against the common sense of another world, the days Subaru had lived through weren’t just lukewarm—they’d likely been as peaceful as being rocked in a cradle.
+Of course, held against the common sense of another world, the days Subaru had lived through weren’t just cushy—they’d likely been as peaceful as being rocked in a cradle.
 
 Even if Garfiel’s fourteen put him at about middle-school age, that didn’t apply in this world—and Garfiel was far more of an adult than the Subaru of those days.
 
@@ -132,7 +132,7 @@ Answering Ryuzu’s unhurried words, Subaru hauled the water bucket up from the 
 
 “Ah, Subaru-sama, you’re treating me like a child again! For your information, I turned thirteen this last birthday. One year off from Garf-san!”
 
-“Birthday math or not, the fact that there’s a window where you and Garfiel are one year apart is honestly kind of a delight to me…”
+“Birthday math or not, the fact that there’s a window where you and Garfiel are one year apart is honestly kind of a delight to me…” Subaru said.
 
 Personality aside, Garfiel’s fighting strength and looks were subtly not-fourteen. And Petra, her looks as young and lovely as ever, was bit by bit beginning to open from bud toward flower.
 
@@ -266,7 +266,7 @@ Against the snake’s approach the Hunter answered with the bow again—and the 
 
 The giant snake bared fangs dripping drool and hurled itself at the Hunter.
 
-The Hunter sprang aside to escape it, and to stop the Witchbeast’s breath for good, an arrow was loosed at point-blank range.
+The Hunter sprang aside to escape it, and to finish the Witchbeast off for good, an arrow was loosed at point-blank range.
 
 Beyond the trees, a ferocious killing match unfolding between human and Witchbeast.
 
@@ -290,7 +290,7 @@ Fling her aside, and it would only breed another falling-out with Rem. That, he 
 
 “Wai—”
 
-Cinching Louis’s body tight against his back, and making sure she would not fall, Subaru forcibly swept up the Rem who had crawled her own way out of the great pit.
+Cinching Louis’s body tight against his back, and making sure he would not drop her, Subaru forcibly swept up the Rem who had crawled her own way out of the great pit.
 
 Held in a princess-carry, Rem’s expression stiffened at the suddenness of it.
 
@@ -298,7 +298,7 @@ But—
 
 “Right now, just think about which is least bad—me, the Hunter, or the snake!”
 
-“…If words could reach it, the snake.”
+“…If words could reach it, it would be the snake.”
 
 “They can’t, so make do with your runner-up—me! Here we go!”
 
@@ -306,7 +306,7 @@ The order of priority seemed self-evident to him; even so, Subaru turned his eye
 
 Whichever of them won, Hunter or giant snake, odds were the winner would come after Subaru’s party. Whether it ended quickly or slowly he couldn’t say—he wanted all the distance he could get.
 
-“—So what do we do?”
+“—So what do we do?” Rem asked.
 
 “Either one of them is way more used to this forest than we are…! We need some way to shake the pursuit, but when it comes to outrunning the snake, my body odor makes it hopeless. So, at the least…”
 
@@ -326,11 +326,11 @@ A broken branch, and marks in a different direction—split across two spots, mi
 
 As he ran on that way with Rem in his arms, something absurdly out of place—an emotion like nostalgia—crossed the back of Subaru’s mind. He had run through a forest like this once before, chased by Witchbeasts.
 
-Only, the one he’d been carrying then had not been Rem. It had been Ram.
+Only, the one Subaru had been carrying then had not been Rem. It had been Ram.
 
 “Nee-sama’s forgotten it too, so it’s a thing that, hah, no one but me even remembers now…”
 
-“Your breathing is ragged. Keep on like this and we will be caught.”
+“Your breathing is ragged. Keep on like this and we will be caught, you know.”
 
 “I know that! Sheesh, the pair of you sisters… hah… without a shred of mercy between you…!”
 
@@ -350,7 +350,7 @@ Battered in body and in spirit, what he wanted—if he could have it—was to th
 
 The Rem in his arms had given a hard yank to the ear of a Subaru mid-rallying-cry. And as he grimaced at the pain, Rem pointed away from their course,
 
-“I hear water. Running water… a river? Wouldn’t that erase our traces? And besides, you did say we would need water.”
+“I hear water. Running water… a river? Would that not erase our traces? And besides, you did say we would need water, did you not.”
 
 “You were listening—the survival stuff… no, being moved comes later! If there’s a river, that genuinely saves us! Get across it once, and they shouldn’t be able to follow us easily…!”
 
@@ -392,11 +392,11 @@ At the tautness strung through Rem’s voice, Subaru let out a breath—“Huh�
 
 “Wha…t?”
 
-“Leave me behind. Because of me, you were made to take a needless detour. There is not a moment to spare. I will find some way to slow them down, so…”
+“Please leave me behind. Through my fault, I made you take a needless detour. There is not a moment to spare. I will find some way to slow them down, so…”
 
 “D-don’t talk stupid! Leave you behind? As if I’d ever…”
 
-“Then what will you do!? Carrying a woman whose legs won’t move, and a child—you, with your breath already gone and your knees already shaking—what more do you think you can do!”
+“Then what will you do!? Carrying a woman whose legs will not move, and a child—you, with your breath already gone and your knees already shaking—what more do you think you can do!”
 
 “————”
 
@@ -408,7 +408,7 @@ But precisely because he wasn’t clever, an answer that needed no cleverness ca
 
 “—No. Not happening. I’m not leaving you behind.”
 
-“—Kh, of all the stubborn…”
+“—Kh, of all the stubborn…” Rem said.
 
 “Which of us is the stubborn one! You—I get it, you feel responsible! But you’re aiming that sense of responsibility at the wrong damn place! Who the hell could ever leave you behind!”
 
@@ -446,11 +446,11 @@ Which left—
 
 “—We can only jump.”
 
-“Wh… w-wait, please! That is what’s reckless! Look at the state we’re in!?”
+“Wh… w-wait, please! That is what is reckless! Look at the state we are in!?”
 
 “A weight strapped to my back, a Rem whose legs won’t move, and me—three broken fingers, ribs a little questionable on top of it, and worn through…”
 
-“Your fingers, that was… Never mind! In that state, it’s madness! From this height… the moment we hit the water, you’ll lose consciousness, and you’ll simply drown!”
+“Your fingers, that was… Never mind! In that state, it is madness! From this height… the moment we hit the water, you will lose consciousness, and you will simply drown!”
 
 Pointing down at the great river, Rem laid out her realistic objection.
 
@@ -458,7 +458,7 @@ Ten meters of height; a situation where the one injured man had to cover for two
 
 “But it’s not suicide. And even if it were—when we die, we die together.”
 
-“Absolutely not!”
+“I absolutely refuse!”
 
 “Adahh!”
 
@@ -486,7 +486,7 @@ Rem tried even then to resist, but in the time she took choosing words to stop h
 
 And—
 
-“—Die, and I will never forgive you!”
+“—Die, and I will never forgive you!” Rem said.
 
 Ah—well, no dying then. Smiling wryly at that, Subaru kicked hard off the cliff.
 

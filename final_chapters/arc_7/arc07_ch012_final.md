@@ -54,7 +54,7 @@ But even knowledge of that meager grade—
 
 “Ours is only to show our courage and strength. You understand well, kinsman.”
 
-“Aye—then show it. The pride and prowess of the People of Shudraq, the valiant warriors who once rode bridle to bridle with the Emperor lauded as the Warrior Emperor and mowed down every foe before them.”
+“Aye—then show it. The pride and prowess of the People of Shudraq, the valiant warriors who once fought at the side of the Emperor lauded as the Warrior Emperor and mowed down every foe before them.”
 
 Drowsing, drifting—a lassitude like floating in lukewarm water.
 
@@ -84,7 +84,7 @@ Whatever had happened, his consciousness was hauled up fast, and his rapidly bli
 
 Draped over Subaru’s face was a scrap of cloth, soaked and barely wrung out.
 
-He had read in some book, once, that there was a torture where you covered a person’s face with a towel and dripped water onto it from above. All it took was a towel and water, and it could handily make its victim taste the sensation of drowning—a water-torture technique straight out of hell—
+Subaru had read in some book, once, that there was a torture where you covered a person’s face with a towel and dripped water onto it from above. All it took was a towel and water, and it could handily make its victim taste the sensation of drowning—a water-torture technique straight out of hell—
 
 “I-I’ve got nothing to tell you…!”
 
@@ -106,7 +106,7 @@ Cackling, insisting on all this in a shrill voice, was a girl whose black hair w
 
 One of the People of Shudraq, a girl he had seen around the settlement too. —Also the party who had once killed Subaru with a poisoned arrow.
 
-Though, judging by that smile, they were currently on friendly terms, and there seemed no fear of her stopping his breath with a poisoned arrow like before.
+Though, judging by that smile, they were currently on friendly terms, and there seemed no fear of her finishing him off with a poisoned arrow like before.
 
 “And no water torture underway either, of course… right? Uh…”
 
@@ -240,7 +240,7 @@ Their answers sent a chill through him, and Subaru looked at his own clean right
 
 “In the blink of an eye it took the shape of an arm and became a black arm. If you mean to ask what happened, it is I who must ask in return what you thought you were doing.”
 
-Skewered by that sharp gaze, Subaru choked back a breath.
+Skewered by Abel’s sharp gaze, Subaru choked back a breath.
 
 He turned his eyes back to his right hand, but whatever Abel said, Subaru himself had no idea what had produced this. Only—the black pattern that had been carved into that right hand all this time, the one now gone from sight: that it was not unrelated seemed beyond doubt.
 
@@ -312,13 +312,13 @@ As if he were a balloon or a bucket holed in a place that must never open, and t
 
 “…Hah?”
 
-“This way.”
+“This way,” Abel said.
 
 More than his own life, it was the safety of Rem, absent from this place, that weighed on him.
 
 At those words of Subaru’s, Abel let slip an exasperated breath and jerked his chin. Then he walked off without sparing Subaru a single glance. As if to say: follow.
 
-“Su okay? Want a shoulder?”
+“Su okay? Want a shoulder?” Utakata asked.
 
 “No, I’ve got it… With the height difference, borrowing Utakata’s shoulder looks like more work, not less.”
 
@@ -356,9 +356,9 @@ Raising war cries, or else loudly singing a song he had never heard, were women 
 
 The surprise attack of the People of Shudraq had driven the imperial camp to ruin; stripped of any means to resist, the imperial soldiers could only scatter in flight and be struck down one after another.
 
-“What… is this…”
+“What… is this…” Subaru said.
 
-“Take the offensive, seize their weapons, burn their medicines, and pierce their commander. Rob a force of its fingers and its head, and nothing remains but to turn tail and run, dignity be damned. —An unsightly showing, for those who would be the Sword Wolf.”
+“Take the offensive, seize their weapons, burn their medicines, and pierce their commander. Rob a force of its fingers and its head, and nothing remains but to turn tail and run, dignity be damned. —An unsightly showing, for those who would be the Sword Wolf,” Abel said.
 
 “————”
 
@@ -378,7 +378,7 @@ Looking down on the encampment truly turned into a battlefield, Subaru felt his 
 
 It was unbearable. Subaru surged to his feet and seized Abel by the collar.
 
-Gripping Abel with his newly healed right arm, he glared into his eyes at close range.
+Gripping Abel with his newly healed right arm, Subaru glared into his eyes at close range.
 
 “I wished for it? For this—for a sight like this?! Don’t you talk garbage…”
 
@@ -436,7 +436,7 @@ Naturally. —How could you come to understand a man like that, when he would no
 
 He was not given even the space to throw out a questioning “Huh?”
 
-Hearing Subaru’s strangled, mosquito-thin protest, Abel put a hand to his own face. And when his fingers undid the knot of the ragged mask wound about it, the wind blew.
+Hearing Subaru’s strangled, barely audible protest, Abel put a hand to his own face. And when his fingers undid the knot of the ragged mask wound about it, the wind blew.
 
 Streaming in that strong wind, the mask came free and went flying.
 
@@ -514,7 +514,7 @@ And held in the arms of that beaming, smiling Holly—
 
 “You mustn’t struggle sooo~. Poor Kuna got knocked flying and still isn’t uuup~.”
 
-“You can’t just decide these things…! Let me go! What do you intend to do?!”
+“You cannot just decide these things…! Please let me go! What do you intend to do?!”
 
 “Honestly, she won’t listen to a thing, such a haaandful~.”
 
@@ -534,7 +534,7 @@ And so Subaru made for Rem, held in Holly’s arms—
 
 “Rem! Thank goodness—you’re safe…”
 
-“Was it you who had them do this?! You’re despicable!”
+“Was it you who had them do this?! You are despicable!”
 
 The moment Subaru stretched his arms toward her, Rem’s swinging hand struck him across the cheek.
 
@@ -544,7 +544,7 @@ But he did not go flying. Nor, struck, did he complain, did he ask why.
 
 There was no complaint anywhere in him.
 
-Because Rem was alive like this, speaking to him, and that alone was enough.
+Because Rem was alive like this, speaking to Subaru, and that alone was enough.
 
 “Rem…”
 
@@ -590,7 +590,7 @@ At that, Rem’s breath stopped with a “Wha—,” and Subaru, no longer able 
 
 “Haha… deeply honored…”
 
-Mizelda’s words of straight, unbent trust made him glad—and he hated them.
+Mizelda’s words of straight, unbent trust made Subaru glad—and he hated them.
 
 Because Subaru himself knew that their reckoning, their words, were not wrong. And so they loaded Rem, here and now, with a burden she need not carry—made her feet heavier.
 
@@ -622,7 +622,7 @@ So, to the girl in front of him on the verge of tears, he returned the answer hi
 
 “Why?”
 
-Because that was what she had asked him.
+Because that was what Rem had asked Subaru.
 
 “—I want you to be happy.”
 
@@ -666,21 +666,21 @@ Even the words he had spoken were, in the end, no answer to the question Rem wan
 
 But she understood that, left like this, it would be lost forever—
 
-“Please, not in a place like this—don’t die, don’t die, don’t die…”
+“Please, not in a place like this—do not die, do not die, do not die…”
 
 Wrapped though he was in that unbearable, hideous smell that instinct itself recoiled from, this man had looked at Rem with such endlessly cherishing eyes—and her soul cried out to her that she must not lose him here.
 
 Yielding to that cry, Rem bit down on her lip, and wished for salvation—
 
-“Aa-uu?”
+“Aah-uuh?”
 
 And with that small child’s murmur, she felt a hand come to rest on her shoulder.
 
 “—Ah.”
 
-Turning with tears brimming in her eyes, she found that the hand on her shoulder belonged to a golden-haired little girl. Vacant-faced, the girl was gazing at the unconscious Subaru.
+Turning with tears brimming in her eyes, Rem found that the hand on her shoulder belonged to a golden-haired little girl. Vacant-faced, the girl was gazing at the unconscious Subaru.
 
-Then the girl let out a low “ua-uu.”
+Then the girl let out a low “Uah-uuh.”
 
 “…This is…”
 
@@ -726,7 +726,7 @@ But—and there she broke off, hesitating over the words that came next, and clo
 
 Because the words he had said—that he wanted her to be happy—had not sounded like a lie.
 
-“If you don’t live, you won’t even get to see me smile.”
+“If you do not live, you will not even get to see me smile.”
 
 —So she called to him, in something like a whisper.
 
@@ -742,11 +742,11 @@ Truly, he thought, a man with the devil’s own luck. Half dead, he had seized t
 
 One might even surmise he had calculated it—that recovering the blue-haired girl, Rem, would end up saving his own life.
 
-“Were he that deft, he would have seen to the broken fingers of his left hand first.”
+“Were he that deft, he would have seen to the broken fingers of his left hand first,” Abel said.
 
 This was a man who, his fingers still broken by Rem, had wished—smeared in blood and mud—to win her back.
 
-Calculation on that order would deserve the name of godly reckoning and demonic scheming—yet of a schemer’s menace or bearing, the man had not a trace.
+Calculation on that order would deserve the name of uncanny generalship—yet of a schemer’s menace or bearing, the man had not a trace.
 
 Indeed, there was not so much as a sliver in him of the *hero* that rumor told of.
 

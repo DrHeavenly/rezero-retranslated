@@ -72,6 +72,33 @@ def repeated_runs(lines):
     return dedup
 
 
+def idiom_register_hits(raw_text, raw_lines=None):
+    """Rows of glossary/idiom_register.md whose Japanese expression is live in this raw.
+
+    Returns (jp, approved_english, [line numbers]). The register is a markdown table so a
+    translator can add a row without touching code; `live` entries are skipped because there
+    the author is reviving the image on purpose and the picture is content.
+    """
+    path = os.path.join(ROOT, "glossary", "idiom_register.md")
+    if not os.path.exists(path):
+        return []
+    lines = raw_text.splitlines()
+    out = []
+    with open(path, encoding="utf-8") as fh:
+        for row in fh:
+            if not row.startswith("|"):
+                continue
+            cells = [c.strip() for c in row.strip().strip("|").split("|")]
+            if len(cells) < 3 or cells[0] in ("JP", "") or set(cells[0]) <= set("- "):
+                continue
+            if cells[1].lower() == "live":
+                continue
+            hits = [i + 1 for i, ln in enumerate(lines) if cells[0] in ln]
+            if hits:
+                out.append((cells[0], cells[2], hits))
+    return out
+
+
 def glossary_jp_terms():
     """Japanese tokens mentioned in the glossaries/KB, so live entries can be flagged."""
     terms = set()
@@ -199,6 +226,19 @@ def main():
             print(f"  - … {len(live) - 80} more")
     else:
         print("  - none matched")
+    # Live dead-idiom register entries (TR-12a / RV-2a)
+    print("\n## Idiom-register entries live in this raw (TR-12a — render at listed temperature)")
+    live_idioms = idiom_register_hits(raw_text)
+    if live_idioms:
+        for jp, approved, lines in live_idioms:
+            where = ", ".join(f"L{n}" for n in lines[:6]) + ("…" if len(lines) > 6 else "")
+            print(f"  - {jp}  ({where})  → {approved}")
+        print("  Rendering one of these by its literal image ADDS content: that is an accuracy"
+              " error (TR-12a), not a style choice. Where the author revives the image"
+              " deliberately, keep it and log it.")
+    else:
+        print("  - none matched")
+
     print("\nCounts above are exact; classifications are heuristics — verify surprises "
           "against the raw line, never by eye-recount.")
     return 0

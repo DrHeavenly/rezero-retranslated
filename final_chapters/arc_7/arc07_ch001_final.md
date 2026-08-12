@@ -8,7 +8,7 @@ Her pale pink eyes wide open, she strained to see through the space where the sm
 
 But however she searched that emptiness, not one of the things she was looking for could be found.
 
-Something moving—or something black, and something blue and lovely—she sought them in that space with its gaping hole, and there was no sign of them anywhere—
+Something moving—or something black, and something blue and lovely—she sought them in that space with its gaping hole, and they were nowhere in sight—
 
 “—Ram!”
 
@@ -48,7 +48,7 @@ Even knowing that this silence, painful as it was, was itself the answer to the 
 
 ***
 
-“—First off, let’s get straight what it is that happened. Otherwise we can’t so much as talk in peace.”
+“—First off, let’s get straight what happened. Otherwise we can’t so much as talk in peace.”
 
 So saying, Anastasia looked around at the assembled faces and took charge of the gathering.
 
@@ -56,7 +56,7 @@ With the white fox stole—Echidna—still wrapped around her neck, Anastasia br
 
 “Now, about that black shadow that attacked the tower…”
 
-“For the moment, at least, it has vanished. By the power of the Divine Dragon Volcanica, I believe.”
+“For the moment, at least, it has vanished. By the power of the Divine Dragon Volcanica, I believe,” Julius said.
 
 “The shadow and the dragon’s movements were both so sudden it left us wondering what was what, though.”
 
@@ -80,13 +80,13 @@ Of course, one breath of his was not enough to say her wariness had fully dissol
 
 “Out of consideration for Julius, I’ll refrain from sayin’ he’s gone senile… but that doesn’t make the Divine Dragon-san any less frightening. Still, what happened is just as Beatrice-chan says.”
 
-“I suppose.”
+“I suppose,” Beatrice said.
 
 Volcanica alone had been able to answer that sudden turn of events. Had that dragon not blown the oncoming shadow away, where would they all be now?
 
 Still, what kept them from rejoicing outright was—
 
-“It was an unbelievable amount of it, wasn’t it~. But then all of that went at Onii-san and them in one go…”
+“It was an unbelievable amount of it, wasn’t it~. But then all of that went at Onii-san and them in one go…” Meili said.
 
 “Meili-chan.”
 
@@ -174,7 +174,7 @@ Under Beatrice’s flat, reproachful stare, the white-fox-shaped Echidna shrank 
 
 “By that explanation, wouldn’t Natsuki-kun and the rest be in pieces?”
 
-If that shadow had been so lethal an instrument, then what she had just heard could only sound like a statement that hope for the swallowed Subaru and Rem was all but gone.
+If that shadow had been so lethal an instrument, then what Anastasia had just heard could only sound like a statement that hope for the swallowed Subaru and Rem was all but gone.
 
 But Beatrice shook her head at Anastasia’s question,
 
@@ -198,7 +198,7 @@ Though as for this miasma itself, its origin and its precise nature remained who
 
 “Really? Then I’m glad. Subaru’s a good boy, so…”
 
-Emilia stroked her chest in relief, but that in itself left the problem deep-rooted.
+Emilia let out a breath of relief, but that in itself left the problem deep-rooted.
 
 As she had said, the line connecting Subaru to the Witch Cult no longer existed inside Anastasia. But the fact that Subaru’s origins were unknown still bred its suspicion within her.
 
@@ -206,7 +206,7 @@ She did not think Subaru a malicious being. But unconscious malice existed too.
 
 —Even the possibility that Subaru’s very existence was a bomb advancing behind the lines of good intentions.
 
-“Whoa there—settin’ that aside as needless worryin’… the preamble I follow. The shadow that swallowed Natsuki-kun and Rem-san was somethin’ meant to carry the two of them off somewhere. The question is—off to where?”
+“Whoa there—settin’ that aside as needless worryin’… the preamble I follow. The shadow that swallowed Natsuki-kun and Rem-san was somethin’ meant to carry the two of them off somewhere. The question is—off to where?” Anastasia asked.
 
 “And what came of Volcanica’s breath interfering with it,” Echidna added.
 
@@ -228,7 +228,7 @@ Then, after a few seconds’ silence, the two of them—
 
 When Beatrice and Ram both came out with south, Emilia knit her shapely brows. She was no doubt working hard to picture the map of the world, but it was Anastasia who raised a hand in her stead.
 
-Their present location was the Augria Sand Dunes, the easternmost point on the map of the world. Going south from here, Pikhtatt, one of the Five Great Cities, or Flanders would come up as candidates—but,
+Their present location was the Augria Sand Dunes, the easternmost point on the map of the world. South from here, Pikhtatt, one of the Five Great Cities, or Flanders would come up as candidates—but,
 
 “If it were only that far, the state those two are in doesn’t add up.”
 
@@ -248,7 +248,7 @@ But that could be called the reaction of one who did not grasp the scale of the 
 
 If Subaru and Rem had crossed out of the country—and into the southern Empire, no less—that was a problem.
 
-“The southern Vollachia Empire and the Kingdom of Lugunica hold a pact of non-aggression for the duration of the Royal Selection… that was how it stood, wasn’t it, Julius?”
+“The southern Vollachia Empire and the Kingdom of Lugunica hold a pact of non-aggression for the duration of the Royal Selection… that was how it stood, wasn’t it, Julius?” Anastasia said.
 
 “Yes. You may not have known, but I accompanied the overture for that pact myself. Together with Reinhard and Ferris, meeting the Empire’s emperor face to face.”
 
@@ -282,7 +282,7 @@ There was no quick answer. Thinking of the two whose safety was unknown, surely 
 
 “I know, Beatrice. My heart’s rushing me on, reaaally, reaaally badly. But fluttering and panicking here won’t help us save Subaru and Rem. …I have to stay calm.”
 
-But it was Anastasia who found herself surprised by the calm judgment of an Emilia she had expected to fall to pieces. To Beatrice, taken by the same surprise, Emilia nodded staunchly.
+But it was Anastasia who was surprised by the calm judgment of an Emilia she had expected to fall to pieces. To Beatrice, taken by the same surprise, Emilia nodded staunchly.
 
 Her eyes wavered and her voice faintly trembled, but she was holding herself in check by force of will.
 
@@ -294,7 +294,7 @@ As if to say she had no intention of standing idle a single second, not when it 
 
 “Good. …Then Subaru will protect Rem, no matter what recklessness it takes. So there’s no need to worry about Rem. About Subaru, I’m a little scared, though.”
 
-That faith in Subaru ran deep—but the worry that ran just as deep was one Anastasia shared.
+Emilia’s faith in Subaru ran deep—but the worry that ran just as deep was one Anastasia shared.
 
 Left to his own devices, Natsuki Subaru had once lost his memories in this very tower. That self-punishing boy had a vicious habit of neglecting himself to protect the people who mattered to him.
 
@@ -322,9 +322,9 @@ The goal was the search for the vanished Subaru and Rem; to prepare a search par
 
 And on top of that, part of the original purpose that had brought them to the tower still had to be fulfilled.
 
-“Sooo busy my head might just spin right off~…”
+“Sooo busy I can hardly keep up~…”
 
-“Yes, it honestly might. But Subaru and Rem surely have it even harder.”
+“Yes, it honestly is. But Subaru and Rem surely have it even harder.”
 
 Emilia clenched her fist tight, thinking of Subaru, flung off somewhere far beyond. At the sight of her profile, Meili—little red scorpion riding her head—narrowed her eyes and shrugged: “Yes, yes.”
 
@@ -412,7 +412,7 @@ What was more—
 
 —it was done by Rem, who had reversed their positions and was now mounted astride him.
 
-Eyes spinning at the sudden turn, Subaru could not muster a response. Straddling him, looking down from directly above, Rem’s blue eyes went over the whole of his body.
+Thrown completely by the sudden turn, Subaru could not muster a response. Straddling him, looking down from directly above, Rem’s blue eyes went over the whole of his body.
 
 Then she quietly let out a breath,
 
@@ -512,7 +512,7 @@ And yet the trouble was showing in Rem’s body in this warped form—which mean
 
 “—Don’t tell me… feedback from the effects of Nee-sama’s fight?”
 
-Hunting for the cause of the malfunction visiting Rem’s body, that was the thought that crossed Subaru’s mind.
+As he hunted for the cause of the malfunction visiting Rem’s body, that was the thought that crossed Subaru’s mind.
 
 The story he had been told in the Green Room—the death-match between Ram and the Sin Archbishop of Gluttony. Driven into a corner because of Subaru’s failures, Ram had chosen, as her trump card, to split her burden with Rem.
 
@@ -618,7 +618,7 @@ Which meant—
 
 Just let Rem be awake, and breathe, and speak to him—that alone was enough.
 
-It was a wish with no greed in it at all; but what Subaru wanted for the Rem who had woken was purely and simply that she be well, so this was his honest heart, with no mark-up on it whatsoever.
+It was a wish with no greed in it at all; but what Subaru wanted for the Rem who had woken was purely and simply that she be well, so this was his honest heart, no exaggeration.
 
 Of course, the problem of her missing *Memories* would have to be solved; and Emilia, Beatrice, Ram, and the others left behind at the tower had to be worrying terribly over the strayed Subaru and Rem.
 
@@ -650,7 +650,7 @@ Depending on how things fell, there was also the chance that Ram could pin down 
 
 “After that, securing water—whatever else, securing water comes first. Best to fix a base camp and widen the search out from there. As for edible plants and fruit… yeah, learning from Clind-san really paid off. Bless the Master, seriously…”
 
-Clind, who in the course of teaching him parkour and the handling of the whip had drilled all manner of skills and knowledge into him. There had been plenty of times he had nearly cried uncle at the teachings of that all-capable house steward, but because they had taken root, he could keep his bearings even in a spot like this.
+Clind, who in the course of teaching him parkour and the handling of the whip had drilled all manner of skills and knowledge into him. There had been plenty of times he had nearly cried off from the teachings of that all-capable house steward, but because they had taken root, he could keep his bearings even in a spot like this.
 
 At any rate—
 
@@ -740,7 +740,7 @@ Louis Arneb had committed unforgivable evil, and made of herself a beast fit to 
 
 —Why should Subaru have to save the likes of that?
 
-“You won’t help that child?”
+“You will not help that child?”
 
 “…It’s complicated. She was in the same place we were, but she’s no companion of ours. If anything, her position is the exact opposite of a companion’s. Leave her be, and my heart won’t ache any.”
 
@@ -756,7 +756,7 @@ And so Subaru’s choice was one.
 
 Scooping Louis up out of the onrushing shadow inside the tower had been an emergency’s misjudgment. Had he abandoned Louis then, there was even the chance that he and Rem would never have ended up like this.
 
-Truly a case of all harm and not one grain of profit.
+Truly a case of nothing but harm and not one bit of good.
 
 “I… see.”
 
@@ -896,7 +896,7 @@ As if he no longer cared whether his voice gave out, he shouted on through the j
 
 The arms and legs that carried him on were heavy, the exhaustion enormous. Come to think of it, Subaru’s body had come out of the pitched battle at the Pleiades Watchtower with no more than a few hours’ sleep.
 
-Even with the Green Room spirit’s healing raising his powers of recovery, it had been a drop of water on a hot stone.
+Even with the Green Room spirit’s healing raising his powers of recovery, it barely made a dent.
 
 If he was not careful, the moment he found Rem, relief might cut his strings and drop him where he stood.
 
@@ -928,7 +928,7 @@ With no time even for a reflexive scream, the impact swept his feet off the grou
 
 “Ghah… wha…t…?!”
 
-Dead ahead, from the gap in the trees he had glimpsed—a single blow. His thoughts scattered in confusion; his vision reeled.
+Dead ahead, from the gap in the trees he had glimpsed—a single blow. His thoughts scattered in confusion; his head spun.
 
 But given the force of what he had taken, he understood at once that it was an attack. And so, faster than his thoughts could gather, Subaru tried to fling himself from the spot on reflex.
 

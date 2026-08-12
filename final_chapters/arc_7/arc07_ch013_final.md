@@ -40,7 +40,7 @@ Taking the dull, heavy fog in his head together with it, maybe he had been runni
 
 “…A ceiling I don’t know.”
 
-So he murmured, as if by formula, and what stood in his vision was a crude ceiling of wood.
+So Subaru murmured, as if by formula, and what stood in his vision was a crude ceiling of wood.
 
 Far from any proper school of architecture, it was a shack, its timbers fitted together with considerable daring. A labor of force that had muscled down its own immature technique, and Subaru’s thoughts floundered at it a while.
 
@@ -114,11 +114,11 @@ He had absolutely no memory of what had happened.
 
 “Don’t tell me—you held my hand until I woke up?”
 
-“Huh? Please don’t say disgusting things. You can see for yourself, can’t you? You were the one holding my hand and refusing to let go.”
+“Huh? Please do not say disgusting things. You can see for yourself, can you not? You were the one holding my hand and refusing to let go.”
 
 “Ah—yeah, right. That’s how it is. I’m the one gripping your hand…”
 
-Unable to tell expectation from reality, he had only spurred on Rem’s ill humor.
+Unable to tell expectation from reality, Subaru had only spurred on Rem’s ill humor.
 
 It seemed that while he was unconscious, Subaru had been clutching Rem’s hand. —Which raised its own thoughts about the fact that she hadn’t shaken it off.
 
@@ -126,7 +126,7 @@ It seemed that while he was unconscious, Subaru had been clutching Rem’s hand.
 
 “N-no, no, it’s nothing. Yes.”
 
-“I see. Then kindly let go already. It’s getting slimy with your hand-sweat.”
+“I see. Then kindly let go already. It is getting slimy with your hand-sweat.”
 
 “Massive damage to an adolescent boy…!”
 
@@ -148,11 +148,11 @@ For a moment Subaru panicked—had he misspoken again?—but nothing came to min
 
 It should have been nothing more than ordinary worry for Rem.
 
-“…You were far more gravely wounded than I am. You were a hair’s breadth from dying—do you not even realize that?”
+“…You were far more gravely wounded than I am, you know. You were a hair’s breadth from dying—do you not even realize that?”
 
 “Realize it… uh, that is…”
 
-“I see. You don’t. —As I thought, I cannot trust you.”
+“I see. You do not, do you,” Rem said. “—As I thought, I cannot trust you.”
 
 The rejection was thrown at him plainly, eye to eye, and Subaru swallowed.
 
@@ -190,7 +190,7 @@ In other words: Subaru had finished the Rite of Blood and Life without dying, an
 
 “————”
 
-“…Your color is bad. I think you should still be lying down.”
+“…Your color is bad, you know. I think you should still be lying down.”
 
 Looking down at his unnaturally clean right arm, Subaru had gone silent; seeing it, Rem said that for his sake.
 
@@ -206,7 +206,7 @@ But he couldn’t let himself. There was far, far too much he had to confirm.
 
 “Okay. …Then I’d like to see Mizelda-san and the others. And—”
 
-It was something he did not much want to ask, but neither could he leave it unconfirmed.
+It was something Subaru did not much want to ask, but neither could he leave it unconfirmed.
 
 Rem, who had been a captive of the imperial camp, was here. Then the other person who should have been held in that same place—Louis. Her whereabouts weighed on him.
 
@@ -216,17 +216,17 @@ Not for Louis’s safety—worried about the harm that leaving Louis unattended 
 
 “I’ll ask you straight. What about her… about Louis?”
 
-“—. What a bitter face. Why do you keep that child at arm’s length?”
+“—. That is a bitter face, is it not. Why do you keep that child at arm’s length?”
 
 “That’s hard to explain—and there’s a reason you probably wouldn’t accept even if I did.”
 
-Any exchange that touched on Louis was sure to buy Rem’s displeasure.
+Any exchange that touched on Louis was sure to put Subaru on Rem’s bad side.
 
 Subaru found that fact painful—and still thought it was nothing that talking would get across.
 
 “Anyway—where is she? Don’t tell me, back at the camp…”
 
-“—Look to your own left. You’ll see.”
+“—Look to your own left. You will see.”
 
 “Huh?”
 
@@ -264,7 +264,7 @@ Unreserved—or rather, there was something bracing in her momentum, and it drew
 
 “Think nothing of it. Die, and we return a brave kinsman’s soul to the sky, and lay the body in the earth. That is all. It did not come to that—your soul stayed. That is cause for joy.”
 
-“Mizelda-san…”
+“Mizelda-san…” Subaru said.
 
 Her sturdy arms folded, the tall, brown-skinned Mizelda threw out her chest.
 
@@ -286,11 +286,11 @@ Stroking that golden hair of Louis’s, Rem called the name once more—“Mizel
 
 “Then may I have him for myself?”
 
-“Yes, naturally. He’s yours.”
+“Yes, naturally. He is yours.”
 
 “Does nobody care what I think?!”
 
-“Aah—uu!”
+“Aah-uuh!”
 
 Prim and tart, Rem seconded the motion to give Subaru away.
 
@@ -300,7 +300,7 @@ Hearing that, Mizelda laughed—“A joke. A joke”—but faced with how easy h
 
 What came right after the Rite of Blood and Life was, for Subaru himself, decidedly blurry.
 
-As for what came after that, he couldn’t tell where his own memory ended and his own convenient wishes began. Though Mizelda’s manner, it seemed, had been no phantasm.
+As for what came after that, Subaru couldn’t tell where his own memory ended and his own convenient wishes began. Though Mizelda’s manner, it seemed, had been no phantasm.
 
 “So for once I actually built a good relationship from first contact. Which is great, but…”
 
@@ -394,7 +394,7 @@ But—
 
 “Taritta, let be. It seems this one has business with me.”
 
-“Y-yes… But…”
+“Y-yes… But…” Taritta said.
 
 “If I say it is well, then it is well. Is any other word needed?”
 
@@ -420,9 +420,9 @@ And then—
 
 “The first time, you were delirious, so I let it pass—but you will not make me say this again. Hence, know this: there is no third time. You will refrain from taking my name so lightly.”
 
-“…And if I say no?”
+“…And if I say no?” Subaru asked.
 
-“Then I hand down fitting punishment. Ways of making you howl for mercy—I know as many as I care to.”
+“Then I hand down fitting punishment. Ways of making you give in—I know as many as I care to.”
 
 The man rose to his feet where he was, and he and Subaru glared at each other head-on.
 
@@ -452,7 +452,7 @@ There stood Rem, watching the two men’s quarrel with an utterly cold eye.
 
 “U-um, Rem-san? That look on your face is…”
 
-“No? It’s only that you nearly died and slept three days, and yet you seemed set on straining at some worthless stubbornness instead of caring for your body. Perhaps you should simply drop dead by the roadside as you are?”
+“No?” Rem said. “It is only that you nearly died and slept three days, and yet you seemed set on straining at some worthless stubbornness instead of caring for your body. Perhaps you should simply drop dead by the roadside as you are?”
 
 “I’m sorry, my bad, I’ll never do it again!”
 
@@ -472,7 +472,7 @@ From the catch in Subaru’s breath, Abel had apparently read what was in his mi
 
 “Mizelda, withdraw them all. I and this man alone will do.”
 
-“Hah—high-handed, this one. Were you not a handsome man, I would be angry now.”
+“Hah—high-handed, this one,” Mizelda said. “Were you not a handsome man, I would be angry now.”
 
 “Sister, please be angry even when the man is handsome…”
 
@@ -484,7 +484,7 @@ Once Mizelda the chieftain had been talked around, no other Shudraq was going to
 
 In a stream, the whole company headed out of the assembly hall. The question was whether to set Rem—and, incidentally, Louis—on that outgoing tide as well—
 
-“For the talk you wish to have, that woman’s presence will sit poorly. Surely.”
+“For the talk you wish to have,” Abel said, “that woman’s presence will sit poorly. Surely.”
 
 “Gh…”
 
@@ -494,7 +494,7 @@ But in the end, his words were right. What came next, he did not want Rem to hea
 
 “Rem, would you go out with the others? It’ll be quick… okay, I can’t swear it’ll be quick, but I don’t mean to take too long.”
 
-“The way you put that, it sounds as if I’m the one being unreasonable here.”
+“The way you put that, it sounds as if I am the one being unreasonable here.”
 
 “That wasn’t what I meant… So—will you step outside?”
 
@@ -526,7 +526,7 @@ Then, before an agonizing Subaru, Louis pulled at Rem’s arm with a growl in he
 
 Watching Louis do it, Rem laughed a small laugh,
 
-“I’m sorry. I’ve worried you, haven’t I. It’s only that I wanted to say something spiteful to this smelly person, that’s all.”
+“I am sorry. I have worried you, have I not. It is only that I wanted to say something spiteful to this smelly person, that is all.”
 
 “Auuh.”
 
@@ -602,11 +602,11 @@ Chin propped on his raised knee, Abel spoke, and Subaru’s thoughts stopped dea
 
 Words that hadn’t merely blindsided him—they had swung in from clean outside his imagination. Unable to take their meaning in, Subaru’s mouth flapped open and shut, over and over—
 
-“Know the array, the disposition, the enemy’s rough numbers, and the certainty of the stratagem that brings the camp down rises. In the event, we won without loss. That is your contribution. And I have seen you rewarded for it.”
+“Know the array, the disposition, the enemy’s rough numbers, and the certainty of the stratagem that brings the camp down rises,” Abel said. “In the event, we won without loss. That is your contribution. And I have seen you rewarded for it.”
 
 “Re…ward…”
 
-“Your woman was brought out safe. I repay work done. The dead can be repaid nothing. I meant it to be while breath still remained in you, but… hmph. A man with the devil’s own luck.”
+“Your woman was brought out safe,” Abel said. “I repay work done. The dead can be repaid nothing. I meant it to be while breath still remained in you, but… hmph. A man with the devil’s own luck.”
 
 Devil’s own luck or not, told so, Subaru could only sit there, stunned.
 
@@ -654,7 +654,7 @@ But what the man said was right, and the way it would have gone in that case ros
 
 It was fact: even supposing he had come through the Rite of Blood and Life in better shape, the moment the talk turned to shaping a plan to save Rem, Subaru would have spoken about the Empire’s camp.
 
-He would have passed on the disposition and the personnel—material for working out the means to save Rem.
+Subaru would have passed on the disposition and the personnel—material for working out the means to save Rem.
 
 “But in that case, I’m in on the war council. A plan that gets people killed—I’d have opposed it, absolutely. So—”
 
@@ -674,7 +674,7 @@ A gulf in their very views of life and death, sheer and absolute, lay between Su
 
 Not, at the very least, in the scrap of time before Rem would have been lost. Never.
 
-That much, Subaru himself had been forced to conclude.
+That much, Subaru himself had ended up convinced of.
 
 “…Even so, I didn’t want to give up.”
 
@@ -684,7 +684,7 @@ Teeth clenched tight, Subaru cursed the unforgivable reality—and still Abel pr
 
 That very harshness, perhaps, was how Abel had dragged the result into reach. But the right to sort out which lives would be lost in exchange—by what possible claim did it belong to him?
 
-“Just who do you think you are? What, you figure you’ve gone and become a god…?”
+“Just who do you think you are?” Subaru asked. “What, you figure you’ve gone and become a god…?”
 
 “Fool. Neither god nor hero. And, it goes without saying, nothing like that wicked spectator who looks down upon this world. —I am a king. The king among kings.”
 
@@ -706,4 +706,4 @@ And to a Subaru frozen fast, Abel—Vincent Abellux—went on, the dignity of th
 
 “————”
 
-“Though as things stand, mind you, I am a man brought down from that summit, cast out into the wilds.”
+“Though as things stand, mind you, I am a man brought down from that summit, stripped of power, a private man now.”

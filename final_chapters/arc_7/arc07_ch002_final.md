@@ -1,8 +1,8 @@
 # Chapter 2 — Animal Tracking
 
-“—Now listen well, Subaru. From now on, you need to understand that you are, at all times, in a state of nearly dying, in fact.”
+“—Now listen well, Subaru,” Beatrice said. “From now on, you need to understand that you are, at all times, in a state of nearly dying, in fact.”
 
-“Hey, hey, that joke’s not really funny, coming from this little-girl-sama.”
+“Hey, hey, that joke’s not really funny, coming from this little-girl-sama,” Subaru said.
 
 “Not a little girl, and not a joke either, I suppose! You will listen seriously, in fact!”
 
@@ -74,7 +74,7 @@ Hearing Beatrice’s come-from-behind home run of an idea, Subaru sprang to his 
 
 Beatrice shrieked—“Hnkyaa?!”—and, holding her aloft, Subaru spun round and round on the spot,
 
-“You’re amazing, Beako! Seriously, I can’t bow deep enough to your existence! Now you and me share one fate, in name and in truth!”
+“You’re amazing, Beako! Seriously, I owe your existence more than I can ever repay! Now you and me share one fate, in name and in truth!”
 
 “Th-That is not all there is to it, I suppose! From now on, remember that every time you sour Betty’s mood, your own life will go all awobble, in fact. If you do not want to die, you will keep courting Betty’s good humor with your whole body and soul, I suppose.”
 
@@ -124,7 +124,7 @@ The problem was that Rem and Louis, flung here with him, were nowhere to be seen
 
 The restart point was after Rem, from his own back, had strangled him unconscious.
 
-That Rem’s waking had not been made to un-happen, and that the Pleiades Watchtower’s final loop had not been made to un-happen—that much in itself, he wanted to say, was good news.
+That Rem’s waking had not un-happened, and that the Pleiades Watchtower’s final loop had not un-happened—that much in itself, he wanted to say, was good news.
 
 Or—had he gone back to the tower’s final loop, he might have exchanged words once more with her, gone as she was; such a fleeting hope had not been entirely absent, but—
 
@@ -154,7 +154,7 @@ And a bow and arrows, of all things, were not something quickly and easily procu
 
 Set upon by that mighty bow, even Rem would not stand a chance.
 
-With her legs beyond her control, Rem could hardly outrun it either. Whatever it took, he had to save her before she fell to the venomous fangs of those arrows.
+With her legs beyond her control, Rem could hardly outrun it either. Whatever it took, he had to save her before those arrows got to her.
 
 Even if the Rem without her memories did not consider Subaru an ally.
 
@@ -418,7 +418,7 @@ Whether his face had taken an injury, or he purely did not want it seen, there w
 
 “What? What is that half-witted look?”
 
-“A half-witted look is one thing, but the build of my face is what I was born with, so that’s just an insult… And ‘what’ nothing—one look at your getup and this was bound to happen.”
+“A half-witted look is one thing, but the build of my face is what I was born with, so that’s just an insult…” Subaru said. “And ‘what’ nothing—one look at your getup and this was bound to happen.”
 
 “How presumptuous. Having seen your face, I too am reconsidering whether you are an assassin after all.”
 
@@ -480,7 +480,7 @@ So he had not left after all—only become invisible. And if he had come back th
 
 “It breaks if you touch someone—or if they turn their attention on you?”
 
-“Though for stilling one’s breath and lying hidden, there is no finer tool.”
+“Though for stilling one’s breath and lying hidden, it is a tool without equal.”
 
 With that, the masked man lowered the sword pointed at Subaru and aimed it toward the campsite’s edge—the spot where the pack sat.
 
@@ -548,7 +548,7 @@ Such was the masked man’s first remark on hearing him out—a scathing one.
 
 Prompted along by the masked man’s questions, Subaru had carefully explained what had passed between him and Rem—leaving out the tangle of surrounding circumstances.
 
-That Rem’s memory was in disorder, and she had knocked him out and fled. And, on top of it, that a dangerous slip of a girl was traveling with her.
+That Rem’s memory was in disorder, and she had knocked Subaru out and fled. And, on top of it, that a dangerous slip of a girl was traveling with her.
 
 “I know, okay? I was a colossal idiot. But that’s not seriously all this is, right? Dig up my freshest dark history, laugh at me, the end…?”
 
@@ -638,7 +638,7 @@ Even so—
 
 Seating the knife he had received firmly at his hip, Subaru bowed deep. Seeing it, the masked man gave a small snort—“Hmph”—and,
 
-“I have already shown you the road. Off with you, quickly. Exhaust every hand you hold, and win the trust of the girl who ran.”
+“I have already shown you the road. Off with you, quickly. Do everything in your power, and win the trust of the girl who ran.”
 
 “That’s exactly it. You saved me! —Oh, wait, that reminds me.”
 
@@ -676,7 +676,7 @@ With visible effort spent on erasing them, this trail could hardly be a further 
 
 Which meant—
 
-“Finally—I’ve got hold of your tail, Rem…!”
+“Finally—I’ve got you, Rem…!”
 
 Delivering exactly the sort of straight-down-the-villain’s-road line he had worried over earlier, he chased hard after the trail that would serve as his new marker. As before, the signs continued in scatters up to the forest’s entrance—but the snapped branch at the entrance, and the footprints pressed into mud, could not be disguised.
 

@@ -16,9 +16,9 @@ Looking ahead at the checkpoint being run at the city’s entrance, Subaru wet h
 
 Guaral, walled on all four sides, restricted entry and exit to the great main gates, one each to the east and the west. The checkpoint was a permanent fixture at those great gates, and even from a distance he could make out the burly gate guards, hard-faced, their severe eyes gleaming on the watch.
 
-“One look at us and they’ll know we’re Shudraq. We can’t go with you as your companions, but if you’re not carrying anything suspicious you’ll be fine.”
+“One look at us and they’ll know we’re Shudraq,” Kuna had said. “We can’t go with you as your companions, but if you’re not carryin’ anything suspicious you’ll be fine.”
 
-“Don’t get all jittery, just carry yourself boldly, y’knooow. Protect Rem and Louis properly, y’knooow.”
+“Don’t get all jittery, just carry yourself boooldly. Protect Rem and Louis proooperly.”
 
 Those were the words of Kuna and Holly, who had parted from them before they reached the town.
 
@@ -30,7 +30,7 @@ After all, in the Empire, Subaru and the others were foreigners of unknown affil
 
 If he were fool-honest enough to give his background, he would without a doubt earn the gate guards’ displeasure.
 
-Being literally turned away at the gate would be one thing, but if he carelessly got himself arrested, that would be past looking at. He had already run that development once, at the imperial army’s camp.
+Being literally turned away at the gate would be one thing, but if he carelessly got himself arrested, that would be a disaster. He had already run that development once, at the imperial army’s camp.
 
 —Another ending in which a great many people burned because of a mistake of Subaru’s could absolutely not be allowed.
 
@@ -44,7 +44,7 @@ The voice came from behind him—it belonged to Rem, riding in the carrying fram
 
 “So how’d you know I had my brow all furrowed, then?”
 
-“I can’t see, but I can hear your breathing. And through the carrying frame, since our backs are touching, your heartbeat as well. …The tension carries over to me, too.”
+“I cannot see, but I can hear your breathing. And through the carrying frame, since our backs are touching, your heartbeat as well. …The tension carries over to me, too.”
 
 “Ngh… Sorry about that. The furrowed brow and the noisy heart both.”
 
@@ -52,7 +52,7 @@ The voice came from behind him—it belonged to Rem, riding in the carrying fram
 
 “That means settle down, right? You’re not telling me to stop it beating for good?”
 
-To that just-in-case confirmation, Rem confined herself to a wordless sigh.
+To Subaru’s just-in-case confirmation, Rem confined herself to a wordless sigh.
 
 The temperature of that breath sat right between exasperation with Subaru and indifference toward him. It was not clear disgust or hostility, so he found himself the tiniest bit relieved.
 
@@ -94,7 +94,7 @@ With Todd and his people he stood as an enemy; from Abel he had parted ways; fro
 
 From here, the three of them had to walk the untrodden land that was the Empire with no staff to lean on. Like it or not, it made a man cautious about his own judgment.
 
-“Then what will you do? Whether you agonize or waver, our purpose doesn’t change, does it? And surely we can’t simply pass this town by…”
+“Then what will you do? Whether you agonize or waver, our purpose does not change, does it? And surely we cannot simply pass this town by…”
 
 “Even if we give up on this checkpoint, there’s no guarantee another town isn’t doing the same thing. If this were Lugunica the guard wouldn’t be anywhere near this heavy… no.”
 
@@ -102,7 +102,7 @@ Shaking his head, Subaru considered the Empire’s circumstances.
 
 Driven from the imperial throne—that was how Abel, from whom he had parted, had described his own circumstances. If that was fact, then the Empire at present could be called a country in the very midst of internal strife.
 
-Abel had said the matter of the Emperor’s absence was being kept from the common streets, but you cannot fit a door to people’s mouths, and a mood spreads without anyone meaning it to.
+Abel had said the matter of the Emperor’s absence was being kept from the common streets, but word gets out no matter what, and a mood spreads without anyone meaning it to.
 
 For that matter, back at the camp even Todd had seemed to feel something off about this deployment.
 
@@ -114,7 +114,7 @@ With that personality and that attitude, the reason his subordinates rose agains
 
 “He was the type to live out ‘a king doesn’t understand people’s hearts’ for real.”
 
-“…Is it possible that you aren’t agonizing seriously at all, and are wasting time thinking about things that don’t matter?”
+“…Is it possible that you are not agonizing seriously at all, and are wasting time thinking about things that do not matter?”
 
 At Subaru rubbing his chin and muttering that, Rem’s voice went cold and hard.
 
@@ -122,7 +122,7 @@ It went past exasperation and past indifference; it was a tone with plain anger 
 
 “Wait, wait, relax. Sure, my round-table-flavored commentary was idle chatter and then some, but it’s not like I’m standing here gaping at the line with no plan at all. I’ve got an actual idea.”
 
-“Lying with a straight face like that—aren’t you ashamed of yourself as a human being?”
+“Lying with a straight face like that—are you not ashamed of yourself as a human being?”
 
 “Show a little willingness to believe me?! Ruling it a lie with zero delay is jumping the gun!”
 
@@ -132,7 +132,7 @@ In fact he had not been reeling off a string of lies; he did have an alternative
 
 Then it would be fine if it were not Subaru and the others alone.
 
-“Meaning…”
+“Meaning…” Rem said.
 
 “Natsuki Subaru, one hundred and eight special skills—time for *Reliance on Others* to show what it can really do.”
 
@@ -148,7 +148,7 @@ And then, his view opening out, with a stone-built townscape brimming with forei
 
 “We’re throoough!”
 
-“Aa-uu!”
+“Aah-uuh!”
 
 Hearing the force in Subaru’s voice, right beside him Louis had thrown both hands up the same way.
 
@@ -176,7 +176,7 @@ Roughly speaking, it was probably just about right as a yardstick for measuring 
 
 “Well, I don’t want to stay long, so the less use we get out of that yardstick the better.”
 
-“—Um, could you set me down soon?”
+“—Um, could you set me down soon?” Rem asked.
 
 “Oh—sorry.”
 
@@ -194,9 +194,9 @@ Rem’s brows lifted slightly; in her pale blue eyes there was surprise and a fa
 
 “Well? Surprised?”
 
-“That… yes, I was surprised. It was the same in the line, but… this is the first time I’ve seen this many people, or a proper town.”
+“That… yes, I was surprised. It was the same in the line, but… this is the first time I have seen this many people, or a proper town.”
 
-“Ah, right, of course. For you this is your first decent human settlement, huh.”
+“Ah, right, of course,” Subaru said. “For you this is your first decent human settlement, huh.”
 
 As already noted, everything Rem had experienced so far had been exceptional places and exceptional treatment.
 
@@ -216,7 +216,7 @@ Even so, the worth of the feeling that had crossed Rem’s eyes was not going to
 
 “In that case, want to look around a bit?”
 
-“—. No, that’s all right. I don’t want to take up any more of your time than I have to.”
+“—. No, that is all right. I do not want to take up any more of your time than I have to.”
 
 “If it’s for you, there’s not really any such thing as more than I have to, but…”
 
@@ -286,7 +286,7 @@ So Subaru had judged that with Flop and his sister there was room to negotiate.
 
 The reason Subaru thought so was—
 
-“That’s amazing, an-chan! So you saw right through everything I was thinking!”
+“That’s amazing, an-chan!” Medium said. “So you saw right through everything I was thinking!”
 
 “But of course. You can’t win at trade if you can’t read what lies ahead. Our O’Connell Company stands on my brains and your muscle, after all!”
 
@@ -310,7 +310,7 @@ Having received the tutelage of those two chiefly, Subaru had a certain kind of 
 
 Namely, that even one operating across a national border, if a merchant, would hear out anyone who set an advantage in front of them.
 
-Literally prepared to hit and shatter, he had launched a furious assault, and after swinging and missing against four sets of merchants, Subaru and the others had run into the O’Connell siblings.
+Literally prepared to go for broke, he had launched a furious assault, and after coming up empty against four sets of merchants, Subaru and the others had run into the O’Connell siblings.
 
 And then he had talked the somewhat quirky pair around and splendidly secured their cooperation in crossing the checkpoint.
 
@@ -332,11 +332,11 @@ The condition for the O’Connell siblings’ cooperation was the handing over o
 
 Flop, seeing the carrying frame with Rem aboard it, had admired it as a distinctive and interesting build, and promised that in exchange for it he would put in a word for them at the checkpoint.
 
-Honestly, he had braced himself for the possibility that the Witchbeast horn would be named as the bargaining chip, so for Subaru it was a condition that felt more like a swing at empty air.
+Honestly, he had braced himself for the possibility that the Witchbeast horn would be named as the bargaining chip, so for Subaru it was a condition that felt more like an anticlimax.
 
 “I was thinking of rebuilding it with better materials once we hit a town anyway, and worst case, there’s a chance Rem won’t ride in it anymore.”
 
-“It’s true that I want to walk on my own feet as much as I can. When I am on the carrying frame, your stench comes drifting back to me on the wind.”
+“It is true that I want to walk on my own feet as much as I can. When I am on the carrying frame, your stench comes drifting back to me on the wind.”
 
 “Sooorry…”
 
@@ -374,7 +374,7 @@ He had an answer prepared; it was that the answer was doubted, and left him no c
 
 “I can’t believe the traveling-siblings setup didn’t get believed…”
 
-“Flop-san and Medium-san were in that very same circumstance, and the two of them look very much alike. With you and me and this child, it was a lie that could never hold.”
+“Flop-san and Medium-san were in that very same circumstance, and the two of them look very much alike,” Rem said. “With you and me and this child, it was a lie that could never hold.”
 
 To deceive someone who lives as a merchant, surviving in a world where lies and truths fly back and forth, Subaru simply had too little training—there is no denying it.
 
@@ -386,7 +386,7 @@ Partly out of that shock, Subaru had been stuck for an answer to their question.
 
 “So me and Rem are married, and this one’s the kid of your older sister that we’re looking after…”
 
-“You are the one who told me I have an older sister. Since you said we were twins, I can’t think she has a child this big… but I’ll turn a blind eye to that.”
+“You are the one who told me I have an older sister. Since you said we were twins, I cannot think she has a child this big… but I will turn a blind eye to that.”
 
 “Uuh?”
 
@@ -426,7 +426,7 @@ A cunning head and a glib tongue—those were among the few weapons where Natsuk
 
 Rem’s life was in his charge. —And a clumsy failure was not something he could afford.
 
-“—. I understand the circumstances. I think it couldn’t be helped.”
+“—. I understand the circumstances. I think it could not be helped.”
 
 “…Really? Even though I blundered like that?”
 
@@ -438,7 +438,7 @@ Of course, Rem was kind at the root, so he had known she was capable of consider
 
 “…You’re not angry?”
 
-“I am not angry. Only, next time, consult me beforehand. I don’t think I can talk our way out of it every time either.”
+“I am not angry. Only, next time, consult me beforehand. I do not think I can talk our way out of it every time either.”
 
 “R-right, got it. …You’re really not angry?”
 
@@ -518,11 +518,11 @@ At any rate, thanks to him the Witchbeast horn had safely changed its shape into
 
 A suitably heavy purse of gold coins—that was Subaru’s group’s war chest in the Empire. All their travel expenses from here on would be covered out of it, so ample care was needed.
 
-“We can’t be letting anyone make a meal of us the way I was going back there.”
+“We can’t be letting anyone prey on us the way I was going back there.”
 
 “Hah hah hah! In all things, one should first try carrying oneself boldly. Chest out and spine straight, and the other fellow can’t come at you so easily. And in time, groundless confidence may even turn into the real thing. Wouldn’t that be a bargain!”
 
-“Hmm, that’s persuasive coming from someone who actually practices it…”
+“Hmm, that’s persuasive coming from someone who actually practices it…” Subaru said.
 
 For better or worse, Flop was overflowing with confidence.
 
@@ -530,7 +530,7 @@ Depending on the case, his frank way of speaking looked as though it might breed
 
 In fact Subaru had been helped by that way of being of his, so here he was frankly impressed.
 
-“Still, it was a long journey with the missus on your back, was it not? Shall you rest soundly today, and leave what we spoke of for tomorrow?”
+“Still, it was a long journey with the missus on your back, was it not?” Flop said. “Shall you rest soundly today, and leave what we spoke of for tomorrow?”
 
 “That’s a tempting offer, but… I’ll pass. We have to reach our destination even a day sooner, so we can’t waste any time.”
 
@@ -548,17 +548,17 @@ Thumping his own chest, Flop cheerfully took it on.
 
 Taking that answer of his, Subaru once more braced himself, peeled his spirit off the bed, and headed for the next room with Flop in tow.
 
-He knocked on the door and called for Rem inside the room.
+Subaru knocked on the door and called for Rem inside the room.
 
 “Rem, everything look okay in there?”
 
-“Yes, it’s fine. Right now we are discussing which of our beds, mine or Medium-san’s, to put Louis-san to sleep in…”
+“Yes, it is fine,” Rem said. “Right now we are discussing which of our beds, mine or Medium-san’s, to put Louis-san to sleep in…”
 
 “…I see.”
 
 “You just made a face that said she may as well sleep on the floor.”
 
-“I didn’t say it because I figured you’d get angry…”
+“I didn’t say it because I figured you’d get angry…” Subaru said.
 
 Considering how dangerous Louis was, sharing a bed with Medium could not be recommended either.
 
@@ -576,15 +576,15 @@ He had no choice but to trust the point that she had done nothing at all these t
 
 “…I wonder why. I only said what I was thinking.”
 
-Though Rem’s words tugged at him from behind, Subaru gave priority to carrying out his original intent.
+Though Rem’s words made it hard to walk away, Subaru gave priority to carrying out his original intent.
 
-He waved to Medium, inside the room, romping with Louis as the girl pulled at her hair, and—
+Subaru waved to Medium, inside the room, romping with Louis as the girl pulled at her hair, and—
 
 “Medium-san, look after those two for me. If they give you trouble, don’t hold back—smack them.”
 
-“Seriouslyyy? My knuckle rap hurts like crazy, you know?”
+“Seriouslyyy?” Medium said. “My knuckle rap hurts like crazy, you know?”
 
-“Yeah, they won’t learn if it doesn’t hurt.”
+“Yeah, they won’t learn if it doesn’t hurt,” Subaru said.
 
 That said, if anything came up, Rem would stop it beforehand.
 
@@ -602,7 +602,7 @@ He wanted to avoid pushing any more worry and burden onto them.
 
 “Even if *Reliance on Others* is one of my one hundred and eight special skills, there’s a limit.”
 
-“Come now, so long as you aren’t carried on the back and in the arms both, relying on others is no error, I should think. My sister and I travel as a pair, but we cover the places where the other falls short. Were it otherwise, my sister and I would both be liable to die all too easily, each for our own weakness. That, too, is the imperial way.”
+“Come now, so long as you don’t leave every last thing to somebody else, relying on others is no error, I should think. My sister and I travel as a pair, but we cover the places where the other falls short. Were it otherwise, my sister and I would both be liable to die all too easily, each for our own weakness. That, too, is the imperial way.”
 
 “The imperial way…”
 
@@ -620,7 +620,7 @@ In that sense, Flop’s thinking was easy for Subaru to understand, close at han
 
 “————”
 
-“Remember it, husband-kun. That my sister and I, that you and the missus have lived until today, is because we have won every battle we were challenged to. —Well? I am a man of the Empire too, am I not?”
+“Remember it, if you please, husband-kun. That my sister and I, that you and the missus have lived until today, is because we have won every battle we were challenged to. —Well? I am a man of the Empire too, am I not?”
 
 Flop’s profile, cheeks loosened, as though asking for praise.
 
