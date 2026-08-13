@@ -89,7 +89,14 @@ Rules are numbered `RV-` so findings can cite them.
   register, honorifics and context — not only the ones they flagged as supplied. Wrong-speaker
   is the highest-value catch in this pipeline: it reads as perfect English and only you can see
   it. Correct the map as well as the prose; the map is a published artifact and the gate scores
-  TR-19 against it. Check `???` labels against TR-20 — withheld by design, never merely
+  TR-19 against it.
+  **The map lives at `reviews/speaker_maps/arc_N/<stem>.json`** — the translator's map, written
+  at TRANSLATING.md step 6. It is not `dialogue_speakers/`, which is presentation metadata
+  built after editing and pinned to the final's SHA. Your corrections go to the former. A wrong
+  label is not only a wrong label: `prose_gate.py` scores every closed device list through this
+  file, so one mislabelled line silently moves a character's device findings onto someone else
+  — the arc07_ch001 pass found exactly that, an Anastasia "out-of-list" flag that dissolved
+  once the line was correctly assigned to Echidna. Check `???` labels against TR-20 — withheld by design, never merely
   unresolved.
   *Note the boundary this rule does not cross: verifying attributions that exist cannot supply
   attributions that are missing. In trials, a full standard revision left every attribution
@@ -157,6 +164,27 @@ Rules are numbered `RV-` so findings can cite them.
   information delta (DL-0042): state what the next translator will know that this one didn't.
 - **RV-14 — Log everything.** Applied corrections, declined near-misses, raw defects observed.
   An empty findings list is a valid, common, reportable result.
+- **RV-16 — Work the back-translation coordinates.** Every other instrument in this project
+  checks whether *rules* were followed. `structure_gate.py` counts paragraphs, `prose_gate.py`
+  scores closed device lists, `contract.py` checks obligations read off the raw. **None of them
+  can see whether a sentence means what the Japanese meant** — and that class is yours alone.
+
+  So it gets an instrument. Before your comparison pass, a fresh agent that has seen **only the
+  finished English** — never the raw, never the contract, never the translator's notes —
+  renders it back into Japanese, paragraph for paragraph. `python3 backtrans_diff.py <raw>
+  <back>` aligns that against the raw and ranks each paragraph by how far its content drifted.
+  Work the lowest-scoring paragraphs first.
+
+  The audit case it exists for: `それで死んではいません` shipped as "It did not kill them."
+  Structure exact, no device breached, no idiom revived, no contract clause touched — and the
+  assertion changed hands, from two people being alive to a claim about the shadow. No closed
+  list will ever contain that. A back-translation of that English returns a sentence about the
+  shadow, and the divergence is visible without anyone having to be clever.
+
+  **A low score is a coordinate, never a verdict.** Legitimate paraphrase scores as drift and
+  short paragraphs score noisily, so most of what it hands you is nothing. Confirmed divergence
+  is an RV-1 finding; cleared divergence costs one look and is logged as declined. Report the
+  median overlap and how many coordinates you worked.
 - **RV-15 — The directed rule-delta pass** (a distinct dispatch, not a normal revision).
   When a rule ships *after* a chapter was gated, that chapter needs a pass with an **extended
   remit and a closed worklist**, produced by the instruments before anyone opens the file

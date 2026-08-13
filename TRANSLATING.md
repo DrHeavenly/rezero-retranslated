@@ -68,6 +68,27 @@ English composed from an understanding reads like English; English assembled cla
 from the Japanese sentence in front of you reads like transcription — and P-2/P-3 alone,
 without a procedure, demonstrably do not prevent that.*
 
+### Step 0 — the contract (before any block note)
+
+Run `python3 contract.py <raw>` and keep its output beside you for the whole draft.
+
+It reads the raw and lists this chapter's obligations *as sites*: which phrases repeat and
+must be rendered identically, which mimetic variants must stay distinct, every `『』` and its
+branch choice, every utterance that breaks off mid-clause, every direct address, every
+question the author stopped flat, every ください site, the line each name is first supplied on,
+and which idiom and false-friend rows are live.
+
+**Why this exists.** Every defect in the 2026-08-13 `arc07_ch001` audit was enumerable from
+the raw before a word of English existed, and none of them happened because the rules were
+unknown. They happened because the rule was not in front of the translator at the moment they
+wrote that line, somewhere around paragraph 400 of 489. A rule you must recall while composing
+is a rule you will miss; a site listed in front of you is one you will not.
+
+The contract is a checklist, not a verdict. **It does not cover meaning** — a wrong subject or
+a flipped connective passes every clause in it.
+
+### The blocks
+
 Work the raw in **blocks of roughly 3–8 source paragraphs**, respecting scene boundaries.
 For each block, in this order, never out of it:
 
@@ -99,6 +120,14 @@ For each block, in this order, never out of it:
   Japanese, and every meaning-bearing piece of the Japanese reaches the English. No summarizing
   or emotion-naming sentences the author didn't write; no closing loops the author left open.
   When the Japanese stops, you stop.
+- **TR-2a — Second person is never deleted.** お前／あなた／君／貴様／あんた in dialogue reaches
+  the English as a direct address or "you." Recasting a pointed line into a general statement
+  drops content *and* an attribution cue: `同じ精霊のお前まで` — "even *you*, a fellow spirit" —
+  became "a fellow spirit," turning a jab at the person in front of her into an observation
+  about spirits. Where the raw addresses one person the English addresses one person; where
+  the raw says "you," the English never says "we." `どうするんですか？` is "What are *you*
+  going to do?", never "What do *we* do?" — the inclusive pronoun joins a speaker to a plan
+  the raw still has her refusing. `contract.py` lists every site.
 - **TR-3 — Keep the semantic inventory (DL-0041).** Account for every assertion, concrete
   image, and piece of register: meaning-bearing head nouns, predicates, modifiers, quantifiers,
   comparisons, relationship labels, explicit repetition. `すごい奴` → "an amazing guy," never
@@ -125,7 +154,11 @@ For each block, in this order, never out of it:
   never romanized, never comic-book sound-words. A mimetic used as a tic or named device is
   content: carry it and log it in the glossary.
 - **TR-10 — `『』` splits two ways (DL-0018):** proper nouns/Authorities/places → roman Title
-  Case per style sheet; conceptual/emphatic → italic.
+  Case per style sheet; conceptual/emphatic → italic. **These two branches are exhaustive.**
+  No `『』` takes a third treatment — not single quotes, not bold, not ALL-CAPS. `arc07_ch001`
+  L547 rendered 『レム』／『私』 in single quotes, a conceptual use the italic branch already
+  covers. `contract.py` lists every site in the chapter; the branch is yours to choose, the
+  third option is not available.
 - **TR-11 — Voices stay individuated, from a closed device list.** Translate each character's
   dialogue and focalized narration against their voice note (`GLOSSARY.md` § Voice notes, plus
   your section glossary), not against generic good English. A note's `Devices:` list is
@@ -158,6 +191,13 @@ For each block, in this order, never out of it:
   revives a dead idiom's image — playing on it, extending it across sentences — the picture is
   content and survives; log that you kept it.
 
+- **TR-12b — Do not add a live image the raw does not carry.** TR-12a's mirror. Where TR-12a
+  forbids reviving a dead idiom's picture, this forbids inventing one outright: `気が抜けて` is
+  "the tension went out of him," never "cut his strings"; `善意の裏` is "behind good
+  intentions," not "behind the *lines* of good intentions." If the picture in your English is
+  not in the Japanese, it is an addition under TR-2 — the same accuracy error as TR-12a,
+  arriving from the other direction, and equally not the reviser's to wave through.
+
 ## Directness — preserve the author's form where form is content
 
 - **TR-13 — Source paragraphing is preserved 1:1.** One Japanese paragraph block → one English
@@ -168,19 +208,34 @@ For each block, in this order, never out of it:
   (each ―― = two em dashes). Same for pause stacks inside one utterance
   (`「――。――――。そうですか」` → `“—. ——. …I see.”` shape, dashes preserved). A wordless beat is
   its own paragraph, exactly as the raw has it.
+- **TR-14a — An elision inside an utterance is preserved, not completed.** TR-16 governs the
+  punctuation at a line's end; this governs a break in the middle. Where the raw stops
+  mid-clause — a case particle followed by `……` with its verb withheld — the English stops at
+  the same syntactic point and supplies no verb. `足が、言うことを` is "My legs, they won't—",
+  never "My legs won't… listen." `それがいっぺんにお兄さんたちに……` withholds its verb; supplying
+  one ("went at them in one go") finishes a sentence the author suspended, and softens the
+  reason the speaker is cut off in the next line. Where English word order makes the raw's
+  exact break impossible, break at the nearest earlier point and log it. `contract.py` lists
+  every site and checks that the English line still ends suspended.
 - **TR-15 — Voiced dash lines stay dialogue** with the leading dash preserved:
   `「――レム」` → `“—Rem.”` A cut-off at line end: em dash before the closing quote. Trailing
   off: `…`. `chapter_packet.py` pre-classifies wordless vs. voiced; verify borderline lines
   against the raw yourself.
-- **TR-16 — Dialogue-final punctuation is content (DL-0045).** Track each `――」` and `…」` to
-  the raw; never impose a rate.
+- **TR-16 — Terminal punctuation is content (DL-0045).** Track each `――」` and `…」` to the
+  raw; never impose a rate. **This includes the mark that ends a question.** Where a chapter
+  uses `？` and the author nonetheless stops one question with `。`, that flat, cold stop is
+  chosen — `arc07_ch001` has nine `？` against three `。`, all three rendered "?". Keep the
+  distinction: a `。`-stopped question takes a period in English. `contract.py` lists them.
 - **TR-17 — No translationese noise, no additions:** no signposting ("Indeed," "In that
   moment"), no added intensifiers or filler verbs ("truly," "found himself," "couldn't help
   but") unless they are a character's voice, no synonym-cycling — repeat the raw's repeated
   word. Rewrite calque (topic-fronting, stacked hedges, unwanted passives, dangling modifiers)
   — that is P-2, not editing.
-- **TR-18 — Preserve the source's show/tell balance, psychic distance, and sentence-length
-  pulse.** Never compress or summarize for tempo.
+- *(TR-18 retired 2026-08-13. It asked for the source's "show/tell balance, psychic distance,
+  and sentence-length pulse" to be preserved — unmeasurable, scored by no instrument, cited by
+  no finding in `reviews/notes/` in the project's history, and duplicating TR-13 and P-2 in
+  the part that was actionable. A rule that cannot be followed or checked competes for
+  attention with the rules that can. The number is not reused; TR-18a–c are unaffected.)*
 - **TR-18a — Every modifier attaches to what it modifies.** A participial phrase, absolute,
   relative clause, or fronted adverbial must attach to the noun it actually modifies. If a
   fronted participle's implied subject differs from the main clause's subject, recast: put the
@@ -277,13 +332,19 @@ For each block, in this order, never out of it:
 
 ## Before handoff — the translator's self-check (P-4, enforced; one pass each, no iterating)
 
-1. Run `python3 chapter_packet.py <raw>` **before translating**; its counts are binding.
+1. Run `python3 chapter_packet.py <raw>` and `python3 contract.py <raw>` **before
+   translating**; the packet's counts and the contract's sites are both binding.
 2. The block-note check-backs are your raw-vs-English walk; do them per block, not again at
    the end.
 3. Read the English alone, start to end, as a first-time reader. Fix what you stumble on.
 4. `python3 structure_gate.py <raw> <your file>` and `python3 check_render.py <your file>` —
    run once, fix what they report, done. The machine counts paragraphs, beats, dividers,
    dash counts, and declared runs; do not re-derive them by hand.
+4b. `python3 contract.py <raw> --check <your file>` — verifies the contract clauses that are
+   decidable without weighing meaning: completed elisions, deleted second person, normalized
+   flat questions, a `『』` given a third treatment, and any repetition run you declared. Exit 0
+   required. It checks *narrowly on purpose*: undeclared runs and branch choices are reported,
+   never failed.
 4a. `python3 prose_gate.py <your file> --raw <raw> --speakers <your speakers.json>` — the
    attribution, voice-coverage and idiom checks. Every finding is a **coordinate, not a
    verdict**: it says "look at this line," and you decide against the raw. Fix what the raw
@@ -294,9 +355,19 @@ For each block, in this order, never out of it:
    (TR-21), voice-device declarations per marked-register speaker (`{speaker, raw marked
    lines, device-carrying English lines}`), proposed voice notes (TR-11a), idiom-register
    sites and any set phrase you are proposing (TR-12a), glossary proposals.
-6. Write the **speaker map** beside your output: one bare speaker label per dialogue
-   paragraph, in document order, counting every paragraph that opens with a quotation mark
-   including wordless beats. `???` **only** where the story deliberately withholds the
+6. Write the **speaker map** to `reviews/speaker_maps/arc_N/<your file's stem>.json` —
+   `{"final": "<path>", "speakers": [...]}`, one bare speaker label per dialogue paragraph, in
+   document order, counting every paragraph that opens with a quotation mark including
+   wordless beats.
+   **This path, not `dialogue_speakers/`.** That directory is Dialogue Assist presentation
+   metadata, built after the user has finished editing and pinned to the final's SHA — it does
+   not exist for a chapter you are drafting. `prose_gate.py` reads your map first and falls
+   back to that one only for the chapters that predate this rule. Without a map the gate
+   cannot score a single closed device list: on `arc07_ch001` that is 12 of 16 hard failures
+   silently gone, while the report still prints. The gate now fails on the absence itself, so
+   a missing map blocks the chapter.
+   *This does not license bending prose to be mappable — AGENTS.md forbids it, and `???` for
+   a speaker the story withholds (TR-20) stays first-class.* `???` **only** where the story deliberately withholds the
    speaker (TR-20) — never where you are merely unsure. This is the artifact revision
    re-derives under RV-3 and the gate scores TR-19 against; you already know every label from
    translating the scene, so it costs you nothing and cannot be reconstructed later.

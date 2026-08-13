@@ -253,18 +253,46 @@ def speaker_map(en_path: Path) -> list[str] | None:
 
     Index alignment must match dialogue_speaker_map.py exactly: it counts EVERY paragraph
     opening with a quote, wordless beats included, and does not drop dividers.
+
+    TWO SOURCES, IN THIS ORDER.
+
+    1. `reviews/speaker_maps/arc_N/<stem>.json` — the **translator's** map, written at
+       TRANSLATING.md self-check step 6 and re-derived by the reviser under RV-3. This is the
+       gating artifact: it exists from the moment the chapter is drafted, which is when the
+       gate needs it.
+    2. `dialogue_speakers/arc_N/<stem>.json` — the Dialogue Assist presentation map. Kept as a
+       fallback for the 16 chapters that predate (1). It is deliberately NOT a gating artifact:
+       AGENTS.md builds it only after the user has finished editing, on explicit request, so a
+       freshly drafted chapter never has one.
+
+    Reading only (2) was a silent hole. A chapter with no map scores REG as *nothing* — on
+    arc07_ch001 that is 12 of 16 hard failures gone, Rem's entire closed list included — while
+    the gate still prints a report and still exits non-zero, so it looks like it ran.
+    `hard_failures` now fails on the absence itself; this function supplies the artifact that
+    actually exists at drafting time.
     """
     m = re.search(r"(arc\d\d)_ch(\d\d\d)", en_path.name)
     if not m:
         return None
     arc = int(m.group(1)[3:])
-    p = ROOT / "dialogue_speakers" / f"arc_{arc}" / f"{en_path.stem}.json"
+    p = ROOT / "reviews" / "speaker_maps" / f"arc_{arc}" / f"{en_path.stem}.json"
+    if not p.exists():
+        p = ROOT / "dialogue_speakers" / f"arc_{arc}" / f"{en_path.stem}.json"
     if not p.exists():
         return None
     try:
         data = json.loads(read(p))
     except json.JSONDecodeError:
         return None
+    # The map is pinned to the final's SHA-256 and is stale BY DESIGN after any prose edit
+    # (AGENTS.md). A repair dispatch edits prose, so scoring a blocking gate against a stale
+    # map means scoring against labels that have shifted — silently, and in the direction of
+    # confident wrong findings. Refuse rather than guess.
+    sha = data.get("sha256")
+    if sha:
+        import hashlib
+        if hashlib.sha256(en_path.read_bytes()).hexdigest() != sha:
+            return None
     return data.get("speakers")
 
 
@@ -657,13 +685,80 @@ REGISTER_SPECS = {
             r"|,\s*(?:no|yeah|right|are you|aren[’']t you|wasn[’']t it|isn[’']t it)[.?]"
             r"|\bWell now\b|\bWhoa there\b|\bRight, then\b|\bI know, I know\b"
             r"|\bIt[’']s fine, it[’']s fine\b", re.I),
-        # The regionalisms the note excludes outright, plus device (5): "no uncontracted
-        # 'cannot / do not / we are / that is' survives in her lines".
+        # The exclusion splits in two, because only half of it is universal.
+        #
+        # `banned` is the regionalism/eye-dialect half: no speaker in this project may use a
+        # fixed English regional accent, so this half is safe to sweep over unlabelled quoted
+        # fragments in narration (see excluded_in_narration).
+        #
+        # `banned_own` is device (5) — "no uncontracted 'cannot / do not / we are / that is'
+        # survives in HER lines". That is a rule about Anastasia, not about English, and
+        # sweeping it over unlabelled fragments flagged another character's perfectly correct
+        # "That is as false an accusation…" in ch015. It applies only where the speaker map
+        # says the line is hers.
         "banned": re.compile(
-            r"\b(?:y[’']are|[’']tis|aye|lass|laddie|reckon|nowt|owt|innit|guv)\b"
-            r"|\b(?:cannot|do not|does not|did not|is not|are not|was not|were not|has not"
+            r"\b(?:y[’']are|[’']tis|aye|lass|laddie|reckon|nowt|owt|innit|guv)\b", re.I),
+        "banned_own": re.compile(
+            r"\b(?:cannot|do not|does not|did not|is not|are not|was not|were not|has not"
             r"|have not|had not|will not|would not|could not|it is|that is|we are|they are"
             r"|you are|I am|there is|there are)\b", re.I),
+    },
+    "Rem": {
+        # Amnesiac Rem (arc 7 on) holds one of the two strictest closed lists in the project
+        # and was absent from this table entirely until 2026-08-13. arc07_ch001 shipped with
+        # ALL FOUR of her ください imperatives rendered bare ("Answer me!", "Stop it!") and
+        # seven contractions, against a note that states device (2) applies "at every
+        # occurrence, including shouted and emergency lines" and puts contractions on
+        # `Excluded:` absolutely. The chapter scored clean because this key did not exist.
+        #
+        # Her marker is invariant ですます — the load-bearing attribution cue against Subaru's
+        # plain form — so the marker pattern is deliberately broad: nearly every line she
+        # speaks is marked, which is the point. `banned` carries the real weight here.
+        "jp_markers": re.compile(r"ください|です[かがねよ。、」！？…]|ます[。、」！？…]"
+                                 r"|ますか|ません|でしょう|ですけ|でした"),
+        "en_devices": re.compile(
+            r"\b(?:please|kindly)\b|\bCould (?:you|I)\b"
+            r"|\b(?:I am|do not|does not|did not|cannot|will not|would not|is not|are not"
+            r"|was not|were not|have not|has not|it is|there is|that is|you are|I will)\b",
+            re.I),
+        # THERE ARE TWO REMS AND ONLY ONE OF THEM HOLDS THIS LIST. The closed list belongs to
+        # **amnesiac Rem (arc 7 on)**; pre-amnesia Rem — flashbacks, dreams, arc 7 ch003 —
+        # is the older descriptive note and contracts freely. Scoring both against the closed
+        # list produced 8 findings on ch003, every one of them wrong, which is precisely the
+        # noise that gets a gate switched off. The raw's own discriminators are documented in
+        # GLOSSARY.md: pre-amnesia Rem uses name-self-reference レム and calls him スバルくん;
+        # amnesiac Rem uses 私 and never スバルくん. A line carrying either is not scored here.
+        # スバルくん only. Name-self-reference (レムは／レムが) is a valid discriminator inside
+        # her DIALOGUE but useless as a chapter-level probe, because the narration of any
+        # chapter she appears in says レムは constantly — testing it against the whole raw
+        # marked ch001 ambiguous and silently dropped 12 of its 16 real findings to advisory.
+        # スバルくん appears only in her mouth and only before the amnesia: 5 in ch003, 0 in
+        # ch001 and ch008.
+        "voice_split": re.compile(r"スバルくん"),
+        # Excluded: contractions, absolutely, plus the bare imperative for a ください line
+        # (scored by the line_rules entry below, which needs the raw to see the ください).
+        "banned": re.compile(
+            r"\b\w+n[’']t\b"
+            r"|\b(?:I[’']m|I[’']ll|I[’']ve|I[’']d|you[’']re|you[’']ll|you[’']ve|you[’']d"
+            r"|it[’']s|that[’']s|there[’']s|we[’']re|we[’']ll|they[’']re|he[’']s|she[’']s"
+            r"|let[’']s|who[’']s|what[’']s)\b", re.I),
+    },
+    "Garfiel": {
+        # Written 2026-08-13 against the ⚠ on his GLOSSARY.md note, which recorded that a
+        # prohibition-without-substitute note is "the exact shape that produced Anastasia's
+        # out-of-list regionalisms" and predicted the same failure here. He speaks in arc 7;
+        # the list exists before he next does, not after.
+        "jp_markers": re.compile(
+            r"ぁ[くきけこ]|ってん|じゃねぇ|ねぇ|ねーか|だろが|やがっ|しやが"
+            r"|オレ様|んだよ|かよ[。、」！？]|っつ|とくれぇ|ぐれぇ|てめぇ"),
+        "en_devices": re.compile(
+            r"\b\w+in[’']\B|\bain[’']?t\b|\bgonna\b|\bwanna\b|\bgotta\b|\boughta\b"
+            r"|\b(?:c[’']mon|lemme|gimme|dunno|outta|kinda|sorta)\b"
+            r"|\bthe hell\b|\bdamn\b|\bhell of a\b|\bya\b", re.I),
+        # Same exclusion as Anastasia: no fixed English regional accent, no eye dialect.
+        "banned": re.compile(
+            r"\b(?:y[’']are|[’']tis|aye|lass|laddie|lad|reckon|nowt|owt|innit|guv|blimey"
+            r"|wee\b|bonnie)\b", re.I),
     },
     "Meili": {
         "jp_markers": re.compile(r"[ぁ-んァ-ヴー]あ[」。、]|かしらあ|けどお|のお[」。、]|わあ[」。、]|ねえ[」。、]"),
@@ -734,10 +829,34 @@ def register(en_text: str, raw_text: str | None, speakers: list[str] | None = No
             # No map, or this character does not speak here. Without attribution a delivery
             # rate is not computable and must not be guessed.
             continue
+        # A spec may hold more than one voice under one name (the two Rems). Two steps:
+        # drop the lines the raw identifiably marks as the OTHER voice, then — if that voice
+        # appears anywhere in this chapter at all — flag the remainder as undecidable.
+        #
+        # The second step matters because a line carrying neither discriminator cannot be
+        # assigned by regex, and a gate that guesses on a strict list produces exactly the
+        # wrong kind of finding: confident, plausible, and wrong. In a mixed chapter these
+        # still print, but as advisory coordinates rather than hard failures. arc07_ch003
+        # (5 スバルくん) is the standing example; arc07_ch001 and ch008 have none, so the
+        # list scores there at full strength.
+        split = spec.get("voice_split")
+        ambiguous = False
+        if split is not None:
+            pairs = [(en, jp) for en, jp in pairs if not (jp and split.search(jp))]
+            ambiguous = bool(raw_text and split.search(raw_text))
+            if not pairs:
+                continue
+
         en_hits = sum(1 for en, _ in pairs if spec["en_devices"].search(en))
+        # `banned` is universal; `banned_own` applies only to this speaker's own labelled
+        # lines. Both are out-of-list here, where the map has already told us who is speaking.
+        own = spec.get("banned_own")
         banned = [{"text": m.group(0), "line": re.sub(r"\s+", " ", en)[:90]}
-                  for en, _ in pairs for m in spec["banned"].finditer(en)]
-        entry = {"lines": len(pairs), "en_device_lines": en_hits, "out_of_list": banned}
+                  for en, _ in pairs
+                  for pat in ([spec["banned"]] + ([own] if own else []))
+                  for m in pat.finditer(en)]
+        entry = {"lines": len(pairs), "en_device_lines": en_hits, "out_of_list": banned,
+                 "voice_ambiguous": ambiguous}
 
         jp_pairs = [jp for _, jp in pairs if jp]
         if jp_pairs:
@@ -767,9 +886,87 @@ def register(en_text: str, raw_text: str | None, speakers: list[str] | None = No
                                      "en": re.sub(r"\s+", " ", en)[:110]})
             entry["marked_lines_missing_device"] = missing
             entry["device_on_unmarked_line"] = spurious
+
+            # Pinned per-line rules: "raw token X in this line REQUIRES English form Y in the
+            # same line." Unlike the aggregate device rate these are not advisory — the note
+            # states them absolutely ("at every occurrence"), so a miss is decidable without
+            # reading the raw for meaning and belongs in the hard-fail class.
+            broken = []
+            for rule in spec.get("line_rules", []):
+                for en, jp in pairs:
+                    if not jp or not rule["jp"].search(jp):
+                        continue
+                    if not rule["en_required"].search(en):
+                        broken.append({"rule": rule["name"], "why": rule["message"],
+                                       "jp": re.sub(r"\s+", " ", jp)[:90],
+                                       "en": re.sub(r"\s+", " ", en)[:110]})
+            entry["pinned_line_rule_breaks"] = broken
         result[name] = entry
 
     return result
+
+
+# The English forms that satisfy Rem's device (2): "～てください → 'please' or 'kindly' on the
+# imperative, at every occurrence, including shouted and emergency lines — never a bare
+# imperative." Kept beside the spec rather than inside it so the shape is reusable: any note
+# that pins "raw token ⇒ English form" gets a row here rather than a paragraph of prose no
+# instrument can read.
+REGISTER_SPECS["Rem"]["line_rules"] = [
+    {
+        "name": "TR-11/Rem(2) ください ⇒ please|kindly",
+        "jp": re.compile(r"ください"),
+        "en_required": re.compile(r"\b(?:please|kindly)\b", re.I),
+        "message": "raw carries ください; the note forbids a bare imperative at every "
+                   "occurrence, shouted and emergency lines included",
+    },
+]
+
+
+def narration_fragments(en_text: str, raw_text: str | None) -> list[tuple[str, str | None]]:
+    """Quoted fragments embedded inside NARRATION paragraphs, with their aligned raw line.
+
+    `speaker_lines` only sees paragraphs that OPEN with a quotation mark, because that is what
+    the speaker map keys on. A dialect fragment quoted mid-narration is therefore invisible to
+    the device checker — which is how `“Right y’are”` survived in arc07_ch001 L237 despite
+    `y’are` sitting on Anastasia's `Excluded:` list verbatim and this file's `banned` pattern
+    matching it exactly. The map cannot label these lines, so they are scored for out-of-list
+    devices only (a whole-file sweep, no per-speaker delivery rate).
+    """
+    en_body = body_lines(en_text, "# ")
+    jp_body = body_lines(raw_text, "第") if raw_text else []
+    aligned = bool(jp_body) and len(en_body) == len(jp_body)
+    out = []
+    for i, ln in enumerate(en_body):
+        visible = ln.lstrip().lstrip("*_")
+        if visible.startswith(("“", '"')):
+            continue                                    # a dialogue paragraph; already scored
+        for m in re.finditer(r"“([^”]{1,200})”", ln):
+            out.append((m.group(1), jp_body[i] if aligned else None))
+    return out
+
+
+def excluded_in_narration(en_text: str, raw_text: str | None) -> list[dict]:
+    """Sweep embedded fragments for any character's `Excluded:` list. Whole-file, unlabelled."""
+    hits, seen = [], set()
+    for frag, jp in narration_fragments(en_text, raw_text):
+        for name, spec in REGISTER_SPECS.items():
+            for m in spec["banned"].finditer(frag):
+                # Every speaker's exclusion list bans the same regionalisms, so one fragment
+                # would otherwise report once per list. The finding is the fragment, not the
+                # list it happened to match first.
+                key = (m.group(0).lower(), frag)
+                if key in seen:
+                    continue
+                seen.add(key)
+                # A contraction inside a narration fragment cannot be attributed to Rem
+                # without a label, and contractions are normal for every other speaker, so
+                # her list would fire on everyone's quoted fragments. Sweep only the
+                # regionalism/eye-dialect exclusions, which no speaker in this project may use.
+                if name in ("Rem",):
+                    continue
+                hits.append({"speaker_list": name, "text": m.group(0), "fragment": frag[:90],
+                             "raw": re.sub(r"\s+", " ", jp)[:90] if jp else None})
+    return hits
 
 
 # ────────────────────────────────────────────────────── COVERAGE (voice notes)
@@ -848,16 +1045,22 @@ def apostrophe_agnostic(pattern: str) -> str:
     return re.sub(r"\\?['’]", "['’]", pattern)
 
 
-def load_idioms() -> list[dict]:
-    """Parse the shipped register, `glossary/idiom_register.md`.
+def load_idioms(filename: str = "idiom_register.md",
+                fallback: list[dict] | None = None) -> list[dict]:
+    """Parse a shipped register table.
 
-    Table columns: JP | liveness | approved English | banned literal renderings.
+    Table columns: JP | liveness | approved English | banned renderings.
     Banned renderings are `;`-separated prose, matched case-insensitively as substrings, so
     the register stays human-editable — a translator adds a row without touching this file.
+
+    `glossary/false_friends.md` (cognate traps: 激情 → "passion") uses the same four columns
+    and the same siting logic, so it loads through here rather than duplicating the parser.
+    Its failure mode is identical to a revived dead idiom — an assertion the raw does not
+    make — and identical mechanics deserve identical machinery.
     """
-    path = ROOT / "glossary" / "idiom_register.md"
+    path = ROOT / "glossary" / filename
     if not path.exists():
-        return SEED_IDIOMS
+        return fallback if fallback is not None else SEED_IDIOMS
     out = []
     for line in read(path).splitlines():
         if not line.startswith("|"):
@@ -871,7 +1074,7 @@ def load_idioms() -> list[dict]:
                   for b in cells[3].split(";") if b.strip()]
         out.append({"jp": cells[0], "liveness": cells[1],
                     "approved": cells[2], "banned": banned})
-    return out or SEED_IDIOMS
+    return out or (fallback if fallback is not None else SEED_IDIOMS)
 
 
 def jp_idiom_pattern(entry: str) -> re.Pattern:
@@ -940,7 +1143,8 @@ def jp_idiom_pattern(entry: str) -> re.Pattern:
     return re.compile(body(entry))
 
 
-def idiom(en_text: str, raw_text: str | None, window: int = 6) -> dict:
+def idiom(en_text: str, raw_text: str | None, window: int = 6,
+          entries: list[dict] | None = None) -> dict:
     """Flag a banned literal rendering only where it sits AT the raw idiom's own site.
 
     Finals are line-aligned 1:1 with their raw (that is what structure_gate enforces), so a
@@ -953,7 +1157,7 @@ def idiom(en_text: str, raw_text: str | None, window: int = 6) -> dict:
     en_lines = en_text.splitlines()
     raw_lines = raw_text.splitlines()
     aligned = len(en_lines) == len(raw_lines)
-    entries = load_idioms()
+    entries = load_idioms() if entries is None else entries
     present, hits, unsited = [], [], []
 
     for e in entries:
@@ -974,10 +1178,16 @@ def idiom(en_text: str, raw_text: str | None, window: int = 6) -> dict:
                     "approved": e.get("approved", ""),
                     "context": re.sub(r"\s+", " ", ln)[:130],
                 }
-                if aligned and near <= window:
-                    hits.append(rec)
-                else:
-                    unsited.append(rec)
+                # A row's banned column often lists a phrase and a substring of it
+                # ("passion" and "raw passion"), which match the same span twice. Keep the
+                # longest match per (row, English line) so one defect reports as one finding.
+                bucket = hits if (aligned and near <= window) else unsited
+                dup = next((h for h in bucket
+                            if h["jp"] == rec["jp"] and h["en_line"] == rec["en_line"]), None)
+                if dup is None:
+                    bucket.append(rec)
+                elif len(rec["banned_match"]) > len(dup["banned_match"]):
+                    dup.update(rec)
     return {"checked": len(entries), "aligned": aligned, "present": present,
             "hits": hits, "unsited": unsited[:6]}
 
@@ -1009,8 +1219,65 @@ def analyse(en_path: Path, raw_path: Path | None, want_sites: bool = False,
         "calque": calque(en_text, raw_text, want_sites),
         "register": register(en_text, raw_text, speakers),
         "idiom": idiom(en_text, raw_text),
+        "false_friends": idiom(en_text, raw_text,
+                               entries=load_idioms("false_friends.md", fallback=[])),
+        "narration_excluded": excluded_in_narration(en_text, raw_text),
         "coverage": coverage(en_path, speakers),
+        "speakers_present": bool(speakers),
     }
+
+
+# ─────────────────────────────────────────────── hard-fail classing (2026-08-13)
+#
+# The header calls every number here a coordinate, not a verdict, and for ATTR and CALQ that
+# is exactly right — they need someone holding the raw. But that framing puts the last-mile
+# judgment in the drafting model, and the arc-7 audit found four classes that need no judgment
+# at all: they are decidable from a closed list plus an aligned raw line, and every one of
+# them shipped anyway because nothing failed.
+#
+# So the axes split. Advisory keeps the original contract. Hard-fail exits non-zero:
+#
+#   * a device on a speaker's own `Excluded:` list, in dialogue or in a narration fragment
+#   * a pinned per-line rule broken (raw token X present, required English form Y absent)
+#   * a banned literal at a live idiom-register site
+#   * a banned rendering at a live false-friends site
+#
+# None of these asks anyone to weigh anything. A rule that says "at every occurrence" and an
+# instrument that shrugs are not the same pipeline.
+
+def hard_failures(result: dict) -> list[str]:
+    out = []
+    # A blocking gate that silently declines to score is worse than no gate: it reports, it
+    # exits, and it looks like it ran. With no speaker map REG emits NOTHING — on arc07_ch001
+    # that is 12 of 16 findings gone, including every one of Rem's. And a fresh chapter has no
+    # map by definition: `dialogue_speakers/` is presentation metadata built AFTER the user
+    # finishes editing (AGENTS.md), so ch017 onward would score their register against air.
+    # Not scoring is itself the failure. Say so.
+    if not result.get("speakers_present"):
+        out.append("REG  not scored: no valid speaker map for this final. Every closed "
+                   "device list (Rem, Anastasia, Garfiel, Beatrice, Meili, Emilia) is "
+                   "unchecked. Supply the translator's map via --speakers, or refresh the "
+                   "pinned map if the prose has changed since it was built.")
+    for name, e in result["register"].items():
+        if e.get("voice_ambiguous"):
+            # Two voices share this name in this chapter and no regex can split them per
+            # line. The findings still print; they just do not fail the build.
+            continue
+        for b in e.get("out_of_list", []):
+            out.append(f"REG  {name}: out-of-list device {b['text']!r} — {b['line']}")
+        for r in e.get("pinned_line_rule_breaks", []):
+            out.append(f"REG  {name}: {r['rule']} — {r['why']}\n       en: {r['en']}"
+                       f"\n       raw: {r['jp']}")
+    for h in result.get("narration_excluded", []):
+        out.append(f"REG  narration fragment carries {h['speaker_list']}'s excluded "
+                   f"{h['text']!r} — “{h['fragment']}”")
+    for h in result["idiom"]["hits"]:
+        out.append(f"IDIOM {h['jp']} rendered {h['banned_match']!r} at line {h['en_line']} "
+                   f"— approved: {h['approved']}")
+    for h in result.get("false_friends", {}).get("hits", []):
+        out.append(f"FALSE {h['jp']} rendered {h['banned_match']!r} at line {h['en_line']} "
+                   f"— approved: {h['approved']}")
+    return out
 
 
 def guess_raw(en_path: Path) -> Path | None:
@@ -1067,6 +1334,8 @@ def main() -> int:
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--sites", action="store_true", help="include matched spans")
     ap.add_argument("--corpus", action="store_true", help="table over every gated arc-7 final")
+    ap.add_argument("--advisory", action="store_true",
+                    help="report only; do not exit non-zero on the hard-fail classes")
     args = ap.parse_args()
 
     if args.corpus:
@@ -1116,6 +1385,20 @@ def main() -> int:
     print(f"\n## IDIOM present={len(i['present'])} hits={len(i['hits'])}")
     for h in i["hits"]:
         print(f"         {h['jp']} rendered with {h['banned_match']!r} — approved: {h['approved']}")
+    ff = result.get("false_friends", {})
+    print(f"\n## FALSE present={len(ff.get('present', []))} hits={len(ff.get('hits', []))}")
+    for h in ff.get("hits", []):
+        print(f"         {h['jp']} rendered with {h['banned_match']!r} — approved: {h['approved']}")
+
+    fails = hard_failures(result)
+    print(f"\n## GATE  hard failures: {len(fails)}")
+    for f in fails:
+        print(f"     ✗ {f}")
+    if fails and not args.advisory:
+        print("\nHard-fail classes are decidable without weighing the raw: an excluded device, "
+              "a pinned per-line rule, a banned literal at a live site.\nFix them, or pass "
+              "--advisory to see the report without the gate.")
+        return 1
     return 0
 
 

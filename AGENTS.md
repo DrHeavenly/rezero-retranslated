@@ -95,6 +95,19 @@ coinages between parallel agents are reconciled from the Japanese before the nex
     scene map. Translators and revisers run it first; its numbers outrank any eyeball count.
   - `python3 style_digest.py <raw>` — the style-sheet lines live in one chapter; generated
     by the orchestrator at dispatch and handed to the editor in place of the full sheet.
+  - `python3 contract.py <raw>` — **the fidelity contract**, run before drafting: this
+    chapter's obligations as sites, read off the raw before any English exists — repeated
+    phrases, mimetic variant pairs, every `『』`, every utterance that breaks off mid-clause,
+    every direct address, every flat-stopped question, ください sites, each name's first-supply
+    line, live idiom/false-friend rows. `--check <final>` verifies the clauses that are
+    decidable without weighing meaning; `--decl` adds the translator's declared repetitions.
+    Extraction is generous, checking is narrow — it reports candidates and fails only on the
+    undeniable.
+  - `python3 backtrans_diff.py <raw> <back>` — ranks a **blind back-translation** against the
+    raw. The only instrument in the project that addresses meaning rather than rule
+    compliance; a low score is a coordinate for the reviser, never a verdict (RV-16).
+  - `python3 test_instruments.py` — regression tests for the checking tools. Every instrument
+    here fails the same way: silently, reporting clean. Run it after touching any of them.
   - `python3 structure_gate.py <raw> <final> [--decl runs.json]` — the draft gate: paragraph
     /divider/beat counts, per-beat dashes, declared repetition contracts. Exit 0 required.
   - `python3 check_render.py [paths]` — mechanical checks (typography, structure mapping,
