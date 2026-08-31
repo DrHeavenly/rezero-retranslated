@@ -6,7 +6,7 @@ revives a picture the author did not put there. That **adds content**, so it is 
 error (TR-12a for the translator, RV-2a for the reviser), not a style preference to observe
 and wave through.
 
-**How to use this file.** `chapter_packet.py` reports which entries are live in your chapter.
+**How to use this file.** `tools/chapter_packet.py` reports which entries are live in your chapter.
 Render at the listed temperature. The `banned literal renderings` column is not exhaustive —
 it records renderings actually observed or predicted, so a rendering's absence from it is not
 permission.

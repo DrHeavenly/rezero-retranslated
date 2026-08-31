@@ -12,7 +12,7 @@ Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZ
 - **Chuden, vice-chairman of the Hoshin Company** — appears **nowhere** in `if_greed_jp.md`, so any Chuden in a Greed IF render is WCT residue and is removed. **But the ban is Greed-IF-only:** チュデン does occur in the Gluttony IF raw (`if_gluttony_jp.md`, one occurrence) and is rendered there normally. Check the raw before deleting the name.
 - **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
 - **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
-- **Puck** is the only permitted romanization of パック. The Wrath IF drifted to "Pack" across two renders undetected — `check_render.py` now greps for KB-spelling drift, but the entry is the rule.
+- **Puck** is the only permitted romanization of パック. The Wrath IF drifted to "Pack" across two renders undetected — `tools/check_render.py` now greps for KB-spelling drift, but the entry is the rule.
 - **Beako** (not "Bea-ko"). Azamuku drifted; normalized.
 - **Cufman Iluluks** — not "Kafma". A working brief invented the variant and five instances reached the stitch. **A brief never overrides the glossaries or the KB.**
 - **Lolimancer** for 幼女使い holds outside Arc 6, including Azamuku IF.

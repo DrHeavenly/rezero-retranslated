@@ -90,7 +90,7 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - 「「――ヴォラキア万歳！」」 → **““—Long live Vollachia!””** — the choral troop response carries its doubled quote marks 1:1 (ch. 9).
 - 『シュドラクの集落』 (spoken) → **"the Shudraq settlement"** — lowercase settlement, brackets not carried (ch. 9; settles reading-notes open question 1).
 - **the Kremaldi Forest** (クレマルディの森) — the deep forest around the Sanctuary; own romanization (ch. 10).
-- Tooling note (2026-08-10): `chapter_packet.py`'s WORDLESS regex was aligned to the voiced-glottal-choke rule above — a lone 「――ッ」-type line now classifies VOICED. Ch. 1–4 finals pass the gate again unchanged; ch. 8–10's bare-dash workarounds at those lines were restored to "Kh" per the rule.
+- Tooling note (2026-08-10): `tools/chapter_packet.py`'s WORDLESS regex was aligned to the voiced-glottal-choke rule above — a lone 「――ッ」-type line now classifies VOICED. Ch. 1–4 finals pass the gate again unchanged; ch. 8–10's bare-dash workarounds at those lines were restored to "Kh" per the rule.
 - 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the archived arc06_ch090 final; KB pins only "the Dragon Kingdom" parenthetical, so recorded here to prevent drift (ch. 6 revision; KB proposal).
 - お前さんたち／お前さんら (Todd, plural) → **"you pals"** — both variants, same rendering (ch. 6/8).
 - Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Kh!"); a choke leading into further speech takes a single leading em dash ("—Kh, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.

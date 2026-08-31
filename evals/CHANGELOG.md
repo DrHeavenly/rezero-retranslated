@@ -101,11 +101,11 @@ diffs, 6 readers, 9 judges.
    (uniform 22-paragraph random windows), those two hypotheses are unfalsifiable before they
    are run. They need items selected for structural difficulty: dense counted repetition,
    withheld names, multiple dividers.
-4. **Axis C cannot be run at all.** `RUBRIC.md` specifies `check_render.py` SPELLING_DRIFT over
-   candidates. `check_render.py` hard-fails every candidate at line 1 (`first line is not a
+4. **Axis C cannot be run at all.** `RUBRIC.md` specifies `tools/check_render.py` SPELLING_DRIFT over
+   candidates. `tools/check_render.py` hard-fails every candidate at line 1 (`first line is not a
    `# ` heading`) and skips coverage checks (`no matching raw`) because candidates are
    body-only partial-scope files. Confirmed mechanically. **Fix:** score candidates through a
-   temp copy with a synthetic `# ` heading prepended — `eval_run.py` change, no rule file
+   temp copy with a synthetic `# ` heading prepended — `evals/eval_run.py` change, no rule file
    touched, stays propose-only.
 5. **The repetition hole is load-bearing, not theoretical.** The two `H-arc07_ch026`
    candidates each declared five counted runs and **agreed on only three**. While the check is
@@ -120,7 +120,7 @@ diffs, 6 readers, 9 judges.
 7. **Dispatch defect, mine.** The judge dispatch imposed `choice`/`reason` where
    `instruments/judge.md` specifies `item`/`verdict`/`reason`/`confidence`; a judge flagged the
    conflict. Choice data is intact; `confidence` was lost. The dispatch template must be
-   generated from the instrument rather than hand-written — candidate for `eval_run.py` to
+   generated from the instrument rather than hand-written — candidate for `evals/eval_run.py` to
    emit instrument prompts the way it already emits translator prompts.
 
 - **Note when closing:** if the two baseline runs differ by more than a real change plausibly
@@ -203,7 +203,7 @@ Two direct span-level collisions, which are the real finding:
   - `tournament`: 3 independent generators (winning config from R1) → structure gate
     (machine) → accuracy gate (gloss + inventory diff per candidate + cross-candidate
     divergence pass, arbiter fixes flagged spans only) → blind pairwise judging (3 pairs × 3
-    judges) → winner → full revision (REVISING.md) → raw-blind reader → reviser resolves
+    judges) → winner → full revision (docs/translation/02_revising.md) → raw-blind reader → reviser resolves
     flags against source.
   - `solo`: the current production pipeline — one translator (same config) → full revision.
 - **Predicts:** tournament final beats solo final on blind pairwise prose (≥2 of 3 judges)
@@ -256,7 +256,7 @@ no accuracy claim below ±3 aggregate is meaningful.
   tournament's gate exists for). Two of C1's `unlicensed` are supplied-attribution flags
   (TR-19/TR-21 territory, logged by the translators themselves) — a rules-boundary question,
   not invention.
-- **Proposal:** fold the C1 overlay's procedure into `TRANSLATING.md` as the binding drafting
+- **Proposal:** fold the C1 overlay's procedure into `docs/translation/01_translating.md` as the binding drafting
   method (replaces P-3's drafting method; P-3's no-literal-crib rule stands).
 
 ### T1 CLOSED — design validated at passage scale; chapter-scale confirm NOT reached (2026-08-07)
@@ -314,7 +314,7 @@ revised and gated today):
   a guideline with no failure condition. Corpus check: all 16 gated arc-7 chapters anchor the
   English *below* the raw's own rate (median 44% vs 73%), zero exceptions.
 - **Predicts:** anchor rate ↑, unanchored first lines ↓, misread-risk ↓; accuracy flat.
-- **Config:** `configs/C2-attribution.md` vs a fresh baseline under current TRANSLATING.md.
+- **Config:** `configs/C2-attribution.md` vs a fresh baseline under current docs/translation/01_translating.md.
 - **Tier:** 6 dialogue-dense held-out passages (the uniform draw is too dialogue-thin to test
   attribution — R0 finding 3 applies).
 
@@ -333,7 +333,7 @@ revised and gated today):
 
 ## R3 — where the attribution fix belongs — TRANSLATOR, not reviser (2026-08-12)
 
-- **Method:** the same 6 baseline candidates revised twice — once under REVISING.md as written,
+- **Method:** the same 6 baseline candidates revised twice — once under docs/translation/02_revising.md as written,
   once under `configs/RV1-cold-read.md`.
 
 | arm | anchor | 1st-line | misread | corrections |
@@ -348,7 +348,7 @@ revised and gated today):
 - **Pass 0 accepted separately:** 42 flags / 6 passages → 7 source-restoring accuracy fixes,
   9 bounded clarity fixes, **26 declined (62%)**. It found RV-1 errors the standard order
   missed entirely (one passage: standard 0 corrections, cold-read 2 RV-1). Shipped as
-  REVISING.md method step 2 + step 5.
+  docs/translation/02_revising.md method step 2 + step 5.
 
 ## R4 — clause-linkage cap — REJECT, withdrawn (2026-08-12)
 
@@ -459,7 +459,7 @@ revised and gated today):
 ## I1 — instrument correction (not a rule run; no hypothesis, no verdict)
 
 - **Opened and closed:** 2026-08-12
-- **Blames:** `prose_gate.py`, not any rule.
+- **Blames:** `tools/prose_gate.py`, not any rule.
 - **Config:** none. **Tier:** none. This entry records a change to the *measuring device*, so
   it deliberately does not follow the run format above — there is nothing to accept or reject.
 

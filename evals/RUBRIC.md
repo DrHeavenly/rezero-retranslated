@@ -9,7 +9,7 @@ judges, between sessions, and between the same judge on a Tuesday.
 
 ## S — Structure (machine, exact)
 
-Computed by `python3 eval_run.py structure <run>`. Per candidate:
+Computed by `python3 evals/eval_run.py structure <run>`. Per candidate:
 
 | Check | Source of truth | Failure |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ are both a structural failure, and the reviews' own measurement (100 of 106 ship
 fail, *all* in the merge direction) is what makes a hard bar the right call here.
 
 `ratio` (English non-space chars ÷ JP chars) is reported but **is not a check**. The band in
-`check_render.py` was calibrated on legacy output that merges paragraphs and compresses;
+`tools/check_render.py` was calibrated on legacy output that merges paragraphs and compresses;
 faithful work presses its upper edge. A high ratio is context, not a defect.
 
 **Known hole, stated rather than hidden.** The repetition contract is not implemented. The
@@ -125,7 +125,7 @@ evidence.
 
 ## C — Consistency (machine, partial)
 
-`python3 eval_run.py render <run>` — check_render (including `SPELLING_DRIFT`) over each
+`python3 evals/eval_run.py render <run>` — check_render (including `SPELLING_DRIFT`) over each
 candidate via a temp copy with a synthetic heading, so body-only candidates score instead of
 hard-failing (fixed 2026-08-07; wave 1 could not run this axis at all). Covers settled
 spellings and address forms. **Does not cover** a character sounding like two different
@@ -134,7 +134,7 @@ the one long-work readers notice most. Named here so it is not mistaken for cove
 
 ## G — Gates (machine, production-shaped; reported, not an accept axis)
 
-`python3 eval_run.py gates <run> --decl <declarations.json>`:
+`python3 evals/eval_run.py gates <run> --decl <declarations.json>`:
 
 - **Withheld-name first-use** — for each katakana name whose raw first-supply is inside the
   passage, the English's first use of the glossary-bound spelling must not precede the

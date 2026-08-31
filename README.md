@@ -4,6 +4,10 @@ A static Next.js (App Router) reading app for the reformatted Re:Zero web novel.
 a **viewer only** — it renders the pipeline's approved `*_final.md` chapter files
 exactly as written. It never edits, retypesets, or reprocesses the text.
 
+This file covers the **site**. The translation pipeline that produces the chapters is
+documented in [AGENTS.md](AGENTS.md) (start there) and [docs/translation/](docs/translation/);
+its tools are in [tools/](tools/) and its skills in `.claude/skills/`.
+
 ## Stack
 
 - Next.js 16 (App Router) + TypeScript (strict)
@@ -37,6 +41,9 @@ File contents:
   - `_italic_` / `*italic*` renders as italic (interior monologue).
 - No other pipeline artifacts (`_raw.md`, `_fmt.md`, `_edited.md`, `_changelog.md`)
   are read by the app — only files ending in `_final.md`.
+- Folders in `IGNORE_DIRS` (`lib/chapters.ts`, `lib/ifStories.ts`) are skipped even if
+  they hold `*_final.md` — that is how `archive/` and retired per-arc finals stay
+  unpublished. Add a folder there rather than renaming its files.
 
 Then just rebuild (`npm run build` or redeploy) — no code changes are needed. Arc and
 chapter ordering, prev/next navigation, and the search index are all derived

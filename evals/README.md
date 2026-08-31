@@ -1,7 +1,7 @@
 # evals/ — the translation self-improvement loop
 
 **Status: active.** This directory is machinery, not a proposal. Nothing here changes
-`TRANSLATING.md`, `REVISING.md`, `EDITING.md`, `AGENTS.md`, or either batch skill — the loop
+`docs/translation/01_translating.md`, `docs/translation/02_revising.md`, `docs/translation/03_editing.md`, `AGENTS.md`, or either batch skill — the loop
 runs *beside* the live pipeline and emits **proposals** the user accepts or rejects.
 
 ## What this is for
@@ -47,11 +47,11 @@ about which cells are weak.
 
 | Axis | Arbiter | Instrument | Strength |
 | --- | --- | --- | --- |
-| **S — Structure** | machine | `eval_run.py structure` | exact; not a judgment call anywhere |
+| **S — Structure** | machine | `evals/eval_run.py structure` | exact; not a judgment call anywhere |
 | **A — Accuracy** | blind gloss → inventory diff | `instruments/gloss.md`, `instruments/inventory.md` | catches additions and drops only — *not* register, nuance, or evidential stance |
 | **R — Readability** | raw-blind reader | `instruments/reader.md` | countable stumbles; the reader cannot know what the raw said, which is the point |
 | **P — Prose** | blind pairwise judges | `instruments/judge.md` | 3 judges, order-shuffled, config-blind; report ties honestly |
-| **C — Consistency** | machine, partial | `check_render.py` SPELLING_DRIFT | covers settled spellings; does not cover register drift |
+| **C — Consistency** | machine, partial | `tools/check_render.py` SPELLING_DRIFT | covers settled spellings; does not cover register drift |
 
 **The accuracy cell is the weak one and stays weak.** Two models disagreeing about Japanese
 is not ground truth. The blind-gloss diff is deliberately scoped to the failure class it
@@ -66,25 +66,25 @@ is a lead, not a finding.
    predict moves, and the direction. Write it into `CHANGELOG.md` *before* running. A
    hypothesis recorded after the numbers is not a hypothesis.
 2. **Write the config overlay** — `configs/<id>.md`. An overlay is a small file that
-   overrides `TRANSLATING.md` where the two differ. It is never an edit to the live rule
+   overrides `docs/translation/01_translating.md` where the two differ. It is never an edit to the live rule
    file; that is what keeps the loop propose-only and keeps the shipping pipeline stable
    while the loop runs.
 3. **Scaffold and dispatch.**
    ```bash
-   python3 eval_run.py new R3 baseline C1-block-note
-   python3 eval_run.py prompts R3 C1-block-note      # one fresh subagent per printed prompt
+   python3 evals/eval_run.py new R3 baseline C1-block-note
+   python3 evals/eval_run.py prompts R3 C1-block-note      # one fresh subagent per printed prompt
    ```
    One subagent per candidate, always fresh. A subagent that produced a baseline candidate
    never produces the paired candidate.
 4. **Score.**
    ```bash
-   python3 eval_run.py structure R3                  # machine, immediate
+   python3 evals/eval_run.py structure R3                  # machine, immediate
    ```
    Then dispatch the three agent instruments and write their scorecards to
    `runs/R3/_scores/{accuracy,reader,prose}.json` in the shapes given below.
 5. **Report and rule.**
    ```bash
-   python3 eval_run.py report R3
+   python3 evals/eval_run.py report R3
    ```
    **Accept** requires, on the held-out tier: the predicted axis improves by more than the
    noise floor, *and* no other axis regresses by more than the noise floor. Anything else is

@@ -62,8 +62,9 @@ const REPO_ROOT = process.cwd();
 const READING_ORDER_PATH = path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md");
 const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+[a-z]?)_final\.md$/i;
 /**
- * `legacy_wct` holds the retired WCT-derived renders; `archive` holds finals retired from
- * publication (e.g. old-system arc 6). Both are kept for reference, never served.
+ * `archive` is both the gitignored top-level store of retired WCT renders and the per-arc
+ * folder for finals pulled from publication (e.g. old-system arc 6); `legacy_wct` is the
+ * older name for the former. All are kept for reference, never served.
  */
 const IGNORE_DIRS = new Set([
   "node_modules",

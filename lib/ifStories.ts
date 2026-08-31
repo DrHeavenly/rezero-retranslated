@@ -33,13 +33,17 @@ export interface IfStory {
 
 const REPO_ROOT = process.cwd();
 const FILENAME_RE = /^if_([a-z0-9]+)_final\.md$/i;
-/** `legacy_wct` holds the retired WCT-derived renders; they are kept for reference, never served. */
+/**
+ * `archive` (gitignored) holds the retired WCT-derived renders and superseded material;
+ * `legacy_wct` is its older name. Both are kept for reference, never served.
+ */
 const IGNORE_DIRS = new Set([
   "node_modules",
   ".next",
   ".git",
   "public",
   "out",
+  "archive",
   "legacy_wct",
   "reviews",
 ]);

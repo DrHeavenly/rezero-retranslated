@@ -8,8 +8,8 @@ The mechanism is identical, which is why the file is shaped identically and read
 machinery: rendering `激情` as "passion" is not a style preference, it is an assertion the raw
 does not make. It is an accuracy error under TR-2/TR-3.
 
-**How to use this file.** `chapter_packet.py` reports which rows are live in your chapter and
-`prose_gate.py` checks the English at those sites. The `never` column records renderings
+**How to use this file.** `tools/chapter_packet.py` reports which rows are live in your chapter and
+`tools/prose_gate.py` checks the English at those sites. The `never` column records renderings
 observed or predicted; **absence from it is not permission.** For a trap with no row, render
 the sense and **propose a row** in your report.
 
