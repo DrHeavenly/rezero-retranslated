@@ -64,6 +64,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent  # repo root; the instruments live in tools/
 
+from jptext import EN_DIVIDER, paragraphs as split_paragraphs  # noqa: E402  (same directory)
+
 # ─────────────────────────────────────────────────────────────── text handling
 
 
@@ -80,8 +82,7 @@ def paragraphs(text: str) -> list[str]:
     first = next((i for i, ln in enumerate(lines) if ln.strip()), None)
     if first is not None and lines[first].startswith("# "):
         lines = lines[first + 1:]
-    body = "\n".join(lines)
-    return [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+    return split_paragraphs("\n".join(lines))
 
 
 def jp_paragraphs(text: str) -> list[str]:
@@ -89,15 +90,10 @@ def jp_paragraphs(text: str) -> list[str]:
     if lines and lines[0].startswith("第"):
         lines = lines[1:]
     body = "\n".join(lines)
-    out = []
-    for p in re.split(r"\n\s*\n", body):
-        p = p.strip()
-        if p and not re.fullmatch(r"[△▼\s]+", p):
-            out.append(p)
-    return out
+    return [p for p in split_paragraphs(body) if not re.fullmatch(r"[△▼\s]+", p)]
 
 
-DIVIDER = re.compile(r"^\*\*\*$")
+DIVIDER = EN_DIVIDER
 EN_DIALOGUE = re.compile(r'^[>\-*+\s]*["“]')
 JP_DIALOGUE = re.compile(r"^[\s　]*[「『]")
 

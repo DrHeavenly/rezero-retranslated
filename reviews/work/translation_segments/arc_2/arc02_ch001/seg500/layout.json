@@ -1,0 +1,131 @@
+{
+  "target": 500,
+  "min": 200,
+  "scene_slack": 0,
+  "isolate_oversize": false,
+  "reply_window": 0,
+  "parts": [
+    {
+      "raw": "raws_jp/arc_2/arc02_ch001_jp.md",
+      "segments": [
+        {
+          "index": 1,
+          "start_line": 2,
+          "end_line": 28,
+          "jp_chars": 504,
+          "blocks": 13,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 2,
+          "start_line": 29,
+          "end_line": 54,
+          "jp_chars": 548,
+          "blocks": 13,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 3,
+          "start_line": 55,
+          "end_line": 76,
+          "jp_chars": 509,
+          "blocks": 11,
+          "divider": true,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 4,
+          "start_line": 77,
+          "end_line": 92,
+          "jp_chars": 509,
+          "blocks": 8,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 5,
+          "start_line": 93,
+          "end_line": 110,
+          "jp_chars": 512,
+          "blocks": 9,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 6,
+          "start_line": 111,
+          "end_line": 128,
+          "jp_chars": 522,
+          "blocks": 9,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 7,
+          "start_line": 129,
+          "end_line": 146,
+          "jp_chars": 517,
+          "blocks": 9,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 8,
+          "start_line": 147,
+          "end_line": 172,
+          "jp_chars": 506,
+          "blocks": 13,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 9,
+          "start_line": 173,
+          "end_line": 192,
+          "jp_chars": 513,
+          "blocks": 10,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 10,
+          "start_line": 193,
+          "end_line": 218,
+          "jp_chars": 508,
+          "blocks": 13,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 11,
+          "start_line": 219,
+          "end_line": 248,
+          "jp_chars": 549,
+          "blocks": 15,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 12,
+          "start_line": 249,
+          "end_line": 274,
+          "jp_chars": 518,
+          "blocks": 13,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        },
+        {
+          "index": 13,
+          "start_line": 275,
+          "end_line": 298,
+          "jp_chars": 478,
+          "blocks": 12,
+          "divider": false,
+          "part": "arc02_ch001_jp.md"
+        }
+      ]
+    }
+  ]
+}

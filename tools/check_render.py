@@ -103,7 +103,7 @@ SPELLING_DRIFT.update(kb_spelling_drift())
 # is defined by what it lacks -- no letters, kana, kanji, digits, quote brackets, and no
 # dashes or Japanese sentence punctuation. That keeps out both 「――――」 (a wordless beat line)
 # and bare dash runs like ――――。 (prose), neither of which is a scene break.
-DIVIDER_EXCLUDE = re.compile(r"[ぁ-んァ-ヶ一-鿿A-Za-z0-9「」『』―—、。]")
+from jptext import DIVIDER_EXCLUDE  # noqa: E402  (same directory)
 
 
 def raws_for(final_path: str):

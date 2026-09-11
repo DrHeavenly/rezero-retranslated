@@ -170,11 +170,6 @@ const EMBLEMS: Record<string, EmblemSpec> = {
   wrath: { spokes: 11, sides: 4, rot: 0, dash: "58 20", figure: wrath },
 };
 
-/** Routes with no bespoke device fall back to the seeded generic seal. */
-export function hasIfEmblem(story: string): boolean {
-  return story.toLowerCase() in EMBLEMS;
-}
-
 export default function IfSigil({
   story,
   size = 56,

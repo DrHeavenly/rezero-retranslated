@@ -43,9 +43,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent  # repo root; the instruments live in tools/
+sys.path.insert(0, str(HERE))
 
-JP_CHAR = re.compile(r"[぀-ヿ㐀-䶿一-鿿]")
-CONTENT = re.compile(r"[㐀-䶿一-鿿ァ-ヴ]")          # kanji + katakana: the meaning-bearing set
+from jptext import CONTENT, CONTENT_RUN, JP_CHAR  # noqa: E402  (same directory)
 
 
 def body(text: str) -> list[str]:
@@ -62,7 +62,7 @@ def content_set(line: str) -> set[str]:
     a paragraph that kept its meaning keeps most of its content characters in the same
     adjacencies, whatever the surface phrasing did.
     """
-    runs = re.findall(r"[㐀-䶿一-鿿ァ-ヴー]{1,}", line)
+    runs = CONTENT_RUN.findall(line)
     grams = set()
     for r in runs:
         if len(r) == 1:

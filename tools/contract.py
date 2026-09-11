@@ -41,7 +41,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent  # repo root; the instruments live in tools/
 sys.path.insert(0, str(HERE))
 
-JP_CHAR = re.compile(r"[぀-ヿ㐀-䶿一-鿿]")
+from jptext import JP_CHAR, jp_count, is_divider  # noqa: E402  (same directory)
 QUOTE_LINE = re.compile(r"^[「『](.*)[」』]$")
 
 

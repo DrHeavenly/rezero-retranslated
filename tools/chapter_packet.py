@@ -31,24 +31,15 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # repo root; the instruments live in tools/
 
-from check_render import raws_for, DIVIDER_EXCLUDE  # noqa: E402  (same directory)
+from check_render import raws_for  # noqa: E402  (same directory)
+from jptext import JP_CHAR, jp_count, is_divider  # noqa: E402
 
-JP_CHAR = re.compile(r"[぀-ヿ㐀-䶿一-鿿]")
 KATAKANA_TOKEN = re.compile(r"[ァ-ヶー・]{3,}")
 # A quoted line whose content is only dashes (any width) with an optional glottal stop and
 # terminal punctuation is a wordless beat; anything else inside the quotes is voiced.
 QUOTE_LINE = re.compile(r"^[「『](.*)[」』]$")
 WORDLESS = re.compile(r"^[―ー—–─]+[。！？!?…]*$")
 DASH_OPEN = re.compile(r"^[―ー—]")
-
-
-def jp_count(text: str) -> int:
-    return len(JP_CHAR.findall(text))
-
-
-def is_divider(line: str) -> bool:
-    s = re.sub(r"[\s　]", "", line)
-    return bool(s) and len(s) >= 3 and not DIVIDER_EXCLUDE.search(s)
 
 
 def repeated_runs(lines):

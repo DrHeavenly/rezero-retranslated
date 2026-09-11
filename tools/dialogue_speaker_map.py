@@ -21,6 +21,9 @@ HEADING_RE = re.compile(r"^#\s+.*(?:\n|$)")
 MARKER_RE = re.compile(r"^(?:>\s*)?(?:[-*+]\s+)?")
 
 
+from jptext import paragraphs as split_paragraphs  # noqa: E402  (same directory)
+
+
 def body_text(text: str) -> str:
     """Match the data layer: remove only the first non-empty H1."""
     lines = text.splitlines()
@@ -33,7 +36,7 @@ def body_text(text: str) -> str:
 
 
 def paragraphs(markdown: str) -> list[str]:
-    return [part.strip() for part in re.split(r"\n\s*\n", markdown) if part.strip()]
+    return split_paragraphs(markdown)
 
 
 def is_dialogue(paragraph: str) -> bool:

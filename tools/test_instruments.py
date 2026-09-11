@@ -28,6 +28,7 @@ will be silently disabled by the next refactor.
 from __future__ import annotations
 
 import json
+import glob
 import sys
 import tempfile
 from pathlib import Path
@@ -38,6 +39,8 @@ sys.path.insert(0, str(HERE))
 
 import contract                                                    # noqa: E402
 import prose_gate as pg                                            # noqa: E402
+import segment                                                     # noqa: E402
+import repetition_check as rc                                      # noqa: E402
 
 RAW1 = ROOT / "raws_jp" / "arc_7" / "arc07_ch001_jp.md"
 FIN1 = ROOT / "final_chapters" / "arc_7" / "arc07_ch001_final.md"
@@ -231,6 +234,228 @@ def test_contract_declared_runs_are_failed() -> None:
     breaches = contract.check(c, en, declared=["邪悪な臭い"])
     check("a declared run with two renderings fails",
           any("邪悪な臭い" in b for b in breaches))
+
+
+# ───────────────────────────────────────────────────────────── repo hygiene
+
+
+def test_skill_mirrors_are_in_sync() -> None:
+    """`.agents/skills/` is a byte-for-byte mirror of `.claude/skills/` (AGENTS.md). Two copies
+    of a skill drift silently: the Codex side keeps running an instruction the Claude side
+    already fixed. This is the check that turns that drift into a failure."""
+
+    def snapshot(root: Path) -> dict[str, bytes]:
+        return {p.relative_to(root).as_posix(): p.read_bytes()
+                for p in root.rglob("*") if p.is_file()}
+
+    a, b = ROOT / ".claude" / "skills", ROOT / ".agents" / "skills"
+    check("both skill roots exist", a.is_dir() and b.is_dir())
+    sa, sb = snapshot(a), snapshot(b)
+    check("skill mirrors list the same files", set(sa) == set(sb),
+          f"only in .claude: {sorted(set(sa) - set(sb))[:3]}; "
+          f"only in .agents: {sorted(set(sb) - set(sa))[:3]}")
+    drifted = sorted(k for k in sa if sb.get(k) != sa[k])
+    check("skill mirrors are byte-identical", not drifted, f"drifted: {drifted[:3]}")
+
+
+# ───────────────────────────────────────────────────────────── segmenter (plan.md D2)
+
+
+def test_segment_corpus_is_lossless() -> None:
+    """Every raw in the corpus must segment losslessly and without splitting a unit, at every
+    parameterization the pipeline might use. This is the splitter's whole contract: if it
+    drops or double-counts a line, a segment worker translates the wrong text and the gate
+    cannot see it."""
+    files = sorted(glob.glob(str(ROOT / "raws_jp" / "**" / "*_jp.md"), recursive=True))
+    check("corpus is non-trivial", len(files) > 500, f"{len(files)} raw files")
+    params = [(1500, 500, 0, False, 0), (1500, 500, 300, True, 0), (800, 300, 0, False, 40),
+              (3000, 1000, 600, False, 0), (15000, 1000, 0, False, 0)]
+    bad: list[str] = []
+    total_segments = 0
+    for f in files:
+        for target, mn, slack, iso, reply in params:
+            segs = segment.segment_file(f, target, mn, slack, iso, reply)
+            total_segments += len(segs)
+            problems = segment.verify(f, segs)
+            if problems:
+                bad.append(f"{f} [t={target}]: {problems[0]}")
+    check("all raws segment losslessly at 5 parameterizations", not bad,
+          "; ".join(bad[:2]))
+    check("the corpus actually fragments under the default target",
+          total_segments > len(files), f"{total_segments} segments")
+
+
+def test_segment_pinned_layout() -> None:
+    """arc07_ch001 at the default target: 11 segments summing to the packet's 16,661 JP chars,
+    every non-tail segment at >= target, and a boundary on every unit edge. `muse-xhigh`'s
+    `arc07_ch001_seg01.md` is exactly the s01 slice, so this number is a real artifact's
+    coordinate, not a blessed output."""
+    segs = segment.segment_file(str(RAW1))
+    check("ch001 splits into 11 segments", len(segs) == 11, f"got {len(segs)}")
+    check("ch001 segment JP sums to the packet total",
+          sum(s["jp_chars"] for s in segs) == 16661, f"got {sum(s['jp_chars'] for s in segs)}")
+    interior = segs[:-1]
+    check("every interior segment reaches the target",
+          all(s["jp_chars"] >= segment.TARGET_DEFAULT for s in interior),
+          f"min {min(s['jp_chars'] for s in interior)}")
+    check("ch001 s01 is lines 2-96 (reply-window keeps the L91/93 pair together)",
+          segs[0]["start_line"] == 2 and segs[0]["end_line"] == 96,
+          f"got {segs[0]['start_line']}-{segs[0]['end_line']}")
+    check("ch001 segmentation verifies clean", not segment.verify(str(RAW1), segs))
+
+
+def test_segment_edge_cases() -> None:
+    """Synthetic bodies the corpus does not happen to contain: title-only, a wall paragraph
+    that cannot be split, oversize isolation, and the under-min tail merge."""
+
+    def write(tmp: tempfile.TemporaryDirectory, paras: list[str]) -> Path:
+        path = Path(tmp.name) / "raw_jp.md"
+        path.write_text("第七章\n\n" + "\n\n".join(paras) + "\n", encoding="utf-8")
+        return path
+
+    with tempfile.TemporaryDirectory() as tmp:
+        t = tempfile.TemporaryDirectory(dir=tmp)
+
+        title_only = Path(tmp) / "empty_jp.md"
+        title_only.write_text("第七章　『洗礼』\n", encoding="utf-8")
+        segs = segment.segment_file(str(title_only))
+        check("title-only body yields no segments and verifies clean",
+              segs == [] and not segment.verify(str(title_only), segs))
+
+        wall = write(t, ["あ" * 4000])
+        segs = segment.segment_file(str(wall))
+        check("a single 4000-char paragraph is one un-split segment",
+              len(segs) == 1 and segs[0]["jp_chars"] == 4000)
+
+        wall = write(t, ["あ" * 1400, "あ" * 2000, "あ" * 1400, "あ" * 1400])
+        plain = segment.segment_file(str(wall), target=1500, min_chars=0)
+        iso = segment.segment_file(str(wall), target=1500, min_chars=0, isolate_oversize=True)
+        check("default snapping lets the wall inflate a segment",
+              max(s["jp_chars"] for s in plain) == 3400,
+              f"got {max(s['jp_chars'] for s in plain)}")
+        check("isolate-oversize gives the wall its own segment",
+              any(s["jp_chars"] == 2000 for s in iso) and len(iso) == 3,
+              f"{[s['jp_chars'] for s in iso]}")
+        check("isolate-oversize stays lossless",
+              not segment.verify(str(wall), iso))
+
+        tail = write(t, ["あ" * 1500, "あ" * 1500, "あ" * 100])
+        segs = segment.segment_file(str(tail), target=1500)
+        check("an under-min tail merges into the previous segment",
+              len(segs) == 2 and segs[-1]["jp_chars"] == 1600,
+              f"{[s['jp_chars'] for s in segs]}")
+
+        # A short line just past the cut is a reply to the line before it; the window keeps
+        # the pair together instead of handing the next worker a dangling fragment.
+        reply = write(t, ["あ" * 1500, "あ" * 30, "あ" * 1500])
+        without = segment.segment_file(str(reply), target=1500, min_chars=0, reply_window=0)
+        with_win = segment.segment_file(str(reply), target=1500, min_chars=0, reply_window=40)
+        check("no reply window: the short reply opens the next segment",
+              without[0]["jp_chars"] == 1500, f"{[s['jp_chars'] for s in without]}")
+        check("reply window: the short reply stays with its trigger",
+              with_win[0]["jp_chars"] == 1530 and len(with_win) == 2,
+              f"{[s['jp_chars'] for s in with_win]}")
+
+        t.cleanup()
+
+
+# ───────────────────────────────────────────────────────────── repetition_check (TR-5)
+
+
+def test_repetition_check_finds_shared_renderings() -> None:
+    """The seam-checker's whole job is to notice whether two sentences at a run's sites share
+    a rendering. It reports many misses that are correct variation, so it must not inflate a
+    shared phrase either — an ordinary bigram is not identity."""
+    check("a real shared run is found",
+          rc.longest_common_phrase(["the cat sat on the mat", "the cat sat there"])
+          == "the cat sat")
+    check("no shared phrase when the renderings diverge",
+          rc.longest_common_phrase(["alpha beta gamma", "delta epsilon zeta"]) is None)
+    check("a two-word coincidence still counts (reported, judged by a reader)",
+          rc.longest_common_phrase(["the door was shut", "the door stayed open"]) == "the door")
+
+
+def test_repetition_check_runs_on_a_gated_chapter() -> None:
+    """End to end on arc07_ch001 (aligned, gated): it must run and score some runs."""
+    runs = contract.build(RAW1.read_text(encoding="utf-8"))["counted_runs"]
+    check("the audited chapter carries counted runs", len(runs) > 10, f"got {len(runs)}")
+    code = rc.main([str(RAW1), str(FIN1), "--min-words", "2"])
+    check("repetition_check exits 0 on a gated final", code == 0)
+
+
+# ───────────────────────────────────────────────────────────── brief.py (D5/D10/D11)
+
+
+def test_brief_builder_emits_the_mechanical_brief() -> None:
+    """The brief-builder must serialize every machine-settleable obligation verbatim, and it
+    must leave the narrative parts (story-so-far, cast, English pins) as marked blanks — a
+    briefer who never fills them is how TR-5 got dropped in the first probe."""
+    import brief
+    import contextlib
+    import io
+
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        code = brief.main([str(RAW1), "--target", "1500"])
+    out = buf.getvalue()
+    check("brief exits 0", code == 0)
+    for section in ("## Segment layout", "STANDING OBLIGATIONS", "## Counted runs",
+                    "## Name first-supply", "English pin (FILL)"):
+        check(f"brief contains {section!r}", section in out)
+
+
+def test_brief_flags_reply_risk_at_a_seam() -> None:
+    """A boundary whose next unit is a short line is the call/response hazard the reply-window
+    knob exists for; the brief must surface it rather than hide it."""
+    import brief
+    text = "第七章\n\n" + "\n\n".join(["あ" * 1500, "はい", "あ" * 1500]) + "\n"
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "x_jp.md"
+        path.write_text(text, encoding="utf-8")
+        notes = brief.seam_notes(text.split("\n"),
+                                 segment.segment_file(str(path), 1500, 0, reply_window=0))
+        check("brief flags a short next unit as a reply risk",
+              any("NEXT UNIT SHORT" in n for n in notes), str(notes))
+        clean = brief.seam_notes(text.split("\n"),
+                                 segment.segment_file(str(path), 1500, 0, reply_window=40))
+        check("with reply-window on there is one fewer exposed seam",
+              len(clean) <= len(notes))
+
+
+def test_reply_window_clears_corpus_seam_hazard() -> None:
+    """A bare size cut leaves most seams with a short "reply" line opening the next segment —
+    the call/response split the reply-window exists for. This pins the corpus-wide effect so a
+    future refactor cannot quietly turn the default off again."""
+    files = sorted(glob.glob(str(ROOT / "raws_jp" / "**" / "*_jp.md"), recursive=True))
+
+    def hazard(window: int) -> tuple[int, int]:
+        seams = reply = 0
+        for f in files:
+            lines = Path(f).read_text(encoding="utf-8").split("\n")
+            segs = segment.segment_file(f, 1500, 500, 0, False, window)
+            by = {u["start"]: u for u in segment.blocks(lines)}
+            for i, s in enumerate(segs[:-1]):
+                seams += 1
+                nxt = by.get(segs[i + 1]["start_line"])
+                if nxt and nxt["jp"] < 40:
+                    reply += 1
+        return seams, reply
+
+    seams0, reply0 = hazard(0)
+    seams1, reply1 = hazard(segment.REPLY_WINDOW_DEFAULT)
+    check("a pure cut exposes a majority reply-hazard seams",
+          reply0 / seams0 > 0.5, f"{reply0}/{seams0}")
+    check("the default reply-window clears them all",
+          reply1 == 0, f"{reply1}/{seams1}")
+
+
+def test_repetition_check_declared_pin() -> None:
+    """A declared pin (D11) must be checked as a phrase at every site — that is the whole point
+    of pinning, and the thing `contract.py` deliberately never fails."""
+    check("phrase_in matches a word sequence", rc.phrase_in("the cat sat on the mat", "cat sat"))
+    check("phrase_in rejects a different phrase", not rc.phrase_in("the cat sat", "dog ran"))
+    code = rc.main([str(RAW1), str(FIN1), "--pin", "邪悪な臭い=the stench of evil"])
+    check("a declared-pin run exits 0", code == 0)
 
 
 def main() -> int:
