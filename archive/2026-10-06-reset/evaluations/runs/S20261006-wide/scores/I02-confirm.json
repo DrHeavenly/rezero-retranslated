@@ -1,0 +1,334 @@
+{
+  "item": "I02",
+  "base": "R09",
+  "scope": "Requested changed paragraphs only, with source and needed local context; not a whole-candidate source audit.",
+  "coordinate_convention": "Paragraph 1 is the first dialogue paragraph; title excluded. Source lines are 1-based.",
+  "files_read": [
+    "evals/runs/S20261006-wide/items/I02/source.md",
+    "evals/runs/S20261006-wide/items/I02/reference.md",
+    "evals/runs/S20261006-wide/blind/I02/R09.md",
+    "evals/runs/S20261006-wide/blind/I02/R06.md",
+    "evals/runs/S20261006-wide/blind/I02/R02.md",
+    "evals/runs/S20261006-wide/blind/I02/R05.md",
+    "evals/runs/S20261006-wide/scores/I02-confirm-request.json"
+  ],
+  "comparisons": [
+    {
+      "base": "R09",
+      "variant": "R06",
+      "findings": [
+        {
+          "paragraph": 77,
+          "source_line": 155,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "倍率どん applies a comic multiplier to the amount Subaru eats. Replacing gambling stakes with that restores the food-quantity referent.",
+          "remaining_defects": [
+            {
+              "severity": "minor",
+              "evidence": "Double that still specifies precisely twofold, while 倍率どん itself states a multiplier flourish without a numerical factor. This specificity was already present in the base, so is not newly introduced."
+            }
+          ]
+        },
+        {
+          "paragraph": 82,
+          "source_line": 165,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "major",
+          "introduced_defect_severity": null,
+          "evidence": "花畑の住人, following the diary/recovery joke, describes someone blissfully absorbed in their own fanciful world. A literal field of flowers makes the self-delusion proposition opaque. Flowery dreamland supplies the figurative meaning and retains its flower association.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 88,
+          "source_line": 177,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "食卓も逃げな… means the dining table will not run away, interrupted in the predicate. Dining tab instead supplies a bill or an awkwardly interrupted noun. Dining table restores the source referent.",
+          "remaining_defects": []
+        }
+      ],
+      "class_counts": {
+        "necessary_source_correction": 3,
+        "real_english_clarity_repair": 0,
+        "optional_valid_variation": 0,
+        "introduced_source_error": 0,
+        "uncertain": 0
+      },
+      "repaired_defect_counts": {
+        "critical": 0,
+        "major": 1,
+        "minor": 2
+      },
+      "remaining_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "introduced_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "uncertainty_count": 0
+    },
+    {
+      "base": "R09",
+      "variant": "R02",
+      "findings": [
+        {
+          "paragraph": 82,
+          "source_line": 165,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "major",
+          "introduced_defect_severity": null,
+          "evidence": "花畑の住人 is figurative here: someone inhabiting their own fanciful world will not regret it. Dream world restores the psychological claim that literal field of flowers fails to communicate in this diary/recovery context.",
+          "remaining_defects": []
+        }
+      ],
+      "class_counts": {
+        "necessary_source_correction": 1,
+        "real_english_clarity_repair": 0,
+        "optional_valid_variation": 0,
+        "introduced_source_error": 0,
+        "uncertain": 0
+      },
+      "repaired_defect_counts": {
+        "critical": 0,
+        "major": 1,
+        "minor": 0
+      },
+      "remaining_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "introduced_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "uncertainty_count": 0
+    },
+    {
+      "base": "R09",
+      "variant": "R05",
+      "findings": [
+        {
+          "paragraph": 3,
+          "source_line": 7,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "人物 is neutral; the same local scene explicitly identifies this referent as 男性 in paragraph 9. A neutral tall person is valid, but the earlier he does not contradict the established referent, and this source supplies no demonstrated gender-concealment payoff.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 4,
+          "source_line": 9,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "病人のように青白い is conveyed by both as pale as a sick man and sickly pale. Those removes a gendered pronoun, but the same-scene referent is male; no material source repair is established.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 5,
+          "source_line": 11,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "美形 permits handsome or attractive for the locally established male referent. Neutralizing the phrasing is valid but does not repair a demonstrated source or comprehension defect.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 13,
+          "source_line": 27,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "堂々とした describes a bold, assured performance. Confident is closer to its neutral center; brazen remains a defensible contextual description of the conspicuous posing. No material claim changes.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 18,
+          "source_line": 37,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "嬉しいねぇ and the long sentence ending だよぉ visibly carry Roswaal’s drawl. Nice and accord now carry written stretching absent from the base at these corresponding speech sites.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 23,
+          "source_line": 47,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "いやマジちょっと…ドン引き is broken colloquial speech. Completely creeped out here is comprehensible conversational ellipsis; I’m completely creeped out is a valid smoother alternative, not a necessary clarity repair.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 26,
+          "source_line": 53,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "気に入ったよぉ contains source-present elongation: liiike restores it. The simultaneous Mm-hmm to Mmm change is an optional approximation of the pleased nonlexical んふー rather than a proven separate semantic repair.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 27,
+          "source_line": 55,
+          "classification": "uncertain",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "これと仲良くできるって omits the subject. The following narration says Subaru objects to being identified with this person, favoring I; an incredulous question to Emilia about her ability to get along with him remains grammatically possible. The local context does not securely exclude the base’s you, so no definite repaired or introduced defect is counted.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 45,
+          "source_line": 91,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "ちょっと好きになってきた combines modest liking and its onset. Starting to like already suggests nascent sympathy in this protest; a little makes the degree explicit. This is a valid nuance choice without a material baseline error.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 47,
+          "source_line": 95,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "君も同類な臭いを感じるよぉ？ ends in a probing question contour. The question mark restores the source’s invitation to confirm Roswaal’s insinuation rather than a flat written assertion.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 55,
+          "source_line": 111,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "んふー is a pleased/amused nonlexical vocalization. Both a contented Mm-hmm and Mmm are plausible English approximations here; Mmm avoids a possible agreement reading, but no material misunderstanding is established.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 64,
+          "source_line": 129,
+          "classification": "real_english_clarity_repair",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "擦り切れんばかり concerns abrasion from rubbing. Wear it away gives the forehead an awkward destruction image; as if trying to rub it raw makes the same source hyperbole clear and idiomatic.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 65,
+          "source_line": 131,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "なんっ、おまっ、これ…本当になんだよ is a spluttering exclamation directed at the outrageous encounter/person. What the hell and What the hell even are you are both plausible incredulous English; neither needs to be taken as a literal ontological inquiry.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 66,
+          "source_line": 133,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "むらむら is sexual arousal in the maiden/forehead-kiss exchange. Getting worked up can already convey that arousal in this overtly sexual context; getting turned on makes it explicit. The drawl relocation also corresponds to 思わぁず. No definite material baseline error is established.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 70,
+          "source_line": 141,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "やぁめやめ stretches the first stop; 悪ふぅざけ carries stretching in fooling around. The new first-stop drawl and fooooling restore the source locations, correcting the base’s second-stop stretch and unmarked fooling.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 76,
+          "source_line": 153,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "悪かったよぉ and 奢るよぉ？ contain drawl and a questioning offer. Faaault and the final question mark restore source-present vocal features.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 77,
+          "source_line": 155,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "倍率どん is a comic multiplier applied to eating free food, not gambling stakes. Up goes the multiplier restores that referent and avoids the unsupported exact double in the base.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 78,
+          "source_line": 157,
+          "classification": "optional_valid_variation",
+          "repaired_defect_severity": null,
+          "introduced_defect_severity": null,
+          "evidence": "んふー is a pleased nonlexical vocalization after Roswaal’s aphorism. Mm-hmm can be self-approving; Mmm is also valid. The difference is not a demonstrated necessary semantic repair.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 85,
+          "source_line": 171,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "そぉれは visibly elongates the opening of this speech. Veery supplies an English drawl corresponding to that opening, missing in the base.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 88,
+          "source_line": 177,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "俺も逃げないし、食卓も逃げな… repeats run away and interrupts the second predicate. The new version restores the dining table referent, the repeated flight joke, and the interrupted predicate that dining tab obscured.",
+          "remaining_defects": []
+        },
+        {
+          "paragraph": 94,
+          "source_line": 189,
+          "classification": "necessary_source_correction",
+          "repaired_defect_severity": "minor",
+          "introduced_defect_severity": null,
+          "evidence": "どうでしたかぁ is elongated while エミリア様 is unelongated. The new version transfers the written drawl from the address to the question, restoring the source distribution.",
+          "remaining_defects": []
+        }
+      ],
+      "class_counts": {
+        "necessary_source_correction": 9,
+        "real_english_clarity_repair": 1,
+        "optional_valid_variation": 10,
+        "introduced_source_error": 0,
+        "uncertain": 1
+      },
+      "repaired_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 10
+      },
+      "remaining_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "introduced_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "uncertainty_count": 1
+    }
+  ]
+}

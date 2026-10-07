@@ -8,8 +8,6 @@ import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import IfSigil from "@/components/art/IfSigil";
 import ArtCredit from "@/components/ArtCredit";
 import { ifAccent } from "@/lib/palette";
-import WipBadge from "@/components/WipBadge";
-import IfWipNotice from "@/components/IfWipNotice";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
 
@@ -50,15 +48,10 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         </Link>
         <Link href="/if" className="tap inline-flex items-center gap-2 transition-colors hover:text-body">
           IF Routes
-          <WipBadge />
         </Link>
       </nav>
 
-      <div className="mt-6">
-        <IfWipNotice />
-      </div>
-
-      <ReadingOptions />
+      <ReadingOptions hasSpeakerMap={speakers.length > 0} />
 
       {/* Title plate, with the route's own broken seal. */}
       <header className="pb-2 pt-6 text-center">
@@ -96,7 +89,6 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
       <div className="mt-12 border-t border-[var(--rule)] pt-8 text-center font-sans text-sm">
         <Link href="/if" className="inline-flex items-center gap-2 text-faint transition-colors hover:text-ink">
           ← All IF Routes
-          <WipBadge />
         </Link>
       </div>
     </main>

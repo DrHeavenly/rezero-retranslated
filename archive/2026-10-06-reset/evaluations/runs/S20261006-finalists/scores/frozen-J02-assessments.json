@@ -1,0 +1,14 @@
+{
+  "source1": {
+    "sha256": "2d67f6290a584aa0518ac1dc9c7d9456389b1166fde26be4dc082d2cc8c7f0a2",
+    "bytes": 10277
+  },
+  "source2": {
+    "sha256": "a0bf43ea705dd349fa8af6a448afe1b869fcd04ca3d7f27264b55e200837f8e1",
+    "bytes": 12989
+  },
+  "english": {
+    "sha256": "bda10aead1d9fa74fad83301a7b8dc7fd66af68a9e556795c71123f9d80c6f9c",
+    "bytes": 17957
+  }
+}

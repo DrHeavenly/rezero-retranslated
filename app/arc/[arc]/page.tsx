@@ -53,7 +53,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
         </ArcBanner>
       </header>
 
-      <ul className="mt-10">
+      {arc.entries.length ? <ul className="mt-10">
         {arc.entries.map((entry) => (
           <li key={entry.slug}>
             <Link
@@ -67,7 +67,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
             </Link>
           </li>
         ))}
-      </ul>
+      </ul> : <p className="arc-empty arc-page-empty"><span aria-hidden="true">—</span>No chapters translated in this arc yet.</p>}
 
       <div className="mt-14 flex items-center justify-between gap-4 border-t border-[var(--rule)] pt-6 font-sans text-sm">
         {prevArc ? (

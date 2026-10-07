@@ -1,0 +1,875 @@
+{
+  "protocol": "S20261006-finalists/adjudication-v1",
+  "item_id": "J02",
+  "labels": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "coverage": {
+    "full_source_read": true,
+    "all_outputs_read": true,
+    "reported_findings_total": 18,
+    "reported_findings_decided": 18,
+    "changed_paragraphs_total": 5,
+    "changed_paragraphs_verified": 5,
+    "unreviewed_coordinates": []
+  },
+  "entries": [
+    {
+      "label": "T01",
+      "issues": [
+        {
+          "id": "T01-D1",
+          "reported_ids": [
+            "E-J02:E1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "And so, with that certainty and anticipation, he split his mouth into a crescent and spoke— / “I believe I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T02",
+      "issues": [
+        {
+          "id": "T02-D1",
+          "reported_ids": [
+            "E-J02:E2"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "So, filled with that conviction and expectation, he split his mouth into a crescent and addressed her— / “I believe I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "T02-D2",
+          "reported_ids": [
+            "S2-J02:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "addition",
+          "severity": null,
+          "source_coordinates": [
+            217,
+            218
+          ],
+          "english_coordinates": [
+            218
+          ],
+          "source_evidence": "話しながら、エミリアは自分の胸元の結晶石に指で触れた。 / 今も、眠り続けているエミリアの大切な家族は、そうやって色眼鏡で見られることの多かったエミリアを、一番最初に肯定してくれていた存在だ。",
+          "english_evidence": "The precious member of Emilia’s family who still slept inside it had been the very first to accept her, when so many others had seen her through the lens of their prejudice.",
+          "context_coordinates": [
+            215,
+            216,
+            217,
+            218,
+            219,
+            220
+          ],
+          "context_explanation": "Emilia speaks of people who expect things of her, touches the crystal stone at her chest (217), remembers the sleeping family member who first accepted her (218), and includes that family member among companions present in the tower (219). The source and permitted reference do not expressly locate the sleeper inside the stone.",
+          "decision_reason": "“Inside it” asserts containment more explicitly than the source. The gesture followed immediately by this family recollection can support a contextual link to the crystal, but association alone does not settle physical containment. With no supplied containment fact and no contrary location in the complete chapter, I cannot verify either an error or a licensed necessary explicitation. The assessor’s location uncertainty remains unresolved.",
+          "severity_reason": "Unresolved containment inference; excluded from confirmed additions and semantic severity.",
+          "alternatives": [
+            "The crystal-touch gesture invokes a family member housed inside the stone, making containment a supported contextual explicitation.",
+            "The gesture only associates the stone with the sleeping family member, so the physical location is added without sufficient support."
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T03",
+      "issues": [
+        {
+          "id": "T03-D1",
+          "reported_ids": [
+            "E-J02:E4"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "And so, with that certainty and anticipation, he split his mouth into a crescent and spoke— / “I believe I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "T03-D2",
+          "reported_ids": [
+            "S1-J02:U1",
+            "S2-J02:S1",
+            "E-J02:EU1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "actor",
+          "severity": null,
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "The cause of this sweet ache in his chest was deeply connected to the girl looking down at him.—No, far more than deeply. One in heart and body, irreplaceable; it would be fair to call her his other half.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            35,
+            36,
+            37,
+            39,
+            41,
+            42,
+            45,
+            46,
+            60,
+            68,
+            69,
+            74,
+            76
+          ],
+          "context_explanation": "The explicitly named pair at 21 is the cause of the ache and the girl. The full scene locates sisterly devotion in a stored memory (36), has Batenkaitos describe a sisters’ quarrel (41), and calls this flaunting recollections as his own (42). It also gives him the remembered wish to take her suffering (45–46), and returns to the sister as an other half (76). The source therefore distinguishes the memory-originating bond while also adopting its feelings within his viewpoint.",
+          "decision_reason": "The literal local antecedent of “his” is the male host, whereas the first sentence establishes the ache’s cause and Ram as the pair. That is a real risk of referent reassignment. However, “his” can also express the host’s appropriation of the memory-based bond, an enacted viewpoint that the source sustains at 17–18, 41–46. Neither a literal assertion that Ram is Batenkaitos’s biological/independent other half nor the intended adopted-memory possessive is compelled by the complete English. The source assessor’s definite actor finding therefore cannot be confirmed, and the uncertainty reports cannot be dismissed as mere preference. Retain the unresolved reading without counting a defect.",
+          "severity_reason": "Unresolved referent/viewpoint reading; no confirmed severity. If the possessive were established as a literal host reassignment, the recoverable local relationship loss would be minor rather than a changed battle or central event.",
+          "alternatives": [
+            "The possessive literally assigns Ram as Batenkaitos’s own other half, replacing the memory-originating referent.",
+            "The possessive enacts Batenkaitos’s appropriation of the remembered sisterly bond, consistently with the source’s adopted-memory focalization."
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T04",
+      "issues": [
+        {
+          "id": "T04-D1",
+          "reported_ids": [
+            "E-J02:E5"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "And so, with that certainty and anticipation, he split his mouth into a crescent and spoke— / “I believe I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T05",
+      "issues": [
+        {
+          "id": "T05-D1",
+          "reported_ids": [
+            "S1-J02:S1",
+            "S2-J02:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "english_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "source_evidence": "25: 「――っ！」; 58: 「――ッ」; 101: 「――ッッ！」",
+          "english_evidence": "25: “—!”; 58: “—!”; 101: “—!”",
+          "context_coordinates": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            56,
+            57,
+            58,
+            59,
+            60,
+            99,
+            100,
+            101,
+            102,
+            103
+          ],
+          "context_explanation": "The three separate reaction paragraphs remain at the correct points in the staircase fight and scorpion pursuit. Each Japanese isolated wordless reaction contains two dash characters; the corresponding English reaction contains one.",
+          "decision_reason": "The interface expressly requires preserving isolated wordless beats and their dash counts. All three displayed dash counts fail that requirement. This is one recurring mechanical/presentation defect, not three semantic omissions. The reaction, speaker context, and event remain intact; no material device loss beyond the prescribed graphic length is established.",
+          "severity_reason": "Confirmed operational dash-count violation only. Counted once in house; excluded from semantic critical/major/minor and clarity totals."
+        },
+        {
+          "id": "T05-D2",
+          "reported_ids": [
+            "S1-J02:S2",
+            "S2-J02:S2"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "english_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "source_evidence": "192: 塔の『試験』; 193: ここまでの『試験』; 204: 私は『試験』を受けにきたの！　一層の『試験』！; 206: どんな大変な『試験』; 239: 一層の『試験』; 259: 『試験』のこと; 261: 一層の『試験』",
+          "english_evidence": "192: “the tower’s Examinations”; 193: “the Examinations so far”; 204: “I came to take the Examination! The first floor’s Examination!”; 206: “the Examination”; 239: “the first floor’s Examination”; 259: “you’ve forgotten the Examination”; 261: “the first floor’s Examination” (all plain text in the Markdown)",
+          "context_coordinates": [
+            190,
+            191,
+            192,
+            193,
+            194,
+            203,
+            204,
+            205,
+            206,
+            207,
+            238,
+            239,
+            240,
+            258,
+            259,
+            260,
+            261,
+            262
+          ],
+          "context_explanation": "All cited occurrences designate the bracketed Examination concept, through recognizing the tower’s system, asking to attempt it, considering qualification, and discovering its examiner’s lapse. The supplied concept spelling and the challenge remain intact.",
+          "decision_reason": "The interface requires italic presentation for concept terms. The cited Examination instances are plain Markdown, unlike the required concept marking. This is one recurring house-formatting defect. Correct spelling and all scene content survive; the supplied graphical distinction alone is lost.",
+          "severity_reason": "Confirmed operational concept-italic violation only. Counted once in house, separately from semantic quality and clarity."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T06",
+      "issues": [
+        {
+          "id": "T06-D1",
+          "reported_ids": [
+            "E-J02:E6"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "And so, with that conviction and expectation, he split his mouth into a crescent and addressed her— / “I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        },
+        {
+          "id": "T06-D2",
+          "reported_ids": [
+            "S2-J02:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            181,
+            182
+          ],
+          "english_coordinates": [
+            181,
+            182
+          ],
+          "source_evidence": "よくよく、スバルやラムには大物だと褒められていたものだ。 / だが、そんな大物であるエミリアをして、『神龍』の前では身動きを封じられた。",
+          "english_evidence": "Subaru and Ram had often praised her for having the makings of someone great. / Yet even Emilia, with those makings, was frozen in place before the *Divine Dragon*.",
+          "context_coordinates": [
+            179,
+            180,
+            181,
+            182,
+            183,
+            207,
+            221,
+            222
+          ],
+          "context_explanation": "The source first describes Emilia’s usual freedom from nerves and recovery once she acts (180). Subaru and Ram praise her as 大物 (181), and even that Emilia is immobilized by the dragon (182–183). She subsequently rallies and stands firm (207, 221–222).",
+          "decision_reason": "“Having the makings of someone great” is a supported idiomatic rendering of the colloquial praise 大物: her present largeness of character suggests impressive stature/potential. It does not claim a specific future achievement or remove her present composure, which the immediately preceding English paragraph fully describes. “With those makings” carries the same praised quality into the contrast with paralysis. “Unflappable” targets the local attribute more directly, but that specificity is a valid wording preference, not proof that the broader source-supported praise is a defect. The previously uncertain report is resolved as rejected.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 2,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T07",
+      "issues": [
+        {
+          "id": "T07-D1",
+          "reported_ids": [
+            "E-J02:E3"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "source_evidence": "だから、そんな確信と期待を込めて、口を半月に裂いて語りかけ――、 / 「言ったはずよ。――豚のように鳴きながら死になさいと」",
+          "english_evidence": "And so, with that certainty and hope, he split his mouth into a crescent and addressed her— / “I believe I told you.—Die squealing like a pig.”",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            62
+          ],
+          "context_explanation": "The source moves from Batenkaitos expecting understanding and beginning an address (23) directly to the untagged pig command (24), his wordless reaction (25), Ram’s descending first strike (26), and his complaint addressed to Nee-sama (28). Ram later recalls her own command at 62. The source sentence itself is broken off by ――、.",
+          "decision_reason": "The stumble is real as a reader observation, but the actor switch and interrupted speech lead are authored in the Japanese. The English dash preserves that interruption; it does not assert that Batenkaitos uttered the following complete command. “Spoke” or “addressed her” is supported by 語りかけ. The complete scene resolves the interrupted address in both languages. An added speaker tag could ease reading, but its absence is not a demonstrated translation-caused confusion.",
+          "severity_reason": "No confirmed semantic or translation-caused clarity defect; no counted semantic severity."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "T07-D2",
+          "reported_ids": [
+            "S1-J02:U1",
+            "S2-J02:S1",
+            "E-J02:EU2"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "actor",
+          "severity": null,
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "The source of that sweet ache in his chest had a deep connection to the girl looking down at him.—No, deep did not begin to describe it. One in heart and body, the one irreplaceable person, his other half would be no misnomer.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            35,
+            36,
+            37,
+            39,
+            41,
+            42,
+            45,
+            46,
+            60,
+            68,
+            69,
+            74,
+            76
+          ],
+          "context_explanation": "The explicitly named pair at 21 is the cause of the ache and the girl. The full scene locates sisterly devotion in a stored memory (36), has Batenkaitos describe a sisters’ quarrel (41), and calls this flaunting recollections as his own (42). It also gives him the remembered wish to take her suffering (45–46), and returns to the sister as an other half (76). The source therefore distinguishes the memory-originating bond while also adopting its feelings within his viewpoint.",
+          "decision_reason": "The literal local antecedent of “his” is the male host, whereas the first sentence establishes the ache’s cause and Ram as the pair. That is a real risk of referent reassignment. However, “his” can also express the host’s appropriation of the memory-based bond, an enacted viewpoint that the source sustains at 17–18, 41–46. Neither a literal assertion that Ram is Batenkaitos’s biological/independent other half nor the intended adopted-memory possessive is compelled by the complete English. The source assessor’s definite actor finding therefore cannot be confirmed, and the uncertainty reports cannot be dismissed as mere preference. Retain the unresolved reading without counting a defect.",
+          "severity_reason": "Unresolved referent/viewpoint reading; no confirmed severity. If the possessive were established as a literal host reassignment, the recoverable local relationship loss would be minor rather than a changed battle or central event.",
+          "alternatives": [
+            "The possessive literally assigns Ram as Batenkaitos’s own other half, replacing the memory-originating referent.",
+            "The possessive enacts Batenkaitos’s appropriation of the remembered sisterly bond, consistently with the source’s adopted-memory focalization."
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    }
+  ],
+  "changes": [
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 21,
+      "components": [
+        {
+          "id": "K01-P21-C1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "irreplaceable",
+          "after_evidence": "irreplaceable to one another",
+          "source_evidence": "一心同体、かけがえのない一人、半身といって差し支えない。",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            21,
+            22,
+            36,
+            41,
+            42,
+            68,
+            69,
+            76
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Explicit reciprocity is supported by the close relationship between the ache’s cause and the girl, together with 一心同体 and 半身. The original adjective leaves the same relational value implicit. This component adds no unsupported participant and fixes no independently confirmed loss."
+        },
+        {
+          "id": "K01-P21-C2",
+          "classification": "unknown",
+          "subtype": null,
+          "mechanically_required": false,
+          "before_evidence": "it would be fair to call her his other half",
+          "after_evidence": "they could fairly be called two halves of a whole",
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            21,
+            22,
+            36,
+            41,
+            42,
+            45,
+            46,
+            68,
+            69,
+            76
+          ],
+          "linked_defect_ids": [
+            "T03-D2"
+          ],
+          "severity": null,
+          "reason": "The after-text unambiguously refers back to the ache’s cause and the girl and is source-supported. It avoids the possible literal-host antecedent of “his.” But the original can also enact the adopted-memory viewpoint demonstrated throughout the complete scene. The unresolved T03-D2 finding prevents treating this as a verified necessary correction or as a certainly gratuitous edit. No confirmed introduced defect is found; the original’s validity/need for repair remains unknown."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 37,
+      "components": [
+        {
+          "id": "K01-P37-C1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "the gulf between them and the Ram before his eyes",
+          "after_evidence": "how far the Ram before his eyes fell short of those expectations",
+          "source_evidence": "その『記憶』の有する、ラムへの飽くなき信頼と期待は、目の前にいるラムとの落差を",
+          "context_coordinates": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            60,
+            64,
+            66,
+            68
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "The original plural “them” has the explicitly supplied trust and expectations as its antecedent. The rewrite spells out expectations within the same comparison. No actor or referent change is required; both formulations support the same contrast. The narrowed noun still conveys the remembered faith through the unchanged sentence opening."
+        },
+        {
+          "id": "K01-P37-C2",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "the gulf between them and the Ram before his eyes",
+          "after_evidence": "how far the Ram before his eyes fell short of those expectations",
+          "source_evidence": "その『記憶』の有する、ラムへの飽くなき信頼と期待は、目の前にいるラムとの落差を悲しいぐらい正確にバテンカイトスへ伝達していた。",
+          "context_coordinates": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            60,
+            64,
+            66,
+            68
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "The after-text makes the direction of the gap explicit. The following early summary at 38–39 calls hornless Ram an inferior substitute, so falling short is supported. The before-text already supplies insatiable expectations and this immediate summary, so an English reader can resolve the comparative direction without a semantic or clarity defect. Ram’s later surpassing of his estimate remains present in both. This is supported explicitation, not a required correction."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 69,
+      "components": [
+        {
+          "id": "K01-P69-C1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "It rang",
+          "after_evidence": "It sounded",
+          "source_evidence": "それが異常な説得力を持って響くのは",
+          "context_coordinates": [
+            60,
+            64,
+            66,
+            68,
+            69,
+            70,
+            71
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Both verbs express how the boast comes across. “Rang” also retains the audible metaphor of 響く; “sounded” is an ordinary supported alternative. No source or English confusion is established."
+        },
+        {
+          "id": "K01-P69-C2",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "with extraordinary conviction",
+          "after_evidence": "extraordinarily convincing",
+          "source_evidence": "何の根拠もない放言、それが異常な説得力を持って響くのは、他でもない、バテンカイトスの内側にある『記憶』が姉の存在をそう捉えているからだ。",
+          "context_coordinates": [
+            36,
+            60,
+            64,
+            66,
+            68,
+            69,
+            70,
+            71,
+            76
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "The source explains the boast’s exceptional persuasive force by the stored memory’s belief about the elder sister. The after-text states that force directly. In the original complete sentence, “rang with extraordinary conviction” can convey forceful believability to the focalized hearer, and the unchanged because-clause explicitly locates its basis in the memory. The next paragraph shows his recognition and vexation. It is not compelled to mean only Ram’s delivery confidence, and it has not lost the memory-based persuasion in context. More explicit persuasive wording is a valid variation, not a confirmed necessary repair."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 85,
+      "components": [
+        {
+          "id": "K01-P85-C1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "the dust cloth",
+          "after_evidence": "his protective cloth",
+          "source_evidence": "口元まで防塵布を引き上げ",
+          "context_coordinates": [
+            85,
+            86,
+            87,
+            89,
+            90,
+            99,
+            100,
+            102
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Changing the determiner to a possessive is supported by Subaru pulling the cloth up to his own mouth in this scene. The original definite determiner does not imply a different owner. This is optional contextual explicitation."
+        },
+        {
+          "id": "K01-P85-C2",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "dust cloth",
+          "after_evidence": "protective cloth",
+          "source_evidence": "砂塵を飲まないように、口元まで防塵布を引き上げ、深く息をする。",
+          "context_coordinates": [
+            85,
+            86,
+            87,
+            89,
+            99,
+            100,
+            102
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "防塵布 is a cloth used to protect against dust. The original compound may have an everyday dusting-rag sense in isolation, but the full sentence specifies raising it over his mouth to avoid swallowing airborne sand, and the next paragraph discusses protective goggles. The actual use and function are unambiguous in the complete passage. The replacement expresses function more directly, while the original names the dust-related cloth in an explicitly protective use. No verified translation-caused confusion or semantic loss makes this edit necessary."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K02",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 21,
+      "components": [
+        {
+          "id": "K02-P21-C1",
+          "classification": "unknown",
+          "subtype": null,
+          "mechanically_required": false,
+          "before_evidence": "it would be fair to call her his other half",
+          "after_evidence": "it would be fair to call them two halves of a whole",
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            21,
+            22,
+            36,
+            41,
+            42,
+            45,
+            46,
+            68,
+            69,
+            76
+          ],
+          "linked_defect_ids": [
+            "T03-D2"
+          ],
+          "severity": null,
+          "reason": "The after-text preserves the explicit cause-and-girl relation and avoids a masculine possessive. The before-text’s possessive permits both a literal host reassignment and a source-supported adopted-memory viewpoint. Full context establishes the memory-originating relation but does not make the English possessive’s intended reading certain. The edit is therefore not certified as a necessary correction; the unresolved original validity is recorded as unknown, linked to T03-D2. No new confirmed defect is introduced."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J01",
+  "assessor_id": "ES2-J01",
+  "labels": [
+    "T02",
+    "T03",
+    "T01"
+  ],
+  "entries": [
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            42
+          ],
+          "english_coordinates": [
+            42
+          ],
+          "source_evidence": "ひとりだけ変な格好の子が紛れ込んでる思てたけど、あの魔女っ子のツレだったんやね",
+          "english_evidence": "I thought a kid in funny clothes had slipped in here all by himself",
+          "context_coordinates": [
+            30,
+            31,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "alternatives": [
+            "The speaker noticed that only this child was oddly dressed among the assembled people; the English instead makes her initial assumption concern his arriving unaccompanied.",
+            "The speaker thought a lone oddly dressed interloper had slipped in, before realizing he was the girl’s companion; on that reading the English makes a supported inference explicit."
+          ],
+          "reason_unresolved": "The scope of ひとりだけ in this colloquial line is not overtly disambiguated. The surrounding sequence concerns spectators identifying the relationship revealed by the exchange, and the contrast with ツレ permits the lone-interloper reading; the gathering also permits the uniquely dressed-person reading. The complete supplied chapter does not state whether this speaker’s initial observation concerned unusual dress alone or an assumed lack of a companion. I therefore do not count the strengthened unaccompanied reading as a definite error."
+        }
+      ]
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    }
+  ]
+}

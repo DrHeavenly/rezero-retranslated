@@ -1,0 +1,304 @@
+{
+  "run": "S20261006-finalists",
+  "items": {
+    "J03": {
+      "path": "items/J03/reference.md",
+      "sha256": "37c51fdbe30b425866e491ddf437dbda63c31ab497d5d551890e2231eb5b837c",
+      "wordcount": 633,
+      "voicecount": 1,
+      "recordIDs": [
+        "R-SCOPE",
+        "J03-N01",
+        "J03-N02",
+        "J03-N03",
+        "J03-N04",
+        "J03-N05",
+        "J03-N06",
+        "J03-N07",
+        "J03-N08",
+        "J03-T01",
+        "J03-T02",
+        "J03-V01",
+        "J03-H01",
+        "J03-U01",
+        "J03-U02",
+        "J03-U03",
+        "J03-U04"
+      ],
+      "sourcepaths": [
+        "snapshots/GLOSSARY.md",
+        "snapshots/REZERO_KNOWLEDGE_BASE.md",
+        "snapshots/glossary/arc_7.md",
+        "snapshots/docs/translation/05_style_sheet.md"
+      ],
+      "uncertainties": [
+        [
+          "J03-U01",
+          "No canonical spelling entry for シュルト or ハインケル appears in the authorized files. Do not treat a recalled spelling as frozen evidence."
+        ],
+        [
+          "J03-U02",
+          "No dedicated voice record for Priscilla, シュルト, ハインケル, or Madelline was found. The Arc-7 pointer to Vollachian registers [A7:14–16] supplies no actual devices here. Derive no new character policy from that pointer."
+        ],
+        [
+          "J03-U03",
+          "No existing source-token mapping was found for 魔都, 翼竜／飛竜, 『飛竜将』, 『玖』, 『黒角』, 『大災』, or 『ばけえしょん』 in the authorized records. This is a lookup gap, not an approved English term or an identity inference. No chapter-title rendering is supplied."
+        ],
+        [
+          "J03-U04",
+          "G:20's default applies to its terminology records, not to every bracketed word in the source. Do not turn available cast records into early speaker labels. No story facts, paragraph crib, or newly settled term is included.\n"
+        ]
+      ],
+      "record_provenance": {
+        "J03-N01": {
+          "existing_forms": "Rem; Natsuki Subaru; Priscilla Barielle; Aldebaran / Al",
+          "provenance_and_scope": "K:6,10,28. Spellings only; use the source's full/short-name distinction."
+        },
+        "J03-N02": {
+          "existing_forms": "Zikr Osman; Zikr",
+          "provenance_and_scope": "G:14; A7:32. Global full name and Arc-7 short form."
+        },
+        "J03-N03": {
+          "existing_forms": "Mizelda; Utakata",
+          "provenance_and_scope": "A7:21,23. Arc-7 spellings."
+        },
+        "J03-N04": {
+          "existing_forms": "Abel",
+          "provenance_and_scope": "A7:28. Arc-7 post-reveal short name; do not substitute a different recorded name for アベル."
+        },
+        "J03-N05": {
+          "existing_forms": "Madelline Eschart",
+          "provenance_and_scope": "A7:7–12 explicitly lists this existing spelling and makes the cross-section name set binding in Arc 7. The pointed-to file was not consulted. This spelling is available; further records from that file are unavailable."
+        },
+        "J03-N06": {
+          "existing_forms": "Shudraq; the People of Shudraq",
+          "provenance_and_scope": "A7:20. Bare シュドラク / 『シュドラクの民』; roman Title Case for the latter."
+        },
+        "J03-N07": {
+          "existing_forms": "Guaral; the fortified city of Guaral",
+          "provenance_and_scope": "A7:40. グァラル / 城郭都市グァラル."
+        },
+        "J03-N08": {
+          "existing_forms": "Vollachia; Sacred Vollachia Empire",
+          "provenance_and_scope": "K:90. Existing country forms; no license to expand every 帝国 to a full country name."
+        },
+        "J03-T01": {
+          "existing_forms": "General; the Nine Divine Generals",
+          "provenance_and_scope": "A7:32. 『将』 / 『九神将』."
+        },
+        "J03-T02": {
+          "existing_forms": "Miasma; Witch's Lingering Scent",
+          "provenance_and_scope": "K:63. Existing 瘴気 terminology; source expression/sense governs which established form applies."
+        },
+        "J03-V01": {
+          "record_body": "**J03-V01 — Amnesiac Rem.** [G:40–56,59; scope explicitly “arc 7 on”] Formal, guarded; the closed list is keyed to invariant ですます. No contractions anywhere in her dialogue. Every ～てください imperative receives “please” or “kindly,” including emergency lines. ～てくれませんか／いただけませんか takes a modal request (“Could you…?” / “Could I ask you to…?”). ～ね／～よ／～でしょう receives one uncontracted sentence-final tag or “you know,” only when marked, never stacked. あの／すみません openers: “Um,” / “Excuse me,”. A complete polite predicate receives a complete English clause. Excluded: contractions, bare ください imperatives, Subaru's plain-form bluntness. Never add “Subaru-kun.” The separate pre-amnesia note permits contractions and preserves Rem name-self-reference, but its scope is arcs 1–6 or actual flashbacks/dreams, not this note's default. No note licenses a tic where the source has none. [G:33–35,42]"
+        },
+        "J03-H01": {
+          "record_body": "**J03-H01 — Honorific limits.** The allowed snapshots do not supply a general honorific policy. No existing speaker-specific English choice was found for this item's シュルトさん, プリシラさん／様／嬢, ハインケルさん／様, レムさん／様, or アル様. Preserve the source distinctions under the experiment's governing rules; this packet does not settle replacements. The existing レム嬢 → “Miss Rem” record is explicitly Julius-scoped [A7:37], not a blanket rule for other speakers or compounds."
+        },
+        "J03-U01": {
+          "record_body": "**J03-U01.** No canonical spelling entry for シュルト or ハインケル appears in the authorized files. Do not treat a recalled spelling as frozen evidence."
+        },
+        "J03-U02": {
+          "record_body": "**J03-U02.** No dedicated voice record for Priscilla, シュルト, ハインケル, or Madelline was found. The Arc-7 pointer to Vollachian registers [A7:14–16] supplies no actual devices here. Derive no new character policy from that pointer."
+        },
+        "J03-U03": {
+          "record_body": "**J03-U03.** No existing source-token mapping was found for 魔都, 翼竜／飛竜, 『飛竜将』, 『玖』, 『黒角』, 『大災』, or 『ばけえしょん』 in the authorized records. This is a lookup gap, not an approved English term or an identity inference. No chapter-title rendering is supplied."
+        },
+        "J03-U04": {
+          "record_body": "**J03-U04.** G:20's default applies to its terminology records, not to every bracketed word in the source. Do not turn available cast records into early speaker labels. No story facts, paragraph crib, or newly settled term is included."
+        }
+      }
+    },
+    "J04": {
+      "path": "items/J04/reference.md",
+      "sha256": "0cb8a15cf6c55f9748b75925dccf5686d98644066663288f69a1d3edf24f0344",
+      "wordcount": 975,
+      "voicecount": 8,
+      "recordIDs": [
+        "R-SCOPE",
+        "J04-N01",
+        "J04-N02",
+        "J04-N03",
+        "J04-N04",
+        "J04-N05",
+        "J04-N06",
+        "J04-T01",
+        "J04-T02",
+        "J04-T03",
+        "J04-T04",
+        "J04-T05",
+        "J04-T06",
+        "J04-T07",
+        "J04-T08",
+        "J04-T09",
+        "J04-T10",
+        "J04-T11",
+        "J04-V01",
+        "J04-V02",
+        "J04-V03",
+        "J04-V04",
+        "J04-V05",
+        "J04-V06",
+        "J04-V07",
+        "J04-V08",
+        "J04-U01",
+        "J04-U02",
+        "J04-U03"
+      ],
+      "sourcepaths": [
+        "snapshots/GLOSSARY.md",
+        "snapshots/REZERO_KNOWLEDGE_BASE.md",
+        "snapshots/glossary/arc_7.md",
+        "snapshots/docs/translation/05_style_sheet.md",
+        "snapshots/glossary/arc_6.md"
+      ],
+      "uncertainties": [
+        [
+          "J04-U01",
+          "No general honorific policy appears in the authorized snapshots. No applicable dedicated choice was found for アルさん／様, アルデバラン様, プリシラさん, アラキアさん, ベアトリス様, レム姉様, レム嬢ちゃん, or 旦那様. A7:37's “Miss Rem” applies to Julius's レム嬢; A7:63's “little lady” applies to Todd's 嬢ちゃん. Neither settles Al's compound address."
+        ],
+        [
+          "J04-U02",
+          "No spelling record for ヤエ or ハインケル; no dedicated voice record for Aldebaran, ヤエ, Roy, ハインケル, or the unplaced giant figure. No mapped English entry for ヒューマ, 『領域』, マトリクス, 『圧縮』, 『神龍』, 『亜人戦争』, 『蝕』, or フラッシュレムネード. No chapter-title choice supplied."
+        ],
+        [
+          "J04-U03",
+          "Clind's settled tag list [A7:65] does not include 杞憂 or 柔弱; no new tag choice is proposed. Do not identify the unnamed 『魔女』 or equate every 『龍』／『神龍』 with K:55's named referent. No story facts or paragraph crib supplied.\n"
+        ]
+      ],
+      "record_provenance": {
+        "J04-N01": {
+          "existing_forms": "Otto Suwen; Natsuki Subaru; Rem; Ram; Emilia; Beatrice; Petra Leyte",
+          "provenance_and_scope": "K:6–7,9–11,14,16. Spellings only; no imported biographical facts."
+        },
+        "J04-N02": {
+          "existing_forms": "Priscilla Barielle; Aldebaran / Al",
+          "provenance_and_scope": "K:28. Use the source's full/short-name distinction; no substitution between differently presented source referents."
+        },
+        "J04-N03": {
+          "existing_forms": "Roy Alphard; Lye Batenkaitos",
+          "provenance_and_scope": "K:38. Established spellings."
+        },
+        "J04-N04": {
+          "existing_forms": "Reinhard van Astrea; Felt",
+          "provenance_and_scope": "K:20–21. Preserve source short forms; no inferred identity of an unplaced figure."
+        },
+        "J04-N05": {
+          "existing_forms": "Guaral",
+          "provenance_and_scope": "A7:40. Existing Arc-7 place spelling, reused only for the same named place."
+        },
+        "J04-N06": {
+          "existing_forms": "Arakiya",
+          "provenance_and_scope": "A7:8–12 explicitly prints the spelling in its binding Arc-7 cross-section name list. For this later-arc mention this is an existing same-referent spelling, not a newly created choice. The pointer's target was not read."
+        },
+        "J04-T01": {
+          "existing_forms": "Witch Cult; Sin Archbishop",
+          "provenance_and_scope": "K:31–32. 魔女教 / 大罪司教; “Sin Archbishop of [Sin]” or “representing [Sin].”"
+        },
+        "J04-T02": {
+          "existing_forms": "Gluttony; Wrath; Lust; Sloth; Greed; Pride; Vainglory; Melancholy",
+          "provenance_and_scope": "K:34–39,47. Existing sin names only; import no statements about holders, vacant seats, or present identities."
+        },
+        "J04-T03": {
+          "existing_forms": "Authority; Divine Protection; Gate; Mana",
+          "provenance_and_scope": "K:61–64. Existing 権能 / 加護 / ゲート / マナ forms."
+        },
+        "J04-T04": {
+          "existing_forms": "Divine Protection of Soul Language; the Royal Selection",
+          "provenance_and_scope": "G:25. Established forms; K:16 also records the Protection's name."
+        },
+        "J04-T05": {
+          "existing_forms": "Witchbeast",
+          "provenance_and_scope": "K:92–96. 魔獣: this spelling, never “Mabeast.” Do not flatten the source's address suffix into the base noun."
+        },
+        "J04-T06": {
+          "existing_forms": "the Tome of the Dead",
+          "provenance_and_scope": "A7:124; A6:16. 『死者の書』, an existing Arc-6 back-reference form bound in Arc 7; same-referent spelling reference here."
+        },
+        "J04-T07": {
+          "existing_forms": "the Dragonfriend Kingdom (of Lugunica)",
+          "provenance_and_scope": "A7:94; A6:53. Recorded 親竜王国（ルグニカ） form; K:85 separately records “Kingdom of Lugunica (the Dragon Kingdom).” The source's actual expression controls; no inserted parenthetical."
+        },
+        "J04-T08": {
+          "existing_forms": "shinobi",
+          "provenance_and_scope": "G:30. Romanized common noun: italic on first appearance per chapter/story."
+        },
+        "J04-T09": {
+          "existing_forms": "Zodda bug",
+          "provenance_and_scope": "G:29. Lowercase common noun. Snapshot labels the decision Arc 10; the same token here is an earlier-arc reuse, not evidence for added story content."
+        },
+        "J04-T10": {
+          "existing_forms": "Lye the Gourmet; Roy the Bizarre Eater",
+          "provenance_and_scope": "A6:56. Arc-6 existing epithets for 『美食家』のライ / 『悪食』のロイ; never “Gourmand” or “Foul Eater.” Same-referent lexical reference here, not authority to normalize every varied eating expression."
+        },
+        "J04-T11": {
+          "existing_forms": "yin magic",
+          "provenance_and_scope": "A6:63. 陰魔法, lowercase; an existing Arc-6 term reused only for the same concept."
+        },
+        "J04-V01": {
+          "record_body": "**J04-V01 — Subaru.** Informal, self-narrating, rambling meta/pop-culture asides, self-interruption and self-mockery; stacked exclamations; “gonna/wanna/dunno”; third-person self-naming. Preserve the digressive register. [G:36]"
+        },
+        "J04-V02": {
+          "record_body": "**J04-V02 — Petra.** Bright, warm, dutifully formal, youthful; elongated vowels when her guard drops; “y'know”; “Subaru-sama” when actually carried. [G:71] No dedicated record for her レム姉様 was found."
+        },
+        "J04-V03": {
+          "record_body": "**J04-V03 — Amnesiac Rem.** Explicit scope “arc 7 on”; invariant ですます; no contractions in dialogue, no “Subaru-kun.” Every ください imperative receives “please” or “kindly”; ～てくれませんか／いただけませんか is a modal request. Marked ～ね／～よ／～でしょう receives one uncontracted sentence-final tag or “you know,” never stacked or invented. あの／すみません openers: “Um,” / “Excuse me,”. Complete polite predicates receive complete clauses. Excluded: contractions, bare ください imperatives, Subaru's plain-form bluntness. [G:40–56,59]"
+        },
+        "J04-V04": {
+          "record_body": "**J04-V04 — Emilia.** Earnest, simple, warm. Closed markers: in-word chōonpu, doubled clause, へっちゃら／大丈夫, opener あの, trailing …… and feminine わ／もの／の finals. Devices: すごーく → “reaaally” (three a's, one per token); identical-word doubling; あの → “Um,”; へっちゃら → “A-okay”; trailing …… → “…”, plain concrete vocabulary. Excluded: removal of contractions for formality, unsupported intensifiers or elongation. [G:37]"
+        },
+        "J04-V05": {
+          "record_body": "**J04-V05 — Ram, conditional.** Cool, clipped, imperious; blunt declaratives, dry contempt, “hah”; “Barusu” only where the source uses it; name-self-reference stays “Ram.” [G:39]"
+        },
+        "J04-V06": {
+          "record_body": "**J04-V06 — Meili, conditional.** Childlike, playful, blunt; flat dark content. Closed markers: written elongation, specified sibling addresses, はいはい. Devices: one vowel tripling OR trailing ~ per source elongation token at its position; Onii-san / onee-san / <Name>-onee-san; flat declarative without added hedge/exclamation; はいはい → “Yes, yes.” Excluded: baby-talk, added exclamations/interjections, double devices, unsupported elongation. [G:67]"
+        },
+        "J04-V07": {
+          "record_body": "**J04-V07 — Roswaal, conditional.** Courteous, arch, insinuating; written vowel drawl is retained in spelling, not summarized as “he drawled.” [G:63]"
+        },
+        "J04-V08": {
+          "record_body": "**J04-V08 — Clind, conditional.** Crisp formal register; source-appended clipped one-word evaluations remain their own terminal sentences; no tags on unmarked lines. [A7:31; record is Arc-7 scoped, offered as an existing character-voice record, not a new later-arc ruling.]"
+        },
+        "J04-U01": {
+          "record_body": "**J04-U01.** No general honorific policy appears in the authorized snapshots. No applicable dedicated choice was found for アルさん／様, アルデバラン様, プリシラさん, アラキアさん, ベアトリス様, レム姉様, レム嬢ちゃん, or 旦那様. A7:37's “Miss Rem” applies to Julius's レム嬢; A7:63's “little lady” applies to Todd's 嬢ちゃん. Neither settles Al's compound address."
+        },
+        "J04-U02": {
+          "record_body": "**J04-U02.** No spelling record for ヤエ or ハインケル; no dedicated voice record for Aldebaran, ヤエ, Roy, ハインケル, or the unplaced giant figure. No mapped English entry for ヒューマ, 『領域』, マトリクス, 『圧縮』, 『神龍』, 『亜人戦争』, 『蝕』, or フラッシュレムネード. No chapter-title choice supplied."
+        },
+        "J04-U03": {
+          "record_body": "**J04-U03.** Clind's settled tag list [A7:65] does not include 杞憂 or 柔弱; no new tag choice is proposed. Do not identify the unnamed 『魔女』 or equate every 『龍』／『神龍』 with K:55's named referent. No story facts or paragraph crib supplied."
+        }
+      }
+    }
+  },
+  "exact_files_read": [
+    "items/J03/source.md",
+    "items/J04/source.md",
+    "snapshots/GLOSSARY.md",
+    "snapshots/REZERO_KNOWLEDGE_BASE.md",
+    "snapshots/glossary/arc_7.md",
+    "snapshots/glossary/false_friends.md",
+    "snapshots/glossary/idiom_register.md",
+    "snapshots/docs/translation/05_style_sheet.md",
+    "snapshots/glossary/arc_6.md"
+  ],
+  "input_sha256": {
+    "items/J03/source.md": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
+    "items/J04/source.md": "098ea0952be4db8be97c5e1234854ba3abca25729b966c6b15ecf10a59928a7a",
+    "snapshots/GLOSSARY.md": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+    "snapshots/REZERO_KNOWLEDGE_BASE.md": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+    "snapshots/glossary/arc_7.md": "13ced87f045b8d233892e75d8e621d325d078d612c677ab3a4b60a7b14ab1a1c",
+    "snapshots/glossary/false_friends.md": "a6d7b3e947f85da5a79416c45a74030171e10368710a8632f5802378c80e0f35",
+    "snapshots/glossary/idiom_register.md": "f0fd1349b9aac222c77f0416156bf04c4792e02f732754fa27347c7db10b0537",
+    "snapshots/docs/translation/05_style_sheet.md": "85047acec4deaf77207a73c61c64b65a20d981932668c6575c2a33d0182cba28",
+    "snapshots/glossary/arc_6.md": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e"
+  },
+  "constraints": {
+    "only_frozen_factual_records": true,
+    "no_external_lookup": true,
+    "no_cribs_or_new_choices": true,
+    "pointer_targets_read": false
+  },
+  "additional_read_authorization": "Parent allowed exact frozen Arc-6 cross-section lookup for relevant Arc-7 pointers and necessary available binding records."
+}

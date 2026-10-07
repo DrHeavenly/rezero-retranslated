@@ -1,0 +1,39 @@
+{
+  "major_findings": [
+    {
+      "label": "Q01",
+      "id": "Q01-F02",
+      "paragraphs": [
+        51
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "base": "Q08",
+      "variant": "Q07",
+      "changed_paragraphs": [
+        4,
+        51
+      ]
+    },
+    {
+      "base": "Q08",
+      "variant": "Q03",
+      "changed_paragraphs": [
+        4,
+        16,
+        22,
+        24,
+        27,
+        29,
+        42,
+        50,
+        60,
+        73,
+        74,
+        101
+      ]
+    }
+  ]
+}

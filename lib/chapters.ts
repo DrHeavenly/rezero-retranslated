@@ -1,11 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
-import { arcFullTitle, arcName, arcShortTitle } from "@/lib/arcs";
+import { arcFullTitle, arcName, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
 import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
 /**
- * Static data layer: reads ledger-gated *_final.md files at build time only.
+ * Static data layer: reads receipt-accepted *_final.md files at build time only.
  * Nothing here runs at request time in production — every consumer is a
  * statically generated page (see generateStaticParams in app/**).
  */
@@ -61,11 +61,7 @@ export interface SearchItem {
 const REPO_ROOT = process.cwd();
 const READING_ORDER_PATH = path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md");
 const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+[a-z]?)_final\.md$/i;
-/**
- * `archive` is both the gitignored top-level store of retired WCT renders and the per-arc
- * folder for finals pulled from publication (e.g. old-system arc 6); `legacy_wct` is the
- * older name for the former. All are kept for reference, never served.
- */
+/** Archived editions are never discovered or served. */
 const IGNORE_DIRS = new Set([
   "node_modules",
   ".next",
@@ -209,17 +205,20 @@ export function getArcs(): ArcSummary[] {
     if (!byArc.has(entry.arc)) byArc.set(entry.arc, []);
     byArc.get(entry.arc)!.push(entry);
   }
-  return Array.from(byArc.entries())
-    .sort((a, b) => a[0] - b[0])
-    .map(([arc, entries]) => ({
-      arc,
-      arcSlug: entries[0].arcSlug,
-      title: arcFullTitle(arc),
-      shortTitle: arcShortTitle(arc),
-      name: arcName(arc),
-      chapterCount: entries.length,
-      entries,
-    }));
+  return Array.from(new Set<number>([...LIBRARY_ARCS, ...byArc.keys()]))
+    .sort((a, b) => a - b)
+    .map((arc) => {
+      const entries = byArc.get(arc) ?? [];
+      return {
+        arc,
+        arcSlug: entries[0]?.arcSlug ?? String(arc).padStart(2, "0"),
+        title: arcFullTitle(arc),
+        shortTitle: arcShortTitle(arc),
+        name: arcName(arc),
+        chapterCount: entries.length,
+        entries,
+      };
+    });
 }
 
 export function getArcBySlug(arcSlug: string): ArcSummary | undefined {

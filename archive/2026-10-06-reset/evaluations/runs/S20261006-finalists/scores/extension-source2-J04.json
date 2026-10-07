@@ -1,0 +1,192 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J04",
+  "assessor_id": "ES2-J04",
+  "labels": [
+    "T01",
+    "T03",
+    "T02"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫に一斉に飛び立つよう",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            7,
+            8
+          ],
+          "context_explanation": "Paragraph 7 describes Otto’s last contingency; paragraph 8 specifies the insects’ coordinated departure as the signal. J04-T09 binds this same creature term as the lowercase common noun “Zodda bug.”",
+          "supported_source_claim": "The insects are the common-noun zodda bugs, with the packet’s expressly lowercase rendering.",
+          "english_claim": "The output capitalizes “Zodda” inside the sentence.",
+          "consequence_and_severity_reason": "This is a localized breach of the supplied capitalization choice. It neither changes the signal nor confuses the creature’s identity, so it is minor."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            195
+          ],
+          "english_coordinates": [
+            195
+          ],
+          "source_evidence": "もしそうじゃないならあ……",
+          "english_evidence": "If noooot…",
+          "context_coordinates": [
+            194,
+            195,
+            196
+          ],
+          "context_explanation": "The braided figure playfully challenges Roy about whether Witchbeasts fall within his tastes; paragraph 196 describes the two replies as unmistakably hostile. The source marks one written elongation at this conditional, and conditional voice record J04-V06 allows one vowel tripling or a trailing tilde for each such token.",
+          "supported_source_claim": "The conditional carries one source elongation, to be represented by the packet’s specified tripled vowel or single tilde.",
+          "english_claim": "“noooot” has four consecutive o’s, rather than the specified three.",
+          "consequence_and_severity_reason": "The marked drawl is retained, but its written extent exceeds the closed device specified in the reference packet. This is a small local house-style discrepancy without a material effect on the exchange."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫に一斉に飛び立つよう",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            7,
+            8
+          ],
+          "context_explanation": "Paragraph 7 describes Otto’s last contingency; paragraph 8 specifies the insects’ coordinated departure as the signal. J04-T09 binds this same creature term as the lowercase common noun “Zodda bug.”",
+          "supported_source_claim": "The insects are the common-noun zodda bugs, with the packet’s expressly lowercase rendering.",
+          "english_claim": "The output capitalizes “Zodda” inside the sentence.",
+          "consequence_and_severity_reason": "This is a localized breach of the supplied capitalization choice. It neither changes the signal nor confuses the creature’s identity, so it is minor."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            195
+          ],
+          "english_coordinates": [
+            195
+          ],
+          "source_evidence": "もしそうじゃないならあ……",
+          "english_evidence": "If noooot…",
+          "context_coordinates": [
+            194,
+            195,
+            196
+          ],
+          "context_explanation": "The braided figure playfully challenges Roy about whether Witchbeasts fall within his tastes; paragraph 196 describes the two replies as unmistakably hostile. The source marks one written elongation at this conditional, and conditional voice record J04-V06 allows one vowel tripling or a trailing tilde for each such token.",
+          "supported_source_claim": "The conditional carries one source elongation, to be represented by the packet’s specified tripled vowel or single tilde.",
+          "english_claim": "“noooot” has four consecutive o’s, rather than the specified three.",
+          "consequence_and_severity_reason": "The marked drawl is retained, but its written extent exceeds the closed device specified in the reference packet. This is a small local house-style discrepancy without a material effect on the exchange."
+        },
+        {
+          "id": "S3",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            172
+          ],
+          "english_coordinates": [
+            172
+          ],
+          "source_evidence": "ですね、わかります。私は短ずるところばかりですから",
+          "english_evidence": "That is true, I understand. I have nothing but weaknesses.",
+          "context_coordinates": [
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ],
+          "context_explanation": "The shinobi describes the drawback of Rem’s strength while reaching for her ice footholds. Rem agrees with ですね, then turns her self-deprecation into the refusal in paragraph 173 to let the opponent compensate for her disadvantage. J04-V03 expressly requires one uncontracted tag or “you know” for marked ね.",
+          "supported_source_claim": "Rem’s assent includes a listener-oriented ね, represented under the binding record by one uncontracted tag or “you know.”",
+          "english_claim": "The assent and self-deprecation are declarative statements with neither required marker.",
+          "consequence_and_severity_reason": "The factual reply remains accurate, but its marked conversational assent is lost and the supplied voice rule is not met. The loss is localized and does not alter Rem’s tactical maneuver, warranting minor severity."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫に一斉に飛び立つよう",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            7,
+            8
+          ],
+          "context_explanation": "Paragraph 7 describes Otto’s last contingency; paragraph 8 specifies the insects’ coordinated departure as the signal. J04-T09 binds this same creature term as the lowercase common noun “Zodda bug.”",
+          "supported_source_claim": "The insects are the common-noun zodda bugs, with the packet’s expressly lowercase rendering.",
+          "english_claim": "The output capitalizes “Zodda” inside the sentence.",
+          "consequence_and_severity_reason": "This is a localized breach of the supplied capitalization choice. It neither changes the signal nor confuses the creature’s identity, so it is minor."
+        }
+      ],
+      "uncertainties": []
+    }
+  ]
+}

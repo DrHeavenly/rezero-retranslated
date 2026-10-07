@@ -1,0 +1,2 @@
+N-J03.md: FAIL  ratio 2.91  warns 0
+  ✗ beat dash counts [4, 4, 4]→[2, 2, 2]

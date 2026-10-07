@@ -1,0 +1,135 @@
+{
+  "scope": "One targeted mechanical triage/repair pass; no full manuscript fidelity review.",
+  "actual_issue_classes": [
+    "flat_source_question_normalized_to_question_mark"
+  ],
+  "repairs": [
+    {
+      "candidate": "C-J03.md",
+      "private_coordinate": {
+        "paragraph_zero_based": 66,
+        "candidate_line": 133
+      },
+      "issue_class": "flat_source_question_normalized_to_question_mark",
+      "before": "“First I have no regard for my life, and now I know no fear? That is not really the case…”",
+      "after": "“First I have no regard for my life, and now I know no fear. That is not really the case…”",
+      "replacement_count": 1,
+      "source_evidence": "「命知らずの次は怖いもの知らず、ですか。そういうわけでもないんですが……」"
+    },
+    {
+      "candidate": "C-J03.md",
+      "private_coordinate": {
+        "paragraph_zero_based": 132,
+        "candidate_line": 265
+      },
+      "issue_class": "flat_source_question_normalized_to_question_mark",
+      "before": "“Oh, is that so? You are kind, Schult-san, are you not?”",
+      "after": "“Oh, is that so. You are kind, Schult-san, are you not.”",
+      "replacement_count": 2,
+      "source_evidence": "「ああ、そうだったんですか。シュルトさんは優しいですね」"
+    }
+  ],
+  "falsepositives": [
+    {
+      "candidate": "C-J02.md",
+      "instrument": "structure",
+      "issue_class": "sokuon_breath_catches_classified_as_added_wordless_beats",
+      "private_coordinates": [
+        {
+          "paragraph_zero_based": 25,
+          "candidate_line": 51
+        },
+        {
+          "paragraph_zero_based": 58,
+          "candidate_line": 117
+        },
+        {
+          "paragraph_zero_based": 102,
+          "candidate_line": 205
+        }
+      ],
+      "evidence": [
+        {
+          "source": "「――っ！」",
+          "candidate": "“——!”"
+        },
+        {
+          "source": "「――ッ」",
+          "candidate": "“——”"
+        },
+        {
+          "source": "「――ッッ！」",
+          "candidate": "“——!”"
+        }
+      ],
+      "decision": "Preserve. Source sokuon marks abrupt breath catches rather than lexical utterances. Closed dashes preserve abrupt arrest, and exclamation marks occur only where the source supplies them. The gate excludes source sokuon but includes the corresponding English nonlexical catches in its wordless-beat total. All fourteen strictly dash-only source beats retain four dashes; the three catches retain their two source dashes. No source-supported requirement for adding a vocalized syllable is established by this count heuristic."
+    },
+    {
+      "candidate": "C-J02.md",
+      "instrument": "contract",
+      "issue_class": "verbatim_quotation_misclassified_as_concept_term",
+      "private_coordinate": {
+        "paragraph_zero_based": 107,
+        "candidate_line": 215
+      },
+      "source_evidence": "「イグザクトリーだ、ベア子。わざわざ、ルールに『決まりを壊してもいいよ』って断ってるってことは、このルールは壊されることを前提にしてるってこと」",
+      "candidate_evidence": "“Exactly, Beako. If the rules go out of their way to say, ‘You can break the rules,’ that means these rules are written with the expectation of being broken.”",
+      "decision": "Preserve. The source explicitly says the rules go out of their way to state the quoted sentence. This is verbatim content quoted inside spoken dialogue, not a romanized proper title or concept term. Curly nested single quotation marks are supported by its quotation function; italicizing it as a term would alter that function."
+    }
+  ],
+  "unresolved": [],
+  "counts": {
+    "actual_issue_classes": 1,
+    "repaired_paragraphs": 2,
+    "punctuation_replacements": 3,
+    "falsepositive_issue_classes": 2,
+    "falsepositive_coordinates": 4,
+    "unresolved": 0
+  },
+  "before_sha256": {
+    "J02": "70fc78079a4210a701b75129d9d7bf375edfcc570e191113ee06417c5ba22df9",
+    "J03": "e8a516a77afb676ce5de792429e9f2c965179eafc1a238840b5fa6abc53a119a"
+  },
+  "after_sha256": {
+    "J02": "70fc78079a4210a701b75129d9d7bf375edfcc570e191113ee06417c5ba22df9",
+    "J03": "7d743ea622180b4de2de07e23c98370326ad56b26a2b3d849d0e528c74187b83"
+  },
+  "checks": {
+    "J02": {
+      "structure": {
+        "exit": 1,
+        "output": "evals/runs/S20261006-finalists/notes/mech-C23-J02-structure.txt"
+      },
+      "contract": {
+        "exit": 1,
+        "output": "evals/runs/S20261006-finalists/notes/mech-C23-J02-contract.txt"
+      }
+    },
+    "J03": {
+      "structure": {
+        "exit": 0,
+        "output": "evals/runs/S20261006-finalists/notes/mech-C23-J03-structure.txt"
+      },
+      "contract": {
+        "exit": 0,
+        "output": "evals/runs/S20261006-finalists/notes/mech-C23-J03-contract.txt"
+      }
+    }
+  },
+  "exact_files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/candidates/C-J02.md",
+    "evals/runs/S20261006-finalists/candidates/C-J03.md",
+    "evals/runs/S20261006-finalists/items/J02/source.md",
+    "evals/runs/S20261006-finalists/items/J02/reference.md",
+    "evals/runs/S20261006-finalists/items/J03/source.md",
+    "evals/runs/S20261006-finalists/items/J03/reference.md",
+    "evals/runs/S20261006-finalists/notes/C-J02-final-structure.txt",
+    "evals/runs/S20261006-finalists/notes/C-J02-final-contract.txt",
+    "evals/runs/S20261006-finalists/notes/C-J03-final-contract.txt"
+  ],
+  "modified_candidate_files": [
+    "evals/runs/S20261006-finalists/candidates/C-J03.md"
+  ],
+  "source_files_modified": 0
+}

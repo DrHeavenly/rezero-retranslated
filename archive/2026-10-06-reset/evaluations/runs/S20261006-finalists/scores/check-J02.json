@@ -1,0 +1,100 @@
+{
+  "source1": {
+    "labels": 7,
+    "issues": 2,
+    "uncertainties": 2
+  },
+  "source2": {
+    "labels": 7,
+    "issues": 4,
+    "uncertainties": 2
+  },
+  "english": {
+    "labels": 7,
+    "issues": 6,
+    "uncertainties": 2
+  },
+  "adjudicate": {
+    "coverage": {
+      "full_source_read": true,
+      "all_outputs_read": true,
+      "reported_findings_total": 18,
+      "reported_findings_decided": 18,
+      "changed_paragraphs_total": 5,
+      "changed_paragraphs_verified": 5,
+      "unreviewed_coordinates": []
+    },
+    "counts": {
+      "T01": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "T02": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "T03": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "T04": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "T05": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 0,
+        "uncertain": 0
+      },
+      "T06": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 2,
+        "uncertain": 0
+      },
+      "T07": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    "change_components": {
+      "necessary_source": 0,
+      "clarity": 0,
+      "optional": 7,
+      "introduced": 0,
+      "unknown": 2
+    }
+  }
+}

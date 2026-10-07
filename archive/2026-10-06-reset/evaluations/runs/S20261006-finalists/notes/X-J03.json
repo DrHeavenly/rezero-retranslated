@@ -1,0 +1,107 @@
+{
+  "item": "J03",
+  "profile": "R",
+  "input_candidate": "candidates/N-J03.md",
+  "output_candidate": "candidates/X-J03.md",
+  "coordinate_system": "Original source and N-J03 body paragraphs, 1-based, excluding title and the three scene dividers; no paragraphs inserted or removed.",
+  "changed_original_body_coordinates": [4, 41, 65, 96, 131, 231, 243, 276],
+  "changes": [
+    {
+      "source_coordinate": "body:004",
+      "original_body_coordinate": 4,
+      "classification": "source-restoring clarity correction",
+      "original": "Feel the world with her whole body, and recognize that she was a part of it.",
+      "replacement": "To feel the world with her whole body, and recognize that she was a part of it.",
+      "source_evidence": "世界を体いっぱいで感じ、自分がその中の一部であることを自覚する。 The following paragraph calls this a 大仰な言い回し and something she has been told to do.",
+      "reason": "Makes the recalled instruction an intelligible infinitival fragment; the original imperative incorrectly addresses an implicit you while retaining her/she."
+    },
+    {
+      "source_coordinate": "body:041",
+      "original_body_coordinate": 41,
+      "classification": "necessary source correction",
+      "original": "You would revile me as a coward?",
+      "replacement": "You would revile me as underhanded?",
+      "source_evidence": "妾を卑怯と、そう悪罵するか follows Rem's 極端な例でズルい in body:038 and the description of blocking every argumentative escape in body:039.",
+      "reason": "Here 卑怯 answers an accusation of unfair argumentative tactics, not lack of courage."
+    },
+    {
+      "source_coordinate": "body:065",
+      "original_body_coordinate": 65,
+      "classification": "necessary source correction",
+      "original": "First I have no regard for my life, and now I have no fear.",
+      "replacement": "First I have no regard for my life, and now I have no fear?",
+      "source_evidence": "命知らずの次は怖いもの知らず、ですか。そういうわけでもないんですが……",
+      "reason": "Restores Rem's questioning echo of the two accusations before she denies them."
+    },
+    {
+      "source_coordinate": "body:096",
+      "original_body_coordinate": 96,
+      "classification": "source-restoring clarity correction",
+      "original": "You’re just training your enemy for her.",
+      "replacement": "You’re just training your enemy.",
+      "source_evidence": "敵を育ててやってるだけだろう; the same paragraph addresses Priscilla and asks what she gains from this.",
+      "reason": "The benefactive やってる does not introduce a second female beneficiary whose enemy Priscilla is training. Removes the confusing unsupported for her."
+    },
+    {
+      "source_coordinate": "body:131",
+      "original_body_coordinate": 131,
+      "classification": "house/mechanical correction",
+      "original": "“Oh, is that how it was. You are kind, Schult-san, are you not.”",
+      "replacement": "“Oh, is that how it was? You are kind, Schult-san, are you not?”",
+      "source_evidence": "ああ、そうだったんですか。シュルトさんは優しいですね; J03-V01 requires one uncontracted final tag for marked ね.",
+      "reason": "Corrects punctuation for the existing interrogative clause and existing English tag without adding or changing their words."
+    },
+    {
+      "source_coordinate": "body:231",
+      "original_body_coordinate": 231,
+      "classification": "source-restoring clarity correction",
+      "original": "as she washed her hair",
+      "replacement": "as Rem washed Priscilla’s hair",
+      "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり; body:232 also has Rem protest that she is still washing Priscilla.",
+      "reason": "Disambiguates both the person doing the washing and the recipient. The original she/her could describe Priscilla washing herself or Rem washing her own hair."
+    },
+    {
+      "source_coordinate": "body:243",
+      "original_body_coordinate": 243,
+      "classification": "house/mechanical correction",
+      "original": "Rem. —It",
+      "replacement": "Rem.—It",
+      "source_evidence": "空を見よ、レム。――どうやら、『ばけえしょん』も終わりのようじゃ; interface.md requires closed-up em dashes.",
+      "reason": "Removes the space adjoining the retained em dash."
+    },
+    {
+      "source_coordinate": "body:276",
+      "original_body_coordinate": 276,
+      "classification": "house/mechanical correction",
+      "original": "escape. —The",
+      "replacement": "escape.—The",
+      "source_evidence": "お前たちに逃げ場はない。――竜がきた; interface.md requires closed-up em dashes.",
+      "reason": "Removes the space adjoining the retained em dash."
+    }
+  ],
+  "preference_only_edits_applied": 0,
+  "unresolved_count": 0,
+  "unresolved": [],
+  "coverage": {
+    "english_read_complete_before_japanese": true,
+    "variant": "complete Chapter 54B",
+    "title_checked": true,
+    "body_paragraphs_compared": 276,
+    "body_coordinate_range_compared": [1, 276],
+    "scene_dividers_compared": 3,
+    "scene_dividers_after_body_coordinates": [26, 217, 253],
+    "wordless_beats_compared": [56, 143, 190],
+    "wordless_beat_dash_counts_preserved": [4, 4, 4],
+    "isolated_vocal_beat_compared": 261,
+    "full_coverage": true,
+    "source_meaning_and_withholding_checked": true,
+    "supplied_reference_and_house_rules_checked": true
+  },
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/R.md",
+    "evals/runs/S20261006-finalists/items/J03/reference.md",
+    "evals/runs/S20261006-finalists/candidates/N-J03.md",
+    "evals/runs/S20261006-finalists/items/J03/source.md"
+  ]
+}

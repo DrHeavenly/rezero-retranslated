@@ -11,6 +11,9 @@ import re
 import sys
 import glob
 
+from acceptance import accepted
+from pathlib import Path
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # repo root; the instruments live in tools/
 READING_ORDER = os.path.join(ROOT, "raws_jp", "READING_ORDER.md")
@@ -41,7 +44,7 @@ def arc_rows(arc: int):
         m = re.search(r"_ch(\d+[a-z]?)_jp\.md$", raw)
         ch = m.group(1)
         final = os.path.join(ROOT, "final_chapters", f"arc_{arc}", f"arc{arc:02d}_ch{ch}_final.md")
-        rows.append((ch, raw, final, os.path.exists(final)))
+        rows.append((ch, raw, final, accepted(Path(final))))
     return rows
 
 
@@ -50,12 +53,8 @@ def if_rows():
     pattern = os.path.join(ROOT, "raws_jp", "if", "if_*_jp.md")
     for raw in ordered_raws("if/", pattern):
         slug = re.search(r"if_(.+)_jp\.md$", raw).group(1)
-        part = re.fullmatch(r"(.+)_([2-9]\d*)", slug)
-        if part and os.path.exists(os.path.join(ROOT, "raws_jp", "if",
-                                                f"if_{part.group(1)}_jp.md")):
-            continue  # continuation part; tools/check_render.py joins it to the base story
         final = os.path.join(ROOT, "final_if_routes", f"if_{slug}_final.md")
-        rows.append((slug, raw, final, os.path.exists(final)))
+        rows.append((slug, raw, final, accepted(Path(final))))
     return rows
 
 
@@ -76,7 +75,7 @@ def main():
         rows = arc_rows(arc)
         todo = [ch for ch, _, _, done in rows if not done]
         total_todo += len(todo)
-        print(f"arc {arc:2}: {len(rows) - len(todo):3}/{len(rows):3} translated, {len(todo):3} to go")
+        print(f"arc {arc:2}: {len(rows) - len(todo):3}/{len(rows):3} accepted, {len(todo):3} to go")
         if detail and todo:
             for i in range(0, len(todo), 12):
                 print("         " + " ".join(todo[i:i + 12]))
@@ -85,14 +84,12 @@ def main():
         rows = if_rows()
         todo = [s for s, _, _, done in rows if not done]
         total_todo += len(todo)
-        print(f"if    : {len(rows) - len(todo):3}/{len(rows):3} translated, {len(todo):3} to go")
+        print(f"if    : {len(rows) - len(todo):3}/{len(rows):3} accepted, {len(todo):3} to go")
         if detail and todo:
             print("         " + " ".join(todo))
 
-    print(f"\n{total_todo} file(s) still to translate"
+    print(f"\n{total_todo} file(s) still to accept"
           f"{'' if total_todo else ' - nothing to do'}.")
-    if total_todo:
-        print(f"~{-(-total_todo // 4)} wave(s) of 4.")
     return 0
 
 

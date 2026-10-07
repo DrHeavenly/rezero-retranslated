@@ -1,0 +1,96 @@
+{
+  "candidate": "evals/runs/S20261006-finalists/candidates/X-J03.md",
+  "source": "evals/runs/S20261006-finalists/items/J03/source.md",
+  "before_sha256": "e6518150e44af4dfd023bfd28aa496d292265b731c101c181e2b8906df3139d7",
+  "after_sha256": "af942a4a0047f144764cd368ad45b7c81c0c3171db5c7ffb7003b7e74baee4ec",
+  "actual_classes": [
+    "contract_flat_question_stop"
+  ],
+  "repairs": [
+    {
+      "class": "contract_flat_question_stop",
+      "gate_coordinate": "L66",
+      "source_line": 133,
+      "candidate_line": 133,
+      "source_evidence": "「命知らずの次は怖いもの知らず、ですか。そういうわけでもないんですが……」",
+      "before_evidence": "“First I have no regard for my life, and now I have no fear? That is not quite the case…”",
+      "after_evidence": "“First I have no regard for my life, and now I have no fear. That is not quite the case…”",
+      "repair": "Replace the question stop after fear with a period matching source 。."
+    },
+    {
+      "class": "contract_flat_question_stop",
+      "gate_coordinate": "L132",
+      "source_line": 265,
+      "candidate_line": 265,
+      "source_evidence": "「ああ、そうだったんですか。シュルトさんは優しいですね」",
+      "before_evidence": "“Oh, is that how it was? You are kind, Schult-san, are you not?”",
+      "after_evidence": "“Oh, is that how it was. You are kind, Schult-san, are you not?”",
+      "repair": "Replace the first question stop after was with a period matching source 。."
+    }
+  ],
+  "false_positives": [
+    {
+      "class": "contract_flat_question_stop_line_scope",
+      "gate_coordinate": "L132",
+      "source_line": 265,
+      "candidate_line": 265,
+      "source_evidence": "「ああ、そうだったんですか。シュルトさんは優しいですね」",
+      "candidate_evidence": "“Oh, is that how it was. You are kind, Schult-san, are you not?”",
+      "evidence": "The explicit flat-question source stop is the 。 after そうだったんですか and is now matched by the candidate period after was. The remaining ? belongs to the separate sentence rendering シュルトさんは優しいですね, which has no source 。 question stop. The gate reports the paragraph because that separate sentence retains a question tag.",
+      "disposition": "Preserved the existing tag and its punctuation; no additional prose or semantic change."
+    }
+  ],
+  "unresolved": [],
+  "counts": {
+    "reported_structure_warnings": 0,
+    "reported_contract_breaches": 2,
+    "actual_defects": 2,
+    "repairs": 2,
+    "false_positives": 1,
+    "unresolved": 0,
+    "remaining_structure_warnings": 0,
+    "remaining_contract_breaches": 1
+  },
+  "checks": {
+    "structure": {
+      "exit": 0,
+      "path": "evals/runs/S20261006-finalists/notes/mech-X3-structure.txt"
+    },
+    "contract": {
+      "exit": 1,
+      "path": "evals/runs/S20261006-finalists/notes/mech-X3-contract.txt"
+    }
+  },
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/items/J03/source.md",
+    "evals/runs/S20261006-finalists/candidates/X-J03.md",
+    "evals/runs/S20261006-finalists/notes/X-J03-final-structure.txt",
+    "evals/runs/S20261006-finalists/notes/X-J03-final-contract.txt",
+    "evals/runs/S20261006-finalists/notes/mech-X3-structure.txt",
+    "evals/runs/S20261006-finalists/notes/mech-X3-contract.txt"
+  ],
+  "context_inspected": {
+    "source_line_ranges": [
+      [
+        118,
+        145
+      ],
+      [
+        250,
+        282
+      ]
+    ],
+    "candidate_line_ranges": [
+      [
+        118,
+        145
+      ],
+      [
+        250,
+        282
+      ]
+    ]
+  },
+  "scope": "Only the two reported flat-question-stop contract flags; no semantic review or prose polishing."
+}

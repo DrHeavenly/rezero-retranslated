@@ -1,6 +1,6 @@
-# Re:Zero — Canonical Knowledge Base
+# Canonical spellings and lookup context
 
-Canonical English spellings for names, titles, places, and terms. **The KB spelling wins by default** (AGENTS.md § Voice & names): romanize the Japanese to the form below and never follow a WCT variant. Where the KB has no canonical form, keep your own romanization and log it in `GLOSSARY.md`. Variants seen in WCT are noted as *(var.: …)* so a source token maps to its canonical form.
+The KB supplies established spellings. Source meaning, identity and withholding govern. Routine packets select names only; fuller context is targeted lookup, never a blanket story synopsis. Propose changes for coordinator reconciliation.
 
 ## Emilia Camp
 - **Natsuki Subaru** — protagonist; possesses **Return by Death**. Later a Spirit Knight contracted to Beatrice.

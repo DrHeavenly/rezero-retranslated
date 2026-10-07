@@ -1,0 +1,246 @@
+{
+  "protocol": "S20261006-finalists/english-v1",
+  "item_id": "J04",
+  "assessor_id": "E-J04",
+  "labels": [
+    "T01",
+    "T02",
+    "T03",
+    "T04"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_read": 216,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E1",
+          "category": "actor_ambiguity",
+          "secondary_tags": [],
+          "english_coordinates": [
+            160
+          ],
+          "english_evidence": "she had left herself enough room to reach a hand into that emptiness",
+          "context_coordinates": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162
+          ],
+          "actual_confusion": "I initially attached “she” to Rem, named in the opening clause, which made Rem the person reaching through the blanked awareness. The preceding discussion of the shinobi’s intervention instead points to the shinobi as the person who retained freedom and reached out; I had to backtrack to place that actor.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_read": 216,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E3",
+          "category": "actor_ambiguity",
+          "secondary_tags": [],
+          "english_coordinates": [
+            160
+          ],
+          "english_evidence": "she had left herself enough room to reach a hand into that emptiness",
+          "context_coordinates": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162
+          ],
+          "actual_confusion": "I initially attached “she” to Rem, named in the opening clause, which made Rem the person reaching through the blanked awareness. The preceding discussion of the shinobi’s intervention instead points to the shinobi as the person who retained freedom and reached out; I had to backtrack to place that actor.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_read": 216,
+        "unread_coordinates": []
+      },
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 0,
+        "two_way_parses": 0,
+        "unique_reader_observations": 0
+      }
+    },
+    {
+      "label": "T04",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_read": 216,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E2",
+          "category": "actor_ambiguity",
+          "secondary_tags": [],
+          "english_coordinates": [
+            160
+          ],
+          "english_evidence": "she had retained enough freedom within that void to reach out",
+          "context_coordinates": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162
+          ],
+          "actual_confusion": "I initially attached “she” to Rem, named in the opening clause, which made Rem the person reaching through the blanked awareness. The preceding discussion of the shinobi’s intervention instead points to the shinobi as the person who retained freedom and reached out; I had to backtrack to place that actor.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    }
+  ],
+  "pairwise": [
+    {
+      "pair_id": "Q06",
+      "A": "T03",
+      "B": "T04",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        160
+      ],
+      "B_coordinates": [
+        160
+      ],
+      "linked_issue_ids": [
+        "E2"
+      ],
+      "reason": "T03 names “the shinobi” as the person retaining room to reach out, while T04’s “she” made me initially attach the action to Rem."
+    },
+    {
+      "pair_id": "Q05",
+      "A": "T02",
+      "B": "T04",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        151
+      ],
+      "B_coordinates": [
+        151
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T04’s direct comparison “incomparably more powerful than” to T02’s “had incomparable power beside”; this is a phrasing preference, not an additional confusion report."
+    },
+    {
+      "pair_id": "Q03",
+      "A": "T04",
+      "B": "T01",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        151
+      ],
+      "B_coordinates": [
+        151
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T04’s direct comparison “incomparably more powerful than” to T01’s “had incomparable power beside”; both conveyed the comparison."
+    },
+    {
+      "pair_id": "Q01",
+      "A": "T01",
+      "B": "T02",
+      "choice": "tie",
+      "basis": "no_meaningful_difference",
+      "A_coordinates": [
+        86
+      ],
+      "B_coordinates": [
+        86
+      ],
+      "linked_issue_ids": [],
+      "reason": "The difference between “should be able” and “should have been able” did not produce a meaningful English reading preference for me."
+    },
+    {
+      "pair_id": "Q04",
+      "A": "T02",
+      "B": "T03",
+      "choice": "B",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        160
+      ],
+      "B_coordinates": [
+        160
+      ],
+      "linked_issue_ids": [
+        "E3"
+      ],
+      "reason": "T03’s explicit “the shinobi” identifies the reaching actor immediately, whereas T02’s “she” prompted a backtrack from Rem to the shinobi."
+    },
+    {
+      "pair_id": "Q02",
+      "A": "T03",
+      "B": "T01",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        160
+      ],
+      "B_coordinates": [
+        160
+      ],
+      "linked_issue_ids": [
+        "E1"
+      ],
+      "reason": "T03 explicitly identifies “the shinobi” as retaining room to reach out, avoiding my initial attachment of T01’s “she” to Rem."
+    }
+  ]
+}

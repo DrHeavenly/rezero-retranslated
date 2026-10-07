@@ -35,8 +35,7 @@ __pycache__/
 *.pyc
 .env*
 
-# Retired material -- kept on disk for comparison, out of the repo. Legacy WCT
-# renders (chapters/, if_routes/) and superseded arc plans and status files.
-# A record, not rules; see AGENTS.md. NOTE: test_renders/ is NOT archive -- it is
-# live data behind the /test-renders route.
-/archive/
+# Existing local WCT archive and resumable generated work
+/archive/legacy/
+/translations/work/
+/evals/runs/

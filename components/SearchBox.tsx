@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { SearchItem } from "@/lib/chapters";
-import WipBadge from "@/components/WipBadge";
 
 function scoreItem(item: SearchItem, query: string): number {
   const q = query.trim().toLowerCase();
@@ -197,7 +196,6 @@ export default function SearchBox({ index }: { index: SearchItem[] }) {
               >
                 <div className="flex items-center gap-2 text-[0.625rem] uppercase tracking-[0.14em] text-faint">
                   {item.context}
-                  {item.context === "IF Story" && <WipBadge />}
                 </div>
                 <div className="truncate">{item.title}</div>
               </button>

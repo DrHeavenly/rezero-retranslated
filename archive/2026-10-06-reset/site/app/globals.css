@@ -1,0 +1,394 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Palette
+   ---------------------------------------------------------------------------
+   One governing rule: colour belongs to the things you deliberately look at —
+   an arc's sigil, a route's emblem — and never to the surface you read through.
+
+   So the whole surface is achromatic. Page, panel, every hairline, every hover
+   and the type itself are one cool graphite ramp around hue 220°, held at very
+   low chroma. Nothing in the chrome changes hue as you move between arcs; the
+   arc colours live in `lib/palette.ts` and reach only the artwork.
+
+   The ground is a slate rather than a black. Near-black under near-white runs
+   about 18:1 and halates — it reads as a lit screen instead of a lit page.
+   Body text is graded to roughly 9:1 and headings to about 11:1, which is where
+   long prose stops glaring. The site is dark only; it is not asked to double as
+   a light theme.
+
+   What colour remains is semantic, never decorative:
+
+     · accent    — interaction only: the focus ring, a link's hover, the search
+                   box's active row. Cool and quiet enough to sit next to prose.
+     · ember     — work in progress.
+     · crimson   — loss and error.
+     · verdigris
+       and rose  — held for the five-tone severity scale on /compare, which is
+                   data encoding rather than ornament.
+
+   Everything downstream uses the semantic names (ink/body/muted/…), never a
+   raw hex, so this one block re-skins the whole site. */
+
+@theme {
+  /* One face does prose, headings, labels and the interface, the way a printed
+     book has one voice. `--font-sans` is kept as an alias rather than removed:
+     twenty files still say `font-sans`, and pointing the token at the serif
+     collapses them all without a sweep. Self-hosted by next/font at build time,
+     so there is no runtime request and every reader sees the same book. */
+  --font-serif:
+    var(--font-source-serif), Charter, "Iowan Old Style", "Palatino Linotype",
+    Georgia, "Times New Roman", ui-serif, serif;
+  --font-sans: var(--font-serif);
+
+  /* Semantic colours, resolved from the theme variables set on :root below.
+     Declaring them here is what makes `text-ink`, `bg-paper`, `border-rule`
+     and friends exist as utilities. */
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-ghost: var(--ghost);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-ember: var(--ember);
+  --color-ember-dim: var(--ember-dim);
+  --color-verdigris: var(--verdigris);
+  --color-verdigris-dim: var(--verdigris-dim);
+  --color-rose: var(--rose);
+  --color-rose-dim: var(--rose-dim);
+  --color-crimson: var(--crimson);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-inverse: var(--inverse);
+  --color-inverse-ink: var(--inverse-ink);
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Three flat surfaces, far enough apart to be told apart without a border:
+     the page, the panel prose is set on, and an inset. */
+  --paper: #22262e;
+  --raised: #2a2f38;
+  --sunken: #1b1f26;
+
+  /* The type ramp. Contrast against --paper is the number that matters, and it
+     falls off deliberately: headings may run bright, prose sits where it can be
+     read for an hour, and the labels below it are meant to be looked past. */
+  /* Ratios are against --paper, with the figure on --raised in brackets, since
+     a label on a plate is the worst case and the one that has to hold up. */
+  --ink: #dde1e8; /* 11.6 [10.3] — headings and emphasis */
+  --body: #c3c9d3; /*  9.1  [8.1] — the prose itself */
+  --muted: #a6aeba; /*  6.8  [6.0] — secondary prose, speaker labels */
+  --faint: #969eac; /*  5.6  [5.0] — 11px eyebrows, so it clears 4.5 with room */
+  --ghost: #787f8d; /*  3.8  [3.3] — decorative: kbd hints, placeholders */
+
+  /* Interaction, and nothing else. Cool and low-chroma so it can sit beside a
+     column of prose without being the first thing the eye finds. */
+  --accent: #9fb0cf;
+  --accent-dim: rgba(159, 176, 207, 0.16);
+
+  /* Semantic holdouts. Graded for a slate ground rather than a black one — at
+     their old strength they fluoresce against #22262e. */
+  --ember: #dcae74; /* work in progress */
+  --ember-dim: rgba(220, 174, 116, 0.16);
+  --crimson: #d98a83; /* loss and error */
+  --verdigris: #85bfb2; /* /compare severity scale */
+  --verdigris-dim: rgba(133, 191, 178, 0.16);
+  --rose: #d69cae; /* /compare severity scale */
+  --rose-dim: rgba(214, 156, 174, 0.16);
+
+  /* Structure is achromatic. Every hairline, hover and inset on the site comes
+     from these four, which is what stops the chrome from carrying a hue. */
+  --rule: rgba(200, 210, 226, 0.13);
+  --rule-strong: rgba(200, 210, 226, 0.26);
+  --hover: rgba(200, 210, 226, 0.05);
+  --selection: rgba(140, 160, 195, 0.32);
+
+  --inverse: #eef1f7;
+  --inverse-ink: #22262e;
+}
+
+:root {
+  /* Height of the sticky header; in-page anchors offset themselves by it. */
+  --header-h: 3.25rem;
+  /* Per-section accent; pages still set it inline from an arc or route colour,
+     but nothing in the chrome reads it any more — the arc's colour reaches the
+     sigil and the banner and stops there. Kept as a hook, not a live token. */
+  --section-accent: var(--accent);
+  /* The reader's own text size, 0.5–1.5, set on <html> before first paint and
+     multiplied into the prose. Everything else on the page is unaffected. */
+  --text-zoom: 1;
+  /* The reading measure, shared by the chapter and IF pages: 600px of text —
+     the same width the work is set in on 小説家になろう — plus the 32px gutter
+     either side that the prose sits inside. Deliberately a fixed length rather
+     than `ch`: it is matching another site's box, not this font's own metrics. */
+  --measure: 41.5rem;
+}
+
+html {
+  /* Keep in-page anchors clear of the sticky header. */
+  scroll-padding-top: calc(var(--header-h) + 1rem);
+  /* Stop mobile Safari inflating body text when a phone is turned landscape. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--paper);
+  color: var(--body);
+  /* Theme changes shouldn't snap; the surface fades between night and day. */
+  transition:
+    background-color 400ms ease,
+    color 400ms ease;
+}
+
+/* The page is a flat fill and nothing else. It used to carry three coloured
+   blooms and a layer of paper grain, on the theory that a lit, textured ground
+   reads as a surface; in front of a long chapter it reads as movement behind
+   the words instead. Solid colour, and the only lit thing is the panel the
+   prose sits on. */
+
+/* This rule is unlayered, so it outranks Tailwind's utilities — the header has
+   to restate its own stacking below. */
+body > * {
+  position: relative;
+  z-index: 1;
+}
+/* The header stays stuck to the top and paints above the page, so its search
+   results and menu are clickable rather than sitting under `#content`. */
+body > header {
+  position: sticky;
+  z-index: 40;
+}
+
+::selection {
+  background: var(--selection);
+}
+
+/* One visible focus treatment for every interactive element, in place of the
+   browser default that all but disappears against either background. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+/* Display strings read better without a one-word last line. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+/* Long cries and repeated-word passages are legitimate prose. Let them wrap
+   on narrow screens instead of making the reading surface wider than the device. */
+.prose-body,
+.prose-body p,
+.prose-body blockquote {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The chapter's type size, and the only place the reader's setting applies:
+   the prose scales, the page around it does not.
+
+   16px is the size the work is set at on 小説家になろう, whose novel view is
+   `.p-novel__body { font-size: 16px; line-height: 1.8 }` inside a 730px column
+   inset 65px a side — a 600px measure, which `--measure` below matches. This is
+   a translation, and the reading shape it is read in should be the one the
+   original is read in. It is also the 100% the Text Size control steps from:
+   the reader's own setting multiplies this, so the default is the source's. */
+.prose-body {
+  font-size: calc(1rem * var(--text-zoom));
+}
+
+/* ---- Editorial primitives -------------------------------------------------
+   These replace the bordered, rounded, tinted cards the site used to build
+   every list out of. A row is now defined by a hairline rule and the space
+   around it; hovering warms the row rather than inflating a box. */
+
+/* A thumb-sized hit area for a small inline link. Vertical padding on an inline
+   box is hit-tested but does not grow the line, so these rows keep their
+   spacing while becoming tappable on a phone. */
+.tap {
+  padding-block: 0.6rem;
+}
+
+/* Small caps run: the site's label voice. Serif capitals are wider than the
+   sans ones this used to be set in, and their serifs already fill the gaps, so
+   the tracking comes down to compensate. */
+.eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+/* A rule that fades out to the right, for the full-width one under a section
+   heading. It used to bleed the section accent into its left end; the shape was
+   doing the work, not the hue. */
+.rule-accent {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(
+    to right,
+    var(--rule-strong),
+    var(--rule) 30%,
+    transparent
+  );
+}
+
+/* The same rule mirrored, for the short centred one under a title. A fade that
+   is anchored at one end reads as lopsided once it is only a few inches wide
+   and sitting under centred type. */
+.rule-center {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--rule-strong),
+    transparent
+  );
+}
+
+/* List row: hairline separated, square, warms on hover.
+   Deliberately sets no `display` — callers supply `flex`/`grid` via utilities,
+   and this rule is unlayered, so a `display` here would outrank them. */
+.row {
+  position: relative;
+  border-top: 1px solid var(--rule);
+  transition:
+    background-color 200ms ease,
+    padding-left 200ms ease;
+}
+/* Close the run with a bottom rule. Scoped to the last *list item*, not the
+   last child — a `.row` is usually the only child of its `<li>`, so
+   `.row:last-child` would match every row and double every hairline. */
+li:last-child > .row {
+  border-bottom: 1px solid var(--rule);
+}
+.row:hover {
+  background-color: var(--hover);
+}
+/* A marker slides in at the left edge on hover, in place of a border lighting
+   up around the whole box. The affordance is the movement; it used to carry the
+   arc's colour too, which made every list hue-shift from one arc to the next. */
+.row::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--rule-strong);
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.row:hover::before,
+.row:focus-visible::before {
+  opacity: 0.85;
+}
+
+/* ---- Plate ----------------------------------------------------------------
+   The raised surface a banner or a title sits on: one hairline and one very
+   slight lift off the page. It used to bleed the section accent across its top
+   edge as well, which on a slate ground reads as a glow rather than an edge. */
+.plate {
+  position: relative;
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+/* The cluster drifts the way a screensaver does: one slow continuous float for
+   the whole field, a second slower one for the haze behind it, and a long soft
+   shimmer on the stars. Nothing blinks and nothing is staggered per element —
+   the motion is meant to be felt rather than watched. */
+@keyframes cluster-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  25% {
+    transform: translate3d(1.2%, -1.4%, 0) scale(1.015);
+  }
+  50% {
+    transform: translate3d(2%, 0.8%, 0) scale(1.03);
+  }
+  75% {
+    transform: translate3d(0.6%, 1.6%, 0) scale(1.015);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+@keyframes haze-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate3d(-2.5%, 1.8%, 0) scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+    opacity: 0.75;
+  }
+}
+@keyframes shimmer {
+  0%,
+  100% {
+    opacity: 0.82;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.pl-field {
+  animation: cluster-float 34s ease-in-out infinite;
+  transform-box: view-box;
+  transform-origin: center;
+  will-change: transform;
+}
+.pl-haze {
+  animation: haze-float 42s ease-in-out infinite;
+  transform-box: view-box;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+.pl-shimmer {
+  animation: shimmer 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl-field,
+  .pl-haze,
+  .pl-shimmer {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

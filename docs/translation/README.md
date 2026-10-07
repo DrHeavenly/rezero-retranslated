@@ -1,16 +1,11 @@
-# docs/translation
+# Japanese → English
 
-The doctrine. AGENTS.md says what the repo is and where things live; these say how the work is
-actually done. Read the one your job needs — not all of them.
+The production process is **prepare → translate → brief independent source review → check/repair → accept**. This replaces the previous block-note/one-pass policy by user instruction on 2026-10-06, following the GPT-6.1-Sol workflow screen. Other model families were not empirically tested; use the same compact contract without claiming comparable benchmark results.
 
-| Doc | Read it when |
-| --- | --- |
-| [01_translating.md](01_translating.md) | You are translating. This is the whole rulebook for the standard pipeline; THE PROFESSIONAL CORE is the headline. |
-| [02_revising.md](02_revising.md) | **Dormant.** Bilingual revision, only on the user's explicit request by name. |
-| [03_editing.md](03_editing.md) | **Dormant.** Raw-blind English editing, only on the user's explicit request by name. |
-| [04_instruments.md](04_instruments.md) | You need to know what a tool does or when it runs. |
-| [05_style_sheet.md](05_style_sheet.md) | You are appending glossary lines, or wondering what binds a name. |
+The writer reads [Translate](01_translating.md), [Output](output.md), the source and the prepared references. The fresh reviewer reads [Check against the Japanese](02_revising.md), the same output profile/references and the draft/source. Neither reads an entire doctrine stack. The coordinator follows the translation skill and uses `tools/translation.py`.
 
-Rule changes to 01–03 are **tested, not argued** — see `evals/README.md`. The loop is
-propose-only: it writes `evals/proposals/`, and only the user moves a diff into a live rule
-file.
+Canonical spellings and voice choices remain in `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md` and `glossary/`. Preparation selects relevant whole records; missing context is looked up specifically. [Reference ownership](05_style_sheet.md) explains scope. [Commands](04_instruments.md) documents execution.
+
+Only `accept` writes a final and its adjacent acceptance receipt. Status and the site use matching accepted bytes, not file existence or the retired ledger. A prose edit makes acceptance stale. Explicit reconciliation revokes affected receipts; unrelated glossary changes do not unpublish the library.
+
+Previous translations, doctrine, review records, comparisons and experiments are preserved under `archive/2026-10-06-reset/`; retired WCT material is in `archive/legacy/`. They are history, never a phrasing source. [Decision evidence](../../archive/2026-10-06-reset/evaluations/runs/S20261006-finalists/REPORT.md).

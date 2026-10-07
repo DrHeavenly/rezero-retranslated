@@ -1,0 +1,643 @@
+{
+  "candidate": "candidates/A3-I02.md",
+  "config": "A3",
+  "item": "I02",
+  "status": "initial_finished_candidate",
+  "counts": {
+    "source_body_paragraphs": 100,
+    "candidate_body_paragraphs": 100,
+    "source_dialogue_paragraphs": 49,
+    "candidate_dialogue_paragraphs": 49,
+    "source_scene_dividers": 0,
+    "candidate_scene_dividers": 0,
+    "source_wordless_quoted_dash_beats": 0,
+    "candidate_wordless_quoted_dash_beats": 0
+  },
+  "unresolved_issues": [],
+  "drafting": {
+    "full_source_read_before_drafting": true,
+    "block_ranges": [
+      [
+        1,
+        6
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        15,
+        22
+      ],
+      [
+        23,
+        30
+      ],
+      [
+        31,
+        38
+      ],
+      [
+        39,
+        46
+      ],
+      [
+        47,
+        54
+      ],
+      [
+        55,
+        60
+      ],
+      [
+        61,
+        68
+      ],
+      [
+        69,
+        76
+      ],
+      [
+        77,
+        84
+      ],
+      [
+        85,
+        92
+      ],
+      [
+        93,
+        100
+      ]
+    ],
+    "block_notes_discarded": true,
+    "source_checkbacks_completed_per_block": true,
+    "english_only_read_completed": true,
+    "mechanical_gate_or_command_based_repairs_run": false
+  },
+  "speakers": [
+    "???",
+    "Subaru",
+    "???",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Emilia",
+    "Emilia",
+    "Roswaal",
+    "Roswaal",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Emilia",
+    "Subaru",
+    "Subaru",
+    "Emilia",
+    "Roswaal",
+    "Roswaal",
+    "Subaru",
+    "Emilia",
+    "Roswaal",
+    "Subaru",
+    "Roswaal",
+    "Emilia",
+    "Subaru",
+    "Subaru",
+    "Roswaal",
+    "Roswaal",
+    "Subaru",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Roswaal",
+    "Subaru",
+    "Subaru",
+    "Roswaal",
+    "Ram+Rem",
+    "Subaru",
+    "Rem",
+    "Ram",
+    "Subaru",
+    "Roswaal",
+    "Emilia",
+    "Emilia"
+  ],
+  "speaker_paragraphs": [
+    1,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    23,
+    26,
+    27,
+    30,
+    31,
+    34,
+    35,
+    37,
+    39,
+    40,
+    41,
+    44,
+    45,
+    47,
+    50,
+    51,
+    54,
+    55,
+    61,
+    62,
+    65,
+    66,
+    67,
+    70,
+    71,
+    76,
+    77,
+    78,
+    81,
+    84,
+    85,
+    86,
+    88,
+    89,
+    90,
+    91,
+    94,
+    97,
+    99
+  ],
+  "supplied_speakers": [
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 7,
+      "source_line": 15,
+      "english_line": 15,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Roswaal",
+      "source_paragraph": 12,
+      "source_line": 25,
+      "english_line": 25,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 23,
+      "source_line": 47,
+      "english_line": 47,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Emilia",
+      "source_paragraph": 30,
+      "source_line": 61,
+      "english_line": 61,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 31,
+      "source_line": 63,
+      "english_line": 63,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 40,
+      "source_line": 81,
+      "english_line": 81,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Emilia",
+      "source_paragraph": 41,
+      "source_line": 83,
+      "english_line": 83,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Emilia",
+      "source_paragraph": 50,
+      "source_line": 101,
+      "english_line": 101,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 51,
+      "source_line": 103,
+      "english_line": 103,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Roswaal",
+      "source_paragraph": 70,
+      "source_line": 141,
+      "english_line": 141,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 71,
+      "source_line": 143,
+      "english_line": 143,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 77,
+      "source_line": 155,
+      "english_line": 155,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Roswaal",
+      "source_paragraph": 78,
+      "source_line": 157,
+      "english_line": 157,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 81,
+      "source_line": 163,
+      "english_line": 163,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Subaru",
+      "source_paragraph": 88,
+      "source_line": 177,
+      "english_line": 177,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Rem",
+      "source_paragraph": 89,
+      "source_line": 179,
+      "english_line": 179,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Ram",
+      "source_paragraph": 90,
+      "source_line": 181,
+      "english_line": 181,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    },
+    {
+      "speaker": "Roswaal",
+      "source_paragraph": 94,
+      "source_line": 189,
+      "english_line": 189,
+      "basis": "Current scene and supplied voice packet; plain post-quotation tag."
+    }
+  ],
+  "voice_devices": [
+    {
+      "speaker": "Roswaal",
+      "raw_marked_paragraphs": [
+        1,
+        8,
+        12,
+        18,
+        20,
+        26,
+        37,
+        39,
+        44,
+        47,
+        55,
+        66,
+        70,
+        76,
+        78,
+        85,
+        94
+      ],
+      "raw_marked_lines": [
+        3,
+        17,
+        25,
+        37,
+        41,
+        53,
+        75,
+        79,
+        89,
+        95,
+        111,
+        133,
+        141,
+        153,
+        157,
+        171,
+        189
+      ],
+      "device_carrying_english_lines": [
+        3,
+        17,
+        25,
+        37,
+        41,
+        53,
+        75,
+        79,
+        89,
+        95,
+        111,
+        133,
+        141,
+        153,
+        157,
+        171,
+        189
+      ],
+      "devices": [
+        "Source-localized written vowel stretching",
+        "Courteous, arch phrasing"
+      ],
+      "notes": "Early name withheld in prose and speaker labels until source paragraph 9. Written drawl retained across the atmosphere change."
+    },
+    {
+      "speaker": "Subaru",
+      "devices": [
+        "Informal contractions and colloquial phrasing",
+        "Self-mocking and trope-conscious comments",
+        "Source-supported interruption and vocal extension"
+      ],
+      "source_paragraphs": [
+        7,
+        11,
+        14,
+        23,
+        27,
+        31,
+        34,
+        40,
+        45,
+        51,
+        54,
+        62,
+        65,
+        67,
+        71,
+        77,
+        81,
+        84,
+        88,
+        91
+      ]
+    },
+    {
+      "speaker": "Emilia",
+      "devices": [
+        "Plain concrete phrasing",
+        "Source-supported hesitation and repetition"
+      ],
+      "source_paragraphs": [
+        15,
+        17,
+        30,
+        35,
+        41,
+        50,
+        97,
+        99
+      ]
+    },
+    {
+      "speaker": "Rem",
+      "devices": [
+        "Source-present polite phrasing"
+      ],
+      "source_paragraphs": [
+        89
+      ]
+    },
+    {
+      "speaker": "Ram",
+      "devices": [
+        "Source-present terser direct phrasing"
+      ],
+      "source_paragraphs": [
+        90
+      ]
+    }
+  ],
+  "proposed_voice_notes": [],
+  "counted_runs": [
+    {
+      "token": "よかった",
+      "n": 2,
+      "source_line_range": [
+        3,
+        3
+      ],
+      "exact_english_instances": [
+        "Gooood",
+        "gooood"
+      ]
+    },
+    {
+      "token": "平気",
+      "n": 2,
+      "source_line_range": [
+        37,
+        37
+      ],
+      "exact_english_instances": [
+        "I'm fine",
+        "I'm fine"
+      ]
+    },
+    {
+      "token": "ごめん",
+      "n": 2,
+      "source_line_range": [
+        87,
+        87
+      ],
+      "exact_english_instances": [
+        "sorry",
+        "sorry"
+      ]
+    },
+    {
+      "token": "徐々に",
+      "n": 2,
+      "source_line_range": [
+        121,
+        121
+      ],
+      "exact_english_instances": [
+        "closer",
+        "closer"
+      ]
+    },
+    {
+      "token": "睨みつけ",
+      "n": 2,
+      "source_line_range": [
+        121,
+        121
+      ],
+      "exact_english_instances": [
+        "glaring",
+        "glaring"
+      ]
+    },
+    {
+      "token": "痛い",
+      "n": 2,
+      "source_line_range": [
+        133,
+        133
+      ],
+      "exact_english_instances": [
+        "that hurts",
+        "that hurts"
+      ]
+    },
+    {
+      "token": "た",
+      "n": 8,
+      "source_line_range": [
+        183,
+        183
+      ],
+      "exact_english_instances": [
+        "ow",
+        "ow",
+        "ow",
+        "ow",
+        "ow",
+        "ow",
+        "ow",
+        "ow"
+      ],
+      "english_contiguous_run": "owowowowowowowow"
+    },
+    {
+      "token": "花畑",
+      "n": 2,
+      "source_line_range": [
+        165,
+        165
+      ],
+      "exact_english_instances": [
+        "a field of flowers",
+        "a field of flowers"
+      ]
+    }
+  ],
+  "bracket_branches": [
+    {
+      "source_paragraph": 10,
+      "branch": "conceptual_italic",
+      "english": "dissolute nobleman"
+    },
+    {
+      "source_paragraph": 44,
+      "branch": "conceptual_italic",
+      "english": "taste for demi-humans"
+    },
+    {
+      "source_paragraph": 72,
+      "branch": "conceptual_italic",
+      "english": "a buzz cut"
+    },
+    {
+      "source_paragraph": 80,
+      "branch": "conceptual_italic",
+      "english": "My Diary of Love with Emilia-tan"
+    }
+  ],
+  "resolved_choices": [
+    {
+      "source_paragraphs": [
+        89,
+        90
+      ],
+      "decision": "Rem then Ram; supplied tags distinguish the formal and more direct source registers. Source itself has no names on these two utterances."
+    },
+    {
+      "source_paragraph": 88,
+      "decision": "The unfinished table clause stops at \"the table isn't going to…\", the nearest earlier English syntactic point; the withheld ending is not supplied."
+    },
+    {
+      "source_paragraph": 94,
+      "decision": "Unmarked question endpoint rendered with a period, retaining the source's contrast with explicit question-mark sites."
+    },
+    {
+      "source_paragraph": 86,
+      "decision": "Simultaneous doubled source quotation rendered as curly nested single/double quotation, one paragraph and one combined speaker entry."
+    },
+    {
+      "source_paragraph": 20,
+      "decision": "タンムズ rendered Tammuz; packet supplies no settled spelling."
+    },
+    {
+      "source_paragraphs": [
+        71,
+        89,
+        90
+      ],
+      "decision": "Role-based 様 retained as attached -sama, in keeping with the frozen address-form rule."
+    }
+  ],
+  "idiom_register_sites": [
+    {
+      "source_paragraph": 25,
+      "rendering": "completely unsugarcoated",
+      "decision": "Dead figurative expression rendered at ordinary English temperature."
+    },
+    {
+      "source_paragraph": 31,
+      "rendering": "barely any difference",
+      "decision": "Dead paper-thickness comparison conveyed as narrow degree."
+    },
+    {
+      "source_paragraph": 32,
+      "rendering": "learn from other people's faults",
+      "decision": "Proverb conveyed as plain advice."
+    },
+    {
+      "source_paragraph": 48,
+      "rendering": "seemingly already in his clutches",
+      "decision": "Source-current idiom sense retained; conflicting reference phrase not imported."
+    },
+    {
+      "source_paragraph": 82,
+      "rendering": "Someone living in a field of flowers probably wouldn't find living in a field of flowers sad.",
+      "decision": "Marked source image retained: resident/living framing explicitly extends and repeats the metaphor."
+    }
+  ],
+  "glossary_proposals": [
+    {
+      "source": "タンムズ",
+      "proposed": "Tammuz",
+      "scope": "Eval note only; no shared-state write."
+    }
+  ],
+  "files_read": [
+    "evals/runs/S20261006-wide/configs/interface.md",
+    "evals/runs/S20261006-wide/configs/A3.md",
+    "evals/runs/S20261006-wide/items/I02/reference.md",
+    "evals/runs/S20261006-wide/items/I02/source.md",
+    "evals/runs/S20261006-wide/snapshots/docs/translation/01_translating.md",
+    "evals/runs/S20261006-wide/candidates/A3-I02.md"
+  ]
+}

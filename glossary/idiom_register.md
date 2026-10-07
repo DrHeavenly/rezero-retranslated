@@ -1,27 +1,6 @@
-# glossary/idiom_register.md — dead-idiom liveness (binding, TR-12a / RV-2a)
+# Context-sensitive idioms
 
-A lexicalized Japanese expression — a proverb, a 四字熟語, a dead metaphor — is processed by a
-Japanese reader as plain meaning with no picture attached. Translating its literal image
-revives a picture the author did not put there. That **adds content**, so it is an accuracy
-error (TR-12a for the translator, RV-2a for the reviser), not a style preference to observe
-and wave through.
-
-**How to use this file.** `tools/chapter_packet.py` reports which entries are live in your chapter.
-Render at the listed temperature. The `banned literal renderings` column is not exhaustive —
-it records renderings actually observed or predicted, so a rendering's absence from it is not
-permission.
-
-**Two standing exceptions.**
-1. **Deliberate revival.** Where the author plays on the idiom's image — extending it,
-   punning on it, carrying it across sentences — the picture is content. Keep it and log it.
-   Entries marked `live` are excluded from this file for exactly that reason.
-2. **No entry ≠ no rule.** For a set phrase with no row here, render at everyday-English
-   temperature and **propose a row** in your report.
-
-*Provenance: mined from arc-7 raws by three independent passes, deduplicated, then cross-checked
-against the shipped finals. Measured miss rate at the sites this register covers was high, and
-the same idiom was mis-rendered the same way in different chapters — which is what makes a
-lookup table the right instrument rather than a rule.*
+Relevant rows are interpretation aids, not automatic bans. The current source can activate imagery or a distinct sense; established scoped choices take precedence. Propose missing or conflicting records.
 
 | JP | liveness | approved English | banned literal renderings |
 |---|---|---|---|

@@ -1,0 +1,250 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J02",
+  "assessor_id": "S1-J02",
+  "labels": [
+    "T01",
+    "T04",
+    "T05",
+    "T06",
+    "T03",
+    "T07",
+    "T02"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T04",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T05",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "english_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "source_evidence": "25: 「――っ！」; 58: 「――ッ」; 101: 「――ッッ！」",
+          "english_evidence": "25: “—!”; 58: “—!”; 101: “—!”",
+          "context_coordinates": [
+            24,
+            26,
+            57,
+            59,
+            100,
+            102
+          ],
+          "context_explanation": "These are standalone wordless reactions: to Ram’s opening strike, to the cut on Batenkaitos’s cheek, and during the scorpion pursuit. The neighboring action paragraphs identify their function; they are not punctuation joining prose clauses. Each Japanese beat has two dash characters.",
+          "supported_source_claim": "The three isolated reactions retain their individual two-dash shape; the shared interface expressly requires keeping isolated wordless beats and their dash counts.",
+          "english_claim": "Each corresponding isolated reaction is reduced to a single dash.",
+          "consequence_and_severity_reason": "The reactions and surrounding action survive, but their explicitly protected graphic beat length does not. This is a minor presentation/beat violation with no demonstrated material change to either fight."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "english_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "source_evidence": "192: 塔の『試験』; 204: 私は『試験』を受けにきたの！　一層の『試験』！; 259: 『試験』のこと、忘れちゃってる",
+          "english_evidence": "192: the tower’s Examinations; 204: I came to take the Examination! The first floor’s Examination!; 259: you’ve forgotten the Examination",
+          "context_coordinates": [
+            190,
+            194,
+            203,
+            205,
+            207,
+            238,
+            240,
+            258,
+            260,
+            262
+          ],
+          "context_explanation": "The source distinguishes the bracketed Examination concept throughout Emilia’s recognition of the tower’s tests, her request to undergo one, and the discovery that Volcanica has forgotten it. The interface requires concept terms to use italics. The cited English strings are plain roman text in the Markdown, rather than italicized concept terms.",
+          "supported_source_claim": "These occurrences of the bracketed Examination concept retain the supplied concept-term presentation in italics.",
+          "english_claim": "The Examination term is correctly named but presented without the required italics in these paragraphs.",
+          "consequence_and_severity_reason": "This loses the required visible distinction for the recurring designated concept. Its meaning, recurrence, and spelling remain intact, so the consequence is minor house-style loss rather than a material scene distortion."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T06",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "it would be fair to call her his other half.",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            22,
+            36,
+            41,
+            42,
+            68,
+            69,
+            76
+          ],
+          "alternatives": [
+            "The masculine possessive is read literally as Batenkaitos’s, making the girl his own other half and shifting the relationship away from the separately described cause of the ache.",
+            "The possessive is read within Batenkaitos’s appropriation of another’s memories and feelings, so the other-half relationship remains the memory-based relationship rather than an assertion about his physical identity."
+          ],
+          "reason_unresolved": "Paragraph 21 introduces the cause of the ache separately from the girl but does not name that cause. The full scene establishes a memory that adores Ram as a sister (36), Batenkaitos presenting sisterly recollections as his own (41–42), and a younger sister described as Ram’s other half (76). The English masculine possessive invites a literal Batenkaitos antecedent, yet the scene’s adopted-memory focalization also supports the second reading. There is no explicit English antecedent distinguishing those readings here, so I cannot establish a definite literal reassignment from the full scene alone."
+        }
+      ]
+    },
+    {
+      "label": "T07",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "his other half would be no misnomer.",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            22,
+            36,
+            41,
+            42,
+            68,
+            69,
+            76
+          ],
+          "alternatives": [
+            "The masculine possessive is read literally as Batenkaitos’s, making the girl his own other half and shifting the relationship away from the separately described cause of the ache.",
+            "The possessive is read within Batenkaitos’s appropriation of another’s memories and feelings, so the other-half relationship remains the memory-based relationship rather than an assertion about his physical identity."
+          ],
+          "reason_unresolved": "Paragraph 21 introduces the cause of the ache separately from the girl but does not name that cause. The full scene establishes a memory that adores Ram as a sister (36), Batenkaitos presenting sisterly recollections as his own (41–42), and a younger sister described as Ram’s other half (76). The English masculine possessive invites a literal Batenkaitos antecedent, yet the scene’s adopted-memory focalization also supports the second reading. There is no explicit English antecedent distinguishing those readings here, so I cannot establish a definite literal reassignment from the full scene alone."
+        }
+      ]
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    }
+  ]
+}

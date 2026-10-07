@@ -1,0 +1,45 @@
+{
+  "metric": "words in specified supplied repo instruction/reference files only; NOT actual context tokens, reasoning tokens, total usage or bill",
+  "items": {
+    "I01": {
+      "A0": {
+        "supplied_instruction_reference_words": 537
+      },
+      "A1": {
+        "supplied_instruction_reference_words": 711
+      },
+      "A2": {
+        "supplied_instruction_reference_words": 764
+      },
+      "A3": {
+        "supplied_instruction_reference_words": 4970
+      },
+      "A4": {
+        "supplied_instruction_reference_words": 779
+      },
+      "A5": {
+        "supplied_instruction_reference_words": 711
+      }
+    },
+    "I02": {
+      "A0": {
+        "supplied_instruction_reference_words": 619
+      },
+      "A1": {
+        "supplied_instruction_reference_words": 793
+      },
+      "A2": {
+        "supplied_instruction_reference_words": 846
+      },
+      "A3": {
+        "supplied_instruction_reference_words": 5052
+      },
+      "A4": {
+        "supplied_instruction_reference_words": 861
+      },
+      "A5": {
+        "supplied_instruction_reference_words": 793
+      }
+    }
+  }
+}

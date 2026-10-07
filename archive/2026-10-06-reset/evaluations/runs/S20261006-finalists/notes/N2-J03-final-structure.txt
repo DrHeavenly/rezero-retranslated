@@ -1,0 +1,1 @@
+N2-J03.md: EXACT  ratio 2.95  warns 0

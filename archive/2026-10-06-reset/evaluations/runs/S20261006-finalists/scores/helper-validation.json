@@ -1,0 +1,6 @@
+{
+  "patch_safety_cases": 4,
+  "selector_cases": 3,
+  "instrument_regression_exit": 0,
+  "instrument_regression_groups": 24
+}

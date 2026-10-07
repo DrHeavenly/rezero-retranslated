@@ -1,0 +1,6 @@
+{
+  "command": "python3 tools/test_instruments.py",
+  "exit": 0,
+  "test_groups_passed": 24,
+  "scope": "instrument regression; not semantic translation validation"
+}

@@ -1,0 +1,297 @@
+{
+  "item": "I02",
+  "base": "R09",
+  "prior_score_preserved": true,
+  "prior_score": "scores/I02-confirm.json",
+  "scope": "Requested original changed paragraphs, plus targeted R07 body 89–90 and R05 body 82; not a whole-candidate audit.",
+  "coordinate_convention": "One-based body paragraphs excluding chapter title.",
+  "targeted_verifications": [
+    {
+      "primary_issue_id": "R07-S02",
+      "variant": "R07",
+      "paragraphs": [
+        89,
+        90
+      ],
+      "verdict": "downgraded",
+      "primary_severity": "major",
+      "confirmed_severity": "minor",
+      "real_defect": true,
+      "introduced_relative_to_R09": true,
+      "evidence": "The source supplies two contrasting utterances without attaching either twin’s name. Paragraph 87 assigns one arm apiece but does not link an individual name to either utterance. Rem said and Ram said convert a register-based inference into explicit narrator attribution. This adds certainty absent from the source. However, the locally inferable allocation does not demonstrably change an action, relationship, or meaningful concealed revelation, so major severity is not independently supported.",
+      "disagreement_note": "Confirm the added attribution as a minor defect; reject the primary major-severity characterization on the evidence at these sites."
+    },
+    {
+      "primary_issue_id": "R05-S01",
+      "variant": "R05",
+      "paragraphs": [
+        82
+      ],
+      "verdict": "confirmed",
+      "primary_severity": "minor",
+      "confirmed_severity": "minor",
+      "real_defect": true,
+      "valid_variation": false,
+      "introduced_relative_to_R09": false,
+      "identical_to_R09": true,
+      "evidence": "The flower-field wording is identical in R05 and R09. Following 81’s incurable diary joke, 花畑の住人 concerns fanciful, obliviously happy mental absorption. Literal residence in a field of flowers does not adequately express that idiomatic claim. The defect is inherited, not introduced by any requested R05 change.",
+      "reconciliation_with_prior": "R05 paragraph 82 was absent from the requested changed-paragraph set, so the original R05 per-site zero remaining count did not audit this site. This addendum adds one inherited minor finding. It also downgrades the corresponding repaired idiom defect in R06/R02 from major to minor."
+    }
+  ],
+  "reassessment_corrections": [
+    {
+      "variants": [
+        "R06",
+        "R02"
+      ],
+      "paragraphs": [
+        82
+      ],
+      "prior": "necessary_source_correction, major",
+      "corrected": "necessary_source_correction, minor",
+      "evidence": "花畑の住人 in the diary/recovery context denotes obliviously happy absorption in a fanciful mental world. The literal English fails to make that idiomatic proposition intelligible. The local context still preserves the larger comic judgment; this is a localized idiom loss, not a major change to action, relationships, or plot."
+    },
+    {
+      "variants": [
+        "R06",
+        "R05"
+      ],
+      "paragraphs": [
+        77
+      ],
+      "prior": "necessary_source_correction, minor",
+      "corrected": "uncertain, no confirmed severity",
+      "evidence": "倍率どん is itself a playful game-like multiplier allusion, not a literal factual numerical statement. Double the stakes is an imperfect but potentially defensible English game metaphor for more eating. No wager is asserted literally. The variants clarify quantity, but a baseline violation cannot be established securely from this source alone. The prior count of a confirmed residual exact-twofold error in R06 is therefore withdrawn and retained only as uncertainty."
+    },
+    {
+      "variants": [
+        "R06",
+        "R05"
+      ],
+      "paragraphs": [
+        88
+      ],
+      "prior": "necessary_source_correction, minor",
+      "corrected": "optional_valid_variation",
+      "evidence": "Dining tab… is immediately interrupted and plausibly a cut-off dining table, rather than an asserted dining bill. The source cuts off 食卓も逃げな in the predicate; moving a mid-speech interruption to the noun is a valid equivalent unless an actual referent misunderstanding is demonstrated. Spelling the full noun and repeating run away more explicitly improves transparency but does not establish a necessary source repair."
+    },
+    {
+      "variants": [
+        "R05"
+      ],
+      "paragraphs": [
+        18,
+        26,
+        70,
+        76,
+        94
+      ],
+      "prior": "necessary_source_correction, minor",
+      "corrected": "optional_valid_variation",
+      "evidence": "The base already preserves an audible written Roswaal drawl at each entire utterance: Ahaa; gooood; stooop/wrooong; treeeat; Emilia-samaaa. The source controls the presence and atmosphere of that voice, but literal one-to-one stretching of English words corresponding to Japanese morphemes is not established as a meaning requirement. Extra or relocated stretching can be a valid equivalent without proving a baseline voice violation. At 94 the serious transition still retains the drawl, preserving the contrast explicitly narrated in 95."
+    },
+    {
+      "variants": [
+        "R05"
+      ],
+      "paragraphs": [
+        47
+      ],
+      "prior": "necessary_source_correction, minor",
+      "corrected": "optional_valid_variation",
+      "evidence": "The Japanese ends the insinuation in a question contour. The base’s scent of a kindred spirit phrasing and drawn toooo already preserve a tentative, probing insinuation. The question mark makes its contour explicit, but a flat certainty or materially different epistemic claim is not established solely by the period."
+    },
+    {
+      "variants": [
+        "R05"
+      ],
+      "paragraphs": [
+        85
+      ],
+      "prior": "necessary_source_correction, minor",
+      "corrected": "necessary_source_correction, minor",
+      "evidence": "Unlike the redistributed stretches above, this whole base utterance has no written drawl, whereas そぉれは marks it. Veery restores the source-present voice at the utterance level."
+    },
+    {
+      "variants": [
+        "R05"
+      ],
+      "paragraphs": [
+        64
+      ],
+      "prior": "real_english_clarity_repair, minor",
+      "corrected": "real_english_clarity_repair, minor",
+      "evidence": "擦り切れんばかり concerns abrasion from vigorous rubbing. Rub it raw conveys that familiar bodily effect clearly; wear it away is an awkward image of wearing away the forehead. This is a local clarity repair rather than a new source proposition."
+    }
+  ],
+  "corrected_comparisons": [
+    {
+      "variant": "R06",
+      "class_counts": {
+        "necessary_source_correction": 1,
+        "real_english_clarity_repair": 0,
+        "optional_valid_variation": 1,
+        "introduced_source_error": 0,
+        "uncertain": 1
+      },
+      "class_paragraphs": {
+        "necessary_source_correction": [
+          82
+        ],
+        "real_english_clarity_repair": [],
+        "optional_valid_variation": [
+          88
+        ],
+        "introduced_source_error": [],
+        "uncertain": [
+          77
+        ]
+      },
+      "corrected_source_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "clarity_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "remaining_confirmed_defects_in_extended_review_scope": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "introduced_confirmed_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      }
+    },
+    {
+      "variant": "R02",
+      "class_counts": {
+        "necessary_source_correction": 1,
+        "real_english_clarity_repair": 0,
+        "optional_valid_variation": 0,
+        "introduced_source_error": 0,
+        "uncertain": 0
+      },
+      "class_paragraphs": {
+        "necessary_source_correction": [
+          82
+        ],
+        "real_english_clarity_repair": [],
+        "optional_valid_variation": [],
+        "introduced_source_error": [],
+        "uncertain": []
+      },
+      "corrected_source_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "clarity_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "remaining_confirmed_defects_in_extended_review_scope": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      },
+      "introduced_confirmed_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      }
+    },
+    {
+      "variant": "R05",
+      "class_counts": {
+        "necessary_source_correction": 1,
+        "real_english_clarity_repair": 1,
+        "optional_valid_variation": 17,
+        "introduced_source_error": 0,
+        "uncertain": 2
+      },
+      "class_paragraphs": {
+        "necessary_source_correction": [
+          85
+        ],
+        "real_english_clarity_repair": [
+          64
+        ],
+        "optional_valid_variation": [
+          3,
+          4,
+          5,
+          13,
+          18,
+          23,
+          26,
+          45,
+          47,
+          55,
+          65,
+          66,
+          70,
+          76,
+          78,
+          88,
+          94
+        ],
+        "introduced_source_error": [],
+        "uncertain": [
+          27,
+          77
+        ]
+      },
+      "corrected_source_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "clarity_repair_severity_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "remaining_confirmed_defects_in_extended_review_scope": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1
+      },
+      "introduced_confirmed_defect_counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0
+      }
+    }
+  ],
+  "targeted_numeric_summary": {
+    "confirmed": 1,
+    "downgraded": 1,
+    "uncertain": 0,
+    "rejected": 0,
+    "confirmed_critical": 0,
+    "confirmed_major": 0,
+    "confirmed_minor": 2,
+    "inherited_minor": 1,
+    "introduced_minor_relative_to_R09": 1
+  },
+  "new_files_read": [
+    "evals/runs/S20261006-wide/blind/I02/R07.md",
+    "evals/runs/S20261006-wide/scores/I02-source.json"
+  ],
+  "previously_authorized_files_reconsulted": [
+    "evals/runs/S20261006-wide/items/I02/source.md"
+  ],
+  "disagreement_notes": [
+    "Primary R07-S02 is a real added-attribution defect, but its major severity is not independently supported.",
+    "Prior confirmation overcounted exact drawl placement and fuller interruption wording as necessary source corrections; these are valid variants where the original speech function remains intelligible.",
+    "The baseline quantity allusion remains uncertain, rather than a confirmed source error.",
+    "R05-S01 is an inherited minor defect at a newly added review site, not an introduced defect."
+  ]
+}

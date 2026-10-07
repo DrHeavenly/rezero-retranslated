@@ -1,0 +1,69 @@
+{
+  "candidate": "candidates/X-J02.md",
+  "input_candidate": "candidates/N-J02.md",
+  "profile": "R",
+  "changes": [
+    {
+      "original_body_paragraph": 79,
+      "original_markdown_block_after_title": 79,
+      "source_body_paragraph": 79,
+      "classification": "necessary source correction",
+      "before": "Though anyone but Rem is a trifling matter.",
+      "after": "Though anything unrelated to Rem is a trifling matter.",
+      "source_evidence": "レムのこと以外は些事だけど",
+      "reason": "The exception concerns matters involving Rem; the draft restricts the dismissed matters to other people."
+    },
+    {
+      "original_body_paragraph": 87,
+      "original_markdown_block_after_title": 88,
+      "source_body_paragraph": 87,
+      "classification": "necessary source correction",
+      "before": "We’re holding out!",
+      "after": "Let’s hold out!",
+      "source_evidence": "しのぐぞ！",
+      "reason": "The line rallies the companions to endure; it is not a report that they are already enduring."
+    },
+    {
+      "original_body_paragraph": 88,
+      "original_markdown_block_after_title": 89,
+      "source_body_paragraph": 88,
+      "classification": "house/mechanical correction",
+      "before": "Ohhh,",
+      "after": "Oh~,",
+      "source_evidence": "もお、人使いが荒いんだからあ！",
+      "reason": "The first of the two written elongation tokens needs a tripled vowel or trailing tilde; repeated consonants do not satisfy the supplied Meili record. The second token already retains its own tilde."
+    },
+    {
+      "original_body_paragraph": 97,
+      "original_markdown_block_after_title": 98,
+      "source_body_paragraph": 97,
+      "classification": "house/mechanical correction",
+      "before": "Ohhh!",
+      "after": "Oh~!",
+      "source_evidence": "言ってる場合なのお！？　もお！　頑張ってえ、餓馬王ちゃん！",
+      "reason": "The middle of the three written elongation tokens needs a tripled vowel or trailing tilde; repeated consonants do not satisfy the supplied Meili record. The other two tokens retain their own tildes."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "full_coverage": {
+    "english_read_completely_before_japanese": true,
+    "title_compared": true,
+    "body_paragraphs_compared": 264,
+    "body_paragraph_range": [
+      1,
+      264
+    ],
+    "scene_dividers_compared": 2,
+    "isolated_beats_and_dash_counts_compared": true,
+    "all_source_meaning_and_devices_compared": true
+  },
+  "coordinate_convention": "Body paragraphs are numbered from 1 excluding the title and the two scene dividers; original_markdown_block_after_title includes those dividers.",
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/R.md",
+    "evals/runs/S20261006-finalists/items/J02/reference.md",
+    "evals/runs/S20261006-finalists/candidates/N-J02.md",
+    "evals/runs/S20261006-finalists/items/J02/source.md"
+  ]
+}

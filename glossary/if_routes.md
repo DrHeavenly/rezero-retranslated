@@ -1,6 +1,6 @@
 # glossary/if_routes.md — IF routes section glossary
 
-Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZERO_KNOWLEDGE_BASE.md` (spellings) for any IF route. Same rules: propose additions; the orchestrating session appends. Route history: `IF_ROUTES_STATUS.md`; per-story review notes: `reviews/notes/if/`.
+Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. Shared ownership: docs/translation/05_style_sheet.md.
 
 ## Names
 - **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
@@ -19,7 +19,7 @@ Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZ
 - **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
 - **犬人 → dogkin**; **超越者 → transcendent(s)** (Azamuku IF).
 - **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
-- **Wrath IF:** global 薄紅 → **pale pink** is load-bearing for DL-0038; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
+- **Wrath IF:** global 薄紅 → **pale pink** is a fixed wording choice; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
 - **メィリィ嬢 / 嬢 → "Lady Meili"** (Gluttony IF), distinct from the settled 女史 → Lady.
 - **判官びいき → "favoritism for the underdog"** (Gluttony IF).
 - **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
@@ -38,7 +38,7 @@ Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZ
 - **Gluttony IF:** patchwork (lowercase; the 32-repetition run reproduced at exactly 32).
 
 ## Voice notes — IF variants
-- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」, DL-0025); "Subaru-sama." The repetition is the damage.
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
 - **The nameless death dealer** — precise, formal, mordant; no contractions; merchant's aphorisms deadpan; refuses intimacy as policy.
 - **Subaru — Pride IF variant** — the same slangy base stripped of pop-culture riffing and warmth; terse clauses, mock-courtesy honorifics ("Regulus-san," "Blue-san," "Finest of Knights-san"), and flat two-beat verdicts where the raw carries them. **None of the main-story tics appear—do not import them.** Don't soften the cruelty.
 - **Subaru — Wrath IF variant (the Purge King)** — quiet, courteous, apologetic, absolute; asks rather than orders, thanks people he is about to kill; "I'm talking"; one-word verdicts. The politeness is not irony. Distinct from the Pride variant; do not blend them. **The register is split by who he is talking to:** keigo to outsiders and to hired strength (Sigrum, Cecilus, Halibel), and flat, casual 俺／お前 to the people from before (Beatrice, Reinhard, Frederica). He corrects himself mid-sentence from plain into polite; keep the correction visible. Verdicts: "black and white" for anyone he cannot see in colour.
@@ -46,8 +46,3 @@ Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZ
 - **Ram — Greed IF variant** — the clipped contempt is replaced by flawless keigo; preserve "Natsuki Subaru-sama" and every source occurrence of Ram's self-name exactly. The deference is the damage; do not warm it up.
 - **Roswaal — Greed IF variant** — the drawl unchanged, but he speaks to Subaru in keigo and with real respect. Preserve both at once.
 - **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
-
-## Fan-translation availability, checked 2026-07-31 (for `/compare`, never as a translation source)
-- **Has an English fan translation:** Pride (WCT, distributed as a 42-page PDF, `ayamatsu-april-fools-2017.pdf`), Gluttony (WCT, single page — the cleanest of the four), Greed and Wrath (both already retired into `if_routes/`).
-- **Has none:** Azamuku and Sasageru are listed on WCT's progress monitor as unreleased ("proofreading and alignment" / "initial translation pass"); **Mimagau is not listed anywhere.** For these, this project's version is the first English one.
-- **⚠ "Sloth IF" is two different works.** Ours is 第三章断章 『ナツキ・レム』 (ep 163, ~10k JP chars), per DL-0034. The text fans host as the "Sloth IF" (remonwater, nine parts, ~418k EN chars) is a **different story** — it is dominated by Halibel and Tia, who appear **zero** times in our raw, and it is ~15× the length. Same premise, different text. **Never treat it as a translation of `if_sloth_jp.md`**, and do not put the two side by side in a comparison.

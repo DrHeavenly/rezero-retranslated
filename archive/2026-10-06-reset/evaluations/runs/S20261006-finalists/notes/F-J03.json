@@ -1,0 +1,1349 @@
+{
+  "profile": "F",
+  "item": "J03",
+  "candidate": "evals/runs/S20261006-finalists/candidates/F-J03.md",
+  "workflow_attestation": {
+    "complete_source_read_before_drafting": true,
+    "block_notes_private_and_discarded": true,
+    "source_checkbacks_completed_per_block": true,
+    "English_alone_read_start_to_end": true,
+    "machine_checks_run": false,
+    "production_files_touched": false,
+    "additional_reference_lookup": false
+  },
+  "counts": "Coordinator generates structure counts after initial handoff; no output-count gate or repair run.",
+  "unresolved_count": 2,
+  "unresolved": [
+    {
+      "record": "J03-U01",
+      "source": "シュルト",
+      "issue": "Authorized packet contains no canonical spelling. Candidate uses provisional Schult; canonical verification remains unresolved."
+    },
+    {
+      "record": "J03-U01",
+      "source": "ハインケル",
+      "issue": "Authorized packet contains no canonical spelling. Candidate uses provisional Heinkel; canonical verification remains unresolved."
+    }
+  ],
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/F.md",
+    "evals/runs/S20261006-finalists/snapshots/docs/translation/01_translating.md",
+    "evals/runs/S20261006-finalists/items/J03/reference.md",
+    "evals/runs/S20261006-finalists/items/J03/source.md",
+    "evals/runs/S20261006-finalists/candidates/F-J03.md"
+  ],
+  "speakers": [
+    "???",
+    "???",
+    "???",
+    "???",
+    "Schult",
+    "???",
+    "Schult",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Rem",
+    "Heinkel",
+    "Rem",
+    "Heinkel",
+    "Rem",
+    "Heinkel",
+    "Schult",
+    "Heinkel",
+    "Schult",
+    "Rem",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Heinkel",
+    "Schult",
+    "Heinkel",
+    "Heinkel",
+    "Priscilla",
+    "Heinkel",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Schult",
+    "Heinkel",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Rem",
+    "Heinkel",
+    "Schult",
+    "Rem",
+    "Schult",
+    "Heinkel",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Heinkel",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Schult",
+    "Rem",
+    "Schult",
+    "Heinkel",
+    "Priscilla",
+    "Heinkel",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Schult",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Rem",
+    "Priscilla",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Schult",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Rem",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "Rem",
+    "Priscilla",
+    "???",
+    "Dragon",
+    "???",
+    "???",
+    "Madelline Eschart"
+  ],
+  "speaker_coordinates": [
+    {
+      "source_paragraph_including_dividers": 8,
+      "raw_line": 17,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 13,
+      "raw_line": 27,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 17,
+      "raw_line": 35,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 18,
+      "raw_line": 37,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 19,
+      "raw_line": 39,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 23,
+      "raw_line": 47,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 24,
+      "raw_line": 49,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 36,
+      "raw_line": 73,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 37,
+      "raw_line": 75,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 38,
+      "raw_line": 77,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 39,
+      "raw_line": 79,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 42,
+      "raw_line": 85,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 43,
+      "raw_line": 87,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 44,
+      "raw_line": 89,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 45,
+      "raw_line": 91,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 50,
+      "raw_line": 101,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 57,
+      "raw_line": 115,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 61,
+      "raw_line": 123,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 62,
+      "raw_line": 125,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 63,
+      "raw_line": 127,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 65,
+      "raw_line": 131,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 66,
+      "raw_line": 133,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 67,
+      "raw_line": 135,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 71,
+      "raw_line": 143,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 72,
+      "raw_line": 145,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 73,
+      "raw_line": 147,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 74,
+      "raw_line": 149,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 78,
+      "raw_line": 157,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 88,
+      "raw_line": 177,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 89,
+      "raw_line": 179,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 90,
+      "raw_line": 181,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 91,
+      "raw_line": 183,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 95,
+      "raw_line": 191,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 96,
+      "raw_line": 193,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 97,
+      "raw_line": 195,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 100,
+      "raw_line": 201,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 101,
+      "raw_line": 203,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 102,
+      "raw_line": 205,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 103,
+      "raw_line": 207,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 109,
+      "raw_line": 219,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 116,
+      "raw_line": 233,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 117,
+      "raw_line": 235,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 118,
+      "raw_line": 237,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 122,
+      "raw_line": 245,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 123,
+      "raw_line": 247,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 124,
+      "raw_line": 249,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 129,
+      "raw_line": 259,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 130,
+      "raw_line": 261,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 131,
+      "raw_line": 263,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 132,
+      "raw_line": 265,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 133,
+      "raw_line": 267,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 137,
+      "raw_line": 275,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 138,
+      "raw_line": 277,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 139,
+      "raw_line": 279,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 140,
+      "raw_line": 281,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 144,
+      "raw_line": 289,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 147,
+      "raw_line": 295,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 148,
+      "raw_line": 297,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 149,
+      "raw_line": 299,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 150,
+      "raw_line": 301,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 154,
+      "raw_line": 309,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 155,
+      "raw_line": 311,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 156,
+      "raw_line": 313,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 157,
+      "raw_line": 315,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 159,
+      "raw_line": 319,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 160,
+      "raw_line": 321,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 161,
+      "raw_line": 323,
+      "speaker": "Heinkel"
+    },
+    {
+      "source_paragraph_including_dividers": 163,
+      "raw_line": 327,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 164,
+      "raw_line": 329,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 165,
+      "raw_line": 331,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 168,
+      "raw_line": 337,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 169,
+      "raw_line": 339,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 170,
+      "raw_line": 341,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 171,
+      "raw_line": 343,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 174,
+      "raw_line": 349,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 175,
+      "raw_line": 351,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 176,
+      "raw_line": 353,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 179,
+      "raw_line": 359,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 182,
+      "raw_line": 365,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 183,
+      "raw_line": 367,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 184,
+      "raw_line": 369,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 185,
+      "raw_line": 371,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 188,
+      "raw_line": 377,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 189,
+      "raw_line": 379,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 190,
+      "raw_line": 381,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 191,
+      "raw_line": 383,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 196,
+      "raw_line": 393,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 200,
+      "raw_line": 401,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 203,
+      "raw_line": 407,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 207,
+      "raw_line": 415,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 208,
+      "raw_line": 417,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 209,
+      "raw_line": 419,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 212,
+      "raw_line": 425,
+      "speaker": "Schult"
+    },
+    {
+      "source_paragraph_including_dividers": 215,
+      "raw_line": 431,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 216,
+      "raw_line": 433,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 228,
+      "raw_line": 457,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 234,
+      "raw_line": 469,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 238,
+      "raw_line": 477,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 241,
+      "raw_line": 483,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 242,
+      "raw_line": 485,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 245,
+      "raw_line": 491,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 250,
+      "raw_line": 501,
+      "speaker": "Rem"
+    },
+    {
+      "source_paragraph_including_dividers": 254,
+      "raw_line": 509,
+      "speaker": "Priscilla"
+    },
+    {
+      "source_paragraph_including_dividers": 259,
+      "raw_line": 519,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 264,
+      "raw_line": 529,
+      "speaker": "Dragon"
+    },
+    {
+      "source_paragraph_including_dividers": 265,
+      "raw_line": 531,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 272,
+      "raw_line": 545,
+      "speaker": "???"
+    },
+    {
+      "source_paragraph_including_dividers": 279,
+      "raw_line": 559,
+      "speaker": "Madelline Eschart"
+    }
+  ],
+  "supplied_speakers": [
+    {
+      "speaker": "Priscilla",
+      "raw_line": 73,
+      "English_line": 73,
+      "basis": "「より強きに従うのが帝国の習わし。なれば、口先だけのもの共より、妾の行動に義があるのは誰の目にも明らかであったろう」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 125,
+      "English_line": 125,
+      "basis": "「……なんだ」"
+    },
+    {
+      "speaker": "Schult",
+      "raw_line": 143,
+      "English_line": 143,
+      "basis": "「もちろん、今はレム様も僕たちのお仲間であります！」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 145,
+      "English_line": 145,
+      "basis": "「勝手抜かすな、チビ。この女はプリシラ嬢の敵のとこの娘って話じゃねえか。俺たちの味方どころか、潜在的な敵だ」"
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_line": 177,
+      "English_line": 177,
+      "basis": "「相当に難儀していると見える。眉間の皺が、そのよい証拠よ」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 191,
+      "English_line": 191,
+      "basis": "「助言？　助言って何の話だ？　プリシラ嬢が、この女に助言を？」"
+    },
+    {
+      "speaker": "Schult",
+      "raw_line": 193,
+      "English_line": 193,
+      "basis": "「はいであります、ハインケル様。僕は知ってるであります！　レム様は、プリシラ様のお傍で勉強させてもらってるであります！　それで、プリシラ様の身の回りのお世話をしていて、僕とおんなじなんであります！」"
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_line": 233,
+      "English_line": 233,
+      "basis": "「妾がその娘に目をかけるのは、気紛れの一端に他ならぬ。じゃが、痩せた土地で飢え死にしかけたシュルトを拾ったことも、実らぬ努力に血を流していた貴様を呼びつけたことも、いずれも妾の気紛れである」"
+    },
+    {
+      "speaker": "Schult",
+      "raw_line": 235,
+      "English_line": 235,
+      "basis": "「はいであります！　プリシラ様の気分で助けてもらったであります！　僕はとっても運がよかったであります！」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 237,
+      "English_line": 237,
+      "basis": "「お前はそれでいいのか……」"
+    },
+    {
+      "speaker": "Rem",
+      "raw_line": 245,
+      "English_line": 245,
+      "basis": "「それで、プリシラさん、私たちを呼びつけた理由はなんでしょうか？」"
+    },
+    {
+      "speaker": "Schult",
+      "raw_line": 263,
+      "English_line": 263,
+      "basis": "「そうであります！　ハインケル様にはよく構ってもらっているでありますが、僕が勝手に近付いていってるだけであります！　いつも、ハインケル様がお一人だと寂しそうでありますから、寂しくないようにと思って……」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 275,
+      "English_line": 275,
+      "basis": "「ええい、クソ、付き合ってられるか。プリシラ嬢！　さっさと今の質問に答えてくれ。用がないなら、俺は酒場にでも……」"
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_line": 277,
+      "English_line": 277,
+      "basis": "「――そろそろ、街を発ったものたちが魔都へ到着する頃であろう」"
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_line": 295,
+      "English_line": 295,
+      "basis": "「この機に合わせて動く、ってことは……プリシラ嬢は思い当たる節が？」"
+    },
+    {
+      "speaker": "Rem",
+      "raw_line": 299,
+      "English_line": 299,
+      "basis": "「経験則、ですか？　それはどういう……」"
+    },
+    {
+      "speaker": "Rem",
+      "raw_line": 309,
+      "English_line": 309,
+      "basis": "「傍にいてもいなくても、厄介な人ですね……」"
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_line": 321,
+      "English_line": 321,
+      "basis": "「好きにせよ。酒気に溺れるも、怠惰に過ごすも貴様の自由である」"
+    },
+    {
+      "speaker": "Rem",
+      "raw_line": 415,
+      "English_line": 415,
+      "basis": "「大切に慈しむなんて、プリシラさんの印象と真逆のことですし……」"
+    },
+    {
+      "speaker": "Rem",
+      "raw_line": 431,
+      "English_line": 431,
+      "basis": "「私は、プリシラさんの自由にはなりませんよ」"
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_line": 433,
+      "English_line": 433,
+      "basis": "「だが、シュルトの悲鳴を無視もできまい。そら、妾の勝ちじゃ」"
+    }
+  ],
+  "voice_device_declarations": [
+    {
+      "speaker": "Rem",
+      "raw_marked_lines": [
+        17,
+        37,
+        47,
+        79,
+        87,
+        91,
+        133,
+        149,
+        179,
+        219,
+        245,
+        249,
+        259,
+        265,
+        299,
+        309,
+        313,
+        327,
+        331,
+        367,
+        371,
+        379,
+        393,
+        415,
+        431,
+        477,
+        485
+      ],
+      "device_carrying_English_lines": [
+        17,
+        37,
+        47,
+        79,
+        87,
+        91,
+        133,
+        149,
+        179,
+        219,
+        245,
+        249,
+        259,
+        265,
+        299,
+        309,
+        313,
+        327,
+        331,
+        367,
+        371,
+        379,
+        393,
+        415,
+        431,
+        477,
+        485
+      ],
+      "devices": [
+        "No contractions in dialogue",
+        "Complete uncontracted clauses for complete polite predicates",
+        "One uncontracted sentence-final tag or you know only at marked ね/よ/でしょう sites",
+        "Please/kindly and modal requests when the corresponding source request form occurs"
+      ]
+    },
+    {
+      "speaker": "Priscilla",
+      "raw_marked_lines": [
+        73,
+        77,
+        85,
+        89,
+        101,
+        177,
+        181,
+        203,
+        207,
+        233,
+        277,
+        281,
+        297,
+        301,
+        321,
+        329,
+        337,
+        341,
+        349,
+        353,
+        365,
+        369,
+        377,
+        381,
+        401,
+        407,
+        417,
+        433,
+        483,
+        491,
+        509
+      ],
+      "device_carrying_English_lines": [
+        73,
+        77,
+        85,
+        89,
+        101,
+        177,
+        181,
+        203,
+        207,
+        233,
+        277,
+        281,
+        297,
+        301,
+        321,
+        329,
+        337,
+        341,
+        349,
+        353,
+        365,
+        369,
+        377,
+        381,
+        401,
+        407,
+        417,
+        433,
+        483,
+        491,
+        509
+      ],
+      "devices": [
+        "Uncontracted formal syntax on marked lines",
+        "Elevated lexical choices such as thus, presume, tedium, upon, desire",
+        "Direct formal commands",
+        "Source-carried rhetorical contrasts and parallelism"
+      ]
+    },
+    {
+      "speaker": "Schult",
+      "raw_marked_lines": [
+        27,
+        35,
+        39,
+        49,
+        143,
+        147,
+        193,
+        235,
+        263,
+        267,
+        311,
+        315,
+        359,
+        425
+      ],
+      "device_carrying_English_lines": [
+        27,
+        35,
+        39,
+        49,
+        143,
+        147,
+        193,
+        235,
+        263,
+        267,
+        311,
+        315,
+        359,
+        425
+      ],
+      "devices": [
+        "Uncontracted formal declarative clauses",
+        "Formal modal expressions I shall/I should like on marked intentions",
+        "Stiff affirmative Yes/Quite correct/Understood where the source gives affirmative responses",
+        "Indeed for the marked complement to a laugh"
+      ]
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_marked_lines": [
+        125,
+        131,
+        135,
+        145,
+        191,
+        195,
+        201,
+        237,
+        261,
+        275,
+        295,
+        319,
+        323
+      ],
+      "device_carrying_English_lines": [
+        125,
+        131,
+        135,
+        145,
+        191,
+        195,
+        201,
+        237,
+        261,
+        275,
+        295,
+        319,
+        323
+      ],
+      "devices": [
+        "Plain colloquial syntax and contractions",
+        "Terse direct replies and commands",
+        "Squirt for チビ",
+        "Damn it for クソ",
+        "Exact source repetition rather than added stammering"
+      ]
+    }
+  ],
+  "proposed_voice_notes": [
+    {
+      "speaker": "Priscilla",
+      "raw_markers": "妾, 貴様, じゃ/じゃな, ぬ, なれば, 故, ～せよ; self-assured formal assertions and imperatives.",
+      "Devices": [
+        "Uncontracted formal syntax on marked lines",
+        "Elevated lexical choices such as thus, presume, tedium, upon, desire",
+        "Direct formal commands",
+        "Source-carried rhetorical contrasts and parallelism"
+      ],
+      "Excluded": [
+        "Thou/thee dialect",
+        "Invented royal we",
+        "Added contemptuous epithets",
+        "Decorative speaking verbs",
+        "Uniform archaism on unmarked lines"
+      ]
+    },
+    {
+      "speaker": "Schult",
+      "raw_markers": "Repeated であります, 僕, excited exclamations, salute-associated formality, occasional prolonged vowel.",
+      "Devices": [
+        "Uncontracted formal declarative clauses",
+        "Formal modal expressions I shall/I should like on marked intentions",
+        "Stiff affirmative Yes/Quite correct/Understood where the source gives affirmative responses",
+        "Indeed for the marked complement to a laugh"
+      ],
+      "Excluded": [
+        "Added sir/ma’am addresses",
+        "Invented baby talk",
+        "Regional dialect",
+        "Added report/salute actions",
+        "Contractions on marked formal clauses"
+      ]
+    },
+    {
+      "speaker": "Heinkel",
+      "raw_markers": "俺, ねえ, だろう, って, terse なんだ, チビ, クソ; impatient repetitions.",
+      "Devices": [
+        "Plain colloquial syntax and contractions",
+        "Terse direct replies and commands",
+        "Squirt for チビ",
+        "Damn it for クソ",
+        "Exact source repetition rather than added stammering"
+      ],
+      "Excluded": [
+        "Regional eye dialect",
+        "Added profanity",
+        "Decorative tone verbs",
+        "Invented honorific replacements"
+      ]
+    }
+  ],
+  "withholding_declarations": [
+    {
+      "raw_lines": [
+        17,
+        27,
+        35,
+        37,
+        47
+      ],
+      "decision": "Preserved opening name delays; corresponding speaker labels remain ??? until the name is supplied. Feminine pronouns resolve English grammar from the complete scene without supplying Rem’s name."
+    },
+    {
+      "raw_lines": [
+        519,
+        531,
+        545
+      ],
+      "decision": "Final viewpoint voice remains unnamed until the staged name at raw line 555; corresponding speaker labels remain ???."
+    }
+  ],
+  "wordless_beats": [
+    {
+      "raw_line": 115,
+      "English": "“————”",
+      "dash_count": 4
+    },
+    {
+      "raw_line": 289,
+      "English": "“————”",
+      "dash_count": 4
+    },
+    {
+      "raw_line": 383,
+      "English": "“————”",
+      "dash_count": 4
+    }
+  ],
+  "counted_runs": [
+    {
+      "token": "おい",
+      "n": 4,
+      "raw_line": 195,
+      "exact_English_instances": [
+        "Hey",
+        "hey",
+        "hey",
+        "hey"
+      ]
+    },
+    {
+      "token": "え",
+      "n": 2,
+      "raw_line": 357,
+      "exact_English_instances": [
+        "Huh?",
+        "Huh?"
+      ]
+    },
+    {
+      "token": "わ",
+      "n": 4,
+      "raw_line": 425,
+      "exact_English_instances": [
+        "Whoa",
+        "whoa",
+        "whoa",
+        "whoaaa"
+      ]
+    },
+    {
+      "token": "お湯が",
+      "n": 2,
+      "raw_line": 425,
+      "exact_English_instances": [
+        "The water",
+        "the water"
+      ]
+    }
+  ],
+  "bracket_choices": [
+    {
+      "raw_line": 121,
+      "source": "決闘",
+      "branch": "concept",
+      "English": "duel, italic"
+    },
+    {
+      "raw_line": 215,
+      "source": "九神将",
+      "branch": "proper_title",
+      "English": "Nine Divine Generals"
+    },
+    {
+      "raw_line": 229,
+      "source": "自分",
+      "branch": "concept",
+      "English": "herself, italic"
+    },
+    {
+      "raw_line": 341,
+      "source": "将",
+      "branch": "proper_title",
+      "English": "General"
+    },
+    {
+      "raw_line": 395,
+      "source": "レム",
+      "branch": "concept",
+      "English": "Rem, italic"
+    },
+    {
+      "raw_line": 491,
+      "source": "ばけえしょん",
+      "branch": "concept",
+      "English": "vay-cay-shun, italic; phonetic borrowing remains unfamiliar to Rem"
+    },
+    {
+      "raw_line": 541,
+      "source": "黒角",
+      "branch": "concept",
+      "English": "black horns, italic"
+    },
+    {
+      "raw_line": 553,
+      "source": "大災",
+      "branch": "proper_title",
+      "English": "Great Calamity"
+    },
+    {
+      "raw_line": 557,
+      "source": "九神将 / 玖 / 飛竜将",
+      "branch": "proper_title",
+      "English": "Nine Divine Generals / Ninth / Flying Dragon General"
+    }
+  ],
+  "address_policy": {
+    "さん": "-san",
+    "様": "-sama",
+    "嬢": "-jō",
+    "note": "All supplied source distinctions retained as attached forms; packet supplied no localized replacements."
+  },
+  "elision_decisions": [
+    {
+      "raw_line": 87,
+      "source": "だと",
+      "decision": "Preserved suspended explanation with terminal ellipsis rather than supplying an implied verb of believing."
+    },
+    {
+      "raw_line": 157,
+      "source": "あの人が",
+      "decision": "That man…; no predicate supplied."
+    },
+    {
+      "raw_line": 299,
+      "source": "それはどういう",
+      "decision": "What do you mean by…; stopped at nearest earlier English syntactic point."
+    },
+    {
+      "raw_line": 485,
+      "source": "中に",
+      "decision": "back inside…; return verb remains in next narration paragraph."
+    },
+    {
+      "raw_line": 501,
+      "source": "あれ、は",
+      "decision": "That…; no copula supplied."
+    }
+  ],
+  "flat_question_decisions": [
+    {
+      "raw_line": 237,
+      "English": "You’re fine with that…",
+      "note": "Source ellipsis remains terminal."
+    },
+    {
+      "raw_line": 367,
+      "English": "But what are you thinking.",
+      "note": "Question lacks source question mark; retained flat stop."
+    },
+    {
+      "raw_line": 381,
+      "English": "what point would there be in greeting tomorrow.",
+      "note": "Source period retained."
+    }
+  ],
+  "idiom_register_proposals": [
+    {
+      "raw_line": 167,
+      "source": "足場が不確か",
+      "English": "footing was uncertain",
+      "note": "Source develops footing and motion images; retained."
+    },
+    {
+      "raw_line": 305,
+      "source": "本末転倒",
+      "English": "would defeat the purpose",
+      "note": "Everyday sense, no revived root/branch image."
+    },
+    {
+      "raw_lines": [
+        409,
+        411
+      ],
+      "source": "掛け値なし",
+      "English": "honest feelings",
+      "note": "Same English phrase at both sites; no pricing image."
+    },
+    {
+      "raw_line": 549,
+      "source": "雲霞の如く",
+      "English": "like a mass of clouds and haze",
+      "note": "Kept sky/cloud image in immediate literal clouds-and-dragons context."
+    }
+  ],
+  "source_anomalies": [
+    {
+      "raw_line": 105,
+      "source": "物騒な発言と秘して",
+      "decision": "Unusual connective; rendered the contrast/concealment sense as beneath her violent remarks, without external lookup."
+    },
+    {
+      "raw_line": 537,
+      "source": "微塵を表せていない",
+      "decision": "Apparent を/も slip; rendered evident meaning that splendid clothes express none of the ferocity."
+    }
+  ],
+  "proposed_terms": [
+    {
+      "source": "魔都",
+      "English": "Demon City"
+    },
+    {
+      "source": "翼竜 / 飛竜",
+      "English": "winged dragon / flying dragon",
+      "note": "Source lexical variation retained for the same creatures."
+    },
+    {
+      "source": "飛竜将",
+      "English": "Flying Dragon General"
+    },
+    {
+      "source": "玖",
+      "English": "Ninth"
+    },
+    {
+      "source": "大災",
+      "English": "Great Calamity"
+    },
+    {
+      "source": "ばけえしょん",
+      "English": "vay-cay-shun",
+      "note": "Marked phonetic borrowing; source context identifies vacation, but Rem’s unfamiliarity remains."
+    }
+  ],
+  "glossary_writes": []
+}

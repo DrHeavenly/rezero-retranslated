@@ -1,0 +1,88 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J01",
+  "assessor_id": "ES1-J01",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 307,
+        "body_paragraphs_compared": 307,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            42
+          ],
+          "english_coordinates": [
+            42
+          ],
+          "source_evidence": "ひとりだけ変な格好の子が紛れ込んでる思てたけど、あの魔女っ子のツレだったんやね",
+          "english_evidence": "I thought a kid in funny clothes had slipped in here all by himself, but he’s that little witch girl’s friend, isn’t he?",
+          "context_coordinates": [
+            30,
+            31,
+            38,
+            39,
+            40,
+            41,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "context_explanation": "The scene surveys the candidates and their companions reacting to Subaru and Emilia in the crowded hall. This observer first identifies the one oddly dressed child among those present, then recognizes his connection to the silver-haired girl. Neither this reaction nor the surrounding survey describes how he entered the hall or says that he entered unaccompanied.",
+          "supported_source_claim": "The observer had noticed one anomalously dressed child mixed into the gathering and now realizes that he is the little witch girl’s companion.",
+          "english_claim": "The observer had thought that the oddly dressed child slipped into the gathering entirely by himself, and now learns he is the girl’s friend.",
+          "consequence_and_severity_reason": "The emphasis of ひとりだけ is moved from the lone conspicuously dressed person among the gathering to an unsupported assertion about unaccompanied entry. This changes a small part of the observer’s prior impression and loses the clothing-based contrast, while preserving her recognition of Subaru’s affiliation and the scene’s events; the consequence is localized and minor."
+        }
+      ],
+      "uncertainties": []
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J03",
+  "assessor_id": "S2-J03",
+  "labels": [
+    "T04",
+    "T01",
+    "T07",
+    "T03",
+    "T06",
+    "T02",
+    "T05"
+  ],
+  "entries": [
+    {
+      "label": "T04",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            169
+          ],
+          "english_coordinates": [
+            169
+          ],
+          "source_evidence": "あの『将』と、シュドラクの民も相応に使える。",
+          "english_evidence": "That General and the people of Shudraq are reasonably useful as well.",
+          "context_coordinates": [
+            160,
+            161,
+            168,
+            169,
+            170,
+            171
+          ],
+          "context_explanation": "After Heinkel leaves to speak to the commander, Priscilla lists the General and the Shudraq group as useful for preparations. The supplied reference J03-N06 binds this group designation to “the People of Shudraq” and explicitly specifies roman Title Case. There is no source variation here that requires overriding that choice.",
+          "supported_source_claim": "Priscilla identifies the Shudraq people by the supplied group designation, the People of Shudraq.",
+          "english_claim": "The same group is referred to as “the people of Shudraq,” with the supplied designation reduced to lower-case ordinary description.",
+          "consequence_and_severity_reason": "The referent and event remain clear, but the output fails the explicitly supplied capitalization of this established designation. This is a localized binding-choice deviation, hence minor rather than a material meaning error."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T07",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "Priscilla has contrasted her actions with passive townspeople, using the storm-and-repairs example. Rem specifically objects in paragraph 38 that the extreme example is ズルい, unfair, and paragraph 39 describes a tactic that closes off every escape. Priscilla chuckles, then restates that criticism with 卑怯. The subsequent exchange concerns whether Rem risks her life by making this objection; it does not establish that Rem accused Priscilla of fearfulness. The whole mansion scene retains Priscilla’s intimidating superiority.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as underhanded or unfair in her argumentative tactic.",
+          "english_claim": "Priscilla says Rem has called her a coward, accusing her of lacking courage.",
+          "consequence_and_severity_reason": "This chooses the fearfulness sense despite the immediately preceding explicit complaint about unfair argument, changing the content of the accusation Priscilla is answering. The bantering confrontation and its outcome remain intact, so the distortion is localized and minor."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            169
+          ],
+          "english_coordinates": [
+            169
+          ],
+          "source_evidence": "あの『将』と、シュドラクの民も相応に使える。",
+          "english_evidence": "That General and the people of Shudraq are reasonably useful as well.",
+          "context_coordinates": [
+            160,
+            161,
+            168,
+            169,
+            170,
+            171
+          ],
+          "context_explanation": "After Heinkel leaves to speak to the commander, Priscilla lists the General and the Shudraq group as useful for preparations. The supplied reference J03-N06 binds this group designation to “the People of Shudraq” and explicitly specifies roman Title Case. There is no source variation here that requires overriding that choice.",
+          "supported_source_claim": "Priscilla identifies the Shudraq people by the supplied group designation, the People of Shudraq.",
+          "english_claim": "The same group is referred to as “the people of Shudraq,” with the supplied designation reduced to lower-case ordinary description.",
+          "consequence_and_severity_reason": "The referent and event remain clear, but the output fails the explicitly supplied capitalization of this established designation. This is a localized binding-choice deviation, hence minor rather than a material meaning error."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T06",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "omission",
+          "source_coordinates": [
+            0
+          ],
+          "english_coordinates": [
+            0
+          ],
+          "source_evidence": "第七章５４Ｂ",
+          "english_evidence": "# Chapter 54B — Covering the Azure Sky",
+          "context_coordinates": [
+            0,
+            1,
+            26
+          ],
+          "context_explanation": "The source heading explicitly identifies the seventh arc and its 54B chapter variant before the sky opening. The English preserves 54B and the descriptive title but does not carry the seventh-arc identifier. Nothing in the ensuing opening replaces that heading information.",
+          "supported_source_claim": "The heading identifies Arc 7, chapter 54B.",
+          "english_claim": "The heading identifies chapter 54B without identifying Arc 7.",
+          "consequence_and_severity_reason": "One explicit piece of chapter-identification metadata is omitted. The B variant and narrative title survive, and there is no body-scene distortion, making this a minor title omission."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You revile me as a coward, then?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "Priscilla has contrasted her actions with passive townspeople, using the storm-and-repairs example. Rem specifically objects in paragraph 38 that the extreme example is ズルい, unfair, and paragraph 39 describes a tactic that closes off every escape. Priscilla chuckles, then restates that criticism with 卑怯. The subsequent exchange concerns whether Rem risks her life by making this objection; it does not establish that Rem accused Priscilla of fearfulness. The whole mansion scene retains Priscilla’s intimidating superiority.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as underhanded or unfair in her argumentative tactic.",
+          "english_claim": "Priscilla says Rem has called her a coward, accusing her of lacking courage.",
+          "consequence_and_severity_reason": "This chooses the fearfulness sense despite the immediately preceding explicit complaint about unfair argument, changing the content of the accusation Priscilla is answering. The bantering confrontation and its outcome remain intact, so the distortion is localized and minor."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            97
+          ],
+          "english_coordinates": [
+            97
+          ],
+          "source_evidence": "レムとプリシラの間の契約について知って目を白黒させる。",
+          "english_evidence": "rolled his eyes in bewilderment when he learned of the agreement between Rem and Priscilla.",
+          "context_coordinates": [
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            104
+          ],
+          "alternatives": [
+            "“Rolled his eyes” may invoke the ordinary English gesture of dismissive exasperation, introducing that particular reaction where the Japanese idiom foregrounds being flustered or dumbfounded by new information.",
+            "The explicit qualifier “in bewilderment” may instead direct a literal reading of agitated eye movement and successfully convey the Japanese idiom’s bewildered reaction."
+          ],
+          "reason_unresolved": "The surrounding scene supports both Heinkel’s displeasure and his confusion, and the English explicitly preserves bewilderment. The Japanese idiom does not specify a literal eye movement closely enough to prove the English gesture wrong. The potentially conflicting English idiomatic connotation therefore remains uncertain and is not scored as a definite defect."
+        }
+      ]
+    },
+    {
+      "label": "T05",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "Priscilla has contrasted her actions with passive townspeople, using the storm-and-repairs example. Rem specifically objects in paragraph 38 that the extreme example is ズルい, unfair, and paragraph 39 describes a tactic that closes off every escape. Priscilla chuckles, then restates that criticism with 卑怯. The subsequent exchange concerns whether Rem risks her life by making this objection; it does not establish that Rem accused Priscilla of fearfulness. The whole mansion scene retains Priscilla’s intimidating superiority.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as underhanded or unfair in her argumentative tactic.",
+          "english_claim": "Priscilla says Rem has called her a coward, accusing her of lacking courage.",
+          "consequence_and_severity_reason": "This chooses the fearfulness sense despite the immediately preceding explicit complaint about unfair argument, changing the content of the accusation Priscilla is answering. The bantering confrontation and its outcome remain intact, so the distortion is localized and minor."
+        }
+      ],
+      "uncertainties": []
+    }
+  ]
+}

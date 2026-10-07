@@ -1,0 +1,1 @@
+A2-I02.md: EXACT  ratio 3.08  warns 0

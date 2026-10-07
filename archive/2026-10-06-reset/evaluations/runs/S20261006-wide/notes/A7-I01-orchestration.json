@@ -1,0 +1,6 @@
+{
+  "reader_flags": 0,
+  "bounded_repair": "skipped",
+  "candidate": "byte-identical to A1-I01",
+  "reason": "No flags; no new source review or fidelity assurance inferred."
+}

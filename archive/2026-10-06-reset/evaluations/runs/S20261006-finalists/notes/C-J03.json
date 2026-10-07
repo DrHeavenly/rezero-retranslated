@@ -1,0 +1,15 @@
+{
+  "unresolved_count": 2,
+  "issues": [
+    {
+      "source": "シュルト",
+      "rendering": "Schult",
+      "issue": "Provisional name spelling: the authorized reference supplies no canonical Roman-letter form."
+    },
+    {
+      "source": "ハインケル",
+      "rendering": "Heinkel",
+      "issue": "Provisional name spelling: the authorized reference supplies no canonical Roman-letter form."
+    }
+  ]
+}

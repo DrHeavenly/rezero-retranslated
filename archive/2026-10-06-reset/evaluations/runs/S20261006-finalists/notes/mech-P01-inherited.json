@@ -1,0 +1,10 @@
+{
+  "candidate": "P-J01.md",
+  "exception_evidence": "notes/mech-C14.json",
+  "inheritance": "Exact normalized diagnostics unchanged; quality independent.",
+  "diagnostic_matches": {
+    "structure": true,
+    "contract": true
+  },
+  "candidate_sha256": "2cf5819cb7783cc29b8a85f062e64fc6238a3331fbda4ded8cf70b05df9418b4"
+}

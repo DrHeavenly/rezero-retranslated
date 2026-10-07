@@ -1,0 +1,18 @@
+{
+  "workflow": "N+R (X)",
+  "usage_with_common": {
+    "uncached_input_tokens": 499349,
+    "cached_input_tokens": 4039936,
+    "output_tokens": 72105,
+    "reasoning_output_tokens_subset": 15680,
+    "model_response_records": 101
+  },
+  "review_and_mechanical_agents": [
+    "/root/s2_x_j01",
+    "/root/s2_x_j02",
+    "/root/s2_x_j03",
+    "/root/s2_x_j04",
+    "/root/s2_mech_x3"
+  ],
+  "quality_pending": true
+}

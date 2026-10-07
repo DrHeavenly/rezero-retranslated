@@ -1,0 +1,10 @@
+{
+  "candidate": "X-J01.md",
+  "exception_evidence": "notes/mech-N123.json",
+  "inheritance": "Exact normalized diagnostics unchanged. Quality independently assessed.",
+  "diagnostic_matches": {
+    "structure": true,
+    "contract": true
+  },
+  "candidate_sha256": "e89cd024786447c8476f74205a590114be6bd11d9e082aee352631b0ed3ded81"
+}

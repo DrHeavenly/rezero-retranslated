@@ -1,0 +1,366 @@
+{
+  "N-J04.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "e290bb5d8939a41432888bcde7dbdb59a22ba41034a4c85275969009fa0589bf",
+    "final_sha256": "e290bb5d8939a41432888bcde7dbdb59a22ba41034a4c85275969009fa0589bf",
+    "body_paragraphs": 216
+  },
+  "C-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "e8a516a77afb676ce5de792429e9f2c965179eafc1a238840b5fa6abc53a119a",
+    "final_sha256": "7d743ea622180b4de2de07e23c98370326ad56b26a2b3d849d0e528c74187b83",
+    "body_paragraphs": 276
+  },
+  "C-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "70fc78079a4210a701b75129d9d7bf375edfcc570e191113ee06417c5ba22df9",
+    "final_sha256": "70fc78079a4210a701b75129d9d7bf375edfcc570e191113ee06417c5ba22df9",
+    "body_paragraphs": 264
+  },
+  "N-J01.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "722c3731898c4fd9bfe91669953db731078384735a686f7beb441e2b2f8fba3d",
+    "final_sha256": "4cad8aeaa20d3e5afbdbad5507bbf719268a7b1f5734316106db30293d138dde",
+    "body_paragraphs": 307
+  },
+  "C-J01.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "f830acbd588888ba48c072b62280314c8c83f026a68b5934183138e47de23ef7",
+    "final_sha256": "f830acbd588888ba48c072b62280314c8c83f026a68b5934183138e47de23ef7",
+    "body_paragraphs": 307
+  },
+  "R-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "0579e4f911dc1bc8fd0a258b10079aa09ec4b4c0774798111874754d3a081cc2",
+    "final_sha256": "0579e4f911dc1bc8fd0a258b10079aa09ec4b4c0774798111874754d3a081cc2",
+    "body_paragraphs": 264
+  },
+  "N-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "de8e0779ce5af7942d2ecf2ef0837a9d8d5c4aeb243d1e1cddefe412cdb6187b",
+    "final_sha256": "de8e0779ce5af7942d2ecf2ef0837a9d8d5c4aeb243d1e1cddefe412cdb6187b",
+    "body_paragraphs": 264
+  },
+  "N-J03.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "6526876bd4b9d948f84d5b58e419041629a7e06012bd14514dc822689be5e8ae",
+    "final_sha256": "d8d4d2d2a2cd08b4b7953bce6ed9eed02203617d5d95de331e52cb3e5f9b4970",
+    "body_paragraphs": 276
+  },
+  "C-J04.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 0
+    },
+    "initial_sha256": "3c4aaee4df09e71ae9e48c319807877f9b0181aa88c0637f2559e0d5cbffa918",
+    "final_sha256": "3c4aaee4df09e71ae9e48c319807877f9b0181aa88c0637f2559e0d5cbffa918",
+    "body_paragraphs": 216
+  },
+  "P-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "d41aed44dae76551355a180eaaaaa66def422c855607c659d0ef0135f6bca1ca",
+    "final_sha256": "d41aed44dae76551355a180eaaaaa66def422c855607c659d0ef0135f6bca1ca",
+    "body_paragraphs": 264
+  },
+  "R-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "822ba4ac0504da3ea7de70950856c9a0fd339cb9aa46c5484ef42b7c9c3d8c1a",
+    "final_sha256": "822ba4ac0504da3ea7de70950856c9a0fd339cb9aa46c5484ef42b7c9c3d8c1a",
+    "body_paragraphs": 276
+  },
+  "R-J01.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "e78849a14747b36cdfce7686bc4cbab91eb2c82b076f4cffcee3cc182e2c227c",
+    "final_sha256": "e78849a14747b36cdfce7686bc4cbab91eb2c82b076f4cffcee3cc182e2c227c",
+    "body_paragraphs": 307
+  },
+  "N2-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "b7ba1d38a08ec53f16edf7058c9f2ac5b2a32be765076907b58531c7b96badb6",
+    "final_sha256": "b7ba1d38a08ec53f16edf7058c9f2ac5b2a32be765076907b58531c7b96badb6",
+    "body_paragraphs": 264
+  },
+  "P-J01.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "2cf5819cb7783cc29b8a85f062e64fc6238a3331fbda4ded8cf70b05df9418b4",
+    "final_sha256": "2cf5819cb7783cc29b8a85f062e64fc6238a3331fbda4ded8cf70b05df9418b4",
+    "body_paragraphs": 307
+  },
+  "R-J04.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 0
+    },
+    "initial_sha256": "78378d6d0263b7252cb8f08008d66683d2e2a999e4e352d47702c953a5c50cde",
+    "final_sha256": "78378d6d0263b7252cb8f08008d66683d2e2a999e4e352d47702c953a5c50cde",
+    "body_paragraphs": 216
+  },
+  "P-J04.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 0
+    },
+    "initial_sha256": "2b7dc74e2136ad9345b4c5a4191be9d4c7fc2286862aa67eb623a09815d05092",
+    "final_sha256": "2b7dc74e2136ad9345b4c5a4191be9d4c7fc2286862aa67eb623a09815d05092",
+    "body_paragraphs": 216
+  },
+  "N2-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "07e48f9082612627e8ca774e34c0d8cfe768a2ae9dd17e98dccfb8f0e7387bc6",
+    "final_sha256": "a51328819f5d03eacf34c83c825b343b8b9a2b374e2bb79e2cbf4d820069f78c",
+    "body_paragraphs": 276
+  },
+  "C2-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "b34b0e1986e2f2cd4bde50b239f25003da6e1e411d9bd34a117fba041fb35a27",
+    "final_sha256": "da40f9d86236a164de28eecfce3931b69b3f3e734dfca40fd238810e02d9b4a5",
+    "body_paragraphs": 264
+  },
+  "F-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 0
+    },
+    "initial_sha256": "1a7ffbdc8aaf5ec13b7286414c8b0d5a970eba4af39deaa4f26c0bc06abd4617",
+    "final_sha256": "1a7ffbdc8aaf5ec13b7286414c8b0d5a970eba4af39deaa4f26c0bc06abd4617",
+    "body_paragraphs": 264
+  },
+  "C2-J03.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 0
+    },
+    "initial_sha256": "3479517de30c7a9d23ae13226475ac999634366fb940a15a02bb9562fe8d00d4",
+    "final_sha256": "6cc00378bedeb8018709628d9f367c1e3267e64bc968e188d777efd78d974fa0",
+    "body_paragraphs": 276
+  },
+  "P-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "d4a8d14e0a13a0bf85bcb1fa1e48d94b8ee5b0a4ad75f0e1e6a8f80440a77038",
+    "final_sha256": "d4a8d14e0a13a0bf85bcb1fa1e48d94b8ee5b0a4ad75f0e1e6a8f80440a77038",
+    "body_paragraphs": 276
+  },
+  "F-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "a7dd2c52fc38881f28c6745e6dc60ec9ae96d5d849ea7b9ef9e549556c863394",
+    "final_sha256": "b6aae9d23cf3de32cd32158f5227c353325190613b9c456c9bbb97f6144747b8",
+    "body_paragraphs": 276
+  },
+  "X-J01.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "e89cd024786447c8476f74205a590114be6bd11d9e082aee352631b0ed3ded81",
+    "final_sha256": "e89cd024786447c8476f74205a590114be6bd11d9e082aee352631b0ed3ded81",
+    "body_paragraphs": 307
+  },
+  "X-J02.md": {
+    "initial": {
+      "structure": 1,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 1,
+      "contract": 1
+    },
+    "initial_sha256": "2d109e792325c5fe5edda03bbec3307f9516c8a147d01770c409c1a46e1d965c",
+    "final_sha256": "2d109e792325c5fe5edda03bbec3307f9516c8a147d01770c409c1a46e1d965c",
+    "body_paragraphs": 264
+  },
+  "X-J03.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 1
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 1
+    },
+    "initial_sha256": "e6518150e44af4dfd023bfd28aa496d292265b731c101c181e2b8906df3139d7",
+    "final_sha256": "af942a4a0047f144764cd368ad45b7c81c0c3171db5c7ffb7003b7e74baee4ec",
+    "body_paragraphs": 276
+  },
+  "X-J04.md": {
+    "initial": {
+      "structure": 0,
+      "contract": 0
+    },
+    "word_internal_apostrophes_normalized": 0,
+    "final": {
+      "structure": 0,
+      "contract": 0
+    },
+    "initial_sha256": "5b0e31db1e9e58e1b2626c4b34da3dacb9c222c5192b22cf4552af99652bf47d",
+    "final_sha256": "5b0e31db1e9e58e1b2626c4b34da3dacb9c222c5192b22cf4552af99652bf47d",
+    "body_paragraphs": 216
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "measurement": "Approximate experiment coordinator usage boundary, closest recorded cumulative event before opening to latest event. Includes setup/dispatch/scripts/report work; not allocated to a deployment workflow.",
+  "before_event_utc": "2026-10-07T01:35:51.281Z",
+  "last_event_utc": "2026-10-07T02:45:38.436Z",
+  "events_after_open": 257,
+  "usage_delta": {
+    "input_tokens": 19481028,
+    "cached_input_tokens": 19185280,
+    "output_tokens": 77672,
+    "reasoning_output_tokens": 33293,
+    "total_tokens": 19558700,
+    "uncached_input_tokens": 295748
+  }
+}

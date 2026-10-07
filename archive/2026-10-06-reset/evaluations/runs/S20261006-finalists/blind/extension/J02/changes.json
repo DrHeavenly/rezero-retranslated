@@ -1,0 +1,16 @@
+{
+  "item_id": "J02",
+  "pairs": [
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "changed_coordinates": [
+        79,
+        87,
+        88,
+        97
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "profile": "F",
+  "item": "J02",
+  "candidate": "evals/runs/S20261006-finalists/candidates/F-J02.md",
+  "unresolved_count": 0,
+  "unresolved": [],
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/F.md",
+    "evals/runs/S20261006-finalists/snapshots/docs/translation/01_translating.md",
+    "evals/runs/S20261006-finalists/items/J02/reference.md",
+    "evals/runs/S20261006-finalists/items/J02/source.md",
+    "evals/runs/S20261006-finalists/candidates/F-J02.md",
+    "evals/runs/S20261006-finalists/notes/F-J02.json"
+  ],
+  "process": {
+    "scoped_reference_only": true,
+    "whole_source_read_before_drafting": true,
+    "private_block_notes_used": true,
+    "block_source_checkbacks_completed": true,
+    "english_only_read_completed": true,
+    "machine_gate_invoked": false,
+    "production_files_read_or_written": false
+  },
+  "supplied_speakers": [
+    {
+      "raw_line": 49,
+      "speaker": "Ram",
+      "supplied": "Ram said",
+      "basis": "Ram named in source line 9; unmistakable response to preceding Nee-sama address; first spoken line."
+    },
+    {
+      "raw_line": 177,
+      "speaker": "Subaru",
+      "supplied": "Subaru said",
+      "basis": "Beako/Meili address and informal register; source confirms Natsuki Subaru at line 189; no staged identity reveal."
+    },
+    {
+      "raw_line": 179,
+      "speaker": "Beatrice",
+      "supplied": "Beatrice said",
+      "basis": "First utterance, characteristic no-yo final, response to Beako address at 177."
+    },
+    {
+      "raw_line": 179,
+      "speaker": "Meili",
+      "supplied": "Meili said",
+      "basis": "Second utterance, written elongated endings, response to Meili address at 177."
+    },
+    {
+      "raw_line": 213,
+      "speaker": "Beatrice",
+      "supplied": "Beatrice said",
+      "basis": "Kashira final; reply explicitly addressed to Beako in source 215."
+    },
+    {
+      "raw_line": 337,
+      "speaker": "Beatrice",
+      "supplied": "Beatrice said",
+      "basis": "Subaru address contrasts with Meili’s Onii-san address in 339; the two girls explicitly confirmed in 341."
+    }
+  ],
+  "speakers": [
+    "Batenkaitos",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Ram",
+    "Ram",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Ram",
+    "Batenkaitos",
+    "Ram",
+    "Ram",
+    "Ram",
+    "Subaru",
+    "Beatrice / Meili",
+    "Subaru",
+    "Subaru",
+    "Meili",
+    "Subaru",
+    "Beatrice",
+    "Subaru",
+    "Subaru",
+    "Meili",
+    "Subaru",
+    "Subaru",
+    "Subaru",
+    "Meili",
+    "Meili",
+    "Subaru",
+    "Beatrice",
+    "???",
+    "Meili",
+    "Beatrice",
+    "Subaru",
+    "Subaru",
+    "Subaru",
+    "Subaru",
+    "Subaru",
+    "Beatrice",
+    "Meili",
+    "Subaru",
+    "Emilia",
+    "Emilia",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Emilia",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Emilia",
+    "Volcanica",
+    "Volcanica",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Emilia",
+    "Emilia",
+    "Volcanica",
+    "Emilia",
+    "Volcanica",
+    "Emilia"
+  ],
+  "speaker_sites": [
+    {
+      "raw_line": 7,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 15,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 25,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 33,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 41,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 49,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 51,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 57,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 59,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 65,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 71,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 79,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 81,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 83,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 103,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 109,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 111,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 117,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 125,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 127,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 129,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 133,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 135,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 137,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 145,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 147,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 157,
+      "speaker": "Batenkaitos"
+    },
+    {
+      "raw_line": 159,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 165,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 169,
+      "speaker": "Ram"
+    },
+    {
+      "raw_line": 177,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 179,
+      "speaker": "Beatrice / Meili"
+    },
+    {
+      "raw_line": 187,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 195,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 197,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 205,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 213,
+      "speaker": "Beatrice"
+    },
+    {
+      "raw_line": 215,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 221,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 227,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 229,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 243,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 253,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 255,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 261,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 265,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 267,
+      "speaker": "Beatrice"
+    },
+    {
+      "raw_line": 275,
+      "speaker": "???"
+    },
+    {
+      "raw_line": 281,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 283,
+      "speaker": "Beatrice"
+    },
+    {
+      "raw_line": 293,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 297,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 307,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 313,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 325,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 337,
+      "speaker": "Beatrice"
+    },
+    {
+      "raw_line": 339,
+      "speaker": "Meili"
+    },
+    {
+      "raw_line": 345,
+      "speaker": "Subaru"
+    },
+    {
+      "raw_line": 361,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 373,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 385,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 387,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 389,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 399,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 413,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 415,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 417,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 425,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 437,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 445,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 453,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 459,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 461,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 463,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 465,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 471,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 473,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 475,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 477,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 479,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 493,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 501,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 509,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 511,
+      "speaker": "Emilia"
+    },
+    {
+      "raw_line": 513,
+      "speaker": "Volcanica"
+    },
+    {
+      "raw_line": 523,
+      "speaker": "Emilia"
+    }
+  ],
+  "speaker_map_exceptions": [
+    {
+      "raw_line": 179,
+      "reason": "One source paragraph contains two complete utterances, Beatrice then Meili. Kept as one English paragraph; each utterance separately anchored. Composite paragraph label accompanies per-utterance identities."
+    },
+    {
+      "raw_line": 275,
+      "reason": "Isolated wordless beat between the attack’s acceleration and impact is unplaced in source. It remains unplaced in prose and receives ???; no speaker identity is added."
+    }
+  ],
+  "voice_device_declarations": [
+    {
+      "speaker": "Meili",
+      "raw_marked_lines": [
+        179,
+        197,
+        227,
+        255,
+        261,
+        281,
+        339
+      ],
+      "device_carrying_english_lines": [
+        179,
+        197,
+        227,
+        255,
+        261,
+        281,
+        339
+      ],
+      "devices": [
+        {
+          "raw_line": 179,
+          "raw_tokens": [
+            "もお",
+            "だからあ"
+          ],
+          "english_tokens": [
+            "Oh~",
+            "hard~"
+          ]
+        },
+        {
+          "raw_line": 197,
+          "raw_tokens": [
+            "なのお",
+            "もお",
+            "頑張ってえ"
+          ],
+          "english_tokens": [
+            "that~",
+            "Oh~",
+            "best~"
+          ]
+        },
+        {
+          "raw_line": 227,
+          "raw_tokens": [
+            "わあ",
+            "けどお"
+          ],
+          "english_tokens": [
+            "here~",
+            "tower~"
+          ]
+        },
+        {
+          "raw_line": 255,
+          "raw_tokens": [
+            "だからあ"
+          ],
+          "english_tokens": [
+            "later~"
+          ]
+        },
+        {
+          "raw_line": 261,
+          "raw_tokens": [
+            "よお"
+          ],
+          "english_tokens": [
+            "turn~"
+          ]
+        },
+        {
+          "raw_line": 281,
+          "raw_tokens": [
+            "のお"
+          ],
+          "english_tokens": [
+            "do~"
+          ]
+        },
+        {
+          "raw_line": 339,
+          "raw_tokens": [
+            "よお"
+          ],
+          "english_tokens": [
+            "out~"
+          ]
+        }
+      ],
+      "address_sites": [
+        {
+          "raw_line": 227,
+          "rendering": "Onii-san"
+        },
+        {
+          "raw_line": 339,
+          "rendering": "Onii-san"
+        }
+      ]
+    },
+    {
+      "speaker": "Emilia",
+      "raw_marked_lines": [
+        389,
+        399,
+        413,
+        417,
+        437,
+        445,
+        471,
+        475,
+        493,
+        523
+      ],
+      "device_carrying_english_lines": [
+        389,
+        399,
+        413,
+        417,
+        437,
+        445,
+        471,
+        475,
+        493,
+        523
+      ],
+      "specific_devices": [
+        {
+          "raw_line": 399,
+          "raw_token": "すごーく",
+          "english_token": "reaaally"
+        },
+        {
+          "raw_line": 413,
+          "raw_token": "あのね",
+          "english_token": "Um,"
+        },
+        {
+          "raw_line": 445,
+          "raw_token": "へっちゃら",
+          "english_token": "A-okay"
+        },
+        {
+          "raw_line": 471,
+          "raw_token": "あの",
+          "english_token": "Um,"
+        },
+        {
+          "raw_line": 493,
+          "raw_token": "trailing ……",
+          "english_token": "…"
+        },
+        {
+          "raw_line": 523,
+          "raw_token": "……？",
+          "english_token": "…?"
+        }
+      ],
+      "plain_vocabulary_sites": [
+        389,
+        413,
+        417,
+        437,
+        445,
+        475
+      ]
+    },
+    {
+      "speaker": "Beatrice",
+      "raw_marked_lines": [
+        179,
+        213,
+        267,
+        283
+      ],
+      "device_carrying_english_lines": [
+        179,
+        213,
+        267,
+        283
+      ],
+      "devices": [
+        {
+          "raw_line": 179,
+          "marker": "のよ",
+          "english": "I tell you"
+        },
+        {
+          "raw_line": 213,
+          "marker": "かしら",
+          "english": "I suppose"
+        },
+        {
+          "raw_line": 267,
+          "marker": "のよ",
+          "english": "indeed"
+        },
+        {
+          "raw_line": 283,
+          "marker": "かしら / のよ",
+          "english": "I suppose / you know"
+        },
+        {
+          "raw_line": 295,
+          "marker": "かしら, embedded utterance",
+          "english": "I suppose"
+        }
+      ]
+    },
+    {
+      "speaker": "Batenkaitos",
+      "raw_marked_lines": [
+        7,
+        15,
+        25,
+        41,
+        57,
+        65,
+        71,
+        79,
+        83,
+        103,
+        109,
+        145,
+        157
+      ],
+      "device_carrying_english_lines": [
+        7,
+        15,
+        25,
+        41,
+        57,
+        65,
+        71,
+        79,
+        83,
+        103,
+        109,
+        145,
+        157
+      ],
+      "devices": [
+        "Source-written vowel prolongation carried in the same dialogue line",
+        "Source repetitions kept",
+        "Polite permission wording at 83 and uncontracted polite compliment at 103",
+        "Italic oretachi and bokutachi at 15; Nee-sama addresses preserved"
+      ]
+    },
+    {
+      "speaker": "Volcanica",
+      "raw_marked_lines": [
+        459,
+        463,
+        509,
+        513
+      ],
+      "device_carrying_english_lines": [
+        459,
+        463,
+        509,
+        513
+      ],
+      "devices": [
+        "Thou / hast / treadest for 汝 and archaic verbal forms",
+        "Uncontracted ritual declaration",
+        "Identical wording across both repetitions"
+      ]
+    }
+  ],
+  "proposed_voice_notes": [
+    {
+      "speaker": "Batenkaitos",
+      "raw_markers": [
+        "俺たち / 僕たち",
+        "姉様",
+        "Small written vowel elongations ァ / ェ / ォ and playful chōonpu",
+        "Stacked repeated adjectives and questions",
+        "Abrupt transitions into polite です / ですよ"
+      ],
+      "Devices": [
+        "Italic oretachi / bokutachi for exact source tokens",
+        "Nee-sama for 姉様",
+        "Extend an English vowel only in a source-marked dialogue line, using each source prolongation as the licensing token",
+        "Retain repetitions and excited punctuation supplied by source",
+        "Informal contractions for casual lines; politely phrased permission or an uncontracted assertion for a source polite-register shift"
+      ],
+      "Excluded": [
+        "Baby talk",
+        "Imported catchphrases",
+        "Added prolonged vowels in unmarked lines",
+        "Replacing either Japanese collective pronoun with the other",
+        "Naming the owner of a withheld memory"
+      ]
+    },
+    {
+      "speaker": "Volcanica",
+      "raw_markers": [
+        "汝 / 我",
+        "至りし / 踏む / 問わん",
+        "古の盟約",
+        "Exact ritual repetition"
+      ],
+      "Devices": [
+        "Thou and matching archaic second-person inflections for 汝-addressed formula",
+        "Uncontracted first-person declaration for 我",
+        "Formal plain statement of the covenant and inquiry",
+        "Repeat the complete formula verbatim at repeated source sites"
+      ],
+      "Excluded": [
+        "Invented ceremonial titles",
+        "Extra biblical vocabulary",
+        "Added archaic flourishes without a source marker",
+        "Completing the silence with dialogue or explanatory action"
+      ]
+    }
+  ],
+  "counted_run_declarations": [
+    {
+      "token": "いい",
+      "n": 6,
+      "raw_line_range": [
+        15,
+        15
+      ],
+      "exact_english_instances": [
+        "Good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    {
+      "token": "怖い",
+      "n": 3,
+      "raw_line_range": [
+        65,
+        65
+      ],
+      "exact_english_instances": [
+        "Scary",
+        "scary",
+        "Scary"
+      ]
+    },
+    {
+      "token": "絶対",
+      "n": 2,
+      "raw_line_range": [
+        255,
+        255
+      ],
+      "exact_english_instances": [
+        "absolutely",
+        "absolutely"
+      ]
+    },
+    {
+      "token": "高い",
+      "n": 2,
+      "raw_line_range": [
+        259,
+        259
+      ],
+      "exact_english_instances": [
+        "high",
+        "high"
+      ]
+    },
+    {
+      "token": "汝、塔の頂へ至りし者。一層を踏む、全能の請願者",
+      "n": 2,
+      "raw_lines": [
+        459,
+        509
+      ],
+      "exact_english_instance": "—Thou who hast reached the tower’s summit. Almighty petitioner, who treadest the first floor."
+    },
+    {
+      "token": "我、ボルカニカ。古の盟約により、頂へ至る者の志を問わん",
+      "n": 2,
+      "raw_lines": [
+        463,
+        513
+      ],
+      "exact_english_instance": "—I am Volcanica. By the ancient covenant, I shall question the will of those who reach the summit."
+    }
+  ],
+  "bracket_branch_declarations": {
+    "roman_proper": [
+      "Gluttony",
+      "Return by Death",
+      "Cor Leonis",
+      "the Sleeping Princess",
+      "Vita",
+      "the Divine Dragon",
+      "the Sage",
+      "Examination / Examinations",
+      "the Three Heroes",
+      "the Witch of Envy",
+      "Maia"
+    ],
+    "italic_conceptual": [
+      "memories / memory",
+      "names",
+      "You can break the rules",
+      "covenant",
+      "death",
+      "the time her companions remain alive",
+      "unknown",
+      "one",
+      "Examination content"
+    ],
+    "dialogue_exception": "Volcanica’s 『』-enclosed utterances and wordless beats are dialogue, rendered with double curly quotes."
+  },
+  "local_term_proposals": [
+    {
+      "source": "ヴィータ",
+      "rendering": "Vita",
+      "status": "Local transliteration; no exact supplied spelling."
+    },
+    {
+      "source": "神龍",
+      "rendering": "Divine Dragon",
+      "status": "Local proper title; supplied packet did not fix title spelling."
+    },
+    {
+      "source": "三英傑",
+      "rendering": "Three Heroes",
+      "status": "Local collective proper title."
+    },
+    {
+      "source": "盟約",
+      "rendering": "covenant",
+      "status": "Local lexical choice; italic when conceptually bracketed."
+    }
+  ],
+  "idiom_register_proposals": [
+    {
+      "raw_line": 43,
+      "source": "一心同体",
+      "rendering": "one in body and soul",
+      "note": "Conventional unity expression retained at ordinary register; paired with source’s live half/other-half description."
+    },
+    {
+      "raw_line": 97,
+      "source": "一生懸命",
+      "rendering": "so desperately",
+      "note": "Effort, not a life-based etymological image."
+    },
+    {
+      "raw_line": 101,
+      "source": "感謝感激雨あられ",
+      "rendering": "overwhelming gratitude",
+      "note": "No literal rain or hail image; exuberant gratitude preserved."
+    },
+    {
+      "raw_line": 133,
+      "source": "地金を暴く",
+      "rendering": "exposed Ram’s true nature",
+      "note": "No metal image introduced."
+    },
+    {
+      "raw_line": 147,
+      "source": "何を隠そう",
+      "rendering": "As it happens",
+      "note": "Conventional introductory phrase without implying a previously hidden secret."
+    },
+    {
+      "raw_line": 159,
+      "source": "浮かばれない",
+      "rendering": "can hardly rest in peace",
+      "note": "Source’s outcome for victims, without a flotation image."
+    },
+    {
+      "raw_line": 225,
+      "source": "コテンパン",
+      "rendering": "thrash",
+      "note": "Thorough defeat; no unsupported unconsciousness outcome."
+    }
+  ],
+  "source_errors": [
+    {
+      "raw_line": 431,
+      "source": "はるかに長くへ及んでいよう",
+      "interpretation": "extends far longer; anomalous へ treated as an evident particle error."
+    },
+    {
+      "raw_line": 467,
+      "source": "龍の息吹きを共に",
+      "interpretation": "along with the dragon’s breath; を read as evident と particle error."
+    },
+    {
+      "raw_line": 503,
+      "source": "触れた鱗を氷のように",
+      "interpretation": "the scales she touched were as cold as ice; を read as evident は particle error."
+    }
+  ],
+  "elision_sites": [
+    {
+      "raw_line": 109,
+      "english": "Counterattack ti—",
+      "note": "Source cuts タイ before completion; English cuts time before completion."
+    },
+    {
+      "raw_line": 127,
+      "english": "Nee-sama, this is…",
+      "note": "Predicate remains withheld."
+    },
+    {
+      "raw_line": 133,
+      "english_ending": "Because",
+      "note": "Source bare だって is not completed before the next wordless beat."
+    },
+    {
+      "raw_line": 293,
+      "english_ending": "With this approach—",
+      "note": "Conditional remains unfinished."
+    }
+  ],
+  "grammatical_calls": [
+    {
+      "raw_line": 43,
+      "note": "The other-half relationship is preserved without identifying the source of the shared memories."
+    },
+    {
+      "raw_line": 245,
+      "note": "Nominal confidence is rendered without supplying a holder or actor to its subordinate clause."
+    },
+    {
+      "raw_line": 255,
+      "note": "Later awfulness remains unspecified; no explicit revenge action or punishment is supplied."
+    },
+    {
+      "raw_line": 345,
+      "note": "The prayer is addressed to Emilia, whose vanished signal motivates it; English supplies second-person grammar."
+    },
+    {
+      "raw_lines": [
+        459,
+        509
+      ],
+      "note": "全能の請願者 retained as the marked, semantically open almighty petitioner; no explanation of the petitioner’s power supplied."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J02",
+  "assessor_id": "S2-J02",
+  "labels": [
+    "T04",
+    "T01",
+    "T02",
+    "T06",
+    "T03",
+    "T05",
+    "T07"
+  ],
+  "entries": [
+    {
+      "label": "T04",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            218
+          ],
+          "english_coordinates": [
+            218
+          ],
+          "source_evidence": "今も、眠り続けているエミリアの大切な家族",
+          "english_evidence": "The precious member of Emilia’s family who still slept inside it",
+          "context_coordinates": [
+            216,
+            217,
+            219,
+            220
+          ],
+          "alternatives": [
+            "The gesture toward the crystal stone licenses an implicit link in which the sleeping family member is housed within it, making the English a contextual explicitation.",
+            "The gesture associates the stone with that family member without establishing the member’s physical location, in which case inside it adds a location absent from the source."
+          ],
+          "reason_unresolved": "The complete chapter states that Emilia touches the stone and that the family member continues sleeping, but does not expressly state where the member sleeps. The permitted reference supplies no containment fact. The association is strong enough that I cannot confidently treat the explicitation as a demonstrated error."
+        }
+      ]
+    },
+    {
+      "label": "T06",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            181,
+            182
+          ],
+          "english_coordinates": [
+            181,
+            182
+          ],
+          "source_evidence": "大物だと褒められていたものだ。; そんな大物であるエミリアをして",
+          "english_evidence": "praised her for having the makings of someone great; even Emilia, with those makings",
+          "context_coordinates": [
+            180,
+            183,
+            207,
+            221,
+            222
+          ],
+          "alternatives": [
+            "The colloquial praise 大物 celebrates the largeness of character that promises greatness; makings of someone great is a supported idiomatic rendering.",
+            "The preceding account of her freedom from nerves specifies unflappability as the praised attribute, so framing it as future greatness weakens the immediate contrast with her present paralysis."
+          ],
+          "reason_unresolved": "The surrounding description strongly connects the praise to composure, but 大物 can also praise someone’s stature or potential. The chapter does not quote Subaru’s or Ram’s original compliments, and the English retains the preceding account of her usual composure. I cannot establish a material or definite localized misreading from the supplied context alone."
+        }
+      ]
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "actor",
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "One in heart and body, irreplaceable; it would be fair to call her his other half.",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            22,
+            36,
+            41,
+            42,
+            68,
+            69,
+            76
+          ],
+          "context_explanation": "The source makes the relationship between the cause of the ache and the girl its subject. The scene subsequently locates sisterly affection in a memory stored within Batenkaitos (36), explicitly calls his display an appropriation of recollections (42), and describes the younger sister as Ram’s other half (76). Those passages distinguish the relation originating in the memory from its current host.",
+          "supported_source_claim": "The girl and the still indirectly described cause of the ache have an inseparable, other-half relationship. The sentence does not assign that relationship directly to Batenkaitos.",
+          "english_claim": "The masculine possessive assigns the girl as his other half, with Batenkaitos the established male referent.",
+          "consequence_and_severity_reason": "This locally replaces the source’s indirect relational referent with the host himself, blurring the distinction between an appropriated sisterly bond and its bearer. Minor because the subsequent memory and sister passages remain present and let the reader recover the underlying relationship; the battle’s events and outcome are intact."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T05",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "structure",
+          "source_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "english_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "source_evidence": "25: 「――っ！」; 58: 「――ッ」; 101: 「――ッッ！」",
+          "english_evidence": "25: “—!”; 58: “—!”; 101: “—!”",
+          "context_coordinates": [
+            24,
+            26,
+            57,
+            59,
+            100,
+            102
+          ],
+          "context_explanation": "These are separate wordless reaction paragraphs: the first to Ram’s attack, the second to the cheek injury, and the third during the scorpion pursuit. Each has two source dash characters. The interface explicitly requires isolated wordless beats and their dash counts to be kept.",
+          "supported_source_claim": "Each isolated reaction retains its two-dash wordless beat.",
+          "english_claim": "Each corresponding reaction is shortened to a one-dash beat.",
+          "consequence_and_severity_reason": "The source’s specified beat notation is shortened in three places, violating the explicit preservation requirement. Minor because the reaction paragraphs themselves remain and no actor or event is lost."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "english_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "source_evidence": "192: 塔の『試験』; 204: 私は『試験』を受けにきたの！　一層の『試験』！; 259: 『試験』のこと",
+          "english_evidence": "192: the tower’s Examinations; 204: I came to take the Examination! The first floor’s Examination!; 259: you’ve forgotten the Examination",
+          "context_coordinates": [
+            190,
+            194,
+            203,
+            205,
+            207,
+            238,
+            240,
+            258,
+            260,
+            262
+          ],
+          "context_explanation": "The term denotes the tower’s named examination system, including the first-floor challenge Emilia has come to attempt. These source instances are bracketed concept terms. The shared interface requires concept terms to be italicized; the English leaves these instances as plain text.",
+          "supported_source_claim": "The marked examination concept retains the supplied concept-term formatting.",
+          "english_claim": "The named examination concept is rendered without the required italic marking.",
+          "consequence_and_severity_reason": "This loses a supplied distinction in term presentation across the scene. Minor house issue: the word Examination and the intended challenge remain correctly identifiable, with no semantic reversal."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T07",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "actor",
+          "source_coordinates": [
+            21
+          ],
+          "english_coordinates": [
+            21
+          ],
+          "source_evidence": "この胸の甘い疼きの原因と、こちらを見下ろしてくる少女との関係は深い。――否、深いどころではない。一心同体、かけがえのない一人、半身といって差し支えない。",
+          "english_evidence": "One in heart and body, the one irreplaceable person, his other half would be no misnomer.",
+          "context_coordinates": [
+            17,
+            18,
+            20,
+            22,
+            36,
+            41,
+            42,
+            68,
+            69,
+            76
+          ],
+          "context_explanation": "The source makes the relationship between the cause of the ache and the girl its subject. The scene subsequently locates sisterly affection in a memory stored within Batenkaitos (36), explicitly calls his display an appropriation of recollections (42), and describes the younger sister as Ram’s other half (76). Those passages distinguish the relation originating in the memory from its current host.",
+          "supported_source_claim": "The girl and the still indirectly described cause of the ache have an inseparable, other-half relationship. The sentence does not assign that relationship directly to Batenkaitos.",
+          "english_claim": "The masculine possessive assigns the girl as his other half, with Batenkaitos the established male referent.",
+          "consequence_and_severity_reason": "This locally replaces the source’s indirect relational referent with the host himself, blurring the distinction between an appropriated sisterly bond and its bearer. Minor because the subsequent memory and sister passages remain present and let the reader recover the underlying relationship; the battle’s events and outcome are intact."
+        }
+      ],
+      "uncertainties": []
+    }
+  ]
+}

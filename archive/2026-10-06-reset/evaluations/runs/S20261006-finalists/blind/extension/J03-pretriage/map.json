@@ -1,0 +1,19 @@
+{
+  "seed": 611603,
+  "mapping": {
+    "T01": [
+      "X-J03.md"
+    ],
+    "T02": [
+      "R-J03.md"
+    ],
+    "T03": [
+      "N-J03.md"
+    ]
+  },
+  "candidate_sha256": {
+    "N-J03.md": "d8d4d2d2a2cd08b4b7953bce6ed9eed02203617d5d95de331e52cb3e5f9b4970",
+    "X-J03.md": "e6518150e44af4dfd023bfd28aa496d292265b731c101c181e2b8906df3139d7",
+    "R-J03.md": "822ba4ac0504da3ea7de70950856c9a0fd339cb9aa46c5484ef42b7c9c3d8c1a"
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "protocol": "S20261006-finalists/adjudication-v1",
+  "item_id": "J02",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "coverage": {
+    "full_source_read": true,
+    "all_outputs_read": true,
+    "reported_findings_total": 6,
+    "reported_findings_decided": 6,
+    "changed_paragraphs_total": 4,
+    "changed_paragraphs_verified": 4,
+    "unreviewed_coordinates": []
+  },
+  "entries": [
+    {
+      "label": "T01",
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "T01-U1",
+          "reported_ids": [
+            "ES2-J02:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Almighty petitioner who treadest the first floor.",
+          "context_coordinates": [
+            174,
+            204,
+            206,
+            226,
+            227,
+            229,
+            231,
+            232,
+            233,
+            235,
+            238,
+            242,
+            250,
+            251,
+            252,
+            254,
+            255,
+            256,
+            257,
+            259,
+            260,
+            261,
+            263
+          ],
+          "context_explanation": "Emilia seeks an Examination to change the tower’s rules. Volcanica addresses the summit visitor, promises to inquire into their purpose, and repeats the greeting without conducting that inquiry. Emilia identifies mental stagnation; the Examination contents remain unknown at the close.",
+          "alternatives": [
+            "The attributive relation describes an almighty/omnipotent petitioner.",
+            "The genitive relation describes a petitioner for omnipotence."
+          ],
+          "decision_reason": "The English realizes the attributive reading of 全能の. The alternative object-of-petition reading is also available. Neither the complete dragon scene nor the reference packet specifies what 全能 denotes in this formula. Emilia’s current limitations do not by themselves invalidate a ritual title, and the announced inquiry is never completed. I cannot establish either a mistranslation or an exclusive resolution from these materials.",
+          "severity_reason": "Unresolved interpretation, excluded from semantic and clarity defect counts."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T02",
+      "issues": [
+        {
+          "id": "T02-D1",
+          "reported_ids": [
+            "ES2-J02:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "device",
+          "severity": "minor",
+          "source_coordinates": [
+            7
+          ],
+          "english_coordinates": [
+            7
+          ],
+          "source_evidence": "いいね、いいよ、いいさ、いいとも、いいから、いいじゃない。",
+          "english_evidence": "Nice, great, good, lovely, fine, wonderful!",
+          "context_coordinates": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "context_explanation": "In this opening scene Batenkaitos revels in personally directed anger, says he lives for this breath, and stamps his feet and licks his lips. The six approving utterances return to the identical いい stem with changing endings before he explains his delight.",
+          "decision_reason": "The six-part excited affirmation and its positive meaning survive, but the repeated lexical return to the same approval word does not: all six English adjectives differ. This is a localized loss of the source outburst’s repetitive device, rather than a wrong degree of enthusiasm or a requirement to copy Japanese particles literally. The subsequent repetition of 怖い at paragraph 32 is retained and does not restore the absent device in this separate outburst.",
+          "severity_reason": "Minor: a genuine local rhetorical loss; the anger, pleasure, motives, and events of the whole scene remain intact. No material scene consequence supports major severity."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "T02-U1",
+          "reported_ids": [
+            "ES2-J02:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Omnipotent petitioner who treadest the first floor.",
+          "context_coordinates": [
+            174,
+            204,
+            206,
+            226,
+            227,
+            229,
+            231,
+            232,
+            233,
+            235,
+            238,
+            242,
+            250,
+            251,
+            252,
+            254,
+            255,
+            256,
+            257,
+            259,
+            260,
+            261,
+            263
+          ],
+          "context_explanation": "Emilia seeks an Examination to change the tower’s rules. Volcanica addresses the summit visitor, promises to inquire into their purpose, and repeats the greeting without conducting that inquiry. Emilia identifies mental stagnation; the Examination contents remain unknown at the close.",
+          "alternatives": [
+            "The attributive relation describes an almighty/omnipotent petitioner.",
+            "The genitive relation describes a petitioner for omnipotence."
+          ],
+          "decision_reason": "The English realizes the attributive reading of 全能の. The alternative object-of-petition reading is also available. Neither the complete dragon scene nor the reference packet specifies what 全能 denotes in this formula. Emilia’s current limitations do not by themselves invalidate a ritual title, and the announced inquiry is never completed. I cannot establish either a mistranslation or an exclusive resolution from these materials.",
+          "severity_reason": "Unresolved interpretation, excluded from semantic and clarity defect counts."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T03",
+      "issues": [
+        {
+          "id": "T03-D1",
+          "reported_ids": [
+            "ES2-J02:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "device",
+          "severity": "minor",
+          "source_coordinates": [
+            7
+          ],
+          "english_coordinates": [
+            7
+          ],
+          "source_evidence": "いいね、いいよ、いいさ、いいとも、いいから、いいじゃない。",
+          "english_evidence": "Nice, great, good, lovely, fine, wonderful!",
+          "context_coordinates": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "context_explanation": "In this opening scene Batenkaitos revels in personally directed anger, says he lives for this breath, and stamps his feet and licks his lips. The six approving utterances return to the identical いい stem with changing endings before he explains his delight.",
+          "decision_reason": "The six-part excited affirmation and its positive meaning survive, but the repeated lexical return to the same approval word does not: all six English adjectives differ. This is a localized loss of the source outburst’s repetitive device, rather than a wrong degree of enthusiasm or a requirement to copy Japanese particles literally. The subsequent repetition of 怖い at paragraph 32 is retained and does not restore the absent device in this separate outburst.",
+          "severity_reason": "Minor: a genuine local rhetorical loss; the anger, pleasure, motives, and events of the whole scene remain intact. No material scene consequence supports major severity."
+        },
+        {
+          "id": "T03-H1",
+          "reported_ids": [
+            "ES2-J02:S2"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            88,
+            97
+          ],
+          "english_coordinates": [
+            88,
+            97
+          ],
+          "source_evidence": "もお、人使いが荒いんだからあ！ / もお！　頑張ってえ、餓馬王ちゃん！",
+          "english_evidence": "Ohhh, you work people so hard~! / Ohhh! Keep going~, Starving Horse King-chan!",
+          "context_coordinates": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            103
+          ],
+          "context_explanation": "Both elongated もお complaints belong to Meili during the scorpion pursuit. The frozen Meili record requires one tripled vowel or trailing ~ for each raw elongation token. The other elongated tokens here receive ~; Ohhh has a single vowel and three consonant letters.",
+          "decision_reason": "Confirmed only as a binding-form deviation. Ohhh conveys a drawn-out complaint in intelligible English, but meets neither specified device for the もお token. The same recurring substitution in two lines is one house finding. It is not independently a semantic or reader-clarity defect.",
+          "severity_reason": "House/mechanical only, with no semantic severity. The operational requirement is exactly one permitted elongation device per source token."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "T03-U1",
+          "reported_ids": [
+            "ES2-J02:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Omnipotent petitioner who treadest the first floor.",
+          "context_coordinates": [
+            174,
+            204,
+            206,
+            226,
+            227,
+            229,
+            231,
+            232,
+            233,
+            235,
+            238,
+            242,
+            250,
+            251,
+            252,
+            254,
+            255,
+            256,
+            257,
+            259,
+            260,
+            261,
+            263
+          ],
+          "context_explanation": "Emilia seeks an Examination to change the tower’s rules. Volcanica addresses the summit visitor, promises to inquire into their purpose, and repeats the greeting without conducting that inquiry. Emilia identifies mental stagnation; the Examination contents remain unknown at the close.",
+          "alternatives": [
+            "The attributive relation describes an almighty/omnipotent petitioner.",
+            "The genitive relation describes a petitioner for omnipotence."
+          ],
+          "decision_reason": "The English realizes the attributive reading of 全能の. The alternative object-of-petition reading is also available. Neither the complete dragon scene nor the reference packet specifies what 全能 denotes in this formula. Emilia’s current limitations do not by themselves invalidate a ritual title, and the announced inquiry is never completed. I cannot establish either a mistranslation or an exclusive resolution from these materials.",
+          "severity_reason": "Unresolved interpretation, excluded from semantic and clarity defect counts."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 1,
+        "rejected": 0,
+        "uncertain": 1
+      }
+    }
+  ],
+  "changes": [
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "body_paragraph": 79,
+      "components": [
+        {
+          "id": "CH1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "Though anyone but Rem is a trifling matter.",
+          "after_evidence": "Though anything unrelated to Rem is a trifling matter.",
+          "source_evidence": "どれだけ多くの人間の人生を味わっていたのか知らないけど、その人たちも浮かばれないわ。レムのこと以外は些事だけど",
+          "context_coordinates": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Both are supported here. Ram has just spoken about the people whose lives Batenkaitos consumed and then dismisses concerns outside Rem. The before-text applies the dismissive qualification to those people; the after-text expresses the broader Japanese category of matters unrelated to Rem. In this complete exchange the narrower human formulation does not change whom she prioritizes or claim a new act. The broadened wording is a valid variation, not demonstrated correction of a source defect. The preceding condemnation of his shallow view and the victims’ inability to rest is unchanged."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "body_paragraph": 87,
+      "components": [
+        {
+          "id": "CH2",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "Beako! Meili! We’re holding out!",
+          "after_evidence": "Beako! Meili! Let’s hold out!",
+          "source_evidence": "ベア子！　メィリィ！　しのぐぞ！",
+          "context_coordinates": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "しのぐぞ is a forceful announcement of the group’s resolve to endure. In the pursuit scene the emphatic English declaration can rally the group, and the explicitly hortative after-text can do the same. The source is not a plain descriptive statement that has to be recast as an imperative: its nonpast verb and ぞ permit resolve/announcement. Both versions are intelligible in the shared delaying-battle context; the edit makes exhortation overt without fixing a demonstrated semantic or clarity defect."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "body_paragraph": 88,
+      "components": [
+        {
+          "id": "CH3",
+          "classification": "optional",
+          "subtype": "house",
+          "mechanically_required": true,
+          "before_evidence": "Ohhh, you work people so hard~!",
+          "after_evidence": "Oh~, you work people so hard~!",
+          "source_evidence": "もお、人使いが荒いんだからあ！",
+          "context_coordinates": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            103
+          ],
+          "linked_defect_ids": [
+            "T03-H1"
+          ],
+          "severity": null,
+          "reason": "The only distinct changed component is the elongation spelling for もお. Both spellings communicate Meili’s same drawn-out complaint; the after-text adds the specifically required trailing ~ and removes the unlisted consonant-tripling spelling. It repairs the operational closed-list form, without a source-semantic or translation-caused clarity gain. The separate ~ for だからあ remains, so each raw token now has one permitted device."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "body_paragraph": 97,
+      "components": [
+        {
+          "id": "CH4",
+          "classification": "optional",
+          "subtype": "house",
+          "mechanically_required": true,
+          "before_evidence": "Ohhh!",
+          "after_evidence": "Oh~!",
+          "source_evidence": "もお！",
+          "context_coordinates": [
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            103
+          ],
+          "linked_defect_ids": [
+            "T03-H1"
+          ],
+          "severity": null,
+          "reason": "The only distinct change is the same recurring elongation spelling. Oh~ meets the binding one-device requirement for this もお token; Ohhh suggests the same complaint but is not a listed tripled-vowel or tilde device. The unchanged elongations corresponding to なのお and 頑張ってえ retain their separate ~ marks. This is an operational house correction, not a semantic review benefit."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    }
+  ]
+}

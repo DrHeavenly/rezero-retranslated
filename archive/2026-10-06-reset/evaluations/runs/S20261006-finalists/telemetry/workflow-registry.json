@@ -1,0 +1,167 @@
+{
+  "planned_artifacts": [
+    {
+      "arm": "N",
+      "item": "J01",
+      "candidate": "N-J01.md",
+      "author_agent": "/root/s2_n_j01"
+    },
+    {
+      "arm": "C",
+      "item": "J01",
+      "candidate": "C-J01.md",
+      "author_agent": "/root/s2_c_j01"
+    },
+    {
+      "arm": "R",
+      "item": "J01",
+      "candidate": "R-J01.md",
+      "author_agent": "/root/s2_r_j01"
+    },
+    {
+      "arm": "P",
+      "item": "J01",
+      "candidate": "P-J01.md",
+      "author_agent": "/root/s2_p_j01"
+    },
+    {
+      "arm": "N",
+      "item": "J02",
+      "candidate": "N-J02.md",
+      "author_agent": "/root/s2_n_j02"
+    },
+    {
+      "arm": "C",
+      "item": "J02",
+      "candidate": "C-J02.md",
+      "author_agent": "/root/s2_c_j02"
+    },
+    {
+      "arm": "R",
+      "item": "J02",
+      "candidate": "R-J02.md",
+      "author_agent": "/root/s2_r_j02"
+    },
+    {
+      "arm": "P",
+      "item": "J02",
+      "candidate": "P-J02.md",
+      "author_agent": "/root/s2_p_j02"
+    },
+    {
+      "arm": "N2",
+      "item": "J02",
+      "candidate": "N2-J02.md",
+      "author_agent": "/root/s2_n2_j02"
+    },
+    {
+      "arm": "C2",
+      "item": "J02",
+      "candidate": "C2-J02.md",
+      "author_agent": "/root/s2_c2_j02"
+    },
+    {
+      "arm": "F",
+      "item": "J02",
+      "candidate": "F-J02.md",
+      "author_agent": "/root/s2_f_j02"
+    },
+    {
+      "arm": "N",
+      "item": "J03",
+      "candidate": "N-J03.md",
+      "author_agent": "/root/s2_n_j03"
+    },
+    {
+      "arm": "C",
+      "item": "J03",
+      "candidate": "C-J03.md",
+      "author_agent": "/root/s2_c_j03"
+    },
+    {
+      "arm": "R",
+      "item": "J03",
+      "candidate": "R-J03.md",
+      "author_agent": "/root/s2_r_j03"
+    },
+    {
+      "arm": "P",
+      "item": "J03",
+      "candidate": "P-J03.md",
+      "author_agent": "/root/s2_p_j03"
+    },
+    {
+      "arm": "N2",
+      "item": "J03",
+      "candidate": "N2-J03.md",
+      "author_agent": "/root/s2_n2_j03"
+    },
+    {
+      "arm": "C2",
+      "item": "J03",
+      "candidate": "C2-J03.md",
+      "author_agent": "/root/s2_c2_j03"
+    },
+    {
+      "arm": "F",
+      "item": "J03",
+      "candidate": "F-J03.md",
+      "author_agent": "/root/s2_f_j03"
+    },
+    {
+      "arm": "N",
+      "item": "J04",
+      "candidate": "N-J04.md",
+      "author_agent": "/root/s2_n_j04"
+    },
+    {
+      "arm": "C",
+      "item": "J04",
+      "candidate": "C-J04.md",
+      "author_agent": "/root/s2_c_j04"
+    },
+    {
+      "arm": "R",
+      "item": "J04",
+      "candidate": "R-J04.md",
+      "author_agent": "/root/s2_r_j04"
+    },
+    {
+      "arm": "P",
+      "item": "J04",
+      "candidate": "P-J04.md",
+      "author_agent": "/root/s2_p_j04"
+    }
+  ],
+  "common_preparation_agents": [
+    "/root/s2_packets_12",
+    "/root/s2_packets_34"
+  ],
+  "mechanical_groups": {
+    "C": [
+      "/root/s2_mech_c23"
+    ],
+    "N": [
+      "/root/s2_mech_n123"
+    ],
+    "F": [
+      "/root/s2_mech_f23"
+    ]
+  },
+  "inherited_exceptions": [
+    "notes/mech-R02-inherited.json",
+    "notes/mech-P02-inherited.json"
+  ],
+  "reuse_segments": [
+    {
+      "agent_path": "/root/s2_n_j02",
+      "author_snapshot": "telemetry/n-j02-before-reuse.json",
+      "later_segment": "C mechanical J01/J04",
+      "accounting": "Subtract frozen cumulative author usage from final cumulative usage; never count author tokens as C repairs."
+    }
+  ],
+  "benchmark_mechanical_groups": [
+    "/root/s2_mech_repeats"
+  ],
+  "completed_generation_artifacts": 22
+}

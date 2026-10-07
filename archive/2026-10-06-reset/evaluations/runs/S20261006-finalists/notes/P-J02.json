@@ -1,0 +1,15 @@
+{
+  "full_source_comparison_completed": true,
+  "body_paragraphs_reviewed": 264,
+  "patches": [
+    {
+      "paragraph": 21,
+      "expected_original_sha256": "cc956f43b0f66d96881fd7c87f31181b9649175372c0e8ee8d786f4112d929c7",
+      "replacement": "The cause of this sweet ache in his chest was deeply connected to the girl looking down at him.—No, far more than deeply. One in heart and body, irreplaceable; it would be fair to call them two halves of a whole.",
+      "class": "source",
+      "severity": "major",
+      "reason": "JP body 21: この胸の甘い疼きの原因と…少女との関係 / 一心同体…半身 describes the bond between the unnamed cause of the ache and the girl. “His other half” instead assigns the girl to Batenkaitos; preserve the source pair without naming the withheld cause."
+    }
+  ],
+  "uncertainties": []
+}

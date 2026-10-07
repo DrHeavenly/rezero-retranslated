@@ -1,0 +1,8 @@
+# contract check — N2-J03.md
+clauses: runs 37 (0 declared/checked), 『』 11, elisions 5, address 10, flat-Q 2
+
+breaches: 2
+  ✗ L66 raw stops this question with 。 not ？ (TR-16); the English normalizes it to '?'
+  ✗ L132 raw stops this question with 。 not ？ (TR-16); the English normalizes it to '?'
+
+Each is decidable from the raw without weighing meaning. A clean run is not a fidelity verdict — see the module docstring.

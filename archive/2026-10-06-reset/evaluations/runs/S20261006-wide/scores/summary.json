@@ -1,0 +1,302 @@
+{
+  "run": "S20261006-wide",
+  "scope": "exploratory; two short complete chapters; GPT-6.1-Sol inherited high effort",
+  "units": 2,
+  "candidate_artifacts": 18,
+  "unique_blind_candidates": 17,
+  "matrix": {
+    "A0": {
+      "I01": {
+        "label": "Q04",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 2,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R03",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 2
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A1": {
+      "I01": {
+        "label": "Q08",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R09",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 4,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 1,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A2": {
+      "I01": {
+        "label": "Q02",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 3,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R04",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 2
+        },
+        "uncertain": 0,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 1,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A3": {
+      "I01": {
+        "label": "Q05",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 4,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R07",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 1,
+          "minor": 1
+        },
+        "uncertain": 3,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A4": {
+      "I01": {
+        "label": "Q06",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R08",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 2
+        },
+        "uncertain": 2,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A5": {
+      "I01": {
+        "label": "Q01",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 1,
+          "minor": 2
+        },
+        "uncertain": 0,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R01",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 2
+        },
+        "uncertain": 2,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A6": {
+      "I01": {
+        "label": "Q07",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R06",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 3,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A7": {
+      "I01": {
+        "label": "Q08",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R02",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 4,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 1,
+        "english_clarity": 3,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    },
+    "A8": {
+      "I01": {
+        "label": "Q03",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0
+        },
+        "uncertain": 0,
+        "source_body_paragraphs_reviewed": 117,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 117,
+        "english_full_read_completed": true
+      },
+      "I02": {
+        "label": "R05",
+        "primary_source_findings": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1
+        },
+        "uncertain": 1,
+        "source_body_paragraphs_reviewed": 100,
+        "full_source_comparison_completed": true,
+        "english_flags": 0,
+        "english_clarity": 4,
+        "english_body_paragraphs_read": 100,
+        "english_full_read_completed": true
+      }
+    }
+  },
+  "major_adjudication": {
+    "A5-I01": "primary major downgraded to minor",
+    "A3-I02": "primary major downgraded to minor"
+  },
+  "important_limit": "Primary counts are single-assessor findings, not gold error rates. Confirmations cover selected findings and changed sites; variants may contain unobserved defects. No token/cost telemetry."
+}

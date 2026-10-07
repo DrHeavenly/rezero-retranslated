@@ -1,0 +1,215 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J03",
+  "assessor_id": "ES2-J03",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            261
+          ],
+          "english_coordinates": [
+            261
+          ],
+          "source_evidence": "「――ッッ」",
+          "english_evidence": "“—Hh!”",
+          "context_coordinates": [
+            258,
+            259,
+            260,
+            262,
+            263,
+            264
+          ],
+          "context_explanation": "The hunt anticipation culminates in an isolated wordless call from the mount, answered by its rider. Paragraph 263 identifies the call as the dragon’s expression of anticipation.",
+          "supported_source_claim": "The isolated wordless vocal beat begins with two dashes. The shared interface explicitly preserves dash counts for these beats.",
+          "english_claim": "The corresponding vocal beat begins with one dash.",
+          "consequence_and_severity_reason": "A single dash has been dropped from an isolated wordless beat, contrary to the supplied interface. The paragraph and its function remain present; this is a localized formatting/beat loss, hence minor, without a changed event."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "clarity",
+          "source_coordinates": [
+            4
+          ],
+          "english_coordinates": [
+            4
+          ],
+          "source_evidence": "世界を体いっぱいで感じ、自分がその中の一部であることを自覚する。",
+          "english_evidence": "Feel the world with her whole body, and recognize that she was a part of it.",
+          "context_coordinates": [
+            3,
+            5,
+            6,
+            9,
+            10
+          ],
+          "context_explanation": "The unnamed woman breathes and attempts a practice she requested to learn. Paragraph 5 reflects on its grandiose formulation; paragraph 9 continues her physical practice.",
+          "supported_source_claim": "The feeling and recognition concern the same woman undertaking the exercise; an account of her practice or a coherent recollected instruction is supported.",
+          "english_claim": "The English begins as an imperative to an unstated addressee while retaining third-person her/she and past was.",
+          "consequence_and_severity_reason": "The bare imperative makes the reader momentarily process a command to someone to use another person’s body, rather than a coherent account or instruction. This syntactic confusion is introduced by the English, not by the source’s implicit subject. Surrounding paragraphs recover the situation, so the clarity defect is minor."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            37,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "Priscilla contrasts her conduct with passive complainants. Rem explicitly calls her extreme example unfair in paragraph 38; paragraph 39 describes the tactic as closing off escape. Priscilla chuckles and responds to that criticism, and the ensuing exchange concerns Rem’s boldness and judgment of her temper.",
+          "supported_source_claim": "Priscilla restates Rem’s charge of unfair or underhanded argument as an insult against herself.",
+          "english_claim": "Priscilla says Rem is insulting her lack of courage.",
+          "consequence_and_severity_reason": "Coward selects a dictionary sense contradicted by the immediate accusation of unfairness and the narration about argumentative tactics. It changes what Priscilla hears Rem accuse her of, weakening the logical connection of the banter. The wider relationship and scene outcome survive; this is a localized misreading, hence minor."
+        },
+        {
+          "id": "S3",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            261
+          ],
+          "english_coordinates": [
+            261
+          ],
+          "source_evidence": "「――ッッ」",
+          "english_evidence": "“—Hh!”",
+          "context_coordinates": [
+            258,
+            259,
+            260,
+            262,
+            263,
+            264
+          ],
+          "context_explanation": "The hunt anticipation culminates in an isolated wordless call from the mount, answered by its rider. Paragraph 263 identifies the call as the dragon’s expression of anticipation.",
+          "supported_source_claim": "The isolated wordless vocal beat begins with two dashes. The shared interface explicitly preserves dash counts for these beats.",
+          "english_claim": "The corresponding vocal beat begins with one dash.",
+          "consequence_and_severity_reason": "A single dash has been dropped from an isolated wordless beat, contrary to the supplied interface. The paragraph and its function remain present; this is a localized formatting/beat loss, hence minor, without a changed event."
+        },
+        {
+          "id": "S4",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            243,
+            276
+          ],
+          "english_coordinates": [
+            243,
+            276
+          ],
+          "source_evidence": "空を見よ、レム。――どうやら／お前たちに逃げ場はない。――竜がきた",
+          "english_evidence": "Rem. —It seems／escape. —The dragons have come.",
+          "context_coordinates": [
+            242,
+            244,
+            245,
+            274,
+            275
+          ],
+          "context_explanation": "The first dash introduces the declaration that the holiday has ended; the second introduces the chapter’s concluding dragon declaration. Both occur within a single dialogue paragraph.",
+          "supported_source_claim": "The shared interface requires closed-up English em dashes in these preserved turns.",
+          "english_claim": "The English inserts a space before each of these em dashes.",
+          "consequence_and_severity_reason": "Two occurrences violate the explicit closed-up em-dash requirement. The dialogue and dramatic declarations remain readable and unchanged in meaning, so this is one minor recurring house-format defect."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            96
+          ],
+          "english_coordinates": [
+            96
+          ],
+          "source_evidence": "敵を育ててやってるだけだろう",
+          "english_evidence": "You’re just training your enemy for her.",
+          "context_coordinates": [
+            71,
+            75,
+            94,
+            95,
+            97,
+            98,
+            99
+          ],
+          "alternatives": [
+            "The final her refers to Rem, the girl Heinkel regards as a potential enemy, as a redundant English rendering of the benefactive やる.",
+            "The final her refers to the head of the opposing camp, adding a female beneficiary whom this source does not identify."
+          ],
+          "reason_unresolved": "The surrounding source establishes Rem’s uncertain opposing affiliation and her instruction by Priscilla, but does not gender or identify the opposing camp’s head. The English does not settle whether her is Rem or a separate beneficiary. Since the first reading remains possible, an unsupported actor addition is not a definite finding."
+        }
+      ]
+    }
+  ]
+}

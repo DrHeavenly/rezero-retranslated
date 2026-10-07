@@ -1,0 +1,10 @@
+{
+  "candidate": "P-J02.md",
+  "exception_evidence": "notes/mech-C23.json",
+  "inheritance": "Exact normalized diagnostics unchanged; no additional model mechanical repair. Quality independently assessed.",
+  "diagnostic_matches": {
+    "structure": true,
+    "contract": true
+  },
+  "candidate_sha256": "d41aed44dae76551355a180eaaaaa66def422c855607c659d0ef0135f6bca1ca"
+}

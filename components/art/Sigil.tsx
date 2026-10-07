@@ -12,6 +12,7 @@
  */
 
 import { arcPalette } from "@/lib/palette";
+import ArcEmblem from "@/components/art/ArcEmblem";
 
 /** FNV-1a, so a slug maps to a stable figure without pulling in a dependency. */
 function hash(seed: string): number {
@@ -75,6 +76,7 @@ export interface ArcSigilProps {
  * arc's setting and dramatic identity rather than to a random seed.
  */
 export function ArcSigil({ arc, size = 56, className, style, label }: ArcSigilProps) {
+  if (arc >= 7 && arc <= 10) return <ArcEmblem arc={arc} size={size} className={className} style={style} label={label} />;
   const palette = arcPalette(arc);
   const ticks = Array.from({ length: 8 + arc }, (_, i) => {
     const a = (360 / (8 + arc)) * i + arc * 7;
@@ -183,47 +185,6 @@ function ArcMotif({
             const y = i === 5 ? 17 : i % 2 === 0 ? 29 : 23;
             return <circle key={i} cx={x} cy={y} r={i === 5 ? 2.4 : 1.7} fill={secondary} stroke="none" />;
           })}
-        </g>
-      );
-    case 7: // The wolf-country: watchful eyes beneath a crescent moon
-      return (
-        <g>
-          <path d="m30 35 13 6 7-15 7 15 13-6-5 25-15 15-15-15Z" fill={primary} opacity={0.16} stroke={primary} strokeWidth={1.7} />
-          <path d="m39 51 7 2M61 51l-7 2M44 65l6 4 6-4" stroke={secondary} strokeWidth={1.6} />
-          <path d="M65 24a10 10 0 1 0 8 16 12 12 0 0 1-8-16Z" fill={secondary} opacity={0.82} stroke="none" />
-        </g>
-      );
-    case 8: // Vincent's Vollachia: imperial sun and a ruler's blade
-      return (
-        <g>
-          <circle cx={50} cy={44} r={15} fill={secondary} opacity={0.2} stroke={secondary} strokeWidth={1.4} />
-          {Array.from({ length: 12 }, (_, i) => {
-            const [x1, y1] = polar(50, 44, 18, i * 30);
-            const [x2, y2] = polar(50, 44, 24, i * 30);
-            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={secondary} strokeWidth={1.25} />;
-          })}
-          <path d="M50 25v49M43 55h14M50 74l-5-9h10Z" stroke={primary} strokeWidth={2.1} />
-          <circle cx={50} cy={44} r={4} fill={primary} stroke="none" />
-        </g>
-      );
-    case 9: // One unnamed star, its orbit opened rather than erased
-      return (
-        <g>
-          <path d="M50 25 56 43 75 43 60 54 66 73 50 62 34 73 40 54 25 43 44 43Z" fill={secondary} opacity={0.8} stroke="none" />
-          <path d="M24 59c10 19 42 23 56 1M21 53c-2-13 7-26 20-31" stroke={primary} strokeWidth={1.6} />
-          <circle cx={78} cy={60} r={2.5} fill={primary} stroke="none" />
-          <circle cx={22} cy={53} r={1.8} fill={secondary} stroke="none" />
-        </g>
-      );
-    case 10: // The Lion King's mane and crown
-      return (
-        <g>
-          <path d="M50 22 58 29 69 27 72 38 80 46 74 56 74 68 62 71 50 78 38 71 26 68 26 56 20 46 28 38 31 27 42 29Z" fill={primary} opacity={0.22} stroke={primary} strokeWidth={1.3} />
-          <path d="M35 43 39 31l11 8 11-8 4 12-5 6H40Z" stroke={secondary} strokeWidth={1.5} />
-          <path d="M37 50c1 17 7 23 13 23s12-6 13-23M39 55l7 2M61 55l-7 2M44 65l6 4 6-4" stroke={primary} strokeWidth={1.65} />
-          <circle cx={39} cy={31} r={1.8} fill={secondary} stroke="none" />
-          <circle cx={50} cy={39} r={1.8} fill={secondary} stroke="none" />
-          <circle cx={61} cy={31} r={1.8} fill={secondary} stroke="none" />
         </g>
       );
     default:

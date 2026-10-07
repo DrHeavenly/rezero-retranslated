@@ -1,0 +1,187 @@
+{
+  "protocol": "S20261006-finalists/adjudication-v1",
+  "item_id": "J01",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "coverage": {
+    "full_source_read": true,
+    "all_outputs_read": true,
+    "reported_findings_total": 2,
+    "reported_findings_decided": 2,
+    "changed_paragraphs_total": 1,
+    "changed_paragraphs_verified": 1,
+    "unreviewed_coordinates": []
+  },
+  "entries": [
+    {
+      "label": "T01",
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T02",
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T03",
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "D1",
+          "reported_ids": [
+            "ES1-J01:S1",
+            "ES2-J01:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            42
+          ],
+          "english_coordinates": [
+            42
+          ],
+          "source_evidence": "ひとりだけ変な格好の子が紛れ込んでる思てたけど、あの魔女っ子のツレだったんやね",
+          "english_evidence": "I thought a kid in funny clothes had slipped in here all by himself",
+          "context_coordinates": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "context_explanation": "The complete hall scene surveys the candidates and their companions reacting to Subaru and Emilia. Paragraph 39 already registers recognition of Subaru’s affiliation; paragraph 42 likewise contrasts an earlier impression of the oddly dressed child mixed into the gathering with recognition that he is the witch girl’s companion. Paragraphs 43–47 return to reactions and the candidates’ temperament. No part of the complete chapter states what this observer previously thought about his arrival or whether her numerical contrast concerned clothing or apparent solitude.",
+          "decision_reason": "The uniquely dressed-child reading is natural: ひとりだけ can select the one anomalously dressed child among those assembled. On that reading, “all by himself” changes the scope and adds an assumed lack of company. But the line also permits the observer to have perceived a lone oddly dressed interloper: 紛れ込んでる and the correction introduced by けど … ツレ make the recognition of a previously unnoticed affiliation relevant. The English reports her prior belief, not an established fact that Subaru actually entered alone. Complete context does not eliminate that latter reading. Consequently the reported minor defect is not confirmed, while the alternate reading is not rejected merely because clothing-focused wording is more literal. Both original report IDs are retained in this single unresolved finding.",
+          "severity_reason": "No semantic or clarity severity is counted while the scope remains unresolved. If the clothing-focused reading were established, the effect would be localized to the observer’s initial impression rather than changing the scene’s event or central relationship.",
+          "alternatives": [
+            "Only one oddly dressed child was mixed into the gathering; unaccompanied entry is an unsupported specification.",
+            "An apparently lone oddly dressed interloper was mixed into the gathering, before the observer recognized his companion; the English expresses that earlier impression."
+          ],
+          "reason_unresolved": "There is no disambiguating description of the observer’s earlier perception, and the companion contrast supports a solitude/affiliation reading as well as a clothing-anomaly reading."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 1
+      }
+    }
+  ],
+  "changes": [
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T02",
+      "body_paragraph": 42,
+      "components": [
+        {
+          "id": "CH1",
+          "classification": "unknown",
+          "subtype": null,
+          "mechanically_required": false,
+          "before_evidence": "I thought a kid in funny clothes had slipped in here all by himself",
+          "after_evidence": "I thought a kid had slipped in here who’s the only one in funny clothes",
+          "source_evidence": "ひとりだけ変な格好の子が紛れ込んでる思てたけど、あの魔女っ子のツレだったんやね",
+          "context_coordinates": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "linked_defect_ids": [
+            "D1"
+          ],
+          "severity": null,
+          "reason": "The semantic change relocates exclusivity from apparent solitude (“all by himself”) to clothing (“the only one in funny clothes”). The after-text supports the natural uniquely dressed-child reading, but the full scene does not settle the competing lone-interloper/previously unrecognized companion reading. If the former is intended, the edit removes a localized specification; if the latter is intended, it replaces the prior affiliation impression with clothing exclusivity. Neither a necessary source correction nor a newly introduced defect is established. This remains unknown and is excluded from both counts; the earlier minor report is not treated as proof of necessity."
+        },
+        {
+          "id": "CH2",
+          "classification": "optional",
+          "subtype": "preference",
+          "mechanically_required": false,
+          "before_evidence": "a kid in funny clothes had slipped in here",
+          "after_evidence": "a kid had slipped in here who’s … in funny clothes",
+          "source_evidence": "変な格好の子が紛れ込んでる",
+          "context_coordinates": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Apart from the unresolved scope change in CH1, moving the clothing descriptor from a prenominal English phrase to a relative clause after “here” changes sentence packaging. Both identify the same child and both remain parseable; the heavier relative clause does not create confirmed translation-caused confusion. This syntactic repackaging supplies no independent semantic or clarity correction."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    }
+  ]
+}

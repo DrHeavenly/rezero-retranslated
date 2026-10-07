@@ -1,0 +1,1 @@
+A4-I02.md: EXACT  ratio 3.04  warns 0

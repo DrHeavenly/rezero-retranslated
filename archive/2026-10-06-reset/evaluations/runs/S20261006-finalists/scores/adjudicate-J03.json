@@ -1,0 +1,1211 @@
+{
+  "protocol": "S20261006-finalists/adjudication-v1",
+  "item_id": "J03",
+  "labels": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "coverage": {
+    "full_source_read": true,
+    "all_outputs_read": true,
+    "reported_findings_total": 24,
+    "reported_findings_decided": 24,
+    "changed_paragraphs_total": 7,
+    "changed_paragraphs_verified": 7,
+    "unreviewed_coordinates": []
+  },
+  "entries": [
+    {
+      "label": "T01",
+      "issues": [
+        {
+          "id": "J03-T01-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T01-A242",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "english_coordinates": [
+            242
+          ],
+          "source_evidence": "そっとレムの唇を柔らかく押さえている",
+          "english_evidence": "Rem’s soft lips",
+          "context_coordinates": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "context_explanation": "Priscilla gently interrupts Rem’s attempt to lead her inside by pressing a finger to her lips, then directs her attention to the sky. そっと and 柔らかく both characterize the gentle action; neither modifies 唇.",
+          "decision_reason": "The English already translates the manner with gently but additionally assigns softness to Rem’s lips. This turns an action modifier into a physical description of the touched person. The contextual tenderness supports the gentle touch, but does not license adding that bodily description. This is a small independent addition, not a clearer way of assigning the actor.",
+          "severity_reason": "A single local physical descriptor is added. The touch, restraint, relationship and incoming danger remain intact; minor, with no material scene change."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 1,
+        "rejected": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T02",
+      "issues": [
+        {
+          "id": "J03-T02-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T02-M41",
+          "reported_ids": [
+            "S1-J03:S2",
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "極端な例でズルいと思います / 妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You revile me as a coward, then?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "The storm analogy is challenged as unfair in 38; narration in 39 identifies the tactic as shutting off escape. Priscilla chuckles and takes up that challenge. Rem then denies that her life is actually threatened; Priscilla finally relents.",
+          "decision_reason": "Coward selects the fearfulness sense of 卑怯 where the actual antecedent is an unfair argumentative tactic. No accusation of fear or failure of courage is made in this exchange. This is one defect even though both source assessors reported it.",
+          "severity_reason": "Localized change to the accusation being answered; the confrontation, threat, Rem’s confidence and outcome survive. It does not materially change the scene."
+        },
+        {
+          "id": "J03-T02-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "At any rate, during her bath in that room, Priscilla withdrew from Rem’s hands as she washed her hair, slowly stood up, and walked over to the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T02-R97",
+          "reported_ids": [
+            "S2-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            97
+          ],
+          "english_coordinates": [
+            97
+          ],
+          "source_evidence": "レムとプリシラの間の契約について知って目を白黒させる。",
+          "english_evidence": "rolled his eyes in bewilderment when he learned of the agreement between Rem and Priscilla.",
+          "context_coordinates": [
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "context_explanation": "Heinkel reacts in astonished, agitated displeasure to learning the teaching arrangement, asks if Priscilla is sane, and objects to training an enemy before she silences him.",
+          "decision_reason": "Roll his eyes is less usual for this Japanese idiom than goggle, but the explicit in bewilderment directs an agitated eye-motion reading and preserves the bewilderment. His exasperation is also supported by the adjacent speech. A possible default idiomatic connotation alone does not establish a wrong reaction in this complete context.",
+          "severity_reason": "Rejected as supported variation; no definite new stance or demonstrated reader confusion."
+        },
+        {
+          "id": "J03-T02-A242",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "english_coordinates": [
+            242
+          ],
+          "source_evidence": "そっとレムの唇を柔らかく押さえている",
+          "english_evidence": "Rem’s soft lips",
+          "context_coordinates": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "context_explanation": "Priscilla gently interrupts Rem’s attempt to lead her inside by pressing a finger to her lips, then directs her attention to the sky. そっと and 柔らかく both characterize the gentle action; neither modifies 唇.",
+          "decision_reason": "The English already translates the manner with gently but additionally assigns softness to Rem’s lips. This turns an action modifier into a physical description of the touched person. The contextual tenderness supports the gentle touch, but does not license adding that bodily description. This is a small independent addition, not a clearer way of assigning the actor.",
+          "severity_reason": "A single local physical descriptor is added. The touch, restraint, relationship and incoming danger remain intact; minor, with no material scene change."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 0,
+        "house": 1,
+        "rejected": 2,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T03",
+      "issues": [
+        {
+          "id": "J03-T03-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T03-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, slowly stood up, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T03-H169",
+          "reported_ids": [
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            169
+          ],
+          "english_coordinates": [
+            169
+          ],
+          "source_evidence": "あの『将』と、シュドラクの民も相応に使える。",
+          "english_evidence": "That General and the people of Shudraq are reasonably useful as well.",
+          "context_coordinates": [
+            160,
+            161,
+            162,
+            167,
+            168,
+            169,
+            170,
+            171
+          ],
+          "context_explanation": "Heinkel goes to the commander, and Priscilla lists the General and Shudraq group as preparation resources. J03-N06 supplies the group form the People of Shudraq in Title Case; this is the same group designation.",
+          "decision_reason": "The referent and usefulness remain intact. Lower-case people deviates from the supplied capitalization of the settled group designation. Count separately as house compliance, not a semantic correction.",
+          "severity_reason": "Not included in semantic severity counts; one capitalization requirement."
+        },
+        {
+          "id": "J03-T03-A242",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "english_coordinates": [
+            242
+          ],
+          "source_evidence": "そっとレムの唇を柔らかく押さえている",
+          "english_evidence": "Rem’s soft lips",
+          "context_coordinates": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "context_explanation": "Priscilla gently interrupts Rem’s attempt to lead her inside by pressing a finger to her lips, then directs her attention to the sky. そっと and 柔らかく both characterize the gentle action; neither modifies 唇.",
+          "decision_reason": "The English already translates the manner with gently but additionally assigns softness to Rem’s lips. This turns an action modifier into a physical description of the touched person. The contextual tenderness supports the gentle touch, but does not license adding that bodily description. This is a small independent addition, not a clearer way of assigning the actor.",
+          "severity_reason": "A single local physical descriptor is added. The touch, restraint, relationship and incoming danger remain intact; minor, with no material scene change."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T04",
+      "issues": [
+        {
+          "id": "J03-T04-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T04-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, slowly stood up, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T04-H169",
+          "reported_ids": [
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            169
+          ],
+          "english_coordinates": [
+            169
+          ],
+          "source_evidence": "あの『将』と、シュドラクの民も相応に使える。",
+          "english_evidence": "That General and the people of Shudraq are reasonably useful as well.",
+          "context_coordinates": [
+            160,
+            161,
+            162,
+            167,
+            168,
+            169,
+            170,
+            171
+          ],
+          "context_explanation": "Heinkel goes to the commander, and Priscilla lists the General and Shudraq group as preparation resources. J03-N06 supplies the group form the People of Shudraq in Title Case; this is the same group designation.",
+          "decision_reason": "The referent and usefulness remain intact. Lower-case people deviates from the supplied capitalization of the settled group designation. Count separately as house compliance, not a semantic correction.",
+          "severity_reason": "Not included in semantic severity counts; one capitalization requirement."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T05",
+      "issues": [
+        {
+          "id": "J03-T05-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T05-M41",
+          "reported_ids": [
+            "S1-J03:S2",
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "極端な例でズルいと思います / 妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "The storm analogy is challenged as unfair in 38; narration in 39 identifies the tactic as shutting off escape. Priscilla chuckles and takes up that challenge. Rem then denies that her life is actually threatened; Priscilla finally relents.",
+          "decision_reason": "Coward selects the fearfulness sense of 卑怯 where the actual antecedent is an unfair argumentative tactic. No accusation of fear or failure of courage is made in this exchange. This is one defect even though both source assessors reported it.",
+          "severity_reason": "Localized change to the accusation being answered; the confrontation, threat, Rem’s confidence and outcome survive. It does not materially change the scene."
+        },
+        {
+          "id": "J03-T05-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, rose slowly, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T05-C96",
+          "reported_ids": [
+            "E-J03:E1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "clarity",
+          "severity": "minor",
+          "source_coordinates": [
+            96
+          ],
+          "english_coordinates": [
+            96
+          ],
+          "source_evidence": "敵を育ててやってるだけだろう",
+          "english_evidence": "You’re just training your enemy for her.",
+          "context_coordinates": [
+            71,
+            73,
+            75,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "context_explanation": "Heinkel has identified Rem as a potential enemy and learns she is receiving teaching from Priscilla. The Japanese benefactive describes nurturing that enemy; 99 objects to leaking their camp’s information.",
+          "decision_reason": "The English adds an unplaced third-person beneficiary in a construction that normally means performing somebody else’s training task. The source does not withhold a female beneficiary distinct from the enemy: the benefit is the enemy Rem receiving instruction. Although her can be inferred to mean Rem, the phrasing invites another woman for whom Priscilla is training Rem and supplies no antecedent for that role. This is a translation-caused reference stumble, not source-authored uncertainty about Rem’s camp.",
+          "severity_reason": "One localized beneficiary-reference problem; the enemy-training warning is retained. Count clarity only, without an additional semantic-addition count."
+        },
+        {
+          "id": "J03-T05-A242",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "english_coordinates": [
+            242
+          ],
+          "source_evidence": "そっとレムの唇を柔らかく押さえている",
+          "english_evidence": "Rem’s soft lips",
+          "context_coordinates": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "context_explanation": "Priscilla gently interrupts Rem’s attempt to lead her inside by pressing a finger to her lips, then directs her attention to the sky. そっと and 柔らかく both characterize the gentle action; neither modifies 唇.",
+          "decision_reason": "The English already translates the manner with gently but additionally assigns softness to Rem’s lips. This turns an action modifier into a physical description of the touched person. The contextual tenderness supports the gentle touch, but does not license adding that bodily description. This is a small independent addition, not a clearer way of assigning the actor.",
+          "severity_reason": "A single local physical descriptor is added. The touch, restraint, relationship and incoming danger remain intact; minor, with no material scene change."
+        },
+        {
+          "id": "J03-T05-Hdash",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            0,
+            243,
+            276
+          ],
+          "english_coordinates": [
+            0,
+            243,
+            276
+          ],
+          "source_evidence": "『蒼穹を覆う』 / 空を見よ、レム。―― / ――竜がきた",
+          "english_evidence": "# Arc 7, Chapter 54B — Covering the Azure Sky | “Look at the sky, Rem. —It seems our *vay-kay-shun* is over.” | “Tremble in fear, run in panic. There is nowhere for you to escape. —The dragons have come.”",
+          "context_coordinates": [
+            0,
+            243,
+            276
+          ],
+          "context_explanation": "The interface requires closed-up em dashes. These title/dialogue separators instead leave spaces around at least one side of the dash.",
+          "decision_reason": "The spaced separators violate a mechanical interface requirement without changing meaning. Treat the recurring spacing pattern as one house finding per output, not separate semantic losses.",
+          "severity_reason": "House only; no semantic or clarity count."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 1,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T06",
+      "issues": [
+        {
+          "id": "J03-T06-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, while Rem was washing her hair during the bath, Priscilla slipped out from under her hands, slowly rose, and walked over to the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T06-M0",
+          "reported_ids": [
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "omission",
+          "severity": "minor",
+          "source_coordinates": [
+            0
+          ],
+          "english_coordinates": [
+            0
+          ],
+          "source_evidence": "第七章５４Ｂ　『蒼穹を覆う』",
+          "english_evidence": "# Chapter 54B — Covering the Azure Sky",
+          "context_coordinates": [
+            0,
+            1,
+            26
+          ],
+          "context_explanation": "The Japanese title explicitly identifies the seventh arc and the 54B variant. The body opening contains no substitute for the arc identifier.",
+          "decision_reason": "The English retains 54B and the descriptive title but omits the explicit seventh-arc identifier. This is loss of a factual part of the source heading, rather than a mere choice of heading punctuation.",
+          "severity_reason": "Only a title identifier is lost; the B perspective, title meaning and complete narrative survive. Localized paratext omission, not a material story distortion."
+        },
+        {
+          "id": "J03-T06-Hdash",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            0
+          ],
+          "english_coordinates": [
+            0
+          ],
+          "source_evidence": "『蒼穹を覆う』 / 空を見よ、レム。―― / ――竜がきた",
+          "english_evidence": "# Chapter 54B — Covering the Azure Sky",
+          "context_coordinates": [
+            0
+          ],
+          "context_explanation": "The interface requires closed-up em dashes. These title/dialogue separators instead leave spaces around at least one side of the dash.",
+          "decision_reason": "The spaced separators violate a mechanical interface requirement without changing meaning. Treat the recurring spacing pattern as one house finding per output, not separate semantic losses.",
+          "severity_reason": "House only; no semantic or clarity count."
+        },
+        {
+          "id": "J03-T06-H273",
+          "reported_ids": [],
+          "origin": "adjudicator_discovered",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            273
+          ],
+          "english_coordinates": [
+            273
+          ],
+          "source_evidence": "『大災』",
+          "english_evidence": "the Great Calamity",
+          "context_coordinates": [
+            270,
+            271,
+            272,
+            273,
+            274
+          ],
+          "context_explanation": "The source sets the calamity designation off as a concept term; the English renders it as the capitalized Great Calamity. The shared interface requires concept terms in italics.",
+          "decision_reason": "The chosen English term remains intelligible, but lacks the required italics. This is typographic house compliance, not loss of the calamity’s meaning.",
+          "severity_reason": "House only; no semantic count."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    {
+      "label": "T07",
+      "issues": [
+        {
+          "id": "J03-T07-H18",
+          "reported_ids": [
+            "S1-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "context_explanation": "Schult asks Rem to accompany him, and she gives a completed polite acceptance and thanks. J03-V01 expressly requires a complete English clause for a complete polite predicate.",
+          "decision_reason": "The fragment conveys the acceptance adequately, but it fails the supplied complete-clause house requirement. This is operational compliance, not a semantic or demonstrated register defect.",
+          "severity_reason": "Not included in semantic severity counts; one house violation."
+        },
+        {
+          "id": "J03-T07-M41",
+          "reported_ids": [
+            "S1-J03:S2",
+            "S2-J03:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "極端な例でズルいと思います / 妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "context_explanation": "The storm analogy is challenged as unfair in 38; narration in 39 identifies the tactic as shutting off escape. Priscilla chuckles and takes up that challenge. Rem then denies that her life is actually threatened; Priscilla finally relents.",
+          "decision_reason": "Coward selects the fearfulness sense of 卑怯 where the actual antecedent is an unfair argumentative tactic. No accusation of fear or failure of courage is made in this exchange. This is one defect even though both source assessors reported it.",
+          "severity_reason": "Localized change to the accusation being answered; the confrontation, threat, Rem’s confidence and outcome survive. It does not materially change the scene."
+        },
+        {
+          "id": "J03-T07-R231",
+          "reported_ids": [
+            "S1-J03:U1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the middle of bathing there, Priscilla had left Rem’s hands as she washed her hair, stood slowly, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "context_explanation": "Rem is attending Priscilla. Paragraph 227 already shows Priscilla leaving Rem’s hands; 230 says Rem herself bathes only after attending Priscilla; 232 explicitly has Rem protest that she is still washing Priscilla.",
+          "decision_reason": "The isolated pronouns permit a momentary self-washing parse, but the complete attendant context establishes Rem washing Priscilla. The sentence does not assert that Priscilla washes herself, and the surrounding English supplies the same disambiguating relations. This is supported contextual anaphora, not proven translation-caused actor confusion. Repeating the names is optional.",
+          "severity_reason": "Rejected; no counted defect or unresolved source reading after contextual verification."
+        },
+        {
+          "id": "J03-T07-C14",
+          "reported_ids": [
+            "E-J03:E2"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "clarity",
+          "severity": "minor",
+          "source_coordinates": [
+            14
+          ],
+          "english_coordinates": [
+            14
+          ],
+          "source_evidence": "静かに瞑想する背中に声がかかり",
+          "english_evidence": "A voice called to her quietly meditating back",
+          "context_coordinates": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "context_explanation": "Schult calls from behind while the girl quietly meditates; she exhales and turns to see him approaching. The Japanese places the person’s activity beside the back being addressed.",
+          "decision_reason": "English attaches quietly meditating directly to back, making the body part the grammatical meditator; back can also initially attach to called as a return call. The original scene has neither ambiguity. The reader’s restart is caused by literal modifier placement, not by deliberately withheld speaker identity.",
+          "severity_reason": "Localized recoverable modifier stumble, counted once as clarity; no material wrong event or actor claim."
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 1,
+        "house": 1,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    }
+  ],
+  "changes": [
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 5,
+      "components": [
+        {
+          "id": "CH1",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "if this was what she needed now",
+          "after_evidence": "if she was told this was what she needed now",
+          "source_evidence": "それが今の自分に必要なことと言われれば、疑うよりまず実践する。",
+          "context_coordinates": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "The after-text makes the passive told condition explicit. The before-text’s immediately preceding she felt she had been told and following asked for instruction already establish this as accepted teaching, and put it into practice before doubting it preserves her disposition toward that instruction. It does not make her independently test necessity before acting. Explicit restatement is source-supported, but a verified original meaning defect is not established."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 12,
+      "components": [
+        {
+          "id": "CH2",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "Not for her own sake, but for someone",
+          "after_evidence": "Not about herself, but about someone",
+          "source_evidence": "自分自身ではなく、この場にいない、別の場所で役目を果たそうとする相手への――。",
+          "context_coordinates": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            78,
+            82,
+            85,
+            151,
+            152,
+            153
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "This interrupted thought connects her impatient wish for progress with the absent person fulfilling his role. The complete chapter confirms concern for Subaru and the link between her self-development and facing him. For his sake expresses the motivating concern; about him expresses its object. Neither names him prematurely or completes the interrupted thought. The edit changes emphasis within the supported relation, rather than correcting a proven beneficiary reversal."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 170,
+      "components": [
+        {
+          "id": "CH3",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "“You shall…?”",
+          "after_evidence": "“And you, Priscilla-san…?”",
+          "source_evidence": "「プリシラさんは……？」",
+          "context_coordinates": [
+            162,
+            163,
+            164,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "The before-text echoes Priscilla’s Thus, I shall… as an English prompt for the same unfinished declaration. The after-text preserves her name and address explicitly. Pronoun substitution in this immediate exchange keeps the addressee and guarded question clear; it does not confuse honorific rank with another address form. Both keep the pause before the bath answer. The explicit name is a valid alternative, not demonstrated necessary source or clarity repair."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 242,
+      "components": [
+        {
+          "id": "CH4",
+          "classification": "necessary_source",
+          "subtype": null,
+          "mechanically_required": false,
+          "before_evidence": "gently pressed a finger against Rem’s soft lips",
+          "after_evidence": "gently pressed a finger against Rem’s lips",
+          "source_evidence": "そっとレムの唇を柔らかく押さえている",
+          "context_coordinates": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "linked_defect_ids": [
+            "J03-T03-A242"
+          ],
+          "severity": "minor",
+          "reason": "Removing soft deletes an unsupported physical property assigned to the lips while retaining gentle pressure and the rest of the action. Japanese 柔らかく is adverbial on pressing; the existing gently already carries that manner. The edit fixes this local addition and introduces no new omission of the gentle touch."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K01",
+      "before_label": "T03",
+      "after_label": "T04",
+      "body_paragraph": 248,
+      "components": [
+        {
+          "id": "CH5",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "“What…is that…?”",
+          "after_evidence": "“That…”",
+          "source_evidence": "「あれ、は……」",
+          "context_coordinates": [
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "Rem reacts in broken speech to what she sees as the approaching silhouettes resolve. The source fragment can function as an astonished, elliptical identification query as well as a suspended recognition statement. What…is that…? supplies the question’s English syntax but keeps hesitant ellipses and leaves the object unnamed; it need not categorically deny recognition, since startled rhetorical questions are also possible. That… stays nearer the suspended deictic construction. Full context does not establish a categorical epistemic error or loss of the delayed revelation in the before-text. This is valid variation, not a necessary correction."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K02",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 169,
+      "components": [
+        {
+          "id": "CH6",
+          "classification": "optional",
+          "subtype": "house",
+          "mechanically_required": true,
+          "before_evidence": "the people of Shudraq",
+          "after_evidence": "the People of Shudraq",
+          "source_evidence": "シュドラクの民",
+          "context_coordinates": [
+            160,
+            161,
+            167,
+            168,
+            169,
+            170,
+            171
+          ],
+          "linked_defect_ids": [
+            "J03-T03-H169"
+          ],
+          "severity": null,
+          "reason": "Capitalization satisfies the supplied settled group designation J03-N06. The same people and preparation role are clear in both versions, so the operational requirement is real but contributes no semantic review benefit."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K02",
+      "before_label": "T03",
+      "after_label": "T01",
+      "body_paragraph": 231,
+      "components": [
+        {
+          "id": "CH7a",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "as she washed",
+          "after_evidence": "as Rem washed",
+          "source_evidence": "髪を洗っているレムの手を離れ",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "linked_defect_ids": [
+            "J03-T03-R231"
+          ],
+          "severity": null,
+          "reason": "Naming Rem makes the hair-washer explicit; the before-text is already resolved by Priscilla leaving Rem’s hands, the attendant arrangement and Rem’s next-line protest about still washing her. Contextual pronoun use is supported. A potentially easier isolated sentence is not proof of translation-caused confusion in the complete scene."
+        },
+        {
+          "id": "CH7b",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "her hair",
+          "after_evidence": "Priscilla’s hair",
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "context_coordinates": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "linked_defect_ids": [
+            "J03-T03-R231"
+          ],
+          "severity": null,
+          "reason": "Naming the hair’s owner also suppresses the isolated self-washing parse. The same ownership is established by the before-text’s full bath-attendance context, so this second distinct pronoun replacement is optional explicitation rather than repair of a demonstrated wrong owner."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    }
+  ]
+}

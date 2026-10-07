@@ -1,0 +1,4 @@
+# contract check — F-J02.md
+clauses: runs 29 (0 declared/checked), 『』 61, elisions 0, address 3, flat-Q 0
+
+breaches: 0

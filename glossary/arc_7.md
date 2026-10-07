@@ -1,19 +1,10 @@
 # glossary/arc_7.md — Arc 7 section glossary
 
-Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZERO_KNOWLEDGE_BASE.md` (spellings) for any Arc 7 chapter. Same rules: propose additions; the orchestrating session appends.
+Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. Shared ownership: docs/translation/05_style_sheet.md.
 
-## Cross-section names — binding here too
-**Arc 7 is set in the Vollachia Empire and shares its cast with the IF routes.** The settled
-spellings in `glossary/if_routes.md` § Names — the Vollachia/Gusteko cast (Chisha Gold,
-**Arakiya**, Madelline Eschart, Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon, Olbart
-Dunkelken, Yorna Mishigure, Moguro Hagane, Groovy Gamlet, Ubilluk, Gustav Morello, Priska
-Benedict, Cecilus Segmunt, Halibel, and the rest) — are **binding for Arc 7 translations**. Read that
-section before translating. A test translation of ch. 70 drifted to "Arakia" precisely because this
-pointer did not yet exist.
+## Shared imperial cast
 
-The Vollachian court registers (Vincent's 余, Chisha's 当方, Berstetz's 私奴, and the rest) are
-in `glossary/if_routes.md` § Voice notes — they carry over to Arc 7 where those characters
-speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
+Names and court registers in glossary/if_routes.md also apply to the main-story imperial cast; preparation selects relevant records. IF-specific variant voices remain route-scoped.
 
 ## Names
 - **Pikhtatt / Flanders** (ピックタット／フランダース) — names introduced in Arc 7 ch. 1.
@@ -24,21 +15,20 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - **Holly** (ホーリィ) — Shudraq; clipped address "Ho" (ホー). Drawled sentence-final ~ (～なノ～) carried as elongated vowels + trailing "~".
 - **Kuna** (クーナ) — Shudraq (wiki tie-break).
 - **Todd** (トッド) — imperial soldier. Voice: affable, chatty, contraction-heavy, folksy; お前さん → **"pal" every occurrence** (load-bearing for the name theme); courtesy with menace underneath, never raises his voice.
-- **Jamal** (ジャマル) — imperial soldier, Todd's brother-in-law-to-be; ジャマル義兄さん → "Jamal-nii-san" (TR-7).
+- **Jamal** (ジャマル) — imperial soldier, Todd's brother-in-law-to-be; ジャマル義兄さん → "Jamal-nii-san".
 - **Vincent Abellux** (ヴィンセント・アベルクス) — the masked man's alias, revealed raw **ch. 12 L469** (narrated ch. 12 L739; recurs ch. 13 L409/L703) / staged in ch. 12–13; "Abel" (アベル) thereafter. **Withheld before its reveal — never name the masked man early.** (KB proposal.) *Line reference corrected 2026-08-10: the entry previously read "ch. 13 L469", pairing ch. 12's line number with ch. 13; flagged independently by the ch. 12 and ch. 13 revisers and verified against both raws.*
 - **Louis** (ルイ) — per KB "Louis Arneb"; she/her. Nonverbal in arc 7. **Spelling is governed by the closed compositional table in `GLOSSARY.md` § Voice notes** — that table is authoritative; this entry adds only the arc-local warnings below. Her うー → **"Uuh"** every time; あうー → **"Auuh"**; doubled 「うー、うー」 → **"Uuh, uuh"**. **Never romanize her うー as bare "Uu"** — that spelling is reserved for Utakata's self-reference (ウー), and the collision reads as the wrong character. *Pinned 2026-08-10 after ch. 13 ("Uu—"/"Auu.") and ch. 16 ("Uu, uu?"/"Uu?") drifted off the ch. 001/006/007/008/014/015 convention; all four corrected.*
-  - **Conflict resolved 2026-08-12 (orchestrator ruling, raised by the ch. 008 RV-15 pass).** This entry previously pinned あーうー → "Ah-uuh", which contradicts the global table: あー is **Aah** standing alone, and the table's binding rule is that *a group is spelled the same standing alone as inside a compound*. "Ah" is reserved there for short あ, so "Ah-uuh" collapses the long/short distinction the table exists to hold. Corpus census at the time of the ruling: bare **"Aah" 22**, **"Aah-uuh" 2**, **"Ah-uuh" 1** — the compositional form was already the convention and the pin was the outlier. **あーうー → "Aah-uuh".**
 - **Clind** (クリンド) — Roswaal-camp butler, Subaru's whip teacher; Subaru addresses him as "Master" (師匠). Voice: crisp formal register; where the raw appends a clipped one-word evaluative tag, preserve it as its own terminal sentence rather than adding tags to unmarked lines. Subaru's nickname for Frederica: "Delica-san."
 - **Zikr** (ズィクル) — = Zikr Osman; 『将』 → "General"; 三将/二将/一将 → Third/Second/First General; 『九神将』 → **the Nine Divine Generals**.
 - **Elgina** (エルギーナ) — the giant-serpent Witchbeast of the Rite ("el = great" per Abel).
 - **Frufoo** (フルフー) — Otto's earth dragon.
 - **Rozchi** (ロズっち) — Subaru's nickname for Roswaal (ch. 7).
-- **Su-bou / Gar-bou / Roz-bou** — Ryuzu's 〜坊 diminutives for Subaru/Garfiel/Roswaal, carried romanized per TR-7.
+- **Su-bou / Gar-bou / Roz-bou** — Ryuzu's 〜坊 diminutives for Subaru/Garfiel/Roswaal, carried romanized by project convention.
 - レム嬢 → **Miss Rem** (Julius; 嬢 as title, parallel to 女史 → **Lady Ram**). 共感覚 → **Synesthesia** (both inherited from arc_6 usage).
 - Garfiel's 大将 for Subaru → **"Cap'n"**; オットー兄ィ → **"Otto-nii"**.
 
 - **Guaral** (グァラル) — the fortified/walled city (城郭都市グァラル → "the fortified city of Guaral"); matches ch. 70 final. KB proposal.
-- **Flop O'Connell / Medium O'Connell** (フロップ／ミディアム) — traveling merchant siblings. "Medium" per the if_sasageru final, never "Midium". Flop's voice: theatrical-exuberant genteel merchant ("if you please" for たまえ, だとも emphatics, tic 「結構、結構」 → "Splendid, splendid!"). His addresses: 旦那くん → **"husband-kun"** every occurrence (the marriage misreading is content), 奥さん → "the missus", 姪っ子ちゃん → "niece-chan", 妹よ → "sister of mine", 村長くん → "village-chief-kun", クーナ嬢/ホーリィ嬢 → "Miss Kuna/Miss Holly". Medium's あんちゃん for her brother Flop → **"an-chan"** (TR-7 — settled over "bro"; corrected 2026-08-07 — verified at ch. 16/35/90 the referent is Flop, never Subaru; her address for Subaru is スバルちん → "Subaru-chin", 49 occurrences); ごめちごめち → "Sorry-sorry!"; her paired 蛮刀 → machetes.
+- **Flop O'Connell / Medium O'Connell** (フロップ／ミディアム) — traveling merchant siblings. "Medium" per the if_sasageru final, never "Midium". Flop's voice: theatrical-exuberant genteel merchant ("if you please" for たまえ, だとも emphatics, tic 「結構、結構」 → "Splendid, splendid!"). His addresses: 旦那くん → **"husband-kun"** every occurrence (the marriage misreading is content), 奥さん → "the missus", 姪っ子ちゃん → "niece-chan", 妹よ → "sister of mine", 村長くん → "village-chief-kun", クーナ嬢/ホーリィ嬢 → "Miss Kuna/Miss Holly". Medium's あんちゃん for her brother Flop → **"an-chan"** (project choice, settled over "bro"; corrected 2026-08-07 — verified at ch. 16/35/90 the referent is Flop, never Subaru; her address for Subaru is スバルちん → "Subaru-chin", 49 occurrences); ごめちごめち → "Sorry-sorry!"; her paired 蛮刀 → machetes.
 - **Rowan** (ロウアン) — drunken katana sellsword, Guaral. Voice: 某 → "yours truly", drawled rough archaic diction, 雇い主(殿) → "employer(-dono)".
 - **Botecliff** (ボテクリフ) — the O'Connells' cart-ox (female; Medium's "Bote-chin"); settled over "Botekliff". Species 勇牛『ファロー』 → **farrow** (lowercase species; "valiant ox"); 大犬『ライガー』 → **liger** (great hound). Settled lowercase-species over ch. 16's capitalized first pass.
 - **the Sage Council** (賢人会) — KB proposal.
@@ -90,7 +80,6 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - 「「――ヴォラキア万歳！」」 → **““—Long live Vollachia!””** — the choral troop response carries its doubled quote marks 1:1 (ch. 9).
 - 『シュドラクの集落』 (spoken) → **"the Shudraq settlement"** — lowercase settlement, brackets not carried (ch. 9; settles reading-notes open question 1).
 - **the Kremaldi Forest** (クレマルディの森) — the deep forest around the Sanctuary; own romanization (ch. 10).
-- Tooling note (2026-08-10): `tools/chapter_packet.py`'s WORDLESS regex was aligned to the voiced-glottal-choke rule above — a lone 「――ッ」-type line now classifies VOICED. Ch. 1–4 finals pass the gate again unchanged; ch. 8–10's bare-dash workarounds at those lines were restored to "Kh" per the rule.
 - 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the archived arc06_ch090 final; KB pins only "the Dragon Kingdom" parenthetical, so recorded here to prevent drift (ch. 6 revision; KB proposal).
 - お前さんたち／お前さんら (Todd, plural) → **"you pals"** — both variants, same rendering (ch. 6/8).
 - Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Kh!"); a choke leading into further speech takes a single leading em dash ("—Kh, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.
@@ -124,7 +113,7 @@ speak. Cecilus's and Halibel's main voice notes are in the global `GLOSSARY.md`.
 - Arc-6 back-reference cluster, bound here so Arc 7 does not drift: 『試験』 → **the Examinations**; 『死者の書』 → **the Tome of the Dead**; プレアデス監視塔 → **the Pleiades Watchtower** (KB form) (ch. 11 l.751/759).
 - ピット器官 → **pit organ**; サーモグラフィー → **thermography** — lowercase common nouns (ch. 11 narration aside).
 - 解体 (butchering game) → **"butchering"** — Shudraq hunting vocabulary, stable if it recurs (ch. 15).
-- **『幼女使い』 → *Lolimancer*, italic conceptual 『』** — SETTLED under DL-0018, matching arc07_ch009's 『魔獣使い』 → *Witchbeast-user*. The archived Arc 6 finals (arc06_ch001 l.245, arc06_ch003 l.141) use a roman form and are legacy — they are not re-cut for this; the italic form binds Arc 7 forward, including its recurrence at ch. 79 l.249.
+- **『幼女使い』 → *Lolimancer*, italic conceptual 『』** — Established project choice, matching arc07_ch009's 『魔獣使い』 → *Witchbeast-user*. The archived Arc 6 finals (arc06_ch001 l.245, arc06_ch003 l.141) use a roman form and are legacy — they are not re-cut for this; the italic form binds Arc 7 forward, including its recurrence at ch. 79 l.249.
 
 ## Wave: ch 016 (settled 2026-08-10)
 - **Vincent Vollachia** (ヴィンセント・ヴォラキア) — the Emperor's **public** name as spoken by commoners; **kept visibly distinct** from the private alias ヴィンセント・アベルクス (see § Names). Never collapse or cross-substitute the two forms — the distinction is load-bearing for a later resolution. 閣下 → **"His Excellency"**; 皇帝閣下 → **"His Excellency the Emperor"** (matches ch. 8 finals) (ch. 16 l.675/679/683).

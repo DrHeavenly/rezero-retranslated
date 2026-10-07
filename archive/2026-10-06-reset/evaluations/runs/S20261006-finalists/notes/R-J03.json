@@ -1,0 +1,92 @@
+{
+  "item": "J03",
+  "input_candidate": "candidates/C-J03.md",
+  "output_candidate": "candidates/R-J03.md",
+  "coordinate_system": "1-based original nondivider body paragraphs; title excluded; source and draft align at all 276 coordinates",
+  "changes": [
+    {
+      "original_body_coordinate": 5,
+      "classification": "necessary source correction",
+      "before": "Still, if this was what she needed now, she would put it into practice before doubting it.",
+      "after": "Still, if she was told this was what she needed now, she would put it into practice before doubting it.",
+      "source_evidence": "ただ、それが今の自分に必要なことと言われれば、疑うよりまず実践する。",
+      "rationale": "と言われれば makes the condition being told the instruction is necessary, rather than the necessity itself."
+    },
+    {
+      "original_body_coordinate": 12,
+      "classification": "necessary source correction",
+      "before": "Not for her own sake, but for someone who was not here, who was trying to fulfill a role elsewhere—",
+      "after": "Not about herself, but about someone who was not here, who was trying to fulfill a role elsewhere—",
+      "source_evidence": "自分自身ではなく、この場にいない、別の場所で役目を果たそうとする相手への――。",
+      "rationale": "The interrupted 相手への locates her impatience or concern toward the absent person; “for her own sake” supplied a purpose or benefit not stated in the source."
+    },
+    {
+      "original_body_coordinate": 170,
+      "classification": "house/mechanical correction",
+      "before": "“You shall…?”",
+      "after": "“And you, Priscilla-san…?”",
+      "source_evidence": "「プリシラさんは……？」",
+      "rationale": "Restore the explicitly repeated name and -san address under J03-H01; retain the unfinished anticipatory question."
+    },
+    {
+      "original_body_coordinate": 242,
+      "classification": "necessary source correction",
+      "before": "Turning toward her, Priscilla gently pressed a finger against Rem’s soft lips.",
+      "after": "Turning toward her, Priscilla gently pressed a finger against Rem’s lips.",
+      "source_evidence": "振り向くプリシラの指が、そっとレムの唇を柔らかく押さえている。",
+      "rationale": "柔らかく modifies the pressure or touch, already conveyed by “gently”; it does not describe the lips as soft."
+    },
+    {
+      "original_body_coordinate": 248,
+      "classification": "necessary source correction",
+      "before": "“What…is that…?”",
+      "after": "“That…”",
+      "source_evidence": "「あれ、は……」",
+      "rationale": "Restore the interrupted demonstrative/topic fragment. The draft added an explicit information-seeking question to an unfinished utterance."
+    }
+  ],
+  "unresolved": [],
+  "unresolved_count": 0,
+  "coverage": {
+    "english_read_complete_before_japanese": true,
+    "japanese_title_compared": true,
+    "body_coordinates_compared": {
+      "first": 1,
+      "last": 276,
+      "count": 276
+    },
+    "scene_dividers_compared": {
+      "count": 3,
+      "after_original_body_coordinates": [
+        26,
+        217,
+        253
+      ]
+    },
+    "isolated_wordless_beats_compared": [
+      {
+        "original_body_coordinate": 56,
+        "source_dash_count": 4,
+        "draft_dash_count": 4
+      },
+      {
+        "original_body_coordinate": 143,
+        "source_dash_count": 4,
+        "draft_dash_count": 4
+      },
+      {
+        "original_body_coordinate": 190,
+        "source_dash_count": 4,
+        "draft_dash_count": 4
+      }
+    ],
+    "coverage_unresolved": []
+  },
+  "exact_files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/R.md",
+    "evals/runs/S20261006-finalists/items/J03/reference.md",
+    "evals/runs/S20261006-finalists/candidates/C-J03.md",
+    "evals/runs/S20261006-finalists/items/J03/source.md"
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "candidate": "evals/runs/S20261006-wide/candidates/A3-I01.md",
+  "config": "A3",
+  "item": "I01",
+  "status": "initial isolated candidate; not a production final",
+  "counts": {
+    "source_body_paragraphs": 117,
+    "output_body_paragraphs": 117,
+    "heading_blocks": 1,
+    "source_dialogue_paragraphs": 43,
+    "output_dialogue_paragraphs": 43,
+    "source_wordless_beats": 0,
+    "output_wordless_beats": 0,
+    "source_dividers": 0,
+    "output_dividers": 0
+  },
+  "procedure": {
+    "complete_source_read": true,
+    "block_notes": "internal scaffolding, discarded; source blocks composed from notes and checked back",
+    "source_checkbacks": true,
+    "english_only_read": true,
+    "production_packet_and_contract_not_invoked": "Scoped source/reference input only; coordinator controls machine checks. Source obligations were inventoried from the assigned source.",
+    "pre_handoff_machine_repairs": false
+  },
+  "files_read": [
+    "evals/runs/S20261006-wide/configs/interface.md",
+    "evals/runs/S20261006-wide/configs/A3.md",
+    "evals/runs/S20261006-wide/items/I01/reference.md",
+    "evals/runs/S20261006-wide/snapshots/docs/translation/01_translating.md",
+    "evals/runs/S20261006-wide/items/I01/source.md",
+    "evals/runs/S20261006-wide/candidates/A3-I01.md"
+  ],
+  "speakers": [
+    "silver-haired girl",
+    "knife man",
+    "silver-haired girl",
+    "unnamed man",
+    "silver-haired girl",
+    "unnamed man",
+    "silver-haired girl",
+    "unnamed man",
+    "silver-haired girl",
+    "unnamed man",
+    "unnamed man",
+    "unnamed man",
+    "silver-haired girl",
+    "silver-haired girl",
+    "Subaru",
+    "Subaru",
+    "unnamed man",
+    "knife man",
+    "silver-haired girl",
+    "???",
+    "???",
+    "knife man",
+    "silver-haired girl",
+    "unnamed man",
+    "cat",
+    "silver-haired girl",
+    "silver-haired girl",
+    "cat",
+    "silver-haired girl",
+    "Subaru",
+    "silver-haired girl",
+    "silver-haired girl",
+    "Puck",
+    "silver-haired girl",
+    "Puck",
+    "Subaru",
+    "Subaru",
+    "Puck",
+    "Puck",
+    "silver-haired girl",
+    "Puck",
+    "silver-haired girl",
+    "silver-haired girl"
+  ],
+  "supplied_speakers": [
+    {
+      "raw_line": 29,
+      "label": "silver-haired girl"
+    },
+    {
+      "raw_line": 41,
+      "label": "one of the men"
+    },
+    {
+      "raw_line": 87,
+      "label": "Subaru"
+    },
+    {
+      "raw_line": 137,
+      "label": "silver-haired girl"
+    },
+    {
+      "raw_line": 143,
+      "label": "one of the men"
+    },
+    {
+      "raw_line": 145,
+      "label": "cat"
+    },
+    {
+      "raw_line": 153,
+      "label": "silver-haired girl"
+    },
+    {
+      "raw_line": 169,
+      "label": "cat"
+    },
+    {
+      "raw_line": 185,
+      "label": "Puck"
+    },
+    {
+      "raw_line": 203,
+      "label": "Puck"
+    },
+    {
+      "raw_line": 211,
+      "label": "Puck"
+    },
+    {
+      "raw_line": 225,
+      "label": "Puck"
+    }
+  ],
+  "preserved_delays": [
+    {
+      "raw_lines": [
+        117,
+        119,
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "decision": "The new voice and the referent of it stay unplaced until the source appearance reveal; no premature cat attribution."
+    },
+    {
+      "raw_line": 171,
+      "decision": "Puck first appears at the supplied name point; prior placed references use cat."
+    }
+  ],
+  "counted_runs": [
+    {
+      "raw_line": 27,
+      "source_token": "待て",
+      "n": 3,
+      "english_instances": [
+        "Wait",
+        "wait",
+        "wait"
+      ]
+    },
+    {
+      "raw_line": 59,
+      "source_token": "奥",
+      "n": 2,
+      "english_instances": [
+        "Down there",
+        "down there"
+      ]
+    },
+    {
+      "raw_line": 223,
+      "source_token": "段々",
+      "n": 2,
+      "english_instances": [
+        "little by little",
+        "little by little"
+      ]
+    },
+    {
+      "raw_line": 231,
+      "source_token": "絶対",
+      "n": 2,
+      "english_instances": [
+        "absolutely",
+        "absolutely"
+      ]
+    }
+  ],
+  "emphasis_branches": [
+    {
+      "raw_line": 11,
+      "source": "鷹に近い鳥",
+      "branch": "conceptual italic"
+    },
+    {
+      "raw_line": 125,
+      "source": "それ",
+      "branch": "conceptual italic"
+    }
+  ],
+  "voice_declarations": [
+    {
+      "speaker": "Subaru",
+      "raw_marked_lines": [
+        97,
+        99,
+        101,
+        197,
+        207,
+        209,
+        217,
+        221,
+        233
+      ],
+      "devices": "informal contractions, self-mocking narration, source-supported baseball/pop-culture wording, and source-supported rough intensification",
+      "english_lines": [
+        97,
+        99,
+        101,
+        197,
+        207,
+        209,
+        217,
+        221,
+        233
+      ]
+    },
+    {
+      "speaker": "silver-haired girl",
+      "raw_marked_lines": [
+        49,
+        67,
+        171,
+        183,
+        231
+      ],
+      "devices": "plain concrete vocabulary and contractions; source trailing pause retained where present; exact doubled wording at line 231",
+      "english_lines": [
+        49,
+        67,
+        171,
+        183,
+        231
+      ]
+    },
+    {
+      "speaker": "Puck",
+      "raw_marked_lines": [
+        117,
+        127,
+        145,
+        169,
+        185,
+        189,
+        203,
+        211,
+        225
+      ],
+      "devices": "light short phrasing, contractions, dry source-supported understatement and the source threat",
+      "english_lines": [
+        117,
+        127,
+        145,
+        169,
+        185,
+        189,
+        203,
+        211,
+        225
+      ]
+    }
+  ],
+  "proposed_voice_notes": [
+    {
+      "speaker": "unnamed men (shared register; individual identities not resolved beyond source)",
+      "raw_markers": "rough contractions and endings, shouted threats, profanity, clipped or stammering starts; softened requests while intimidated",
+      "Devices": [
+        "colloquial contractions where source casual",
+        "source-supported profanity without extra insult nouns",
+        "stammered initial syllables where source repeats or breaks",
+        "direct threats and commands where source carries them"
+      ],
+      "Excluded": [
+        "invented catchphrases",
+        "invented dialect spelling",
+        "formal or archaic diction",
+        "extra insults",
+        "identifying an individual where the source only gives the men"
+      ]
+    }
+  ],
+  "idiom_sites": [
+    {
+      "raw_line": 71,
+      "source": "千載一遇",
+      "rendering": "such a rare opportunity",
+      "status": "supplied dead-idiom classification applied"
+    },
+    {
+      "raw_line": 71,
+      "source": "棒に振った",
+      "rendering": "waste",
+      "proposed_register": "dead idiom; no literal stick image"
+    },
+    {
+      "raw_line": 189,
+      "source": "手出し口出し無用",
+      "rendering": "not to interfere or give my opinion",
+      "proposed_register": "ordinary prohibition on action and verbal interference; no revived hand/mouth image"
+    }
+  ],
+  "glossary_proposals": [],
+  "grammar_calls": [
+    {
+      "raw_line": 45,
+      "decision": "He refers to the man whose preceding question continues; no individual identity added."
+    },
+    {
+      "raw_line": 155,
+      "decision": "The scene supplies Subaru as the person sitting up and intending to thank her."
+    },
+    {
+      "raw_line": 185,
+      "decision": "The thief is she, from the men’s earlier identification as a girl; the Divine Protection remains a confident guess."
+    }
+  ],
+  "unresolved_issues": [],
+  "unresolved_issues_count": 0
+}

@@ -1,15 +1,6 @@
-/**
- * Official web-novel arc names, so an arc reads "Arc 6: The Corridor of
- * Memories" rather than a bare number.
- *
- * These are the arc titles, **not** light-novel volume titles and not WCT's
- * variants — same rule as REZERO_KNOWLEDGE_BASE.md, where the canonical form
- * wins by default. Note in particular that WCT renders Arc 6 as "Hall of
- * Memories" and Arc 4 as "Everlasting Contract"; neither is used here.
- *
- * Only arcs with rendered chapters ever surface, but the map is kept ahead of
- * the pipeline on purpose. An arc with no entry falls back to a plain "Arc N".
- */
+/** Canonical project arc titles and the library sections opened for this edition. */
+export const LIBRARY_ARCS = [7, 8, 9, 10] as const;
+
 const ARC_NAMES: Record<number, string> = {
   1: "The Tumultuous First Day", // 怒涛の一日目
   2: "The Turbulent Week", // 激動の一週間

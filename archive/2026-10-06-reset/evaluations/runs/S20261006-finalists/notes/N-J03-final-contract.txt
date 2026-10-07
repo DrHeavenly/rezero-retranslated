@@ -1,0 +1,4 @@
+# contract check — N-J03.md
+clauses: runs 37 (0 declared/checked), 『』 11, elisions 5, address 10, flat-Q 2
+
+breaches: 0

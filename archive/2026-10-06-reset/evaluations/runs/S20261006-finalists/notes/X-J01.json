@@ -1,0 +1,32 @@
+{
+  "candidate": "X-J01",
+  "original_candidate": "N-J01",
+  "changes": [
+    {
+      "original_body_coordinate": 42,
+      "source_body_coordinate": 42,
+      "classification": "necessary source correction",
+      "before": "“Well now, I thought a kid in funny clothes had slipped in here all by himself, but he’s that little witch girl’s friend, isn’t he? …Wait, Julius, what’s wrong?”",
+      "after": "“Well now, I thought a kid had slipped in here who’s the only one in funny clothes, but he’s that little witch girl’s friend, isn’t he? …Wait, Julius, what’s wrong?”",
+      "source_evidence": "「ひとりだけ変な格好の子が紛れ込んでる思てたけど」",
+      "reason": "ひとりだけ scopes the uniquely strangely dressed child, not whether he entered unaccompanied. Restore that distinction and remove the unsupported claim that he entered all by himself."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "full_coverage": {
+    "english_read_completely_before_japanese": true,
+    "title_compared": true,
+    "body_paragraphs_compared": 307,
+    "scene_dividers_compared": 1,
+    "isolated_wordless_beats_and_dash_counts_compared": true,
+    "all_source_and_candidate_paragraphs_compared": true
+  },
+  "files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/R.md",
+    "evals/runs/S20261006-finalists/items/J01/reference.md",
+    "evals/runs/S20261006-finalists/candidates/N-J01.md",
+    "evals/runs/S20261006-finalists/items/J01/source.md"
+  ]
+}

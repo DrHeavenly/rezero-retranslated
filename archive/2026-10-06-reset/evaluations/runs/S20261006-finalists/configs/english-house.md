@@ -1,0 +1,1 @@
+Read the complete English texts with curly American double quotation marks and apostrophes, a single ellipsis character, closed-up em dashes, no bold, and scene dividers. Unusual names, voices, repetition, or withheld speakers are not automatically errors. This digest supplies typography only, with no story facts or source-derived advice.

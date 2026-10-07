@@ -1,25 +1,9 @@
 import type { Metadata } from "next";
-import { Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
 
-/* The whole site is set in this one face — prose, headings, labels, interface.
-   A low-contrast text serif is what survives a dark ground, where the hairlines
-   of a high-contrast face thin out and glitter; this one also holds together at
-   11px in tracked capitals, which is the other job it has to do here.
-   `next/font` self-hosts it at build time, so there is no runtime request and
-   the book does not change shape between a Mac, a PC and a phone.
-
-   Swapping faces is this declaration plus the `--font-serif` stack in
-   globals.css. Literata and Newsreader are the two obvious alternates. */
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  display: "swap",
-  variable: "--font-source-serif",
-});
 
 export const metadata: Metadata = {
   authors: [{ name: "DrHeavenly" }],
@@ -29,29 +13,18 @@ export const metadata: Metadata = {
     template: "%s · Re:Zero Re:Translated",
   },
   description:
-    "An independent, unofficial fan project: a new English rendering of the Re:Zero web novel, translated and revised from the original Japanese.",
+    "An independent, unofficial English translation of the Re:Zero web novel, with a fresh review against the original Japanese.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    // The script below sets a custom property on <html> before React hydrates,
-    // which the server did not render — the one legitimate use of this
-    // attribute, and the standard way a pre-paint preference script is done.
-    <html lang="en" className={sourceSerif.variable} suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        {/* The reader's text size has to be decided before the first paint, or
-            the chapter is set at 100% for a frame and then resizes. This has to
-            be a bare inline <script> in the head: `next/script`'s
-            beforeInteractive queues inline code for the Next bootstrap, which
-            runs after the first paint, so the flash it exists to prevent comes
-            back. React logs a development-only notice about inline scripts in
-            a component tree; it is expected, and this script is meant to run
-            on the server-rendered document only. Kept in sync with
-            `lib/readingPrefs.ts` ("rezero-text-zoom", 0.5–1.5). */}
+        <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var z=parseFloat(localStorage.getItem('rezero-text-zoom'));if(z>0)document.documentElement.style.setProperty('--text-zoom',String(Math.min(1.5,Math.max(0.5,z))))}catch(e){}",
+              "try{var t=localStorage.getItem('rezero-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');var z=parseFloat(localStorage.getItem('rezero-text-zoom'));if(z>0)document.documentElement.style.setProperty('--text-zoom',String(Math.min(1.5,Math.max(0.5,z))))}catch(e){}",
           }}
         />
       </head>

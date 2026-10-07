@@ -4,7 +4,7 @@ Fetch the ORIGINAL JAPANESE Re:Zero raws from Syosetu (小説家になろう) in
 
 This is the source-of-truth scraper for the current pipeline (AGENTS.md v2.0): chapters are
 translated from these files and then rendered. It replaces scrape_wct_chapters.py, which
-pulled Witch Cult Translations' English and now only feeds the retired legacy_wct/ material.
+pulled Witch Cult Translations’ English; that importer is retired in the archive.
 
 Everything lives under one ncode, n2267be. Episode numbers are NOT chapter numbers and no
 offset is constant -- リゼロＥＸ episodes, 幕間 interludes and 番外編 side stories are
@@ -39,7 +39,7 @@ Four kinds of content, split by what the subtitle looks like:
 
 Output is clean: first line is the Japanese subtitle, then the body, one paragraph per block.
 No "# My Book / ## Chapter One" envelope -- that was a QuickDraft artifact of the old manual
-route (DL-0001) and there is no reason to reproduce it here.
+route and there is no reason to reproduce it here.
 
 Ruby is preserved as 漢字《よみ》 rather than discarded: in this series the reading is often
 load-bearing, and the translator needs it.

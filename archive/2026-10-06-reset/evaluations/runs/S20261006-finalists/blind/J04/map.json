@@ -1,0 +1,23 @@
+{
+  "seed": 610604,
+  "mapping": {
+    "T01": [
+      "P-J04.md"
+    ],
+    "T02": [
+      "C-J04.md"
+    ],
+    "T03": [
+      "R-J04.md"
+    ],
+    "T04": [
+      "N-J04.md"
+    ]
+  },
+  "candidate_sha256": {
+    "N-J04.md": "e290bb5d8939a41432888bcde7dbdb59a22ba41034a4c85275969009fa0589bf",
+    "C-J04.md": "3c4aaee4df09e71ae9e48c319807877f9b0181aa88c0637f2559e0d5cbffa918",
+    "R-J04.md": "78378d6d0263b7252cb8f08008d66683d2e2a999e4e352d47702c953a5c50cde",
+    "P-J04.md": "2b7dc74e2136ad9345b4c5a4191be9d4c7fc2286862aa67eb623a09815d05092"
+  }
+}

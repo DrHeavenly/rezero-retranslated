@@ -1,0 +1,7 @@
+# Shared assignment interface
+
+This is an isolated experimental translation candidate, never a production final. Translate the complete assigned source. All arms receive the same source and relevant reference data. Only the named config controls the translation procedure; do not read another config, live role doctrine, full glossaries, old translations, review notes, or candidate prose unless that config explicitly permits it.
+
+House/output facts: Markdown with a translated H1, one source body paragraph per English paragraph, a blank line between paragraphs, source scene dividers as `***`. Curly American double quotes, single inside double, curly apostrophes; single ellipsis `…`, closed prose em dashes, no bold. Preserve quoted wordless dash beats and their source dash counts. Honorifics/address forms use supplied conventions. Proper-name/ability/place 『』 uses roman Title Case; conceptual/emphatic 『』 uses italics. Do not romanize ordinary mimetics.
+
+Write only your assigned candidate file and optionally the assigned per-candidate notes JSON in this run. Never write to final_chapters, final_if_routes, reviews, dialogue_speakers, raw sources, shared references, or the ledger. Do not invoke other agents. Produce the initial finished candidate before machine repairs; the coordinator checks all arms identically. Reply with paths, output paragraph count, unresolved issues count, and exact files read. Never quote prose or story details to the coordinator.

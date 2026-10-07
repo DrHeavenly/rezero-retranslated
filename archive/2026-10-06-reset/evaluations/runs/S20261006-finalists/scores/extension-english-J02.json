@@ -1,0 +1,113 @@
+{
+  "protocol": "S20261006-finalists/english-v1",
+  "item_id": "J02",
+  "assessor_id": "EE-J02",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "entries": [
+    {
+      "label": "T02",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 0,
+        "two_way_parses": 0,
+        "unique_reader_observations": 0
+      }
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 0,
+        "two_way_parses": 0,
+        "unique_reader_observations": 0
+      }
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 0,
+        "two_way_parses": 0,
+        "unique_reader_observations": 0
+      }
+    }
+  ],
+  "pairwise": [
+    {
+      "pair_id": "Q01",
+      "A": "T02",
+      "B": "T01",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        91
+      ],
+      "B_coordinates": [
+        91
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s idiomatic “more ways to lose than they knew what to do with” to T01’s “enough defeat conditions to sell,” although both convey an excess of possible losses without confusing me."
+    },
+    {
+      "pair_id": "Q03",
+      "A": "T03",
+      "B": "T02",
+      "choice": "tie",
+      "basis": "no_meaningful_difference",
+      "A_coordinates": [
+        88
+      ],
+      "B_coordinates": [
+        88
+      ],
+      "linked_issue_ids": [],
+      "reason": "T03’s “Ohhh” and T02’s “Oh~” both read as the same drawn-out complaint, giving me no meaningful reading preference."
+    },
+    {
+      "pair_id": "Q02",
+      "A": "T03",
+      "B": "T01",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        91
+      ],
+      "B_coordinates": [
+        91
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T03’s idiomatic “more ways to lose than they knew what to do with” to T01’s “enough defeat conditions to sell,” although both convey an excess of possible losses without confusing me."
+    }
+  ]
+}

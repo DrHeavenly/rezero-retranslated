@@ -1,0 +1,65 @@
+{
+  "item": "J04",
+  "profile": "R",
+  "input_candidate": "candidates/C-J04.md",
+  "output_candidate": "candidates/R-J04.md",
+  "changed_original_body_coordinates": [
+    160
+  ],
+  "change_count": 1,
+  "changes": [
+    {
+      "original_body_coordinate": 160,
+      "classification": "source-restoring clarity correction",
+      "before": "Although Rem’s sudden appearance had blanketed everyone’s consciousness in emptiness, she had left herself enough room to reach a hand into that emptiness and had actually done so.",
+      "after": "Although Rem’s sudden appearance had blanketed everyone’s consciousness in emptiness, the shinobi had retained enough room to reach a hand into that emptiness and had actually done so.",
+      "source_evidence": {
+        "body_159": "レムは、何故彼女にそれができたのかを知っている。",
+        "body_160": "突然のレムの出現に、全員が意識を空白に包まれたにも拘らず、その空白に手を伸ばせるだけの余地を残し、それを実際行動に移した。"
+      },
+      "reason": "The actor retaining room to reach into the blankness is the shinobi identified in paragraph 159. After the explicit Rem possessive, the draft’s unqualified she risks assigning that action to Rem. Naming the existing shinobi referent restores clarity; retained also conveys the remaining capacity without suggesting a deliberate allowance."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "full_coverage": {
+    "complete_english_read_before_japanese": true,
+    "title_compared": true,
+    "body_paragraphs_compared": 216,
+    "body_coordinate_range": [
+      1,
+      216
+    ],
+    "scene_dividers_compared": 8,
+    "scene_dividers_after_body_coordinates": [
+      8,
+      26,
+      74,
+      80,
+      86,
+      89,
+      110,
+      183
+    ],
+    "wordless_beats_compared": true,
+    "silent_dash_beats_body_coordinates": [
+      41,
+      47,
+      56,
+      135
+    ],
+    "dash_interjection_beats_body_coordinates": [
+      75,
+      174
+    ],
+    "all_original_paragraphs_and_dividers_retained": true,
+    "source_and_original_candidate_unchanged": true
+  },
+  "exact_files_read": [
+    "evals/runs/S20261006-finalists/configs/interface.md",
+    "evals/runs/S20261006-finalists/configs/R.md",
+    "evals/runs/S20261006-finalists/items/J04/reference.md",
+    "evals/runs/S20261006-finalists/candidates/C-J04.md",
+    "evals/runs/S20261006-finalists/items/J04/source.md"
+  ]
+}

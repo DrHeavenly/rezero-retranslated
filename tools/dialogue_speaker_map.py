@@ -117,17 +117,10 @@ def validate(final_path: Path, quiet: bool = False) -> bool:
     return True
 
 
-def ledger_finals() -> list[Path]:
-    finals: list[Path] = []
-    ledger = ROOT / "reviews" / "ledger.tsv"
-    for line in ledger.read_text(encoding="utf-8").splitlines():
-        if not line or line.startswith("#"):
-            continue
-        relative = line.split("\t", 1)[0]
-        path = ROOT / relative
-        if path.is_file():
-            finals.append(path)
-    return sorted(set(finals))
+def accepted_finals() -> list[Path]:
+    from acceptance import accepted
+    return sorted(p for folder in [ROOT / "final_chapters", ROOT / "final_if_routes"]
+                  for p in folder.rglob("*_final.md") if accepted(p))
 
 
 def main() -> int:
@@ -135,7 +128,7 @@ def main() -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     packet_parser = sub.add_parser("packet", help="print numbered dialogue with local context")
     packet_parser.add_argument("final", type=Path)
-    validate_parser = sub.add_parser("validate", help="validate one map, or every gated final")
+    validate_parser = sub.add_parser("validate", help="validate one map, or every accepted final")
     validate_parser.add_argument("final", nargs="?", type=Path)
     args = parser.parse_args()
 
@@ -143,7 +136,7 @@ def main() -> int:
         packet((ROOT / args.final).resolve() if not args.final.is_absolute() else args.final)
         return 0
 
-    paths = [args.final] if args.final else ledger_finals()
+    paths = [args.final] if args.final else accepted_finals()
     resolved = [(ROOT / path).resolve() if not path.is_absolute() else path for path in paths]
     ok = True
     for path in resolved:

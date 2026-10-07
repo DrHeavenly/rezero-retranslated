@@ -24,7 +24,7 @@ intended behaviour: the map is rebuilt after an edit, not defended during one.
 ## The rule that matters
 
 **No agent may alter a final to make it easier to map.** Withheld and deliberately unplaced
-speakers stay withheld in the text (TR-19, TR-20, ED-5) — the labels live outside the prose
+speakers stay withheld in the text  — the labels live outside the prose
 precisely so the prose does not have to carry them. If a line is genuinely unattributable from
 the text, that is the correct answer to record, not a defect in the final to repair.
 

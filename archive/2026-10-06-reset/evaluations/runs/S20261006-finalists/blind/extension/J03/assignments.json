@@ -1,0 +1,43 @@
+{
+  "item_id": "J03",
+  "labels": [
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "orders": {
+    "source1": [
+      "T03",
+      "T01",
+      "T02"
+    ],
+    "source2": [
+      "T01",
+      "T02",
+      "T03"
+    ],
+    "english": [
+      "T03",
+      "T01",
+      "T02"
+    ]
+  },
+  "pairs": [
+    {
+      "pair_id": "Q01",
+      "A": "T01",
+      "B": "T02"
+    },
+    {
+      "pair_id": "Q03",
+      "A": "T03",
+      "B": "T02"
+    },
+    {
+      "pair_id": "Q02",
+      "A": "T03",
+      "B": "T01"
+    }
+  ],
+  "expected_body_paragraphs": 276
+}

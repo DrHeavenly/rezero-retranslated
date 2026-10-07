@@ -59,7 +59,7 @@ export default async function ChapterPage({
         </Link>
       </nav>
 
-      <ReadingOptions />
+      <ReadingOptions hasSpeakerMap={speakers.length > 0} />
 
       {/* Nothing in this header carries the arc's colour. Where you are is said
           in words — the breadcrumb above, the arc title in the meta strip

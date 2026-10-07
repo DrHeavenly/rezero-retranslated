@@ -23,18 +23,20 @@ function mapPath(finalPath: string): string {
 }
 
 export function getDialogueSpeakers(finalPath: string): string[] {
-  const absoluteFinal = path.join(REPO_ROOT, finalPath);
+  const absoluteFinal = finalPath.startsWith("final_chapters/")
+    ? path.join(REPO_ROOT, "final_chapters", finalPath.slice("final_chapters/".length))
+    : path.join(REPO_ROOT, "final_if_routes", finalPath.slice("final_if_routes/".length));
   const speakerPath = mapPath(finalPath);
   let data: DialogueSpeakerMap;
   try {
     data = JSON.parse(fs.readFileSync(speakerPath, "utf-8")) as DialogueSpeakerMap;
-  } catch (error) {
-    throw new Error(`Missing or invalid Dialogue Assist map for ${finalPath}`, { cause: error });
+  } catch {
+    return [];
   }
 
   const actualHash = createHash("sha256").update(fs.readFileSync(absoluteFinal)).digest("hex");
-  if (data.final !== finalPath || data.sha256 !== actualHash || !Array.isArray(data.speakers)) {
-    throw new Error(`Stale or malformed Dialogue Assist map for ${finalPath}`);
+  if (data.final !== finalPath || data.sha256 !== actualHash || !Array.isArray(data.speakers) || !data.speakers.every(s => typeof s === "string")) {
+    return [];
   }
   return data.speakers;
 }

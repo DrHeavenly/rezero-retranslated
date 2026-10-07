@@ -1,6 +1,6 @@
 # glossary/arc_6.md — Arc 6 section glossary
 
-Read together with the global `GLOSSARY.md` (voices, DL standing rules) and `REZERO_KNOWLEDGE_BASE.md` (spellings) for any Arc 6 chapter. Same rules: propose additions; the orchestrating session appends.
+Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. Shared ownership: docs/translation/05_style_sheet.md.
 
 ## Names
 - **Pete-san** — Subaru's shortening of Petelgeuse, from the raw's 「ペテさん」.

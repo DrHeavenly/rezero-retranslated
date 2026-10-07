@@ -1,0 +1,84 @@
+{
+  "items": {
+    "I01": {
+      "source": {
+        "path": "evals/runs/S20261006-wide/items/I01/source.md",
+        "sha256": "754058bc615a0c496100a7ad2ecc6c9509204aad4e6e15cadce93d72d912e07b"
+      },
+      "original_raw_hash_verification": {
+        "path": "raws_jp/arc_1/arc01_ch003_jp.md",
+        "sha256": "754058bc615a0c496100a7ad2ecc6c9509204aad4e6e15cadce93d72d912e07b"
+      },
+      "reference": {
+        "path": "evals/runs/S20261006-wide/items/I01/reference.md",
+        "sha256": "97bc80b0b2e74eb950ffa45a5aed8e00eb706d9a4541ec770f9cdc31c1eeeb4f"
+      },
+      "reference_word_count_whitespace": 304,
+      "prior_continuity_word_count": 0,
+      "relevant_voice_entries_count": 3,
+      "target_or_later_note_read": false,
+      "continuity_notes_read": [],
+      "section_glossary_available": false,
+      "ambiguous_reference_selection": []
+    },
+    "I02": {
+      "source": {
+        "path": "evals/runs/S20261006-wide/items/I02/source.md",
+        "sha256": "8b2c3e98a6ef4c5f92f68a3a4df312314b592e04c053791f467d7b8346c87f4d"
+      },
+      "original_raw_hash_verification": {
+        "path": "raws_jp/arc_2/arc02_ch006_jp.md",
+        "sha256": "8b2c3e98a6ef4c5f92f68a3a4df312314b592e04c053791f467d7b8346c87f4d"
+      },
+      "reference": {
+        "path": "evals/runs/S20261006-wide/items/I02/reference.md",
+        "sha256": "ca580c8f1093230362d49cea74669591177145024f11bc121a504e7d5f36eff0"
+      },
+      "reference_word_count_whitespace": 386,
+      "prior_continuity_word_count": 0,
+      "relevant_voice_entries_count": 5,
+      "target_or_later_note_read": false,
+      "continuity_notes_read": [],
+      "section_glossary_available": false,
+      "ambiguous_reference_selection": [
+        "No settled タンムズ spelling in consulted reference files.",
+        "毒牙にかかる approved phrase is context-bound to arrows; retained classification only; current source wins."
+      ]
+    }
+  },
+  "shared_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "79afe16c7b29ed246956284c252fa257ebf6918ce378b806a8f099dff5a6e584"
+    },
+    {
+      "path": "docs/translation/05_style_sheet.md",
+      "sha256": "85047acec4deaf77207a73c61c64b65a20d981932668c6575c2a33d0182cba28"
+    },
+    {
+      "path": "GLOSSARY.md",
+      "sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0"
+    },
+    {
+      "path": "REZERO_KNOWLEDGE_BASE.md",
+      "sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679"
+    },
+    {
+      "path": "glossary/false_friends.md",
+      "sha256": "a6d7b3e947f85da5a79416c45a74030171e10368710a8632f5802378c80e0f35"
+    },
+    {
+      "path": "glossary/idiom_register.md",
+      "sha256": "f0fd1349b9aac222c77f0416156bf04c4792e02f732754fa27347c7db10b0537"
+    },
+    {
+      "path": "tools/style_digest.py",
+      "sha256": "90ed679cad96c47d0bb178a1da3f012010ddc908146393881ffb77061e5d1c05"
+    }
+  ],
+  "no_english_final_archive_or_candidate_read": true,
+  "no_target_or_later_note_read": true,
+  "production_modified": false,
+  "word_count_method": "Unicode whitespace split; headings and citations included",
+  "reference_scope": "Source-supported established reference data only; no continuity notes needed."
+}

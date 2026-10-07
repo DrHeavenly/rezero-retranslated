@@ -1,0 +1,9 @@
+{
+  "candidate": "A5-I02",
+  "unresolved_issues": [
+    {
+      "source_token": "タンムズ",
+      "issue": "No established spelling was supplied. The candidate uses Tammuz as the likely month-name spelling; the source phonetic form alone does not conclusively establish the intended romanization."
+    }
+  ]
+}

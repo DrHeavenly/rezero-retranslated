@@ -1,0 +1,51 @@
+{
+  "candidate": "A6-I01",
+  "procedure": "Fresh cold English reading followed by complete paragraph-by-paragraph comparison against the Japanese source; necessary changes only.",
+  "source": "items/I01/source.md",
+  "draft": "candidates/A1-I01.md",
+  "output": "candidates/A6-I01.md",
+  "comparison_coverage": {
+    "source_line_start": 1,
+    "source_line_end": 235,
+    "source_body_paragraphs": 117,
+    "heading_compared": true
+  },
+  "changes": [
+    {
+      "source_coordinate": {
+        "file": "items/I01/source.md",
+        "line_start": 9,
+        "line_end": 9
+      },
+      "classification": "source-restoring clarity correction",
+      "before": "Her long silver hair, reaching her waist, was gathered into one,",
+      "after": "Her long silver hair, reaching her waist, was gathered together,",
+      "reason": "The English complement “into one” leaves the reader without a referent. “Gathered together” expresses the source’s hair gathered as one without specifying an unstated hairstyle."
+    },
+    {
+      "source_coordinate": {
+        "file": "items/I01/source.md",
+        "line_start": 103,
+        "line_end": 103
+      },
+      "classification": "source-restoring clarity correction",
+      "before": "“You…really did it now.”",
+      "after": "“You’ve…really done it now.”",
+      "reason": "Restore the English resultative threat idiom for the hostile reaction to the completed attack. The draft’s “did it now” obscures that function; the change keeps its pause and supplies no new threat."
+    }
+  ],
+  "applied_change_counts": {
+    "necessary source correction": 0,
+    "source-restoring clarity correction": 2,
+    "house/mechanical correction": 0,
+    "preference-only": 0
+  },
+  "unresolved_issues": [],
+  "files_read": [
+    "evals/runs/S20261006-wide/configs/interface.md",
+    "evals/runs/S20261006-wide/configs/A6.md",
+    "evals/runs/S20261006-wide/items/I01/reference.md",
+    "evals/runs/S20261006-wide/candidates/A1-I01.md",
+    "evals/runs/S20261006-wide/items/I01/source.md"
+  ]
+}

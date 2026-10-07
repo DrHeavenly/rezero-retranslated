@@ -1,0 +1,478 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J03",
+  "assessor_id": "S1-J03",
+  "labels": [
+    "T02",
+    "T06",
+    "T07",
+    "T01",
+    "T03",
+    "T05",
+    "T04"
+  ],
+  "entries": [
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You revile me as a coward, then?",
+          "context_coordinates": [
+            35,
+            37,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44
+          ],
+          "context_explanation": "Priscilla has argued from Imperial submission to strength and then offered an extreme storm analogy. Rem explicitly calls this argumentative example ズルい, and the narration calls it a tactic that closes off escape. Priscilla’s 卑怯 reprises the allegation that her argument is unfair or underhanded. Neither the preceding argument nor Rem’s reply alleges fearfulness on Priscilla’s part.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as unfair or underhanded, then threatens her for that insolence.",
+          "english_claim": "Priscilla says Rem has called her a coward, shifting the alleged fault to lack of courage.",
+          "consequence_and_severity_reason": "The English changes the particular accusation in this local argumentative exchange and weakens its link to Rem’s criticism of the extreme example. The threat, Rem’s refusal to be cowed, and the broader relationship remain intact, making this a minor meaning shift."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "At any rate, during her bath in that room, Priscilla withdrew from Rem’s hands as she washed her hair, slowly stood up, and walked over to the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    },
+    {
+      "label": "T06",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, while Rem was washing her hair during the bath, Priscilla slipped out from under her hands, slowly rose, and walked over to the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    },
+    {
+      "label": "T07",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            37,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44
+          ],
+          "context_explanation": "Priscilla has argued from Imperial submission to strength and then offered an extreme storm analogy. Rem explicitly calls this argumentative example ズルい, and the narration calls it a tactic that closes off escape. Priscilla’s 卑怯 reprises the allegation that her argument is unfair or underhanded. Neither the preceding argument nor Rem’s reply alleges fearfulness on Priscilla’s part.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as unfair or underhanded, then threatens her for that insolence.",
+          "english_claim": "Priscilla says Rem has called her a coward, shifting the alleged fault to lack of courage.",
+          "consequence_and_severity_reason": "The English changes the particular accusation in this local argumentative exchange and weakens its link to Rem’s criticism of the extreme example. The threat, Rem’s refusal to be cowed, and the broader relationship remain intact, making this a minor meaning shift."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the middle of bathing there, Priscilla had left Rem’s hands as she washed her hair, stood slowly, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        }
+      ],
+      "uncertainties": []
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, slowly stood up, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    },
+    {
+      "label": "T05",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "meaning",
+          "source_coordinates": [
+            41
+          ],
+          "english_coordinates": [
+            41
+          ],
+          "source_evidence": "妾を卑怯と、そう悪罵するか。",
+          "english_evidence": "You would revile me as a coward?",
+          "context_coordinates": [
+            35,
+            37,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44
+          ],
+          "context_explanation": "Priscilla has argued from Imperial submission to strength and then offered an extreme storm analogy. Rem explicitly calls this argumentative example ズルい, and the narration calls it a tactic that closes off escape. Priscilla’s 卑怯 reprises the allegation that her argument is unfair or underhanded. Neither the preceding argument nor Rem’s reply alleges fearfulness on Priscilla’s part.",
+          "supported_source_claim": "Priscilla says Rem is abusing her as unfair or underhanded, then threatens her for that insolence.",
+          "english_claim": "Priscilla says Rem has called her a coward, shifting the alleged fault to lack of courage.",
+          "consequence_and_severity_reason": "The English changes the particular accusation in this local argumentative exchange and weakens its link to Rem’s criticism of the extreme example. The threat, Rem’s refusal to be cowed, and the broader relationship remain intact, making this a minor meaning shift."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, rose slowly, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    },
+    {
+      "label": "T04",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 276,
+        "body_paragraphs_compared": 276,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            18
+          ],
+          "english_coordinates": [
+            18
+          ],
+          "source_evidence": "わかりました。",
+          "english_evidence": "Understood.",
+          "context_coordinates": [
+            17,
+            19,
+            20
+          ],
+          "context_explanation": "Schult has asked her to accompany him to Priscilla. Her acceptance is a completed polite predicate, followed by her thanks; there is no interrupted or fragmentary source reply here. J03-V01 explicitly requires a complete English clause for a complete polite predicate in amnesiac Rem’s dialogue.",
+          "supported_source_claim": "Rem gives a complete polite acceptance of the request.",
+          "english_claim": "Her acceptance is rendered as the clipped participial fragment “Understood.”",
+          "consequence_and_severity_reason": "This violates the supplied complete-clause binding for Rem at one reply. The acceptance and errand remain intelligible, so this is a minor house/voice compliance loss rather than a material scene distortion."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            231
+          ],
+          "english_coordinates": [
+            231
+          ],
+          "source_evidence": "髪を洗っているレムの手を離れ、プリシラはゆっくりと立ち上がり",
+          "english_evidence": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as she washed her hair, slowly stood up, and walked toward the bathroom window.",
+          "context_coordinates": [
+            227,
+            230,
+            232,
+            233
+          ],
+          "alternatives": [
+            "Rem is washing Priscilla’s hair; Priscilla leaves Rem’s hands and gets up, as established by the Japanese and the attendant context.",
+            "The pronouns are read reflexively or by continuity with their clause subject, suggesting Priscilla washes her own hair, or, where Rem is the named washer, that Rem is washing her own hair."
+          ],
+          "reason_unresolved": "The Japanese explicitly identifies Rem as the washer, and the next English reply about still washing Priscilla supports the correct attendant reading. The English pronouns also admit a competing local reading. Because the surrounding English can resolve them correctly, I do not count this as a demonstrated wrong-actor assertion; the unresolved concern is the local pronoun interpretation."
+        }
+      ]
+    }
+  ]
+}

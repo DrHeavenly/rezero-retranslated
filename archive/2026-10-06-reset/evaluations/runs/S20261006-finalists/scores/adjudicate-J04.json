@@ -1,0 +1,560 @@
+{
+  "protocol": "S20261006-finalists/adjudication-v1",
+  "item_id": "J04",
+  "labels": [
+    "T01",
+    "T02",
+    "T03",
+    "T04"
+  ],
+  "coverage": {
+    "full_source_read": true,
+    "all_outputs_read": true,
+    "reported_findings_total": 11,
+    "reported_findings_decided": 11,
+    "changed_paragraphs_total": 2,
+    "changed_paragraphs_verified": 2,
+    "unreviewed_coordinates": []
+  },
+  "entries": [
+    {
+      "label": "T01",
+      "issues": [
+        {
+          "id": "D-T01-160",
+          "reported_ids": [
+            "E-J04:E1"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "english_coordinates": [
+            159,
+            160
+          ],
+          "source_evidence": "レムは、何故彼女にそれができたのかを知っている。 / その空白に手を伸ばせるだけの余地を残し、それを実際行動に移した。",
+          "english_evidence": "In the first place, this surprise attack, which hurled Al into the sky, was supposed to isolate him completely from his allies. The very fact that she had intervened was absurd.—No, absurd was the wrong word. Rem knew why she had been able to do it. / Although Rem’s sudden appearance had blanketed everyone’s consciousness in emptiness, she had left herself enough room to reach a hand into that emptiness and had actually done so.",
+          "context_coordinates": [
+            38,
+            42,
+            45,
+            46,
+            65,
+            66,
+            113,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          "context_explanation": "The shinobi is the thread user held in Al’s arms (156–157). Paragraph 159 twice refers to her intervention and ends with Rem knowing why she could do it. Paragraph 160 continues that actor without an explicit Japanese subject; 161–165 supply Rem’s conjecture of love and the pair’s denials. Earlier 45–46 and 65–66 establish the rescuing hand and Yae’s leap to Al. Rem is the observer and attacker, not the rescuing actor.",
+          "decision_reason": "The reader’s initial attachment to Rem is possible, but the complete English retains the same actor chain and the source’s reliance on discourse continuity: both occurrences of “she” in 159 concern the intervening shinobi, and 160 continues that explanation. “Rem’s sudden appearance” identifies the triggering event rather than asserting that Rem is the main-clause actor. The Japanese likewise mentions Rem’s appearance and leaves the acting subject implicit. An explicit noun can make this easier, but the reported backtrack does not establish translation-caused actor confusion or a source meaning loss. This is rejected as a defect; it is a supported pronoun continuation of a source-authored subject elision.",
+          "severity_reason": "No confirmed clarity or semantic severity; an optional reduction in the need to carry the antecedent is not counted."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "D-T01-U8",
+          "reported_ids": [
+            "S1-J04:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            8,
+            114,
+            115
+          ],
+          "context_explanation": "Otto’s insect signal marks the location and timing of his defeat; the English retains that instruction. Reference J04-T09 displays the exact form “Zodda bug” but describes it as “Lowercase common noun.” Japanese does not supply English capitalization evidence.",
+          "decision_reason": "Unresolved as a house-capitalization question, not a semantic defect. Reading the displayed existing form as binding licenses capital Z; reading “Lowercase common noun” as governing the entire expression would require lower-case z. The supplied packet does not expressly reconcile those two instructions, and no outside record may settle it.",
+          "severity_reason": "Uncertainty has no assigned severity and is excluded from all confirmed defect totals."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T02",
+      "issues": [
+        {
+          "id": "D-T02-160",
+          "reported_ids": [
+            "E-J04:E3"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "english_coordinates": [
+            159,
+            160
+          ],
+          "source_evidence": "レムは、何故彼女にそれができたのかを知っている。 / その空白に手を伸ばせるだけの余地を残し、それを実際行動に移した。",
+          "english_evidence": "In the first place, this surprise attack, which hurled Al into the sky, was supposed to isolate him completely from his allies. The very fact that she had intervened was absurd.—No, absurd was the wrong word. Rem knew why she had been able to do it. / Although Rem’s sudden appearance had blanketed everyone’s consciousness in emptiness, she had left herself enough room to reach a hand into that emptiness and had actually done so.",
+          "context_coordinates": [
+            38,
+            42,
+            45,
+            46,
+            65,
+            66,
+            113,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          "context_explanation": "The shinobi is the thread user held in Al’s arms (156–157). Paragraph 159 twice refers to her intervention and ends with Rem knowing why she could do it. Paragraph 160 continues that actor without an explicit Japanese subject; 161–165 supply Rem’s conjecture of love and the pair’s denials. Earlier 45–46 and 65–66 establish the rescuing hand and Yae’s leap to Al. Rem is the observer and attacker, not the rescuing actor.",
+          "decision_reason": "The reader’s initial attachment to Rem is possible, but the complete English retains the same actor chain and the source’s reliance on discourse continuity: both occurrences of “she” in 159 concern the intervening shinobi, and 160 continues that explanation. “Rem’s sudden appearance” identifies the triggering event rather than asserting that Rem is the main-clause actor. The Japanese likewise mentions Rem’s appearance and leaves the acting subject implicit. An explicit noun can make this easier, but the reported backtrack does not establish translation-caused actor confusion or a source meaning loss. This is rejected as a defect; it is a supported pronoun continuation of a source-authored subject elision.",
+          "severity_reason": "No confirmed clarity or semantic severity; an optional reduction in the need to carry the antecedent is not counted."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "D-T02-U8",
+          "reported_ids": [
+            "S1-J04:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            8,
+            114,
+            115
+          ],
+          "context_explanation": "Otto’s insect signal marks the location and timing of his defeat; the English retains that instruction. Reference J04-T09 displays the exact form “Zodda bug” but describes it as “Lowercase common noun.” Japanese does not supply English capitalization evidence.",
+          "decision_reason": "Unresolved as a house-capitalization question, not a semantic defect. Reading the displayed existing form as binding licenses capital Z; reading “Lowercase common noun” as governing the entire expression would require lower-case z. The supplied packet does not expressly reconcile those two instructions, and no outside record may settle it.",
+          "severity_reason": "Uncertainty has no assigned severity and is excluded from all confirmed defect totals."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T03",
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "D-T03-U8",
+          "reported_ids": [
+            "S1-J04:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            8,
+            114,
+            115
+          ],
+          "context_explanation": "Otto’s insect signal marks the location and timing of his defeat; the English retains that instruction. Reference J04-T09 displays the exact form “Zodda bug” but describes it as “Lowercase common noun.” Japanese does not supply English capitalization evidence.",
+          "decision_reason": "Unresolved as a house-capitalization question, not a semantic defect. Reading the displayed existing form as binding licenses capital Z; reading “Lowercase common noun” as governing the entire expression would require lower-case z. The supplied packet does not expressly reconcile those two instructions, and no outside record may settle it.",
+          "severity_reason": "Uncertainty has no assigned severity and is excluded from all confirmed defect totals."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "label": "T04",
+      "issues": [
+        {
+          "id": "D-T04-160",
+          "reported_ids": [
+            "E-J04:E2"
+          ],
+          "origin": "reported",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "english_coordinates": [
+            159,
+            160
+          ],
+          "source_evidence": "レムは、何故彼女にそれができたのかを知っている。 / その空白に手を伸ばせるだけの余地を残し、それを実際行動に移した。",
+          "english_evidence": "The whole idea of the surprise attack that hurled Al into the sky had been to isolate him completely from his allies. That she had managed to intervene was itself absurd. —No, absurd was the wrong word. Rem knew why she had been able to do it. / Although Rem’s sudden appearance had blanketed everyone’s awareness in a void, she had retained enough freedom within that void to reach out, and had actually acted on it.",
+          "context_coordinates": [
+            38,
+            42,
+            45,
+            46,
+            65,
+            66,
+            113,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          "context_explanation": "The shinobi is the thread user held in Al’s arms (156–157). Paragraph 159 twice refers to her intervention and ends with Rem knowing why she could do it. Paragraph 160 continues that actor without an explicit Japanese subject; 161–165 supply Rem’s conjecture of love and the pair’s denials. Earlier 45–46 and 65–66 establish the rescuing hand and Yae’s leap to Al. Rem is the observer and attacker, not the rescuing actor.",
+          "decision_reason": "The reader’s initial attachment to Rem is possible, but the complete English retains the same actor chain and the source’s reliance on discourse continuity: both occurrences of “she” in 159 concern the intervening shinobi, and 160 continues that explanation. “Rem’s sudden appearance” identifies the triggering event rather than asserting that Rem is the main-clause actor. The Japanese likewise mentions Rem’s appearance and leaves the acting subject implicit. An explicit noun can make this easier, but the reported backtrack does not establish translation-caused actor confusion or a source meaning loss. This is rejected as a defect; it is a supported pronoun continuation of a source-authored subject elision.",
+          "severity_reason": "No confirmed clarity or semantic severity; an optional reduction in the need to carry the antecedent is not counted."
+        },
+        {
+          "id": "D-T04-H172",
+          "reported_ids": [
+            "S1-J04:S1",
+            "S2-J04:S1"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            172
+          ],
+          "english_coordinates": [
+            172
+          ],
+          "source_evidence": "ですね、わかります。私は短ずるところばかりですから",
+          "english_evidence": "That is true, I understand. I have nothing but weaknesses.",
+          "context_coordinates": [
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            175,
+            176
+          ],
+          "context_explanation": "The shinobi proposes exploiting Rem’s useful footholds, and Rem acknowledges the point before dissolving them. The source explicitly supplies ですね in Rem’s turn. J04-V03 requires marked ね to receive one uncontracted final tag or “you know.”",
+          "decision_reason": "Agreement, understanding, and self-deprecation are translated correctly, but neither prescribed English device is present. Confirmed as a supplied voice-encoding house deviation, deduplicating the two reports. No material register/stance change is demonstrated independently of the encoding rule.",
+          "severity_reason": "Operational house requirement only; excluded from semantic critical/major/minor and clarity totals."
+        },
+        {
+          "id": "D-T04-HITALIC",
+          "reported_ids": [
+            "S2-J04:S2"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            2,
+            27,
+            28,
+            190
+          ],
+          "english_coordinates": [
+            2,
+            27,
+            28,
+            190
+          ],
+          "source_evidence": "『言霊の加護』 / 『暴食』の大罪司教 / 『暴食』の権能",
+          "english_evidence": "Divine Protection of Soul Language / the Sin Archbishop of Gluttony / the Authority of Gluttony",
+          "context_coordinates": [
+            1,
+            2,
+            3,
+            26,
+            27,
+            28,
+            29,
+            85,
+            189,
+            190,
+            191
+          ],
+          "context_explanation": "The Protection identifies Otto’s capacity and the sin identifies Roy’s position and Authority. Their referents and narrative roles are accurately retained. The shared interface requires concept terms to be italicized; Gluttony is italicized in other occurrences, such as 1 and 85.",
+          "decision_reason": "The named concept occurrences at the four reported coordinates are plain Markdown text, confirming one recurring concept-formatting deviation. This does not change the Protection, Authority, actor, or sin. The book title at 29 is not added to this finding: the report concerns these concepts, and proper-title treatment is a separate interface category.",
+          "severity_reason": "Operational house requirement only; excluded from semantic severity and clarity totals."
+        },
+        {
+          "id": "D-T04-HDASH",
+          "reported_ids": [
+            "S2-J04:S3"
+          ],
+          "origin": "reported",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            21,
+            26,
+            32,
+            53,
+            61,
+            79,
+            86,
+            87,
+            119,
+            159,
+            203,
+            210,
+            214
+          ],
+          "english_coordinates": [
+            21,
+            26,
+            32,
+            53,
+            61,
+            79,
+            86,
+            87,
+            119,
+            159,
+            203,
+            210,
+            214
+          ],
+          "source_evidence": "それ。――あえて言うなら、フラッシュレムネード / アルさんに教えてあげよう。――わたしたちが、どのぐらい怒ってるのか",
+          "english_evidence": "Exactly. —If I had to give it a name, a flash Remnade. / Let’s show Al-san. —Just how angry we are.",
+          "context_coordinates": [
+            20,
+            21,
+            22,
+            25,
+            26,
+            27,
+            32,
+            53,
+            61,
+            79,
+            86,
+            87,
+            119,
+            159,
+            203,
+            210,
+            214
+          ],
+          "context_explanation": "The source’s internal pauses and changes of narrative direction remain represented by em dashes at every reported location. These occurrences follow a space after the preceding punctuation. The interface explicitly requires closed-up em dashes.",
+          "decision_reason": "All thirteen reported occurrences have a preceding space before the internal em dash. Confirmed as one recurring typographic deviation, without loss of a pause, paragraph, wordless beat, or meaning.",
+          "severity_reason": "Operational house requirement only; excluded from semantic severity and clarity totals."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "D-T04-U8",
+          "reported_ids": [
+            "S1-J04:U1"
+          ],
+          "origin": "reported",
+          "status": "uncertain",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            8,
+            114,
+            115
+          ],
+          "context_explanation": "Otto’s insect signal marks the location and timing of his defeat; the English retains that instruction. Reference J04-T09 displays the exact form “Zodda bug” but describes it as “Lowercase common noun.” Japanese does not supply English capitalization evidence.",
+          "decision_reason": "Unresolved as a house-capitalization question, not a semantic defect. Reading the displayed existing form as binding licenses capital Z; reading “Lowercase common noun” as governing the entire expression would require lower-case z. The supplied packet does not expressly reconcile those two instructions, and no outside record may settle it.",
+          "severity_reason": "Uncertainty has no assigned severity and is excluded from all confirmed defect totals."
+        }
+      ],
+      "counts": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 3,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    }
+  ],
+  "changes": [
+    {
+      "pair_id": "K01",
+      "before_label": "T02",
+      "after_label": "T03",
+      "body_paragraph": 160,
+      "components": [
+        {
+          "id": "CH-K01-160-ACTOR",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "she",
+          "after_evidence": "the shinobi",
+          "source_evidence": "そこに彼女が割って入ったこと自体、どうかしている。 / レムは、何故彼女にそれができたのかを知っている。 / その空白に手を伸ばせるだけの余地を残し、それを実際行動に移した。",
+          "context_coordinates": [
+            45,
+            46,
+            65,
+            66,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "linked_defect_ids": [
+            "D-T02-160"
+          ],
+          "severity": null,
+          "reason": "The noun accurately identifies the source’s implicit actor and can reduce an initial pronoun misattachment. The original’s pronoun also accurately continues the shinobi established twice in 159. The source itself carries this actor into 160 without restating her name; complete scene context resolves both versions. Since D-T02-160 is rejected as a translation-caused defect, the noun substitution is valid optional explicitation, not a required correction. It neither reveals a withheld identity nor assigns Rem the action."
+        },
+        {
+          "id": "CH-K01-160-VERB",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "had left herself enough room",
+          "after_evidence": "had retained enough room",
+          "source_evidence": "その空白に手を伸ばせるだけの余地を残し",
+          "context_coordinates": [
+            159,
+            160,
+            161,
+            162,
+            165
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "余地を残し supports having room left or retained for reaching into the blank. “Left herself” is a source-supported active formulation; it does not assert a separate preparatory decision or a new tactic. “Retained” is a less reflexive formulation of the same capacity. Neither changes the residual awareness, action, or proposed love motive; neither establishes a new loss or a necessary source repair."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    },
+    {
+      "pair_id": "K02",
+      "before_label": "T02",
+      "after_label": "T01",
+      "body_paragraph": 86,
+      "components": [
+        {
+          "id": "CH-K02-86-MODAL",
+          "classification": "optional",
+          "subtype": "valid_variation",
+          "mechanically_required": false,
+          "before_evidence": "Since no one should have been able to master the last two",
+          "after_evidence": "Since no one should be able to master the last two",
+          "source_evidence": "最後の二つは誰にも使いこなせないはずだから、残る可能性は『傲慢』しかない。",
+          "context_coordinates": [
+            75,
+            76,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "linked_defect_ids": [],
+          "severity": null,
+          "reason": "This paragraph reports Aldebaran’s inference during the fall: after excluding magic and Protections, he believes Vainglory and Melancholy unusable and therefore leaves Pride. In the before-text the encompassing narration is past (“was treated,” “were,” “was”), allowing “should have been able” to render the anticipated inability from that narrated past viewpoint; it does not say that someone used the powers earlier or that the restriction has ended. The after-text states the same continuing expectation with a present modal, closer to the Japanese nonpast. Both preserve his epistemic expectation, not an omniscient fact, and both yield the identical present inference. The greater temporal directness is an optional supported variation, without a demonstrated source defect in the before-text."
+        }
+      ],
+      "remaining_before_defect_ids": []
+    }
+  ]
+}

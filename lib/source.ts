@@ -3,7 +3,7 @@
  * translated from: 小説家になろう (Syosetu), ncode `n2267be`.
  *
  * The chapter→episode mapping is the same baked map `scrape_syosetu_raws.py`
- * uses, and it exists for the reason recorded in GLOSSARY.md DL-0020:
+ * uses.
  * **episode numbers are not chapter numbers.** Five リゼロＥＸ side stories are
  * interleaved into the same numbering inside Arc 6's range, so the offset
  * shifts four times across the arc and must never be computed as
@@ -27,7 +27,7 @@ const ARC6_EX_EPS = new Set([427, 434, 443, 473, 486]);
 
 /**
  * The sin-IF routes, published as リゼロＥＸ 『ゼロカラ◯◯イセカイセイカツ』
- * episodes. Identified sentence-for-sentence against their openings; see DL-0021.
+ * episodes. Identified sentence-for-sentence against their openings.
  */
 const IF_EPISODES: Record<string, number> = {
   greed: 427, // カサネル

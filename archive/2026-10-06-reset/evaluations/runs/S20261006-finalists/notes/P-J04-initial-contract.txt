@@ -1,0 +1,4 @@
+# contract check — P-J04.md
+clauses: runs 31 (0 declared/checked), 『』 56, elisions 2, address 1, flat-Q 0
+
+breaches: 0

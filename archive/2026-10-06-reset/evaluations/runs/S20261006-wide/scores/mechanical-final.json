@@ -1,0 +1,110 @@
+[
+  {
+    "candidate": "A0-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A0-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 1,
+    "adjudicated_false_positive": true
+  },
+  {
+    "candidate": "A1-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A1-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A2-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A2-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 1,
+    "adjudicated_false_positive": true
+  },
+  {
+    "candidate": "A3-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A3-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A4-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A4-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A5-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A5-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A6-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A6-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A7-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A7-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A8-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  },
+  {
+    "candidate": "A8-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0,
+    "adjudicated_false_positive": false
+  }
+]

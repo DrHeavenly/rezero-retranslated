@@ -1,0 +1,649 @@
+{
+  "protocol": "S20261006-finalists/english-v1",
+  "item_id": "J02",
+  "assessor_id": "E-J02",
+  "labels": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E1",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and spoke—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E2",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and addressed her—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E4",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and spoke—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "EU1",
+          "english_coordinates": [
+            21
+          ],
+          "english_evidence": "it would be fair to call her his other half.",
+          "alternatives": [
+            "Ram is the other half of Batenkaitos himself.",
+            "Ram is the other half of the person whose feelings he has taken into himself."
+          ],
+          "reason_unresolved": "The local antecedent of his is Batenkaitos, while paragraphs 36 and 42 introduce an adopted memory and recollections flaunted as his own. I cannot determine whether the possessive deliberately expresses that adopted viewpoint."
+        }
+      ],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T04",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E5",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and spoke—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T05",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 0,
+        "two_way_parses": 0,
+        "unique_reader_observations": 0
+      }
+    },
+    {
+      "label": "T06",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E6",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and addressed her—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    },
+    {
+      "label": "T07",
+      "coverage": {
+        "full_output_read": true,
+        "title_read": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_read": 264,
+        "unread_coordinates": []
+      },
+      "issues": [
+        {
+          "id": "E3",
+          "category": "actor_ambiguity",
+          "secondary_tags": [
+            "speech_lead_reparse"
+          ],
+          "english_coordinates": [
+            23,
+            24
+          ],
+          "english_evidence": "he split his mouth into a crescent and addressed her—",
+          "context_coordinates": [
+            20,
+            23,
+            24,
+            26,
+            28,
+            62
+          ],
+          "actual_confusion": "The explicit speech lead made me assign the pig command in paragraph 24 to Batenkaitos, but his response in paragraph 28 and the repeated command in paragraph 62 point to Ram as its speaker. I had to backtrack to decide whether he actually spoke or was interrupted.",
+          "source_verification_required": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "EU2",
+          "english_coordinates": [
+            21
+          ],
+          "english_evidence": "his other half would be no misnomer.",
+          "alternatives": [
+            "Ram is the other half of Batenkaitos himself.",
+            "Ram is the other half of the person whose feelings he has taken into himself."
+          ],
+          "reason_unresolved": "The local antecedent of his is Batenkaitos, while paragraphs 36 and 42 introduce an adopted memory and recollections flaunted as his own. I cannot determine whether the possessive deliberately expresses that adopted viewpoint."
+        }
+      ],
+      "counts": {
+        "stumbles": 0,
+        "actor_ambiguities": 1,
+        "two_way_parses": 0,
+        "unique_reader_observations": 1
+      }
+    }
+  ],
+  "pairwise": [
+    {
+      "pair_id": "Q02",
+      "A": "T01",
+      "B": "T03",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        37
+      ],
+      "B_coordinates": [
+        37
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T01’s explicit description of Ram falling short of expectations to T03’s abstract gulf between expectations and the person before him."
+    },
+    {
+      "pair_id": "Q12",
+      "A": "T03",
+      "B": "T04",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        21
+      ],
+      "B_coordinates": [
+        21
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T04’s reciprocal two halves of a whole to T03’s possessive his other half; this is a wording preference, with the viewpoint uncertainty left unresolved."
+    },
+    {
+      "pair_id": "Q14",
+      "A": "T06",
+      "B": "T03",
+      "choice": "tie",
+      "basis": "preference_only",
+      "A_coordinates": [
+        95
+      ],
+      "B_coordinates": [
+        95
+      ],
+      "linked_issue_ids": [],
+      "reason": "T06’s always short on cards to play and T03’s never enough cards in his hand give comparably readable versions of the same predicament, with no deciding preference."
+    },
+    {
+      "pair_id": "Q13",
+      "A": "T05",
+      "B": "T03",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        24
+      ],
+      "B_coordinates": [
+        23,
+        24
+      ],
+      "linked_issue_ids": [
+        "E4"
+      ],
+      "reason": "T05 names Ram at the pig command, whereas T03’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q05",
+      "A": "T06",
+      "B": "T01",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        37
+      ],
+      "B_coordinates": [
+        37
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T01’s direct statement that Ram falls short of expectations to T06’s comparison between her and the Ram before his eyes."
+    },
+    {
+      "pair_id": "Q16",
+      "A": "T05",
+      "B": "T04",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        24
+      ],
+      "B_coordinates": [
+        23,
+        24
+      ],
+      "linked_issue_ids": [
+        "E5"
+      ],
+      "reason": "T05 identifies Ram at the pig command, whereas T04’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q04",
+      "A": "T01",
+      "B": "T05",
+      "choice": "B",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        23,
+        24
+      ],
+      "B_coordinates": [
+        24
+      ],
+      "linked_issue_ids": [
+        "E1"
+      ],
+      "reason": "T05 identifies Ram at the pig command, whereas T01’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q21",
+      "A": "T07",
+      "B": "T06",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        180,
+        181,
+        182
+      ],
+      "B_coordinates": [
+        180,
+        181,
+        182
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T07’s unflappability connecting the discussion of nerves to her immobility over T06’s less specific makings of someone great."
+    },
+    {
+      "pair_id": "Q06",
+      "A": "T07",
+      "B": "T01",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        131
+      ],
+      "B_coordinates": [
+        131
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T01’s readily idiomatic Coordinate with them to T07’s Time it to them."
+    },
+    {
+      "pair_id": "Q15",
+      "A": "T07",
+      "B": "T03",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        131
+      ],
+      "B_coordinates": [
+        131
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T03’s readily idiomatic Coordinate with them to T07’s Time it to them."
+    },
+    {
+      "pair_id": "Q03",
+      "A": "T01",
+      "B": "T04",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        37
+      ],
+      "B_coordinates": [
+        37
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T01’s direct statement that Ram falls short of expectations to T04’s abstract gulf between them and Ram."
+    },
+    {
+      "pair_id": "Q09",
+      "A": "T05",
+      "B": "T02",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        24
+      ],
+      "B_coordinates": [
+        23,
+        24
+      ],
+      "linked_issue_ids": [
+        "E2"
+      ],
+      "reason": "T05 identifies Ram at the pig command, whereas T02’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q01",
+      "A": "T01",
+      "B": "T02",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        91
+      ],
+      "B_coordinates": [
+        91
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s familiar idiom more ways to lose than they knew what to do with to T01’s enough defeat conditions to sell."
+    },
+    {
+      "pair_id": "Q20",
+      "A": "T05",
+      "B": "T07",
+      "choice": "A",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        24
+      ],
+      "B_coordinates": [
+        23,
+        24
+      ],
+      "linked_issue_ids": [
+        "E3"
+      ],
+      "reason": "T05 identifies Ram at the pig command, whereas T07’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q07",
+      "A": "T02",
+      "B": "T03",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        91
+      ],
+      "B_coordinates": [
+        91
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s familiar idiom more ways to lose than they knew what to do with to T03’s enough defeat conditions to sell."
+    },
+    {
+      "pair_id": "Q11",
+      "A": "T07",
+      "B": "T02",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        131
+      ],
+      "B_coordinates": [
+        131
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s readily idiomatic Coordinate with them to T07’s Time it to them."
+    },
+    {
+      "pair_id": "Q17",
+      "A": "T06",
+      "B": "T04",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        103
+      ],
+      "B_coordinates": [
+        103
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T06’s colon immediately explaining the condition for victory as waiting for Emilia to T04’s separate sentence after the abstract change at the end of a delaying battle."
+    },
+    {
+      "pair_id": "Q08",
+      "A": "T04",
+      "B": "T02",
+      "choice": "B",
+      "basis": "preference_only",
+      "A_coordinates": [
+        91
+      ],
+      "B_coordinates": [
+        91
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s familiar idiom more ways to lose than they knew what to do with to T04’s enough defeat conditions to sell."
+    },
+    {
+      "pair_id": "Q18",
+      "A": "T04",
+      "B": "T07",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        131
+      ],
+      "B_coordinates": [
+        131
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T04’s readily idiomatic Coordinate with them to T07’s Time it to them."
+    },
+    {
+      "pair_id": "Q19",
+      "A": "T06",
+      "B": "T05",
+      "choice": "B",
+      "basis": "reported_confusion",
+      "A_coordinates": [
+        23,
+        24
+      ],
+      "B_coordinates": [
+        24
+      ],
+      "linked_issue_ids": [
+        "E6"
+      ],
+      "reason": "T05 identifies Ram at the pig command, whereas T06’s Batenkaitos speech lead made me backtrack over who said it."
+    },
+    {
+      "pair_id": "Q10",
+      "A": "T02",
+      "B": "T06",
+      "choice": "A",
+      "basis": "preference_only",
+      "A_coordinates": [
+        180,
+        181,
+        182
+      ],
+      "B_coordinates": [
+        180,
+        181,
+        182
+      ],
+      "linked_issue_ids": [],
+      "reason": "I prefer T02’s unflappable connecting the discussion of nerves to her immobility over T06’s less specific makings of someone great."
+    }
+  ]
+}

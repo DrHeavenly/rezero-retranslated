@@ -1,0 +1,220 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J02",
+  "assessor_id": "ES2-J02",
+  "labels": [
+    "T01",
+    "T03",
+    "T02"
+  ],
+  "entries": [
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Almighty petitioner who treadest the first floor.",
+          "context_coordinates": [
+            226,
+            229,
+            231,
+            233,
+            254,
+            255,
+            256,
+            259,
+            260
+          ],
+          "alternatives": [
+            "全能 qualifies the petitioner, as the English assumes: an almighty/omnipotent petitioner.",
+            "全能 names the object of the petition: a petitioner seeking omnipotence."
+          ],
+          "reason_unresolved": "The ancient formula addresses the summit visitor and announces an inquiry into their purpose, but the chapter never explains what is being petitioned for. Instead, the formula repeats while Emilia discovers the dragon’s mental stagnation. Neither the full scene nor the factual packet resolves the relation expressed by の here. The English adopts a grammatically possible reading; this is an unresolved interpretive question, not a scored error."
+        }
+      ]
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "device",
+          "source_coordinates": [
+            7
+          ],
+          "english_coordinates": [
+            7
+          ],
+          "source_evidence": "いいね、いいよ、いいさ、いいとも、いいから、いいじゃない。",
+          "english_evidence": "Nice, great, good, lovely, fine, wonderful!",
+          "context_coordinates": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "context_explanation": "Batenkaitos is intoxicated by receiving anger directed at himself; he says he lives for this breath and then stamps his feet and licks his lips. His opening six clauses repeatedly return to the same adjective いい while changing its conversational ending. The repetition is the form of his excited, compulsive affirmation here.",
+          "supported_source_claim": "Six consecutive variations on the same approving word, with changing endings, express his delighted fixation.",
+          "english_claim": "Six different approving adjectives are presented as a synonym list; no approving word recurs.",
+          "consequence_and_severity_reason": "The amount and direction of his enthusiasm are retained, but the repeated-word device of this particular outburst is lost. This is a localized voice/device loss, minor because it does not change the action, motives, or comprehension of the scene."
+        },
+        {
+          "id": "S2",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            88,
+            97
+          ],
+          "english_coordinates": [
+            88,
+            97
+          ],
+          "source_evidence": "もお、人使いが荒いんだからあ！ / もお！　頑張ってえ、餓馬王ちゃん！",
+          "english_evidence": "Ohhh, you work people so hard~! / Ohhh! Keep going~, Starving Horse King-chan!",
+          "context_coordinates": [
+            87,
+            89,
+            96,
+            98
+          ],
+          "context_explanation": "Both are Meili’s elongated complaints during the scorpion fight. The reference packet’s closed-list Meili record applies per raw elongation token, requiring exactly one tripled vowel or trailing ~. The other elongated tokens in these lines receive ~, but the もお tokens receive Ohhh.",
+          "supported_source_claim": "Each written elongation token in Meili’s speech must carry the specified tripled-vowel or trailing-tilde device in English.",
+          "english_claim": "The two もお tokens are represented by Ohhh, which triples the consonant h and contains neither a tripled vowel nor a trailing ~.",
+          "consequence_and_severity_reason": "The complaint remains intelligible and its drawn-out delivery is suggested, but the supplied binding voice device is not followed for these two tokens. This is a minor house deviation without a material event or scene effect."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Omnipotent petitioner who treadest the first floor.",
+          "context_coordinates": [
+            226,
+            229,
+            231,
+            233,
+            254,
+            255,
+            256,
+            259,
+            260
+          ],
+          "alternatives": [
+            "全能 qualifies the petitioner, as the English assumes: an almighty/omnipotent petitioner.",
+            "全能 names the object of the petition: a petitioner seeking omnipotence."
+          ],
+          "reason_unresolved": "The ancient formula addresses the summit visitor and announces an inquiry into their purpose, but the chapter never explains what is being petitioned for. Instead, the formula repeats while Emilia discovers the dragon’s mental stagnation. Neither the full scene nor the factual packet resolves the relation expressed by の here. The English adopts a grammatically possible reading; this is an unresolved interpretive question, not a scored error."
+        }
+      ]
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 264,
+        "body_paragraphs_compared": 264,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "device",
+          "source_coordinates": [
+            7
+          ],
+          "english_coordinates": [
+            7
+          ],
+          "source_evidence": "いいね、いいよ、いいさ、いいとも、いいから、いいじゃない。",
+          "english_evidence": "Nice, great, good, lovely, fine, wonderful!",
+          "context_coordinates": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "context_explanation": "Batenkaitos is intoxicated by receiving anger directed at himself; he says he lives for this breath and then stamps his feet and licks his lips. His opening six clauses repeatedly return to the same adjective いい while changing its conversational ending. The repetition is the form of his excited, compulsive affirmation here.",
+          "supported_source_claim": "Six consecutive variations on the same approving word, with changing endings, express his delighted fixation.",
+          "english_claim": "Six different approving adjectives are presented as a synonym list; no approving word recurs.",
+          "consequence_and_severity_reason": "The amount and direction of his enthusiasm are retained, but the repeated-word device of this particular outburst is lost. This is a localized voice/device loss, minor because it does not change the action, motives, or comprehension of the scene."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            227,
+            252
+          ],
+          "english_coordinates": [
+            227,
+            252
+          ],
+          "source_evidence": "一層を踏む、全能の請願者",
+          "english_evidence": "Omnipotent petitioner who treadest the first floor.",
+          "context_coordinates": [
+            226,
+            229,
+            231,
+            233,
+            254,
+            255,
+            256,
+            259,
+            260
+          ],
+          "alternatives": [
+            "全能 qualifies the petitioner, as the English assumes: an almighty/omnipotent petitioner.",
+            "全能 names the object of the petition: a petitioner seeking omnipotence."
+          ],
+          "reason_unresolved": "The ancient formula addresses the summit visitor and announces an inquiry into their purpose, but the chapter never explains what is being petitioned for. Instead, the formula repeats while Emilia discovers the dragon’s mental stagnation. Neither the full scene nor the factual packet resolves the relation expressed by の here. The English adopts a grammatically possible reading; this is an unresolved interpretive question, not a scored error."
+        }
+      ]
+    }
+  ]
+}

@@ -20,13 +20,12 @@ Run `--list` first and read the routing back to the user before fetching anythin
 | Source | Destination |
 | --- | --- |
 | Numbered chapters | `raws_jp/arc_N/arcNN_chNNN_jp.md` |
-| Extras (幕間/断章/蛇足/終幕, Arc 1 プロローグ) | `raws_jp/arc_N/extras/` — **not** numbered chapters (DL-0036) |
+| Extras (幕間/断章/蛇足/終幕, Arc 1 プロローグ) | `raws_jp/arc_N/extras/` — **not** numbered chapters |
 | IF routes | `raws_jp/if/if_<name>_jp.md` |
 | Standalone shorts outside the arc numbering | `raws_jp/side_stories/` |
 
 Parallel-perspective A/B variants (Arc 4 ch 123a/123b, 124b–127b; Arc 7 ch 54b–59b) are their
-own chapters and are never collapsed (DL-0035). Lust has no raw and cannot be translated
-(DL-0034).
+own chapters and are never collapsed. Lust has no raw and cannot be translated.
 
 ## Rules
 
@@ -34,8 +33,6 @@ own chapters and are never collapsed (DL-0035). Lust has no raw and cannot be tr
   translator logs those instead.
 - The scraper backs off exponentially. Do not parallelise it or loop it tighter.
 - After fetching, `python3 tools/batch_status.py <arc>` shows what is now translatable.
-- `tools/scrape/scrape_wct_*.py` is a different thing entirely: it feeds the `/compare` page,
-  writes into the gitignored `archive/`, and **WCT material is never a translation reference.**
 
 ## Report
 

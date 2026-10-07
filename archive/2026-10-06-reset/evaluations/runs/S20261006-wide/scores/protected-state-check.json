@@ -1,0 +1,74 @@
+[
+  {
+    "path": "REZERO_KNOWLEDGE_BASE.md",
+    "unchanged": true
+  },
+  {
+    "path": "GLOSSARY.md",
+    "unchanged": true
+  },
+  {
+    "path": "glossary/arc_7.md",
+    "unchanged": true
+  },
+  {
+    "path": "glossary/if_routes.md",
+    "unchanged": true
+  },
+  {
+    "path": "glossary/arc_6.md",
+    "unchanged": true
+  },
+  {
+    "path": "docs/translation/02_revising.md",
+    "unchanged": true
+  },
+  {
+    "path": "docs/translation/01_translating.md",
+    "unchanged": true
+  },
+  {
+    "path": "tools/structure_gate.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/check_render.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/contract.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/prose_gate.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/chapter_packet.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/style_digest.py",
+    "unchanged": true
+  },
+  {
+    "path": "lib/publicationGate.ts",
+    "unchanged": true
+  },
+  {
+    "path": "tools/batch_status.py",
+    "unchanged": true
+  },
+  {
+    "path": "tools/review_status.py",
+    "unchanged": true
+  },
+  {
+    "path": "raws_jp/arc_1/arc01_ch003_jp.md",
+    "unchanged": true
+  },
+  {
+    "path": "raws_jp/arc_2/arc02_ch006_jp.md",
+    "unchanged": true
+  }
+]

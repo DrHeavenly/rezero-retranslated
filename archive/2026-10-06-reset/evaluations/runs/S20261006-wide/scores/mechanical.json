@@ -1,0 +1,92 @@
+[
+  {
+    "candidate": "A0-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A0-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 1
+  },
+  {
+    "candidate": "A1-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A1-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A3-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A6-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A7-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A2-I01.md",
+    "structure_exit": 1,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A3-I02.md",
+    "structure_exit": 1,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A2-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 1
+  },
+  {
+    "candidate": "A4-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A5-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A4-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A8-I01.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A5-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A7-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A6-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  },
+  {
+    "candidate": "A8-I02.md",
+    "structure_exit": 0,
+    "contract_exit": 0
+  }
+]

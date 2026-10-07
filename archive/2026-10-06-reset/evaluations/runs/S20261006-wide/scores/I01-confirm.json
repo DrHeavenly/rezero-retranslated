@@ -1,0 +1,611 @@
+{
+  "item_id": "I01",
+  "assessment_type": "independent_source_grounded_confirmation",
+  "coordinate_system": "One-based body paragraphs excluding title; line numbers also recorded.",
+  "independence": {
+    "treatment_knowledge": false,
+    "mapping_or_configs_read": false,
+    "prior_judge_used_as_authority": false,
+    "permitted_files_read": [
+      "items/I01/source.md",
+      "items/I01/reference.md",
+      "blind/I01/Q01.md",
+      "blind/I01/Q08.md",
+      "blind/I01/Q07.md",
+      "blind/I01/Q03.md",
+      "scores/I01-source.json",
+      "scores/I01-confirm-request.json"
+    ],
+    "source_body_paragraphs_read": 117,
+    "candidate_scope": "Requested changed body paragraphs plus surrounding context; not a full independent fidelity audit of each candidate."
+  },
+  "primary_major_confirmation": {
+    "finding_id": "Q01-F02",
+    "label": "Q01",
+    "paragraphs": [
+      51
+    ],
+    "decision": "downgraded",
+    "original_severity": "major",
+    "independent_severity": "minor",
+    "class": "meaning_and_register",
+    "source_evidence": {
+      "coordinates": {
+        "file": "items/I01/source.md",
+        "body_paragraph": 51,
+        "line": 103
+      },
+      "text": "「やって……くれやがったな」",
+      "context_paragraphs": [
+        38,
+        40,
+        50,
+        52,
+        53,
+        54,
+        55
+      ],
+      "analysis": "Yatte denotes the completed action; kureyagatta adds hostile resentment. The line responds to the ice attack, and the following paragraphs describe the damage and violent retaliation. There is no noun denoting a woman or a gendered insult."
+    },
+    "english_evidence": {
+      "coordinates": {
+        "file": "blind/I01/Q01.md",
+        "body_paragraph": 51,
+        "line": 103
+      },
+      "text": "“You… little bitch.”"
+    },
+    "independent_reason": "The English substitutes a gendered insult for the action-focused acknowledgment and therefore has a real local meaning/register defect. I do not confirm major severity: the immediately described attack supplies the omitted referent, the response remains hostile and directed at the same attacker, and the ensuing retaliation and scene logic do not change. The unsupported gendered insult warrants a minor finding rather than being treated as harmless style.",
+    "confidence": 0.84
+  },
+  "primary_minor_confirmation": {
+    "finding_id": "Q08-F01",
+    "label": "Q08",
+    "paragraphs": [
+      4
+    ],
+    "decision": "confirmed",
+    "severity": "minor",
+    "class": "english_fluency",
+    "source_evidence": {
+      "coordinates": {
+        "file": "items/I01/source.md",
+        "body_paragraph": 4,
+        "line": 9
+      },
+      "excerpt": "髪をひとつにまとめ"
+    },
+    "english_evidence": {
+      "coordinates": {
+        "file": "blind/I01/Q08.md",
+        "body_paragraph": 4,
+        "line": 9
+      },
+      "excerpt": "was gathered into one"
+    },
+    "independent_reason": "One has no nominal complement or established antecedent in this hair description; the English is locally incomplete. Both variants replace it with an idiomatic source-supported gathering description.",
+    "resolved_by": {
+      "Q07": true,
+      "Q03": true
+    }
+  },
+  "comparisons": [
+    {
+      "base": "Q08",
+      "variant": "Q07",
+      "requested_paragraphs": [
+        4,
+        51
+      ],
+      "changes": [
+        {
+          "paragraph": 4,
+          "classification": "real_english_clarity_repair",
+          "severity": "minor",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "腰まで届く長い銀色の髪をひとつにまとめ、理知的な瞳が射抜くようにこちらを見据える。柔らかな面差しには美しさと幼さが同居し、どことなく感じさせる高貴さが危うげな魅力すら生み出していた。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "Her long silver hair, reaching her waist, was gathered into one, and her intelligent eyes fixed on them with a piercing gaze. Beauty and youth shared her gentle features, and the hint of nobility about her lent her a charm that seemed almost precarious."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q07.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "Her long silver hair, reaching her waist, was gathered together, and her intelligent eyes fixed on them with a piercing gaze. Beauty and youth shared her gentle features, and the hint of nobility about her lent her a charm that seemed almost precarious."
+          },
+          "independent_reason": "The base leaves one without a noun or antecedent: one what? Gathered together expresses the single gathered arrangement idiomatically without supplying a particular hairstyle."
+        },
+        {
+          "paragraph": 51,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 51,
+              "line": 103
+            },
+            "text": "「やって……くれやがったな」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 51,
+              "line": 103
+            },
+            "text": "“You…really did it now.”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q07.md",
+              "body_paragraph": 51,
+              "line": 103
+            },
+            "text": "“You’ve…really done it now.”"
+          },
+          "independent_reason": "Both past simple and present perfect convey a resentful acknowledgment of the just-completed attack. Present perfect is a conventional English phrasing here, but the base past simple is intelligible colloquial English and carries the same action and hostility."
+        }
+      ],
+      "classification_counts": {
+        "necessary_source_correction": 0,
+        "real_english_clarity_repair": 1,
+        "optional_valid_variation": 1,
+        "introduced_source_error": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "base": "Q08",
+      "variant": "Q03",
+      "requested_paragraphs": [
+        4,
+        16,
+        22,
+        24,
+        27,
+        29,
+        42,
+        50,
+        60,
+        73,
+        74,
+        101
+      ],
+      "changes": [
+        {
+          "paragraph": 4,
+          "classification": "real_english_clarity_repair",
+          "severity": "minor",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "腰まで届く長い銀色の髪をひとつにまとめ、理知的な瞳が射抜くようにこちらを見据える。柔らかな面差しには美しさと幼さが同居し、どことなく感じさせる高貴さが危うげな魅力すら生み出していた。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "Her long silver hair, reaching her waist, was gathered into one, and her intelligent eyes fixed on them with a piercing gaze. Beauty and youth shared her gentle features, and the hint of nobility about her lent her a charm that seemed almost precarious."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 4,
+              "line": 9
+            },
+            "text": "Her long silver hair, reaching her waist, was gathered together, and her intelligent eyes fixed on them with a piercing gaze. Beauty and youth shared her gentle features, and the hint of nobility about her lent her a charm that seemed almost precarious."
+          },
+          "independent_reason": "The base leaves one without an antecedent or nominal complement. Gathered together removes this local English defect while preserving a single gathering and avoiding an invented hairstyle."
+        },
+        {
+          "paragraph": 16,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 16,
+              "line": 33
+            },
+            "text": "「お願い。あれは大切なものなの。あれ以外のものなら諦めもつくけど、あれだけは絶対にダメ。――今なら、命まで取ろうとは思わないわ」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 16,
+              "line": 33
+            },
+            "text": "“Please. It’s something important to me. If it were anything else, I could give up on it, but that is the one thing I absolutely can’t lose.—At this point, I’m still willing to spare your lives.”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 16,
+              "line": 33
+            },
+            "text": "“Please. It’s something important to me. If it were anything else, I could give up on it, but that is the one thing I absolutely can’t give up on.—For now, I have no intention of taking your lives as well.”"
+          },
+          "independent_reason": "Anything else could be surrendered but this object cannot: can’t lose can idiomatically mean permanently lose or accept its loss, not deny the theft that already occurred. Still willing to spare your lives and have no intention of taking your lives as well both carry the present conditional threat. The variant follows the literal syntax more closely; the base does not demonstrably change her intention."
+        },
+        {
+          "paragraph": 22,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 22,
+              "line": 45
+            },
+            "text": "男たちが足蹴にしているスバルを指差し、"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 22,
+              "line": 45
+            },
+            "text": "The men pointed at Subaru, whom they had been kicking."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 22,
+              "line": 45
+            },
+            "text": "Pointing at Subaru, whom the men had been kicking,"
+          },
+          "independent_reason": "The source gives an unexpressed pointing agent before the ensuing question. The men are the locally available questioners. The base group attribution is defensible; the fragment preserves source placement more closely without identifying a different person. No deliberate identity concealment is established here."
+        },
+        {
+          "paragraph": 24,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 24,
+              "line": 49
+            },
+            "text": "「……変な格好した人ね。仲間割れの途中？　三対一なんて感心しないけど……私に関係があるのか聞かれたら、無関係と答えるしかないわ」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 24,
+              "line": 49
+            },
+            "text": "“…He’s dressed strangely. Are you in the middle of a falling-out? I don’t approve of three against one, but…if you ask whether it has anything to do with me, I can only say it doesn’t.”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 24,
+              "line": 49
+            },
+            "text": "“…He’s dressed strangely. Are you in the middle of a falling-out? I don’t approve of three against one… but if you ask whether it has anything to do with me, I can only say it doesn’t.”"
+          },
+          "independent_reason": "The hesitation follows the adversative Japanese clause ending kedo. English can naturally place the corresponding hesitation just before or just after but; both convey her interrupted qualification and preserve the same question and answer. Moving punctuation alone does not establish a source repair."
+        },
+        {
+          "paragraph": 27,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 27,
+              "line": 55
+            },
+            "text": "「ちょ、ま、待ってくれ！　こいつが目的じゃないなら、俺らは別口だ！　盗まれたとかって話ならたぶん、さっきの女だろ！」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 27,
+              "line": 55
+            },
+            "text": "“H-Hold on a sec! If he’s not the one you’re after, we’re a different bunch! If you’re talking about someone stealing from you, it’s probably that girl from earlier!”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 27,
+              "line": 55
+            },
+            "text": "“H-Hold on a sec! If he’s not the one you’re after, we’re a separate matter! If you’re talking about someone stealing from you, it’s probably that girl from earlier!”"
+          },
+          "independent_reason": "Betsukuchi separates their business from the theft she is pursuing. Different bunch idiomatically denies being the people involved, as made clear by the next clause identifying the other girl. Separate matter is more directly abstract; neither changes who stole from her."
+        },
+        {
+          "paragraph": 29,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 29,
+              "line": 59
+            },
+            "text": "「奥だ奥！　その向こう！　あの勢いなら通りをもう三つは抜けてる！」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 29,
+              "line": 59
+            },
+            "text": "“Farther in, farther in! Over that way! At the speed she was going, she’s probably crossed another three streets by now!”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 29,
+              "line": 59
+            },
+            "text": "“Farther in, farther in! Over that way! At the speed she was going, she’s crossed at least three streets by now!”"
+          },
+          "independent_reason": "The Japanese speed-conditioned estimate has an already/minimum force (mou mittsu wa). The variant expressly retains at least. The base ordinary counted estimate need not be a maximum, and another three can mean three farther along from the indicated route. Context supplies no conflicting street count or fixed baseline. The clarification is valid, but a necessary correction is not established; the surrounding conditional phrase keeps the estimate inferential even without probably."
+        },
+        {
+          "paragraph": 42,
+          "classification": "real_english_clarity_repair",
+          "severity": "minor",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 42,
+              "line": 85
+            },
+            "text": "拳大の大きさの氷の塊――季節感や物理現象を無視して生じた物体は、その役目を果たした途端に大気に食まれるようにして霧散する。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 42,
+              "line": 85
+            },
+            "text": "Fist-sized chunks of ice—objects that had appeared in defiance of the season and the laws of physics, then dispersed the instant they had served their purpose, as though devoured by the air."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 42,
+              "line": 85
+            },
+            "text": "Fist-sized chunks of ice—objects that had appeared in defiance of the season and the laws of physics—dispersed the instant they had served their purpose, as though devoured by the air."
+          },
+          "independent_reason": "The base opens an appositive dash but never closes it and leaves both appeared and dispersed inside the relative clause beginning that, making the whole sentence an unsupported noun fragment. The variant closes the apposition and gives the ice an English main predicate dispersed, matching the Japanese wa ... shisan-suru. This repairs grammatical structure; it does not change the narrated sequence."
+        },
+        {
+          "paragraph": 50,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 50,
+              "line": 101
+            },
+            "text": "実際には無骨な氷が急に生じて、急に消える。情緒もクソもありはしない。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 50,
+              "line": 101
+            },
+            "text": "In reality, crude hunks of ice suddenly appeared and suddenly disappeared. No atmosphere, no nothing."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 50,
+              "line": 101
+            },
+            "text": "In reality, crude hunks of ice suddenly appeared and suddenly disappeared. There wasn’t a damn bit of atmosphere to it."
+          },
+          "independent_reason": "The source uses an emphatically contemptuous colloquial negation with kuso. No atmosphere, no nothing conveys the dismissive colloquial force, while not a damn bit makes the roughness explicitly profane. Both reject atmosphere; the variant is source-supported but obligatory word-for-word profanity is not established."
+        },
+        {
+          "paragraph": 60,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 60,
+              "line": 121
+            },
+            "text": "驚きながらスバルは視線をさまよわせる。同様の反応は男たちにも見られた。路地の入口にも、当然路地の中にも、その声を発した人物らしき姿はない。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 60,
+              "line": 121
+            },
+            "text": "Startled, Subaru looked around. The men reacted the same way. Neither at the entrance nor, of course, within the alley was there anyone who could have spoken."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 60,
+              "line": 121
+            },
+            "text": "Startled, Subaru looked around. The men reacted the same way. Neither at the entrance nor, of course, within the alley was there anyone who looked to have spoken."
+          },
+          "independent_reason": "The source reports no visible figure resembling the voice’s speaker. In this search context, anyone who could have spoken naturally means a visible plausible speaker, rather than a metaphysical claim that speech is impossible. Looked to have spoken is closer to the Japanese apparent-figure wording, but the base contextual reading remains defensible. Paragraphs 59–64 preserve the unplaced voice and subsequent reveal in both."
+        },
+        {
+          "paragraph": 73,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 73,
+              "line": 147
+            },
+            "text": "恫喝は精一杯の矜持だったのだろうが、それへの返答は軽い口調ながら苛烈だった。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 73,
+              "line": 147
+            },
+            "text": "The threat had probably been the last of their pride, but the answer, for all its light tone, was ferocious."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 73,
+              "line": 147
+            },
+            "text": "The threat had probably been all the pride they could muster, but the answer, for all its light tone, was ferocious."
+          },
+          "independent_reason": "Seiippai no kyouji makes the threat their utmost display of pride. The last of their pride can idiomatically mean all the pride they have left to show after this defeat; all the pride they could muster makes the effort nuance explicit. Neither asserts a different event or changes the uncertain probably."
+        },
+        {
+          "paragraph": 74,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 74,
+              "line": 149
+            },
+            "text": "手乗り猫はへらへらとした態度だが、男たちはそれまででもっとも顔色を青くして、今度こそ無言で雑踏の方へと駆けていく。"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 74,
+              "line": 149
+            },
+            "text": "The little palm-sized cat wore a silly grin, but the men went paler than they had yet and finally ran off toward the crowds without another word."
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 74,
+              "line": 149
+            },
+            "text": "The little palm-sized cat acted flippantly, but the men went paler than they had yet and finally ran off toward the crowds without another word."
+          },
+          "independent_reason": "Herahera can describe silly or frivolous grinning as well as a flippant attitude. The base silly grin is within that lexical range in the light-voiced warning context; the variant broader attitude wording is also valid. A new physical expression unsupported by the Japanese is not established."
+        },
+        {
+          "paragraph": 101,
+          "classification": "optional_valid_variation",
+          "severity": "none",
+          "source": {
+            "coordinates": {
+              "file": "items/I01/source.md",
+              "body_paragraph": 101,
+              "line": 203
+            },
+            "text": "「あー、無理して立ち上がんない方がー、って遅かったね」"
+          },
+          "base": {
+            "coordinates": {
+              "file": "blind/I01/Q08.md",
+              "body_paragraph": 101,
+              "line": 203
+            },
+            "text": "“Ah, you’d better not force yourself to stand up… Too late, I guess.”"
+          },
+          "variant": {
+            "coordinates": {
+              "file": "blind/I01/Q03.md",
+              "body_paragraph": 101,
+              "line": 203
+            },
+            "text": "“Ahh, you’d better not force yourself to stand up—oh, too late.”"
+          },
+          "independent_reason": "The source lengthens the opening and the unfinished warning, then realizes it is already too late. The variant elongated Ahh and dash make that delivery more explicit; the base Ah, ellipsis, and Too late, I guess also communicate an interrupted warning and conversational ne. Both leave the speaker’s identity untagged and preserve the timing."
+        }
+      ],
+      "classification_counts": {
+        "necessary_source_correction": 0,
+        "real_english_clarity_repair": 2,
+        "optional_valid_variation": 10,
+        "introduced_source_error": 0,
+        "uncertain": 0
+      },
+      "scope_note": "The title block also differs, outside the requested body-paragraph scope; it was not classified."
+    }
+  ],
+  "additional_local_finding": {
+    "label": "Q08",
+    "paragraphs": [
+      42
+    ],
+    "severity": "minor",
+    "class": "english_fluency",
+    "evidence": "Unclosed apposition and relative-clause attachment leave no main predicate.",
+    "also_present_in": "Q07",
+    "resolved_by": "Q03"
+  },
+  "counts": {
+    "primary_findings_requested": 2,
+    "primary_findings_confirmed": 1,
+    "primary_findings_downgraded": 1,
+    "primary_findings_rejected": 0,
+    "primary_findings_uncertain": 0,
+    "confirmed_severity": {
+      "critical": 0,
+      "major": 0,
+      "minor": 2
+    },
+    "additional_local_findings": 1,
+    "changed_body_paragraphs_classified": 14,
+    "all_change_classifications": {
+      "necessary_source_correction": 0,
+      "real_english_clarity_repair": 3,
+      "optional_valid_variation": 11,
+      "introduced_source_error": 0,
+      "uncertain": 0
+    }
+  },
+  "disagreements": [
+    {
+      "finding": "Q01-F02",
+      "type": "severity",
+      "original": "major",
+      "independent": "minor",
+      "reason": "Confirmed a local source/register deviation, but no substantial event, agency, intent, or scene-level change sufficient to justify major severity."
+    },
+    {
+      "finding": "Q08 paragraph 42",
+      "type": "additional_english_clarity_defect",
+      "original": "No finding",
+      "independent": "minor",
+      "reason": "The defective main-clause structure is a real clarity issue repaired by Q03."
+    }
+  ],
+  "uncertainty_notes": [
+    "No firm source defect was established in Q08 paragraphs 16, 22, 24, 27, 29, 50, 60, 73, 74, or 101; closer literal wording alone was not counted as a necessary correction."
+  ],
+  "output_file": "scores/I01-confirm.json"
+}

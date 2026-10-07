@@ -1,0 +1,2430 @@
+{
+  "chapters": 4,
+  "artifacts": 22,
+  "original_house_counts": {
+    "J01": {
+      "C": 1,
+      "N": 1,
+      "R": 1,
+      "P": 0
+    },
+    "J02": {
+      "R": 0,
+      "N": 0,
+      "C": 0,
+      "P": 0,
+      "F": 2,
+      "N2": 0,
+      "C2": 0
+    },
+    "J03": {
+      "P": 1,
+      "N2": 1,
+      "C": 2,
+      "R": 2,
+      "N": 2,
+      "F": 2,
+      "C2": 1
+    },
+    "J04": {
+      "P": 0,
+      "C": 0,
+      "R": 0,
+      "N": 3
+    }
+  },
+  "posthoc_house_uncertain": {
+    "J04": {
+      "N": 1
+    }
+  },
+  "quality_per_item": {
+    "J01": {
+      "C": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 0
+      },
+      "N": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 1,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 2
+      },
+      "R": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 0
+      },
+      "P": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 0
+      }
+    },
+    "J02": {
+      "R": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "N": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "C": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "P": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "F": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 0,
+        "uncertain": 0
+      },
+      "N2": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 2,
+        "uncertain": 0
+      },
+      "C2": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    },
+    "J03": {
+      "P": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 1,
+        "rejected": 0,
+        "uncertain": 0
+      },
+      "N2": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 0,
+        "house": 1,
+        "rejected": 2,
+        "uncertain": 0
+      },
+      "C": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "R": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "N": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 1,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "F": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 0
+      },
+      "C2": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 1,
+        "house": 1,
+        "rejected": 1,
+        "uncertain": 0
+      }
+    },
+    "J04": {
+      "P": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "C": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 1,
+        "uncertain": 1
+      },
+      "R": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 0,
+        "rejected": 0,
+        "uncertain": 1
+      },
+      "N": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0,
+        "house": 2,
+        "rejected": 1,
+        "uncertain": 1
+      }
+    }
+  },
+  "totals": {
+    "N": {
+      "critical": 0,
+      "major": 0,
+      "minor": 2,
+      "clarity": 2,
+      "house": 4,
+      "uncertain": 4
+    },
+    "C": {
+      "critical": 0,
+      "major": 0,
+      "minor": 2,
+      "clarity": 0,
+      "house": 2,
+      "uncertain": 2
+    },
+    "R": {
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "clarity": 0,
+      "house": 2,
+      "uncertain": 1
+    },
+    "P": {
+      "critical": 0,
+      "major": 0,
+      "minor": 1,
+      "clarity": 0,
+      "house": 1,
+      "uncertain": 1
+    }
+  },
+  "rows": [
+    {
+      "name": "N",
+      "eligible": true,
+      "per_item": {
+        "J01": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 1
+        },
+        "J02": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J03": {
+          "critical": 0,
+          "major": 0,
+          "minor": 2,
+          "clarity": 1
+        },
+        "J04": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        }
+      },
+      "usage": {
+        "uncached_input": 317340,
+        "cached_input": 2676096,
+        "output": 53593
+      }
+    },
+    {
+      "name": "C",
+      "eligible": true,
+      "per_item": {
+        "J01": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1,
+          "clarity": 0
+        },
+        "J02": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J03": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1,
+          "clarity": 0
+        },
+        "J04": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        }
+      },
+      "usage": {
+        "uncached_input": 396649,
+        "cached_input": 3954688,
+        "output": 64949
+      }
+    },
+    {
+      "name": "R",
+      "eligible": true,
+      "per_item": {
+        "J01": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J02": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J03": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J04": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        }
+      },
+      "usage": {
+        "uncached_input": 520196,
+        "cached_input": 5041280,
+        "output": 82894
+      }
+    },
+    {
+      "name": "P",
+      "eligible": true,
+      "per_item": {
+        "J01": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J02": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        },
+        "J03": {
+          "critical": 0,
+          "major": 0,
+          "minor": 1,
+          "clarity": 0
+        },
+        "J04": {
+          "critical": 0,
+          "major": 0,
+          "minor": 0,
+          "clarity": 0
+        }
+      },
+      "usage": {
+        "uncached_input": 552856,
+        "cached_input": 5211648,
+        "output": 79525
+      }
+    }
+  ],
+  "fresh_repeat_pairs": [
+    {
+      "item": "J02",
+      "arm": "N",
+      "base": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0
+      },
+      "repeat": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0
+      }
+    },
+    {
+      "item": "J02",
+      "arm": "C",
+      "base": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0
+      },
+      "repeat": {
+        "critical": 0,
+        "major": 0,
+        "minor": 0,
+        "clarity": 0
+      }
+    },
+    {
+      "item": "J03",
+      "arm": "N",
+      "base": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 1
+      },
+      "repeat": {
+        "critical": 0,
+        "major": 0,
+        "minor": 2,
+        "clarity": 0
+      }
+    },
+    {
+      "item": "J03",
+      "arm": "C",
+      "base": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 0
+      },
+      "repeat": {
+        "critical": 0,
+        "major": 0,
+        "minor": 1,
+        "clarity": 1
+      }
+    }
+  ],
+  "envelopes_all_axes": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0,
+    "clarity": 1
+  },
+  "selection": {
+    "selected": "R",
+    "strict": "R",
+    "usage_decision": "output-first measured tiebreak",
+    "envelope": {
+      "minor": 0,
+      "clarity": 1
+    },
+    "chapter_cap": {
+      "minor": 0,
+      "clarity": 1
+    },
+    "near": [
+      "R"
+    ],
+    "usage_frontier": [
+      "R"
+    ],
+    "hypothetical_price_winners": {
+      "cached=0,output=1": [
+        "R"
+      ],
+      "cached=0,output=2": [
+        "R"
+      ],
+      "cached=0,output=4": [
+        "R"
+      ],
+      "cached=0,output=8": [
+        "R"
+      ],
+      "cached=0.1,output=1": [
+        "R"
+      ],
+      "cached=0.1,output=2": [
+        "R"
+      ],
+      "cached=0.1,output=4": [
+        "R"
+      ],
+      "cached=0.1,output=8": [
+        "R"
+      ],
+      "cached=0.5,output=1": [
+        "R"
+      ],
+      "cached=0.5,output=2": [
+        "R"
+      ],
+      "cached=0.5,output=4": [
+        "R"
+      ],
+      "cached=0.5,output=8": [
+        "R"
+      ],
+      "cached=1,output=1": [
+        "R"
+      ],
+      "cached=1,output=2": [
+        "R"
+      ],
+      "cached=1,output=4": [
+        "R"
+      ],
+      "cached=1,output=8": [
+        "R"
+      ]
+    }
+  },
+  "zero_tolerance_selection": {
+    "selected": "R",
+    "strict": "R",
+    "usage_decision": "output-first measured tiebreak",
+    "envelope": {
+      "minor": 0,
+      "clarity": 0
+    },
+    "chapter_cap": {
+      "minor": 0,
+      "clarity": 0
+    },
+    "near": [
+      "R"
+    ],
+    "usage_frontier": [
+      "R"
+    ],
+    "hypothetical_price_winners": {
+      "cached=0,output=1": [
+        "R"
+      ],
+      "cached=0,output=2": [
+        "R"
+      ],
+      "cached=0,output=4": [
+        "R"
+      ],
+      "cached=0,output=8": [
+        "R"
+      ],
+      "cached=0.1,output=1": [
+        "R"
+      ],
+      "cached=0.1,output=2": [
+        "R"
+      ],
+      "cached=0.1,output=4": [
+        "R"
+      ],
+      "cached=0.1,output=8": [
+        "R"
+      ],
+      "cached=0.5,output=1": [
+        "R"
+      ],
+      "cached=0.5,output=2": [
+        "R"
+      ],
+      "cached=0.5,output=4": [
+        "R"
+      ],
+      "cached=0.5,output=8": [
+        "R"
+      ],
+      "cached=1,output=1": [
+        "R"
+      ],
+      "cached=1,output=2": [
+        "R"
+      ],
+      "cached=1,output=4": [
+        "R"
+      ],
+      "cached=1,output=8": [
+        "R"
+      ]
+    }
+  },
+  "common_preparation_usage": {
+    "uncached_input_tokens": 154650,
+    "cached_input_tokens": 1846016,
+    "output_tokens": 14081,
+    "reasoning_output_tokens_subset": 2256,
+    "model_response_records": 32
+  },
+  "workflow_execution_usage_excluding_common": {
+    "N": {
+      "uncached_input_tokens": 162690,
+      "cached_input_tokens": 830080,
+      "output_tokens": 39512,
+      "reasoning_output_tokens_subset": 4401,
+      "model_response_records": 29
+    },
+    "C": {
+      "uncached_input_tokens": 241999,
+      "cached_input_tokens": 2108672,
+      "output_tokens": 50868,
+      "reasoning_output_tokens_subset": 10931,
+      "model_response_records": 56
+    },
+    "R": {
+      "uncached_input_tokens": 365546,
+      "cached_input_tokens": 3195264,
+      "output_tokens": 68813,
+      "reasoning_output_tokens_subset": 22389,
+      "model_response_records": 88
+    },
+    "P": {
+      "uncached_input_tokens": 398206,
+      "cached_input_tokens": 3365632,
+      "output_tokens": 65444,
+      "reasoning_output_tokens_subset": 19684,
+      "model_response_records": 91
+    }
+  },
+  "workflow_usage_with_common": {
+    "N": {
+      "uncached_input_tokens": 317340,
+      "cached_input_tokens": 2676096,
+      "output_tokens": 53593,
+      "reasoning_output_tokens_subset": 6657,
+      "model_response_records": 61
+    },
+    "C": {
+      "uncached_input_tokens": 396649,
+      "cached_input_tokens": 3954688,
+      "output_tokens": 64949,
+      "reasoning_output_tokens_subset": 13187,
+      "model_response_records": 88
+    },
+    "R": {
+      "uncached_input_tokens": 520196,
+      "cached_input_tokens": 5041280,
+      "output_tokens": 82894,
+      "reasoning_output_tokens_subset": 24645,
+      "model_response_records": 120
+    },
+    "P": {
+      "uncached_input_tokens": 552856,
+      "cached_input_tokens": 5211648,
+      "output_tokens": 79525,
+      "reasoning_output_tokens_subset": 21940,
+      "model_response_records": 123
+    }
+  },
+  "F_two_anchor_execution_usage": {
+    "uncached_input_tokens": 167152,
+    "cached_input_tokens": 2144640,
+    "output_tokens": 48652,
+    "reasoning_output_tokens_subset": 21143,
+    "model_response_records": 41
+  },
+  "review_change_components": {
+    "J01": [
+      {
+        "before": [
+          "C-J01.md"
+        ],
+        "after": [
+          "R-J01.md"
+        ],
+        "body_paragraph": 231,
+        "components": [
+          {
+            "classification": "necessary_source",
+            "subtype": null,
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "T01-D2"
+            ],
+            "severity": "minor"
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J01.md"
+        ],
+        "after": [
+          "P-J01.md"
+        ],
+        "body_paragraph": 42,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "house",
+            "mechanically_required": true,
+            "linked_defect_ids": [
+              "T01-D1"
+            ],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J01.md"
+        ],
+        "after": [
+          "P-J01.md"
+        ],
+        "body_paragraph": 231,
+        "components": [
+          {
+            "classification": "necessary_source",
+            "subtype": null,
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "T01-D2"
+            ],
+            "severity": "minor"
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      }
+    ],
+    "J02": [
+      {
+        "before": [
+          "C-J02.md"
+        ],
+        "after": [
+          "R-J02.md"
+        ],
+        "body_paragraph": 21,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          },
+          {
+            "classification": "unknown",
+            "subtype": null,
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "T03-D2"
+            ],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J02.md"
+        ],
+        "after": [
+          "R-J02.md"
+        ],
+        "body_paragraph": 37,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J02.md"
+        ],
+        "after": [
+          "R-J02.md"
+        ],
+        "body_paragraph": 69,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J02.md"
+        ],
+        "after": [
+          "R-J02.md"
+        ],
+        "body_paragraph": 85,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J02.md"
+        ],
+        "after": [
+          "P-J02.md"
+        ],
+        "body_paragraph": 21,
+        "components": [
+          {
+            "classification": "unknown",
+            "subtype": null,
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "T03-D2"
+            ],
+            "severity": null
+          }
+        ]
+      }
+    ],
+    "J03": [
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "R-J03.md"
+        ],
+        "body_paragraph": 5,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "R-J03.md"
+        ],
+        "body_paragraph": 12,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "R-J03.md"
+        ],
+        "body_paragraph": 170,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "R-J03.md"
+        ],
+        "body_paragraph": 242,
+        "components": [
+          {
+            "classification": "necessary_source",
+            "subtype": null,
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "J03-T03-A242"
+            ],
+            "severity": "minor"
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "R-J03.md"
+        ],
+        "body_paragraph": 248,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "P-J03.md"
+        ],
+        "body_paragraph": 169,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "house",
+            "mechanically_required": true,
+            "linked_defect_ids": [
+              "J03-T03-H169"
+            ],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J03.md"
+        ],
+        "after": [
+          "P-J03.md"
+        ],
+        "body_paragraph": 231,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "J03-T03-R231"
+            ],
+            "severity": null
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "J03-T03-R231"
+            ],
+            "severity": null
+          }
+        ]
+      }
+    ],
+    "J04": [
+      {
+        "before": [
+          "C-J04.md"
+        ],
+        "after": [
+          "R-J04.md"
+        ],
+        "body_paragraph": 160,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [
+              "D-T02-160"
+            ],
+            "severity": null
+          },
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      },
+      {
+        "before": [
+          "C-J04.md"
+        ],
+        "after": [
+          "P-J04.md"
+        ],
+        "body_paragraph": 86,
+        "components": [
+          {
+            "classification": "optional",
+            "subtype": "valid_variation",
+            "mechanically_required": false,
+            "linked_defect_ids": [],
+            "severity": null
+          }
+        ]
+      }
+    ]
+  },
+  "reader_pairs_descriptive": {
+    "J01": [
+      {
+        "pair_id": "Q01",
+        "A": [
+          "N-J01.md"
+        ],
+        "B": [
+          "C-J01.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q03",
+        "A": [
+          "P-J01.md"
+        ],
+        "B": [
+          "C-J01.md"
+        ],
+        "choice": "tie",
+        "basis": "no_meaningful_difference"
+      },
+      {
+        "pair_id": "Q05",
+        "A": [
+          "P-J01.md"
+        ],
+        "B": [
+          "N-J01.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q04",
+        "A": [
+          "R-J01.md"
+        ],
+        "B": [
+          "N-J01.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q06",
+        "A": [
+          "R-J01.md"
+        ],
+        "B": [
+          "P-J01.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q02",
+        "A": [
+          "R-J01.md"
+        ],
+        "B": [
+          "C-J01.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      }
+    ],
+    "J02": [
+      {
+        "pair_id": "Q02",
+        "A": [
+          "R-J02.md"
+        ],
+        "B": [
+          "C-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q12",
+        "A": [
+          "C-J02.md"
+        ],
+        "B": [
+          "P-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q14",
+        "A": [
+          "N2-J02.md"
+        ],
+        "B": [
+          "C-J02.md"
+        ],
+        "choice": "tie",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q13",
+        "A": [
+          "F-J02.md"
+        ],
+        "B": [
+          "C-J02.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q05",
+        "A": [
+          "N2-J02.md"
+        ],
+        "B": [
+          "R-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q16",
+        "A": [
+          "F-J02.md"
+        ],
+        "B": [
+          "P-J02.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q04",
+        "A": [
+          "R-J02.md"
+        ],
+        "B": [
+          "F-J02.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q21",
+        "A": [
+          "C2-J02.md"
+        ],
+        "B": [
+          "N2-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q06",
+        "A": [
+          "C2-J02.md"
+        ],
+        "B": [
+          "R-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q15",
+        "A": [
+          "C2-J02.md"
+        ],
+        "B": [
+          "C-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q03",
+        "A": [
+          "R-J02.md"
+        ],
+        "B": [
+          "P-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q09",
+        "A": [
+          "F-J02.md"
+        ],
+        "B": [
+          "N-J02.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q01",
+        "A": [
+          "R-J02.md"
+        ],
+        "B": [
+          "N-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q20",
+        "A": [
+          "F-J02.md"
+        ],
+        "B": [
+          "C2-J02.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q07",
+        "A": [
+          "N-J02.md"
+        ],
+        "B": [
+          "C-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q11",
+        "A": [
+          "C2-J02.md"
+        ],
+        "B": [
+          "N-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q17",
+        "A": [
+          "N2-J02.md"
+        ],
+        "B": [
+          "P-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q08",
+        "A": [
+          "P-J02.md"
+        ],
+        "B": [
+          "N-J02.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q18",
+        "A": [
+          "P-J02.md"
+        ],
+        "B": [
+          "C2-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q19",
+        "A": [
+          "N2-J02.md"
+        ],
+        "B": [
+          "F-J02.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q10",
+        "A": [
+          "N-J02.md"
+        ],
+        "B": [
+          "N2-J02.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      }
+    ],
+    "J03": [
+      {
+        "pair_id": "Q08",
+        "A": [
+          "R-J03.md"
+        ],
+        "B": [
+          "N2-J03.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q05",
+        "A": [
+          "F-J03.md"
+        ],
+        "B": [
+          "P-J03.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q15",
+        "A": [
+          "C2-J03.md"
+        ],
+        "B": [
+          "C-J03.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q09",
+        "A": [
+          "N-J03.md"
+        ],
+        "B": [
+          "N2-J03.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q16",
+        "A": [
+          "R-J03.md"
+        ],
+        "B": [
+          "N-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q20",
+        "A": [
+          "C2-J03.md"
+        ],
+        "B": [
+          "N-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q14",
+        "A": [
+          "F-J03.md"
+        ],
+        "B": [
+          "C-J03.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q07",
+        "A": [
+          "N2-J03.md"
+        ],
+        "B": [
+          "C-J03.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q04",
+        "A": [
+          "P-J03.md"
+        ],
+        "B": [
+          "N-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q19",
+        "A": [
+          "F-J03.md"
+        ],
+        "B": [
+          "N-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q11",
+        "A": [
+          "C2-J03.md"
+        ],
+        "B": [
+          "N2-J03.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q01",
+        "A": [
+          "N2-J03.md"
+        ],
+        "B": [
+          "P-J03.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q21",
+        "A": [
+          "F-J03.md"
+        ],
+        "B": [
+          "C2-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q10",
+        "A": [
+          "N2-J03.md"
+        ],
+        "B": [
+          "F-J03.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q03",
+        "A": [
+          "R-J03.md"
+        ],
+        "B": [
+          "P-J03.md"
+        ],
+        "choice": "tie",
+        "basis": "no_meaningful_difference"
+      },
+      {
+        "pair_id": "Q13",
+        "A": [
+          "C-J03.md"
+        ],
+        "B": [
+          "N-J03.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q06",
+        "A": [
+          "C2-J03.md"
+        ],
+        "B": [
+          "P-J03.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q17",
+        "A": [
+          "R-J03.md"
+        ],
+        "B": [
+          "F-J03.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q12",
+        "A": [
+          "C-J03.md"
+        ],
+        "B": [
+          "R-J03.md"
+        ],
+        "choice": "tie",
+        "basis": "no_meaningful_difference"
+      },
+      {
+        "pair_id": "Q02",
+        "A": [
+          "P-J03.md"
+        ],
+        "B": [
+          "C-J03.md"
+        ],
+        "choice": "tie",
+        "basis": "no_meaningful_difference"
+      },
+      {
+        "pair_id": "Q18",
+        "A": [
+          "C2-J03.md"
+        ],
+        "B": [
+          "R-J03.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      }
+    ],
+    "J04": [
+      {
+        "pair_id": "Q06",
+        "A": [
+          "R-J04.md"
+        ],
+        "B": [
+          "N-J04.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q05",
+        "A": [
+          "C-J04.md"
+        ],
+        "B": [
+          "N-J04.md"
+        ],
+        "choice": "B",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q03",
+        "A": [
+          "N-J04.md"
+        ],
+        "B": [
+          "P-J04.md"
+        ],
+        "choice": "A",
+        "basis": "preference_only"
+      },
+      {
+        "pair_id": "Q01",
+        "A": [
+          "P-J04.md"
+        ],
+        "B": [
+          "C-J04.md"
+        ],
+        "choice": "tie",
+        "basis": "no_meaningful_difference"
+      },
+      {
+        "pair_id": "Q04",
+        "A": [
+          "C-J04.md"
+        ],
+        "B": [
+          "R-J04.md"
+        ],
+        "choice": "B",
+        "basis": "reported_confusion"
+      },
+      {
+        "pair_id": "Q02",
+        "A": [
+          "R-J04.md"
+        ],
+        "B": [
+          "P-J04.md"
+        ],
+        "choice": "A",
+        "basis": "reported_confusion"
+      }
+    ]
+  },
+  "issue_metadata": {
+    "J01": {
+      "C": [
+        {
+          "id": "T01-D1",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": "minor",
+          "source_coordinates": [
+            42
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "T01-D2",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        }
+      ],
+      "N": [
+        {
+          "id": "T02-D1",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": "minor",
+          "source_coordinates": [
+            42
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "T02-D2",
+          "status": "confirmed",
+          "kind": "clarity",
+          "severity": "minor",
+          "source_coordinates": [
+            29
+          ],
+          "origin": "reported"
+        }
+      ],
+      "R": [
+        {
+          "id": "T03-D1",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": "minor",
+          "source_coordinates": [
+            42
+          ],
+          "origin": "reported"
+        }
+      ],
+      "P": []
+    },
+    "J02": {
+      "R": [
+        {
+          "id": "T01-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        }
+      ],
+      "N": [
+        {
+          "id": "T02-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        }
+      ],
+      "C": [
+        {
+          "id": "T03-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        }
+      ],
+      "P": [
+        {
+          "id": "T04-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        }
+      ],
+      "F": [
+        {
+          "id": "T05-D1",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            25,
+            58,
+            101
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "T05-D2",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            192,
+            193,
+            204,
+            206,
+            239,
+            259,
+            261
+          ],
+          "origin": "reported"
+        }
+      ],
+      "N2": [
+        {
+          "id": "T06-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "T06-D2",
+          "status": "rejected",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            181,
+            182
+          ],
+          "origin": "reported"
+        }
+      ],
+      "C2": [
+        {
+          "id": "T07-D1",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            23,
+            24
+          ],
+          "origin": "reported"
+        }
+      ]
+    },
+    "J03": {
+      "P": [
+        {
+          "id": "J03-T01-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T01-A242",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "origin": "adjudicator_discovered"
+        }
+      ],
+      "N2": [
+        {
+          "id": "J03-T02-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T02-M41",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T02-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T02-R97",
+          "status": "rejected",
+          "kind": "meaning",
+          "severity": null,
+          "source_coordinates": [
+            97
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T02-A242",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "origin": "adjudicator_discovered"
+        }
+      ],
+      "C": [
+        {
+          "id": "J03-T03-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T03-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T03-H169",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            169
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T03-A242",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "origin": "adjudicator_discovered"
+        }
+      ],
+      "R": [
+        {
+          "id": "J03-T04-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T04-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T04-H169",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            169
+          ],
+          "origin": "reported"
+        }
+      ],
+      "N": [
+        {
+          "id": "J03-T05-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T05-M41",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T05-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T05-C96",
+          "status": "confirmed",
+          "kind": "clarity",
+          "severity": "minor",
+          "source_coordinates": [
+            96
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T05-A242",
+          "status": "confirmed",
+          "kind": "addition",
+          "severity": "minor",
+          "source_coordinates": [
+            242
+          ],
+          "origin": "adjudicator_discovered"
+        },
+        {
+          "id": "J03-T05-Hdash",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            0,
+            243,
+            276
+          ],
+          "origin": "adjudicator_discovered"
+        }
+      ],
+      "F": [
+        {
+          "id": "J03-T06-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T06-M0",
+          "status": "confirmed",
+          "kind": "omission",
+          "severity": "minor",
+          "source_coordinates": [
+            0
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T06-Hdash",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            0
+          ],
+          "origin": "adjudicator_discovered"
+        },
+        {
+          "id": "J03-T06-H273",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            273
+          ],
+          "origin": "adjudicator_discovered"
+        }
+      ],
+      "C2": [
+        {
+          "id": "J03-T07-H18",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            18
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T07-M41",
+          "status": "confirmed",
+          "kind": "meaning",
+          "severity": "minor",
+          "source_coordinates": [
+            41
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T07-R231",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            231
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "J03-T07-C14",
+          "status": "confirmed",
+          "kind": "clarity",
+          "severity": "minor",
+          "source_coordinates": [
+            14
+          ],
+          "origin": "reported"
+        }
+      ]
+    },
+    "J04": {
+      "P": [
+        {
+          "id": "D-T01-160",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "origin": "reported"
+        }
+      ],
+      "C": [
+        {
+          "id": "D-T02-160",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "origin": "reported"
+        }
+      ],
+      "R": [],
+      "N": [
+        {
+          "id": "D-T04-160",
+          "status": "rejected",
+          "kind": "clarity",
+          "severity": null,
+          "source_coordinates": [
+            159,
+            160
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "D-T04-H172",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            172
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "D-T04-HITALIC",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            2,
+            27,
+            28,
+            190
+          ],
+          "origin": "reported"
+        },
+        {
+          "id": "D-T04-HDASH",
+          "status": "confirmed",
+          "kind": "house",
+          "severity": null,
+          "source_coordinates": [
+            21,
+            26,
+            32,
+            53,
+            61,
+            79,
+            86,
+            87,
+            119,
+            159,
+            203,
+            210,
+            214
+          ],
+          "origin": "reported"
+        }
+      ]
+    }
+  },
+  "uncertainty_adverse_bound_selections": {
+    "minor": {
+      "selected": "R",
+      "strict": "R",
+      "usage_decision": "output-first measured tiebreak",
+      "envelope": {
+        "minor": 0,
+        "clarity": 1
+      },
+      "chapter_cap": {
+        "minor": 0,
+        "clarity": 1
+      },
+      "near": [
+        "R"
+      ],
+      "usage_frontier": [
+        "R"
+      ],
+      "hypothetical_price_winners": {
+        "cached=0,output=1": [
+          "R"
+        ],
+        "cached=0,output=2": [
+          "R"
+        ],
+        "cached=0,output=4": [
+          "R"
+        ],
+        "cached=0,output=8": [
+          "R"
+        ],
+        "cached=0.1,output=1": [
+          "R"
+        ],
+        "cached=0.1,output=2": [
+          "R"
+        ],
+        "cached=0.1,output=4": [
+          "R"
+        ],
+        "cached=0.1,output=8": [
+          "R"
+        ],
+        "cached=0.5,output=1": [
+          "R"
+        ],
+        "cached=0.5,output=2": [
+          "R"
+        ],
+        "cached=0.5,output=4": [
+          "R"
+        ],
+        "cached=0.5,output=8": [
+          "R"
+        ],
+        "cached=1,output=1": [
+          "R"
+        ],
+        "cached=1,output=2": [
+          "R"
+        ],
+        "cached=1,output=4": [
+          "R"
+        ],
+        "cached=1,output=8": [
+          "R"
+        ]
+      }
+    },
+    "major": {
+      "selected": "R",
+      "strict": "R",
+      "usage_decision": "output-first measured tiebreak",
+      "envelope": {
+        "minor": 0,
+        "clarity": 1
+      },
+      "chapter_cap": {
+        "minor": 0,
+        "clarity": 1
+      },
+      "near": [
+        "R"
+      ],
+      "usage_frontier": [
+        "R"
+      ],
+      "hypothetical_price_winners": {
+        "cached=0,output=1": [
+          "R"
+        ],
+        "cached=0,output=2": [
+          "R"
+        ],
+        "cached=0,output=4": [
+          "R"
+        ],
+        "cached=0,output=8": [
+          "R"
+        ],
+        "cached=0.1,output=1": [
+          "R"
+        ],
+        "cached=0.1,output=2": [
+          "R"
+        ],
+        "cached=0.1,output=4": [
+          "R"
+        ],
+        "cached=0.1,output=8": [
+          "R"
+        ],
+        "cached=0.5,output=1": [
+          "R"
+        ],
+        "cached=0.5,output=2": [
+          "R"
+        ],
+        "cached=0.5,output=4": [
+          "R"
+        ],
+        "cached=0.5,output=8": [
+          "R"
+        ],
+        "cached=1,output=1": [
+          "R"
+        ],
+        "cached=1,output=2": [
+          "R"
+        ],
+        "cached=1,output=4": [
+          "R"
+        ],
+        "cached=1,output=8": [
+          "R"
+        ]
+      }
+    }
+  },
+  "extension_trigger": {
+    "triggered": true,
+    "condition_a": true,
+    "condition_b": false,
+    "selected_review_method": "R",
+    "benefit_over_C": {
+      "critical": 0,
+      "major": 0,
+      "minor": 2,
+      "clarity": 0
+    },
+    "repeat_envelopes": {
+      "critical": 0,
+      "major": 0,
+      "minor": 0,
+      "clarity": 1
+    }
+  }
+}

@@ -14,7 +14,7 @@ import {
 /* The reading preferences, as one hairline-separated block above the chapter
    plate. Both are presentation only: neither touches the text. */
 
-export default function ReadingOptions() {
+export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
   const dialogue = useDialogueAssist();
   const zoom = useTextZoom();
   const [mounted, setMounted] = useState(false);
@@ -56,9 +56,9 @@ export default function ReadingOptions() {
         </div>
       </Row>
 
-      <Row
+      {hasSpeakerMap && <Row
         label="Dialogue Assist"
-        description="Shows the speaker with every quote WCT-style. I personally don't recommend this if you want an authentic reading experience."
+        description="Adds speaker labels where an up-to-date speaker map is available. The translation itself stays unchanged."
         className="border-t border-[var(--rule)]"
       >
         <Switch
@@ -67,7 +67,7 @@ export default function ReadingOptions() {
           disabled={!mounted}
           onToggle={() => setDialogueAssist(!dialogue)}
         />
-      </Row>
+      </Row>}
     </div>
   );
 }

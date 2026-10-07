@@ -1,0 +1,283 @@
+
+test_anastasia_uncontracted_rule_is_not_universal
+  ok   universal ban does not fire on 'That is'
+  ok   Anastasia's own ban still fires on 'That is'
+
+test_brief_builder_emits_the_mechanical_brief
+  ok   brief exits 0
+  ok   brief contains '## Segment layout'
+  ok   brief contains 'STANDING OBLIGATIONS'
+  ok   brief contains '## Counted runs'
+  ok   brief contains '## Name first-supply'
+  ok   brief contains 'English pin (FILL)'
+
+test_brief_flags_reply_risk_at_a_seam
+  ok   brief flags a short next unit as a reply risk
+  ok   with reply-window on there is one fewer exposed seam
+
+test_ch001_hard_failures
+  ok   ch001 REG scored (speaker map found)
+  ok   ch001 hard failures >= 16
+  ok   ch001 flags Rem's bare ください
+  ok   ch001 flags y’are in narration
+  ok   ch001 flags 激情 → passion
+
+test_ch002_is_clean
+  ok   ch002 has zero hard failures
+
+test_contract_check_is_narrow
+  ok   ch001 contract breaches between 1 and 10
+  ok   no undeclared run is failed
+  ok   possessive apostrophes are not read as single quotes
+  ok   contract flags the completed elision
+  ok   contract flags the deleted お前
+
+test_contract_declared_runs_are_failed
+  ok   a declared run with two renderings fails
+
+test_contract_finds_the_audited_obligations
+  ok   contract finds 邪悪な臭い as a repeated phrase
+  ok   contract pairs ごぼごぼ/ごぶごぶ
+  ok   contract finds all 4 ください sites
+  ok   contract finds the お前を elision
+  ok   contract finds flat-stopped questions
+
+test_contract_run_list_stays_readable
+  ok   counted-run candidates under 100
+
+test_idiom_patterns_match_conjugated_forms
+  ok   idiom 手を尽くす matches 手を尽くして
+  ok   idiom 尻尾を掴む matches 尻尾を掴んだ
+  ok   idiom 胡坐をかく／掻く matches 胡坐を掻かない
+  ok   idiom カチンとくる matches カチンときて
+  ok   idiom 耳を貸さない matches 耳は貸せない
+
+test_missing_speaker_map_is_itself_a_failure
+  ok   no map ⇒ speakers_present False
+  ok   no map ⇒ hard failure raised
+
+test_narration_fragments_are_swept
+  ok   narration sweep finds y’are
+  ok   narration sweep reports each fragment once
+
+test_patterns_use_typographic_apostrophes
+  ok   Anastasia.en_devices has no bare ASCII apostrophe
+  ok   Anastasia.banned has no bare ASCII apostrophe
+  ok   Anastasia.banned_own has no bare ASCII apostrophe
+  ok   Rem.en_devices has no bare ASCII apostrophe
+  ok   Rem.banned has no bare ASCII apostrophe
+  ok   Garfiel.en_devices has no bare ASCII apostrophe
+  ok   Garfiel.banned has no bare ASCII apostrophe
+  ok   Meili.en_devices has no bare ASCII apostrophe
+  ok   Meili.banned has no bare ASCII apostrophe
+  ok   Beatrice.en_devices has no bare ASCII apostrophe
+  ok   Beatrice.banned has no bare ASCII apostrophe
+  ok   Emilia.en_devices has no bare ASCII apostrophe
+  ok   Emilia.banned has no bare ASCII apostrophe
+
+test_repetition_check_declared_pin
+  ok   phrase_in matches a word sequence
+  ok   phrase_in rejects a different phrase
+# repetition identity — arc07_ch001_final.md
+  token             n  longest shared English phrase
+  見当たら              2  ✗ something moving or something black and | because nowhere around him was there
+  穴の開いた             2  ✗ something moving or something black and | the stone tower sturdy as it
+  上層にいた             2  ✓ 'been on'
+  プレアデス監視塔          4  ✓ 'the pleiades watchtower'
+  彼女の問い             2  ✓ 'answer her question'
+  何が起きた             2  ✗ first off let's get straight what | to be honest i don't clearly
+  押し寄せる             3  ✗ volcanica swept that oncoming shadow away | volcanica alone had been able to | scooping louis up out of the
+  大人しく              3  ✗ his response to the closing danger | damn it what is with her | tired out from struggling perhaps louis
+  押し寄せる影            2  ✓ 'had been'
+  眠り続け              2  ✓ 'had been'
+  眉を寄せ              2  ✓ 'knit her'
+  肩を支え              2  ✗ anastasia had knit her brows about | her shoulder still supported by emilia
+  顔を赤くし             2  ✗ at that so-very-ram remark beatrice went | a blonde girl lay over rem
+  仲良くな              4  ✗ getting along too well was its | the closeness they had shared after | on that count ram whose treatment | though by one theory the truly
+  頭に乗せた             2  ✓ 'little red scorpion riding'
+  して彼女              2  ✗ as she had said the line | her two brothers were no exception
+  言った通り             2  ✓ 'had said'
+  る可能性              4  ✗ even the possibility that subaru's very | i know no such thing here | depending on how things fell there | through the forest stepping across soft
+  る可能性も             2  ✗ even the possibility that subaru's very | depending on how things fell there
+  二人とも              3  ✓ 'subaru and rem'
+  それが事実             2  ✓ 'was the truth'
+  帝国へ入              2  ✗ if subaru and rem had crossed | anastasia could only arrive at the
+  正面から              2  ✗ anastasia could only arrive at the | the moment an impact closing at
+  一緒にい              2  ✗ you two subaru and rem are | to be honest i don't clearly
+  二人だけ              2  ✓ 'the only two'
+  その事実              2  ✗ the debate boiled over drawing out | an unforgivable evil that fact would
+  草原の上              4  ✗ on a grassland stroked by the | a blonde girl lay over rem | out on the grass rubbing her | he could not pry them off
+  抱き起こ              2  ✓ 'up in'
+  目覚めた              3  ✗ in fact she had only just | the rem who had woken had | it was a wish with no
+  息を吐く              2  ✗ then she quietly let out a | whispered from close by at his
+  眉を顰め              2  ✗ rem had just knit her brows | subaru held down a louis trying
+  大罪司教              4  ✗ batting aside the hand grasping for | the story he had been told | out on the grass rubbing her | given choice upon choice the sin
+  それ以上の反            2  ✗ gluttony's light body struggled in his | whispered from close by at his
+  必死にな              3  ✗ subaru's voice had gone stiff rem | not this not being killed by | thinking of rem fleeing desperately through
+  足腰が弱              2  ✗ she was asleep so long her | it was well known too that
+  った影響              2  ✗ it was well known too that | don't tell me feedback from the
+  私は誰な              2  ✓ 'who am i'
+  癇癪を起こ             2  ✓ 'like a'
+  そんな彼女             2  ✗ rubbing her bottom louis rolled away | but subaru had not saved her
+  彼女の名前を呼           4  ✓ 'called her'
+  場所にい              3  ✗ to be honest i don't clearly | they were in a different place | it's complicated she was in the
+  場所にいる             2  ✗ to be honest i don't clearly | they were in a different place
+  周りを見              2  ✗ i know saying this will just | in the same instant the pain
+  目覚めて              2  ✗ just let rem be awake and | right after waking she had licked
+  生い茂っ              2  ✓ 'in a'
+  三百六十度             2  ✓ 'through all three hundred sixty degrees'
+  そんな場所             2  ✗ through all three hundred sixty degrees | if that's the kind of place
+  森に入る              2  ✗ frankly entering the forest of a | neither subaru nor rem was here
+  る可能性はあ            2  ✗ i know no such thing here | through the forest stepping across soft
+  居場所を突き止めてくれる可能性   2  ✓ 'location by'
+  重みを感じ             2  ✗ rem's slender arms passed over his | he felt rem's weight and yet
+  間違いな              2  ✗ something fathomless had happened inside louis's | this is the place we got
+  許し難い悪             2  ✓ 'unforgivable evil'
+  不自由な足             2  ✗ the strength of the arms around | thinking of rem fleeing desperately through
+  背中から              2  ✗ he could not pry them off | with no time even for a
+  邪悪な臭い             2  ✗ trailing a stench that evil and | an evil smell she said and
+  思い出す              2  ✗ an evil smell she said and | and remembering it noticing it had
+  魔女の残り香            2  ✓ "the witch's lingering scent"
+  手掛かり              2  ✓ 'with no clue'
+  痕跡を追              2  ✓ 'where the two had entered the forest'
+  森に入った             2  ✓ 'where the two had entered the forest'
+  声を上げ              2  ✗ as if he no longer cared | hand cupped to his mouth subaru
+  木々の隙間             2  ✗ a gap between trees a slight | dead ahead from the gap in
+  何故なら              2  ✗ but fling himself he could not | because the thick arrow that had
+  血が流れ              2  ✗ with a thick gurgling from organs | the rising heat and a pain
+  呼び続け              2  ✓ 'went on calling'
+
+  identity kept: 24/66 runs share a >= 2-word phrase
+
+  declared pins (D11):
+  ✗ 邪悪な臭い = 'the stench of evil'  (0/2 sites)
+  A pinned device must be identical at every site; a ✗ is a real TR-5 breach.
+  A ✗ is a coordinate, not a verdict: a recurring Japanese verb may correctly vary. Only a briefer-pinned device must survive (TR-5).
+  ok   a declared-pin run exits 0
+
+test_repetition_check_finds_shared_renderings
+  ok   a real shared run is found
+  ok   no shared phrase when the renderings diverge
+  ok   a two-word coincidence still counts (reported, judged by a reader)
+
+test_repetition_check_runs_on_a_gated_chapter
+  ok   the audited chapter carries counted runs
+# repetition identity — arc07_ch001_final.md
+  token             n  longest shared English phrase
+  見当たら              2  ✗ something moving or something black and | because nowhere around him was there
+  穴の開いた             2  ✗ something moving or something black and | the stone tower sturdy as it
+  上層にいた             2  ✓ 'been on'
+  プレアデス監視塔          4  ✓ 'the pleiades watchtower'
+  彼女の問い             2  ✓ 'answer her question'
+  何が起きた             2  ✗ first off let's get straight what | to be honest i don't clearly
+  押し寄せる             3  ✗ volcanica swept that oncoming shadow away | volcanica alone had been able to | scooping louis up out of the
+  大人しく              3  ✗ his response to the closing danger | damn it what is with her | tired out from struggling perhaps louis
+  押し寄せる影            2  ✓ 'had been'
+  眠り続け              2  ✓ 'had been'
+  眉を寄せ              2  ✓ 'knit her'
+  肩を支え              2  ✗ anastasia had knit her brows about | her shoulder still supported by emilia
+  顔を赤くし             2  ✗ at that so-very-ram remark beatrice went | a blonde girl lay over rem
+  仲良くな              4  ✗ getting along too well was its | the closeness they had shared after | on that count ram whose treatment | though by one theory the truly
+  頭に乗せた             2  ✓ 'little red scorpion riding'
+  して彼女              2  ✗ as she had said the line | her two brothers were no exception
+  言った通り             2  ✓ 'had said'
+  る可能性              4  ✗ even the possibility that subaru's very | i know no such thing here | depending on how things fell there | through the forest stepping across soft
+  る可能性も             2  ✗ even the possibility that subaru's very | depending on how things fell there
+  二人とも              3  ✓ 'subaru and rem'
+  それが事実             2  ✓ 'was the truth'
+  帝国へ入              2  ✗ if subaru and rem had crossed | anastasia could only arrive at the
+  正面から              2  ✗ anastasia could only arrive at the | the moment an impact closing at
+  一緒にい              2  ✗ you two subaru and rem are | to be honest i don't clearly
+  二人だけ              2  ✓ 'the only two'
+  その事実              2  ✗ the debate boiled over drawing out | an unforgivable evil that fact would
+  草原の上              4  ✗ on a grassland stroked by the | a blonde girl lay over rem | out on the grass rubbing her | he could not pry them off
+  抱き起こ              2  ✓ 'up in'
+  目覚めた              3  ✗ in fact she had only just | the rem who had woken had | it was a wish with no
+  息を吐く              2  ✗ then she quietly let out a | whispered from close by at his
+  眉を顰め              2  ✗ rem had just knit her brows | subaru held down a louis trying
+  大罪司教              4  ✗ batting aside the hand grasping for | the story he had been told | out on the grass rubbing her | given choice upon choice the sin
+  それ以上の反            2  ✗ gluttony's light body struggled in his | whispered from close by at his
+  必死にな              3  ✗ subaru's voice had gone stiff rem | not this not being killed by | thinking of rem fleeing desperately through
+  足腰が弱              2  ✗ she was asleep so long her | it was well known too that
+  った影響              2  ✗ it was well known too that | don't tell me feedback from the
+  私は誰な              2  ✓ 'who am i'
+  癇癪を起こ             2  ✓ 'like a'
+  そんな彼女             2  ✗ rubbing her bottom louis rolled away | but subaru had not saved her
+  彼女の名前を呼           4  ✓ 'called her'
+  場所にい              3  ✗ to be honest i don't clearly | they were in a different place | it's complicated she was in the
+  場所にいる             2  ✗ to be honest i don't clearly | they were in a different place
+  周りを見              2  ✗ i know saying this will just | in the same instant the pain
+  目覚めて              2  ✗ just let rem be awake and | right after waking she had licked
+  生い茂っ              2  ✓ 'in a'
+  三百六十度             2  ✓ 'through all three hundred sixty degrees'
+  そんな場所             2  ✗ through all three hundred sixty degrees | if that's the kind of place
+  森に入る              2  ✗ frankly entering the forest of a | neither subaru nor rem was here
+  る可能性はあ            2  ✗ i know no such thing here | through the forest stepping across soft
+  居場所を突き止めてくれる可能性   2  ✓ 'location by'
+  重みを感じ             2  ✗ rem's slender arms passed over his | he felt rem's weight and yet
+  間違いな              2  ✗ something fathomless had happened inside louis's | this is the place we got
+  許し難い悪             2  ✓ 'unforgivable evil'
+  不自由な足             2  ✗ the strength of the arms around | thinking of rem fleeing desperately through
+  背中から              2  ✗ he could not pry them off | with no time even for a
+  邪悪な臭い             2  ✗ trailing a stench that evil and | an evil smell she said and
+  思い出す              2  ✗ an evil smell she said and | and remembering it noticing it had
+  魔女の残り香            2  ✓ "the witch's lingering scent"
+  手掛かり              2  ✓ 'with no clue'
+  痕跡を追              2  ✓ 'where the two had entered the forest'
+  森に入った             2  ✓ 'where the two had entered the forest'
+  声を上げ              2  ✗ as if he no longer cared | hand cupped to his mouth subaru
+  木々の隙間             2  ✗ a gap between trees a slight | dead ahead from the gap in
+  何故なら              2  ✗ but fling himself he could not | because the thick arrow that had
+  血が流れ              2  ✗ with a thick gurgling from organs | the rising heat and a pain
+  呼び続け              2  ✓ 'went on calling'
+
+  identity kept: 24/66 runs share a >= 2-word phrase
+  A ✗ is a coordinate, not a verdict: a recurring Japanese verb may correctly vary. Only a briefer-pinned device must survive (TR-5).
+  ok   repetition_check exits 0 on a gated final
+
+test_reply_window_clears_corpus_seam_hazard
+  ok   a pure cut exposes a majority reply-hazard seams
+  ok   the default reply-window clears them all
+
+test_segment_corpus_is_lossless
+  ok   corpus is non-trivial
+  ok   all raws segment losslessly at 5 parameterizations
+  ok   the corpus actually fragments under the default target
+
+test_segment_edge_cases
+  ok   title-only body yields no segments and verifies clean
+  ok   a single 4000-char paragraph is one un-split segment
+  ok   default snapping lets the wall inflate a segment
+  ok   isolate-oversize gives the wall its own segment
+  ok   isolate-oversize stays lossless
+  ok   an under-min tail merges into the previous segment
+  ok   no reply window: the short reply opens the next segment
+  ok   reply window: the short reply stays with its trigger
+
+test_segment_pinned_layout
+  ok   ch001 splits into 11 segments
+  ok   ch001 segment JP sums to the packet total
+  ok   every interior segment reaches the target
+  ok   ch001 s01 is lines 2-96 (reply-window keeps the L91/93 pair together)
+  ok   ch001 segmentation verifies clean
+
+test_skill_mirrors_are_in_sync
+  ok   both skill roots exist
+  ok   skill mirrors list the same files
+  ok   skill mirrors are byte-identical
+
+test_stale_speaker_map_is_refused
+  ok   shipped map is SHA-pinned
+  ok   stale SHA ⇒ map refused
+
+test_tables_load
+  ok   idiom_register.md loads rows
+  ok   false_friends.md loads rows
+  ok   false_friends rows all carry a banned column
+
+test_two_rems_are_not_scored_as_one
+  ok   ch003 Rem marked voice-ambiguous
+  ok   ch003 Rem contractions do not hard-fail
+
+============================================================
+PASSED: 24 test groups

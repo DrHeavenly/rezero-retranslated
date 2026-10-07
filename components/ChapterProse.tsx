@@ -64,7 +64,7 @@ function proseComponents(enabled: boolean): Components {
     p: ({ children, node }) => {
       const speaker = node?.properties?.["data-dialogue-speaker"];
       return (
-        <p className="mb-6 leading-[1.8] [hanging-punctuation:first_last] last:mb-0">
+        <p>
           {enabled && typeof speaker === "string" && (
             /* Real capitals at a reduced size rather than `all-small-caps`:
                Source Serif 4's Google build ships tnum but not smcp, so the
@@ -93,12 +93,12 @@ function proseComponents(enabled: boolean): Components {
 export default function ChapterProse({ markdown, speakers }: { markdown: string; speakers: string[] }) {
   const enabled = useDialogueAssist();
   const components = useMemo(() => proseComponents(enabled), [enabled]);
-  const remarkPlugins = useMemo(() => [speakerPlugin(speakers)], [speakers]);
+  const remarkPlugins = useMemo(() => speakers.length ? [speakerPlugin(speakers)] : [], [speakers]);
 
   return (
     // Type size belongs to `.prose-body` in globals.css, which is where the
     // reader's text-size preference multiplies in.
-    <div className="prose-body min-w-0 font-serif leading-relaxed text-body">
+    <div className="prose-body min-w-0 font-serif text-body">
       <ReactMarkdown components={components} remarkPlugins={remarkPlugins}>{markdown}</ReactMarkdown>
     </div>
   );

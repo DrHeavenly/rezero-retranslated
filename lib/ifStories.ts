@@ -32,11 +32,8 @@ export interface IfStory {
 }
 
 const REPO_ROOT = process.cwd();
-const FILENAME_RE = /^if_([a-z0-9]+)_final\.md$/i;
-/**
- * `archive` (gitignored) holds the retired WCT-derived renders and superseded material;
- * `legacy_wct` is its older name. Both are kept for reference, never served.
- */
+const FILENAME_RE = /^if_([a-z0-9_]+)_final\.md$/i;
+/** Archived editions are never discovered or served. */
 const IGNORE_DIRS = new Set([
   "node_modules",
   ".next",
@@ -53,7 +50,8 @@ const STORY_LABELS: Record<string, string> = {
   azamuku: "Azamuku IF",
   gluttony: "Gluttony IF",
   greed: "Greed IF",
-  mimagau: "Mimagau IF",
+  mimagau: "Mimagau IF · Part 1",
+  mimagau_2: "Mimagau IF · Part 2",
   pride: "Pride IF",
   sasageru: "Sasageru IF",
   sloth: "Sloth IF",
@@ -93,6 +91,7 @@ const STORY_BLURBS: Record<string, string> = {
  */
 const STORY_ORDER = [
   "mimagau",
+  "mimagau_2",
   "pride",
   "wrath",
   "sloth",
@@ -170,7 +169,7 @@ function parseFile(filePath: string): IfStory {
     label: storyLabel(story),
     heading,
     title,
-    blurb: STORY_BLURBS[story],
+    blurb: STORY_BLURBS[story.replace(/_\d+$/, "")],
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),

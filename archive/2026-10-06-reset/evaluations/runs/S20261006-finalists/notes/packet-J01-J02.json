@@ -1,0 +1,728 @@
+{
+  "run": "S20261006-finalists",
+  "exact_files_read": [
+    "items/J01/source.md",
+    "items/J02/source.md",
+    "snapshots/GLOSSARY.md",
+    "snapshots/REZERO_KNOWLEDGE_BASE.md",
+    "snapshots/glossary/arc_6.md",
+    "snapshots/glossary/false_friends.md",
+    "snapshots/glossary/idiom_register.md",
+    "snapshots/docs/translation/05_style_sheet.md"
+  ],
+  "input_sha256": {
+    "items/J01/source.md": "e1dfa87313830f540931f9f69b0edec22e544cbeba1d947d3174a6e1e011adee",
+    "items/J02/source.md": "d15165230b770a12a9ce9db287daaf0d3e3585868b4f03fd4d778db5975a7ad5",
+    "snapshots/GLOSSARY.md": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+    "snapshots/REZERO_KNOWLEDGE_BASE.md": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+    "snapshots/glossary/arc_6.md": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+    "snapshots/glossary/false_friends.md": "a6d7b3e947f85da5a79416c45a74030171e10368710a8632f5802378c80e0f35",
+    "snapshots/glossary/idiom_register.md": "f0fd1349b9aac222c77f0416156bf04c4792e02f732754fa27347c7db10b0537",
+    "snapshots/docs/translation/05_style_sheet.md": "85047acec4deaf77207a73c61c64b65a20d981932668c6575c2a33d0182cba28"
+  },
+  "packets": {
+    "J01": {
+      "path": "evals/runs/S20261006-finalists/items/J01/reference.md",
+      "sha256": "17d645217f6245deb0c762f88d983f796db1339397950f49d96e7565455d8c09",
+      "word_count": 761,
+      "voice_record_count": 7,
+      "records": [
+        {
+          "record_id": "G:L25",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            25,
+            25
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L26",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            26,
+            26
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L33",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            33,
+            33
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L35",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            35,
+            35
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L36",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            36,
+            36
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L37",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            37,
+            37
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L63",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            63,
+            63
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L64",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            64,
+            64
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L65",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            65,
+            65
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L75",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            75,
+            75
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L81",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            81,
+            81
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L96",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            96,
+            96
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L6",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            6,
+            6
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L7",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            7,
+            7
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L10",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            10,
+            10
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L12",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            12,
+            12
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L21",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            21,
+            21
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L22",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            22,
+            22
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L23",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            23,
+            23
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L26",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            26,
+            26
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L27",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            27,
+            27
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L28",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            28,
+            28
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L85",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            85,
+            85
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "S:L16-L20",
+          "source_path": "snapshots/docs/translation/05_style_sheet.md",
+          "lines": [
+            16,
+            20
+          ],
+          "source_sha256": "85047acec4deaf77207a73c61c64b65a20d981932668c6575c2a33d0182cba28",
+          "scope": "global; current-source conditioned"
+        }
+      ],
+      "uncertainties": [
+        "No permitted frozen canonical spelling found for **マイクロトフ**. No choice is supplied.",
+        "No exact bare **シャマク** record found; G:25 supplies only Ol Shamak / Al Shamak. Those composite names do not settle this token by themselves.",
+        "No dedicated permitted voice/address record found for Crusch, Priscilla, Al, Rom, Microtof, or unnamed guards. Do not invent one or infer attribution from this list.",
+        "G:64 supplies Julius’s Emilia-sama, not a universal rule for every speaker’s 様. Subaru’s source address changes must not be flattened to his recorded Emilia-tan tic.",
+        "No permitted canonical organization/rank record found for **賢人会** or **近衛騎士団**. No new term choice is supplied.",
+        "Ordinary expressions and pop-culture wording are not glossed here. The idiom/false-friend tables were consulted but no semantic cribs are supplied."
+      ]
+    },
+    "J02": {
+      "path": "evals/runs/S20261006-finalists/items/J02/reference.md",
+      "sha256": "d48fc7a32c95784fda281fc6039ea62266935450077f08c9a4149da68d2910b2",
+      "word_count": 837,
+      "voice_record_count": 6,
+      "records": [
+        {
+          "record_id": "G:L22",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            22,
+            22
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L26",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            26,
+            26
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L33",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            33,
+            33
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L35",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            35,
+            35
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L36",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            36,
+            36
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L37",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            37,
+            37
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L38",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            38,
+            38
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L39",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            39,
+            39
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L67",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            67,
+            67
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "G:L109",
+          "source_path": "snapshots/GLOSSARY.md",
+          "lines": [
+            109,
+            109
+          ],
+          "source_sha256": "bd5f603378b527172f126be27c10169682d44f5a6077b1a3221357ce25c856f0",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L6",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            6,
+            6
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L7",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            7,
+            7
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L9",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            9,
+            9
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L10",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            10,
+            10
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L11",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            11,
+            11
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L27",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            27,
+            27
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L31",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            31,
+            31
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L38",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            38,
+            38
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L43",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            43,
+            43
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L44",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            44,
+            44
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L46",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            46,
+            46
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L51",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            51,
+            51
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L52",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            52,
+            52
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L53",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            53,
+            53
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L54",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            54,
+            54
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L55",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            55,
+            55
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L60",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            60,
+            60
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L61",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            61,
+            61
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L85",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            85,
+            85
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L89",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            89,
+            89
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "K:L93-L96",
+          "source_path": "snapshots/REZERO_KNOWLEDGE_BASE.md",
+          "lines": [
+            93,
+            96
+          ],
+          "source_sha256": "5ab50afe0d3d75732ffc771325c3fb2f29c1f96c74a151d940116c004edd5679",
+          "scope": "global; current-source conditioned"
+        },
+        {
+          "record_id": "A6:L16",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            16,
+            16
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L18",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            18,
+            18
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L32",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            32,
+            32
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L46",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            46,
+            46
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L57",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            57,
+            57
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L58",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            58,
+            58
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L59",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            59,
+            59
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L62",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            62,
+            62
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L63",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            63,
+            63
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L64",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            64,
+            64
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "A6:L66",
+          "source_path": "snapshots/glossary/arc_6.md",
+          "lines": [
+            66,
+            66
+          ],
+          "source_sha256": "4cda27bfed5f0014e2bd2b4d6bae56838990f31b25716f258ff9a0ead98acf9e",
+          "scope": "Arc 6 only"
+        },
+        {
+          "record_id": "S:L16-L20",
+          "source_path": "snapshots/docs/translation/05_style_sheet.md",
+          "lines": [
+            16,
+            20
+          ],
+          "source_sha256": "85047acec4deaf77207a73c61c64b65a20d981932668c6575c2a33d0182cba28",
+          "scope": "global; current-source conditioned"
+        }
+      ],
+      "uncertainties": [
+        "No exact **ヴィータ** spelling/choice found in permitted frozen records; no new spell name is supplied.",
+        "K:55 records Volcanica with “the Dragon,” but no exact **神龍** title choice is recorded here. The personal-name spelling does not resolve that title.",
+        "No dedicated permitted voice record found for Volcanica or Lye/Batenkaitos beyond the scoped pronoun/address devices above. No new voice policy is supplied.",
+        "No exact frozen collective-title choice found for **三英傑** or fixed term for **盟約**; no new choices are supplied.",
+        "Existing source-conditioned terms cannot rename an unnamed family member or creature. Full personal names are spelling references, not expansions required in the prose.",
+        "The idiom/false-friend tables were consulted but no paragraph meanings, ordinary-expression cribs, or source-error corrections are supplied."
+      ]
+    }
+  },
+  "excluded_material": "No prior English, candidates, reading notes, archive, scores, or other configs read. General semantic rows excluded from packets."
+}

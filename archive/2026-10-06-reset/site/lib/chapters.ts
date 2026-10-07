@@ -1,0 +1,258 @@
+import fs from "node:fs";
+import path from "node:path";
+import { arcFullTitle, arcName, arcShortTitle } from "@/lib/arcs";
+import { isGatedFinal } from "@/lib/publicationGate";
+import { countWords } from "@/lib/readingStats";
+
+/**
+ * Static data layer: reads ledger-gated *_final.md files at build time only.
+ * Nothing here runs at request time in production — every consumer is a
+ * statically generated page (see generateStaticParams in app/**).
+ */
+
+export type ChapterKind = "chapter" | "interlude";
+
+export interface ChapterEntry {
+  arc: number;
+  arcSlug: string;
+  kind: ChapterKind;
+  number: number;
+  slug: string;
+  /** Full first-line heading, e.g. "Chapter 3 — The Little Girl's Cell" */
+  heading: string;
+  /** The part of the heading after the dash, e.g. "The Little Girl's Cell" */
+  title: string;
+  /** The part of the heading before the dash, e.g. "Chapter 3" */
+  kindLabel: string;
+  /** Markdown body, with the H1 heading line removed */
+  body: string;
+  /** Prose word count, for the length figures on the reading page */
+  wordCount: number;
+  filePath: string;
+}
+
+export interface ArcSummary {
+  arc: number;
+  arcSlug: string;
+  /** "Arc 6: The Pleiades Watchtower", or "Arc 6" where no name is recorded */
+  title: string;
+  /** "Arc 6" — for breadcrumbs and back-links */
+  shortTitle: string;
+  /** The arc's name alone, e.g. "The Pleiades Watchtower" */
+  name?: string;
+  chapterCount: number;
+  entries: ChapterEntry[];
+}
+
+export interface SearchItem {
+  /** Destination route for this result. */
+  href: string;
+  /** Small context label shown above the title, e.g. "Arc 6 · Chapter" or "IF Story". */
+  context: string;
+  title: string;
+  heading: string;
+  kindLabel: string;
+  /** Present for arc content; enables "6-3" style numeric lookups. */
+  arc?: number;
+  number?: number;
+  kind?: ChapterKind;
+}
+
+const REPO_ROOT = process.cwd();
+const READING_ORDER_PATH = path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md");
+const FILENAME_RE = /^arc(\d+)_(ch|int)(\d+[a-z]?)_final\.md$/i;
+/**
+ * `archive` is both the gitignored top-level store of retired WCT renders and the per-arc
+ * folder for finals pulled from publication (e.g. old-system arc 6); `legacy_wct` is the
+ * older name for the former. All are kept for reference, never served.
+ */
+const IGNORE_DIRS = new Set([
+  "node_modules",
+  ".next",
+  ".git",
+  "public",
+  "out",
+  "legacy_wct",
+  "archive",
+  "reviews",
+  "test_renders",
+]);
+
+function walk(dir: string, out: string[]): void {
+  let dirents: fs.Dirent[];
+  try {
+    dirents = fs.readdirSync(dir, { withFileTypes: true });
+  } catch {
+    return;
+  }
+  for (const entry of dirents) {
+    if (IGNORE_DIRS.has(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      walk(full, out);
+    } else if (entry.isFile() && FILENAME_RE.test(entry.name)) {
+      out.push(full);
+    }
+  }
+}
+
+function loadPublicationOrder(): Map<string, number> {
+  const order = new Map<string, number>();
+  let text = "";
+  try {
+    text = fs.readFileSync(READING_ORDER_PATH, "utf-8");
+  } catch {
+    return order;
+  }
+
+  let index = 0;
+  for (const match of text.matchAll(/`([^`]+_jp\.md)`/g)) {
+    const basename = path.basename(match[1]);
+    const chapter = basename.match(/^(arc\d+)_ch(\d+[a-z]?)_jp\.md$/i);
+    const extra = basename.match(/^(arc\d+)_ext(\d+)_.*_jp\.md$/i);
+    if (chapter) order.set(`${chapter[1]}_ch${chapter[2]}_final.md`.toLowerCase(), index);
+    if (extra) order.set(`${extra[1]}_int${extra[2]}_final.md`.toLowerCase(), index);
+    index += 1;
+  }
+  return order;
+}
+
+function splitHeading(heading: string): { kindLabel: string; title: string } {
+  const dashMatch = heading.match(/^(.*?)\s*[—–-]\s*(.+)$/);
+  if (dashMatch) {
+    return { kindLabel: dashMatch[1].trim(), title: dashMatch[2].trim() };
+  }
+  return { kindLabel: heading, title: heading };
+}
+
+function parseFile(filePath: string): ChapterEntry {
+  const basename = path.basename(filePath);
+  const match = basename.match(FILENAME_RE);
+  if (!match) {
+    throw new Error(`Unexpected chapter filename: ${basename}`);
+  }
+  const arcSlug = match[1];
+  const arc = parseInt(arcSlug, 10);
+  const kind: ChapterKind = match[2].toLowerCase() === "ch" ? "chapter" : "interlude";
+  const numberSlug = match[3];
+  const number = parseInt(numberSlug, 10);
+  const slug = `${match[2].toLowerCase()}${numberSlug}`;
+
+  const raw = fs.readFileSync(filePath, "utf-8");
+  const lines = raw.split(/\r?\n/);
+
+  let headingLineIdx = -1;
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i].trim().length === 0) continue;
+    headingLineIdx = i;
+    break;
+  }
+
+  let heading: string;
+  let bodyLines: string[];
+  if (headingLineIdx !== -1 && /^#\s+/.test(lines[headingLineIdx])) {
+    heading = lines[headingLineIdx].replace(/^#\s+/, "").trim();
+    bodyLines = lines.slice(headingLineIdx + 1);
+  } else {
+    heading = kind === "chapter" ? `Chapter ${number}` : `Interlude ${number}`;
+    bodyLines = lines;
+  }
+  while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
+
+  const { kindLabel, title } = splitHeading(heading);
+  const body = bodyLines.join("\n");
+
+  return {
+    arc,
+    arcSlug,
+    kind,
+    number,
+    slug,
+    heading,
+    title,
+    kindLabel,
+    body,
+    wordCount: countWords(body),
+    filePath: path.relative(REPO_ROOT, filePath),
+  };
+}
+
+let cachedEntries: ChapterEntry[] | null = null;
+
+export function getAllChapters(): ChapterEntry[] {
+  if (cachedEntries) return cachedEntries;
+
+  const files: string[] = [];
+  walk(path.join(REPO_ROOT, "final_chapters"), files);
+
+  const entries = files.filter(isGatedFinal).map(parseFile);
+  const publicationOrder = loadPublicationOrder();
+
+  entries.sort((a, b) => {
+    if (a.arc !== b.arc) return a.arc - b.arc;
+    const aOrder = publicationOrder.get(path.basename(a.filePath).toLowerCase());
+    const bOrder = publicationOrder.get(path.basename(b.filePath).toLowerCase());
+    if (aOrder !== undefined && bOrder !== undefined) return aOrder - bOrder;
+    if (a.number !== b.number) return a.number - b.number;
+    if (a.kind !== b.kind) return a.kind === "chapter" ? -1 : 1;
+    return a.filePath.localeCompare(b.filePath);
+  });
+
+  cachedEntries = entries;
+  return entries;
+}
+
+export function getArcs(): ArcSummary[] {
+  const all = getAllChapters();
+  const byArc = new Map<number, ChapterEntry[]>();
+  for (const entry of all) {
+    if (!byArc.has(entry.arc)) byArc.set(entry.arc, []);
+    byArc.get(entry.arc)!.push(entry);
+  }
+  return Array.from(byArc.entries())
+    .sort((a, b) => a[0] - b[0])
+    .map(([arc, entries]) => ({
+      arc,
+      arcSlug: entries[0].arcSlug,
+      title: arcFullTitle(arc),
+      shortTitle: arcShortTitle(arc),
+      name: arcName(arc),
+      chapterCount: entries.length,
+      entries,
+    }));
+}
+
+export function getArcBySlug(arcSlug: string): ArcSummary | undefined {
+  return getArcs().find((a) => a.arcSlug === arcSlug || String(a.arc) === arcSlug);
+}
+
+export function getChapter(arcSlug: string, slug: string): ChapterEntry | undefined {
+  return getAllChapters().find(
+    (e) => (e.arcSlug === arcSlug || String(e.arc) === arcSlug) && e.slug === slug,
+  );
+}
+
+export function getAdjacentChapters(entry: ChapterEntry): {
+  prev?: ChapterEntry;
+  next?: ChapterEntry;
+} {
+  const all = getAllChapters();
+  const idx = all.findIndex((e) => e.filePath === entry.filePath);
+  return {
+    prev: idx > 0 ? all[idx - 1] : undefined,
+    next: idx >= 0 && idx < all.length - 1 ? all[idx + 1] : undefined,
+  };
+}
+
+export function getSearchIndex(): SearchItem[] {
+  return getAllChapters().map((e) => ({
+    href: `/arc/${e.arcSlug}/${e.slug}`,
+    context: `Arc ${e.arc} · ${e.kindLabel}`,
+    title: e.title,
+    heading: e.heading,
+    kindLabel: e.kindLabel,
+    arc: e.arc,
+    number: e.number,
+    kind: e.kind,
+  }));
+}

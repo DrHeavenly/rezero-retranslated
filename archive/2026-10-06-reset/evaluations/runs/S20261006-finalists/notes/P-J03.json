@@ -1,0 +1,27 @@
+{
+  "full_source_comparison_completed": true,
+  "body_paragraphs_reviewed": 276,
+  "patches": [
+    {
+      "paragraph": 169,
+      "expected_original_sha256": "b8b876819ae763b02bf25a22f56a721c2c736550d749eafaba9a9ee57e5998d3",
+      "replacement": "“As for the answer to your earlier question, that mediocrity will make preparations. That General and the People of Shudraq are reasonably useful as well. Thus, I shall…”",
+      "class": "house",
+      "severity": "minor",
+      "source_coordinates": "J03 source body paragraph 169; reference J03-N06",
+      "source_evidence": "シュドラクの民; J03-N06 supplies the People of Shudraq.",
+      "reason": "Capitalize the established name People of Shudraq as supplied by the binding reference."
+    },
+    {
+      "paragraph": 231,
+      "expected_original_sha256": "62745566b1342d5cd8d894751e58d846e7fbc8848f75cbbbb89105cf8b8ebdd6",
+      "replacement": "In any case, in the midst of bathing there, Priscilla slipped away from Rem’s hands as Rem washed Priscilla’s hair, slowly stood up, and walked toward the bathroom window.",
+      "class": "clarity",
+      "severity": "minor",
+      "source_coordinates": "J03 source body paragraph 231, 髪を洗っているレムの手を離れ",
+      "source_evidence": "髪を洗っているレム explicitly identifies Rem as the person washing the hair.",
+      "reason": "The original she/her construction can make Priscilla the person washing her own hair. Identify Rem as the washer and Priscilla as the recipient."
+    }
+  ],
+  "uncertainties": []
+}

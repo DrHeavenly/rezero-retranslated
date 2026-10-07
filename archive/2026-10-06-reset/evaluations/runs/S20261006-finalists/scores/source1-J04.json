@@ -1,0 +1,196 @@
+{
+  "protocol": "S20261006-finalists/source-v1",
+  "item_id": "J04",
+  "assessor_id": "S1-J04",
+  "labels": [
+    "T04",
+    "T01",
+    "T02",
+    "T03"
+  ],
+  "entries": [
+    {
+      "label": "T04",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [
+        {
+          "id": "S1",
+          "severity": "minor",
+          "kind": "house",
+          "source_coordinates": [
+            172
+          ],
+          "english_coordinates": [
+            172
+          ],
+          "source_evidence": "ですね、わかります。",
+          "english_evidence": "That is true, I understand.",
+          "context_coordinates": [
+            168,
+            169,
+            170,
+            171,
+            173,
+            175,
+            176
+          ],
+          "context_explanation": "The shinobi has just suggested that Rem’s useful footholds also supply an exploitable weakness. Rem courteously acknowledges that remark before preventing its exploitation by dissolving the footholds. Paragraphs 173 and 175 explicitly connect this reply and action to Rem.",
+          "supported_source_claim": "Rem agrees with the shinobi through the marked polite ですね before saying that she understands. Supplied binding record J04-V03 requires marked ね in Rem’s speech to receive one uncontracted sentence-final tag or “you know.”",
+          "english_claim": "Rem gives a plain declarative acknowledgment, “That is true,” followed by “I understand,” with no prescribed sentence-final tag or “you know.”",
+          "consequence_and_severity_reason": "The acknowledgment’s propositional meaning remains intact, but the supplied encoding of Rem’s marked conversational politeness is omitted at this one turn. This is a localized binding voice-rule failure, warranting minor rather than major severity; it does not alter the tactical exchange."
+        }
+      ],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            9,
+            114,
+            115
+          ],
+          "alternatives": [
+            "The displayed existing form “Zodda bug” in J04-T09 governs, so the English capitalization is compliant.",
+            "The same record’s description “Lowercase common noun” governs and calls for a lowercase initial, so the English capitalization would violate that choice."
+          ],
+          "reason_unresolved": "The authorized reference packet displays an initially capitalized form while describing it as lowercase. The source’s katakana names the insect used for Otto’s location signal but cannot settle English capitalization. Clarification of the apparent discrepancy in J04-T09 is missing; no definite defect is counted."
+        }
+      ]
+    },
+    {
+      "label": "T01",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            9,
+            114,
+            115
+          ],
+          "alternatives": [
+            "The displayed existing form “Zodda bug” in J04-T09 governs, so the English capitalization is compliant.",
+            "The same record’s description “Lowercase common noun” governs and calls for a lowercase initial, so the English capitalization would violate that choice."
+          ],
+          "reason_unresolved": "The authorized reference packet displays an initially capitalized form while describing it as lowercase. The source’s katakana names the insect used for Otto’s location signal but cannot settle English capitalization. Clarification of the apparent discrepancy in J04-T09 is missing; no definite defect is counted."
+        }
+      ]
+    },
+    {
+      "label": "T02",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            9,
+            114,
+            115
+          ],
+          "alternatives": [
+            "The displayed existing form “Zodda bug” in J04-T09 governs, so the English capitalization is compliant.",
+            "The same record’s description “Lowercase common noun” governs and calls for a lowercase initial, so the English capitalization would violate that choice."
+          ],
+          "reason_unresolved": "The authorized reference packet displays an initially capitalized form while describing it as lowercase. The source’s katakana names the insect used for Otto’s location signal but cannot settle English capitalization. Clarification of the apparent discrepancy in J04-T09 is missing; no definite defect is counted."
+        }
+      ]
+    },
+    {
+      "label": "T03",
+      "coverage": {
+        "full_source_read": true,
+        "full_output_read": true,
+        "title_compared": true,
+        "body_paragraphs_total": 216,
+        "body_paragraphs_compared": 216,
+        "dividers_and_beats_compared": true,
+        "unreviewed_coordinates": [],
+        "full_source_comparison_completed": true
+      },
+      "issues": [],
+      "uncertainties": [
+        {
+          "id": "U1",
+          "source_coordinates": [
+            8
+          ],
+          "english_coordinates": [
+            8
+          ],
+          "source_evidence": "ゾッダ虫",
+          "english_evidence": "Zodda bugs",
+          "context_coordinates": [
+            6,
+            7,
+            9,
+            114,
+            115
+          ],
+          "alternatives": [
+            "The displayed existing form “Zodda bug” in J04-T09 governs, so the English capitalization is compliant.",
+            "The same record’s description “Lowercase common noun” governs and calls for a lowercase initial, so the English capitalization would violate that choice."
+          ],
+          "reason_unresolved": "The authorized reference packet displays an initially capitalized form while describing it as lowercase. The source’s katakana names the insect used for Otto’s location signal but cannot settle English capitalization. Clarification of the apparent discrepancy in J04-T09 is missing; no definite defect is counted."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "candidate": "R-J02.md",
+  "exception_evidence": "notes/mech-C23.json",
+  "inheritance": "Exact normalized gate diagnostics unchanged from independently adjudicated C-J02; no extra model repairs. Later quality assessment independent.",
+  "diagnostic_matches": {
+    "structure": true,
+    "contract": true
+  },
+  "candidate_sha256": "0579e4f911dc1bc8fd0a258b10079aa09ec4b4c0774798111874754d3a081cc2"
+}
