@@ -1,11 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { arcFullTitle, arcName, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
-import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
 /**
- * Static data layer: reads receipt-accepted *_final.md files at build time only.
+ * Static data layer: temporarily reads rewritten *_final.md files from
+ * temp chapters at build time. These are separate from accepted finals.
  * Nothing here runs at request time in production — every consumer is a
  * statically generated page (see generateStaticParams in app/**).
  */
@@ -179,9 +179,9 @@ export function getAllChapters(): ChapterEntry[] {
   if (cachedEntries) return cachedEntries;
 
   const files: string[] = [];
-  walk(path.join(REPO_ROOT, "final_chapters"), files);
+  walk(path.join(REPO_ROOT, "temp chapters"), files);
 
-  const entries = files.filter(isGatedFinal).map(parseFile);
+  const entries = files.map(parseFile);
   const publicationOrder = loadPublicationOrder();
 
   entries.sort((a, b) => {

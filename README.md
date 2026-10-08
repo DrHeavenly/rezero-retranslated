@@ -13,6 +13,8 @@ npm run dev
 
 Open http://localhost:3000/ for the library or http://localhost:3000/arc/07/ch001 for the first chapter. For production: `npm run build`, then `npm run start`. The app uses Next.js 16, React 19, TypeScript and Tailwind 4. Fonts are bundled with their license. No environment variables are required to read local content.
 
+The reader currently serves numbered chapters from `temp chapters/`. Arc 7, Chapter 1 uses the internet-writer skill’s Discord/chat register: lowercase text, loose punctuation and offhand phrasing. These temporary files do not need production acceptance receipts. The accepted originals and receipts in `final_chapters/` remain preserved. To return to accepted chapters, restore `getAllChapters()` in `lib/chapters.ts` to scan `final_chapters/` and filter through `isGatedFinal`, then rebuild and redeploy. IF stories still use `final_if_routes/` and their normal publication gate.
+
 ## Produce a translation
 
 Use the `translate-chapter` or `translate-batch` skill in `.claude/skills/` (shared through `.agents/skills/`). The [worker protocol](docs/translation/workflow.md) defines source preparation, separate writer/reviewer handoffs and acceptance. `python3 tools/translation.py --help` lists the commands; `python3 tools/batch_status.py` shows remaining numbered chapters and IF parts without reading chapter prose.

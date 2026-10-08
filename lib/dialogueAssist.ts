@@ -23,6 +23,9 @@ function mapPath(finalPath: string): string {
 }
 
 export function getDialogueSpeakers(finalPath: string): string[] {
+  // Temporary rewrites have no accepted speaker map.
+  if (finalPath.startsWith("temp chapters/")) return [];
+
   const absoluteFinal = finalPath.startsWith("final_chapters/")
     ? path.join(REPO_ROOT, "final_chapters", finalPath.slice("final_chapters/".length))
     : path.join(REPO_ROOT, "final_if_routes", finalPath.slice("final_if_routes/".length));
