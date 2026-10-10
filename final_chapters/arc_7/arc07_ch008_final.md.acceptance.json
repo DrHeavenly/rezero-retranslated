@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-10-10T00:31:48.845662+00:00",
+  "source_path": "raws_jp/arc_7/arc07_ch008_jp.md",
+  "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+  "final_path": "final_chapters/arc_7/arc07_ch008_final.md",
+  "output_sha256": "296ab85f2caacd507184f0af2856372389552568b6d2c4f5290889bb532c57c2",
+  "reference_sha256": "910ca838c7b1d097ceed9675f6bc7cf6198f4e45945abeab3172093de61ea7c5",
+  "profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/arc07_ch008-20261010-000804",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "27a507163f37af2b8cb7dd3f555e427b831c4bef33c64cc2ce162e922ad506f7",
+    "writer": {
+      "role": "writer",
+      "agent": "xwriter-ch008",
+      "model": "claude-haiku-5-5",
+      "effort": "xhigh",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-10-10T00:23:12.660111+00:00",
+      "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+      "reference_sha256": "910ca838c7b1d097ceed9675f6bc7cf6198f4e45945abeab3172093de61ea7c5",
+      "output_sha256": "9ef0ba39cb799ca839a5879edaacb7b709fbb2ced2a4205e4fea019f20db405b",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "xreviewer-ch008",
+      "model": "claude-haiku-5-5",
+      "effort": "xhigh",
+      "scope": "complete-source-review",
+      "completed_utc": "2026-10-10T00:31:35.541937+00:00",
+      "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+      "reference_sha256": "910ca838c7b1d097ceed9675f6bc7cf6198f4e45945abeab3172093de61ea7c5",
+      "output_sha256": "296ab85f2caacd507184f0af2856372389552568b6d2c4f5290889bb532c57c2",
+      "unresolved_material_issues": 0,
+      "draft_sha256": "9ef0ba39cb799ca839a5879edaacb7b709fbb2ced2a4205e4fea019f20db405b"
+    }
+  }
+}
