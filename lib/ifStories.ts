@@ -196,7 +196,7 @@ export function getIfStory(story: string): IfStory | undefined {
 export function getIfSearchIndex(): SearchItem[] {
   return getIfStories().map((s) => ({
     href: `/if/${s.story}`,
-    context: "IF Story",
+    context: "IF route",
     title: s.label,
     heading: s.heading,
     kindLabel: "IF Story",

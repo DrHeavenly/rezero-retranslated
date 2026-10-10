@@ -1,2 +1,2 @@
 import EmptyCollection from "@/components/EmptyCollection";
-export default function NotFound() { return <EmptyCollection label="Page not found" title="This page isn’t here." description="It may belong to the earlier edition, or the address may have changed." />; }
+export default function NotFound() { return <EmptyCollection mark="missing" title="There’s no page here." description="Nothing matches this address. Links into the earlier edition stopped working when its chapters were archived." />; }

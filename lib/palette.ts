@@ -64,3 +64,18 @@ export function arcPalette(arc: number): ArcPalette {
 export function ifAccent(story: string): string {
   return IF_ACCENTS[story.toLowerCase()] ?? DEFAULT_ACCENT;
 }
+
+/**
+ * The deep ground each arc's title page is set on. Dark enough that the arc's
+ * own pale colour reads on it as text, in either theme.
+ */
+const ARC_GROUNDS: Record<number, { ground: string; on: string }> = {
+  7: { ground: "#1d3326", on: "#d3e6d7" }, // the jungle at night
+  8: { ground: "#3b1618", on: "#f2d9c4" }, // imperial crimson
+  9: { ground: "#121b3a", on: "#d8e1ff" }, // the sky the nameless star sits in
+  10: { ground: "#33250f", on: "#f3e0b8" }, // lion gold, darkened to bronze
+};
+
+export function arcGround(arc: number): { ground: string; on: string } {
+  return ARC_GROUNDS[arc] ?? { ground: "#24203a", on: "#e4ddff" };
+}

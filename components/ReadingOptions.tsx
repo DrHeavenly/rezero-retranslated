@@ -11,8 +11,8 @@ import {
   useTextZoom,
 } from "@/lib/readingPrefs";
 
-/* The reading preferences, as one hairline-separated block above the chapter
-   plate. Both are presentation only: neither touches the text. */
+/* Reading settings, as one quiet line under the chapter title. Both are
+   presentation only: neither touches the text. */
 
 export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
   const dialogue = useDialogueAssist();
@@ -29,73 +29,39 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
   }, [zoom]);
 
   return (
-    <div className="border-y border-[var(--rule)] font-sans">
-      <Row
-        label="Text Size"
-        description="Sets the chapter's type."
-      >
-        <div className="flex items-center gap-1.5">
-          <Step
-            direction={-1}
-            label="Smaller text"
-            disabled={!mounted || zoom <= TEXT_ZOOM_MIN}
-            onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)}
-          />
-          <span
-            aria-live="polite"
-            className="w-10 text-center text-xs tabular-nums text-faint"
-          >
-            {mounted ? `${Math.round(zoom * 100)}%` : "—"}
-          </span>
-          <Step
-            direction={1}
-            label="Larger text"
-            disabled={!mounted || zoom >= TEXT_ZOOM_MAX}
-            onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)}
-          />
-        </div>
-      </Row>
+    <div className="reading-tools" role="group" aria-label="Reading settings">
+      <span className="tool">
+        Text size
+        <Step
+          direction={-1}
+          label="Smaller text"
+          disabled={!mounted || zoom <= TEXT_ZOOM_MIN}
+          onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)}
+        />
+        <span aria-live="polite" className="tool-value">
+          {mounted ? `${Math.round(zoom * 100)}%` : "100%"}
+        </span>
+        <Step
+          direction={1}
+          label="Larger text"
+          disabled={!mounted || zoom >= TEXT_ZOOM_MAX}
+          onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)}
+        />
+      </span>
 
-      {hasSpeakerMap && <Row
-        label="Dialogue Assist"
-        description="Adds speaker labels where an up-to-date speaker map is available. The translation itself stays unchanged."
-        className="border-t border-[var(--rule)]"
-      >
+      {hasSpeakerMap && (
         <Switch
-          label="Dialogue Assist"
+          label="Show who's speaking"
           enabled={dialogue}
           disabled={!mounted}
           onToggle={() => setDialogueAssist(!dialogue)}
         />
-      </Row>}
+      )}
     </div>
   );
 }
 
-function Row({
-  label,
-  description,
-  className = "",
-  children,
-}: {
-  label: string;
-  description: string;
-  className?: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className={`flex flex-wrap items-center justify-between gap-3 py-3.5 ${className}`}>
-      <div className="min-w-0">
-        <p className="text-sm font-medium text-ink">{label}</p>
-        <p className="mt-0.5 text-xs leading-relaxed text-faint">{description}</p>
-      </div>
-      {children}
-    </div>
-  );
-}
-
-/* One step of the text size. Deliberately quiet: a hairline square that only
-   comes up on hover, and goes dim rather than disappearing at either limit. */
+/* One step of the text size: goes dim rather than disappearing at either limit. */
 function Step({
   direction,
   label,
@@ -108,25 +74,8 @@ function Step({
   onPress: () => void;
 }) {
   return (
-    <button
-      type="button"
-      aria-label={label}
-      disabled={disabled}
-      onClick={onPress}
-      className="flex h-7 w-7 items-center justify-center rounded border border-[color-mix(in_oklab,var(--rule)_60%,transparent)] text-ghost transition-colors hover:border-[var(--rule)] hover:text-body disabled:pointer-events-none disabled:opacity-35"
-    >
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 12 12"
-        className="h-3 w-3"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.1"
-        strokeLinecap="round"
-      >
-        <path d="M2.5 6h7" />
-        {direction === 1 && <path d="M6 2.5v7" />}
-      </svg>
+    <button type="button" aria-label={label} disabled={disabled} onClick={onPress} className="tool-step">
+      <span aria-hidden="true">{direction === 1 ? "+" : "−"}</span>
     </button>
   );
 }
@@ -147,28 +96,13 @@ function Switch({
       type="button"
       role="switch"
       aria-checked={enabled}
-      aria-label={label}
       disabled={disabled}
       onClick={onToggle}
-      // `-my-2 py-2` keeps the row's height while giving the switch a
-      // thumb-sized hit area on a phone.
-      className="-my-2 inline-flex shrink-0 items-center gap-2 py-2 text-xs font-medium text-muted transition-colors hover:text-ink disabled:opacity-50"
+      className="tool-switch"
+      title="Adds speaker names before lines of dialogue. The translation itself doesn't change."
     >
-      <span
-        aria-hidden="true"
-        className={`relative h-5 w-9 rounded-full border transition-colors ${
-          enabled
-            ? "border-[var(--accent)] bg-[color-mix(in_oklab,var(--accent)_30%,transparent)]"
-            : "border-rule bg-sunken"
-        }`}
-      >
-        <span
-          className={`absolute left-0.5 top-0.5 h-3.5 w-3.5 rounded-full bg-inverse transition-transform ${
-            enabled ? "translate-x-4" : "translate-x-0"
-          }`}
-        />
-      </span>
-      <span className="w-6 text-left">{enabled ? "On" : "Off"}</span>
+      <span aria-hidden="true" className="track"><span className="thumb" /></span>
+      <span>{label}</span>
     </button>
   );
 }

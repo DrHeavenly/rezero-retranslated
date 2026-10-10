@@ -1,10 +1,40 @@
 import Link from "next/link";
-import { getIfStories } from "@/lib/ifStories";
-import EmptyCollection from "@/components/EmptyCollection";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "IF Routes" };
+import { getIfStories } from "@/lib/ifStories";
+import { formatMinutes } from "@/lib/readingStats";
+import EmptyCollection from "@/components/EmptyCollection";
+import { ReadMark } from "@/components/ReadingProgress";
+
+export const metadata: Metadata = { title: "IF routes" };
+
 export default function IfPage() {
   const stories = getIfStories();
-  if (!stories.length) return <EmptyCollection label="IF routes" title="Other paths, still to come." description="No alternate-route translations are published in this edition yet." />;
-  return <main className="page-shell collection-page"><p className="eyebrow">Alternate stories</p><h1>IF routes</h1><ul className="collection-grid">{stories.map(s=><li key={s.story}><Link className="collection-card glass" href={`/if/${s.story}`}><span className="eyebrow">{s.label}</span><h2>{s.title}</h2></Link></li>)}</ul></main>;
+  if (!stories.length) {
+    return (
+      <EmptyCollection
+        mark="if"
+        title="No IF routes yet."
+        description="IF routes are side stories where one choice goes the other way and the story never comes back. They’ll be listed here once they’re translated."
+      />
+    );
+  }
+  return (
+    <main className="shell page">
+      <h1>IF routes</h1>
+      <p className="page-lede">Side stories where one choice goes the other way and the story never comes back. They’re listed in the order they split from the main story.</p>
+      <ol className="route-list">
+        {stories.map((s) => (
+          <li key={s.story}>
+            <Link className="route-row" href={`/if/${s.story}`}>
+              <span>
+                <h2>{s.label}</h2>
+                {s.blurb && <p>{s.blurb}</p>}
+              </span>
+              <span className="toc-side"><ReadMark href={`/if/${s.story}`} /><span>{formatMinutes(s.wordCount)}</span></span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </main>
+  );
 }

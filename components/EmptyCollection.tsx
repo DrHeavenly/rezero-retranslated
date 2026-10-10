@@ -1,5 +1,25 @@
 import Link from "next/link";
+import Genko from "@/components/Genko";
 
-export default function EmptyCollection({ label, title, description }: { label: string; title: string; description: string }) {
-  return <main className="page-shell empty-page"><section className="empty-card glass"><span className="empty-mark" aria-hidden="true">✧</span><p className="eyebrow">{label}</p><h1>{title}</h1><p>{description}</p><Link href="/about" className="button-primary">About the project <span aria-hidden="true">↗</span></Link></section></main>;
+/* An empty page says what belongs here and where to go instead. The square of
+   manuscript paper beside it carries one plain word for the page in Japanese. */
+const MARKS: Record<string, string> = {
+  if: "もしも", // "what if"
+  compare: "比較", // "comparison"
+  missing: "白紙", // "a blank page"
+};
+
+export default function EmptyCollection({ mark, title, description }: { mark: keyof typeof MARKS; title: string; description: string }) {
+  return (
+    <main className="shell empty">
+      <Genko text={MARKS[mark]} cell={64} />
+      <section>
+        <h1>{title}</h1>
+        <p>{description}</p>
+        <div className="hero-actions">
+          <Link href="/" className="btn btn-ink">Go to the library</Link>
+        </div>
+      </section>
+    </main>
+  );
 }

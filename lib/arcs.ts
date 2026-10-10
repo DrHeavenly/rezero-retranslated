@@ -14,6 +14,24 @@ const ARC_NAMES: Record<number, string> = {
   10: "The Land of the Lion King", // 獅子王の国
 };
 
+const ARC_NAMES_JA: Record<number, string> = {
+  1: "怒涛の一日目",
+  2: "激動の一週間",
+  3: "再来の王都",
+  4: "永遠の契約",
+  5: "歴史を刻む星々",
+  6: "記憶の回廊",
+  7: "狼の国",
+  8: "ヴィンセント・ヴォラキア",
+  9: "名も無き星の光",
+  10: "獅子王の国",
+};
+
+/** The arc's Japanese title, as it appears on Syosetu. */
+export function arcNameJa(arc: number): string | undefined {
+  return ARC_NAMES_JA[arc];
+}
+
 /** The arc's name on its own, or `undefined` where none is recorded yet. */
 export function arcName(arc: number): string | undefined {
   return ARC_NAMES[arc];

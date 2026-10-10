@@ -4,8 +4,18 @@ import { SOURCE_WORK_URL } from "@/lib/source";
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <div className="footer-top"><Link href="/about" className="footer-brand">✧ Re:Zero Re:Translated</Link><span>An independent fan project.</span></div>
-      <div className="footer-bottom"><p>Original work by Tappei Nagatsuki. Unofficial and unaffiliated with any official release.<br/>All rights to the original work belong to the author and its publishers.</p><nav aria-label="Project links"><Link href="/about">Project info</Link><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Japanese source <span aria-hidden="true">↗</span><span className="sr-only"> (opens in a new tab)</span></a></nav></div>
+      <div className="shell footer-inner">
+        <p>Re:Zero Re:Translated is an unofficial fan translation by DrHeavenly. Re:Zero is written by Tappei Nagatsuki, and the original belongs to him and his publishers.</p>
+        <nav aria-label="Footer">
+          <ul>
+            <li><Link href="/">Library</Link></li>
+            <li><Link href="/if">IF routes</Link></li>
+            <li><Link href="/compare">Comparisons</Link></li>
+            <li><Link href="/about">About</Link></li>
+            <li><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">The Japanese original<span className="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </nav>
+      </div>
     </footer>
   );
 }

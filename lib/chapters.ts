@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { arcFullTitle, arcName, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
+import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
 import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
@@ -24,6 +24,8 @@ export interface ChapterEntry {
   title: string;
   /** The part of the heading before the dash, e.g. "Chapter 3" */
   kindLabel: string;
+  /** The chapter's own title in the Japanese source, e.g. "洗礼" */
+  titleJa?: string;
   /** Markdown body, with the H1 heading line removed */
   body: string;
   /** Prose word count, for the length figures on the reading page */
@@ -40,6 +42,8 @@ export interface ArcSummary {
   shortTitle: string;
   /** The arc's name alone, e.g. "The Pleiades Watchtower" */
   name?: string;
+  /** The arc's Japanese title, e.g. "狼の国" */
+  nameJa?: string;
   chapterCount: number;
   entries: ChapterEntry[];
 }
@@ -50,6 +54,8 @@ export interface SearchItem {
   /** Small context label shown above the title, e.g. "Arc 6 · Chapter" or "IF Story". */
   context: string;
   title: string;
+  /** Original title, shown beside the English in results */
+  titleJa?: string;
   heading: string;
   kindLabel: string;
   /** Present for arc content; enables "6-3" style numeric lookups. */
@@ -121,6 +127,21 @@ function splitHeading(heading: string): { kindLabel: string; title: string } {
   return { kindLabel: heading, title: heading };
 }
 
+/**
+ * The source title, read from the raw this final was accepted from: the first
+ * line of a raw is "第七章１　『洗礼』", and the part in 『』 is the title.
+ */
+function sourceTitle(finalPath: string): string | undefined {
+  try {
+    const receipt = JSON.parse(fs.readFileSync(`${finalPath}.acceptance.json`, "utf-8"));
+    const raw = fs.readFileSync(path.join(REPO_ROOT, receipt.source_path), "utf-8");
+    const first = raw.split(/\r?\n/).find((line) => line.trim()) ?? "";
+    return first.match(/『(.+)』/)?.[1];
+  } catch {
+    return undefined;
+  }
+}
+
 function parseFile(filePath: string): ChapterEntry {
   const basename = path.basename(filePath);
   const match = basename.match(FILENAME_RE);
@@ -167,6 +188,7 @@ function parseFile(filePath: string): ChapterEntry {
     heading,
     title,
     kindLabel,
+    titleJa: sourceTitle(filePath),
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
@@ -215,6 +237,7 @@ export function getArcs(): ArcSummary[] {
         title: arcFullTitle(arc),
         shortTitle: arcShortTitle(arc),
         name: arcName(arc),
+        nameJa: arcNameJa(arc),
         chapterCount: entries.length,
         entries,
       };
@@ -246,8 +269,9 @@ export function getAdjacentChapters(entry: ChapterEntry): {
 export function getSearchIndex(): SearchItem[] {
   return getAllChapters().map((e) => ({
     href: `/arc/${e.arcSlug}/${e.slug}`,
-    context: `Arc ${e.arc} · ${e.kindLabel}`,
+    context: `Arc ${e.arc}, ${e.kindLabel.toLowerCase()}`,
     title: e.title,
+    titleJa: e.titleJa,
     heading: e.heading,
     kindLabel: e.kindLabel,
     arc: e.arc,

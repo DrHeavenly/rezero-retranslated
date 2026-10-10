@@ -2,13 +2,15 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
-import { arcFullTitle } from "@/lib/arcs";
-import { arcAccent } from "@/lib/palette";
+import { arcFullTitle, arcShortTitle } from "@/lib/arcs";
 import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
+import { VisitRecorder } from "@/components/ReadingProgress";
+import Genko from "@/components/Genko";
+import { formatMinutes } from "@/lib/readingStats";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -35,91 +37,47 @@ export default async function ChapterPage({
 
   const { prev, next } = getAdjacentChapters(entry);
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
-
-  const accent = arcAccent(entry.arc);
   const speakers = getDialogueSpeakers(entry.filePath);
+  const href = `/arc/${entry.arcSlug}/${entry.slug}`;
+  const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel.toLowerCase()}`);
 
   return (
-    <main
-      className="mx-auto min-w-0 max-w-[var(--measure)] px-4 pb-20 sm:px-8"
-      style={{ "--section-accent": accent } as React.CSSProperties}
-    >
-      <nav
-        aria-label="Breadcrumb"
-        className="flex items-center justify-between pt-8 font-sans text-[0.6875rem] uppercase tracking-[0.18em] text-faint"
-      >
-        <Link href="/" className="tap transition-colors hover:text-body">
-          Library
-        </Link>
-        <Link
-          href={`/arc/${entry.arcSlug}`}
-          className="tap transition-colors hover:text-body"
-        >
-          Arc {entry.arc}
-        </Link>
-      </nav>
+    <main className="reader" data-arc={entry.arc}>
+      <VisitRecorder href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
+      <div className="measure">
+        <header className="reader-head">
+          <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel.toLowerCase()}</p>
+          <div className="reader-title">
+            <div>
+              <h1>{entry.title}</h1>
+              <StoryMeta wordCount={entry.wordCount} />
+            </div>
+            {entry.titleJa && <Genko text={entry.titleJa} rows={Math.min(entry.titleJa.length, 6)} cell={entry.titleJa.length > 6 ? 30 : 40} label={`${entry.titleJa}, the chapter's Japanese title`} />}
+          </div>
+        </header>
 
-      <ReadingOptions hasSpeakerMap={speakers.length > 0} />
+        <ReadingOptions hasSpeakerMap={speakers.length > 0} />
 
-      {/* Nothing in this header carries the arc's colour. Where you are is said
-          in words — the breadcrumb above, the arc title in the meta strip
-          below — and the arc's colour is left to the sigil on its own page. */}
-      <header className="pb-2 pt-8 text-center">
-        <p className="eyebrow">{entry.kindLabel}</p>
-        <h1 className="mt-2.5 font-serif text-2xl text-ink sm:text-3xl">{entry.title}</h1>
-        <hr className="rule-center mx-auto mt-6 w-24" />
-      </header>
+        <ChapterProse markdown={entry.body} speakers={speakers} />
 
-      <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
-
-      <ChapterProse markdown={entry.body} speakers={speakers} />
-
-      {/* The episode this chapter was rendered from. A reader who wants to check
-          the translation against the original should not have to hunt for it. */}
-      <p className="mt-16 text-center font-sans text-xs text-ghost">
-        <a
-          href={sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="tap underline decoration-rule underline-offset-4 transition-colors hover:text-ink"
-        >
-          Read this chapter in the original Japanese
-          <span aria-hidden="true"> ↗</span>
-          <span className="sr-only"> (opens in a new tab)</span>
-        </a>
-      </p>
-
-      <div className="mt-12 flex items-start justify-between gap-6 border-t border-[var(--rule)] pt-8 font-sans text-sm">
-        {prev ? (
-          <Link
-            href={`/arc/${prev.arcSlug}/${prev.slug}`}
-            className="group max-w-[45%] text-faint transition-colors hover:text-ink"
-          >
-            <span className="text-[0.6875rem] uppercase tracking-[0.14em]">
-              ← {prev.kindLabel}
-            </span>
-            <span className="mt-1 block truncate font-serif text-muted transition-colors group-hover:text-ink">
-              {prev.title}
-            </span>
-          </Link>
-        ) : (
-          <span />
-        )}
-        {next ? (
-          <Link
-            href={`/arc/${next.arcSlug}/${next.slug}`}
-            className="group max-w-[45%] text-right text-faint transition-colors hover:text-ink"
-          >
-            <span className="text-[0.6875rem] uppercase tracking-[0.14em]">
-              {next.kindLabel} →
-            </span>
-            <span className="mt-1 block truncate font-serif text-muted transition-colors group-hover:text-ink">
-              {next.title}
-            </span>
-          </Link>
-        ) : (
-          <span />
-        )}
+        <footer className="chapter-end">
+          <p className="end-line">End of {entry.kindLabel.toLowerCase()}</p>
+          {next && (
+            <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next">
+              <span>
+                <span className="next-where">Next: {where(next)}, {formatMinutes(next.wordCount)}</span>
+                <strong>{next.title}</strong>
+                {next.titleJa && <em lang="ja">{next.titleJa}</em>}
+              </span>
+              <span className="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span>
+            </Link>
+          )}
+          {!next && <p className="nothing-yet" style={{ marginTop: 32 }}>This is the newest chapter. The next one goes up when it’s been checked.</p>}
+          <div className="after-links">
+            {prev ? <Link href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous: {prev.title}</Link> : <Link href={`/arc/${entry.arcSlug}`}>All of {arcShortTitle(entry.arc)}</Link>}
+            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read this chapter in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </footer>
       </div>
     </main>
   );

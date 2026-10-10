@@ -51,8 +51,8 @@ function speakerPlugin(speakers: string[]) {
 function proseComponents(enabled: boolean): Components {
   return {
     hr: () => (
-      <div role="presentation" aria-hidden="true" className="my-12 flex justify-center">
-        <Ornament className="h-4 w-[min(15rem,60%)] text-faint/50" />
+      <div role="presentation" aria-hidden="true" className="my-14 flex justify-center">
+        <Ornament className="h-4 w-[min(15rem,60%)] text-ghost" />
       </div>
     ),
     h1: ({ children }) => (
