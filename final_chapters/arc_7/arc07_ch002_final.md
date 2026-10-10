@@ -1,713 +1,713 @@
 # Chapter 2 — Animal Tracking
 
-“—Are you listening, Subaru? From now on, you need to understand that you are always on the brink of death, I tell you.”
+“Listen, Subaru. From now on, you need to understand that you are always one step from death, mind you.”
 
-“Whoa, that’s a pretty unfunny joke, coming from this little lady.”
+“Whoa, that’s a pretty unfunny joke coming from you, Your Little Majesty.”
 
-“I’m not a little girl, and it’s not a joke, I suppose! Listen seriously, I tell you!”
+“I am not a little girl, and this is no joke! Listen seriously!”
 
-Subaru nodded at Beatrice, her face gone red, and said, “Got it, got it.”
+Subaru nodded at Beatrice, whose face had gone red. “Got it, got it.”
 
-He was seated seiza on the pretty carpet, receiving a lecture from Professor Beatrice, her short arms folded, but the conversation was going nowhere fast.
+They were sitting on a fine carpet, Subaru kneeling properly, in the middle of a lecture from Teacher Beatrice, who had her short arms folded. Still, the lesson was making painfully slow progress.
 
-Mostly, that was because Subaru kept interrupting between her sentences—
+Mostly, that was because Subaru kept heckling between her points—
 
-“It’s all because Beako’s so cute…”
+“It’s all Beako’s fault for being so cute…”
 
-“You suddenly look serious and then say something like that, I tell you! …Well, it’s common knowledge that Betty is cute, so there’s no helping it now, I suppose…”
+“The moment you put on a serious face, what do you go and say? …Well, it’s common knowledge that Betty is cute, so there is simply nothing to be done about it…”
 
-“The second an event wraps up, your dere meter goes through the roof…”
+“Your dere index shoots through the roof the second we clear an event…”
 
-“That’s a shameless way to pull the ladder out from under me, I tell you!”
+“That is the worst kind of ladder-pulling, mind you!”
 
-Stamping her feet and showing her anger, Beatrice looked the same as ever. But Subaru’s feelings had changed a great deal.
+Beatrice stomped her feet, openly furious. On the surface she was no different from her usual self, but Subaru’s feelings had changed a great deal.
 
-Until recently, they had clashed often, and she had struck him as a neighborhood kitten that never warmed up to anyone. But now, to Subaru, Beatrice was—
+Until recently they had clashed often, and she had struck him as a neighborhood kitten that was slow to warm up to people. But now, to Subaru, Beatrice was—
 
-“Like a priceless cat you want to spend your days with your face buried in her belly.”
+“Like an irreplaceable beloved cat, the kind you want to spend your days with your face buried in its tummy.”
 
-“Be serious! Listen! I suppose!”
+“Be serious! Listen! Do you hear?”
 
 “Zenkokyuu!”
 
-Subaru, murmuring to himself, was blown off his feet by the force of Beatrice’s outstretched hand. He slid down the wall in a heap, and she shrugged in exasperation.
+Subaru, who had been murmuring with feeling, was blown back by the force of Beatrice’s raised hand. He pressed against the wall and slumped to the floor, and she gave a weary shrug.
 
-“I shouldn’t have to say it twice, I tell you. This is important, I suppose. If you miss it, you’ll be in truly, truly dangerous trouble, I tell you. —It’s about your gate, I suppose.”
+“Don’t make me say it again. This is an important matter. If you miss it, it is truly, truly dangerous. It concerns your Gate.”
 
-“…Gate, huh.”
+“…The Gate, huh.”
 
-Slowly sitting up, Subaru folded his legs and sat cross-legged right there.
+Subaru sat up with a jolt and crossed his legs right where he was.
 
-Gently touching his own chest, he thought about what lay inside—an organ he could neither see nor touch.
+He gently touched his chest and thought about what lay within it, an organ he could neither see nor touch.
 
-A gate was an important organ that exists inside living creatures, letting them use magic in a world that runs by different rules than Subaru’s common sense. Its quality supposedly determined one’s aptitude as a mage, and Subaru, as it turned out, had a gate that was not particularly good.
+The Gate is an important organ that exists inside every living creature, so that magic can be used in this world, which works differently from the common sense Subaru knew. Its quality seemed to determine one’s aptitude as a mage, and Subaru had been told his Gate was not very impressive.
 
-He used the past tense because that gate was already gone.
+He thought of it in the past tense, because that Gate had already been lost.
 
-“Strictly speaking, you didn’t lose it. You broke it, I tell you.”
+“Strictly speaking, you didn’t lose it. You broke it.”
 
-“I was told not to use it, and I went and abused it anyway, dammit. Next time I see Ferris, I’m gonna get way more than an earful. I went and wrecked her treatment, the whole thing.”
+“That’s because I kept using it nonstop even though I was told not to. Yeesh, when I next see Ferris, a scolding is gonna be the least of my worries. I went and wrecked all that treatment.”
 
-“A cheerful sort of worry, I suppose. …Not that there’s any guarantee of a next time, I tell you.”
+“What a happy little worry. …There is no guarantee there will be a next time, mind you.”
 
-He had overtaxed his gate and completely ignored the warnings of Ferris, who had been seeing to its repairs. Subaru winced, sure she would scold him like an ogre with that cute face and voice. But Beatrice’s gaze was even more grave.
+He had overworked his Gate and completely ignored the warnings of Ferris, the one who had been handling its repairs. Subaru flinched, bracing for a fierce scolding from that cute face and voice, but Beatrice’s look was far more serious than that.
 
-“Since your gate broke, you can no longer properly expel mana, I suppose. Even so, as long as you live, mana is produced, or absorbed, and builds up inside your body, I tell you. But you have no way to get it out, so…”
+“Since your Gate broke, you can no longer release mana properly, you see. Even so, while you live, mana is produced, or absorbed, and it builds up inside you. But you have no way to let it out, so…”
 
-“You’re not seriously gonna say I’ll swell up like a balloon and pop, are you?”
+“You’re not seriously going to say I’ll swell up like a balloon and pop, are you?”
 
 “————”
 
-“Hey, Beatrice-san?! Your silence is kinda scary!”
+“Hey, Beatrice-san!? Don’t go silent on me, that’s scary!”
 
-She looked away with an awkward expression and fell silent, which made Subaru raise his voice. At the sight of his face, finally ready to take this seriously, Beatrice raised a finger and said, “Are you listening?”
+She looked away with an awkward face and fell silent, and Subaru raised his voice. Seeing the expression of someone finally willing to take it seriously, Beatrice raised one finger and said, “Listen.”
 
-“Joking aside, that understanding is correct, I tell you. At this rate, the mana that keeps building up little by little will make you sick, and eventually, with murky mana, you’ll go *boom*, I suppose.”
+“Joking aside, your understanding is correct. At this rate, the mana building up bit by bit will make you sick, and eventually you’ll go *boom* from tainted mana.”
 
-“That’s super scary! Is there some way to fix that?!”
+“That’s terrifying! Is there seriously no way to deal with it!?”
 
-“That’s where Betty comes in, I tell you. Fortunately, Betty made a contract with you—with Subaru—and bound our existences together through our souls, I suppose. As I said, Betty is a bit different from other spirits in that she needs mana from other people, I tell you. So, that means…”
+“That’s where Betty comes in. Fortunately, Betty made a contract with you… with Subaru, and bound your souls together. As I told you, Betty is a bit different from other spirits in that she needs to draw mana from other people. Which means…”
 
-“—So you’re going to deal with the mana building up inside me!”
+“—So you’re saying you can take care of the mana building up inside me!”
 
-At Beatrice’s game-changing idea, Subaru leapt to his feet and swept her small body up into his arms.
+Hearing Beatrice’s game-changing idea, Subaru leapt to his feet and swept her small body up into his arms.
 
-“Eek!?” Beatrice shrieked. Still holding her aloft, Subaru spun around on the spot.
+“Eeek!?” Beatrice shrieked as Subaru held her aloft and spun around on the spot.
 
-“Amazing, Beako! Seriously, I owe you big time! Now you and I really are sink-or-swim together!”
+“Amazing, Beako! Seriously, I can’t hold my head up in front of you! Now we’re in this together in every sense, sink or swim!”
 
-“Th-that doesn’t end there, I suppose! From now on, every time you upset Betty, you must remember that your life will end up in a terrible flutter, I tell you. If you don’t want to die, you will keep catering to Betty’s moods with your whole body and soul, I suppose.”
+“Th-that’s not all, you know! From now on, every time you upset Betty, remember that your life will be thrown into a total flap. If you don’t want to die, you had better keep Betty’s mood sweet with everything you’ve got.”
 
-“Heh, so basically you’re saying I’ve gotta keep spoiling you with everything I’ve got. Then it really depends on how long you keep on shining. Big responsibility, Beako.”
+“Heh, so basically you want me to keep pampering you with everything I’ve got. Or, if anything, it depends on how much you can keep on shining. That’s a big responsibility, Beako.”
 
-“Why does it have to be Betty who gets told that, I tell you?! I don’t accept it, I suppose!”
+“Why does it have to be Betty who gets told that!? This is unacceptable!”
 
-As Beatrice, still in his arms and red in the face, shouted, Subaru kept spinning with her and listened.
+Subaru kept spinning with her, listening to Beatrice shout with a red face while she was still held up in his arms.
 
-Round and round, around and around.
+Round and round.
 
 Round and round, round and round, round and round—
 
 ***
 
-Yes—the sense of the world spinning ended abruptly, and his consciousness surfaced.
+Yes, the sensation of his vision spinning round and round cut off abruptly, and his consciousness returned.
 
-The drowning-like agony from just before vanished at once. What hit Subaru was the discomfort of his breath having lost its rhythm, and the sheer size of the ground against his back.
+The drowning-like agony from just before vanished in an instant. What assaulted Subaru instead was the pain of his breathing rhythm thrown off, and the sheer expanse of the ground against his back.
 
-“—Ko, ah, *cough*.”
+“—Ko, ah, *hack*.”
 
-Rubbing his throat, he pushed himself up and looked back on what had happened to him.
+Rubbing his throat, he sat up and reflected on what had happened to him.
 
-At the same time, when he looked at the center of his chest, the arrow that should have been stuck there was gone. Other things, too, like the scrapes from rubbing against the trees, had disappeared.
+Looking down at the center of his chest, he found no trace of the arrow that should have been lodged there. The scrapes he had gotten from rubbing against the trees were gone, too.
 
-Of course. He had been pierced through the chest by a blow that terrible.
+Of course. He had been pierced through the chest by a shot that devastating.
 
-“I… died?”
+“Did I… die?”
 
-A chill ran through him, the sensation of the ground crumbling beneath his feet, uncertain and unsteady, and Subaru’s blood ran cold.
+A chill ran through him, the sensation of the ground giving way beneath his feet, and his blood ran cold.
 
-In terms of events, he had been swallowed by a black shadow at the Pleiades Watchtower and blown away from there, and that was barely a dozen-odd minutes ago. In that brief span, Subaru had lost his life.
+Going by events, he had been swallowed by the black shadow in the Pleiades Watchtower and blown out of it barely a dozen or so minutes ago. In that short span, Subaru had lost his life.
 
-Realizing once more how precarious his position was, he got to his feet. Barely steadying his wobbling body, Subaru looked around.
+Once more he understood just how precarious his position was, and he got to his feet. Steadying his unsteady body as best he could, Subaru looked around.
 
-And then—
+And—
 
 “Damn, this is the worst…”
 
-Confirming that he was in the middle of a vast green meadow, and that the people he had hoped to see were nowhere in sight, he cursed his own bad luck.
+He confirmed that he was in the middle of a vast green meadow, and that the figure he had hoped to see was nowhere to be found. He cursed his own bad luck.
 
 This was definitely the meadow they had been blown into from the tower.
 
-The problem was that Rem and Louis, who had been blown here with him, were nowhere to be seen. In other words, the point in time Subaru had returned to via Return by Death was—
+The problem was that Rem and Louis, who had been blown here with him, were nowhere to be seen. Which meant the time Subaru had Returned by Death to was—
 
 “After Rem choked me and knocked me out…!”
 
-The restart point was right after Rem, who had been carrying him on her back, choked him and knocked him out.
+The restart point was right after Rem, who had him on her back, choked him unconscious.
 
-That Rem’s awakening had not been undone, and that the final loop at the Pleiades Watchtower had not been undone—that alone, he would like to say, was good news.
+That Rem’s awakening had not been erased, and that the final loop at the Pleiades Watchtower had not been erased either, those, he would say, were good news.
 
-There had also been a faint hope that, if he could return to the tower’s final loop, he might speak with the girl who had vanished once more, but—
+Or if he could go back to the final loop of the tower, he might be able to exchange words with her again, with the girl who had vanished. Such a fleeting hope was not entirely absent, but—
 
-“What an idiot I am. No—I’m an idiot.”
+“What an idiot I am. No, I’m an idiot.”
 
-If he was going to nurse such lingering regrets, he should have made more time while he still had the chance: time to talk, room to touch, a chance to hear her feelings.
+If he was going to nurse such lingering regrets, he should have made more time for her while he still could: time to talk, room to touch and be close, a chance to hear her feelings out.
 
 Natsuki Subaru, who had failed to do that, had no right to lament like this.
 
-For now, anyway—
+For now, above all—
 
 “—I’ll find Rem.”
 
-He had to chase after the Rem who had fled and clear up her misunderstanding.
+He had to chase after Rem and clear up her misunderstanding.
 
-If the reason Rem had run away was the Witch’s Lingering Scent clinging to Subaru, then after this Return by Death, it must be even stronger now.
+If the reason Rem had fled was the Witch’s Lingering Scent clinging to Subaru, then since he had Returned by Death, it should be even stronger now.
 
-The odds she would refuse to listen were even higher than before. But Natsuki Subaru’s year was not light enough for him to give up on her because of that.
+The chance that she would refuse to hear him out was even higher than before. But Natsuki Subaru’s one year was not so light that he could give her up over something like that.
 
-“And there’s whoever killed me. …Surely that bow and arrow wasn’t Rem’s attack.”
+“And someone killed me. …Surely that bow and arrow wasn’t Rem’s attack.”
 
-At worst, Rem might come after Subaru herself, but he couldn’t imagine she could gather the tools for that in such a short time.
+At worst, Rem might come after him, but he couldn’t see her gathering the tools for that in such a short time.
 
-Besides, a bow and arrows weren’t something you could put together quickly.
+Besides, a bow and arrows are not something you can put together quickly.
 
-“The arrow that hit me had both a head and fletching… Maybe because it went right through my heart, I didn’t feel much pain…”
+“The arrow that hit me had an arrowhead and fletching… Maybe because it went right through my heart, I didn’t feel much pain…”
 
-If he were attacked by that powerful bow, even Rem wouldn’t stand a chance.
+Against an attack from that powerful bow, even Rem wouldn’t stand a chance.
 
-Rem, whose legs still wouldn’t move as they should, would have trouble escaping. No matter what, he had to rescue her before those arrows got to her.
+With her legs still not moving freely, Rem would struggle to get away. Whatever it took, he had to rescue her before those arrows got to her.
 
-Even if the Rem who had no memories didn’t see Subaru as an ally.
+Even if the Rem who had no memories didn’t consider him an ally.
 
 “Let’s go, Natsuki Subaru. Show me what you’ve got.”
 
-Slapping his cheeks, he temporarily set aside the shock of his just-past *death* and the grief of being hated by the precious girl. Whether they could meet up even if he found her was unclear, but first he had to find her.
+He slapped his cheeks and temporarily set aside the shock of his brush with *death* and the sorrow of having been hated by the girl he cared about. Whether he could rejoin her even if he found her was unclear, but finding her came first.
 
-Lamenting and getting angry—everything depended on being alive.
+Lamenting and raging, after all, are only things you can do while alive.
 
 “————”
 
-Taking a deep breath, Subaru, just as before, followed Rem’s footprints through the trampled grass and plunged into the forest.
+Breathing out slowly, Subaru followed Rem’s footprints through the trampled grass, just as before, and plunged into the forest.
 
-But he agonized over whether he should shout loudly as he searched for her.
+Still, he agonized over whether to shout loudly for Rem as he searched.
 
-The bow-and-arrow welcome from earlier was probably because the enemy had spotted an unguarded Subaru.
+The welcome he’d gotten from those arrows was probably because the enemy found Subaru defenseless.
 
-Who the enemy was and what they wanted remained unknown, but since they had tried to kill him with a single shot, it was hard to think of them as friendly. If they found him, it would mean *death*; he should regard them as that sort of enemy.
+The enemy’s identity and purpose were unknown, but since they had tried to kill him in one shot, it was hard to think of them as friendly. If they find him, it means death. He should treat them as that sort of enemy.
 
-“Still, since they’re using a bow and arrow, it’s a person, not some monster.”
+“Still, if they’re using a bow and arrows, it’s a person, not a Witchbeast.”
 
-If the enemy was human, there was a chance he could avoid a fight to the death through negotiation. Then again, whether they would even sit down at the bargaining table was anyone’s guess.
+If it’s a human, there might be a chance to negotiate and avoid a fight to the death. Still, whether the other side would take a seat at the negotiating table was anybody’s guess.
 
-All things considered, of all the deaths Subaru had suffered through Return by Death, the ratio of deaths caused by humans versus beasts was about even, maybe slightly leaning toward humans.
+If you count every Return by Death Subaru has had so far, the ratio of deaths caused by humans versus Witchbeasts is about even, maybe leaning slightly toward humans.
 
-Just because the other side was a human who spoke his language didn’t mean he could count on forming an easy friendship.
+Just because the other party is a human who speaks his language doesn’t mean he can count on forming a friendship without reservations.
 
-If he had more hands, the chances of finding Rem would rise, he thought—
+If he had more hands, he’d have a better chance of finding Rem, I’d think—
 
 “—Cor Leonis.”
 
-Closing his eyes and shaking off stray thoughts, Subaru activated the Authority within him.
+Closing his eyes, Subaru pushed aside stray thoughts and activated the Authority within him.
 
-Cor Leonis, the new power that had run wild inside the Pleiades Watchtower, is a search technique that locates the allies around Subaru—those who support the Little King.
+Cor Leonis, the new power that ran riot in the Pleiades Watchtower, is a detection art that pinpoints the position of those around him who are allies, those who support the Little King.
 
-He clung to the hope that he could use it to pinpoint Rem’s whereabouts.
+He clung to the hope that he could use it to pinpoint Rem’s location.
 
 But—
 
-“…No good, there’s no response. Either she’s gone pretty far, or else it’s because Rem doesn’t count me as an ally, is that it?”
+“…Damn, no response. Either they’ve gotten way out of range, or Rem doesn’t count me as an ally?”
 
-Though the exact range of Cor Leonis was unknown, there were no faint lights of people who should be his allies within its effective area.
+Cor Leonis’s exact range was a mystery, but within its reach, there was no faint glow from anyone who should have been Subaru’s ally.
 
-As for the reasons he couldn’t find anyone, he could only think of distance and relationship.
+As far as he could tell, the reasons he couldn’t locate them came down to distance and relationship.
 
-Emilia and the others, who should have been caught by its effect at one point, he could not sense at all now.
+He couldn’t sense Emilia and the others at all, though they should have been within its reach at one point.
 
-Even people he knew—Reid and Gluttony, both inside the tower—he could not locate.
+Even those he knew well, like Reid inside the tower or Gluttony, he couldn’t locate.
 
-Cor Leonis, though, had definitely activated.
+He could definitely tell that Cor Leonis had been activated.
 
-Put simply, the ally radar was powered on, but there was no response. The reasons: Emilia and the others were outside its range, and Rem, who should have been inside it, didn’t count Subaru among her allies.
+Put simply, the ally radar was switched on, but nothing was responding. The reasons were that Emilia and the others were outside its range, and that Rem, who should have been inside it, did not place Subaru within the category of allies.
 
-—Most likely, the proof was that he couldn’t find Louis either, the one traveling with Rem.
+—And the fact that he couldn’t find Louis, who was traveling with Rem, was probably proof of that.
 
-“There’s no way I’d ever treat her as an ally, no matter how it goes. So she doesn’t show up on the radar of a guy with a one-sided crush on Rem.”
+“There’s no way I’d ever treat Louis as an ally, even by some mistake. So she won’t show up on my radar, which belongs to a guy pining one-sidedly over Rem.”
 
-Now he regretted the bad communication he’d had with Rem.
+Only now did he regret how badly things had gone when he’d made contact with Rem.
 
-With the Witch’s Lingering Scent clinging to him, he couldn’t tell what words might have won Rem’s trust. Even so, the Subaru of that moment could not have said anything like promising to protect Louis, or taking her along—not even as a deception.
+With the Witch’s Lingering Scent clinging to him, he couldn’t figure out what words might have won Rem’s trust. Even so, the Subaru of that time could not have said anything like “I’ll protect Louis” or “Let’s take her along,” not even as a deception.
 
-“Damn it, damn it… Why is it like this?! Rem finally woke up, finally, so why—why did it have to end up like this with Rem…”
+“Damn it, damn it… Why? Rem finally woke up, she finally did, and yet how did I end up like this with Rem…”
 
-And here he was, forced into a chase like this.
+Yet here he was, forced into a chase like this.
 
-He had waited for the day she would stand up and move freely on her own two feet. Now that she was actually moving, Subaru couldn’t help cursing it.
+He had been waiting for the day she would rise and move freely on her own two feet, yet now that she was actually moving, Subaru couldn’t help cursing it.
 
-When he wondered whom to blame for this, only anger at the Sin Archbishops of Gluttony—Louis included—welled up.
+When he thought about whom he should blame for it, only rage toward the Sin Archbishops of Gluttony, Louis included, rose up in him.
 
 “————”
 
-Carrying thoughts that went in circles, Subaru carefully made his way through the forest.
+Still caught in circular thoughts, Subaru advanced carefully through the forest.
 
-Moving low was a desperate stopgap, meant to avoid running into the one who had once killed Subaru. For convenience, I’ll call that person the Hunter.
+Moving low was a desperate measure to avoid another encounter with the one who had killed him, whom, for convenience, I’ll call the Hunter.
 
-He thought he should smear mud on his face, camouflage his clothes with leaves, and make himself blend in, but unfortunately he couldn’t afford the time.
+He knew he should smear mud on his face and disguise his clothes with leaves, but unfortunately he couldn’t spare the time.
 
-If only he knew exactly how much time had passed since he got separated from Rem, the search would go faster.
+If only he knew exactly how long it had been since he got separated from Rem, the search would go faster.
 
-“Think, think… This is the only time my smart-aleck brain is any use, right? Rem has forgotten everything, she doesn’t remember anything. But she still has the ability to pin me down and sense the Witch’s Lingering Scent. That means it’s a loss of episodic memory.”
+“Think, think… This is the only time my smart-aleck brain gets to shine, right? Rem has forgotten everything and doesn’t remember. But she still has the ability to pin me down and sense the Witch’s Lingering Scent. So it must be a loss of episodic memory.”
 
-*Amnesia* turns up often in manga and games, but most of the time, the amnesia depicted falls under the loss of episodic memory.
+“Amnesia” turns up plenty in manga and games, but most of the time the amnesia on display counts as a loss of episodic memory.
 
-That was the same state Subaru had been in when he had lost his memories once after running into Gluttony inside the tower. Well, that Subaru had lost only the memories from after he came to this other world, so strictly speaking it wasn’t exactly the same, but it was close.
+That is the same state Subaru was in when, inside the tower, he lost his memories after encountering Gluttony. No, that Subaru had only lost his memories from after coming to another world, so strictly speaking it isn’t exactly the same, but it’s close.
 
-In other words, he still remembered the names of things and the reflexive habits ingrained in his body, but he had lost his own name, others’ names, and the contents that would have been memories.
+In other words, she still remembers the names of things and the reflexes ingrained in her body, but has lost her own name and the names of others, along with the contents of her memories.
 
-That Rem referred to herself as “I,” and that she instinctively went on guard against Subaru because of his scent, were proof of that.
+That Rem referred to herself as “I” and instinctively distrusted Subaru because of his smell was proof of that.
 
-“Rem must be confused, too. She can’t run forever. Once she gets some distance from me, she’ll have time to calm down and reflect on herself. And with that Louis along, she’ll need it all the more.”
+“Rem must be confused, too. She can’t run forever. Once she’s put a bit of distance between us, she’ll have time to calm down and look back on herself. And that Louis, too. If she’s bringing her along, all the more so.”
 
-It’s a ridiculous thing to pray for, but I’d honestly like that Louis to drag down Rem’s escape in a big way.
+It was a ridiculous thing to pray for, but he almost hoped that Louis was dragging Rem’s escape down in a big way.
 
-If she throws a tantrum, sometimes refuses to walk, and gives Rem a real hard time, Subaru would have a shot at catching up with her.
+If she throws tantrums, sometimes refuses to walk, and gives Rem a real hard time, Subaru would get his chance to catch up.
 
-Or Rem might have given up on Louis.
+Or Rem might have given up on Louis. That would be fine, too.
 
-If Louis got so unmanageable that Rem couldn’t keep up with looking after her, then that, too—
+If Louis became so unmanageable that Rem couldn’t look after her anymore, then that, too—
 
-“…Can’t say.”
+“…Don’t know.”
 
-Whether Rem would abandon Louis, who at least looked like a helpless little child, he couldn’t tell.
+Whether Rem would abandon Louis, who at least looks like a helpless child, he couldn’t tell.
 
-Rem, having lost her episodic memories and in a sense being no one at all, could be said to have lost the inferiority complex that came from her lifelong relationship with Ram, along with her sense of self.
+Having lost her episodic memory, Rem is, in a sense, no one at all. She could be said to have lost both the inferiority she felt through her lifelong relationship with Ram and the foundation of her own sense of self.
 
-Ram had lost all trace of Rem’s existence, yet nothing about her had changed, and that steadiness was uncanny. Would the same happen to Rem?
+Ram had remained strangely unshaken even when Rem’s existence was gone from her life, and nothing about her had changed. But would the same happen to Rem?
 
-A Rem who was no sister to Ram in any sense, who had no attachment to the pride or inferiority of the oni, and who thought nothing of Natsuki Subaru at all—
+A Rem who no longer thinks of herself as Ram’s sister, who has no pride or inferiority as an oni, and who doesn’t think anything of Natsuki Subaru, if such a Rem—
 
-“—Kh.”
+—Kh.
 
-The moment he imagined it, a burning sensation filled his chest, and Subaru stepped forward hard.
+The moment he imagined it, a burning sensation seared through his chest, and Subaru pushed forward with force.
 
-Taking it out on the ground, he stomped a branch that snapped with a crack. Nearly slipping in the muddy earth, Subaru lurched forward, pushing past the tall grass in front of him,
+A branch he stomped on out of spite snapped with a crack, and as he nearly slid on the muddy ground, pitching forward, he shoved aside the tall grass in front of him—
 
 “—Huh?”
 
-All at once the forest opened up, and once again Subaru had stumbled out into a meadow.
+Abruptly the forest opened up, and once again Subaru had stumbled out into a meadow.
 
-For a moment he went pale, fearing he had circled through the forest and come back to the same spot, but on closer look, that wasn’t the case.
+Had he gone around in circles in the forest and ended up back in the same spot? The blood drained from his face, but when he looked around more carefully, it was clear that wasn’t the case.
 
-It looked like the first meadow, but the height of the grass at his feet was different.
+It resembled the first meadow, but the height of the grass at his feet was different.
 
-Compared to the first meadow, the grass here was slightly taller. And where that one had been encircled by forest in every direction, here there was only the forest Subaru had just burst out of.
+Compared with the first meadow, the grass here was a little taller. Besides, that one had been surrounded by forest on all sides, while here there was only the forest Subaru had burst out of.
 
-Straight ahead of Subaru, beyond the break in the meadow, a great horizon stretched out. The sky looked strangely far and high, and an odd illusion of being drawn into it made his footing feel unsteady.
+Past the edge of the forest in front of Subaru, a great horizon stretched across the gap in the meadow. The sky looked strangely far and high, and an illusion of being drawn up into it made his footing uncertain.
 
 But what caught Subaru’s eye was not only that high, distant sky.
 
-Closer by, in a small clearing carved out of the meadow, sat camping gear—in short, signs that someone had been here.
+Closer than that, a small clearing had been cut into the meadow, with camping gear set down in it. In short, it was a trace that someone had been here.
 
 “————”
 
-In an instant, wariness surged through Subaru’s whole body, and his field of view narrowed sharply.
+In that instant, wariness surged through his whole body, and his field of vision narrowed sharply.
 
-Luckily, there was no one in what could only be called a makeshift camp. There were only traces of camping, and it was hard to think it could be a trap.
+Luckily, there was no one in what could be called a makeshift campsite. There were only traces of someone having camped, and it was hard to think it was a trap.
 
-The question was who had built this camp.
+The question was who had made this campsite.
 
-“The most likely one is the guy who killed me… right?”
+“Most likely, it’s whoever killed me… right?”
 
-The Hunter who had taken Subaru down had likely set up this camp as a base while hunting in the forest.
+The Hunter who had taken Subaru down most likely set this camp up as a base for hunting in the forest.
 
-If so, Subaru should leave here at once and secure his safety.
+If so, Subaru should leave here immediately and secure his safety.
 
-Whether he had encountered the Hunter in the forest or the field, the Hunter was definitely a dangerous person.
+Whether the Hunter was found in the forest or out in the open, they were certainly dangerous.
 
-You hear stories of matagi in the mountains mistaking a human for a deer and shooting them, but “Sorry, I shot the guy yelling for his friend, thought he was a deer” is impossible for someone with that level of skill.
+You often hear of matagi hunters mistaking a person for a deer in the mountains and shooting them. But “I shot someone yelling while searching for an acquaintance, thinking he was a deer” is simply impossible with that level of skill.
 
-The Hunter was a dangerous enemy; he should act on that conclusion.
+The Hunter is a dangerous enemy. He should act on that conclusion.
 
 But—
 
-“…If only I could swipe a knife.”
+“…If I could just swipe a knife or something.”
 
-The density of the trees here deserved to be called a jungle, and to get through it he needed a tool’s help. Unfortunately, Subaru’s only belongings were his favorite whip—the Guiltywhip, made from the material of a formidable foe.
+The density of trees here could be called a jungle, and to push through it he needed a tool’s help. Unfortunately, Subaru had nothing on him but his beloved whip, the Guiltywhip, made from the materials of a powerful foe.
 
-The outfit he had gotten for conquering the sea of sand was kinda helping in the jungle too, but still, having at least one blade to cut through the trees would make a dramatic difference.
+The outfit he wore for conquering the sand sea was slightly useful in the jungle, too, but a single blade to cut through the trees would change things dramatically.
 
-So if he could find some sort of tool at the camp, things would go a lot better.
+So if he could get hold of some tool like that from the campsite, things would be quite different.
 
-Thinking that over briefly, Subaru finished deliberating and advanced into the camp.
+With that in mind, Subaru finished his brief deliberation and set foot toward the campsite.
 
 He could have turned right back into the forest, but considering his goal, he wanted to avoid going back empty-handed.
 
-Mindful of his footsteps and his surroundings, Subaru barged into the camp.
+Watching his footsteps and his surroundings, Subaru strode into the campsite.
 
-“Signs of a fire, and this—flimsy as it is—is that a bed?”
+“Traces of a fire… and this, flimsy as it is. Is this a bed?”
 
-At the center of the camp was a fire pit, and beside it lay something like a bed of cut grass. Someone had certainly stayed here.
+In the middle of the campsite were the remains of a fire, and beside it he could make out what looked like a bed of cut grass laid out. Someone had definitely been staying here.
 
 The bed was empty, and there didn’t seem to be anything else, but—
 
-“If only I could find a knife, or something like one—”
+“If only I could find a knife, or something close to one—”
 
-“Oh? You want a blade? You have arrived at a most opportune moment.”
+“—Oh? So you want a blade. You have arrived at a most opportune moment.”
 
-Just as he glanced over the camp and was about to look for usable tools, Subaru froze at a voice from behind and something cold pressed to his neck.
+Just as he was quickly looking over the campsite and about to search for anything useful, Subaru froze when he heard a voice from behind and felt something cold pressed against his neck.
 
-Holding his breath, he slowly lowered his eyes. Against the right side of his neck was the blade of a sword, its edge polished to a beautiful shine.
+Holding his breath, he slowly lowered his gaze. Pressed against the right side of his neck was the blade of a sword, its edge polished to a beautiful sheen.
 
 “————”
 
-He swallowed deeply, and Subaru understood he had handed the other party the right to decide over his life and death.
+Subaru swallowed hard, understanding that he had handed the power of life and death over to the other.
 
-But at the same time, his mind was in chaos from being addressed from behind. —He went on guard. In a life-or-death situation like this, he had guarded himself on instinct, without calculation.
+But at the same time, his head was in chaos at being addressed from behind. —He had been wary. In a situation where his life hung in the balance, he had been wary without any calculation at all.
 
-Of course, he knew that among the superhumans living in this other world, some moved too fast for Subaru’s eyes to follow, and some could even manage teleportation.
+Of course, he knew that among the superhumans living in this other world were some who moved too fast for Subaru’s eyes to follow, and others who could even achieve teleportation.
 
-But—
+But,
 
-“And I have to draw one of those rare exceptions right here? …How unlucky can I get?”
+“And I draw the rare exception right here? …How unlucky can I get?”
 
-“Fool. Who said you could speak? Choose each of your words with care. Do not forget that your life is in this one’s… in my hands.”
+“Fool. Who said you could speak? Choose every word and deed with care. Do not forget that your life is in this one’s… in my hands.”
 
-Cursing his own bad luck, Subaru met no mercy in the voice from behind.
+To Subaru, cursing his own bad luck, the voice from behind showed no mercy.
 
-Just as the other had said, if he tried anything strange, he would surely lose his head at once. Feeling the firm menace that it would certainly come to that, Subaru desperately searched for a way out.
+Just as the other had said, if he did anything foolish, his head would be sent flying at once. Feeling the certain pressure of that threat, Subaru desperately searched for a way out.
 
 Judging by the voice, the other was a man.
 
-The voice had a fairly youthful ring, so he was probably about Subaru’s age, or a little older. His choice of words had a peculiar quirk, but strangely, Subaru felt no discomfort with it.
+He had a rather youthful ring to his voice, so he was probably around Subaru’s age, or a little older. His choice of words had a quirk to it, but strangely, it didn’t feel off.
 
 And above all—
 
-“You are, I see, turning over all manner of wisdom while keeping your mouth shut. Yet you make no attempt to strike back and throw your life away. …Hmm.”
+“You are keeping your mouth shut, but I can see you working your wits. Yet you make no attempt at a counterattack, risking your life. …Hm.”
 
-From Subaru’s silent demeanor, the man had the insight to read what was going on inside him.
+From Subaru’s silence, he had the insight to read what was going on inside him.
 
-The other let out a thoughtful breath, apparently mulling something over as he looked at Subaru’s back.
+The other let out a pensive breath and, apparently, mulled something over while looking at Subaru’s back.
 
-“Such dress is not seen hereabouts. Nor do I think it suits Badheim’s climate. Your limbs are pale besides… You are no local.”
+“This is not the attire one sees hereabouts. I cannot picture it suiting Buddheim’s climate. Your hands and feet are pale as well… You are not a local.”
 
-“I’m… whoa.”
+“I’m—whoa—”
 
-“Silence. Who said you could open your mouth? Should you displease me again, you may try and see whether you can still speak once your head and body have parted.”
+“Silence. Who said you may open your mouth? Should you displease me again, you may find out whether you can still speak after your head parts from your body.”
 
-He was made to understand that the man had no intention of conversing, as a shallow cut was dealt across his neck.
+The blade shallowly cut his neck, and Subaru learned his lesson: the other had no intention of engaging in conversation.
 
-A sharp sting and blood welling up slowly trickled down his neck, but the masked man’s assessment of Subaru showed no sign of ending.
+A sharp sting and blood slowly welling up ran down his neck, yet the other showed no sign of finishing his appraisal of Subaru.
 
-“The whip at your hip is an extreme inconvenience in a forest. Your arms and legs have been trained to some extent, but hardly enough to run with a wolf pack. …You did not come after me, it seems.”
+“The whip at your waist is hopelessly inconvenient in a forest. Your arms and legs are somewhat trained, but not good enough to stand in a line of wolves. …You did not come after me, it seems.”
 
 “————”
 
-“Why are you silent? If you offer no defense, will you die here?”
+“Why are you silent? If you offer no defense, shall you die here?”
 
-“Eh?! Now I’m allowed to talk?! That’s ridiculous!”
+“Eh!? Now I’m allowed to talk!? That’s messed up!”
 
-When he protested the other’s unreasonableness, the sharp gaze boring into the back of his head grew even fiercer.
+Protesting the man’s unreasonableness, Subaru felt the sharp glare piercing the back of his head grow even keener.
 
-Realizing he had said something unnecessary, Subaru tensed up, but the stiffness finally eased when the sword at his neck was withdrawn.
+He had said something stupid, and Subaru stiffened, but the tension finally eased once the sword at his neck was withdrawn.
 
-However—
+However,
 
-“—Turn around slowly. If you try anything foolish—”
+“Turn around slowly. Should you act foolishly—”
 
-“Cut my head off, right?”
+“Lop my head off?”
 
-“No. I will sever your limbs, gouge out your heart, and burn you to ash before your very eyes.”
+“No. I shall cut off your limbs, gouge out your heart, and burn you to ashes before your very eyes.”
 
 “That’s a seriously evil threat!”
 
-The threat came across as pure menace. Subaru raised both hands to prove he had no intention of resisting, then slowly turned around.
+All that came through in the other’s threat was intimidation. Subaru raised both hands, showing he had no intention of fighting back, and slowly turned around.
 
-And, taking a long look at the person who had gotten behind him—
+And he took a long, careful look at the one who had gotten the drop on him—
 
 “…Seriously?”
 
-—He came face to face with a man whose face was hidden behind wrapped-up rags.
+—there, he found himself staring straight at a man whose face was concealed by wrapped rags.
 
 ***
 
-He was a man of truly strange appearance.
+He was a man of truly peculiar appearance.
 
-He was a bit taller than Subaru, and his build looked vaguely slender. He stood with long, lean arms and legs, holding a thin-bladed sword like a saber or rapier, the very one that had shallowly slashed Subaru’s neck.
+He was a little taller than Subaru, and his build looked slender in a vague way. He stood tall, with long limbs, and in his hand was a thin-bladed sword, something like a saber or a rapier. It was the very one that had shallowly cut Subaru’s neck.
 
-His clothing was fine, noble-style attire, and you could say he was even more out of place than Subaru. Looking closer, the rags wrapped around his face had probably once been a cloak.
+His clothes were fine, noble-style garments, which made him even more out of place than Subaru. Looking closer, the rags wrapped around his face had probably once been a cloak.
 
-Whether he had been injured in the face, or simply didn’t want his face seen, was unclear—
+Whether he had been injured in the face, or simply didn’t want his face seen, was unclear, but—
 
-“What is that idiotic expression?”
+“What is that idiotic expression of yours?”
 
-“Idiotic face, sure, but a face is something you’re born with, so that’s an insult… What do you mean, ‘what’? After seeing your getup, anybody would look like this.”
+“A dopey face, sure, but my face is what I was born with, so that’s just rude… What do you mean, ‘what’? After seeing your getup, it’s no wonder I look like this.”
 
-“How presumptuous. Seeing your face, I am now reconsidering whether you might be an assassin after all.”
+“Presumptuous. I, too, am reconsidering whether you are an assassin, having now seen your face.”
 
-“Looks don’t decide a job! Besides, my role is the exact opposite of an assassin. I’m not the attacking type—I’m the defending kind.”
+“A face doesn’t decide your line of work! Anyway, my job is the exact opposite of an assassin’s. I’m not the attacking type. I’m the one who protects.”
 
-The man—no, the masked man—kept his guard up, his sword still aimed at Subaru.
+The man, who still kept his guard up and his sword pointed at Subaru—no, the masked man.
 
-Answering the suspicious voice, Subaru frowned as he looked over the man’s gear and then the baggage placed behind him.
+Answering that suspicious voice, Subaru frowned at the man’s gear and the packs set out behind him.
 
-Beyond his outfit, unsuited to camping or forest activity, what caught Subaru’s eye was the pack set behind the masked man. It looked as if it had appeared there suddenly, just the way the man had appeared behind Subaru.
+Aside from his outfit, which was unsuited to camping and forest work, what caught his eye was the pack behind the masked man. Like the man who had appeared behind Subaru, it looked as if it had materialized right there out of nowhere.
 
-On top of that, there was the masked man’s equipment—no bow, no arrows.
+On top of that was the masked man’s equipment: no bow, no arrows.
 
-“…Looks like you’re not the Hunter.”
+“…Looks like you’re not the Hunter, huh.”
 
 “The Hunter?”
 
-“Never mind. Out of curiosity… can you teleport, or turn invisible, by any chance?”
+“Never mind that. Just wondering… Are you by any chance able to teleport, or turn invisible?”
 
 “————”
 
-The moment he asked, the black eyes visible through the mask narrowed.
+The moment he asked, the man’s black eyes, visible through the mask, narrowed.
 
-But the reaction wasn’t anger or dismissal; it was interest in Subaru.
+But that reaction was not anger or dismissal. It was the look of someone interested in Subaru.
 
-Indeed, the masked man let out a soft “Oh,” and—
+Indeed, the masked man let out a quiet “Hm” and—
 
-“Why did you arrive at such a notion? Speak your reasons.”
+“What led you to such a notion? Tell me your reasoning.”
 
-“…Well, I was on the lookout around here before I approached. Sure, I know plenty of people can blow past my lookout, but you’re not like that.”
+“…Well, I was watching my surroundings before I came close. Of course, I know plenty of people who can blow right past my watchfulness, but you aren’t one of them.”
 
 “Why?”
 
-“Don’t get mad, but I kind of keep running into skilled guys—superhumans, you could call them. Compared to those outlandish types, the vibe I get from you is… well, ordinary.”
+“Don’t get mad when I say this, but I just happen to run into a lot of skilled types. The so-called superhumans. Compared with those off-the-scale guys, the vibe I get from you is… well, normal.”
 
-If the other man had been a true martial figure, it would surely have earned his anger.
+It was the sort of remark that would surely earn the ire of any proper warrior.
 
-But facing him, that was exactly how Subaru felt. The aura coming off the man was that of someone who could surely handle a sword, but of the ordinary sort, trained to a moderate degree.
+But facing him, that was exactly what Subaru felt. The air around the man was that of a swordsman, certainly, but of an ordinary sort, with a modest amount of training.
 
-Compared with Reinhard, Garfiel, Wilhelm, and Julius, whom Subaru knew, he could only be said to come up short.
+To Subaru, who knew Reinhard, Garfiel, Wilhelm, and Julius, there was no other way to put it: the man came up short.
 
-“So then the theory that you flew in from beyond my perception is gone. That leaves either teleporting in behind me, or else—”
+“Then the idea that you came flying in from beyond my perception is out. That leaves either teleporting in behind me, or else—”
 
-“Or that I had been rendered unseen by Concealment. One or the other, is it?”
+“Or you used Concealment to make yourself unseen. Those are the two, then.”
 
-“—Whoa?!”
+“—!?”
 
-In the next moment, the man who had been right in front of him vanished from Subaru’s sight, and Subaru was stunned.
+In that instant, the man who had been standing right in front of him vanished from Subaru’s sight, and he was stunned.
 
-But the surprise didn’t stop there.
+But the surprise did not stop there.
 
-“Gone… but he’s right in front of me?”
+“He’s gone… but he’s right in front of me?”
 
 “—Correct. Concealment does not erase presence.”
 
-The instant he answered Subaru’s question, the masked man reappeared, in the very same spot.
+The moment he answered Subaru’s question, the masked man returned to exactly the same position, as if nothing had happened.
 
-So he hadn’t really disappeared; he had only been unseen. And the fact that he had returned the moment he answered Subaru’s question meant—
+So he hadn’t truly gone. He had simply become unseen. And since he came back the instant he answered Subaru’s question, which meant—
 
-“Does it cancel when someone touches you, or notices you?”
+“Does it cancel if someone touches you, or notices you?”
 
-“Hold your breath, and it is a tool well suited to lying hidden.”
+“A splendid tool for holding one’s breath and lying low, though.”
 
-So saying, the masked man lowered the sword aimed at Subaru and turned toward the edge of the camp, where his pack lay.
+With that, the masked man lowered the sword he had been aiming at Subaru and turned it toward the edge of the campsite, where the pack sat.
 
-“The bed is a decoy. I lay in wait a short distance from it, over there. I watched you come sneaking in from the very beginning. How ridiculous you were.”
+“The bed is a decoy. I lay in wait over there, a short distance away. I watched you come creeping in from the very start. It was quite comical.”
 
-“Looking on guard is awfully dumb from the outside, you know… Wait, never mind that! You put your sword down, so does that mean—”
+“Looking all wary like that, I bet I look super dumb from the outside… Anyway, forget that! You lowered your sword, so does that mean…”
 
-“You are no pursuer. I have no idea of your reasons or intent, but you are, by all proper reckoning, an otherworlder. Then I have no cause to denounce you loudly. Nor any need to teach you with a blade, hm?”
+“You are no pursuer. I cannot make heads or tails of the reason or the purpose, but you are surely a true otherworlder. Then there is no reason for me to loudly condemn you for it. Nor any need to make you understand with a blade.”
 
-As if to show he had no intention of fighting, the masked man sheathed the sword he had drawn into the scabbard at his waist. Only after watching this did Subaru finally let the tension leave his body.
+As though to show he had no intention of fighting, the masked man sheathed the sword at his waist. Only after watching that did Subaru finally let the tension drain from his body.
 
-And the moment it did, he remembered his original purpose.
+And the moment the tension left him, he remembered his original purpose.
 
-“Wait, I can’t afford to calm down. Hey, sorry for all the questions, but have you seen a girl with blue hair? We got separated around here.”
+“Right, I can’t be calm right now. Hey, I hate to keep asking questions, but have you seen a girl with blue hair? I got separated from her around here.”
 
-“Blue hair? No, I have not seen her. On the contrary, the first thing I laid eyes on when I came to this place was your face. What do you intend to do about it?”
+“Blue hair? No. I have seen no such thing. Rather, the first thing I saw upon coming to this spot was your face. What do you intend to do about it?”
 
-“I didn’t do anything!? Still… damn, came up empty again. Hey, uh, I know this is a long shot, but would you help me look for her…?”
+“What would I do about it!? Nothing… but damn, came up empty here too. Hey, I know this is a long shot, but would you maybe help me look for her…?”
 
 “————”
 
-“…Yeah, figured…”
+“…Figured.”
 
-The sighting had come to nothing, and his last hope had been cut down right before his eyes.
+The sighting came to nothing, and his last thread of hope was cut down right in front of him.
 
-Taking the masked man’s cold stare, the kind that looked ready to cut anyone who touched it, as his answer, Subaru tried to return to the forest to make up for the time he had lost, and—
+Taking the masked man’s cold stare, sharp enough to cut, as his answer, Subaru tried to head back into the forest to make up for the time he had lost, and—
 
-“Wait. If you were separated in this forest, rejoining one another is not so simple. I think it best to put your own survival first. Do you not agree?”
+“Wait. If you were separated in this forest, you could hardly rejoin each other so easily. I believe it best to put your own survival first. Would you not agree?”
 
-“—. Sorry, but that’s not how it works. She’s the one thing more precious to me than my own life. I’ll meet back up with her no matter what. No—I have to bring her home.”
+“—Sorry, but that won’t work. She’s more important to me than my own life. I’ll rejoin her no matter what. No, I have to bring her back.”
 
-“‘More than your life,’ is it? Like a minstrel’s ballad, such words seem nothing but idle talk, if one heard them firsthand. Yet it is your eyes that interest me.”
+“More important than your life, is it? Not the stuff of some minstrel’s ballad. Heard in earnest, it sounds like nothing but empty words. Yet what interests me is your eyes.”
 
-When Subaru narrowed his eyes at the mocking attitude toward his recklessness, the man pointed right at them. Thinking his eyes were about to be poked, Subaru jerked back, and the masked man gave a small laugh—
+When Subaru narrowed his eyes at the man’s scornful mockery of his recklessness, the man pointed at those very eyes. Thinking his eyes were about to be jabbed, Subaru jerked back, and the masked man laughed softly.
 
-“Your eyes do not speak falsehood. Whether that holds when weighed against your own life, I cannot say. But at least, it seems, you have not laid deception before me here.”
+“Those are not the eyes of one who speaks lies. Whether that would hold if it were weighed against your own life, I cannot say. But at least, you have not strung deceptions together here, it seems.”
 
-“So… what, then? If what I’m saying is true, then—”
+“So… so what? If what I’m saying is true, then—”
 
-“—Then that makes it at least a little interesting. I shall lend you my wisdom.”
+“—Then it piques my interest, at least a little. I shall lend you my wit.”
 
-Tap, tap—the masked man drummed a finger against his temple.
+Tap, tap. The masked man tapped his temple with a finger.
 
-Hearing that answer, Subaru nearly wanted to bark, “Don’t screw with me!” But no such curse came out of his throat.
+Hearing that answer, Subaru half thought about shouting, “Don’t screw with me!” but no such curse came from his throat.
 
-Strangely, and this too is strange, he could not bring himself to doubt the man. —No, he was dubious, all right. But there was a persuasiveness beyond that.
+Strangely, and this is the odd part, he could not bring himself to doubt the man. —No, he was shady, sure. But there was a persuasiveness to him beyond that.
 
-That was probably the man’s innate charisma.
+That was probably the man’s natural charisma.
 
-“Tell me the particulars of what happened. I shall find a way to search for her.”
+“Tell me, in detail, what occurred. I shall find you a way to search.”
 
 “…She and I were suddenly blown here.”
 
-Before he knew it, Subaru had begun answering the man’s questions, little by little.
+Before he knew it, Subaru had begun answering the man’s questions, bit by bit.
 
-It wasn’t that he trusted or believed the masked man. —He was simply clutching at straws. In a state like that, one wants to cling to anything, even someone less reliable than straw.
+He didn’t trust the masked man, nor did he rely on him. He was simply grasping at straws. In moments like that, you want to cling even to someone less trustworthy than a straw.
 
-Probably, that was all it came down to.
+Probably, that was all there was to it.
 
 ***
 
-“You blundered.”
+“You botched it.”
 
-That was the masked man’s first remark once he had heard the whole story, and it was scathing.
+That was the masked man’s first remark once he had heard the whole story, and it was a biting one.
 
-As the masked man asked, Subaru carefully explained everything that had happened between him and Rem, leaving out the complicated circumstances around it.
+Subaru answered each of the masked man’s questions, carefully explaining what had happened between himself and Rem and leaving out the complicated circumstances around them.
 
-That Rem’s memories were muddled and that she had knocked Subaru out and run off, and including that a dangerous little girl was traveling with her.
+He explained that Rem’s memory was in disarray and that she had knocked Subaru out and run off. He also mentioned that a dangerous little girl was traveling with her.
 
-“I know. I was an idiot. But you’re not gonna stop there, right? Like, you’ll expose my latest black-history moment, mock me for it, and call it a day…?”
+“I know. I was a total idiot. But you aren’t going to stop at that, are you? Expose my recent cringe-worthy history, mock me, and that’s it…?”
 
-“Fool. Why would I spend my precious time mocking a clown like you? …That girl. Her head works reasonably well, does it not?”
+“Fool. Would I go out of my way to spend my precious time mocking a clown like you? —That girl. Her wits are reasonably quick, I take it?”
 
-“Y-yeah, I think so… probably.”
+“Y-yeah, probably.”
 
-Overawed by the masked man’s aura, Subaru nodded obediently.
+Cowed by the masked man’s air, Subaru nodded honestly.
 
-Rem shines in all sorts of everyday situations as an all-purpose maid, but skill at housework alone wouldn’t earn that kind of assessment.
+Rem, the all-around maid who shines in all sorts of everyday situations, does not earn that kind of praise just by being good at housework.
 
-She assigned the right people by sizing up their abilities, then acted. Even in battle, she read Subaru’s breathing and matched him without a word.
+She assigns people where they are needed, judging their abilities, and moves them. In battle, too, she read Subaru’s breathing and matched it without a word.
 
-Rem is clever. Even if those memories had been lost—
+Rem is clever. Even if her memories have been lost—
 
-“Then you were likely deceived.”
+“In that case, it is likely you were deceived.”
 
-“Huh, deceived? You mean I got tricked? What do you mean…”
+“Deceived? You mean I got tricked? What do you mean, that…”
 
-“At this point, whether she has her memories is beside the point. What matters is that the girl knows she is being pursued, and has the wit to scheme against her pursuer. For example—”
+“At this juncture, whether she has memories or not is beside the point. What matters is that the girl knows she is being pursued, and that she has the wit to scheme against her pursuers. For instance—”
 
-He broke off there, and the masked man’s black eyes swept Subaru from head to toe.
+Here he broke off, and the masked man’s black eyes ran over Subaru from head to toe.
 
-Under that gaze, feeling as though his thoughtlessness had been rebuked, Subaru hunched his shoulders slightly.
+Under that gaze, Subaru felt as though his thoughtlessness was being condemned, and he hunched his shoulders.
 
 Watching Subaru, the masked man narrowed his eyes.
 
-“For example, leaving tracks across the meadow yourself, to disguise the direction of escape.”
+“For example, she leaves tracks across the meadow herself, disguising which way she fled.”
 
 “————”
 
-“Knocked out by her, you must have been frantic upon waking. When you were about to search for her immediately, and there were footprints laid out conspicuously before you, what would you do?”
+“You were rendered senseless by her, and upon waking, you must surely have been in a panic. When you needed to find her at once, and a footprint lay there, conspicuously displayed before you, what would you do?”
 
-Slobbering, he took off running after the tracks like a stupid dog.
+Drooling like a stray mutt, he had charged off after the tracks.
 
-That was exactly what had happened, and it was the answer to the masked man’s mocking gaze. Of course, he could have argued that it was wrong—
+That was exactly what had happened, and it was the answer to the look the masked man was giving him, a look that seemed to mock him. Of course, he could argue that it was wrong—
 
-“—. Sure, past the entrance to the forest, I couldn’t find any more tracks. But the ground’s bad, so I just figured that was the reason…”
+“—Yeah. True, past the forest entrance the tracks disappeared. But the ground’s rough, so I just figured that was the reason…”
 
-“Do you not avert your eyes from inconvenient truths?”
+“Do you not turn your eyes away from facts that are inconvenient to you?”
 
-“I’ve known for a while I’m an idiot and a dope. But I’ve got a glimmer of talent in adaptability and grit—that’s what the other me and I agree on.”
+“I’ve always known I’m an idiot and a dope. But my adaptability and guts are something special. That’s what my other half and I agree on.”
 
-It was something the masked man couldn’t possibly understand, but Subaru answered him that way anyway.
+Though it wouldn’t get through to him, Subaru answered the masked man that way.
 
-Indeed, the masked man’s reasoning held water. Looking back, the tracks left on the grass had been far too obvious.
+In fact, the masked man’s guess made sense. Looking back, the tracks left in the grass had been all too obviously meant to be found.
 
-Among wild creatures, some foxes and rabbits use techniques like deliberately leaving tracks and then diving into the grass partway, to throw predators off.
+Some wild animals, like foxes and rabbits, use tricks: they deliberately leave tracks, then dive into the grass partway to throw off predators.
 
-If Rem’s tracks through the grass were that same sort of trick, a crafty snare to fool Subaru—
+If the tracks Rem left in the grass were the same, a cunning trap to deceive Subaru—
 
-“Send me off in one direction, and then come at me from another…?”
+“So she sends me one way, then comes around from another direction…?”
 
-“In such cases, the direction the other party chooses is usually the exact opposite. Psychologically, choosing the path that puts the most distance between you is the logical choice. Do you understand?”
+“In such cases, the other tends to choose the exact opposite direction. Psychologically, choosing the path that takes her furthest away is the sensible course. Do you understand?”
 
-“…Damn it, but I get it. Shit! That Rem!”
+“…Damn it, but that makes sense. Damn it! Damn that Rem!”
 
-Just as the masked man said, if she had left tracks deliberately as obvious decoys, she most likely fled in the opposite direction.
+Just as the masked man said, if she had left tracks as an obvious decoy, it was highly likely she had fled in the opposite direction.
 
-But once he had a lead like that, he would have a plan to catch her by heading for the opposite forest instead. Somehow he felt like the villain here—
+Still, with a lead like that, heading into the opposite forest might give him a way to catch her. It made him feel like the villain, somehow, but—
 
-“Bad first impressions from my face, my body odor… I’m used to it. I’ll catch up to her for sure!”
+“I’m used to making a bad first impression with my face and my smell. I’ll catch up, no matter what!”
 
-“Spirited words, I grant you that. Here—take this.”
+“Brave words. —Here. Take this.”
 
-“Whoa?!”
+“Whoa!?”
 
-As Subaru got to his feet and started to dash off, unable to just sit around, the masked man rummaged through his pack and tossed something at him.
+As Subaru stood and tried to dash off, unable to stay put any longer, the masked man rummaged in his pack and tossed something at him.
 
-Catching it on instinct and looking at it, he saw a small knife sheathed in a leather scabbard.
+Catching it on reflex, he saw that it was a small knife in a leather sheath.
 
-Startled, Subaru’s eyes went wide, and the masked man shrugged.
+Startled, Subaru’s eyes went wide. The masked man shrugged.
 
-“This is no forest to face with a single whip. Make good use of it, at least.”
+“This forest is no place to face with a single whip. Make good use of it.”
 
-“That’s super appreciated, really, but… are you sure? I haven’t given you anything back.”
+“That’s super appreciated, but… are you sure? I haven’t given you anything back.”
 
-“Never mind. I simply wish to be generous once in a while. Or would you like to try robbing me of all my belongings with that knife?”
+“It does not matter. Now and then, I simply wish to bestow a kindness. Or perhaps you would like to use that knife to seize all of my belongings?”
 
-It was a jokey remark, but the knife did give Subaru the means to actually do just that.
+It was half a joke, but it did in fact give Subaru the means to carry out such a thing.
 
-The masked man’s skill was decent, but not so great that he could say nothing would go wrong against Subaru. In that sense, it was a sort of gamble.
+The masked man’s skill was decent, but not so great that he could be sure nothing would happen against Subaru. In that sense, it was a gamble of sorts.
 
 But—
 
-“My name’s Natsuki Subaru. I’m definitely in your debt for this. I’ll repay the favor, I promise. I won’t act dishonorably.”
+“—My name’s Natsuki Subaru. This one’s definitely a debt I owe you. I’ll repay the favor, for sure. I won’t be ungrateful.”
 
-Tucking the knife firmly into his waist, Subaru bowed deeply. Seeing this, the masked man let out a small “Hmph” through his nose.
+Subaru tucked the knife firmly into his waist and bowed deeply. Seeing that, the masked man gave a small “Hmph” and—
 
-“I have already shown you the way. Be off with you. Do your utmost, with all the means at your disposal, to win back the trust of the girl who ran away.”
+“I have already shown you the way. Be on your way. Do all you can with what you have, and win back the trust of the girl who ran.”
 
-“Yeah, you’re right. Thanks a bunch! Whoa, whoa—that’s true, but—”
+“Yeah, you’re right. Thanks a ton! Whoa, hold on, though.”
 
 “What?”
 
-Waving in thanks, he stopped just before dashing into the forest. The masked man’s voice took on an exasperated tone at his frantic manner, but Subaru pointed at the forest in front of him and said,
+Waving his thanks, he stopped just before dashing into the forest. The masked man’s voice took on exasperation at his hectic behavior, but Subaru pointed at the forest before him and—
 
-“I’m passing through here to get back to the original meadow, but you really shouldn’t use this place much. There’s a scary Hunter in there. They take people down from far away with a bow, so no matter how many lives you’ve got, it won’t be enough. If you’re going somewhere, I’d recommend going around this forest.”
+“I’m going through here to get back to the original meadow, but you’d better not use this place much. There’s a scary Hunter inside. They come after you with a bow from far away, so I don’t think you’d have enough lives. If you’re heading somewhere, I’d recommend going around this forest.”
 
-“—. I see. Very well. I shall keep that in mind.”
+“—I see. Understood. I shall keep that in mind.”
 
-“Yeah, do that. See you!”
+“Yeah, do that. —See you!”
 
-Upon hearing the masked man’s reply, Subaru succeeded in averting the nasty turn of events in which his benefactor would suddenly fall into the Hunter’s hands.
+Hearing the masked man’s reply, Subaru had averted the bad aftertaste of a benefactor suddenly falling into the Hunter’s hands.
 
-Then, bolting headlong into the forest, he ran full tilt for the first meadow.
+Then he bolted into the forest, headlong, and ran full tilt toward the first meadow.
 
-“—Nice edge on this thing!”
+“—Nice blade!”
 
-Fortunately, returning to the first meadow was no great trouble.
+Luckily, getting back to the first meadow didn’t take much trouble.
 
-That was because the knife he had received from the masked man was razor-sharp, a great help in cutting away the branches and leaves that blocked his way.
+The knife the masked man had given him was razor-sharp, and it was a great help, cutting away the branches and leaves blocking the way.
 
-Normally a knife of this sort would be expected to chip badly under heavy use, but he felt no such trouble. Perhaps it was a truly fine blade.
+Ordinarily, a knife like this would be badly chipped after such abuse, but he felt none of that. Perhaps it was a truly fine blade.
 
-His clothes had looked expensive, too. Who was he…?
+“Those clothes looked expensive, too. Who was he…?”
 
-Puzzling over that, Subaru hurried back to the original meadow. Then, deliberately searching the area where he had been knocked over—
+Puzzling over that, Subaru hurried back to the original meadow. Then he deliberately searched the area where he had been knocked over—
 
-“—Found it. This must be the real trail.”
+“—Found it. This is the real one.”
 
-Exactly opposite from the conspicuous tracks, he found footprints in the grass, left in an uneven pattern. She had tried to erase her traces as much as she could, but she had managed to erase Rem’s and not Louis’s.
+Right in the opposite direction from the conspicuous tracks, he found footprints left unevenly in the grassy ground. Someone had tried to erase traces as much as possible. Rem’s could be erased, but Louis’s had not been erased completely.
 
-Given the signs of effort to erase them, it couldn’t be another decoy.
+Since there were signs of effort to erase them, this could not be another decoy.
 
-So—
+In other words—
 
-“Finally got you by the tail, Rem!”
+“Finally got your tail, Rem…!”
 
-Having said the villainous line he had been fretting over, he desperately followed the tracks, which would serve as new markers. The trail continued in scattered bits all the way to the forest entrance, as before, but the branches broken at the entrance and the footprints in the mud couldn’t be hidden.
+Making that clearly villainous remark he had worried about before, he desperately followed the trail that would serve as a new marker. The tracks ran in scattered spots all the way to the forest’s edge, just as before. But the broken branches at the forest entrance and the footprints in the mud could not be disguised.
 
-“Found it! At this rate—”
+“Found it! With this, I can—”
 
-Thinking he could catch up to Rem, Subaru eagerly rushed to follow the footprints in the mud.
+Full of momentum, sure he could catch up to Rem, Subaru tried to follow the muddy footprints.
 
-And then, the next moment.
+And the next instant—
 
 “—Kh?!”
 
-Right beneath Subaru’s feet, as his eyes were fixed on the footprints in the mud, a tied vine was cut. It sent the branch it had been holding back whipping forward with full force, and a powerful blow struck Subaru’s side from the flank.
+Beneath Subaru’s feet, as he focused on the muddy footprints, a tied vine was cut. It sent the branch it had been holding back flying with powerful recoil, and a violent blow struck Subaru’s side from the flank.
 
-“Geoh!”
+“*Gah*.”
 
-Struck by the sideways sweep of a branch as thick as his own arm, Subaru was sent flying spectacularly. Rolling across the mud, he let out a groan and could not get back up for a while from the impact.
+Hit by a sideswipe from a branch as thick as his arm, Subaru was blasted off his feet. Rolling across the mud, he let out a groan and couldn’t get up for a while from the impact.
 
-His vision flickered, and under the unexpected ambush, Subaru’s mind spun and flashed like a police car’s rotating light.
+His vision blinked in and out, and the unexpected ambush left his mind spinning and flashing from pain and shock, like the rotating light of a police car.
 
-“W-was that… could it be…”
+“W-what was that… could it be…?”
 
-After a while, as the pain eased, Subaru finally got to his feet. His knees were still wobbly, and he could tell there was serious damage to his side.
+After a while, as the pain eased, Subaru finally got to his feet. His knees were still wobbly, and he could tell there was serious damage deep in his side.
 
-But there was an even greater shock.
+But there was a shock even bigger than that.
 
 “—A trap?”
 
-Even while fleeing, she doesn’t just run away.
+Even while fleeing, she didn’t stop at merely running.
 
-That was the terror of Rem—a girl who, though she had lost her memories, poured every bit of her own strength into what she did.
+That is the terror of Rem: a girl who, even after losing her memories, still gives her all.
 
-Natsuki Subaru finally realized it.
+Natsuki Subaru finally realized.
 
-—This was the start of a real battle with Rem, the second since he had come to this other world.
+—This was the beginning of his second all-out fight with Rem since coming to this other world.
