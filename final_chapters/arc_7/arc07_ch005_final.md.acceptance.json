@@ -3,11 +3,11 @@
   "kind": "production",
   "policy": "compact-source-review-v1",
   "revoked": false,
-  "accepted_utc": "2026-10-09T23:31:40.807685+00:00",
+  "accepted_utc": "2026-10-10T00:27:37.492639+00:00",
   "source_path": "raws_jp/arc_7/arc07_ch005_jp.md",
   "source_sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6",
   "final_path": "final_chapters/arc_7/arc07_ch005_final.md",
-  "output_sha256": "bff17327e6a952608d4f72ffb3a950119af6e2d046935dee270348e903bdd0d2",
+  "output_sha256": "f4057d6159c392596d89b139893c1d8b49cad62c1f9d6f3713bd2b5772ffba5b",
   "reference_sha256": "cd17b6eab2ad379cd2c22469482e5b2e80ce0c6bb82905202e24872daafa87e2",
   "profile_sha256": {
     "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
@@ -15,34 +15,34 @@
     "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
   },
   "evidence": {
-    "run": "translations/work/arc07_ch005-20261009-231831",
+    "run": "translations/work/arc07_ch005-20261010-000801",
     "review_scope": "complete-source-review",
     "checks": "passed",
-    "check_record_sha256": "5d004e8ce6bedd8a61d0806831a30baa98b3c11f7781ac0289b5921fb01a0659",
+    "check_record_sha256": "88e011aae3be803deca522ebfb9114395d7e57ff964329b891a478b97b3332ae",
     "writer": {
       "role": "writer",
-      "agent": "writer-ch005",
+      "agent": "xwriter-ch005",
       "model": "claude-haiku-5-5",
-      "effort": "high",
+      "effort": "xhigh",
       "scope": "complete-translation-and-self-check",
-      "completed_utc": "2026-10-09T23:28:10.565253+00:00",
+      "completed_utc": "2026-10-10T00:20:31.480779+00:00",
       "source_sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6",
       "reference_sha256": "cd17b6eab2ad379cd2c22469482e5b2e80ce0c6bb82905202e24872daafa87e2",
-      "output_sha256": "053989bc1242ca7803f110e57a8e13e5f986c202fb722f73eab5a476c7a6faf5",
+      "output_sha256": "d6c8b554641275b163531d15b192c4944f4b71e2d783c711a1b1161f36207116",
       "unresolved_material_issues": 0
     },
     "reviewer": {
       "role": "reviewer",
-      "agent": "reviewer-ch005",
+      "agent": "xreviewer-ch005",
       "model": "claude-haiku-5-5",
-      "effort": "high",
+      "effort": "xhigh",
       "scope": "complete-source-review",
-      "completed_utc": "2026-10-09T23:31:32.986774+00:00",
+      "completed_utc": "2026-10-10T00:27:13.420848+00:00",
       "source_sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6",
       "reference_sha256": "cd17b6eab2ad379cd2c22469482e5b2e80ce0c6bb82905202e24872daafa87e2",
-      "output_sha256": "bff17327e6a952608d4f72ffb3a950119af6e2d046935dee270348e903bdd0d2",
+      "output_sha256": "f4057d6159c392596d89b139893c1d8b49cad62c1f9d6f3713bd2b5772ffba5b",
       "unresolved_material_issues": 0,
-      "draft_sha256": "053989bc1242ca7803f110e57a8e13e5f986c202fb722f73eab5a476c7a6faf5"
+      "draft_sha256": "d6c8b554641275b163531d15b192c4944f4b71e2d783c711a1b1161f36207116"
     }
   }
 }
