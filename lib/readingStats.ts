@@ -39,3 +39,8 @@ export function formatReadingTime(words: number): string {
   const rest = minutes % 60;
   return rest === 0 ? `${hours} hr read` : `${hours} hr ${rest} min read`;
 }
+
+/** "22 min" — the reading time alone, for contents rows. */
+export function formatMinutes(words: number): string {
+  return formatReadingTime(words).replace(/ read$/, "");
+}

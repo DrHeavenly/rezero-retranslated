@@ -21,6 +21,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <meta name="theme-color" content="#f6f3ed" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0e0f16" media="(prefers-color-scheme: dark)" />
         <script
           dangerouslySetInnerHTML={{
             __html:
@@ -31,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="flex min-h-dvh flex-col bg-paper font-sans text-body antialiased">
         <a
           href="#content"
-          className="sr-only bg-inverse px-4 py-2 font-sans text-sm font-semibold text-inverse-ink focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50"
+          className="sr-only rounded-full bg-inverse px-4 py-2 font-sans text-sm font-semibold text-inverse-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-50"
         >
           Skip to content
         </a>
