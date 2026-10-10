@@ -1,19 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import type { CSSProperties } from "react";
 import { notFound } from "next/navigation";
 import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import { arcFullTitle, arcShortTitle } from "@/lib/arcs";
-import { arcAccent } from "@/lib/palette";
 import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
-import Pager from "@/components/Pager";
 import { VisitRecorder } from "@/components/ReadingProgress";
-import { ArcSigil, Ornament } from "@/components/art/Sigil";
-import Star from "@/components/art/Star";
+import Genko from "@/components/Genko";
+import { formatMinutes } from "@/lib/readingStats";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -42,49 +39,45 @@ export default async function ChapterPage({
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(entry.filePath);
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
-  const link = (e: typeof prev) => e && { href: `/arc/${e.arcSlug}/${e.slug}`, label: e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)} · ${e.kindLabel}`, title: e.title };
+  const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel.toLowerCase()}`);
 
   return (
-    <main className="reader" data-arc={entry.arc} style={{ "--section-accent": arcAccent(entry.arc) } as CSSProperties}>
+    <main className="reader" data-arc={entry.arc}>
       <VisitRecorder href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
-      <div className="shell-narrow">
-        <nav aria-label="Breadcrumb" className="crumbs">
-          <Link href="/">Library</Link><span className="sep" aria-hidden="true">/</span>
-          <Link href={`/arc/${entry.arcSlug}`}>{arcShortTitle(entry.arc)}</Link><span className="sep" aria-hidden="true">/</span>
-          <span aria-current="page">{entry.kindLabel}</span>
-        </nav>
-
-        <header className="chapter-head">
-          <span className="chapter-head-art" aria-hidden="true"><ArcSigil arc={entry.arc} size={60} /></span>
-          <p className="label arc-label">{entry.kindLabel}</p>
-          <h1>{entry.title}</h1>
-          <StoryMeta context={arcFullTitle(entry.arc)} wordCount={entry.wordCount} />
+      <div className="measure">
+        <header className="reader-head">
+          <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel.toLowerCase()}</p>
+          <div className="reader-title">
+            <div>
+              <h1>{entry.title}</h1>
+              <StoryMeta wordCount={entry.wordCount} />
+            </div>
+            {entry.titleJa && <Genko text={entry.titleJa} rows={Math.min(entry.titleJa.length, 6)} cell={entry.titleJa.length > 6 ? 30 : 40} label={`${entry.titleJa}, the chapter's Japanese title`} />}
+          </div>
         </header>
 
         <ReadingOptions hasSpeakerMap={speakers.length > 0} />
-      </div>
 
-      <div className="shell-narrow">
         <ChapterProse markdown={entry.body} speakers={speakers} />
 
         <footer className="chapter-end">
-          <div className="end-mark">
-            <Star />
-            <span className="label">End of {entry.kindLabel}</span>
-          </div>
-          <div>
-            {/* The episode this chapter was rendered from. A reader who wants to
-                check the translation against the original should not have to hunt. */}
-            <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="source-link">
-              Read this chapter in the original Japanese
-              <span className="arrow arrow-up" aria-hidden="true">↗</span>
-              <span className="sr-only"> (opens in a new tab)</span>
-            </a>
+          <p className="end-line">End of {entry.kindLabel.toLowerCase()}</p>
+          {next && (
+            <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next">
+              <span>
+                <span className="next-where">Next: {where(next)}, {formatMinutes(next.wordCount)}</span>
+                <strong>{next.title}</strong>
+                {next.titleJa && <em lang="ja">{next.titleJa}</em>}
+              </span>
+              <span className="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span>
+            </Link>
+          )}
+          {!next && <p className="nothing-yet" style={{ marginTop: 32 }}>This is the newest chapter. The next one goes up when it’s been checked.</p>}
+          <div className="after-links">
+            {prev ? <Link href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous: {prev.title}</Link> : <Link href={`/arc/${entry.arcSlug}`}>All of {arcShortTitle(entry.arc)}</Link>}
+            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read this chapter in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
           </div>
         </footer>
-
-        <Pager label="Chapter navigation" prev={link(prev)} next={link(next)} />
-        <div className="back-row"><Link className="text-link" href={`/arc/${entry.arcSlug}`}><Ornament className="h-3 w-12" /> All of {arcShortTitle(entry.arc)}</Link></div>
       </div>
     </main>
   );

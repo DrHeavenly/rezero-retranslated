@@ -11,7 +11,7 @@ import {
   useTextZoom,
 } from "@/lib/readingPrefs";
 
-/* The reading preferences, as a row of pills under the chapter title. Both are
+/* Reading settings, as one quiet line under the chapter title. Both are
    presentation only: neither touches the text. */
 
 export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
@@ -29,9 +29,9 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
   }, [zoom]);
 
   return (
-    <div className="reading-tools" role="group" aria-label="Reading options">
-      <div className="tool-pill">
-        <span className="tool-name">Text</span>
+    <div className="reading-tools" role="group" aria-label="Reading settings">
+      <span className="tool">
+        Text size
         <Step
           direction={-1}
           label="Smaller text"
@@ -39,7 +39,7 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
           onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)}
         />
         <span aria-live="polite" className="tool-value">
-          {mounted ? `${Math.round(zoom * 100)}%` : "—"}
+          {mounted ? `${Math.round(zoom * 100)}%` : "100%"}
         </span>
         <Step
           direction={1}
@@ -47,21 +47,15 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
           disabled={!mounted || zoom >= TEXT_ZOOM_MAX}
           onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)}
         />
-      </div>
+      </span>
 
       {hasSpeakerMap && (
-        <div
-          className="tool-pill"
-          title="Adds speaker labels where an up-to-date speaker map is available. The translation itself stays unchanged."
-        >
-          <span className="tool-name">Dialogue Assist</span>
-          <Switch
-            label="Dialogue Assist"
-            enabled={dialogue}
-            disabled={!mounted}
-            onToggle={() => setDialogueAssist(!dialogue)}
-          />
-        </div>
+        <Switch
+          label="Show who's speaking"
+          enabled={dialogue}
+          disabled={!mounted}
+          onToggle={() => setDialogueAssist(!dialogue)}
+        />
       )}
     </div>
   );
@@ -81,10 +75,7 @@ function Step({
 }) {
   return (
     <button type="button" aria-label={label} disabled={disabled} onClick={onPress} className="tool-step">
-      <svg aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
-        <path d="M2.5 6h7" />
-        {direction === 1 && <path d="M6 2.5v7" />}
-      </svg>
+      <span aria-hidden="true">{direction === 1 ? "+" : "−"}</span>
     </button>
   );
 }
@@ -105,13 +96,13 @@ function Switch({
       type="button"
       role="switch"
       aria-checked={enabled}
-      aria-label={label}
       disabled={disabled}
       onClick={onToggle}
       className="tool-switch"
+      title="Adds speaker names before lines of dialogue. The translation itself doesn't change."
     >
       <span aria-hidden="true" className="track"><span className="thumb" /></span>
-      <span>{enabled ? "On" : "Off"}</span>
+      <span>{label}</span>
     </button>
   );
 }

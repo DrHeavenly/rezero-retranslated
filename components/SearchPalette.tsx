@@ -98,7 +98,7 @@ export default function SearchPalette({ index, onClose }: { index: SearchItem[];
                 e.preventDefault();
               }
             }}
-            placeholder="Search by title, or try “7-3”"
+            placeholder="Chapter title, or a number like 7-3"
             aria-label="Search chapters"
             role="combobox"
             aria-expanded={results.length > 0}
@@ -108,14 +108,13 @@ export default function SearchPalette({ index, onClose }: { index: SearchItem[];
             autoComplete="off"
             spellCheck={false}
           />
-          <kbd aria-hidden="true">esc</kbd>
         </div>
         <div className="palette-list" ref={listRef}>
           {results.length === 0 ? (
-            <p className="palette-empty">Nothing matches “{query.trim()}”.</p>
+            <p className="palette-empty">No chapter titles match “{query.trim()}”. Try part of a title, or an arc and chapter number like 7-3.</p>
           ) : (
             <>
-              <p className="palette-group label">{typed ? "Results" : "From the library"}</p>
+              <p className="palette-group">{typed ? `${results.length} ${results.length === 1 ? "match" : "matches"}` : "Start of the library"}</p>
               <div id="search-results" role="listbox" aria-label="Search results">
                 {results.map((item, i) => (
                   <button
@@ -130,19 +129,15 @@ export default function SearchPalette({ index, onClose }: { index: SearchItem[];
                     className="palette-option"
                   >
                     <span className="opt-title">{item.title}</span>
+                    {item.titleJa ? <span className="opt-ja" lang="ja">{item.titleJa}</span> : <span />}
                     <span className="opt-context">{item.context}</span>
-                    <span className="opt-go" aria-hidden="true">↵</span>
                   </button>
                 ))}
               </div>
             </>
           )}
         </div>
-        <div className="palette-foot" aria-hidden="true">
-          <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
-          <span><kbd>↵</kbd> open</span>
-          <span><kbd>esc</kbd> close</span>
-        </div>
+        <p className="palette-foot" aria-hidden="true">Arrow keys to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close.</p>
       </div>
     </div>
   );

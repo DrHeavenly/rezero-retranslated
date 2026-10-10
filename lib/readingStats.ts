@@ -44,3 +44,11 @@ export function formatReadingTime(words: number): string {
 export function formatMinutes(words: number): string {
   return formatReadingTime(words).replace(/ read$/, "");
 }
+
+/** "about 6 hours", "about 40 minutes": a rough figure for running prose. */
+export function formatAbout(words: number): string {
+  const minutes = readingMinutes(words);
+  if (minutes < 55) return `about ${minutes} minutes`;
+  const hours = Math.round(minutes / 60);
+  return hours === 1 ? "about an hour" : `about ${hours} hours`;
+}

@@ -3,12 +3,11 @@ import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
-import { arcPalette } from "@/lib/palette";
-import { ArcSigil } from "@/components/art/Sigil";
-import { ArcBackdrop } from "@/components/art/ArcEmblem";
+import { arcGround } from "@/lib/palette";
+import Genko from "@/components/Genko";
 import ChapterToc from "@/components/ChapterToc";
-import Pager from "@/components/Pager";
-import { formatMinutes, formatWords } from "@/lib/readingStats";
+import { SOURCE_WORK_URL } from "@/lib/source";
+import { formatAbout, formatWords } from "@/lib/readingStats";
 
 export function generateStaticParams() {
   return getArcs().map((arc) => ({ arc: arc.arcSlug }));
@@ -35,40 +34,46 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
   const nextArc = idx < arcs.length - 1 ? arcs[idx + 1] : undefined;
   const words = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
   const first = arc.entries[0];
-  const folio = String(arc.arc).padStart(2, "0");
+  const { ground, on } = arcGround(arc.arc);
+  const nameJa = arc.nameJa ?? "";
+  // The title fills the band: short titles in one column of big squares,
+  // long ones in two, so the paper always stands taller than it is wide.
+  const twoColumns = nameJa.length > 5;
+  const rows = twoColumns ? Math.ceil(nameJa.length / 2) : nameJa.length;
+  const cell = twoColumns ? 84 : nameJa.length <= 3 ? 150 : 112;
 
   return (
-    <main data-arc={arc.arc} style={{ "--arc-color": arcPalette(arc.arc).primary } as CSSProperties}>
-      <header className="arc-hero">
-        <ArcBackdrop arc={arc.arc} />
-        <span className="arc-folio" aria-hidden="true">{folio}</span>
-        <div className="shell">
-          <nav aria-label="Breadcrumb" className="crumbs">
-            <Link href="/">Library</Link><span className="sep" aria-hidden="true">/</span><span aria-current="page">{arc.shortTitle}</span>
-          </nav>
-          <div className="arc-hero-inner">
-            <div className="arc-hero-art" aria-hidden="true"><ArcSigil arc={arc.arc} size={150} /></div>
-            <div>
-              <p className="label arc-label">Arc {folio}</p>
-              <h1>{arc.name ?? arc.shortTitle}</h1>
+    <main data-arc={arc.arc}>
+      <header className="arc-title-page" style={{ "--ground": ground, "--on": on } as CSSProperties}>
+        <nav aria-label="Breadcrumb" className="shell arc-crumb"><Link href="/">Library</Link> / Arc {arc.arc}</nav>
+        <div className="shell arc-title-inner">
+          <div>
+            <span className="arc-num">Arc {arc.arc}</span>
+            <h1>{arc.name ?? arc.shortTitle}</h1>
+            <p className="arc-facts">
               {arc.chapterCount > 0
-                ? <p className="arc-facts"><span>{arc.chapterCount} {arc.chapterCount === 1 ? "chapter" : "chapters"}</span><span>{formatWords(words)}</span><span>{formatMinutes(words)} of reading</span></p>
-                : <p className="arc-facts"><span>Not yet translated</span></p>}
-              {first && <div className="hero-actions"><Link className="btn btn-primary" href={`/arc/${arc.arcSlug}/${first.slug}`}>Begin with {first.kindLabel} <span className="arrow" aria-hidden="true">→</span></Link></div>}
+                ? `${arc.chapterCount} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far. ${formatWords(words)}, ${formatAbout(words)} of reading.`
+                : "Nothing from this arc is translated yet."}
+            </p>
+            <div className="hero-actions">
+              {first
+                ? <Link className="btn btn-ink" href={`/arc/${arc.arcSlug}/${first.slug}`}>Start with {first.kindLabel}</Link>
+                : <a className="btn btn-line" href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Read it in Japanese<span className="sr-only"> (opens in a new tab)</span></a>}
             </div>
           </div>
+          {nameJa && <Genko text={nameJa} rows={rows} cell={cell} label={`${nameJa}, the arc's Japanese title`} />}
         </div>
       </header>
 
-      <div className="shell-narrow arc-body">
+      <div className="shell arc-contents">
         {arc.entries.length
-          ? <ChapterToc entries={arc.entries} />
-          : <p className="empty-note">No chapters in this arc have finished review yet.</p>}
-        <Pager
-          label="Other arcs"
-          prev={prevArc && { href: `/arc/${prevArc.arcSlug}`, label: prevArc.shortTitle, title: prevArc.name ?? prevArc.title }}
-          next={nextArc && { href: `/arc/${nextArc.arcSlug}`, label: nextArc.shortTitle, title: nextArc.name ?? nextArc.title }}
-        />
+          ? <><h2>Chapters</h2><ChapterToc entries={arc.entries} /></>
+          : <p className="nothing-yet">Chapters will show up here as they’re finished. Until then, the arc is on <a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Syosetu</a> in the original Japanese.</p>}
+
+        <nav className="arc-neighbours" aria-label="Other arcs">
+          {prevArc ? <Link href={`/arc/${prevArc.arcSlug}`}>Previous arc<strong>{prevArc.name ?? prevArc.title}</strong></Link> : <span />}
+          {nextArc ? <Link href={`/arc/${nextArc.arcSlug}`} style={{ textAlign: "right" }}>Next arc<strong>{nextArc.name ?? nextArc.title}</strong></Link> : <span />}
+        </nav>
       </div>
     </main>
   );
