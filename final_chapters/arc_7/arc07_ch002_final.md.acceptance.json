@@ -3,11 +3,11 @@
   "kind": "production",
   "policy": "compact-source-review-v1",
   "revoked": false,
-  "accepted_utc": "2026-10-12T23:37:22.500717+00:00",
+  "accepted_utc": "2026-10-12T23:59:49.867955+00:00",
   "source_path": "raws_jp/arc_7/arc07_ch002_jp.md",
   "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
   "final_path": "final_chapters/arc_7/arc07_ch002_final.md",
-  "output_sha256": "0fec207cc6f5238fb468574b029e1745c19c28ad34d5bfb1012deab4122ffe3c",
+  "output_sha256": "217c41d2e0ae7ebcd05aff925cf39ab8e626d580c48c030ebb8f1629b0202832",
   "reference_sha256": "c18019f804e7ef88f270b0021a3539afdbe2ad1edb7168840ebcbfccf0e909de",
   "profile_sha256": {
     "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
@@ -18,7 +18,7 @@
     "run": "translations/work/arc07_ch002-r1",
     "review_scope": "complete-source-review",
     "checks": "passed",
-    "check_record_sha256": "7f436a5ceda1d07fd59af62fa4d442aa2d8e481e431ca4add1c59df2a3ec9504",
+    "check_record_sha256": "19d582f4e8b0a572328daf513e1ea479066fa0fb1e63c5a3a3946d4006812bd5",
     "writer": {
       "role": "writer",
       "agent": "writer-arc07_ch002",
@@ -33,14 +33,14 @@
     },
     "reviewer": {
       "role": "reviewer",
-      "agent": "reviewer-arc07_ch002",
-      "model": "claude-sonnet-5-5",
+      "agent": "reviewer-arc07_ch002-hk",
+      "model": "claude-haiku-5-5",
       "effort": "high",
       "scope": "complete-source-review",
-      "completed_utc": "2026-10-12T23:37:11.433335+00:00",
+      "completed_utc": "2026-10-12T23:59:40.993268+00:00",
       "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
       "reference_sha256": "c18019f804e7ef88f270b0021a3539afdbe2ad1edb7168840ebcbfccf0e909de",
-      "output_sha256": "0fec207cc6f5238fb468574b029e1745c19c28ad34d5bfb1012deab4122ffe3c",
+      "output_sha256": "217c41d2e0ae7ebcd05aff925cf39ab8e626d580c48c030ebb8f1629b0202832",
       "unresolved_material_issues": 0,
       "draft_sha256": "5918d55d2d270101f9c39a2cfe76337e0c0bda1182d199c507cbdef41da7e276"
     }

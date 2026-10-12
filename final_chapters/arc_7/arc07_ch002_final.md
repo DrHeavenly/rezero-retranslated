@@ -80,7 +80,7 @@ Hearing Beatrice’s game-changing home run of an idea, Subaru leapt to his feet
 
 “Heh, so basically you’re saying I gotta keep spoiling you with everything I’ve got. Well, that depends on how long you can keep shining, if you ask me. Big responsibility, Beako.”
 
-“Why is it Betty who has to be told that?! I don’t accept that, I daresay!”
+“Why is it Betty who has to be told that, you see?! I don’t accept that, I daresay!”
 
 As Beatrice, lifted up, shouted with a red face, Subaru listened while spinning around with her.
 
@@ -264,7 +264,7 @@ Ram had lost all trace of Rem’s existence and yet hadn’t changed a bit. Her 
 
 Rem, who was no sister to Ram, free of any pride or inferiority that came with being of the *oni* clan, and who thought nothing at all of Natsuki Subaru—
 
-“—Kh.”
+“——Hk.”
 
 The moment he pictured it, a burning sensation seared his chest, and Subaru stepped forward hard.
 
@@ -464,7 +464,7 @@ To Subaru, who knew Reinhard and Garfiel, Wilhelm and Julius, he could only be d
 
 “Or that I was out of sight, having made use of the Form-Hider cloak. One of those two, is it?”
 
-“—Kh!?”
+“——Hk!?”
 
 The next moment, the man who had been right in front of him vanished from Subaru’s sight, and Subaru was stunned.
 
@@ -686,7 +686,7 @@ Brimming with confidence that he could catch up to Rem, Subaru tried to follow t
 
 And then—
 
-“—Kh!?”
+“——Hk!?”
 
 Beneath Subaru’s feet, while he focused on the footprints, a knotted vine was cut. The branch it had been holding back sprang out with full force, and a fierce blow struck Subaru in the side.
 

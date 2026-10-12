@@ -312,11 +312,11 @@ For them, who hone their skills for that very purpose and constantly push their 
 
 “Vollachian soldiers have come. I know this. But between them and us stands an old pact. There will be no fighting.”
 
-“—Kh, no, wait! I don’t know about that promise, but they’re serious about you all…”
+“—Hk, no, wait! I don’t know about that promise, but they’re serious about you all…”
 
 “Enough!”
 
-“—Ngh!”
+“——Hk!”
 
 Subaru, who had been about to lunge forward, was knocked back by the impact through the wooden bars. Mizelda, who had slammed a fist against the bars, burned with indignation in her eyes.
 
@@ -350,7 +350,7 @@ And yet—
 
 “Natsuki Subaru does not speak the truth. Nor does Abel. Such words do not reach us.”
 
-“—Ngh… That can’t be…”
+“—Hk… That can’t be…”
 
 “————”
 

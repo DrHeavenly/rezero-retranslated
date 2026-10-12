@@ -24,7 +24,7 @@ Ruled by questions that would not end, Subaru lost all sense of time. Then, mock
 
 “What a witless face you have. Has my nobility scorched your eyes?”
 
-“—Kh, you got eyes in the back of your head or something?”
+“—Hk, you got eyes in the back of your head or something?”
 
 “Fool. Do I look like such a deformity to you? I can tell a dullard’s face by his breathing alone.”
 
@@ -70,7 +70,7 @@ As before, Subaru did not even know why Priscilla had come to this place. All he
 
 That past, it seemed, was what had broken the fighting spirit of Arakiya, the most dangerous presence in this place.
 
-“—Kh.”
+“——Hk.”
 
 Lowering the thin tree branch she had been gripping, Arakiya began to step forward, overcome with emotion. Perhaps she had meant to throw herself into Priscilla’s arms.
 
@@ -112,7 +112,7 @@ But—
 
 “Prisca is dead.—Time has passed, and even after gaining your position, have you changed nothing at all?”
 
-“—Kh.”
+“——Hk.”
 
 “How disappointing. Even the soil of my homeland, after so long away, has withered so badly that it stirs no feeling in me.”
 
@@ -128,7 +128,7 @@ Not anger, but a flame of something else: resolve, and determination.
 
 “…What Princess thinks of me doesn’t matter. It hurts. But I’ve decided.”
 
-“——. Oh? So you have decided. Can you win back my interest? Speak, then. What have you decided?”
+“—Oh? So you have decided. Can you win back my interest? Speak, then. What have you decided?”
 
 To Arakiya’s quiet plea, Priscilla tossed out provocative words, whether or not she meant to listen. Taking them up, Arakiya lifted her head and roared, “I!”
 
@@ -140,7 +140,7 @@ The fury that burst from Arakiya was not aimed at Priscilla, who would not liste
 
 Her single eye left Priscilla in front of her and swung off in the wrong direction. The target of her fury, the one it fell upon, was Abel, still watching events unfold from the balcony.
 
-“That lying His Excellency—Kh!!”
+“That lying His Excellency—Hk!!”
 
 Her eyes burning with fury, Arakiya’s slender frame leapt high. Ignoring the wall of flame between her and Priscilla, she set her aim on Abel on the balcony.
 
@@ -170,7 +170,7 @@ He was still empty-handed, and everyone knew his arms lacked the strength to mee
 
 Still unable to understand—
 
-“Abel—Kh!!”
+“Abel—Hk!!”
 
 Knowing it was pointless, he tried to rush over, but his legs gave out on the very first step. Subaru pitched forward and fell, able only to reach out as Arakiya closed in on Abel—
 
@@ -304,7 +304,7 @@ And—
 
 “I beg you. Please, lend us your strength.”
 
-“——. Hmph. Such a dutiful way of speaking. Compared to that fool, you at least know your manners.”
+“—Hmph. Such a dutiful way of speaking. Compared to that fool, you at least know your manners.”
 
 “…In that case…”
 
@@ -324,7 +324,7 @@ But a string of miracles does not last forever. The blows battered Al’s whole 
 
 Off balance, Al was left defenseless against the next strike. That was the moment—
 
-“—Kh!?”
+“——Hk!?”
 
 Arakiya, who had been about to kick off the air, swayed unnaturally, her control coming apart.
 
@@ -370,7 +370,7 @@ From deep within the jet-black helm came Al’s low groan, and a sense that his 
 
 In the next instant, Arakiya’s slender leg struck Al’s neck from the side, and a fierce impact slammed his body to the floor. Bouncing, his body was flung out over the edge of the ruined balcony.
 
-“Wh-whoaaaah—Kh!?”
+“Wh-whoaaaah—Hk!?”
 
 His ungainly scream trailed off, and Al vanished from sight.
 
@@ -380,7 +380,7 @@ Restoring her malfunctioning legs from flame to their original state, Arakiya pl
 
 —At Arakiya’s back, a black shadow lunged fiercely.
 
-“O-oooooh—Kh!!”
+“O-oooooh—Hk!!”
 
 Blasting through the rubble, the shadow raced toward Arakiya with a fierce war cry. It gripped a large knife in a reverse grip and unleashed attacks driven by pure hunting instinct.
 

@@ -370,13 +370,13 @@ If she could set a psychological trap and have her pursuer stopped in his tracks
 
 But the Rem Subaru knew was considerate and hardworking, with a cute face and voice, and just seeing her move so earnestly warmed his chest, and—
 
-“If she runs out of patience, she’ll come at me herself. —Right, Rem!”
+“If she runs out of patience, she’ll come at me herself.—Right, Rem!”
 
 Saying this, he turned and looked up at the tree whose bark had been stripped away.
 
 It was at that very moment.
 
-“—Kh!!”
+“——Hk!!”
 
 It was Rem, her teeth clenched, who leapt from the tree’s branch at Subaru.
 
@@ -450,7 +450,7 @@ What he needed was not words to protect himself.
 
 What he needed were words to plead with Rem, to loosen that stubborn heart.
 
-“You matter to me. I just want to protect you. So, hear me out. Don’t turn me away. —Give me one more chance.”
+“You matter to me. I just want to protect you. So, hear me out. Don’t turn me away.—Give me one more chance.”
 
 “————”
 
@@ -526,7 +526,7 @@ A parting? No, that would never happen. It would never happen, but—
 
 He tried to stop Rem as she turned her body to leave the spot.
 
-He began with her name, and without giving any thought to the words that would follow, he tried to reach her.
+He began with her name, and without giving any thought to the words that would follow, he tried to call out to her.
 
 And—
 
