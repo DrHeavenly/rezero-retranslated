@@ -250,7 +250,7 @@ Surely the Hunter hadn’t taken some sudden whim, nor was it likely that they h
 
 But going only by what had happened, Subaru had been saved. And the effect of that one shot went beyond merely stopping the serpent’s fangs in that moment.
 
-“————Kkh!!”
+“————Hkk!!”
 
 Its body pierced by the arrow and bleeding, the serpent let out a cry that seemed to groan across the sky.
 
@@ -260,9 +260,9 @@ A ten-meter serpent slithering across the ground toward its prey was an overwhel
 
 It showed none of the sluggishness one would expect from such a massive body, gliding over the earth so smoothly that it felt as though the forest floor itself were moving.
 
-The Hunter returned fire with his next shot as the serpent closed in, but it missed.
+The Hunter returned fire with their next shot as the serpent closed in, but it missed.
 
-“————Kkh!!”
+“————Hkk!!”
 
 The serpent bared its dripping fangs and lunged at the Hunter.
 
@@ -276,7 +276,7 @@ And then—
 
 “Rem, give me a hand! We’re getting out of here while we can!”
 
-“—Kh, is that child safe?”
+“—Hk, is that child safe?”
 
 “Yeah, and infuriatingly, she’s sound asleep! Come on, hurry!”
 
@@ -328,7 +328,7 @@ As he ran like that, carrying Rem, a strangely out-of-place sense of nostalgia f
 
 Only, the one he had been carrying back then was not Rem, but Ram.
 
-“Your big sister’s forgotten it too, so only I remember it now, hah… though.”
+“Nee-sama’s forgotten it too, so only I remember it now, hah… though.”
 
 “You are out of breath. At this rate, they will catch up with us, you know.”
 
@@ -344,7 +344,7 @@ He was wrecked, physically and mentally, and if he could, he would fling his arm
 
 “So hang in there until then, my body—!!”
 
-“—Kh, please wait!”
+“—Hk, please wait!”
 
 “Ow, ow, ow, ow!? What?!”
 
@@ -408,7 +408,7 @@ But because he wasn’t clever, he could come up with an answer that didn’t re
 
 “—No, that’s no good. I’m not going to leave you behind.”
 
-“—Kh, such stubbornness…”
+“—Hk, such stubbornness…”
 
 “Who’s the stubborn one here?! I get that you feel responsible! But you’re using that sense of responsibility in all the wrong places! Like I could ever leave you behind!”
 
@@ -428,7 +428,7 @@ Even so—
 
 “If I could use her as bait, I would, but she’d only complain if I did, and that’d be a pain. So for now, I’ll haul her along and escape with us.”
 
-In any case, Louis, who always got caught in the middle of Subaru and Rem’s problems, was infuriating.
+Louis, who always got caught in the middle of Subaru and Rem’s problems, was infuriating.
 
 But if he abandoned Louis here and now, his relationship with Rem would surely fall beyond repair. That option was out. So, however much he loathed her, he wouldn’t throw her away.
 
@@ -650,7 +650,7 @@ Struck speechless, the image that best captured the scene in Subaru’s mind was
 
 “…I’ve seen something like this in a taiga drama.”
 
-It wasn’t because he’d just seen a great river or anything, but the scene that flashed through Subaru’s head was from a taiga drama: an encampment in the scramble of preparations before a battle.
+It wasn’t because he’d just seen a great river or anything, but the scene that flashed through Subaru’s head was from a taiga drama: a camp in the scramble of preparations before a battle.
 
 It was as if it were a recreation of that—no, that wasn’t it.
 

@@ -126,7 +126,7 @@ Had the man been a spy for another nation, it would have been a blunder worthy o
 
 The common soldier spoke to reassure Zikr, whose drunkenness was fading and who was coming back to his senses.
 
-And true to his word, he set out for the encampment beside the Buddheim Jungle, the forward post of the expedition.
+And true to his word, he set out for the encampment beside the Buddheim Jungle, the forward camp of the expedition.
 
 Having confirmed that, and still remaining in the city, Zikr once again faced the knot of unease in his chest.
 
@@ -270,7 +270,7 @@ At that unsettling opening, Zikr’s gaze sharpened of its own accord. Silently,
 
 “It isn’t only the imperial capital’s stinginess about sending reinforcements. The soldiers, holed up in the city, seem to have their own feelings about Your Excellency, who has set us on the defensive. And then there was the matter of the camp that was burned.”
 
-“—. I see. No, that is only to be expected.”
+“—I see. No, that is only to be expected.”
 
 Receiving the subordinate’s frank observation, Zikr felt something heavy settle deep in his chest.
 
@@ -282,7 +282,7 @@ And since the soldiers who had rejoined the force had not been given any chance 
 
 “—Don’t say it.”
 
-“—Kh, I beg your pardon.”
+“—Hk, I beg your pardon.”
 
 Cutting off the subordinate’s half-finished words, Zikr pressed a hand to his forehead.
 
@@ -334,11 +334,11 @@ Just how long they had been suffering from thirst and hunger, there was no telli
 
 Then they called out to the troupe in question and invited them up to the top floor of the city hall.
 
-“—Now I present the lovely dancing maiden, who has come from beyond the great waterfall. Lustrous black hair that swallows the sunlight, fair skin blessed by the spirits, a supreme beauty to rival the denizens of heaven. Tonight, she will dance for you in grand style.”
+“—Now I present the lovely dancing maiden, who has come from beyond the Great Waterfall. Lustrous black hair that swallows the sunlight, fair skin blessed by the spirits, a supreme beauty to rival the denizens of heaven. Tonight, she will dance for you in grand style.”
 
 The musician’s grandiose introduction ended, and the veil was drawn away, slowly and with great ceremony.
 
-The veil that the musicians had spread to conceal her came away, revealing the dancer who had been the talk of the town. Her form was laid bare, and Zikr’s eyes went wide.
+The veil that the musicians of this all-female troupe had spread to conceal her came away, revealing the dancer who had been the talk of the town. Her form was laid bare, and Zikr’s eyes went wide.
 
 “————”
 
@@ -382,7 +382,7 @@ To quench his thirst, he raised his cup to his lips, moistening his tongue, lips
 
 That was how thoroughly Zikr’s heart had been captured.
 
-“—Tonight, we present the dance from the far end of the great waterfall, the homeland of our dancing maiden. A dance come from the farthest of the far. Please, savor it to your heart’s content.”
+“—Tonight, we present the dance from the far end of the Great Waterfall, the homeland of our dancing maiden. A dance come from the farthest of the far. Please, savor it to your heart’s content.”
 
 A musician began to sing, and the sound of plucked strings wove itself into a gentle melody.
 
