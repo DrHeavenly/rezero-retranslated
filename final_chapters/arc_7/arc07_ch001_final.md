@@ -1,977 +1,977 @@
 # Chapter 1 — Baptism
 
-—When the billowing smoke cleared, Ram was made to feel a helplessness she rarely knew.
+—When the smoke cleared, Ram was made to feel a helplessness she rarely knew.
 
 “————”
 
-Her pale pink eyes wide, she peered into the space where smoke still hung.
+Her pale pink eyes wide, she strained to see through the space still choked with smoke.
 
-Yet however she searched that emptiness, she could find nothing she was looking for.
+But no matter how hard she searched that emptiness, nothing she sought turned up.
 
-Something moving, or something black and something blue and lovely—she sought them in the space with its gaping hole, but there was no sign of them at all—
+She looked for something moving, or a black shape, or a small, cute blue one, peering into that gaping hole of a space, but none of them were anywhere to be seen—
 
 “—Ram!”
 
-As she tried to take a step forward, a hand caught her shoulder from behind, pulling her attention back. Looking down, she saw she had been about to step through the cracked footing. Had she not been stopped, she might have fallen.
+A hand seized her shoulder as she took a step forward, and Ram’s awareness was yanked back. Looking down, she saw that she had nearly stepped through the cracked footing. Had she not been stopped, she might have plummeted.
 
-To be literally unable to see what was beneath her feet—what a disgraceful blunder.
+Quite literally, she could not even see her own feet. What a blunder.
 
 “Ram, I’m so glad you’re safe… Patrasche-chan, are you all right too?”
 
-“Emilia… sama…”
+“Emilia-sama…”
 
-Ram bit her lip. The hand on her shoulder belonged to Emilia, who should have been on an upper floor.
+Ram bit her lip. The one holding her shoulder was Emilia, who should have been on an upper floor.
 
-Slightly out of breath, Emilia checked that Ram was safe, then turned to the black land dragon crouched behind her, Patrasche, to see how she was doing.
+Slightly out of breath, Emilia checked on Ram’s safety and on the black earth dragon crouched behind them, Patrasche.
 
-Watching her, Ram at last regained enough composure to take in their surroundings.
+Seeing that, Ram finally regained enough composure to take in the situation around her.
 
-Around them, the fourth floor of the Pleiades Watchtower was in a terrible state.
+Around them, the fourth floor of the Pleiades Watchtower was in a dreadful state.
 
-The stone tower should have been sturdy, yet its passages had collapsed, its ceilings and floors shattered on a grand scale. Beyond the holes in the walls, the sky and sands of the Sand Sea were visible, and dry wind was blowing inside.
+The stone tower, which ought to have been sturdy, had its passageways collapsed, and both ceiling and floor were shattered. Beyond the holed walls, the sky over the sand sea and the sand itself could be seen, and a dry wind was blowing in. It was a sorry state.
 
-But the room that had suffered the greatest damage was the one where Ram and Patrasche had been until moments ago—the chamber commonly called the Green Room.
+But the room that had suffered the worst of this damage was the one Ram and Patrasche had been in until just before: the room everyone called the Green Room.
 
 “————”
 
-The room whose walls, floor, and ceiling had been thickly covered in grass and vines no longer retained its original shape. All those years of nature’s encroachment had been torn out by the roots.
+The room had been covered in grass and vines, all the way up the walls, the floor, and the ceiling. But now years of natural overgrowth had been torn out by the roots, and nothing of its original form remained.
 
-The beds woven from grass and vines, the faint, pale glow given off by the spirit’s presence—everything.
+The bed woven of grass and vines, and the faint pale light the spirit’s presence gave off—all of it, every bit.
 
-And the greatest problem was—
+And the biggest problem of all—
 
-“Ram… Where did Subaru and Rem go? They’re safe, aren’t they?”
+“Ram… where did Subaru and Rem go? They’re safe, aren’t they?”
 
-At Ram’s side, Emilia peered into what had been the Green Room. Ram could not immediately answer her question.
+Beside Ram, Emilia peered into what had been the Green Room. Ram could not answer her question right away.
 
-Even knowing that this almost painful silence was itself the answer.
+Even though she knew that painful silence was itself the answer.
 
 ***
 
-“—First, let’s sort out what happened. We can’t even talk in peace till we do.”
+“—First off, let’s sort out what happened, shall we? Otherwise we can’t even have a proper talk, can we?”
 
-With that, Anastasia looked around at everyone gathered together and took charge.
+With that, Anastasia surveyed the assembled group and took charge of the room.
 
-Still wearing the white fox scarf—Echidna—around her neck, Anastasia brushed a little dirt from its fur with her fingers.
+With a white fox-fur collar around her neck—Echidna, still wound about her—Anastasia brushed the faintly dust-smudged fur with her fingertips, and said:
 
-“Those black shadows that attacked the tower a minute ago…”
+“That black shadow from before, the one that came at the tower, though…”
 
-“They have vanished, for the time being. I believe we have the Divine Dragon Volcanica’s power to thank.”
+“For the moment, at least, it has vanished. I believe that was the power of the Divine Dragon Volcanica.”
 
-“Both the shadows and the dragon’s actions were so sudden that I did wonder what was happening, though.”
+“Both the shadow and the dragon’s movements were so sudden, one could not help wondering what on earth was going on, you know?”
 
-As the survivors inside the tower began sharing what had happened, Julius and Echidna followed Anastasia’s lead.
+As the unharmed members inside the tower began to share what had happened, Julius and Echidna both fell in with Anastasia, who had opened the discussion.
 
-Like Anastasia and Echidna, Julius’s white knight’s uniform was badly soiled. The fierce battles in the tower were not the only cause; the recent incident had played a large part as well.
+Like Anastasia and Echidna, Julius’s white knight’s uniform was badly soiled, but that was not due to the fierce fighting in the tower alone. The earlier events had played a large part as well.
 
-Still, none of the three had acquired any further injuries, and that much was a blessing.
+Still, none of the three had picked up any new injuries, and on that point, at least, there was mercy.
 
-For that, they had the Divine Dragon Volcanica, who had been on the tower’s highest floor, to thank.
+That was all thanks to the Divine Dragon Volcanica, who had been on the tower’s topmost floor.
 
-“Volcanica swept away those advancing shadows with his breath, I suppose. Without that, even Betty and the others might not have escaped unscathed, in fact.”
+“Volcanica blew that onrushing swarm of shadows away with one breath, I daresay. If not for that, Betty and the rest of us might not have gotten off so lightly, you see.”
 
-Beatrice folded her short arms, and Anastasia nodded at her words.
+Beatrice folded her short arms, and Anastasia nodded at what she said.
 
-Frankly, when Volcanica had suddenly unleashed his breath, Anastasia had braced herself for death, quite unlike her usual self. The situation had been that abrupt, with no way to respond.
+To be honest, when Volcanica suddenly unleashed that breath, Anastasia had, quite out of character, braced herself for death. The situation had come so out of nowhere that there was no way to deal with it.
 
-Of course, that one breath was not enough to put her completely at ease.
+Of course, that one breath did not mean her guard had dropped entirely.
 
-“His response to the approaching danger was splendid, but the Divine Dragon’s condition remains as poor as before… At present, he seems to be staying quiet in accordance with Emilia-sama’s instructions.”
+“His response to the approaching danger was admirable, but the Divine Dragon’s condition remains as troubled as ever… For now, he seems to be obeying Emilia-sama’s instructions and staying quiet, though.”
 
-“For Julius’s sake, I’ll try to keep from callin’ him senile… But Divine Dragon-san’s still scary all the same. What happened’s just as Beatrice-chan said, though.”
+“For Julius’s sake, I won’t say he’s gone batty… but Divine Dragon-san’s just as scary as ever. Still, what happened’s exactly what Beatrice-chan says.”
 
-“I suppose.”
+“I daresay.”
 
-Volcanica alone had been able to respond to that sudden turn of events. Had that dragon not blown away the surging shadows, who knew where they would be now?
+Volcanica alone had been able to respond to that sudden turn of events. If his breath had not blown away the surging shadows, who knows what would have become of them by now.
 
-And yet, they could not rejoice without reservation because—
+But there was one thing they could not simply celebrate—
 
-“There were an awful lot of them, weren’t theeere? But they all went after Onii-san and the others at once…”
+“That was a crazy amount, wasn’t it~? But it all came down on the Onii-sans at once…”
 
 “Meili-chan.”
 
-“—Ah, sooory.”
+“—Ah, sorry~.”
 
 “————”
 
-Perhaps rattled herself, Meili had spoken without choosing her words, and Anastasia chided her. Meili readily apologized, her gaze turning toward Emilia and Ram, who remained silent.
+Perhaps from agitation, Meili had not chosen her words, and Anastasia reproached her. Meili apologized readily, and her gaze turned to Emilia and Ram, who were keeping silent.
 
-In terms of the outcome, the shadows had harmed two members of Emilia’s camp—Subaru and Rem—while Anastasia’s camp had suffered virtually no damage.
+In hindsight, it was Emilia’s camp—Subaru and Rem—who had taken the brunt of that shadow, so Anastasia’s camp had suffered next to nothing.
 
-“But we can’t quite say that when we’ve been travelin’ together, can we.”
+“Can’t say that for sure, though, seein’ as we’re travelin’ together, isn’t it?”
 
-Murmuring under her breath, Anastasia glanced at Julius and Echidna.
+Muttering it under her breath, Anastasia stole a glance at Julius and Echidna.
 
-While she had traded places with Echidna and slept deep within her own consciousness, those two had traveled with Emilia and the others.
+While she had swapped places with Echidna and kept sleeping in the depths of her own mind, those two had been traveling alongside Emilia and the others.
 
-It was easy to see that Echidna, whom she had known for ten years, was shaken. Even Julius, almost entirely new to her memories, was visibly unsettled.
+Of course Echidna, a companion of ten years, was shaken. Even Julius, whose memories of her were nearly brand-new, was so plainly unsettled that you could read it on his face.
 
-From that perspective, Anastasia was more surprised that Beatrice, who should have been close to Subaru, was following their conversation so attentively.
+What surprised Anastasia more was that Beatrice, who ought to be close to those two, was keeping up with the conversation just fine.
 
-“Beatrice-chan, you holdin’ up all right? No, askin’ if you’re all right’s no good. But you’re not panickin’, are you.”
+“You holdin’ up all right, Beatrice-chan? No, ‘all right’ isn’t quite the way to put it. But you’re not all in a tizzy, are you.”
 
-“…Even if Betty panics, that will not bring Subaru and the others back, in fact. Getting flustered and making the wrong first move would be the greater problem now, I suppose. That is the one thing I want to avoid, in fact.”
+“…Even if Betty were to panic, that would not bring Subaru and the others back, you see. Right now, the problem is panicking and botching our first moves, I daresay. That much I wish to avoid, you see.”
 
-“First move? Then you mean…”
+“First moves? That’d mean…”
 
-“—Bringing Subaru and Rem back. Taking action to do that, right?”
+“—Bringing Subaru and Rem home. That’s what the moves are for, right?”
 
-Anastasia furrowed her brow in puzzlement and was about to question Beatrice further. Emilia, supporting Ram’s shoulder, cut across her words.
+Anastasia frowned in puzzlement and was about to press Beatrice, but it was Emilia, who was supporting Ram’s shoulder, who cut off her words.
 
-Emilia’s violet eyes looked straight through her. Startled by the strength in that gaze, Anastasia widened her eyes a little and moistened her lips with her tongue.
+Emilia pierced her with a straight look from deep violet eyes. Anastasia’s eyes widened a little at the force of that gaze, and she moistened her lips with her tongue.
 
-“Well now, I thought you’d lost heart, but that’s a fine look in your eyes, isn’t it? What’s goin’ on?”
+“Well now, I figured you’d be all wilted, but you’ve got a cool look in your eye, isn’t it? What’s that about?”
 
-“It isn’t anything complicated. Subaru and Rem were swallowed by those shadows and carried away… Volcanica drove them off, but he was a little too late. But…”
+“It’s not a difficult story. Subaru and Rem were swallowed up by that shadow and carried off… Volcanica drove it away, but it was just a little too late. But…”
 
-“They did not die from it. That much is certain.”
+“They are not dead. Of that, I am certain.”
 
-Still supported by Emilia, Ram opened her closed eyes and answered.
+Still supported by Emilia at the shoulder, Ram answered, opening the eyes she had closed.
 
-Letting out a weary breath, she gently touched her forehead—the place where her oni horn seemed to have been. That was the basis of her confident words.
+Letting out a tired sigh, she gently touched her brow, at the place where an *oni*’s horns would have been. That was the basis for her certain words.
 
-“The oni’s… No, the sisters’ Synesthesia? You’re connected to Rem-san through that?”
+“Not the oni business, then, but sisterly Synesthesia? That’s how you’re connected to Rem-san?”
 
-“Yes, that is correct. Rem is alive. …Barusu is another matter.”
+“Yes, that’s right. Rem is alive. …Barusu is another matter.”
 
-“Subaru is fine too, I suppose! Betty guarantees that, in fact!”
+“Subaru is fine, I daresay! Betty can vouch for that, you see!”
 
-Beatrice’s face flushed as she shouted at that all-too-typical remark from Ram. But Beatrice was the spirit contracted to Subaru; her assertion had credibility as well.
+At Ram’s far too characteristic remark, Beatrice flushed red and bellowed as much. But she was the spirit who had made a contract with Subaru, so her words carried a certain credibility.
 
-In other words, the two who had disappeared had each been confirmed alive from a different angle.
+In other words, each of the two who had vanished had been confirmed alive from a different angle.
 
-“Lady Beatrice’s contractual bond with Subaru, and Lady Ram’s Synesthesia with Miss Rem… They are worth believing. And I too would like to hope.”
+“For Subaru, it is his contractual bond with Beatrice-sama; for Miss Rem, it is Lady Ram’s Synesthesia… Both are worth believing. Besides, I would like to place my hopes in them as well.”
 
-“Aren’t you the honest one. …Well, I’d rather Natsuki-kun and the others were safe too.”
+“Aren’t you the honest one. …Well, I’d rather Natsuki-kun and them stayed safe too, though.”
 
-Thinking that becoming too friendly was a problem in itself, Anastasia stroked her scarf at Julius’s reaction.
+Getting too friendly was a problem, too, and at Julius’s reaction, Anastasia stroked her fox collar.
 
-Their cooperation with Emilia’s group was only temporary—they were still rivals in the Royal Selection. She did not want a misunderstanding of that fact to create further complications.
+After all, her arrangement with Emilia and the others was only a temporary alliance; they were still rivals contesting the Royal Selection. She did not want to mistake that and create more trouble for herself.
 
-Still, precisely because they were rivals, debts and favors ought to be settled properly.
+Still, precisely because they were rivals, debts owed in either direction should be settled properly.
 
-“So theeen? I think it’s very good that Onii-san and the others are alive, buuut where did those two gooo?”
+“So then~? I think it’s a really good thing that the Onii-sans are alive~, but where did the two of them go, I wonder~?”
 
-Oblivious to the mood in a useful way, Meili asked while playing with the little red scorpion on her head.
+Meili, cheerfully oblivious to the mood, asked while playing with the Little Red Scorpion perched on her head.
 
-At her question, Julius began, “As for that…”
+To that question, Julius began, “As for that,”
 
-“I could not determine its nature in detail, but those shadows were Yin magic… At the very least, they were of the Yin attribute. I believe they were the same kind of thing as what seals Roy Alphard in the dragon carriage and the Witch of Envy in the shrine. In that case, the specialist would be…”
+“I was unable to unravel it in detail, but that shadow was shadow magic… or at the very least, something of the shadow element. It must be the same kind of thing that seals Roy Alphard in the dragon carriage and the Witch of Envy in the shrine. If so, then the specialist would be…”
 
-“—Betty, I suppose. Betty’s assessment differs little from Julius’s, in fact. That was a mass of the Yin attribute, I suppose. More specifically, it was close to a directed form of Shamak, in fact.”
+“—Betty, I daresay. Betty’s assessment is not much different from Julius’s, you see. That was a lump of shadow element, I daresay. It was also much like a directed Shamak, you see.”
 
-“Shamak? That is the basic spell of Yin magic, is it not? Could it have that much power?”
+“Shamak? That is a basic shadow-element spell, is it not? To produce that much force?”
 
-“…With so few practitioners, I had thought many humans misunderstood it, I suppose. But having even a fellow spirit like you think that way is a problem, in fact.”
+“…There are so few who wield it that I’d thought many humans had it wrong, I daresay. But when even you, a fellow spirit, hold that same understanding, it is rather a problem, you see.”
 
-Under Beatrice’s flat stare, Echidna, in the shape of a white fox, hunched her shoulders. Beatrice sighed at her response, then raised a finger and said, “Listen, I suppose?”
+Beatrice gave her a flat, sidelong look, and Echidna, in her white fox form, drew her head down. Sighing at that reaction, Beatrice raised a finger. “Are you listening, I daresay?”
 
-“Shamak’s defining property is *separation*, in fact. A low-level Shamak separates body from consciousness, while higher-level versions separate one space from another, I suppose. Betty’s Door Crossing applies that principle, connecting one room to another to achieve something close to teleportation, in fact.”
+“The essence of Shamak lies in *separation*, you see. A low-grade Shamak cuts body away from mind, and at a higher grade, it parts space from space, I daresay. Betty’s Door Crossing is an application of that. It connects room to room and achieves something close to teleportation, you see.”
 
-“That was the arrangement you used at the former mansion, Lady Beatrice. Calling you for meals was difficult, and frankly, I found it tiresome.”
+“That was the trick Beatrice-sama used at the old mansion. Calling you down for meals was such a chore that I was honestly fed up with it.”
 
-“Having you be honest about it here and now has Betty quite shaken, I suppose. I do think I was in the wrong, but the apology can wait… In other words, if the caster wishes, Shamak can separate even the sturdiest object in the same way it separates spaces. It is the Witch of Envy’s specialty, in fact.”
+“Betty is terribly rattled, I daresay, to be told so honestly right here. I do think I was wrong, but the apology will have to wait… In short, a Shamak, if it so chooses, can part any object, however firm, in the same way it parts space. It is the Witch of Envy’s specialty, you see.”
 
-“From that explanation, wouldn’t Natsuki-kun and the others be in pieces?”
+“Goin’ by that explanation, aren’t Natsuki-kun and them all in pieces?”
 
-If those shadows were so deadly a weapon, the explanation sounded like nothing more than a declaration that Subaru and the others, swallowed by them, had no hope of survival.
+If that shadow had been such a deadly weapon, her words would have sounded like nothing but a declaration that Subaru and the others had no hope of surviving.
 
-But Beatrice shook her head at Anastasia’s question.
+But Beatrice shook her head at Anastasia’s question and said,
 
-“That was merely an example, I suppose. At the very least, those shadows were not meant to cut Subaru and the others to pieces, in fact. They were trying to take them inside and carry them somewhere, though, I suppose.”
+“That was an analogy, I daresay. At least, that shadow was not meant to cut Subaru and the others to pieces, you see. But it did try to take them in and carry them off somewhere, I daresay.”
 
-“Across a separation in space, to somewhere… In this case, perhaps to herself?”
+“Across the space, to somewhere… In this case, to its own place, mhm?”
 
-“—There is the matter of Barusu’s Miasma, after all.”
+“—There is Barusu’s miasma to consider, after all.”
 
-Echidna put Beatrice’s lecture into simpler terms, and Ram supplied the final conclusion.
+Echidna broke Beatrice’s lecture down, and at the end Ram drew the conclusion.
 
-The Miasma surrounding Subaru—which had greatly stirred up the witchbeasts on the way to the Watchtower—was now common knowledge among the Royal Selection candidates.
+The miasma that surrounded Subaru—the stuff that had drawn such a crowd of Witchbeasts along the way to the watchtower—was by now common knowledge among the Royal Selection candidates.
 
-Though its cause and its precise properties remained completely unexplained.
+Yet the cause of this miasma and its detailed nature had never been revealed at all.
 
-“All we know is that Miasma attracts witchbeasts, and that things related to the Witch Cult often give off a great deal of it… Little more than that.”
+“What we know is only that miasma draws Witchbeasts, and that things linked to the Witch Cult tend to give off a great deal of it… that much is all.”
 
-“Um, Subaru gets chased by witchbeasts a lot, but he has nothing to do with the Witch Cult. I know it looks reaaally suspicious, but…”
+“Um, Subaru gets chased by Witchbeasts a lot, but he has nothing to do with the Witch Cult. I know he’s reaaally suspicious, but…”
 
-“It’s fine, it’s fine. We’re not doubtin’ him on that score now, Emilia-san.”
+“It’s fine, it’s fine. I’m not doubtin’ that now, Emilia-san.”
 
-“Really? Then I’m glad. Subaru’s a good boy…”
+“Really? That’s good, then. Subaru’s a good kid…”
 
-Emilia let out a breath of relief, but that was a deep-rooted problem in itself.
+Emilia let out a breath of relief, but the problem went deeper than that.
 
-As she had said, Anastasia no longer considered it possible that Subaru was connected to the Witch Cult. Yet his unknown origins still gave her doubts.
+As she had said, the line of thought that Subaru had something to do with the Witch Cult was no longer in Anastasia’s mind. But the fact that Subaru’s origins were unknown still gave rise to doubt within her.
 
-She did not think Subaru was a malicious presence. But malice could be unconscious, too.
+She did not think of Subaru as a malicious being. But unconscious malice exists, too.
 
-—It was possible that Subaru’s very existence was a bomb ticking away behind his good intentions.
+—And the possibility that Subaru himself was a bomb ticking away behind good intentions.
 
-“Whoa there, that’s a worry for another time… I’ve got the background. The shadows that swallowed Natsuki-kun and Rem-san were meant to carry them somewhere. Question is, where?”
+“Whoa there, let’s set that extra worry aside… I’ve got the preamble, so. The shadow that swallowed Natsuki-kun and Rem-san was carryin’ them both off somewhere. Question is, where to?”
 
-“And what happened as a result of Volcanica’s breath interfering.”
+“And then there is the matter of what came of Volcanica’s breath interfering.”
 
-Beatrice and Ram, each connected to Subaru or Rem, probably had some idea of their destination.
+Beatrice and Ram, each connected to Subaru and Rem respectively, must have a rough idea of where the two had gone.
 
-If those bonds told them only that the two were alive, with no clue at all where they had been sent, finding them would be hard. —After all, no one present could choose not to search for them.
+If all they could confirm was that the two were alive, and no one had any clue where they had been sent, the search would be a real chore. —After all, none of the people here had the option of not searching.
 
-“Please, both of you. Where are Subaru and Rem? Tell us.”
+“Please, you two. Where are Subaru and Rem? Tell me.”
 
-At Emilia’s earnest appeal, Beatrice and Ram exchanged looks.
+At Emilia’s earnest plea, Beatrice and Ram looked at each other.
 
-Then, after a few seconds of silence—
+Then, after a few seconds of silence,
 
-“—South, in fact.”
+“—It’s south, you see.”
 
-“Ram feels the same direction. I cannot tell where, but they are quite far away.”
+“Ram also senses that it is the same direction. I cannot tell the exact place, but it is quite far.”
 
-“South? South of here would be…”
+“South? From here, if you say south…”
 
-When Beatrice and Ram both said south, Emilia knitted her lovely brows. She was probably doing her best to picture a map of the world, but Anastasia raised a hand in her place.
+When Beatrice and Ram both said south, Emilia drew her lovely brows together. She was probably earnestly picturing the map of the world, but in her place, Anastasia raised a hand.
 
-Their current location was the Augria Sand Dunes, at the easternmost point on the world map. South of here, possibilities included Pikhtatt, one of the five great cities, or Flanders, but—
+Their current location was the Augria Sand Dunes, lying furthest east on the world map. Heading south from here, the candidates would be Pikhtatt, one of the Five Great Cities, or Flanders—
 
-“If that were all, I could not account for the way you two look.”
+“If that were all, I cannot make sense of the state Beatrice-sama and Lady Ram are in.”
 
-Apparently reaching the same conclusion, Julius voiced Anastasia’s thoughts.
+Apparently he had reached the same thought, and Julius voiced what Anastasia was thinking.
 
-Appreciating how well their thoughts kept pace with one another—exactly what she wanted in her knight—Anastasia closed one eye and said, “Right, then…”
+Rating him as a knight beyond reproach for how smoothly their thoughts meshed, Anastasia shut one eye and said, “Right, then,”
 
-“They’re some distance away, but if that’s where they ended up, we could call the damage minimal. Yet you two don’t look well… So it’s farther south, isn’t it?”
+“There’s some distance, sure, but if they got caught somewhere around there, you could call the damage minimal. Yet the faces on Beatrice-chan and Ram aren’t lookin’ so good… so it means further south, isn’t it?”
 
-“Farther south? You don’t mean…”
+“Further south… surely that would mean…”
 
-“—They went all the way to the Vollachian Empire in the south, theeen?”
+“—You mean they went all the way to the Vollachian Empire down south~?”
 
-Compared with Emilia’s shock, Meili’s surprise was mild.
+Compared to Emilia, who was aghast, Meili’s surprise was small.
 
-But that was a reaction born of not understanding the gravity of the matter. If it were true, Beatrice and Ram’s reactions made sense.
+But that reaction came from not understanding how serious the matter was. If it were true, Beatrice and the others’ reactions made sense.
 
-If Subaru and the others had crossed the border—and entered the southern Empire, at that—they had a problem.
+If Subaru and the others had crossed a national border—and into the southern empire at that—it would be a serious problem.
 
-“The Vollachian Empire to the south and the Kingdom of Lugunica have a nonaggression pact for the duration of the Royal Selection… That’s how it was, wasn’t it, Julius?”
+“The Vollachian Empire to the south and the Kingdom of Lugunica have a non-aggression pact for the duration of the Royal Selection… that’s how it’s meant to be, wasn’t it, Julius?”
 
-“Yes. You may not be aware of this, but I also accompanied the delegation that proposed the agreement. Together with Reinhard and Ferris, I met the Empire’s Emperor in person.”
+“Yes. I do not suppose you are aware of this, but I also accompanied the approach for the pact, together with Reinhard and Ferris, and met the Emperor of the Empire in person.”
 
-“I heard we’re on reaaally bad terms with the Empire, but does that mean it’s all right now? Even if we go looking for Subaru and Rem…”
+“They said the Empire and us are reaaally on bad terms, though. Is it all right now, if we go looking for Subaru and the others…?”
 
-“—No, I am afraid it is not that simple.”
+“—No, I am afraid that is not so simple.”
 
-At Emilia’s hesitant question, Julius lowered the outer ends of his brows and shook his head.
+To Emilia’s hesitant question, Julius lowered his brows and shook his head.
 
-He cast down the yellow eyes that shone like jewels in his handsome face.
+Amid his finely made features, he lowered his gem-like yellow eyes, and
 
-“Several months ago, the Empire temporarily prohibited travel to and from the Kingdom. The Holy Kingdom of Gusteko to the north imposed a similar restriction in connection with the Royal Selection, but that has already been lifted…”
+“For several months now, the Empire has temporarily forbidden travel to and from the Kingdom. There was a similar matter with the Holy Kingdom of Gusteko to the north in connection with the Royal Selection, and that has already been lifted, although…”
 
-“While the Empire’s restriction has not, then. With our journey to the Watchtower, that information is not quite up to date either, but… If the situation has not changed…”
+“So the Empire’s restriction has not been lifted, then. Given our journey to the watchtower, this may not be the latest information either… so long as the situation has not changed.”
 
-“It’ll be hard to go and help Subaru and Rem?”
+“So it’s going to be hard to go help Subaru and the others?”
 
 “Unfortunately.”
 
-After considering various possibilities, Julius’s conclusion came down to that one regretful word.
+Julius had turned it over every which way, but his conclusion came down to one of regret.
 
-Anastasia could only reach the same conclusion as Julius. If they tried to enter the Vollachian Empire, going through the front door would be impossible.
+Anastasia had no choice but to reach the same conclusion as Julius. If they tried to enter the Vollachian Empire, breaking through the front gate was impossible.
 
-They would have to seek a back way in, and that would require time and connections.
+They would have to search for a back route, but that would take both time and connections.
 
-There was no quick solution. With the two of them missing, Emilia would surely be beside herself—
+There was no quick fix. Thinking of the two whose fate was unknown, Emilia must be growing frantic—
 
-“—Then we have to get moving as quickly as we can. We need to get blood from Volcanica and bring it back to Priestella… And take the Gluttony we captured to the Capital, right?”
+“—Then we have to move in a hurry. We get blood from Volcanica and take it back to Priestella, and… we take the Gluttony we caught to the Capital, right?”
 
 “Emilia…?”
 
-“I know, Beatrice. I feel reaaally, reaaally impatient. But running around in a flap here won’t help Subaru and Rem. …I have to stay calm.”
+“I know, Beatrice. My heart’s going reaaally, reaaally fidgety. But even if we flap around in a panic here, we can’t help Subaru and the others. …We have to stay calm.”
 
-Instead, it was Anastasia who was surprised by the calm judgment of Emilia, whom she had expected to panic. Emilia also gave a brave nod to Beatrice, who was just as surprised.
+Yet Anastasia was the one startled, by Emilia’s calm judgment from someone who had seemed sure to panic. Emilia gave Beatrice, who felt the same surprise, a resolute nod.
 
-Her eyes wavered and her voice trembled faintly, but she was making every effort to control herself.
+Her eyes wavered and her voice trembled faintly, but she was making a conscious effort to hold herself in check.
 
-As though she had no intention of sitting idle for even one second when it came to bringing Subaru and Rem home.
+As though she had no intention of standing idle for even a second in bringing Subaru and the others home.
 
-“Both of you, Subaru and Rem are together, aren’t they?”
+“You two, Subaru and Rem must surely be together, right?”
 
-“…Comparing what I feel with Lady Beatrice, I believe that is probably the case.”
+“…Comparing notes with Beatrice-sama, I believe that is likely.”
 
-“I see. …Then Subaru will do whatever reckless thing he has to do to protect Rem. So we don’t need to worry about Rem. Subaru scares me a little, though.”
+“I see. …Then Subaru will surely do whatever it takes, however reckless, to protect Rem. So you don’t need to worry about Rem. Subaru is a little scary, though.”
 
-Her faith in Subaru was strong, but Anastasia shared her equally strong concern.
+Her trust in Subaru ran deep, but Anastasia agreed with an equal measure of worry.
 
-Left to his own devices, Natsuki Subaru had already lost his memories once in this tower. That self-punishing boy had a bad habit of neglecting himself to protect the people dear to him.
+The one who had lost his memory in this tower, once, after being left to his own devices, was Natsuki Subaru. That self-punishing boy had the bad habit of neglecting himself to protect someone precious to him.
 
-Sometimes that gave others courage, but it was just as often a cause for worry.
+That can encourage others, but it is just as much a source of worry.
 
-“Even so, we’ll just have to hope Natsuki-kun thinks on his feet. Like Emilia-san says, our job’s not to sit in the tower moanin’ and groanin’. It’s to get movin’.”
+“Still, we’ve nothing for it but to count on Natsuki-kun’s wits, I’d say. Like Emilia-san says, what we can do isn’t sittin’ around groanin’ in this tower. It’s movin’ we need.”
 
-“Understood. …Lady Beatrice, if there is any cause for concern…”
+“Understood. …Beatrice-sama, if there is any cause for concern…”
 
-“…Subaru’s body, I suppose. Subaru’s Gate is broken, so he cannot release Mana himself, in fact. If we leave him too long, he will explode from Mana clogging, I suppose.”
+“…Subaru’s body, I daresay. Subaru’s gate is broken, so he cannot expel his mana himself, you see. If he is left alone too long, the mana clogs and he bursts, I daresay.”
 
-“I see. I’m in much the same boat, so I feel a bit closer to Natsuki-kun now.”
+“Ah, I see. We’re in similar straits, so I’m feelin’ a kinship with Natsuki-kun now.”
 
-Anastasia’s Gate had a defect from birth.
+Anastasia’s gate had a flaw from birth.
 
-It could not properly take in Mana—a fatal flaw for a mage, for example. Still, that had nothing to do with the business sense and luck a merchant needed, so it had never caused her much trouble.
+Being unable to take in mana properly was, for a mage, a fatal flaw. Still, since it had nothing to do with the business sense and luck a merchant needed, it had never been a major hardship.
 
 “Ana…”
 
-“I know, I know, all right. Let’s talk about the trouble with me and Echidna later, on its own. —More to the point, looks like we don’t have time to rest.”
+“I know, I know, I’m tellin’ you. The matter between Echidna and me, we’ll talk that over separately later, isn’t it? —Anyway, looks like we’ve no time to rest.”
 
-Anastasia clapped her hands, and Emilia and the others nodded at that signal.
+When Anastasia clapped her hands, Emilia and the others nodded back at the signal.
 
-Their goal was to find the missing Subaru and Rem. To prepare a search party for that purpose, they would have to return from the Pleiades Watchtower as soon as possible.
+Their aim was to search for the vanished Subaru and Rem, and to prepare a search party for that purpose, they had to return from the Pleiades Watchtower without delay.
 
-And along the way, they would also have to fulfill some of the goals that had brought them to the tower.
+On top of that, they had to fulfill part of their original purpose for coming to the tower.
 
-“We’ll be so busy we can hardly keep uuup…”
+“I’m gonna be run off my feet, huh~…”
 
-“Yes, we really will. But Subaru and Rem must be having a much harder time.”
+“Yes, that’s so true. But Subaru and the others must be having it even harder, I’m sure.”
 
-Clenching her fist, Emilia thought of Subaru, sent off to some distant place. Beside her, Meili, with the little red scorpion on her head, narrowed her eyes at Emilia’s profile and shrugged. “Yes, yes.”
+Emilia clenched her fist and thought of Subaru, flung off to some distant place. Beside her, Meili, with the Little Red Scorpion on her head, narrowed her eyes and shrugged. “Yes, yes.”
 
-With that, everyone began to move to make their preparations—or would have.
+And so the group set about their preparations—or tried to.
 
-“Come to think of it, thooough, Ram-onee-san, did you tell them about thaaat?”
+“By the way~, did Ram-onee-san talk about that yet~?”
 
-“—. Not yet.”
+“—Not yet.”
 
-“—? About what?”
+“—? That story?”
 
-At Meili’s sudden question, Ram’s face turned sour. Her reaction drew the gazes of Anastasia and the others, who had heard nothing of the matter.
+At Meili’s sudden question, Ram made a bitter face. At her reaction, the gazes of Anastasia and the others, who had been told nothing, turned to Ram.
 
-Under those looks, Ram hesitated a while, then said—
+Taking that in, Ram hesitated a while, and then
 
-“Emilia-sama, there is no certainty yet, but… Barusu and Rem may not be the only two who were swallowed by the shadows and sent to the Empire.”
+“Emilia-sama, I have no certainty of this yet, but… the ones swept off to the Empire by that shadow may not be only Barusu and Rem.”
 
-“Not just the two of them…? But Ram and Patrasche-chan and Meili are all here. Isn’t that everyone who was in the green room?”
+“Not just the two of them…? But Ram and Patrasche-chan and Meili are all here, too, so isn’t that everyone who was in the Green Room?”
 
-“Well, before all those shadows came rush-rushing in, a girl suddenly showed uuup. And Onii-san called her the third Gluttony or something like thaaat.”
+“That’s just it. Before that shadow came whooshing in, a whole bunch of it, a little girl popped out~. And Onii-san said she was a third Gluttony, or something like that~.”
 
-“The third Gluttony!?”
+“A third Gluttony!?”
 
-This revelation, impossible to dismiss, left Anastasia and the others stunned.
+Hearing something they could not let slide, Anastasia and the others were thunderstruck.
 
-As they questioned Ram for the details she had withheld, the discussion of whether they needed to change their plans grew heated.
+The debate heated up over whether to pull the details out of Ram, who had kept them hidden, and whether to revise their future moves.
 
-While the Pleiades Watchtower became a flurry of activity, Emilia peered out through the great hole where the Green Room had been torn away and clasped her hands before her chest as if in prayer.
+Amid the bustle of the Pleiades Watchtower, Emilia peered out through the great hole where the Green Room had been torn away, and clasped her hands before her chest as if in prayer.
 
-“Please, Subaru. —Please, be A-okay together with Rem.”
+“Please, Subaru. —Please, be A-okay with Rem.”
 
 ***
 
-—At that same moment, in a distant land, as Emilia’s prayer was swallowed by the dry skies over the Sand Sea.
+—In that distant land, at the very same hour, Emilia’s prayer was swallowed up by the dry sky over the sand sea.
 
 “————”
 
-On a wind-caressed meadow, a boy held a girl up in his arms.
+On a grassland brushed by the wind, a boy was helping a girl sit up.
 
-The boy had black hair and a sharp gaze. His sanpaku eyes, with their large expanses of white, always made him look ill-tempered, and in normal times people sometimes described him as looking like a murderer.
+The boy had black hair and a sharp look. His *sanpaku* eyes, with their large whites, always seemed displeased, and in ordinary times he had been described as someone who looked as if he might kill a person.
 
-But now the corners of his eyes had softened, and his lips formed a slight curve. The beginnings of tears glimmered in those sanpaku eyes, and the boy fought desperately to keep his vision from blurring.
+But now the boy’s eyes softened at the corners, and his lips curved in a small arc. Tears were faintly threatening in those sanpaku eyes, and the boy was desperate not to let them blur his vision.
 
-Of course he did.
+Of course, after all.
 
-How long had he waited for this moment? Remembering those days of heartache, how could he even think of looking away from the girl before him for a single instant?
+How long he had waited for this moment. Thinking of those days when his heart had ached, how could he possibly take his eyes off the girl before him, even for an instant?
 
-The girl he held upright, looking into his eyes from so close, had bright blue hair.
+Held up in the boy’s arms, gazing at him from close range, was a girl with bright blue hair.
 
-She blinked her large, round eyes, and there was a hint of feeble awareness in her lovely face. Sleepy-eyed seemed the right way to describe her, and that description was not wrong.
+She blinked her large, round eyes, and her lovely features showed only the faintest glimmer of intent. Sleepy-eyed seemed the best way to describe her look, and that description was not wrong.
 
-In fact, she had only just awakened from a long, long sleep. It was only natural that her head was not working properly and that she might be a little slow to recognize reality.
+Indeed, she had only just woken from a long, long sleep. It was only natural that her head would not work well, and that taking in reality would be a little slow.
 
-“…He… ro.”
+“…Hero.”
 
-Her trembling lips repeated the boy’s words from a moment earlier, as though turning them over.
+Her trembling lips repeated the boy’s words from just before, as if chewing them over.
 
-At that, the boy—Natsuki Subaru—nodded again and again. “Yeah, yeah.”
+In response, the boy—Natsuki Subaru—nodded again and again. “Yeah, yeah.”
 
-“That’s right. That’s right, Rem. I’m your hero. All this time, I’ve…”
+“That’s right. Yeah, that’s right, Rem. I’m your hero. All this time, I’ve been… you…”
 
 “————”
 
 “Rem?”
 
-Trying to keep his own voice from shaking, Subaru strained to catch the voice of the girl—Rem.
+Trying to keep his voice from shaking, Subaru tried to catch the voice of the girl—Rem.
 
-Perhaps her mouth was dry; Rem’s tongue and lips could not quite form the sounds. Even so, she was trying to tell him something, and he brought his ear close to her lips, determined not to miss a single word.
+Her mouth must have been dry, for her tongue and lips could not form sounds properly. Still, he leaned his ear close to her lips as she tried to convey something, determined to catch every word.
 
-Even the fact that Rem was moving to try to tell him something made him tremble with joy.
+That she was moving to tell him something, even that, made him tremble with joy.
 
 “—Uh.”
 
-“What is it? No need to rush. Rem, what are you trying to…”
+“What? No need to rush. Rem, what are you—”
 
-Tell me, he had meant to finish, but the words broke off.
+The sentence he had been about to finish, *are you trying to tell me?*, broke off.
 
-The instant he brought his ear close to Rem’s mouth and concentrated on hearing her words, reaching hands caught his head and chin.
+The moment he focused, ear close to Rem’s lips, trying to catch her words, a hand shot out and seized Subaru by the head and jaw.
 
-His voice cracked in a “Wha!?” and then it was not just his voice that flipped—his entire body was overturned right there.
+Subaru let out a shrill “Ueh!?” and was flipped over on the spot. Not just his voice this time—his whole body.
 
-And the one responsible was—
+And it was—
 
 “…R-Rem?”
 
-Rem, who had reversed their positions and was now straddling Subaru.
+It was Rem who had switched places and was now straddling Subaru.
 
-Subaru blinked in bewilderment at this sudden turn and could not react at once. Looking down at him from directly above, Rem’s blue eyes examined his whole body.
+Subaru blinked in confusion, unable to react in time. Looking down at him from directly above, Rem’s blue eyes checked over his entire body.
 
-Then she quietly exhaled.
+Then she let out a quiet breath and
 
-“What exactly is your objective? What do you intend to do to me!”
+“Just what is your purpose? What do you intend to do to me!”
 
 “————”
 
-“Calling yourself a hero out of nowhere… And who is this Rem? Please answer me!”
+“A hero, all of a sudden… And who is this Rem you keep speaking of? Please answer me!”
 
-With her knees on Subaru’s shoulders, pinning him down, Rem put her hands around his neck. Pressed by her weight, Subaru gasped painfully and kicked his legs.
+With her knees planted on Subaru’s shoulders to pin him down, Rem’s hands closed around his neck. Pressed down with her full weight, Subaru gasped painfully and kicked his legs.
 
-But Rem’s skill at restraining him was exceptional. He could not regain the slightest freedom.
+But Rem’s technique for restraining him was superb. He could not regain his freedom at all.
 
-“Guh, ah, biah…”
+“Guh, ah, bya…”
 
-“If you will not speak, I will simply keep doing this until you want to. There is no point in dragging it out, you know. Now, please answer me. Your objective is…”
+“If you will not speak, I will simply continue until you wish to. Dragging this out will mean nothing, you know. Now, please answer me. What is your purpose…?”
 
-“—Koah.”
+“—Kuh-ah.”
 
-Whether she was doing it deliberately or simply failed to notice, Rem’s grip on Subaru’s neck was too strong to give him any chance to answer her questions.
+Whether she was doing it on purpose or simply without realizing it, Rem’s arms squeezed Subaru’s neck so hard that he had no time to answer her question.
 
-As a lack of oxygen began to send his consciousness slipping away, Subaru kept desperately kicking his legs, knowing Rem would strangle him to death at this rate.
+His consciousness began to fade for lack of oxygen, and certain that Rem would strangle him at this rate, Subaru kicked his legs still more desperately.
 
-The reunion he had finally won—though it had turned out to be a one-sided reunion—could not end like this. He could not accept it, and he could not let it happen.
+Their reunion, though one-sided, had finally come, and he could not accept that it should end like this. He must not let it happen.
 
-Even if she remembered nothing whatsoever about him.
+Even if she remembered nothing of him at all.
 
-“Oeh, ah…”
+“Urk, ah…”
 
-“What is it? If you intend to speak, you should show some sincerity—”
+“What is it? If you intend to speak, then you must show me a proper measure of sincerity—”
 
-Rem was frowning at Subaru’s struggles when it happened.
+Just as Rem was frowning at Subaru’s struggling—
 
 “Aah-uuh!”
 
-“—Aah!?”
+“—Kyaah!?”
 
-Suddenly, a figure leapt at them from the side and forcefully knocked Rem off Subaru. —No, rather than knocked her off, it would be more accurate to say the figure tangled itself around Rem and rolled away over the grass with her.
+Suddenly, a figure leapt in from the side and shoved Rem, who was straddling Subaru, with great force. —No, more accurately, it clung to Rem and rolled her across the grass rather than shoving her.
 
-Freed of the weight, Subaru turned his head and coughed, “Cough! Cough!” Through eyes watering for a reason other than the emotion of their reunion, he looked toward where Rem had rolled.
+With the weight gone, Subaru turned his head and coughed, “Gah! Gah!” And with his eyes watering for a reason having nothing to do with the joy of reunion, he looked toward Rem, who had rolled away.
 
-There he saw Rem and a little girl tangled together.
+There, tangled together, were Rem and a small girl.
 
 “Uuh! Uuuuh!”
 
-“W-what is the matter with you… Please stop! Now is not the time for…”
+“W-what are you… Please stop! Now is not the time for that…”
 
-The blond girl covering Rem, who lay on the meadow, bared her teeth and growled with her face red. At the sight, Subaru’s mind went blank.
+A blond girl was looming over Rem where she lay on the grass, baring her teeth and growling with a flushed face. Subaru’s mind went blank.
 
-Gasping, Subaru immediately got to his feet and ran to Rem and the girl.
+Catching his breath, Subaru sprang to his feet and rushed toward Rem and the girl.
 
-Then—
+And—
 
-“You! Get off Rem, you little bastard!”
+“You! Get off Rem, you bastard!”
 
 “Aah, uuh!!”
 
-Slapping aside the hand reaching for Rem’s hair, Subaru seized the girl—the Sin Archbishop Louis Arneb—in a full nelson and dragged her away from Rem.
+Batting away the hand reaching for Rem’s hair, Subaru pinned the girl from behind—the Sin Archbishop, Louis Arneb—and tore her away from Rem.
 
-The lightweight Gluttony thrashed in his arms, but kicking her legs was about the most resistance she could manage. Otherwise she only growled and squirmed, making no attempt to retaliate further against Subaru.
+The light-bodied Gluttony thrashed in his arms, but the most the girl could manage was kicking her legs. Beyond that, she only growled and twisted, and did not try to strike back at Subaru any further.
 
 “Auuh! Uuh, uuuuh!”
 
-“Shit, what’s with her…! Quit wriggling… Argh, hold still! Rem, are you okay!? Are you hurt!?”
+“Shit, what’s with this one…! Squirming all over… Ugh, hold still! Rem, are you all right!? You’re not hurt, are you!?”
 
-“N-no, I am not hurt. Rather, you are the one who has repeatedly been…”
+“N-nothing is wrong with me. If anything, it is you who, since a moment ago, again and again…”
 
-Subaru held down Louis as she tried to flail her arms and legs. Rem answered his call with a frown knitting her lovely brows. Then, keeping her eyes on him without letting down her guard, she slowly tried to stand—
+Subaru pinned down Louis as she flailed her arms and legs, and Rem answered his call with her lovely brows drawn together. She kept her gaze on them without letting her guard down, and began to rise slowly to her feet on the spot—
 
 “—Huh?”
 
-The strength went out of Rem’s knees, and she dropped straight onto her backside.
+With a thud, her knees gave way, and Rem landed on her backside right where she stood.
 
-Something about the way she crumpled looked unnatural, and Subaru’s eyes widened too. But she did not notice his gaze. Bewildered, she put her hands on her knees and tried to get up once more.
+The way she had collapsed looked unnatural, and Subaru’s eyes went wide too. But she did not notice his gaze. Bewildered, she pressed her hands to her knees and tried once more to stand.
 
-However—
+But—
 
-“…My legs… They will not obey…”
+“…My legs will not do as I tell them.”
 
-“Don’t tell me you can’t stand?”
+“No way. You can’t stand?”
 
-“N-no, that cannot be… This, this is…!”
+“N-no, that cannot be… This, this… such a thing…”
 
-Rem answered Subaru’s stiffened voice in a rush and tried to put strength into her legs. But the more desperately she tried, the more clearly it revealed how serious the situation was.
+Rem answered Subaru, whose voice had gone tight, in a rapid stream of words, and tried to put strength into her legs. But the more desperately she tried, the more the serious situation stood out.
 
-It was not merely that she could not brace her feet; her will was not properly reaching her legs at all.
+She could not even brace her legs. Her legs simply were not carrying her will.
 
-“Her legs and back got weak from sleeping so long? No, but the strength she used to drag me down a minute ago wasn’t what you’d expect from someone bedridden.”
+“She’s been out so long that her legs and hips got weak? No, wait—the strength that dragged me down a minute ago wasn’t the strength of someone who’d been bedridden.”
 
-It was common knowledge that a long stay in the hospital weakened the muscles of an inactive body.
+It’s a common story that when a hospital stay drags on, a body short on exercise loses its strength.
 
-It was also well known that this could weaken the legs and back, requiring rehabilitation before a person could stand and walk again. But could those effects be limited to the legs and back?
+It’s also well known that for that reason the legs and hips weaken, and walking requires rehabilitation—but could an effect like that be limited to the legs and hips alone?
 
-It was not as if she had been moving her upper body while hospitalized. Rem had spent more than a year asleep the entire time. If she had weakened, it should have happened evenly throughout her whole body.
+It was nothing like keeping one’s upper body moving during a hospital stay. In Rem’s case, she had been lying asleep for more than a year. If she had weakened, she should have weakened all over.
 
-Yet her body was showing this strangely uneven difficulty—
+And yet, that Rem’s body showed trouble in such a strange way—
 
-“—Could this be feedback from Nee-sama’s battle?”
+“—Don’t tell me it’s feedback from Nee-sama’s fight?”
 
-That thought crossed Subaru’s mind as he tried to identify the cause of the change in Rem’s body.
+That idea flashed through Subaru’s mind as he tried to pin down the cause of the change coming over Rem’s body.
 
-In the Green Room, he had heard about Ram’s battle to the death with the Sin Archbishop of Gluttony. Driven into a corner because of Subaru’s shortcomings, Ram had chosen, as her trump card, to share the burden with Rem.
+He had heard about the deadly struggle between the Sin Archbishop of Gluttony and Ram in the Green Room. Driven into a corner by Subaru’s own failings, Ram had chosen, as a trump card, to share the burden with Rem.
 
-He remembered Ram saying that the burden she bore—she who had apparently been exceptionally powerful even among the oni—had flowed into Rem, and she did not know what effects it might have.
+As a result, Ram’s burden—said to be exceptionally strong, even among the oni—had flowed into Rem, and he remembered Ram muttering that no one knew what effects it might have.
 
 If that were true—
 
 “…It’s my fault.”
 
-Had Ram heard that, she would surely have scolded him again for overestimating his own importance.
+Had Ram heard him, she would have scolded him once more, telling him not to be so conceited.
 
-But if Subaru had failed to finish the job he had taken on, leading Ram to push herself too far, and Rem had suffered the consequences, then it was Subaru’s responsibility after all.
+But if Subaru had failed to finish the job he had taken on, and as a result Ram had pushed herself too far and the consequences had fallen on Rem, then it was, after all, Subaru’s responsibility.
 
-With none of his dependable companions nearby, and only Subaru, Rem, and—for whatever twist of fate—Louis with her continuing strange behavior present, that responsibility was all the heavier.
+With no reliable companions around—only Subaru, Rem, and Louis, who for some twisted reason kept acting so strangely—the weight of that responsibility was all the heavier.
 
-“Your fault…? Did you do something to me!?”
+“What do you mean, your fault…? Did you do something to me!?”
 
-“No, that’s just a figure of speech…”
+“No, that was just a figure of speech…”
 
-“To begin with! Who are you, and who am I!?”
+“Besides! Who are you, and who am I, exactly!?”
 
 “————”
 
-Striking her unresponsive legs hard, Rem glared at Subaru with churning emotion in her eyes.
+Striking her unresponsive legs hard, Rem glared at Subaru with eyes swirling with violent emotion.
 
-Hearing Rem’s anguished plea, almost like a tantrum, Subaru bitterly realized that his dreaded suspicion had become reality.
+Hearing Rem’s anguished outburst, like a fit of temper, Subaru tasted the bitterness of a dreaded thought becoming reality.
 
-—Who am I? That was what Rem had said.
+—Who am I, Rem had said.
 
-Who are you? was still bearable. But the question of who she herself was cut deeply into Subaru, who had waited so eagerly for this reunion with her.
+“Who are you” was still bearable. But the question of who she herself was pierced Subaru deeply, for he had longed for this reunion with Rem.
 
-He had already had a premonition, from the way she called herself *I* rather than *Rem*.
+He had a premonition from the way she called herself *I* instead of Rem.
 
-“…She’s in the same state as Crusch-san.”
+“…Same state as Crusch-san, then.”
 
-With her *name* and *memories* stolen, Rem had been left sleeping.
+Rem, whose *name* and *memories* had been taken, was left to sleep on and on.
 
-There were two other patterns among the victims of Gluttony: Julius, whose *name* had been taken, leaving those around him to forget him; and Crusch, whose *memories* had been taken, leaving her without her former self.
+There were two other patterns among Gluttony’s victims: Julius, whose *name* had been taken and who had been forgotten by the people around him, and Crusch, whose *memories* had been taken and who had lost herself.
 
-Rem had awakened with her *memories* gone, in a state of amnesia.
+Rem had woken with her own *memories* gone, in a state of amnesia.
 
-In such an incomprehensible situation, with a menacing-eyed boy, a girl who did nothing but growl, and her own unresponsive legs, it was only natural that she would be confused.
+In such a bewildering situation—a sharp-eyed boy, a girl who did nothing but growl, and her own legs refusing to obey—it was only natural that she should be confused.
 
 “Wauh!”
 
-Perhaps tired of struggling, Louis had quieted down without his noticing. As Subaru’s arms went slack, she fell from them, landing on her backside with a cry.
+Perhaps worn out from struggling, Louis had gone quiet without anyone noticing. When Subaru’s arms went slack and let her drop, she landed on her backside and let out a shriek.
 
-Louis rolled away, rubbing her bottom. Paying her no attention, Subaru slowly approached Rem.
+Rubbing her backside, Louis rolled away. Subaru paid her no attention and slowly walked toward Rem.
 
-Rem watched his approach with fierce wariness.
+Rem watched his approach, her eyes holding strong wariness.
 
-That look brought back the first time Rem had shown him hostility.
+That gaze brought back memories of the first time Rem had turned hostility toward him.
 
-They had become so close once they warmed to one another that it was easy to forget, but Rem had always been shy around strangers, and the distance between them had been difficult to bridge.
+Since they had grown close, he tended to forget, but Rem had originally been shy, and she was a girl who was hard to get close to until you had become friends.
 
-In that respect, Ram, who treated him the same before and after they became friends, was much easier.
+On that score, Ram, who treated people the same before and after they became friends, was far easier.
 
-Though one theory suggested they had never actually become friends at all, which was a frightening possibility.
+By one account, they may never have become friends at all, which is the frightening part.
 
-“Anyway, enough about Nee-sama… Hey.”
+“Setting Nee-sama aside for now… hey.”
 
-“W-what is it? I am warning you, if you intend to do something to me…”
+“W-what is it? I should warn you, if you intend to do anything to me…”
 
 “—Rem.”
 
 “Huh?”
 
-Rem’s expression, stiff with tension, changed to one of bewilderment.
+Rem’s expression, stiff with tension, went blank, as though she had been taken aback.
 
-Subaru stopped approaching, keeping enough distance that one step would not bring him within reach.
+Halting his approach, Subaru kept a distance that one step would not close, and
 
 “It’s Rem. That’s your name.”
 
-He called her name once more.
+and called her name again, this time properly.
 
 “————”
 
-His words settling gently over her, Rem fell silent, unable to hide her confusion. But behind her lips, her red tongue moved, barely visible, and she repeated, “Rem,” as if testing it.
+Her name had been set over her gently, and Rem fell silent, unable to hide her bewilderment. But she moved her tongue, the faint red of it visible between her lips, and repeated, “Rem,” as if to make sure.
 
-As though making herself familiar, once more, with the fact that this was her name.
+As though to accustom herself to it once more as her own name.
 
-“Honestly, I don’t know exactly what happened either. But we got separated from the friends who were with us, and we’re somewhere we don’t recognize. You can understand that’s bad news, right?”
+“Honestly, I don’t really know what happened either. But we got separated from our friends and ended up in some place I don’t recognize. You can see how bad that is, right?”
 
 “That is…”
 
-Still uncertain, Rem looked away from Subaru to examine the surrounding meadow.
+Still bewildered, Rem’s eyes left Subaru and checked the grassland around them.
 
-A breeze blew across the grass, the sun stood high, and his skin felt the humid climate. Unlike the dry air of the Augria Sand Dunes, this air carried moisture.
+The wind stirred the grass, the sun stood high, and her skin felt the damp, sticky climate. It was a sense of moisture that differed from the dry air of the Augria Sand Dunes.
 
-They were somewhere so different that even the air had a different flavor.
+The taste of the air had changed so much that they were in a different place altogether.
 
-Which meant—
+In other words—
 
-“We can’t expect help right away. We’ve gotta do something to get ourselves out of here safely. So…”
+“Help’s not gonna come right away. We’ve gotta do something to get ourselves out of here. So…”
 
-“So what? What are you asking me to do? When I can barely move my legs?”
+“So what? What do you expect me to do? I, whose legs will not even move properly?”
 
-“…I think saying this’ll make you suspicious again, but you just need to be here. As long as you’re breathing, talking, and looking around with those eyes, that’s enough.”
+“…I know saying this’ll just make you suspicious again, but I just need you to be there. As long as you’re breathing, talking, and keeping your eyes on what’s around you, that’s all I need.”
 
-“—? Do you mean that I should watch for danger and let you know?”
+“—? Do you mean that I should watch for danger with my eyes and let you know?”
 
-“Not quite. But that’s fine too.”
+“Not exactly. But that works too.”
 
-It was enough just for Rem to be awake, breathing, and speaking to him.
+All he wanted was for Rem to wake, to breathe, to speak to him.
 
-That was not asking for much, but all Subaru wished for the Rem who had awakened was that she be well. It was the flat honest truth, no exaggeration.
+It was a modest wish, but all Subaru wanted for the awakened Rem was for her to be well, so this was the flat honest truth, no exaggeration.
 
-Of course, they had to solve the problem of her missing *memories*, and Emilia, Beatrice, Ram, and the others they had left at the tower must be terribly worried about them.
+Of course, the problem of her missing *memories* had to be solved, and Emilia, Beatrice, Ram, and the others left in the tower must be deeply worried about Subaru and the others who had been separated from them.
 
-He wanted to rejoin them soon. —He wanted Rem and Ram to see one another.
+He wanted to rejoin them quickly. —He wanted to let Rem meet Ram.
 
-Ram, who had felt such love for a younger sister she did not remember.
+To Ram, who had loved her little sister so dearly, even knowing that sister could no longer remember her.
 
-“Please, can you trust me for now? Even at the cost of my life… No, there’s no point if it costs my life, so I’ll risk my life to protect you. I promise. So…”
+“Please, will you trust me, just for now? I’d give my life for you… no, no, giving my life wouldn’t mean anything, so I’ll protect you with my life on the line. I swear it. So…”
 
-“—. If I were to accept that offer, what would you do?”
+“—Supposing I were to accept that offer, what would you do?”
 
-“Well, let’s see. We can’t just go off with no plan, so the way to do this…”
+“Right, well. I can’t just go in with no plan, so as for strategy…”
 
-At Rem’s cautious question, Subaru looked for the information he needed to decide on a course of action.
+At Rem’s cautious question, Subaru sought the information he needed to set a course.
 
-As already mentioned, they were in a vast meadow, but he could see tall trees growing thickly all around it.
+As mentioned, Subaru and Rem were in a vast grassland, and all around it, encircling the field, great trees rose thick with foliage.
 
-In every direction, treetops blocked his view before it reached the horizon. Apparently, they were in a grassy clearing within a forest.
+In every direction, the horizon was cut off by treetops before it could be reached, so it seemed they were in an open meadow in the middle of a forest.
 
-Frankly, entering a forest in a land they could not even identify was nothing but dangerous, but—
+Honestly, going into a forest in land they could not identify was nothing but danger—
 
-“First, the golden rule if you get lost in the woods is to tell your friends where you are by GPS…”
+“First rule if you get lost in a forest is to let your friends know where you are with GPS…”
 
-“Gee pee ess…?”
+“Jee-pee-ess…?”
 
-“I know. We don’t have one. …But Beako’s connected to me, so there’s a chance she could figure out where I am in much the same way. In a sense, you could say my very existence is a GPS.”
+“I know. There’s no such thing. …But Beako’s got that link with me, so there’s a chance she can track me down the same way. In a sense, my very existence is a GPS, you could say.”
 
-Depending on the circumstances, Ram might also be able to locate Rem through Synesthesia. In that sense, both Subaru and Rem served as a GPS linking them to their friends.
+Depending on the case, Ram might even track Rem’s location through Synesthesia. In that sense, both Subaru and Rem served as GPS for their companions.
 
-“After that, we find a water source. Whatever else we’re missing, getting water is vital. We should pick a base camp and expand our search from there. Edible plants and fruit… Ah, I’m glad I learned that stuff from Clind-san. Thank you, Master…”
+“Next is securing water. Whatever else, getting water is what matters most. We should set up a base camp and widen the search from there, I think. Edible grasses and fruit… ah, good thing I learned from Clind-san. Master, you’re a lifesaver…”
 
-While teaching him parkour and how to use a whip, Clind had drilled various skills and knowledge into him. Subaru had often been close to giving up under the versatile butler’s instruction, but because those lessons had become part of him, he could keep his bearings even in this situation.
+While teaching him parkour and the handling of the whip, Clind had drilled all manner of skill and knowledge into him. There had been many times Subaru nearly threw in the towel under the teachings of that omnipotent steward, but thanks to those lessons taking root, he did not lose his bearings even now.
 
-In any case—
+“In any case—”
 
-“There’s plenty more, but I’m not trying to do this without any plan at all. Do you understand?”
+“There’s a lot more, but I’m not trying to move without any plan. Get it?”
 
-“…To some extent. Even if I wished to resist, I am in this condition.”
+“…Some of it. Even if I wished to resist, I am in this state, after all.”
 
-“…I can kinda glimpse your real thoughts in that.”
+“…That’s a pretty subtle peek at what you really think, huh.”
 
-Subaru tried smiling to reassure her, but Rem’s response was not encouraging.
+Subaru tried to reassure her with a smile, but Rem’s response was not encouraging.
 
-With her *memories* lost, she had no foundation on which to trust Subaru. If she had been able to move her legs freely, she might already have run away.
+With her *memories* gone, she had nothing at all to ground her trust in Subaru. Had she had the use of her legs, perhaps she would have escaped long ago.
 
-Though he did not want to think of the misfortune that had befallen her as good fortune for him.
+Not that he wanted to count her misfortune as a blessing, of course.
 
-“I hope you can move your legs again soon.”
+“Hope you can get your legs moving again soon.”
 
-“—Kh, I do not know what to say to that. What are you going to do?”
+“—Hk, even if you say that, I cannot tell. What are you going to do?”
 
-“I told you. First, I’m gonna look for water. With your legs the way they are, I’d appreciate it if you could try not to fight me…”
+“I told you. For now, we’re going to look for water. With your legs the way they are, I’d appreciate it if you didn’t fight me on this…”
 
-With that, Subaru closed the last step between them, crouched down, and turned his back to her.
+With that, Subaru closed the last step between them and crouched, turning his back to her.
 
-Seeing that position, Rem would have understood what he was trying to do.
+Seeing that posture, Rem must have understood what he was trying to do.
 
 “Do you intend to carry me on your back?”
 
-“Well, carrying you princess-style is an option too, but I wouldn’t last too long that way. Personally, it’d help me out if you’d let me give you a piggyback ride, I guess.”
+“I suppose I could carry you bridal-style, but that wouldn’t last long. If you’d let me carry you piggyback, I’d personally be grateful, I guess.”
 
 “————”
 
-Silent for a while, Rem stared at Subaru’s pathetic face. Then she sighed slowly and hesitantly reached for his back.
+For a while Rem said nothing, staring fixedly at Subaru’s pitiful face. Then, with a slow sigh, she hesitantly reached out for his back.
 
-Rem’s slender arms passed over his shoulders and clasped in front of his chest. Feeling the soft weight against his back, Subaru slowly stood, taking care not to jostle her as she clung to him.
+Her slender arms slipped over his shoulders and were tied together in front of his chest. Feeling her soft weight on his back, Subaru rose slowly, careful not to jolt the girl clinging to him.
 
-He felt Rem’s weight. But as he carried her, his thought was how light she was.
+He felt Rem’s weight. But as he carried her, what struck him was how light she was.
 
-Over the past year, he had carried the sleeping Rem any number of times, and each time he had experienced how difficult it was to carry an unconscious person.
+Over this past year he had carried the sleeping Rem many times, and each time he had felt firsthand how hard it is to carry someone unconscious.
 
-He did not feel that difficulty with Rem holding on to him of her own accord like this.
+But he did not feel that now, with Rem clinging to him on her own.
 
 “—? Is something the matter?”
 
-“No, just felt oddly moved. Anyway, about finding water…”
+“No, I just felt a strange sort of deep emotion. Anyway, about finding water…”
 
-“Before that… What are you going to do about that girl?”
+“Before that… what are you going to do about that girl?”
 
-“…Oh.”
+“…Ah.”
 
-Rem jerked her chin over his shoulder. Looking where she indicated, Subaru remembered the problem.
+Rem jerked her chin over his shoulder, and following where she pointed, Subaru remembered the problem.
 
-Rolling about on the meadow, rubbing her bruised bottom and tangled in her own long blond hair, was Louis. —What should he do with this strangely behaving Sin Archbishop?
+There on the grass, rubbing the backside she had landed on, rolling about tangled in her own long golden hair, was Louis. —What should be done with this odd Sin Archbishop?
 
 “————”
 
-Even Subaru could tell that Louis’s current condition was unnatural.
+Even Subaru could tell that Louis’s current state was unnatural.
 
-Her mind had never been something he could call sane, but that was in the sense of her viciousness, not because she had shown glimpses of this sort of regression to infancy.
+Her mind had never been anything you could call sane, but that meant she was vicious, not that a childlike regression had been peeking through.
 
-If anything, she had been intelligent for her age, capable of devilish thoughts that let her lick at the raw edges of another person’s heart however she pleased.
+If anything, she had intelligence beyond her years, and enough room to spin devilish thoughts that licked at the raw spots in others’ hearts however she pleased.
 
 But look at her now.
 
-“Aah, aah-uuh.”
+“Aah, aah-uuh”
 
-She had licked Subaru’s face as soon as he awoke, growled like a little child who knew no words, and even thrown tantrums like a baby.
+Right after waking, she had licked Subaru’s face, growled like a child who knew no words, and thrown baby-like tantrums—such a state.
 
-There was no doubt that something unfathomable had happened to Louis’s mind.
+Something unfathomable had happened to Louis’s mind; there was no doubt about it.
 
-However—
+“But—”
 
-“Does that give me a reason to feel sorry for her?”
+“Is that supposed to be a reason for me to feel sorry for her?”
 
-She was an unforgivable evil. That fact could never waver.
+That she was an unforgivable evil—that fact would never waver.
 
-The last time he had faced Louis, in the Corridor of Memories, experiencing Return by Death had left her mentally traumatized, afraid not only of Subaru but of everything in the world.
+In the final scene, in the Corridor of Memories, Louis had faced him, having suffered psychological shock from experiencing Return by Death, to the point that she feared not just Subaru but everything in the world.
 
-She had already been a pitiful girl then.
+By that point, she had already become a pitiful girl.
 
-But Subaru had not saved her. He had not wanted to save her.
+Yet Subaru had not saved her. He had not even wanted to.
 
-Despite having many choices, Sin Archbishops kept making inhumane choices time and again, until they finally lost sight of any chance to put things right and cut off their own retreat.
+Though she had many choices, she kept making choices that went against humanity, and in the end she lost every chance to correct course and cut off her own way back. That is what the Sin Archbishop did.
 
-Her two brothers were no exception, and neither was she.
+Her two elder brothers were no exception, nor was she herself.
 
-By committing unforgivable evil, Louis Arneb had become a beast fit to fall into hell.
+Having committed unforgivable evil, Louis Arneb had become a beast fit only to fall into hell.
 
 —Why should Subaru have to save someone like that?
 
 “Are you not going to help that girl?”
 
-“…It’s complicated. We were in the same place, but she’s not our friend. She’s the exact opposite, really. Leaving her won’t hurt my conscience.”
+“…It’s complicated. We were in the same place, but she isn’t a friend or anything. If anything, she’s on the opposite side from my friends. I wouldn’t feel bad leaving her behind.”
 
 “————”
 
-Behind him, on his back, he felt Rem hold her breath. It was an understandable reaction.
+He could feel Rem on his back, holding her breath behind him—an understandable reaction.
 
-To Rem, who knew nothing of the circumstances, Louis would look like exactly what she appeared to be: a little, helpless girl. Even if she was, in fact, one of the blasphemers who had toyed with countless lives.
+To Rem, who knew nothing of the circumstances, Louis must look like nothing more than a small, helpless girl, just as she appeared—even if in truth she was one of the blasphemers who had toyed with countless lives.
 
 So Subaru had only one choice.
 
-“We’re leaving her. …She’s more than a burden. I can’t bring a danger along with us.”
+“I’m leaving her behind. …Not just dead weight—I can’t take a danger like that along with us.”
 
-Picking Louis up out of the oncoming shadows in the tower had been an error of judgment in an emergency. Perhaps if he had abandoned her, Subaru and Rem would not have ended up like this.
+Picking up Louis from the surging shadows inside the tower had been a misjudgment in an emergency. Perhaps if he had abandoned her there, Subaru and Rem might have avoided ending up like this.
 
-Truly, nothing but harm and not one bit of good.
+She was truly nothing but harm and not one bit of good.
 
-“I… see.”
+“Is that so.”
 
-“Yeah, that’s right. I can’t say I’ll feel great about it either, but…”
+“Yeah, that’s right. I can’t say I feel great about it, either, but…”
 
-Rem and Subaru himself had to be the highest priorities. He would keep that straight.
+What must come first is Rem, and Subaru himself. He must not mistake that.
 
-With that resolve, Subaru ignored Louis lying on the grass and headed for the forest in the opposite direction—
+Resolved on that, Subaru ignored the sprawled Louis and headed for the forest on the opposite side from her—
 
-“—It seems I was right to trust myself after all, even if I am hollow.”
+“—Just as I thought. Even hollow as I am, it seems I was right to trust myself.”
 
-It was a terribly cold, dry voice.
+It was a voice that was terribly cold and dry.
 
-At that voice whispered close by—right in his ear—Subaru breathed, “Huh?” But before he could react any further, slender arms wrapped around his neck.
+That voice, whispered right beside him, practically at his ear, made Subaru let out a breath: “Eh.” But before he could react further, slender arms wound around his neck.
 
-—Rem, whom he was carrying on his back, was strangling him from behind.
+—Rem, the one he was carrying, was strangling him from behind.
 
 “—Gah.”
 
-“You lure me in with pleasant words, and then you abandon a girl. How am I supposed to believe someone like that just because he tells me to trust him? Please do not play games with me.”
+“You say honeyed words to lure me in, and then you abandon a little girl. How could I possibly believe someone like you when I am told to? Please do not joke with me.”
 
-Unlike her unresponsive legs, the arms around his neck possessed the full strength of an oni.
+Unlike her legs, which would not obey her, the strength in her arms around his neck was pure oni strength.
 
-Unable to pry them off, Subaru found his breathing cut off entirely. He arched backward and, without intending to, fell onto his back in the meadow.
+He could not pull them away, and his breathing was cut off completely. He arched back, and though not on purpose, fell backward onto the grassland.
 
-But even pinned beneath Subaru, Rem did not release her arms. With her behind him, he could not swing his own arms to shake her off.
+But even pinned beneath Subaru, Rem did not loosen her arms. Since she was behind him, he could not swing his arms to shake her off.
 
 Why? The question filled his head.
 
-There was no mystery about it. It was just as Rem had said. In front of a girl who knew and understood nothing, Subaru had rushed too far ahead in his impatience.
+There was no why. It was exactly as Rem had said. Before a girl who knew nothing and understood nothing, Subaru had rushed out of impatience.
 
-And this was the price he was paying—
+And now he was paying the price for it—
 
-“With that evil stench coming off you, claiming you are not plotting anything is shameless, you know!”
+“To give off such a wicked stench and then claim you are not scheming—how transparent you are, you know!”
 
 “————”
 
-Hearing the words evil stench, Subaru remembered.
+Hearing the words “wicked stench,” Subaru remembered.
 
-When he had first met Rem, the greatest reason she had suspected him and considered him dangerous was neither his poor first impression nor the sharp gaze he had been born with.
+When he had first met Rem, the greatest reason she had doubted him and regarded him as dangerous had never been his first impression, or the eyes he had been born with.
 
 —The Witch’s Lingering Scent.
 
-Even Rem, who had lost her *memories* and had nothing left but herself, could still sense it as before.
+Even Rem, who had lost her *memories* and had nothing but herself, could still sense it just as before.
 
-That was the greatest cause of Rem’s distrust.
+That was the greatest cause of Rem’s suspicion.
 
-But he had remembered it, had realized it, far too late—
+Remembering it, realizing it—it was all far too late—
 
 “—Ah.”
 
-He desperately twisted his body and tried to offer an explanation, but he could not.
+He desperately twisted and tried to make an excuse, but it was no use.
 
-And so Subaru’s consciousness slowly, slowly fell into the depths of darkness.
+And so, slowly, slowly, Subaru’s consciousness sank toward the edge of darkness.
 
-He desperately screamed that he could not bear to be killed by Rem like this.
+He screamed inwardly, desperately, that he would not, could not, let it end like this, killed by Rem.
 
-His voice never became a voice.
+The scream never became a voice.
 
 ***
 
-“—Kh, Rem!?”
+“—Hk, Rem!?”
 
-The sudden return of consciousness made Subaru’s upper body jerk upright.
+The sudden return to consciousness made Subaru jerk upright at the waist.
 
-Immediately, pain attacked his throat and sent him coughing. Spitting out the phlegm caught there, Subaru somehow managed to raise himself and look around.
+At once, a throat-searing pain attacked him, and he coughed, spitting up the clinging phlegm, and somehow got himself up and looked around.
 
-He was in the meadow, lying where he had been left.
+The place was the grassland, and Subaru lay sprawled where he had been flung.
 
-It was a familiar sort of awakening, but he immediately knew this was not déjà vu brought on by Return by Death.
+It was a familiar way to wake, but he knew at once it was not the sense of having been here before that Return by Death brings.
 
-—Because neither Rem nor Louis was anywhere around him.
+—There was no sign of Rem or Louis anywhere around him.
 
-“This… is definitely where we landed. I…”
+“This… is the place we were sent to, no doubt about it. I…”
 
-Remembering what had happened just before, he touched his neck, and the pain instantly brought back unpleasant memories.
+Recalling what had just happened, the moment he touched his neck, the pain brought back the unpleasant memory.
 
-Rem had strangled him while he carried her, taking his life. —No, that was not it.
+He had been strangled from behind by Rem, whom he had been carrying, and his life had been taken right there. —No, that wasn’t it.
 
-“My neck hurts… Which means Rem didn’t kill me.”
+“My neck hurts… which means Rem didn’t kill me.”
 
-She had choked him unconscious, but she had not gone so far as to kill him.
+She had choked him out, but she had not gone so far as to kill him.
 
-Surprised by that decision from the Rem who had spoken in such a cold voice, Subaru let out a breath of relief, then immediately chastised himself. This was no time to relax.
+Surprised by the judgment of that cold-voiced Rem, Subaru let out a sigh of relief, then at once reprimanded himself that this was no time to be relieved.
 
-He had not died. In other words, the world had continued from that disastrous turn of events.
+He had not died. That meant the world had continued past the worst outcome from a moment ago.
 
-The Witch’s Lingering Scent had made Rem doubt his character, and she had disappeared with the worst possible impression of him. —The two of them were probably absent because they had tried to escape from Subaru.
+Rem had questioned his humanity because of the Witch’s Lingering Scent, and she had vanished with the worst impression of him possible. —The reason neither of them was here was surely that she had tried to escape from him.
 
-At the end, Rem had loathed Subaru’s decision to leave Louis behind.
+At the end, Rem had been disgusted by Subaru’s choice to leave Louis behind.
 
-He must have looked like a truly heartless man, abandoning a small child in an unfamiliar meadow.
+He must have looked like an utterly callous man, abandoning a little child on an unfamiliar grassland.
 
-“She might not believe me even if I tell her it’s a misunderstanding, but…!”
+“That’s a misunderstanding, you know. Though I doubt she’d believe me if I said so…!”
 
-Regretting his string of bad decisions, Subaru slapped his own cheeks and stood.
+Regretting his string of blunders, Subaru slapped his own cheek and got to his feet.
 
-Looking at the sky, he could tell from the angle of the sun that not much time had passed. Again, he did not want to call it fortunate, but Rem’s legs would not move freely.
+Looking at the sky, the angle of the sun showed that not much time had passed. He did not want to call it lucky, but Rem’s legs were still not under her control.
 
-With those legs, she could not have gone far. The proof was—
+On those legs she could not have gone very far. As proof of that—
 
-“There are drag marks on the grass…! I can follow these!”
+“There are drag marks in the grass…! I can follow these!”
 
-Trying to chase the two girls who had fled into the forest stretching in every direction, without a single clue, would have been the start of an impossible game of tag.
+Chasing the two of them into a forest that spread out in every direction, with no clues at all, would have been a chase of impossible difficulty from the very start.
 
-But following the marks in the grass would tell him where the two had entered the forest. Whether he could continue tracking them from there was a gamble, but—
+But if he followed the marks left on the grass, he could tell where the two had entered the forest. Whether he could track them further from there was a gamble, but—
 
-“I’ve made plenty of bets with bad odds before!”
+“I’ve taken plenty of bad-odds bets before!”
 
-Shouting something hardly worth boasting about, Subaru charged along the trail through the grass. With his speed, he soon identified where the two had entered the forest.
+Shouting something not exactly commendable, Subaru charged after the marks in the grass. With his legs, he quickly pinpointed where the two had entered the forest.
 
-The dense growth of trees gave Subaru the impression of something like a tropical rain forest.
+Dense with thick trees, it gave Subaru the impression of something like a rainforest.
 
-For a moment, he remembered something he had learned on television: that the vast Amazon jungle was as good as a death trap for humans, but—
+For a moment, he recalled something he had seen on TV: that the great jungle of the Amazon was as good as a death trap for humans—
 
-“If Rem went into a place like that, that’s all the more reason I can’t leave her there.”
+“If Rem’s gone into a place like that, I can’t let it slide.”
 
-Neither Subaru nor Rem had made the slightest preparation to enter a forest before ending up here.
+Neither Subaru nor Rem had come here prepared to enter a forest at all.
 
-Thinking of Rem desperately fleeing through the forest on legs that would not obey, he could only curse every one of his rash decisions and what a fool he had been.
+When he thought of Rem fleeing desperately through the forest on legs that would not obey her, he could not help cursing each rash decision, wondering what a fool thing he had done.
 
 “—Rem! Come out! Please! I was wrong!”
 
-Inside the forest, Subaru called at the top of his voice as he trod across soft ground and broad blades of grass. Of course, his voice could instead make Rem and Louis more anxious and drive them farther away.
+Stepping across soft ground and over large clumps of grass in the forest, Subaru called out loudly. Of course, there was a chance that the voice would only stoke the fears of Rem and the others and drive them farther away.
 
-Even so, it was better than continuing to wander the forest with no clue and nothing to go on.
+Still, it was better than wandering the forest endlessly with no clue and nothing to rely on.
 
-Above all, unless he kept taking actions that let him feel he was doing something to find Rem, his guilt and hatred of himself threatened to tear his chest apart.
+Above all, unless he kept acting in ways that felt like searching for Rem, his chest felt ready to burst with guilt and loathing for himself.
 
-So many people had worked so hard for Rem. If anything happened to her, how could Subaru possibly apologize?
+So many people had worked so hard for Rem’s sake—if anything happened to her now, how could Subaru ever apologize?
 
-When he could not even atone by dying.
+And he could not even make amends by dying.
 
-“Rem—! Where are you! Answer me! Please, don’t leave my side!!”
+“Rem—! Where are you? Answer me! Please, don’t leave my side!!”
 
-He raised his voice in the dense forest, hemmed in by trees, as though he did not care if he shouted himself hoarse.
+As if he did not care if his voice went hoarse, he kept shouting in the dense forest, the trees swallowing his cries.
 
-His arms and legs felt heavy as he pressed through the forest, and his exhaustion was immense. Thinking back, Subaru had slept only a few hours after the fierce fighting in the Pleiades Watchtower.
+As he pushed through the forest, his arms and legs grew heavy, and his exhaustion was immense. Thinking back, his body had only slept a few hours after the fierce battle at the Pleiades Watchtower.
 
-Even with the Green Room spirit’s healing increasing his power to recover, it had barely made a dent.
+Even with the healing of the spirit in the Green Room, which had boosted his recovery, it had barely made a dent.
 
-If things went badly, the moment he found Rem, relief might drain his strength and leave him collapsed on the ground.
+If he was not careful, the moment he found Rem, relief might make him lose his strength and collapse.
 
 Wary of that ridiculous possibility, Subaru wandered through the forest—
 
-“Rem—! Answer meee! Please, I was wrong!”
+“Rem—! Answer me—! Please, I was wrong!”
 
-With a hand cupped around his mouth, Subaru kept shouting.
+Cupping his hands to his mouth, Subaru kept shouting at the top of his lungs.
 
-His plea came from the bottom of his heart, but there was no reply from her, and Subaru’s heart only wore thinner.
+It was a cry from the bottom of his heart, but no answer came, and Subaru’s heart only wore thinner and thinner.
 
-He continued pursuing the vanished Rem, desperately peering among the forest’s trees—
+Still chasing the vanished Rem, he strained his eyes desperately at the trees—
 
 “————”
 
-Just as he opened his mouth wide to call Rem’s name again, something appeared at the edge of his vision.
+Just as he opened his mouth wide to call Rem’s name once more, something caught the edge of his vision.
 
-It was a faint change visible through a gap between the trees, beyond the thick leaves. He saw it move differently from the grass swaying in the wind—
+It was a faint movement glimpsed through a gap between the trees, beyond the thick leaves—a motion unlike grass swaying in the wind—
 
 “Re—”
 
-It happened at the very instant he turned his face that way in hope.
+It was the moment he turned toward it, filled with hope.
 
-—An impact rushing at tremendous speed struck Subaru squarely in the chest.
+—That was when a shock came at him at tremendous speed and struck him square in the chest.
 
-“—Kh!?”
+“—Hk!?”
 
-Unable even to scream, Subaru was lifted off his feet by the impact and hurled backward. His back slammed into a tree trunk with terrible force, knocking the breath out of him.
+He could not even scream in that instant. The impact lifted his feet off the ground, and Subaru’s body flew backward. He slammed into a trunk with tremendous force, and the breath was knocked out of him.
 
-“Gah… Wha… t…!?”
+“Guh-hah… what… was… that…!?”
 
-The blow from the gap in the trees directly ahead left his thoughts in confusion and his head spinning.
+The blow had come straight on, through a gap in the trees he had seen, and his thoughts scrambled, his head reeling.
 
-But from the force he had felt, he immediately knew it was an attack. So, even before his thoughts came together, Subaru instinctively tried to leap away.
+But judging by the force of the impact, he knew at once it was an attack. Thus, faster than his thoughts could gather, he tried to leap away from the spot.
 
-However, he could not. Because—
+But he could not leap away. Because—
 
 “—Ah?”
 
-Because the thick arrow that had pierced Subaru’s chest had passed straight through his back and pinned him to the great tree behind him.
+Because the thick arrow that had pierced Subaru’s chest had gone straight through his back and pinned him to the great tree behind him.
 
-“Guh, buh…!”
+“Guh, buh…”
 
-The instant he realized it, the blood welling inside him burst from his throat all at once.
+The moment he realized it, blood came rushing up his throat all at once.
 
-Blood bubbled in great quantities from his pierced, ruptured organs and everything else, and would not stop. Gurgling out blood instead of breathing, Subaru once again struggled for air.
+Gurgling, blood poured out in floods from his pierced, ruptured organs and everything else, and it would not stop. Gurgling, spitting up blood in place of breath, Subaru struggled to breathe again.
 
-In agony, he seized the arrow in his chest and tried to pull it out.
+Writhing in agony, he gripped the arrow in his chest and tried to pull it out.
 
-It did not budge. The arrow was firmly lodged in the tree along with Subaru, holding him immobile.
+It would not budge. Firmly, the arrow stood embedded in the tree along with Subaru, holding him fast.
 
 What was this arrow?
 
-It had struck with an impossibly, abnormally thick and powerful shaft. A mighty bow indeed—his pierced body was pinned like an insect specimen, left only to struggle hideously—
+It was a blow that was hopelessly, unnaturally thick and strong—truly the work of a mighty bow. His pierced body was pinned like a specimen of an insect, squirming, struggling in vain—
 
-“Ah-eh, ub, ehh, muh…!”
+“Ae, ubu, eh, mm…”
 
-Through the blood pouring out, he still called the name of the girl who must be somewhere in the forest. His wordless call carried a warning of the threat lurking among the trees.
+Through the blood spilling from his mouth, he still called out her name, somewhere in the forest. In those wordless cries he put a warning about the threat hiding among the trees.
 
-Someone hiding in the forest had aimed a bow and arrow at him.
+Someone lurking in the forest had taken aim at them with a bow and arrow.
 
-And Subaru, wretchedly, had failed to reach Rem, and now, like this, unable to do anything—
+And so Subaru, miserably, could not reach Rem, and like this, unable to do anything—
 
-“—Muh.”
+“—Mm.”
 
-What in the world was happening? Where was he, and what should he do?
+What on earth was happening? Where was this, and what should he do?
 
-The heat rising within him and the pain he had noticed far too late spread throughout his body. Blood began running from Subaru’s eyes, his nose, even his ears.
+Rising heat and pain that he had realized far too late spread through his whole body, and blood began to flow from his eyes, his nose, his ears.
 
-Feeling himself being lost, hollowed out, feeling cold *death* drawing near, Subaru desperately strained his eyes, worked his throat, and called her name to the very end.
+Feeling himself slipping away, becoming hollow, sensing the cold approach of *death*, Subaru desperately strained his eyes and trembled his throat, calling her name to the very end.
 
-—He called her name to his dying breath.
+—He called her name to the very end.
 
-Gurgling, gurgling, drenched in blood.
+Gurgle, gurgle, drenched in blood.
 
-Until the very last moment, he called her name, called it, kept calling it.
+To the very last, he kept calling her name: calling, calling, calling.
 
-Kept calling—
+Still calling—
