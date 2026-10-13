@@ -106,7 +106,7 @@ While she had swapped places with Echidna and kept sleeping in the depths of her
 
 Of course Echidna, a companion of ten years, was shaken. Even Julius, whose memories of her were nearly brand-new, was so plainly unsettled that you could read it on his face.
 
-What surprised Anastasia more was that Beatrice, who ought to be close to Subaru and Rem, was keeping up with the conversation just fine.
+What surprised Anastasia more was that Beatrice, who ought to be close to those two, was keeping up with the conversation just fine.
 
 “You holdin’ up all right, Beatrice-chan? No, ‘all right’ isn’t quite the way to put it. But you’re not all in a tizzy, are you.”
 
@@ -152,7 +152,7 @@ Still, precisely because they were rivals, debts owed in either direction should
 
 “So then~? I think it’s a really good thing that the Onii-sans are alive~, but where did the two of them go, I wonder~?”
 
-Meili, cheerfully oblivious to the mood, asked while playing with the little Red Scorpion perched on her head.
+Meili, cheerfully oblivious to the mood, asked while playing with the Little Red Scorpion perched on her head.
 
 To that question, Julius began, “As for that,”
 
@@ -240,7 +240,7 @@ Rating him as a knight beyond reproach for how smoothly their thoughts meshed, A
 
 “Further south… surely that would mean…”
 
-“—You mean they went all the way to the Vollachia Empire down south~?”
+“—You mean they went all the way to the Vollachian Empire down south~?”
 
 Compared to Emilia, who was aghast, Meili’s surprise was small.
 
@@ -248,7 +248,7 @@ But that reaction came from not understanding how serious the matter was. If it 
 
 If Subaru and the others had crossed a national border—and into the southern empire at that—it would be a serious problem.
 
-“The Vollachia Empire to the south and the Kingdom of Lugunica have a non-aggression pact for the duration of the Royal Selection… that’s how it’s meant to be, wasn’t it, Julius?”
+“The Vollachian Empire to the south and the Kingdom of Lugunica have a non-aggression pact for the duration of the Royal Selection… that’s how it’s meant to be, wasn’t it, Julius?”
 
 “Yes. I do not suppose you are aware of this, but I also accompanied the approach for the pact, together with Reinhard and Ferris, and met the Emperor of the Empire in person.”
 
@@ -270,7 +270,7 @@ Amid his finely made features, he lowered his gem-like yellow eyes, and
 
 Julius had turned it over every which way, but his conclusion came down to one of regret.
 
-Anastasia had no choice but to reach the same conclusion as Julius. If they tried to enter the Vollachia Empire, breaking through the front gate was impossible.
+Anastasia had no choice but to reach the same conclusion as Julius. If they tried to enter the Vollachian Empire, breaking through the front gate was impossible.
 
 They would have to search for a back route, but that would take both time and connections.
 
@@ -286,7 +286,7 @@ Yet Anastasia was the one startled, by Emilia’s calm judgment from someone who
 
 Her eyes wavered and her voice trembled faintly, but she was making a conscious effort to hold herself in check.
 
-As though she had no intention of standing idle for even a second, not if it meant bringing Subaru and the others home.
+As though she had no intention of standing idle for even a second in bringing Subaru and the others home.
 
 “You two, Subaru and Rem must surely be together, right?”
 
@@ -326,7 +326,7 @@ On top of that, they had to fulfill part of their original purpose for coming to
 
 “Yes, that’s so true. But Subaru and the others must be having it even harder, I’m sure.”
 
-Emilia clenched her fist and thought of Subaru, flung off to some distant place. Beside her, Meili, with the little Red Scorpion on her head, narrowed her eyes and shrugged. “Yes, yes.”
+Emilia clenched her fist and thought of Subaru, flung off to some distant place. Beside her, Meili, with the Little Red Scorpion on her head, narrowed her eyes and shrugged. “Yes, yes.”
 
 And so the group set about their preparations—or tried to.
 
@@ -498,7 +498,7 @@ But—
 
 Rem answered Subaru, whose voice had gone tight, in a rapid stream of words, and tried to put strength into her legs. But the more desperately she tried, the more the serious situation stood out.
 
-It was not that she could not brace her legs. Her legs simply were not carrying her will.
+She could not even brace her legs. Her legs simply were not carrying her will.
 
 “She’s been out so long that her legs and hips got weak? No, wait—the strength that dragged me down a minute ago wasn’t the strength of someone who’d been bedridden.”
 
@@ -668,7 +668,7 @@ Not that he wanted to count her misfortune as a blessing, of course.
 
 “Hope you can get your legs moving again soon.”
 
-“—Ugh. Even if you say that, I cannot tell. What are you going to do?”
+“—Hk, even if you say that, I cannot tell. What are you going to do?”
 
 “I told you. For now, we’re going to look for water. With your legs the way they are, I’d appreciate it if you didn’t fight me on this…”
 
@@ -818,7 +818,7 @@ The scream never became a voice.
 
 ***
 
-“—Kh, Rem!?”
+“—Hk, Rem!?”
 
 The sudden return to consciousness made Subaru jerk upright at the waist.
 
@@ -922,7 +922,7 @@ It was the moment he turned toward it, filled with hope.
 
 —That was when a shock came at him at tremendous speed and struck him square in the chest.
 
-“—Kh!?”
+“—Hk!?”
 
 He could not even scream in that instant. The impact lifted his feet off the ground, and Subaru’s body flew backward. He slammed into a trunk with tremendous force, and the breath was knocked out of him.
 
@@ -966,7 +966,7 @@ What on earth was happening? Where was this, and what should he do?
 
 Rising heat and pain that he had realized far too late spread through his whole body, and blood began to flow from his eyes, his nose, his ears.
 
-Feeling himself slipping away, becoming hollow, sensing the cold approach of *Death*, Subaru desperately strained his eyes and trembled his throat, calling her name to the very end.
+Feeling himself slipping away, becoming hollow, sensing the cold approach of *death*, Subaru desperately strained his eyes and trembled his throat, calling her name to the very end.
 
 —He called her name to the very end.
 
