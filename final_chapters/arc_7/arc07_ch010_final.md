@@ -1,677 +1,677 @@
 # Chapter 10 — The People of Shudraq
 
-An insolent, arrogant smile—one directed at him through the mask—and Subaru quietly caught his breath.
+Subaru quietly caught his breath at the insolent, arrogant smile directed at him through a mask.
 
-This insolent man must be the one who showed Subaru the way when he was separated from Rem on the plains, the one who gave him that knife. The mask keeps Subaru from being certain, but the voice and the manner were familiar. That the man knows Subaru’s name is proof, too.
+This insolent man must be the one who showed Subaru the way after he was separated from Rem on the plains, the one who gave him that knife. The mask made it impossible to be certain, but both his voice and his manner had been familiar. That he knew Subaru’s name was further proof.
 
 “————”
 
-Subaru lay on bare earth inside a wooden cage, battered from head to toe, not just his limbs. It seemed his fate had not yet run out.
+Inside a wooden cage, laid out on bare earth, his limbs and his whole body battered to ruin, Subaru’s lifeline, it seemed, had not yet run out.
 
-He had led Todd and the imperial soldiers into the forest, used his own miasma as bait to draw in the Witchbeasts, and tried to slip away in the gap while they were being mauled—
+He had led Todd and the imperial soldiers into the forest, used his own miasma as bait to draw in Witchbeasts, and then tried to slip away while they were busy being attacked—
 
 “And then I…”
 
-“From what I hear, you wandered into the forest and were caught in a trap. The villagers have been making a great fuss, for a human was caught in a trap meant for beasts.”
+“From what I hear, you were caught in a trap while wandering the forest. The villagers have been making a commotion, saying a man was caught in a trap meant for beasts.”
 
 “A trap? A village…?”
 
-Hearing the masked man’s explanation, Subaru shook his aching head and turned his attention beyond the cage.
+Hearing the masked man’s explanation, Subaru shook his aching head and turned his attention to the world beyond the bars.
 
-The wooden cage holding Subaru was a far shoddier affair than the iron ones he had seen at the imperial camp. It looked makeshift, or rather, hastily thrown together.
+The wooden cage holding him was a far shoddier affair than the iron cages he had seen at the imperial camp. It looked hastily put together, thrown up in a rush.
 
-Beyond the cage, in the distance, stood a jumble of tall trees and a stretch of land cleared from among them. To Subaru’s eye, it was probably something like the village in the Sanctuary.
+Beyond the cage, at a distance, stood a crowd of tall trees and a stretch of land cleared from among them. To Subaru’s eye, it most resembled the village of the Sanctuary.
 
-The Sanctuary, too, had been a village built deep in the forest called the Kremaldi Forest. But unlike the Sanctuary, where there had been houses and even a church amid the trees, this village was, to put it kindly, log cabins, and to put it bluntly, nothing but primitive dwellings.
+The Sanctuary, too, was a village built deep in a forest called the Kremaldi Forest. But where the Sanctuary had houses and buildings like a church even in the woods, this village had, put kindly, log cabins, and, put bluntly, nothing but primitive dwellings.
 
-Calling it “back-to-nature living” seemed the best way to put a pretty face on it.
+Calling it rustic seemed the wisest way to smooth things over.
 
-What mattered more to Subaru, though, was not the village’s shabbiness but who lived in it.
+What mattered more to Subaru than the village’s poverty was who lived in it.
 
 In other words—
 
 “—The People of Shudraq?”
 
-“Oh? So you knew of them. Well, judging by your wretched state, you must have shouldered a great deal of hardship in a single day, I suppose. Did you find the woman who was separated from you?”
+“Oh? So you know of them. Well, judging by that wretched state of yours, you must have taken on a great deal of hardship in a single day. Did you find the woman you were separated from?”
 
-“…Yeah. Thanks to you.”
+“Yeah. Thanks to you.”
 
-Catching Subaru’s mutter, the masked man asked that of him, and Subaru let out a deep breath.
+Subaru let out a deep breath at the masked man, who had caught his mutter and was asking about it.
 
-The masked man kept his composure, but he, too, was locked in the cage, just as Subaru was. Unless he was an important figure in this village, or had the eccentric taste of sharing a cage with his captive, his position must have been the same as Subaru’s.
+The masked man kept his composure, but he too was in the cage like Subaru. Unless he was an important person in this village with an eccentric taste for locking himself in with a captive, his situation must be the same as Subaru’s.
 
-Subaru had only just been made a prisoner at the imperial camp, and now he was a prisoner here, too.
+Having only just been made a prisoner at the imperial camp, Subaru had now been taken captive here, too.
 
-Still, there was more to it than that.
+But that was not the only point.
 
-“—Hey, did someone patch these up? The wounds on my shoulder and back?”
+“—These wounds on my shoulder and back. Did someone treat them?”
 
-He touched his own shoulder and back, and from the tight pressure binding them, he could tell the bleeding had been stopped. The sharp smell that prickled his nose also seemed close to disinfectant or some other medicinal solution.
+Touching his shoulder and back, Subaru felt the tight pressure of binding and realized the bleeding had been stanched. The sharp smell that stung his nose seemed close to that of medicinal solution.
 
-To Subaru’s question, the masked man snorted. “Hmph.”
+At Subaru’s question, the masked man snorted, “Hmph,” and said:
 
-“Without treatment, you would have died as you were, for you were in such a state. The lot of them must have been at a loss over what to do with you—much as I was, wondering what the right course might be.”
+“Without treatment, you were in such a state that you might have died where you lay. Those men must have been at a loss over what to do with you, just as I was, unsure which course was right.”
 
-“Where does that composure of yours come from…?”
+“Where does that composure of yours come from…”
 
-“If you must know, it comes from the soul. And you—how long do you intend to keep parading your disgrace, Natsuki Subaru?”
+“If I must name it, it comes from the soul. How long do you intend to keep displaying your disgrace, Natsuki Subaru?”
 
-“Mind your own—”
+“Unnecessary—”
 
-He was about to fire back that it was none of his business, but the pain from his wounds made him clench his teeth.
+He was about to fire back that it was none of his business when the pain in his wounds made him clench his teeth.
 
-The treatment was the bare minimum, there only to keep Subaru from dying. It was not meant to close the wounds quickly or take away the pain. Compared with what he had received at the imperial camp, the conditions here were wretched.
+The treatment was the bare minimum, meant to keep Subaru from dying, not to close his wounds quickly or ease the pain. The conditions were far worse than what he had received at the imperial camp.
 
-Yes. Thinking of the imperial camp, Subaru realized something.
+Yes, thinking of the imperial camp, Subaru realized something.
 
-There had been a reason he needed to get back to that camp as soon as possible.
+There was a reason he had to get back to that camp as quickly as he could.
 
-“Dammit… how long has it been since I was brought here?!”
+“Damn it… how long has it been since I was brought here?!”
 
-“—Let me see. Two hours, I should say. Mark you, that is ample mercy from me. Had I not had my reasons, I would have woken you far sooner—”
+“Let me see… two hours, roughly. Know that this is ample mercy, which I have granted you. Had I not been considerate, I would have roused you far sooner—”
 
 “Why didn’t you wake me sooner?!”
 
 “————”
 
-Planting his trembling knees on the ground, Subaru made his appeal, and the masked man narrowed his eyes.
+Subaru pressed his trembling knees to the ground as he made his complaint, and the masked man narrowed his eyes.
 
-From his point of view, it was an outrageous accusation. Subaru had been carried in covered in wounds and near death, and the reason the man let him sleep for two hours was surely that he judged rest was needed.
+From his side, it was a preposterous accusation. Subaru had been carried in covered in wounds, near death, and the man had let him sleep for two hours, most likely because he judged that rest was needed.
 
-Afterward, if stepping on Subaru’s head had been a crime born of losing patience, then one could say he, too, has a Vollachian temperament. But if that were so—
+And if stepping on Subaru’s head afterward had been a crime committed because the man could no longer hold his temper, then he too could be said to have a Vollachian temperament. But if that were so—
 
-“It would’ve been better if you’d hit your limit sooner.”
+“I wish you’d reached your limit sooner.”
 
-“How strange. Fool, do you even understand what you are saying? You are saying it would have been better for you had I stepped upon your head sooner.”
+“How strange. Do you know what you are saying? You are saying you wish I had stepped on your head sooner.”
 
-“Yeah, that’s right! What other way is there—Guh… ngh…”
+“Yeah, that’s right! What else would I—Guh… ngh…!”
 
-Spouting unreasonable logic, Subaru’s vision flickered red.
+Subaru kept spouting unreasonable logic as his vision flashed red.
 
-Every part of him ached, but the worst was the fresh stab wound near his back, around his shoulder blade. It was the last blow, Todd’s knife, aimed at Subaru’s back as he fled.
+Every part of him ached, but the worst of it came from the stab wound newly opened near his back, at his shoulder blade: the final blow, Todd’s knife, aimed at Subaru as he fled.
 
-Looking back, the knife that had stabbed him was the one the masked man had given him, and it was a strange bit of karma to be reunited with him like this, wounded by that very blade.
+Thinking back, the knife that had stabbed him was the one the masked man had given him. It was a strange twist of fate to meet him again with a wound that knife had dealt.
 
-In any case—
+Anyway—
 
-“I left Rem back at the imperial camp… I have to get back there before those soldiers I pitted against the Witchbeasts in the forest return to camp, or Rem’s…”
+“I left Rem back at the imperial camp… Before the soldiers who fought the Witchbeast in the forest get back to camp, I have to get back too, or Rem will…”
 
-There was no time before Todd and the others got out of the forest, returned to camp, and finished their reports.
+There was no time to lose. Before Todd and the others got out of the forest, returned to camp, and made their reports—
 
-When the giant serpent shattered the formation, Jamal and the others had naturally focused on dealing with the Witchbeast. Of all of them, Todd alone had put killing Subaru first.
+When the giant serpent shattered their formation, Jamal and the others naturally put dealing with the Witchbeast first. But of them all, only Todd had put killing Subaru first.
 
-Most likely, Todd had figured out that Subaru was the one who had drawn the beasts in. In that moment, he had tried to take care of Subaru on the spot, so that Subaru could not summon a second one. That split-second judgment and execution were nothing to scoff at, and must not be underestimated.
+Todd had most likely realized that Subaru was the one who had drawn the Witchbeast in. In that moment, Todd had tried to deal with him immediately, so that Subaru would not summon a second one. That split-second judgment and action cannot be underestimated, and must never be underestimated.
 
-Subaru had at least tried to stress how thin his ties to Rem and the others were, to give the impression that nothing about him could be pried out of them—
+Admittedly, he had tried to stress how little connection he had with Rem and her group, to leave the impression that no information about Subaru could be drawn out of him—
 
-“If they have no proof, they might just try torture first.”
+“Without proof, they might at least try torturing him, just to see.”
 
-That is the sort of menace the Vollachian Empire holds, starting with Todd.
+That is the sort of menace the Vollachian Empire carries, starting with Todd.
 
-To keep that from happening, Subaru must go back and save Rem.
+To keep that from happening, Subaru had to go back and save Rem.
 
 And yet—
 
-“Not in a place like this…!”
+“Not here…!”
 
-“—I see. I surmise that this Rem is the woman you were searching for. After parting from me, you appear to have been through quite an ordeal. The imperial soldiers outside the forest, I take it?”
+“—I see. I take it this Rem is the woman you were searching for. She seems to have suffered a considerable ordeal after parting from me. The imperial soldiers beyond the forest, then?”
 
-“Yeah, that’s right! She got caught! So I put on a little act to get out… but I couldn’t bring Rem with me. So…”
+“Yeah, that’s right! She got captured! So I put on an act to get away… But I couldn’t bring Rem with me. So…”
 
-“So that is your desperation. No wonder I thought you had the look of one long accustomed to captivity.”
+“So that is the desperation. No wonder you have the look of a man well used to captivity.”
 
-“Who’s got a prisoner’s face?! Besides—”
+“Who’s got a prisoner’s face? And besides—”
 
-Isn’t the masked man caught, too?
+Wasn’t the masked man captured too?
 
-Even though he owed the man a debt of gratitude, Subaru had been on the verge of shouting, his patience worn thin. But a certain realization stopped that rash act of his.
+Though he owed the man a debt, Subaru, running short on composure, nearly shouted back. But a certain realization halted that rash outburst.
 
 “————”
 
-Trading insult for insult, absorbed in his quarrel with the masked man, Subaru felt a different kind of gaze pierce the side of his face.
+Trading barbs with the masked man, Subaru had been so focused on the argument that he felt a different kind of gaze boring into the side of his face.
 
-When he turned, he saw two lights peering in through the gaps in the bars from outside the cage. As they slowly took shape, he realized they were a pair of green eyes.
+Turning, he saw two points of light peering through a gap in the bars from outside the cage. As they slowly took shape, he realized they were a pair of green eyes.
 
-The owner of those eyes blinked when Subaru’s gaze turned their way.
+The owner of those eyes blinked when Subaru’s gaze turned toward them.
 
 “—Ah, he noticed Uu!”
 
-“Wh… what…”
+“What…”
 
-“I have to tell Mi.”
+“I gotta tell Mi.”
 
-Saying this, the owner of the green eyes slipped away from the bars. Subaru hastily tried to stop her with a “Wait!” but he was too late.
+Saying that, the owner of the eyes slipped away from the bars. Subaru hurriedly tried to stop her—“Wait!”—but he was too late.
 
-By the time Subaru lunged at the bars, she had already slipped away, running off without so much as a glance back.
+By the time Subaru lunged at the bars, she had already slipped away and was running off, not sparing him a single glance.
 
-“What was that…?”
+“That was…”
 
-“A girl of the People of Shudraq. Curious, no doubt. When I was alone, she came to peer inside more than once. ‘Show your face!’ ‘Take off that mask!’ She is unbearably insistent about it…”
+“The girl is one of the People of Shudraq. Curious, I suppose. When I was alone, she came by several times to peer in. She would nag, ‘Show me your face. Take off that mask,’ and there was no end to it…”
 
 “————”
 
-Clearly displeased with the girl’s behavior, the masked man folded his arms and grumbled.
+The masked man, apparently displeased with how the peeper had behaved, folded his arms and grumbled.
 
-Unfortunately, Subaru had no leeway to answer that complaint. His attention had been snatched away by the one moving off—that little girl.
+Subaru had no room to respond to that grumbling. His attention had been taken by the one who was moving away: the young girl.
 
-She was a little girl with brown skin, ten years old or so.
+She was a young girl of perhaps ten, with dark brown skin.
 
-She wore a white cloth wrapped around her body, in an outfit left bare in many places for ease of movement. It was likely attire suited to a land with a subtropical feel like this one.
+She had white cloth wrapped about her body, leaving much of her bare, an outfit made for easy movement and probably suited to a land with a subtropical air like this one.
 
-Her hair, cut close to a bob, was pink only at the tips, most likely from dye. Near the roots it was black, which matched Todd’s explanation that the People of Shudraq had black hair.
+Her bob-like hair was dyed pink only at the tips, an unusual color, most likely from dye, since the roots were black. That matched Todd’s explanation that the People of Shudraq have black hair.
 
-But what shocked Subaru even more was not the peculiarity of her appearance, but the fact that it was not something he had seen for the first time.
+But what truly shocked Subaru about her appearance was not its strangeness. It was that he had seen her before.
 
 “—Me.”
 
-She was the girl who had killed him, his memory insisted.
+The girl who had killed him, his memory insisted.
 
-This was the girl who had used a poisoned arrow to pierce Subaru’s back and bring him to his death.
+She was the very girl who had shot Subaru in the back with a poisoned arrow and brought about his death.
 
-The girl who had fled the flames racing across the jungle, set alight because of Subaru’s slip of the tongue, and who had glared at him with hate-soaked eyes—
+The girl who had fled the burning land after Subaru’s slip of the tongue set the jungle ablaze, glaring at him with eyes drenched in hatred—
 
-The dots connected in Subaru’s mind.
+In Subaru’s mind, the dots connected.
 
-The reason the girl had looked at him with hatred in her face back then was none other than this: it had been revenge against the one who had burned her land and her comrades to death.
+The reason the girl had looked at him with hatred back then was none other than this: it had been revenge, aimed at the cause that had burned her land and her companions to death.
 
-“What is it? You have gone quiet, as though someone had doused you with water.”
+“What is it? You’ve gone quiet, as if someone doused you with water.”
 
 “—Ah.”
 
-A man’s voice reached Subaru’s back as he pressed his forehead against the wooden bars and bit his lip.
+Pressing his forehead to the wooden bars, lips clenched, Subaru heard the man’s voice at his back.
 
-The masked man remained seated where he had been at first, watching Subaru, whose emotions were swinging wildly. The gaze was deeply uncomfortable, and Subaru looked away.
+The masked man still sat in his original spot, watching Subaru, whose emotions swung wildly. His gaze made Subaru deeply uncomfortable, and he looked away.
 
-“An elusive man, you are. In any case, you had better stop your ranting. Silencing you here would be troublesome, and it wastes your strength. Without needing to shout at every turn—”
+“You are an elusive man. In any case, you would do well to stop raving. Silencing you here would bring enough trouble, and it wastes your strength. You need not shout at every turn—”
 
 “Without shouting…?”
 
-“—They come to hear you out. There.”
+“—They will come to hear what we have to say. There.”
 
-Following the man’s jerk of the chin, Subaru turned, his eyes going wide.
+Following the man’s jerk of the chin, Subaru turned, and his eyes went wide.
 
-Slowly, the dim view was lit by flames—torchlight. Several figures appeared, carrying torches, and they came toward the cage where Subaru and the masked man were locked.
+Slowly, the gloom was lit by fire: torchlight. Several figures holding torches appeared, coming toward the cage where Subaru and the masked man sat.
 
-At the front stood a tall woman with a strong, well-trained build. Her hair, which had probably once been black, was dyed red, and her brown skin was marked with white painted patterns across her face and body. Her green eyes had a piercing intensity.
+At the front was a tall woman with a sturdy, well-trained build. Her hair, which had likely once been black, was dyed red. Her dark skin bore white painted patterns on face and body, and her green eyes had a fierce, intense look.
 
-Trailing behind her, peeking out, came the girl from before. The group approaching numbered about ten, and all of them seemed to be women.
+Peeking out from behind her, following along, was the earlier girl. The group approaching numbered about ten, and all of them seemed to be women.
 
 “————”
 
-But Subaru was cowed despite himself by that pressure.
+Yet Subaru was unwittingly cowed by the sheer pressure of them.
 
-This group had a wild air, unlike the knights of the Kingdom of Lugunica or the Vollachian soldiers he had seen earlier. They had a beauty like a pack of beasts, bound together by instinct.
+The wild group, unlike the knights of the Lugunica Kingdom or the Vollachian soldiers he had seen earlier, had a beauty like a pack of beasts disciplined by instinct.
 
-Not built on logic but on instinct at its core—that was the impression.
+It was a group built with instinct at its core rather than logic. That was the impression.
 
-Having formed that impression from the way they walked, Subaru watched as the women—the People of Shudraq—stopped before the cage that held him and fixed their gaze on the two inside.
+Having formed that impression from their approach, Subaru watched as the women—the People of Shudraq—stopped before the cage that held him and fixed their gaze on the two inside.
 
-And—
+And then—
 
-“Awake, it seems.—Just who are you two, exactly?”
+“Awake, it seems. What are you two, exactly?”
 
-So she asked, lumping Subaru and the masked man together.
+She put the question to Subaru and the masked man both, lumping them together.
 
 ***
 
 —Who are you?
 
-It is a fairly common question in stories, but one rarely asked in real life.
+It is a line often heard in stories, but rarely asked in real life.
 
-Being suspected of who you really are and having it pressed on you is not something that happens often in everyday life. Unless you work in a profession that requires asking or answering such questions, it may be a phrase that never touches your life.
+Being suspected of who you really are, and having it pressed on you, does not happen often in everyday life. Unless one has a job that calls for asking or answering such questions, it may be a phrase many people never hear in their whole lives.
 
-In that sense, it is not a question Subaru knows well, either.
+In that sense, it is not a question Subaru is very familiar with, either.
 
-Still, he can vividly recall the first time anyone asked him that in his life.
+Still, he can clearly recall the first time someone asked him that.
 
-Who Subaru is, and what he is after.
+Who Subaru was, and what he was after.
 
-The first person to ever ask Subaru that was Rem, when she grew suspicious of his identity at the mansion.
+The first person in his life to ask him that was Rem, who had grown suspicious of his identity at the mansion.
 
-“Not you… but you two…?”
+“Not you, but you two…?”
 
-Shaking off that memory, Subaru was left with question marks floating over his head.
+Shaking off the memory, Subaru was left puzzled by the question.
 
-Even if they were locked in the same cell, Subaru and the masked man barely knew each other. Or rather, putting them together was the other side’s doing, and Subaru had virtually no part in it.
+Even though they had been shut in the same cage, Subaru and the masked man had little connection. Or rather, locking them together had been the other side’s doing; Subaru’s involvement was practically zero.
 
-To treat them as being in the same position is a rather crude way of thinking, isn’t it?
+Treating them as being in the same position was a rather rough way of thinking, wasn’t it?
 
-“Do not snag on trivial matters. It was I who told them that you and I are acquainted. The question was asked for no other reason.”
+“Do not snag on trivial matters. It was I who told them you and I were acquainted. The question follows from that and nothing more.”
 
-“Y-you…! ‘Acquainted’? That’s not even close!”
+“Y-you…! Acquainted?! That’s going a bit far, isn’t it?!”
 
-“I have told no lie. You and I, when we see one another, know each other for acquaintances. What more is needed to call someone an acquaintance?”
+“I have told no lie. You and I, one look at each other, and we know each other for acquaintances. What more is needed to call someone an acquaintance?”
 
-“Th-that’s seriously messed-up logic…”
+“W-what insane logic…”
 
-It was a high-handed way of talking, but Subaru recognized that forceful line of argument.
+It was an overbearing way of talking, but Subaru knew this kind of forceful reasoning.
 
-There is one among his acquaintances who brandishes logic like this to steamroll Subaru and everyone else.
+Speaking of acquaintances, one of the people he knew brandished this very sort of logic to bowl over Subaru and everyone else.
 
-Subaru’s head reeled at the thought that important people were so often like this, but—
+Maybe powerful people tended to be like this, Subaru thought, his head spinning—
 
-“Oi. Whispering about what? Answer the question.”
+“Hey. What are you two whispering about? Answer the question.”
 
-“Ahem, ahem—my name’s Natsuki Subaru! As you can see, I’m a pitiful, miserable, beat-up lost soul! And the guy back there…? Uh…?”
+“Ahh, ahh—my name is Natsuki Subaru. As you can see, I’m a pitiful, wretched, battered lost child! And that guy back there… uh…?”
 
 “—Abel.”
 
-“Yeah, Abel! He’s a nasty piece of work with a mask on, hiding his face, and an arrogant, insolent personality to boot. But he has his moments, too, like gifting a knife to a lost soul. That unexpected gap has made a whole bunch of girls cry—a total playboy! So, go on, introduce yourself!”
+“Yes, Abel! He’s got a mask on, hiding his face, and a haughty, unpleasant personality to match. But he does give a lost soul a knife as a present, and with that unexpected gap, he’s made more than a few girls cry. A real playboy! Okay, now, please, your introduction!”
 
-“Oh… Oh? I am Mizelda, though…”
+“Oh… er…? I am Mizelda, though…”
 
-Swept up in Subaru’s relentless rush, the woman at the front—Mizelda—gave her name.
+Swept along by Subaru’s relentless momentum, the woman at the front, Mizelda, gave her name.
 
-Once he had the presence of mind to look them over, he found a remarkably apt word for the air surrounding Mizelda and the other women—*Amazons*.
+When he had the room to look them over properly, he found a very apt word for the air that Mizelda and the other women gave off.—*Amazons*.
 
-There were many women, with trained, sinewy bodies and body paint that fit the image of a tribe or ethnic minority. Some even carried bows across their backs. They looked exactly the part.
+Mostly women, with tough, trained bodies; body paint in the style of tribal or minority peoples; some with bows slung across their backs. They were exactly that.
 
-The People of Shudraq, as Subaru understood the word, were Amazons, and there was no mistaking it.
+The People of Shudraq were, as far as Subaru was concerned, Amazons, no doubt about it.
 
-“Oh, and it’s a surprise, too, that the masked guy’s name turns out to be Abel…”
-
-“————”
-
-“Forget that for now! Listen, Mizelda-san, and everyone of Shudraq!”
-
-Putting off any mention of the masked man—Abel—Subaru raised his voice to the gathered women.
-
-From the look of things, they did not seem intent on killing him on the spot. That much could be gathered from the treatment they had given him, and from the way they had shown they were willing to hear him out.
-
-Then, if he spoke sincerely and earnestly, maybe they would understand.
-
-“You might already know, but there’s an imperial camp set up outside this forest. My precious girl is being held there, and if I don’t get back right now, she’s in danger! So let me go!”
+“By the way, it’s a shock that the Mask Man’s name turns out to be Abel…”
 
 “————”
 
-“And the soldiers are after the People of Shudraq. They say they’d rather talk, but they’re ready to fight if it comes to that. If that’s the case, I could…”
+“That can wait! Listen, Mizelda-san, and everyone of Shudraq!”
 
-He started to say he could smooth things over and set up a place for talks, then shut his mouth.
+Setting aside any mention of the masked man, Abel, Subaru raised his voice to the gathered women.
 
-To be sure, if that could be done, there might be no fighting between the imperial soldiers and the People of Shudraq. But it was no longer possible for Subaru to broker it.
+From the look of it, they had no intention of killing him out of hand. That was clear from the treatment of his wounds and from their willingness to hear him out.
 
-In Todd’s eyes, Subaru was the very man who had led them into a Witchbeast trap. They would never trust him, and expecting it was far too convenient.
+So if he spoke with sincerity and earnestness, they might understand.
 
-Subaru had quite clearly weighed Rem against Todd and the others.
+“You might already know, but the imperial soldiers have set up a camp beyond this forest. My precious girl is being held there, and she’s in danger unless I get back right now! So let me go!”
 
-And he had chosen to harm them in order to save Rem. He could not escape the responsibility for that choice.
+“————”
 
-“Sorry, I take that back. It’s true the soldiers are after everyone of Shudraq. They’ve set up camp with a big force, so even if you fight…”
+“And the soldiers are after the People of Shudraq. They say they’d rather talk, but they’re ready to fight if it comes to that. If that’s the way it is, I can…”
 
-“—You say we would lose?”
+He had started to offer to step in, smooth things over, and set up a place for talks, but he clamped his mouth shut.
+
+Certainly, if that could be done, there might be no fighting between the imperial soldiers and the People of Shudraq. But it was impossible for Subaru to broker such a thing now.
+
+To Todd and his men, Subaru was the very man who had led them into a Witchbeast trap. No one would trust him, and expecting trust was far too much to ask.
+
+Subaru had, quite plainly, weighed Rem against Todd and his men.
+
+He had chosen to do them harm to save Rem. He could not escape responsibility for that choice.
+
+“Sorry, I take that back. It’s true, the soldiers are after all of you, the People of Shudraq. They’ve set up camp with a lot of men, so even if you fight…”
+
+“You say we would lose?”
 
 “Ah…”
 
-In numbers and in the tactics available to them, there was no denying they were at a disadvantage.
+Numbers, the difference in the tactics available—on those points, their disadvantage could not be denied.
 
-Cutting off Subaru as he tried to say so, Mizelda spoke in a quiet voice. At her reaction, Subaru understood that he had chosen the wrong words.
+Mizelda cut off Subaru, who had been about to say just that, and spoke in a quiet voice. Hearing her reaction, Subaru understood he had chosen his words wrong.
 
-The People of Shudraq were most likely a hunting people.
+The People of Shudraq were likely a hunting people.
 
-For them, who hone their skills for that very purpose and constantly push their strength, saying they would lose if they fought was a real landmine—an argument that should never have been made.
+For women who hone their skills for exactly that and constantly raise their strength, an argument like “You would lose if you fought” was a total minefield—a line that should never have been spoken.
 
-“Vollachian soldiers have come. I know this. But between them and us stands an old pact. There will be no fighting.”
+“I know the Vollachian soldiers have come. But between them and us there is an ancient pact. It will not come to fighting.”
 
-“—Hk, no, wait! I don’t know about that promise, but they’re serious about you all…”
+“—Kh, no, wait! I don’t know anything about that pact, but they’re serious about going after you…”
 
 “Enough!”
 
-“——Hk!”
+“—Kh!”
 
-Subaru, who had been about to lunge forward, was knocked back by the impact through the wooden bars. Mizelda, who had slammed a fist against the bars, burned with indignation in her eyes.
+Subaru, who had moved to press closer, was knocked back by the shock through the wooden bars. Mizelda had slammed her fist against the lattice, and her eyes burned with indignation.
 
-That was another of Subaru’s misjudged words.
+This, too, was Subaru’s wrong choice of words.
 
-Like their pride in battle, that old pact, or whatever it’s called, was precious to them.
+Just as with her pride in battle, that old pact of theirs was a crucial thing to her.
 
-Without meaning to, he had trampled it once more, without a second thought.
+Without meaning to, Subaru had once again carelessly trampled it.
 
-“Vollachian soldiers drill their ranks outside the forest. They have done it many times.”
+“The Vollachian soldiers drill their troops outside the forest. They have done it many times.”
 
-“Drilling troops… so, military exercises?”
+“Drilling troop movements… military exercises, is that it?”
 
-The term seemed unfamiliar to her, and Mizelda’s brows knit at Subaru’s words. But bit by bit, the full shape of the trap the Vollachian side had laid began to come into view for Subaru.
+The term seemed unfamiliar, and Mizelda frowned at Subaru’s words. But little by little, Subaru began to see the full outline of the trap the Vollachian side had set.
 
-It was common for Vollachian soldiers to set up camp around the Buddheim Jungle under the guise of military drills. The People of Shudraq had long since grown thoroughly used to it.
+It was common for the Vollachian soldiers to set up camp around the Buddheim Jungle under the pretext of military drills. The People of Shudraq had long since grown thoroughly accustomed to it.
 
-Taking advantage of that complacency born of familiarity, the Vollachian army intended to surround the Buddheim Jungle and take the People of Shudraq in one blow.
+Taking advantage of that complacency, which passed for familiarity, the Vollachian army meant to surround the Buddheim Jungle and overrun the People of Shudraq in one stroke.
 
-If anything bothered him—
+If there was any cause for concern—
 
-“Why would they go to all that trouble just to target these people?”
+“Why do they have to go that far to target these people?”
 
-Of course, starting with Mizelda, standing right there before him, there was no doubt the People of Shudraq were a tribe of proven strength. Their brimming vigor said as much.
+Of course, starting with Mizelda standing before him, the People of Shudraq were undoubtedly a tribe of proven strength. Their overflowing fighting spirit made that plain.
 
-But Subaru could not for the life of him see why they would have to send out an army and surround the forest just to take these women.
+But Subaru could not understand at all why they would send out an army and surround the forest just to overrun these women.
 
-Right now, they did not seem to have any will to leave the forest. They simply lived here, and got on with their lives.
+As things stood, they showed no sign of wanting to leave the forest. They were simply people who lived here, and survived here.
 
 And yet—
 
-“Natsuki Subaru does not speak the truth. Nor does Abel. Such words do not reach us.”
+“Natsuki Subaru and Abel do not tell the truth. That does not move us.”
 
-“—Hk… That can’t be…”
-
-“————”
-
-Mizelda slowly shook her head, declaring an end to the talks.
-
-Her ruthless decision drew no dissent from the other People of Shudraq. It seemed Mizelda, at the front, was the leader here—or of this village, at least.
-
-Obeying her decision, the People of Shudraq turned their backs on Subaru’s appeal and rejected it.
-
-Torches in hand, the group drew away, and toward their backs—
-
-“Wait! It’s not a lie, it’s not a lie! Everyone’s in danger! The promise… the promise is going to be broken! Everyone—Rem too—is in danger!”
-
-Desperate, Subaru made this plea.
-
-But the People of Shudraq, who had already received their chieftain’s decision, did not stop. The only one who kept glancing back at Subaru was that little girl, but not enough to halt her steps.
-
-His voice hoarse, spitting up phlegm that tasted of blood, Subaru pleaded. No one lent him an ear.
-
-“Cough… damn it. Why is it always like this…!”
-
-He slumped to the floor where he stood and bumped his forehead against the bars, lamenting.
-
-His right shoulder and left fingers were both out of commission, so he could not even vent his frustration on the cage. A battered, useless wreck, and no glib tongue to fall back on, either.
-
-So what was left of Natsuki Subaru that was worth anything?
-
-“…Stubbornness and cleverness. That’s all that’s left, right?”
-
-Tasting despair that darkened everything before his eyes, Subaru nonetheless flatly refused to give in. He resolved to grit his teeth and fight back somehow.
-
-The Subaru of before would have set his own limits all on his own, without asking.
-
-But the Subaru of now, who has looked back over his past and seen again how far from easy the road he has walked has been, is a little different.
-
-He has become a little more stubborn about giving up. That is a clear light, shining on a dark road at night.
-
-“What a pathetic negotiation that was.”
+“—Kh, that can’t mean…”
 
 “————”
 
-Just as Subaru clung to the branches that formed the bars and began scheming for some way to make a gap he could slip through, Abel’s contempt, tinged with mockery, reached him.
+Mizelda slowly shook her head, pronouncing the end of the talks.
 
-It was infuriating. But he could not talk back. In fact, Subaru had stepped squarely on the other side’s landmine and wrecked the negotiation. Recklessness at its very peak.
+No one else among the People of Shudraq voiced an objection to her unfeeling decision. Apparently, Mizelda at the front was the leader here, or of this village.
+
+Following her decision, the People of Shudraq turned their backs on Subaru’s appeal and dismissed it.
+
+As the group walked off with their torches, Subaru called out to their backs—
+
+“Wait! It isn’t a lie, it isn’t a lie! You’re all in danger! The pact… the pact is going to be broken! Everyone’s in danger, and Rem too!”
+
+Desperate, Subaru pleaded.
+
+But the People of Shudraq, their chieftain’s decision already made, did not stop. Only the young girl kept stealing glances at Subaru, though not enough to halt her steps.
+
+Hoarse, spitting up phlegm that tasted of blood, Subaru pleaded, but no one lent him an ear.
+
+“Hack… damn it. Why does it always end up like this…!”
+
+He slumped to the ground and pressed his forehead against the bars, lamenting.
+
+His right shoulder and left fingers were both out of commission, so he could not even take it out on the cage. Battered and useless, and his glib tongue no good either.
+
+Then what was left of Natsuki Subaru that was worth anything?
+
+“…Stubbornness and cheap cleverness. That’s all there is, isn’t it?”
+
+Tasting a despair that darkened his vision, Subaru nevertheless firmly rejected giving up. He resolved to clench his teeth and somehow resist.
+
+The Subaru of before would have decided his own limits for himself, all on his own.
+
+But he had looked back on his past and reconsidered that the road he had walked was not easy, and the Subaru of now was a little different.
+
+He had grown a little more stubborn than before. That was a sure light, shining down a dark night road.
+
+“What a wretched negotiation that was, indeed.”
+
+“————”
+
+As Subaru clung to the branches serving as bars and schemed to make a gap he could slip through, Abel’s contempt, laced with mockery, reached him.
+
+It was infuriating. But he could not talk back. In fact, he had stepped squarely on the other man’s landmine and wrecked the negotiation. Thoughtlessness, in its purest form.
 
 But—
 
-“If I’m pathetic, then you were a total zero. Besides, I told you, didn’t I? ‘Don’t go into the forest, there’s some dangerous guy in there!’”
+“If I was wretched, you were nothing, weren’t you? Besides, didn’t I tell you not to go into the forest, because there was someone dangerous about?”
 
-“So you did. That counsel served as a guide. I thank you for it.”
+“So it was. That counsel has served as a guide. I shall thank you for it.”
 
-“Even after I warned you, you still got caught! I’m full of helplessness here. …Damn it, there’s gotta be some loose spot somewhere, right?”
+“Even after being told, you still got caught. I’m drowning in helplessness here… Damn it, isn’t there some loose spot somewhere?”
 
-He threw his whole body against it, but no gap showed in the wooden cell, which looked hastily made. Each log-like bar was driven deep into the ground, and the setup was so solid it looked as if heavy machinery had been used.
+He threw his whole body against the bars, but found no gap in the makeshift-looking wooden cage. Each log-like bar was driven deep into the ground, and the setup was so solid it seemed heavy machinery had been used.
 
-Of course, since there was no such thing as heavy machinery in this world, it must have been built by human hands. Either a great many people had done it, or someone with the strength of Emilia or Garfiel had.
+Of course, since there was no heavy machinery in this world, it must have been built by human hands—either by a large crew, or by someone with brute strength on the level of Emilia or Garfiel.
 
-“In a village full of women, how’d they manage something like this…”
+“A village full of women, and they went and built something like this…”
 
-“Do not underestimate the People of Shudraq. They are a matrilineal race in which only women are born, and they are descendants of the war gods who have dwelt in this forest for hundreds of years. They have no use for men except when they wish to increase their numbers. And the men they take are, as a rule, seized from elsewhere.”
+“Do not underestimate the People of Shudraq. They are a matrilineal race where only women are born, descendants of war gods who have dwelt in this forest for hundreds of years. Men are needed for nothing but making children, and even those men they abduct from elsewhere, as is their custom.”
 
-“Legit Amazons, aren’t they…? Hey, don’t tell me that’s why we’re locked up…”
+“Real-deal Amazons, aren’t they…? Hey, don’t tell me that’s why we got caught…”
 
-Capture men and use them as tools to wring out their seed.
+Capturing men and using them as tools for drawing out their seed.
 
-Ideas like that have existed since ancient times in cold, remote mountain villages. And here, in a foreign land in another world where Subaru’s common sense does not hold, it was entirely possible.
+Notions like that had existed since ancient times in remote mountain villages. And here, in a foreign land in a different world, where Subaru’s common sense did not apply, it was a real possibility.
 
-But Abel scoffed through his nose at Subaru’s words.
+But Abel scoffed at Subaru’s words and said:
 
-“Set your mind at ease. Those women choose their seed with care.—From the seed of a fellow who speaks falsehoods and tries to deceive them, nothing but defilement can come. They would want no such seed, I should think.”
+“Rest easy. Those women are particular about their seed. A man who speaks falsehoods and tries to deceive them can produce nothing but defilement. Such seed they would not want, I should think.”
 
 “…Falsehoods.”
 
-Hearing Abel’s words, Subaru cursed the clumsiness of his own explanation.
+At Abel’s words, Subaru cursed the clumsiness of his own explanation.
 
-That Mizelda and the other People of Shudraq had not believed him was, even given his haste, a sign of how poorly Subaru had put his explanation together.
+That Mizelda and the other People of Shudraq had not believed him was, even allowing for his haste, a case of Subaru’s poor explanation falling apart.
 
-Even a plea full of sincerity and desperation is no different from rude, reckless violence if one does not understand the other side’s customs or where its pride lies. And so it had been—no different at all.
+Persuasion filled with sincerity and desperation was no different from rude, outrageous behavior if one did not understand the other side’s way and where its pride lay. It made no difference. It had made no difference at all.
 
-“But it’s not a lie. The imperial soldiers are after the People of Shudraq. And also…”
+“But it isn’t a lie. The imperial soldiers are after the People of Shudraq. And besides…”
 
-“And also?”
+“And besides?”
 
-“They’re gonna use fire as a last resort… No, wait, that’s wrong. As their first move, they’ll set the forest alight.”
+“They’ll set fire to it—not as a last resort… No, that’s wrong. As their first move, they’ll set it alight.”
 
-At Subaru’s words, Abel held his breath, faintly, for the first time.
+At Subaru’s words, Abel drew in a faint breath, the first time he had shown any reaction.
 
-The fire loosed on the forest was an event that had arisen because Todd learned of the Witchbeasts lurking in it. Last time, the imperial army chose to burn the Buddheim Jungle on the strength of nothing more than Subaru’s story.
+The fire set loose upon the forest was an event born of Todd learning that a Witchbeast lurked in it. Last time, merely on hearing Subaru’s account, the imperial army had chosen to burn the Buddheim Jungle.
 
-If they had actually confirmed that the Witchbeasts existed, then the jungle’s burning this time, too, was hard to avoid.
+If they had actually confirmed its existence, the burning of the jungle would be hard to avoid this time, too.
 
-“…Unless Todd’s lot were all wiped out. Then it’d be a different story.”
+“…That would be different, if Todd’s people were all wiped out.”
 
-The moment he chose to set the Witchbeasts loose, he had already fully considered that possibility.
+Subaru had weighed that possibility well enough at the moment he chose to set the Witchbeast upon them.
 
-A plan that lures in enemies who might die is no different from indirect murder. Subaru had known that when he carried out the decoy scheme, and people may well have died because of it.
+A plan that lures in enemies who might die is no different from indirect murder. Subaru had understood that when he carried out the decoy plan, and people may well have died because of it.
 
 Thinking of it, a heavy lump formed deep in his chest, and his heart ached as if it were clogged.
 
-But he would carry that revulsion toward killing, and that guilt, for the rest of his life. The point he has to focus on is something else: Todd and the others have most likely not been wiped out.
+But he would carry that revulsion and guilt over killing for the rest of his life. The point he needed to focus on was something else: Todd and the others were probably not wiped out.
 
 “————”
 
-Some twenty men, with little experience fighting Witchbeasts.
+About twenty men, and no experience fighting Witchbeasts.
 
-But factoring in Todd’s judgment and Jamal’s unexpected aggressiveness, it was a stretch to hope that a single giant serpent had wiped out Todd’s group.
+But taking into account Todd’s judgment and Jamal’s surprising aggressiveness, it was far too much to hope that a single giant serpent had wiped them out.
 
-Naturally, they should assume Todd’s group had survived, withdrawn from the forest, and returned to camp.
+Naturally, one should assume Todd and the others survived, withdrew from the forest, and returned to camp.
 
-Back at camp, Todd’s group would report Subaru’s betrayal and the existence of the Witchbeasts. In some cases, they might cling to the one point that Subaru was one of the People of Shudraq and conclude that the People of Shudraq had taken hostile action.
+Back at camp, they would report Subaru’s betrayal and the existence of the Witchbeast. In some cases, still believing only that Subaru belonged to the People of Shudraq, they might conclude that the People of Shudraq had taken hostile action.
 
-If that happened, then, as last time, the imperial soldiers would not hesitate to set the forest alight to keep the army’s losses to a minimum.—The People of Shudraq would be burned.
+If that happened, then just as last time, the imperial soldiers would not hesitate to set the forest on fire, to keep the army’s losses to a minimum. The People of Shudraq would be burned.
 
-“—What is that look in your eyes?”
+“What is it with that look of yours?”
 
 “No…”
 
-The moment he thought this, Abel remarked on Subaru’s stare. Subaru looked away on instinct, but what he had been thinking about was Abel’s fate.
+Just then, Abel remarked on Subaru’s gaze. Subaru looked away on instinct, though what he had been thinking about was Abel’s fate.
 
-Most likely, Abel had been caught by the People of Shudraq in just this way last time as well. In that case, if the forest was burned, he would have burned along with it.
+Most likely, last time too, Abel had been captured by the People of Shudraq in this same way. If so, then when the forest burned, he would have burned with it.
 
-In that great fire, it was hard to imagine the People of Shudraq going out of their way to keep alive the man they had taken prisoner. In the worst case, he could have burned to death in the cell, failing to escape in time.
+In that great fire, it was hard to believe the People of Shudraq would have exerted themselves to save a captive man. In the worst case, he could have failed to escape the cage in time and burned to death in it.
 
-If that were so—
+If that were the case—
 
-“—The People of Shudraq, Abel… I might as well have killed them myself.”
+“—The People of Shudraq, and Abel too. It’s as good as me having killed them.”
 
-He did not want any of them to die: not himself, not Rem, not Abel, not the People of Shudraq.
+He wanted none of them to die: not his own life, not Rem, not Abel, not the People of Shudraq.
 
-That was exactly why Subaru had to get up and find a way out.
+That was exactly why Subaru had to stand up here and look for a way out.
 
-“Do you not grasp that it is futile? These are not such fools as to leave any room for escape, least of all for one with your strength, and in your wounded state. Why would you go to such lengths for a mere woman?”
+“Do you not see it is futile? Not with your strength, and certainly not wounded as you are, could you slip free. These people are not fools enough to leave room for that. Why go to such lengths for a mere woman?”
 
-Still clinging to the wood and fighting desperately, Subaru heard Abel reply, sounding exasperated.
+Abel said, with an air of exasperation, to Subaru, who still clung to the wood and kept resisting desperately.
 
-But those words set Subaru alight.
+But those words lit a fire under Subaru.
 
-“Because to me, she’s not some mere woman. You can’t sum her up with a word like ‘mere.’ There’s no substitute for her anywhere. Rem is Rem—only Rem.”
+“That girl is someone who can’t be settled with a word like ‘mere.’ There’s no substitute for her anywhere. Rem is Rem—only Rem.”
 
 “————”
 
-“And you’re one to talk, sitting there nitpicking everything I do! I don’t know why you’re even here, but is it just ‘got caught, the end’?”
+“Aren’t you just going to sit there nitpicking everything I do? I don’t know why you’re here, but is it really just ‘caught, and that’s the end of it’?”
 
-When Subaru first saw him, Abel had been wearing a cloak called the Form-Hider and had seemed to have come into the forest for some purpose. Even setting that aside, going by Todd’s account, he was a man who would casually hand a fine dagger, the sort the emperor bestows, to someone else.
+When they had first met, Abel had worn a cloak called Concealment and had acted as though he had come into the forest for some purpose. Even apart from that, according to Todd, he was a man who would casually hand over a fine dagger, the kind an emperor might bestow.
 
-It was hard to believe he had been here for no reason at all.
+It was hard to think, or believe, that he had been there for no reason at all.
 
-“What are you even trying to do, sitting there on that cold dirt?”
+“Sitting on cold dirt like that… what are you even trying to do?”
 
 “—I was merely waiting for the right moment.”
 
-At Subaru’s question, Abel answered in a very quiet voice.
+In a very quiet voice, Abel answered Subaru’s question.
 
-It sounded, somehow, like words spilling out of Abel’s true heart—a different flavor from the provocations and mockery before.
+It was unlike his earlier provocations or his mockery of Subaru. It sounded like words spilling from Abel’s true heart.
 
-“You were waiting for the right moment? An opportunity, you mean? A chance? A chance for what…?”
+“Waiting for the right moment? You mean opportunity—like a chance? A chance for what…?”
 
-“I do not grasp this ‘chance’ of yours. What I awaited was the setting of the board. Until it was in order, I held to watching from the sidelines, for were I to lift a hand, a stray color would bleed in. By rights, I had reckoned that the real play would come once the men beyond the forest made their move, but…”
-
-“————”
-
-“If they mean to burn the forest, I can no longer sit here cross-legged.”
-
-With that, Abel unfolded the arms he had crossed and slowly rose to his feet.
-
-At his slender figure standing there, and at his words, Subaru’s eyes went wide, and he froze.
-
-“What is the matter with that dazed look? It is disrespectful to direct it at me.”
-
-“I don’t know about disrespectful… But you’re gonna believe what I say? I mean, the People of Shudraq…”
-
-“They did not believe you. You sullied their pride and dismissed as meaningless the ancient pact they hold dear. Truly, it is a failed negotiation worth recording for posterity.”
-
-“Urk…”
-
-Knowing there was nothing about himself worth defending, Subaru was crushed by Abel’s verdict.
-
-At Subaru’s grimace, Abel went on: “But.” And as Subaru lifted his face, Abel gazed at him through the mask—
-
-“I am not one of the People of Shudraq. Their pride and their precious pact are as dust to me. All that is needed is the truth you have brought, not falsehood.”
-
-“…What would you do if I’d been lying?”
-
-“Is that not obvious?—Pay with your life.”
-
-There was a weight to those words that set them apart from anyone speaking of *death* in jest.
-
-Abel was in earnest: should Subaru’s actions go astray, he must atone with *death*. This was no game and no jest, but a moment that demanded true resolve.
-
-Sensing this, Subaru unconsciously straightened his back.
-
-Without quite noticing when, Subaru had stopped wrestling with the cage and faced Abel head-on. Abel’s gaze settled on Subaru’s dark eyes, and its intimidation grew.
-
-“Answer with care, Natsuki Subaru. Are you prepared to sacrifice everything for the sake of what you wish to save?”
+“I do not follow this ‘chance’ of yours. What I was waiting for was the setting of the board. Until it was set, were I to lift a hand, I would only tinge it with extraneous color, so I resolved to watch from the side. In truth, I had reckoned the real play would come once the men beyond the forest moved…”
 
 “————”
 
-The question was direct; there was no room to hesitate, or to speak a falsehood.
+“If they mean to burn the forest, I cannot go on sitting here with my legs crossed.”
 
-If he answered with a mixture of truth and lies here, he would lose his life. The voice of the man called Abel carried enough force to make Subaru believe it.
+Saying so, Abel unfolded his arms and slowly rose to his feet.
 
-Subaru took Abel’s question to heart.
+Taking in his lithe, upright figure and his words, Subaru’s eyes went wide and he froze.
 
-Whether he had the resolve to sacrifice everything else to save what he wished to save.
+“What is that vacant face? It is disrespectful to aim it at me.”
 
-As for the answer to that—
+“I don’t know if it’s disrespectful, but… you believe my words? Because the People of Shudraq—”
+
+“They did not believe. You besmirched their pride and dismissed as worthless the ancient pact they guard so dearly. Truly, a failed negotiation worth recording for posterity.”
+
+“Ugh…!”
+
+Since he knew there was nothing he could defend in his own conduct, Abel’s verdict crushed him.
+
+Seeing Subaru wince, Abel went on. “But…” And as Subaru raised his face, Abel gazed at him through the mask—
+
+“I am no member of the People of Shudraq. Their pride and their precious pact are dust to me. What I need is only the fact you have brought, which is no lie.”
+
+“…And if I was lying, what would you do?”
+
+“Obviously. Pay with your life.”
+
+There was a weight to those words, set apart from talk of *death* spoken in jest.
+
+Abel was serious. If Subaru’s actions proved wrong, he was to atone with *death*. This was no game and no jest; it was a moment that demanded true resolve.
+
+Sensing this, Subaru straightened his back without realizing it.
+
+At some point, he had stopped struggling with the cage and faced Abel squarely. As Abel fixed his gaze on Subaru’s black eyes, the intensity of his stare grew more oppressive.
+
+“Answer with care, Natsuki Subaru. Are you prepared to sacrifice everything else for the sake of what you wish to save?”
+
+“————”
+
+The question was direct; there was no room for hesitation, nor for telling a lie.
+
+If he mixed truth and falsehood into his answer here, his life would be forfeit. There was enough force in Abel’s voice to make Subaru believe that.
+
+Subaru took Abel’s question into his heart.
+
+Whether he had the resolve to sacrifice everything else to save what he wanted to save.
+
+As for his answer to that question—
 
 “—I don’t have that kind of resolve.”
 
 “————”
 
-“All I can offer is me.—But that much, I can bet everything on.”
+“All I can offer is myself. If it’s only that, I can stake everything on it.”
 
-Subaru answered, pressing not his stabbed right arm but his left hand, its fingers broken, to his chest.
+Not his stabbed right arm, but his left hand, its fingers broken, pressed to his chest, Subaru gave his answer.
 
-This was Subaru’s answer to Abel’s question, free of any falsehood.
+This was Subaru’s honest answer to Abel’s question.
 
-Being told to sacrifice everything—there was no way he could accept that.
+To be told to sacrifice everything and accept it—there was no way he could do that.
 
-There were too many things in this world that mattered to him, too many dazzling things he had yet to see.
+There were simply too many things in this world that mattered to Subaru, too many dazzling things he had yet to see, to do that.
 
 So—
 
-“A cheeky answer. You infuriating clown.”
+“A presumptuous answer. Infuriating clown.”
 
 “————”
 
-“But you spoke no falsehood. Then I shall spare them the fire.”
+“But you spoke no lie. Then I shall not burn you.”
 
-Hearing that answer, and Abel’s words, Subaru realized he had escaped with his life.
+Hearing that answer, and Abel’s words, Subaru realized he had narrowly escaped with his life.
 
-All at once, cold sweat poured from his whole body, and Subaru understood that his life had been in Abel’s hands.
+All at once, cold sweat broke out across his body, and Subaru understood that his life had been in Abel’s hands.
 
-As he had judged when they met on the plains, Abel was by no means a powerhouse beyond the ordinary.
+Just as Subaru had judged when they met on the plains, Abel was by no means an extraordinary strongman.
 
-Compared with the powerful people Subaru had seen or dealt with, Abel’s strength stayed within the realm of an ordinary man. And yet Subaru felt he had been spared.
+Compared with the powerful people Subaru had seen or dealt with, Abel was a man whose strength did not rise above the ordinary. Still, Subaru felt he had been spared.
 
-That Abel harbored a power different from mere brawn or swordsmanship, Subaru thought.
+Abel held a power different from mere brute strength or swordsmanship, Subaru thought.
 
-“Then this is simple.—You there, girl.”
+“Then this will be quick.—You there, girl.”
 
-“Eek?!”
+“Eep!?”
 
-Then, while Subaru sweated profusely over his narrow escape, Abel suddenly called out to someone. At once, a small shriek rose from the shadows in answer to that voice.
+Subaru was still drenched in cold sweat over his narrow escape when Abel suddenly called out to someone. At once, a small cry came from behind cover, in response to his tone.
 
-Startled, Subaru turned, and there, following Abel’s gaze, in the shade of a tree some distance from the cage, was the girl, timidly watching them.
+Startled, Subaru turned. Following Abel’s gaze, from the shade of a tree some distance from the cage, a girl was watching them timidly.
 
-The girl with pink-tipped hair tried to flee in a panic at their gaze, but—
+The girl with the pink-tipped hair tried to flee in a panic at their gaze—
 
-“If you flee, you spoil the moment, girl. That cannot be what you wish.”
+“If you run, you spoil the opportunity, girl. That cannot be what you truly intend, surely.”
 
 “Uh…”
 
-Abel’s words, which had forestalled her, drew a small groan from the girl. Then, wearing a sheepish look, she shuffled over to them.
+Abel’s words forestalled her, and the girl let out a small groan. Then, wearing a sheepish look, she slunk over toward them.
 
-“Uu… Uu…” she said hesitantly, her lips trembling.
+Her lips trembling with hesitation, she said, “Uu… Uu is…”
 
-“Mi said not to listen to men. But Uu is curious. Uu is curious about you.”
+“Mi says not to listen to men’s talk. But Uu is curious. You, Uu is curious.”
 
 “…Me?”
 
-Saying this, the girl who calls herself Uu pointed at Subaru. Caught off guard by the unexpected remark that she was curious, Subaru’s eyes went round, and the girl nodded.
+Saying so, the girl who called herself Uu pointed at Subaru. Subaru’s eyes went round at the unexpected remark, and she nodded.
 
-“Earlier, you were trying so hard. Uu and the rest are in danger. But Mi won’t listen.”
+“Earlier, you were so earnest. Uu’s people are in danger. But Mi won’t listen.”
 
 “Ah…”
 
-“Why were you trying so hard? You have nothing to do with Uu and the rest.”
+“Why were you so earnest? You have nothing to do with Uu’s people.”
 
-Why would you meddle when you have no connection to them?
+Why would he meddle when none of it concerned him?
 
-Was he being chided for meddling? For a moment, Subaru caught his breath. But the girl’s words held no such aim. She was simply, honestly curious.
+For a moment Subaru caught his breath, thinking she was calling out his meddling. But the girl’s words held no such aim. She simply wanted to know, out of pure curiosity.
 
-Why had Subaru been so desperate even for the People of Shudraq, people other than himself?
+Why had Subaru been so desperate for the People of Shudraq, for people other than himself?
 
 Subaru did not know the answer himself, but—
 
-“…I guess I don’t want you making that face.”
+“…I think I don’t want you to make that face.”
 
 “——?”
 
-“I don’t want you having to glare at an enemy with hatred clouding your eyes like that.”
+“I don’t want you to feel that way—clouded with hatred, having to glare at an enemy.”
 
-The girl who had shot her target with a poisoned arrow, and who had tried to watch that *death* with eyes full of hatred.
+The girl who had shot a poisoned arrow into him and tried to watch his *death* with eyes full of hatred.
 
-In Subaru’s eyes, the girl’s hatred still lingered, along with his guilt over the harrowing event that had led to it. It swirled. It had become a thorn, sending out pain.
+Even now, Subaru’s eyes held the girl’s hatred, and the guilt over the searing event that had led to it. It swirled. It had become a thorn, sending out pain.
 
-Such a thing should not pile up. It should not be repeated.
+Something like that should not pile up, should not be repeated.
 
-Better to avoid Return by Death, if at all possible.
+Return by Death is never something to be done if it can be avoided.
 
-Still, in a world where Subaru’s dying means starting over, if there is a way to lead the people involved with him down a better path—
+Even so, if there were a way—in a world where Subaru would lose his life and begin again—to lead the people he touched onto a better path—
 
-“I think that’s the point of me trying so hard.”
+“I think that’s why I try so hard.”
 
-“…Uu doesn’t understand.”
+“…Uu doesn’t get it.”
 
-Even after hearing Subaru’s answer, the girl could not grasp what he meant. Of course she could not. To someone who did not know Return by Death, talk like this was nothing but nonsense.
+Even hearing Subaru’s answer, the girl could not grasp what he meant. Naturally: to someone who did not know Return by Death, talk like this was nothing but nonsense.
 
-And Subaru had no intention of making her understand. Even the fact that such a thing had happened was unnecessary to the life of the girl before him.
+Nor did Subaru intend to make her understand. Even the fact that such a thing had happened was unnecessary to the life of the girl before him.
 
-“—Are you satisfied? Neither of us has the leisure for long talk, surely.”
+“—Are you finished? Neither you nor I have the leisure for long talks, have we?”
 
-“…Y-yeah. Sorry.”
+“…Oh. Right. Sorry.”
 
-Abel cut their exchange short, showing no real interest in it.
+Abel brushed aside the exchange between Subaru and the girl without a second thought.
 
-Then Abel turned to face the girl. She, perhaps feeling the same pressure Subaru had felt earlier, tensed her small body and looked up at him.
+Then he turned to the girl, and she—perhaps feeling the same pressure Subaru had—tensed her small frame and looked up at him.
 
-“Girl, I have no intention of dawdling in talk with you. That woman from before—Mizelda, was it?—bring her to me. She is the chieftain, surely.”
+“Girl, I have no intention of dawdling in talk with you. The one from before, Mizelda, was it? Bring her here. She must be the chieftain.”
 
-“Mi? What do you want to talk to Mi about?”
+“Mi? What would I talk to Mi about?”
 
-“It is nothing of consequence. I merely have a proposal to make.”
+“It is nothing much. I merely have a proposal to make.”
 
-“A proposal?”
+“Proposal?”
 
-Subaru and the girl looked on, heads tilted, as Abel nodded deeply.
+Under the eyes of Subaru and the girl, both tilting their heads, Abel nodded deeply.
 
-Then, as expected, though the mask hid it, he formed a smile.
+And then, as expected, though it could not be seen behind the mask, he formed a smile.
 
-“—Tell them I will undergo the Rite of Blood and Life. It is the swiftest way to persuade them.”
+“—Tell them I will undergo the Rite of Blood and Life. It is the quickest way to persuade them.”
 
-So he declared.
+That was what he told her.
