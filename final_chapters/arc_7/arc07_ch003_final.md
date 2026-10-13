@@ -1,545 +1,545 @@
 # Chapter 3 — VS Rem
 
-“—Whoa, so it was just like they said. What is this? Nothing’s been taken care of at all.”
+“—Whoa, just like they said. What is this? It’s nowhere near thorough.”
 
 Peering behind the tilted shelf, Subaru winced at his own handiwork.
 
-Having shed his butler’s jacket and rolled up his shirtsleeves, Subaru took up the stance of a janitor—though what he was doing deserved *apprentice* or *hack* in front of it.
+With his butler’s jacket off and his shirt sleeves rolled up, Subaru took up the stance of a cleaner, though it was the kind of work that deserved *apprentice* or *hack* in front of “cleaner.”
 
-With his natural knack, he had been getting the hang of the mansion’s work and handling it efficiently.
+Drawing on his natural knack for handiwork, he had been getting the hang of the manor’s work and handling it efficiently.
 
-It had come right as he was thinking that, and it felt as if his conceit had been pointed out to him.
+Right as he had been thinking that, it felt as though someone had pointed a finger at his conceit.
 
-From behind, a lone shadow watched Subaru reflect on himself and let out a small snort. “Hah!”
+From behind, one figure watched Subaru’s self-reproach and let out a small snort. “Hah!”
 
-“Honestly, what else can you expect from Barusu? I thought you had grown, so I tried giving you a bit more ground to cover, and this is the state of things. Have some shame.”
+“Honestly, you are just Barusu. I thought you had grown, so I tried giving you a little more to handle, and this is the sorry state you leave things in. Have some shame.”
 
-“Oh, I’ve got a comeback for that! How can you sit there so smug?! You haven’t done enough work to lecture me, either!”
+“Oh, I’ve got words to say back…! How are you sitting there so high and mighty?! You haven’t done nearly enough work to lecture me, either!”
 
-“Ram is truly efficient, unlike Barusu. That’s why, when the morning’s work was being divided up, I steered things so my own share came to the bare minimum.”
+“Ram is truly more efficient than Barusu. That is why, when the morning’s work was being divided up, I steered things so that my own share would be as small as possible.”
 
-“Not the ability to get things done briskly, but the ability to dodge work?!”
+“A talent for dodging work, not for getting it done briskly?!”
 
-The true art of war is not to win the battle, but to win without fighting.
+The true art of war is not to win a battle, but to win without fighting.
 
-Put kindly, it was a matter of style; put less kindly, it was superb slacking. But since Subaru had failed to point it out that morning, anything he said now was too late.
+Put kindly, it had that air to it; put badly, it was a superb talent for slacking. But since Subaru had failed to point it out that morning, whatever he said now was too late.
 
-“Even so—”
+Still—
 
-“I’d guess neither Sis nor I want that backlash landing on Rem, you know.”
+“I don’t figure either Nee-sama or I want that fallout landing on Rem.”
 
-“Hmm… Impudent for a Barusu. But there is some sense in that.”
+“Hm… Impudent for a Barusu. Still, you have a point.”
 
-Scratching his head sheepishly, Subaru said this, and Ram narrowed her eyes. Their gazes drifted to the far end of the room, where a figure was bustling about.
+Scratching his head pathetically, Subaru said this, and Ram narrowed her eyes at him. Then both their faces turned toward the far end of the room, where a figure was pattering busily about.
 
-The hem of her maid’s skirt swayed as she wiped the room’s fiddly corners with a damp cloth, a blue-haired girl—
+Her maid’s skirt swaying, a blue-haired girl wiped the room’s small nooks and crannies with a damp cloth—
 
 “—Rem.”
 
-“Oh, yes, I’m sorry. I got a little carried away. How was it behind the shelf, Subaru-kun?”
+“Oh, yes, I’m sorry. I got a little carried away. How was the back of the shelf, Subaru-kun?”
 
-Turning at his call, the girl Rem smiled softly and asked Subaru.
+Turning at the call, the girl—Rem—smiled softly and asked Subaru.
 
-Facing that smile made him feel bad about having to give a pathetic answer, but since it was not something he could hide, Subaru resigned himself at once.
+Facing that smile, he felt bad about having to give such a pathetic answer, but since it was not something he could hide, Subaru resigned himself at once.
 
-“Yeah, you were right, Rem. Even the parts nobody sees, I mean, properly… Man, the attitude of ‘looks clean on top, so it’s OK’ just isn’t good, is it?”
+“Ahh, you were right, Rem. The parts you can’t see, too… Gah, this whole ‘just make the surface look clean and call it OK’ attitude isn’t good, is it?”
 
-“No, that isn’t true. When it comes to covering up the surface, nobody is better than Subaru-kun. He’s the best in the kingdom!”
+“No, that isn’t so at all. When it comes to keeping up appearances on the surface, nobody beats you, Subaru-kun. You are the best in the entire kingdom!”
 
-“That’s the kind of phrasing that could get you sued for slander!”
+“That’s an expression that could get you sued for defamation!”
 
-He knew Rem meant no harm, but it was a verdict that stung.
+He knew Rem meant no harm, but it hit home all the same.
 
-Subaru knew full well that he was good at keeping up appearances, and—
+Subaru was well aware that he was good at keeping up appearances, and—
 
-“Quite so. You do have a knack for seeing right to the heart of things, Rem.”
+“Just as expected, Rem. You are good at seeing through to the heart of things.”
 
-“Shut up, Sis! I’m aware of it already, so don’t go crushing me any more!”
+“Shut up, Nee-sama! I’ve got some self-awareness, so don’t crush me any more!”
 
-Subaru glared at Ram, who sat on the bed hugging her own arms. But she returned a gaze far sharper than his, and he beat a meek retreat.
+Subaru shot a hard look at Ram, who sat on the bed hugging her own arms. But she met it with a look of even sharper edge, and he slunk off in retreat.
 
-In rank and in power, the lowest of the lowest here was Natsuki Subaru.
+In rank and power, the lowest here was Natsuki Subaru.
 
-“Damn, the senior maids’ bullying is brutal… But Rem’s nice, at least!”
+“Damn, the senior maids’ harassment is brutal… Rem, though, is so kind, huh!”
 
-“Yes, of course. Rem would never say anything harsh to you, Subaru-kun. Even if Rem says nothing extra, I believe Subaru-kun will understand.”
+“Yes, of course. Rem would never say anything harsh to Subaru-kun. Even if Rem doesn’t say anything unnecessary, I believe Subaru-kun will understand.”
 
-“Being gnawed away from the inside by kindness.”
+“Gnawed through from the inside by kindness.”
 
-Hacked to pieces on the outside by Sis’s venomous tongue, and ruined on the inside by Rem’s sweet poison.
+He was shredded on the outside by his big sister’s venomous tongue, and reduced to tatters on the inside by Rem’s sweet poison.
 
-He was starting to lose track of whether his circumstances were truly blessed, or whether he only believed they were. Though that probably came down to his own state of mind, too.
+He was starting to lose track of whether his circumstances were truly blessed or whether he had only convinced himself they were, though that was probably just a matter of his own outlook.
 
-“Hey, don’t act like you’re any better, Natsuki Subaru. Forget Sis. All I have to do is live up to Rem’s expectations. I’ll do it! Hey, Rem!”
+“Ugh, don’t act like you’re any better, Natsuki Subaru. Nee-sama aside, all it takes is living up to Rem’s expectations, isn’t it? I’m gonna do it! Right, Rem?!”
 
-“Just as I’d expect, Subaru-kun! That’s the spirit! Rem is impressed!”
+“That’s the spirit, Subaru-kun! Rem is deeply impressed!”
 
-“Heh, this positive attitude is part of my charm. So, where should I start?”
+“Heh, this positive attitude is my specialty, too. So, where should I start?”
 
-“Let’s see. First, the window sashes haven’t been wiped at all, so let’s do them again. For the tops of the shelves, don’t just stretch up on your toes; please use a footstool and wipe them thoroughly. As you saw, the backs of the shelves don’t need doing every day, but if you skip them now and then, it becomes a real problem. And then there are the bed legs, and the underside of the mattress…”
+“Well, first, the window sashes haven’t been wiped at all, so let’s do them over. For the tops of the shelves, don’t just stand on your toes—use a step stool and wipe them properly. As you saw, the backs of the shelves don’t need doing every day, but if you skip them now and then, it becomes a real mess. And then there are the bed legs, and the underside of the mattress…”
 
-“This barrage is gonna knock me flat on my face!”
+“A barrage that’s going to knock me flat on my face!”
 
-Rem’s criticisms poured out in an unbroken stream, and his mental notes could not keep pace. Yet even a room that looked reasonably clean to Subaru, the kingdom’s top man at keeping up appearances, still had that much room for improvement.
+Rem’s corrections poured out in an unbroken stream, and his hand couldn’t keep up with the mental notes he was trying to take. And yet—for a room that looked reasonably clean to Subaru, the kingdom’s finest at keeping up appearances—there was still so much room for improvement.
 
-“Seriously, Rem, you notice all sorts of things. Is that part of being a maid?”
+“Seriously, Rem, you notice all sorts of things. Is that part of a maid’s etiquette, too?”
 
-“Of course. Oh, but if you think from the other person’s position, you start to see some things naturally, too. Rem is always thinking about Subaru-kun, after all.”
+“Of course. Oh, but if you think from the other person’s standpoint, you start to notice things on your own, too. Rem is always thinking about you, Subaru-kun, after all.”
 
-“I’m happy about it, but you keep seeing right through all my dusty flaws, man…”
+“I’m glad, but my dust-covered flaws keep getting seen through, one after another…”
 
-Rem’s answer, given with a firm clench of her fists, was adorable, but Subaru felt awkward.
+Rem clenched her fist, and her answer was adorable, but Subaru felt awkward.
 
-Still, being able to notice even the smallest details and do such meticulous work is proof that the basics of being a maid have been drilled into her thoroughly, no matter how modestly Rem may talk about it.
+Still, that her attention reached even the finest details and that she could do such thorough work was proof that the basics of being a maid had been drilled into her, however much Rem might play it down.
 
-Truly, one could say the reputation of the all-purpose maid is no exaggeration.
+Truly, it could be said that the reputation of the all-around maid was no exaggeration.
 
-“Of course. After all, Rem is Ram’s adorable little sister.”
+“Naturally. Rem is Ram’s adorable little sister, after all.”
 
-“Huh, Sis is the one gloating?!”
+“Hey, why’s Nee-sama the one gloating?!”
 
-“Even that brazen attitude suits you, Sis. It’s part of your charm.”
+“Your brazen attitude suits you, Nee-sama, and that’s part of your charm.”
 
-Those voices from Subaru and Rem flew back and forth toward Ram, who was lounging brazenly on the bed.
+Those voices from Subaru and Rem flew back and forth toward Ram, who lounged on the bed with supreme self-assurance.
 
-This was simply one of the everyday scenes among the maids and servants working at Roswaal Manor—
+That, too, was simply a daily scene among the maids and servants working at Roswaal Manor—
 
 ***
 
-“—Gwaah! Ow!”
+“—Gwagh! Ow!”
 
-A split second of weightlessness, then the pain of hard ground catching him.
+There was a moment of weightlessness, then the pain of hard ground catching him.
 
-Though he had known he was falling and had tried to break his fall, the impact was considerable.
+He had known he would fall and had tried to take the landing properly, but the impact was no small thing.
 
-What he hadn’t expected was the follow-up from a thick branch lying where he rolled. It dug into his shoulder blade, and the sudden pain left his eyes watering.
+What was especially unexpected was the follow-up from a thick branch lying where he had rolled. It gouged into the area around his shoulder blades, and the sudden pain left him near tears.
 
-“Ouch… Ah, well, thank goodness nothing but nature came at me. All hail the knife…”
+“Ow, ow… Ah, good thing nature was the only one who followed up. All hail the knife…”
 
-Blinking back tears, Subaru got to his feet, slid the knife in his hand back into its sheath, and took a breath.
+Still near tears, he got to his feet, slid the knife in his hand back into its sheath, and let out a breath.
 
-He turned and looked up at the trunk of the great tree that had dangled him until moments before.
+He turned and looked up at the great tree trunk that had been dangling him until moments earlier.
 
-From one of its thick branches, a long vine stretched down toward the ground. His knife had cut the vine partway, but beyond the severed end—
+A long vine stretched from one of its thick branches toward the ground. The knife had cut it partway, but at the end of the severed vine—
 
-“A loop… I’ve seen this kind of thing in manga, but I guess these traps really do work.”
+“A loop… I’d seen these in manga, but traps like this really do work, huh?”
 
-Saying so, Subaru pulled off the loop of vine that had been tied around his right ankle.
+Saying this, Subaru pulled the vine loop off his right ankle, where it had been tied.
 
-It was a trap set into the ground. When a foot passed just over the loop, it cinched tight and hoisted the leg into the air. Honestly, even after getting caught in it himself, he could not work out exactly how it did that.
+It was a trap set into the ground: the moment a foot stepped through this loop, it would cinch tight and hoist the leg into the air—honestly, even though he had been caught in it himself, he could not work out exactly how it was made to work.
 
-And he had no time to poke around and find out.
+Nor did he have the time to poke around looking for the answer.
 
-“Even without her memories, Rem’s knowledge and skill are still intact, huh… Now that I’m the one giving chase, Rem really is Sis’s little sister, too.”
+“Even without her memories, Rem’s knowledge and dexterity haven’t changed, huh… Now that I’m the one chasing her, Rem really is Nee-sama’s little sister.”
 
-It was an obvious thing, but he was made to feel it once more. Of course, he would rather not have had it driven home like this, so the feeling was a bitter one.
+It was a matter of course, but he was made to feel it all over again. Of course, he had not wanted to feel it this way, so the sensation was a bitter one.
 
-—More than an hour had passed since Subaru had gone into the forest after Rem.
+—More than an hour had passed since Subaru followed Rem into the forest.
 
-Following the advice of the masked man he had met in the forest on the far side, he had seen through the false trail laid over the route Rem had taken when she fled with Louis.
+Following the advice of the masked man he had run into on the far side of the forest, Subaru had been able to see through the false route Rem had taken while fleeing with Louis.
 
-Thanks to that, there was no doubt the gap between him and the two of them was narrowing. But the biggest thing keeping that gap from closing to zero was Rem’s wariness.
+Thanks to that, there was no question the distance to the two fleeing figures had shrunk. But the biggest factor keeping that distance from falling to zero was Rem’s wariness.
 
-Rem, wary of the Witch’s Lingering Scent—the Miasma clinging to Subaru—had gone beyond disguising her tracks. She had laid traps to slow him down all over the forest.
+Wary of the Witch’s Lingering Scent clinging to Subaru—the miasma—Rem had not stopped at faking her footprints. She had set snares to slow him down all over the forest.
 
-Ever since taking that first brutal hit, the number of traps Subaru had found—or, to put it another way, had gotten painfully acquainted with—was no fewer than ten. For Rem to manage that many while fleeing on a leg that would not obey her, and dragging a burden along with her, left him nothing to do but marvel.
+Since taking that first brutal blow, the number of traps Subaru had discovered (or, put another way, been caught in) came to no fewer than ten. Rem had managed all that while fleeing on legs that would not obey her and dragging dead weight along with her, and it left him nothing to do but marvel.
 
-“Grass-tying or a shallow pit, those have a certain charm to them…”
+“Grass knots or shallow pitfalls, now those are almost cute…”
 
-These were small traps meant to make Subaru trip or twist an ankle. Traps of that kind did little damage, and they were not much of a hindrance to continuing the pursuit.
+Those small traps were meant to trip Subaru or sprain his ankle. Traps like that did little harm, and they were no real obstacle to continuing the pursuit.
 
-The problem was their sheer number. Each time he walked through grassy patches or areas thick with fallen leaves, he had to stay on guard, which was a headache.
+The trouble was that there were so many of them. Each time he walked through a patch thick with grass or fallen leaves, he had to stay on guard, and that was a real nuisance.
 
-“With Rem’s arm strength, she can dig a pit that traps one leg in a single shot… That’s the bottleneck. The gap in natural physical strength is really showing.”
+“With Rem’s arm strength, she can make a pit that traps one foot in a single go, and that’s the problem… The gap in raw physical ability is really showing.”
 
-Mixed in among those small traps were the proper mid-sized snares, like the one that had hoisted Subaru up, using vines and fallen trees to hold a pursuer in place.
+Mixed in among those small traps were medium-sized ones, like the vine that had just hoisted Subaru into the air—serious snares built from vines and fallen trees to hold him back.
 
-If by some miracle he hadn’t been lucky enough to get his hands on a knife, who knew how long he’d have spent escaping that vine trap? He might have lost his temper and delayed resuming the chase for ages.
+Had he not, by some miraculous stroke of luck, been given the chance to get his hands on a knife, who knew how long it would have taken him to escape that vine trap? Or he might have flown into a rage, and resuming the pursuit would have been delayed for ages.
 
-And what made Subaru hesitate the most, his impatience running ahead of him, was—
+And what made Subaru hesitate the most, with his impatience running ahead of him, was—
 
-“Shh!”
+“Hsst!”
 
-He drew the Guiltywhip from behind his hip and swung it, slamming its tip into the suspicious ground.
+He whipped the Guiltywhip out from the small of his back and struck the suspicious patch of ground hard with its tip.
 
-In the next instant, two, then three branches came crashing toward that spot with brutal recoil. A direct hit could easily have snapped an arm or two.
+In the next instant, branches came surging toward that spot, one blow after another, each with a violent recoil. Had any of them hit him square, it would have been no surprise to lose an arm or two.
 
-It was a great trap meant to strip Subaru of his ability to act. There were not many of them, but the mere fact that one had been set was slowing his advance.
+The big traps were meant to strip Subaru of his ability to act altogether. There were not many of them, but the mere fact that they had been laid was slowing his advance.
 
-The thick branch that had struck him at the forest’s edge could also be counted as part of the great traps.
+The thick branch that had struck him at the entrance to the forest could also be counted as one of the big traps.
 
-As he pushed deeper into the forest, the great traps he found grew in danger and power. It wasn’t so much that the pursued Rem had lost all restraint as that she was growing.
+As he pushed deeper into the forest, the danger and power of the big traps he found kept rising. It was less that Rem, the one being chased, had lost all restraint, and more that she was growing.
 
-“Making traps while she’s being chased, learning as she goes, her traps keep getting better… Damn, you’re really a studious one, Rem. I just didn’t want that talent showing up right now.”
+“Making traps while she’s being chased, and she keeps learning and getting better at them… Damn, you’re such a quick study, Rem. I just didn’t want you showing that off right now.”
 
-He knew Rem was a hard worker and skilled at putting in effort. He was glad that, even now without her memories, that quality had not been lost. But that was a separate matter.
+He had always known Rem was a hard worker and good at putting in the effort, and it was good that, even with her memories still gone, that disposition had not been lost. But that was one thing, and this was another.
 
-In short, Rem was growing in the middle of the fight. Considering that Subaru’s own growth was practically at a plateau, the already harsh gap in their strength would only grow more pronounced.
+Put simply, Rem was growing stronger in the middle of the fight. Considering that Subaru’s own growth had all but leveled off, the already harsh gap in their strength was becoming more and more pronounced.
 
-Before that gap became decisive, he had to secure Rem, but—
+He needed to pin Rem down before that gap became decisive, but—
 
 “————”
 
-Disarming the great trap in front of him, Subaru held his breath for a moment.
+Having disarmed the big trap in front of him, Subaru held his breath for a moment.
 
-He looked around, searching for Rem’s next escape route, the one she had rigged this trap to guard. To find it, he had to trace the few traces she had tried so hard not to leave.
+Looking around in every direction, he searched for the next escape route that Rem, who had set this trap, would take. To learn it, he had to follow the few traces she had tried so hard not to leave behind.
 
-Of course, it was possible she had left no traces at all, but in her present state, Rem lacked both the ability and the room to manage that much. So—
+Of course, it was also conceivable that she had left no traces at all, but the Rem of the present had neither the skill nor the room for that. So—
 
 “—There it is.”
 
-Between the trees where the traps had been set, he found a small patch of bark that had been torn away.
+Between the trees where the traps had been set, he found a small spot where the bark had been torn away.
 
-Unconnected to the great traps, the mark was a modest scratch, like a cat clawing at a house’s pillar. Still, marks as childish as this had been guiding Subaru all this way.
+Unconnected to the big traps, it was a modest scratch, as if a cat had clawed at the pillar of a house. But marks as childlike as this had been guiding Subaru all the way here.
 
-In the end, it was the trace of a *burden*.
+In short, the traces were the marks of a *dead weight*.
 
 “————”
 
-It was an ironic twist, but the thing dragging Rem’s feet and letting Subaru keep up the chase was the very Sin Archbishop she was taking with her—Louis Arneb.
+It was an ironic turn of events. The factor dragging Rem down and allowing Subaru to keep up his pursuit was the presence of the Sin Archbishop she was fleeing with—Louis Arneb.
 
-He did not know how well Rem and Louis got along, but these traces suggested that Louis was not cooperating sensibly with Rem’s moves.
+He could not tell how well Rem and Louis got along, but these traces also made it plain that Louis was not cooperating sensibly with Rem’s actions.
 
-No matter how hard Rem tried to erase her tracks, Louis was undoing it all.
+No matter how hard Rem tried to erase her footprints, Louis was ruining it all.
 
-“Damn… Kh.”
+“Damn it…”
 
-Subaru took note of the good news and used it to help his chase, but his heart was not light.
+He noticed the good news and put it to use in the chase, but Subaru’s inner feelings were far from clear.
 
-Of course. That Louis’s existence ended up helping him was no reason to celebrate, not when he considered his connection to that wicked Sin Archbishop.
+It was only natural. Given his relationship with that wicked Sin Archbishop, he could hardly rejoice without reservation that Louis’s presence was helping him in the end.
 
-Even if it wasn’t Louis who had directly robbed Rem of her *name* and *memories*, the crimes of the three siblings, the Sin Archbishops of Gluttony, were equal. Not one of them would be any lighter.
+Even if it had not been Louis who directly stole Rem’s *name* or her *memories*, the crimes of the three siblings—the Sin Archbishops of Gluttony—were equal. Not one of them could have their guilt lightened on their own.
 
-That she had no body of her own, or that she had gone wrong in how she lived, had nothing to do with it.
+Whether she had no body of her own or had gone astray in how she lived did not matter.
 
 That was Subaru’s conclusion about Louis Arneb, who had shrieked and raged in that white world.
 
-So even if he managed to catch up with Rem and reached the stage of persuading her, Subaru had no intention of conceding anything on how Louis was to be handled.
+So even if he caught up with Rem, even when it came to persuading her, Subaru had no intention of giving any ground on how Louis would be treated.
 
 To begin with—
 
-“Why do I have to be running after Rem like this…!”
+“Why do I have to play this chase game with Rem…!”
 
-Thinking of catching up with Rem and talking through how to handle Louis, Subaru bit his lip, the anger over this unreasonable turn flaring up again.
+Thinking about catching up with Rem and discussing how to handle Louis, Subaru bit his lip against the flare of unreasonable anger that came rushing back.
 
-He had considered the possibility that Rem, upon waking, might have lost her *memories* or her *name*.
+He had considered the possibility that the Rem who woke might have lost her *memories* or her *name*.
 
-Of course, the best outcome would have been for the original, fully healthy Rem to return. But with Crusch and Julius as precedents, he could not hold out much hope that Rem would wake up as she had been.
+Of course, the best outcome would have been for the original, fully intact Rem to come back. But given what had happened to Crusch and Julius, he could not place much hope in Rem waking in her former state.
 
-That fear had proved right. Rem had forgotten herself, and she had forgotten Subaru.
+That fear came true, and as a result, Rem had forgotten both herself and Subaru.
 
-Even so, Subaru had held firm, believing he could support Rem.
+Even so, Subaru had believed he would hold firm and be able to support Rem.
 
-Emilia, Ram, Beatrice, and the rest of the camp—he was sure they could help each other and support Rem together. That was what had kept Subaru standing firm.
+Emilia, Ram, Beatrice, and the rest—the comrades of their camp, helping one another—could all support Rem together, and that was what had kept Subaru standing firm.
 
-And yet here he was, chasing the fleeing Rem through a forest where there was no one to lean on.
+And yet now, Subaru was chasing the fleeing Rem through a forest where he had no one to lean on.
 
-“Why does it always turn out like this… Why is it always…”
+“Why does it always end up like this…? Why is it always…”
 
-Why couldn’t everything just settle cleanly?
+Why couldn’t everything just settle down neatly?
 
-A Rem who had remembered everything would wake, be startled by all the time that had slipped away, and then spin the story ahead with him. That would have been enough.
+A Rem who had recovered everything would wake, startled at how much time had slipped by, and they would spin the story ahead together. That would have been enough.
 
-Even if Rem were in her present state, if there had been companions beside him, pushing through together, they would not have been tormented by this sort of misfortune. Even that would have been fine.
+Even if Rem were in the same state she was in now, had there been comrades beside him, working hard together, he would not have had to suffer under this misfortune. Even so, that would have been fine.
 
-Fate always prepares the cruelest road for Natsuki Subaru.
+Fate always prepares the harshest path for Natsuki Subaru.
 
-And it doesn’t aim that cruelty at Subaru alone. It aims it at the precious people around him.
+And it does not aim that at Subaru alone, but at the precious people around him.
 
-“Enough whining, Natsuki Subaru.”
+“—Enough whining already, Natsuki Subaru.”
 
-Clenching his back teeth, Subaru slapped both of his cheeks hard with his hands.
+Gritting his back teeth, Subaru slapped both his cheeks hard with his palms.
 
-A sharp pain and shock rocked his consciousness, leaving his feebler thoughts of a moment before behind for the time being.
+The sharp pain and the shock rocked his awareness and left behind, for the moment, the weak feelings he had been clinging to a moment before.
 
-Yes, fate had always pointed to the harsh road.
+Yes, fate had always pointed to a harsh path.
 
-That was why Natsuki Subaru had been lashed by hardship time and again, and each time he had gotten up, spitting blood, and kept facing forward.
+That was why Natsuki Subaru had been struck by the whip of hardship time and again, and each time had risen, retching blood, and kept facing forward.
 
-“Ultimately, I’m the man who turned every hardship standing in my way into my own whip. That’s me.”
+“The man who in the end turned every hardship standing in his path into his own whip—that’s me.”
 
-Strictly speaking, the Guiltylowe that became the whip’s raw material was not the wall it’s made out to be, and it was on the easier end among the hardships that had stood in his way. But he says it with bravado anyway.
+Strictly speaking, the Guiltylowe that had become the raw material for his whip had not been much of a wall, not nearly as much as he made it sound, and among the hardships that stood in his way, it had been on the easy side. But he boasted that way anyway.
 
-Puffing himself up, stirring his emotions, pouring heat into his scheming little head until he found a way to fight—that had been Subaru’s method until now.
+Bluffing like that to psych himself up, stirring his emotions, pouring heat into his cunning head, and finding a way to fight: that had always been Subaru’s method.
 
-He had stubbornly pushed through with it. There was no other way. So today, too, he would do the same.
+He had stuck to it doggedly. There was no other way. So today, too, he would do just that.
 
-“Think, think, think, me. If I keep chasing like this, Rem’s gonna catch on to what Louis has been screwing up sooner or later. Then the trail goes cold. Before that happens…”
+“Think, think, think, me. Even if I keep chasing like this, Rem will eventually notice what Louis has been up to. Then the traces will be cut off. Before that happens…”
 
-He had to find a way to catch up with Rem and her companion, or to get ahead of them.
+—He had to find a way to either catch up with Rem and the others or get ahead of them.
 
 “————”
 
-He weighed the difference in their strength and racked his brain as hard as he could over both his strengths and hers.
+He analyzed the difference in strength between them and worked through, with everything he had, her strengths and his own.
 
-Rem’s strengths at that moment were the knack and thoughtfulness that had not been lost even without her memories. There was also the growth that sharpened the more she made things, and her face and voice were cute. He wanted to keep watching her move, longer and more closely, but that could wait.
+Rem’s strengths at present were the dexterity and thoughtfulness that had not been lost even without her memories. Her growth, becoming more skilled the more she made things, and the fact that her face and voice were cute—he wanted to keep watching her move for a while longer, but that could wait.
 
-Subaru’s strengths, on the other hand, were his handling of the whip and knife, the clues Louis had annoyingly left behind, and his scowl, which he would chalk up as part of his charm. Above all, though, he knew what kind of girl Rem was, more than even the Rem without her memories did.
+In contrast, Subaru’s strengths were his handling of the whip and the knife, and the clues Louis had annoyingly left behind, his scowl being part of his charm. And, more than the Rem without her memories, he knew what kind of girl Rem was. Those were the strengths that could be cited.
 
-“…Rem must have noticed I’ve been chasing her.”
+“…Rem has to know I’m chasing her.”
 
-The countless traps prove it: Rem has sensed Subaru’s pursuit.
+The existence of countless traps proved it: Rem had sensed Subaru’s pursuit.
 
-Otherwise, there would be no reason to set up such an excessive number of traps. She should have laid a few as a precaution and put her energy into running.
+Otherwise, there would have been no reason to set up so excessive a number of traps. She would have placed a few at first, just as a precaution, and given priority to running.
 
-That she keeps laying traps means she is certain he is chasing her. And the reason she can be so sure is no doubt the Witch’s Lingering Scent.
+Instead, she had kept on setting traps, which meant she was certain of his pursuit. And the reason Rem could be so certain was, as always, surely the Witch’s Lingering Scent.
 
-“Just how badly do I stink right now…?”
+“Just how bad does my body stink right now…?”
 
-He sniffed his own arm, detecting grit and sweat but nothing that amounted to a stench. Of course, people say it’s hard to notice your own smell, but in this case, the problem is that the Witch’s Lingering Scent can only be sensed by those who are able to sense it.
+He sniffed his own arm. He could detect the grit and the sweat, but it was not as though he were spreading a foul stench. Of course, there was the matter of how hard it was to notice one’s own smell, but in this case the trouble was that the Witch’s Lingering Scent could only be sensed by those able to sense it.
 
-He had heard from Rem and Beatrice before that the scent faded day by day, but he had also been told it swelled greatly right after a Return by Death, or depending on how often they occurred.
+He had heard from Rem and Beatrice that it faded day by day, but that it grew much stronger right after a Return by Death and depending on how often they happened.
 
-And for the past half day, Subaru had racked up more repetitions of *Natsuki Subaru × 2* inside the watchtower, and then been flung here.
+And over this past half day, Subaru had racked up one *Natsuki Subaru × 2* after another inside the watchtower, and from there he had been sent flying to this place.
 
 In other words—
 
-“—In the whole history of living in another world, the most witch-stinking man is me right now.”
+“—In the whole history of life in another world, the most witch-stinking man is me right now.”
 
-It was unclear whether the Witch’s Lingering Scent had any limit, but Subaru could be giving off quite a stench now. If so, his pursuit had almost certainly been noticed.
+Whether the Witch’s Lingering Scent had any limit was unclear, but Subaru was thought to be giving off a considerable stench right now. If so, his pursuit had almost certainly been found out.
 
-No matter how far she ran, the distance refused to grow, and Rem had to be getting frustrated.
+No matter how far she ran and ran, the distance would not open, and Rem was sure to grow frustrated, too.
 
-Normally, provoking the opponent into impatience and baiting them into mistakes was Subaru’s standard tactic. But he wanted to build a friendly relationship with Rem anew, so he would rather avoid pushing things to extremes.
+Normally, provoking the other side into a mistake was Subaru’s go-to tactic, but since he wanted to build a fresh, friendly relationship with Rem, he also wanted to avoid letting that frustration reach its peak.
 
-“Please one side and the other is left wanting…”
+“You can’t please one side without ruffling the other…”
 
-He was living that proverb to the letter, which says a great deal about how wretched his situation is.
+Living out that very predicament neatly summed up how wretched the current situation was.
 
-Thinking this, Subaru disarmed two or three small and mid-sized traps along the way, following the clues Louis had left behind to trace Rem’s footsteps.
+Thinking all this over, Subaru disarmed two or three small and medium traps as he went, tracing the clues Louis had left behind and following Rem’s trail.
 
-Just like Hansel and Gretel gathering breadcrumbs. Only, Subaru was all alone, and the two of them were the ones running away. That was the difference.
+It was exactly the feeling of picking up breadcrumbs like Hansel and Gretel. There was one difference, though: Subaru was alone, and the pair were the ones fleeing.
 
-“Ah, this one’s right out in the open. Next is…”
+“Huh, this one was right out in the open. Next is…”
 
-Spotting the stripped bark, Subaru set his next course.
+Spotting a strip of bark that had been peeled off, Subaru settled on his next path.
 
-Since Louis had no intention of telling Subaru where she was, the traces she left had no consistency, and very often they were hard to find.
+Since Louis had no intention of letting Subaru know their whereabouts, the traces she left behind had no consistency, and they were very often hard to find.
 
-Most likely, while Rem was busy setting her traps, Louis, left to her own devices, was doing this on her own. That’s probably what was really going on.
+Most likely, while Rem was busy making traps, Louis, who had been left to her own devices, was doing this on her own initiative. That was the truth of the matter.
 
-Hard-to-find clues had gone on for a while, so it was a relief to come across an obvious one.
+For a while the clues had been hard to find, so he was relieved to come across one that was easy to see.
 
-“Thank goodness it’s still here. If Rem spots it and wipes it out, the trail…”
+“Thank goodness it’s still here. If Rem finds it and wipes it out, the clues…”
 
-The trail would be cut off, he had been about to say, but Subaru stopped himself.
+He had been about to say “go cold,” but he stopped himself.
 
-Then he went back to the tree he had just passed and looked at the stripped trunk. It was a big, sturdy tree, and the bark had been peeled away in a rather conspicuous place.
+Then he went back to the tree he had just passed and looked over the stripped trunk. It was a large, sturdy tree, and the bark had come off in a fairly conspicuous spot.
 
-Would Rem really overlook something like this?
+Would Rem really have missed something like this?
 
 “————”
 
-The disturbance of the footprints in the grassland, Rem’s traps growing more skilled little by little, and the bark stripped away so blatantly right in front of him.
+The confusion caused by the footprints on the grassland, Rem’s skill with traps growing sharper bit by bit, and the bark torn away right in front of him, as though put on display.
 
-Those pieces came together in Subaru’s head, completing a puzzle made of nagging wrongness.
+Those pieces fit together in Subaru’s head, completing the puzzle of that nagging sense of wrongness.
 
-Before long, a single answer took shape in Subaru’s mind.
+Before long, one answer came together in Subaru’s mind.
 
 “If it’s the Rem I know…”
 
-A Rem who was sharp-eyed and considerate would have erased such obvious traces.
+A Rem with a keen eye and a knack for consideration would have erased such blatant traces.
 
-Since it had been left behind, unless Rem had fallen into a serious case of tunnel vision—
+Since that trace had been left there, unless Rem had fallen into the worst kind of tunnel vision—
 
-“—Here goes!”
+“—Heads up!”
 
-Ahead on the path he had been about to take, Subaru pulled a thick clump of grass from the ground underfoot and hurled it.
+Down the path he had been about to take, Subaru flung a thick clump of grass he had pulled from the ground at his feet.
 
-Its roots tangled with soil, the clump traced an arc and sailed into the tall grass—
+The clump, its roots tangled with soil, traced a long arc through the air and plunged into the tall grass—
 
-—An instant later, with a tremendous crash, the grass sank, and a massive pit swallowed up the ground.
+—The next moment, the grass sank away with a tremendous crash, and a huge hole devoured the ground.
 
 “Whoa…!”
 
-It was big enough to make the small-trap pits he had dealt with so far seem like nothing. A huge hole yawned right before Subaru’s eyes. And that was not all the trap had in store.
+A hole so enormous opened up in front of Subaru that it made the pits of the small traps seem like nothing. And the traps did not stop there.
 
-Toward that newly opened hole, the trees around them shrieked and snapped, then toppled over. Fallen trunks dropped into the pit one after another, and the hole that had just opened was quickly filled in.
+Toward that newly opened hole, the trees nearby snapped with shrieks and crashed down. Fallen trunks dropped into the giant hole one after another, and the hole that had just opened was filled in at once.
 
-Had Subaru fallen into that great hole, he would have been buried alive by now, unable to move.
+Had he fallen into that hole, he would by now have been buried there alive, unable to move.
 
-Here, at last, came a bold move that had used every earlier trap as psychological bait.
+Now came a grand stroke, one that used the earlier traps as psychological bait.
 
-That clue, which had been guiding his pursuit, had been waiting with its maw wide open, set to bury Subaru alive.
+That is to say, the very hint that had guided the pursuit had been waiting with its jaws wide open, a trap to bury Subaru alive.
 
-That was a very Rem-like method, and Subaru wanted to praise her for it, but—
+It was just the sort of thing Rem would do, and he would have liked to praise it, but—
 
-“—The Rem I know won’t stop at this.”
+“—The Rem I know doesn’t stop at this.”
 
-Lay a psychological trap, and if the pursuer stalls out in response, that’s the ideal outcome.
+If she could set a psychological trap and have her pursuer stopped in his tracks, that would have been best.
 
-But the Rem Subaru knew was considerate and hardworking, with a face and voice so cute that just watching her earnestly at work warmed his chest, and—
+But the Rem Subaru knew was considerate and hardworking, with a cute face and voice, and just seeing her move so earnestly warmed his chest, and—
 
-“If she runs out of patience, she’ll come at me herself. Right, Rem?!”
+“If she runs out of patience, she’ll come at me herself.—Right, Rem!”
 
-Saying this, he turned and looked up at the bark-stripped tree.
+Saying this, he turned and looked up at the tree whose bark had been stripped away.
 
-That was exactly when it happened.
+It was at that very moment.
 
-“—Kh!!”
+“——Hk!!”
 
-Teeth clenched, it was Rem who leapt from that tree branch straight at Subaru.
+It was Rem, her teeth clenched, who leapt from the tree’s branch at Subaru.
 
 ***
 
-She could not shake off her pursuer, and the traps were not holding him back.
+She could not shake off her pursuer, and her traps were not holding him back.
 
-What would the Rem Subaru knows do in a situation like that?
+Placed in such a situation, what would the Rem Subaru knew do?
 
-She could track him by his scent. And once she had figured out the breadcrumbs he was relying on, she would turn them against him, set a trap, and try to cut off the source of the trouble at its root.
+She would track his position by the stink, and once she had worked out the breadcrumbs he was relying on, she would turn them against him, setting a trap and going straight for the cause.
 
-And Subaru’s reading had hit the mark.
+And Subaru’s reading proved correct.
 
 The problem was—
 
 “—Haaaaah!”
 
-The problem lay in the gap in their strength. Subaru could not stop Rem as she came at him.
+The problem lay in the gap in strength between them, which left him unable to stop Rem as she leapt at him.
 
-“Gwaah!” Subaru cried out in pain as Rem’s falling arm sent him flying.
+“Gwaah!” Groaning, Subaru was sent flying by Rem’s arm as it came down on him.
 
-Honestly, that she could move this far on legs that would not obey her, and that his own body had instinctively tried to catch Rem, were both things Subaru had not counted on.
+Honestly, he had not expected her to be able to move this far on legs that would not obey her, or for his own body to try, on instinct, to catch Rem.
 
-“How far will you go? You are persistent beyond belief!”
+“No matter how far we run, you are such a persistent person!”
 
 “W-wait, Rem, hear me out…”
 
 “You are being tiresome!”
 
-Her flailing arm struck him, and blood spilled from his nose. His bloodied plea went unheard by a Rem fuming with rage.
+Her flailing arm connected, and blood trickled from Subaru’s nose. His bloodied appeal, however, fell on deaf ears, for Rem was boiling with rage.
 
-She lay sprawled on the forest floor, glaring at Subaru with those blue eyes.
+She was sprawled across the forest floor, glaring up at Subaru with those blue eyes.
 
-“If you had given up on us back there, I had intended not to go any further. Yet you chased after us… Please stop!”
+“If you had given up on us back there, I had no intention of doing anything more. Yet you have kept chasing after us… Please stop!”
 
-“Put so simply, that really stings…”
+“Hearing it put that simply really hurts, though…”
 
-“The stink is unbearable, you know! I can tell the moment you come near. And it is worse than it was back on the grassland…”
+“The stink is unbearable, you know! When you come near, I can tell at once. And it is even worse than it was out on the grassland earlier…”
 
-Holding his dripping nose, Subaru staggered to his feet.
+Pressing his blood-dripping nose, Subaru staggered to his feet.
 
-Subaru could stand, and Rem lay on the ground. The situation seemed to favor him, but that advantage could be overturned by strength of arm alone.
+Subaru could stand, while Rem lay sprawled on the ground. The situation seemed to favor him, but it was only an advantage that her arm strength alone could overturn.
 
-And if Rem began moving swiftly on her arms alone, like a teke-teke, this time Subaru would be knocked into the great pit, and that would be the end of him.
+Worse still, if Rem started moving nimbly on her arms alone, just like a teke-teke, Subaru would be knocked into that great hole, and it would be all over for him.
 
-Measuring the distance between them inch by inch, he had no choice but to clear up the misunderstanding right here.
+Gauging the distance between them little by little, he had no choice but to clear up the misunderstanding right here.
 
-“Rem, hear me out. Apparently I stink a lot to you, but…”
+“Rem, listen. Apparently I reek pretty badly to you, but…”
 
 “…Yes. You do stink.”
 
-“Such a throwback way of putting it…! I stink, apparently, and I get that it’s not a good smell to you, but I have no hostility toward you!”
+“That’s a nostalgic way of putting it…! Apparently I stink, and I know it smells like something bad, but I bear you no hostility!”
 
-Hands raised, Subaru showed that he had no intention of being hostile toward her.
+Raising both hands, Subaru showed that he had no intention of standing against her.
 
-But no matter how he insisted, the wariness in Rem’s eyes did not fade. That was how much the Witch’s Lingering Scent was driving the hollowed-out girl into a corner.
+But even as he insisted, the wariness in Rem’s face did not fade. That was how far the Witch’s Lingering Scent was driving her, hollowed out as she was, into a corner.
 
-Truly, no matter how far it goes, anything to do with the Witch never leads anywhere good.
+Truly, no matter how far he went, anything to do with the Witch never brought about a decent situation.
 
-“The smell aside, I know my first impression was bad. I’ve been living with myself for eighteen years, after all. So let me start over.”
+“Between the stink and everything, I know my first impression’s been bad. I’ve been putting up with myself for eighteen years, after all. So, let me start over.”
 
-“Start over?”
+“…Start over?”
 
-“I was wrong. You forgot everything and were scared, and I never explained a single thing to you. It was all about my own circumstances, and I couldn’t even understand how you felt…”
+“I was wrong. You forgot everything and were anxious, and I didn’t explain a single thing to you. It was all because of my own circumstances, and I couldn’t take your feelings into account…”
 
-Eagerness and impatience were the reasons he could not consider Rem’s feelings.
+Eagerness and anxiety had been what kept him from considering Rem.
 
-He could easily defend himself by saying it was all because of those things. But what point was there in a cold, self-serving defense here?
+He could easily defend himself by saying it had been because of those things. But what meaning could a hollow self-defense have here?
 
-What he needed were not words to protect himself.
+What he needed was not words to protect himself.
 
-What he needed were words to plead with Rem, to loosen her stubborn heart.
+What he needed were words to plead with Rem, to loosen that stubborn heart.
 
-“You matter to me. I just want to protect you. So listen to me. Don’t shut me out. Give me one more chance.”
+“You matter to me. I just want to protect you. So, hear me out. Don’t turn me away.—Give me one more chance.”
 
 “————”
 
-Still holding his hands up, Subaru bowed deeply where he stood and pleaded.
+With both hands still raised, Subaru bowed deeply right there and pleaded.
 
-He could not tell whether he had put his whole being into it, all his sincerity. But he poured his feelings into it. If it stirred Rem’s heart even a little, if it gave him a chance to explain…
+Whether he had poured out his whole being and every ounce of sincerity, he could not tell, but he had at least put his feelings into it. If it had shaken Rem’s heart even a little, if it had given him time to explain—
 
 “—Is that all?”
 
-“…What?”
+“…Huh?”
 
 “Is that all you have to say in your own defense?”
 
-At Rem’s reply, Subaru hesitantly raised his head.
+At the reply that came from Rem, Subaru timidly raised his head.
 
-The emotion in her voice was not the one he had hoped for. But it was not what he had feared, either, and that left him confused.
+The feeling in her voice was not what Subaru had hoped for. But it was not what he had feared, either, and that brought him bewilderment.
 
-Rem’s voice was colored with quiet fury, an anger she could barely contain.
+Her voice was colored by quiet anger, a rage that was almost unbearable.
 
 “R-Rem…?”
 
-“That you chased after us, and that you give off such a wicked stench from your body, is of course suspicious, and I do think it strange. But—”
+“That you have chased us, and that you give off such an incredibly wicked stench from your body, I of course find suspicious and strange. But—”
 
-She broke off there and pressed her lips firmly together.
+There, she cut off her words, and Rem pressed her lips together tightly.
 
-Still not understanding what she meant to say, Subaru met eyes that flashed with hostility, as if she regarded him as a truly unforgivable villain.
+As though she regarded Subaru, who was still at a loss for what came next, as a villain beyond all forgiveness, her blue eyes flashed with hostility.
 
-“More than any reason, I cannot wipe away the fact that you tried to abandon such a small girl. How do you expect me to trust someone so heartless and vile?”
+“More than any of that, I cannot wipe away the fact that you tried to abandon that little girl. How do you expect me to trust someone so heartless and vile?”
 
 “—Ah.”
 
-Under that accusing stare, which condemned him as wicked, Subaru lost his words.
+That gaze, condemning him as wicked, left Subaru at a loss for words.
 
-The words sank into his mind, and Subaru understood that from the very first move he had chosen wrongly how to earn her trust, in a way that had nothing to do with the Witch’s Lingering Scent.
+As the words sank in, Subaru understood that from the very first move, in a way entirely unlike the Witch’s Lingering Scent, he had made the wrong choice in trying to win Rem’s trust.
 
-Neither the bad glare he had inherited from his parents nor the scent smeared onto him against his will had truly cost him Rem’s trust.
+Neither the scowl he had inherited from his parents nor the lingering scent that had been forced onto him was the true reason he had damaged Rem’s trust.
 
-Those were not things he had brought with him. Subaru had damaged her trust with his own actions.
+It was not something he had been carrying from the start. Subaru himself had damaged her trust through his own actions.
 
-Even if Louis was a Sin Archbishop, the very embodiment of evil, to Rem—who knew nothing—Louis had been just a small, frail girl. He had overlooked that.
+Even if she was a Sin Archbishop, the very embodiment of evil, from the eyes of that girl who knew nothing, she had been a small, frail little girl—he had overlooked that.
 
 “————”
 
-What should he say? No answer came to Subaru’s mind in that instant.
+What should he say? For a moment, no answer came to Subaru at all.
 
-Subaru had overcome hardship time and again, sometimes failing and losing his life, always searching for a solution from a different angle. But the answer to this moment was not within him.
+Subaru had overcome hardships time and again, sometimes failing to overcome them and losing his life, and had searched for solutions from different angles. But the answer to this moment was not inside him.
 
-Apology, excuse, or truth—which should he put first?
+Apology, excuse, or truth—which should come first?
 
-“Apologize for trying to abandon that child?”
+Should he apologize for the fact that he had tried to abandon a child?
 
-“Make excuses and say there had been a reason?”
+Should he smooth it over by insisting there had been a reason behind it?
 
-“Blurt out the truth—that the thing is a young monster?”
+Should he spill the truth outright: that the thing was a young monster?
 
-Whichever he chose, he did not feel he could change the distrust in the eyes of the Rem before him.
+Whichever he chose, he did not feel he could change the distrust in the gaze of the Rem before him.
 
-And that had already been settled, the result of Subaru’s conduct in Return by Death.
+And that had already been decided, by a Return by Death, as the consequence of Subaru’s actions.
 
-“—You have stopped saying anything at all, have you not.”
+“—You have stopped saying anything, have you not.”
 
-His gaze wandered, his cheeks stiffened, and Rem lost patience with Subaru, who could not find his words.
+His eyes wandered and his cheeks went stiff, and Rem ran out of patience with Subaru, who could not find a word.
 
-She pushed herself up, trying to put distance between them—it seemed she had no intention of knocking Subaru down here and leaving nothing behind her to worry about.
+Slowly, she lifted her upper body, trying to put distance between herself and Subaru—and it seemed she had no intention of knocking Subaru down here to leave nothing behind her to worry about.
 
-Perhaps she thought Subaru, battered as he was, would not follow them.
+Perhaps she thought Subaru, beaten down as he was, would not come after them.
 
-Of course, that was not so. Even if she shook him off right here, Subaru would keep holding out his hand until she took it.
+Of course, that was not so. Even if she shook him off here, Subaru would keep holding out his hand until Rem took it.
 
-Parting was out of the question. It was out of the question, but—
+A parting? No, that would never happen. It would never happen, but—
 
 “—Re—”
 
-As Rem turned her body to leave the spot, Subaru tried to call her back.
+He tried to stop Rem as she turned her body to leave the spot.
 
-He started with her name, and without thinking about what words would follow, he tried to call out to her.
+He began with her name, and without giving any thought to the words that would follow, he tried to call out to her.
 
 And—
 
 “————”
 
-Just as he began to reach toward her back as she twisted away, his view changed.
+Subaru had just begun to reach toward her back as she twisted around, when something changed in his field of vision.
 
-Beyond the dense trees, a shadow flickered faintly. It was something he recognized.
+A shadow flickering faintly beyond the dense trees—he had seen it before.
 
 “—Rem!!”
 
-Before he could even finish thinking that something was coming, Subaru lunged for Rem’s back. Startled by his movement, her small body stiffened.
+Faster than he could think, *it’s coming*, Subaru lunged at Rem’s back on instinct. Startled by his movement, Rem’s small body stiffened.
 
-The moment he wrapped her small frame in his arms—
+It was the moment he gathered her small body into his arms.
 
-—An arrow loosed from a mighty bow sailed over their heads, and a great tree had been struck dead center and blown apart.
+—An arrow loosed from a powerful bow streaked over their heads, and a great tree, struck clean through its center, was blown apart.
