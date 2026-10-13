@@ -26,11 +26,11 @@ Subaru and Garfiel each reacted to Otto, who had pointed out the best move at a 
 
 “Garfiel, are you interested in traveling alone?”
 
-“If you’re asking whether I’m interested, yeah, I’m interested, huh? But I’ve been holed up in the Sanctuary this whole time, see. I ain’t ever been on a trip.”
+“If you’re askin’ whether I’m interested, yeah, I’m interested, huh? But I’ve been holed up in the Sanctuary this whole time, see. I ain’t ever been on a trip.”
 
 “Ah, I see. So it really is a question of interest. Well, for self-sufficiency and self-defense, you seem to meet the standard for both, Garfiel. Natsuki-san, though, is absolutely out of the question.”
 
-“Hey, don’t underestimate me so much. Lately my master’s been giving me nice praise for my progress. Didn’t you know?”
+“Hey, don’t underestimate me so much. Lately my master’s been givin’ me nice praise for my progress. Didn’t you know?”
 
 “He probably settled on a policy of praising you to help you grow. He seemed unable to decide between praising you and scolding you.”
 
@@ -150,7 +150,7 @@ That’s why the men gathered in this camp are warriors, and the young man in fr
 
 “You’re stubborn, huh. I don’t mind it, though. …They’re fine, they’re fine. Both of them are healthy as can be. A bit too healthy, if anything.”
 
-“—Kh, really?!”
+“—Hk, really?!”
 
 Smiling wryly, the young man answered, and Subaru latched onto that answer.
 
@@ -222,13 +222,13 @@ Even so, the throbbing pain kept insisting on itself. But Subaru clenched his mo
 
 “Todd, is it?”
 
-“Huh, you were listening well. Yep, Todd. So, here’s a question from good old Todd. Like I said before…”
+“Huh, you were listening well. Yep, Todd. So, here’s a question from Todd-san. Like I said before…”
 
 “I just answer honestly, right? …So what do you want to know?”
 
 Natsuki Subaru was nothing but a humble, ordinary otherworlder.
 
-He didn’t know how to cross between worlds, and unfortunately he had no expertise to pull off the knowledge cheats that are the staple of isekai stories. Nothing, nothing, nothing. Dig into it, and it’s enough to make you cry.
+He didn’t know how to cross between worlds, and unfortunately he had no expertise to pull off the knowledge cheats that are the staple of *isekai* stories. Nothing, nothing, nothing. Dig into it, and it’s enough to make you cry.
 
 “What could a guy like me possibly answer?”
 
@@ -280,7 +280,7 @@ The sorrow of a soldier sent to the front, parted from his sweetheart.
 
 Todd’s remark carried something close to that, and Subaru found himself sympathizing a little. But since Subaru was himself currently separated from someone important, that sympathy didn’t last long. The problem in front of him mattered more.
 
-“Hey, Todd-san. From where you’re sitting, I think I’ve answered honestly. So I’d appreciate it if you kept your end of the bargain, too.”
+“Hey, Todd-san. From where you’re sitting, I think I’ve answered honestly. So I’d appreciate it if you kept your promise, too.”
 
 “A man’s moaning about not getting to see his fiancée, and you want to see some girl? You’re cold-blooded, you know that?”
 
@@ -460,7 +460,7 @@ He would have liked to scratch his head, if he could, but all he could muster in
 
 So this is what an *empire* is, a worldview he had known only from books.
 
-Imperialism that had soaked through even to ordinary soldiers, like Todd. Seeing it show in his words and actions now, Subaru quietly ground his teeth.
+Imperialism that had soaked through even to common soldiers, like Todd. Seeing it show in his words and actions now, Subaru quietly ground his teeth.
 
 One of his trump cards, the means of returning to Mathers Domain by revealing his status, could be considered sealed off.
 
@@ -478,7 +478,7 @@ Raising his head at Todd’s words, he saw they had been brought to an iron cage
 
 “Rem!”
 
-“—Kh. You…”
+“—Hk, you…”
 
 Subaru lunged at the cage. Rem noticed him, frowned at the sudden momentum, and glared at Subaru with the same hostility as before.
 

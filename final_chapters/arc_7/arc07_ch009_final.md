@@ -164,7 +164,7 @@ Therefore, Subaru steeled himself not to tread the same path twice.
 
 *Death* is heavy, and neither his own nor anyone else’s can be allowed to repeat. Thinking that way, being able to redo his first meeting with Todd and Jamal here was a small mercy.
 
-The restart point of *Return by Death* had changed. After Rem knocked him out in the grassland, and he fled the forest hunter and the Witchbeast’s onslaught to be picked up by the imperial camp, he had snapped back to the moment just after.
+The restart point of Return by Death had changed. After Rem knocked him out in the grassland, and he fled the forest hunter and the Witchbeast’s onslaught to be picked up by the imperial camp, he had snapped back to the moment just after.
 
 From here, he would build a friendly relationship with Todd, and with Jamal too if possible, so that they could enter negotiations with the People of Shudraq in the forest without a rupture.
 
@@ -204,7 +204,7 @@ With his view blocked and his reaction to the man’s movement delayed, Subaru g
 
 ***
 
-“—Kkh?!”
+“——Hkk?!”
 
 The instant he saw what had happened, Subaru’s throat let out a sound that was not quite a voice.
 
@@ -212,7 +212,7 @@ A searing heat exploded from his right shoulder, and his whole body went rigid, 
 
 So overwhelming was the shock of the unintended stab wound.
 
-“G-gaaaaaaah—!!”
+“G-gaaaaaaah—Hk!!”
 
 Seconds after that wordless sound, a scream clearly drawn out by the pain tore free.
 
@@ -238,7 +238,7 @@ Then, without further ado, Todd set his foot on Subaru’s body, where he lay si
 
 “Haven’t got a clue who he is, since nobody asked. But odds are he’s our enemy. So, preemptive strike.”
 
-“Guh—gyaaaaah!”
+“Guh—gyaaaaah—Hk!”
 
 “Oof, that looks like it hurts. Not that it does any good to make you suffer, but, pal, you handle pain well, do you? How would you rate yourself on that?”
 
@@ -342,7 +342,7 @@ But no matter what they were asked, those two could not answer. No matter what c
 
 In other words—
 
-“—Kh.”
+“——Hk.”
 
 Clenching his molars tight, Subaru used the taste of blood in his mouth as a spark, groping for a way to keep this from ever befalling Rem.
 
@@ -518,7 +518,7 @@ Saying this, he looked at Subaru, who bowed his head servilely.
 
 ***
 
-“—Kh! Wait! What do you intend to do with that man?!”
+“—Hk! Wait! What do you intend to do with that man?!”
 
 Saying this, Rem gripped the iron bars of the cage and bellowed it, eyes blazing with anger.
 
@@ -540,7 +540,7 @@ Because of Return by Death, the relationship between Subaru and Rem, which he ha
 
 Rem regarded Subaru as an enemy because of the Witch’s Lingering Scent, and Subaru had been given neither the time nor the chance to clear up that misunderstanding. And on top of that—
 
-“—Kh?! The smell is far worse than before… What is this, exactly?”
+“—Hk?! The smell is far worse than before… What is this, exactly?”
 
 Catching the miasma, which thickened with every repeated Return by Death, Rem had raised her alert level another notch.
 
@@ -656,7 +656,7 @@ And—
 
 Getting his answer, Todd’s cheeks loosened into a smile; he considered it a stroke of luck.
 
-At Todd’s words, with his light armor and a hand axe hanging from his waist, Subaru remembered that he had joined this mission leaving his fiancée behind.
+At Todd’s words, with his light armor and a hand axe hanging from his waist, Subaru remembered that Todd had joined this mission leaving his fiancée behind.
 
 Naturally, even if he had made the judgment to wound Subaru, his circumstances would not change in the least.
 
@@ -702,7 +702,7 @@ In any case—
 
 Evidently Jamal couldn’t stand Subaru; his looks and voice were thoroughly hostile.
 
-And since his standing with Rem was poor as well, if Jamal were handed the casting vote on the situation, it could well end in the worst outcome for Subaru.
+And since Subaru’s standing with Rem was poor as well, if Jamal were handed the casting vote on the situation, it could well end in the worst outcome for Subaru.
 
 Soothing Jamal, saying “Calm down,” was, as expected, Todd.
 
@@ -734,9 +734,9 @@ Searching for that faint sense of wrongness, one that could not be ignored, he l
 
 In the darkness of the jungle, his gaze met a faint red point of light floating there, an *eye*.
 
-“It’s a Witchbeast—aaaah!!”
+“It’s a Witchbeast—aaaah—Hk!!”
 
-“—Kh?!”
+“——Hk?!”
 
 The instant their eyes met, the imperial soldier who had spotted it warned his comrades.
 
@@ -756,7 +756,7 @@ But their swift attempt to deal with the danger posed by the Witchbeast was the 
 
 The Witchbeast’s real target was none other than Natsuki Subaru, clad in a great deal of miasma.
 
-“————Kkh!!”
+“————Hkk!!”
 
 Taking the sword strike on its scales, the serpent let out a howl and, with its massive tail, sent the imperial soldier flying. Its red eyes blazed ferociously, and a terrific roar was hurled at the whole party.
 
@@ -768,7 +768,7 @@ The White Whale went after Wilhelm, the man slicing it apart, and the serpent tu
 
 That rule held here, too. The serpent’s target had shifted from Subaru to the imperial soldiers in their matching gear, who had turned their hostility toward it.
 
-“—Kh, a Witchbeast?! Nobody said anything about a Witchbeast!!”
+“—Hk, a Witchbeast?! Nobody said anything about a Witchbeast!!”
 
 Targeted by the serpent’s howling hostility, Jamal, his voice trembling with rage, drew twin blades. Surprisingly, his dash at the Witchbeast, fierce and bold, was nimble and hinted at considerable skill.
 
@@ -790,7 +790,7 @@ As he was about to dash off for that, Subaru felt a chill at the back of his nec
 
 Right after, an axe whistled through the spot his head had occupied and buried itself in a great tree beside him.
 
-“—Kh.”
+“——Hk.”
 
 Had he not ducked his head just now, he would have died.
 
@@ -800,7 +800,7 @@ Shuddering at that, Subaru turned only his eyes to look at the culprit.
 
 His gaze met Todd’s, who was glaring at him with sharp eyes.
 
-“—Kh.”
+“——Hk.”
 
 Refusing to be caught by that gaze, Subaru ran full tilt into the forest.
 

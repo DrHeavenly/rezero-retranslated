@@ -120,7 +120,7 @@ With that, she struck to the heart of what effort really meant, and made Subaru 
 
 Muttering that, Subaru looked around the tent, a total wreck, and scratched his head.
 
-This was the encampment where soldiers of the Vollachian Empire were bivouacked. Subaru had been taken in here and put to work as a general hand until the supply convoy to town arrived.
+This was the encampment where soldiers of the Vollachian Empire were bivouacked. Subaru had been taken in here and put to work as a gofer until the supply convoy to town arrived.
 
 Since Rem couldn’t move and Louis was a useless mouth to feed, Subaru was putting *those who don’t work don’t eat* into practice in their place. Pitching in for the Imperials, Todd and his men, who had given him a bed, food, and even treated his injuries, was something he was more than willing to do.
 
@@ -302,7 +302,7 @@ The toe of the boot churned at his gut, and as Subaru groaned from the impact, t
 
 “First, down by the river, two of my men got wrecked by your woman. They’re useless now, so I’ve got to ship them back. Bad luck all around. And I’m still supposed to settle this score… but that Todd bastard had to go and dig up something he didn’t need.”
 
-“—Kh”
+“——Hk”
 
 “If you hadn’t been carrying that knife, I’d have torn you apart and called it a day. Hard life, being a soldier, huh?”
 
@@ -690,7 +690,7 @@ After all, for Subaru, life in another world and the presence of Witchbeasts wer
 
 There was Wolgarm in the Witchbeast commotion Meili caused, the White Whale battle Wilhelm needed to fulfill his long-held wish, and the Great Rabbit that tried to devour the Sanctuary.
 
-In Priestella there had been no Witchbeasts, but the Augria Sand Dunes and the Pleiades Watchtower, which they went to in order to solve that problem, could practically be called the Witchbeasts’ headquarters.
+In Priestella there had been no Witchbeasts, but the Augria Dunes and the Pleiades Watchtower, which they went to in order to solve that problem, could practically be called the Witchbeasts’ headquarters.
 
 Of course, the Witchbeast that stays most vividly in Subaru’s memory is the Red Scorpion.
 
@@ -970,7 +970,7 @@ Then there would be no fighting, Subaru had told himself, quietly relieved.
 
 “Oh, I didn’t want to fight. Who knows how many of our people would’ve gone down? I might’ve died, too. But with the Generals now holding something to persuade them with, the problem’s been handled. The People of Shudraq won’t be able to stand against His Excellency the Emperor anymore.”
 
-“—Kh”
+“——Hk”
 
 “And I get to go back to my fiancée sooner. Ah, you were a real find, pal. I’ve told the Generals all about it, so you’re sure to get a reward.”
 
@@ -982,7 +982,7 @@ Then, as if remembering something, he muttered, “Oh, right—”
 
 “—Ah, huh?”
 
-“Come on, pull yourself together. —And don’t go worrying the little lady.”
+“Come on, pull yourself together.—And don’t go worrying the little lady.”
 
 Speaking the last part into his ear, Todd left with a genuinely kind smile.
 
@@ -994,9 +994,9 @@ But whether Subaru stayed silent or was beset by turmoil inside, the sight of th
 
 The blazing flames would swallow everything, burning away all that lived in that land.
 
-That included the giant serpent Witchbeast, the masked man living in the forest, and the Hunter who had stalked Subaru and the others. —Everything would be reduced to ashes.
+That included the giant serpent Witchbeast, the masked man living in the forest, and the Hunter who had stalked Subaru and the others.—Everything would be reduced to ashes.
 
-“—Kh”
+“——Hk”
 
 Suddenly, beside Subaru, who had clenched his teeth at the shock, Rem’s body swayed.
 
@@ -1044,7 +1044,7 @@ The Sin Archbishop was loud the moment she woke, but right now there was somethi
 
 “Uah, aah-aah!!”
 
-“—Kh, shut up! This is a crisis right now! I don’t have time to deal with you—”
+“—Hk, shut up! This is a crisis right now! I don’t have time to deal with you—”
 
 He was about to roar the rest at Louis, who was screaming, when he furrowed his brow.
 
@@ -1104,7 +1104,7 @@ So how did it come to this—
 
 “—Gah, bu, urgh—”
 
-“—Kh, could it be poison?”
+“—Hk, could it be poison?”
 
 Right after Subaru spat out the burning sensation rising in his throat, Rem reached the same conclusion he had.
 

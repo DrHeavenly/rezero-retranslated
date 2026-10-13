@@ -372,7 +372,7 @@ Weighing which had the better chance of success, Subaru decided it was the latte
 
 “Once I’ve bought enough time, I’ll skedaddle too. But I don’t want us to end up separated after you run, so if you can, leave some kind of trail marker. I know it might be hard to follow, but where I come from there’s this symbol called an arrow, so you can use that to get a rough sense of direction…”
 
-“Please do not say such selfish things.”
+“—Please do not say such selfish things.”
 
 “Rem?”
 
@@ -406,7 +406,7 @@ That somewhat extreme snap decision was so very Rem that there was no other way 
 
 “…I, too, think it was not a good method, you know.”
 
-“Nah, under the circumstances, it might have been a masterstroke. But listen, you won’t leave her behind and run with me, will you?”
+“Nah, under the circumstances, it might have been a masterstroke—but listen, you won’t leave her behind and run with me, will you?”
 
 “I may not even know who I am, but I would sooner bite my tongue and die than do such a thing.”
 
@@ -468,7 +468,7 @@ It was the moment Subaru, clambering out of the pit, kicked off his first step.
 
 In terms of time, only two seconds had passed since the first shot blasted the decoy log, but for a skilled hunter, two seconds was plenty to loose the next.
 
-“—Ngh!”
+“——Hk.”
 
 Right after Rem’s voice reached him, the ground exploded behind Subaru.
 
@@ -498,13 +498,13 @@ A brutal trampling of primitive violence, drawing on the innate physical strengt
 
 Leaping over the shockwave of an arrow erupting right at his feet, Subaru roared, and the boulder Rem had hurled sailed into his sight, toward the direction the arrows had come from.
 
-“A-ah, aaaaah—Kh!!”
+“A-ah, aaaaah—Hk!!”
 
 Once she was up against an enemy, Rem’s charm was that she had no notion of holding back.
 
 The pebbles she had gathered just in case became terrifyingly dangerous weapons the moment they left her slender arms.
 
-“Then, while Rem’s buying us time—Kh!”
+“Then, while Rem’s buying us time—Hk!”
 
 Crushing the sniper with artillery, a proper use of weapons, Subaru reached the target tree.
 
@@ -522,7 +522,7 @@ An unforgivable traitor—
 
 “Please do not stop moving!!”
 
-“—Ngh!”
+“——Hk!”
 
 That hesitation was shattered by Rem’s urgent plea.
 
@@ -534,7 +534,7 @@ Just as he burst out, a sudden black shadow blocked his path.
 
 They were meant to return to the pit by the same route, and nothing like this had been there along the way, Subaru thought as he looked up at the shadow that had suddenly appeared. —And he was struck speechless.
 
-“————Kkh!!”
+“————Hkk!!”
 
 A huge shadow, which had slipped through the forest without a sound and now loomed before Subaru. Its true form was a giant serpent some ten meters long.
 
@@ -546,11 +546,11 @@ Faced with its imposing presence, Subaru regretted his stupid oversight.
 
 He should have been aware of it himself. Right now, he was giving off the strongest Witch’s Lingering Scent since he had been summoned to this other world.
 
-In that case, a Witchbeast was bound to be drawn to Subaru, just as it had been in the Augria Sand Dunes, just as it had in many situations before.
+In that case, a Witchbeast was bound to be drawn to Subaru, just as it had been in the Augria Dunes, just as it had in many situations before.
 
 A dark forest like this, with so little human traffic, was just the perfect home for one.
 
-“————Kkh”
+“————Hkk”
 
 Its jaws flew wide open, and the giant serpent fixed its sights on Subaru.
 
@@ -568,7 +568,7 @@ In those few brief moments spent on such pointless thoughts, Subaru flinched.
 
 Cursing his own body for moving to shield Louis without thinking, he was about to be swallowed headfirst into the serpent’s gaping jaws—
 
-“————Kkh!?”
+“————Hkk!?”
 
 “Wha?”
 

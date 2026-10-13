@@ -106,7 +106,7 @@ Laughing, she insisted in that shrill voice—the girl with black hair dyed pink
 
 She had been one of the People of Shudraq, a girl he had met in the village.—She was also someone who had once killed Subaru with a poisoned arrow.
 
-Still, judging by that smile, they seemed to have built a friendly relationship by then, and there seemed to be no worry of being finished off by a poisoned arrow like that.
+Still, judging by that smile, they seemed to have built a friendly relationship by now, and there seemed to be no worry of being finished off by a poisoned arrow like that.
 
 “Of course, no sign of water torture… right? Um…”
 
@@ -150,7 +150,7 @@ Then, slowly, he turned his gaze toward his right hand—
 
 For a moment, the state was so alien that he thought what he saw had to be some kind of mistake.
 
-Originally, Subaru’s right arm had been marked with loathsome black mottled patterns, the aftereffect of his clash with the Sin Archbishop of Lust in Priestella, the Water Gate City.
+Originally, Subaru’s right arm had been marked with loathsome black mottled patterns, the aftereffect of his clash with the Sin Archbishop of Lust in Priestella, the water-gate city.
 
 Capella of Lust had declared her own blood to be the dragon’s blood and splashed it over Subaru and Crusch. As a result, Crusch was left with wounds that would not heal, while Subaru, as though taking on the loathsome blood that coursed through her body, had a jet-black pattern carved into his right arm.
 
@@ -250,7 +250,7 @@ Perhaps it really was the work of the dragon’s blood—
 
 It was an odd thing to say, but it had been nearly three months since he was splashed with the dragon’s blood.
 
-After that came the journey across the Augria Sand Dunes and the desperate fight at the Pleiades Watchtower, and throughout it all, Subaru slipped past more brushes with death than ever before. And in the end, he had entered the Empire.
+After that came the journey across the Augria Dunes and the desperate fight at the Pleiades Watchtower, and throughout it all, Subaru slipped past more brushes with death than ever before. And in the end, he had entered the Empire.
 
 During that time, he literally ran into situations that could have killed him again and again, but no convenient event that healed his wounds had ever happened on those occasions.
 
@@ -350,7 +350,7 @@ Black smoke rose, and the camp—the imperial soldiers’ encampment—was engul
 
 —What reached his ears was the clamor of war cries, the song of victory shaking the air.
 
-“—Kh!!”
+“—Hk!!”
 
 Raising war cries, or loudly singing songs he had never heard, were women warriors with bronze skin and bows slung across their backs, racing across the battlefield in every direction.
 
@@ -384,7 +384,7 @@ With the right arm that had just been healed, he grabbed Abel and glared into hi
 
 “—Then did you think your wish could come true without bloodshed?”
 
-“—Kh.”
+“—Hk.”
 
 But when Subaru tried to bite at him in his rage, Abel bit back. Cut to ribbons by the sharpness of his tongue, Subaru could not answer.
 
@@ -480,7 +480,7 @@ Without understanding what that name meant—
 
 “—Abel! Subaru!”
 
-“—Kh.”
+“—Hk.”
 
 What broke Subaru’s stiffness was a sharp voice thrown his way.
 
@@ -548,7 +548,7 @@ Because Rem was alive like this, speaking to him—that alone was enough.
 
 “Rem…”
 
-“—Kh, you are utterly…”
+“—Hk, you are utterly…”
 
 Struck with quite a force, Subaru nonetheless paid no mind and pulled Rem’s body into an embrace. Snatched from Holly and drawn to his chest, Rem was first startled, and then her face flushed red with anger.
 
@@ -710,7 +710,7 @@ She parted her lips to question that face—
 
 “————”
 
-“Let questions and rage wait until you have finished what lies before you. Do not squander the chance.”
+“Let questions and rage wait until you have finished what lies before you. Do not squander the opportunity.”
 
 There was an undeniable weight to the man’s words, and Rem closed the mouth she had opened to answer back.
 
