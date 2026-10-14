@@ -1,0 +1,13 @@
+{
+  "role": "reviewer",
+  "agent": "/root/arc7_ch1_reviewer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "scope": "complete-source-review",
+  "completed_utc": "2026-10-07T04:15:44.777036+00:00",
+  "source_sha256": "b904bc08e8894ae9cb4b96b46bb6072fc98e07dba0ccbdb0de33deac9f3ff3d1",
+  "reference_sha256": "8f2d777383b3823210e07143adb1c74dc39cfca3f045f0b6807c77c304ff37f5",
+  "output_sha256": "732235f03292b26391d8dd2f729275c878cd3be35612e3dfc4a44f983247f8bb",
+  "unresolved_material_issues": 0,
+  "draft_sha256": "732235f03292b26391d8dd2f729275c878cd3be35612e3dfc4a44f983247f8bb"
+}
