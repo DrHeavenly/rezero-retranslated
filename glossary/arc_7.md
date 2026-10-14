@@ -57,8 +57,8 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - 「あべし！」／「おとばしらっ！」 → "abeshi!" / "Otobashira!" — Subaru's nonsense impact-cries, kept romanized (ch. 4 flashback).
 - Petra's ガーフさん for Garfiel → **"Garf-san"** (ch. 5; coexists with her "Garfiel nii-sama" note).
 - 無問題無問題 → **"No problemo, no problemo"** — Subaru's borrowed-catchphrase doubling, ch. 5.
-- Witchbeast shriek 「――――ッッ！！」 → **"————Kkh!!"** — voiced dash line, glottal ッッ carried as "Kkh" (ch. 5).
-- General rule for voiced glottal chokes: a lone 「――ッ」-type ッ always carries as **"Kh"** ("—Kh?!", "—Kh, Rem?!"), never dropped to a bare dash line — a dash pair with no letters is reserved for true wordless beats (ch. 1 revision, 2026-08-09).
+- Witchbeast shriek 「――――ッッ！！」 → **"————Hkk!!"** — voiced dash line, glottal ッッ carried as "Hkk" (ch. 5).
+- General rule for voiced glottal chokes: a lone 「――ッ」-type ッ always carries as **"Hk"** ("—Hk?!", "—Hk, Rem?!"), never dropped to a bare dash line — a dash pair with no letters is reserved for true wordless beats (ch. 1 revision, 2026-08-09).
 
 ## Voice notes
 - **Ryuzu** — slow, grandmotherly-archaic on a child's face: "dear me," "child," doubled tags; teasing since leaving the Sanctuary's leadership.
@@ -82,7 +82,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **the Kremaldi Forest** (クレマルディの森) — the deep forest around the Sanctuary; own romanization (ch. 10).
 - 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the archived arc06_ch090 final; KB pins only "the Dragon Kingdom" parenthetical, so recorded here to prevent drift (ch. 6 revision; KB proposal).
 - お前さんたち／お前さんら (Todd, plural) → **"you pals"** — both variants, same rendering (ch. 6/8).
-- Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Kh!"); a choke leading into further speech takes a single leading em dash ("—Kh, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.
+- Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Hk!"); a choke leading into further speech takes a single leading em dash ("—Hk, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.
 
 ## Wave: ch 011–015 (settled 2026-08-10)
 - 同胞 → **"kin"** (sing. "kinsman"/"kinswoman") — Mizelda's and Abel's standing word for a rite-passed member/outsider; one word at every site, never rotated (ch. 11–14; proposed independently by ch. 13 and ch. 14 — identical form; settles reading-notes segment-2 conflict 9).
