@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
-/** Build/content-load predicate. No legacy ledger fallback and no archive discovery. */
+/** Receipt validation. No legacy ledger fallback and no archive discovery. */
 const ROOT = process.cwd();
 const RAW_ROOT = path.join(ROOT, "raws_jp");
 const hash = (file: string) => createHash("sha256").update(fs.readFileSync(file)).digest("hex");
@@ -34,4 +34,31 @@ export function isGatedFinal(filePath: string): boolean {
   } catch {
     return false;
   }
+}
+
+/** Site-only exceptions approved for exact committed bytes; these are not acceptance receipts. */
+export function publicationSourcePath(filePath: string): string | undefined {
+  if (isGatedFinal(filePath)) {
+    return JSON.parse(fs.readFileSync(`${filePath}.acceptance.json`, "utf8")).source_path;
+  }
+  try {
+    const resolved = fs.realpathSync(filePath);
+    // An existing receipt, including a revoked or stale one, still controls publication.
+    if (fs.existsSync(`${resolved}.acceptance.json`)) return undefined;
+    const relative = path.relative(ROOT, resolved).split(path.sep).join("/");
+    const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "docs/publication-exceptions.json"), "utf8"));
+    if (manifest.schema !== 1) return undefined;
+    const entry = manifest.entries.find((item: { final_path: string }) => item.final_path === relative);
+    if (!entry || canonicalFinal(entry.source_path) !== relative ||
+      !/^[a-f0-9]{64}$/.test(entry.source_sha256) || !/^[a-f0-9]{64}$/.test(entry.output_sha256) ||
+      entry.source_sha256 !== hash(path.join(RAW_ROOT, entry.source_path.slice(8))) ||
+      entry.output_sha256 !== hash(resolved)) return undefined;
+    return entry.source_path;
+  } catch {
+    return undefined;
+  }
+}
+
+export function isPublishedFinal(filePath: string): boolean {
+  return publicationSourcePath(filePath) !== undefined;
 }

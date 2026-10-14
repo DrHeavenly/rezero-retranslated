@@ -1,11 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
-import { isGatedFinal } from "@/lib/publicationGate";
+import { isPublishedFinal, publicationSourcePath } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
 /**
- * Static data layer: reads receipt-accepted *_final.md files at build time only.
+ * Static data layer: reads accepted or explicitly approved *_final.md files at build time only.
  * Nothing here runs at request time in production — every consumer is a
  * statically generated page (see generateStaticParams in app/**).
  */
@@ -128,13 +128,14 @@ function splitHeading(heading: string): { kindLabel: string; title: string } {
 }
 
 /**
- * The source title, read from the raw this final was accepted from: the first
+ * The source title, read from the raw associated with this published final: the first
  * line of a raw is "第七章１　『洗礼』", and the part in 『』 is the title.
  */
 function sourceTitle(finalPath: string): string | undefined {
   try {
-    const receipt = JSON.parse(fs.readFileSync(`${finalPath}.acceptance.json`, "utf-8"));
-    const raw = fs.readFileSync(path.join(REPO_ROOT, receipt.source_path), "utf-8");
+    const sourcePath = publicationSourcePath(finalPath);
+    if (!sourcePath) return undefined;
+    const raw = fs.readFileSync(path.join(REPO_ROOT, sourcePath), "utf-8");
     const first = raw.split(/\r?\n/).find((line) => line.trim()) ?? "";
     return first.match(/『(.+)』/)?.[1];
   } catch {
@@ -203,7 +204,7 @@ export function getAllChapters(): ChapterEntry[] {
   const files: string[] = [];
   walk(path.join(REPO_ROOT, "final_chapters"), files);
 
-  const entries = files.filter(isGatedFinal).map(parseFile);
+  const entries = files.filter(isPublishedFinal).map(parseFile);
   const publicationOrder = loadPublicationOrder();
 
   entries.sort((a, b) => {

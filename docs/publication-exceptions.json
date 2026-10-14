@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "approved_on": "2026-10-14",
+  "approved_by": "repository owner via Codex chat",
+  "reason": "Explicit authorization to publish the exact Gemini Arc 7 pilot versions without production acceptance receipts.",
+  "commit": "dc57649a38f3424202803723ae05f87c9d4e4568",
+  "entries": [
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch001_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch001_final.md",
+      "source_sha256": "b904bc08e8894ae9cb4b96b46bb6072fc98e07dba0ccbdb0de33deac9f3ff3d1",
+      "output_sha256": "2355946ad3d0f2336238de0edf90c91f4fc55f968743b79d68681636ef170d9b"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch002_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch002_final.md",
+      "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
+      "output_sha256": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch003_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch003_final.md",
+      "source_sha256": "3ef264f31dc692b3bfe734d8e9d2fc16eb2ec9ee86e9bff4f9c1c9db6df9fb8c",
+      "output_sha256": "8f0efeb296866b7f252d68db8d4ab6ddd651dd4517c545fa2de147878d4328c8"
+    }
+  ]
+}

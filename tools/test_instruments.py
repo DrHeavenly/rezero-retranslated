@@ -137,6 +137,33 @@ class ProductionTests(unittest.TestCase):
         js="const fs=require('fs');const ts=require(process.argv[1]);const {pathToFileURL}=require('url');const src=fs.readFileSync(process.argv[2],'utf8');fs.writeFileSync('gate.mjs',ts.transpileModule(src,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText);import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{const f=JSON.parse(fs.readFileSync(process.argv[3],'utf8'));const out=f.cases.map(c=>{fs.writeFileSync(f.final+'.acceptance.json',JSON.stringify(c));return g.isGatedFinal(f.final)});console.log(JSON.stringify(out))});"
         proc=subprocess.run(['node','-e',js,str(PROJECT/'node_modules/typescript'),str(PROJECT/'lib/publicationGate.ts'),str(fixture)],cwd=self.root,text=True,capture_output=True)
         self.assertEqual(proc.returncode,0,proc.stderr);self.assertEqual(json.loads(proc.stdout),results);self.assertTrue(results[0]);self.assertTrue(all(v is False for v in results[1:]))
+    def test_site_exception_pins_bytes_and_respects_receipts(self):
+        final=ac.canonical_final(self.raw,self.root);final.parent.mkdir(parents=True);final.write_text(EN)
+        entry={'source_path':self.raw.relative_to(self.root).as_posix(),'final_path':final.relative_to(self.root).as_posix(),'source_sha256':ac.digest(self.raw),'output_sha256':ac.digest(final)}
+        manifest=self.root/'docs/publication-exceptions.json';manifest.write_text(json.dumps({'schema':1,'entries':[entry]}))
+        fixture=self.root/'exception-case.json';fixture.write_text(json.dumps({'final':str(final),'raw':str(self.raw),'manifest':str(manifest)}))
+        js="""
+const fs=require('fs');const ts=require(process.argv[1]);const {pathToFileURL}=require('url');
+fs.writeFileSync('gate.mjs',ts.transpileModule(fs.readFileSync(process.argv[2],'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText);
+import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
+  const f=JSON.parse(fs.readFileSync(process.argv[3],'utf8'));
+  const en=fs.readFileSync(f.final),jp=fs.readFileSync(f.raw),manifest=JSON.parse(fs.readFileSync(f.manifest));
+  const results=[g.isGatedFinal(f.final),g.isPublishedFinal(f.final),g.publicationSourcePath(f.final)];
+  fs.writeFileSync(f.final,Buffer.concat([en,Buffer.from('Changed.')]));results.push(g.isPublishedFinal(f.final));fs.writeFileSync(f.final,en);
+  fs.writeFileSync(f.raw,Buffer.concat([jp,Buffer.from('追加。')]));results.push(g.isPublishedFinal(f.final));fs.writeFileSync(f.raw,jp);
+  const archived=process.cwd()+'/archive/copied_final.md';fs.mkdirSync(process.cwd()+'/archive');fs.writeFileSync(archived,en);
+  results.push(g.isPublishedFinal(archived));
+  const bad=structuredClone(manifest);bad.entries[0].final_path='archive/copied_final.md';fs.writeFileSync(f.manifest,JSON.stringify(bad));results.push(g.isPublishedFinal(archived));
+  fs.writeFileSync(f.manifest,JSON.stringify(manifest));fs.writeFileSync(f.final+'.acceptance.json',JSON.stringify({revoked:true}));results.push(g.isPublishedFinal(f.final));fs.unlinkSync(f.final+'.acceptance.json');
+  fs.writeFileSync(f.manifest,JSON.stringify({schema:1,entries:[]}));results.push(g.isPublishedFinal(f.final));
+  fs.writeFileSync(f.manifest,'invalid JSON');results.push(g.isPublishedFinal(f.final));fs.unlinkSync(f.manifest);results.push(g.isPublishedFinal(f.final));
+  console.log(JSON.stringify(results));
+});
+"""
+        proc=subprocess.run(['node','-e',js,str(PROJECT/'node_modules/typescript'),str(PROJECT/'lib/publicationGate.ts'),str(fixture)],cwd=self.root,text=True,capture_output=True)
+        self.assertEqual(proc.returncode,0,proc.stderr)
+        self.assertEqual(json.loads(proc.stdout),[False,True,entry['source_path'],False,False,False,False,False,False,False,False])
+        self.assertFalse(ac.accepted(final,self.root))
     def test_skill_symlink(self):self.assertEqual((PROJECT/'.agents/skills').resolve(),(PROJECT/'.claude/skills').resolve())
 
 if __name__=='__main__':unittest.main(verbosity=2)
