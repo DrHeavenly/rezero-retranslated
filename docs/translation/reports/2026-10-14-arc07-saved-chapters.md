@@ -6,7 +6,7 @@ Checked the existing English with `tools.translation.mechanical`, without normal
 - All saved chapters (4–47): 30 pass, 14 fail.
 - Chapters 48–50 have no saved English files in the current final, work, or evaluation folders.
 - Chapter 31 has 264 total blocks including the heading (263 body units), as claimed. Its saved heading is “A Talk Between Hometown Compatriots”; the handoff quoted a different title. No title correction was attempted.
-- No acceptance receipts were found for Chapters 4–47. They remain unpublished under the current site gate; the existing publication exception covers only Chapters 1–3.
+- No acceptance receipts were found for Chapters 4–47. After this check, the owner approved publishing these exact saved versions through the [site exception manifest](../../publication-exceptions.json); the mechanical findings remain unchanged.
 
 ## File cleanup
 

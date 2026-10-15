@@ -6,7 +6,7 @@
   "checker_sha256": "5cb38c0482b116fc92853a386f172fa664d4d167fc3c54442d0d563169367f34",
   "paragraph_primitives_sha256": "53e69665bc1388dad8c3e866768eed673ea53a81a700882b2726e1238046c983",
   "semantic_accuracy": "not measured; no translation, source review, normalization, or prose repair performed",
-  "acceptance": "No acceptance receipts created; this report does not authorize publication.",
+  "acceptance": "No acceptance receipts created; this report records mechanical results only. Publication of the exact saved bytes was separately authorized by the owner through docs/publication-exceptions.json.",
   "content_preservation": "All pre-existing chapter bytes preserved; only file locations changed as listed.",
   "file_cleanup": [
     {
