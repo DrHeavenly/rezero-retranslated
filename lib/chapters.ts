@@ -270,7 +270,7 @@ export function getAdjacentChapters(entry: ChapterEntry): {
 export function getSearchIndex(): SearchItem[] {
   return getAllChapters().map((e) => ({
     href: `/arc/${e.arcSlug}/${e.slug}`,
-    context: `Arc ${e.arc}, ${e.kindLabel.toLowerCase()}`,
+    context: `Arc ${e.arc}, ${e.kindLabel}`,
     title: e.title,
     titleJa: e.titleJa,
     heading: e.heading,

@@ -27,7 +27,7 @@ export function ContinueLink() {
   return (
     <Link href={last.href} className="continue">
       <span>Pick up where you left off</span>
-      <strong>{last.context}, {last.kindLabel.toLowerCase()}: {last.title}</strong>
+      <strong>{last.context}, {last.kindLabel}: {last.title}</strong>
     </Link>
   );
 }

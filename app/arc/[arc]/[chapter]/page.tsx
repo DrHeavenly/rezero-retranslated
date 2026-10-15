@@ -39,14 +39,14 @@ export default async function ChapterPage({
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(entry.filePath);
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
-  const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel.toLowerCase()}`);
+  const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel}`);
 
   return (
     <main className="reader" data-arc={entry.arc}>
       <VisitRecorder href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
       <div className="measure">
         <header className="reader-head">
-          <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel.toLowerCase()}</p>
+          <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
           <div className="reader-title">
             <div>
               <h1>{entry.title}</h1>
@@ -61,7 +61,7 @@ export default async function ChapterPage({
         <ChapterProse markdown={entry.body} speakers={speakers} />
 
         <footer className="chapter-end">
-          <p className="end-line">End of {entry.kindLabel.toLowerCase()}</p>
+          <p className="end-line">End of {entry.kindLabel}</p>
           {next && (
             <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next">
               <span>
