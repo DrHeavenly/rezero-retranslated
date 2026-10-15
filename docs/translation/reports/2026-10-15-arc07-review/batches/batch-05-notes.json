@@ -1,0 +1,335 @@
+{
+  "batch_id": "batch-05",
+  "reviewer": {
+    "agent": "/root/arc07_review_05",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch025",
+      "final_sha256": "22d6affb5e35e793475613a4691e202e1feb2c80dda8b9f2749bcdeb493d0056",
+      "complete_english_read": true,
+      "source_scope": "Read source through its ending to diagnose the 87-unit deficit, identifying representative merges, omissions, displaced/missing isolated beats, and unsupported relationship revelation; focused diagnosis, not a complete bilingual attestation.",
+      "findings": [
+        {
+          "id": "05-025-01",
+          "category": "omission",
+          "severity": "high",
+          "confidence": "high",
+          "line": 371,
+          "quote": "Snapped out of his daze by Abel’s voice calling up from the broken balcony edge",
+          "problem": "Substantial material is missing around the rescue; the paragraph deficit is not explained solely by merging. Abel’s survival/luck exchange and Subaru’s explicit reason for forcing himself to continue rescuing and treating casualties disappear.",
+          "evidence": "JP ch025 L503–505: 「生き残ったか。悪運が強いものよな」 / 「……お前も、憎まれ口の切れ味は十分残ってるみたいだな」. L511–521 includes 「ミゼルダさん、だけじゃない……」, the need for nonmagical first aid, and the resolve that collapsing means permitting lives to be lost. English L371–381 jumps from hauling Abel up to the commendation and standing to check the wounded.",
+          "suggestion": "Restore the missing dialogue and motivation from this source passage; inspect the rest of the compressed chapter for similar losses."
+        },
+        {
+          "id": "05-025-02",
+          "category": "identity",
+          "severity": "high",
+          "confidence": "high",
+          "line": 405,
+          "quote": "the woman who had once been his royal sister",
+          "problem": "Explicitly identifies Priscilla as Abel’s sister although this source ending leaves their relationship unconfirmed. This introduces information beyond the scene’s reveal.",
+          "evidence": "JP L571–577 describes crossed gazes and Subaru sensing 「両者の間の只ならぬ関係」 (an extraordinary relationship between them), without identifying kinship.",
+          "suggestion": "Retain Subaru’s uncertainty about their relationship."
+        },
+        {
+          "id": "05-025-03",
+          "category": "omission",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 365,
+          "quote": "Shattering the stunned silence that fell over the hall",
+          "problem": "The isolated beats and Subaru’s subjective reaction after the combat have been compressed away. In particular the source’s frozen-time illusion and fear that any movement will destroy everything are absent.",
+          "evidence": "JP L477 is a separate 「――――」; L479–481 describes the sudden silence, stopped-time illusion, and compulsion that breathing or moving may shatter everything. English L361–365 moves directly from collapse to Rem’s call with only a brief reference to stunned silence. Additional isolated beats at JP L333,409,451 are also absent at their local positions.",
+          "suggestion": "Restore omitted reaction and isolated beats in their source positions when repairing structure."
+        }
+      ],
+      "mechanical_assessment": "Structural failure is substantive: 291 source units versus 204 English units (87 fewer). Some difference is merging: JP L69–71 becomes English L69, JP L183–187 becomes English L171, and JP L473–475 becomes English L361. But entire dialogue/motivation at JP L503–521 and reaction at L477–481 are lost, and the ending compresses JP L571–579 while adding an explicit sibling identification. Thus the difference cannot safely be dismissed as paragraph merging. Indexed wordless-beat flags cascade after early merges; e.g. source body paragraph 45 is the beat at JP L91, preserved at English L87, so that particular indexed flag is false. Genuine later absent isolated beats include JP L333,409,451,477. No scene divider is missing (both have zero). A fuller local comparison is needed to enumerate all losses; this audit does not claim an exhaustive bilingual list.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch026",
+      "final_sha256": "52cd1fbca7286217e4b99e501b723e418688bf6d8f4f2f83a9132241912f6c44",
+      "complete_english_read": true,
+      "source_scope": "Checked JP L23 and Medium’s あんちゃん occurrences (L153,163,167,175); consulted scoped reference choices.",
+      "findings": [
+        {
+          "id": "05-026-01",
+          "category": "grammar",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 23,
+          "quote": "before Arakiya’s assault on Abel and Mizelda’s orders",
+          "problem": "The word order attaches “on Abel and Mizelda’s orders” to “assault,” making the sentence read as if they ordered Arakiya’s attack. It should describe the orders under which Taritta left.",
+          "evidence": "JP L23: 「アベルとミゼルダの指示を受け、アラキア襲撃前に都市庁舎を離れた」.",
+          "suggestion": "Move “on Abel and Mizelda’s orders” beside Taritta’s departure and make the timing separate."
+        },
+        {
+          "id": "05-026-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 409,
+          "quote": "Circlings behind Priscilla",
+          "problem": "“Circlings” is an erroneous inflection in the participial opener.",
+          "evidence": "The subject is Al; the phrase requires the participle “Circling.”",
+          "suggestion": "Change “Circlings” to “Circling.”"
+        },
+        {
+          "id": "05-026-03",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 153,
+          "quote": "Both Big Bro and I",
+          "problem": "Medium’s repeated address for Flop departs from the supplied pinned “an-chan.”",
+          "evidence": "JP L153,163,167,175 uses あんちゃん; packet glossary/arc_7.md:31 explicitly settles it as “an-chan.” English uses Big Bro at L153,163,167,175 (twice).",
+          "suggestion": "Use the pinned address at these occurrences."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; source and English paragraph/divider counts match. This does not establish semantic accuracy.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch027",
+      "final_sha256": "bfa2df90ff377cd9141ad680e11658290de694cf190a299b2d2650bcf16d539a",
+      "complete_english_read": true,
+      "source_scope": "Checked JP L525 address against the supplied glossary; other findings are English mechanical defects.",
+      "findings": [
+        {
+          "id": "05-027-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 175,
+          "quote": "beatings a hasty retreat",
+          "problem": "Stray “s” breaks the gerund phrase.",
+          "evidence": "The intended idiom is “beating a hasty retreat.”",
+          "suggestion": "Remove the final s from “beatings.”"
+        },
+        {
+          "id": "05-027-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 397,
+          "quote": "Jamalrained countless furious blows",
+          "problem": "Missing word boundary between the character name and verb.",
+          "evidence": "English L397.",
+          "suggestion": "Insert a space: “Jamal rained.”"
+        },
+        {
+          "id": "05-027-03",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 471,
+          "quote": "through thedark night",
+          "problem": "Missing space joins article and adjective.",
+          "evidence": "English L471.",
+          "suggestion": "Insert a space: “the dark.”"
+        },
+        {
+          "id": "05-027-04",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 525,
+          "quote": "Brother-in-law",
+          "problem": "Todd’s address loses the specifically pinned family-address form.",
+          "evidence": "JP L525: 「俺の婚約者の悪口はやめてくれよ、ジャマル義兄さん」; packet glossary/arc_7.md:18 settles ジャマル義兄さん as “Jamal-nii-san.”",
+          "suggestion": "Use “Jamal-nii-san” for this address."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; source and English paragraph/divider counts match. This does not establish semantic accuracy.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch028",
+      "final_sha256": "3c9cabd27570f82fa12890ec5469b213f1696e3c1dcaf2bf1e27195be40da21a",
+      "complete_english_read": true,
+      "source_scope": "Checked JP L251–261 ring passage (natural paraphrase, not flagged), L379–449 office title and L539 cast roll call against supplied references.",
+      "findings": [
+        {
+          "id": "05-028-01",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 539,
+          "quote": "Olbart Dunkelkenn",
+          "problem": "The cast roll call introduces several spellings and epithets that disagree with the supplied reference identities.",
+          "evidence": "Packet glossary/if_routes.md:10 pins Olbart Dunkelken (the Wicked Elder), Goz Ralphon (the Lion Knight), Groovy Gamlet, Yorna Mishigure (the Polychrome), Moguro Hagane, Madelline Eschart. L539 instead has Dunkelkenn / Vicious Old Man, Goz Ralfon, Groovy Gumlet, Vivid Color, Mogro Hagane, Madelyn Eschart. Goz Ralfon also occurs at L431. JP L539 supplies the corresponding single named cast list.",
+          "suggestion": "Reconcile these spellings and established epithets with the packet before changing them; the entire list is one clustered consistency issue."
+        },
+        {
+          "id": "05-028-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 379,
+          "quote": "Prime Minister Berstetz",
+          "problem": "The office is consistently called Prime Minister throughout this chapter, against the supplied pinned Chancellor.",
+          "evidence": "JP L379,383,395,407,449 uses 宰相; packet glossary/arc_7.md:46 pins 宰相 → Chancellor.",
+          "suggestion": "Use the settled office title throughout the chapter."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; source and English paragraph/divider counts match. This does not establish semantic accuracy.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch029",
+      "final_sha256": "769fe969f4ecd4c6f21482fea26f47e0b04473cc12d40d86ac5afac4dd7d29e0",
+      "complete_english_read": true,
+      "source_scope": "Checked JP L29 (actor is Abel, so no finding) and Flop address occurrences L219–387 against supplied reference.",
+      "findings": [
+        {
+          "id": "05-029-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 117,
+          "quote": "wore adark expression",
+          "problem": "Missing space joins article and adjective.",
+          "evidence": "English L117.",
+          "suggestion": "Use “a dark.”"
+        },
+        {
+          "id": "05-029-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 169,
+          "quote": "demeanor Regardless of whom",
+          "problem": "Unexpected internal capitalization.",
+          "evidence": "“Regardless” continues the same sentence.",
+          "suggestion": "Lowercase “regardless.”"
+        },
+        {
+          "id": "05-029-03",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 243,
+          "quote": "the wounded Upstairs",
+          "problem": "Unexpected internal capitalization of an ordinary location adverb.",
+          "evidence": "English L243.",
+          "suggestion": "Lowercase “upstairs.”"
+        },
+        {
+          "id": "05-029-04",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 233,
+          "quote": "my good husband",
+          "problem": "Flop’s recurring forms of address have been replaced rather than preserving the pinned honorific forms.",
+          "evidence": "JP L233,245,277,305,339,375 uses 旦那くん, pinned “husband-kun”; L219,285,339,349,387 uses 村長くん, pinned “village-chief-kun.” Packet glossary/arc_7.md:31. English uses “my good husband” and “Mr. Village Chief.”",
+          "suggestion": "Restore the settled forms at these occurrences."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; source and English paragraph/divider counts match. This does not establish semantic accuracy.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch030",
+      "final_sha256": "1f957a7ab943237c1b11804629e439083ae0dc874174487a5611e5b8b2e66c07",
+      "complete_english_read": true,
+      "source_scope": "Checked JP L463 actor ambiguity using assigned ch025 JP L219 and L441, which identify Rem as the pillar-toppler.",
+      "findings": [
+        {
+          "id": "05-030-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 15,
+          "quote": "her usualaloofness",
+          "problem": "Missing word boundary.",
+          "evidence": "English L15.",
+          "suggestion": "Use “usual aloofness.”"
+        },
+        {
+          "id": "05-030-02",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 133,
+          "quote": "in an displeased tone",
+          "problem": "Wrong indefinite article before a consonant sound.",
+          "evidence": "English L133.",
+          "suggestion": "Use “a displeased tone.”"
+        },
+        {
+          "id": "05-030-03",
+          "category": "source-meaning",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 463,
+          "quote": "After you toppled the pillar",
+          "problem": "Assigns the pillar-toppling to Subaru; Rem was the one who toppled it. The Japanese clause leaves its subject unexpressed here, but the event is explicit elsewhere in the assigned source.",
+          "evidence": "JP ch030 L463: 「柱を倒して、それも通じなくて」. JP ch025 L441 explicitly calls her 「柱を崩したレム」; English ch025 L261 also places her behind Subaru after this event, and JP ch025 L219 identifies the fallen pillar as 「レムが倒し」.",
+          "suggestion": "Make this clause refer to Rem’s action, or leave the actor unstated without attributing it to Subaru."
+        },
+        {
+          "id": "05-030-04",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 491,
+          "quote": "Only an nameless sense of panic",
+          "problem": "Wrong indefinite article before a consonant sound.",
+          "evidence": "English L491.",
+          "suggestion": "Use “a nameless sense of panic.”"
+        },
+        {
+          "id": "05-030-05",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 525,
+          "quote": "Whoa, whoa, Knock it off",
+          "problem": "Unexpected capitalization within the same spoken sentence.",
+          "evidence": "English L525.",
+          "suggestion": "Lowercase “knock,” or separate the preceding interjection with appropriate sentence punctuation."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; source and English paragraph/divider counts match. This does not establish semantic accuracy.",
+      "notes": ""
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "05-cross-01",
+      "category": "consistency",
+      "severity": "low",
+      "confidence": "high",
+      "chapters": [
+        "arc07_ch025",
+        "arc07_ch026",
+        "arc07_ch027",
+        "arc07_ch028",
+        "arc07_ch029",
+        "arc07_ch030"
+      ],
+      "problem": "Military rank terminology systematically adds “-Rank” against the packet’s settled First/Second/Third General forms.",
+      "evidence": "Examples: ch025 L51 “First-Rank General”; ch026 L335/339 “Second-Rank General”; ch027 L421 gives the full Third-/Second-/First-Rank ladder; ch028 L399/403; ch029 L67; ch030 L409. Packet glossary/arc_7.md:22 and glossary/if_routes.md:21 pin First/Second/Third General.",
+      "suggestion": "Coordinator should reconcile the rank vocabulary consistently across this group."
+    },
+    {
+      "id": "05-cross-02",
+      "category": "consistency",
+      "severity": "low",
+      "confidence": "high",
+      "chapters": [
+        "arc07_ch025",
+        "arc07_ch028",
+        "arc07_ch030"
+      ],
+      "problem": "The same Watergate City appears as both Priestella and Pristella within the assigned English.",
+      "evidence": "ch025 L389 “Watergate City of Priestella”; ch028 L331 “Pristella”; ch030 L301 “Watergate City of Pristella.” The prepared packet GLOSSARY.md:17 uses Priestella.",
+      "suggestion": "Standardize the city spelling to the project’s accepted form."
+    }
+  ],
+  "completed": true
+}

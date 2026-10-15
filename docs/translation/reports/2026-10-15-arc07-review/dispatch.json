@@ -1,0 +1,301 @@
+{
+  "requested_effort": "medium",
+  "agents": [
+    {
+      "batch_id": "batch-01",
+      "agent_task": "/root/arc07_review_01",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch001",
+        "arc07_ch002",
+        "arc07_ch003",
+        "arc07_ch004",
+        "arc07_ch005",
+        "arc07_ch006"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-02",
+      "agent_task": "/root/arc07_review_02",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch007",
+        "arc07_ch008",
+        "arc07_ch009",
+        "arc07_ch010",
+        "arc07_ch011",
+        "arc07_ch012"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-03",
+      "agent_task": "/root/arc07_review_03",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch013",
+        "arc07_ch014",
+        "arc07_ch015",
+        "arc07_ch016",
+        "arc07_ch017",
+        "arc07_ch018"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-04",
+      "agent_task": "/root/arc07_review_04",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch019",
+        "arc07_ch020",
+        "arc07_ch021",
+        "arc07_ch022",
+        "arc07_ch023",
+        "arc07_ch024"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-05",
+      "agent_task": "/root/arc07_review_05",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch025",
+        "arc07_ch026",
+        "arc07_ch027",
+        "arc07_ch028",
+        "arc07_ch029",
+        "arc07_ch030"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-06",
+      "agent_task": "/root/arc07_review_06",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch031",
+        "arc07_ch032",
+        "arc07_ch033",
+        "arc07_ch034",
+        "arc07_ch035",
+        "arc07_ch036"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-07",
+      "agent_task": "/root/arc07_review_07",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch037",
+        "arc07_ch038",
+        "arc07_ch039",
+        "arc07_ch040",
+        "arc07_ch041",
+        "arc07_ch042"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-08",
+      "agent_task": "/root/arc07_review_08",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch043",
+        "arc07_ch044",
+        "arc07_ch045",
+        "arc07_ch046",
+        "arc07_ch047",
+        "arc07_ch048"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-09",
+      "agent_task": "/root/arc07_review_09",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch049",
+        "arc07_ch050",
+        "arc07_ch051",
+        "arc07_ch052",
+        "arc07_ch053",
+        "arc07_ch054"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-10",
+      "agent_task": "/root/arc07_review_10",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch054b",
+        "arc07_ch055",
+        "arc07_ch055b",
+        "arc07_ch056",
+        "arc07_ch056b",
+        "arc07_ch057"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-11",
+      "agent_task": "/root/arc07_review_11",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch057b",
+        "arc07_ch058",
+        "arc07_ch058b",
+        "arc07_ch059",
+        "arc07_ch059b",
+        "arc07_ch060"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-12",
+      "agent_task": "/root/arc07_review_12",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch061",
+        "arc07_ch062",
+        "arc07_ch063",
+        "arc07_ch064",
+        "arc07_ch065",
+        "arc07_ch066"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-13",
+      "agent_task": "/root/arc07_review_13",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch067",
+        "arc07_ch068",
+        "arc07_ch069",
+        "arc07_ch070",
+        "arc07_ch071",
+        "arc07_ch072"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-14",
+      "agent_task": "/root/arc07_review_14",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch073",
+        "arc07_ch074",
+        "arc07_ch075",
+        "arc07_ch076",
+        "arc07_ch077",
+        "arc07_ch078"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-15",
+      "agent_task": "/root/arc07_review_15",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch079",
+        "arc07_ch080",
+        "arc07_ch081",
+        "arc07_ch082",
+        "arc07_ch083",
+        "arc07_ch084"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-16",
+      "agent_task": "/root/arc07_review_16",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch085",
+        "arc07_ch086",
+        "arc07_ch087",
+        "arc07_ch088",
+        "arc07_ch089",
+        "arc07_ch090"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-17",
+      "agent_task": "/root/arc07_review_17",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch091",
+        "arc07_ch092",
+        "arc07_ch093",
+        "arc07_ch094",
+        "arc07_ch095",
+        "arc07_ch096"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-18",
+      "agent_task": "/root/arc07_review_18",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch097",
+        "arc07_ch098",
+        "arc07_ch099",
+        "arc07_ch100",
+        "arc07_ch101",
+        "arc07_ch102"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-19",
+      "agent_task": "/root/arc07_review_19",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch103",
+        "arc07_ch104",
+        "arc07_ch105",
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ],
+      "completed": true
+    },
+    {
+      "batch_id": "batch-20",
+      "agent_task": "/root/arc07_review_20",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "chapters": [
+        "arc07_ch109",
+        "arc07_ch110"
+      ],
+      "completed": true
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 Right after a sharp jolt shot through his right hand, the grip of the whip he was holding was wrenched clean from his fingers.
 
-He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with a “Abeshi!”
+He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with an “Abeshi!”
 
 “Ow, ow, ow…”
 

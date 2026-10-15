@@ -1,0 +1,183 @@
+{
+  "scope": "all listed repair changes",
+  "chapters": [
+    {
+      "chapter": "arc07_ch001",
+      "candidate_sha256": "655fc3f95164219e9edb5c567fe0602d1ad78204324c373f75e77acd6d391b6c",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch004",
+      "candidate_sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch006",
+      "candidate_sha256": "dc8c7e88b4930db8fdfa3f67194796dc63a74d28b72f972d2746b9ded7e95691",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch007",
+      "candidate_sha256": "2acb82251c07ec9ed61588be62f621d88a09cefdfe4bd1e884f44b1458b746ca",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch008",
+      "candidate_sha256": "81c386f984791f6431322747a3b31ab0f9aa1215064774214335181282987bc0",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch009",
+      "candidate_sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch010",
+      "candidate_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch011",
+      "candidate_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch012",
+      "candidate_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch013",
+      "candidate_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch014",
+      "candidate_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch015",
+      "candidate_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch016",
+      "candidate_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch017",
+      "candidate_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+      "all_listed_changes_checked": true,
+      "findings": []
+    },
+    {
+      "chapter": "arc07_ch018",
+      "candidate_sha256": "cb8c6246f3eaca7b605a9cfa6c616501d724d160529f6e804e294a86b70cf409",
+      "all_listed_changes_checked": true,
+      "findings": [
+        {
+          "id": "early-018-020-stutter",
+          "before": "compo—M-husband-kun?!",
+          "after": "compo—H-husband-kun?!",
+          "reason": "The address substitution retained the M- from the former “M-my” instead of stuttering the new word. Japanese だ、旦那くん stutters the address itself; retain that hesitation with H-husband-kun.",
+          "source_units": [
+            20
+          ]
+        },
+        {
+          "id": "early-018-264-stutter",
+          "before": "“M-husband-kun…?”",
+          "after": "“H-husband-kun…?”",
+          "reason": "The address substitution retained the M- from the former “M-my”. Japanese だ、旦那くん stutters the address itself; preserve the hesitation on the initial sound of husband-kun.",
+          "source_units": [
+            264
+          ]
+        },
+        {
+          "id": "early-018-418-machetes",
+          "before": "At that moment, a twin flash of bare steel lunged at Medium, sending her flying backward even as she raised her broadswords to block.",
+          "after": "At that moment, a twin flash of bare steel lunged at Medium, sending her flying backward even as she raised her machetes to block.",
+          "reason": "The split repair left the old weapon term in this newly separated sentence. The Japanese says 蛮刀, and the scoped reference explicitly settles Medium’s paired weapons as machetes, as the other repairs now render them.",
+          "source_units": [
+            418
+          ]
+        },
+        {
+          "id": "early-018-421-case",
+          "before": "“Ukya! Wawa! an-chan, this guy’s super strong!”",
+          "after": "“Ukya! Wawa! An-chan, this guy’s super strong!”",
+          "reason": "The substitution introduced a lowercase sentence opening after the completed exclamation. Preserve the approved an-chan address with ordinary sentence-initial capitalization.",
+          "source_units": [
+            421
+          ]
+        },
+        {
+          "id": "early-018-471-case",
+          "before": "Way too close! an-chan, that was super close!",
+          "after": "Way too close! An-chan, that was super close!",
+          "reason": "The substitution introduced a lowercase sentence opening after the completed exclamation; capitalize the opening without altering Medium’s speech or the approved address.",
+          "source_units": [
+            471
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "arc07_ch019",
+      "candidate_sha256": "9d179c6f1436952bcc29c4a82b132efa4c3de28d180c2052644458b842d83d40",
+      "all_listed_changes_checked": true,
+      "findings": [
+        {
+          "id": "early-019-082-case",
+          "before": "rock-hard! an-chan, rock-hard!",
+          "after": "rock-hard! An-chan, rock-hard!",
+          "reason": "The address replacement introduced a lowercase sentence opening after an exclamation. Ordinary sentence-initial capitalization retains the approved address and repetition.",
+          "source_units": [
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "arc07_ch020",
+      "candidate_sha256": "288e3a0578716503e696aae3a5f93324b57b8016828e276e78515ef9386823d8",
+      "all_listed_changes_checked": true,
+      "findings": [
+        {
+          "id": "early-020-200-case",
+          "before": "earlier! village-chief-kun, you asked",
+          "after": "earlier! Village-chief-kun, you asked",
+          "reason": "The substitution introduced a lowercase sentence opening after an exclamation. Capitalize the first word while retaining the approved address.",
+          "source_units": [
+            200
+          ]
+        },
+        {
+          "id": "early-020-528-case",
+          "before": "called out a bewildered “husband-kun?”",
+          "after": "called out a bewildered “Husband-kun?”",
+          "reason": "The replacement lowercased the opening of Flop’s complete quoted utterance. Retain the approved address with its normal utterance-initial capitalization.",
+          "source_units": [
+            528
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved_material_issues": []
+}

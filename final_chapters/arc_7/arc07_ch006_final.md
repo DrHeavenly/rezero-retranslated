@@ -1,6 +1,6 @@
 # Chapter 6 — A Land Far to the South
 
-“Hey, back when you were a traveling merchant, what was the diceyest scrape you ever got into?”
+“Hey, back when you were a traveling merchant, what was the diciest scrape you ever got into?”
 
 “Where did that come from? Asking another unpleasant question right out of the blue, aren’t you…”
 
@@ -48,7 +48,9 @@ At any rate—
 
 “And just what do you think I am, Garfiel!?”
 
-Thinking it would take a disaster on the scale of a dragon to corner Otto showed slightly excessive faith on Garfiel’s part, yet when it came to resourcefulness in a crisis, Subaru rated Otto almost as highly himself.
+It would take a disaster on the scale of a dragon to corner Otto.
+
+Thinking that showed slightly excessive faith on Garfiel’s part, yet when it came to resourcefulness in a crisis, Subaru rated Otto almost as highly himself.
 
 If you polled the entire camp on who would be the most dangerous enemy to cross, everyone would probably name Otto in unanimous agreement.
 
@@ -82,7 +84,7 @@ Bound hand and foot by bandits, stripped of his gear, with his very life in his 
 
 Because Otto’s reaction was so weirdly flat, Subaru pulled a face. Even at that, Otto merely kept an inscrutable, almost saintly smile on his face.
 
-Beside Subaru, who felt a faint chill run down his spine, Garfielballed a fist with a “Still, though!”
+Beside Subaru, who felt a faint chill run down his spine, Garfiel balled a fist with a “Still, though!”
 
 “I get that Otto-nii went through hell back then. Well, don’t ya worry! From here on out, my amazing self ain’t ever gonna let Otto-nii go through crap like that again!”
 
@@ -148,7 +150,7 @@ By that measure, the men gathered in this camp were warriors through and through
 
 “Stubborn, aren’t you. Not that I dislike that in a guy. …They’re safe, pal, both of ’em. Doing just fine. In fact, a little too lively for our own good.”
 
-“—Kh, really!?”
+“—Hk, really!?”
 
 At the young man’s wryly smiling answer, Subaru lunged forward.
 
@@ -226,7 +228,7 @@ They were still throbbing fiercely behind his back, of course, but Subaru ground
 
 At the end of the day, Natsuki Subaru was just a powerless teenager from another world.
 
-He knew nothing about how to cross between countries or worlds, nor did he possess the encyclopedic modern knowledge needed to pull off the classic otherworld-protagonist cheat code. Thinking about how little he had to work with almost made him want to cry.
+He knew nothing about how to cross between worlds, nor did he possess the encyclopedic modern knowledge needed to pull off the classic otherworld-protagonist cheat code. Thinking about how little he had to work with almost made him want to cry.
 
 “Not sure how much a guy like me can tell you, but shoot.”
 
@@ -338,11 +340,13 @@ Which meant—
 
 “Huh?”
 
-Having decided to cover for his benefactor, Subaru had lied on the spot—only for Todd’s voice to pitch up in genuine surprise.
+After weighing his options, Subaru decided to cover for his benefactor.
+
+He lied on the spot—only for Todd’s voice to pitch up in genuine surprise.
 
 When Subaru blinked at him in confusion, Todd went on in an impressed tone.
 
-“Because that knife bears the national crest of the Sword Wolf, pal. From what I’ve heard, blades like that are bestowed directly by His Excellency the Emperor upon his retainers. Which means you come from an distinguished house yourself, don’t you?”
+“Because that knife bears the national crest of the Sword Wolf, pal. From what I’ve heard, blades like that are bestowed directly by His Excellency the Emperor upon his retainers. Which means you come from a distinguished house yourself, don’t you?”
 
 “—Wait.”
 
@@ -454,7 +458,9 @@ Looked at that way, the fact that the companion with him was an amnesiac Rem who
 
 Had his hands been free, Subaru would have been scratching the back of his neck furiously; as it was, all he could manage was a stiff smile.
 
-Reading about it in books was one thing, but seeing how deeply imperial pride was ingrained even in an ordinary rank-and-file soldier like Todd made Subaru quietly grit his teeth.
+Reading about it in books was one thing, but this was what the Empire was like.
+
+Seeing how deeply imperial pride was ingrained even in an ordinary rank-and-file soldier like Todd made Subaru quietly grit his teeth.
 
 His trump card—using his official standing to arrange safe passage back to the Mathers domain—was officially sealed.
 
@@ -472,7 +478,7 @@ At the edge of the encampment stood a row of iron cages set directly on the dirt
 
 “Rem!”
 
-“—Kh, you are…”
+“—Hk, you are…”
 
 Spotting her at last, Subaru lunged straight for the bars. Looking up at his approach, Rem knitted her brows at his momentum and fixed him with the exact same wary glare as before.
 
@@ -642,7 +648,9 @@ What if whatever had broken Louis’s mind wasn’t permanent—and receiving he
 
 If that happened, neither Subaru nor an amnesiac Rem whose legs wouldn’t move would stand a ghost of a chance. Even if Todd, Jamal, and every soldier in this camp threw themselves at her together, it would be a bloodbath.
 
-He could never let that happen. Driven by cold dread, Subaruspotted the red flag ahead and charged straight for the tent entrance—
+He could never let that happen. Driven by cold dread, Subaru refused to allow it.
+
+Then Subaru spotted the red flag ahead and charged straight for the tent entrance—
 
 “Outta the way! There’s a terrifying blonde brat in here who—”
 

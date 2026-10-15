@@ -1,6 +1,6 @@
 # Chapter 21 — Zikr Osman
 
-—Vollachian Empire Second-Rank General Zikr Osman was known as the *Woman-Lover*.
+—Vollachian Empire Second General Zikr Osman was known as the *Woman-Lover*.
 
 Lecher, libertine, devotee of passion—any number of colorful labels were used to describe the man.
 
@@ -26,7 +26,7 @@ Where he differed from most men who grew up in a house full of sisters, however,
 
 Leaving behind ten sisters who wept to part with their darling little brother and gentle older brother, the young Zikr had embarked upon the path of an imperial soldier—whereupon he encountered women outside his family for the first time, and his appreciation blossomed in full.
 
-Ever since that day, to Zikr Osman, women had been like an *utakata* dream—foam on the water—existing in the narrow space between ideal and reality, a forbidden fruit where adoration and awe intertwined.
+Ever since that day, to Zikr Osman, women had been like an *utakata* dream—foam on the water—existing in the narrow space between ideal and reality, a forbidden fruit where love and hatred intertwined.
 
 Raised amid a household of ten sisters, Zikr was unfailingly gentle toward women, while simultaneously harboring a deep longing to be treated gently by women in return. Consequently, he considered devoting himself to women and being doted upon by them to be the highest bliss in life, and practiced that creed without fail.
 
@@ -40,7 +40,7 @@ Unwavering in that philosophy, Zikr wore the title openly—and his subordinates
 
 —*Woman-Lover*, grand indeed!
 
-Rising all the way to the rank of Second-Rank General of the Empire while carrying that name was the man Zikr Osman.
+Rising all the way to the rank of Second General of the Empire while carrying that name was the man Zikr Osman.
 
 And when the Emperor was driven from the throne, the very best commander the conspirators in the capital could dispatch within the scope of their quiet authority to snuff out the Emperor’s life had been none other than Zikr himself.
 
@@ -84,13 +84,15 @@ The fact that he had been ordered to keep the true objective concealed from the 
 
 That was the name of the sovereign who stood at the pinnacle of this Empire—the supreme sage of the modern age who never permitted another living soul to peer into the abyss of his thoughts.
 
-Said to see across every corner of the vast Empire from atop the throne of the Crystal Palace in the imperial capital of Lupugana, His Excellency the Emperor was a figure whose august countenance even a Second-Rank General like Zikr—stationed mainly in provincial posts far from the capital—rarely had the occasion to behold in person. Yet the renown of his statecraft and brilliance reached Zikr’s ears across any distance.
+Said to see across every corner of the vast Empire from atop the throne of the Crystal Palace in the imperial capital of Lupugana, His Excellency the Emperor was a figure whose august countenance even a Second General like Zikr—stationed mainly in provincial posts far from the capital—rarely had the occasion to behold in person. Yet the renown of his statecraft and brilliance reached Zikr’s ears across any distance.
 
-Under the imperial creed holding that the strong devour the weak and climb ever higher through sheer ambition, uprisings by regional tribes and the sparks of armed rebellion had once been an everyday occurrence across the provinces—until Vincent stamped out every single spark before it could flare into a conflagration.
+Under the imperial creed, the strong devour the weak and climb ever higher through sheer ambition.
+
+In a world where uprisings by regional tribes and the sparks of armed rebellion were an everyday occurrence, Vincent had stamped out every single spark before it could flare into a conflagration.
 
 Throughout the eight years since his reign began, the Vollachian Empire had enjoyed an astonishing era of internal order.
 
-Blood still flowed, fires still rose, and lives were still lost on the margins.
+Blood still flowed, fires still rose, and lives were still lost.
 
 Even so, the present era remained the most peaceful reign the Vollachian Empire had known since its founding.
 
@@ -100,11 +102,11 @@ In Zikr’s private estimation, the reason His Excellency the Emperor—despite 
 
 Perhaps the heavy feeling in Zikr’s chest came from feeling as though that image of the Emperor had been betrayed by these orders.
 
-“Oh, I wouldn’t let it weigh on you like that, Second-Rank General Zikr. A man in His Excellency’s shoes has all kinds of angles to consider. Even from a common foot soldier’s seat like mine, you see plenty to make you wonder.”
+“Oh, that’s not true, Second General Zikr. I understand your feelings perfectly. Even from a common foot soldier’s seat like mine, I have all kinds of thoughts about things.”
 
 Listening to Zikr’s musings with an affable, likable smile had been one of the common soldiers over drinks a few nights ago.
 
-Stationed at the fortified city of Guaral as the rear base for this expedition, Zikr had been spending an evening at a local tavern. On nights when he did not have the company of a lady in his quarters, Zikr enjoyed sharing a cup with his men like this—preferring the company of ordinary rank-and-file foot soldiers over the stiff formality of his Third-Rank Generals and senior staff officers.
+Stationed at the fortified city of Guaral as the rear base for this expedition, Zikr had been spending an evening at a local tavern. On nights when he did not have the company of a lady in his quarters, Zikr enjoyed sharing a cup with his men like this—preferring the company of ordinary rank-and-file foot soldiers over the stiff formality of his Third Generals and senior staff officers.
 
 Granted, most common soldiers probably found drinking with a general officer more nerve-wracking than relaxing.
 
@@ -118,7 +120,7 @@ An ever-present battlefield readiness paired with an easy, unintimidated candor 
 
 While he had never spoken the words *People of Shudraq* aloud, he had the distinct aftertaste of having let the sharp-eared soldier piece together the existence of a secret mission in the jungle.
 
-Had the fellow been a foreign spy, it would have been a blunder worthy of a court-martial.
+Had the fellow been a foreign spy, it would have been a blunder punishable by death.
 
 “No need to worry on my account, General—come tomorrow morning, I’m marching out to the front-line camp outside the forest on His Excellency’s orders anyway. Folks up at the top have their grand designs, I’m sure, and a grunt like me just does his job.”
 
@@ -186,11 +188,11 @@ And a surprise raid only worked against an enemy whose guard was down.
 
 “—Yes, sir. Until reinforcements arrive from the capital, we maintain a posture of absolute defense.”
 
-Receiving Zikr’s orders, his subordinate Third-Rank General bowed deeply from the waist.
+Receiving Zikr’s orders, his subordinate Third General bowed deeply from the waist.
 
 Had a lesser commander ordered a purely defensive turtle behind high walls against a hundred jungle tribeswomen, the rank and file might have snickered behind his back. Indeed, in his younger days, Zikr had endured plenty of jeering of that exact sort.
 
-Here, however, the expedition had already suffered a bloody nose at the hands of the People of Shudraq, and Zikr stood in a position where returning to the capital without a decisive victory would mean certain punishment.
+Here, however, the expedition had already suffered a bloody nose at the hands of the People of Shudraq, and Zikr stood in a position where returning to the imperial capital would mean punishment of some kind.
 
 With their backs to the wall, refusing to play into the enemy’s strengths was the only sound generalship.
 
@@ -226,9 +228,9 @@ While maintaining a strict watch atop the ramparts and having patrols comb the s
 
 Contradictory as a peacetime streetscape inside a wartime fortress might look, that balance was where Zikr’s common sense and military experience met.
 
-Because daytime traffic through the main gates—subject to strict inspection at the checkpoints— remained open to merchants and travelers, it was entirely possible for a traveling troupe of performers to have entered the city legitimately.
+Because of that policy, daytime traffic through the main gates—and the handling of merchants at the checkpoints—remained unchanged.
 
-Even so—
+As a result, it was entirely possible for a traveling troupe of performers to have entered the city, yet—
 
 “…And what do you expect me to do with that report? If you are asking permission to shut their performances down, I am disinclined to grant it. Given the tense mood in the streets, it is only natural that the townsfolk would welcome a bit of entertainment.”
 
@@ -256,7 +258,7 @@ Hearing that unexpected recommendation from a veteran subordinate, Zikr widened 
 
 This was a staff officer who had served under Zikr across numerous campaigns. He was hardly the sort to walk into the commander’s office during a wartime alert merely to gossip about a pretty street dancer.
 
-Which meant there had to be a practical military angle behind his bringing the troupe up.
+Yet Zikr could not fathom his true reason for wanting him to see the dancer.
 
 “Your Excellency, while I hesitate to say this too loudly, restlessness and discontent are building among our own troops as well.”
 
@@ -286,7 +288,7 @@ Cutting the officer off before he could utter the dreaded word, Zikr pressed a h
 
 He did not need to hear it spelled out to know what slur dissatisfied soldiers reached for when their commander refused to march out and fight. And out of every insult in the language, *that* old nickname was the one he could not stomach hearing again.
 
-Even after climbing all the way to Second-Rank General, that particular wound had never calloused over.
+Even after climbing all the way to Second General, that particular wound had never calloused over.
 
 And in the same breath, Zikr grasped the practical thrust of his subordinate’s proposal.
 
@@ -298,7 +300,9 @@ And in the same breath, Zikr grasped the practical thrust of his subordinate’s
 
 Under Zikr’s narrowed, teasing gaze, the officer cleared his throat loudly and averted his eyes—confirming beyond a shadow of a doubt that he had indeed been standing in the front row in town.
 
-Still, caught as a middle officer was between a cautious general and a restless rank and file, looking for a way to ease tensions in the garrison was entirely commendable.
+Still, caught as a middle officer was between the generals and the rank and file, his was a difficult position.
+
+It would be narrow-minded to blame him for seeking a way to ease those tensions.
 
 And if a veteran officer who had seen the performance firsthand was vouching for the troupe this enthusiastically—
 
@@ -308,13 +312,13 @@ And if a veteran officer who had seen the performance firsthand was vouching for
 
 “Hmm, hmm, now you have genuinely piqued my curiosity.”
 
-Even as he nodded along, Zikr privately discounted half the praise as a soldier’s exaggeration after weeks on campaign.
+Even as he nodded along, Zikr privately thought the praise a little exaggerated.
 
 Regardless, since his subordinate had brought the proposal out of concern for garrison morale and Zikr’s own standing among the men, there was zero reason to turn it down cold.
 
 Truth be told, between the workload and the stress of the past several days, Zikr himself had not had a woman in his quarters since the forward camps burned.
 
-Letting the officers unwind for an evening inside the headquarters hall would do everyone good.
+He could hardly impose that same deprivation on his soldiers.
 
 “Very well, I approve. This once, I shall let myself be talked into your scheme. Invite this troupe of performers to the city hall tonight and set up a banquet to reward the officers for their hard work.”
 
@@ -326,7 +330,7 @@ Provided, of course—
 
 Once Zikr gave his stamp of approval, his subordinates moved with astonishing speed.
 
-Showing just how starved for entertainment the garrison had been, the staff cleared out the main hall on the ground floor—or rather, prepared the grand banquet hall on the top floor of the requisitioned city hall—brought out barrels of wine and platters of food, and hired local serving girls to wait on the tables.
+Showing just how starved for entertainment the garrison had been, the staff cleared out the main hall on the ground floor of the requisitioned city hall, brought out barrels of wine and platters of food, and hired local serving girls to wait on the tables.
 
 Then, extending an official invitation to the talk-of-the-town traveling troupe, they ushered the three performers up to the banquet hall on the top floor of city hall.
 
@@ -360,7 +364,7 @@ And with every fiber of his being, Zikr craved to be struck down by that impact 
 
 In place of the silent dancer—no, the silent dancing princess—the tall, black-haired musician who had delivered the opening introduction bowed her head deeply.
 
-The two accompanying musicians—one tall with long black hair and a beauty mark beneath her eye, the other slender with golden hair—were striking beauties in their own right; yet to a Zikr whose soul had already been stolen by the dancing princess at center stage, the pair barely registered as background ornaments. Normally a man who prided himself on appreciating every woman individually, Zikr was too feverishly spellbound to spare a single glance away from the center.
+The two accompanying musicians—one with black hair and the other with golden hair—were striking beauties in their own right; yet to a Zikr whose soul had already been stolen by the dancing princess at center stage, the pair barely registered as background ornaments. Normally he would have reproached himself for slighting women, but Zikr was too feverishly spellbound even to think of it.
 
 Never once in his life had he felt the truth of his moniker *Woman-Lover* as acutely as he did in this moment.
 
@@ -374,7 +378,7 @@ From the very first note, however, every eye in the room was riveted to the stag
 
 Having approved the banquet ostensibly to let his officers blow off steam, Zikr had completely forgotten that pretext as he held his breath for the dancing princess to begin.
 
-Raising his goblet to his lips to wet his parched tongue and throat, he barely remembered to breathe.
+Raising his goblet to his lips to ease his thirst, he wet his tongue, lips, and throat, and recovered his breath.
 
 That was how thoroughly Zikr’s heart had been taken captive.
 
@@ -404,7 +408,7 @@ One and all, the senior officers of the garrison held their breath and sat utter
 
 Not a single voice spoke across the hall as every pair of eyes followed the turn of her waist and the sweep of her arms.
 
-Bewitched by her jet-black hair, by her blemishless porcelain skin, by features sculpted with a perfection that would make a master sculptor weep and sever his own sword arm in despair.
+Bewitched by her jet-black hair, by her blemishless porcelain skin, by features sculpted with a perfection that would make artists want to sever their own dominant arms.
 
 Yet what held Zikr’s gaze, his awareness, and his very soul locked in place was none of those individual features.
 
@@ -422,7 +426,7 @@ Sinking gracefully to one knee before his table, she extended both slender hands
 
 Without a word spoken, Zikr understood the gesture immediately: she was asking to borrow his blade.
 
-As the tempo of the music built toward its crescendo, her dance was transitioning into its final movement—a sword dance requiring a live steel blade as its centerpiece.
+Her dance grew more impassioned, richer in expression, commanding the world as it passed into its next phase. She wanted his sword so she could move into a sword dance.
 
 The thought of refusing her never even crossed Zikr’s mind.
 
@@ -434,7 +438,7 @@ And so—
 
 “—It is your loss, Zikr Osman.”
 
-Even after the bare steel blade he had just handed over was drawn in a single flash and pressed cold against his jugular vein, and even as that flat, imperious baritone rang in his ears from inches away, Zikr Osman still could not comprehend that he had been undone by his own love of women.
+Even after the bare steel blade he had just handed over was drawn and leveled at his throat, and even as that cold declaration rang in his ears, Zikr Osman still could not comprehend that he had been undone by his own love of women.
 
 “————”
 

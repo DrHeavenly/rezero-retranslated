@@ -20,7 +20,7 @@ The sudden voice came from the direction of the stairs connecting the grand hall
 
 Standing there was Taritta, fierce hostility dwelling in her piercing eyes.
 
-Having left the city hall before Arakiya’s assault on Abel and Mizelda’s orders, she had now returned.
+Having left the city hall on Abel and Mizelda’s orders before Arakiya’s assault, she had now returned.
 
 Naturally, seeing the upper floor of the city hall blown away, Taritta must have realized there had been an enemy attack. The problem was that she had no grasp of the circumstances.
 
@@ -150,7 +150,7 @@ Laughing cheerfully despite her battered appearance, Medium apologized for the e
 
 Medium was apologetic over having been unable to help during Arakiya’s assault. Yet being apologized to for that was entirely uncalled for. In the first place, neither Medium nor Flop had ever been in a position where they needed to get dragged into this fight.
 
-“Both Big Bro and I still have a long way to go with our training! Time for some serious self-reflection!”
+“Both an-chan and I still have a long way to go with our training! Time for some serious self-reflection!”
 
 “No, you didn’t do anything wrong, Medium-san! The only reason you couldn’t move was because you shielded Flop-san, Utakata, and… Louis.”
 
@@ -160,11 +160,11 @@ When Arakiya’s tornado had raged through the grand hall, Medium had protected 
 
 As a result, she had struck her head and been rendered immobile. Thanks to her valiant effort, however, the three of them were unharmed, and Medium herself had escaped any worse injury.
 
-“Hmm, I’m happy to hear you say that, Natsumi-chan, really. Still, that’s no good! I’m Big Bro’s bodyguard, so I’ve gotta do my job properly!”
+“Hmm, I’m happy to hear you say that, Natsumi-chan, really. Still, that’s no good! I’m an-chan’s bodyguard, so I’ve gotta do my job properly!”
 
 “Medium-san…”
 
-“Next time! Next time I won’t show you anything so pathetic! Count on Big Bro and me tomorrow, Natsumi-chan!”
+“Next time! Next time I won’t show you anything so pathetic! Count on an-chan and me tomorrow, Natsumi-chan!”
 
 “——. Hearing you say that is reassuring. Even so, the two of you don’t need to…”
 
@@ -172,7 +172,7 @@ You don’t need to stick with us any further, Subaru tried to continue.
 
 However, those hesitant words were easily drowned out as she widened her eyes with a bright, sun-like “Ah!”
 
-“I’m gonna go help Big Bro over there! With how delicate Big Bro is, carrying the injured folks around looks super tough for him!”
+“I’m gonna go help an-chan over there! With how delicate an-chan is, carrying the injured folks around looks super tough for him!”
 
 “Ah, yeah.”
 
@@ -332,11 +332,11 @@ On top of that, as Zikr took his own seat, Subaru called out to him with an “E
 
 Hearing Subaru’s thanks, Zikr referred to himself as a Coward with a hint of pride.
 
-That was surely because it was an epithet by which the Imperial General known as Second-Rank General Zikr had been remembered by the Emperor to whom he had sworn loyalty, and because it was his very way of life.
+That was surely because it was an epithet by which the Imperial General known as Second General Zikr had been remembered by the Emperor to whom he had sworn loyalty, and because it was his very way of life.
 
 And the Emperor toward whom the admirable Zikr directed such respect—Abel—
 
-“—The fortified city of Guaral has fallen, and Second-Rank General Zikr Osman, commander of the garrisoned troops, has yielded to us. Added to that are the People of Shudraq of the Buddheim Jungle.”
+“—The fortified city of Guaral has fallen, and Second General Zikr Osman, commander of the garrisoned troops, has yielded to us. Added to that are the People of Shudraq of the Buddheim Jungle.”
 
 “Utterly insufficient. Even I have heard tell of the valor of the People of Shudraq. Even so, to wage war against the Empire, your fighting strength is grossly lacking.”
 
@@ -406,7 +406,7 @@ Slipping effortlessly into an atmosphere no one else could breach and grinning s
 
 “Fool.”
 
-Circlings behind Priscilla as he spoke in an attempt to defend her humanity, Al found his master paying not a shred of heed to his consideration as she slammed her fan into his gut with ferocious force.
+Circling behind Priscilla as he spoke in an attempt to defend her humanity, Al found his master paying not a shred of heed to his consideration as she slammed her fan into his gut with ferocious force.
 
 Letting out a shriek, Al doubled over like a folding ruler and dropped to one knee on the spot.
 

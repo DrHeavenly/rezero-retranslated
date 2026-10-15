@@ -76,7 +76,7 @@ Which raised the question of whether he had been sniped here as well—except th
 
 For a sniper, the only clear lines of fire ran straight down the alley to the front or rear, hardly ideal terrain for a long-range shot. Granted, since Subaru could not be sure how accurate his spatial memory of the alley was, there was always the outside chance it had actually been a sniper’s dream firing lane—
 
-“—My good husband? Why have you been furrowing your brow even deeper for the past minute?”
+“—Husband-kun? Why have you been furrowing your brow even deeper for the past minute?”
 
 “Ah…”
 
@@ -198,7 +198,7 @@ Which meant the only problem left was—
 
 “Flop-san, the feng shui down this alley is giving off a really bad omen right now. Mind if we take a different street instead?”
 
-“Omen? What is this ‘omen’ you speak of? Could that be the culprit behind the furrow in your brow and the look in your eyes, my good husband?”
+“Omen? What is this ‘omen’ you speak of? Could that be the culprit behind the furrow in your brow and the look in your eyes, husband-kun?”
 
 “It’s a fortune-telling thing for reading good and bad luck—though my eyes have nothing to do with it! Anyway, this alley is bad news. Even if we have to take the long way around, please!”
 
@@ -234,7 +234,7 @@ Of course, if the sniper’s line of fire was trained directly on the front door
 
 At best, seeing Subaru approach on high alert might even make the attacker call it off—
 
-“Well then, my good husband, we’ll turn down this way—”
+“Well then, husband-kun, we’ll turn down this way—”
 
 Stepping past Subaru’s side, Flop turned to guide him back toward the alternate route.
 
@@ -244,7 +244,7 @@ It happened in that exact instant. —Glancing back toward Subaru, Flop’s eyes
 
 Subaru tried to ask *What is it?*, only to find that he could not.
 
-Because instead of forming a question for Flop, Subaru’s mouth had been forced wide open to spew a geyser ofwelling blood.
+Because instead of forming a question for Flop, Subaru’s mouth had been forced wide open to spew a geyser of welling blood.
 
 “Ah, *kah*?!”
 
@@ -276,11 +276,11 @@ The blood, the blood, bl-bl-bl-bl-blood, stop the blood, stop it, stop-stop-stop
 
 ***
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 “————”
 
-“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, my good husband? Then you must invite a fortunate match!”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must invite a fortunate match!”
 
 Right in front of him, rubbing a finger in circles between his own eyebrows, Flop delivered his passionate pitch.
 
@@ -288,7 +288,7 @@ Staring at that familiar gesture, Subaru clapped both hands to his own throat on
 
 None of the desperate, fading throb of his life draining away toward *death*.
 
-“So smooth away that furrow between your brows… What is the matter, my good husband? You’ve gone white as a sheet!”
+“So smooth away that furrow between your brows… What is the matter, husband-kun? You’ve gone white as a sheet!”
 
 Seeing Subaru stand there in dead silence, Flop peered at him in startled concern.
 
@@ -326,7 +326,7 @@ Feeling as though either direction led straight into a fatal cul-de-sac, Subaru 
 
 Although the move had failed to save him a moment ago, the killer would surely hesitate to murder Subaru out in the open with dozens of witnesses watching. If he wanted to force the attacker to hold back, reaching the crowded main street was priority number one.
 
-“My good husband! Your hand is ice-cold! We had best get you back to your wife to warm you up right away!”
+“Husband-kun! Your hand is ice-cold! We had best get you back to your wife to warm you up right away!”
 
 “Yeah, I wanna see Rem’s face as soon as humanly possible.”
 
@@ -380,7 +380,7 @@ In the Buddheim Jungle, at the imperial camp, and at the Shudraq settlement, Sub
 
 “If that’s true, they’ve got the obsessive grudge of a bear that had its kill stolen! Why come after me this hard?! What did I ever do to—”
 
-“My good husband? Are you alright? What on earth is troubling you so deeply? If it is something I can help with, try telling me first! You are not acting like yourself at all!”
+“Husband-kun? Are you alright? What on earth is troubling you so deeply? If it is something I can help with, try telling me first! You are not acting like yourself at all!”
 
 “Flop-san…”
 
@@ -426,7 +426,7 @@ An instant later, seeing the exact same sight Flop had spotted, Subaru froze spe
 
 —A massive wheeled conveyance was hurtling straight down the street dead at Subaru and Flop.
 
-“My good husband, watch—”
+“Husband-kun, watch—”
 
 Before Flop could even finish shouting *out!*, a cataclysmic impact swallowed Subaru’s entire body whole. Blasted high into the air, his body bounced and tumbled over and over across the hard-packed earth.
 
@@ -476,11 +476,11 @@ Something had killed Natsuki Subaru yet again.
 
 ***
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 “————”
 
-“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, my good husband? Then you must invite a fortunate match!”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must invite a fortunate match!”
 
 Pressing a finger to the space between his eyebrows, Flop rubbed the skin and muscle in circles to loosen it up.
 
@@ -508,7 +508,7 @@ And it had killed him without mercy three times running. Worst of all, despite h
 
 The killer was leaving the dying Subaru with zero clues to carry back.
 
-“So smooth away that furrow between your brows… What is the matter, my good husband? You look positively dreadful!”
+“So smooth away that furrow between your brows… What is the matter, husband-kun? You look positively dreadful!”
 
 “Flop… san…”
 
@@ -642,11 +642,11 @@ Someone with the martial skill to pull Subaru out of the lethal jaws closing aro
 
 “Ngah?”
 
-With Flop in tow, Subaru steeled himself and walked over to the table where Rowan lay sprawled. Shaking the slumped man’s shoulder and calling his name, Subaru got a dopey grunt in reply as Rowanblearily lifted his head.
+With Flop in tow, Subaru steeled himself and walked over to the table where Rowan lay sprawled. Shaking the slumped man’s shoulder and calling his name, Subaru got a dopey grunt in reply as Rowan blearily lifted his head.
 
 With a flushed red face and heavy, half-lidded eyes, what might otherwise have been passably rugged features were thoroughly ruined by a bulbous, booze-reddened nose.
 
-“Whaddaya want, boy? What business couldja possibly have with this humble one…?”
+“Whaddaya want, boy? What business couldja possibly have with yours truly…?”
 
 “He’s completely hammered… Look, just listen to me. I’ve got a job for—*gah*, your breath reeks of booze!!”
 
@@ -694,7 +694,7 @@ Hearing that, Rowan stared steadily back at Subaru through half-lidded eyes.
 
 “Yeah, the kind that’s no laughing matter. How about it? This right here is the absolute limit of what I can pay you, though.”
 
-“My good husband, that pouch is—”
+“Husband-kun, that pouch is—”
 
 Widening his eyes, Flop moved to stop Subaru’s hand. Holding Flop back with one arm, however, Subaru slammed a heavy leather pouch down onto the tabletop—the pouch containing every last gold coin they had received from selling the witchbeast horn.
 
@@ -716,7 +716,7 @@ Having only just crossed the border, Subaru was no expert on imperial prices, ye
 
 With the sum Subaru had just put on the table, a man could easily live high on the hog for a full year without lifting a finger.
 
-“This humble one’s sword comes dear… is what I was fixing to say, except when you open with a pot this fat right off the bat…”
+“Yours truly’s sword comes dear… is what I was fixing to say, except when you open with a pot this fat right off the bat…”
 
 “Just so we’re clear, I can’t negotiate a raise on top of that.”
 
@@ -734,7 +734,7 @@ Letting out a liquor-scented bark of laughter, Rowan accepted the contract.
 
 Hearing that agreement, Subaru felt the rigid tension that had locked his shoulders up finally loosen a fraction. The dread that had dominated his chest nonstop since the third reset had not vanished, yet—
 
-“My good husband, are you quite sure about that? That money was…”
+“Husband-kun, are you quite sure about that? That money was…”
 
 “It’s fine. Nothing’s worth more than surviving right here and now. Sorry for startling you like that, Flop-san—and thank you so much for introducing me to him.”
 
@@ -744,7 +744,7 @@ As far as the inn went, Subaru had already paid the bill in advance for both roo
 
 So at the very least, throwing his whole purse at Rowan would not leave him stiffing Flop for tonight’s lodging.
 
-“Now then, Master Employer. This humble one hasn’t even heard your name yet, has he?”
+“Now then, employer-dono. Yours truly hasn’t even heard your name yet, has he?”
 
 “Oh, right—sorry about that. I was in such a rush I skipped straight past introductions. My name is—”
 
@@ -772,7 +772,7 @@ The enemy who had murdered Subaru three times in a row had not given up on him t
 
 “…Dead serious, I have no idea who they are. All I knew was that if I stayed out on the street, they were gonna come at me. That’s why I rushed in here to hire you.”
 
-“I see, I see. Sounds like this humble one might’ve let himself get hired for a bargain after all.”
+“I see, I see. Sounds like I might’ve let myself get hired for a bargain after all.”
 
 Even if you turned Subaru upside down and shook him, not another copper would fall out, yet Rowan cracked that joke in an easy, unruffled tone.
 
@@ -790,7 +790,7 @@ Looking at him closely, coupled with his unkempt hair and loose robes, Rowan’s
 
 “Rowan-san, what’s the enemy doing…?”
 
-“No need to shake in your boots, boy. Whoever the bastard is, if he steps in front of this humble one, I’ll cleave him clean in two. With a bellyful of good liquor in me, my blade’s in peak form.”
+“No need to shake in your boots, boy. Whoever the bastard is, if he steps in front of yours truly, I’ll cleave him clean in two. With a bellyful of good liquor in me, my blade’s in peak form.”
 
 “Drunken sword instead of drunken fist, huh? Never heard of that style before.”
 
@@ -800,7 +800,7 @@ Stepping around to put Rowan between himself and the window the swordsman was gl
 
 “Flop-san, let’s leave this to Rowan-san.”
 
-“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and our new bodyguard fighting against, my good husband?”
+“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and our new bodyguard fighting against, husband-kun?”
 
 “Truth is, I don’t really—”
 
@@ -850,11 +850,11 @@ Then the distended body ruptured, unleashing a devastating explosion that tore t
 
 “Gwaaaah—?!”
 
-Screams echoed off the walls as gouts of crimson lightsplashed across the room. Within moments, Subaru realized that the spreading crimson light was raging fire—and that the man who had just blown apart had been turned into a living human bomb.
+Screams echoed off the walls as gouts of crimson light splashed across the room. Within moments, Subaru realized that the spreading crimson light was raging fire—and that the man who had just blown apart had been turned into a living human bomb.
 
 “Flop-san!”
 
-“I-I am in one piece, my good husband! However, what in the world is…”
+“I-I am in one piece, husband-kun! However, what in the world is…”
 
 Tossed together across the floor by the blast wave, Subaru and Flop stared wide-eyed at the tavern descending into a living hell.
 
@@ -866,7 +866,7 @@ Its detonation had sprayed fire across the whole room. And worse still, that was
 
 Amid the roaring flames, one of the patrons caught in the blast clapped both hands over his face and shrieked in agony. Nor was he the only one—all around the room, the other men were screaming and clawing at their faces as well.
 
-From the crater at the center of the tavern where the human bomb had gone off, thick clouds of acrid smoke were billowing outward; every man who breathed it in or got it in his eyes wasClutching at his face and howling in excruciating torment.
+From the crater at the center of the tavern where the human bomb had gone off, thick clouds of acrid smoke were billowing outward; every man who breathed it in or got it in his eyes was clutching at his face and howling in excruciating torment.
 
 And then—
 
@@ -894,7 +894,7 @@ Nightmare after nightmare was crashing down in rapid succession, refusing to reg
 
 “How… could…”
 
-“Pull yourself together, Master Employer! If you keel over on me here, this humble one’s in a tight spot too!”
+“Pull yourself together, employer! If you keel over on me here, yours truly’s in a tight spot too!”
 
 “—Kh!”
 
@@ -910,7 +910,7 @@ Hearing Rowan’s call, the barkeep—blood streaming down his forehead—nodded
 
 Pointing toward the barkeep as the man scrambled on hands and knees toward the rear of the building, Rowan slapped Subaru hard on the back with a “Move!”
 
-“Master Employer, and you too, brother! If you don’t wanna die in here, move your legs right now!”
+“Employer, and you too, brother! If you don’t wanna die in here, move your legs right now!”
 
 “D-dying here is out of the question indeed! Both my sister and I are still only partway down our road…!”
 
@@ -1018,7 +1018,7 @@ Before that sheer obsession, that relentless thoroughness, that bottomless dread
 
 “Why…?”
 
-It was apitifully stupid question to ask.
+It was a pitifully stupid question to ask.
 
 Flop had just asked the exact same question and been butchered without a word. Naturally, the man had zero reason to show Subaru alone a shred of mercy. Subaru was going to die here too. Going to be murdered.
 

@@ -1,0 +1,225 @@
+{
+  "batch_id": "batch-18",
+  "reviewer": {
+    "agent": "/root/arc07_review_18",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch097",
+      "final_sha256": "5c1555dc3ec2566cbc0b12dadcd194fcb85737ce05d30891087d03014dc4c453",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L239/L441 for aligned wordless beats; L17/L107/L177 for the office title. Checked Louis’s unusual utterances at L277/L317/L501 to distinguish speaker and compositional forms.",
+      "findings": [
+        {
+          "id": "18-097-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 239,
+          "quote": "“—?”",
+          "problem": "The isolated wordless question beat has one dash instead of the source’s two; the same shortening recurs at L441. These are aligned standalone beats, not consequences of paragraph merging.",
+          "evidence": "Japanese ch097 L239 and L441 both read 「――？」. The output profile explicitly preserves wordless-beat dash counts.",
+          "suggestion": "Restore both standalone beats to the required two-dash form."
+        },
+        {
+          "id": "18-097-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 17,
+          "quote": "Prime Minister Berstetz Fondalfon",
+          "problem": "The office 宰相 is rendered “Prime Minister” rather than the packet’s fixed “Chancellor”; this recurs at L107 and L177.",
+          "evidence": "Japanese ch097 L17 宰相のベルステツ, L107 帝国宰相, L177 ベルステツ宰相; references.md glossary/arc_7.md:46 fixes 宰相 → Chancellor.",
+          "suggestion": "Use Chancellor consistently for these occurrences."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (255 source/255 English), with 2 matching scene divider(s). The two checker errors are genuine, local dash-count differences at English L239/L441: Japanese 「――？」 becomes “—?”. Both wordless beats remain separate and correctly positioned. No count discrepancy or cascade suggests omitted paragraphs.",
+      "notes": "English read completely through EOF at L511."
+    },
+    {
+      "chapter": "arc07_ch098",
+      "final_sha256": "8f0c8917d57a9ca6bd236987643d187f09a580317789c44227db1dc15cb1117b",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L303/L331 for rank terminology and L311 for Olbart’s surname.",
+      "findings": [
+        {
+          "id": "18-098-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 311,
+          "quote": "Olbart Dunkelkenn",
+          "problem": "The surname gains an extra terminal n relative to the supplied spelling.",
+          "evidence": "Japanese ch098 L311 オルバルト・ダンクルケン; references.md glossary/if_routes.md:10 gives Olbart Dunkelken.",
+          "suggestion": "Use the supplied spelling Dunkelken."
+        },
+        {
+          "id": "18-098-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 303,
+          "quote": "Second-Class General of the Empire Gudda Dialmo",
+          "problem": "The Arc 7 二将 rank has acquired “-Class,” contrary to the scoped reference; Third-Class/Second-Class recur at L331.",
+          "evidence": "Japanese ch098 L303 帝国二将; L331 三将 and 二将. references.md glossary/arc_7.md:22 fixes Third/Second/First General; glossary/if_routes.md:21 fixes Second General. The separate GLOSSARY.md:23 First-Class/Second-Class rule explicitly applies to Arc 9’s historical system.",
+          "suggestion": "Use Second General here and the fixed Third/Second General forms at L331."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (222 source/222 English), with 3 matching scene divider(s). No automated errors. Full English reading showed no apparent missing/truncated passage or damaged scene boundary; matching counts alone are not semantic proof of completeness.",
+      "notes": "English read completely through EOF at L445."
+    },
+    {
+      "chapter": "arc07_ch099",
+      "final_sha256": "9dd925bccf90b556b6138729ba4d44706fefa87187f39a78e286e0deaa94a3ee",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L291 for the stray Aesthetic insertion; L259 confirms the apparently unusual statement that indiscriminate damage was not being inflicted, so no issue raised there.",
+      "findings": [
+        {
+          "id": "18-099-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 291,
+          "quote": "had already had her Aesthetic hands full",
+          "problem": "“Aesthetic” is an unrelated inserted word that corrupts the idiom and has no support in this sentence.",
+          "evidence": "Japanese ch099 L291 マデリン一人を相手するだけでもかなりてんてこ舞いだった describes already having considerable difficulty with Madelline alone; it contains nothing corresponding to “Aesthetic.”",
+          "suggestion": "Remove the stray word Aesthetic."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (185 source/185 English), with 2 matching scene divider(s). No automated errors. Full English reading showed no apparent missing/truncated passage or damaged scene boundary; matching counts alone are not semantic proof of completeness.",
+      "notes": "English read completely through EOF at L371."
+    },
+    {
+      "chapter": "arc07_ch100",
+      "final_sha256": "6ea425f36f58a2524e839a34c371c32a73ee3ca311a410bd3dfa83d4545c2483",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L209/L505 for joined-word typos and L273/L285 for ranks.",
+      "findings": [
+        {
+          "id": "18-100-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 209,
+          "quote": "set in avisage with long whiskers",
+          "problem": "A missing space joins the article to the following noun.",
+          "evidence": "English L209; targeted Japanese ch100 L209 confirms the sentence describes the Dragon’s face and gaze.",
+          "suggestion": "Change avisage to a visage."
+        },
+        {
+          "id": "18-100-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 505,
+          "quote": "inside theexplosive flames",
+          "problem": "A missing space joins the article and adjective.",
+          "evidence": "English L505; Japanese ch100 L505 爆炎の中に describes being within the explosive flames.",
+          "suggestion": "Insert the space: the explosive."
+        },
+        {
+          "id": "18-100-03",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 273,
+          "quote": "a Second-Class General of the Empire",
+          "problem": "The ranks use Arc 9’s “-Class” wording despite the Arc 7 fixed forms; L285 similarly has First-Class General Moguro Hagane.",
+          "evidence": "Japanese ch100 L273 二将 and L285 一将; references.md glossary/arc_7.md:22 specifies Second/First General. The GLOSSARY.md:23 “-Class” rule is expressly Arc 9-specific.",
+          "suggestion": "Use Second General at L273 and First General at L285."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (354 source/354 English), with 3 matching scene divider(s). No automated errors. Full English reading showed no apparent missing/truncated passage or damaged scene boundary; matching counts alone are not semantic proof of completeness.",
+      "notes": "English read in consecutive ranges L1–360 and L361–709 through EOF."
+    },
+    {
+      "chapter": "arc07_ch101",
+      "final_sha256": "bcfe8e8899e9b425b82cc164480c890b9a411f982afb88cfb25624c30101f4fa",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L21/L169/L299 for rank terminology and L183/L193 for Priska’s name.",
+      "findings": [
+        {
+          "id": "18-101-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 21,
+          "quote": "a First-Class General of the Empire",
+          "problem": "The Arc 7 一将 rank is rendered with the Arc 9-specific “-Class” form. The same form occurs in Yorna’s addresses at L169 and L299.",
+          "evidence": "Japanese ch101 L21 帝国一将, L169 and L299 アラキア一将; references.md glossary/arc_7.md:22 fixes First General, with glossary/if_routes.md:21 explicitly retaining the rank in vocatives. GLOSSARY.md:23 scopes First-Class General to Arc 9.",
+          "suggestion": "Use First General in these Arc 7 occurrences."
+        },
+        {
+          "id": "18-101-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 183,
+          "quote": "Prisca Benedict",
+          "problem": "The former name is spelled Prisca rather than the packet’s Priska; the short name recurs at L193.",
+          "evidence": "Japanese ch101 L183 プリスカ・ベネディクト and L193 プリスカ; references.md glossary/if_routes.md:10 lists Priska Benedict.",
+          "suggestion": "Align both occurrences with Priska."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (155 source/155 English), with 1 matching scene divider(s). No automated errors. Full English reading showed no apparent missing/truncated passage or damaged scene boundary; matching counts alone are not semantic proof of completeness.",
+      "notes": "English read completely through EOF at L311."
+    },
+    {
+      "chapter": "arc07_ch102",
+      "final_sha256": "4e6b1e04dc94d641c55c8a0b8d7a6f2b2fb19f284e7729213e5309a767968c68",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L261/L273/L413/L421 for Medium’s weapon and L441/L449/L475 for fixed family addresses. Repeated dialogue at English L63/L145 and L75/L155 is source-backed, as identified in the assignment; preserved as intentional.",
+      "findings": [
+        {
+          "id": "18-102-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 261,
+          "quote": "the barbarian sword",
+          "problem": "Medium’s fixed weapon term “machete” has become the literal “barbarian sword,” also at L273, L413 and L421.",
+          "evidence": "Japanese ch102 L261, L273, L413 and L421 all use 蛮刀; references.md glossary/arc_7.md:31 specifies Medium’s paired 蛮刀 → machetes.",
+          "suggestion": "Use machete for these weapon references, preserving source singular/plural context."
+        },
+        {
+          "id": "18-102-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 449,
+          "quote": "“Big bro really is amazing!”",
+          "problem": "Medium’s direct address/reference あんちゃん is rendered Big bro instead of the fixed an-chan; the same occurs at L475.",
+          "evidence": "Japanese ch102 L449 and L475 both have あんちゃん; references.md glossary/arc_7.md:31 fixes an-chan for her brother Flop.",
+          "suggestion": "Use an-chan at both marked dialogue occurrences."
+        },
+        {
+          "id": "18-102-03",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 441,
+          "quote": "“My sister!",
+          "problem": "Flop’s marked 妹よ address loses its fixed “sister of mine” form.",
+          "evidence": "Japanese ch102 L441 opens 「妹よ！; references.md glossary/arc_7.md:31 fixes 妹よ → sister of mine.",
+          "suggestion": "Use Sister of mine for the opening address."
+        }
+      ],
+      "mechanical_assessment": "Body counts align (250 source/250 English), with 3 matching scene divider(s). No automated errors. Full English reading showed no apparent missing/truncated passage or damaged scene boundary; matching counts alone are not semantic proof of completeness.",
+      "notes": "English read completely through EOF at L501."
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "category": "consistency",
+      "chapters": [
+        "arc07_ch098",
+        "arc07_ch100",
+        "arc07_ch101"
+      ],
+      "problem": "The First-/Second-/Third-Class rank forms recur across this group despite the scoped Arc 7 First/Second/Third General reference. Per-chapter findings above identify the occurrences; this is one shared terminology drift pattern, not three unrelated source errors."
+    }
+  ],
+  "completed": true
+}

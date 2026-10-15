@@ -2,7 +2,7 @@
 
 —*Abel ticks me off.*
 
-That slogan was what Subaru had figured would be the key to winning over “the Vivid Color,” Yorna Mishigure.
+That slogan was what Subaru had figured would be the key to winning over “the Polychrome,” Yorna Mishigure.
 
 After all, she was a woman notorious for having raised the banner of rebellion time and time again, branded by even a man of character like Zikr as someone harboring a death wish.
 
@@ -34,7 +34,7 @@ One look at the lethal edge in his eyes told Subaru that a peaceful withdrawal f
 
 “Still, are not both this atrocious timing and the lack of shared information entirely Abel’s fault…?”
 
-“Shut that mouth of yours. —First-Rank General Yorna!”
+“Shut that mouth of yours. —First General Yorna!”
 
 Cornered into an absurd predicament and cursing Abel under his breath, Subaru was snapped into silence by Cufman. Turning his piercing glare straight onto Yorna at the front of the hall, Cufman demanded,
 
@@ -204,7 +204,7 @@ Yet that had not happened. Because Vincent had stopped him from doing so.
 
 Looking down from the raised dais upon the standoff between Subaru and Vincent, Yorna gave a soft hum in her throat.
 
-Smokewisped from the corner of her lips in a suppressed laugh, her shoulders trembling with genuine delight. At the very least, Subaru’s life-or-death declaration seemed to have succeeded in staving off her boredom.
+Smoke wisped from the corner of her lips in a suppressed laugh, her shoulders trembling with genuine delight. At the very least, Subaru’s life-or-death declaration seemed to have succeeded in staving off her boredom.
 
 “What is so amusing, Yorna Mishigure?”
 

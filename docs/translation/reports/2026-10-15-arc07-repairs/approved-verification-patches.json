@@ -1,0 +1,1522 @@
+{
+  "checkpoints": [
+    {
+      "chapter": "arc07_ch023",
+      "reviewed_checkpoint_sha256": "a7f14b2b1f4018141259a19be7538599c9a4fbf4e1d6fb41ba989f67ee505c01",
+      "complete_source_comparison": true,
+      "findings": 29
+    },
+    {
+      "chapter": "arc07_ch024",
+      "reviewed_checkpoint_sha256": "5e04fd9bf005325742b028e10896748c3c997009132d4ebefb1115e6ef09303b",
+      "complete_source_comparison": true,
+      "findings": 25
+    },
+    {
+      "chapter": "arc07_ch025",
+      "reviewed_checkpoint_sha256": "d3487fbdcfc946945a0ae5f3c655c76b1e69294486a01b4cd170aab1fa66b523",
+      "complete_source_comparison": true,
+      "findings": 2
+    },
+    {
+      "chapter": "arc07_ch001",
+      "reviewed_checkpoint_sha256": "655fc3f95164219e9edb5c567fe0602d1ad78204324c373f75e77acd6d391b6c",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch004",
+      "reviewed_checkpoint_sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch006",
+      "reviewed_checkpoint_sha256": "dc8c7e88b4930db8fdfa3f67194796dc63a74d28b72f972d2746b9ded7e95691",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch007",
+      "reviewed_checkpoint_sha256": "2acb82251c07ec9ed61588be62f621d88a09cefdfe4bd1e884f44b1458b746ca",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch008",
+      "reviewed_checkpoint_sha256": "81c386f984791f6431322747a3b31ab0f9aa1215064774214335181282987bc0",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch009",
+      "reviewed_checkpoint_sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch010",
+      "reviewed_checkpoint_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch011",
+      "reviewed_checkpoint_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch012",
+      "reviewed_checkpoint_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch013",
+      "reviewed_checkpoint_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch014",
+      "reviewed_checkpoint_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch015",
+      "reviewed_checkpoint_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch016",
+      "reviewed_checkpoint_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch017",
+      "reviewed_checkpoint_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch018",
+      "reviewed_checkpoint_sha256": "cb8c6246f3eaca7b605a9cfa6c616501d724d160529f6e804e294a86b70cf409",
+      "scope": "all listed repair changes",
+      "findings": 5
+    },
+    {
+      "chapter": "arc07_ch019",
+      "reviewed_checkpoint_sha256": "9d179c6f1436952bcc29c4a82b132efa4c3de28d180c2052644458b842d83d40",
+      "scope": "all listed repair changes",
+      "findings": 1
+    },
+    {
+      "chapter": "arc07_ch020",
+      "reviewed_checkpoint_sha256": "288e3a0578716503e696aae3a5f93324b57b8016828e276e78515ef9386823d8",
+      "scope": "all listed repair changes",
+      "findings": 2
+    },
+    {
+      "chapter": "arc07_ch021",
+      "reviewed_checkpoint_sha256": "6e864464669e8b5a18d215825e74dac7b524792b9c459b84d9049c760d0ccee9",
+      "scope": "all listed repair changes",
+      "findings": 1
+    },
+    {
+      "chapter": "arc07_ch022",
+      "reviewed_checkpoint_sha256": "1eba2e1b89c434202798d5146d847acf7f470e05218594c37a4a4177d2d7b08a",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch026",
+      "reviewed_checkpoint_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch027",
+      "reviewed_checkpoint_sha256": "79b9ae01eea9254c26a2c150648dbdefd4863aaa06ff0d82b67179f869c3b8ec",
+      "scope": "all listed repair changes",
+      "findings": 1
+    },
+    {
+      "chapter": "arc07_ch029",
+      "reviewed_checkpoint_sha256": "75dd8c719d19caef07416a31357819b9176751ee05c1e5867b6b8653e86878a0",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch030",
+      "reviewed_checkpoint_sha256": "80f3a2ffcea3039fdf1dd69171b06ef74277fea804ee9ce73e82187b8670c9f7",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch032",
+      "reviewed_checkpoint_sha256": "db01fd607f8eee39b589b219b55bce955c9fa3047f6345b26add569b5fb5bed2",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch033",
+      "reviewed_checkpoint_sha256": "2a928a07871f1adcacdbab9b4e30634b806c27b595b977797bfc782ef1e8f035",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch034",
+      "reviewed_checkpoint_sha256": "b387379013b9d96c7b13884f456337173f9757a37c661a56fae8514bab8abe35",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch035",
+      "reviewed_checkpoint_sha256": "424ea41c85cbc94ed43c55b54eb18fabd42ae827468553cc940e432d85dba96c",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch036",
+      "reviewed_checkpoint_sha256": "cd2f5b17c705ed92459779f7f69aebaa2911200fe89a039921ba686579cae9d7",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch038",
+      "reviewed_checkpoint_sha256": "d782ebd4341f8a21fa4095345066070375ee35ea3c88ad738ea1157f81439cf0",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch039",
+      "reviewed_checkpoint_sha256": "67dda89bce5f4d511eead971511daca18e5e581bc08b3e3a7dc973b318096f73",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch040",
+      "reviewed_checkpoint_sha256": "781cd30ff3750126961d80411b69b59c63f00115fca77014abb0db8c7677757c",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch041",
+      "reviewed_checkpoint_sha256": "897b91b7fee9f70319db7f02e120bd2d7a1e1f1989d5c384d8c49e9294729dcd",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch043",
+      "reviewed_checkpoint_sha256": "d159d4b41d9e985b17b592dfb824b044226622567e98913cfbb4a506076cb308",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch044",
+      "reviewed_checkpoint_sha256": "84b5811aa78ca6e345d248bea86455c1e877647e2fe301689ccad12d33b70d34",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch045",
+      "reviewed_checkpoint_sha256": "6320a4aacc83ae77aad5c34bb0ef08884881de95929c97d419bc6d095f4ae425",
+      "scope": "all listed repair changes",
+      "findings": 1
+    },
+    {
+      "chapter": "arc07_ch046",
+      "reviewed_checkpoint_sha256": "94a2e0173b3c31f3ee325021907e72260e4ce7cb413af3238c111427dde4d616",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch049",
+      "reviewed_checkpoint_sha256": "24e4ddb9a720c37297516bff3956b95bd3bea779dd3496e6cffeeb313f6ac9c0",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch050",
+      "reviewed_checkpoint_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch051",
+      "reviewed_checkpoint_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch054",
+      "reviewed_checkpoint_sha256": "fd0f0af6e3db07936c405dc26a1318353123e71ba2a99481ec97de4abd33a72f",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch055",
+      "reviewed_checkpoint_sha256": "6cfcfc7acb6c4a8ed45e3232fa7ac9d3069cb1110b6ed187e0087b167d425ea3",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch056b",
+      "reviewed_checkpoint_sha256": "1d08558cee0e215ef38a0a8144d9c594137ee6073dd8d3e0eca5b69a7149695e",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch057",
+      "reviewed_checkpoint_sha256": "f5294b6879a7c93613e31017f98acf93db6089586da8c723c0cbf8b22dbe75ed",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch059",
+      "reviewed_checkpoint_sha256": "36512051a9b28276a6444da166601a2bf36bcdb725fa286f7bf3419fcd2e880e",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch060",
+      "reviewed_checkpoint_sha256": "2d49815c5849aca7fbc7e32d54b69449640329088e8019c5b93ae772a65dc1e1",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch061",
+      "reviewed_checkpoint_sha256": "364a518d025bb9bd3ab627ef9027fbb818a5794d821eb512ecf6fb3b85f6e8b6",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch062",
+      "reviewed_checkpoint_sha256": "fa09df3d48065391d67f2473d897242ab965c6ad1f61b0b4cdaae56dc454435e",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch063",
+      "reviewed_checkpoint_sha256": "3e4f3cad118029d5059e6aa54c249ee87b6084ff7e81d05b7a78af263e2353e2",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch065",
+      "reviewed_checkpoint_sha256": "c4a765edb5d7cc73e844026e3de34ce78bce50d176f44a822f300d3036c76188",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch068",
+      "reviewed_checkpoint_sha256": "853af7bd5c5d7940be753693277efe103027241bb60d668e0aa3bf642ee615c8",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch070",
+      "reviewed_checkpoint_sha256": "0dffb26668660474277836e5f8ef2445329b9764a452457be683b2ccbbf6d5c3",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch071",
+      "reviewed_checkpoint_sha256": "2014224916736f1c5e29edc702a278b1160586bbf4c062b6112ed45f01cdb2cd",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch072",
+      "reviewed_checkpoint_sha256": "913e352fe8a6ab479502793cb224e8d6cb9ee888073949462958c3619cfc8da9",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch074",
+      "reviewed_checkpoint_sha256": "0835a755c6228eb573ac031db7f6bbc72f59052906fb761f58487c62f291863f",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch075",
+      "reviewed_checkpoint_sha256": "a275e5710da9fbd96d433c9964c8affe95ea859a72f83c82c65d09955c1c42e8",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch077",
+      "reviewed_checkpoint_sha256": "08f2e3a35dbb23d96507ea6de09059f3b03392d75a510f58b82c0a4c78f1bc91",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch078",
+      "reviewed_checkpoint_sha256": "277674816e9c1d2f20f59b64caec7584237b9620a409b7d5118ebf9060a4cb84",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch079",
+      "reviewed_checkpoint_sha256": "9ad686d473d2e25aad2ad567bc447510c0cc93dfd43adda0b171db53ca9f3dab",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch080",
+      "reviewed_checkpoint_sha256": "33f9f95970ef0d1836fbdcf7c4925b22cd9a22e490def7605986a25f1a7f30da",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch081",
+      "reviewed_checkpoint_sha256": "7d2d91140cd5575aa43cac101cf003bb648ff610566789fc72307095a9f3fb3b",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch083",
+      "reviewed_checkpoint_sha256": "2252b3945e43768d01e39a0d8a1abf295339712ae8879d621599d8a41369ba8e",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch085",
+      "reviewed_checkpoint_sha256": "71edc5d8a3fdd39837a298586d647e713a8b51548a8dab585e31d3250050f636",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch086",
+      "reviewed_checkpoint_sha256": "f0320e399b474cce8662006b139bc8b1c5add1119d47bd6c9e054190b1b09a02",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch087",
+      "reviewed_checkpoint_sha256": "f22fbc3f3e3e234b27efa7c170a50a80c1b30af7d47f4ea619d9f98e7d697287",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch088",
+      "reviewed_checkpoint_sha256": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch089",
+      "reviewed_checkpoint_sha256": "0dd9dc43fc203cdb8ea7245745675c6d7ff7f62a617b99a426a4b470f82bccf6",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch092",
+      "reviewed_checkpoint_sha256": "6803ee9b617ecef6584cf0354543d3fdb1db6b792843abdca65456ef7ae0d9d5",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch094",
+      "reviewed_checkpoint_sha256": "d1d8d5ea2da4abf814beca5d5eff6104cd05da4bb7d27353be46aceb29363fac",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch095",
+      "reviewed_checkpoint_sha256": "f437f7c03df03689f560c898044729c1f74be82c4ffefd15c7bf93568e5e383a",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch096",
+      "reviewed_checkpoint_sha256": "f82d16d9e75a7cab8b67961f3dd3ca51b6e7ca4f5083ef391e277f1e56099c83",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch097",
+      "reviewed_checkpoint_sha256": "7aee1723ed3e40f1338d7e836a3fc4ae468e7aaa8c22d17f1076dc47314d044f",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch099",
+      "reviewed_checkpoint_sha256": "5af6a0e4f81562d3c173a2bab550769340c79ae83e92b44ada633351fa925722",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch100",
+      "reviewed_checkpoint_sha256": "33960358b07a9e28401d1ceeaee0d7aec4cbd631d19c67d5aaf2543d43692732",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch102",
+      "reviewed_checkpoint_sha256": "bec31a92b30918fd5a39ea09bed4a99cd25a7bf6bd55d1db13f9f66f84c82ea5",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch104",
+      "reviewed_checkpoint_sha256": "623a229be547cdb535d395c58e5e09cf8adf67f01d26311dffb4e1b43d986420",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch107",
+      "reviewed_checkpoint_sha256": "050db29e9b1b47c0fa43eede7f8250543c49677c19d62f29d256deeb3217f11e",
+      "scope": "all listed repair changes",
+      "findings": 1
+    },
+    {
+      "chapter": "arc07_ch108",
+      "reviewed_checkpoint_sha256": "3fe85cec7291bbc2665508c0bf3f2fc5125c093195f11d86909d518d79a97d04",
+      "scope": "all listed repair changes",
+      "findings": 0
+    },
+    {
+      "chapter": "arc07_ch110",
+      "reviewed_checkpoint_sha256": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794",
+      "scope": "all listed repair changes",
+      "findings": 0
+    }
+  ],
+  "patches": [
+    {
+      "id": "023-V01",
+      "before": "the rose tint Subaru had brushed across her cheeks and lips",
+      "after": "the makeup Subaru had applied around her eyes and lips",
+      "reason": "The source says eye and lip makeup makes the natural blush visible; the retained version substitutes painted cheeks for the eye makeup.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L157"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V01"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V02",
+      "before": "had clearly been forged across years of walking that razor’s edge from childhood on.",
+      "after": "seemed to have been forged across years of walking that razor’s edge from childhood on.",
+      "reason": "Preserve the explicit inference ものらしい; the surrounding repair restores conjecture, but this retained sentence still asserts certainty.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L257"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V02"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V03",
+      "before": "Feeling equal parts reassured and exasperated by the man",
+      "after": "Feeling equal parts reassured and intimidated by the man",
+      "reason": "脅威 is a sense of threat, not exasperation. This matters to Subaru’s mixed response to Abel.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L323"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V03"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V04",
+      "before": "After counting ten full beats of deadpan silence before Rem finally gave a single nod, Subaru squawked in protest.",
+      "after": "At the slow reply from a deeply solemn-looking Rem, Subaru squawked in protest.",
+      "reason": "神妙 describes Rem’s solemn expression; neither a counted ten beats nor a nod is narrated. The retained deadpan timing changes her response.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L333"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V04"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V05",
+      "before": "the black-haired lady speaking in Subaru’s voice with Subaru himself",
+      "after": "the black-haired lady with Subaru himself",
+      "reason": "The source says Louis apparently failed to recognize Natsumi as Subaru. It does not say she hears Subaru’s recognizable voice; that addition conflicts with the explicitly altered voice earlier in the scene.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L57",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L335"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V05"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V06",
+      "before": "If they ever had to trigger that diversion, it meant the five of them were already trapped deep behind enemy lines with their cover blown.",
+      "after": "It was insurance with little hope of working if the plan failed. If it did fail, the five of them would probably already be in grave danger.",
+      "reason": "The source explicitly says the fallback is unlikely to be effective and conjectures grave danger. The retained sentence drops that assessment and substitutes a definite blown-cover scenario.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L359"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V06"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V07",
+      "before": "The reason for his hesitation was obvious: as a member of the municipal gate watch, he knew full well that the city was currently packed with jumpy imperial army regulars who had retreated from the burned forest camp—and who had gone on an even tighter hair-trigger since Subaru’s breakout a few days ago.",
+      "after": "The reason for his hesitation was probably that, as a member of the municipal gate watch, he knew imperial army regulars had retreated into the city from the burned forest camp. With Subaru’s breakout a few days ago on top of that, the soldiers were likely on an even tighter hair-trigger.",
+      "reason": "だろう, おそらく, and 考えられる mark Subaru’s inferences about the guard and the soldiers. The retained sentence converts these into obvious facts and certain knowledge.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L407"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V07"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V08",
+      "before": "Half of ’em drink on credit or pick fights with the regulars",
+      "after": "They’re poor payers, too",
+      "reason": "The guard complains that soldiers occupy taverns and pay badly; he does not assert that half of them drink on credit or start fights with regular customers.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L429"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V08"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V09",
+      "before": "Keeping a ladylike smile on her lips for the passersby, Subaru gave a modest nod:",
+      "after": "Flop’s frank praise was sincere, and Subaru nodded in high spirits with a “Yes”:",
+      "reason": "The source emphasizes Flop’s sincerity and Subaru’s good mood. The retained paragraph replaces those with performing for passersby and modesty.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L529"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V09"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V10",
+      "before": "“Right you are, my good hu—ah, Miss Natsumi!”",
+      "after": "“Right you are, husband-sa—ah, Miss Natsumi!”",
+      "reason": "旦那さ… is the interrupted husband-san address established immediately before this; keep the scoped honorific/address joke rather than the old my-good-husband substitution.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L525",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L619"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V10"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V11",
+      "before": "a ballad of distant lands—a tale woven",
+      "after": "a ballad of a distant, different world—a tale woven",
+      "reason": "遠い遠い異なる世界 explicitly locates the tale in another world; distant lands loses that distinction, central to the troupe’s borrowed performance.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L645"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V11"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V12",
+      "before": "the choreography blended traditional imperial court dance Abel had learned in his youth with theatrical flourishes Subaru had suggested—creating an exotic spectacle none of the onlookers had ever laid eyes on before.",
+      "after": "the choreography blended dance Abel already knew with theatrical flourishes Subaru had suggested—creating an exotic spectacle the onlookers had probably never laid eyes on before.",
+      "reason": "The source says only previously learned dance plus Subaru’s arrangement, and だろう qualifies the novelty. Imperial court origin and learning it in youth are supplied facts.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L681"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V12"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V13",
+      "before": "Hook, line, and sinker—an opening triumph beyond their wildest projections.",
+      "after": "Hook, line, and sinker—an opening triumph just as they had hoped and planned.",
+      "reason": "期待通り、狙い通り means as expected and intended. Beyond their wildest projections reverses this assessment (a later paragraph separately describes the broader response as exceeding expectations).",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L713",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L727"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V13"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V14",
+      "before": "right down to their light tribal underclothes.",
+      "after": "and returned to their usual Shudraq attire, which was practically underwear.",
+      "reason": "The source distinguishes usual Shudraq clothing from actual underwear: ほとんど下着姿も同然なシュドラクスタイル. The retained wording makes the women literally undress to underwear.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L751"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V14"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V15",
+      "before": "their outer stage dresses back on over their tribal underclothes.",
+      "after": "their outer stage dresses back on over their usual Shudraq attire.",
+      "reason": "This is the same clothing distinction as L751: 下着同然 is comparable to underwear, not literal underwear.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L751",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L887"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V15"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V16",
+      "before": "“Still, that mindset is exactly what gets infiltrators caught! Listen well: they say God dwells in the details, and it is precisely the seemingly pointless commitment to staying in character when no one is watching that gives a disguise unshakable reality! If you switch back and forth whenever you go through a door, sooner or later you’ll slip up in public!”",
+      "after": "“Still, that mindset will not do! Listen well: they say God dwells in the details, and it is precisely the seemingly pointless little details that give a disguise reality! Which is why, when no one is watching…”",
+      "reason": "The source makes a general point about fine details, then trails off at the importance of private behavior. The retained version replaces that unfinished instruction with a new prediction about switching at doorways and being caught.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L767"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V16"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V17",
+      "before": "Across those three days, they had put on ten street performances around the city, drawing larger crowds—and larger tips—every single time.",
+      "after": "Three days had now passed since they infiltrated Guaral. Across those three days, they had put on ten street performances around the city, drawing a more than respectable response.",
+      "reason": "Restoring the previous paragraph to the current inn location removed the old explicit introduction of the three days. This source unit provides that elapsed time and a strong overall response, not monotonically increasing crowds and tips.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L775",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L777"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V17"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V18",
+      "before": "Picturing the boisterous, twin-sword-swinging Medium in her head, Subaru privately doubted that channeling Medium was what made Flora pass as a refined lady, though if it worked, she was not about to question it.",
+      "after": "Picturing Medium in her head, Subaru knew she was beautiful, with charmingly changeable expressions, but privately doubted that her influence was what made Flora pass so well.",
+      "reason": "The source explicitly acknowledges Medium’s physical beauty and expressive charm while doubting the theory. The retained version removes that concession and adds a decision not to question the theory, contrary to the paragraph’s skepticism.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L799"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V18"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V19",
+      "before": "his long black wig resting on the stand beside him",
+      "after": "his head bare of the long black wig",
+      "reason": "The source specifies that Abel is not wearing the wig, and L867 places it on the bed. The retained stand beside his chair contradicts that location.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L807",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L867"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V19"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V20",
+      "before": "“Come now, Miss Natsumi, surely he sleeps at night when the lamps are out… wait a second. Now that you mention it, whenever I’ve woken up in the middle of the night, Miss Bianca has always been sitting right there in that chair!”",
+      "after": "“Come now, Miss Natsumi, surely that cannot be… wait a second. Now that you mention it, I don’t remember ever seeing Miss Bianca asleep either!”",
+      "reason": "Flop realizes he cannot recall seeing Abel asleep. The retained line invents waking repeatedly at night and finding him always seated, turning absence of a memory into repeated eyewitness evidence.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L823"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V20"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V21",
+      "before": "When Subaru stepped forward to draw Jamal’s eyes away from the half-dressed Taritta and Kuna",
+      "after": "When Subaru interrupted out of the mounting tension",
+      "reason": "The source explicitly assigns Subaru’s interruption to rising tension. The retained protective motive and step forward are invented actions, changing why Jamal grabs his throat.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L899"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V21"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V22",
+      "before": "We mustn’t keep the General waiting!",
+      "after": "We mustn’t keep the soldiers waiting!",
+      "reason": "Flop says 兵士の皆さん: the soldiers presently waiting. General is a different addressee/referent.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L997"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V22"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V23",
+      "before": "Come along, Bianca, help pack the costumes!",
+      "after": "Come along, Bianca, and you two as well—get ready!",
+      "reason": "The source includes Bianca and both Shudraq women in the instruction. The retained line omits the latter two and invents a specific chore for Bianca.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1009"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V23"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V24",
+      "before": "Designed as a municipal administrative building in peacetime, its defense relied entirely on the three hundred imperial soldiers and two hundred city guards patrolling the walls and streets outside.",
+      "after": "Designed as a municipal administrative building in peacetime, it naturally had no defense installations. Still, with what were thought to be more than three hundred imperial soldiers in the city and more than five hundred troops counting the guards, its defensive force was ample.",
+      "reason": "The source gives estimated lower bounds, over 300 and over 500 combined, rather than exact totals of 300 and 200. It judges the force sufficient without asserting that all defense relies on outside patrols.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1029"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V24"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V25",
+      "before": "I’ve been flat on my back in the infirmary with a hole in my side all week—literally just got cleared to walk around again today.",
+      "after": "I’ve been flat on my back with a serious wound—only just got to where I can walk around again.",
+      "reason": "Todd states a serious injury kept him bedridden and he can only recently walk. The retained line invents an infirmary, a week, medical clearance, and a precise day; the clearance is particularly at odds with Jamal insisting on bed rest shortly afterward.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1163",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1251"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V25"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V26",
+      "before": "Superior Private Aurelie’s squad.",
+      "after": "Superior Private Aurelie.",
+      "reason": "The soldier names the individual Aurelie, not his squad. Todd then directly identifies that individual as Jamal.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1217",
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1219"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V26"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V27",
+      "before": "Jamal clicked his tongue at Todd’s response, his hands raised and shoulders shrugged.",
+      "after": "Jamal clicked his tongue at Todd’s response as Todd raised his hands and shrugged.",
+      "reason": "The repaired sentence leaves his hands/shoulders grammatically attached to Jamal. In the source, Todd is the one who raises his hands and shrugs.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1257"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V27"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V28",
+      "before": "Which is why spending all evening double-checking plugged smuggling tunnels is boring me to tears!",
+      "after": "Which is why working so hard to block the hidden passages is boring me to tears!",
+      "reason": "抜け道潰しに腐心する is working to block escape/secret routes. Double-checking already plugged smuggling tunnels invents both their prior completion and a narrower purpose.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1287"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V28"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "023-V29",
+      "before": "Lunging toward Abel’s chair with both hands outstretched to strangle him, Subaru was caught around the waist from behind in a full nelson by Flop.",
+      "after": "Lunging toward Abel to grab him, Subaru was restrained from behind in a full nelson by Flop.",
+      "reason": "掴みかかる is lunging to grab, not an attempt to strangle. 羽交い絞め is an upper-body/arm restraint and does not describe being caught around the waist.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch023_jp.md:L1383"
+      ],
+      "chapter": "arc07_ch023",
+      "finding_ids": [
+        "023-V29"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-01",
+      "before": "the cumulative stress had pushed the shy warrior to the brink of freezing up.",
+      "after": "the cumulative stress might have pushed the shy warrior to the brink of freezing up.",
+      "reason": "The source qualifies this causal explanation with かもしれない; the inherited wording states it as fact.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L37"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-01"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-02",
+      "before": "every man seated around the long tables was a senior staff officer or a *General* of the expeditionary force.",
+      "after": "the men seated around the long tables were presumably officers of one sort or another.",
+      "reason": "将校や士官といった立場のものたちなのだろう is a tentative inference that they are officers, not an assertion that some hold General rank or belong to an expeditionary force.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L75"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-02"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-03",
+      "before": "Yet Zikr did not radiate the feral menace of a close-combat monster like Garfiel either.",
+      "after": "Yet Zikr did not look like a formidable fighter either.",
+      "reason": "The source says he does not look like an accomplished fighter at all (実力者にも見えなかった), not merely that he lacks Garfiel’s particular feral aura.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L91"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-03"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-04",
+      "before": "before she even took her first step,",
+      "after": "regardless of the grace of her dance,",
+      "reason": "舞の流麗さを余所に contrasts beauty with the grace of the ongoing dance; it does not place the enchantment before the dance begins. This timing claim is inherited from the draft.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L163"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-04"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-05",
+      "before": "Raising the heavy broadsword in both hands, the bearded officer swung it down toward the back of Abel’s skull—",
+      "after": "The bearded officer swung the heavy broadsword down toward Abel’s back—",
+      "reason": "The initial swing targets 背中, his back. The flying sword threatens his head only later at L269; preserve that sequence rather than projecting the later target backward.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L247"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-05"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-06",
+      "before": "Had the thirty officers in the room charged all at once regardless of Zikr’s life, Subaru’s five-member team would have been overwhelmed by sheer numbers.",
+      "after": "Had the officers charged blindly regardless of how many of them fell, Subaru’s five-member team would have been overwhelmed by sheer numbers—the very counterattack they most wanted to avoid.",
+      "reason": "たとえ何人倒れようと refers to attackers disregarding their own casualties, not disregarding Zikr’s hostage life. The second sentence identifying this as their most unwanted response is also missing.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L291"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-06"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-07",
+      "before": "would let himself be seduced by a dancer and then meekly surrender to save his own skin…",
+      "after": "would meekly surrender to save his own skin when a woman pointed a sword at him…",
+      "reason": "Zikr describes 女に剣を突き付けられ, having a sword pointed at him by a woman, not being seduced by her.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L315"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-07"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-08",
+      "before": "yet lacking in reckless aggression",
+      "after": "yet lacking in initiative",
+      "reason": "積極性に欠ける means lacking initiative/proactivity. Adding reckless turns the perceived shortcoming into a positive lack of recklessness and shifts Abel’s characterization of the criticism.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L323"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-08"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-09",
+      "before": "the empty bluster of fools who look only at flash",
+      "after": "empty bluster despite seeing your results",
+      "reason": "結果を見ての虚勢 is bluster upon seeing results, contrasted with fools unable to see results. The current first alternative invents a fixation on flash.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L335"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-09"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-10",
+      "before": "Abel gave a single regal nod and lowered his blade.",
+      "after": "Abel gave a single regal nod.",
+      "reason": "The source describes only a nod; lowering the sword is an additional action not stated here.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L361"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-10"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-11",
+      "before": "“Move your legs. Without Mizelda’s main force entering the gates to secure the barracks, five of us cannot disarm three hundred soldiers down in the streets.”",
+      "after": "“Move your legs. Without Mizelda and the others, even disarming them is more than we can manage.”",
+      "reason": "The source says only that disarming the prisoners is beyond them without Mizelda’s group. The main force entering gates, securing barracks, three hundred soldiers and street location are invented tactical particulars.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L381"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-11"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-12",
+      "before": "smuggling tunnels dug beneath cellar floors and narrow drainage grates wide enough for a child to squeeze through were a dime a dozen. Collapsing or boarding up every unmapped hole they found,",
+      "after": "underground passages dug by ordinary households and smuggling schemes that used children to get through the walls were a dime a dozen. Methodically uncovering those schemes,",
+      "reason": "The source distinguishes household tunnels from smuggling using children; it does not identify drainage grates or describe the physical method of closing every hole in this paragraph.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L397"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-12"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-13",
+      "before": "yet none of them were paranoid enough for Todd’s peace of mind.",
+      "after": "yet many of them missed the finer details.",
+      "reason": "多い says many fail to notice details, not that none of the soldiers meets Todd’s standard. Preserve the scope of this assessment.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L415"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-13"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-14",
+      "before": "“Did he let us spot him in town and stage that loud breakout through the front gate *on purpose*—just to plant the assumption in my head that he’d never dare use the front gate again?!”",
+      "after": "“Did he let us spot him *on purpose*—just to plant the assumption in our heads that he’d never dare come straight through?!”",
+      "reason": "Todd speculates about deliberately being spotted to rule out a frontal entry. The loud staged gate breakout and singular my head add a specific operation and change the plural 俺たち.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L487"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-14"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-15",
+      "before": "A genuine, icy shudder ran all the way down Todd’s spine.",
+      "after": "At the meticulousness of that plan, a genuine, icy shudder ran all the way down Todd’s spine.",
+      "reason": "なんて、周到な計画を立てるのかと states the reason for Todd’s shudder: the opponent’s meticulous planning. The present paragraph omits that thought.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L493"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-15"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-16",
+      "before": "Here Todd had prided himself on being the most cautious, methodical realist in the garrison—and this *Natsumi Schwarz* had just played him like a fiddle from start to finish.",
+      "after": "Todd had thought he had spared no effort to find the best move—yet his opponent was a child of war who effortlessly surpassed him and mocked his efforts.",
+      "reason": "Todd thinks he has exerted himself to choose the best move, not that he is the garrison’s most cautious realist. The source’s explicit 戦争の申し子 characterization is lost here.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L495"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-16"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-17",
+      "before": "“Lucky for us, we’re standing right next to one of the wall smuggling tunnels we just boarded up five minutes ago. I’m prying the boards off and getting out of Guaral while the getting’s good. What about you?”",
+      "after": "“There’s that hole in the wall we just sealed, right? I’m escaping through there. What about you?”",
+      "reason": "The source offers a recently sealed wall opening as the escape route. Standing right beside it, a tunnel, five minutes, and prying off boards are unsupported escape logistics.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L533"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-17"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-18",
+      "before": "—Until next time, O Child of War.",
+      "after": "—You child of war.",
+      "reason": "戦争の申し子さんよ is an address, with no promise of a next meeting. Remove the inherited added future encounter while retaining Todd’s epithet.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L547"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-18"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-19",
+      "before": "Looking down—or rather, roughly at eye level—Subaru’s breath caught:",
+      "after": "The person was—",
+      "reason": "その相手は simply introduces the person. The invented eye-level explanation interferes with the immediately following source description of Rem looking up at him.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L597"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-19"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-20",
+      "before": "which only makes the gap when she finally opens up ten times more—",
+      "after": "which only makes that gap irresistibly charming—",
+      "reason": "そのギャップもたまらない魅力 supplies the actual charm predicate before trailing off. The current English trails off before saying what the gap is ten times more of, losing the source-supported compliment.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L637"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-20"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-21",
+      "before": "I wanted zero injuries too, and a few of their officers took arrows or knives to the arm. Maybe that was asking too much…",
+      "after": "I wanted zero injuries too. Maybe that was asking too much…",
+      "reason": "The source does not add an injury inventory here; the added arm-only description is also inconsistent with the earlier source’s arms/legs and right-shoulder wounds.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L651"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-21"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-22",
+      "before": "Pressing both fists hard against the carpet, Zikr lifted a face shining with almost tearful devotion:",
+      "after": "Abel made his cold joke without even smiling, yet Zikr’s fervor remained strong. Pressing both fists hard against the carpet, Zikr lifted a face shining with almost tearful devotion:",
+      "reason": "The repaired candidate retains the draft’s omission of Abel delivering the cold joke without smiling, and Zikr’s strong response to that contrast (微笑みすらせず、冷たい冗談を口にしたアベルにズィクルの熱は強い).",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L791"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-22"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-23",
+      "before": "the senior officers and the three hundred imperial regulars under his command in this city are now ours.",
+      "after": "the officers under his command should join us as well.",
+      "reason": "Abel forecasts that Zikr’s subordinate officers will follow (こちらにつこう). He does not assert that three hundred regular soldiers are already theirs in this line.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L817"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-23"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-24",
+      "before": "“Even so, Your Excellency, three hundred regulars and the warriors of Shudraq remain far too small a force to march openly against the capital. Therefore, our first move ought to be luring the reinforcement column dispatched from the imperial capital inside the city gates under the impression that I still hold Guaral for them, and compelling their surrender as well—”",
+      "after": "“Even so, Your Excellency, we will certainly lack the strength to face other forces. Therefore, our first move ought to be inviting the reinforcements that should be sent from the imperial capital into the city, and calling upon them to surrender—”",
+      "reason": "余所と構える does not specify a march against the capital, and the sentence does not specify numbers, an already dispatched column, a deception about Zikr’s allegiance, or compelled surrender. Restore the actual proposal without those invented strategic details.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L819"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-24"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "ch024-verification-25",
+      "before": "Even if a lone messenger approaches under a flag of truce, do not open them an inch!",
+      "after": "Do not entertain even an envoy!",
+      "reason": "使者であろうと取り合うな is a ban on entertaining an envoy, with no flag of truce, lone approach, or restriction merely to opening the gates.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch024_jp.md:L839"
+      ],
+      "chapter": "arc07_ch024",
+      "finding_ids": [
+        "ch024-verification-25"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "arc07_ch025-v01",
+      "before": "Arakiya bared her teeth at Abel, swinging like a pendulum from his lifeline.",
+      "after": "Arakiya bared her teeth at Abel, who swung like a pendulum from his lifeline.",
+      "reason": "The source explicitly makes Abel the person swinging from the lifeline (振り子のように揺られるアベル). The restored English participial clause can instead attach to its grammatical subject Arakiya; an explicit relative clause preserves the actor.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch025_jp.md:L195"
+      ],
+      "chapter": "arc07_ch025",
+      "finding_ids": [
+        "arc07_ch025-v01"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "arc07_ch025-v02",
+      "before": "With healing magic so scarce, they also needed first aid that did not rely on magic.",
+      "after": "With so few people able to use healing magic, they also needed first aid that did not rely on magic.",
+      "reason": "治癒魔法を使えるものが貴重 identifies the scarce resource as people who can use healing magic. The restoration currently shifts that limitation to healing magic itself.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch025_jp.md:L515"
+      ],
+      "chapter": "arc07_ch025",
+      "finding_ids": [
+        "arc07_ch025-v02"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Necessary, localized source-supported fact/actor/uncertainty correction; preserve the existing voice and idiomatic phrasing."
+    },
+    {
+      "id": "early-018-020-stutter",
+      "before": "compo—M-husband-kun?!",
+      "after": "compo—H-husband-kun?!",
+      "reason": "The address substitution retained the M- from the former “M-my” instead of stuttering the new word. Japanese だ、旦那くん stutters the address itself; retain that hesitation with H-husband-kun.",
+      "source_units": [
+        20
+      ],
+      "chapter": "arc07_ch018",
+      "finding_ids": [
+        "early-018-020-stutter"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-018-264-stutter",
+      "before": "“M-husband-kun…?”",
+      "after": "“H-husband-kun…?”",
+      "reason": "The address substitution retained the M- from the former “M-my”. Japanese だ、旦那くん stutters the address itself; preserve the hesitation on the initial sound of husband-kun.",
+      "source_units": [
+        264
+      ],
+      "chapter": "arc07_ch018",
+      "finding_ids": [
+        "early-018-264-stutter"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-018-418-machetes",
+      "before": "At that moment, a twin flash of bare steel lunged at Medium, sending her flying backward even as she raised her broadswords to block.",
+      "after": "At that moment, a twin flash of bare steel lunged at Medium, sending her flying backward even as she raised her machetes to block.",
+      "reason": "The split repair left the old weapon term in this newly separated sentence. The Japanese says 蛮刀, and the scoped reference explicitly settles Medium’s paired weapons as machetes, as the other repairs now render them.",
+      "source_units": [
+        418
+      ],
+      "chapter": "arc07_ch018",
+      "finding_ids": [
+        "early-018-418-machetes"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-018-421-case",
+      "before": "“Ukya! Wawa! an-chan, this guy’s super strong!”",
+      "after": "“Ukya! Wawa! An-chan, this guy’s super strong!”",
+      "reason": "The substitution introduced a lowercase sentence opening after the completed exclamation. Preserve the approved an-chan address with ordinary sentence-initial capitalization.",
+      "source_units": [
+        421
+      ],
+      "chapter": "arc07_ch018",
+      "finding_ids": [
+        "early-018-421-case"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-018-471-case",
+      "before": "Way too close! an-chan, that was super close!",
+      "after": "Way too close! An-chan, that was super close!",
+      "reason": "The substitution introduced a lowercase sentence opening after the completed exclamation; capitalize the opening without altering Medium’s speech or the approved address.",
+      "source_units": [
+        471
+      ],
+      "chapter": "arc07_ch018",
+      "finding_ids": [
+        "early-018-471-case"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-019-082-case",
+      "before": "rock-hard! an-chan, rock-hard!",
+      "after": "rock-hard! An-chan, rock-hard!",
+      "reason": "The address replacement introduced a lowercase sentence opening after an exclamation. Ordinary sentence-initial capitalization retains the approved address and repetition.",
+      "source_units": [
+        82
+      ],
+      "chapter": "arc07_ch019",
+      "finding_ids": [
+        "early-019-082-case"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-020-200-case",
+      "before": "earlier! village-chief-kun, you asked",
+      "after": "earlier! Village-chief-kun, you asked",
+      "reason": "The substitution introduced a lowercase sentence opening after an exclamation. Capitalize the first word while retaining the approved address.",
+      "source_units": [
+        200
+      ],
+      "chapter": "arc07_ch020",
+      "finding_ids": [
+        "early-020-200-case"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "early-020-528-case",
+      "before": "called out a bewildered “husband-kun?”",
+      "after": "called out a bewildered “Husband-kun?”",
+      "reason": "The replacement lowercased the opening of Flop’s complete quoted utterance. Retain the approved address with its normal utterance-initial capitalization.",
+      "source_units": [
+        528
+      ],
+      "chapter": "arc07_ch020",
+      "finding_ids": [
+        "early-020-528-case"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "middle-ch021-sword-dance-actor",
+      "before": "She wanted his sword to move into a sword dance.",
+      "after": "She wanted his sword so she could move into a sword dance.",
+      "reason": "The new infinitive construction makes the sword the apparent subject of moving into the dance. Japanese says the dancer wants the sword in order to transition to a sword dance; make that purpose and actor clear.",
+      "source_units": [
+        214
+      ],
+      "chapter": "arc07_ch021",
+      "finding_ids": [
+        "middle-ch021-sword-dance-actor"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "middle-ch027-address-distinction",
+      "before": "“Quit badmouthing my fiancée, Jamal-nii-san.”",
+      "after": "“Quit badmouthing my fiancée, Onii-sama.”",
+      "reason": "The raw here is お兄様, preserving a conspicuously elevated family address during their banter. The scoped Jamal-nii-san choice is explicitly for ジャマル義兄さん; applying it here adds a name and erases the source -sama distinction.",
+      "source_units": [
+        262
+      ],
+      "chapter": "arc07_ch027",
+      "finding_ids": [
+        "middle-ch027-address-distinction"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Source recheck confirms お兄様, not the ジャマル義兄さん quoted in the original audit. Preserve the elevated Onii-sama address here; the Jamal-nii-san rule applies only to its actual source form."
+    },
+    {
+      "id": "middle-ch045-missing-reaction-duplicate-count",
+      "before": "If that credential was true, yesterday inside the keep of the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!\n\nIf Cufman was on the same tier as the Nine Divine Generals, that meant yesterday inside the keep of the Crimson Lapis Castle, Subaru’s trio had been locked in a room with *four* Divine-General-class monsters at once—Yorna, Chisha, Olbart, and Cufman!",
+      "after": "Hearing that credential from Abel’s own mouth made Al let out a disgusted “Ugeh.”\n\nIf that credential was true, yesterday inside the keep of the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!",
+      "reason": "The repair replaces source unit 141’s Al reaction with unit 142’s count, deleting the reaction while leaving the old contradictory four-person count immediately afterward. Restore the accurate reaction and put the corrected three-person count in its corresponding next paragraph.",
+      "source_units": [
+        141,
+        142
+      ],
+      "chapter": "arc07_ch045",
+      "finding_ids": [
+        "middle-ch045-missing-reaction-duplicate-count"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Concrete repair regression or source/address distinction; apply the minimum necessary correction."
+    },
+    {
+      "id": "arc07_ch107-u139-character-omission",
+      "before": "Vincent had proposed simply changing a single letter in his old one.",
+      "after": "Vincent had proposed simply dropping a single character from the original spelling of his old name.",
+      "reason": "The repair changes omission into substitution, although 一文字だけ省いた explicitly says one character was omitted. The adjacent source names show チェシャ becoming チシャ by dropping ェ. Specifying a Japanese character preserves that source detail without making the false claim that the English spelling loses one letter.",
+      "source_units": [
+        139,
+        140
+      ],
+      "chapter": "arc07_ch107",
+      "finding_ids": [
+        "arc07_ch107-u139-character-omission"
+      ],
+      "coordinator_decision": "approve",
+      "coordinator_reason": "Preserve the omitted-character device and distinguish the original written form from its English romanization. Avoid importing a claim that the in-world characters speak Japanese."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "chapter": "arc07_ch006",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "arc07_ch006-p01",
+      "before": "diceyest",
+      "after": "diciest",
+      "reason": "Correct misspelled superlative.",
+      "source_units": [
+        1
+      ],
+      "finding_ids": [
+        "b01-ch006-01"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p02",
+      "before": "Garfielballed",
+      "after": "Garfiel balled",
+      "reason": "Restore missing word space.",
+      "source_units": [
+        43
+      ],
+      "finding_ids": [
+        "b01-ch006-02"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p03",
+      "before": "an distinguished house",
+      "after": "a distinguished house",
+      "reason": "Correct indefinite article.",
+      "source_units": [
+        174
+      ],
+      "finding_ids": [
+        "b01-ch006-03"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p04",
+      "before": "Thinking it would take a disaster on the scale of a dragon to corner Otto showed slightly excessive faith on Garfiel’s part, yet when it came to resourcefulness in a crisis, Subaru rated Otto almost as highly himself.",
+      "after": "It would take a disaster on the scale of a dragon to corner Otto.\n\nThinking that showed slightly excessive faith on Garfiel’s part, yet when it came to resourcefulness in a crisis, Subaru rated Otto almost as highly himself.",
+      "reason": "Restore two distinct source paragraphs: the scale of crisis, then Garfiel’s and Subaru’s trust.",
+      "source_units": [
+        25,
+        26
+      ],
+      "finding_ids": [
+        "b01-ch006-05"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p05",
+      "before": "Having decided to cover for his benefactor, Subaru had lied on the spot—only for Todd’s voice to pitch up in genuine surprise.",
+      "after": "After weighing his options, Subaru decided to cover for his benefactor.\n\nHe lied on the spot—only for Todd’s voice to pitch up in genuine surprise.",
+      "reason": "Restore the decision and resulting lie as separate source paragraphs.",
+      "source_units": [
+        171,
+        172
+      ],
+      "finding_ids": [
+        "b01-ch006-05"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p06",
+      "before": "Reading about it in books was one thing, but seeing how deeply imperial pride was ingrained even in an ordinary rank-and-file soldier like Todd made Subaru quietly grit his teeth.",
+      "after": "Reading about it in books was one thing, but this was what the Empire was like.\n\nSeeing how deeply imperial pride was ingrained even in an ordinary rank-and-file soldier like Todd made Subaru quietly grit his teeth.",
+      "reason": "Restore the general realization and the imperialism embodied by Todd as separate source paragraphs.",
+      "source_units": [
+        230,
+        231
+      ],
+      "finding_ids": [
+        "b01-ch006-05"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p07",
+      "before": "He could never let that happen. Driven by cold dread, Subaruspotted the red flag ahead and charged straight for the tent entrance—",
+      "after": "He could never let that happen. Driven by cold dread, Subaru refused to allow it.\n\nThen Subaru spotted the red flag ahead and charged straight for the tent entrance—",
+      "reason": "Restore the fear and subsequent movement as separate source paragraphs, and repair missing word space.",
+      "source_units": [
+        325,
+        326
+      ],
+      "finding_ids": [
+        "b01-ch006-04",
+        "b01-ch006-05"
+      ]
+    },
+    {
+      "id": "arc07_ch006-p08",
+      "before": "cross between countries or worlds",
+      "after": "cross between worlds",
+      "reason": "The source concerns crossing worlds, not countries.",
+      "source_units": [
+        115
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch006-p09",
+      "before": "“—Kh, really!?”",
+      "after": "“—Hk, really!?”",
+      "reason": "Use the scoped pinned spelling for a source lone glottal choke.",
+      "source_units": [
+        76
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch006-p10",
+      "before": "“—Kh, you are…”",
+      "after": "“—Hk, you are…”",
+      "reason": "Use the scoped pinned spelling for a source lone glottal choke.",
+      "source_units": [
+        240
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

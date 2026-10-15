@@ -1,0 +1,737 @@
+{
+  "chapter": "arc07_ch025",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "ch025-p01",
+      "before": "Why was she able to trade blows on even footing with a monster like Arakiya?",
+      "after": "Why was she able to face Arakiya so calmly?",
+      "reason": "Source asks about calmly confronting Arakiya, not already trading blows evenly.",
+      "source_units": [
+        9
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p02",
+      "before": "“—Kh, do you have eyes in the back of your head or something?!”",
+      "after": "“—Hk, do you have eyes in the back of your head or something?!”",
+      "reason": "Use pinned glottal choke spelling.",
+      "source_units": [
+        13
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p03",
+      "before": "Standing silent under that gaze was the brown-skinned, silver-haired demi-human—Imperial First-Rank General of the Second Seat, Arakiya.",
+      "after": "Standing silent under that gaze was the brown-skinned, silver-haired demi-human—Imperial First General of the Second Seat, Arakiya.",
+      "reason": "Use pinned First General rank.",
+      "source_units": [
+        25
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p04",
+      "before": "Right up until a heartbeat ago, Arakiya had stood aloof in an untouchable world of her own. Yet the instant Priscilla’s gaze fell upon her and spoke her name, that world crumbled to dust.",
+      "after": "Right up until a heartbeat ago, Arakiya had stood aloof in an untouchable world of her own. Yet a beat after Priscilla’s gaze fell upon her, that world crumbled to dust.",
+      "reason": "Restore the one-beat delay; the source does not say she spoke her name here.",
+      "source_units": [
+        28
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p05",
+      "before": "Like a lost child reuniting with a parent, or a young puppy scrambling toward its master, raw, unvarnished devotion and dependency poured from her every pore.",
+      "after": "Like a lost child reuniting with a parent, or younger siblings reaching for their bond with an older brother or sister, it offered a glimpse of the weak clinging desperately to the strong.",
+      "reason": "Restore the sibling comparison, replacing invented puppy/master comparison.",
+      "source_units": [
+        32
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p06",
+      "before": "Still clueless as to why Priscilla was even in Guaral in the first place, Subaru could only tell that the two of them shared a deep connection from the past—and that that connection had just completely derailed the murderous rampage of the deadliest threat in the room.",
+      "after": "Still clueless as to why Priscilla was even in Guaral in the first place, Subaru could only tell that the two of them shared a deep connection from the past.\n\nAnd that that connection had just broken the will to fight of the deadliest threat in the room.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        34,
+        35
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p07",
+      "before": "“—Kh.”\n\nLowering the slender wooden branch in her hand, an overwhelmed Arakiya took a step forward—looking ready to throw herself straight into Priscilla’s arms right then and there.",
+      "after": "“—Hk.”\n\nLowering the slender wooden branch in her hand, an overwhelmed Arakiya tried to step forward—perhaps ready to throw herself straight into Priscilla’s arms right then and there.\n\nTo embrace her and give in to the violent emotion welling up inside her chest.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        36,
+        37,
+        38
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p08",
+      "before": "She never got a second step.",
+      "after": "That wish went unfulfilled.",
+      "reason": "She attempts a first step; source states her wish failed, not that she never got a second step.",
+      "source_units": [
+        42
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p09",
+      "before": "Even Arakiya could not miss the rejection in that tone. Her single crimson eye wavering in shock, she scrambled desperately inside her head for the right words to say.",
+      "after": "Even Arakiya could not miss the rejection in that tone. Her single crimson eye wavering in shock, she scrambled desperately inside her head for the right words to say.\n\nBut—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        53,
+        54
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p10",
+      "before": "“Prisca is dead. —Even after the passage of years and rising to high station, have you changed not a whit?”\n\n“—Kh.”",
+      "after": "“Prisca is dead.—Even after the passage of years and rising to high station, have you changed not a whit?”\n\n“—Hk.”",
+      "reason": "Close em dash and use pinned glottal choke spelling.",
+      "source_units": [
+        56,
+        57
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p11",
+      "before": "Even without knowing the history between them, Subaru could see how deeply those merciless words cut into Arakiya’s chest.\n\nRejected coldly to her face by the person she clearly idolized above all else, Arakiya looked ready to crumple to her knees on the spot. Instead of collapsing, however, a fierce, desperate light flared inside her single crimson eye.\n\nNot anger toward Priscilla, and rather a fanatical, single-minded resolve.",
+      "after": "Honestly, Subaru knew far too little of Priscilla, and the situation was far too unstable, for him to guess what she was thinking. Even so, he could see how deeply those merciless words cut into Arakiya’s heart and made it bleed.\n\nThe deep wound of being treated with contempt by someone precious, someone she shared a bond with.\n\nRejected coldly to her face, Arakiya looked ready to crumple to her knees on the spot. Instead of collapsing, however, a fierce, desperate light flared inside her single crimson eye.\n\nNot anger, but a flame of resolve and determination.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p12",
+      "before": "At Priscilla’s provocative prompt, Arakiya jerked her chin up and cried out:\n\n“I am going to—!”\n\nBending her slender knees as she shouted—\n\n“—take back a place for Princess in this Empire! And for that sake—!”",
+      "after": "Whether she meant it or not, Priscilla met Arakiya’s quiet appeal with that provocative prompt. At that, Arakiya jerked her chin up and cried out, “I am going to!”\n\nBending her slender knees as she shouted—\n\n“Take back a place for Princess in this Empire! And for that sake—!”",
+      "reason": "Restore source paragraph boundaries, embedded utterance, and quiet-to-shouted transition.",
+      "source_units": [
+        66,
+        67,
+        68
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p13",
+      "before": "With everyone else incapacitated across the hall, the only person with the speed and power to intercept her in midair was Priscilla!",
+      "after": "That leap was far beyond ordinary human ability. But from the second strongest warrior in the Empire, it hardly warranted surprise.\n\nThe problem was that the only person with the power to stop her was Priscilla.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        73,
+        74
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p14",
+      "before": "And as Subaru’s breath caught in his throat, Arakiya’s airborne figure closed the distance to the balcony like an arrow loosed from a bow.",
+      "after": "After that threatening command left Subaru unable to guess her next move, his breath caught in his throat as Arakiya’s airborne figure closed the distance to Abel like an arrow loosed from a bow.",
+      "reason": "Restore Subaru’s inability to predict Priscilla’s action.",
+      "source_units": [
+        80
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p15",
+      "before": "Unarmed and injured against the second strongest warrior in the Empire hurtling straight at his chest, Abel did not flinch or step back an inch, fixing Arakiya with his dark, imperious gaze.",
+      "after": "Having shown no sign of flinching at Priscilla’s sudden intrusion, Abel stood firm, fixing Arakiya with his dark, imperious gaze.\n\nStill unarmed, and known to lack the strength to face one of the Empire’s mightiest warriors, why did he not despair? Subaru could not understand.\n\nStill unable to understand—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        83,
+        84,
+        85
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p16",
+      "before": "Even as Subaru lunged forward knowing he could never reach the balcony in time and stumbled to his knees over the rubble—",
+      "after": "Even knowing it was pointless, Subaru tried to rush to him, only for his legs to give out on the very first step. Stumbling and falling, he could only stretch out his hand as Arakiya closed in on Abel—",
+      "reason": "Restore loss of strength on first step and helpless outstretched hand.",
+      "source_units": [
+        87
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p17",
+      "before": "And instead of plummeting three stories to the courtyard with the rubble, Abel hung suspended in midair against the exterior wall—his raised right hand gripping the heavy velvet drapery trailing out from the top-floor archway, which he had secretly wound around his wrist behind the railing beforehand.",
+      "after": "Naturally, Abel should have fallen helplessly with the rubble—or so it seemed. But he did not.\n\nInstead, Abel hung suspended in midair—his raised right hand gripping the top-floor drapery trailing out onto the balcony.\n\nHiding that lifeline beneath the hand resting on the railing, Abel had deliberately collapsed his own footing.",
+      "reason": "Restore three source units and remove unsupported velvet, archway and prior wrist-wrapping specifics.",
+      "source_units": [
+        91,
+        92,
+        93
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p18",
+      "before": "Had his attacker been an ordinary soldier, collapsing the floor beneath their landing spot would have sent them plunging three stories to the ground.",
+      "after": "Had his attacker been an ordinary soldier, collapsing the floor beneath their landing spot might have sent them plunging to the ground below.",
+      "reason": "Preserve source possibility rather than certainty and avoid unsupported distance.",
+      "source_units": [
+        94
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p19",
+      "before": "Snarling at the dangling Abel as her landing spot vanished beneath her feet, Arakiya did not fall.",
+      "after": "Arakiya bared her teeth at Abel, swinging like a pendulum from his lifeline.\n\nShe had lost the footing she meant to land on after her leap. But her strength lay in having supernatural powers as well as superhuman physical ability.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        97,
+        98
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p20",
+      "before": "Fire that incinerated Mizelda on sight, wind that conjured a tornado indoors, earth that liquefied stone pillars like taffy, and now turning her own flesh and bone into living flame to fly through the air—Arakiya’s mastery over elemental phenomena was a bottomless nightmare.",
+      "after": "Fire that burned Mizelda, a violent tornado that scattered the soldiers, taffy-like supports that held up the falling pillars, a gale that disarmed Rem, and now turning part of her own body into flame.\n\nArakiya’s mastery over supernatural phenomena was a bottomless nightmare.",
+      "reason": "Restore disarming Rem and supporting the pillars; source does not identify element or liquefy pillars.",
+      "source_units": [
+        100,
+        101
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p21",
+      "before": "Hovering in midair before the helplessly dangling Abel, Arakiya leveled the wooden branch in her right hand dead at his chest at point-blank range.\n\nWhatever phenomenon burst from the tip of that branch next would blow Abel to atoms against the wall—",
+      "after": "Arakiya leveled the wooden branch, with its unfathomable power, at Abel, who could not steady himself and kept spinning helplessly in midair.\n\nWhether she would thrust it at him, unleash magic from it, or produce some altogether different supernatural effect was unknown.—Unknown, but Abel would be blown to atoms.\n\nThat certainty alone narrowed Subaru’s dark pupils with urgency and tension.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        103,
+        104,
+        105
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p22",
+      "before": "Streaking across the horizontal stone arch Arakiya had formed earlier, a stocky figure launched himself off the broken balcony edge directly between the hovering Arakiya and the dangling Abel—swinging a heavy, thick-backed curved broadsword in a ferocious one-handed arc straight at Arakiya’s outstretched branch!\n\nForced to flick her wrist sideways to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her skidding backward through the air.\n\nLanding hard on the remaining lip of the balcony archway, the newcomer stamped his boot and groaned aloud:",
+      "after": "In an instant, a figure cut in between the murderous Arakiya and the dangling Abel.\n\nStreaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, thick-backed curved broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.\n\nLanding after his full-power sneak attack was effortlessly parried, the newcomer stamped his boot and groaned aloud, “Daaaah!”",
+      "reason": "Restore entrance and pillar agency, remove invented arch and add omitted cry.",
+      "source_units": [
+        108,
+        109,
+        110
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p23",
+      "before": "Rolling his shoulder as he complained in an unmistakably easygoing drawl was a man clad in a pitch-black full-face helm and rough, gladiator-like leather harness—his thick right arm gripping the heavy curved broadsword, and his left sleeve pinned empty at the shoulder.\n\nIf Priscilla was here, then naturally her shadow had to be right behind her:",
+      "after": "Retreating and shaking the arm that had been knocked aside, the man capped the whole chain of events with a complaint. Once again, he was someone Subaru had never expected.\n\nHe was a man clad in a pitch-black full-face helm and rough, bandit-like clothing—his thick right arm gripping the heavy curved broadsword, and his left arm missing from the shoulder.\n\nA familiar man. If Priscilla was here, then naturally he should have expected him to be here too.\n\nThat man was—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p24",
+      "before": "Tilting his black helmet with a wry chuckle, Priscilla’s knight—or rather, attendant—Al raised his curved broadsword in his single hand to keep the hovering Arakiya at bay.",
+      "after": "Tilting his head and raising an absurdly easygoing voice was Priscilla’s knight—or rather, attendant—Al.\n\nHe answered Subaru in his usual easygoing drawl while keeping the hovering Arakiya, her legs turned to flame, at bay.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        118,
+        119
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p25",
+      "before": "Looking up through the eye slits of his black helm at the scantily clad, silver-haired Divine General hovering above the balcony, Al let out a long, nostalgic whistle:",
+      "after": "Al stared without reserve at Arakiya as she shouted with an enraged expression.\n\nHer outfit was scanty, but there was nothing lecherous in his gaze. Only something nostalgic, a deeply moved reflection on the past.\n\nIndeed, Al let out a long, impressed “Haaah,” then said—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        124,
+        125,
+        126
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p26",
+      "before": "When Arakiya knitted her brows without a flicker of recognition at the helmeted swordsman, Al kicked a chunk of broken masonry up at her face to disrupt her hover and hopped back a step.\n\nFrom the center of the hall behind him, Priscilla’s voice rang out:\n\n“Al. You know full well why I brought you inside rather than Schult. Do your job.”",
+      "after": "When Arakiya knitted her brows at the helmeted swordsman addressing her as an old acquaintance, Al kicked a chunk of broken masonry at her slender body to keep her at bay and hopped back a step.\n\nWatching his efforts, Priscilla called to him briefly, “Al,” then said—\n\n“You know full well why I brought you rather than Schult. Do your job.”",
+      "reason": "Restore embedded address and remove invented shot at face, inside/outside distinction.",
+      "source_units": [
+        130,
+        131,
+        132
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p27",
+      "before": "Nearly losing his head to a sonic boom of wind from Arakiya’s branch as he bantered back at Priscilla, Al threw himself into a frantic sequence of parries and dodges along the crumbling balcony edge.",
+      "after": "Distracted by his master’s heartless encouragement, Al nearly lost his life to a strike from Arakiya.\n\nArakiya wheeled through the air more freely than a bird as Al desperately parried the successive strikes of her branch, one after another.",
+      "reason": "Restore separate flight and parry unit, remove unsupported sonic boom.",
+      "source_units": [
+        136,
+        137
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p28",
+      "before": "As Al desperately bought time between Arakiya and the dangling Abel, Subaru realized why Arakiya was confining herself to close-range strikes instead of unleashing another hall-shattering tornado:\n\nBecause Priscilla was standing right behind them in the hall, and Arakiya was terrified of catching her beloved *Princess* in the blast radius of a wide-area attack.\n\nWhich meant the one person who held the decisive key to ending this fight was Priscilla herself—",
+      "after": "Abel hung suspended, and Al kept shielding him.\n\nLooking down at them both with fury in her eye, Arakiya’s whole body radiated fighting spirit. And yet, the reason she did not unleash another terrifying wide-area attack like the first one was—\n\n“Priscilla…”\n\nPrincess—that was what Arakiya had called Priscilla.\n\nPriscilla’s attitude had been cold, wholly rejecting her. But Arakiya did not feel the same way. That was why she held back that overwhelming destruction.\n\nWhich meant the one person who could change this situation was Priscilla, whose strength had yet to be committed—",
+      "reason": "Restore omitted spoken name, bond reasoning, and separate source paragraphs without invented certainty about blast radius.",
+      "source_units": [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p29",
+      "before": "Stepping forward in Subaru’s stead, however, was Rem. Leaving the shelter of Subaru’s back and leaning hard on a piece of broken wood as a makeshift cane, Rem walked straight up to stand before Priscilla.\n\nAnd bowing her head deeply:",
+      "after": "Stepping forward in Subaru’s stead, however, was Rem. Leaving the shelter of Subaru’s back, her lips pressed tightly together, Rem walked unsteadily up to stand before Priscilla.\n\nAnd then—",
+      "reason": "Restore tight lips and unsteady gait; the source provides no cane or bow.",
+      "source_units": [
+        150,
+        151
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p30",
+      "before": "At the exact moment Priscilla pointed her chin toward the balcony—",
+      "after": "Rem’s plea sent a chill down Subaru’s back at the prospect of her getting on Priscilla’s bad side, but Priscilla did nothing rash. She tipped her chin toward the battlefield.\n\nAt her indication, Rem turned in surprise with an “Eh?” Subaru followed her gaze.\n\nOut on the balcony battlefield, Abel and Al had seemed mere seconds away from being slaughtered by Arakiya if nobody intervened. In fact, that danger still continued.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        156,
+        157,
+        158
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p31",
+      "before": "Out on the balcony lip, Al was being battered backward step by step under the relentless flurry of Arakiya’s branch, his parries visibly slowing under the cumulative shockwaves—until a heavy strike knocked his guard wide open!\n\nAnd right as Arakiya kicked off the air with her flaming legs to drive the finishing blow through Al’s chest—",
+      "after": "Arakiya flew on her flaming legs, repeating her hit-and-run strikes, while Al somehow managed to fend them off, however clumsy and ungainly he looked.\n\nBut even a chain of miracles could not last forever. The impact of each blow accumulated throughout Al’s body, his reactions visibly slowing—until a heavy strike rocked his upper body.\n\nThrown off balance, Al was left defenseless against the next attack—when, at that very instant—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        160,
+        161,
+        162
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p32",
+      "before": "“——Kh?!”\n\nIn mid-lunge, the flames composing Arakiya’s lower legs sputtered and flickered out of control, throwing her airborne posture into a sudden, violent wobble!\n\nAnd before anyone else in the hall could even process why Arakiya had faltered in midair, a thunderous command roared up from below the balcony edge:",
+      "after": "“—Hk?!”\n\nAs Arakiya tried to kick off the air, her body wobbled unnaturally and her control faltered.\n\nHer eye widening in surprise and the stifled groan she let out made it plain this was no attack motion beyond an ordinary person’s understanding.\n\n“————”\n\nEveryone was startled by Arakiya’s sudden condition. What had happened?\n\nOnly two were untouched by that surprise: Priscilla, serenely watching events unfold, and the architect who should have been caught in the thick of that fierce exchange—",
+      "reason": "Restore missing beat, reaction and two unsurprised observers; avoid invented flame sputtering diagnosis.",
+      "source_units": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "finding_ids": [
+        "05-025-03"
+      ]
+    },
+    {
+      "id": "ch025-p33",
+      "before": "Still hanging one-handed from the velvet drapery over the drop, Abel bellowed that order at the exact millisecond Arakiya’s elemental control glitched—as though he had been waiting for that precise malfunction from the very start!",
+      "after": "The command slammed into the air, thick with dust and the smell of burning.\n\nIt was the dangling Abel whose voice rang out, more stern than angry, more imposing than arrogant. Still hanging from the drapery, he shouted at the opening in the battle overhead.\n\nAs though he had been certain this moment would come.",
+      "reason": "Restore tone and separate units; avoid millisecond or elemental-glitch certainty.",
+      "source_units": [
+        170,
+        171,
+        172
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p34",
+      "before": "Leaping upward at Abel’s command, Al twisted his whole torso into a full-power overhead cleave aimed straight at the off-balance Arakiya—only to flip his wrist at the last instant so the blunt spine of the heavy broadsword, rather than the cutting edge, slammed into her!",
+      "after": "Answering Abel’s forceful command, Al leaped.\n\nAn ungainly jump, his whole torso twisting as the curved broadsword traced an arc toward the off-balance Arakiya, without mercy—or no, there was mercy.\n\nAt the last instant he flipped his wrist so the blunt spine of the heavy broadsword, rather than the cutting edge, faced her.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        174,
+        175,
+        176
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p35",
+      "before": "Throwing her left forearm up to block the falling blunt blade head-on, Arakiya took the bone-crushing impact squarely across her arm—snapping her ulna and radius with an audible crack as jagged white bone punched through her brown skin in a spray of blood!\n\nYet sacrificing her left arm left her right leg free to lash out in a blinding roundhouse kick that caught Al flush across the side of his neck, blasting him across the floor and clean off the broken edge of the third-floor balcony!",
+      "after": "At the moment of impact, the dull sound made Subaru want to look away.\n\nAl’s full-power blow struck home. Throwing her left arm up to block the falling blunt blade head-on, Arakiya took the impact squarely across it—her elbow bending backward as jagged white bone punched through her brown skin in a spray of blood!\n\nA ghastly sight, but no fatal blow.\n\nFrom behind the pitch-black helm came a low groan, and the sense that Al’s cheeks had stiffened in surprise.\n\nImmediately, Arakiya’s slender leg lashed out across the side of his neck, slamming his body into the floor with tremendous force. He bounced, hurtled away, and went clean off the broken balcony edge!",
+      "reason": "Restore omitted observer and nonfatal-blow assessment; source breaks elbow backward, does not name ulna/radius or specify kicking leg.",
+      "source_units": [
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p36",
+      "before": "With Al’s trailing scream fading over the edge of the drop, Arakiya reverted her malfunctioning legs back to flesh and bone, dropped lightly onto the balcony stone, and raised her right arm to finish the dangling Abel once and for all—",
+      "after": "With his ungainly scream trailing behind him, Al vanished from sight.\n\nHis safety was a concern, of course, but now the last obstacle between Arakiya and Abel really was gone.\n\nArakiya reverted her malfunctioning legs back to flesh and bone and set her feet on the floor. Now, at last, she could freely take Abel’s life—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        187,
+        188,
+        189
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p37",
+      "before": "Vaulting over the rubble with a primal, blood-curdling war cry and a heavy hunting knife gripped in a reverse hold was a tall warrior woman charred black from head to toe—",
+      "after": "Vaulting through the rubble with a primal, blood-curdling war cry, the shadow attacked Arakiya with a heavy hunting knife gripped in a reverse hold, striking on hunting instinct.\n\nFor an instant, the sheer force of that attack nearly put the attacker’s identity beyond comprehension.\n\nA wounded, well-trained tall figure charred black, black hair streaked with red dye, and the white markings of the People of Shudraq painted on her skin—recognition struck Subaru, and he cried out—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        192,
+        193,
+        194
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p38",
+      "before": "Having played dead on the flooded floor since Arakiya’s opening fireblast while waiting for the exact moment Abel called *Strike now!*, the Chieftain of Shudraq unleashed a furious, point-blank flurry of knife strikes aimed straight at Arakiya’s vitals!\n\nEven weakened by her sudden mana malfunction, however, Arakiya parried the ferocious flurry with her wooden branch, knocked the hunting knife spinning from Mizelda’s blistered hand, and drove the tip of the wooden branch straight through the center of Mizelda’s steel-hard abdomen!\n\nWith a sickening crunch of torn muscle and viscera, the wooden branch punched clean through Mizelda’s belly and out her lower back—",
+      "after": "Without answering her name, Mizelda kept roaring as though coughing up blood.\n\nA victim of Arakiya’s opening attack, the Chieftain of Shudraq fought on in her agonizing, burned state, as though burning through her very life.\n\nEvery merciless swing of her knife aimed straight at Arakiya’s vitals.\n\nUnlike Al, she showed no last-minute pity or mercy toward her prey. Watching her fight, Subaru belatedly realized that she was the one Abel had ordered to *Strike now!*\n\nAbel had foreseen Arakiya’s faltering and spurred the dying Mizelda into that desperate battle.\n\nSubaru could not imagine how many brain cells he had expended on that uncanny plan in a situation so sudden and seemingly beyond recovery.\n\nAnd yet, they were still one step short.\n\n“————”\n\nMizelda’s efforts were in vain. Even in her weakened state, Arakiya’s responses were those of a master.\n\nWith an annoyed grimace, Arakiya easily parried the dying Mizelda’s ferocious flurry by roughly swinging her wooden branch.\n\nThere was no longer any point remarking on that branch’s durability.\n\nA sweep of the branch knocked the hunting knife spinning from Mizelda’s hand. The next instant, it thrust into the now unarmed woman’s torso.\n\nWith a sickening crunch, the wooden branch pierced Mizelda’s steel-hard abdomen without resistance.\n\nIt tore through her insides, destroying vital organs wholesale, threatening to drive that mighty Amazon’s body into death—",
+      "reason": "Restore tactical deductions, source beat and missing units; remove unsupported playing dead, flooded floor, mana diagnosis, and exit wound.",
+      "source_units": [
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "finding_ids": [
+        "05-025-03"
+      ]
+    },
+    {
+      "id": "ch025-p39",
+      "before": "Using her own skewered abdomen as a sheath to trap the weapon in place, Mizelda locked Arakiya’s feet to the spot!",
+      "after": "Gripping hard, harder still, Mizelda held her immobile.",
+      "reason": "Restraint is by both hands on right wrist, without an invented sheath tactic.",
+      "source_units": [
+        215
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p40",
+      "before": "It was a once-in-a-lifetime, one-second opening bought with the chieftain’s own flesh and blood—yet neither the battered Subaru nor the crippled Rem could cross the hall in time to capitalize on it.\n\nNeither of *them*, that is—",
+      "after": "That single moment of stillness might have been their last opening.\n\nYet not one of their allies, Subaru included, could capitalize on the instant Abel’s cunning and Mizelda’s sacrifice had created.\n\nThe People of Shudraq, centered around their desperately fighting chieftain, had not recovered from the storm. The same went for Subaru, barely hanging on to consciousness.\n\nEven Rem, who had brought down the pillar, could not reach them in time with her legs as they were.\n\nUnable to come together as one, they would lose that once-in-a-lifetime opening.\n\nExcept—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p41",
+      "before": "Moving across the rubble so fast her crimson dress blurred into a streak of fire, Priscilla closed the distance behind the pinned Arakiya in a single bound!\n\nSensing the lethal presence closing in on her back, Arakiya instinctively tensed to wrench her arm free and hurl Mizelda’s body backward as a shield—and froze the instant she recognized whose presence it was.",
+      "after": "Except it was their allies who could not reach her. A third party was another matter.\n\n“————”\n\nHaving surveyed the battlefield, Priscilla closed the distance in a single bound, aiming for Arakiya’s unguarded back.\n\nSensing the presence closing in behind her, Arakiya instinctively began to counterattack, ready to throw the tall Mizelda, still gripping her arm, at the enemy behind her.\n\nBut she could not.—The instant she recognized that presence, she became unable to do it.",
+      "reason": "Restore third-party distinction, isolated beat and separate reaction units.",
+      "source_units": [
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "finding_ids": [
+        "05-025-03"
+      ]
+    },
+    {
+      "id": "ch025-p42",
+      "before": "“I told you when last we parted, Arakiya: —Have your resolve settled before you next stand before my eyes.”\n\nWhat ancient promise lay between them, no outsider could know—only that Priscilla’s merciless slash and Arakiya’s fatal hesitation were both born of that same bond.",
+      "after": "“I told you, Arakiya.—Have your resolve settled before you next meet me.”\n\nWhat past promise lay between them, no outsider had the right to intrude upon its true meaning.\n\nOnly that Priscilla’s merciless slash and Arakiya’s lingering attachment were both born of that same promise—that much was clear.",
+      "reason": "Restore withheld promise meaning without invented ancient history or last-parting timing; preserve two units.",
+      "source_units": [
+        232,
+        233,
+        234
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p43",
+      "before": "Still locked together with Mizelda’s hands clamped around her wrist, the unconscious Arakiya collapsed face-first onto the stone alongside the mortally wounded chieftain.",
+      "after": "Struck across the back by the crimson treasured sword, Arakiya collapsed onto the floor.\n\nStill holding her arm and pinning her in place, Mizelda went down with her. The two fell tangled together, their limbs hanging limp like puppets with cut strings.\n\n“————”\n\nEvents that had kept whirling madly, sword and flame endlessly churning the air, were swallowed in sudden silence. Subaru felt the illusion that time had stopped.\n\nA compulsive fear seized him that one breath, one step, any movement would ruin everything, shattering it all like an illusion—",
+      "reason": "Restore exact collapse units, omitted beat, frozen-time illusion and fear.",
+      "source_units": [
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "finding_ids": [
+        "05-025-03"
+      ]
+    },
+    {
+      "id": "ch025-p44",
+      "before": "Shattering the stunned silence that fell over the hall, Rem scrambled across the rubble on hands and knees to the fallen Mizelda’s side, pressing both glowing palms against the gaping wound in the chieftain’s abdomen to pour every drop of healing mana she possessed into keeping her alive.",
+      "after": "Shattering that illusion of stopped time, Rem raised a tense cry.\n\nShe made her way across the floor with unsteady steps, almost crawling, hurrying toward Mizelda where she lay tangled with Arakiya.\n\nMizelda, burned all over, flung away by the gale, and now pierced through the abdomen.\n\nKneeling beside her, Rem caught her breath and pressed both palms against her body with a desperate expression, trying to keep her alive with the faint glow of healing magic.",
+      "reason": "Restore distinct action and injury units; source gives no every-drop-of-mana claim.",
+      "source_units": [
+        242,
+        243,
+        244,
+        245
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p45",
+      "before": "Snapped out of his daze by Abel’s voice calling up from the broken balcony edge, Subaru scrambled over to the precipice, grabbed hold of the velvet drapery wrapped around Abel’s bloodied right arm, and braced both boots against the stone to haul the tall Emperor back up onto the third floor.\n\nCollapsing onto his backside panting heavily once Abel’s boots were back on solid stone, Subaru glared at the winded Emperor:\n\n“Took you long enough to climb up…!”",
+      "after": "Abel’s voice reached Subaru, still frozen and wide-eyed at Rem’s actions.\n\nAbel was still hanging there, unable to climb up. Shaking his head, Subaru hurried to the edge and looked down into the gaping hole where the balcony had been.\n\nDangling with the drapery wound around his right arm, Abel looked up at Subaru with sharp eyes.\n\n“You survived, then. You have the devil’s own luck.”\n\n“…Looks like your tongue’s still as sharp and nasty as ever, too.”\n\nHis cheek twisting at an Abel who always had a comeback, Subaru grabbed the drapery and began pulling him up.\n\nHonestly, Subaru was in tatters, and so was the Abel he was hauling up. He wanted to throw out his arms and legs and let consciousness go right now, but he could not afford to.\n\n“It’s not just Mizelda-san…”\n\nSo many people lay injured, caught in Arakiya’s rampage.\n\nWith healing magic so scarce, they also needed first aid that did not rely on magic. He had no time to pass out.\n\nCollapsing here would mean allowing lives to be lost.\n\nHe could never let that happen.\n\nAnd so—\n\n“Hurry up and climb…!”\n\nClenching his back teeth, Subaru dragged on the drapery until he could reach Abel’s hand. Feeling that hand grip his in return, he somehow hauled the taller man up.\n\nCollapsing onto his backside, Subaru faced Abel, back from his hanging predicament and slightly out of breath—",
+      "reason": "Restore rescue exchange, exhaustion, first-aid necessity and refusal to permit deaths in original sequence.",
+      "source_units": [
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "finding_ids": [
+        "05-025-01"
+      ]
+    },
+    {
+      "id": "ch025-p46",
+      "before": "And just as Subaru tried to push himself back to his feet to check on the wounded Shudraq across the hall—",
+      "after": "Dismissing the utterly insincere praise, Subaru clicked his tongue softly.\n\nAnd just as Subaru tried to push himself back to his feet to start carrying the other wounded out—",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        266,
+        267
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p47",
+      "before": "Both the seated Subaru and the kneeling Abel stopped in their tracks as Priscilla turned toward them—her crimson sword still glowing faintly in her hand as she looked down at the two of them with supreme, unchallenged authority.\n\nIn the battle for the Watergate City of Priestella, Priscilla had been an unbeatable ally. Here in the middle of the Vollachian Empire, however, Subaru had zero clue why she was here or whose side she was on.\n\nAnd answering Priscilla’s challenge on behalf of them both—",
+      "after": "Both the seated Subaru and the kneeling Abel fell silent.\n\nPriscilla’s gaze and single command quietly cowed them both, the crimson beauty crossing her arms beneath her ample chest.\n\nThey were acquainted, hardly strangers.\n\nBut Subaru hesitated to call their relationship a good one. It was not just that they belonged to opposing camps in the Royal Selection; Priscilla’s temperament was to blame.\n\nImperious to everyone and never yielding, Priscilla was a powerful ally when they were tackling the same problem. Otherwise, she was an unpredictable bomb.\n\nIn the battle for the Watergate City of Priestella, Priscilla had been a dependable ally. But what about this time?\n\nCould he think of her as an ally because she had helped drive Arakiya back?\n\nWhatever the case—",
+      "reason": "Restore silence, posture and Subaru’s uncertainty about Priscilla, including temperament reasoning.",
+      "source_units": [
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p48",
+      "before": "From one knee on the rubble, Abel addressed Priscilla by the exact same name Arakiya had let slip moments before.",
+      "after": "Unable to move or speak, Subaru was answered for by Abel.\n\nFrom one knee on the floor, Abel addressed Priscilla by a different name. Yet it was the same name Arakiya had let slip before she fell.",
+      "reason": "Restore source paragraph alignment and omitted meaning, retaining existing accurate phrasing.",
+      "source_units": [
+        279,
+        280
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p49",
+      "before": "As the deposed Emperor of Vollachia and the woman who had once been his royal sister locked gazes that sent invisible sparks crackling across the ruined hall—",
+      "after": "Answering his question with regal certainty, Priscilla locked gazes with Abel.\n\nTheir gazes clashed with the pressure of flame or lightning, a storm Subaru could only bow his head against, lest he be caught up and blown away.\n\nPriscilla knew Abel’s name, and Abel had called Priscilla by another name.\n\nSensing an extraordinary relationship between them, Subaru quietly caught his breath.\n\nAnd through that murderous atmosphere—",
+      "reason": "Restore five ending units and Subaru’s uncertainty; remove premature royal-sibling identification.",
+      "source_units": [
+        285,
+        286,
+        287,
+        288,
+        289
+      ],
+      "finding_ids": [
+        "05-025-02"
+      ]
+    },
+    {
+      "id": "ch025-p50",
+      "before": "“—Heeeey, anybody up there mind lending a guy a hand?! My fingers are just about ready to slip down here!”\n\nFrom just below the shattered balcony ledge, where he had managed to snag a decorative crystal streetlamp bracket with his single hand on the way down, Al’s pathetic plea for rescue echoed comically up into the night air.",
+      "after": "“—Heeeey, anybody mind lending a guy a hand?! I’m just about at my limit down here!”\n\nThrown off the balcony and caught on an exterior crystal lamp, Al could only let his pathetic plea for rescue tremble emptily through the air.",
+      "reason": "Preserve nonspecific limit and lamp entanglement without inventing bracket, fingers or night setting.",
+      "source_units": [
+        290,
+        291
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p51",
+      "before": "Ravaged by the sudden intruder’s opening whirlwind, the grand banquet hall was barely recognizable. Between the badly burned Mizelda, the knocked-out Shudraq warriors, and the unconscious Zikr Osman, the only ones on their side still able to move at all were Subaru, Rem behind him, and Abel out on the shattered balcony.",
+      "after": "Ravaged by the sudden intruder’s attack, city hall was barely recognizable. With the People of Shudraq injured and Zikr unconscious, the only ones on their side still able to move at all were Subaru, Rem behind him, and Abel out on the balcony.",
+      "reason": "Restore wounded collective and pinned People of Shudraq term; source does not call them all knocked out.",
+      "source_units": [
+        20
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p52",
+      "before": "The target of Arakiya’s sudden explosion of emotion was not Priscilla standing in front of her.",
+      "after": "The target of Arakiya’s sudden explosion of emotion was not Priscilla standing in front of her, refusing to listen.",
+      "reason": "Restore Priscilla’s refusal to listen.",
+      "source_units": [
+        69
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p53",
+      "before": "“Feel free to be impressed, bro—took me more than one try to time that jump right, lemme tell you!”",
+      "after": "“Feel free to be impressed, bro—took me more than one try to get it right, lemme tell you!”",
+      "reason": "Preserve Al’s vague more-than-one-try remark without reducing it to timing a jump.",
+      "source_units": [
+        121
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p54",
+      "before": "“Jumping in the way to stop you from killing him is the whole reason I’m standing here, sweetheart! If I let you skewer him on my watch, the Princess’ll lop my head clean off my shoulders. Still…”",
+      "after": "“Jumping in the way to stop you is the whole reason I’m standing here! How could I move aside? If I let this slide, my head’ll come clean off my shoulders. Still…”",
+      "reason": "Preserve the threat to Al without inventing Priscilla as its explicit agent.",
+      "source_units": [
+        123
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p55",
+      "before": "Before Subaru could even get a word out from his knees, Priscilla shot him down cold.",
+      "after": "As Subaru turned toward her from his knees, Priscilla was imperious and utterly unapproachable.",
+      "reason": "Restore Subaru turning toward her and Priscilla’s refusal to engage.",
+      "source_units": [
+        149
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p56",
+      "before": "And her cold assessment was proven right half a second later.",
+      "after": "And the insight of that arrogant, farseeing schemer proved right.",
+      "reason": "Restore characterization of Priscilla’s foresight without an invented half-second interval.",
+      "source_units": [
+        179
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p57",
+      "before": "—When a blackened, blood-streaked shadow exploded upward off the floorboards behind her and tackled her from behind!",
+      "after": "—When a black shadow hurtled furiously toward Arakiya’s back!",
+      "reason": "Source describes a leap at her back, without an already completed tackle.",
+      "source_units": [
+        190
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p58",
+      "before": "At the exact instant Arakiya’s attention shifted past the impaled chieftain toward Abel—\n\nFrothing red blood at the corners of her mouth, Mizelda bared her blood-stained teeth in a ferocious, predatory grin and clamped both of her hands like iron manacles around Arakiya’s right wrist holding the impaling branch!",
+      "after": "At the exact instant Arakiya’s attention shifted away, believing she had eliminated the obstacle—\n\nFrothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely. She bared her blood-stained teeth in a ferocious, predatory grin and clamped both of her hands like iron manacles around Arakiya’s right wrist holding the branch!",
+      "reason": "Restore Arakiya’s belief and Mizelda’s shining eyes.",
+      "source_units": [
+        213,
+        214
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p59",
+      "before": "“Galling as it is to admit, the master of the board at this moment is undeniably you—*Prisca Benedict*.”",
+      "after": "“Galling as it is to admit, the master of the board at this moment is undeniably you—Prisca Benedict.”",
+      "reason": "Render a spoken proper name in roman type.",
+      "source_units": [
+        278
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "ch025-p60",
+      "before": "“Regrettably, Prisca Benedict was defeated in the war for the crown and died an unsightly death. One who lies buried beneath a gravestone does not speak in the light of day.”",
+      "after": "“Regrettably, Prisca Benedict was defeated in battle and died an unsightly death. One who lies buried beneath a gravestone does not speak so boldly.”",
+      "reason": "Preserve the nonspecific battle rather than introducing an unspoken war for the crown.",
+      "source_units": [
+        282
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

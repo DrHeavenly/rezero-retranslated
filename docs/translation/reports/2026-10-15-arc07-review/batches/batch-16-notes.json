@@ -1,0 +1,227 @@
+{
+  "batch_id": "batch-16",
+  "reviewer": {
+    "agent": "/root/arc07_review_16",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch085",
+      "final_sha256": "b1f4b4e5deeefef783190912f3292fcb07b7d83b36757a9058bcbb6d7bbf8417",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "85-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 17,
+          "quote": "aragtag rebel force",
+          "problem": "Missing space joins the article and adjective.",
+          "evidence": "English L17; source L17 describes 寄せ集めの反乱軍.",
+          "suggestion": "Separate to “a ragtag rebel force.”"
+        },
+        {
+          "id": "85-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 35,
+          "quote": "First-Class General Yorna Mishigure",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L35, L37, L47. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (330/330) and scene dividers match (1/1); full English reading found no apparent missing scene or truncated ending.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch086",
+      "final_sha256": "c558f7a08f2904ece3039c2172245bc0bac74d8d31962e6c0d1a859ffe6de98c",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "86-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 363,
+          "quote": "Second-Class General Cufman Iluluks",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L363, L429, L445. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        },
+        {
+          "id": "86-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 307,
+          "quote": "hotheads Glory-hunting",
+          "problem": "Unmotivated capital G appears mid-sentence in an ordinary compound.",
+          "evidence": "English L337 uses the same ordinary compound in lowercase: “glory-hunting”.",
+          "suggestion": "Lowercase “glory-hunting”."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (222/222) and scene dividers match (3/3); full English reading found no apparent missing scene or truncated ending.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch087",
+      "final_sha256": "baecacf9c0f29fe724252610147a8d45db417d3a0b259c23d65171c909579662",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "87-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 137,
+          "quote": "First-Class Generals",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L137, L483. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        },
+        {
+          "id": "87-01",
+          "category": "identity",
+          "severity": "high",
+          "confidence": "high",
+          "line": 35,
+          "quote": "His Excellency Balleroy",
+          "problem": "The imperial brother’s name バルトロイ is rendered as Balleroy, collapsing a distinct name into another recognizable character name. This recurs four times.",
+          "evidence": "Source L35, L43, L45, L47 all have バルトロイ, including バルトロイ兄上 at L45. English has Balleroy at the corresponding lines.",
+          "suggestion": "Resolve a consistent romanization for バルトロイ (for example, Bartroy) and apply to all four occurrences; do not silently equate him with Balleroy."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (296/296) and scene dividers match (4/4); full English reading found no apparent missing scene or truncated ending.",
+      "notes": "Long repeated paragraphs at L395/465/555 and L467/557 match the source repetitions per coordinator check and are intentional. The additional repeated framing of Otto’s advice belongs to the narrative flashback structure."
+    },
+    {
+      "chapter": "arc07_ch088",
+      "final_sha256": "27cfc9c6054ec99d0dfd74d50ee4030fb59a8bd9dca58cef5f70df6766deccb9",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "88-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 39,
+          "quote": "First-Class General",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L39. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        },
+        {
+          "id": "88-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 329,
+          "quote": "such an precarious state",
+          "problem": "The article is incompatible with the following consonant sound.",
+          "evidence": "English L329; no source comparison is needed to establish this mechanical English error.",
+          "suggestion": "Use “such a precarious state”."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (345/345) and scene dividers match (2/2); full English reading found no apparent missing scene or truncated ending.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch089",
+      "final_sha256": "df0edaaa7c52636ab4dc9ff36c1d470548cdda8ace52e79be7631b38831cbbb0",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "89-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 331,
+          "quote": "Third-Class General Cufman",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L331. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        },
+        {
+          "id": "89-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 89,
+          "quote": "his excelled younger brother",
+          "problem": "“Excelled” cannot serve as the intended adjective describing the younger brother’s ability.",
+          "evidence": "Source L89: 優秀な弟に劣り続けた男; 優秀な modifies the younger brother.",
+          "suggestion": "Use “his excellent younger brother” or minimally “his gifted younger brother”."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (263/263) and scene dividers match (2/2); full English reading found no apparent missing scene or truncated ending.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch090",
+      "final_sha256": "ffaee71f51659d763333e7338fdf1be49c5b8fad853cd3acc40419351fd439b0",
+      "complete_english_read": true,
+      "source_scope": "Targeted checks of rank terminology and suspected wording/name issues only; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "90-rank",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 11,
+          "quote": "Not a First-Class General! It’s a Second-Class General!",
+          "problem": "The chapter uses the Arc 9 “-Class General” rank forms for Arc 7 ranks, contrary to the explicitly scoped Arc 7 convention.",
+          "evidence": "Prepared references: glossary/arc_7.md:22 pins 三将/二将/一将 to Third/Second/First General; GLOSSARY.md:23 explicitly scopes “-Class General” to Arc 9. Affected English: L11, L23, L33, L59, L61, L71. Targeted source checks retain the corresponding 一将/二将/三将 ranks.",
+          "suggestion": "Use the established Arc 7 First/Second/Third General forms at these occurrences."
+        },
+        {
+          "id": "90-01",
+          "category": "consistency",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 59,
+          "quote": "Olbart Dunkelkenn",
+          "problem": "Several full names drift from the supplied project spellings.",
+          "evidence": "English L59: Olbart Dunkelkenn; L63: Goz Ralfon and Groovy Gumlet; Goz Ralfon repeats at L69/L75. The batch’s prepared glossary/if_routes.md:10 record gives Olbart Dunkelken, Goz Ralphon, Groovy Gamlet. Source L59/L63 confirms the same people, not variant identities.",
+          "suggestion": "Align Olbart Dunkelken, Goz Ralphon, and Groovy Gamlet with the reference spellings, including repeated Goz occurrences."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Body units match (222/222) and scene dividers match (1/1); full English reading found no apparent missing scene or truncated ending.",
+      "notes": ""
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "16-cross-01",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "line": 9,
+      "quote": "“Cyclops clan” or “Magic-Eye clan”",
+      "problem": "Race labels change between adjacent chapters with no source distinction, making the same peoples appear to be different groups.",
+      "evidence": "ch86 L3 onward uses Mono-Eye clan for 単眼族, but ch89 L9 uses Cyclops clan. ch86 L17 uses Evil-Eye clan for 魔眼族, while ch87 L225 and ch89 L9 use Magic-Eye clan. ch86 L327 has iron-blade-kin for 刃金人, whereas ch88 L665/L675 and ch89 L21 use steel-folk. ch86 L331 has lightkin for 光人, whereas ch89 L21 uses luminary-folk. Targeted Japanese checks confirm identical source terms at these sites.",
+      "suggestion": "Choose and apply one established label per source race across these chapters; coordinator should resolve preferred terms."
+    },
+    {
+      "id": "16-cross-02",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "line": 55,
+      "quote": "His Excellency the Prime Minister",
+      "problem": "Berstetz’s office changes from Chancellor to Prime Minister across the batch despite the pinned translation.",
+      "evidence": "ch85 L101 and L497 call Berstetz Chancellor; ch87 L55/L69/L87 and later passages call him Prime Minister, as do ch88 L39/L69/L91 and following references. Prepared glossary/arc_7.md:46 pins 宰相 to Chancellor. The Japanese uses 宰相 for this same office.",
+      "suggestion": "Use the established Chancellor rendering consistently for Berstetz’s office."
+    }
+  ],
+  "completed": true
+}

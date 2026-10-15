@@ -52,7 +52,7 @@ Clenching the palm he was staring at into a tight fist, Subaru declared that lou
 
 At that exact moment, Rem arrived at the entrance to the assembly hall a few paces behind Subaru. Leaning on her cane, she stepped into the doorway with Utakata and Louis flanking her.
 
-She had come to see it through with her own eyes.
+She had probably come to see it through with her own eyes.
 
 Because it was her unreasonable, trusting plea on the hill that had lit the fire in Natsuki Subaru’s soul.
 
@@ -80,11 +80,11 @@ Either every hidden passage was already sealed shut, or worse, left deliberately
 
 “So sneaking a strike force through a secret tunnel is out of the question. The second someone pokes their head out the other side, they’re liable to get their skull split open by an axe waiting in the dark.”
 
-“Wh-why are you staring straight into my face when you say that, my good husband?! That is a positively terrifying image!”
+“Wh-why are you staring straight into my face when you say that, husband-kun?! That is a positively terrifying image!”
 
-Meaning to warn the room at large, Subaru had unconsciously locked his eyes onto Flop’s forehead as he spoke.
+Meaning to warn the room at large, Subaru had unconsciously locked his eyes onto Flop’s face as he spoke.
 
-The image burned into his retina was Flop’s head getting cleft open by Todd’s axe twice over—a sight Subaru would rather die than ever witness a third time.
+The image that came to mind was Flop falling before a cruel blade—no, a cruel axe—time and again in front of Subaru. He would rather die than see that again, and he could not let it happen again.
 
 “…Were it a simple surprise raid by troops, I concur that the enemy would be on guard against it.”
 
@@ -106,7 +106,7 @@ In Abel’s denial lay none of the bluster of a man making excuses after having 
 
 When Subaru pressed him on what he had actually intended, Abel closed one eye.
 
-“There is no rule that what passes through a tunnel must be human beings. If the objective is merely to paralyze the soldiers holed up inside the city, slipping an substance inside suffices.”
+“There is no rule that what passes through a tunnel must be human beings. If the objective is merely to paralyze the soldiers holed up inside the city, slipping a substance inside suffices.”
 
 “A substance…?”
 
@@ -114,9 +114,9 @@ When Subaru pressed him on what he had actually intended, Abel closed one eye.
 
 “That’s even worse—there’s no way in hell I’d ever let you do that!”
 
-At Abel’s matter-of-fact delivery, which radiated an chilling readiness to carry it out without blinking, Subaru raised his voice in immediate condemnation.
+At Abel’s matter-of-fact delivery, which radiated a chilling readiness to carry it out without blinking, Subaru raised his voice in immediate condemnation.
 
-Poisoning a city’s water or food supply was beyond the pale. —Having personally died in agony from the poison used by the People of Shudraq in his very first loop here, Subaru knew firsthand how horrific a death it was.
+The use of poison was beyond the pale. —Having personally experienced the potency of the poison used by the People of Shudraq, Subaru was adamant that it must never be used.
 
 That hellish torment was even crueler than being cut down on a battlefield.
 
@@ -132,7 +132,7 @@ Before Abel’s ice-cold definition, Subaru’s breath caught in his throat.
 
 Once again, the staggering gulf between his own worldview and that of a Vollachian ruler was shoved squarely in Subaru’s face.
 
-When Abel spoke of minimizing casualties, the lives of Guaral’s citizens—or at the very least, the lives of the hundreds of imperial soldiers garrisoning the city—did not even register on his ledger.
+When Abel spoke of minimizing casualties, he gave no consideration to harm to Guaral’s citizens. —No, even if the citizens escaped harm, he gave no consideration at all to losses among the imperial soldiers.
 
 Which, truthfully, had been obvious ever since the night he burned the imperial field camp to ashes.
 
@@ -150,7 +150,7 @@ Stepping cheerfully between the two of them to pry them apart was Flop.
 
 Wearing his trademark unhurried smile, Flop looked back and forth between the scowling faces of Subaru and Abel and clapped his hands together in front of his chest with a bright “Let us talk this through calmly!”
 
-“Truth be told, the negotiations between Mister Village Chief and myself were getting nowhere fast! And right into that stalemate, my good husband has returned brimming with confidence. For my part, I would love to hear this *‘bloodless surrender’* plan my good husband speaks of! If such a thing is truly possible, it would be nothing short of a dream come true!”
+“Truth be told, the negotiations between village-chief-kun and myself were getting nowhere fast! And right into that stalemate, husband-kun has returned brimming with confidence. For my part, I would love to hear this *‘bloodless surrender’* plan husband-kun speaks of! If such a thing is truly possible, it would be nothing short of a dream come true!”
 
 “Flop-san…”
 
@@ -160,7 +160,7 @@ Letting out a short snort, Abel folded his arms.
 
 “—. Very well, let us hear it. If this scheme of yours can hoodwink the merchant into coughing up the location of the secret passage, it will have served a purpose.”
 
-“Whaaat?! My good husband?! Don’t tell me the two of you are playing good cop, bad cop on me?!”
+“Whaaat?! Husband-kun?! Don’t tell me the two of you are playing good cop, bad cop on me?!”
 
 “No, no, no! We’re not working together! Hey, quit trying to drag me down with you just because your own negotiation tanked!”
 
@@ -184,9 +184,9 @@ Offering a wry smile at Rem’s steady, unblinking gaze, Subaru tightened his re
 
 Turning back toward the circle, he swept his eyes across every face in the assembly hall—gathering the gazes of Abel, Flop, Mizelda, and the other Shudraq warriors squarely onto himself.
 
-“My plan doesn’t need a secret tunnel, and it doesn’t need a single drop of blood spilled. Though I * am* gonna need Flop-san’s help to pull it off.”
+“My plan doesn’t need a secret tunnel, and it doesn’t need a single drop of blood spilled. Though I *am* gonna need Flop-san’s help to pull it off.”
 
-“You don’t need my secret passage, yet you need *my* help…? Wait a moment, my good husband—as you already know full well, I am nothing more than a puny traveling merchant whose only skill is a moderately silver tongue!”
+“You don’t need my secret passage, yet you need *my* help…? Wait a moment, husband-kun—as you already know full well, I am nothing more than a puny traveling merchant whose only skill is a moderately silver tongue!”
 
 “Yeah, I know that. Except on top of being a merchant, Flop-san, you’ve got a natural-born gift from the gods that makes this whole plan work. —You’ve got a gorgeous face.”
 
@@ -208,13 +208,17 @@ As Mizelda folded her arms and nodded sagely, Taritta buried her face in her han
 
 Across the rest of the hall, however, no one had the faintest inkling where Subaru was going with this—not Flop, and not even Abel.
 
-Yet Mizelda’s laser focus on men’s faces was actually right on the money. In point of fact, watching Mizelda give Flop a free pass purely because he was handsome had been the exact spark that gave Subaru the idea for this bloodless surrender plan in the first place.
+Yet Mizelda’s laser focus on people’s looks was actually right on the money. That disarmingly simple eye for beauty had given Subaru a major hint in this situation.
 
-“Seeing is believing—so instead of explaining it in words, I’ll show you. Flop-san, humor me and lend me your face for half an hour!”
+Mizelda’s weakness for a pretty face had sparked the idea for this bloodless surrender operation.
 
-“Lend you my face? I don’t mind humoring you, my good husband, except what on earth are you going to do with it…?”
+“Seeing is believing—so instead of explaining it in words, I’ll show you. Flop-san, humor me and try something with me!”
 
-Brushing past Flop’s bewilderment with a brisk “Just trust me on this!”, Subaru turned toward Mizelda:
+“Humor you? I don’t mind, but what on earth are you going to do…?”
+
+Brushing past Flop’s bewilderment with a brisk “Just trust me on this!”, Subaru insisted.
+
+Then he turned toward Mizelda:
 
 “Since you guys dye your hair and paint patterns on your skin, you’ve got cosmetics and dyes in the village, right? Mind lending me a full set of them for a bit?”
 
@@ -222,7 +226,7 @@ Brushing past Flop’s bewilderment with a brisk “Just trust me on this!”, S
 
 “————”
 
-Half an hour later, when Subaru led his handiwork back into the assembly hall, every single person in the room lost the power of speech.
+A little while later, when Subaru led his handiwork back into the assembly hall, every single person in the room lost the power of speech.
 
 This time, however, Subaru could tell at a glance that the dead silence was born not of exasperation or disbelief, and rather of pure, unadulterated astonishment and awe.
 
@@ -232,11 +236,11 @@ And he could puff out his chest with pride and say the craftsmanship more than d
 
 “————”
 
-Rubbing a finger under his nose with a smug grin, Subaru was met with continued stunned silence from the gallery. And since no one in the hall seemed capable of closing their hanging jaws, a nervous voice spoke up right beside him: “M-my good husband?”
+Rubbing a finger under his nose with a smug grin, Subaru was met with continued stunned silence from the gallery. And since no one in the hall seemed capable of closing their hanging jaws, a nervous voice spoke up right beside him: “H-husband-kun?”
 
 It came from the only person in the room besides Subaru who had not yet seen the finished product—namely, the canvas himself.
 
-“Since I haven’t had a chance to look in a mirror yet, I can’t quite tell how it turned out! How am I looking right now? Because going by everyone’s silence, I’m getting a rather ominous feeling…!”
+“I can’t quite tell how it turned out! How am I looking right now? Because going by everyone’s silence, I’m getting a rather ominous feeling…!”
 
 “Hey, hey, nothing to worry about, Flop-sa—no, nothing to worry about at all, *Flora*.”
 
@@ -256,7 +260,7 @@ In short—
 
 Raising a triumphant fist into the air, Subaru unveiled Flop—now Flora—to the assembly hall.
 
-Thrown together in half an hour with borrowed tribal cosmetics though it was, the result brought out the natural strengths of the subject to perfection. And mind you, this rough draft was the *least* stunning version of Flora they would see.
+Thrown together in a short time with limited preparation though it was, the result brought out the natural strengths of the subject to perfection. And mind you, this rough draft was the *least* stunning version of Flora they would see.
 
 Once they procured proper stage costumes and taught Flop how to carry himself like a lady, her appeal wouldn’t just add up—it would multiply exponentially.
 
@@ -268,7 +272,7 @@ Once they procured proper stage costumes and taught Flop how to carry himself li
 
 Straight into Subaru’s proud unveiling stabbed a voice colder than a winter blizzard.
 
-Turning his head, he saw Rem staring at him with eyes of pure arctic ice. Every trace of the fragile, trusting expectation she had shown him up on the hill ten minutes ago had evaporated without a trace, replaced by the coldest glare she had leveled at him since waking up.
+Turning his head, he saw Rem staring at him with eyes of pure arctic ice. Every trace of the fragile, trusting expectation she had shown him just before had evaporated without a trace, replaced by the same cold look she had given him when she first woke up.
 
 His breath catching at the sheer lethality of that stare, Subaru threw both hands out in front of him with a frantic “Wait!”
 
@@ -292,17 +296,17 @@ And the entire reason he had disguised Flop as the stunning beauty Flora was—
 
 The first person in the room to connect the dots was Abel, resting a hand against his chin.
 
-Unlike the others, who had been struck dumb by the sheer visual shock of Flop’s transformation into Flora, Abel had spent the silence calculating the tactical purpose behind the disguise.
+Unlike the others, who had been struck dumb by the sheer visual shock of Flop’s transformation into Flora, Abel had apparently spent the silence calculating the tactical purpose behind the disguise.
 
 And in a single beat, he had seen straight through to the bullseye of Subaru’s plan.
 
 —The target was Zikr Osman.
 
-Second-Rank General of the Empire, and overall commander of the imperial garrison holding the fortified city of Guaral. A cautious, textbook commander who refused to be lured out from behind his walls—and at the same time—
+Second General of the Empire, and overall commander of the imperial garrison holding the fortified city of Guaral. A cautious, textbook commander who refused to be lured out from behind his walls—and at the same time—
 
 “Word among the soldiers is that the guy’s a massive *Woman-Lover*. Practically famous for it across the whole army.”
 
-“That he goes by that sobriquet is common knowledge throughout the Empire.”
+“That he goes by that sobriquet is common knowledge.”
 
 “*‘Woman-Lover’*… That certainly does not leave a very pleasant impression, does it.”
 
@@ -310,7 +314,7 @@ Listening to Subaru and Abel confirm the general’s reputation, Rem pulled a so
 
 Subaru had thought the exact same thing when he first heard the nickname. Hear that an enemy general is notorious for loving women, and anyone would picture a lecherous creep who lowers his guard around a pretty face. And *that* was the exact chink in the armor Subaru intended to exploit.
 
-“Back at the imperial soldiers’ camp in the forest, Jamal was talking about taking any pretty girl they captured and presenting her to General Zikr as a gift. Which means if an drop-dead gorgeous, seemingly harmless woman shows up inside Guaral, odds are sky-high we can get her right into the same room as Zikr.”
+“Back at the imperial soldiers’ camp in the forest, Jamal was talking about taking any pretty girl they captured and presenting her to General Zikr as a gift. Which means if a drop-dead gorgeous, seemingly harmless woman shows up inside Guaral, odds are sky-high we can get her right into the same room as Zikr.”
 
 Much as it still made his blood boil to recall Jamal threatening to hand Rem over to the general as a war prize, that conversation had handed Subaru the key to the castle.
 
@@ -318,7 +322,7 @@ And since Jamal had judged Rem to be Zikr’s type, Zikr’s taste in women clea
 
 “Which means with Flora’s looks leading the charge, we can walk right past his guard!”
 
-“M-my good husband? You have been calling me *Flora* with burning expectation in your voice for several minutes now, and I still have no idea what has been done to my face! Not knowing is frankly terrifying!”
+“H-husband-kun? You have been calling me *Flora* with burning expectation in your voice for several minutes now, and I still have no idea what has been done to my face! Not knowing is frankly terrifying!”
 
 “Rest easy, Flora! Obviously I’m not gonna send you in there to do this all by yourself. I’m gonna dress the part and march right in there beside you!”
 
@@ -344,7 +348,7 @@ For a long beat, Mizelda widened her eyes and held her breath. Then she glanced 
 
 “Yeah, just watch me.”
 
-“…I have lost complete track of what the hell you two are even arguing about.”
+“…I’ve lost track of what the hell you two are even arguing about.”
 
 While Mizelda entrusted him with her solemn blessing and Subaru accepted the challenge head-on, Kuna stared at the two of them with a deeply exhausted scowl that Subaru wisely ignored.
 
@@ -352,7 +356,7 @@ Turning back to the operational brass tacks—
 
 “Granting that we exploit Zikr Osman’s fondness for women, how specifically do you propose to go about it? That man, too, is a wolf of the Empire. He is no stray cur who will blindly snap at a pretty piece of bait dangled outside the walls.”
 
-“Obviously just dangling a pretty girl in front of the gates won’t work. We need a setup that makes *him* invite *us* inside his headquarters of his own free will. Say, getting ourselves invited to perform at an officers’ banquet.”
+“Obviously just dangling bait without a purpose won’t work. We need a setup that makes him bite. Say, luring him to a party.”
 
 “A banquet, is it. Even so, drawing an invitation from a man on wartime alert will be no simple matter. Until reinforcements arrive from the imperial capital, he has zero reason to step outside his walls or take unnecessary risks.”
 
@@ -366,7 +370,7 @@ With disbelief still written across her face, she looked back and forth between 
 
 “Um, are the two of you genuinely serious? Proceeding with a military council built around playing a practical joke on Flop-san’s appearance…”
 
-“Eh, a practical joke on my appearance?! Just what on earth has happened to my face?! For Madam Wife to call my face a practical joke… Little niece, how does Uncle Flop look to you?!”
+“Eh, a practical joke on my appearance?! Just what on earth has happened to my face?! For the missus to call my face a practical joke… Niece-chan, how does Uncle Flop look to you?!”
 
 “Auuh? Uh! Uuh!”
 
@@ -392,7 +396,7 @@ So Abel asked in dead earnest.
 
 For a second, Subaru blinked blankly at the question.
 
-Then, misreading where Abel was going with it, Subaru puffed out his chest and shook his head:
+Then, working through what Abel meant, Subaru puffed out his chest and shook his head:
 
 “Didn’t I just tell Mizelda-san a second ago? When we launch this operation, I’m putting on a dress and makeup right alongside him!”
 
@@ -432,7 +436,7 @@ And he had zero intention of sitting this one out either.
 
 “Taking the contents of such a dubious-sounding book at face value…”
 
-He was citing Japan’s oldest historical chronicle, specifically the legend of Yamato Takeru, though trying to lecture an amnesiac Rem on classical Japanese mythology right now was a losing battle.
+He was citing a venerable old book, though trying to convince Rem of the Kojiki’s credibility right now was a losing battle. He could think of no way to regain her lost trust so quickly.
 
 Still, having Abel immediately jump on board and back the plan to the hilt was a massive windfall.
 
@@ -474,7 +478,7 @@ By contrast, Mizelda—whose Amazonian physique and fierce aura practically radi
 
 What this infiltration required was an outward impression of harmless femininity—
 
-“With Taritta-san and Kuna, a little makeup and the right outfits from Flop-san’s wagon should be plenty to disguise their tribal markings.”
+“That’s within what I can disguise with makeup and styling, then.”
 
 “—Allow me to go as well.”
 
@@ -484,19 +488,19 @@ Quietly raising a hand from near the doorway was Rem.
 
 Having watched the discussion with icy skepticism when Flora was first unveiled, Rem had evidently been won over upon hearing Abel and Subaru hammer out the concrete tactical logic behind the ruse; her expression was now dead serious.
 
-With quiet resolve shining in her pale-blue eyes, she stepped forward:
+With quiet resolve shining in her pale-blue eyes, she spoke:
 
 “Please allow me to accompany you as well. I am certain I can be of use.”
 
 “Rem… I’m sorry, except I can’t bring you on this one.”
 
-“—Kh! Once again, you are trying to shut me out and treat me like fragile baggage…”
+“—Hk! Once again, you are trying to shut me out and treat me like fragile baggage…”
 
 Thinking he was benching her out of overprotective coddling, Rem fixed Subaru with a sharp, indignant glare.
 
 True, Subaru had no shortage of overprotective instincts when it came to Rem—if he could have wrapped her in cotton wool and kept her a hundred miles away from every sharp edge in this country, he would have done it in a heartbeat.
 
-On this mission, however, keeping her back at the village was dictated by cold operational necessity.
+On this mission, however, that was not his only reason for keeping her back.
 
 “It’s true that I worry about you every second. Even so, the reason I’m vetoing you here is purely because bringing you would tank the mission’s odds of success. …Every imperial soldier in Guaral already knows your face, Rem.”
 
@@ -504,7 +508,7 @@ On this mission, however, keeping her back at the village was dictated by cold o
 
 “Not just the survivors from the forest camp who guarded you for days—the gate guards and Jamal’s whole unit saw you up close during our breakout today, too. For the exact same reason, we can’t bring Medium-san or Louis inside the walls either. We made way too big a splash on our way out.”
 
-After a breakout that had involved smashing through an army roadblock and hurling spice crates and wooden frames into the commander’s face in broad daylight, every sentry at Guaral’s gates had Rem’s blue hair and Medium’s twin-sword silhouette burned into their memory.
+After that conspicuous escape, the gate guards would hardly forget Rem’s and Medium’s faces—or Louis’s, for that matter.
 
 When the entire operation hinged on walking right through the front gate checkpoint without setting off a single alarm bell, bringing anyone whose face was on the garrison’s wanted list was out of the question.
 
@@ -558,19 +562,21 @@ Drooping the corners of his brows, Subaru braced himself to take whatever partin
 
 Instead—
 
-“Even so, the one who asked you to find a way out of this impasse was me.”
+“Even so, I was the one who asked you to do something about this.”
 
 “Rem?”
 
 “After asking that of you myself, I hardly have the right to complain about your methods, do I. …Please make sure you succeed.”
 
-Though the stubborn pinch at the corner of her lips remained and she averted her gaze as she said it, Rem gave him her blessing—and that single quiet sentence blew every dark cloud clean out of Subaru’s sky.
+Though the stubborn pinch at the corner of her lips remained, Rem had not forgiven Subaru. She merely told him, with her gaze averted, that she would respect his judgment.
+
+That alone made Subaru feel as though every dark cloud inside him had cleared away.
 
 “Man, when it comes to Rem, I really am the easiest guy in the world to please… or wait, maybe not just Rem?”
 
 Whenever Rem showed him even the tiniest scrap of warmth or trust right now, Subaru felt light enough to float straight through the roof.
 
-Then again, whenever Emilia smiled at him, he felt like he was ascending straight to heaven, and whenever Beatrice puffed out her chest with a smug *“in fact!”*, his whole heart turned to melted butter.
+Then again, whenever Emilia smiled at him, he felt like he was ascending straight to heaven, and whenever Beatrice explained something with a smug look, his whole heart filled with warmth.
 
 Come to think of it, Natsuki Subaru was just a ridiculously cheap date for the girls he cared about in general.
 
@@ -580,30 +586,30 @@ Come to think of it, Natsuki Subaru was just a ridiculously cheap date for the g
 
 “Hoh. Then see that you prove it through your performance in the field.”
 
-Charged up to a hundred and twenty percent by Rem’s parting words, Subaru grinned back at Abel’s snort.
+Encouraged by Rem’s words, Subaru grinned back at Abel’s snort.
 
-He did not need Abel telling him twice. —Pull off this bloodless capture of Guaral, and it would finally pry open a real, secure road home toward the Kingdom of Lugunica.
+He did not need Abel telling him twice. —Pull off this bloodless capture of Guaral, and it might finally open a road home toward the Kingdom of Lugunica.
 
 And above all, he would never let anyone poison a city while Natsuki Subaru was standing on the board.
 
-“—Heeeey, Big Brooo! If we don’t unhitched Bote-chin and let her rest soon, the poor girl’s gonna get sore hooves, so where should I park the cart?!”
+“—Heeeey, an-chaaaan! It’d be mean not to let Bote-chin rest soon, so I wanna park her somewhere!”
 
 Poking her head cheerfully through the doorway of the assembly hall right as the war council wrapped up was Medium.
 
 Even surrounded by the tall, athletic women of the Shudraq, Medium’s towering frame stood a full head taller than almost everyone else. Blinking her round golden eyes as she scanned the circle around the fire, she tilted her head:
 
-“Wait—where’d Big Bro go?”
+“Wait—where’d an-chan go?”
 
-“Oho, sister mine! Losing sight of your own flesh-and-blood brother when he is sitting right in front of you—how coldhearted! I am right here!”
+“Oho, sister of mine! Losing sight of your own flesh-and-blood brother when he is sitting right in front of you—how coldhearted! I am right here!”
 
 “——?”
 
 As Flora stood up and waved a hand to announce his presence, Medium knitted her brows and stared long and hard at the blonde beauty standing by the fire.
 
-Falling dead silent for five full seconds as the gears visibly turned behind her eyes, Medium suddenly clapped her hands together and gasped aloud:
+After remaining silent for a while, Medium suddenly cried out as though she had realized something:
 
-“Big Bro—were you actually my *Big Sis* this whole time?!”
+“An-chan—were you actually my *Big Sis* this whole time?!”
 
-“My good husband?! Just what on earth have you done to my face?! I’m genuinely frightened now!”
+“Husband-kun?! Just what on earth have you done to my face?! I’m genuinely frightened now!”
 
-If the disguise was thorough enough to fool his own flesh-and-blood twin—or rather, younger sister—at ten paces, their operation was off to a flying start.
+If the disguise was thorough enough to fool his own flesh-and-blood younger sister, their operation was off to a flying start.

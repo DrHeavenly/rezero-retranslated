@@ -158,7 +158,7 @@ Yet if so, just how far would he rely on it?
 
 An arm or a leg, a finger or an eye—how much would have to be lost before he decided to “rely” on it? Above all, what if the limb lost belonged not to himself, but to Emilia or Rem?
 
-In the Watergate City of Pristella, Subaru had not used Return by Death for the arm Ricardo had lost. And today, at this very moment, he had not used Return by Death for Mizelda, who had lost her leg.
+In the Watergate City of Priestella, Subaru had not used Return by Death for the arm Ricardo had lost. And today, at this very moment, he had not used Return by Death for Mizelda, who had lost her leg.
 
 Even knowing full well that if he used his Authority, there was a chance of drawing in a better outcome.
 
@@ -206,7 +206,7 @@ Addressed with words he had never expected to hear, Subaru was simply taken abac
 
 Seeing Subaru’s reaction, Al gave a deep nod with a “Damn straight.”
 
-“That speech you gave back in Pristella—you remember it, right, bro?”
+“That speech you gave back in Priestella—you remember it, right, bro?”
 
 “Y-Yeah, I gave it, buuut…”
 
@@ -266,7 +266,7 @@ Echoing endlessly inside his head was that fatal single line Rem had spoken to h
 
 *“—Because you are not a hero.”*
 
-“Because Rem believed in me, I managed to keep going without my knees buckling. In the Sanctuary, and in Pristella, and at the Pleiades Watchtower, it was always the same…”
+“Because Rem believed in me, I managed to keep going without my knees buckling. In the Sanctuary, and in Priestella, and at the Pleiades Watchtower, it was always the same…”
 
 *“—Because you are not a hero.”*
 

@@ -16,7 +16,7 @@ Yet no matter how loudly one’s heart hammered against one’s ribs or how slic
 
 “The banquet hall is ready. You’re on, ladies.”
 
-At the call of the sentry outside the door, the moment to step into the lion’s den arrived.
+At the call of the sentry outside the door, the moment came for that taut tension to break.
 
 Exchanging a final glance, Subaru and the others took up their respective instruments and filed out of the waiting room behind the escorting soldier. They underwent a brief pat-down outside the doors of the hall, though dressed as they were in sheer, lightweight stage silks, there was nowhere on their bodies to conceal a weapon in the first place.
 
@@ -24,7 +24,7 @@ Passing the inspection under a barrage of curious and appreciative stares from t
 
 Except—
 
-“—Kh.”
+“—Hk.”
 
 “Taritta-san?”
 
@@ -34,7 +34,7 @@ Though Subaru had kept her voice to a hushed whisper so the escorting soldiers w
 
 Crushing, overwhelming stage fright—and battle tension—had seized her entire body in a vise.
 
-Separated from her familiar jungle home, unable to lean on her older sister the chieftain, and marching virtually unarmed into the heart of an enemy stronghold—the cumulative stress had pushed the shy warrior to the brink of freezing up.
+Separated from her familiar jungle home, unable to lean on her older sister the chieftain, and marching virtually unarmed into the heart of an enemy stronghold—the cumulative stress might have pushed the shy warrior to the brink of freezing up.
 
 Seeing her deathly pallor and shallow breathing, Subaru scrambled for something to say to steady her nerves, only to come up empty.
 
@@ -56,7 +56,7 @@ In terms of raw content, it was no different from the groundless reassurance Sub
 
 Letting out a small, shuddering breath, Taritta blinked her eyes back into focus.
 
-A single phrase spoken under his breath had snapped a warrior who was on the verge of hyperventilating straight back to her senses—such was the sheer gravitational pull of the man’s voice.
+A single phrase had snapped a warrior who had forgotten to breathe and whose eyes were growing dangerously unfocused straight back to her senses—such was the sheer gravitational pull of the man’s voice.
 
 Those who possess innate majesty eclipse the frantic efforts of the have-nots in a single breath.
 
@@ -72,11 +72,11 @@ And then—
 
 “—Welcome, ladies. Word has it that your troupe puts on a most magnificent display of song and dance.”
 
-Inside the grand banquet hall on the top floor of city hall, waiting to receive Subaru’s troupe were nearly thirty battle-hardened men. Since rank-and-file soldiers were barred from tonight’s gathering, every man seated around the long tables was a senior staff officer or a *General* of the expeditionary force.
+Inside the grand banquet hall on the top floor of city hall, waiting to receive Subaru’s troupe were nearly thirty battle-hardened men. Since rank-and-file soldiers were barred from tonight’s gathering, the men seated around the long tables were presumably officers of one sort or another.
 
 And calling out to them from the seat of honor at the far head of the room was the commander presiding over them all.
 
-“…So that’s Second-Rank General Zikr Osman?”
+“…So that’s Second General Zikr Osman?”
 
 Murmuring the question barely above a breath, Subaru cut a sidelong glance toward Abel; from behind her sheer veil, the troupe’s dancing princess gave the faintest dip of her chin in confirmation.
 
@@ -84,11 +84,11 @@ With that nod confirming the man’s identity, Subaru looked back toward the hea
 
 Overall commander of the imperial forces garrisoning the fortified city of Guaral: Zikr Osman.
 
-Given that he held the exalted rank of Second-Rank General in the martial Vollachian Empire, Subaru had pictured a towering, scar-faced mountain of muscle—only for the man in the chair to betray those expectations twice over.
+Given that he held the exalted rank of Second General in the martial Vollachian Empire, Subaru had pictured a towering, scar-faced mountain of muscle—only for the man in the chair to betray those expectations twice over.
 
 First of all, he was short. Even compared to Subaru, who was hardly tall himself, the general looked to be half a head shorter—roughly on par with Kuna when she stood up straight.
 
-Granted, knowing Garfiel was proof enough that a compact frame had nothing to do with a warrior’s deadliness. Yet Zikr did not radiate the feral menace of a close-combat monster like Garfiel either.
+Granted, knowing Garfiel was proof enough that a compact frame had nothing to do with a warrior’s deadliness. Yet Zikr did not look like a formidable fighter either.
 
 What stood out most of all atop the small man’s head was his unforgettable hairstyle.
 
@@ -100,15 +100,15 @@ They had heard beforehand that he was a tactician rather than a front-line dueli
 
 “—Yes, Your Excellency. We count it the highest honor to have been summoned before your august presence tonight.”
 
-Sinking into a deep, graceful curtsy before Zikr as the general leaned his cheek on his fist, Subaru answered in her finest courtly cadence.
+Sinking to her knees before Zikr as the general leaned his cheek on his fist, Subaru answered in her finest courtly cadence.
 
 Beside her, Flora, Taritta, and Kuna dropped to a knee in unison—whereas Abel, standing at the center rear of the formation, remained standing upright. In an instant, Zikr’s eyes narrowed by a fraction, and a ripple of bristling hostility ran through the seated officers.
 
 Right on cue, one of the officers nearest the front set his goblet down with a clatter and rose halfway to his feet, glaring at Abel:
 
-“You there—why do you not kneel?! Knowing you stand before a Second-Rank General of the Empire—”
+“You there—why do you not kneel?! Knowing you stand before a Second General of the Empire—”
 
-“Hold. Do not bristle so over a trifle. I convened this hall tonight for a banquet, not a military inspection. What we seek from those who live by the arts is not military etiquette, and rather a cure for our boredom.”
+“Hold. Do not bristle so over a trifle. I convened this hall tonight for a banquet, not a military inspection. What we seek from those who live by the arts is not military etiquette, but rather a cure for our boredom.”
 
 “Mm… If the General says so…”
 
@@ -122,7 +122,7 @@ Even while the officer sat back down with a grumble, Abel had not twitched so mu
 
 Still kneeling on the carpet as Zikr generously wrote off Abel’s refusal to bow as artistic pride, Subaru offered a radiant smile behind her words, making Zikr arch a brow with an intrigued “Hoh?”
 
-Thinking of how they were about to repay the man’s gentlemanly hospitality gave Subaru a slight twinge of conscience, yet a golden opening was a golden opening.
+Thinking of how they were about to repay the man’s gentlemanly hospitality gave Subaru a slight twinge of conscience, yet a golden opening was a golden opening. She would make the most of it and leave him with a crushing defeat.
 
 “—What we humbly present before Your Excellency’s eyes tonight is our fair dancing princess, come from beyond the Great Waterfall! With glossy raven hair that swallows the very light of the sun, snow-white skin blessed by the spirits, and peerless beauty worthy of a celestial maiden of the heavens—tonight, she shall dance her heart out in your honor!”
 
@@ -146,29 +146,35 @@ Bowing her head deeply alongside Flora as both of them raised their instruments 
 
 When a dazed Zikr gave a slow, mechanical nod of his afro-crowned head, Subaru and Flop locked eyes across the stage.
 
-With a single shared nod, they struck the opening chords.
+With a single shared nod that they were ready, they prepared to begin playing.
 
 “—Tonight, the dance we lay before you is a traditional piece from our dancing princess’s distant homeland beyond the Great Waterfall. A dance carried here from the farthest ends of the earth—pray, savor it to your heart’s content!”
 
-While *from beyond the Great Waterfall* had sounded like theatrical hyperbole to the audience, in point of fact both the melody and the choreography had been imported straight from Subaru’s own world beyond the Great Waterfall.
+*From beyond the Great Waterfall* was an exaggeration.
 
-Combined with the exotic arrangements they had practiced over the past several days, the routine would have been a showstopper on its own merits—
+Yet it was no lie in the sense that this was an unknown dance to the imperial soldiers. In point of fact, both the melody and the choreography had been imported from Subaru’s own world rather than this one.
+
+Combined with the exotic arrangements, the routine would have been a showstopper on its own merits, its foundations so different from anything here.
+
+Though—
 
 “————”
 
-Though with a dancing princess whose sheer visual magnetism stole the soul out of every man in the room before she even took her first step, the choreography was practically gilding the lily.
+Though with a dancing princess whose sheer visual magnetism stole the soul out of every man in the room regardless of the grace of her dance, the choreography was practically gilding the lily.
 
 “————”
 
-In Japanese, the word *sakana* referred not just to side dishes served with alcohol, and to any entertainment—such as a banquet dance—that made the liquor flow faster.
+In Japanese, the word *sakana* referred not just to side dishes served with alcohol, but also to any entertainment—such as a banquet dance—that made the liquor flow faster.
 
-Never in history, however, had a banquet dance made the liquor flow quite like this.
+Naturally, that included banquet entertainment, and dances were even called *sakana-mai*, dances to accompany a drink—a perfectly legitimate form of *sakana*. Even so, they would rarely have an effect quite like this.
 
-With their eyes riveted to Bianca’s spinning figure and their throats parched dry by the sheer intensity of her gaze, the officers reached reflexively for their goblets again and again to wet their tongues—drinking themselves into a flushed, wide-eyed stupor at record speed. And drinking fastest of all to soothe the feverish numbness in his skull was Second-Rank General Zikr himself.
+With their eyes riveted to Bianca’s spinning figure and their throats burning, the officers sought liquor as though their very souls were parched.
+
+Naturally, they reached for their goblets more frequently and drank faster, their cheeks flushing across the board. And drinking fastest of all to soothe the feverish numbness in his skull was Second General Zikr himself.
 
 Once a man’s judgment was thoroughly pickled in wine and bewitched by an unearthly beauty, he became capable of blunders he would never dream of committing sober.
 
-For instance—succumbing to the desire to see the climax of a sword dance, and unclasping his own scabbard to lay his live steel dress sword straight into the upturned palms of a stranger who had walked into his headquarters ten minutes ago.
+For instance—succumbing to the desire to see a sword dance, and handing over his own sword at the dancing princess’s request, an unprecedented blunder.
 
 “—It is your loss, Zikr Osman.”
 
@@ -182,91 +188,111 @@ The point of the sword in Abel’s steady hand rested a fraction of an inch from
 
 Pinned back against his chair with bare steel at his throat, Zikr had zero room to duck or counterattack. In a single bloodless stroke, they had captured the supreme commander of the Guaral garrison alive.
 
-Originally, Subaru’s blueprint for Operation Kumaso Takeru had envisioned getting Bianca invited to Zikr’s private bedchamber after a performance, where they could overpower him behind closed doors without a roomful of armed officers watching.
+And they had done it earlier, and with more precise timing, than originally intended.
 
-When Jamal had unexpectedly summoned the entire troupe to perform before an officers-only banquet instead, Abel had audaciously raised the stakes in the waiting room:
+Originally, Subaru’s blueprint had envisioned becoming famous in the city as a traveling troupe and getting close to Zikr Osman. Ideally, Bianca would be invited to his private bedchamber, where they could seize him while his guard was down and force the imperial soldiers garrisoning Guaral to surrender.
 
-*“—At the banquet itself, we shall neutralize the commander and every senior officer in the city at a single stroke.”*
+That premise had been overturned by the holding of this banquet.
 
-High risk, maximum return—and Abel had just executed the opening move to perfection.
+*“—At the banquet itself, we shall neutralize every officer and soldier remaining in the city.”*
+
+Those were Abel’s words when he announced the change of plan upon their invitation to the banquet.
+
+High risk, high return—Subaru had agreed to the revised plan on the condition that they switch back to the original plan if circumstances called for it.
+
+Even so, he had never imagined Abel would pull it off this well.
 
 “————”
 
-“I shall not repeat myself a third time, Zikr Osman. It is your loss. Surrender at once and order your officers to lay down their arms. Otherwise, it is not wine that shall fill your goblet tonight, and rather your own blood.”
+“I shall say it again, Zikr Osman. It is your loss. Surrender at once and order your officers to lay down their arms. Otherwise, it is not wine that shall fill your goblet, but blood.”
 
 Holding the blade steady against the frozen general’s neck, Abel delivered his ultimatum across the hushed hall.
 
 Yet as Subaru watched Zikr’s face, what flickered in the general’s wide eyes was not the panic of a man fearing for his life—nor was it the defiant glare of a cornered soldier preparing to die.
 
-It was a look of profound, dawning recognition and disbelief.
+It was a look of uncertainty, of doubt.
 
 “Dancer, you… no, could it be that you are…”
 
 As if beholding an existence he could scarcely believe stood before him, Zikr’s lips trembled around the words—
 
-Right before the spell broke among the surrounding tables.
+It was clearly no ordinary reaction to a mere dancing girl—and it was right after that thought occurred to Subaru.
 
-“—Kh! You treacherous curs! Unhand the General at once—!”
+“—Hk! You treacherous curs! Unhand the General at once—!”
 
 Snapping out of their drunken stupor at the sight of steel at their commander’s throat, three senior officers nearest the dais lunged forward to tackle Abel from behind.
 
 Faster than their hands could reach Abel’s back, however, silver flashes streaked across the room and buried themselves deep into the lunging officers’ forearms and thighs—throwing knives whipped from the side of the stage by a twisting Kuna.
 
-“…Sorry ’bout that, boys, except the Chieftain gave us strict orders not to let anyone put a scratch on Abel’s pretty face.”
+“…Sorry ’bout that, boys, but the Chieftain gave us strict orders not to let anyone put a scratch on Abel’s pretty face.”
 
 While rattling her tambourine during the dance, Kuna had unobtrusively palmed half a dozen steak knives off the banquet tables along the edge of the floor.
 
-As the three officers crashed to the carpet clutching their skewered limbs, the rest of the room hesitated—all save one massive, bearded Third-Rank General near the center table.
+As the officers crashed to the carpet clutching their skewered limbs, the rest of the room hesitated.
+
+Yet one figure dodged Kuna’s blade and leaped clear.
 
 “Laughable! Do you think toothpick tricks like that will stop an officer of the Empire?!”
 
-Swatting a fourth throwing knife out of the air with the steel vambrace on his forearm, the bearded giant drew a heavy two-handed broadsword from beside his chair and charged straight at Abel’s exposed back like a bull.
+The bearded giant roared, catching another throwing knife on his arm and swatting it away.
+
+Ignoring the bleeding, he drew his own heavy broadsword and charged straight at Abel’s exposed back like a bull.
 
 “Abel—!”
 
-With his blade still trained on Zikr’s throat to keep the commander pinned, Abel did not turn around as Subaru’s warning shriek rang out.
+With his blade still trained on Zikr to keep the commander pinned, Abel stood with his back exposed.
 
-Raising the heavy broadsword in both hands, the bearded officer swung it down toward the back of Abel’s skull—
+Subaru’s warning shriek rang out, yet the dancing princess did not so much as stir.
 
-“—Kh!”
+The bearded officer swung the heavy broadsword down toward Abel’s back—
 
-In that split second, having snatched a decorative hunting bow and quiver off the wall rack behind the musicians’ corner, Taritta drew the string to her ear and locked her green eyes onto the charging giant.
+“—Kuh.”
 
-Her stage fright burned away by pure warrior instinct, lethal intent flared in Taritta’s eyes as she aimed dead center at the man’s heart.
+In that split second, Taritta, who had snatched a bow from one of the soldiers, gritted her teeth and took aim at the man.
+
+She drew back the nocked arrow, aiming at the soldier rushing toward Abel. A light flared in Taritta’s green eyes—lethal intent.
+
+To save Abel and stop the attack, she was aiming to take the man’s life.
 
 “Don’t kill him!!”
 
-“—Kh!”
+“—Hk!”
 
 A fraction of a second before Taritta’s fingers loosed the string, Flop’s urgent shout rang out right beside her.
 
-Flinching by a hair’s breadth to spare the man’s life at Flop’s cry, Taritta shifted her aim an inch to the right as she released—driving the heavy arrow clean through the charging giant’s right shoulder joint instead of his heart.
+Hesitation flickered in Taritta’s eyes at Flop’s cry, throwing her aim slightly off. The arrow she released struck the man in the right shoulder rather than the back.
 
 “Gaaah?!”
 
 Spun halfway around by the bone-crushing impact of the shot, the bearded giant crashed heavily onto his side—yet the heavy broadsword flying from his numbed fingers kept hurtling forward on pure momentum, spinning end over end straight toward the back of Abel’s head.
 
-Even as Subaru’s heart stopped, Abel tilted his head a fraction of an inch to the left without taking his eyes off Zikr; the whirling tip of the broadsword grazed past the back of his skull—slicing cleanly through the cord fastening his wig—before burying itself three inches deep into the floorboards with a thunderous crash.
+For a moment, the broadsword looked set to split Abel’s skull from behind. Yet its whirling tip grazed just short of the back of his head before burying itself in the floorboards with a thunderous crash.
+
+Having come within a hair of losing his life, Abel had narrowly survived.
+
+And then—
 
 “—Ah.”
 
-With the fastening cord severed, the long raven wig slid loose from Abel’s head and whispered down onto the carpet at his feet.
+Abel’s braided black hair came undone, spilling loose.
+
+The tip of the broadsword had sliced through the hair clasp, undoing the carefully tied knot. No, it did not stop there—the loosened wig had lost its purpose, and the false black hair whispered down onto the carpet at his feet.
 
 Gone were the waist-length tresses of the dancing princess—leaving the man standing in dancer’s silks with his own short, glossy black hair and uncovered face exposed to every eye in the hall.
 
 —Stripped of the soft veil of the dancing girl, the ice-cold Emperor of Vollachia stood revealed.
 
-“General Zikr! Pay no heed to me—cut these rebels down at once—!”
+“Second General! Cut these rebels down at once—!”
 
 “—Stand down! Nobody move a muscle!”
 
 As the wounded officers groaned on the floor and the remaining men reached for their hilts, Zikr’s ringing command brought the entire hall to an immediate freeze.
 
-Had the thirty officers in the room charged all at once regardless of Zikr’s life, Subaru’s five-member team would have been overwhelmed by sheer numbers.
+Had the officers charged blindly regardless of how many of them fell, Subaru’s five-member team would have been overwhelmed by sheer numbers—the very counterattack they most wanted to avoid.
 
-Zikr, however, flatly forbade his men to throw their lives away in a blind melee.
+Zikr, however, forbade his men to do so. With his own person captured and his officers also pinned down, he understood that the outcome was settled.
 
-Looking up into Abel’s bare face, the general asked quietly:
+And so—
 
 “If we comply with your demand, do I have your word that the lives of my men here will be spared?”
 
@@ -286,23 +312,27 @@ Looking coldly down at Zikr’s mortified face, Abel gave a quiet snort:
 
 “————”
 
-“Figuring that a man mocked as both a *Woman-Lover* and a *Coward* would let himself be seduced by a dancer and then meekly surrender to save his own skin…”
+“Figuring that a man mocked as both a *Woman-Lover* and a *Coward* would meekly surrender to save his own skin when a woman pointed a sword at him…”
 
-Had that been the reason, Zikr looked ready to bite his own tongue off in shame right here.
+What a humiliation that would have been.
 
-Yet what came out of Abel’s mouth next was something else entirely:
+Had that truly been the reason, Zikr might have died of sheer outrage and shame. Yet the reason Abel had given Subaru and the others for judging this plan workable was, at least, a different one.
 
-“A commander whose methodical, textbook troop handling yields few flashy triumphs, yet consistently brings his men home with minimal losses. Capable at the helm, yet lacking in reckless aggression—and therefore mocked by hotheads as a *Coward*.”
+It was this—
 
-“Yes… yes, that is—”
+“A commander whose methodical, textbook troop handling yields few flashy triumphs, yet consistently brings his men home with minimal losses. Capable at the helm, yet lacking in initiative—and therefore mocked by hotheads as a *Coward*.”
+
+“Yes… yes, that is so. I am, but…”
 
 “What are you misunderstanding, Zikr Osman?”
 
 “Eh?”
 
-Narrowing his dark eyes as he looked down along the length of the blade, Abel spoke in a flat, resonant baritone that made Zikr’s eyes fly wide open.
+Zikr’s eyes flew wide as Abel narrowed his own and asked that question.
 
-“That lesser men jeer at you as a coward is either the empty bluster of fools who look only at flash, or the prattle of imbeciles blind to strategic outcomes. I built this entire operation upon my trust in that exact quality of yours.”
+With Zikr still wearing that bewildered look, Abel continued, sword in hand.
+
+“That lesser men jeer at you as a coward is either empty bluster despite seeing your results, or the prattle of imbeciles blind to strategic outcomes. I built this entire operation upon my trust in that exact quality of yours.”
 
 “————”
 
@@ -310,37 +340,45 @@ Narrowing his dark eyes as he looked down along the length of the blade, Abel sp
 
 Holding the steel edge steady at the general’s neck, Abel looked straight down into Zikr’s eyes and asked that question.
 
-To anyone who did not know who Abel truly was, it would have sounded like the most arrogant backwards compliment in history—telling a man to his face *I bet my life on your being too cautious to fight back*.
+To anyone who did not know who Abel truly was, it would have sounded like an outrageous delusion.
 
-Even dressed in sheer dancer’s silks, Vincent Vollachia was physically incapable of speaking from anywhere other than the throne.
+Trusting a man’s cowardice and making that the basis of a plan’s prospects for success.
 
-Yet upon Zikr Osman, those words hit like a bolt of divine revelation.
+There was no guarantee that telling a man that to his face would not enrage him. If anything, it sounded like a deliberate attempt to provoke his anger and make the situation worse.
 
-What welled up inside Zikr’s wide eyes was an emotion almost impossible to put into words—an overwhelming, trembling awe that made the battle-hardened general look for a fleeting second like a maiden who had just received a love letter from her lifelong idol.
+Even dressed in sheer dancer’s silks, the man was physically incapable of humbling himself.
+
+Yet before that same Abel, Zikr Osman caught his breath.
+
+What welled up inside Zikr’s eyes was an emotion almost impossible to put into words—if Subaru had to name it, perhaps a kind of deeply moved astonishment.
+
+For a fleeting second, it was a reaction as fresh and innocent as a maiden receiving something from the one she loved—.
 
 “—We shall… lay down our arms at once. I shall issue strict orders to the entire garrison to surrender without resistance.”
 
 “A wise decision.”
 
-As Zikr bowed his head deeply in unconditional surrender, Abel gave a single regal nod and lowered his blade.
+As Zikr bowed his head deeply in unconditional surrender, Abel gave a single regal nod.
 
 Even with Abel still dressed in Bianca’s silks, such absolute imperial majesty radiated from that nod that not a single officer in the room dared utter a peep of protest as they unbuckled their sword belts and let their weapons clatter to the floor.
 
 And then—
 
-“Why are you standing there gaping, Natsuki Subaru? Get up to the roof and burn the garrison flag at once.”
+“Why are you standing there gaping? Get up to the roof and burn the flag at once.”
 
 “Bwuh?! M-me?!”
 
 “Who else? Out of everyone in this room, you are the sole person who did not lift a single finger once the blades came out.”
 
-Pointing a finger at her own nose in indignation, Subaru glanced around the banquet hall.
+Abel’s cold eyes bored into Subaru as she pointed a finger at her own nose and blinked.
+
+At his words, Subaru glanced around the banquet hall.
 
 Kuna had pinned the lunging officers with throwing knives; Taritta had shot the charging giant off his feet; Flop had shouted to keep the shot non-lethal and preserve their bloodless surrender; and Abel had captured Zikr and talked him into surrendering the entire city.
 
 Meanwhile, Subaru had indeed fallen flat on her backside when the giant charged and watched the whole five-second skirmish from the floor.
 
-“Move your legs. Without Mizelda’s main force entering the gates to secure the barracks, five of us cannot disarm three hundred soldiers down in the streets.”
+“Move your legs. Without Mizelda and the others, even disarming them is more than we can manage.”
 
 “I-I’m going, I’m going! Honestly, slave driver!”
 
@@ -348,9 +386,7 @@ Hiking up her dancer’s skirts, Subaru dashed out onto the third-floor balcony,
 
 Snatching a burning torch from a rooftop sconce against the cold night wind, Subaru touched the flame directly to the massive imperial banner—the standard of the Sword Wolf—flying from the central flagpole atop city hall.
 
-As the heavy cloth caught fire and blazed up into a towering pillar of crimson flame against the night sky, the signal went out across the city and the plains beyond:
-
-—The fortified city of Guaral had fallen without a single life lost.
+—To signal that the fortified city of Guaral had fallen.
 
 ***
 
@@ -358,23 +394,31 @@ The first of the two men on patrol in the lower city to spot the anomaly was Jam
 
 Rolling his eyes at how transparently Jamal kept glancing back toward headquarters, Todd had been methodically inspecting the residential alleys along the inner wall.
 
-In an old fortified city like Guaral, smuggling tunnels dug beneath cellar floors and narrow drainage grates wide enough for a child to squeeze through were a dime a dozen. Collapsing or boarding up every unmapped hole they found, Todd had kept his guard ratcheted to the maximum against the inevitable counterattack.
+In an old fortified city like Guaral, underground passages dug by ordinary households and smuggling schemes that used children to get through the walls were a dime a dozen. Methodically uncovering those schemes, Todd had kept his guard ratcheted to the maximum against the inevitable counterattack.
 
 “Zero chance a guy like that just packs up and walks away after what happened at the gate. Which means he’s 100 percent coming back to take a swing at this city—either sneaking a strike team through a tunnel to hit city hall, or setting fire to the districts to sow chaos… Or is there some other angle I’m missing?”
 
-If the enemy’s goal was simply wiping out the garrison, poisoning the wells or starting a conflagration upwind were both textbook plays.
+If the goal was simply bringing down the city, Todd could think of ways to massacre soldiers and civilians alike.
+
+Fire, water—even burying people in earth would kill them. If people stopped caring about the means, there was no end to the cruelty they could inflict.
 
 What kind of ruthless, underhanded move was that black-haired boy going to pull out of his hat next?
 
 What made that bastard so terrifying was how harmless and panicky he looked on the surface right up until the second his trap snapped shut on your neck.
 
-Which was why, even with a freshly stitched arrow wound in his ribs, Todd had refused to stay in bed tonight.
+No matter how many holes he plugged, Todd kept feeling that some still-undiscovered route was the enemy’s true objective.
+
+Which was why, even with a hole in his belly, Todd could not rest easy in the barracks.
 
 “Because leave it to the rest of these slobs, and they’ll miss half the holes in the wall…”
 
-Not every soldier in the garrison was as hopeless at detail work as Jamal, yet none of them were paranoid enough for Todd’s peace of mind.
+Not every soldier in the garrison was as hopeless at detail work as Jamal, yet many of them missed the finer details.
 
-Todd had never considered himself a genius; he simply operated on the bedrock premise that all human beings—himself included—were fallible idiots full of blind spots, which meant the only way to stay alive was to double- and triple-check every possible blind spot before the enemy found it.
+Todd had never considered himself a genius or particularly perceptive. Yet if you understood that you were a fool with plenty of shortcomings, there were any number of ways to fill those gaps.
+
+He could not understand how everyone could live without ever questioning their own stupidity.
+
+Every last human being was an idiot, so they ought to do the best they could as idiots.
 
 “—Huh?”
 
@@ -390,15 +434,17 @@ Knitting his brows, Todd stepped back out into the lane beside him.
 
 Lifting his gaze toward the towering silhouette of city hall rising above the central plaza, Todd’s voice died in his throat.
 
-Up on the top floor of city hall tonight, Second-Rank General Zikr and the senior staff officers were supposed to be enjoying a private banquet with that troupe of traveling dancers.
+Up on the top floor of city hall tonight, Second General Zikr and the senior staff officers were supposed to be enjoying a private banquet with that troupe of traveling dancers.
 
-Even if a few officers had gotten rowdy in their cups, however—
+It was hardly surprising if a few officers got carried away and did something stupid.
+
+Hardly surprising, except—
 
 “—You’ve gotta be kidding me.”
 
 Burning the imperial Sword Wolf banner flying from the roof of the command post was not drunken rowdiness.
 
-Blazing fiercely against the pitch-black night sky, the burning flagpole was a universally recognized military signal that the command post had fallen to the enemy.
+Even Todd was left speechless by an outrage so far beyond drunken rowdiness. Blazing fiercely and fluttering in the hot wind, the burning banner cast a red glow across the night sky.
 
 And standing right beside the blazing banner at the edge of the rooftop parapet, illuminated clearly by the leaping flames, was the silhouette of a woman Todd had spoken to face-to-face less than two hours ago.
 
@@ -406,35 +452,47 @@ With long, glossy black hair blowing in the night wind and sharp, unmistakable e
 
 “—Natsumi Schwarz.”
 
-The timid, trembling girl who had shrunk back behind a sentry claiming Jamal had scared her.
+Yes, Todd remembered the name she had given when he asked.
 
-And right now, that exact same woman was standing tall atop the roof of the captured headquarters with a lit torch in her hand, looking down across the city with not a trace of timidity anywhere in her posture.
+The timid, trembling girl who had shrunk back when Jamal pressed her. Yet he could clearly see that same woman boldly burning the imperial banner with the torch in her hand.
 
-Like hell that was a frightened street musician.
+There was not a trace of the weakness she had shown in that corridor.
+
+Surely this was no harmless drunken outrage.
+
+It was an unmistakable attack upon the Empire. And a burning flag at their headquarters meant that the place had fallen to the enemy.
 
 And the instant that realization clicked into place, a second, lightning-bolt deduction struck Todd’s brain right between the eyes.
 
 “Don’t tell me… *that* was you?!”
 
-Staring wide-eyed up at the black-haired figure of Natsumi Schwarz framed against the burning flag, Todd overlaid the height, the sharp sanpaku eyes, and the timing onto the black-haired boy from the forest camp and the runaway wagon.
+Staring wide-eyed up at the black-haired woman holding the torch—Natsumi Schwarz—Todd scrutinized her, speechless at the tiny possibility taking root inside him.
 
-The more he thought about it, the more every piece fit—and the more insane the audacity of the move became.
+The more he thought about it, the more it fit; the more he looked at her, the less she resembled him.
 
-Who in their right mind gets chased out of a heavily fortified city for their life, and then dresses up in women’s clothes and makeup to stroll right back through the front gate checkpoint three days later?!
+And yet that was precisely why it had worked so perfectly.
+
+Who in their right mind could dream up a move like this?
+
+To break straight through the enemy’s watch and take their stronghold by a method like that.
 
 “I wrote the front gate off completely… Never dreamed anyone would have the nerve to walk straight through the main checkpoint in broad daylight after a breakout like that!”
 
-Wait—what if even that frantic breakout through the main gate a week ago had been a deliberate feint?!
+Who could take such a reckless approach?
 
-“Did he let us spot him in town and stage that loud breakout through the front gate *on purpose*—just to plant the assumption in my head that he’d never dare use the front gate again?!”
+Naturally, they had been alert to anyone hiding in cargo or dragon carriages, and had intensified the checkpoints’ inspections. Yet an infiltration on foot, deliberately drawing attention, had been outside their expectations.
 
-While Todd had been running himself ragged sealing underground smuggling tunnels for three days straight, his nemesis had waltzed right through the front door as a traveling performer, charmed his way into the general’s private banquet, and decapitated the entire command structure of Guaral without firing a shot Outside.
+The first infiltration had already heightened their vigilance. Normal thinking would have made the enemy shift toward greater secrecy—.
+
+“Did he let us spot him *on purpose*—just to plant the assumption in our heads that he’d never dare come straight through?!”
+
+Then she had slipped into the city, been invited to headquarters as a dancer, brought down city hall and burned the imperial banner. All according to Natsumi Schwarz’s design.
 
 “…That guy’s a monster.”
 
-A genuine, icy shudder ran all the way down Todd’s spine.
+At the meticulousness of that plan, a genuine, icy shudder ran all the way down Todd’s spine.
 
-Here Todd had prided himself on being the most cautious, methodical realist in the garrison—and this *Natsumi Schwarz* had just played him like a fiddle from start to finish.
+Todd had thought he had spared no effort to find the best move—yet his opponent was a child of war who effortlessly surpassed him and mocked his efforts.
 
 To his own astonishment, Todd realized his fingers were trembling slightly at his sides.
 
@@ -444,41 +502,63 @@ To his own astonishment, Todd realized his fingers were trembling slightly at hi
 
 “Haaah?!”
 
-Unlike Todd, whose hawk-like eyesight had picked out Natsumi’s face on the distant rooftop, Jamal only saw that the flag on city hall was on fire.
+Unlike Todd, Jamal had not recognized the person who had set fire to the imperial banner.
 
-Grabbing the fuming Jamal by the back of his collar before he could charge toward the central plaza, Todd spoke rapidly:
+At that distance, he could hardly see the rooftop in detail. Only Todd’s special eyes had let him see it—and precisely because he could see it, he stopped Jamal.
 
-“If the banner on the roof is burning, city hall has already fallen, and General Zikr and every senior officer at that banquet are either dead or hostages! And that burning flag is the signal flare for the Shudraq waiting outside the walls to pour into the city!”
+With the imperial banner at headquarters burned, the city’s fall was beyond doubt.
+
+By now, Zikr and every officer at the banquet were probably dead. If they blundered over there, the most they could expect was to be cut down themselves.
 
 “So what—you’re telling me to turn tail and run?! And you call yourself an imperial soldier?!”
 
-“Pride won’t keep your head attached to your shoulders, Jamal! Listen to me: with the command post gone and every officer captured, the rest of the garrison is gonna fold in ten minutes flat. Unless we slip out of the city right this second, our only options are rotting in a cage or dying like dogs in the street!”
+“Pride won’t win you a victory or save your life. Besides, you can see it too, can’t you? City hall’s done for. The Second General and the others are dead. Before long, the Shudraq will enter the city.”
 
-Left to his own devices, Jamal was the exact type of hothead who would charge into fifty Shudraq archers swinging his twin swords, take down half a dozen of them, and get turned into a pincushion for zero strategic gain.
+“————”
 
-Lives were finite cards too—and burning yours out of wounded pride in a lost battle was the height of stupidity.
+“If we don’t run before then, our only choice will be a brave death in battle.”
 
-“Lucky for us, we’re standing right next to one of the wall smuggling tunnels we just boarded up five minutes ago. I’m prying the boards off and getting out of Guaral while the getting’s good. What about you?”
+Jamal was not the type to meekly accept the humiliation of being disarmed.
+
+His alternative would be to rush armed into the enemy’s ranks in a reckless display of valor, taking perhaps ten of them with him before dying himself.
+
+A Sword Wolf’s death, one might call it—but to Todd, it was nothing but a dog’s death.
+
+Lives were finite cards too.
+
+Using one to win was one thing; wasting it on a sore loser’s gesture was a shame.
+
+They had known each other a fair while. Todd thought they were close enough for him to offer that much advice. Probably.
+
+“There’s that hole in the wall we just sealed, right? I’m escaping through there. What about you?”
 
 “Guh, *kh*… You’re telling me to crawl away with my tail between my legs a second time?!”
 
 “Long as you stay alive, you get another shot at wiping the disgrace clean later. Die here, and you stay a loser forever. Anyway, I’m going—I don’t bet on fights with zero odds of winning.”
 
-Turning on his heel without waiting for Jamal’s answer, Todd bolted into the alley toward the hidden tunnel—and after three seconds of furious teeth-grinding, Jamal let out a roared “Goddammit!” and pounded down the alley right behind him.
+Truth be told, Todd would not join a fight with poor odds either, let alone no chance at all. Yet he could not spare the time to quibble over details with Jamal.
 
-As they pried the fresh boards off the wall culvert to slip out into the night before the Shudraq cordoned the city, Todd cast one last glance back over his shoulder toward the burning glow atop city hall:
+Turning on his heel, Todd broke into a run—and after a brief hesitation, Jamal let out a roared “Goddammit!” and followed him reluctantly.
 
-“Guess I’ll file your name away as *Natsumi* for now. —Until next time, O Child of War.”
+It would be a help if everyone were that simple, but the world did not work so conveniently.
+
+In any case—
+
+“Guess I’ll file your name away as *Natsumi* for now. —You child of war.”
 
 ***
 
-Once the Sword Wolf banner went up in flames atop city hall and word went out that Second-Rank General Zikr and the entire senior staff were in custody, the remaining imperial soldiers and municipal guards across Guaral laid down their arms with astonishingly little resistance.
+Once the imperial banner went up in flames and the soldiers realized city hall had fallen, they obeyed the calls to surrender with surprisingly little resistance.
 
-To Subaru, who had been bracing for street-by-street holdouts even with Zikr’s surrender order, watching five hundred armed men peacefully stack their weapons in the plazas was equal parts a massive relief and a cultural shock.
+The same went for the municipal guards. To Subaru, whose goal was a bloodless surrender, it was a massive help—and a surprising turn of events.
 
-“Whenever I watched historical dramas back home where a huge battle instantly ended the second the enemy general’s head was taken, I always figured that was just movie convenience…”
+“Whenever I watched historical dramas about the Warring States period, I always thought it strange that a battle ended the second the enemy general’s head was taken…”
 
-In reality, once the head of the command structure was cleanly captured and issued a formal order to stand down—especially when the municipal guards had zero desire to die for the army in the first place—nobody in the ranks was eager to throw their life away fighting a leaderless battle.
+If the general fell, the next highest-ranking man could become general and keep the battle going.
+
+From a layman’s perspective, one might expect no end until one side was wiped out or close to it, yet actual battles did not work that way.
+
+Even the imperial garrison, which should have held an overwhelming numerical advantage, had agreed to disarm the moment they learned that their commander, Zikr, had been captured.
 
 “All the same, that was a magnificent feat you pulled off tonight, Subaru… no, Natsumi.”
 
@@ -486,9 +566,13 @@ In reality, once the head of the command structure was cleanly captured and issu
 
 Letting out a long breath of relief over her padded chest at the sight of the bloodless victory, Subaru turned as Mizelda strode up—tilting a requisitioned bottle of banquet wine straight to her lips for a hearty swig.
 
-Having waited in concealment outside the walls with the main Shudraq force, Mizelda and her warriors had marched straight through the main gates the moment Subaru lit the rooftop beacon, finding the forewarned municipal gate guards more than happy to step aside and let them pass without a single arrow loosed.
+Having waited in concealment outside the city, Mizelda and her warriors had taken the burning imperial banner as the signal that city hall had fallen and marched in. The municipal guards had learned of the army’s defeat and apparently made no attempt to stop them.
 
-Down on the floor of the grand banquet hall, the overturned tables had been cleared to the sides to make room for the disarmed imperial officers sitting in neat, bound rows under Shudraq guard.
+With the Shudraq’s help, they had managed to capture most of the imperial soldiers.
+
+In the grand banquet hall, the wine and food had been cleared away, replaced by neat rows of bound imperial soldiers.
+
+Mizelda and the others were drinking the wine rather than waste it, though Subaru thought that rather emphasized their resemblance to barbarians happy to plunder.
 
 “Still, looking at all these soldiers packed in here… if we’d fought them head-on, it really would’ve been a bloodbath.”
 
@@ -498,7 +582,11 @@ Down on the floor of the grand banquet hall, the overturned tables had been clea
 
 “Stand proud, Natsumi! Through wit and cunning, you have demonstrated true valor—a victory we could never have won by our bows alone!”
 
-Clapping a heavy, approving hand onto Subaru’s shoulder, Mizelda flashed a dashing grin before striding over to praise Taritta and Kuna—where Taritta was beaming from ear to ear at her big sister’s praise while Kuna was currently being crushed in a back-breaking bear hug by an overjoyed Holly.
+Clapping a heavy, approving hand onto Subaru’s shoulder, Mizelda left her with a dashing grin.
+
+She headed straight over to praise Taritta and Kuna, who had made the greatest contributions to bringing down city hall.
+
+Even from a distance, Taritta’s eyes shining at her big sister’s praise made an endearing sight. Meanwhile, Kuna was bent practically double in a back-breaking bear hug as Holly checked that she was safe.
 
 “As long as Holly doesn’t accidentally snap our MVP Kuna’s spine in half before the night’s over… whoops.”
 
@@ -506,7 +594,7 @@ Clapping a heavy, approving hand onto Subaru’s shoulder, Mizelda flashed a das
 
 Turning with a fond smile on her painted lips, Subaru nearly bumped straight into someone standing quietly right behind her back.
 
-Looking down—or rather, roughly at eye level—Subaru’s breath caught:
+The person was—
 
 “R-Rem…”
 
@@ -526,7 +614,9 @@ Leaning on her wooden cane after entering the city alongside Mizelda’s rear gr
 
 “Tough crowd…”
 
-Slumping her shoulders at Rem’s dry reply, Subaru paused a beat later as the meaning behind her words sank in—and tilted her head:
+Subaru slumped her shoulders under Rem’s distrustful gaze.
+
+Yet a moment later, she tilted her head with a small “Huh?” Cold as Rem’s words sounded, did they not mean she had been worried about whether Subaru was hurt?
 
 “W-wait a second—does that mean you came over here to check because you were worried about whether I got hurt?”
 
@@ -542,9 +632,9 @@ Waving both hands frantically to walk back his assumption before she could get m
 
 Without changing her expression by a millimeter, a faint ripple crossed Rem’s pale-blue eyes:
 
-“I said that I was worried about you. Of course I was. No matter how absurd the disguise you wore into battle, the one who asked you to undertake this dangerous mission in the first place was me. If I did not even worry whether you returned safely after asking that of you, just how coldhearted a human being do you take me for?”
+“I said that I was worried about you. That is natural, is it not. No matter how absurd the plan was, the one who asked you to undertake it in the first place was me. If I did not even worry about you after asking that of you, just how coldhearted a human being do you take me for?”
 
-“N-no, no, no, I’d never think you’re coldhearted, Rem! I know better than anyone that Rem is warm, deeply devoted, maybe a little prone to jumping the gun once she sets her mind on something, and a bit frosty before she warms up to someone—which only makes the gap when she finally opens up ten times more—”
+“N-no, no, no, I’d never think you’re coldhearted, Rem! I know better than anyone that Rem is warm, deeply devoted, maybe a little prone to jumping the gun once she sets her mind on something, and a bit frosty before she warms up to someone—which only makes that gap irresistibly charming—”
 
 “————”
 
@@ -552,25 +642,41 @@ Without changing her expression by a millimeter, a faint ripple crossed Rem’s 
 
 “No, I was simply thinking how thoroughly creepy you are being right now.”
 
-“*Ugh!*” Clutching her padded chest as that blunt arrow pierced straight through her heart, Subaru staggered back a step—only for Rem to let out a quiet sigh and step one pace closer:
+“*Ugh!*” The words were so blunt that they pierced straight through Subaru’s padded chest.
+
+Clutching her false breasts as she staggered back from the pain, Subaru heard Rem let out a quiet, listless sigh. Then Rem stepped one pace closer—
 
 “Still, your manner of speaking aside… you truly found a way to pull it off. Just as you promised, you brought this entire fortified city down—and you did it without letting a single person die.”
 
-“…Strictly speaking, to live up to the word *bloodless*, I wanted zero injuries too, and a few of their officers took arrows or knives to the arm. Maybe that was asking too much…”
+“…Strictly speaking, to live up to the word *bloodless*, I wanted zero injuries too. Maybe that was asking too much…”
 
-“Who can say. Between you and Abel-san, perhaps next time you might even manage that as well. …Why did you just pull such a sour face?”
+“Who can say. Between you and Abel-san, perhaps you might even manage that as well, you know. …Why did you just pull such a sour face?”
 
 “…No reason at all, really.”
 
-Hearing Rem praise Abel in the same breath as him gave Subaru a petty twinge of jealousy right beneath his padded bodice, which he wisely swallowed before Rem could scold him again.
+Rem frowned suspiciously at Subaru’s sour face.
+
+In fact, he could hardly dispute what she said. This plan could never have worked without Abel’s help, and the man’s frightening ingenuity was undeniable.
+
+Even so, hearing Rem praise another man left a petty, uneasy feeling in his chest.
+
+“So even this false chest can feel things…”
+
+“I feel as though you are saying something rather foolish…”
+
+Under Rem’s flat stare, Subaru waved both hands with a hurried “No, no, no,” to cover himself.
+
+If he told Rem about his jealousy, she would only find him creepy. He could hardly blame her, yet it still hurt. One-way affection was painful.
+
+“Or would this count as reflection…? It passes straight through Emilia-tan, but I still feel like she accepts it…”
 
 “—Heeeey, Natsumi-chan, there you are! Heard you guys pulled off something super duper amazing in here—congratulations!!”
 
 “Whoa—Medium-san!”
 
-Bounding across the banquet hall with heavy, joyous strides came Medium, carrying Utakata perched on one broad shoulder and Louis perched on the other.
+Bounding across the banquet hall with heavy, joyous strides came Medium. Subaru leaned away from her looming approach, yet it did no good—Medium leaned forward to close that distance again.
 
-Looking around the hall at the rows of captured soldiers with sparkling eyes, Medium leaned in close:
+Beaming, Medium looked around the hall at the soldiers, carrying two girls—Utakata and Louis—perched on her shoulders.
 
 “Did Natsumi-chan and the girls really capture all these soldiers without a big brawl?! Color me amazed! Oh, oh, and where’s my new Big Sis Flora?! Did Big Sis do a good job too?!”
 
@@ -580,11 +686,11 @@ Looking around the hall at the rows of captured soldiers with sparkling eyes, Me
 
 “Ooooh!”
 
-Clicking his heels together as he stepped out from behind a pillar—having already washed off Flora’s makeup and changed back into his usual merchant’s tunic—Flop spread his arms wide with a beaming grin.
+Announcing his presence with a single loud step, the handsome Flop appeared in the hall, and Medium’s round eyes grew wider still.
 
-Staring wide-eyed as her brother appeared where Flora had been, Medium gasped aloud:
+There was the very same Flop she had traveled with and known so well for so long.
 
-“Big Bro! It’s Big Bro! Wait—does that mean Big Bro wasn’t actually my Big Sis after all, and the Big Sis I thought was my Big Sis was actually my Big Bro this whole time?!”
+“An-chan! It’s an-chan! Wait—does that mean an-chan wasn’t actually my Big Sis after all, and the Big Sis I thought was my Big Sis was actually my an-chan this whole time?!”
 
 “Hahaha, I haven’t the foggiest clue what you just said, sister mine! Regardless, here I stand in one piece—so whether I am your big brother or your big sister is the most trifling of details, wouldn’t you say?!”
 
@@ -592,43 +698,89 @@ Staring wide-eyed as her brother appeared where Flora had been, Medium gasped al
 
 “Little sister or little brother, big brother or big sister—we are family all the same!”
 
-Laughing at the top of his lungs, Flop threw his arms around Medium’s waist, and Medium—still carrying Utakata and Louis on her shoulders—began spinning round and round in a giant human carousel as all four of them howled with laughter.
+The O’Connell siblings’ conversation had its own peculiar rhythm, yet it had reached a conclusion in that same rhythm.
+
+Laughing, Flop threw his arms around Medium’s waist, and Medium—still carrying the girls on her shoulders—began spinning round and round.
+
+Flop’s feet lifted off the ground as the great whirl began, and the siblings’ and children’s joyous laughter rang through the hall.
 
 “What a surreal sight…”
 
 “Medium-san was worried sick about Flop-san outside the walls as well, you see. …Incidentally, how much longer do you intend to remain dressed in that outfit? For the rest of your life?”
 
-“‘For the rest of my life’ is way harsh! Cute as I look like this, Natsumi is strictly a temporary form… The only reason I haven’t changed back yet is that I’ve been running around nonstop since lighting the signal fire on the roof!”
+“‘For the rest of my life’ is way harsh! Cute as I look like this, Natsumi is strictly a temporary form… I’m fated to return to my old self one day.”
 
-“Is that so. If you are looking for Abel-san, he went into the commander’s office at the back of the hall with General Zikr a few minutes ago.”
+“Does ‘one day’ mean you will stay that way for quite some time yet?”
+
+“I just happened not to have time to change yet!”
+
+Rem looked at him with suspicion—or, more plainly, as though he were a pervert—and Subaru was not mentally tough enough to bear it forever.
+
+In fact, he was still dressed as a woman because he had been run off his feet with little tasks: burning the imperial flag, then welcoming the People of Shudraq into the city, and so on.
+
+Circumstances had simply kept Subaru from changing. He had certainly not stayed as Natsumi Schwarz on purpose.
+
+“I haven’t, you know?”
+
+“Is that so. If you are looking for Abel-san, he is in the room at the back with the commander.”
 
 “You totally didn’t believe my excuse just now, did you!”
 
 Sent off by Rem’s flat stare, Subaru hiked up her skirts one more time and walked toward the closed doors of the commander’s private office at the rear of the hall.
 
-Taking Guaral without bloodshed was a massive milestone, yet for Subaru and Rem, it was still only a stepping stone toward their real goal: securing safe passage home to Lugunica.
+She would have liked to stay and celebrate their bloodless victory with Rem and everyone else, yet she could hardly let her guard down and do nothing but rejoice.
 
-Knocking lightly and pushing open the office door with a “Pardon the intrusion”:
+Taking Guaral was still only a stepping stone. Subaru had to think about the coming civil war that would shake the Empire, and what position he would take within it.
 
-Inside the requisitioned mayor’s office, the former occupant of the desk chair had traded places—with Abel, already changed back into men’s clothing, lounging in the high-backed chair while the afro-headed Zikr Osman knelt on the carpet before the desk with his head bowed.
+For that purpose—
+
+“Pardon the intrusion.”
+
+Calling out, Subaru pushed open the door of the separate room at the rear of the hall.
+
+It had originally been the private office of city hall’s master, the mayor, yet its owner had been driven out and a replacement ruler now occupied the chair.
+
+First it had been Second General Zikr, yet now it was a man more arrogant still.
 
 “—Ah, it is you. Still parading around in that getup, are you?”
 
-“Leave my outfit out of this—I haven’t had five minutes to wash my face yet! More importantly, what’re you doing sitting alone in a room with the enemy general without a single guard?! There’s a limit to being reckless!”
+The man who gave that snort with his cheek resting on his hand was Abel, already changed out of his dancing costume and into men’s clothing.
+
+Zikr’s tousled head was bowed before him; apart from them, no one else was in the room.
+
+“Leave my outfit out of this! More importantly, what’re you doing alone in a room with the Second General without a single guard?! There’s a limit to being reckless!”
 
 “Had this man harbored the slightest intent to offer resistance, I would have kept a blade at his throat. However, no such intent exists within him. Is that not so, Zikr Osman?”
 
 “—Yes. It is precisely as Your Excellency says.”
 
-At Abel’s prompt, the kneeling Zikr answered in a voice ringing with bone-deep reverence—addressing Abel without hesitation as *Your Excellency*.
+At Abel’s prompt, Zikr answered, calling him that name.
+
+*Your Excellency*—the clear reverence for a superior proved he had judged Abel to be more than some bandit with a cross-dressing hobby.
+
+In other words, Zikr understood Abel’s true identity as he knelt here.
 
 “Wait—you already told him who you are?”
 
-“There was no need to spell it out. Evidently, he suspected the truth while watching my dance—and confirmed it in his head the moment my wig fell and I spoke to him in the hall.”
+“There was no need to spell it out. Evidently, he noticed during my dance. No, more precisely, he understood it in his head after the dance.”
 
 “——?”
 
-As Subaru tilted her head in amazement, Zikr bowed his afro even lower toward the carpet:
+Not understanding Abel’s rephrasing, Subaru tilted her head.
+
+Yet at that assessment, Zikr bowed his afro even lower, as though showing still greater respect.
+
+Here was a rare person who fully recognized and respected the fact that Abel was Emperor—something Subaru had barely felt until now.
+
+“Yet if you have perceived it without my disclosure, all the better. Zikr Osman, serve me. I shall not treat you ill.”
+
+“Yes! For Your Excellency’s sake, I, Zikr Osman, shall stake my very life!”
+
+“W-wait, wait—are you serious?! You haven’t even heard any of the circumstances yet!”
+
+Still seated in his chair, Abel had demanded fealty, and Zikr had agreed on the spot.
+
+Convenient as it was, it all seemed too good to be true. Yet in answer to Subaru’s question, Zikr shook his head firmly—
 
 “When Your Excellency stood before my eyes in the flesh and called for my service, answering that call was my sole duty as a General of the Empire. Above all else, I wish to swear even deeper fealty to Your Excellency today than ever before!”
 
@@ -636,35 +788,61 @@ As Subaru tilted her head in amazement, Zikr bowed his afro even lower toward th
 
 “Your dance was a vision I shall carry to my grave, Your Excellency! Yet even more than that—”
 
-Pressing both fists hard against the carpet, Zikr lifted a face shining with almost tearful devotion:
+Abel made his cold joke without even smiling, yet Zikr’s fervor remained strong. Pressing both fists hard against the carpet, Zikr lifted a face shining with almost tearful devotion:
 
-“Never in my wildest dreams did I imagine that Your Excellency the Emperor not only remembered the old nickname I despised as my greatest shame… and even saw through the slander to place your faith in my true character as a commander…!”
+“Never in my wildest dreams did I imagine that Your Excellency not only remembered my old nickname… the one I cursed as nothing but a disgrace… but even placed your faith in it…!”
 
 “Need you marvel at the obvious? He who sits at the pinnacle of the Empire must comprehend the length and breadth of his realm and the measure of his vassals alike. Any General of the Empire may at any moment become an arm or a leg that I move directly. Were the Emperor ignorant of the nature of his own limbs, how could he stride across the realm without stumbling?”
 
 “Never, Your Excellency! Which is why this humble servant counts today the highest honor of his life!”
 
-Watching the hardened Second-Rank General tremble with overwhelming gratitude as he swore undying fealty on the spot left Subaru’s jaw hanging open.
+Trembling with overwhelming gratitude, Zikr swore his fervent loyalty to Abel.
 
-In the span of five minutes, without offering a single bribe or making a single threat, Abel had turned the commander of the enemy expeditionary force into a fanatically loyal vassal purely through imperial charisma and psychological insight.
+Taken on its own, this turn of events seemed almost too convenient. Yet Zikr’s profile was so intense that Subaru could find no room to doubt his sincerity.
 
-“With Zikr Osman’s submission, the senior officers and the three hundred imperial regulars under his command in this city are now ours. Combined with the walls of Guaral, we finally have a proper foothold and a core army.”
+At the same time, Subaru was overwhelmed by Abel’s charisma, and by the fierce imperial pride and conviction supporting it.
 
-“Even so, Your Excellency, three hundred regulars and the warriors of Shudraq remain far too small a force to march openly against the capital. Therefore, our first move ought to be luring the reinforcement column dispatched from the imperial capital inside the city gates under the impression that I still hold Guaral for them, and compelling their surrender as well—”
+He did not know how many people in the Empire were called *Generals*. Even if Zikr stood out among them, could Abel really remember him well enough to be certain he could bring down the city?
 
-As Zikr immediately began mapping out the next phase of the civil war for Abel—
+Considering that another general might have been assigned this city, Subaru felt certain Abel could have drawn out this same outcome regardless of who it was.
+
+The Emperor, a man so far above him, knew him. He understood Zikr’s strengths and weaknesses, had built a strategy around them, and had caught him perfectly in his design and defeated him.
+
+Perhaps Zikr felt like a high-school baseball pitcher who had just had a home run hit off him by a professional he admired.
+
+Though the comparison hardly fit when what had actually happened was something as violent as war.
+
+In any case—
+
+“With Zikr Osman’s submission, the officers under his command should join us as well. Combined with the walls of Guaral, we finally have a proper foothold and a core army.”
+
+“Even so, Your Excellency, we will certainly lack the strength to face other forces. Therefore, our first move ought to be inviting the reinforcements that should be sent from the imperial capital into the city, and calling upon them to surrender—”
+
+With the addition of someone versed in the Empire’s affairs and able to devise strategy, their discussion was turning into a proper war council in the blink of an eye.
+
+Unlike Abel, who accepted that readily, Subaru strongly resisted this start of preparations for a full-scale war. He wanted to speak with Abel before that discussion progressed.
+
+About what would become of Subaru and Rem now that the fortified city had fallen.
+
+Unfortunately, Subaru never got the chance to raise that subject.
+
+Because—
 
 “—The reinforcement column from the imperial capital?”
 
 At those words from Zikr, Abel’s eyes narrowed sharply, the air in the office dropping ten degrees in an instant.
 
-Rising abruptly from his chair, Abel strode past Zikr and threw open the doors back into the grand banquet hall, his voice thundering across the room:
+As Subaru and Zikr stared in surprise, Abel rose abruptly from his chair and strode back into the grand banquet hall.
 
-“—Close and bar the main gates of the city this instant! Even if a lone messenger approaches under a flag of truce, do not open them an inch!”
+And then—
+
+“—Close and bar the main gates of the city this instant! Do not entertain even an envoy!”
 
 At Abel’s sudden, urgent roar, every conversation in the banquet hall froze dead.
 
-Recognizing the deadly seriousness in Abel’s voice before anyone else, Mizelda immediately barked at her sister:
+Naturally, since even Subaru and Zikr, who had just been talking with him, did not understand, Mizelda and the others could not know what Abel intended either.
+
+Yet his urgency was enough to tell them that something was seriously wrong.
 
 “Taritta, go! Run to the main gate and see that it is barred shut at once!”
 
@@ -672,15 +850,21 @@ Recognizing the deadly seriousness in Abel’s voice before anyone else, Mizelda
 
 “—Go!! Do not sully the name of Shudraq with hesitation!!”
 
-At Mizelda’s fierce shout, Taritta bolted out the doors of the banquet hall at full sprint toward the city gates.
+Mizelda’s harsh shout struck the hesitant Taritta.
 
-And as Flop stepped forward with a bewildered “Mister Village Chief, whatever is the matter? Seeing the color change in your face like that is rare indeed!”—
+Taritta’s eyes widened at a voice that carried almost murderous force, and she hurried out of the hall. She would go straight to the guards and order the main gate closed.
 
-“I have no time for your prattle right now, merchant! Every soul in this hall must prepare for immediate combat! Zikr Osman, arm your officers at once! Mizelda, form your warriors—”
+That would carry out Abel’s instruction, yet—
 
-“Uuuuh!!”
+“Village-chief-kun, whatever happened? Seeing you turn pale like that is rare indeed!”
 
-Right in the middle of Abel’s rapid-fire orders, a high-pitched, terrified shriek from a child tore through the banquet hall.
+“I have no time for your prattle right now, merchant! We must put ourselves in order at once. Zikr Osman, persuade your officers! Mizelda, you and your people—”
+
+“Uh-uh-uuh—!!”
+
+Brushing aside Flop’s concern, Abel briskly sent orders flying.
+
+Yet his instructions to Zikr and Mizelda, the leaders of their respective groups, to gather their people were cut short by a child’s piercing tantrum.
 
 “Ow, ow, ow, what’s wrong, what’s wrong?! Louis-chan, what happened?!”
 
@@ -688,25 +872,45 @@ Right in the middle of Abel’s rapid-fire orders, a high-pitched, terrified shr
 
 “Lu! Calm down! Uu is right here!”
 
-Atop Medium’s shoulder, Louis was yanking frantically on Medium’s hair and thrashing in sheer terror, streaming huge tears down her cheeks as she pointed a trembling finger toward an empty corner of the high-ceilinged hall.
+Medium reeled in surprise as Louis pulled at her ornament-laden hair. On her shoulder, Louis cried out desperately while Utakata tried to calm her.
 
-Hurrying over to Medium’s side with her cane, Rem looked toward the empty corner where Louis was pointing—as did Subaru and Abel.
+Yet Louis’s thrashing did not subside. Huge tears streamed down her cheeks, and her face stiffened as though she feared something.
 
-Nothing was there. Just an empty stretch of floor beneath the high arched windows—
+“Louis-chan, please calm down! What is wrong? If something has happened, I will listen properly, so please do not cry…”
+
+“Uuh!”
+
+“Huh? Is there something over there?”
+
+Unable to stand by and watch Louis sob, Rem went to her. Noticing Rem’s approach, Louis pointed tearfully toward a corner of the banquet hall.
+
+Rem followed her finger with her eyes, as did Subaru and Abel. Yet nothing was there. Nothing should have been there—.
 
 “Mizelda!!”
 
 “O-ooooooh—!!”
 
-Glaring at that seemingly empty corner of the hall, Abel bellowed Mizelda’s name—and without a micro-second’s hesitation, the Chieftain of Shudraq whipped her heavy bow off her back, nocked four arrows between the fingers of her right hand at once, drew the string to the limit of her immense strength, and loosed all four shafts simultaneously into the empty air.
+Glaring at that empty space, Abel was the first to bellow Mizelda’s name.
 
-With force enough to punch clean through stone, the four arrows slammed into the empty corner—detonating the floorboards and wall masonry in a blinding cloud of dust and splinters.
+As though answering him, the Chieftain of Shudraq whipped her bow off her back, grabbed four arrows in her right hand, nocked all four at once and drew the string taut.
 
-And from dead center inside that cloud of pulverized stone, a soft, unhurried girl’s voice drifted out:
+It was a tremendous shot, unleashed by the powerful body of Shudraq’s chieftain.
+
+The four shafts flew toward the empty space Louis had pointed to. Each might have recalled the strike of the Hunter who had killed Subaru in the forest.
+
+They carried enough force to tear Subaru’s torso apart had he been the one hit.
+
+The floor and walls, which should have been sturdier than the arrows, shattered, sending a cloud of dust across the hall.
+
+As soldiers leaped clear and caught their breath, Subaru and the others peered into that cloud, wondering whether the cause of Louis’s alarm was inside—.
 
 “—Shots like that… won’t kill me, you know.”
 
-Quiet, languid, and almost sleepy in its cadence, the young woman’s voice sounded utterly out of place on a battlefield.
+A soft, unhurried voice drifted into the smoke-filled hall.
+
+A woman’s voice, Subaru’s ears told him. Quiet, languid, and almost sleepy, with little variation of emotion.
+
+In that instant of tightly drawn tension, it felt utterly out of place.
 
 Yet what followed a split second after her voice was a nightmare incarnate.
 
@@ -716,75 +920,145 @@ Yet what followed a split second after her voice was a nightmare incarnate.
 
 ***
 
-“——Kkh!!”
+“—Hkk!!”
 
-Engulfed from head to toe in roaring fire in an instant, Mizelda let out a strangled, soundless gasp as she burned like a living torch.
+Engulfed from head to toe in roaring fire in an instant, Mizelda let out a strangled, soundless gasp.
 
-“—Kh, Holly!!”
+At the sight of her turned into a human-shaped mass of flame, everyone was frozen, unable to act.
 
-“G-got iiiit!!”
+“—Hk, Holly!!”
 
-Reacting to Kuna’s frantic scream before anyone else could move, Holly lunged across the floor, hoisted an enormous decorative waterurn filled with tens of gallons of water in both arms, and hurled the entire vessel straight at Mizelda’s feet.
+“G-got iiit!!”
+
+Reacting to Kuna’s frantic scream before anyone else could move, Holly lunged across the floor, hoisted an enormous decorative water urn filled with water in both arms, and hurled the entire vessel straight at Mizelda’s feet.
 
 Shattering on impact, the deluge of water doused the flames consuming Mizelda as the badly burned chieftain collapsed smoking onto the flooded floorboards.
 
-And as the dust cloud in the far corner of the hall settled, the figure standing at its center came into view.
+The flames had lasted only an instant, yet Subaru could not imagine the agony of having her entire body scorched.
 
-—Standing barefoot atop the shattered stone was a slender, brown-skinned girl wearing little more than a tattered white cloth wrapped loosely around her curves.
+What had happened? Subaru could not keep up with how quickly the situation was changing. All he registered was an unfamiliar figure in the center of the chaotic hall.
 
-With cropped, silver-white hair, a white eyepatch covering her left eye, a thick, bushy canine tail swaying behind her hips, and what looked like an ordinary wooden tree branch held lightly in her right hand, her sleepy, childlike face contrasted sharply with her mature figure.
+Gradually, the others noticed that figure too.
 
-While everyone else in the devastated hall stared in paralyzed shock at the girl who had just incinerated Mizelda in a heartbeat, one voice rang out cold and sharp across the room:
+—Standing there was a beautiful, brown-skinned girl with most of her skin exposed.
+
+With silver-white hair, an eyepatch over her left eye, a thick, bushy tail growing from her hips, and what looked like an ordinary wooden tree branch in her hand—
+
+Her emotionless, childlike face contrasted sharply with her mature figure, giving a strangely unbalanced impression.
+
+Yet there was no question that this lovely girl had caused what had just happened.
+
+What she had done, what she wanted, who she was—all of it was unknown—.
 
 “—So it is you, Arakiya.”
 
-Fixing his piercing dark eyes upon the barefoot girl—Arakiya—was the deposed Emperor of the Sacred Vollachian Empire.
+Yet while everyone was frozen, one man knew the girl’s name and called it.
 
-Giving the wooden branch in her hand a lazy swing from side to side, Arakiya tilted her head toward Abel:
+Fixing his piercing dark eyes upon the girl—Arakiya—was the deposed Emperor of the Sacred Vollachian Empire.
+
+Facing the very same imposing aura that had made Zikr pledge immediate fealty, Arakiya merely gave the branch in her hand a lazy swing from side to side—
 
 “It’s been a while, Your Excellency.”
 
-“You appear to be in good health. —Sending you here alone shows Chisha has cast aside all restraint.”
+“You appear to be in good health. —Chisha, too, shows no mercy.”
 
-“I won’t hold back, you know? Because Your Excellency is dangerous.”
+“I won’t, you know? Because it’s dangerous.”
 
-Beside a grim-faced Abel, Zikr Osman’s face went ashen as a strangled whisper escaped his lips:
+The conversation seemed casual, but that was only on Arakiya’s side.
 
-“First-Rank General… Arakiya…”
+Abel’s strained expression made it clear that even if they could communicate, she was no one they could hope to reason with.
+
+Just who was this girl, who recognized Abel as Emperor and still addressed him so casually?
+
+“First General… Arakiya…”
 
 “…Wait, what did you just call her?”
 
-Hearing the title Zikr had just breathed, Subaru felt his cheek twitch as Zikr’s trembling voice confirmed his worst fear:
+Now standing beside Zikr, Subaru felt his cheek twitch at the words the general forced out.
 
-“First-Rank General Arakiya… one of the Nine Divine Generals, the mightiest warriors of the Empire!”
+He wanted to have misheard. Yet Zikr’s eyes were earnest, his face slick with cold sweat, extinguishing that possibility.
+
+And as if to prove it was no mistake, Zikr repeated himself.
+
+“First General Arakiya… one of the Nine Divine Generals, the mightiest warriors of the Empire!”
 
 “And the Second of the Nine Divine Generals, at that. —Which makes her the second strongest combatant in the entire Vollachian Empire.”
 
 “Second strongest in the *entire Empire*…?!”
 
-At the center of the hall’s horrified gasps, Arakiya lifted her wooden branch slightly and puffed out her chest by an inch:
+Zikr’s cry had been supplemented by Abel’s words, and Subaru could no longer maintain his composure as he shouted.
+
+At the center of the hall’s astonishment, Arakiya lifted her wooden branch—
 
 “I’m important.”
 
+She puffed out her chest proudly.
+
 “————”
 
-Forming a wide semicircle around the fallen Mizelda, the remaining seventeen Shudraq warriors in the hall nocked arrows to their bows—while Subaru snatched a fallen longsword off the floor with both hands:
+The Shudraq in the hall gradually began forming a ring around Arakiya. Mizelda had fallen to the first attack, leaving seventeen—including the noncombatant Utakata. Subaru did not know whether that was enough fighting strength.
+
+Yet—
 
 “Like hell we’re letting you ruin the bloodless victory we just fought so hard to win—!”
 
+Spitting that out like a curse, Subaru picked up one of the confiscated swords too.
+
+Drive her back, chase her off, beat her down and capture her—whatever it took, they had to make their victory in Guaral certain.
+
 “Trying hard… is pointless.”
 
-The instant Arakiya murmured those words and swung her wooden branch once, alocalized tornado erupted *inside* the banquet hall—tearing tables, pillars, Shudraq warriors, bound imperial soldiers, and Subaru alike off their feet and churning the entire room inside a meat grinder of howling wind.
+The next instant, a localized tornado erupted *inside* the banquet hall—tearing people, objects, Shudraq warriors, bound imperial soldiers, and Subaru alike off their feet and churning the entire room inside a meat grinder of howling wind.
 
 “————”
 
-Slammed into floor, wall, and ceiling in a violent spin that stripped away all sense of up or down, Subaru barely kept hold of consciousness only because—
+Slammed into floor, wall, and ceiling in a violent spin that stripped away all sense of up or down, Subaru was nearly knocked unconscious by the pain.
 
-“I… shall never allow… a lady to be harmed… while I draw breath…”
+“Gah.”
 
-Having thrown his own body around Natsumi as a human cushion the instant the gale hit, Zikr Osman slumped unconscious onto the rubble beneath her, bleeding from the head.
+Sprawled on the floor, staring at the broken ceiling, he slowly began to grasp what had happened. Probably a tornado.
 
-Looking wildly around the demolished hall through ringing ears, Subaru saw every single Shudraq warrior and imperial soldier knocked cold across the wreckage—while out on the half-collapsed stone balcony, leaning heavily against the cracked railing with blood trickling down his forehead and one arm hanging limp at his side, stood Abel.
+An enormous tornado had erupted indoors in an instant, swallowed Subaru—no, all of them—and violently spat them out.
+
+People and objects, enemies and allies alike—Arakiya’s tornado had ravaged the room without distinction.
+
+Even so, Subaru had barely kept hold of consciousness because—
+
+“A… lady… I cannot let her… be hurt any more…”
+
+Groaning those words, Zikr let his arms fall slack around the Subaru he held.
+
+The instant the tornado hit, he had pulled Subaru close and tried to shield him from the destructive impacts. His body had provided only a little cushioning, yet it was enough to keep Subaru conscious.
+
+Yet—
+
+“You’ve gotta be kidding…”
+
+Looking around the demolished hall, Subaru breathed those words in despair.
+
+Among the wreckage, every Shudraq warrior who had been preparing to fight lay on the floor, put out of action.
+
+If anything, those who had shown hostility seemed to have suffered the worst damage.
+
+Could Arakiya’s tornado really have chosen its targets even while unleashing such destruction?
+
+“—Where’s… Rem?”
+
+Bearing the pain throughout his body, Subaru searched the hall for her.
+
+She might have been struck unconscious like the Shudraq. If she had landed badly, even the worst was possible.
+
+Searching the room, Subaru spotted something.
+
+It was not Rem. Not Rem, yet it caught his eye.
+
+For even after the tornado’s onslaught, that man had stood on his own feet and made it to the half-collapsed balcony, where he leaned against the railing and glared at Arakiya.
+
+“Abel…”
+
+However he had protected himself in that tornado, Abel’s injuries were minimal—yet blood trickled down his forehead and one arm hung limp, a painful sight all the same.
+
+Even so, Abel stared straight at Arakiya, his eyes undiminished in spirit.
 
 “For an obedient puppet, you put on quite the grand entrance, Arakiya. Have you forgotten for what purpose you entered my service in the first place?”
 
@@ -792,21 +1066,39 @@ Looking wildly around the demolished hall through ringing ears, Subaru saw every
 
 “—More poison poured into your ear by Chisha, I take it.”
 
-Step by unhurried step, barefoot across the rubble, Arakiya walked straight toward the wounded, unarmed Abel on the balcony to deliver the killing blow—
+Abel lowered his eyes slightly and let out a heavy, blood-tinged breath.
 
-Until—
+Though her face showed little emotion, unmistakable anger burned in Arakiya’s eyes as she walked slowly across the rubble toward Abel on the balcony.
+
+Surely he had not retreated there merely to look impressive. Yet wounded and empty-handed as he was, Subaru could see no way for Abel to turn this around.
+
+Every step by which Arakiya closed the distance looked like another count toward Abel’s death.
+
+One step, then two, Arakiya approached him, and then—
 
 “U-aaaaah—!!”
 
-With a fierce war cry from behind a cracked stone pillar along the side of the hall, Rem put every ounce of her Oni strength into shoving the fractured multi-ton column over—sending the massive stone pillar crashing straight down atop Arakiya’s head!
+A high war cry rang out, and a pillar toppled into the space Arakiya was about to pass through.
 
-Only for—
+Stone shattered and snapped with a deafening crash as a primitive weapon of sheer mass—at least several hundred kilograms—hurtled toward her.
+
+It was Rem who had done it, hiding behind the pillar and waiting for her moment.
+
+Having stayed conscious through the tornado, Rem had hidden there, probably in view from Abel’s position. Concealing her presence, she had waited for Arakiya to advance and timed her shove with Abel’s gaze.
+
+A final attack they could make in this situation, putting Rem’s great strength to use.
+
+The pillar fell true, bearing down to crush Arakiya’s slender body—
 
 “Hmm?”
 
 “—No way.”
 
-Without Arakiya even glancing upward, the stone floorboards beneath her bare feet liquefied like melted taffy, surged upward into an earthen arch that caught the falling multi-ton pillar mid-air, and hardened solid again on the spot.
+Without Arakiya even glancing toward it, the floor beneath her feet deformed like pulled candy, rose to catch the falling pillar, and hardened solid again on the spot.
+
+It felt like watching a piece of avant-garde art completed, as though it had been there all along.
+
+Rem’s all-out effort had failed to reach Arakiya—or even divert her attention.
 
 Turning her single eye toward the base of the broken pillar where Rem knelt panting, Arakiya blinked in mild surprise:
 
@@ -814,47 +1106,83 @@ Turning her single eye toward the base of the broken pillar where Rem knelt pant
 
 “You are…!”
 
-“…Please don’t get in my way. Because I don’t want to hurt a fellow demi-human.”
+“…Please don’t get in my way. Because I don’t want to hurt one of my own.”
 
-When Rem reached furiously for a chunk of stone rubble to hurl at her anyway, Arakiya gave a small wave of her branch—unleashing a blast of wind that blew not only the rubble around Rem, and the entire rear wall and roof section of city hall behind her clean into the night sky.
+“One of your own…?”
 
-“I’m bad at holding back my strength. Next time, you’ll get blown away too.”
+Rem’s face flushed with anger, as though asking what on earth she meant.
 
-“Then go ahead and try! After doing all of this to everyone here, what reason could you possibly have to hesitate now?!”
+Yet sadly, with such a vast gap in their strength, anger was only an emotion, and the will to resist could achieve nothing.
+
+Rem reached for a chunk of stone rubble, intending to attack by throwing it this time.
+
+Yet Arakiya swung her branch and raised a wind that blew away every last piece of rubble around Rem.
+
+Every last piece, literally. It was not only the rubble on the floor that flew away—the wall and ceiling behind Rem, the parts making up the building’s upper floor, were torn away one after another.
+
+“I’m bad at holding back my strength. You’ll get blown away too.”
+
+“Then, then, why do you not go ahead and try? After doing all of this, what reason could you possibly have to hesitate now? That is…”
 
 “…That’s a shame.”
 
-Drooping her shoulders slightly, Arakiya raised the wooden branch in her hand to obliterate Rem on the spot.
+At Rem’s teeth-gritted reply, Arakiya drooped her shoulders in disappointment.
+
+Yet her action was as brutal and simple as her gesture was endearing. Slowly, she raised her branch, ready to shatter Rem’s existence with a phenomenon on an entirely different scale.
 
 —And that was the one sight in this world Natsuki Subaru could never stand by and watch happen.
 
 “A-aaaaaah—!!”
 
-Howling at the top of his lungs to burn away the pain screaming through every bruised bone in his body, Subaru launched himself across the rubble and threw himself squarely between Arakiya’s raised branch and Rem.
+Howling at the top of his lungs to drive away the pain throughout his body, Subaru sprang into motion.
 
-If it kept Rem alive, dying right here was fine by him.
+For this one instant, the fear that froze him and the uncertainty of what lay ahead were only obstacles.
 
-Dressed in a woman’s gown with a padded chest, painted face, and tangled wig—looking like a complete clown—Natsuki Subaru spread both arms wide in front of the girl he loved and braced himself to take the full force of a Divine General’s strike head-on.
+Abandoning thought, he rushed forward on instinct and threw himself between Arakiya and Rem.
 
-“—Kh!”
+He wanted at least to shield her from the destruction that should have struck her.
 
-Behind his back, he heard Rem’s sharp intake of breath as he shielded her with his body.
+Dying was fine. If it kept Rem alive, dying right here was fine by him.
 
-Squeezing his eyes shut as Arakiya’s branch swung down to blow them both into oblivion—
+In truth, he did not want to die. Death would ruin everything—that was Natsuki Subaru’s cursed fate—yet even so, he did not mind dying here.
+
+Dressed in a woman’s gown with a padded chest, painted face and wig, having even taken pains to make his skin look fairer—in that ridiculous pursuit of beauty, Natsuki Subaru faced the danger for the girl he had to protect, as though he were coughing up blood.
+
+“—Hk!”
+
+Shielding Rem behind him, Subaru spread both arms wide.
+
+He heard Rem catch her breath as she realized he had thrown himself in front of her.
+
+Yet he would never know what she thought or felt about that act. The chance to learn would never come.
+
+It would be snatched away in an instant by the destruction called Arakiya—.
 
 “—What a laughably unsightly display of self-sacrifice. Still, it is not entirely without merit.”
 
-No searing heat, no tearing wind, no mortal agony struck Subaru’s body.
+That voice reached Subaru’s ears just as he had prepared himself to lose everything, leaving nothing behind.
 
-Blinking his eyes open in disbelief at the haughty, ringing alto voice echoing from directly in front of his nose, Subaru froze.
+Eyes squeezed shut to accept the end, Subaru caught his breath as he realized that no heat or sense of loss, no pain, agony or thirst—none of the things that might bring *death*—had struck his body.
 
-Standing squarely between Subaru’s outstretched arms and Arakiya—having just cleaved the incoming tempest of elemental destruction cleanly in two with a single sweep of a blazing crimson sword held in her right hand—was a woman who had no earthly business being in this city.
+Then he slowly opened his eyes and saw it.
 
-With imperious, arrogant crimson eyes that took for granted that the entire world existed to kneel at her feet, folding her arms beneath her ample bosom as a cruel, breathtaking smile curved her lips—
+Subaru stood with his arms spread wide, shielding Rem. And in front of him was someone’s back.
+
+It was not Arakiya. She stood beyond that back, frozen in place, astonishment plain on her face.
+
+The one who had brought that astonishment to Arakiya held a blazing crimson sword aloft in her right hand, cutting down all the destruction that should have swept toward them.
+
+Imperious, arrogant crimson eyes that took for granted that the entire world existed to kneel at her feet.
+
+Folding her arms beneath her ample bosom, mockery played over a face of cruel, breathtaking beauty—a woman who had no earthly business being here.
 
 “—Ah.”
 
-Before a speechless Subaru, the woman who was the very incarnation of the word *crimson* gave an amused snort:
+At the appearance of someone who could not possibly be here, Subaru could only catch his breath.
+
+Shielding him behind her, the woman who was the very incarnation of the word *crimson* gave an amused snort.
+
+And then—
 
 “There is no need to give your name, fool. You need only call out mine.”
 

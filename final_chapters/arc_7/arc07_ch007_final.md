@@ -226,7 +226,7 @@ Had Beatrice not patched him up back then, Subaru would have had to go through l
 
 “——? Todd-san?”
 
-As Subaru shuddered at that grisly memory, Todd let out a quiet,almost somber breath. When Subaru knitted his brows at the sudden shift in mood, Todd closed one eye with a “Nah.”
+As Subaru shuddered at that grisly memory, Todd let out a quiet, almost somber breath. When Subaru knitted his brows at the sudden shift in mood, Todd closed one eye with a “Nah.”
 
 “Personally, I’m just glad a cruel thing like healing magic isn’t anywhere near me, pal.”
 

@@ -186,7 +186,7 @@ Walking through the dense, pitch-black forest was like groping one’s way throu
 
 “Whoops, sorry. Thanks for catching me again…”
 
-“It’s fine, y’knooow~. I’m super strong, so it’s no trouble at aaall~.”
+“It’s fiiine~. I’m super strong, so it’s no trouble at aaall~.”
 
 Saying that, a woman with yellow-dyed hair steadied Subaru as he nearly stumbled.
 
@@ -222,7 +222,7 @@ At this rate, even if their showing in the ritual proved less than stellar, the 
 
 “—That is the face of a man indulging in convenient wishful thinking.”
 
-“…Stop reading people’s thoughts off their expressions and the look in their eyes. You do it too—are everyone in the Empire like that?”
+“…Stop reading people’s thoughts off their expressions and the look in their eyes. You do it too—is everyone in the Empire like that?”
 
 “I neither know nor care what has left you so fed up, nor whom you are comparing me against. However, people of the Empire learn to observe others closely in order to survive. That is the difference between us and the people of the Kingdom.”
 
@@ -428,7 +428,7 @@ As was always the case, witchbeasts were built from the ground up with the physi
 
 Starting to call out the name of his partner who was not here—*ko*—Subaru clenched his back teeth.
 
-Whenever an sudden crisis struck, before he even consciously thought about it, Subaru had grown used to relying on his partner Beatrice’s judgment and responsiveness as his best move.
+Whenever a sudden crisis struck, before he even consciously thought about it, Subaru had grown used to relying on his partner Beatrice’s judgment and responsiveness as his best move.
 
 Right now, that habit was showing itself as a glaring lack of responsiveness on Subaru’s own part—
 
@@ -454,7 +454,7 @@ His head shoved roughly downward, Subaru was pinned flat against the dirt. Looki
 
 Still, it was not a particularly large cloak. There was no denying it was too small for two grown men to huddle under, leaving Subaru pinned beneath Abel straddling his back.
 
-“Wh-what are you… oh, right, the *concealment*!”
+“Wh-what are you… oh, right, the Concealment!”
 
 “Indeed. So long as we kill our breathing, the beast cannot immediately spot us either. …Even so, what rotten luck. Had the Rite of Blood and Life been anything other than a test of martial prowess, we would have had a smoother path.”
 
@@ -704,7 +704,7 @@ Above all, fire scattered on such a grand scale meant—
 
 “Some method of perceiving heat, I take it. —Even that will avail you no longer.”
 
-Wrapping himself in his *concealment* cloak, Abel caused the giant snake to lose track of his lunging figure entirely.
+Wrapping himself in his Concealment cloak, Abel caused the giant snake to lose track of his lunging figure entirely.
 
 “————Kkh!!”
 
@@ -738,7 +738,7 @@ Tossed by the bone-crushing impact, Abel’s slender frame was blasted sideways 
 
 Toward Abel, who was sprawled on the dirt spitting blood, the giant snake swung its head.
 
-With murderous fury glinting in its eyes at this once-in-a-lifetime chance to turn the tables, the giant snake glided straight toward Abel. Reeling from the blow, Abel could neither stand nor spare the leeway to wrap himself in his *concealment* cloak.
+With murderous fury glinting in its eyes at this once-in-a-lifetime chance to turn the tables, the giant snake glided straight toward Abel. Reeling from the blow, Abel could neither stand nor spare the leeway to wrap himself in his Concealment cloak.
 
 Its cavernous maw yawned wide, poised to swallow Abel whole in true giant-snake fashion.
 
@@ -748,7 +748,7 @@ Seeing that unfold right before his eyes left no time to think.
 
 Blurting out those words was something he had not done in a very long time.
 
-Yet for Subaru, who had relived his own footsteps through the Books of the Dead inside the Pleiades Watchtower, the memory of having tried to draw witchbeasts to himself that way felt as vivid as if it had happened yesterday.
+Yet for Subaru, who had relived his own footsteps through the Tomes of the Dead inside the Pleiades Watchtower, the memory of having tried to draw witchbeasts to himself that way felt as vivid as if it had happened yesterday.
 
 Which was precisely why, in that split second, the move sprang immediately to mind.
 
@@ -756,11 +756,11 @@ Which was precisely why, in that split second, the move sprang immediately to mi
 
 As color drained from the world, sound vanished, and even the flow of air ceased to register, what came to Subaru’s side instead was a black shadow spilling out into the frozen world.
 
-It was an existence of the exact same nature as that vast tide of black shadow that had surged upon a devastated Subaru after he cleared the Trials and lost Shaula—
+It was an existence of the exact same nature as that vast tide of black shadow that had surged upon a devastated Subaru after he cleared the Examinations and lost Shaula—
 
 *—I love you.*
 
-“…Yeah, I’ve heard it till my ears are calloused.”
+“…Yeah, I’ve heard it a thousand times.”
 
 To that brief murmur, Subaru answered in kind.
 

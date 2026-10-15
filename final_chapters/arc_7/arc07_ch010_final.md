@@ -494,7 +494,7 @@ Those words, however, lit a fire inside Subaru.
 
 “What about you—are you really fine just sitting there picking apart everything I do? I don’t know why you’re in a place like this, except are you seriously okay with getting caught and calling it a day?”
 
-When Subaru had first spotted him, Abel had been wearing that *concealment* cloak of his, acting as though he had come to the forest with a definite purpose. Even setting that aside, according to Todd, he was someone who casually handed away a magnificent dagger of the sort bestowed by the Emperor himself.
+When Subaru had first spotted him, Abel had been wearing that Concealment cloak of his, acting as though he had come to the forest with a definite purpose. Even setting that aside, according to Todd, he was someone who casually handed away a magnificent dagger of the sort bestowed by the Emperor himself.
 
 It was hard to imagine—and impossible to believe—that he had been here for no reason at all.
 
@@ -518,7 +518,7 @@ Saying that, Abel unfolded his arms and slowly rose to his feet on the spot.
 
 Staring wide-eyed at that slender standing figure and his words, Subaru froze stiff.
 
-“What is the matter with thatslack-jawed face of yours? It is an insolent look to turn upon me.”
+“What is the matter with that slack-jawed face of yours? It is an insolent look to turn upon me.”
 
 “I-insolent or not, I don’t know, except… do you actually believe what I said? Because the People of Shudraq—”
 
@@ -594,7 +594,7 @@ A power distinct from mere brawn or swordsmanship dwelt within Abel.
 
 “Ukyan?!”
 
-Leaving Subarudrenched in sweat over his narrow escape, Abel abruptly called out to someone. Immediately reacting to the tone of his voice, a tiny shriek rose from the shadows.
+Leaving Subaru drenched in sweat over his narrow escape, Abel abruptly called out to someone. Immediately reacting to the tone of his voice, a tiny shriek rose from the shadows.
 
 When a startled Subaru turned around, he saw the figure of the young girl peering timidly toward them from the shade of a tree some distance away from the cage, right where Abel’s gaze was pointed.
 

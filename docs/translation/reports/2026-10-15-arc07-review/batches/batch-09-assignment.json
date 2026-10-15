@@ -1,0 +1,191 @@
+{
+  "id": "batch-09",
+  "chapters": [
+    {
+      "chapter": "arc07_ch049",
+      "final_path": "final_chapters/arc_7/arc07_ch049_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch049_jp.md",
+      "run_path": "translations/work/arc07_ch049-audit-20261015",
+      "final_sha256": "a02d4d8299505745b4739a409295ef414c16bd15a9cef34980795ee7f7e468f8",
+      "source_sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669",
+      "bytes": 37102,
+      "word_count": 6275,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 353,
+        "english_body_units": 353,
+        "source_dividers": 4,
+        "english_dividers": 4,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.472202+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "a02d4d8299505745b4739a409295ef414c16bd15a9cef34980795ee7f7e468f8",
+        "source_sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669",
+        "reference_sha256": "06de210cc41f7bf3fee436b6e4f57d16d0a184eb8ca6a2fc9f6318b5642a92aa",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch050",
+      "final_path": "final_chapters/arc_7/arc07_ch050_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "run_path": "translations/work/arc07_ch050-audit-20261015",
+      "final_sha256": "a9b0d30421c2b0f4c5f111bd1083de9dcb7cafb4d2d6ec400a5061d6f4af3efd",
+      "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
+      "bytes": 38044,
+      "word_count": 6411,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 363,
+        "english_body_units": 363,
+        "source_dividers": 4,
+        "english_dividers": 4,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.498778+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "a9b0d30421c2b0f4c5f111bd1083de9dcb7cafb4d2d6ec400a5061d6f4af3efd",
+        "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
+        "reference_sha256": "2a3743639ee1c6c53cad5ae67fac3ed8459426cd95d7532b93992b3dd702a973",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch051",
+      "final_path": "final_chapters/arc_7/arc07_ch051_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch051_jp.md",
+      "run_path": "translations/work/arc07_ch051-audit-20261015",
+      "final_sha256": "f9c3a1aa324ae31a1b1a084e7b656505d8f4f24aaedf8d14bcca7f0ee2757da9",
+      "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
+      "bytes": 31502,
+      "word_count": 5258,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 257,
+        "english_body_units": 257,
+        "source_dividers": 1,
+        "english_dividers": 1,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.522586+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "f9c3a1aa324ae31a1b1a084e7b656505d8f4f24aaedf8d14bcca7f0ee2757da9",
+        "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
+        "reference_sha256": "ee9b31e9ac79d5233b8372498e864d6b93bc93c2365e24827d3d81d2638fdefc",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch052",
+      "final_path": "final_chapters/arc_7/arc07_ch052_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch052_jp.md",
+      "run_path": "translations/work/arc07_ch052-audit-20261015",
+      "final_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22",
+      "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
+      "bytes": 29408,
+      "word_count": 4886,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 295,
+        "english_body_units": 295,
+        "source_dividers": 2,
+        "english_dividers": 2,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.545408+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22",
+        "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
+        "reference_sha256": "1d9f117b9f139379f4710ff31aed96595ef3247701d77467b635d0cd1854427d",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch053",
+      "final_path": "final_chapters/arc_7/arc07_ch053_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch053_jp.md",
+      "run_path": "translations/work/arc07_ch053-audit-20261015",
+      "final_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+      "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+      "bytes": 48748,
+      "word_count": 8133,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 500,
+        "english_body_units": 500,
+        "source_dividers": 5,
+        "english_dividers": 5,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.592621+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+        "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+        "reference_sha256": "f17c650d3bcd5403e76802bbf9f103891cbe90a834c9291377693a6cd44cb258",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch054",
+      "final_path": "final_chapters/arc_7/arc07_ch054_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch054_jp.md",
+      "run_path": "translations/work/arc07_ch054-audit-20261015",
+      "final_sha256": "234f2739e3df5fbcd2d948a0e079318250ff6e7fae5ee1111c60355c5c9221f8",
+      "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
+      "bytes": 59835,
+      "word_count": 9986,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 544,
+        "english_body_units": 544,
+        "source_dividers": 6,
+        "english_dividers": 6,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:37.623295+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "234f2739e3df5fbcd2d948a0e079318250ff6e7fae5ee1111c60355c5c9221f8",
+        "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
+        "reference_sha256": "06ac3e56eeeccbe8288294ba70e681a1e1b25a5abad9ed30f586881edb0d2782",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    }
+  ]
+}

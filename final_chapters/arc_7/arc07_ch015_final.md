@@ -128,7 +128,7 @@ Up to this point, however, Rem had remained cooperative, never making unreasonab
 
 “And I’m saying I felt like that icy strain just thawed out a tiny bit!”
 
-Under a gaze from Rem best reserved for looking at something filthy, Subaru felt a freshnick in his heart. Still, he carefully filed that wound away as another precious gift from Rem and scratched his cheek with a finger.
+Under a gaze from Rem best reserved for looking at something filthy, Subaru felt a fresh nick in his heart. Still, he carefully filed that wound away as another precious gift from Rem and scratched his cheek with a finger.
 
 “I don’t know every single thing about you either, Rem. Still, I know a lot more about Rem than the current you does. If there’s anything you want to ask, I’m more than willing to answer everything I can. Though…”
 
@@ -268,13 +268,13 @@ In terms of raw draw weight, Utakata’s childlike strength probably could not k
 
 Though for hunting game meant to be eaten, poison was obviously out of the question.
 
-“And Come to think of it…”
+“And come to think of it…”
 
 Touching a finger to his lips, Subaru fell into thought over the subject of heavy bows.
 
-Specifically, the *hunter* who had attacked Subaru and Rem inside the forest before they were taken captive at the imperial encampment. The master archer who had saved Subaru and Rem from a witchbeast once, and killed Subaru in another loop.
+Specifically, the Hunter who had attacked Subaru and Rem inside the forest before they were taken captive at the imperial encampment. The master archer who had saved Subaru and Rem from a witchbeast once, and killed Subaru in another loop.
 
-That hunter’s true identity remained a mystery even now.
+That Hunter’s true identity remained a mystery even now.
 
 Which was why, when Holly had shot the black stag through the heart earlier, the blood had drained from Subaru’s face for a split second.
 
@@ -286,7 +286,7 @@ At that point in time, Subaru and Rem had been suspicious outsiders trespassing 
 
 Finding Subaru shouting at the top of his lungs as he searched for Rem, a Shudraq sentry could hardly be blamed for judging him a dangerous threat and moving to eliminate him. And the same went for that clash involving the witchbeast afterward.
 
-In the first place, the hunter had protected Subaru and Rem from the witchbeast first. —So there was scant reason to label whoever it had been an unconditional enemy.
+In the first place, the Hunter had protected Subaru and Rem from the witchbeast first. —So there was scant reason to label whoever it had been an unconditional enemy.
 
 “Holly-san and Kuna-san get along very well, do you not.”
 
@@ -318,7 +318,7 @@ In the end, wearing herself out to zero effect, Kuna slumped her shoulders and g
 
 Against a Holly who marched entirely to the beat of her own drum, Kuna’s protests echoed in vain into the open sky.
 
-Watching the two of them go at it, Subaru could not help superimposing the image of a certain long-suffering, martial-minded civil official back home onto the perpetuallyPut-upon Kuna.
+Watching the two of them go at it, Subaru could not help superimposing the image of a certain long-suffering, martial-minded civil official back home onto the perpetually put-upon Kuna.
 
 “Kuna’s got her hair dyed green too, so even their signature color overlaps… Man, that guy really finds a way to assert his presence even when he’s nowhere near the scene.”
 
@@ -580,7 +580,7 @@ Taking their wishes to heart, Subaru swallowed back the lump rising in his throa
 
 In answer, Holly and Kuna—each in her own distinct way—gave him a firm nod.
 
-“Holly-san, Kuna-san, thank you very much for everything along the road. I shall not forget my gratitude toward the two of you and everyone of the People of Shudraq.”
+“Holly-san, Kuna-san, thank you very much for everything along the road. I shall not forget my gratitude toward the two of you and all of the People of Shudraq.”
 
 “…See that you don’t. Hear you’ve got a habit of forgettin’ important stuff, after all.”
 

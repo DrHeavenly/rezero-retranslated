@@ -282,7 +282,7 @@ If anyone in this room stood a chance of cutting through the old man’s slipper
 
 “Enough of your games, Olbart.”
 
-—it was the *oni*-masked man alone,bringing down a blade of sheer imperial presence to cleave straight to the point.
+—it was the *oni*-masked man alone, bringing down a blade of sheer imperial presence to cleave straight to the point.
 
 Without shifting his posture an inch on the sofa, Abel pinned Olbart with a gaze twice as sharp and frigid as before, bringing the old man’s spinning teacup to a halt.
 

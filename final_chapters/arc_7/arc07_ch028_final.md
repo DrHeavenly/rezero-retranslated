@@ -70,7 +70,7 @@ Though he had had the rug pulled cleanly out from under him, Zikr answered calml
 
 For the commander of a fortified city, guarding against secret passages was only natural preparation. Yet the orders Zikr had issued while reigning on the defensive had ended up serving as a tailwind for the soldier who had escaped with Arakiya.
 
-“In all likelihood, the soldier who carried off the First-Rank General was a member of the search party assigned to those secret passages. Just as Lord Abel stated, one does not attempt such a feat without odds of success. If so, he was able to pull it off precisely because he knew there was a usable route.”
+“In all likelihood, the soldier who carried off the First General was a member of the search party assigned to those secret passages. Just as Lord Abel stated, one does not attempt such a feat without odds of success. If so, he was able to pull it off precisely because he knew there was a usable route.”
 
 “Can’t we pinpoint the locations of those collapsed passages on a map or something?”
 
@@ -328,7 +328,7 @@ Or more specifically, not merely the sky, but a creature that claimed the sky as
 
 “Yeah, call it flying dragon express delivery. Honestly, when the Princess jumped off all by herself, I thought it was the end of the world. No way I could pull off a stunt like that, and I couldn’t even get down until they lowered the altitude for me.”
 
-“A flying dragon… The water dragons back in Pristella spooked me plenty, too.”
+“A flying dragon… The water dragons back in Priestella spooked me plenty, too.”
 
 Alongside water dragons, which were fantasy creatures distinct from ground dragons, the existence of flying dragons now surfaced as well.
 
@@ -376,11 +376,11 @@ Kuna and Holly kindled the fighting spirit of the People of Shudraq following th
 
 “The circumstances are already widely known. The question is, who started it? Whose plot was it?”
 
-“—The one who drew up the scheme would be Prime Minister Berstetz.”
+“—The one who drew up the scheme would be Chancellor Berstetz.”
 
 To Priscilla’s question, Abel answered with hostility smoldering in his dark eyes.
 
-A Prime Minister was the de facto pinnacle position overseeing affairs of state, the closest aide to a king or emperor. If the pinnacle of military officers was a general or knight commander, this could be called the pinnacle of civil officials.
+A Chancellor was the de facto pinnacle position overseeing affairs of state, the closest aide to a king or emperor. If the pinnacle of military officers was a general or knight commander, this could be called the pinnacle of civil officials.
 
 In any case, it was the textbook number-two position best suited for staging a betrayal.
 
@@ -392,19 +392,19 @@ Abel paused there and quietly breathed out a sigh.
 
 Uncharacteristic of him, it was a reaction bordering on weakness, shown for the very first time. A faint vulnerability shown for the first time by a man who, as Emperor, had not wavered even when driven from his throne.
 
-The cause of that vulnerability was not the Prime Minister who had betrayed him, but—
+The cause of that vulnerability was not the Chancellor who had betrayed him, but—
 
 “I failed to see through the treasonous intent of the one I had set to keep watch over him—Chisha Gold… the Fourth of the Nine Divine Generals.”
 
-“—Impossible! First-Rank General Chisha?!”
+“—Impossible! First General Chisha?!”
 
 As Abel spat out that bitter regret, the one who blurted out a cry in spite of himself was Zikr.
 
-To Zikr, a Second-Rank General of the Empire, the names of the Nine Divine Generals unknown to Subaru were surely close to home. Drawing the eyes of the round table, he stroked his lush hair,
+To Zikr, a Second General of the Empire, the names of the Nine Divine Generals unknown to Subaru were surely close to home. Drawing the eyes of the round table, he stroked his lush hair,
 
-“First-Rank General Chisha is an unconventional powerhouse among the Nine Divine Generals. The First-Rank General himself is renowned more for his strategic brilliance than for his martial fame, and during the Imperial Selection Ceremony, he was said to have supported His Excellency Vincent better than anyone…”
+“First General Chisha is an unconventional powerhouse among the Nine Divine Generals. The First General himself is renowned more for his strategic brilliance than for his martial fame, and during the Imperial Selection Ceremony, he was said to have supported His Excellency Vincent better than anyone…”
 
-“Doesn’t that make him your top right-hand man? You’re telling me you got betrayed by both your political right-hand man, the Prime Minister, and your longtime right-hand general?”
+“Doesn’t that make him your top right-hand man? You’re telling me you got betrayed by both your political right-hand man, the Chancellor, and your longtime right-hand general?”
 
 “Do not repeat yourself. My right arm is attached to my right shoulder.”
 
@@ -428,25 +428,25 @@ Come to think of it, he felt like Julius had mentioned traveling to the Empire a
 
 “So, uh, His Excellency the Emperor got chased off the throne by his confidant and his closest aide, and the Arakiya girl has turned enemy too. …Ain’t that bad news? Don’t you have any allies on your side?”
 
-“Goz Ralfon, another of the Nine Divine Generals… that man exerted every effort to let me escape. Without him holding them back, I would not have been able to activate the teleportation mechanism.”
+“Goz Ralphon, another of the Nine Divine Generals… that man exerted every effort to let me escape. Without him holding them back, I would not have been able to activate the teleportation mechanism.”
 
-“Ooh, as expected of First-Rank General Goz…!”
+“Ooh, as expected of First General Goz…!”
 
 “However, if the Nine Divine Generals aside from Chisha and Arakiya have also turned traitor, there is no telling how long Goz could have held out alone. The likelihood that he fell in battle is high.”
 
 The existence of one of the Nine Divine Generals who had risked his life to protect Abel was a ray of hope, yet it sounded like a rather fleeting one. Even so, Zikr shook his head with a “No,”
 
-“If I may be so bold, no word of First-Rank General Goz’s passing has reached me. Whether killed in action or claimed by illness, the death of a figure of First-Rank General Goz’s stature could not be kept hidden for long.”
+“If I may be so bold, no word of First General Goz’s passing has reached me. Whether killed in action or claimed by illness, the death of a figure of First General Goz’s stature could not be kept hidden for long.”
 
 “Then there is a chance he is being held captive, is there?”
 
-“In all likelihood. No, without fail! For a warrior of First-Rank General Goz’s caliber!”
+“In all likelihood. No, without fail! For a warrior of First General Goz’s caliber!”
 
 At Abel’s words, Zikr offered a reverent bow.
 
 If he had earned such deep respect from a man like Zikr, then this Goz must be a figure of tremendous stature indeed. Either that, or contrary to the rugged-sounding name, she was a woman.
 
-“—With the Prime Minister and the Nine Divine Generals turned enemy, the Empire is tantamount to a land of death.”
+“—With the Chancellor and the Nine Divine Generals turned enemy, the Empire is tantamount to a land of death.”
 
 Before Subaru could interject with a pointless question, Priscilla, having finished listening to the account, murmured that. Sharing her view, Subaru raised a hand with a “Hey,”
 
@@ -474,7 +474,7 @@ Where Subaru had assumed they were at a dead end, Abel’s answer pointed in the
 
 And then—
 
-“Second-Rank General Zikr, the map.”
+“Second General Zikr, the map.”
 
 “Yes, sir! Right away!”
 
@@ -536,7 +536,7 @@ Receiving Abel’s words and realizing what followed from them, Subaru widened h
 
 And then—
 
-“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Vicious Old Man, Olbart Dunkelkenn. The White Spider, Chisha Gold. The Lion Knight, Goz Ralfon. The Cursed Tool Master, Groovy Gumlet. The Vivid Color, Yorna Mishigure. The Steel Man, Mogro Hagane. And the Flying Dragon General, Madelyn Eschart.”
+“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel Man, Mogro Hagane. And the Flying Dragon General, Madelline Eschart.”
 
 “————”
 

@@ -60,7 +60,7 @@ And even after rummaging through his memories, this crude ceiling still rang no 
 
 “The only place that comes close is the Sanctuary, except even when Garfiel had me locked up, the building itself was way more solid than this.”
 
-Adorable as Garfiel was nowadays calling him “Boss, Boss,” the memory of being bound hand and foot and confined by him remained vividly intact inside Subaru even if it belonged to a lost world.
+Adorable as Garfiel was nowadays calling him “Cap’n, Cap’n,” the memory of being bound hand and foot and confined by him remained vividly intact inside Subaru even if it belonged to a lost world.
 
 Not that he held a grudge over it, except being held captive was a rare enough life experience that you could hardly forget it even if you tried.
 
@@ -212,7 +212,7 @@ Rem, who had been held captive at the imperial encampment, was right here. That 
 
 Put bluntly, he was worried.
 
-Not for Louis’s safety, and rather for the damage that might be unleashed by leaving Louis unattended.
+Not for Louis’s safety, but rather for the damage that might be unleashed by leaving Louis unattended.
 
 “I’m gonna ask straight out: what happened to her… to Louis?”
 
@@ -292,7 +292,7 @@ Stroking Louis’s golden hair, Rem called out “Mizelda-san” a second time.
 
 “Aah-uuh!”
 
-With aprim turn of her chin, Rem endorsed the proposal to hand Subaru over.
+With a prim turn of her chin, Rem endorsed the proposal to hand Subaru over.
 
 When Subaru frantically called a halt to the deal, Louis chimed in with a shout of her own purely to ride the momentum of the moment.
 
@@ -308,7 +308,7 @@ Even for what came after, he could not fully tell where his actual memories ende
 
 “The vibe here makes it sound like you’d actually do it if I carelessly said ‘yes please,’ so I’ll pass.”
 
-In all likelihood, it was not a joke and rather an offer made in dead earnest.
+In all likelihood, it was not a joke but rather an offer made in dead earnest.
 
 Had he absentmindedly said “please do,” there would have been no taking it back.
 
@@ -356,7 +356,7 @@ Then Subaru and the others passed through the entrance of the assembly hall and 
 
 Whereupon—
 
-“Awake at last, are you? Quite thepampered life you lead, Natsuki Subaru.”
+“Awake at last, are you? Quite the pampered life you lead, Natsuki Subaru.”
 
 Sitting on the dirt floor of the assembly hall with one knee drawn up, a masked man greeted him with those words.
 
@@ -402,7 +402,7 @@ Checked by none other than the man himself, Taritta shook her head and backed do
 
 In a remarkably short span of time, he seemed to have won deep trust from the People of Shudraq. —No, rather than trust, *dominion* was the more accurate word for that dynamic.
 
-In Taritta’s demeanor lay neither fear nor simple trust, and rather deferential awe. And the same held true, to no small degree, for the other Shudraq women sitting around the fire.
+In Taritta’s demeanor lay neither fear nor simple trust, but rather deferential awe. And the same held true, to no small degree, for the other Shudraq women sitting around the fire.
 
 What methods he had used to bring that about, Subaru could not begin to imagine.
 
@@ -590,7 +590,7 @@ Convenient escapism like that was something Natsuki Subaru could not be permitte
 
 When Abel shook his head and declared that, Subaru widened his eyes with a “Huh?”
 
-It was the last thing he had expected to hear. Not only the fact that Abel was crediting Subaru with an achievement, and also that Subaru could not think of a single reason he deserved praise for it.
+It was the last thing he had expected to hear. Not only the fact that Abel was crediting Subaru with an achievement, but also that Subaru could not think of a single reason he deserved praise for it.
 
 Wondering what on earth the man was talking about—
 

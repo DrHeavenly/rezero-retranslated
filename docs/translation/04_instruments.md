@@ -1,5 +1,15 @@
 # Commands
 
+For explicitly requested repairs to saved finals lacking original writer provenance,
+prepare a new run and preserve the exact saved bytes in draft.md. The coordinator
+records the actual repair scope, authorization, finding IDs, source/reference
+hashes, baseline/output hashes and unresolved count in repair.json. After checking
+reviewed.md, use accept with --replace --saved-repair. This backs up the original
+and records an honest saved-repair result without creating a production acceptance
+receipt or claiming a full bilingual review. Only a matching existing publication
+exception follows the repaired bytes; this mode never adds an exception or
+overrides any existing production receipt.
+
 Use one interface; run `python3 tools/translation.py --help` for arguments.
 
 ```sh

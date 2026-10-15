@@ -214,7 +214,7 @@ Caught off guard by the interruption, Subaru glanced back at the *oni mask* on t
 
 “Oh, right, right, almost forgot we were talking about that! See how an old geezer’s train of thought keeps jumping the tracks? Getting old really hits a fella right in the bones, y’know.”
 
-“You, senile? Cease cracking unfunny jokes. If you truly mean to claim that advancing age has dulled your edge, then you ought to surrender your seat as a First-Rank General at once. The very fact that you have not done so proves your intentions lie elsewhere.”
+“You, senile? Cease cracking unfunny jokes. If you truly mean to claim that advancing age has dulled your edge, then you ought to surrender your seat as a First General at once. The very fact that you have not done so proves your intentions lie elsewhere.”
 
 “Hoh, listen to you talk! Even with that mask blocking your peripheral vision, you’re saying you can see right into this old man’s gut, youngster?”
 
@@ -234,7 +234,7 @@ If Olbart learned who was behind that *oni mask*, he would immediately move to f
 
 At the same time, there was no way Olbart would simply pack up and leave if they offered him nothing at all.
 
-“Holding the seat of the Third among the First-Rank Generals, you already stand near the very apex of the Empire. Yet your nature is avaricious. Even that exalted station is far from enough to satisfy you.”
+“Holding the seat of the Third among the First Generals, you already stand near the very apex of the Empire. Yet your nature is avaricious. Even that exalted station is far from enough to satisfy you.”
 
 “Well, being called a greedy old geezer beats being treated like a dried-up fossil, I guess, though neither one’s gonna win me any popularity contests with the ladies! Ka-ka-kakka!”
 
@@ -304,7 +304,7 @@ Ultimately, what Abel had put his finger on was the insatiable *thirst* driving 
 
 Abel had simply deduced that the natural outlet for a warrior’s thirst was seizing the highest medal of martial honor in the Empire—the seat of the First. —And honestly, how could Abel have guessed otherwise?
 
-An old man who held the rank of a First-Rank General, led an entire village of *shinobi* subordinates, and carried nearly a century’s worth of ties and obligations—how could any rational ruler guess that the old man’s fondest wish was to throw away everything he had built in life just to go down in history as the *shinobi* who assassinated the Emperor and get executed for it?
+An old man who held the rank of a First General, led an entire village of *shinobi* subordinates, and carried nearly a century’s worth of ties and obligations—how could any rational ruler guess that the old man’s fondest wish was to throw away everything he had built in life just to go down in history as the *shinobi* who assassinated the Emperor and get executed for it?
 
 Arrogant, high-handed, and ruthlessly self-centered as Abel was, as the Emperor of Vollachia, his baseline premise was always the preservation of his own life and rule.
 
@@ -374,7 +374,7 @@ And to keep Olbart from reaching out to rip off Abel’s mask himself, the only 
 
 “Whoa, wait, wait, quit trying to frame an innocent old man as the realm’s biggest arch-traitor! Can’t let my guard down for a second around a sharp-tongued squirt like you—gonna scare me into wetting myself for real.”
 
-“And yet you still aren’t getting angry or shutting this talk down. Even though you’re supposed to be one of the First-Rank Generals answering directly to His Excellency.”
+“And yet you still aren’t getting angry or shutting this talk down. Even though you’re supposed to be one of the First Generals answering directly to His Excellency.”
 
 Feeling the slender thread of a surviving future catch against his fingertips, Subaru hauled on it with everything he had.
 

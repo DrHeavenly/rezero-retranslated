@@ -818,7 +818,7 @@ The voice never became a voice.
 
 ***
 
-“—Kh, Rem!?”
+“—Hk, Rem!?”
 
 A sudden jolt back to consciousness sent Subaru bolting upright from the waist.
 

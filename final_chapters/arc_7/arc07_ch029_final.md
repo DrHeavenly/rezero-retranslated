@@ -64,7 +64,7 @@ Silencing Al’s Peanut Gallery commentary, Subaru steered things back on track 
 
 “I don’t get how this Nine Divine Generals system works in the first place. I’m picturing nine generals answering directly to the Emperor, so aren’t they all stationed back in the Imperial Capital?”
 
-“A First-Rank General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the Imperial Capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the Capital?”
+“A First General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the Imperial Capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the Capital?”
 
 “Indeed. Although such occurrences decreased dramatically under His Excellency’s reign, the embers of rebellion never truly cease smoldering across the Empire. Defending the Empire is not so simple a matter that guarding the Imperial Capital alone makes it impregnable.”
 
@@ -114,7 +114,7 @@ However—
 
 “For saying that, why do you have such a sour look on your face?”
 
-Furrowing his brow as he answered Subaru’s question, Abel wore adark expression.
+Furrowing his brow as he answered Subaru’s question, Abel wore a dark expression.
 
 While it seemed Subaru’s expectations were not off the mark, Abel’s face was far from free of misgivings. Letting out a small sigh, Abel revealed the reason why.
 
@@ -134,7 +134,7 @@ Wondering what on earth the problem could possibly be, the words he had just bee
 
 “Are YOU really the one to talk?!”
 
-“It is a fact. Although that one holds the seat of the First among the Empire’s First-Rank Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”
+“It is a fact. Although that one holds the seat of the First among the Empire’s First Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”
 
 “Then don’t put a guy like that in the position of a general!”
 
@@ -156,7 +156,7 @@ In the first place, in this Vollachian Empire that revered strength above all el
 
 “Me, is it?”
 
-“Yes, please. As a General of the Empire yourself, let me hear your frank, unfiltered opinion. What do you think of this First-Rank General Cecilus?”
+“Yes, please. As a General of the Empire yourself, let me hear your frank, unfiltered opinion. What do you think of this First General Cecilus?”
 
 Put on the spot, Zikr folded his short arms with a “Let me see” and pondered.
 
@@ -166,7 +166,7 @@ Then, nodding several times toward Subaru’s expectant eyes,
 
 “Ooh, off to a great start. And then?”
 
-“On a personal level as well, he is free-spirited and approachable, a cheerful, pleasant individual who never changes his demeanor Regardless of whom he is dealing with. Taken altogether…”
+“On a personal level as well, he is free-spirited and approachable, a cheerful, pleasant individual who never changes his demeanor regardless of whom he is dealing with. Taken altogether…”
 
 “Taken altogether…?”
 
@@ -216,7 +216,7 @@ If things truly, genuinely reached a desperate point of no return, he might not 
 
 Needled by Priscilla over his position, Subaru grimaced as he replied. And just as he was about to move the topic of the conference forward—
 
-“—Miss Natsumi and Mr. Village Chief! Pardon the intrusion!”
+“—Miss Natsumi and village-chief-kun! Pardon the intrusion!”
 
 Simultaneously with a lively voice, the door swung open and a new figure strode briskly into the conference hall.
 
@@ -230,7 +230,7 @@ However, the fact that he had appeared here meant—
 
 “Flop-san, how’s the treatment of the wounded going?”
 
-“Things have just settled down for the moment! …Hm? Judging by the atmosphere in here, are you in the mood to be called my good husband rather than Miss Natsumi right now? If so, I shall switch back to calling you my good husband!”
+“Things have just settled down for the moment! …Hm? Judging by the atmosphere in here, are you in the mood to be called husband-kun rather than Miss Natsumi right now? If so, I shall switch back to calling you husband-kun!”
 
 “Uh, either one is fine. Still, I see, things have settled down…”
 
@@ -240,9 +240,9 @@ The relief was simply that the care of the wounded was finished. The anxiety was
 
 He had raised the banner of a “bloodless surrender,” and that aim had already ended in failure.
 
-Seven city guards had lost their lives when Arakiya was carried off. What remained was whether anyone among the wounded Upstairs had been added to that toll.
+Seven city guards had lost their lives when Arakiya was carried off. What remained was whether anyone among the wounded upstairs had been added to that toll.
 
-“There have been no fatalities, my good husband.”
+“There have been no fatalities, husband-kun.”
 
 “Eh…”
 
@@ -274,7 +274,7 @@ Paying no heed to Subaru’s emotion, Abel cut into the conversation in an even,
 
 Hearing the unfamiliar word “healer,” Subaru furrowed his brow, while Flop too pressed a finger to his lips with a “Healer…” in thought.
 
-“By that, could you perhaps mean… my good husband’s wife?”
+“By that, could you perhaps mean… husband-kun’s wife?”
 
 “Who else would I mean? Do you suppose there was anyone else up there capable of wielding healing magic aside from that girl?”
 
@@ -282,7 +282,7 @@ Hearing the unfamiliar word “healer,” Subaru furrowed his brow, while Flop t
 
 “However?”
 
-“I cannot help thinking that you ought to phrase things in a way that leaves a more favorable impression on others, Mr. Village Chief! Even when referring to someone, keeping approachability in mind makes everything go much more smoothly!”
+“I cannot help thinking that you ought to phrase things in a way that leaves a more favorable impression on others, village-chief-kun! Even when referring to someone, keeping approachability in mind makes everything go much more smoothly!”
 
 Met with a remarkably direct, cheerful protest right to his face, Abel raised a single eyebrow.
 
@@ -302,7 +302,7 @@ Regardless of how Abel phrased it, Rem’s well-being was Subaru’s top priorit
 
 “She hasn’t pushed herself too hard and collapsed or anything, has she?”
 
-“You need not worry on that score, my good husband. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking wife is truly a wonderful thing.”
+“You need not worry on that score, husband-kun. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking wife is truly a wonderful thing.”
 
 “I see… That’s a relief, then.”
 
@@ -336,7 +336,7 @@ Since they were both stranded inside the Empire, there was no chance of strange 
 
 “That dandy over there—he was called a merchant, was he not? Are you Abel’s subordinate as well?”
 
-“Hm, I am not his subordinate, no. By circumstance, my sister and I have found ourselves cooperating with my good husband and Mr. Village Chief here. Well, calling us their newest friends would be the most fitting description!”
+“Hm, I am not his subordinate, no. By circumstance, my sister and I have found ourselves cooperating with husband-kun and village-chief-kun here. Well, calling us their newest friends would be the most fitting description!”
 
 “Oh? Friends, you say.”
 
@@ -346,7 +346,7 @@ Having exchanged words with Flop, Priscilla loosened her lips at his reply. Hidi
 
 “Cease your irony. In the first place, I have no recollection of becoming friends with that man.”
 
-“What are you saying, Mr. Village Chief! Did we not brave the jaws of death together in women’s clothing?!”
+“What are you saying, village-chief-kun! Did we not brave the jaws of death together in women’s clothing?!”
 
 “Does braving the jaws of death together immediately make someone a friend? By that logic, every last soldier of the Empire would be my friend. And one of those who braved the jaws of death closest to my side is now my enemy.”
 
@@ -372,7 +372,7 @@ In the eyes of Flop, who never went without a bright, cheerful smile and had mai
 
 “Were you a true merchant, you would be more careful in how you broach a subject. On that score, I cannot possibly see you as suited to being a merchant.”
 
-“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …My good husband, there was something I left unsaid in what I told you just a moment ago.”
+“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …husband-kun, there was something I left unsaid in what I told you just a moment ago.”
 
 “————”
 
@@ -384,7 +384,7 @@ In that sense, Flop possessed an innate talent for making others listen to what 
 
 Right now, however—
 
-“This is not unrelated to Mr. Village Chief, either. Miss Kuna and Miss Holly, I would like the two of you to come with us as well.”
+“This is not unrelated to village-chief-kun, either. Miss Kuna and Miss Holly, I would like the two of you to come with us as well.”
 
 Right now, unable to cut Flop off as he said those words, Subaru hated that gift as though it were a curse.
 

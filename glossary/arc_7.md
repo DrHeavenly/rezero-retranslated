@@ -2,6 +2,12 @@
 
 Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. Shared ownership: docs/translation/05_style_sheet.md.
 
+## Settled audit repairs — 2026-10-15
+
+- **Bartroy** (バルトロイ) — the imperial brother named in ch. 87; distinct from **Balleroy** (バルロイ). Preserve the source identity; never substitute Balleroy for バルトロイ.
+- **鋼人 → steel-folk**; **刃金人 → blade-metal folk** — distinct peoples, explicitly contrasted in ch. 93/96. Apply by source term; never globally replace steel-folk.
+- **the Great Disaster** (『大災』) — the named imperial disaster, matching the established Arc 7 occurrences and shared imperial terminology. Ordinary descriptive calamity/disaster wording remains contextual.
+
 ## Shared imperial cast
 
 Names and court registers in glossary/if_routes.md also apply to the main-story imperial cast; preparation selects relevant records. IF-specific variant voices remain route-scoped.

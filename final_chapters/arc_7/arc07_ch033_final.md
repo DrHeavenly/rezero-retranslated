@@ -2,7 +2,7 @@
 
 —Making use of whatever could be used to reclaim the throne of the Emperor of Vollachia.
 
-Not only the fortified city of Guaral, but the People of Shudraq, Second-Rank General Zikr Osman, and none other than Natsuki Subaru as well would all be put to use.
+Not only the fortified city of Guaral, but the People of Shudraq, Second General Zikr Osman, and none other than Natsuki Subaru as well would all be put to use.
 
 Abel had just given his nod of assent to Subaru’s confirmation of that fact.
 
@@ -270,7 +270,7 @@ Depending on the situation, he would not have hesitated to use the power that ha
 
 Subaru’s newfound Authority that had manifested at the Pleiades Watchtower, Cor Leonis—it was a power that allowed him, with himself at the center, to faintly sense the positions and conditions of his allies. On top of that, it also had an aspect that let Subaru shoulder the physical burdens of his companions so they could fight at peak condition.
 
-Perhaps if he used that power, he could take on the burden of Rem’s crippled legs and let her run freely across the hills and fields again.
+Perhaps if he used that power, he could take on the burden of Rem’s unresponsive legs and let her run freely across the hills and fields again.
 
 Though if he actually pulled that off and Rem used those legs to run somewhere out of his reach, he would be in serious trouble—
 
@@ -282,7 +282,7 @@ Though if he actually pulled that off and Rem used those legs to run somewhere o
 
 Called out by Rem, Subaru pressed a hand over his wilted face and let out a sigh.
 
-The thought had crossed his mind unbidden. That thanks to Rem’s legs being crippled, she had stayed somewhere she could not get away from Subaru. That her inability to run away completely had been one of the factors keeping the bond between Subaru and Rem from being severed for good.
+The thought had crossed his mind unbidden. That thanks to Rem’s legs refusing to obey her, she had stayed somewhere she could not get away from Subaru. That her inability to run away completely had been one of the factors keeping the bond between Subaru and Rem from being severed for good.
 
 He had caught himself thinking that Rem not being whole had been a stroke of luck for him.
 
@@ -434,7 +434,7 @@ Lowering the pitch of her voice, Rem directed a probing gaze at him.
 
 Her words showed she had guessed Subaru’s intent, yet her tone was far from pleasant. If anything, her phrasing carried a thick undercurrent of irritation and bitterness.
 
- amidst the hectic rush since the battle for the city hall, Subaru had barely crossed paths with her, yet his wariness toward Louis remained unchanged. Or rather, his suspicions would likely never clear away entirely.
+Amidst the hectic rush since the battle for the city hall, Subaru had barely crossed paths with her, yet his wariness toward Louis remained unchanged. Or rather, his suspicions would likely never clear away entirely.
 
 Even if she had grown attached to Rem and Utakata and seemed to be getting along well with the Shudraq, there was no telling when or where she might bare her true colors.
 

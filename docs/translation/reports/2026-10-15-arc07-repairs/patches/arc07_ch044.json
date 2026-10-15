@@ -1,0 +1,125 @@
+{
+  "chapter": "arc07_ch044",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "arc07_ch044-p01",
+      "before": "Olbart’sshameless banter",
+      "after": "Olbart’s shameless banter",
+      "reason": "Restore missing space.",
+      "source_units": [
+        34
+      ],
+      "finding_ids": [
+        "08-044-01"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p02",
+      "before": "Which meant if the killer waiting outside the inn *wasn’t* Olbart—",
+      "after": "If Olbart had wanted to toy with their emotions out of sheer spite, surely he would have wanted to see their disappointment and despair with his own eyes.\n\nWithout that, Subaru could think of no reason for Olbart to kill them outside the inn.\n\nWhich meant—",
+      "reason": "Restore three separate source inference and transition paragraphs, rather than collapsing them into one.",
+      "source_units": [
+        100,
+        101,
+        102
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p03",
+      "before": "Without wasting another breath, Subaru laid out the trick behind Olbart’s first hiding spot—",
+      "after": "In any case, Subaru decided to answer honestly.\n\nOlbart’s first hiding spot was—",
+      "reason": "Restore the separate decision and hiding-place transition paragraphs.",
+      "source_units": [
+        213,
+        214
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p04",
+      "before": "As Taritta and Medium offered the exact same observations on the riddle as last time, Subaru jumped in to steer the next step.",
+      "after": "Taritta and Medium offered the exact same observations on the riddle as last time.\n\nTo move their discussion forward, Subaru wanted to carry out Abel’s plan, which had never borne fruit in the previous loop. They had originally intended to head for a busy tavern.",
+      "reason": "Restore the separate deduction and intention paragraphs, including the unfulfilled plan.",
+      "source_units": [
+        239,
+        240
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p05",
+      "before": "The reason Subaru had known right away that Olbart would hide at the starting line was that someone very dear to him had pulled that exact same looping-hallway trick on him when they first met.",
+      "after": "Part of the reason Subaru had known Olbart would hide in the first room was that this was exactly the sort of trick someone of his type would pull.",
+      "reason": "Restore the stated first basis of Subaru’s deduction before his recollection of Beatrice.",
+      "source_units": [
+        267
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p06",
+      "before": "Someone he had thought of with a warm smile inside his head literally five minutes ago in the previous loop.",
+      "after": "But someone had pulled that same trick before Olbart.",
+      "reason": "Restore the second recollection paragraph without inventing a warm smile five minutes earlier.",
+      "source_units": [
+        268
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p07",
+      "before": "So why was her name suddenly refusing to come to his tongue?!",
+      "after": "So Subaru should have remembered it clearly.",
+      "reason": "Restore the third distinct recollection paragraph.",
+      "source_units": [
+        269
+      ],
+      "finding_ids": [
+        "08-044-02"
+      ]
+    },
+    {
+      "id": "arc07_ch044-p08",
+      "before": "The only person still refusing to budge was Abel, purely out of his ingrained habit of dismissing anything without hard proof.",
+      "after": "The only reason Subaru could think of for Abel’s reluctance was that he simply disliked Subaru.",
+      "reason": "Preserve Subaru’s subjective and childlike interpretation; the source does not assert that Abel requires hard proof.",
+      "source_units": [
+        181
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch044-p09",
+      "before": "If you won’t take my gut feeling at face value, Abel, then…",
+      "after": "If it’s me you don’t like, Abel, then…",
+      "reason": "Preserve the spoken response to Subaru’s immediately preceding thought.",
+      "source_units": [
+        182
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch044-p10",
+      "before": "—then Subaru would just have to throw his own body out front as a canary in the coal mine to find out where the shot was coming from.",
+      "after": "—then Subaru would just have to put his own body on the line and somehow do something about it.",
+      "reason": "Remove the invented specific plan to act as a canary and locate a shot.",
+      "source_units": [
+        207
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

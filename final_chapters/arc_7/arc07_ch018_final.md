@@ -34,11 +34,11 @@ The bill for Natsuki Subaru’s actions had to be paid by Natsuki Subaru himself
 
 ***
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 “————”
 
-“Good fortune never visits a man who lacks a smile and a sense of compo—M-my good husband?!”
+“Good fortune never visits a man who lacks a smile and a sense of compo—H-husband-kun?!”
 
 An instant after the edge of the axe split his skull open, his field of vision snapped clear alongside a sharp, hard click.
 
@@ -112,7 +112,7 @@ He could not afford to stay flattened by terror and murderous intent.
 
 Even if it was nothing more than a bluff, he could not let his mask slip until he turned this situation around.
 
-“My good husband, hang in there, my good husband! Would you like some water?!”
+“Husband-kun, hang in there, husband-kun! Would you like some water?!”
 
 “—Kh, I’m fine. Sorry, Flop-san, didn’t mean to make you worry…!”
 
@@ -124,7 +124,7 @@ And with every passing second, Todd’s next ambush was already moving into posi
 
 “Hey, Flop-san, I’ve got a huge favor to ask. Could you head back to the inn and grab the medicine for my chronic condition from Rem?”
 
-“Medicine? Do you suffer from some grave illness, my good husband?”
+“Medicine? Do you suffer from some grave illness, husband-kun?”
 
 “Yeah, my chronic case of glossy-ankle syndrome is flaring up pretty badly right now.”
 
@@ -156,7 +156,7 @@ It was a tower built on wishful thinking, yet it was the best plan Subaru could 
 
 “Flop-san, I’m counting on you!”
 
-“U-understood! Wait right here for me! Keep your spirits strong, my good husband!”
+“U-understood! Wait right here for me! Keep your spirits strong, husband-kun!”
 
 Moved by the unfeigned desperation in Subaru’s voice, Flop spun on his heel and hurried back the way they had come toward the inn. Watching Flop’s back recede down the alley, Subaru turned to bolt for the tavern himself.
 
@@ -202,7 +202,7 @@ The one silver lining was that the knife had struck him in the thigh. Unless it 
 
 Right as his thoughts reached that point, a cold question froze Subaru’s blood.
 
-That Flop’s wound was non-fatal was a blessing. Yet *why* was it non-fatal? Going by the ruthless efficiency of the tavern massacre and the slit throat in the second loop, their attacker was a consummate professional at killing.
+That Flop’s wound was non-fatal was a blessing. Yet *why* was it non-fatal? Going by the ruthless efficiency of the tavern massacre, their attacker was a consummate professional at killing.
 
 Why, then, had a killer of that caliber settled for pinning Flop’s leg instead of putting a blade through his throat or heart?
 
@@ -210,7 +210,7 @@ It was a piece of trivia Subaru knew from manga about sniper tactics on the batt
 
 When a sniper hiding in cover engages a group from afar, instead of killing the first target outright, they deliberately inflict a crippling, non-fatal wound. And when the victim’s comrades rush out into the open to drag the wounded man to safety, the sniper picks them off one after another.
 
-A nightmarish tactic that Weaponizes basic humandecency—the inability to abandon a wounded friend.
+A nightmarish tactic that weaponizes basic human decency—the inability to abandon a wounded friend.
 
 Why had that textbook tactic flashed across his mind at this exact second? Because—
 
@@ -282,7 +282,7 @@ Not Subaru, who was crippled and groaning in agony on the dirt. Throwing himself
 
 With the throwing knife still buried to the hilt in his right thigh, the good-hearted merchant locked both arms around Todd’s torso from behind like a vise and shouted over his shoulder at Subaru:
 
-“My good husband! Run! Run right now—”
+“Husband-kun! Run! Run right now—”
 
 His slender features twisted with desperate urgency, Flop had his chin snapped violently upward mid-shout.
 
@@ -328,7 +328,9 @@ Even if Subaru had done it to save Rem, what had happened between them in the fo
 
 So coming after Subaru’s life was understandable. Yet dragging innocent bystanders into it broke every rule. It was cowardly. Underhanded. Foul play of the worst kind. Evil, plain and simple.
 
-Even as Subaru’s denunciation dissolved into incoherent, childish pleading, Todd listened and let out a small, puzzled “Huh?”
+Subaru’s denunciation was dissolving into incoherent, childish pleading.
+
+Todd listened to his appeal and let out a small, puzzled “Huh?”
 
 “What’re you talkin’ about, pal—‘holdin’ a grudge’?”
 
@@ -358,7 +360,7 @@ Nothing more and nothing less than that, Todd’s tone said as he methodically p
 
 Wearing a faint, almost conversational smile as he explained himself, Todd was not lying by a single word.
 
-Indeed, every attack Todd had launched across the past four loops proved the absolute sincerity of that statement.
+Indeed, every attack Todd had launched so far proved the absolute sincerity of that statement.
 
 Having flagged Subaru as a dangerous threat, Todd’s sole objective was eliminating that threat efficiently.
 
@@ -366,7 +368,7 @@ Which was why he asked no questions, gave Subaru zero room to act, and never bot
 
 He did not even hate Subaru for what had happened in the jungle. The only takeaway Todd had carried out of that forest was the cold assessment that Natsuki Subaru was a dangerous enemy who needed to be put down on sight.
 
-And so, without an ounce of personal passion or anger, Todd moved to exterminate Subaru like a pest.
+And so, without an ounce of personal anger, Todd moved to exterminate Subaru like a pest.
 
 “You and I are two of a kind, pal. —I’m not giving you any time.”
 
@@ -386,7 +388,7 @@ Namely—
 
 ***
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 “—Kh!”
 
@@ -400,7 +402,7 @@ Clapping both hands to his cheeks on pure reflex, Subaru felt the icy chill of h
 
 What on earth he was supposed to do from here, Subaru could barely begin to fathom.
 
-Measured by the clock, everything that had happened to him here in Guaral had unfolded within a window of barely twenty minutes. And inside those twenty minutes, Subaru had already lost his life four times in a row.
+Measured by the clock, everything that had happened to him here in Guaral had unfolded within a window of barely twenty minutes. And inside those twenty minutes, Subaru had already lost his life five times in a row.
 
 Back in the final phase at the Pleiades Watchtower, he had died more than fifteen times trying to thread the needle to victory, yet even then he had felt himself inching closer step by step.
 
@@ -408,7 +410,7 @@ Here, there was none of that.
 
 The piling corpses of Natsuki Subaru were buying him zero headway toward survival.
 
-If there was one solitary fact he had learned at the cost of four lives—
+If there was one solitary thing he could say—
 
 “—He’s watching me right this second.”
 
@@ -450,9 +452,9 @@ Try slipping away down a different side street, and every narrow alley in the di
 
 Keeping a 360-degree watch on every blind corner and rooftop was humanly impossible, and even if he spotted the ambush a split second early, he still had zero way to win the ensuing fight. Impossible.
 
-Did that mean his only viable play was dragging Flop into the tavern at a dead sprint again, hiring Rowan, and immediately bolting out the back door before Todd could set up his human bomb and tear-gas trap?
+Did that mean his best play was dragging Flop into the tavern at a dead sprint again and getting their own fighting force ready to meet Todd before he could finish preparing his attack?
 
-Convincing a hammered Rowan to abandon the tavern and run before seeing an enemy would be a tall order, and worse yet, it still left them running blindly through the streets with Todd on their heels.
+Getting a hammered Rowan to take things seriously would be a tall order, yet of the plans Subaru could think of right now, this one should have the best chance. No other option came to mind.
 
 “Damn it, damn it…”
 
@@ -468,7 +470,7 @@ What excuse Todd planned to give the city garrison after burning down a tavern o
 
 The sheer terror of a man who let zero extraneous thoughts get in the way of killing what he judged needed killing.
 
-“My good husband? Are you quite alright? If you are feeling unwell, perhaps we really ought to turn back toward the inn…”
+“Husband-kun? Are you quite alright? If you are feeling unwell, perhaps we really ought to turn back toward the inn…”
 
 “N-no! We can’t do that! That’s the one thing we can’t do!”
 
@@ -524,7 +526,7 @@ For once in his life, he thanked heaven from the bottom of his heart for his own
 
 That he pulled it off without cracking was entirely thanks to Natsuki Subaru’s nasty streak.
 
-“M-my good husband…?”
+“H-husband-kun…?”
 
 “Shh. Flop-san, just play along and stay quiet.”
 
@@ -570,7 +572,7 @@ Wait—if they bolted out the city gates, who was waiting just outside Guaral—
 
 “—So that’s… how it is!”
 
-“My good husband?”
+“Husband-kun?”
 
 Even as he kept a wary eye on the alley behind them, Subaru’s eyes went wide with a sudden, ferocious realization.
 
@@ -600,9 +602,9 @@ Pounding on the door of the women’s room, he threw it open and barged straight
 
 “Rem! Are you okay—whoa?!”
 
-“Owaah! Oh, it’s just Big Bro and Mister Husband! Whew, I almost sliced your head clean off!”
+“Owaah! Oh, it’s just an-chan and Mister Husband! Whew, I almost sliced your head clean off!”
 
-Stopped a millimeter from Subaru’s jugular as he burst through the doorway was the cold steel edge of a curved broadsword. Lowering the blade with a cheerful “My bad, my bad!”, Medium stepped back and sheathed her weapon.
+Stopped a millimeter from Subaru’s jugular as he burst through the doorway was the cold steel edge of a machete. Lowering the blade with a cheerful “My bad, my bad!”, Medium stepped back and sheathed her weapon.
 
 Behind Medium, sitting further inside the room, Rem widened her eyes at the commotion by the door.
 
@@ -650,7 +652,7 @@ Yet her pointed silence was as good as an admission that she had kept their bags
 
 “So that’s why… No wonder we’re ready to roll in zero seconds flat…”
 
-“—My good husband, you look as though you have plenty you want to say, however now is hardly the time for it, is it?!”
+“—Husband-kun, you look as though you have plenty you want to say, however now is hardly the time for it, is it?!”
 
 “Flop-san.”
 
@@ -658,13 +660,13 @@ As Subaru clapped a hand to his forehead over Rem’s thorough lack of trust, Fl
 
 He could not afford to waste a single second of the precious window his once-in-a-lifetime acting job had bought them.
 
-“Sister mine, we are leaving the city right alongside these three! From what I gather, a dangerous paramour with designs on his wife is hunting our good husband here! We must help him get his wife and little niece safely out of town!”
+“Sister mine, we are leaving the city right alongside these three! From what I gather, a dangerous paramour with designs on his wife is hunting our husband-kun here! We must help him get his wife and little niece safely out of town!”
 
-“Whaaat, for real, Big Bro?! Wait, I already took my boots off, though?!”
+“Whaaat, for real, an-chan?! Wait, I already took my boots off, though?!”
 
 “Put them back on, sister mine! Shoes can be put on and taken off as many times as one likes—that is the very beauty of footwear!”
 
-“Ooooh! You’re a genius, Big Bro! A footwear prodigy!”
+“Ooooh! You’re a genius, an-chan! A footwear prodigy!”
 
 Completely won over by Flop’s passionate reasoning, Medium scrambled to pull her boots back on in record time.
 
@@ -676,7 +678,7 @@ Since it was how the siblings communicated, Subaru kept his mouth shut—though 
 
 “In the inn’s stables out back! And mind you, our farrow Botecliff is practically the third sibling of our family! We could never leave our darling little brother behind!”
 
-“Big Bro! Bote-chin’s a girl!”
+“An-chan! Bote-chin’s a girl!”
 
 “Our darling little sister behind!”
 
@@ -694,7 +696,7 @@ Beelining straight for the stables, they quickly located Flop and Medium’s far
 
 “Hahaha, I’ve never once made her run at full tilt in my life! Sister mine, how fast do you reckon she can go?”
 
-“Dunno, though probably faster than you on foot, Big Bro!”
+“Dunno, though probably faster than you on foot, an-chan!”
 
 Listening to that deeply unencouraging exchange, Subaru lifted Rem up into the back bed of the cart. Scooping up Louis right behind her, he tossed the girl into the bed beside Rem and threw the stable doors wide open.
 
@@ -728,7 +730,7 @@ And just as Subaru’s blood pressure threatened to blow through the roof—
 
 “——Kkh!!”
 
-Drawing both curved broadswords overhead and scraping their flat blades together with a ringing metallic screech, Medium shouted that threat at the top of her lungs.
+Drawing both machetes overhead and scraping their flat blades together with a ringing metallic screech, Medium shouted that threat at the top of her lungs.
 
 Evidently sensing through her animal instincts that Medium’s beaming smile meant business, Botecliff let out a bellowing moo the very next instant and tore out of the stable yard like a cannonball.
 
@@ -782,7 +784,7 @@ Not that being straightforward made Jamal any less of a physical threat. Between
 
 How on earth were they supposed to punch through that formation?
 
-“Big Bro, hold tight to those reins and don’t slow down! Counting on ya!”
+“An-chan, hold tight to those reins and don’t slow down! Counting on ya!”
 
 “Indeed—go show them what you’re made of, sister mine!”
 
@@ -794,7 +796,7 @@ Without giving anyone time to stop her, Medium planted one boot on the front lip
 
 —and kicked off the bench with such explosive force that her body shot forward like an arrow loosed from a siege bow.
 
-Drawing both curved broadswords in midair, Medium plowed headfirst into the center of the imperial soldiers’ formation.
+Drawing both machetes in midair, Medium plowed headfirst into the center of the imperial soldiers’ formation.
 
 “Orashooo!!”
 
@@ -830,19 +832,21 @@ Whirling like a dervish, Medium bowled over the imperial soldiers blocking the s
 
 “Ukyan?!”
 
-Just as Subaru pumped his fist at the sight of the opening path, a twin flash of bare steel lunged out of the dust at Medium, sending her flying backward even as she crossed her broadswords to block.
+Subaru pumped his fist at the sight of the opening path.
+
+At that moment, a twin flash of bare steel lunged at Medium, sending her flying backward even as she raised her machetes to block.
 
 Flipping through the air and landing hard on her boots, Medium blinked in surprise at the man who had just knocked her back—Jamal, gripping a longsword in each hand just like her.
 
 “Our unit’s already been cut down to a fraction of its strength, and you think I’m letting a street brawl whittle us down any further?! Get your asses flat in the dirt under my boots where you belong!!”
 
-“Ukya! Wawa! Big Bro, this guy’s super strong!”
+“Ukya! Wawa! An-chan, this guy’s super strong!”
 
 “Are you serious?!”
 
 Roaring curses at the top of his lungs, Jamal unleashed a furious two-sword barrage that drove Medium onto the back foot. Even to an amateur’s eye like Subaru’s, the gap in seasoned martial skill was tilting the exchange in Jamal’s favor.
 
-This was the first time Subaru had seen Jamal fight up close, and the man was far more formidable than his loudmouthed bluster had let on. —Enough to make Subaru realize that the reason Todd’s squad had survived Elgina back in the jungle was almost certainly because Jamal had hacked the giant snake to pieces himself.
+This was the first time Subaru had seen Jamal fight up close, and the man was far more formidable than his loudmouthed bluster had let on. —Enough to make Subaru realize that Jamal himself might have been the one who had turned the tables on Elgina back in the jungle.
 
 “Crap! We’re closing in too fast!”
 
@@ -876,7 +880,7 @@ Abandoning defense entirely, she threw herself into a reckless, all-out offensiv
 
 “Ugii!”
 
-Parrying her furious onslaught with his twin blades, Jamal slipped counter-cuts through her wide-open guard thatsliced into Medium’s arms and thighs.
+Parrying her furious onslaught with his twin blades, Jamal slipped counter-cuts through her wide-open guard that sliced into Medium’s arms and thighs.
 
 Bleeding from half a dozen shallow gashes and wincing at the sting, Medium nonetheless poured every ounce of her momentum into driving Jamal backward step by step, clearing the center of the avenue for the cart.
 
@@ -936,9 +940,9 @@ The handmade carrying frame Subaru had traded to Flop shattered into splinters a
 
 As Jamal flipped backward onto his back in the dirt, Medium tumbled safely over the tailgate into the bed of the farrow cart. Dropping her twin broadswords onto the floorboards, she sprawled flat on her back in a spread-eagle star.
 
-“Close-close-close, that was so close! Way too close! Big Bro, that was super close!”
+“Close-close-close, that was so close! Way too close! An-chan, that was super close!”
 
-“Indeed it was, sister mine! And well done to you both, my good husband and madam wife! You saved the day!”
+“Indeed it was, sister mine! And well done to you both, husband-kun and madam wife! You saved the day!”
 
 “For real, for real, thank you both! You totally saved my skin back there!”
 
@@ -980,7 +984,7 @@ Except—
 
 “—I knew you’d be waiting up there.”
 
-Snatching up one of the curved broadswords Medium had dropped on the floorboards beside him, Subaru swung it up in both hands to catch the falling battle-axe edge-on.
+Snatching up one of the machetes Medium had dropped on the floorboards beside him, Subaru swung it up in both hands to catch the falling battle-axe edge-on.
 
 He had bet that if Todd failed to stop them inside the city, the man would stake out the top of the main gate itself—waiting for the exact split second when his quarry cleared the archway and let their guard down in relief to drop an axe onto Subaru’s skull.
 
@@ -1008,7 +1012,7 @@ Through gritted teeth, Subaru saw Louis clinging like a burr to the side of Todd
 
 “Outta the way, squirt!”
 
-“Auh!”
+“Ah-uh—!”
 
 Taking one hand off the haft of his axe for a fraction of a second, Todd drove a ruthless elbow strike squarely into Louis’s face. Catching the heavy blow flush on the cheek, Louis let out a small cry and went tumbling across the floorboards.
 
@@ -1050,10 +1054,10 @@ Bouncing twice, three times across the dirt, his tumbling figure receded rapidly
 
 In the bed of the farrow cart now emptied of Todd’s presence, Subaru let the heavy broadsword clatter to the floorboards and slumped to his knees, while beside him Rem hurriedly gathered the bruised Louis into her arms.
 
-Even as Rem stared back down the highway in utter bewilderment at the arrow that had come out of nowhere, Subaru knew why Kuna and Holly had still been staked out within bowshot of the city gates three hours after parting ways.
+Even as Rem stared back down the highway in utter bewilderment at the arrow that had come out of nowhere, Subaru had felt a certain conviction that help would be waiting if they could get outside the gates.
 
 And the reason he had realized they were still out there watching was—
 
-“That twisted,black-hearted bastard of an Emperor… Next time I see his face, I’m punching him square in the jaw…”
+“That twisted, black-hearted bastard of an Emperor… Next time I see his face, I’m punching him square in the jaw…”
 
 Collapsing face-first onto the floorboards of the cart, Subaru pictured the smug face of the man who had undoubtedly foreseen every move of this clash from the start, and spat that curse out with every drop of venom left in his lungs.

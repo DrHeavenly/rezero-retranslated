@@ -268,7 +268,7 @@ Swallowing his irritation and accepting Abel’s premise, Subaru heard Abel name
 
 The name that left Abel’s lips was that of the fake Emperor’s companion whom they had encountered at the Crimson Lapis Castle yesterday—the diminutive old man numbered among the Nine Divine Generals.
 
-Ranked third from the very top among the First-Rank Generals hailed as the strongest in the Empire, Subaru had naturally known the old man was a monster to be reckoned with, and yet—
+Ranked third from the very top among the First Generals hailed as the strongest in the Empire, Subaru had naturally known the old man was a monster to be reckoned with, and yet—
 
 “I never imagined he was the kind of walking mystery box who could pull off a nonsensical stunt like this…”
 
@@ -466,7 +466,7 @@ At any rate, sweeping her gaze once around the sitting room, the girl asked,
 
 “Where might the honored envoys who visited the castle yesterday be?”
 
-“Uh… they’re stepped out on a bit of personal business right now, buuut do you need us to go fetch them?”
+“Uh… they’ve stepped out on a bit of personal business right now, buuut do you need us to go fetch them?”
 
 “——. No, so long as you pass the message along to them afterward, that will suffice.”
 

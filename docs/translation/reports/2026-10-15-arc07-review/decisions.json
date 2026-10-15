@@ -1,0 +1,1754 @@
+{
+  "schema": 1,
+  "scope": "Notes-only audit of 116 saved English files, with medium-effort subagents and coordinator adjudication. No production acceptance or final-file changes.",
+  "decisions": [
+    {
+      "id": "coordinator-B-heading-check",
+      "chapters": [
+        "arc07_ch054b",
+        "arc07_ch055b",
+        "arc07_ch056b",
+        "arc07_ch057b",
+        "arc07_ch058b",
+        "arc07_ch059b"
+      ],
+      "decision": "dismiss",
+      "category": "checker-false-positive",
+      "reason": "The saved H1s identify Chapters 54B through 59B, matching the corresponding raw B titles. The identity regex uses a word boundary after digits and rejects the letter B. Preserve the B suffix.",
+      "verified_by": "coordinator: compared filename, English H1, Japanese source H1 and checker implementation"
+    },
+    {
+      "id": "coordinator-long-duplicates",
+      "chapters": [
+        "arc07_ch016",
+        "arc07_ch017",
+        "arc07_ch069",
+        "arc07_ch087",
+        "arc07_ch102"
+      ],
+      "decision": "dismiss",
+      "category": "intentional-repetition",
+      "reason": "Every exact duplicate English paragraph longer than 160 characters corresponds to an exactly duplicated Japanese paragraph at the same aligned locations. Preserve these repetitions.",
+      "verified_by": "coordinator: compared source text equality at every recorded duplicate location in duplicate-signals.json"
+    },
+    {
+      "id": "coordinator-Uu-identity",
+      "chapters": [
+        "arc07_ch010",
+        "arc07_ch011",
+        "arc07_ch014",
+        "arc07_ch033",
+        "arc07_ch055b",
+        "arc07_ch059",
+        "arc07_ch094"
+      ],
+      "decision": "dismiss",
+      "category": "valid-character-self-reference",
+      "reason": "These standalone Uu tokens refer to Utakata’s ウー self-reference. They are not Louis vocalizations and must not be changed by a blanket spelling replacement.",
+      "verified_by": "coordinator targeted source checks for 10/11/14/33; medium reviewers checked 55B/59; medium reviewer also verified ch94"
+    },
+    {
+      "id": "coordinator-106-italic-beats",
+      "chapters": [
+        "arc07_ch106"
+      ],
+      "decision": "dismiss",
+      "category": "checker-false-positive",
+      "reason": "The isolated italic dragon-speech beats at lines 503 and 537 preserve the aligned source’s four dashes and quotes. Mechanical beat() does not strip Markdown emphasis, so it falsely rejects *“————”*. Preserve these beats.",
+      "verified_by": "medium reviewer complete English reading and targeted source comparison; coordinator inspected checker implementation"
+    }
+  ],
+  "reviewer_findings": [
+    {
+      "id": "b01-ch001-01",
+      "chapter": "arc07_ch001",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch002-01",
+      "chapter": "arc07_ch002",
+      "decision": "defer",
+      "reason": "The source is mental quickness, but the existing English can carry a figurative reading. Keep this as an optional clarity suggestion under the user’s light audit scope."
+    },
+    {
+      "id": "b01-ch004-01",
+      "chapter": "arc07_ch004",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch006-01",
+      "chapter": "arc07_ch006",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch006-02",
+      "chapter": "arc07_ch006",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch006-03",
+      "chapter": "arc07_ch006",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch006-04",
+      "chapter": "arc07_ch006",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b01-ch006-05",
+      "chapter": "arc07_ch006",
+      "decision": "approve",
+      "reason": "Concrete typo, article error, pinned spelling inconsistency, or source-paragraph merge; the evidence supports a minimal correction."
+    },
+    {
+      "id": "b03-013-01",
+      "chapter": "arc07_ch013",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-013-02",
+      "chapter": "arc07_ch013",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-013-03",
+      "chapter": "arc07_ch013",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-014-01",
+      "chapter": "arc07_ch014",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite. Reviewer’s excerpt incorrectly said “people”; coordinator verified the exact anchor is “country whocovet my head” at line 73. The missing-space finding is valid.",
+      "verified_quote": "country whocovet my head"
+    },
+    {
+      "id": "b03-014-02",
+      "chapter": "arc07_ch014",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-014-03",
+      "chapter": "arc07_ch014",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-015-01",
+      "chapter": "arc07_ch015",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-015-02",
+      "chapter": "arc07_ch015",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-015-03",
+      "chapter": "arc07_ch015",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-01",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-02",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-03",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-04",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-05",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-06",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-016-07",
+      "chapter": "arc07_ch016",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-017-01",
+      "chapter": "arc07_ch017",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-017-02",
+      "chapter": "arc07_ch017",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-018-01",
+      "chapter": "arc07_ch018",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "b03-018-02",
+      "chapter": "arc07_ch018",
+      "decision": "approve",
+      "reason": "Approve: Japanese 五回 explicitly says five, and the chapter also refers to five loops. Correct four to five; remove the unsupported four-life addition at line 411."
+    },
+    {
+      "id": "b03-018-03",
+      "chapter": "arc07_ch018",
+      "decision": "approve",
+      "reason": "Concrete spacing/capitalization or grammatical defect, explicit scoped glossary mismatch, source-paragraph merge, or source-supported incorrect count. Approve a minimal repair at verified source-marked instances; no blanket stylistic rewrite."
+    },
+    {
+      "id": "02-007-01",
+      "chapter": "arc07_ch007",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-01",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-02",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-03",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-04",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve replacing the stray German word. Prefer the source-supported “main stronghold” sense; do not automatically preserve the ungrounded superlative."
+    },
+    {
+      "id": "02-008-05",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-06",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-07",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-008-08",
+      "chapter": "arc07_ch008",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-009-01",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-009-02",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-009-03",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve: source lines 581–589 make this Subaru’s attempted negotiation, followed by Todd’s reply. English assigns the first line to Todd and calls it Todd’s offer, creating contradictory dialogue."
+    },
+    {
+      "id": "02-009-04",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve: Japanese explicitly says the shackles prevent hand-rubbing. English asserts the prevented physical action."
+    },
+    {
+      "id": "02-009-05",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve a source-supported restoration: the Japanese explicitly warns this could exceed an individual problem; English reduces it to danger to nearby people."
+    },
+    {
+      "id": "02-009-06",
+      "chapter": "arc07_ch009",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-010-01",
+      "chapter": "arc07_ch010",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-010-02",
+      "chapter": "arc07_ch010",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-011-01",
+      "chapter": "arc07_ch011",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-011-02",
+      "chapter": "arc07_ch011",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-011-03",
+      "chapter": "arc07_ch011",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-011-04",
+      "chapter": "arc07_ch011",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-011-05",
+      "chapter": "arc07_ch011",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-012-01",
+      "chapter": "arc07_ch012",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-012-02",
+      "chapter": "arc07_ch012",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-012-03",
+      "chapter": "arc07_ch012",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-012-04",
+      "chapter": "arc07_ch012",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "02-012-05",
+      "chapter": "arc07_ch012",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete typo/grammar/formatting defect, scoped reference mismatch, or documented paragraph merge."
+    },
+    {
+      "id": "05-025-01",
+      "chapter": "arc07_ch025",
+      "decision": "approve",
+      "reason": "Approve source-supported repair. The coordinator checked the rescue dialogue and ending: substantive source material is omitted and the English adds a definite relationship where the source preserves uncertainty. Repair needs a full local comparison, not a blind replacement."
+    },
+    {
+      "id": "05-025-02",
+      "chapter": "arc07_ch025",
+      "decision": "approve",
+      "reason": "Approve source-supported repair. The coordinator checked the rescue dialogue and ending: substantive source material is omitted and the English adds a definite relationship where the source preserves uncertainty. Repair needs a full local comparison, not a blind replacement."
+    },
+    {
+      "id": "05-025-03",
+      "chapter": "arc07_ch025",
+      "decision": "approve",
+      "reason": "Approve source-supported repair. The coordinator checked the rescue dialogue and ending: substantive source material is omitted and the English adds a definite relationship where the source preserves uncertainty. Repair needs a full local comparison, not a blind replacement."
+    },
+    {
+      "id": "05-026-01",
+      "chapter": "arc07_ch026",
+      "decision": "approve",
+      "reason": "Approve: English incorrectly attaches “on Abel and Mizelda’s orders” to the attack; Japanese attaches it to Taritta’s departure."
+    },
+    {
+      "id": "05-026-02",
+      "chapter": "arc07_ch026",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-026-03",
+      "chapter": "arc07_ch026",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-027-01",
+      "chapter": "arc07_ch027",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-027-02",
+      "chapter": "arc07_ch027",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-027-03",
+      "chapter": "arc07_ch027",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-027-04",
+      "chapter": "arc07_ch027",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-028-01",
+      "chapter": "arc07_ch028",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-028-02",
+      "chapter": "arc07_ch028",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-029-01",
+      "chapter": "arc07_ch029",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-029-02",
+      "chapter": "arc07_ch029",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-029-03",
+      "chapter": "arc07_ch029",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-029-04",
+      "chapter": "arc07_ch029",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-030-01",
+      "chapter": "arc07_ch030",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-030-02",
+      "chapter": "arc07_ch030",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-030-03",
+      "chapter": "arc07_ch030",
+      "decision": "approve",
+      "reason": "Approve: the source elsewhere explicitly identifies Rem as toppling the pillar. The English adds an incorrect “you” actor here."
+    },
+    {
+      "id": "05-030-04",
+      "chapter": "arc07_ch030",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-030-05",
+      "chapter": "arc07_ch030",
+      "decision": "approve",
+      "reason": "Approve the narrow defect: concrete grammar/spacing/capitalization or scoped reference inconsistency. Reconcile names/addresses only at source-marked occurrences."
+    },
+    {
+      "id": "05-cross-01",
+      "chapters": [
+        "arc07_ch025",
+        "arc07_ch026",
+        "arc07_ch027",
+        "arc07_ch028",
+        "arc07_ch029",
+        "arc07_ch030"
+      ],
+      "decision": "approve",
+      "reason": "Explicit scoped project terminology/spelling differs across these chapters. Reconcile with the fixed reference forms; retain the source’s rank distinctions."
+    },
+    {
+      "id": "05-cross-02",
+      "chapters": [
+        "arc07_ch025",
+        "arc07_ch028",
+        "arc07_ch030"
+      ],
+      "decision": "approve",
+      "reason": "Explicit scoped project terminology/spelling differs across these chapters. Reconcile with the fixed reference forms; retain the source’s rank distinctions."
+    },
+    {
+      "id": "06-031-01",
+      "chapter": "arc07_ch031",
+      "decision": "defer",
+      "reason": "Keep as an optional terminology question: the reference pins an earlier speaker’s deliberately paired labels; extending it to Al’s separate use is insufficiently established for a necessary edit."
+    },
+    {
+      "id": "06-032-01",
+      "chapter": "arc07_ch032",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-032-02",
+      "chapter": "arc07_ch032",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-032-03",
+      "chapter": "arc07_ch032",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-032-04",
+      "chapter": "arc07_ch032",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-033-01",
+      "chapter": "arc07_ch033",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-033-02",
+      "chapter": "arc07_ch033",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-034-01",
+      "chapter": "arc07_ch034",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-034-02",
+      "chapter": "arc07_ch034",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-035-01",
+      "chapter": "arc07_ch035",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-036-01",
+      "chapter": "arc07_ch036",
+      "decision": "approve",
+      "reason": "Approve: concrete typo or explicit scoped terminology/meaning mismatch. Keep corrections minimal."
+    },
+    {
+      "id": "06-CROSS-01",
+      "chapters": [
+        "arc07_ch031",
+        "arc07_ch032",
+        "arc07_ch033",
+        "arc07_ch034",
+        "arc07_ch035",
+        "arc07_ch036"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "reason": "Same military-rank terminology issue already approved in batch 05; extend its affected locations without counting it as a separate defect."
+    },
+    {
+      "id": "19-01",
+      "chapter": "arc07_ch019",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "19-02",
+      "chapter": "arc07_ch019",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "19-03",
+      "chapter": "arc07_ch019",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "19-04",
+      "chapter": "arc07_ch019",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "19-05",
+      "chapter": "arc07_ch019",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "20-01",
+      "chapter": "arc07_ch020",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "20-02",
+      "chapter": "arc07_ch020",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "21-01",
+      "chapter": "arc07_ch021",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "21-02",
+      "chapter": "arc07_ch021",
+      "decision": "approve",
+      "reason": "Approve removing the invented narrator self-correction. Preserve the source’s inconsistent locations without silently explaining away the inconsistency."
+    },
+    {
+      "id": "22-01",
+      "chapter": "arc07_ch022",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "22-02",
+      "chapter": "arc07_ch022",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "22-03",
+      "chapter": "arc07_ch022",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "22-04",
+      "chapter": "arc07_ch022",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-01",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-02",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-03",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-04",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-05",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-06",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-07",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-08",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-09",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "23-10",
+      "chapter": "arc07_ch023",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-01",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-02",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-03",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-04",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-05",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-06",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-07",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-08",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-09",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve minimal repair: specific mechanical defect or source-supported omission/addition/action mismatch. Substantial compressed passages need complete local alignment before repair; unit deficits are not counts of wholly omitted paragraphs."
+    },
+    {
+      "id": "24-10",
+      "chapter": "arc07_ch024",
+      "decision": "approve",
+      "reason": "Approve restoring Rem/Abel’s coordinated timing and the source’s “at least several hundred kilograms” wording. “Multi-ton” adds unsupported specificity; the source minimum does not itself prove a strict numerical contradiction."
+    },
+    {
+      "id": "b04-cross-01",
+      "reviewer_id": "cross-01",
+      "chapters": [
+        "arc07_ch019",
+        "arc07_ch020",
+        "arc07_ch021",
+        "arc07_ch022",
+        "arc07_ch023",
+        "arc07_ch024"
+      ],
+      "decision": "merge",
+      "duplicate_of": [
+        "b03-016-04",
+        "b03-016-05",
+        "05-cross-01"
+      ],
+      "reason": "Additional locations of already approved Flop/Medium address and military-rank drift; reconcile by source-marked occurrence, preserving wordplay."
+    },
+    {
+      "id": "07-038-01",
+      "chapter": "arc07_ch038",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-01",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-02",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-03",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-04",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-05",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-039-06",
+      "chapter": "arc07_ch039",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-040-01",
+      "chapter": "arc07_ch040",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-041-01",
+      "chapter": "arc07_ch041",
+      "decision": "defer",
+      "reason": "Optional dialogue grammar suggestion deferred: casual/rustic speech may intentionally depart from standard agreement. Preserve voice unless a source check establishes accidental corruption."
+    },
+    {
+      "id": "07-041-02",
+      "chapter": "arc07_ch041",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear fused words/missing space, stray Spanish, malformed auxiliary, or explicit closed-table vocalization mismatch."
+    },
+    {
+      "id": "07-CROSS-01",
+      "chapters": [
+        "arc07_ch037",
+        "arc07_ch038",
+        "arc07_ch039",
+        "arc07_ch040",
+        "arc07_ch041",
+        "arc07_ch042"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "reason": "Further locations of the already approved military-rank or Yorna-epithet consistency issue."
+    },
+    {
+      "id": "07-CROSS-02",
+      "chapters": [
+        "arc07_ch037",
+        "arc07_ch038",
+        "arc07_ch039",
+        "arc07_ch040",
+        "arc07_ch041",
+        "arc07_ch042"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-028-01",
+      "reason": "Further locations of the already approved military-rank or Yorna-epithet consistency issue."
+    },
+    {
+      "id": "08-043-01",
+      "chapter": "arc07_ch043",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-044-01",
+      "chapter": "arc07_ch044",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-044-02",
+      "chapter": "arc07_ch044",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-045-01",
+      "chapter": "arc07_ch045",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-045-02",
+      "chapter": "arc07_ch045",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-045-03",
+      "chapter": "arc07_ch045",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-045-04",
+      "chapter": "arc07_ch045",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-045-05",
+      "chapter": "arc07_ch045",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-046-01",
+      "chapter": "arc07_ch046",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "08-047-01",
+      "chapter": "arc07_ch047",
+      "decision": "defer",
+      "reason": "Defer as optional clarity wording. “Stop!” is a complete command and the next conditional is interrupted; it could naturally continue “then keep attacking.” The fragment does not conclusively reverse the threat. Do not force a semantic correction from an unfinished sentence."
+    },
+    {
+      "id": "08-048-01",
+      "chapter": "arc07_ch048",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "b09-049-01",
+      "chapter": "arc07_ch049",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "b09-049-02",
+      "chapter": "arc07_ch049",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "b09-050-01",
+      "chapter": "arc07_ch050",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "b09-051-01",
+      "chapter": "arc07_ch051",
+      "decision": "approve",
+      "reason": "Approve minimal repair: clear mechanical, grammatical, named-term or paragraph/beat preservation defect."
+    },
+    {
+      "id": "b09-054-01",
+      "chapter": "arc07_ch054",
+      "decision": "approve",
+      "reason": "Approve: Japanese 解けないまま explicitly says the infantilization remains unbroken. English “permanently undone” reverses that and contradicts its following sentence."
+    },
+    {
+      "id": "b09-054-02",
+      "chapter": "arc07_ch054",
+      "decision": "approve",
+      "reason": "Approve: glossary/arc_7.md explicitly applies the shared imperial cast spellings in glossary/if_routes.md to the main story. No conflicting Arc 7 spelling supersedes Dunkelken."
+    },
+    {
+      "id": "b10-055-01",
+      "chapter": "arc07_ch055",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-055-02",
+      "chapter": "arc07_ch055",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-055b-01",
+      "chapter": "arc07_ch055b",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-056b-01",
+      "chapter": "arc07_ch056b",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-056b-02",
+      "chapter": "arc07_ch056b",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-056b-03",
+      "chapter": "arc07_ch056b",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-057-01",
+      "chapter": "arc07_ch057",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b10-057-02",
+      "chapter": "arc07_ch057",
+      "decision": "approve",
+      "reason": "Approve: clear English confusion/incomplete grammar, explicit scoped term mismatch, missing space, or aligned source-dash count loss. Preserve quoted versus unquoted beats and punctuation."
+    },
+    {
+      "id": "b11-058b-01",
+      "chapter": "arc07_ch058b",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency.",
+      "severity_override": "low"
+    },
+    {
+      "id": "b11-059-01",
+      "chapter": "arc07_ch059",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "b11-059b-01",
+      "chapter": "arc07_ch059b",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency.",
+      "severity_override": "low"
+    },
+    {
+      "id": "b11-060-01",
+      "chapter": "arc07_ch060",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "b11-060-02",
+      "chapter": "arc07_ch060",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "b11-060-03",
+      "chapter": "arc07_ch060",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "b11-060-04",
+      "chapter": "arc07_ch060",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-061-01",
+      "chapter": "arc07_ch061",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-061-02",
+      "chapter": "arc07_ch061",
+      "decision": "approve",
+      "reason": "Approve the device inconsistency: an unexplained phonetic form appears only after its resolved title. Preserve the source’s staged deciphering with a minimal local repair."
+    },
+    {
+      "id": "batch12-061-03",
+      "chapter": "arc07_ch061",
+      "decision": "defer",
+      "reason": "Defer as optional ambiguity cleanup. The comma-delimited comparison can refer to learning/changing one’s mind, so it does not establish a factual assertion that Medium is a Sin Archbishop. A clearer placement is available but exceeds necessary correction under the light audit scope."
+    },
+    {
+      "id": "batch12-062-01",
+      "chapter": "arc07_ch062",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-062-02",
+      "chapter": "arc07_ch062",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-063-01",
+      "chapter": "arc07_ch063",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-064-01",
+      "chapter": "arc07_ch064",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "batch12-065-01",
+      "chapter": "arc07_ch065",
+      "decision": "approve",
+      "reason": "Approve minimal correction: concrete grammatical/spacing error, explicit scoped name/rank mismatch, or dialogue reference/device inconsistency."
+    },
+    {
+      "id": "B13-068-01",
+      "chapter": "arc07_ch068",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-068-02",
+      "chapter": "arc07_ch068",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-070-01",
+      "chapter": "arc07_ch070",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-071-01",
+      "chapter": "arc07_ch071",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-071-02",
+      "chapter": "arc07_ch071",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-071-03",
+      "chapter": "arc07_ch071",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-071-04",
+      "chapter": "arc07_ch071",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-072-01",
+      "chapter": "arc07_ch072",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-072-02",
+      "chapter": "arc07_ch072",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-072-03",
+      "chapter": "arc07_ch072",
+      "decision": "approve",
+      "reason": "Approve a minimal repair: aligned dash-count loss, concrete typo/article/adverb error, explicit name-spelling inconsistency, or source-supported reversal/wrong idiom."
+    },
+    {
+      "id": "B13-CROSS-01",
+      "chapters": [
+        "arc07_ch069",
+        "arc07_ch071",
+        "arc07_ch072"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "severity_override": "low",
+      "reason": "Additional First-Class General locations belong to the already approved Arc 7 rank terminology issue; retain source rank and numbered seat distinctions."
+    },
+    {
+      "id": "15-079-01",
+      "chapter": "arc07_ch079",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-080-01",
+      "chapter": "arc07_ch080",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-081-01",
+      "chapter": "arc07_ch081",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-083-01",
+      "chapter": "arc07_ch083",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-083-02",
+      "chapter": "arc07_ch083",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-084-01",
+      "chapter": "arc07_ch084",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-084-02",
+      "chapter": "arc07_ch084",
+      "decision": "approve",
+      "reason": "Approve minimal correction: exact dash-count discrepancy, capitalization/word-spacing defect, scoped surname inconsistency, or literal idiom obscuring the source’s inability-to-fight-back meaning."
+    },
+    {
+      "id": "15-CROSS-01",
+      "chapters": [
+        "arc07_ch079",
+        "arc07_ch080",
+        "arc07_ch081",
+        "arc07_ch082",
+        "arc07_ch083",
+        "arc07_ch084"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "severity_override": "low",
+      "reason": "Further First-/Second-Class General instances of the existing Arc 7 rank terminology issue."
+    },
+    {
+      "id": "14-074-01",
+      "chapter": "arc07_ch074",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-074-02",
+      "chapter": "arc07_ch074",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-075-01",
+      "chapter": "arc07_ch075",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-075-02",
+      "chapter": "arc07_ch075",
+      "decision": "approve",
+      "reason": "Approve that “airesome” is corrupted/fused text. Select the replacement adjective from the Japanese context when repairing; do not assume a preferred English word solely from the typo."
+    },
+    {
+      "id": "14-075-03",
+      "chapter": "arc07_ch075",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-075-04",
+      "chapter": "arc07_ch075",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-075-05",
+      "chapter": "arc07_ch075",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-077-01",
+      "chapter": "arc07_ch077",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-077-02",
+      "chapter": "arc07_ch077",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-078-01",
+      "chapter": "arc07_ch078",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-078-02",
+      "chapter": "arc07_ch078",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-078-03",
+      "chapter": "arc07_ch078",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-078-04",
+      "chapter": "arc07_ch078",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete foreign-word intrusion, spacing/capitalization/article error, dangling actor, exact dash loss, scoped spelling inconsistency, or explicitly excluded literal idiom."
+    },
+    {
+      "id": "14-CROSS-01",
+      "chapters": [
+        "arc07_ch076",
+        "arc07_ch077",
+        "arc07_ch078"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "severity_override": "low",
+      "reason": "Additional instances of the already established Arc 7 First-/Second-Class rank drift."
+    },
+    {
+      "id": "85-01",
+      "chapter": "arc07_ch085",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "85-rank",
+      "chapter": "arc07_ch085",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "86-rank",
+      "chapter": "arc07_ch086",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "86-01",
+      "chapter": "arc07_ch086",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "87-rank",
+      "chapter": "arc07_ch087",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "87-01",
+      "chapter": "arc07_ch087",
+      "decision": "approve",
+      "reason": "Approve the identity distinction: source バルトロイ is not Balleroy (バルロイ). Use a distinct source-based romanization at the four locations. “Bartroy” remains a proposal because targeted reference lookup found no settled project spelling; do not treat it as established canon."
+    },
+    {
+      "id": "88-rank",
+      "chapter": "arc07_ch088",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "88-01",
+      "chapter": "arc07_ch088",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "89-rank",
+      "chapter": "arc07_ch089",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "89-01",
+      "chapter": "arc07_ch089",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "90-rank",
+      "chapter": "arc07_ch090",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion.",
+      "severity_override": "low"
+    },
+    {
+      "id": "90-01",
+      "chapter": "arc07_ch090",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "16-cross-01",
+      "chapters": [
+        "arc07_ch086",
+        "arc07_ch087",
+        "arc07_ch088",
+        "arc07_ch089"
+      ],
+      "decision": "merge",
+      "duplicate_of": "17-X-01",
+      "reason": "Approve the concrete 刃金人/鋼人 label collision under 17-X-01. Other Mono-Eye/Cyclops, Evil-Eye/Magic-Eye and lightkin/luminary synonyms lack a settled reference and are optional consistency preferences; defer enforcing new labels for those."
+    },
+    {
+      "id": "16-cross-02",
+      "chapters": [
+        "arc07_ch085",
+        "arc07_ch087",
+        "arc07_ch088"
+      ],
+      "decision": "merge",
+      "duplicate_of": "02-012-04",
+      "severity_override": "low",
+      "reason": "Additional instances of the already approved Chancellor versus Prime Minister office mismatch."
+    },
+    {
+      "id": "17-092-01",
+      "chapter": "arc07_ch092",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-092-02",
+      "chapter": "arc07_ch092",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-092-03",
+      "chapter": "arc07_ch092",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-094-01",
+      "chapter": "arc07_ch094",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-095-01",
+      "chapter": "arc07_ch095",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-095-02",
+      "chapter": "arc07_ch095",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-095-03",
+      "chapter": "arc07_ch095",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion. Coordinator corrected the locator to include the comma inside the closing quote at line 203; the epithet finding remains valid.",
+      "verified_quote": "the ‘Vicious Old Man,’"
+    },
+    {
+      "id": "17-096-01",
+      "chapter": "arc07_ch096",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-096-02",
+      "chapter": "arc07_ch096",
+      "decision": "approve",
+      "reason": "Approve minimal repair: concrete text/grammar defect, explicit name/title/rank mismatch, or source-supported actor confusion."
+    },
+    {
+      "id": "17-X-01",
+      "chapters": [
+        "arc07_ch086",
+        "arc07_ch088",
+        "arc07_ch089",
+        "arc07_ch092",
+        "arc07_ch095"
+      ],
+      "decision": "approve",
+      "reason": "Approve preserving the explicit distinction: use blade-metal folk for 刃金人 and steel-folk for 鋼人, following the current finals’ explicit contrasts in ch93/ch96. Repair only matching source terms; never blanket-replace steel-folk."
+    },
+    {
+      "id": "18-097-01",
+      "chapter": "arc07_ch097",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-097-02",
+      "chapter": "arc07_ch097",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-098-01",
+      "chapter": "arc07_ch098",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-098-02",
+      "chapter": "arc07_ch098",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-099-01",
+      "chapter": "arc07_ch099",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-100-01",
+      "chapter": "arc07_ch100",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-100-02",
+      "chapter": "arc07_ch100",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-100-03",
+      "chapter": "arc07_ch100",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-101-01",
+      "chapter": "arc07_ch101",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-101-02",
+      "chapter": "arc07_ch101",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-102-01",
+      "chapter": "arc07_ch102",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-102-02",
+      "chapter": "arc07_ch102",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "18-102-03",
+      "chapter": "arc07_ch102",
+      "decision": "approve",
+      "reason": "Approve minimal repair: aligned dash loss, corrupt/inserted text, joined words, or an explicit scoped name/office/rank/weapon/address mismatch."
+    },
+    {
+      "id": "b19-104-01",
+      "chapter": "arc07_ch104",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "b19-107-01",
+      "chapter": "arc07_ch107",
+      "decision": "approve",
+      "reason": "Approve the name-device issue: Chesha → Chisha changes e to i in English, while Japanese removes small ェ. Revise the explanation minimally to preserve the shortening device without falsely describing English letter deletion; do not alter the proper names to force the device."
+    },
+    {
+      "id": "b19-107-02",
+      "chapter": "arc07_ch107",
+      "decision": "approve",
+      "reason": "Approve correcting the narration’s claimed imperial “We.” The shared court-register reference retains imperial I; describe the changed imperial self-address rather than globally changing Vincent’s dialogue to We."
+    },
+    {
+      "id": "b19-108-01",
+      "chapter": "arc07_ch108",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "b19-108-02",
+      "chapter": "arc07_ch108",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "b19-cross-01",
+      "chapters": [
+        "arc07_ch105",
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ],
+      "decision": "merge",
+      "duplicate_of": "05-cross-01",
+      "severity_override": "low",
+      "reason": "Additional locations of an established shared rank, office, or cast-spelling issue. glossary/arc_7.md explicitly applies shared imperial cast names/court registers from if_routes.md to the main story, resolving the reviewer’s scope question."
+    },
+    {
+      "id": "b19-cross-02",
+      "chapters": [
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ],
+      "decision": "merge",
+      "duplicate_of": "02-012-04",
+      "severity_override": "low",
+      "reason": "Additional locations of an established shared rank, office, or cast-spelling issue. glossary/arc_7.md explicitly applies shared imperial cast names/court registers from if_routes.md to the main story, resolving the reviewer’s scope question."
+    },
+    {
+      "id": "b19-cross-03",
+      "chapters": [
+        "arc07_ch103",
+        "arc07_ch104",
+        "arc07_ch105",
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ],
+      "decision": "merge",
+      "duplicate_of": "20-109-04",
+      "severity_override": "low",
+      "reason": "Additional locations of an established shared rank, office, or cast-spelling issue. glossary/arc_7.md explicitly applies shared imperial cast names/court registers from if_routes.md to the main story, resolving the reviewer’s scope question."
+    },
+    {
+      "id": "20-109-01",
+      "chapter": "arc07_ch109",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "20-109-02",
+      "chapter": "arc07_ch109",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "20-109-03",
+      "chapter": "arc07_ch109",
+      "decision": "approve",
+      "reason": "Approve source-marked terminology alignment: the current Arc 7 corpus already contains 179 Great Disaster versus 78 Great Calamity occurrences, and the shared imperial terminology records Great Disaster. Preserve generic calamity language outside named 大災."
+    },
+    {
+      "id": "20-109-04",
+      "chapter": "arc07_ch109",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "20-110-01",
+      "chapter": "arc07_ch110",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "20-110-02",
+      "chapter": "arc07_ch110",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    },
+    {
+      "id": "20-110-03",
+      "chapter": "arc07_ch110",
+      "decision": "approve",
+      "reason": "Approve minimal correction: explicit source/device inconsistency, broken grammar, or scoped name/title/rank/weapon/address mismatch."
+    }
+  ]
+}

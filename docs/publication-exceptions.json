@@ -9,7 +9,13 @@
       "source_path": "raws_jp/arc_7/arc07_ch001_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch001_final.md",
       "source_sha256": "b904bc08e8894ae9cb4b96b46bb6072fc98e07dba0ccbdb0de33deac9f3ff3d1",
-      "output_sha256": "2355946ad3d0f2336238de0edf90c91f4fc55f968743b79d68681636ef170d9b"
+      "output_sha256": "655fc3f95164219e9edb5c567fe0602d1ad78204324c373f75e77acd6d391b6c",
+      "last_repair": {
+        "run": "translations/work/arc07_ch001-repair-20261015",
+        "baseline_sha256": "2355946ad3d0f2336238de0edf90c91f4fc55f968743b79d68681636ef170d9b",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.457803+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch002_jp.md",
@@ -27,7 +33,13 @@
       "source_path": "raws_jp/arc_7/arc07_ch004_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch004_final.md",
       "source_sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8",
-      "output_sha256": "0ce83e0b7e806db5c4147dc780448d241c8e0ad550eb7c6fad94b9070a2d995b"
+      "output_sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
+      "last_repair": {
+        "run": "translations/work/arc07_ch004-repair-20261015",
+        "baseline_sha256": "0ce83e0b7e806db5c4147dc780448d241c8e0ad550eb7c6fad94b9070a2d995b",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.464918+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch005_jp.md",
@@ -39,247 +51,493 @@
       "source_path": "raws_jp/arc_7/arc07_ch006_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch006_final.md",
       "source_sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523",
-      "output_sha256": "9d72c4b8de3ff2cd34736138ba0d1c7daa815d0633ecb1673e35ed458d531215"
+      "output_sha256": "dc8c7e88b4930db8fdfa3f67194796dc63a74d28b72f972d2746b9ded7e95691",
+      "last_repair": {
+        "run": "translations/work/arc07_ch006-repair-20261015",
+        "baseline_sha256": "9d72c4b8de3ff2cd34736138ba0d1c7daa815d0633ecb1673e35ed458d531215",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.471443+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch007_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch007_final.md",
       "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
-      "output_sha256": "84e81100aa3cccff2a796e253e7031552fc9ecc7d355e757c9299d3ef95fd12a"
+      "output_sha256": "2acb82251c07ec9ed61588be62f621d88a09cefdfe4bd1e884f44b1458b746ca",
+      "last_repair": {
+        "run": "translations/work/arc07_ch007-repair-20261015",
+        "baseline_sha256": "84e81100aa3cccff2a796e253e7031552fc9ecc7d355e757c9299d3ef95fd12a",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.477298+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch008_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch008_final.md",
       "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
-      "output_sha256": "d32901071c95c3533aaba5bcdccebaf72d219b40cf3a9d9f2b704499e2ab3e57"
+      "output_sha256": "81c386f984791f6431322747a3b31ab0f9aa1215064774214335181282987bc0",
+      "last_repair": {
+        "run": "translations/work/arc07_ch008-repair-20261015",
+        "baseline_sha256": "d32901071c95c3533aaba5bcdccebaf72d219b40cf3a9d9f2b704499e2ab3e57",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.485794+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
       "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
-      "output_sha256": "fae86f2b5df54b70a4d995b5620f79167b532ffdfe79c3f97ac8d33f8049c881"
+      "output_sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+      "last_repair": {
+        "run": "translations/work/arc07_ch009-repair-20261015",
+        "baseline_sha256": "fae86f2b5df54b70a4d995b5620f79167b532ffdfe79c3f97ac8d33f8049c881",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.493746+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch010_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch010_final.md",
       "source_sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185",
-      "output_sha256": "3dba88b910ee39c0dcc1285c99cd5a2eb95a3d791cfb015bfb1daf961a58b5e8"
+      "output_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
+      "last_repair": {
+        "run": "translations/work/arc07_ch010-repair-20261015",
+        "baseline_sha256": "3dba88b910ee39c0dcc1285c99cd5a2eb95a3d791cfb015bfb1daf961a58b5e8",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.499259+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch011_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch011_final.md",
       "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
-      "output_sha256": "8688af709a046bdf36d218bf45c40dbe74017e470377126f3663fa91cbef6f1c"
+      "output_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+      "last_repair": {
+        "run": "translations/work/arc07_ch011-repair-20261015",
+        "baseline_sha256": "8688af709a046bdf36d218bf45c40dbe74017e470377126f3663fa91cbef6f1c",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.505920+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch012_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch012_final.md",
       "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
-      "output_sha256": "7db59fe3e4b1528e9a3b125996627f2f11fb8e5435c85391af1e5cc79e519d77"
+      "output_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
+      "last_repair": {
+        "run": "translations/work/arc07_ch012-repair-20261015",
+        "baseline_sha256": "7db59fe3e4b1528e9a3b125996627f2f11fb8e5435c85391af1e5cc79e519d77",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.512632+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch013_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch013_final.md",
       "source_sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba",
-      "output_sha256": "01a0af2f24a88016c5f4fccbd597e2171e292652374e3d9885988e5c9b6be501"
+      "output_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
+      "last_repair": {
+        "run": "translations/work/arc07_ch013-repair-20261015",
+        "baseline_sha256": "01a0af2f24a88016c5f4fccbd597e2171e292652374e3d9885988e5c9b6be501",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.518270+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch014_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch014_final.md",
       "source_sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab",
-      "output_sha256": "d5dcf71bf8434cf84fc03e1a9c5ef72ea96e7bf04ae58305f84eea76096df99a"
+      "output_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
+      "last_repair": {
+        "run": "translations/work/arc07_ch014-repair-20261015",
+        "baseline_sha256": "d5dcf71bf8434cf84fc03e1a9c5ef72ea96e7bf04ae58305f84eea76096df99a",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.523836+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch015_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch015_final.md",
       "source_sha256": "aa7a7fbfeb55a6d087a49686da955d5db4d88ddd6c5ab213a97a34e735a4c84d",
-      "output_sha256": "4f7761bf413126a46c0c2254dd44323947e7884b07d2c3c58f600f3d371f271d"
+      "output_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+      "last_repair": {
+        "run": "translations/work/arc07_ch015-repair-20261015",
+        "baseline_sha256": "4f7761bf413126a46c0c2254dd44323947e7884b07d2c3c58f600f3d371f271d",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.528931+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch016_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch016_final.md",
       "source_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
-      "output_sha256": "b6e1f2a8d5edf0644db7d91ac7332cd678571fa453369e976917eeb38e85a2f9"
+      "output_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
+      "last_repair": {
+        "run": "translations/work/arc07_ch016-repair-20261015",
+        "baseline_sha256": "b6e1f2a8d5edf0644db7d91ac7332cd678571fa453369e976917eeb38e85a2f9",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.536626+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch017_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch017_final.md",
       "source_sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b",
-      "output_sha256": "b2700546fd092d482819c28ce614c5b1f503ac62b102bc9ae1de1014eebd9c43"
+      "output_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+      "last_repair": {
+        "run": "translations/work/arc07_ch017-repair-20261015",
+        "baseline_sha256": "b2700546fd092d482819c28ce614c5b1f503ac62b102bc9ae1de1014eebd9c43",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.546098+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch018_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch018_final.md",
       "source_sha256": "8992ccb12e86981a7baa8fefb25afb026160318b4aad2eba0abd862d9c6fc392",
-      "output_sha256": "4f48c57368133bf522aa9b6c4781527406d0101572a4be6381a8b5f80396404c"
+      "output_sha256": "e8fd429e727f900e657f9ccfed32db80b26f964ea369a929fc38400b5a210471",
+      "last_repair": {
+        "run": "translations/work/arc07_ch018-repair-20261015",
+        "baseline_sha256": "4f48c57368133bf522aa9b6c4781527406d0101572a4be6381a8b5f80396404c",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.556174+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch019_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch019_final.md",
       "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
-      "output_sha256": "0f58c700f857365ee4e8a5f6b20bd197af284bbcef6d765624fd245452670112"
+      "output_sha256": "89206f3d4ce4fe823f0054475a45e936027303cecb0b3e975e181639e5d7ac42",
+      "last_repair": {
+        "run": "translations/work/arc07_ch019-repair-20261015",
+        "baseline_sha256": "0f58c700f857365ee4e8a5f6b20bd197af284bbcef6d765624fd245452670112",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.561892+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch020_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch020_final.md",
       "source_sha256": "87a4649119272cf955e9fefc4e42172795f9bcfcd15ffe377303bde55f836449",
-      "output_sha256": "431586427321bd929e501fdcf09e30e2e75c925e795881a3560f92d7886555f6"
+      "output_sha256": "0ba287738732e770957140820cc9e085a13faa5d44c619f26ef0baac3e0af9ee",
+      "last_repair": {
+        "run": "translations/work/arc07_ch020-repair-20261015",
+        "baseline_sha256": "431586427321bd929e501fdcf09e30e2e75c925e795881a3560f92d7886555f6",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.571129+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch021_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch021_final.md",
       "source_sha256": "840ddb69aa577ee704e14781dae5351cc7dccf915cef4b22d2a4dc1fde55bc4a",
-      "output_sha256": "7f29fbc7ff247430a43d46d3b91d8f78c5472531ff4346340574920200e96291"
+      "output_sha256": "39bb2a09bd0cea11f72cc123521cda160532bf127d7cbb27572adc7be2071030",
+      "last_repair": {
+        "run": "translations/work/arc07_ch021-repair-20261015",
+        "baseline_sha256": "7f29fbc7ff247430a43d46d3b91d8f78c5472531ff4346340574920200e96291",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.577119+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch022_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch022_final.md",
       "source_sha256": "493789d9c98ab9b807469aa2f23d8101cfd4b76a9285c70d6d094cd8cd8723f9",
-      "output_sha256": "e0023531f16438e9eddd4a7205a30609df1acef0464269a316693ac8bca7ec95"
+      "output_sha256": "1eba2e1b89c434202798d5146d847acf7f470e05218594c37a4a4177d2d7b08a",
+      "last_repair": {
+        "run": "translations/work/arc07_ch022-repair-20261015",
+        "baseline_sha256": "e0023531f16438e9eddd4a7205a30609df1acef0464269a316693ac8bca7ec95",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.583434+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch023_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch023_final.md",
       "source_sha256": "c99d9464ad81da1940c293c03c6cae926111da933a97463980a40835a4bca999",
-      "output_sha256": "de8f610183b96c3b9e2925e11bef65a82e8936f6c32d54dc407203e8bb186f1e"
+      "output_sha256": "9084ad1b352139b9e20a04599561755b6430941f47ab6ee075f6a1eb8c95a1c2",
+      "last_repair": {
+        "run": "translations/work/arc07_ch023-repair-20261015",
+        "baseline_sha256": "de8f610183b96c3b9e2925e11bef65a82e8936f6c32d54dc407203e8bb186f1e",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.594740+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch024_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch024_final.md",
       "source_sha256": "aac555ce7bb811391d51d54c6b93a9d7a4e876aadb8d8b1719756cde5944986e",
-      "output_sha256": "6741b814ac4a299d6d4c97e70027ea90a6d3328007b1f05d137b2bd52d99e8ab"
+      "output_sha256": "b58fd083123eee8ad56f7201b1bbb4d3b8ef9129b93ebd78734b1d2b1e9f0243",
+      "last_repair": {
+        "run": "translations/work/arc07_ch024-repair-20261015",
+        "baseline_sha256": "6741b814ac4a299d6d4c97e70027ea90a6d3328007b1f05d137b2bd52d99e8ab",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.605988+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch025_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch025_final.md",
       "source_sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb",
-      "output_sha256": "22d6affb5e35e793475613a4691e202e1feb2c80dda8b9f2749bcdeb493d0056"
+      "output_sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda",
+      "last_repair": {
+        "run": "translations/work/arc07_ch025-repair-20261015",
+        "baseline_sha256": "22d6affb5e35e793475613a4691e202e1feb2c80dda8b9f2749bcdeb493d0056",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.611683+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch026_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch026_final.md",
       "source_sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
-      "output_sha256": "52cd1fbca7286217e4b99e501b723e418688bf6d8f4f2f83a9132241912f6c44"
+      "output_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+      "last_repair": {
+        "run": "translations/work/arc07_ch026-repair-20261015",
+        "baseline_sha256": "52cd1fbca7286217e4b99e501b723e418688bf6d8f4f2f83a9132241912f6c44",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.617365+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch027_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch027_final.md",
       "source_sha256": "a00cd13f1da8550ddc6bd8c510083210ecc250d73f817cb219dfc90f40dece95",
-      "output_sha256": "bfa2df90ff377cd9141ad680e11658290de694cf190a299b2d2650bcf16d539a"
+      "output_sha256": "608150fff1b37246bd268989683ead04716a91ef7588387ba4fa9165bbd382a0",
+      "last_repair": {
+        "run": "translations/work/arc07_ch027-repair-20261015",
+        "baseline_sha256": "bfa2df90ff377cd9141ad680e11658290de694cf190a299b2d2650bcf16d539a",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.623535+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch028_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch028_final.md",
       "source_sha256": "3f5b43c0838f7886e8c3f2f0320ebbd82ae77b8980611219a2d764a3be649532",
-      "output_sha256": "3c9cabd27570f82fa12890ec5469b213f1696e3c1dcaf2bf1e27195be40da21a"
+      "output_sha256": "9f5fe8ad7e4be6b5191c823267df91c70c969c7a24d31bdae43a0fb787e50f96",
+      "last_repair": {
+        "run": "translations/work/arc07_ch028-repair-20261015",
+        "baseline_sha256": "3c9cabd27570f82fa12890ec5469b213f1696e3c1dcaf2bf1e27195be40da21a",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.629450+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch029_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch029_final.md",
       "source_sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88",
-      "output_sha256": "769fe969f4ecd4c6f21482fea26f47e0b04473cc12d40d86ac5afac4dd7d29e0"
+      "output_sha256": "75dd8c719d19caef07416a31357819b9176751ee05c1e5867b6b8653e86878a0",
+      "last_repair": {
+        "run": "translations/work/arc07_ch029-repair-20261015",
+        "baseline_sha256": "769fe969f4ecd4c6f21482fea26f47e0b04473cc12d40d86ac5afac4dd7d29e0",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.634556+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch030_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch030_final.md",
       "source_sha256": "fddd68cbb609cb504dad3a87ca08c56d23f1fa2a8766d3d2275878920ab3d939",
-      "output_sha256": "1f957a7ab943237c1b11804629e439083ae0dc874174487a5611e5b8b2e66c07"
+      "output_sha256": "80f3a2ffcea3039fdf1dd69171b06ef74277fea804ee9ce73e82187b8670c9f7",
+      "last_repair": {
+        "run": "translations/work/arc07_ch030-repair-20261015",
+        "baseline_sha256": "1f957a7ab943237c1b11804629e439083ae0dc874174487a5611e5b8b2e66c07",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.639477+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch031_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch031_final.md",
       "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
-      "output_sha256": "95ad6cf1fe4f12fa6868a38f1f2de9da9128696d2690980eb386bf21cc7742c4"
+      "output_sha256": "24eb1490f6302e9d2ce256caa6650f62839671c9e25439942a50da8c7e4ad6f4",
+      "last_repair": {
+        "run": "translations/work/arc07_ch031-repair-20261015",
+        "baseline_sha256": "95ad6cf1fe4f12fa6868a38f1f2de9da9128696d2690980eb386bf21cc7742c4",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.644388+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch032_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch032_final.md",
       "source_sha256": "67684edf33008124de40ec26ef057dc57e7c45afb69303be1c6bab6172dd35e9",
-      "output_sha256": "b50f9f6ca269b3cd5bb844e12afc870041f32fa6fe58fa9b8faae998e5e2a3cc"
+      "output_sha256": "db01fd607f8eee39b589b219b55bce955c9fa3047f6345b26add569b5fb5bed2",
+      "last_repair": {
+        "run": "translations/work/arc07_ch032-repair-20261015",
+        "baseline_sha256": "b50f9f6ca269b3cd5bb844e12afc870041f32fa6fe58fa9b8faae998e5e2a3cc",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.650191+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch033_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch033_final.md",
       "source_sha256": "9b2624ca2a5173465c373aa21ecdf68c236085482581138329a17dbb20b22c88",
-      "output_sha256": "f7ba109fc4485ce24367015a512b23dfc550dcc18663d2e5eebe1ad6f3010e10"
+      "output_sha256": "2a928a07871f1adcacdbab9b4e30634b806c27b595b977797bfc782ef1e8f035",
+      "last_repair": {
+        "run": "translations/work/arc07_ch033-repair-20261015",
+        "baseline_sha256": "f7ba109fc4485ce24367015a512b23dfc550dcc18663d2e5eebe1ad6f3010e10",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.656258+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch034_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch034_final.md",
       "source_sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942",
-      "output_sha256": "e33df359a6292da82c8491d08ab9c6e05502a9fe92594b2d8e1d5ed5090726fe"
+      "output_sha256": "b387379013b9d96c7b13884f456337173f9757a37c661a56fae8514bab8abe35",
+      "last_repair": {
+        "run": "translations/work/arc07_ch034-repair-20261015",
+        "baseline_sha256": "e33df359a6292da82c8491d08ab9c6e05502a9fe92594b2d8e1d5ed5090726fe",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.663626+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch035_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch035_final.md",
       "source_sha256": "39fe2d2da3b1512d4f756a9ec5165d8daeb08e894724b41b7d1bef7b6691a056",
-      "output_sha256": "7fe9fe0cbb3c8c3d437a11d71048dbb58144ae9484fa5acd08d4b0da644475e5"
+      "output_sha256": "424ea41c85cbc94ed43c55b54eb18fabd42ae827468553cc940e432d85dba96c",
+      "last_repair": {
+        "run": "translations/work/arc07_ch035-repair-20261015",
+        "baseline_sha256": "7fe9fe0cbb3c8c3d437a11d71048dbb58144ae9484fa5acd08d4b0da644475e5",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.668828+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch036_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch036_final.md",
       "source_sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d",
-      "output_sha256": "4f8df4b666f96da802f28216869a4a4964c8fc72b7999e412250ff33820c9479"
+      "output_sha256": "cd2f5b17c705ed92459779f7f69aebaa2911200fe89a039921ba686579cae9d7",
+      "last_repair": {
+        "run": "translations/work/arc07_ch036-repair-20261015",
+        "baseline_sha256": "4f8df4b666f96da802f28216869a4a4964c8fc72b7999e412250ff33820c9479",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.674669+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch037_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch037_final.md",
       "source_sha256": "e65943d0ca18f57f8a908b4f5b32995955034e23b7036e3cd59e540d741af157",
-      "output_sha256": "d92031e9ba93b01f3f3bb5f36fb49437f49ee554cad63b7bc759cfdba44d09af"
+      "output_sha256": "dd6b6547dd70488fdd001dee2b45043ab96f19ae3476c08d6a444b36c4374159",
+      "last_repair": {
+        "run": "translations/work/arc07_ch037-repair-20261015",
+        "baseline_sha256": "d92031e9ba93b01f3f3bb5f36fb49437f49ee554cad63b7bc759cfdba44d09af",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.678825+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch038_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch038_final.md",
       "source_sha256": "3f20b97f2a9a5e1155eca3ea84a28cf758c1d36cb98d33439222ba56db0076c3",
-      "output_sha256": "906224367e7932e3f6d88b55a1335789a94bba51c8ec9d43945d123de19d10c4"
+      "output_sha256": "d782ebd4341f8a21fa4095345066070375ee35ea3c88ad738ea1157f81439cf0",
+      "last_repair": {
+        "run": "translations/work/arc07_ch038-repair-20261015",
+        "baseline_sha256": "906224367e7932e3f6d88b55a1335789a94bba51c8ec9d43945d123de19d10c4",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.684700+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch039_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch039_final.md",
       "source_sha256": "baa868c6d53655344ae50662b89040fa50ba66a7493d2fc42feeccc925042a3e",
-      "output_sha256": "91edc44e0d12d0c5be8c020b39a26008c3616beeb972e28febdfa22177a7e754"
+      "output_sha256": "67dda89bce5f4d511eead971511daca18e5e581bc08b3e3a7dc973b318096f73",
+      "last_repair": {
+        "run": "translations/work/arc07_ch039-repair-20261015",
+        "baseline_sha256": "91edc44e0d12d0c5be8c020b39a26008c3616beeb972e28febdfa22177a7e754",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.691385+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch040_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch040_final.md",
       "source_sha256": "5431e5a339fefd1fae48a65cafb2a4fc9b7b9516089c5d618ef8f8f3a6689e10",
-      "output_sha256": "ecdb8bca1c62d6c4271f2dcb517e5fb894e6726f5561a000fd715039f2d512c6"
+      "output_sha256": "781cd30ff3750126961d80411b69b59c63f00115fca77014abb0db8c7677757c",
+      "last_repair": {
+        "run": "translations/work/arc07_ch040-repair-20261015",
+        "baseline_sha256": "ecdb8bca1c62d6c4271f2dcb517e5fb894e6726f5561a000fd715039f2d512c6",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.696815+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch041_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch041_final.md",
       "source_sha256": "a4e00ba8a4dbd4fb4f1b7baee0e6a02d3d7cf14c42832c8506b36791801201ae",
-      "output_sha256": "914d1922e7807fa80c241982e44e4e6ca1d31af30b62bf4cfd00690c3dee5eb6"
+      "output_sha256": "897b91b7fee9f70319db7f02e120bd2d7a1e1f1989d5c384d8c49e9294729dcd",
+      "last_repair": {
+        "run": "translations/work/arc07_ch041-repair-20261015",
+        "baseline_sha256": "914d1922e7807fa80c241982e44e4e6ca1d31af30b62bf4cfd00690c3dee5eb6",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.702856+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch042_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch042_final.md",
       "source_sha256": "c62e98f1dc6fc9f8a7537b7654c8fa82672890e6adcac067bc851e9bf676fca3",
-      "output_sha256": "e0957d6714888b22c00d6a4b8a1911c7333b329d1b530de6045bb15d21f98e7b"
+      "output_sha256": "d32a2dedbf8ba95d5aa65425236f06fab785807a72016e57f5b65d20e60463d7",
+      "last_repair": {
+        "run": "translations/work/arc07_ch042-repair-20261015",
+        "baseline_sha256": "e0957d6714888b22c00d6a4b8a1911c7333b329d1b530de6045bb15d21f98e7b",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.708719+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch043_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch043_final.md",
       "source_sha256": "d3557e094d593141a4e4dd33b403135753cd8ceae0ddd47fbd28b71e8842e3e3",
-      "output_sha256": "da6867e9120c46aa697c30116c5ecce26464789d36df4cbf1b7972a791524018"
+      "output_sha256": "d159d4b41d9e985b17b592dfb824b044226622567e98913cfbb4a506076cb308",
+      "last_repair": {
+        "run": "translations/work/arc07_ch043-repair-20261015",
+        "baseline_sha256": "da6867e9120c46aa697c30116c5ecce26464789d36df4cbf1b7972a791524018",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.715365+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch044_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch044_final.md",
       "source_sha256": "46588fcb0aee4070b16305068636def755e4ebb84ac785bcde794449603d81a6",
-      "output_sha256": "15c8531ce88b79e087040a021e3a0d6789f8506d00d2e3f5cf61beb50c251025"
+      "output_sha256": "84b5811aa78ca6e345d248bea86455c1e877647e2fe301689ccad12d33b70d34",
+      "last_repair": {
+        "run": "translations/work/arc07_ch044-repair-20261015",
+        "baseline_sha256": "15c8531ce88b79e087040a021e3a0d6789f8506d00d2e3f5cf61beb50c251025",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.720886+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch045_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch045_final.md",
       "source_sha256": "d9488f9efa20625fa70efdc0e0887b314e018e1c4ec1ba8d61b41545e4631745",
-      "output_sha256": "491630c151bb57b4a3845572b0041369558f8d18745a096f47593f91dc914909"
+      "output_sha256": "c884ef845567309e8a78a611f534f76dc77ea75b4f58b96aae052aff7a850aa7",
+      "last_repair": {
+        "run": "translations/work/arc07_ch045-repair-20261015",
+        "baseline_sha256": "491630c151bb57b4a3845572b0041369558f8d18745a096f47593f91dc914909",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.726961+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch046_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch046_final.md",
       "source_sha256": "e891a88af3f380831379321e6dff188c72a26fd12b32ac92c52513d1a2844410",
-      "output_sha256": "faae3858c8725db18ac616829c73fc4d94b22d5e0922b744be56b1c865b1b182"
+      "output_sha256": "94a2e0173b3c31f3ee325021907e72260e4ce7cb413af3238c111427dde4d616",
+      "last_repair": {
+        "run": "translations/work/arc07_ch046-repair-20261015",
+        "baseline_sha256": "faae3858c8725db18ac616829c73fc4d94b22d5e0922b744be56b1c865b1b182",
+        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
+        "applied_utc": "2026-10-15T20:33:48.731865+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch047_jp.md",

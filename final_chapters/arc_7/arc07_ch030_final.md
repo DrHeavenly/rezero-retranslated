@@ -12,7 +12,7 @@ It was those gathered around Mizelda who harbored deep, unmistakable grief.
 
 Having witnessed the strength of their Chieftain, Mizelda, up close for so long, the frustration and sense of loss felt by the People of Shudraq were nothing that could easily be wiped away.
 
-Kuna’s face had frozen into an expressionless mask that doubled down on her usualaloofness, and even Holly, who ordinarily never lost her easygoing pace, wore a crestfallen look. A tearful Utakata bit her lip and stared at the floor, while the other Shudraq all wore uniformly somber expressions.
+Kuna’s face had frozen into an expressionless mask that doubled down on her usual aloofness, and even Holly, who ordinarily never lost her easygoing pace, wore a crestfallen look. A tearful Utakata bit her lip and stared at the floor, while the other Shudraq all wore uniformly somber expressions.
 
 Yet the one most deeply shaken of all was—
 
@@ -130,7 +130,7 @@ The complex emotion that flickered across Mizelda’s eyes as she watched that w
 
 Once the transfer of the Chieftainship and the casualty reports had concluded, Subaru called out to Abel with those words.
 
-Halted in his tracks and handed an observation lacking a subject, Abel furrowed his brow, asking succinctly in an displeased tone, “What did?” to press for Subaru’s meaning.
+Halted in his tracks and handed an observation lacking a subject, Abel furrowed his brow, asking succinctly in a displeased tone, “What did?” to press for Subaru’s meaning.
 
 “There is much that I must consider. Do not add yourself to the list of things troubling me.”
 
@@ -298,7 +298,7 @@ The regret that one could have done more torments a person far worse than an unr
 
 It was not her life. Even so, the magnitude of losing one of one’s four limbs was not hard to imagine.
 
-Right nearby, Al himself was a one-armed man who had lost his left arm. And back in the Watergate City of Pristella, Ricardo had lost an arm while confronting Gluttony in the heat of battle.
+Right nearby, Al himself was a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting Gluttony in the heat of battle.
 
 It was a terribly shocking event, yet it was not a tragedy so distant that it could never happen. Rather, for those who placed themselves upon the battlefield, calling it an ever-present tragedy might be more accurate.
 
@@ -406,7 +406,7 @@ With her eyes still glistening, she reached out a hand to gesture across the dev
 
 “Yeah, it is. If I’d prepared more thoroughly, things wouldn’t have turned out like this.”
 
-“You devised a stratagem and properly achieved results with a plan that looked reckless. You firmly secured the Second-Rank General and enabled everyone to enter the city without fighting. Just as planned.”
+“You devised a stratagem and properly achieved results with a plan that looked reckless. You firmly secured the Second General and enabled everyone to enter the city without fighting. Just as planned.”
 
 “Yeah, but what came after…”
 
@@ -460,7 +460,7 @@ As if giving up on the silent Subaru, who could offer no reply, Rem continued sp
 
 For a moment, not registering what she was referring to, Subaru blinked.
 
-“When we were attacked by that half-naked woman. After you toppled the pillar and even that did not work… when that woman charged at us, you stood in front of me.”
+“When we were attacked by that half-naked woman. After I toppled the pillar and even that did not work… when that woman charged at us, you stood in front of me.”
 
 To save Rem as Arakiya bore down on her, Subaru had thrown himself in front of her without a second thought.
 
@@ -488,7 +488,7 @@ Gently stroking that golden hair, Rem held her breath for a beat before quietly 
 
 Overwhelmed by the torrent of words washing over him, Subaru opened and closed his mouth soundlessly.
 
-His brain refused to process what was being said to him right away. Only an nameless sense of panic was scorching his heart, warning him that he must not listen to another word.
+His brain refused to process what was being said to him right away. Only a nameless sense of panic was scorching his heart, warning him that he must not listen to another word.
 
 To Subaru, who had cursed his own lack of strength, Rem pressed on with earnest emotion in her eyes.
 
@@ -522,7 +522,7 @@ In that same rhythm, over and over, Subaru slammed his forehead against the wall
 
 Slamming it, slamming it, slamming it—
 
-“—Whoa, whoa, Knock it off, bro.”
+“—Whoa, whoa, knock it off, bro.”
 
 As he drew his shoulder back to slam his head again, a hand grabbed him from behind and a voice called out.
 

@@ -1,0 +1,158 @@
+{
+  "batch_id": "batch-01",
+  "reviewer": {
+    "agent": "/root/arc07_review_01",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch001",
+      "final_sha256": "2355946ad3d0f2336238de0edf90c91f4fc55f968743b79d68681636ef170d9b",
+      "complete_english_read": true,
+      "source_scope": "Checked raw L821 for the source-marked glottal choke against the pinned arc-local spelling; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "b01-ch001-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 821,
+          "quote": "“—Kh, Rem!?”",
+          "problem": "The standalone glottal choke uses Kh rather than the explicitly pinned Hk. The supplied reference even names this exact waking line as its example. This is a narrow spelling consistency issue, not a missing beat.",
+          "evidence": "raws_jp/arc_7/arc07_ch001_jp.md L821: 「――ッ、レム！？」; prepared references.md, glossary/arc_7.md:61 pins “—Hk, Rem?!” for this source device.",
+          "suggestion": "Use the pinned Hk spelling here; coordinator may assess analogous lone ッ chokes elsewhere in this batch."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; body paragraph and scene-divider counts match the source. Full English reading found no apparent truncation, stray markup or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch002",
+      "final_sha256": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1",
+      "complete_english_read": true,
+      "source_scope": "Checked raw L555–571 to resolve whether the masked man asks about physical speed or quick thinking; no complete bilingual review.",
+      "findings": [
+        {
+          "id": "b01-ch002-01",
+          "category": "source-meaning",
+          "severity": "low",
+          "confidence": "medium",
+          "line": 555,
+          "quote": "That girl, she is quick on her feet, is she not?",
+          "problem": "The source asks whether Rem is mentally quick. “Quick on her feet” primarily suggests physical speed here, especially when the surrounding situation concerns a girl unable to walk, and obscures the premise of the deduction about her decoy tracks.",
+          "evidence": "raws_jp/arc_7/arc07_ch002_jp.md L555: その娘、頭はそれなりに回るな？; L565: レムは賢い; L571 explicitly describes her ability to think up countermeasures.",
+          "suggestion": "Consider “That girl, she is quick-witted, is she not?” or another minimal expression explicitly about thinking."
+        }
+      ],
+      "mechanical_assessment": "No checker errors; body paragraph and scene-divider counts match the source. Full English reading found no apparent truncation, stray markup or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch003",
+      "final_sha256": "8f0efeb296866b7f252d68db8d4ab6ddd651dd4517c545fa2de147878d4328c8",
+      "complete_english_read": true,
+      "source_scope": "none; complete English reading only",
+      "findings": [],
+      "mechanical_assessment": "No checker errors; body paragraph and scene-divider counts match the source. Full English reading found no apparent truncation, stray markup or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch004",
+      "final_sha256": "0ce83e0b7e806db5c4147dc780448d241c8e0ad550eb7c6fad94b9070a2d995b",
+      "complete_english_read": true,
+      "source_scope": "none; complete English reading only",
+      "findings": [
+        {
+          "id": "b01-ch004-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 7,
+          "quote": "with a “Abeshi!”",
+          "problem": "The indefinite article before the vowel-initial cry is incorrect.",
+          "evidence": "English L7; the quoted cry begins with the vowel sound in Abeshi.",
+          "suggestion": "Change the article to “an.”"
+        }
+      ],
+      "mechanical_assessment": "No checker errors; body paragraph and scene-divider counts match the source. Full English reading found no apparent truncation, stray markup or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch005",
+      "final_sha256": "5e58baf615b39f33dacacb962c3fe5c5535da7a4ed3c39cf8c49de88172b3792",
+      "complete_english_read": true,
+      "source_scope": "none; complete English reading only",
+      "findings": [],
+      "mechanical_assessment": "No checker errors; body paragraph and scene-divider counts match the source. Full English reading found no apparent truncation, stray markup or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch006",
+      "final_sha256": "9d72c4b8de3ff2cd34736138ba0d1c7daa815d0633ecb1673e35ed458d531215",
+      "complete_english_read": true,
+      "source_scope": "Compared source paragraph pairs at raw L51/53, L343/345, L461/463 and L651/653 against English L51, L341, L457 and L645; checked the flagged wordless-beat locations with the resulting offsets. Also checked nearby source dialogue for the Sword Wolf passage. No complete bilingual review.",
+      "findings": [
+        {
+          "id": "b01-ch006-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 3,
+          "quote": "diceyest",
+          "problem": "Misspelling of the superlative “diciest.”",
+          "evidence": "English L3; the adjective is dicey, with superlative diciest.",
+          "suggestion": "Use “diciest.”"
+        },
+        {
+          "id": "b01-ch006-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 85,
+          "quote": "Garfielballed a fist",
+          "problem": "Missing word space joins the character name and verb.",
+          "evidence": "English L85; raw L87 names ガーフィール as the actor making a fist.",
+          "suggestion": "Insert the space: “Garfiel balled.”"
+        },
+        {
+          "id": "b01-ch006-03",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 345,
+          "quote": "an distinguished house",
+          "problem": "Incorrect indefinite article before the consonant-initial adjective “distinguished.”",
+          "evidence": "English L345.",
+          "suggestion": "Use “a distinguished house.”"
+        },
+        {
+          "id": "b01-ch006-04",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 645,
+          "quote": "Subaruspotted the red flag",
+          "problem": "Missing word space joins the character name and verb.",
+          "evidence": "English L645; raw L653 describes spotting and approaching the red tent.",
+          "suggestion": "Insert the space: “Subaru spotted.”"
+        },
+        {
+          "id": "b01-ch006-05",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 51,
+          "quote": "Thinking it would take a disaster on the scale of a dragon to corner Otto showed slightly excessive faith",
+          "problem": "Four English paragraphs merge pairs of separate Japanese paragraphs, contrary to the paragraph-preservation profile. This explains the four-unit structural deficit; the checked material is present rather than omitted.",
+          "evidence": "Raw L51 (the scale of crisis needed to corner Otto) and L53 (Garfiel’s excessive trust and Subaru’s similar estimate) share English L51. Likewise raw L343/345 share English L341; raw L461/463 share English L457; raw L651/653 share English L645. The source has 360 body units versus English 356, with both scene breaks intact.",
+          "suggestion": "If mechanical conformity is desired, restore the four paragraph boundaries while retaining the existing prose."
+        }
+      ],
+      "mechanical_assessment": "The structure failure is real paragraph merging: four two-to-one merges account exactly for the 360-to-356 body-unit difference. Confirmed source pairs: raw L51/53 → English L51; L343/345 → L341; L461/463 → L457; L651/653 → L645. Both scene dividers remain in order. The nine wordless-beat warnings are positional cascades after these merges, not nine absent beats: source body beats 58/68/124/157/179/216/273/292/320 appear at English body units 57/67/123/156/177/214/270/289/317, respectively, each as “————”. No large omission is suggested by this count difference.",
+      "notes": ""
+    }
+  ],
+  "cross_chapter_findings": [],
+  "completed": true
+}

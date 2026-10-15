@@ -1,0 +1,502 @@
+{
+  "chapter": "arc07_ch022",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "arc07_ch022-p01",
+      "before": "She had come to see it through with her own eyes.",
+      "after": "She had probably come to see it through with her own eyes.",
+      "reason": "Preserve the source’s だろう inference about Rem’s motive.",
+      "source_units": [
+        27
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p02",
+      "before": "“Wh-why are you staring straight into my face when you say that, my good husband?! That is a positively terrifying image!”",
+      "after": "“Wh-why are you staring straight into my face when you say that, husband-kun?! That is a positively terrifying image!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        41
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p03",
+      "before": "Meaning to warn the room at large, Subaru had unconsciously locked his eyes onto Flop’s forehead as he spoke.",
+      "after": "Meaning to warn the room at large, Subaru had unconsciously locked his eyes onto Flop’s face as he spoke.",
+      "reason": "The source says face, not forehead.",
+      "source_units": [
+        42
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p04",
+      "before": "The image burned into his retina was Flop’s head getting cleft open by Todd’s axe twice over—a sight Subaru would rather die than ever witness a third time.",
+      "after": "The image that came to mind was Flop falling before a cruel blade—no, a cruel axe—time and again in front of Subaru. He would rather die than see that again, and he could not let it happen again.",
+      "reason": "Restore the source’s blade/axe self-correction and unspecified repetition rather than invented exact death counts.",
+      "source_units": [
+        43
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p05",
+      "before": "“There is no rule that what passes through a tunnel must be human beings. If the objective is merely to paralyze the soldiers holed up inside the city, slipping an substance inside suffices.”",
+      "after": "“There is no rule that what passes through a tunnel must be human beings. If the objective is merely to paralyze the soldiers holed up inside the city, slipping a substance inside suffices.”",
+      "reason": "Correct article.",
+      "source_units": [
+        54
+      ],
+      "finding_ids": [
+        "22-01"
+      ]
+    },
+    {
+      "id": "arc07_ch022-p06",
+      "before": "At Abel’s matter-of-fact delivery, which radiated an chilling readiness to carry it out without blinking, Subaru raised his voice in immediate condemnation.",
+      "after": "At Abel’s matter-of-fact delivery, which radiated a chilling readiness to carry it out without blinking, Subaru raised his voice in immediate condemnation.",
+      "reason": "Correct article.",
+      "source_units": [
+        58
+      ],
+      "finding_ids": [
+        "22-01"
+      ]
+    },
+    {
+      "id": "arc07_ch022-p07",
+      "before": "Poisoning a city’s water or food supply was beyond the pale. —Having personally died in agony from the poison used by the People of Shudraq in his very first loop here, Subaru knew firsthand how horrific a death it was.",
+      "after": "The use of poison was beyond the pale. —Having personally experienced the potency of the poison used by the People of Shudraq, Subaru was adamant that it must never be used.",
+      "reason": "Remove unsupported specification of water or food poisoning and retain experiential reason for opposition.",
+      "source_units": [
+        59
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p08",
+      "before": "When Abel spoke of minimizing casualties, the lives of Guaral’s citizens—or at the very least, the lives of the hundreds of imperial soldiers garrisoning the city—did not even register on his ledger.",
+      "after": "When Abel spoke of minimizing casualties, he gave no consideration to harm to Guaral’s citizens. —No, even if the citizens escaped harm, he gave no consideration at all to losses among the imperial soldiers.",
+      "reason": "Restore the narrator’s corrective qualification, which leaves civilian harm uncertain.",
+      "source_units": [
+        67
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p09",
+      "before": "“Truth be told, the negotiations between Mister Village Chief and myself were getting nowhere fast! And right into that stalemate, my good husband has returned brimming with confidence. For my part, I would love to hear this *‘bloodless surrender’* plan my good husband speaks of! If such a thing is truly possible, it would be nothing short of a dream come true!”",
+      "after": "“Truth be told, the negotiations between village-chief-kun and myself were getting nowhere fast! And right into that stalemate, husband-kun has returned brimming with confidence. For my part, I would love to hear this *‘bloodless surrender’* plan husband-kun speaks of! If such a thing is truly possible, it would be nothing short of a dream come true!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        76
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p10",
+      "before": "“Whaaat?! My good husband?! Don’t tell me the two of you are playing good cop, bad cop on me?!”",
+      "after": "“Whaaat?! Husband-kun?! Don’t tell me the two of you are playing good cop, bad cop on me?!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        81
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p11",
+      "before": "“My plan doesn’t need a secret tunnel, and it doesn’t need a single drop of blood spilled. Though I * am* gonna need Flop-san’s help to pull it off.”",
+      "after": "“My plan doesn’t need a secret tunnel, and it doesn’t need a single drop of blood spilled. Though I *am* gonna need Flop-san’s help to pull it off.”",
+      "reason": "Repair malformed italic emphasis.",
+      "source_units": [
+        93
+      ],
+      "finding_ids": [
+        "22-02"
+      ]
+    },
+    {
+      "id": "arc07_ch022-p12",
+      "before": "“You don’t need my secret passage, yet you need *my* help…? Wait a moment, my good husband—as you already know full well, I am nothing more than a puny traveling merchant whose only skill is a moderately silver tongue!”",
+      "after": "“You don’t need my secret passage, yet you need *my* help…? Wait a moment, husband-kun—as you already know full well, I am nothing more than a puny traveling merchant whose only skill is a moderately silver tongue!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        94
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p13",
+      "before": "Yet Mizelda’s laser focus on men’s faces was actually right on the money. In point of fact, watching Mizelda give Flop a free pass purely because he was handsome had been the exact spark that gave Subaru the idea for this bloodless surrender plan in the first place.",
+      "after": "Yet Mizelda’s laser focus on people’s looks was actually right on the money. That disarmingly simple eye for beauty had given Subaru a major hint in this situation.\n\nMizelda’s weakness for a pretty face had sparked the idea for this bloodless surrender operation.",
+      "reason": "Restore the two separate source paragraphs; remove unsupported specific event of granting Flop a free pass.",
+      "source_units": [
+        105,
+        106
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p14",
+      "before": "“Seeing is believing—so instead of explaining it in words, I’ll show you. Flop-san, humor me and lend me your face for half an hour!”",
+      "after": "“Seeing is believing—so instead of explaining it in words, I’ll show you. Flop-san, humor me and try something with me!”",
+      "reason": "Remove invented half-hour duration and face-lending request.",
+      "source_units": [
+        107
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p15",
+      "before": "“Lend you my face? I don’t mind humoring you, my good husband, except what on earth are you going to do with it…?”",
+      "after": "“Humor you? I don’t mind, but what on earth are you going to do…?”",
+      "reason": "Restore Flop’s actual question, without invented face-lending echo or added address.",
+      "source_units": [
+        108
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p16",
+      "before": "Brushing past Flop’s bewilderment with a brisk “Just trust me on this!”, Subaru turned toward Mizelda:",
+      "after": "Brushing past Flop’s bewilderment with a brisk “Just trust me on this!”, Subaru insisted.\n\nThen he turned toward Mizelda:",
+      "reason": "Restore separate source paragraphs for reassuring Flop and turning toward Mizelda.",
+      "source_units": [
+        109,
+        110
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p17",
+      "before": "Half an hour later, when Subaru led his handiwork back into the assembly hall, every single person in the room lost the power of speech.",
+      "after": "A little while later, when Subaru led his handiwork back into the assembly hall, every single person in the room lost the power of speech.",
+      "reason": "The source gives no exact elapsed time.",
+      "source_units": [
+        114
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p18",
+      "before": "Rubbing a finger under his nose with a smug grin, Subaru was met with continued stunned silence from the gallery. And since no one in the hall seemed capable of closing their hanging jaws, a nervous voice spoke up right beside him: “M-my good husband?”",
+      "after": "Rubbing a finger under his nose with a smug grin, Subaru was met with continued stunned silence from the gallery. And since no one in the hall seemed capable of closing their hanging jaws, a nervous voice spoke up right beside him: “H-husband-kun?”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        119
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p19",
+      "before": "“Since I haven’t had a chance to look in a mirror yet, I can’t quite tell how it turned out! How am I looking right now? Because going by everyone’s silence, I’m getting a rather ominous feeling…!”",
+      "after": "“I can’t quite tell how it turned out! How am I looking right now? Because going by everyone’s silence, I’m getting a rather ominous feeling…!”",
+      "reason": "Remove added mention of a mirror at this point; the source introduces it later.",
+      "source_units": [
+        121
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p20",
+      "before": "Thrown together in half an hour with borrowed tribal cosmetics though it was, the result brought out the natural strengths of the subject to perfection. And mind you, this rough draft was the *least* stunning version of Flora they would see.",
+      "after": "Thrown together in a short time with limited preparation though it was, the result brought out the natural strengths of the subject to perfection. And mind you, this rough draft was the *least* stunning version of Flora they would see.",
+      "reason": "Remove invented half-hour duration.",
+      "source_units": [
+        131
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p21",
+      "before": "Turning his head, he saw Rem staring at him with eyes of pure arctic ice. Every trace of the fragile, trusting expectation she had shown him up on the hill ten minutes ago had evaporated without a trace, replaced by the coldest glare she had leveled at him since waking up.",
+      "after": "Turning his head, he saw Rem staring at him with eyes of pure arctic ice. Every trace of the fragile, trusting expectation she had shown him just before had evaporated without a trace, replaced by the same cold look she had given him when she first woke up.",
+      "reason": "Remove invented ten-minute duration. Source compares this look with her waking look, rather than ranking it colder than all looks since.",
+      "source_units": [
+        137
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p22",
+      "before": "Unlike the others, who had been struck dumb by the sheer visual shock of Flop’s transformation into Flora, Abel had spent the silence calculating the tactical purpose behind the disguise.",
+      "after": "Unlike the others, who had been struck dumb by the sheer visual shock of Flop’s transformation into Flora, Abel had apparently spent the silence calculating the tactical purpose behind the disguise.",
+      "reason": "Restore source inference だろう about Abel’s silence.",
+      "source_units": [
+        149
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p23",
+      "before": "Second-Rank General of the Empire, and overall commander of the imperial garrison holding the fortified city of Guaral. A cautious, textbook commander who refused to be lured out from behind his walls—and at the same time—",
+      "after": "Second General of the Empire, and overall commander of the imperial garrison holding the fortified city of Guaral. A cautious, textbook commander who refused to be lured out from behind his walls—and at the same time—",
+      "reason": "Use scoped rank 二将 → Second General.",
+      "source_units": [
+        152
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p24",
+      "before": "“That he goes by that sobriquet is common knowledge throughout the Empire.”",
+      "after": "“That he goes by that sobriquet is common knowledge.”",
+      "reason": "Do not expand unspecified common knowledge to the entire Empire.",
+      "source_units": [
+        154
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p25",
+      "before": "“Back at the imperial soldiers’ camp in the forest, Jamal was talking about taking any pretty girl they captured and presenting her to General Zikr as a gift. Which means if an drop-dead gorgeous, seemingly harmless woman shows up inside Guaral, odds are sky-high we can get her right into the same room as Zikr.”",
+      "after": "“Back at the imperial soldiers’ camp in the forest, Jamal was talking about taking any pretty girl they captured and presenting her to General Zikr as a gift. Which means if a drop-dead gorgeous, seemingly harmless woman shows up inside Guaral, odds are sky-high we can get her right into the same room as Zikr.”",
+      "reason": "Correct article.",
+      "source_units": [
+        158
+      ],
+      "finding_ids": [
+        "22-01"
+      ]
+    },
+    {
+      "id": "arc07_ch022-p26",
+      "before": "“M-my good husband? You have been calling me *Flora* with burning expectation in your voice for several minutes now, and I still have no idea what has been done to my face! Not knowing is frankly terrifying!”",
+      "after": "“H-husband-kun? You have been calling me *Flora* with burning expectation in your voice for several minutes now, and I still have no idea what has been done to my face! Not knowing is frankly terrifying!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        162
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p27",
+      "before": "“…I have lost complete track of what the hell you two are even arguing about.”",
+      "after": "“…I’ve lost track of what the hell you two are even arguing about.”",
+      "reason": "Keep Kuna’s colloquial register rather than uncontracted formal wording.",
+      "source_units": [
+        175
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p28",
+      "before": "“Obviously just dangling a pretty girl in front of the gates won’t work. We need a setup that makes *him* invite *us* inside his headquarters of his own free will. Say, getting ourselves invited to perform at an officers’ banquet.”",
+      "after": "“Obviously just dangling bait without a purpose won’t work. We need a setup that makes him bite. Say, luring him to a party.”",
+      "reason": "Restore the proposed direction of invitation: luring Zikr to a party, rather than already deciding the later plan of getting invited into his headquarters.",
+      "source_units": [
+        179
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p29",
+      "before": "“Eh, a practical joke on my appearance?! Just what on earth has happened to my face?! For Madam Wife to call my face a practical joke… Little niece, how does Uncle Flop look to you?!”",
+      "after": "“Eh, a practical joke on my appearance?! Just what on earth has happened to my face?! For the missus to call my face a practical joke… Niece-chan, how does Uncle Flop look to you?!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        186
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p30",
+      "before": "Then, misreading where Abel was going with it, Subaru puffed out his chest and shook his head:",
+      "after": "Then, working through what Abel meant, Subaru puffed out his chest and shook his head:",
+      "reason": "The narrator says he digests the question; it does not explicitly label this a misreading.",
+      "source_units": [
+        199
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p31",
+      "before": "He was citing Japan’s oldest historical chronicle, specifically the legend of Yamato Takeru, though trying to lecture an amnesiac Rem on classical Japanese mythology right now was a losing battle.",
+      "after": "He was citing a venerable old book, though trying to convince Rem of the Kojiki’s credibility right now was a losing battle. He could think of no way to regain her lost trust so quickly.",
+      "reason": "Restore omitted inability to regain Rem’s trust; remove unsupported specific mythology identification.",
+      "source_units": [
+        219
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p32",
+      "before": "“With Taritta-san and Kuna, a little makeup and the right outfits from Flop-san’s wagon should be plenty to disguise their tribal markings.”",
+      "after": "“That’s within what I can disguise with makeup and styling, then.”",
+      "reason": "Restore the tentative self-assessment rather than inventing outfits supplied from Flop’s wagon and tribal markings.",
+      "source_units": [
+        240
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p33",
+      "before": "With quiet resolve shining in her pale-blue eyes, she stepped forward:",
+      "after": "With quiet resolve shining in her pale-blue eyes, she spoke:",
+      "reason": "Remove unsupported forward movement from a paragraph describing resolve in her eyes.",
+      "source_units": [
+        245
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p34",
+      "before": "“—Kh! Once again, you are trying to shut me out and treat me like fragile baggage…”",
+      "after": "“—Hk! Once again, you are trying to shut me out and treat me like fragile baggage…”",
+      "reason": "Use pinned glottal-choke spelling.",
+      "source_units": [
+        248
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p35",
+      "before": "On this mission, however, keeping her back at the village was dictated by cold operational necessity.",
+      "after": "On this mission, however, that was not his only reason for keeping her back.",
+      "reason": "Preserve that protectiveness is still one reason, rather than reducing it entirely to operational necessity.",
+      "source_units": [
+        251
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p36",
+      "before": "After a breakout that had involved smashing through an army roadblock and hurling spice crates and wooden frames into the commander’s face in broad daylight, every sentry at Guaral’s gates had Rem’s blue hair and Medium’s twin-sword silhouette burned into their memory.",
+      "after": "After that conspicuous escape, the gate guards would hardly forget Rem’s and Medium’s faces—or Louis’s, for that matter.",
+      "reason": "Restore Louis in the remembered faces and remove invented thrown items, hair and silhouette imagery.",
+      "source_units": [
+        255
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p37",
+      "before": "“Even so, the one who asked you to find a way out of this impasse was me.”",
+      "after": "“Even so, I was the one who asked you to do something about this.”",
+      "reason": "Preserve meaning without added impasse framing.",
+      "source_units": [
+        282
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p38",
+      "before": "Though the stubborn pinch at the corner of her lips remained and she averted her gaze as she said it, Rem gave him her blessing—and that single quiet sentence blew every dark cloud clean out of Subaru’s sky.",
+      "after": "Though the stubborn pinch at the corner of her lips remained, Rem had not forgiven Subaru. She merely told him, with her gaze averted, that she would respect his judgment.\n\nThat alone made Subaru feel as though every dark cloud inside him had cleared away.",
+      "reason": "Restore the two source paragraphs and the explicit fact that Rem has not forgiven him; respecting judgment is not blessing or forgiveness.",
+      "source_units": [
+        285,
+        286
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p39",
+      "before": "Then again, whenever Emilia smiled at him, he felt like he was ascending straight to heaven, and whenever Beatrice puffed out her chest with a smug *“in fact!”*, his whole heart turned to melted butter.",
+      "after": "Then again, whenever Emilia smiled at him, he felt like he was ascending straight to heaven, and whenever Beatrice explained something with a smug look, his whole heart filled with warmth.",
+      "reason": "Remove invented quoted “in fact!” tic and chest-puffing; source says she explains something smugly.",
+      "source_units": [
+        289
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p40",
+      "before": "Charged up to a hundred and twenty percent by Rem’s parting words, Subaru grinned back at Abel’s snort.",
+      "after": "Encouraged by Rem’s words, Subaru grinned back at Abel’s snort.",
+      "reason": "Remove invented numerical intensity.",
+      "source_units": [
+        294
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p41",
+      "before": "He did not need Abel telling him twice. —Pull off this bloodless capture of Guaral, and it would finally pry open a real, secure road home toward the Kingdom of Lugunica.",
+      "after": "He did not need Abel telling him twice. —Pull off this bloodless capture of Guaral, and it might finally open a road home toward the Kingdom of Lugunica.",
+      "reason": "Restore possibility かもしれない rather than a guaranteed secure route.",
+      "source_units": [
+        295
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p42",
+      "before": "“—Heeeey, Big Brooo! If we don’t unhitched Bote-chin and let her rest soon, the poor girl’s gonna get sore hooves, so where should I park the cart?!”",
+      "after": "“—Heeeey, an-chaaaan! It’d be mean not to let Bote-chin rest soon, so I wanna park her somewhere!”",
+      "reason": "Restore Medium’s pinned an-chan address; remove invented sore hooves and keep the intended unhitch/parking sense grammatical.",
+      "source_units": [
+        297
+      ],
+      "finding_ids": [
+        "22-03"
+      ]
+    },
+    {
+      "id": "arc07_ch022-p43",
+      "before": "“Wait—where’d Big Bro go?”",
+      "after": "“Wait—where’d an-chan go?”",
+      "reason": "Use pinned あんちゃん address.",
+      "source_units": [
+        300
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p44",
+      "before": "“Oho, sister mine! Losing sight of your own flesh-and-blood brother when he is sitting right in front of you—how coldhearted! I am right here!”",
+      "after": "“Oho, sister of mine! Losing sight of your own flesh-and-blood brother when he is sitting right in front of you—how coldhearted! I am right here!”",
+      "reason": "Use pinned 妹よ address.",
+      "source_units": [
+        301
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p45",
+      "before": "Falling dead silent for five full seconds as the gears visibly turned behind her eyes, Medium suddenly clapped her hands together and gasped aloud:",
+      "after": "After remaining silent for a while, Medium suddenly cried out as though she had realized something:",
+      "reason": "Remove invented five-second count and hand clap.",
+      "source_units": [
+        304
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p46",
+      "before": "“Big Bro—were you actually my *Big Sis* this whole time?!”",
+      "after": "“an-chan—were you actually my *Big Sis* this whole time?!”",
+      "reason": "Use pinned あんちゃん address.",
+      "source_units": [
+        305
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p47",
+      "before": "“My good husband?! Just what on earth have you done to my face?! I’m genuinely frightened now!”",
+      "after": "“Husband-kun?! Just what on earth have you done to my face?! I’m genuinely frightened now!”",
+      "reason": "Preserve the supplied pinned source address form.",
+      "source_units": [
+        306
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch022-p48",
+      "before": "If the disguise was thorough enough to fool his own flesh-and-blood twin—or rather, younger sister—at ten paces, their operation was off to a flying start.",
+      "after": "If the disguise was thorough enough to fool his own flesh-and-blood younger sister, their operation was off to a flying start.",
+      "reason": "Remove unsupported twin identification, narrator correction, and distance.",
+      "source_units": [
+        307
+      ],
+      "finding_ids": [
+        "22-04"
+      ]
+    }
+  ],
+  "uncertainties": []
+}

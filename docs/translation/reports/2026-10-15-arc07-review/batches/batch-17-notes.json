@@ -1,0 +1,182 @@
+{
+  "batch_id": "batch-17",
+  "reviewer": {
+    "agent": "/root/arc07_review_17",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch091",
+      "final_sha256": "cf538d59acba89efe23524d9224d578de0abcffef6223cb7417af1b4fd292d92",
+      "complete_english_read": true,
+      "source_scope": "Targeted comparison of 鋼人 at Japanese line 131 for the cross-chapter race-term distinction.",
+      "findings": [],
+      "mechanical_assessment": "Checker reports no errors: 146/146 source/English body units and 1/1 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "Emily is the source-supported alias; no identity correction proposed."
+    },
+    {
+      "chapter": "arc07_ch092",
+      "final_sha256": "469b1484a166e2c44fad3a445ba46326b96cd54f7fc00f45962a828051b091da",
+      "complete_english_read": true,
+      "source_scope": "Targeted comparison of joined-word lines 145, 325, 561; 刃金人 occurrences beginning at Japanese line 37.",
+      "findings": [
+        {
+          "id": "17-092-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 145,
+          "quote": "That’sabsolutely no good!",
+          "problem": "Missing space joins two words.",
+          "evidence": "English draft line 145; Japanese line 145 has an ordinary emphatic refusal.",
+          "suggestion": "Insert the space in “That’s absolutely”."
+        },
+        {
+          "id": "17-092-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 325,
+          "quote": "Emilia’sbarrage of ice swords",
+          "problem": "Missing space joins the possessive name to its noun.",
+          "evidence": "English draft line 325; Japanese line 325 refers to Emilia’s ice-sword barrage.",
+          "suggestion": "Insert the space in “Emilia’s barrage”."
+        },
+        {
+          "id": "17-092-03",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 561,
+          "quote": "intocharred ash",
+          "problem": "Missing space joins preposition and adjective.",
+          "evidence": "English draft line 561; Japanese line 561 describes burning the ground into scorched earth.",
+          "suggestion": "Insert the space in “into charred”."
+        }
+      ],
+      "mechanical_assessment": "Checker reports no errors: 307/307 source/English body units and 3/3 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "Three clear spacing defects; otherwise no structural concern found."
+    },
+    {
+      "chapter": "arc07_ch093",
+      "final_sha256": "4f7e793f774f7b5bc4e756b542715adeff82dfb55c46c5e42f33d978d7153570",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese lines 45–47 establish distinct 鋼人 and 刃金人 races.",
+      "findings": [],
+      "mechanical_assessment": "Checker reports no errors: 209/209 source/English body units and 1/1 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "No local mechanical defect found; see cross-chapter race-name collision."
+    },
+    {
+      "chapter": "arc07_ch094",
+      "final_sha256": "9bd53d47fed8432a7d85bfad1f524b7e8661af79ee1853db29228616d4398096",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese lines 23, 171, 297 verify Utakata’s ウー self-reference; Louis utterances at lines 25, 53, 105, 153, 315 checked separately; line 623 checked for the waiting/returning actors.",
+      "findings": [
+        {
+          "id": "17-094-01",
+          "category": "grammar",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 623,
+          "quote": "Because that person, the girl who should be with him, and so many other people are waiting for them to come home",
+          "problem": "The coordination makes Subaru and the girl accompanying him subjects who are waiting for their own return; this confuses the people being rescued with those awaiting them.",
+          "evidence": "Japanese line 623: その人と、その人と一緒にいるはずの子と、たくさんの人が帰りを待ってるから. English lines 613 and 633 identify Subaru and Rem as the two Emilia is bringing home.",
+          "suggestion": "Make the many people the waiting subject and Subaru/the accompanying girl the people whose return is awaited, e.g. “So many people are waiting for that person and the girl who should be with him to come home”."
+        }
+      ],
+      "mechanical_assessment": "Checker reports no errors: 343/343 source/English body units and 1/1 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "The two standalone Uu starts (lines 23 and 297), and Uu in line 171, belong to Utakata and are valid. They must not be changed under Louis’s vocalization table."
+    },
+    {
+      "chapter": "arc07_ch095",
+      "final_sha256": "e6492cb146a37bbafacec85ccf2ccade2a53773ed15eb38d7bf1f87bbe016ec7",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese lines 169 and 203 for syntax, name and epithet checks.",
+      "findings": [
+        {
+          "id": "17-095-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 169,
+          "quote": "One nasty piece of work after another keepin’ popping up",
+          "problem": "“keepin’ popping” supplies two successive present participles without a finite predicate or an idiomatic auxiliary construction. This is distinct from the intended colloquial dropped-g voice.",
+          "evidence": "Japanese line 169: 次から次へと、やべえのが出てきて困ったもんじゃぜなぁ？",
+          "suggestion": "Use a finite colloquial construction such as “One nasty piece of work after another keeps poppin’ up”."
+        },
+        {
+          "id": "17-095-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 203,
+          "quote": "Olbart Dunkelkenn",
+          "problem": "Surname has an extra terminal n against the supplied project spelling.",
+          "evidence": "Prepared references, glossary/if_routes.md:10: Olbart Dunkelken; Japanese line 203: オルバルト・ダンクルケン.",
+          "suggestion": "Use the supplied spelling “Olbart Dunkelken”."
+        },
+        {
+          "id": "17-095-03",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 203,
+          "quote": "the ‘Vicious Old Man’",
+          "problem": "Olbart’s fixed epithet differs from the supplied reference choice; the same drift recurs in ch96 line 495.",
+          "evidence": "Prepared references, glossary/if_routes.md:10 names Olbart Dunkelken (the Wicked Elder); Japanese line 203: 『悪辣翁』.",
+          "suggestion": "Reconcile this recurring title with the supplied “Wicked Elder” choice."
+        }
+      ],
+      "mechanical_assessment": "Checker reports no errors: 479/479 source/English body units and 2/2 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "Ch96 line 495 repeats the Olbart epithet drift recorded here."
+    },
+    {
+      "chapter": "arc07_ch096",
+      "final_sha256": "eae99b37ab236f875e5660be3c5258b0b3341cdae764590bc2a1ec3832ed0fed",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese lines 43 and 495–497 for typo and epithet checks; opening race distinction compared with ch92/93.",
+      "findings": [
+        {
+          "id": "17-096-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 43,
+          "quote": "as anear-splitting ringing",
+          "problem": "Missing space between article and adjective.",
+          "evidence": "English draft line 43; Japanese line 43 describes loud ringing in Heinkel’s ears.",
+          "suggestion": "Insert the space in “an ear-splitting”."
+        },
+        {
+          "id": "17-096-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 497,
+          "quote": "“Prismatic” Yorna",
+          "problem": "Yorna’s fixed epithet differs from the supplied reference choice.",
+          "evidence": "Prepared references, glossary/if_routes.md:10: Yorna Mishigure (the Polychrome); Japanese line 497: 『極彩色』ヨルナ.",
+          "suggestion": "Reconcile with the supplied “Polychrome” title."
+        }
+      ],
+      "mechanical_assessment": "Checker reports no errors: 290/290 source/English body units and 6/6 scene dividers match. Full English reading reached EOF; no apparent truncation or missing scene boundary. Matching units do not attest complete bilingual accuracy.",
+      "notes": "The repeated strategic-summary passage after the scene break is an intentional source repetition, not an accidental duplicate."
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "17-X-01",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "chapter": "arc07_ch092",
+      "line": 37,
+      "quote": "the steel-folk collapsing to the earth",
+      "problem": "Ch92 repeatedly calls the partly metallized 刃金人 “steel-folk”, but ch91, ch93 and ch96 reserve that same English label for the distinct 鋼人. Ch93 and ch96 explicitly contrast steel-folk with blade-metal folk, so ch92 collapses a stated racial distinction.",
+      "evidence": "Ch92 Japanese line 37 calls the insurgents 刃金人 (repeated through line 333); English line 37 and subsequent references say steel-folk. Ch93 Japanese/English line 45 distinguishes 鋼人/steel-folk from 刃金人/blade-metal folk. Ch96 English line 7 repeats that distinction; ch95 line 737 also calls the surviving 刃金人 steel-folk.",
+      "suggestion": "Use the established “blade-metal folk” for 刃金人 in ch92 and ch95 line 737; retain steel-folk for 鋼人. Coordinator should reconcile all occurrences together."
+    }
+  ],
+  "completed": true
+}

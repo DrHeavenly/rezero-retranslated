@@ -61,6 +61,15 @@ class ProductionTests(unittest.TestCase):
     def test_table_record_keeps_header_and_cell(self):
         p=self.root/'glossary/arc_7.md';p.write_text('# Terms\n\n## Names\n| JP | English |\n|---|---|\n| スバル | Subaru |\n| 未使用 | Other |\n');text=refs.render(refs.select(self.raw)[0]);self.assertIn('| JP | English |',text);self.assertIn('| スバル | Subaru |',text);self.assertNotIn('Other',text)
     def test_clean_mechanics(self):self.assertEqual(tr.mechanical(JP,EN,'arc07_ch007_final.md')['errors'],[])
+    def test_variant_heading_identity(self):
+        en=EN.replace('Chapter 7','Chapter 54B')
+        self.assertEqual(tr.mechanical(JP,en,'arc07_ch054b_final.md')['errors'],[])
+        for title in ['Chapter 54','Chapter 54A','Chapter 55B']:
+            self.assertTrue(any(e['check']=='identity' for e in tr.mechanical(JP,en.replace('Chapter 54B',title),'arc07_ch054b_final.md')['errors']))
+    def test_italic_wordless_beat_preserves_count_and_quotes(self):
+        self.assertEqual(tr.mechanical(JP,EN.replace('“——”','*“——”*'),'arc07_ch007_final.md')['errors'],[])
+        for beat in ['*“—”*','*——*']:
+            self.assertTrue(any(e['check']=='wordless-beat' for e in tr.mechanical(JP,EN.replace('“——”',beat),'arc07_ch007_final.md')['errors']))
     def test_structure_cancellation_caught(self):
         en='# Chapter 7 — Test\n\n***\n\nSubaru.\n\n“——”\n';self.assertTrue(any(e['check']=='structure' for e in tr.mechanical(JP,en,'arc07_ch007_final.md')['errors']))
     def test_wordless_count(self):self.assertTrue(any(e['check']=='wordless-beat' for e in tr.mechanical(JP,EN.replace('——','—'),'arc07_ch007_final.md')['errors']))
@@ -105,6 +114,41 @@ class ProductionTests(unittest.TestCase):
         with self.assertRaises(ValueError):tr.accept(run)
     def test_receipt_and_edit_invalidation(self):
         run,final=self.publish();self.assertTrue(ac.accepted(final,self.root));final.write_text(EN.replace('Subaru.','Subaru!'));self.assertFalse(ac.accepted(final,self.root))
+    def saved_repair(self):
+        run=self.make_run();final=ac.canonical_final(self.raw,self.root);final.parent.mkdir(parents=True);final.write_text(EN)
+        (run/'draft.md').write_text(EN);(run/'reviewed.md').write_text(EN.replace('Subaru.','Natsuki Subaru.'))
+        data=json.loads((run/'run.json').read_text())
+        evidence={'scope':'requested-saved-repairs','agent':'repairer','authorization':'Owner requests the noted correction','finding_ids':['fixture-1'],'unresolved_material_issues':0,'baseline_sha256':ac.digest(final),'output_sha256':ac.digest(run/'reviewed.md'),'source_sha256':data['source_sha256'],'reference_sha256':data['reference_sha256']}
+        (run/'repair.json').write_text(json.dumps(evidence))
+        return run,final,evidence
+    def test_saved_repair_keeps_original_and_does_not_mint_acceptance(self):
+        run,final,_=self.saved_repair();out=tr.accept(run,True,True)
+        self.assertEqual(final.read_text(),EN.replace('Subaru.','Natsuki Subaru.'))
+        self.assertEqual((self.root/out['backup']/final.name).read_text(),EN)
+        self.assertFalse(ac.receipt_path(final).exists());self.assertFalse(ac.accepted(final,self.root))
+        self.assertFalse(out['production_acceptance']);self.assertTrue((run/'repair-applied.json').exists())
+    def test_saved_repair_requires_authorization_and_fresh_evidence(self):
+        run,final,original=self.saved_repair()
+        for key,value in [('authorization',''),('finding_ids',[]),('unresolved_material_issues',1),('output_sha256','0'*64),('baseline_sha256','0'*64)]:
+            evidence={**original,key:value};(run/'repair.json').write_text(json.dumps(evidence))
+            with self.assertRaises(ValueError):tr.accept(run,True,True)
+            self.assertEqual(final.read_text(),EN)
+        (run/'repair.json').write_text(json.dumps(original))
+        with self.assertRaises(ValueError):tr.accept(run,False,True)
+        final.write_text(EN.replace('Subaru.','Subaru!'))
+        with self.assertRaises(ValueError):tr.accept(run,True,True)
+    def test_saved_repair_cannot_bypass_production_receipt(self):
+        run,final,_=self.saved_repair();ac.receipt_path(final).write_text('{}')
+        with self.assertRaises(ValueError):tr.accept(run,True,True)
+    def test_saved_repair_updates_only_existing_exact_byte_exception(self):
+        run,final,evidence=self.saved_repair()
+        manifest=self.root/'docs/publication-exceptions.json'
+        entry={'source_path':self.raw.relative_to(self.root).as_posix(),'final_path':final.relative_to(self.root).as_posix(),'source_sha256':ac.digest(self.raw),'output_sha256':ac.digest(final)}
+        manifest.write_text(json.dumps({'schema':1,'entries':[entry]}))
+        out=tr.accept(run,True,True);updated=json.loads(manifest.read_text())['entries']
+        self.assertEqual(len(updated),1);self.assertEqual(updated[0]['output_sha256'],ac.digest(final))
+        self.assertEqual(updated[0]['last_repair']['baseline_sha256'],evidence['baseline_sha256'])
+        self.assertTrue(out['existing_publication_exception_updated']);self.assertFalse(ac.accepted(final,self.root))
     def test_accept_repo_relative_run(self):
         run=self.make_run();self.complete(run);previous=Path.cwd()
         try:

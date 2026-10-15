@@ -38,7 +38,7 @@ In a bitter tone, he grumbled at Subaru’s mannerisms.
 
 At the strong note of rejection in Al’s voice, Subaru shrugged in mild offense. Surprisingly enough, right after Rem, the person who complained the most about Subaru’s cross-dressing was Al.
 
-Whereas Abel, everyone from the Shudraq, the O’Connell siblings, and Zikr had all let it roll right off their backs once they accepted it the first time, Al keptneedling him about it at every turn.
+Whereas Abel, everyone from the Shudraq, the O’Connell siblings, and Zikr had all let it roll right off their backs once they accepted it the first time, Al kept needling him about it at every turn.
 
 “Pouring out a stream of complaints with the exact same tongue that said you’d back me up… Was that whole heartfelt talk we had earlier a total lie?”
 
@@ -200,7 +200,7 @@ While he had never laid eyes on the real thing, future events destined to befall
 
 Even so, despite foreseeing the deaths of the Lugunican royal family from illness, the countermeasure the stone tablet had presented had been the selection of the next monarch—namely, the Royal Selection in which Emilia and Priscilla were competing.
 
-Frankly, for asupposedly blessed tablet of prophecy, that track record made one tilt one’s head in doubt.
+Frankly, for a supposedly blessed tablet of prophecy, that track record made one tilt one’s head in doubt.
 
 “If it seriously wanted to give advice to save the Kingdom, it oughta have told them how to cure or stop the disease in the first place…”
 
@@ -230,7 +230,7 @@ The stone tablet and the Stargazer—two entities holding parallel roles in thei
 
 It almost made one want to suspect some deeper connection between what had happened in the Kingdom and the Empire, and yet—
 
-“Before jumping to that, I’m starting to feel like the real problem here might just be you getting abandoned by your Prime Minister, your right-hand man, and your prophet all at once. Is it seriously okay for us to put you back on the Emperor’s throne?”
+“Before jumping to that, I’m starting to feel like the real problem here might just be you getting abandoned by your Chancellor, your right-hand man, and your prophet all at once. Is it seriously okay for us to put you back on the Emperor’s throne?”
 
 “Whoa, whoa, that’s a blistering fastball right down the middle, bro.”
 
@@ -344,7 +344,7 @@ Most likely, he had blended in among the soldiers who abandoned the city and fle
 
 No matter what, Subaru did not want to believe that the person who had spirited Arakiya away was that man.
 
-Having theirbad blood deepen any further was something he wanted no part of.
+Having their bad blood deepen any further was something he wanted no part of.
 
 “——. Right now, let’s focus on the problem right in front of us. What’s the move? Think we can detour around them?”
 
@@ -404,7 +404,7 @@ Despite that, Abel paid no heed to Subaru’s shriek-like protest,
 
 Even as he spoke, Abel rose from his seat and crouched down to place a hand on the floorboard. Beneath the bench ran a faint seam where the floorboards lifted up, revealing a hidden compartment built into the underside of the carriage.
 
-Originally, this carriage had been built to be drawn by the windhorse of Zikr, a Second-Rank General.
+Originally, this carriage had been built to be drawn by the windhorse of Zikr, a Second General.
 
 While they had swapped out the exterior fittings to disguise its connection to the Imperial army, they had not sealed off its built-in functions. Designed for the use of high-ranking officers, the carriage was equipped with removable floorboards to serve as an emergency hiding spot.
 

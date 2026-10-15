@@ -1,0 +1,136 @@
+{
+  "batch_id": "batch-09",
+  "reviewer": {
+    "agent": "/root/arc07_review_09",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch049",
+      "final_sha256": "a02d4d8299505745b4739a409295ef414c16bd15a9cef34980795ee7f7e468f8",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks at 87–123 and 217–227 (Louis vowel forms and actor in piggyback movement), and 299–311 (winning smile typo).",
+      "findings": [
+        {
+          "id": "b09-049-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 225,
+          "quote": "Leaping onto her small back and forcing her into a piggyback posture, Louis supported Subaru’s body",
+          "problem": "The introductory participial clause grammatically attaches to Louis, implying that she leaps onto her own back. Subaru performs the leap; Louis supports him.",
+          "evidence": "The preceding paragraph (223) has Subaru tackling Louis. Source 225: 彼女の小さな背中に飛び乗って、強引におんぶの体勢にすると、ルイは振り落とさないようにスバルの体を支えて… changes to explicit Louis as subject after Subaru mounts her back.",
+          "suggestion": "Give Subaru an explicit subject in the introductory clause, e.g. “As Subaru leapt onto her small back…”."
+        },
+        {
+          "id": "b09-049-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 307,
+          "quote": "anwinning smile",
+          "problem": "The article and adjective have accidentally fused, and the resulting article is incorrect for “winning.”",
+          "evidence": "Source 307: 人好きする笑み; ordinary English requires “a winning smile.”",
+          "suggestion": "Change “anwinning” to “a winning.”"
+        }
+      ],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 353, with 4 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch050",
+      "final_sha256": "a9b0d30421c2b0f4c5f111bd1083de9dcb7cafb4d2d6ec400a5061d6f4af3efd",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks at 53–63 for fused “goingsomewhere”; sampled Louis utterances against the packet’s compositional spelling rule.",
+      "findings": [
+        {
+          "id": "b09-050-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 59,
+          "quote": "we’re goingsomewhere high up",
+          "problem": "Two words have accidentally fused.",
+          "evidence": "Source 59: 高い場所にいくぞ; “going somewhere” is the intended English phrase.",
+          "suggestion": "Insert the missing space: “going somewhere.”"
+        }
+      ],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 363, with 4 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch051",
+      "final_sha256": "f9c3a1aa324ae31a1b1a084e7b656505d8f4f24aaedf8d14bcca7f0ee2757da9",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks at 257–267 for typo context and 469–489 for singular roof-tile wording; the latter follows the source and is not treated as a defect.",
+      "findings": [
+        {
+          "id": "b09-051-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 263,
+          "quote": "basicaly breaking the rules",
+          "problem": "“Basically” is misspelled.",
+          "evidence": "Standard spelling is “basically”; source 263 discusses a near rule violation.",
+          "suggestion": "Correct “basicaly” to “basically.”"
+        }
+      ],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 257, with 1 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch052",
+      "final_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22",
+      "complete_english_read": true,
+      "source_scope": "No targeted Japanese semantic comparison; English continuity and prepared references reviewed.",
+      "findings": [],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 295, with 2 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": "Intentional repeated death-loop passages and distressed/fragmentary speech preserved in assessment."
+    },
+    {
+      "chapter": "arc07_ch053",
+      "final_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+      "complete_english_read": true,
+      "source_scope": "No targeted Japanese semantic comparison; English continuity and prepared references reviewed.",
+      "findings": [],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 500, with 5 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": "Intentional repeated death-loop passages and distressed/fragmentary speech preserved in assessment."
+    },
+    {
+      "chapter": "arc07_ch054",
+      "final_sha256": "234f2739e3df5fbcd2d948a0e079318250ff6e7fae5ee1111c60355c5c9221f8",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks at 145–155 for persistence of infantilization, 435–449 for surname spelling, and Louis vowel strings at 17, 37, 77, 933 against the prepared table.",
+      "findings": [
+        {
+          "id": "b09-054-01",
+          "category": "source-meaning",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 145,
+          "quote": "would have remained permanently undone",
+          "problem": "“Undone” reverses the intended consequence: the spell would remain active if Olbart died. It also contradicts the immediately following sentence that Subaru would remain a child forever.",
+          "evidence": "Source 145: オルバルトが死んでしまったらスバルたちの『幼児化』は解けないままだった。ずっとナチュキ・シュバルの状態だ。 (“would remain unbroken / would not be undone”). English 135 likewise says death would not undo it.",
+          "suggestion": "Replace with “would have remained in effect permanently” or “would never have been undone.”"
+        },
+        {
+          "id": "b09-054-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "medium",
+          "line": 445,
+          "quote": "Olbart Dunkelkenn",
+          "problem": "Surname differs from the scoped packet’s spelling “Olbart Dunkelken,” with an extra terminal n.",
+          "evidence": "Source 445: オルバルト・ダンクルケン. Prepared references.md quotes glossary/if_routes.md:10 as “Olbart Dunkelken (the Wicked Elder).” The reference is under an IF cast record, so coordinator should confirm whether a separately settled Arc 7 spelling supersedes it.",
+          "suggestion": "Check the project’s intended Arc 7 surname spelling and align this occurrence if “Dunkelken” governs."
+        }
+      ],
+      "mechanical_assessment": "Supplied checker reports no errors; source and English body units both 544, with 6 scene dividers each. Full English reading reached EOF; no visible truncation, missing scene break, or anomalous repetition found. Equal counts alone do not establish semantic completeness.",
+      "notes": ""
+    }
+  ],
+  "cross_chapter_findings": [],
+  "completed": true
+}

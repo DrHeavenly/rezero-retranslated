@@ -192,7 +192,7 @@ In the past, Subaru had hated stretches of idle time like this. Whenever he sat 
 
 *Do you really think you’re allowed to sit around spacing out aimlessly like this?*
 
-An unidentified black shadow would creep up behind him, slinging a familiar arm around his shoulders whileneedling him in a sticky, suffocating voice.
+An unidentified black shadow would creep up behind him, slinging a familiar arm around his shoulders while needling him in a sticky, suffocating voice.
 
 A nightmare he could not shut out even by squeezing his eyes shut and plugging his ears—and in order to run away from it, Natsuki Subaru had dabbled in anything and everything he could get his hands on.
 
@@ -226,7 +226,7 @@ What had started the conversation was Taritta watching Subaru tend to his finger
 
 Both makeup and cross-dressing had started from no grand catalyst at all.
 
-After spending a miserablethree years in middle school, Subaru had simply tried his hand at it on a whim as a party trick, hoping to make a flashy comeback when he debuted in high school.
+After spending a miserable three years in middle school, Subaru had simply tried his hand at it on a whim as a party trick, hoping to make a flashy comeback when he debuted in high school.
 
 “It is just that I have always had a somewhat obsessive streak… Once I started, I figured that if I was going to do it at all, I should go all the way and make it something I would not be embarrassed to show in public.”
 

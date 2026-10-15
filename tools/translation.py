@@ -72,7 +72,9 @@ def english_units(text):
     return blocks[1:] if blocks and blocks[0].startswith('# ') else blocks
 
 def beat(text,japanese=False):
-    s=text.strip().strip('「」『』“”"').strip()
+    s=text.strip()
+    if not japanese and s.startswith('*') and s.endswith('*'):s=s[1:-1].strip()
+    s=s.strip('「」『』“”"').strip()
     allowed='―ー—–─….!?！？。　 '
     if s and all(c in allowed for c in s) and any(c in '―ー—–─' for c in s):return sum(c in '―ー—–─' for c in s)
     return None
@@ -80,10 +82,10 @@ def beat(text,japanese=False):
 def mechanical(raw,en,final_name,pins=None):
     errors=[];jp=source_units(raw);blocks=paragraphs(en);ep=english_units(en)
     if not blocks or not blocks[0].startswith('# ') or '\n' in blocks[0]:errors.append({'check':'heading','paragraph':0,'reason':'One English H1 must be the first block'})
-    ch=re.fullmatch(r'arc\d+_ch(\d+)[a-z]?_final\.md',final_name)
+    ch=re.fullmatch(r'arc\d+_ch(\d+)([a-z]?)_final\.md',final_name)
     if ch and blocks:
-        title=re.match(r'# Chapter (\d+)\b',blocks[0])
-        if not title or int(title[1])!=int(ch[1]):errors.append({'check':'identity','paragraph':0,'reason':'Heading must identify the assigned chapter number'})
+        title=re.match(r'# Chapter (\d+)([A-Za-z]?)\b',blocks[0])
+        if not title or int(title[1])!=int(ch[1]) or title[2].lower()!=ch[2]:errors.append({'check':'identity','paragraph':0,'reason':'Heading must identify the assigned chapter number and variant'})
     a=['divider' if is_divider(s) else 'paragraph' for s in jp];b=['divider' if s=='***' else 'paragraph' for s in ep]
     if a!=b:errors.append({'check':'structure','reason':'Paragraph/divider sequence differs','source_units':len(a),'english_units':len(b),'coordinates':[i for i,(x,y) in enumerate(zip(a,b),1) if x!=y]})
     if blocks and ('\"' in blocks[0] or "'" in blocks[0] or '...' in blocks[0] or JP_CHAR.search(blocks[0])):errors.append({'check':'heading-typography','paragraph':0,'reason':'Use English and the output typography in the title'})
@@ -95,7 +97,8 @@ def mechanical(raw,en,final_name,pins=None):
         if re.search(r'\w\s+—|—\s+\w',s):errors.append({'check':'dash-spacing','paragraph':n,'reason':'Close em dashes to adjacent words'})
         if JP_CHAR.search(s):errors.append({'check':'untranslated-script','paragraph':n,'reason':'Japanese script remains in English prose'})
         if len(re.findall(r'(?<!\\)\*',s))%2:errors.append({'check':'emphasis','paragraph':n,'reason':'Unbalanced italic markers'})
-        if n<=len(jp) and beat(jp[n-1],True) is not None and (beat(s)!=beat(jp[n-1],True) or (jp[n-1].startswith(('「','『')) and not (s.startswith('“') and s.endswith('”')))):errors.append({'check':'wordless-beat','paragraph':n,'reason':'Preserve the source wordless beat and its dash count'})
+        spoken=s[1:-1].strip() if s.startswith('*') and s.endswith('*') else s
+        if n<=len(jp) and beat(jp[n-1],True) is not None and (beat(s)!=beat(jp[n-1],True) or (jp[n-1].startswith(('「','『')) and not (spoken.startswith('“') and spoken.endswith('”')))):errors.append({'check':'wordless-beat','paragraph':n,'reason':'Preserve the source wordless beat and its dash count'})
     for pin in pins or []:
         coords=pin['source_units'];token=pin['source_token'];english=pin['english'];count=pin['count']
         if not token or not english or not coords or any(not isinstance(n,int) or n<1 or n>len(jp) for n in coords):raise ValueError('Invalid repetition pin')
@@ -130,12 +133,42 @@ def attest(run,role,agent,model,effort,unresolved,complete):
     atomic_json(run/(role+'.json'),evidence)
     return {'role':role,'recorded':True,'unresolved_material_issues':unresolved}
 
-def accept(run,replace=False):
+def accept_saved_repair(run,data,source,result,replace):
+    """Apply authorized saved-file repairs while preserving unaccepted status."""
+    final=canonical_final(source,ROOT)
+    if not replace or not final.is_file():raise ValueError('Saved repair requires an existing final and --replace')
+    if receipt_path(final).exists():raise ValueError('A production receipt controls this final; use the production revision workflow')
+    evidence=json.loads((run/'repair.json').read_text())
+    if evidence.get('scope')!='requested-saved-repairs' or not all(isinstance(evidence.get(k),str) and evidence[k].strip() for k in ['agent','authorization']):raise ValueError('Explicit repair authorization and actual repairer required')
+    findings=evidence.get('finding_ids')
+    if not isinstance(findings,list) or not findings or not all(isinstance(x,str) and x.strip() for x in findings):raise ValueError('Repair findings required')
+    if evidence.get('unresolved_material_issues')!=0:raise ValueError('Resolve material repair issues before applying')
+    if evidence.get('baseline_sha256')!=digest(final) or digest(run/'draft.md')!=digest(final):raise ValueError('Saved final changed since repair preparation')
+    if evidence.get('output_sha256')!=result['output_sha256'] or evidence.get('source_sha256')!=data['source_sha256'] or evidence.get('reference_sha256')!=data['reference_sha256']:raise ValueError('Stale repair evidence')
+    exceptions=ROOT/'docs/publication-exceptions.json';manifest=None;entry=None
+    if exceptions.exists():
+        manifest=json.loads(exceptions.read_text())
+        if manifest.get('schema')!=1:raise ValueError('Unsupported publication exception manifest')
+        entry=next((x for x in manifest['entries'] if x['final_path']==data['final_path']),None)
+        if entry and (entry['source_path']!=data['source_path'] or entry['source_sha256']!=data['source_sha256'] or entry['output_sha256']!=digest(final)):raise ValueError('Existing publication exception is stale')
+    backup=ROOT/'archive/superseded'/run.name
+    backup.mkdir(parents=True,exist_ok=False);shutil.copy2(final,backup/final.name)
+    (run/'changes.diff').write_text(''.join(difflib.unified_diff((run/'draft.md').read_text().splitlines(True),(run/'reviewed.md').read_text().splitlines(True),fromfile=data['final_path']+' (saved)',tofile=data['final_path']+' (repaired)')))
+    record={'schema':1,'kind':'saved-repair','applied_utc':now(),'production_acceptance':False,'source_path':data['source_path'],'final_path':data['final_path'],'baseline_sha256':evidence['baseline_sha256'],'output_sha256':result['output_sha256'],'source_sha256':data['source_sha256'],'backup_path':backup.relative_to(ROOT).as_posix(),'evidence':evidence}
+    atomic_bytes(final,(run/'reviewed.md').read_bytes())
+    if entry:
+        entry.update(output_sha256=result['output_sha256'],last_repair={'run':run.relative_to(ROOT).as_posix(),'baseline_sha256':evidence['baseline_sha256'],'authorization':evidence['authorization'],'applied_utc':record['applied_utc']})
+        atomic_json(exceptions,manifest)
+    atomic_json(run/'repair-applied.json',record)
+    return {'repaired':data['final_path'],'backup':record['backup_path'],'production_acceptance':False,'existing_publication_exception_updated':bool(entry)}
+
+def accept(run,replace=False,saved_repair=False):
     run=run.resolve()
     data,source=run_data(run)
     if data['kind']!='production':raise ValueError('Evaluation candidates cannot become production finals')
     result=check(run)
     if result['candidate']!='reviewed.md' or result['errors']:raise ValueError('Complete source review and passing mechanical checks required')
+    if saved_repair:return accept_saved_repair(run,data,source,result,replace)
     writer=json.loads((run/'writer.json').read_text());reviewer=json.loads((run/'reviewer.json').read_text())
     for evidence,role,name in [(writer,'writer','draft.md'),(reviewer,'reviewer','reviewed.md')]:
         if evidence['role']!=role or evidence['source_sha256']!=data['source_sha256'] or evidence['reference_sha256']!=data['reference_sha256'] or evidence['output_sha256']!=digest(run/name) or evidence['unresolved_material_issues']!=0:raise ValueError('Incomplete, stale or unresolved worker handoff')
@@ -174,14 +207,14 @@ def main():
     x=subs.add_parser('prepare');x.add_argument('source',type=Path);x.add_argument('--run');x.add_argument('--kind',choices=['production','evaluation'],default='production');x.add_argument('--include',action='append',default=[])
     x=subs.add_parser('check');x.add_argument('run',type=Path);x.add_argument('--normalize',action='store_true')
     x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true')
-    x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true')
+    x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
     x=subs.add_parser('revoke');x.add_argument('final',type=Path);x.add_argument('--reason',required=True)
     x=subs.add_parser('status');x.add_argument('arc',nargs='?')
     a=p.parse_args()
     try:
         if a.command=='prepare':out=prepare(a.source,a.run,a.kind,a.include)
         elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete)
-        elif a.command=='accept':out=accept(a.run,a.replace)
+        elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair)
         elif a.command=='revoke':out=revoke(a.final.resolve(),a.reason)
         elif a.command=='status':out=status(a.arc)
         else:

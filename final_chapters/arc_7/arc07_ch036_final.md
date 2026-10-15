@@ -12,7 +12,7 @@ Besides, looking out at that exact same view, Subaru himself was more than a lit
 
 Swallowing hard, Subaru could not keep the awe from showing across his whole body.
 
-Back in Lugunica, he had been blown away by the picturesque beauty of the Watergate City of Pristella, and here in Vollachia he had already been impressed by the stark differences in architectural style. Yet the sight of the Demon City looming before his eyes hit Subaru with a shock completely unlike either of those.
+Back in Lugunica, he had been blown away by the picturesque beauty of the Watergate City of Priestella, and here in Vollachia he had already been impressed by the stark differences in architectural style. Yet the sight of the Demon City looming before his eyes hit Subaru with a shock completely unlike either of those.
 
 In Subaru’s understanding, a city was a collective built for large numbers of people to live together, which meant some unified style or set of rules ought to govern its buildings as well.
 
@@ -60,7 +60,7 @@ Much like the story of how he lost his arm, the things Al tossed out so casually
 
 When Subaru asked after the unfamiliar idiom, Al tilted his head and lobbed the question right back.
 
-Although he and Al came from the same homeland, in their case “homometown” meant their original world as a whole, so naturally the specific regions they grew up in might differ.
+Although he and Al came from the same homeland, in their case “hometown” meant their original world as a whole, so naturally the specific regions they grew up in might differ.
 
 Even so, while Subaru knew plenty of proverbs involving *oni*, he could not recall hearing one like that about a giant.
 
@@ -392,7 +392,7 @@ There was not a single guard stationed inside the waiting room, meaning they cou
 
 The sheer laxness of the security made Subaru, an outsider, nervous on their behalf. In fact, things had gone so smoothly up to this point that it left him feeling downright unsettled.
 
-“Convenient as this is for us… if they let visitors stroll into the castle like this all the time, even for a First-Rank General, is she not practically inviting assassins to take their best shot?”
+“Convenient as this is for us… if they let visitors stroll into the castle like this all the time, even for a First General, is she not practically inviting assassins to take their best shot?”
 
 “Seriously, they didn’t even confiscate our weapons at the door. When they told us we could walk right in with our weapons on, it floored me, man.”
 

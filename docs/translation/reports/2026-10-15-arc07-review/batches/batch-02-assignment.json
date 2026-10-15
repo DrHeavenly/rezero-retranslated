@@ -1,0 +1,402 @@
+{
+  "id": "batch-02",
+  "chapters": [
+    {
+      "chapter": "arc07_ch007",
+      "final_path": "final_chapters/arc_7/arc07_ch007_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch007_jp.md",
+      "run_path": "translations/work/arc07_ch007-audit-20261015",
+      "final_sha256": "84e81100aa3cccff2a796e253e7031552fc9ecc7d355e757c9299d3ef95fd12a",
+      "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
+      "bytes": 40479,
+      "word_count": 6866,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 338,
+        "english_body_units": 338,
+        "source_dividers": 3,
+        "english_dividers": 3,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.225792+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "84e81100aa3cccff2a796e253e7031552fc9ecc7d355e757c9299d3ef95fd12a",
+        "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
+        "reference_sha256": "43f8f80f6cabe9216d0c53c4ae16317405595ce76a8c030f55deeb3d1fc68028",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch008",
+      "final_path": "final_chapters/arc_7/arc07_ch008_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch008_jp.md",
+      "run_path": "translations/work/arc07_ch008-audit-20261015",
+      "final_sha256": "d32901071c95c3533aaba5bcdccebaf72d219b40cf3a9d9f2b704499e2ab3e57",
+      "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+      "bytes": 68349,
+      "word_count": 11488,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [
+          {
+            "check": "structure",
+            "reason": "Paragraph/divider sequence differs",
+            "source_units": 579,
+            "english_units": 575,
+            "coordinates": [
+              417,
+              421
+            ]
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 228,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 280,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 317,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 392,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "untranslated-script",
+            "paragraph": 394,
+            "reason": "Japanese script remains in English prose"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 401,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 474,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 495,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "typography",
+            "paragraph": 504,
+            "reason": "Use curly quotes/apostrophes and single ellipses"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 504,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 535,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 561,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 566,
+            "reason": "Preserve the source wordless beat and its dash count"
+          }
+        ],
+        "source_body_units": 579,
+        "english_body_units": 575,
+        "source_dividers": 3,
+        "english_dividers": 3,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.257536+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "d32901071c95c3533aaba5bcdccebaf72d219b40cf3a9d9f2b704499e2ab3e57",
+        "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+        "reference_sha256": "32ef306fb429cc1242bee8e114b67b7e87b49392a5ee7426894c9802274a963d",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch009",
+      "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
+      "run_path": "translations/work/arc07_ch009-audit-20261015",
+      "final_sha256": "fae86f2b5df54b70a4d995b5620f79167b532ffdfe79c3f97ac8d33f8049c881",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "bytes": 56042,
+      "word_count": 9542,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [
+          {
+            "check": "structure",
+            "reason": "Paragraph/divider sequence differs",
+            "source_units": 450,
+            "english_units": 443,
+            "coordinates": [
+              101,
+              102,
+              256,
+              259,
+              303,
+              309,
+              420,
+              426
+            ]
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 180,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 205,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 218,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 232,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 264,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 313,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 363,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 399,
+            "reason": "Preserve the source wordless beat and its dash count"
+          }
+        ],
+        "source_body_units": 450,
+        "english_body_units": 443,
+        "source_dividers": 4,
+        "english_dividers": 4,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.292964+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "fae86f2b5df54b70a4d995b5620f79167b532ffdfe79c3f97ac8d33f8049c881",
+        "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+        "reference_sha256": "c4f8f7701fa93f0a15322dab138587e3821b32780216b493fbe6cb544f2759c0",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch010",
+      "final_path": "final_chapters/arc_7/arc07_ch010_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch010_jp.md",
+      "run_path": "translations/work/arc07_ch010-audit-20261015",
+      "final_sha256": "3dba88b910ee39c0dcc1285c99cd5a2eb95a3d791cfb015bfb1daf961a58b5e8",
+      "source_sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185",
+      "bytes": 38957,
+      "word_count": 6596,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 338,
+        "english_body_units": 338,
+        "source_dividers": 1,
+        "english_dividers": 1,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.320496+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "3dba88b910ee39c0dcc1285c99cd5a2eb95a3d791cfb015bfb1daf961a58b5e8",
+        "source_sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185",
+        "reference_sha256": "720448512097383dcaa38d976d05def54c1b52a5e1b012749e633aa18ef0056a",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch011",
+      "final_path": "final_chapters/arc_7/arc07_ch011_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch011_jp.md",
+      "run_path": "translations/work/arc07_ch011-audit-20261015",
+      "final_sha256": "8688af709a046bdf36d218bf45c40dbe74017e470377126f3663fa91cbef6f1c",
+      "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
+      "bytes": 48675,
+      "word_count": 8187,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [],
+        "source_body_units": 443,
+        "english_body_units": 443,
+        "source_dividers": 3,
+        "english_dividers": 3,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.347884+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "8688af709a046bdf36d218bf45c40dbe74017e470377126f3663fa91cbef6f1c",
+        "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
+        "reference_sha256": "c6d63ab8e994fc0019d98944021ea977f7caaedf9b84f07d6a9a16cb99cb5f57",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "chapter": "arc07_ch012",
+      "final_path": "final_chapters/arc_7/arc07_ch012_final.md",
+      "source_path": "raws_jp/arc_7/arc07_ch012_jp.md",
+      "run_path": "translations/work/arc07_ch012-audit-20261015",
+      "final_sha256": "7db59fe3e4b1528e9a3b125996627f2f11fb8e5435c85391af1e5cc79e519d77",
+      "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
+      "bytes": 40794,
+      "word_count": 6864,
+      "receipt_exists": false,
+      "mechanical": {
+        "errors": [
+          {
+            "check": "structure",
+            "reason": "Paragraph/divider sequence differs",
+            "source_units": 387,
+            "english_units": 385,
+            "coordinates": [
+              173,
+              174,
+              364,
+              366
+            ]
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 164,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 181,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 195,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 202,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 223,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 280,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 304,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 314,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 319,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 330,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 348,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 355,
+            "reason": "Preserve the source wordless beat and its dash count"
+          },
+          {
+            "check": "wordless-beat",
+            "paragraph": 368,
+            "reason": "Preserve the source wordless beat and its dash count"
+          }
+        ],
+        "source_body_units": 387,
+        "english_body_units": 385,
+        "source_dividers": 3,
+        "english_dividers": 3,
+        "schema": 1,
+        "checked_utc": "2026-10-15T19:41:36.373058+00:00",
+        "candidate": "draft.md",
+        "output_sha256": "7db59fe3e4b1528e9a3b125996627f2f11fb8e5435c85391af1e5cc79e519d77",
+        "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
+        "reference_sha256": "630979751148da90a271af7888c566687215cb9314ba9db3cd9b2b413433ced9",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        },
+        "pins_sha256": null,
+        "semantic_accuracy": "not measured by this command"
+      }
+    }
+  ]
+}

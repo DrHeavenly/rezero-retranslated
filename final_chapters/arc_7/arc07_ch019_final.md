@@ -120,7 +120,7 @@ Shaking them all off, he marched in a dead straight line for the building at the
 
 And then—
 
-“—So you have returned.Sooner than expected.”
+“—So you have returned. Sooner than expected.”
 
 Delivering that remark without a shred of shame was the haughty man wearing the *oni mask*.
 
@@ -162,7 +162,7 @@ After all, landing that single punch had been the entire reason he had turned ar
 
 “Behold, sister mine! This is the settlement of the famed People of Shudraq! Tucked away in the deepest reaches of an uncharted jungle, just as the rumors say! What a grand discovery!”
 
-“Ooooh! That’s amazing, Big Bro! Look, look! Every single woman here has rock-hard abs just like me—rock-hard! Big Bro, rock-hard!”
+“Ooooh! That’s amazing, an-chan! Look, look! Every single woman here has rock-hard abs just like me—rock-hard! An-chan, rock-hard!”
 
 “Rock-hard indeed!”
 
@@ -242,7 +242,7 @@ The lack of bite in Kuna’s muttered follow-up was proof that she felt a pang o
 
 Though in truth, any guilt on Kuna’s part was misplaced. It was the parting hint she had dropped outside the gates of Guaral—*“Don’t forget—I’ve got my eyes on you”*—that had tipped Subaru off that they were still watching from the plains.
 
-Without that clue from her, Subaru never would have known to gamble onbolting out the front gate into their line of fire.
+Without that clue from her, Subaru never would have known to gamble on bolting out the front gate into their line of fire.
 
 However—
 
@@ -362,7 +362,7 @@ Having to sit cross-legged on the dirt floor of a tribal assembly hall deep in t
 
 Staring straight across the fire at Abel, Subaru fell into quiet thought.
 
-He had to figure out not only what he and Rem were going to do from here on out, and also what Abel was actually banking on. Getting played like a fiddle by this man a second time and walking into another meat grinder was the last thing he could afford.
+He had to figure out not only what he and Rem were going to do from here on out, but also what Abel was actually banking on. Getting played like a fiddle by this man a second time and walking into another meat grinder was the last thing he could afford.
 
 What, concretely, did Abel want out of Subaru’s group?
 
@@ -370,7 +370,7 @@ Even Subaru was not conceited enough to think the Emperor of Vollachia had gone 
 
 Which meant if Abel had a reason for wanting Subaru back in his camp, it had to be something attached to Subaru’s trip to Guaral—
 
-“—My good husband! The folks of this village are wonderfully cheerful and broad-minded! Color me thoroughly impressed!”
+“—Husband-kun! The folks of this village are wonderfully cheerful and broad-minded! Color me thoroughly impressed!”
 
 “Uwaaaah?!”
 
@@ -386,9 +386,9 @@ Striding briskly through the entrance of the assembly hall with his resonant bar
 
 “Is that so! Pardon my discourtesy!”
 
-Smoothing down his long golden bangs with one hand, Flop stepped smartly into the center of the assembly hall and offered a courtly bow accompanied by an winning smile.
+Smoothing down his long golden bangs with one hand, Flop stepped smartly into the center of the assembly hall and offered a courtly bow accompanied by a winning smile.
 
-“Allow me to introduce myself properly: I am Flop O’Connell! Together with my little sister Medium and our trusty Botecliff, I ply the trade of a traveling merchant. Through various twists and turns of fate, it seems we have come to share the road with my good husband here, his wife, and their little niece on their eventful journey. I look forward to your kind acquaintance from here on out!”
+“Allow me to introduce myself properly: I am Flop O’Connell! Together with my little sister Medium and our trusty Botecliff, I ply the trade of a traveling merchant. Through various twists and turns of fate, it seems we have come to share the road with husband-kun here, his wife, and their little niece on their eventful journey. I look forward to your kind acquaintance from here on out!”
 
 “He seems half polite and half utterly lacking in manners…”
 
@@ -416,7 +416,7 @@ Enthusiastic as Flop sounded about trying local customs, even he would surely th
 
 And the one person in the room who looked thoroughly unimpressed by Flop’s sunny entrance was the cold-blooded Emperor behind the *oni mask*.
 
-Between Flop, who radiated the warmth of midday sunlight, and Abel, whose veins ran with ice water, the contrast could hardly have been starker. terrified that Flop was about to say something to offend the man, Subaru felt his own blood run cold.
+Between Flop, who radiated the warmth of midday sunlight, and Abel, whose veins ran with ice water, the contrast could hardly have been starker. Terrified that Flop was about to say something to offend the man, Subaru felt his own blood run cold.
 
 “Oho! Now that is an unusual mask you have there… Could you be the elder of this settlement, perchance? I once read somewhere that the person wearing the most distinctive attire in a tribe is always someone of special station!”
 
@@ -430,7 +430,7 @@ While it was an understandable guess based on the striking *oni mask* alone, mis
 
 Pressing a hand to his chest, Flop delivered that reply almost as if singing an aria.
 
-Right on cue, from out in the village square beyond the timber walls came Medium’s booming cheer: *“That’s my Big Bro for you!”* Even separated by a wall and fifty paces, the siblings’ wavelength remained undefeated.
+Right on cue, from out in the village square beyond the timber walls came Medium’s booming cheer: *“That’s my an-chan for you!”* Even separated by a wall and fifty paces, the siblings’ wavelength remained undefeated.
 
 Even that heartwarming display of sibling harmony, however, did nothing to thaw the frost behind Abel’s mask.
 
@@ -452,7 +452,7 @@ Of course, what interested Abel was certainly not Flop’s sunny personality. No
 
 “Merchant—how well acquainted are you with the city of Guaral?”
 
-“Now that is an excellent question, Mister Village Chief! I pride myself on having quite the wide circle of acquaintances inside Guaral! After all, venturing too far afield in this country is a quick way to lose one’s life, so even as traveling merchants, sticking to familiar routes and cities we know inside and out is the secret to longevity!”
+“Now that is an excellent question, village-chief-kun! I pride myself on having quite the wide circle of acquaintances inside Guaral! After all, venturing too far afield in this country is a quick way to lose one’s life, so even as traveling merchants, sticking to familiar routes and cities we know inside and out is the secret to longevity!”
 
 “…Sounds like a razor-thin line between cautious and cowardly, would you…”
 

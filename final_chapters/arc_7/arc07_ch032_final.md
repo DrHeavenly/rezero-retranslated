@@ -28,7 +28,7 @@ In any case—
 
 “That’s…”
 
-Pierced by Priscilla’s narrowed gaze, Subaru shot a pointed look over at Abel. In response to that stare, Abel remained seated with his arms folded,pointedly ignoring Subaru’s silent protest.
+Pierced by Priscilla’s narrowed gaze, Subaru shot a pointed look over at Abel. In response to that stare, Abel remained seated with his arms folded, pointedly ignoring Subaru’s silent protest.
 
 Treating Subaru as his military advisor had probably gone against Abel’s own grain as well, yet having declared as much directly to Priscilla’s face, he could hardly walk it back now.
 
@@ -134,7 +134,7 @@ If anything, being able to bring Priscilla onto their side simply by fulfilling 
 
 “…Wait, it’s not the kind of condition we can just do a little happy dance over, is it?”
 
-“Needless to say. So long as Goz’s safety remains unknown, there is not a single one of the Nine Divine Generals who will obey me unconditionally. And there are precious few eccentrics eager to climb aboard a losing battle out of their ownway.”
+“Needless to say. So long as Goz’s safety remains unknown, there is not a single one of the Nine Divine Generals who will obey me unconditionally. And there are precious few eccentrics eager to climb aboard a losing battle out of their own way.”
 
 “…Unless they can see at least a sliver of a chance at winning, nobody’s gonna climb aboard, huh.”
 
@@ -156,7 +156,7 @@ Resting her cheek on her hand, Priscilla casually trampled their slender hopes u
 
 He had known it from the start, yet there was zero chance she would reverse her stance. In that case, the only path left was to tackle the condition she had set head-on.
 
-“With all due respect, Your Excellency, perhaps our best course here truly is to call upon First-Rank General Cecilus?”
+“With all due respect, Your Excellency, perhaps our best course here truly is to call upon First General Cecilus?”
 
 “Zikr-san, do you see a way to make that work?”
 
@@ -166,7 +166,7 @@ Just as a heavy silence threatened to settle over the room, expectations converg
 
 “Therefore?”
 
-“I thought perhaps we could only rely upon someone who does not possess a sound and sensible mind, such as First-Rank General Cecilus…”
+“I thought perhaps we could only rely upon someone who does not possess a sound and sensible mind, such as First General Cecilus…”
 
 “Ah, so even you think that guy’s got a screw loose, Zikr-san.”
 
@@ -270,7 +270,7 @@ Blinking in shock at Zikr’s fierce reaction, Subaru was left wondering what on
 
 Zikr clearly knew right away whom Abel meant, whereas no bell rang in Subaru’s head at all. Judging from the flow of the conversation, Abel was talking about approaching some unhinged individual, and yet—
 
-“Is there really someone even more unhinged than this First-Rank General Cecilus with zero popularity?”
+“Is there really someone even more unhinged than this First General Cecilus with zero popularity?”
 
 “I would not presume to call them unhinged! However, that personage is altogether too dangerous…!”
 
@@ -308,7 +308,7 @@ In contrast to the unfamiliar name of the city, the person’s name rang a bell.
 
 Yorna Mishigure was one of the Nine Divine Generals who had been rattled off in a row earlier, and as he recalled, her epithet was—
 
-“Called ‘the Vivid Color’ or something like that, wasn’t it?”
+“Called ‘the Polychrome’ or something like that, wasn’t it?”
 
 “Not bad, bro. Impressive that you memorized it after hearing it once.”
 
@@ -318,7 +318,7 @@ Trailing off as he glanced over at Zikr, Subaru was left at a loss for words.
 
 Because Zikr had gone pale as a sheet and buried his face in his hands.
 
-“The Seventh of the Nine Divine Generals, First-Rank General Yorna Mishigure…”
+“The Seventh of the Nine Divine Generals, First General Yorna Mishigure…”
 
 “Is she really that bad news? Judging from the name, I figured she was a woman, buuut…”
 
@@ -326,7 +326,7 @@ If that impression was right, she was a woman feared even by Zikr—a man known 
 
 Subaru could not begin to imagine what sort of outrageous eccentric was waiting in the wings, and yet—
 
-“She is a peerless beauty. On that point, not only I, but anyone who lays eyes upon her would surely agree. However, with First-Rank General Yorna, there is a slight… no, a problem far beyond slight.”
+“She is a peerless beauty. On that point, not only I, but anyone who lays eyes upon her would surely agree. However, with First General Yorna, there is a slight… no, a problem far beyond slight.”
 
 “And what’s this problem supposed to be?”
 
@@ -338,7 +338,7 @@ At the single word that spilled quietly from Zikr’s lips, Subaru’s and Al’
 
 As Subaru stared dumbfounded, doubting his own ears and wondering if he had misheard, Zikr kept his face covered with his hands and continued in a trembling voice.
 
-“First-Rank General Yorna Mishigure is an arch-rebel who has raised the banner of rebellion time and time again, threatening the reign of Emperor Vincent Vollachia.”
+“First General Yorna Mishigure is an arch-rebel who has raised the banner of rebellion time and time again, threatening the reign of Emperor Vincent Vollachia.”
 
 “Don’t put someone like that in the position of a general!!”
 
@@ -348,7 +348,7 @@ And so, for the second time, Subaru’s roar echoed across the conference hall.
 
 “—It appears our course has been settled.”
 
-Some time after thebombshell revelation about the Nine Divine Generals and Subaru’s roar had echoed through the room, judging that the discussion had reached its conclusion, Priscilla snapped her fan open with a crisp clack.
+Some time after the bombshell revelation about the Nine Divine Generals and Subaru’s roar had echoed through the room, judging that the discussion had reached its conclusion, Priscilla snapped her fan open with a crisp clack.
 
 Frankly, as far as Subaru was concerned, it was a conclusion he had plenty of objections to, and yet—
 
@@ -484,7 +484,7 @@ Breathing high and spiritedly, Flop monopolized the gazes of everyone in the roo
 
 “Th-Thank you very much, Flop…”
 
-“In order to safeguard the journey for both you and Mr. Village Chief, I should like to make a proposal of my own. —That it would be best to take my younger sister, Medium, along with you!”
+“In order to safeguard the journey for both you and village-chief-kun, I should like to make a proposal of my own. —That it would be best to take my younger sister, Medium, along with you!”
 
 Thrusting a finger crisply into the air, Flop made that emphatic declaration.
 
@@ -526,7 +526,7 @@ No doubt he had already pieced it together from the flow of the talk and Abel’
 
 “…This goes for Medium-san too, but you guys don’t actually have any obligation to go this far for us, y’know.”
 
-“Now, now, you must not talk nonsense, my good husband. I have a goal of my own. A vengeance that I must carry out, and must see fulfilled.”
+“Now, now, you must not talk nonsense, husband-kun. I have a goal of my own. A vengeance that I must carry out, and must see fulfilled.”
 
 “…Yeah.”
 
@@ -534,11 +534,11 @@ A grim word spilled from Flop’s lips, yet Subaru knew it stemmed not from any 
 
 Flop’s innate goodness, which Subaru had never had the chance to hear out in full during this loop—that very goodness was the reason Subaru trusted him and had made it to today alongside him.
 
-“And it is the exact same for my sister. My sister and I share the same purpose, and we walk the very same road. Were we to abandon you, your wife, and Mr. Village Chief here, we would never be able to hold our heads high again.”
+“And it is the exact same for my sister. My sister and I share the same purpose, and we walk the very same road. Were we to abandon you, your wife, and village-chief-kun here, we would never be able to hold our heads high again.”
 
 “——. You’re gonna make me cry, man. I think I’m falling for you.”
 
-“Hahaha, hearing that from my good husband while you are dressed like that almost makes my heart skip a beat! Out of fairness to your wife, however, I must decline. Still, I shall gladly accept the sentiment!”
+“Hahaha, hearing that from husband-kun while you are dressed like that almost makes my heart skip a beat! Out of fairness to your wife, however, I must decline. Still, I shall gladly accept the sentiment!”
 
 Even the way he turned Subaru down was so effortlessly dashing that Subaru could only marvel in admiration.
 
@@ -588,7 +588,7 @@ The one who answered Subaru’s question concisely was Priscilla.
 
 Hearing her words, understanding slowly sank into Subaru’s mind as well.
 
-“Needless to say, it is not the common fool alone. The People of Shudraq of the Buddheim Jungle, the garrison of the fortified city of Guaral, and Second-Rank General Zikr Osman shall all serve as bargaining chips as well. Yet foremost among them…”
+“Needless to say, it is not the common fool alone. The People of Shudraq of the Buddheim Jungle, the garrison of the fortified city of Guaral, and Second General Zikr Osman shall all serve as bargaining chips as well. Yet foremost among them…”
 
 “The military advisor who contributed to the bloodless fall of the city… I told you before, did I not? In the Empire, the strong are revered. And that holds true not only for martial might, but for resourcefulness and strategy as well.”
 

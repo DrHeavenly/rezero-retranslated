@@ -150,7 +150,7 @@ Instead, what erupted right in front of his chest was—
 
 Growling fiercely as she wedged her small body directly between Subaru and Abel, Louis shielded Subaru behind her back and glared straight up into the *oni mask*.
 
-Having his grip knocked off Subaru’s shoulders by the girl’s charge, Abel narrowed his eyes in annoyance down at Louis. And half a second later, a second Pint-sized defender stepped up right beside Louis—Medium.
+Having his grip knocked off Subaru’s shoulders by the girl’s charge, Abel narrowed his eyes in annoyance down at Louis. And half a second later, a second pint-sized defender stepped up right beside Louis—Medium.
 
 “Abel-chin! Quit bullying Subaru-chin like that! If you don’t stop being mean to him, I’m telling an-chan on you!”
 
@@ -270,11 +270,11 @@ So long as Chisha was playing the role of Emperor Vincent Vollachia in front of 
 
 Which meant the fake Emperor’s hands were tied by Abel’s own insufferable pride.
 
-“Even if Chisha were tempted to twist the wording of his own decree, Cufman Iluluks would never stomach it. That man is inflexible to a fault. While that very rigidity makes him a valuable officer, Second-Rank General Cufman would never turn a blind eye to such underhanded sophistry.”
+“Even if Chisha were tempted to twist the wording of his own decree, Cufman Iluluks would never stomach it. That man is inflexible to a fault. While that very rigidity makes him a valuable officer, Second General Cufman would never turn a blind eye to such underhanded sophistry.”
 
 “Cufman… You mean that super serious-looking guy with the thorny vines from yesterday?”
 
-“While he is unconditionally loyal to the Emperor, whenever an order violates martial honor, he will remonstrate without hesitation even against a First-Rank General. Not even Olbart’s wily tongue could bend Cufman’s principles on that score.”
+“While he is unconditionally loyal to the Emperor, whenever an order violates martial honor, he will remonstrate without hesitation even against a First General. Not even Olbart’s wily tongue could bend Cufman’s principles on that score.”
 
 “Wait, that guy with the green hair has enough clout to talk back to the Nine Divine Generals?”
 
@@ -282,7 +282,7 @@ Which meant the fake Emperor’s hands were tied by Abel’s own insufferable pr
 
 Hearing that credential from Abel’s own mouth made Al let out a disgusted “Ugeh.”
 
-If Cufman was on the same tier as the Nine Divine Generals, that meant yesterday inside the keep of the Crimson Lapis Castle, Subaru’s trio had been locked in a room with *four* Divine-General-class monsters at once—Yorna, Chisha, Olbart, and Cufman!
+If that credential was true, yesterday inside the keep of the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!
 
 No wonder the fake Emperor hadn’t needed to bring a hundred foot soldiers along to guard him.
 
@@ -354,11 +354,13 @@ Even so, setting aside jokes about Abel’s terrible letter-writing etiquette, o
 
 *“I am the lady of this Demon City; before the eyes of my own attendants, I do not speak falsehoods.”*
 
-When Yorna had spoken those words up in the keep, and when Tanza had come down to the stables afterward to tell them they were under Lady Yorna’s protection, neither of them had looked like they were setting up a cheap backstab for the next morning.
+When Yorna had spoken those words up in the keep with that alluring smile, she had specifically promised not to throw away the letter they had delivered without reading it.
 
-And earlier today, Tanza had looked genuinely expectant when she delivered Yorna’s noon invitation.
+And afterward, when Subaru and the others had fallen into the stables, Yorna’s attendant Tanza had told them, “Lady Yorna has acknowledged you.”
 
-Which meant Subaru felt the same gut conviction as Abel: something about this ambush didn’t add up.
+At least to Subaru, Yorna hadn’t seemed like a woman who would casually go back on her word.
+
+Because of that, he wanted to believe Abel’s reasoning too.
 
 “Regardless of who ordered them here, the crowd outside is beginning to lose patience. What is our move?”
 
@@ -400,7 +402,9 @@ As Taritta’s brown cheeks stiffened, Subaru’s voice cracked in outrage at Ab
 
 “Auuh—!”
 
-When Abel coldly threw their infantilization back in Al’s face, Subaru snapped at him, and Louis barked an indignant protest right alongside him. Before Subaru could argue further, however—
+When Al voiced his concern for Taritta, Abel coldly cut him off by throwing their infantilization back in his face.
+
+Subaru snapped at that coldness, and Louis barked an indignant protest right alongside him. Yet in response to their protests—
 
 “No—I understand. I will go out first and draw the attention of the enemies outside.”
 
@@ -448,7 +452,9 @@ And yet, at Subaru’s shaky, childlike plea, the corners of Taritta’s tense e
 
 Offering a faint, genuine smile over her shoulder, Taritta kicked the back door open and launched herself out into the alley like an arrow loosed from a bow.
 
-And in the split second before she crossed the threshold into enemy fire, Abel tossed one final piece of advice after her back:
+And in the split second before she crossed the threshold into enemy fire, Abel tossed one final piece of advice after her back.
+
+Those words were—
 
 “Taritta, there is no need to hold back. Strike to kill with everything you have. —For within this Demon City, no matter whom you strike down, they will not easily die.”
 
@@ -490,7 +496,7 @@ Someone warm and attentive like Flop, whom they had left behind in Guaral—
 
 Flushing crimson at where her mind had wandered mid-ambush, Taritta channeled her embarrassment into hauling her bowstring back to her ear until the wood groaned.
 
-And in the next fraction of a second, she loosed—not one arrow, but three arrows nocked simultaneously. Unleashing the full mastery of her Shudraq archery, the तीन arrows split in midair to hunt three separate targets at once.
+And in the next fraction of a second, she loosed—not one arrow, but three arrows nocked simultaneously. Unleashing the full mastery of her Shudraq archery, the three arrows split in midair to hunt three separate targets at once.
 
 One flew dead straight while the other two curved along whipping arcs through the alley wind, burying themselves deep into their marks.
 
@@ -528,7 +534,7 @@ Spinning gracefully upside down in midair, she secured an unobstructed three-hun
 
 “I am going to run short of arrows at this rate.”
 
-Even as she murmured that assessment, her fingers blurred back to the quiver at her hip, snatching arrows three at a time, nocking, and loosing volley after volley in a storm of feathered death from midair.
+Even as she murmured that assessment, her fingers blurred back to the quiver on her back, snatching arrows three at a time, nocking, and loosing volley after volley in a storm of feathered death from midair.
 
 With nearly a hundred enemies closing in and only a single quiver on her back, she did not have enough arrows for everyone. Relying on her hunter’s instinct, she prioritized the fastest and deadliest figures on the rooftops first.
 
@@ -572,7 +578,9 @@ Nor was the bullkin the only one whose eye had caught fire.
 
 Every single one of the thirty men and women Taritta had shot down was rising to their feet with that exact same crimson flame burning inside either their right or left eye as they fixed their gazes on her.
 
-And not only the ones she had shot—as the remaining seventy ambushers poured into the alleyways from the surrounding streets to complete the ring, every last one of them had a flickering crimson flame dancing inside one eye as well.
+And not only the ones she had shot had burning eyes.
+
+The others who arrived later to surround Taritta also had crimson flames flickering and scattering sparks inside one eye.
 
 Most astonishing of all, however, was that the exact same crimson fire was erupting from their open wounds—cauterizing and knitting their torn flesh back together before her eyes.
 
@@ -580,9 +588,9 @@ Both the bullkin’s crushed snout and the gaping arrow holes through the throat
 
 “…Were your parting words not rather too sparing with the details, Abel?”
 
-Connecting this surreal nightmare to Abel’s cryptic warning at the door, Taritta let out a quiet,rueful breath.
+Connecting this surreal nightmare to Abel’s cryptic warning at the door, Taritta let out a quiet, rueful breath.
 
-Clearly, Abel had suspected from the start that the townspeople of Chaosflame possessed this undying regeneration. If he knew that much, spelling it out in plain words beforehand really wouldn’t have killed him!
+She couldn’t be certain, but Abel had probably suspected that the townspeople of Chaosflame possessed this undying regeneration. If he knew that much, spelling it out in plain words beforehand really wouldn’t have killed him!
 
 Even in the middle of a battlefield, she couldn’t help wishing people would explain things a little more patiently.
 
@@ -602,7 +610,7 @@ Assuming a warrior of the Shudraq was helpless without her arrows, however, was 
 
 “On the hunt, a hunter makes full use of daggers and thrown stones as well.”
 
-Dropping her stance low, Taritta drew the hunting dagger concealed beneath her butler’s tailcoat in one hand while gripping the heavy wooden stave of her unstrung bow as a melee staff in the other.
+Dropping her stance low, Taritta drew the hunting dagger concealed beneath her butler’s tailcoat in one hand while gripping the heavy wooden stave of her bow as a melee staff in the other.
 
 Her battle to buy time for her comrades had only just begun.
 
@@ -634,9 +642,11 @@ Ordinary citizens of the Demon City had surrounded their inn on cue, taken letha
 
 In the distance, Subaru had even glimpsed ordinary women and young teenagers mixed into the crowd—a sight that must have been jarring for the kindhearted Taritta to fight against too.
 
-Thanks to Taritta drawing the entire crowd’s aggro onto the back alley and Medium calling the exact second a gap opened in the perimeter, Subaru, Abel, Al, Medium, and Louis had slipped out into the side streets unseen. Yet leaving Taritta behind alone against a hundred undying townspeople tore at Subaru’s chest with every step.
+Thanks to Taritta drawing their attention and Medium calling the opening, Subaru and the others had slipped out into the city. But was it really all right to flee? Shouldn’t they be helping Taritta?
 
-Right beside Subaru as his thoughts spun in circles, Abel adjusted the strap of the travel bag on his shoulder and glanced back toward the alley they had left behind—
+Unable to tell what was right, Subaru kept turning the options over and over in his head.
+
+Right beside Subaru, Abel adjusted the travel bag on his shoulder while glancing at the same scene—
 
 “Just as I suspected, she has spread the Soul Marriage technique—*konkon-jutsu*—across the entire city.”
 
@@ -654,10 +664,12 @@ While the name of the technique meant nothing to Subaru, one thing was crystal c
 
 “That still doesn’t explain how they’re surviving arrows through the heart! Put it in plain language!”
 
-“Put plainly, souls bound together through Soul Marriage share a portion of their lifeforce and power with one another. And within this Demon City, there is only one practitioner of the Soul Marriage technique—”
+“Put plainly, souls bound together through Soul Marriage share a portion of their power with one another. And within this Demon City, there is only one practitioner of the Soul Marriage technique—”
 
 Hounded from both sides by the sprinting Subaru and Al, Abel spelled out the bottom line as concisely as he could.
 
-And even inside Subaru’s rattling head, the terrifying implication of what Abel said next landed like a thunderbolt:
+Even so, Subaru still struggled to understand, though he somehow managed to grasp the gist.
 
-“—Every single citizen who makes up this Demon City shares directly in the lifeforce and power of Yorna Mishigure herself. And that is the true reason why, even if the Empire marches an entire army against Chaosflame, this city does not easily fall.”
+Which meant—
+
+“—Every single citizen who makes up this Demon City shares directly in the power of Yorna Mishigure herself. And that is the true reason why, even if the Empire marches an entire army against Chaosflame, this city does not easily fall.”

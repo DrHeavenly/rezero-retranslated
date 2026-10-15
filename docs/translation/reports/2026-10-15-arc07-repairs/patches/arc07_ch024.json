@@ -1,0 +1,1410 @@
+{
+  "chapter": "arc07_ch024",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "024-repair-001",
+      "before": "At the call of the sentry outside the door, the moment to step into the lion’s den arrived.",
+      "after": "At the call of the sentry outside the door, the moment came for that taut tension to break.",
+      "reason": "Source describes the release of tension, not entering a lion’s den.",
+      "source_units": [
+        9
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-002",
+      "before": "“—Kh.”",
+      "after": "“—Hk.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        13
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-003",
+      "before": "A single phrase spoken under his breath had snapped a warrior who was on the verge of hyperventilating straight back to her senses—such was the sheer gravitational pull of the man’s voice.",
+      "after": "A single phrase had snapped a warrior who had forgotten to breathe and whose eyes were growing dangerously unfocused straight back to her senses—such was the sheer gravitational pull of the man’s voice.",
+      "reason": "Restore the source’s forgotten breathing rather than hyperventilation.",
+      "source_units": [
+        29
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-004",
+      "before": "“…So that’s Second-Rank General Zikr Osman?”",
+      "after": "“…So that’s Second General Zikr Osman?”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        39
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-005",
+      "before": "Given that he held the exalted rank of Second-Rank General in the martial Vollachian Empire, Subaru had pictured a towering, scar-faced mountain of muscle—only for the man in the chair to betray those expectations twice over.",
+      "after": "Given that he held the exalted rank of Second General in the martial Vollachian Empire, Subaru had pictured a towering, scar-faced mountain of muscle—only for the man in the chair to betray those expectations twice over.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        43
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-006",
+      "before": "Sinking into a deep, graceful curtsy before Zikr as the general leaned his cheek on his fist, Subaru answered in her finest courtly cadence.",
+      "after": "Sinking to her knees before Zikr as the general leaned his cheek on his fist, Subaru answered in her finest courtly cadence.",
+      "reason": "Source explicitly has Subaru kneel, as the subsequent narration confirms.",
+      "source_units": [
+        51
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-007",
+      "before": "“You there—why do you not kneel?! Knowing you stand before a Second-Rank General of the Empire—”",
+      "after": "“You there—why do you not kneel?! Knowing you stand before a Second General of the Empire—”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        54
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-008",
+      "before": "“Hold. Do not bristle so over a trifle. I convened this hall tonight for a banquet, not a military inspection. What we seek from those who live by the arts is not military etiquette, and rather a cure for our boredom.”",
+      "after": "“Hold. Do not bristle so over a trifle. I convened this hall tonight for a banquet, not a military inspection. What we seek from those who live by the arts is not military etiquette, but rather a cure for our boredom.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        55
+      ],
+      "finding_ids": [
+        "24-01"
+      ]
+    },
+    {
+      "id": "024-repair-009",
+      "before": "Thinking of how they were about to repay the man’s gentlemanly hospitality gave Subaru a slight twinge of conscience, yet a golden opening was a golden opening.",
+      "after": "Thinking of how they were about to repay the man’s gentlemanly hospitality gave Subaru a slight twinge of conscience, yet a golden opening was a golden opening. She would make the most of it and leave him with a crushing defeat.",
+      "reason": "Restore Subaru’s stated intent to exploit the opening and completely defeat Zikr.",
+      "source_units": [
+        62
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-010",
+      "before": "With a single shared nod, they struck the opening chords.",
+      "after": "With a single shared nod that they were ready, they prepared to begin playing.",
+      "reason": "Source says they prepare to play rather than strike the opening chords.",
+      "source_units": [
+        74
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-011",
+      "before": "While *from beyond the Great Waterfall* had sounded like theatrical hyperbole to the audience, in point of fact both the melody and the choreography had been imported straight from Subaru’s own world beyond the Great Waterfall.\n\nCombined with the exotic arrangements they had practiced over the past several days, the routine would have been a showstopper on its own merits—",
+      "after": "*From beyond the Great Waterfall* was an exaggeration.\n\nYet it was no lie in the sense that this was an unknown dance to the imperial soldiers. In point of fact, both the melody and the choreography had been imported from Subaru’s own world rather than this one.\n\nCombined with the exotic arrangements, the routine would have been a showstopper on its own merits, its foundations so different from anything here.\n\nThough—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-012",
+      "before": "In Japanese, the word *sakana* referred not just to side dishes served with alcohol, and to any entertainment—such as a banquet dance—that made the liquor flow faster.",
+      "after": "In Japanese, the word *sakana* referred not just to side dishes served with alcohol, but also to any entertainment—such as a banquet dance—that made the liquor flow faster.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        83
+      ],
+      "finding_ids": [
+        "24-01"
+      ]
+    },
+    {
+      "id": "024-repair-013",
+      "before": "Never in history, however, had a banquet dance made the liquor flow quite like this.\n\nWith their eyes riveted to Bianca’s spinning figure and their throats parched dry by the sheer intensity of her gaze, the officers reached reflexively for their goblets again and again to wet their tongues—drinking themselves into a flushed, wide-eyed stupor at record speed. And drinking fastest of all to soothe the feverish numbness in his skull was Second-Rank General Zikr himself.",
+      "after": "Naturally, that included banquet entertainment, and dances were even called *sakana-mai*, dances to accompany a drink—a perfectly legitimate form of *sakana*. Even so, they would rarely have an effect quite like this.\n\nWith their eyes riveted to Bianca’s spinning figure and their throats burning, the officers sought liquor as though their very souls were parched.\n\nNaturally, they reached for their goblets more frequently and drank faster, their cheeks flushing across the board. And drinking fastest of all to soothe the feverish numbness in his skull was Second General Zikr himself.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        84,
+        85,
+        86
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-014",
+      "before": "For instance—succumbing to the desire to see the climax of a sword dance, and unclasping his own scabbard to lay his live steel dress sword straight into the upturned palms of a stranger who had walked into his headquarters ten minutes ago.",
+      "after": "For instance—succumbing to the desire to see a sword dance, and handing over his own sword at the dancing princess’s request, an unprecedented blunder.",
+      "reason": "Remove unsupported sword-dance climax, dress-sword details and elapsed time.",
+      "source_units": [
+        88
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-015",
+      "before": "Originally, Subaru’s blueprint for Operation Kumaso Takeru had envisioned getting Bianca invited to Zikr’s private bedchamber after a performance, where they could overpower him behind closed doors without a roomful of armed officers watching.\n\nWhen Jamal had unexpectedly summoned the entire troupe to perform before an officers-only banquet instead, Abel had audaciously raised the stakes in the waiting room:\n\n*“—At the banquet itself, we shall neutralize the commander and every senior officer in the city at a single stroke.”*\n\nHigh risk, maximum return—and Abel had just executed the opening move to perfection.",
+      "after": "And they had done it earlier, and with more precise timing, than originally intended.\n\nOriginally, Subaru’s blueprint had envisioned becoming famous in the city as a traveling troupe and getting close to Zikr Osman. Ideally, Bianca would be invited to his private bedchamber, where they could seize him while his guard was down and force the imperial soldiers garrisoning Guaral to surrender.\n\nThat premise had been overturned by the holding of this banquet.\n\n*“—At the banquet itself, we shall neutralize every officer and soldier remaining in the city.”*\n\nThose were Abel’s words when he announced the change of plan upon their invitation to the banquet.\n\nHigh risk, high return—Subaru had agreed to the revised plan on the condition that they switch back to the original plan if circumstances called for it.\n\nEven so, he had never imagined Abel would pull it off this well.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "finding_ids": [
+        "24-04"
+      ]
+    },
+    {
+      "id": "024-repair-016",
+      "before": "“I shall not repeat myself a third time, Zikr Osman. It is your loss. Surrender at once and order your officers to lay down their arms. Otherwise, it is not wine that shall fill your goblet tonight, and rather your own blood.”",
+      "after": "“I shall say it again, Zikr Osman. It is your loss. Surrender at once and order your officers to lay down their arms. Otherwise, it is not wine that shall fill your goblet, but blood.”",
+      "reason": "Source announces a repetition, not a no-third-time threat; repair conjunction.",
+      "source_units": [
+        103
+      ],
+      "finding_ids": [
+        "24-01"
+      ]
+    },
+    {
+      "id": "024-repair-017",
+      "before": "It was a look of profound, dawning recognition and disbelief.",
+      "after": "It was a look of uncertainty, of doubt.",
+      "reason": "Source withholds certainty of recognition.",
+      "source_units": [
+        106
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-018",
+      "before": "Right before the spell broke among the surrounding tables.",
+      "after": "It was clearly no ordinary reaction to a mere dancing girl—and it was right after that thought occurred to Subaru.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        109
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-019",
+      "before": "“—Kh! You treacherous curs! Unhand the General at once—!”",
+      "after": "“—Hk! You treacherous curs! Unhand the General at once—!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        110
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-020",
+      "before": "“…Sorry ’bout that, boys, except the Chieftain gave us strict orders not to let anyone put a scratch on Abel’s pretty face.”",
+      "after": "“…Sorry ’bout that, boys, but the Chieftain gave us strict orders not to let anyone put a scratch on Abel’s pretty face.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        113
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-021",
+      "before": "As the three officers crashed to the carpet clutching their skewered limbs, the rest of the room hesitated—all save one massive, bearded Third-Rank General near the center table.",
+      "after": "As the officers crashed to the carpet clutching their skewered limbs, the rest of the room hesitated.\n\nYet one figure dodged Kuna’s blade and leaped clear.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        115,
+        116
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-022",
+      "before": "Swatting a fourth throwing knife out of the air with the steel vambrace on his forearm, the bearded giant drew a heavy two-handed broadsword from beside his chair and charged straight at Abel’s exposed back like a bull.",
+      "after": "The bearded giant roared, catching another throwing knife on his arm and swatting it away.\n\nIgnoring the bleeding, he drew his own heavy broadsword and charged straight at Abel’s exposed back like a bull.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        118,
+        119
+      ],
+      "finding_ids": [
+        "24-06"
+      ]
+    },
+    {
+      "id": "024-repair-023",
+      "before": "With his blade still trained on Zikr’s throat to keep the commander pinned, Abel did not turn around as Subaru’s warning shriek rang out.",
+      "after": "With his blade still trained on Zikr to keep the commander pinned, Abel stood with his back exposed.\n\nSubaru’s warning shriek rang out, yet the dancing princess did not so much as stir.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        121,
+        122
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-024",
+      "before": "“—Kh!”\n\nIn that split second, having snatched a decorative hunting bow and quiver off the wall rack behind the musicians’ corner, Taritta drew the string to her ear and locked her green eyes onto the charging giant.\n\nHer stage fright burned away by pure warrior instinct, lethal intent flared in Taritta’s eyes as she aimed dead center at the man’s heart.",
+      "after": "“—Kuh.”\n\nIn that split second, Taritta, who had snatched a bow from one of the soldiers, gritted her teeth and took aim at the man.\n\nShe drew back the nocked arrow, aiming at the soldier rushing toward Abel. A light flared in Taritta’s green eyes—lethal intent.\n\nTo save Abel and stop the attack, she was aiming to take the man’s life.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "finding_ids": [
+        "24-05"
+      ]
+    },
+    {
+      "id": "024-repair-025",
+      "before": "“Don’t kill him!!”\n\n“—Kh!”",
+      "after": "“Don’t kill him!!”\n\n“—Hk!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        128,
+        129
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-026",
+      "before": "Flinching by a hair’s breadth to spare the man’s life at Flop’s cry, Taritta shifted her aim an inch to the right as she released—driving the heavy arrow clean through the charging giant’s right shoulder joint instead of his heart.",
+      "after": "Hesitation flickered in Taritta’s eyes at Flop’s cry, throwing her aim slightly off. The arrow she released struck the man in the right shoulder rather than the back.",
+      "reason": "Restore the source’s back/shoulder targeting rather than invented heart targeting.",
+      "source_units": [
+        131
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-027",
+      "before": "Even as Subaru’s heart stopped, Abel tilted his head a fraction of an inch to the left without taking his eyes off Zikr; the whirling tip of the broadsword grazed past the back of his skull—slicing cleanly through the cord fastening his wig—before burying itself three inches deep into the floorboards with a thunderous crash.",
+      "after": "For a moment, the broadsword looked set to split Abel’s skull from behind. Yet its whirling tip grazed just short of the back of his head before burying itself in the floorboards with a thunderous crash.\n\nHaving come within a hair of losing his life, Abel had narrowly survived.\n\nAnd then—",
+      "reason": "Restore omitted survival and transition paragraphs; remove an invented deliberate dodge.",
+      "source_units": [
+        134,
+        135,
+        136
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-028",
+      "before": "With the fastening cord severed, the long raven wig slid loose from Abel’s head and whispered down onto the carpet at his feet.",
+      "after": "Abel’s braided black hair came undone, spilling loose.\n\nThe tip of the broadsword had sliced through the hair clasp, undoing the carefully tied knot. No, it did not stop there—the loosened wig had lost its purpose, and the false black hair whispered down onto the carpet at his feet.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        138,
+        139
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-029",
+      "before": "“General Zikr! Pay no heed to me—cut these rebels down at once—!”",
+      "after": "“Second General! Cut these rebels down at once—!”",
+      "reason": "Remove invented instruction to ignore the speaker’s safety.",
+      "source_units": [
+        142
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-030",
+      "before": "Zikr, however, flatly forbade his men to throw their lives away in a blind melee.\n\nLooking up into Abel’s bare face, the general asked quietly:",
+      "after": "Zikr, however, forbade his men to do so. With his own person captured and his officers also pinned down, he understood that the outcome was settled.\n\nAnd so—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        146,
+        147
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-031",
+      "before": "Had that been the reason, Zikr looked ready to bite his own tongue off in shame right here.\n\nYet what came out of Abel’s mouth next was something else entirely:",
+      "after": "What a humiliation that would have been.\n\nHad that truly been the reason, Zikr might have died of sheer outrage and shame. Yet the reason Abel had given Subaru and the others for judging this plan workable was, at least, a different one.\n\nIt was this—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        158,
+        159,
+        160
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-032",
+      "before": "“Yes… yes, that is—”",
+      "after": "“Yes… yes, that is so. I am, but…”",
+      "reason": "Restore Zikr’s unfinished self-qualification.",
+      "source_units": [
+        162
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-033",
+      "before": "Narrowing his dark eyes as he looked down along the length of the blade, Abel spoke in a flat, resonant baritone that made Zikr’s eyes fly wide open.",
+      "after": "Zikr’s eyes flew wide as Abel narrowed his own and asked that question.\n\nWith Zikr still wearing that bewildered look, Abel continued, sword in hand.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        165,
+        166
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-034",
+      "before": "To anyone who did not know who Abel truly was, it would have sounded like the most arrogant backwards compliment in history—telling a man to his face *I bet my life on your being too cautious to fight back*.\n\nEven dressed in sheer dancer’s silks, Vincent Vollachia was physically incapable of speaking from anywhere other than the throne.\n\nYet upon Zikr Osman, those words hit like a bolt of divine revelation.\n\nWhat welled up inside Zikr’s wide eyes was an emotion almost impossible to put into words—an overwhelming, trembling awe that made the battle-hardened general look for a fleeting second like a maiden who had just received a love letter from her lifelong idol.",
+      "after": "To anyone who did not know who Abel truly was, it would have sounded like an outrageous delusion.\n\nTrusting a man’s cowardice and making that the basis of a plan’s prospects for success.\n\nThere was no guarantee that telling a man that to his face would not enrage him. If anything, it sounded like a deliberate attempt to provoke his anger and make the situation worse.\n\nEven dressed in sheer dancer’s silks, the man was physically incapable of humbling himself.\n\nYet before that same Abel, Zikr Osman caught his breath.\n\nWhat welled up inside Zikr’s eyes was an emotion almost impossible to put into words—if Subaru had to name it, perhaps a kind of deeply moved astonishment.\n\nFor a fleeting second, it was a reaction as fresh and innocent as a maiden receiving something from the one she loved—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-035",
+      "before": "“Why are you standing there gaping, Natsuki Subaru? Get up to the roof and burn the garrison flag at once.”",
+      "after": "“Why are you standing there gaping? Get up to the roof and burn the flag at once.”",
+      "reason": "Remove the invented public use of Subaru’s name.",
+      "source_units": [
+        183
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-036",
+      "before": "Pointing a finger at her own nose in indignation, Subaru glanced around the banquet hall.",
+      "after": "Abel’s cold eyes bored into Subaru as she pointed a finger at her own nose and blinked.\n\nAt his words, Subaru glanced around the banquet hall.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        186,
+        187
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-037",
+      "before": "As the heavy cloth caught fire and blazed up into a towering pillar of crimson flame against the night sky, the signal went out across the city and the plains beyond:\n\n—The fortified city of Guaral had fallen without a single life lost.",
+      "after": "—To signal that the fortified city of Guaral had fallen.",
+      "reason": "Combine the English-only extra unit into the single source signal paragraph.",
+      "source_units": [
+        194
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-038",
+      "before": "If the enemy’s goal was simply wiping out the garrison, poisoning the wells or starting a conflagration upwind were both textbook plays.",
+      "after": "If the goal was simply bringing down the city, Todd could think of ways to massacre soldiers and civilians alike.\n\nFire, water—even burying people in earth would kill them. If people stopped caring about the means, there was no end to the cruelty they could inflict.",
+      "reason": "Restore civilian-inclusive destruction reflection instead of invented well-poisoning tactics.",
+      "source_units": [
+        200,
+        201
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-039",
+      "before": "Which was why, even with a freshly stitched arrow wound in his ribs, Todd had refused to stay in bed tonight.",
+      "after": "No matter how many holes he plugged, Todd kept feeling that some still-undiscovered route was the enemy’s true objective.\n\nWhich was why, even with a hole in his belly, Todd could not rest easy in the barracks.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        204,
+        205
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-040",
+      "before": "Todd had never considered himself a genius; he simply operated on the bedrock premise that all human beings—himself included—were fallible idiots full of blind spots, which meant the only way to stay alive was to double- and triple-check every possible blind spot before the enemy found it.",
+      "after": "Todd had never considered himself a genius or particularly perceptive. Yet if you understood that you were a fool with plenty of shortcomings, there were any number of ways to fill those gaps.\n\nHe could not understand how everyone could live without ever questioning their own stupidity.\n\nEvery last human being was an idiot, so they ought to do the best they could as idiots.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        208,
+        209,
+        210
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-041",
+      "before": "Up on the top floor of city hall tonight, Second-Rank General Zikr and the senior staff officers were supposed to be enjoying a private banquet with that troupe of traveling dancers.",
+      "after": "Up on the top floor of city hall tonight, Second General Zikr and the senior staff officers were supposed to be enjoying a private banquet with that troupe of traveling dancers.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        218
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-042",
+      "before": "Even if a few officers had gotten rowdy in their cups, however—",
+      "after": "It was hardly surprising if a few officers got carried away and did something stupid.\n\nHardly surprising, except—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        219,
+        220
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-043",
+      "before": "Blazing fiercely against the pitch-black night sky, the burning flagpole was a universally recognized military signal that the command post had fallen to the enemy.",
+      "after": "Even Todd was left speechless by an outrage so far beyond drunken rowdiness. Blazing fiercely and fluttering in the hot wind, the burning banner cast a red glow across the night sky.",
+      "reason": "Move flag-fall deduction back to its source location.",
+      "source_units": [
+        223
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-044",
+      "before": "The timid, trembling girl who had shrunk back behind a sentry claiming Jamal had scared her.\n\nAnd right now, that exact same woman was standing tall atop the roof of the captured headquarters with a lit torch in her hand, looking down across the city with not a trace of timidity anywhere in her posture.\n\nLike hell that was a frightened street musician.",
+      "after": "Yes, Todd remembered the name she had given when he asked.\n\nThe timid, trembling girl who had shrunk back when Jamal pressed her. Yet he could clearly see that same woman boldly burning the imperial banner with the torch in her hand.\n\nThere was not a trace of the weakness she had shown in that corridor.\n\nSurely this was no harmless drunken outrage.\n\nIt was an unmistakable attack upon the Empire. And a burning flag at their headquarters meant that the place had fallen to the enemy.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        227,
+        228,
+        229,
+        230,
+        231
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-045",
+      "before": "Staring wide-eyed up at the black-haired figure of Natsumi Schwarz framed against the burning flag, Todd overlaid the height, the sharp sanpaku eyes, and the timing onto the black-haired boy from the forest camp and the runaway wagon.\n\nThe more he thought about it, the more every piece fit—and the more insane the audacity of the move became.\n\nWho in their right mind gets chased out of a heavily fortified city for their life, and then dresses up in women’s clothes and makeup to stroll right back through the front gate checkpoint three days later?!",
+      "after": "Staring wide-eyed up at the black-haired woman holding the torch—Natsumi Schwarz—Todd scrutinized her, speechless at the tiny possibility taking root inside him.\n\nThe more he thought about it, the more it fit; the more he looked at her, the less she resembled him.\n\nAnd yet that was precisely why it had worked so perfectly.\n\nWho in their right mind could dream up a move like this?\n\nTo break straight through the enemy’s watch and take their stronghold by a method like that.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        234,
+        235,
+        236,
+        237,
+        238
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-046",
+      "before": "Wait—what if even that frantic breakout through the main gate a week ago had been a deliberate feint?!",
+      "after": "Who could take such a reckless approach?\n\nNaturally, they had been alert to anyone hiding in cargo or dragon carriages, and had intensified the checkpoints’ inspections. Yet an infiltration on foot, deliberately drawing attention, had been outside their expectations.\n\nThe first infiltration had already heightened their vigilance. Normal thinking would have made the enemy shift toward greater secrecy—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        240,
+        241,
+        242
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-047",
+      "before": "While Todd had been running himself ragged sealing underground smuggling tunnels for three days straight, his nemesis had waltzed right through the front door as a traveling performer, charmed his way into the general’s private banquet, and decapitated the entire command structure of Guaral without firing a shot Outside.",
+      "after": "Then she had slipped into the city, been invited to headquarters as a dancer, brought down city hall and burned the imperial banner. All according to Natsumi Schwarz’s design.",
+      "reason": "Remove unsupported timelines and stray Outside.",
+      "source_units": [
+        244
+      ],
+      "finding_ids": [
+        "24-02"
+      ]
+    },
+    {
+      "id": "024-repair-048",
+      "before": "Unlike Todd, whose hawk-like eyesight had picked out Natsumi’s face on the distant rooftop, Jamal only saw that the flag on city hall was on fire.\n\nGrabbing the fuming Jamal by the back of his collar before he could charge toward the central plaza, Todd spoke rapidly:\n\n“If the banner on the roof is burning, city hall has already fallen, and General Zikr and every senior officer at that banquet are either dead or hostages! And that burning flag is the signal flare for the Shudraq waiting outside the walls to pour into the city!”",
+      "after": "Unlike Todd, Jamal had not recognized the person who had set fire to the imperial banner.\n\nAt that distance, he could hardly see the rooftop in detail. Only Todd’s special eyes had let him see it—and precisely because he could see it, he stopped Jamal.\n\nWith the imperial banner at headquarters burned, the city’s fall was beyond doubt.\n\nBy now, Zikr and every officer at the banquet were probably dead. If they blundered over there, the most they could expect was to be cut down themselves.",
+      "reason": "Restore narration and Todd’s inference of deaths rather than inventing dialogue or hostage uncertainty.",
+      "source_units": [
+        252,
+        253,
+        254,
+        255
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-049",
+      "before": "“Pride won’t keep your head attached to your shoulders, Jamal! Listen to me: with the command post gone and every officer captured, the rest of the garrison is gonna fold in ten minutes flat. Unless we slip out of the city right this second, our only options are rotting in a cage or dying like dogs in the street!”\n\nLeft to his own devices, Jamal was the exact type of hothead who would charge into fifty Shudraq archers swinging his twin swords, take down half a dozen of them, and get turned into a pincushion for zero strategic gain.\n\nLives were finite cards too—and burning yours out of wounded pride in a lost battle was the height of stupidity.",
+      "after": "“Pride won’t win you a victory or save your life. Besides, you can see it too, can’t you? City hall’s done for. The Second General and the others are dead. Before long, the Shudraq will enter the city.”\n\n“————”\n\n“If we don’t run before then, our only choice will be a brave death in battle.”\n\nJamal was not the type to meekly accept the humiliation of being disarmed.\n\nHis alternative would be to rush armed into the enemy’s ranks in a reckless display of valor, taking perhaps ten of them with him before dying himself.\n\nA Sword Wolf’s death, one might call it—but to Todd, it was nothing but a dog’s death.\n\nLives were finite cards too.\n\nUsing one to win was one thing; wasting it on a sore loser’s gesture was a shame.\n\nThey had known each other a fair while. Todd thought they were close enough for him to offer that much advice. Probably.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-050",
+      "before": "Turning on his heel without waiting for Jamal’s answer, Todd bolted into the alley toward the hidden tunnel—and after three seconds of furious teeth-grinding, Jamal let out a roared “Goddammit!” and pounded down the alley right behind him.\n\nAs they pried the fresh boards off the wall culvert to slip out into the night before the Shudraq cordoned the city, Todd cast one last glance back over his shoulder toward the burning glow atop city hall:",
+      "after": "Truth be told, Todd would not join a fight with poor odds either, let alone no chance at all. Yet he could not spare the time to quibble over details with Jamal.\n\nTurning on his heel, Todd broke into a run—and after a brief hesitation, Jamal let out a roared “Goddammit!” and followed him reluctantly.\n\nIt would be a help if everyone were that simple, but the world did not work so conveniently.\n\nIn any case—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        269,
+        270,
+        271,
+        272
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-051",
+      "before": "Once the Sword Wolf banner went up in flames atop city hall and word went out that Second-Rank General Zikr and the entire senior staff were in custody, the remaining imperial soldiers and municipal guards across Guaral laid down their arms with astonishingly little resistance.\n\nTo Subaru, who had been bracing for street-by-street holdouts even with Zikr’s surrender order, watching five hundred armed men peacefully stack their weapons in the plazas was equal parts a massive relief and a cultural shock.\n\n“Whenever I watched historical dramas back home where a huge battle instantly ended the second the enemy general’s head was taken, I always figured that was just movie convenience…”\n\nIn reality, once the head of the command structure was cleanly captured and issued a formal order to stand down—especially when the municipal guards had zero desire to die for the army in the first place—nobody in the ranks was eager to throw their life away fighting a leaderless battle.",
+      "after": "Once the imperial banner went up in flames and the soldiers realized city hall had fallen, they obeyed the calls to surrender with surprisingly little resistance.\n\nThe same went for the municipal guards. To Subaru, whose goal was a bloodless surrender, it was a massive help—and a surprising turn of events.\n\n“Whenever I watched historical dramas about the Warring States period, I always thought it strange that a battle ended the second the enemy general’s head was taken…”\n\nIf the general fell, the next highest-ranking man could become general and keep the battle going.\n\nFrom a layman’s perspective, one might expect no end until one side was wiped out or close to it, yet actual battles did not work that way.\n\nEven the imperial garrison, which should have held an overwhelming numerical advantage, had agreed to disarm the moment they learned that their commander, Zikr, had been captured.",
+      "reason": "Restore Subaru’s omitted layman reflections and remove unsupported five-hundred count.",
+      "source_units": [
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-052",
+      "before": "Having waited in concealment outside the walls with the main Shudraq force, Mizelda and her warriors had marched straight through the main gates the moment Subaru lit the rooftop beacon, finding the forewarned municipal gate guards more than happy to step aside and let them pass without a single arrow loosed.\n\nDown on the floor of the grand banquet hall, the overturned tables had been cleared to the sides to make room for the disarmed imperial officers sitting in neat, bound rows under Shudraq guard.",
+      "after": "Having waited in concealment outside the city, Mizelda and her warriors had taken the burning imperial banner as the signal that city hall had fallen and marched in. The municipal guards had learned of the army’s defeat and apparently made no attempt to stop them.\n\nWith the Shudraq’s help, they had managed to capture most of the imperial soldiers.\n\nIn the grand banquet hall, the wine and food had been cleared away, replaced by neat rows of bound imperial soldiers.\n\nMizelda and the others were drinking the wine rather than waste it, though Subaru thought that rather emphasized their resemblance to barbarians happy to plunder.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        284,
+        285,
+        286,
+        287
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-053",
+      "before": "Clapping a heavy, approving hand onto Subaru’s shoulder, Mizelda flashed a dashing grin before striding over to praise Taritta and Kuna—where Taritta was beaming from ear to ear at her big sister’s praise while Kuna was currently being crushed in a back-breaking bear hug by an overjoyed Holly.",
+      "after": "Clapping a heavy, approving hand onto Subaru’s shoulder, Mizelda left her with a dashing grin.\n\nShe headed straight over to praise Taritta and Kuna, who had made the greatest contributions to bringing down city hall.\n\nEven from a distance, Taritta’s eyes shining at her big sister’s praise made an endearing sight. Meanwhile, Kuna was bent practically double in a back-breaking bear hug as Holly checked that she was safe.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        292,
+        293,
+        294
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-054",
+      "before": "Slumping her shoulders at Rem’s dry reply, Subaru paused a beat later as the meaning behind her words sank in—and tilted her head:",
+      "after": "Subaru slumped her shoulders under Rem’s distrustful gaze.\n\nYet a moment later, she tilted her head with a small “Huh?” Cold as Rem’s words sounded, did they not mean she had been worried about whether Subaru was hurt?",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        308,
+        309
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-055",
+      "before": "“I said that I was worried about you. Of course I was. No matter how absurd the disguise you wore into battle, the one who asked you to undertake this dangerous mission in the first place was me. If I did not even worry whether you returned safely after asking that of you, just how coldhearted a human being do you take me for?”",
+      "after": "“I said that I was worried about you. That is natural, is it not. No matter how absurd the plan was, the one who asked you to undertake it in the first place was me. If I did not even worry about you after asking that of you, just how coldhearted a human being do you take me for?”",
+      "reason": "Preserve Rem’s marked formal tag and the source’s reference to the plan rather than only the disguise.",
+      "source_units": [
+        317
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-056",
+      "before": "“*Ugh!*” Clutching her padded chest as that blunt arrow pierced straight through her heart, Subaru staggered back a step—only for Rem to let out a quiet sigh and step one pace closer:",
+      "after": "“*Ugh!*” The words were so blunt that they pierced straight through Subaru’s padded chest.\n\nClutching her false breasts as she staggered back from the pain, Subaru heard Rem let out a quiet, listless sigh. Then Rem stepped one pace closer—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        322,
+        323
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-057",
+      "before": "“Who can say. Between you and Abel-san, perhaps next time you might even manage that as well. …Why did you just pull such a sour face?”",
+      "after": "“Who can say. Between you and Abel-san, perhaps you might even manage that as well, you know. …Why did you just pull such a sour face?”",
+      "reason": "Preserve Rem’s sentence-final marker and remove the unsupported next-time qualification.",
+      "source_units": [
+        326
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-058",
+      "before": "Hearing Rem praise Abel in the same breath as him gave Subaru a petty twinge of jealousy right beneath his padded bodice, which he wisely swallowed before Rem could scold him again.",
+      "after": "Rem frowned suspiciously at Subaru’s sour face.\n\nIn fact, he could hardly dispute what she said. This plan could never have worked without Abel’s help, and the man’s frightening ingenuity was undeniable.\n\nEven so, hearing Rem praise another man left a petty, uneasy feeling in his chest.\n\n“So even this false chest can feel things…”\n\n“I feel as though you are saying something rather foolish…”\n\nUnder Rem’s flat stare, Subaru waved both hands with a hurried “No, no, no,” to cover himself.\n\nIf he told Rem about his jealousy, she would only find him creepy. He could hardly blame her, yet it still hurt. One-way affection was painful.\n\n“Or would this count as reflection…? It passes straight through Emilia-tan, but I still feel like she accepts it…”",
+      "reason": "Restore jealousy dialogue, one-way affection reflection and Emilia comparison.",
+      "source_units": [
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-059",
+      "before": "Bounding across the banquet hall with heavy, joyous strides came Medium, carrying Utakata perched on one broad shoulder and Louis perched on the other.\n\nLooking around the hall at the rows of captured soldiers with sparkling eyes, Medium leaned in close:",
+      "after": "Bounding across the banquet hall with heavy, joyous strides came Medium. Subaru leaned away from her looming approach, yet it did no good—Medium leaned forward to close that distance again.\n\nBeaming, Medium looked around the hall at the soldiers, carrying two girls—Utakata and Louis—perched on her shoulders.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        338,
+        339
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-060",
+      "before": "Clicking his heels together as he stepped out from behind a pillar—having already washed off Flora’s makeup and changed back into his usual merchant’s tunic—Flop spread his arms wide with a beaming grin.\n\nStaring wide-eyed as her brother appeared where Flora had been, Medium gasped aloud:",
+      "after": "Announcing his presence with a single loud step, the handsome Flop appeared in the hall, and Medium’s round eyes grew wider still.\n\nThere was the very same Flop she had traveled with and known so well for so long.",
+      "reason": "Remove unsupported washing/changing directions while restoring separate recognition beat.",
+      "source_units": [
+        344,
+        345
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-061",
+      "before": "Laughing at the top of his lungs, Flop threw his arms around Medium’s waist, and Medium—still carrying Utakata and Louis on her shoulders—began spinning round and round in a giant human carousel as all four of them howled with laughter.",
+      "after": "The O’Connell siblings’ conversation had its own peculiar rhythm, yet it had reached a conclusion in that same rhythm.\n\nLaughing, Flop threw his arms around Medium’s waist, and Medium—still carrying the girls on her shoulders—began spinning round and round.\n\nFlop’s feet lifted off the ground as the great whirl began, and the siblings’ and children’s joyous laughter rang through the hall.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        350,
+        351,
+        352
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-062",
+      "before": "“‘For the rest of my life’ is way harsh! Cute as I look like this, Natsumi is strictly a temporary form… The only reason I haven’t changed back yet is that I’ve been running around nonstop since lighting the signal fire on the roof!”",
+      "after": "“‘For the rest of my life’ is way harsh! Cute as I look like this, Natsumi is strictly a temporary form… I’m fated to return to my old self one day.”\n\n“Does ‘one day’ mean you will stay that way for quite some time yet?”\n\n“I just happened not to have time to change yet!”\n\nRem looked at him with suspicion—or, more plainly, as though he were a pervert—and Subaru was not mentally tough enough to bear it forever.\n\nIn fact, he was still dressed as a woman because he had been run off his feet with little tasks: burning the imperial flag, then welcoming the People of Shudraq into the city, and so on.\n\nCircumstances had simply kept Subaru from changing. He had certainly not stayed as Natsumi Schwarz on purpose.\n\n“I haven’t, you know?”",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-063",
+      "before": "“Is that so. If you are looking for Abel-san, he went into the commander’s office at the back of the hall with General Zikr a few minutes ago.”",
+      "after": "“Is that so. If you are looking for Abel-san, he is in the room at the back with the commander.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        362
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-064",
+      "before": "Taking Guaral without bloodshed was a massive milestone, yet for Subaru and Rem, it was still only a stepping stone toward their real goal: securing safe passage home to Lugunica.\n\nKnocking lightly and pushing open the office door with a “Pardon the intrusion”:\n\nInside the requisitioned mayor’s office, the former occupant of the desk chair had traded places—with Abel, already changed back into men’s clothing, lounging in the high-backed chair while the afro-headed Zikr Osman knelt on the carpet before the desk with his head bowed.",
+      "after": "She would have liked to stay and celebrate their bloodless victory with Rem and everyone else, yet she could hardly let her guard down and do nothing but rejoice.\n\nTaking Guaral was still only a stepping stone. Subaru had to think about the coming civil war that would shake the Empire, and what position he would take within it.\n\nFor that purpose—\n\n“Pardon the intrusion.”\n\nCalling out, Subaru pushed open the door of the separate room at the rear of the hall.\n\nIt had originally been the private office of city hall’s master, the mayor, yet its owner had been driven out and a replacement ruler now occupied the chair.\n\nFirst it had been Second General Zikr, yet now it was a man more arrogant still.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-065",
+      "before": "“Leave my outfit out of this—I haven’t had five minutes to wash my face yet! More importantly, what’re you doing sitting alone in a room with the enemy general without a single guard?! There’s a limit to being reckless!”",
+      "after": "The man who gave that snort with his cheek resting on his hand was Abel, already changed out of his dancing costume and into men’s clothing.\n\nZikr’s tousled head was bowed before him; apart from them, no one else was in the room.\n\n“Leave my outfit out of this! More importantly, what’re you doing alone in a room with the Second General without a single guard?! There’s a limit to being reckless!”",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        373,
+        374,
+        375
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-066",
+      "before": "At Abel’s prompt, the kneeling Zikr answered in a voice ringing with bone-deep reverence—addressing Abel without hesitation as *Your Excellency*.",
+      "after": "At Abel’s prompt, Zikr answered, calling him that name.\n\n*Your Excellency*—the clear reverence for a superior proved he had judged Abel to be more than some bandit with a cross-dressing hobby.\n\nIn other words, Zikr understood Abel’s true identity as he knelt here.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        378,
+        379,
+        380
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-067",
+      "before": "“There was no need to spell it out. Evidently, he suspected the truth while watching my dance—and confirmed it in his head the moment my wig fell and I spoke to him in the hall.”",
+      "after": "“There was no need to spell it out. Evidently, he noticed during my dance. No, more precisely, he understood it in his head after the dance.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        382
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-068",
+      "before": "“——?”\n\nAs Subaru tilted her head in amazement, Zikr bowed his afro even lower toward the carpet:",
+      "after": "“——?”\n\nNot understanding Abel’s rephrasing, Subaru tilted her head.\n\nYet at that assessment, Zikr bowed his afro even lower, as though showing still greater respect.\n\nHere was a rare person who fully recognized and respected the fact that Abel was Emperor—something Subaru had barely felt until now.\n\n“Yet if you have perceived it without my disclosure, all the better. Zikr Osman, serve me. I shall not treat you ill.”\n\n“Yes! For Your Excellency’s sake, I, Zikr Osman, shall stake my very life!”\n\n“W-wait, wait—are you serious?! You haven’t even heard any of the circumstances yet!”\n\nStill seated in his chair, Abel had demanded fealty, and Zikr had agreed on the spot.\n\nConvenient as it was, it all seemed too good to be true. Yet in answer to Subaru’s question, Zikr shook his head firmly—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391
+      ],
+      "finding_ids": [
+        "24-07"
+      ]
+    },
+    {
+      "id": "024-repair-069",
+      "before": "“Never in my wildest dreams did I imagine that Your Excellency the Emperor not only remembered the old nickname I despised as my greatest shame… and even saw through the slander to place your faith in my true character as a commander…!”",
+      "after": "“Never in my wildest dreams did I imagine that Your Excellency not only remembered my old nickname… the one I cursed as nothing but a disgrace… but even placed your faith in it…!”",
+      "reason": "Repair broken not-only/but construction while retaining his speech.",
+      "source_units": [
+        396
+      ],
+      "finding_ids": [
+        "24-01"
+      ]
+    },
+    {
+      "id": "024-repair-070",
+      "before": "Watching the hardened Second-Rank General tremble with overwhelming gratitude as he swore undying fealty on the spot left Subaru’s jaw hanging open.\n\nIn the span of five minutes, without offering a single bribe or making a single threat, Abel had turned the commander of the enemy expeditionary force into a fanatically loyal vassal purely through imperial charisma and psychological insight.",
+      "after": "Trembling with overwhelming gratitude, Zikr swore his fervent loyalty to Abel.\n\nTaken on its own, this turn of events seemed almost too convenient. Yet Zikr’s profile was so intense that Subaru could find no room to doubt his sincerity.\n\nAt the same time, Subaru was overwhelmed by Abel’s charisma, and by the fierce imperial pride and conviction supporting it.\n\nHe did not know how many people in the Empire were called *Generals*. Even if Zikr stood out among them, could Abel really remember him well enough to be certain he could bring down the city?\n\nConsidering that another general might have been assigned this city, Subaru felt certain Abel could have drawn out this same outcome regardless of who it was.\n\nThe Emperor, a man so far above him, knew him. He understood Zikr’s strengths and weaknesses, had built a strategy around them, and had caught him perfectly in his design and defeated him.\n\nPerhaps Zikr felt like a high-school baseball pitcher who had just had a home run hit off him by a professional he admired.\n\nThough the comparison hardly fit when what had actually happened was something as violent as war.\n\nIn any case—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407
+      ],
+      "finding_ids": [
+        "24-08"
+      ]
+    },
+    {
+      "id": "024-repair-071",
+      "before": "As Zikr immediately began mapping out the next phase of the civil war for Abel—",
+      "after": "With the addition of someone versed in the Empire’s affairs and able to devise strategy, their discussion was turning into a proper war council in the blink of an eye.\n\nUnlike Abel, who accepted that readily, Subaru strongly resisted this start of preparations for a full-scale war. He wanted to speak with Abel before that discussion progressed.\n\nAbout what would become of Subaru and Rem now that the fortified city had fallen.\n\nUnfortunately, Subaru never got the chance to raise that subject.\n\nBecause—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        410,
+        411,
+        412,
+        413,
+        414
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-072",
+      "before": "Rising abruptly from his chair, Abel strode past Zikr and threw open the doors back into the grand banquet hall, his voice thundering across the room:",
+      "after": "As Subaru and Zikr stared in surprise, Abel rose abruptly from his chair and strode back into the grand banquet hall.\n\nAnd then—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        417,
+        418
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-073",
+      "before": "Recognizing the deadly seriousness in Abel’s voice before anyone else, Mizelda immediately barked at her sister:",
+      "after": "Naturally, since even Subaru and Zikr, who had just been talking with him, did not understand, Mizelda and the others could not know what Abel intended either.\n\nYet his urgency was enough to tell them that something was seriously wrong.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        421,
+        422
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-074",
+      "before": "At Mizelda’s fierce shout, Taritta bolted out the doors of the banquet hall at full sprint toward the city gates.\n\nAnd as Flop stepped forward with a bewildered “Mister Village Chief, whatever is the matter? Seeing the color change in your face like that is rare indeed!”—",
+      "after": "Mizelda’s harsh shout struck the hesitant Taritta.\n\nTaritta’s eyes widened at a voice that carried almost murderous force, and she hurried out of the hall. She would go straight to the guards and order the main gate closed.\n\nThat would carry out Abel’s instruction, yet—\n\n“Village-chief-kun, whatever happened? Seeing you turn pale like that is rare indeed!”",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        426,
+        427,
+        428,
+        429
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-075",
+      "before": "“I have no time for your prattle right now, merchant! Every soul in this hall must prepare for immediate combat! Zikr Osman, arm your officers at once! Mizelda, form your warriors—”",
+      "after": "“I have no time for your prattle right now, merchant! We must put ourselves in order at once. Zikr Osman, persuade your officers! Mizelda, you and your people—”",
+      "reason": "Source says to persuade officers, not immediately rearm them.",
+      "source_units": [
+        430
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-076",
+      "before": "“Uuuuh!!”",
+      "after": "“Uh-uh-uuh—!!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        431
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-077",
+      "before": "Right in the middle of Abel’s rapid-fire orders, a high-pitched, terrified shriek from a child tore through the banquet hall.",
+      "after": "Brushing aside Flop’s concern, Abel briskly sent orders flying.\n\nYet his instructions to Zikr and Mizelda, the leaders of their respective groups, to gather their people were cut short by a child’s piercing tantrum.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        432,
+        433
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-078",
+      "before": "Atop Medium’s shoulder, Louis was yanking frantically on Medium’s hair and thrashing in sheer terror, streaming huge tears down her cheeks as she pointed a trembling finger toward an empty corner of the high-ceilinged hall.\n\nHurrying over to Medium’s side with her cane, Rem looked toward the empty corner where Louis was pointing—as did Subaru and Abel.\n\nNothing was there. Just an empty stretch of floor beneath the high arched windows—",
+      "after": "Medium reeled in surprise as Louis pulled at her ornament-laden hair. On her shoulder, Louis cried out desperately while Utakata tried to calm her.\n\nYet Louis’s thrashing did not subside. Huge tears streamed down her cheeks, and her face stiffened as though she feared something.\n\n“Louis-chan, please calm down! What is wrong? If something has happened, I will listen properly, so please do not cry…”\n\n“Uuh!”\n\n“Huh? Is there something over there?”\n\nUnable to stand by and watch Louis sob, Rem went to her. Noticing Rem’s approach, Louis pointed tearfully toward a corner of the banquet hall.\n\nRem followed her finger with her eyes, as did Subaru and Abel. Yet nothing was there. Nothing should have been there—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443
+      ],
+      "finding_ids": [
+        "24-09"
+      ]
+    },
+    {
+      "id": "024-repair-079",
+      "before": "Glaring at that seemingly empty corner of the hall, Abel bellowed Mizelda’s name—and without a micro-second’s hesitation, the Chieftain of Shudraq whipped her heavy bow off her back, nocked four arrows between the fingers of her right hand at once, drew the string to the limit of her immense strength, and loosed all four shafts simultaneously into the empty air.\n\nWith force enough to punch clean through stone, the four arrows slammed into the empty corner—detonating the floorboards and wall masonry in a blinding cloud of dust and splinters.\n\nAnd from dead center inside that cloud of pulverized stone, a soft, unhurried girl’s voice drifted out:",
+      "after": "Glaring at that empty space, Abel was the first to bellow Mizelda’s name.\n\nAs though answering him, the Chieftain of Shudraq whipped her bow off her back, grabbed four arrows in her right hand, nocked all four at once and drew the string taut.\n\nIt was a tremendous shot, unleashed by the powerful body of Shudraq’s chieftain.\n\nThe four shafts flew toward the empty space Louis had pointed to. Each might have recalled the strike of the Hunter who had killed Subaru in the forest.\n\nThey carried enough force to tear Subaru’s torso apart had he been the one hit.\n\nThe floor and walls, which should have been sturdier than the arrows, shattered, sending a cloud of dust across the hall.\n\nAs soldiers leaped clear and caught their breath, Subaru and the others peered into that cloud, wondering whether the cause of Louis’s alarm was inside—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-080",
+      "before": "Quiet, languid, and almost sleepy in its cadence, the young woman’s voice sounded utterly out of place on a battlefield.",
+      "after": "A soft, unhurried voice drifted into the smoke-filled hall.\n\nA woman’s voice, Subaru’s ears told him. Quiet, languid, and almost sleepy, with little variation of emotion.\n\nIn that instant of tightly drawn tension, it felt utterly out of place.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        454,
+        455,
+        456
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-081",
+      "before": "“——Kkh!!”",
+      "after": "“—Hkk!!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        461
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-082",
+      "before": "Engulfed from head to toe in roaring fire in an instant, Mizelda let out a strangled, soundless gasp as she burned like a living torch.",
+      "after": "Engulfed from head to toe in roaring fire in an instant, Mizelda let out a strangled, soundless gasp.\n\nAt the sight of her turned into a human-shaped mass of flame, everyone was frozen, unable to act.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        462,
+        463
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-083",
+      "before": "“—Kh, Holly!!”",
+      "after": "“—Hk, Holly!!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        464
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-084",
+      "before": "“G-got iiiit!!”",
+      "after": "“G-got iiit!!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        465
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-085",
+      "before": "Reacting to Kuna’s frantic scream before anyone else could move, Holly lunged across the floor, hoisted an enormous decorative waterurn filled with tens of gallons of water in both arms, and hurled the entire vessel straight at Mizelda’s feet.",
+      "after": "Reacting to Kuna’s frantic scream before anyone else could move, Holly lunged across the floor, hoisted an enormous decorative water urn filled with water in both arms, and hurled the entire vessel straight at Mizelda’s feet.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        466
+      ],
+      "finding_ids": [
+        "24-03"
+      ]
+    },
+    {
+      "id": "024-repair-086",
+      "before": "And as the dust cloud in the far corner of the hall settled, the figure standing at its center came into view.",
+      "after": "The flames had lasted only an instant, yet Subaru could not imagine the agony of having her entire body scorched.\n\nWhat had happened? Subaru could not keep up with how quickly the situation was changing. All he registered was an unfamiliar figure in the center of the chaotic hall.\n\nGradually, the others noticed that figure too.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        468,
+        469,
+        470
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-087",
+      "before": "—Standing barefoot atop the shattered stone was a slender, brown-skinned girl wearing little more than a tattered white cloth wrapped loosely around her curves.",
+      "after": "—Standing there was a beautiful, brown-skinned girl with most of her skin exposed.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        471
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-088",
+      "before": "With cropped, silver-white hair, a white eyepatch covering her left eye, a thick, bushy canine tail swaying behind her hips, and what looked like an ordinary wooden tree branch held lightly in her right hand, her sleepy, childlike face contrasted sharply with her mature figure.\n\nWhile everyone else in the devastated hall stared in paralyzed shock at the girl who had just incinerated Mizelda in a heartbeat, one voice rang out cold and sharp across the room:",
+      "after": "With silver-white hair, an eyepatch over her left eye, a thick, bushy tail growing from her hips, and what looked like an ordinary wooden tree branch in her hand—\n\nHer emotionless, childlike face contrasted sharply with her mature figure, giving a strangely unbalanced impression.\n\nYet there was no question that this lovely girl had caused what had just happened.\n\nWhat she had done, what she wanted, who she was—all of it was unknown—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        472,
+        473,
+        474,
+        475
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-089",
+      "before": "Fixing his piercing dark eyes upon the barefoot girl—Arakiya—was the deposed Emperor of the Sacred Vollachian Empire.",
+      "after": "Yet while everyone was frozen, one man knew the girl’s name and called it.\n\nFixing his piercing dark eyes upon the girl—Arakiya—was the deposed Emperor of the Sacred Vollachian Empire.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        477,
+        478
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-090",
+      "before": "Giving the wooden branch in her hand a lazy swing from side to side, Arakiya tilted her head toward Abel:",
+      "after": "Facing the very same imposing aura that had made Zikr pledge immediate fealty, Arakiya merely gave the branch in her hand a lazy swing from side to side—",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        479
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-091",
+      "before": "“You appear to be in good health. —Sending you here alone shows Chisha has cast aside all restraint.”",
+      "after": "“You appear to be in good health. —Chisha, too, shows no mercy.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        481
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-092",
+      "before": "“I won’t hold back, you know? Because Your Excellency is dangerous.”",
+      "after": "“I won’t, you know? Because it’s dangerous.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        482
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-093",
+      "before": "Beside a grim-faced Abel, Zikr Osman’s face went ashen as a strangled whisper escaped his lips:",
+      "after": "The conversation seemed casual, but that was only on Arakiya’s side.\n\nAbel’s strained expression made it clear that even if they could communicate, she was no one they could hope to reason with.\n\nJust who was this girl, who recognized Abel as Emperor and still addressed him so casually?",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        483,
+        484,
+        485
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-094",
+      "before": "“First-Rank General… Arakiya…”",
+      "after": "“First General… Arakiya…”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        486
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-095",
+      "before": "Hearing the title Zikr had just breathed, Subaru felt his cheek twitch as Zikr’s trembling voice confirmed his worst fear:",
+      "after": "Now standing beside Zikr, Subaru felt his cheek twitch at the words the general forced out.\n\nHe wanted to have misheard. Yet Zikr’s eyes were earnest, his face slick with cold sweat, extinguishing that possibility.\n\nAnd as if to prove it was no mistake, Zikr repeated himself.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        488,
+        489,
+        490
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-096",
+      "before": "“First-Rank General Arakiya… one of the Nine Divine Generals, the mightiest warriors of the Empire!”",
+      "after": "“First General Arakiya… one of the Nine Divine Generals, the mightiest warriors of the Empire!”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        491
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-097",
+      "before": "At the center of the hall’s horrified gasps, Arakiya lifted her wooden branch slightly and puffed out her chest by an inch:",
+      "after": "Zikr’s cry had been supplemented by Abel’s words, and Subaru could no longer maintain his composure as he shouted.\n\nAt the center of the hall’s astonishment, Arakiya lifted her wooden branch—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        494,
+        495
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-098",
+      "before": "“————”\n\nForming a wide semicircle around the fallen Mizelda, the remaining seventeen Shudraq warriors in the hall nocked arrows to their bows—while Subaru snatched a fallen longsword off the floor with both hands:",
+      "after": "She puffed out her chest proudly.\n\n“————”\n\nThe Shudraq in the hall gradually began forming a ring around Arakiya. Mizelda had fallen to the first attack, leaving seventeen—including the noncombatant Utakata. Subaru did not know whether that was enough fighting strength.\n\nYet—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-099",
+      "before": "“Trying hard… is pointless.”",
+      "after": "Spitting that out like a curse, Subaru picked up one of the confiscated swords too.\n\nDrive her back, chase her off, beat her down and capture her—whatever it took, they had to make their victory in Guaral certain.\n\n“Trying hard… is pointless.”",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        502,
+        503,
+        504
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-100",
+      "before": "The instant Arakiya murmured those words and swung her wooden branch once, alocalized tornado erupted *inside* the banquet hall—tearing tables, pillars, Shudraq warriors, bound imperial soldiers, and Subaru alike off their feet and churning the entire room inside a meat grinder of howling wind.",
+      "after": "The next instant, a localized tornado erupted *inside* the banquet hall—tearing people, objects, Shudraq warriors, bound imperial soldiers, and Subaru alike off their feet and churning the entire room inside a meat grinder of howling wind.",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        505
+      ],
+      "finding_ids": [
+        "24-03"
+      ]
+    },
+    {
+      "id": "024-repair-101",
+      "before": "Slammed into floor, wall, and ceiling in a violent spin that stripped away all sense of up or down, Subaru barely kept hold of consciousness only because—",
+      "after": "Slammed into floor, wall, and ceiling in a violent spin that stripped away all sense of up or down, Subaru was nearly knocked unconscious by the pain.\n\n“Gah.”\n\nSprawled on the floor, staring at the broken ceiling, he slowly began to grasp what had happened. Probably a tornado.\n\nAn enormous tornado had erupted indoors in an instant, swallowed Subaru—no, all of them—and violently spat them out.\n\nPeople and objects, enemies and allies alike—Arakiya’s tornado had ravaged the room without distinction.\n\nEven so, Subaru had barely kept hold of consciousness because—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        507,
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-102",
+      "before": "“I… shall never allow… a lady to be harmed… while I draw breath…”",
+      "after": "“A… lady… I cannot let her… be hurt any more…”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        513
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-103",
+      "before": "Having thrown his own body around Natsumi as a human cushion the instant the gale hit, Zikr Osman slumped unconscious onto the rubble beneath her, bleeding from the head.\n\nLooking wildly around the demolished hall through ringing ears, Subaru saw every single Shudraq warrior and imperial soldier knocked cold across the wreckage—while out on the half-collapsed stone balcony, leaning heavily against the cracked railing with blood trickling down his forehead and one arm hanging limp at his side, stood Abel.",
+      "after": "Groaning those words, Zikr let his arms fall slack around the Subaru he held.\n\nThe instant the tornado hit, he had pulled Subaru close and tried to shield him from the destructive impacts. His body had provided only a little cushioning, yet it was enough to keep Subaru conscious.\n\nYet—\n\n“You’ve gotta be kidding…”\n\nLooking around the demolished hall, Subaru breathed those words in despair.\n\nAmong the wreckage, every Shudraq warrior who had been preparing to fight lay on the floor, put out of action.\n\nIf anything, those who had shown hostility seemed to have suffered the worst damage.\n\nCould Arakiya’s tornado really have chosen its targets even while unleashing such destruction?\n\n“—Where’s… Rem?”\n\nBearing the pain throughout his body, Subaru searched the hall for her.\n\nShe might have been struck unconscious like the Shudraq. If she had landed badly, even the worst was possible.\n\nSearching the room, Subaru spotted something.\n\nIt was not Rem. Not Rem, yet it caught his eye.\n\nFor even after the tornado’s onslaught, that man had stood on his own feet and made it to the half-collapsed balcony, where he leaned against the railing and glared at Arakiya.\n\n“Abel…”\n\nHowever he had protected himself in that tornado, Abel’s injuries were minimal—yet blood trickled down his forehead and one arm hung limp, a painful sight all the same.\n\nEven so, Abel stared straight at Arakiya, his eyes undiminished in spirit.",
+      "reason": "Restore the tornado aftermath, selective-targeting question, search for Rem and gradual discovery of Abel.",
+      "source_units": [
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-104",
+      "before": "Step by unhurried step, barefoot across the rubble, Arakiya walked straight toward the wounded, unarmed Abel on the balcony to deliver the killing blow—\n\nUntil—",
+      "after": "Abel lowered his eyes slightly and let out a heavy, blood-tinged breath.\n\nThough her face showed little emotion, unmistakable anger burned in Arakiya’s eyes as she walked slowly across the rubble toward Abel on the balcony.\n\nSurely he had not retreated there merely to look impressive. Yet wounded and empty-handed as he was, Subaru could see no way for Abel to turn this around.\n\nEvery step by which Arakiya closed the distance looked like another count toward Abel’s death.\n\nOne step, then two, Arakiya approached him, and then—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        534,
+        535,
+        536,
+        537,
+        538
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-105",
+      "before": "With a fierce war cry from behind a cracked stone pillar along the side of the hall, Rem put every ounce of her Oni strength into shoving the fractured multi-ton column over—sending the massive stone pillar crashing straight down atop Arakiya’s head!\n\nOnly for—",
+      "after": "A high war cry rang out, and a pillar toppled into the space Arakiya was about to pass through.\n\nStone shattered and snapped with a deafening crash as a primitive weapon of sheer mass—at least several hundred kilograms—hurtled toward her.\n\nIt was Rem who had done it, hiding behind the pillar and waiting for her moment.\n\nHaving stayed conscious through the tornado, Rem had hidden there, probably in view from Abel’s position. Concealing her presence, she had waited for Arakiya to advance and timed her shove with Abel’s gaze.\n\nA final attack they could make in this situation, putting Rem’s great strength to use.\n\nThe pillar fell true, bearing down to crush Arakiya’s slender body—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        540,
+        541,
+        542,
+        543,
+        544,
+        545
+      ],
+      "finding_ids": [
+        "24-10"
+      ]
+    },
+    {
+      "id": "024-repair-106",
+      "before": "Without Arakiya even glancing upward, the stone floorboards beneath her bare feet liquefied like melted taffy, surged upward into an earthen arch that caught the falling multi-ton pillar mid-air, and hardened solid again on the spot.",
+      "after": "Without Arakiya even glancing toward it, the floor beneath her feet deformed like pulled candy, rose to catch the falling pillar, and hardened solid again on the spot.\n\nIt felt like watching a piece of avant-garde art completed, as though it had been there all along.\n\nRem’s all-out effort had failed to reach Arakiya—or even divert her attention.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        548,
+        549,
+        550
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-107",
+      "before": "“…Please don’t get in my way. Because I don’t want to hurt a fellow demi-human.”\n\nWhen Rem reached furiously for a chunk of stone rubble to hurl at her anyway, Arakiya gave a small wave of her branch—unleashing a blast of wind that blew not only the rubble around Rem, and the entire rear wall and roof section of city hall behind her clean into the night sky.",
+      "after": "“…Please don’t get in my way. Because I don’t want to hurt one of my own.”\n\n“One of your own…?”\n\nRem’s face flushed with anger, as though asking what on earth she meant.\n\nYet sadly, with such a vast gap in their strength, anger was only an emotion, and the will to resist could achieve nothing.\n\nRem reached for a chunk of stone rubble, intending to attack by throwing it this time.\n\nYet Arakiya swung her branch and raised a wind that blew away every last piece of rubble around Rem.\n\nEvery last piece, literally. It was not only the rubble on the floor that flew away—the wall and ceiling behind Rem, the parts making up the building’s upper floor, were torn away one after another.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560
+      ],
+      "finding_ids": [
+        "24-01"
+      ]
+    },
+    {
+      "id": "024-repair-108",
+      "before": "“I’m bad at holding back my strength. Next time, you’ll get blown away too.”",
+      "after": "“I’m bad at holding back my strength. You’ll get blown away too.”",
+      "reason": "Apply scoped terminology or source-supported local correction.",
+      "source_units": [
+        561
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-109",
+      "before": "“Then go ahead and try! After doing all of this to everyone here, what reason could you possibly have to hesitate now?!”",
+      "after": "“Then, then, why do you not go ahead and try? After doing all of this, what reason could you possibly have to hesitate now? That is…”",
+      "reason": "Preserve Rem’s repeated opener, formal complete predicates and trailing fragment.",
+      "source_units": [
+        562
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-110",
+      "before": "Drooping her shoulders slightly, Arakiya raised the wooden branch in her hand to obliterate Rem on the spot.",
+      "after": "At Rem’s teeth-gritted reply, Arakiya drooped her shoulders in disappointment.\n\nYet her action was as brutal and simple as her gesture was endearing. Slowly, she raised her branch, ready to shatter Rem’s existence with a phenomenon on an entirely different scale.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        564,
+        565
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-111",
+      "before": "Howling at the top of his lungs to burn away the pain screaming through every bruised bone in his body, Subaru launched himself across the rubble and threw himself squarely between Arakiya’s raised branch and Rem.\n\nIf it kept Rem alive, dying right here was fine by him.",
+      "after": "Howling at the top of his lungs to drive away the pain throughout his body, Subaru sprang into motion.\n\nFor this one instant, the fear that froze him and the uncertainty of what lay ahead were only obstacles.\n\nAbandoning thought, he rushed forward on instinct and threw himself between Arakiya and Rem.\n\nHe wanted at least to shield her from the destruction that should have struck her.\n\nDying was fine. If it kept Rem alive, dying right here was fine by him.\n\nIn truth, he did not want to die. Death would ruin everything—that was Natsuki Subaru’s cursed fate—yet even so, he did not mind dying here.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        568,
+        569,
+        570,
+        571,
+        572,
+        573
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-112",
+      "before": "Dressed in a woman’s gown with a padded chest, painted face, and tangled wig—looking like a complete clown—Natsuki Subaru spread both arms wide in front of the girl he loved and braced himself to take the full force of a Divine General’s strike head-on.\n\n“—Kh!”",
+      "after": "Dressed in a woman’s gown with a padded chest, painted face and wig, having even taken pains to make his skin look fairer—in that ridiculous pursuit of beauty, Natsuki Subaru faced the danger for the girl he had to protect, as though he were coughing up blood.\n\n“—Hk!”",
+      "reason": "Restore skin-whitening effort and remove premature outstretched-arm action. Preserve the pinned glottal choke spelling.",
+      "source_units": [
+        574,
+        575
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-113",
+      "before": "Behind his back, he heard Rem’s sharp intake of breath as he shielded her with his body.\n\nSqueezing his eyes shut as Arakiya’s branch swung down to blow them both into oblivion—",
+      "after": "Shielding Rem behind him, Subaru spread both arms wide.\n\nHe heard Rem catch her breath as she realized he had thrown himself in front of her.\n\nYet he would never know what she thought or felt about that act. The chance to learn would never come.\n\nIt would be snatched away in an instant by the destruction called Arakiya—.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        576,
+        577,
+        578,
+        579
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-114",
+      "before": "No searing heat, no tearing wind, no mortal agony struck Subaru’s body.\n\nBlinking his eyes open in disbelief at the haughty, ringing alto voice echoing from directly in front of his nose, Subaru froze.\n\nStanding squarely between Subaru’s outstretched arms and Arakiya—having just cleaved the incoming tempest of elemental destruction cleanly in two with a single sweep of a blazing crimson sword held in her right hand—was a woman who had no earthly business being in this city.",
+      "after": "That voice reached Subaru’s ears just as he had prepared himself to lose everything, leaving nothing behind.\n\nEyes squeezed shut to accept the end, Subaru caught his breath as he realized that no heat or sense of loss, no pain, agony or thirst—none of the things that might bring *death*—had struck his body.\n\nThen he slowly opened his eyes and saw it.\n\nSubaru stood with his arms spread wide, shielding Rem. And in front of him was someone’s back.\n\nIt was not Arakiya. She stood beyond that back, frozen in place, astonishment plain on her face.\n\nThe one who had brought that astonishment to Arakiya held a blazing crimson sword aloft in her right hand, cutting down all the destruction that should have swept toward them.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        581,
+        582,
+        583,
+        584,
+        585,
+        586
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-115",
+      "before": "With imperious, arrogant crimson eyes that took for granted that the entire world existed to kneel at her feet, folding her arms beneath her ample bosom as a cruel, breathtaking smile curved her lips—",
+      "after": "Imperious, arrogant crimson eyes that took for granted that the entire world existed to kneel at her feet.\n\nFolding her arms beneath her ample bosom, mockery played over a face of cruel, breathtaking beauty—a woman who had no earthly business being here.",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        587,
+        588
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "024-repair-116",
+      "before": "Before a speechless Subaru, the woman who was the very incarnation of the word *crimson* gave an amused snort:",
+      "after": "At the appearance of someone who could not possibly be here, Subaru could only catch his breath.\n\nShielding him behind her, the woman who was the very incarnation of the word *crimson* gave an amused snort.\n\nAnd then—",
+      "reason": "Restore source paragraph alignment and omitted meaning while retaining the existing wording.",
+      "source_units": [
+        590,
+        591,
+        592
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

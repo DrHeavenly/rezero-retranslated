@@ -450,7 +450,7 @@ Looking around at Subaru, and then at Al and Medium who were likewise collapsed 
 
 “It’s something that has to be done. Because this city… because we cannot lose that personage.”
 
-“—?”
+“——?”
 
 Managing to raise his body, Subaru drew the boy’s attention toward himself.
 

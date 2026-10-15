@@ -382,7 +382,7 @@ Heaving a deep, long-suffering sigh, Abel explained,
 
 “That creepy mask actually had a legendary backstory like that…?!”
 
-Having that bombshell dropped on him out of nowhere left Subaru’s jaw hanging open. Looking down upon thethunderstruck boy, Abel’s tone remained steeped in exasperation,
+Having that bombshell dropped on him out of nowhere left Subaru’s jaw hanging open. Looking down upon the thunderstruck boy, Abel’s tone remained steeped in exasperation,
 
 “Did you genuinely believe until this very moment that I was wearing a garish mask like this out of mere vanity or eccentricity?”
 

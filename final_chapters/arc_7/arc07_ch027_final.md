@@ -42,7 +42,7 @@ At the very least, that was what Todd himself would do. If it was to stay alive,
 
 Hence, he had immediately chosen flight and decided without hesitation to abandon the fortified city. And yet the reason he had reversed that decision and stayed behind was that he had confirmed the presence of “reinforcements” heading toward the city.
 
-“No mistaking it. That’s the woman I saw two years ago when I served in the campaign to subjugate the barbarians. —It’s the Second, First-Rank General Arakiya.”
+“No mistaking it. That’s the woman I saw two years ago when I served in the campaign to subjugate the barbarians. —It’s the Second, First General Arakiya.”
 
 Watching the scantily clad woman lightly vault over the closed main gate and leisurely enter the city, Jamal had snorted roughly and declared as much.
 
@@ -66,15 +66,15 @@ Those who could effortlessly toy with someone like Jamal were beings beyond the 
 
 There was no need to coordinate directly with the Divine General.
 
-They simply needed to make themselves more useful to the First-Rank General than the city hall soldiers who had been pinned down and rendered useless. If they detained and interrogated the enemy and assumed command by default, they would surely earn the First-Rank General’s favor as well.
+They simply needed to make themselves more useful to the First General than the city hall soldiers who had been pinned down and rendered useless. If they detained and interrogated the enemy and assumed command by default, they would surely earn the First General’s favor as well.
 
 If they managed that, they might be promoted by their superiors and open up a fast track back to the Imperial Capital.
 
 “Alright, we’re turning back, Jamal. We’ll help retake the city hall too.”
 
-“Oh? Oho, is that right?! Kuhaha, now we’re talking! Running away goes completely against my nature, so I was itching all over. Like hell I’m letting a First-Rank General hog all the credit!”
+“Oh? Oho, is that right?! Kuhaha, now we’re talking! Running away goes completely against my nature, so I was itching all over. Like hell I’m letting a First General hog all the credit!”
 
-“Don’t be stupid. We’re the ones who’ll be feasting on the First-Rank General’s scraps.”
+“Don’t be stupid. We’re the ones who’ll be feasting on the First General’s scraps.”
 
 Sighing at Jamal clenching his fists over the change in policy and rejoicing at returning to the jaws of death, Todd had headed back to the city hall with him, observing the situation inside from a vantage point rather than charging straight into the building.
 
@@ -82,7 +82,7 @@ Strictly following his own creed, piling caution upon caution, and then—
 
 “—Kill him, Arakiya.”
 
-The top floor of the city hall blown away by tempestuous winds, and the faint figure of the First-Rank General’s rampage visible within.
+The top floor of the city hall blown away by tempestuous winds, and the faint figure of the First General’s rampage visible within.
 
 Seen from afar, the silver-haired, brown-skinned Second wielded a tree branch that looked as though she had simply picked it up off the ground nearby, rampaging as if she ruled the very laws of the world.
 
@@ -92,7 +92,7 @@ Under such circumstances, standing in Arakiya’s way with a blue-haired girl be
 
 “————”
 
-The instant he saw that, the thought that surfaced in Todd’s mind was nothing so lax as “What an idiot, standing before a First-Rank General” or “Impressive that he’s still alive after all that.”
+The instant he saw that, the thought that surfaced in Todd’s mind was nothing so lax as “What an idiot, standing before a First General” or “Impressive that he’s still alive after all that.”
 
 Rather, pulling his vigilance taut to the absolute limit, Todd shouted at the top of his lungs within his own heart.
 
@@ -116,7 +116,7 @@ It squared off imposingly against Arakiya, shielding Natsumi behind its back to 
 
 “————”
 
-“Are you listening, Todd?! What do we do?! Shouldn’t we go back up First-Rank General Arakiya?! Hey! Listen to…”
+“Are you listening, Todd?! What do we do?! Shouldn’t we go back up First General Arakiya?! Hey! Listen to…”
 
 “—Shut up, Jamal.”
 
@@ -144,7 +144,7 @@ He was well aware of the anger in Jamal as the man edged closer, but stepping ou
 
 After all—
 
-“Because First-Rank General Arakiya just got taken down right now.”
+“Because First General Arakiya just got taken down right now.”
 
 Taking the blade of the woman in red across her back, Arakiya collapsed helplessly to the floor.
 
@@ -172,7 +172,7 @@ In the shadow of the building from which they had watched the events at the city
 
 Frankly, all sorts of things were boiling inside him with a tangle of anger and frustration, yet venting them would solve nothing.
 
-Now that the reason they had turned back was gone, beatings a hasty retreat ought to be the smart choice.
+Now that the reason they had turned back was gone, beating a hasty retreat ought to be the smart choice.
 
 However—
 
@@ -196,7 +196,7 @@ Besides, if he did, he would be unable to keep the promise he had made to bring 
 
 “Haaah?”
 
-“…I get how you feel. Still, calm down. Now that First-Rank General Arakiya has been defeated, we have no chance of winning even if we charge in. Are you gonna die a pointless death and make your little sister cry?”
+“…I get how you feel. Still, calm down. Now that First General Arakiya has been defeated, we have no chance of winning even if we charge in. Are you gonna die a pointless death and make your little sister cry?”
 
 “————”
 
@@ -204,7 +204,7 @@ He attempted to persuade him using family love as a shield.
 
 Right after staring at his companion in hopes that it would work, a quietly extending arm seized him by the collar. Then, hauling Todd’s face close, the one-eyed Jamal bared his fangs.
 
-“You bastard, if you think bringing up Katya will get me to back down every single time, you’ve got another thing coming.”
+“You bastard, if you think bringing up Kachua will get me to back down every single time, you’ve got another thing coming.”
 
 “Is that right. …That’s a shame.”
 
@@ -224,7 +224,7 @@ And by the looks of it, Jamal was going to go on one more rampage and draw every
 
 “Jamal, sorry, but I’m going. Doubt it’ll do any good to say it, but you’re gonna die a dog’s death. Even if you charge in there, wiping them all out is…”
 
-“Are you stupid?! Like hell I’m gonna try something I can’t even pull off! I’m getting First-Rank General Arakiya out of there.”
+“Are you stupid?! Like hell I’m gonna try something I can’t even pull off! I’m getting First General Arakiya out of there.”
 
 “…What?”
 
@@ -242,11 +242,11 @@ Making an utterly unexpected statement, Jamal genuinely astonished Todd.
 
 While he had his merits on the battlefield, in everything else his hotheadedness and conduct were so atrocious that Todd had wondered what on earth his head was even attached to his neck for.
 
-“If you’re a spineless coward, then there’s no helping it. Katya had no eye for men. I’ll get the First-Rank General out of there even if I have to do it alone. She had a real nice ass on her, after all.”
+“If you’re a spineless coward, then there’s no helping it. Kachua had no eye for men. I’ll get the First General out of there even if I have to do it alone. She had a real nice ass on her, after all.”
 
 “—Wait, I’m coming too.”
 
-“Haaah?! You bastard, are you saying Katya’s ass ain’t enough to satisfy you…?”
+“Haaah?! You bastard, are you saying Kachua’s ass ain’t enough to satisfy you…?”
 
 “I had no intention of tagging along for a suicide run, but if that’s not what this is, that’s a different story.”
 
@@ -264,7 +264,7 @@ The ones to watch out for were Natsumi and the woman in red; making a move anywh
 
 If they let down the guard they had kept taut for so long, there would be an opening to exploit.
 
-“We barge in and kick up a ruckus. Then we use that opening to rescue the First-Rank General…”
+“We barge in and kick up a ruckus. Then we use that opening to rescue the First General…”
 
 “And there goes all the respect I just had for you right down the drain. …There are two people we’ve gotta watch out for. Under no circumstances can we start anything where those two are. Hey, don’t worry.”
 
@@ -316,7 +316,7 @@ Needless to say, against one of the Nine Divine Generals, an iron prison cell wa
 
 Had it been up to Todd, he might actually have done just that, and yet—
 
-“—Found her. It’s the First-Rank General.”
+“—Found her. It’s the First General.”
 
 In the underground space they descended into, multiple cells were arranged along the left and right sides of the hall. Criminals with lighter sentences were placed in order from the front, while the sturdiest cell lay at the very back.
 
@@ -394,7 +394,7 @@ For all his problematic behavior, Jamal’s skill was the genuine article. At th
 
 “—Kh! He’s a strong ooone!”
 
-Howling at the top of his lungs, Jamalrained countless furious blows with his twin swords down upon the Shudraq woman. The Shudraq woman deftly parried them with her handling of the great spear, yet she was forced entirely onto the defensive.
+Howling at the top of his lungs, Jamal rained countless furious blows with his twin swords down upon the Shudraq woman. The Shudraq woman deftly parried them with her handling of the great spear, yet she was forced entirely onto the defensive.
 
 To keep watch over Arakiya, they had evidently stationed someone of considerable skill here. Yet it seemed they had never imagined anyone would show up to recapture her so soon after she had been thrown in a cell.
 
@@ -414,13 +414,13 @@ There was no time to search for a key. He could not destroy the cell itself, but
 
 With a dull thud and solid resistance, the head of the axe crumpled spectacularly. In exchange, however, the lock on the cell shattered with a loud crash, and Todd lunged inside as the door swung open with a creak.
 
-“First-Rank General Arakiya!”
+“First General Arakiya!”
 
 Inside the cell, laid out upon a makeshift cot, was a single girl lying face down.
 
-Even belonging to the same Imperial army, a mere common foot soldier rarely had the chance to come into contact with a General. Even a Third-Rank General was the commander of an entire army. A Second-Rank General, to say nothing of a First-Rank General, was an existence high above the clouds.
+Even belonging to the same Imperial army, a mere common foot soldier rarely had the chance to come into contact with a General. Even a Third General was the commander of an entire army. A Second General, to say nothing of a First General, was an existence high above the clouds.
 
-Thus, this was the very first time Todd had ever laid eyes on a First-Rank General—one of the Nine Divine Generals—up close.
+Thus, this was the very first time Todd had ever laid eyes on a First General—one of the Nine Divine Generals—up close.
 
 “————”
 
@@ -450,7 +450,7 @@ Glancing at her, Todd was about to order Jamal to finish her off, when—
 
 “—Kh, it’s getting noisy upstairs. They must’ve found the guards’ bodies.”
 
-“Tch, can’t afford to dawdle. How’s the First-Rank General?”
+“Tch, can’t afford to dawdle. How’s the First General?”
 
 “Out cold, but she’s not dead. That’s plenty, right?”
 
@@ -468,7 +468,7 @@ Sorry though he was, he could not afford to be gentle with Arakiya’s body as h
 
 “The main gate will be closed. —Follow me.”
 
-Weaving through thedark night of the tumultuous city, Todd led Jamal as they ducked into the back alleys. Making full use of narrow lanes and side streets, they threw off the eyes of the enemies pursuing them.
+Weaving through the dark night of the tumultuous city, Todd led Jamal as they ducked into the back alleys. Making full use of narrow lanes and side streets, they threw off the eyes of the enemies pursuing them.
 
 The battle had only just ended, the war zone was still in an uproar, and to top it off, there were three hundred Imperial soldiers wearing the exact same uniform in the city. There was no way to tell them apart at a glance.
 
@@ -504,7 +504,7 @@ At Todd’s words, Jamal’s single eye narrowed sharply.
 
 Meeting Jamal’s gaze asking for a plan, Todd let out a deep breath and closed one eye.
 
-“The second we dash out, the enemy will try to snipe us. I need you to take the lead and cut down the arrows just like you did a second ago. Not just one shot—there’ll be two, three, and more coming right after. I’ll run at full speed so I don’t drop the First-Rank General.”
+“The second we dash out, the enemy will try to snipe us. I need you to take the lead and cut down the arrows just like you did a second ago. Not just one shot—there’ll be two, three, and more coming right after. I’ll run at full speed so I don’t drop the First General.”
 
 “Hah, that ain’t like you. That’s your big plan? That’s just a hail-mary gamble, ain’t it?”
 
@@ -520,9 +520,9 @@ If Jamal failed to cut down the incoming arrows, both of them would die right th
 
 Even so, he proposed it. With Jamal’s skill with a sword, the odds were not zero.
 
-“…Guess Katya really didn’t have an eye for men after all. Here I thought you were a smarter bastard than this.”
+“…Guess Kachua really didn’t have an eye for men after all. Here I thought you were a smarter bastard than this.”
 
-“Quit badmouthing my fiancée, Brother-in-law.”
+“Quit badmouthing my fiancée, Onii-sama.”
 
 As Jamal scratched his head, Todd twisted his cheek in a wry grin and replied. Hearing that, Jamal let out a short “Hah” of breath, then adjusted his grip on the hilts of his twin swords.
 
@@ -594,7 +594,7 @@ In all sorts of ways, he had been jerked around by Todd’s thinking and actions
 
 Yet in the very end, Todd too had chosen to muster every last drop of his strength like a true Imperial soldier.
 
-“Did Katya dirty with this, can’t be helped. She’s an Imperial noble too, even if only barely. She must’ve been prepared for you and me to end up like this sooner or later.”
+“Did Kachua dirty with this, can’t be helped. She’s an Imperial noble too, even if only barely. She must’ve been prepared for you and me to end up like this sooner or later.”
 
 Thinking of the little sister he had left behind in the Imperial Capital, Jamal felt a faint pang in his chest. Yet that was immediately drowned out by his fighting spirit toward the enemies before him, the scent of blood painting over everything else.
 
@@ -622,13 +622,13 @@ Just as Jamal had said, it wasn’t like him.
 
 Entrusting his life to a desperate hail-mary scheme was something Todd would never do even if it killed him. —No, precisely so that he would not die, he would never pull a stunt like that.
 
-“By having them chase after you when you bolted out of the alley, their attention got drawn clean away from me. Well, I did do Katya dirty with this, though…”
+“By having them chase after you when you bolted out of the alley, their attention got drawn clean away from me. Well, I did do Kachua dirty with this, though…”
 
 He could no longer fulfill his promise to bring her brother back alive, and his fiancée would surely be heartbroken.
 
 In order to comfort her in her grief, he wanted to return to the Imperial Capital as soon as possible. Fortunately, in exchange for losing Jamal, he had gotten his hands on another ticket back to the Imperial Capital.
 
-And a trump card that promised to lead to a far, far bigger stepping stone than Jamal, whose prospects of even making Third-Rank General had been dubious at best.
+And a trump card that promised to lead to a far, far bigger stepping stone than Jamal, whose prospects of even making Third General had been dubious at best.
 
 “…Prin… cess…”
 

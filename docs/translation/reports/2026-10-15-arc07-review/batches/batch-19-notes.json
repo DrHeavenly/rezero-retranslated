@@ -1,0 +1,177 @@
+{
+  "batch_id": "batch-19",
+  "reviewer": {
+    "agent": "/root/arc07_review_19",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch103",
+      "final_sha256": "b66222d662b2725ed457f9e3fad34f1dfebfa86fa3e74ee07a29d13da85edf1e",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese check of Goz’s name at L167 and emotional wording at L317; no full bilingual comparison.",
+      "findings": [],
+      "mechanical_assessment": "No automated errors; source/English body-unit counts match (179/179), as do scene-divider counts. Full English reading found no evident truncation, accidental repetition, or scene-boundary loss.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter."
+    },
+    {
+      "chapter": "arc07_ch104",
+      "final_sha256": "986aff788dce6dcdbf9d8f0b54b19c59104df590ea12823483d928cb1afa2725",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese check of quote introduction at L271.",
+      "findings": [
+        {
+          "id": "b19-104-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 271,
+          "quote": "with an “One more time,”",
+          "problem": "The indefinite article is incorrect before the /w/ sound of “One.”",
+          "evidence": "Japanese L271 has エミリアは「もう一回」と次を構えた; the English quote itself is intact.",
+          "suggestion": "Change “an” to “a,” or minimally remove the article when rephrasing the quote introduction."
+        }
+      ],
+      "mechanical_assessment": "No automated errors; source/English body-unit counts match (194/194), as do scene-divider counts. Full English reading found no evident truncation, accidental repetition, or scene-boundary loss.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter."
+    },
+    {
+      "chapter": "arc07_ch105",
+      "final_sha256": "03d67d678e3cdf46d0ecc3a6fef0dd7f0415eb8a71bdbff79efaa4121d698357",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks of missing-hand description at L45 and 一将 at L185; neither a complete source comparison nor a voice-device audit.",
+      "findings": [],
+      "mechanical_assessment": "No automated errors; source/English body-unit counts match (285/285), as do scene-divider counts. Full English reading found no evident truncation, accidental repetition, or scene-boundary loss.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter."
+    },
+    {
+      "chapter": "arc07_ch106",
+      "final_sha256": "2b66364c3a47dda6e3469eed3a8f9b7ff02d1421cd7e4c1f2d93f98d8b2f1110",
+      "complete_english_read": true,
+      "source_scope": "Compared the two flagged aligned beats at source/English L503 and L537, plus source L607 for a suspected actor/grammar anomaly; source itself uses the lips construction, so no separate finding.",
+      "findings": [],
+      "mechanical_assessment": "The two wordless-beat flags (body paragraphs 251 and 268) are false positives caused by Markdown emphasis around dragon speech. At English L503 and L537, *“————”* preserves each aligned Japanese 『――――』 at the same source line, including all four dashes. Both beats remain isolated. There is no paragraph-alignment cascade, missing beat, or dash-count loss. Body units match 308/308 and all three dividers match.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter."
+    },
+    {
+      "chapter": "arc07_ch107",
+      "final_sha256": "63c070152e5259692698cecbd34ce060882ebc847af93ca67e19d5f71328ceaa",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks of the naming device at L279 and imperial self-address at L643–673; source identity Chesha → Chisha and flashback Vincent Abellux are intentional.",
+      "findings": [
+        {
+          "id": "b19-107-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 279,
+          "quote": "simply dropping a single letter from his old one",
+          "problem": "The explanation does not work with the romanized names on the page: Chesha becomes Chisha by replacing e with i, not by dropping a letter. This obscures the stated naming device.",
+          "evidence": "Japanese L279 says 一文字だけ省いた; Japanese チェシャ → チシャ removes ェ. English L249 supplies Chesha Trim → Chisha Gold.",
+          "suggestion": "Specify that one Japanese/kana character was omitted, or otherwise explain the shortening without claiming a Latin letter was dropped."
+        },
+        {
+          "id": "b19-107-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 649,
+          "quote": "Vincent now referred to himself with the imperial “We,”",
+          "problem": "The narrated English pronoun contradicts his actual dialogue, which consistently uses I/me. The scene’s explicit notice of a changed self-address therefore has no visible counterpart.",
+          "evidence": "Japanese L649 explicitly identifies 『余』. English L643 renders 余に侍って as “attending me”; L669 renders 貴様が余だとして as “you were in my shoes”; L673 uses “useful to me.”",
+          "suggestion": "Describe the Japanese imperial self-address explicitly rather than assert he says “We” in this English rendering; preserve the distinction from his earlier self-address for coordinator judgment."
+        }
+      ],
+      "mechanical_assessment": "No automated errors; source/English body-unit counts match (648/648), as do scene-divider counts. Full English reading found no evident truncation, accidental repetition, or scene-boundary loss.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter. Read consecutive nonoverlapping line ranges 1–260, 261–520, 521–780, 781–1040, 1041–1320; verified actual EOF at L1297."
+    },
+    {
+      "chapter": "arc07_ch108",
+      "final_sha256": "ce9fa52cf0b6e316a605511b1ef1ea8f40efe01db8e7ea4b095bfb460c153d8d",
+      "complete_english_read": true,
+      "source_scope": "Targeted Japanese checks of the clinging actor at L137 and tail-strike clause at L337.",
+      "findings": [
+        {
+          "id": "b19-108-01",
+          "category": "grammar",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 137,
+          "quote": "Clinging to one of the hand-shaped fingers, Moguro yanked his arm back",
+          "problem": "The introductory participle attaches to Moguro, incorrectly making him the one clinging to his own finger; Abel is the person clinging.",
+          "evidence": "Japanese L137: アベルは目の前の巨大な右腕へと飛びつく。手の形状をした指の一本にしがみつくと、モグロが玉座の間から腕を引き抜いて…アベルが吸い出された。",
+          "suggestion": "Give Abel an explicit subject in the clinging clause, e.g. “As Abel clung to one of the fingers, Moguro…”"
+        },
+        {
+          "id": "b19-108-02",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 337,
+          "quote": "a tail strike slammed home with a roar demolished an entire section",
+          "problem": "The clause has two uncoordinated finite verbs, “slammed” and “demolished,” making the action sentence grammatically broken.",
+          "evidence": "Japanese L337 has 咆哮と共に叩き付けられる尾の一撃が一発で部位を破壊: the tail blow delivered with the roar destroys a section.",
+          "suggestion": "Add “and” before “demolished,” or make “slammed home with a roar” a relative clause."
+        }
+      ],
+      "mechanical_assessment": "No automated errors; source/English body-unit counts match (251/251), as do scene-divider counts. Full English reading found no evident truncation, accidental repetition, or scene-boundary loss.",
+      "notes": "Shared-reference terminology discrepancies are recorded once below rather than duplicated per chapter."
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "b19-cross-01",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "line": 185,
+      "quote": "a First-Class General of the Empire",
+      "problem": "The modern Arc 7 rank is rendered “First-Class General,” conflicting with the supplied Arc 7 reference. The packet explicitly reserves First-Class General for the distinct historical Arc 9 rank system.",
+      "evidence": "ch105 source L185 帝国一将. Prepared glossary/arc_7.md:22 pins 一将 → First General; glossary/if_routes.md:21 explicitly requires First General even in vocative address. GLOSSARY.md:23 limits First-Class General to Arc 9 historical ranks. Recurs in ch106 L49/L351, ch107 L757/L781/L807 and throughout, ch108 L493.",
+      "suggestion": "Reconcile modern-rank occurrences to the Arc 7 First General convention after coordinator judgment.",
+      "chapters": [
+        "arc07_ch105",
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ]
+    },
+    {
+      "id": "b19-cross-02",
+      "category": "consistency",
+      "severity": "low",
+      "confidence": "medium",
+      "line": 11,
+      "quote": "Prime Minister",
+      "problem": "Berstetz’s office is uniformly called Prime Minister here, while the supplied shared terminology pins 宰相 to Chancellor. This is a project consistency issue rather than a wrong dictionary meaning.",
+      "evidence": "Prepared glossary/arc_7.md:46: 宰相 → Chancellor. ch106 L11/L75, ch107 L801/L803, ch108 L491/L493 use Prime Minister.",
+      "suggestion": "Coordinator should reconcile the office title to the project convention, checking whether a later accepted decision supersedes this reference.",
+      "chapters": [
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ]
+    },
+    {
+      "id": "b19-cross-03",
+      "category": "consistency",
+      "severity": "low",
+      "confidence": "medium",
+      "line": 167,
+      "quote": "Goz… Ralfon.",
+      "problem": "Several character spellings differ from the cast-name forms supplied in the prepared references. The batch is internally consistent, so these require shared-reference reconciliation rather than being treated as separate actor/identity errors.",
+      "evidence": "ch103 L167 Ralfon vs prepared glossary/if_routes.md:10 Ralphon; ch103 L353 onward and ch104/ch106/ch107/ch108 Ubilk vs Ubilluk; ch105 L73 Dunkelkenn vs Dunkelken. Those reference cast forms are explicitly listed under Vollachia/Gusteko cast (Azamuku/Sasageru IF), so their cross-route authority should be confirmed before changes.",
+      "suggestion": "Coordinator should confirm the intended Arc 7 spellings and reconcile the references or English consistently; do not automatically normalize these based solely on IF-scoped forms.",
+      "chapters": [
+        "arc07_ch103",
+        "arc07_ch104",
+        "arc07_ch105",
+        "arc07_ch106",
+        "arc07_ch107",
+        "arc07_ch108"
+      ]
+    }
+  ],
+  "completed": true
+}

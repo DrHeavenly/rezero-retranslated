@@ -32,7 +32,7 @@ Pointing a thumb at himself, Olbart crinkled his wizened face into a grin. Cufma
 
 “Maybe it slipped your mind in the heat of the moment, my boy, buuut look—don’t I have to keep my eyes peeled on that fox girl sitting right over there? Ain’t no telling when she might bare her fangs at His Excellency, after all.”
 
-“First-Rank General Yorna… Indeed, that was rash of me.”
+“First General Yorna… Indeed, that was rash of me.”
 
 “Ka-ka-kakka, long as you get it, we’re good!”
 
@@ -56,7 +56,7 @@ At that surreal spectacle, Cufman took an involuntary step back from the wall, h
 
 “There now, good as new… So do brighten your mood as well, sir.”
 
-“So this is First-Rank General Yorna’s…”
+“So this is First General Yorna’s…”
 
 “The reason one cannot carelessly lay a hand upon the Demon City… though the danger this woman poses is hardly limited to that trick alone.”
 
@@ -110,7 +110,7 @@ Now that Vincent himself had acknowledged the outcome, rehashing it would serve 
 
 “Elder Olbart!”
 
-At Olbart’sshameless clowning, Cufman barked his name in undisguised exasperation.
+At Olbart’s shameless clowning, Cufman barked his name in undisguised exasperation.
 
 Swaying the smoke curling from her pipe, Yorna watched the two of them with an amused laugh. Narrowing his eyes at the display from his Generals, Vincent gave a small snort through his nose.
 
@@ -188,7 +188,7 @@ As the swirling dust finally began to settle, Subaru saw that they had crashed i
 
 The only reason Subaru and the others had survived plummeting helplessly from that dizzying height was that the mountain of hay stored inside had acted as a giant cushion. Without it, Subaru at the very least would have met a grisly end looking like a squashed tomato on the cobbles.
 
-Here in Vollachia, where healing magic was scarce outside of rare exceptions like Rem, suffering a critical injury was prácticamente a death sentence. In that sense, the environment of the Empire was far easier to die in than Lugunica.
+Here in Vollachia, where healing magic was scarce outside of rare exceptions like Rem, suffering a critical injury was practically a death sentence. In that sense, the environment of the Empire was far easier to die in than Lugunica.
 
 Though of course, one could also point to the Empire’s cutthroat survival-of-the-fittest mentality as the bigger hazard.
 
@@ -278,7 +278,7 @@ Standing squarely in the doorway of the stable, gazing steadily at Subaru’s gr
 
 “Forgive me for not introducing myself properly earlier. I am Tanza, attendant to Lady Yorna Mishigure.”
 
-Bowing her head with impeccable,prim courtesy was the figure defined by her kimono and large deer antlers—the young deerkin girl who had attended Yorna in the keep.
+Bowing her head with impeccable, prim courtesy was the figure defined by her kimono and large deer antlers—the young deerkin girl who had attended Yorna in the keep.
 
 Slowly lifting her head, the girl who had given her name as Tanza met the gaze of Medium, who had stepped in front to shield Subaru and Al, and gave a small shake of her head.
 
@@ -362,7 +362,7 @@ Inside the stable now that Tanza had departed, Subaru lent his shoulder once mor
 
 Planting his feet to support Al’s weight, Subaru looked up one more time at the Crimson Lapis Castle towering overhead.
 
-“A flashy castle that steals the eye… Is that part of her ‘Vivid Color’ epithet too?”
+“A flashy castle that steals the eye… Is that part of her ‘Polychrome’ epithet too?”
 
 Murmuring those words to himself, Subaru saw firsthand proof that what Tanza had told them earlier was the literal truth.
 
@@ -374,7 +374,7 @@ High up on the topmost keep of that kaleidoscopic castle where crimson swirled w
 
 “Do you really have nothing else to say to us besides that?! Like ‘Excuse me,’ or ‘I am sorry,’ or ‘My deepest apologies for nearly getting you killed’?!”
 
-Having dragged themselves back to the inn half-dead and reported the full story of how they had delivered the letter, Subaru grimaced fiercely at Abel’s very first words androunded on him with venom in his voice.
+Having dragged themselves back to the inn half-dead and reported the full story of how they had delivered the letter, Subaru grimaced fiercely at Abel’s very first words and rounded on him with venom in his voice.
 
 Wearing his *oni mask*, however, Abel merely planted a palm against the advancing Subaru’s forehead and shoved him back like a buzzing fly,
 
@@ -580,7 +580,7 @@ Ruling over the Demon City of Chaosflame alone was apparently not enough to sati
 
 “Though I do wonder if her beauty is enough to make up for how impossibly difficult she is to handle…”
 
-While apretty face might earn someone a pass on a certain amount of selfishness or a bad attitude, Subaru figured there were hard limits to that rule.
+While a pretty face might earn someone a pass on a certain amount of selfishness or a bad attitude, Subaru figured there were hard limits to that rule.
 
 Priscilla and Yorna were both undeniable knockouts, yet as far as Subaru was concerned, you could not pay him to marry either of them. Even a hundred extra lives would not be enough to survive the marriage, and he would never know a single day’s peace of mind.
 
@@ -732,7 +732,7 @@ Having supposedly been quarantined in the adjoining room, Louis lunged out as if
 
 If it were any other child begging for attention like this, Subaru would never have minded. When the child in question was Louis, however, he could not drop his guard for a second—especially not when he was this exhausted.
 
-Without a word, Subaru brought two fingers up to Louis’s forehead and flicked her pale brow, making her recoil a step with an “Auh—”
+Without a word, Subaru brought two fingers up to Louis’s forehead and flicked her pale brow, making her recoil a step with an “Ah-uh—”
 
 “I do not have the energy to deal with you tonight. Now then, please step aside.”
 

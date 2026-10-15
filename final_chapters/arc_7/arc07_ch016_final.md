@@ -134,7 +134,7 @@ Which meant they simply needed not to go through on their own.
 
 “In other words…”
 
-“It’s time for Number One of Natsuki Subaru’s One Hundred and Eight Special Skills—relying on the kindness of strangers—to shine!”
+“It’s time for Number One of Natsuki Subaru’s One Hundred and Eight Special Skills—*Reliance on Others*—to shine!”
 
 Flashing a grin and a thumbs-up, Subaru delivered his answer.
 
@@ -160,9 +160,9 @@ Galling as it was to admit, the fact remained that Louis’s presence had genuin
 
 Taking in the atmosphere of the streets, Subaru compared it against the towns of the Kingdom of Lugunica in his head.
 
-The townscape most familiar to Subaru was Costuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.
+The townscape most familiar to Subaru was Kostuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.
 
-Distinct as the Royal Capital, Costuul, and Priestella were from one another, they all shared an underlying atmosphere unique to the Kingdom. Here in Guaral, that shared feel was entirely absent.
+Distinct as the Royal Capital, Kostuul, and Priestella were from one another, they all shared an underlying atmosphere unique to the Kingdom. Here in Guaral, that shared feel was entirely absent.
 
 Compared to the Kingdom, which had carried the classic ambiance of a high-fantasy setting, the streets of the Empire were far more rugged and muted in color. Practicality over ornament was the overriding impression.
 
@@ -262,7 +262,7 @@ Before Subaru’s eyes, the young man smoothed a hand over his long bangs once m
 
 “Yes, a dreary bore of a chore indeed. Tedium like that is best left not to travelers bound for the future like yourselves, nor even to me… and instead to my little sister!”
 
-“Big Bro, Big Bro, I’m standing right here and I can hear every word!”
+“An-chan, an-chan, I’m standing right here and I can hear every word!”
 
 “Hahaha, I wasn’t trying to keep you from hearing it, sister mine! Never underestimate the volume of your brother’s voice!”
 
@@ -270,7 +270,7 @@ The one on the receiving end of Flop’s cheerfully shameless declaration was a 
 
 Sharing the exact same golden hair color and strikingly similar features as Flop, she was a tall woman dressed in an outfit that boldly bared her shoulders and legs, her voluminous hair parted into numerous distinct tails in an eye-catching style.
 
-Striking as her appearance was, what drew the eye most of all were the twin curved broadswords slung behind her hips.
+Striking as her appearance was, what drew the eye most of all were the twin machetes slung behind her hips.
 
 One look at the well-worn state of the weapons made plain that they were neither ornaments nor mere bluster.
 
@@ -286,11 +286,11 @@ And sizing up the crowd, Subaru had judged that Flop and his sister offered real
 
 The reason Subaru had pegged them as his best bet was—
 
-“That’s amazing, Big Bro! Does that mean you saw right through everything I was thinking too?!”
+“That’s amazing, an-chan! Does that mean you saw right through everything I was thinking too?!”
 
 “Why, of course I did! Without the foresight to read a few moves ahead, a man can never win in commerce. Our O’Connell Company stands upon my brains and your brawn, after all!”
 
-“That’s my Big Bro for you! I don’t have the foggiest clue what you’re talking about!”
+“That’s an-chan for you! I don’t have the foggiest clue what you’re talking about!”
 
 “Hahahaha! Little sister of mine though you are, seeing you enjoy life to the fullest is grand indeed!”
 
@@ -348,7 +348,7 @@ Watching that exchange between Subaru and Rem, Flop shrugged his shoulders with 
 
 “Do get along better, you two! Wife and husband are meant to support one another. Just look at how beautifully you were supporting each other a moment ago!”
 
-“Well, the one who confiscated the frame they were using to support each other was you, Big Bro!”
+“Well, the one who confiscated the frame they were using to support each other was you, an-chan!”
 
 “Precisely right! Where do I get the nerve to say such a thing, I wonder!”
 
@@ -378,7 +378,7 @@ He *had* prepared a cover story in advance, only for it to get shot down immedia
 
 Against merchants who made their living navigating a world of truths and falsehoods, Subaru’s bluffing skills had simply been out of their depth.
 
-Though in fairness, the one who had blown the sibling cover story wide open had been Medium, loudly declaring, *“They don’t look alike at all, Big Bro!”*
+Though in fairness, the one who had blown the sibling cover story wide open had been Medium, loudly declaring, *“They don’t look alike at all, an-chan!”*
 
 In any event, defeated by her sharp eyes, the grand epic backstory Subaru had prepared spinning off from the sibling premise—traveling from their hometown to a distant mountain to cast a cursed ring into the fires—had been canceled before episode one.
 
@@ -462,7 +462,7 @@ Throwing himself flat across the inn bed, Subaru stretched out his arms and legs
 
 With a fairly high-quality mattress and clean sheets, plus a tidy, well-kept room, the inn sat comfortably in the upper-middle tier—and came with a price tag to match.
 
-Given their situation,splurging was best avoided, yet he wrote this off as a necessary expense to buy peace of mind and security.
+Given their situation, splurging was best avoided, yet he wrote this off as a necessary expense to buy peace of mind and security.
 
 *“Whenever you’re staying overnight somewhere, it’s best to cross cheap inns and sleeping rough right off your list. Folks with the strength to defend themselves like Emilia-sama or Garfiel are one thing, whereas people like you and me, Natsuki-san, are prime targets for anyone looking to try something shady.”*
 
@@ -484,7 +484,7 @@ Late in the game though it was, Subaru’s suspicion and wariness toward Louis h
 
 Still, Rem had flatly vetoed the suggestion of all three of them sharing a single room. Which had left no choice except to settle on this arrangement—
 
-“My, my, my good husband! Looking wonderfully melted into the mattress there, aren’t you? Grand, grand indeed!”
+“My, my, husband-kun! Looking wonderfully melted into the mattress there, aren’t you? Splendid, splendid!”
 
 Strolling into the inn room a few minutes behind him with that cheerful greeting was Flop.
 
@@ -538,7 +538,7 @@ Torn by the siren song of the soft mattress beneath him, Subaru forcibly peeled 
 
 Seeing Subaru hop down from the bed with those words, Flop puffed out his chest with a hearty “Grand indeed!”
 
-“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for your wife, my good husband!”
+“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for your wife, husband-kun!”
 
 “When you praise me that hard, it actually makes me squirm a little! …So, could I ask you to show me the way?”
 
@@ -590,7 +590,7 @@ Though in practice, if anything came up, Rem would surely step in before Medium 
 
 Frustrating as it was, the fact that Louis was currently helping keep Rem emotionally grounded was something he had to be grateful for. Unless he acknowledged that Louis was serving at least some positive purpose here, Subaru would not even be able to scrape together the bare minimum excuse to himself for letting her tag along.
 
-“Quite the arduous journey you’re on, isn’t it, my good husband?”
+“Quite the arduous journey you’re on, isn’t it, husband-kun?”
 
 Leaving Rem and Louis at the inn and stepping back out onto the city streets, Subaru felt Flop clap a hand on his shoulder.
 
@@ -600,7 +600,7 @@ He was already leaning heavily enough on Flop and Medium as it was.
 
 Piling any more worry or burden onto them was the last thing he wanted to do.
 
-“Even if relying on others is Number One of my One Hundred and Eight Special Skills, there’s a limit to how far I can push it.”
+“Even if *Reliance on Others* is Number One of my One Hundred and Eight Special Skills, there’s a limit to how far I can push it.”
 
 “Come now, so long as you aren’t asking to be carried hand and foot the whole way, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the Imperial Way!”
 
@@ -620,7 +620,7 @@ In that sense, Flop’s way of thinking was easy for Subaru to understand and fe
 
 “————”
 
-“Mark my words well, my good husband: the reason my sister and I, and you and your wife, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”
+“Mark my words well, husband-kun: the reason my sister and I, and you and your wife, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”
 
 Turning a warm grin toward Subaru, Flop’s profile practically invited applause.
 
@@ -636,7 +636,7 @@ Beside a heartened Subaru, Flop made sure to caution him against getting overly 
 
 And right on the heels of that warning, he continued with a “Which is precisely why”:
 
-“The idea of putting a price tag on that martial brawn holds water as well—just like the folks I’m about to introduce you to, my good husband!”
+“The idea of putting a price tag on that martial brawn holds water as well—just like the folks I’m about to introduce you to, husband-kun!”
 
 “Right, thank you so much.”
 
@@ -722,13 +722,13 @@ Not that this was the open ocean, or even perpetually storm-tossed, yet keeping 
 
 Granted, having faced Abel in person and spoken with him one-on-one, a large part of Subaru felt that the sheer presence the man radiated was impossible for some random impostor to fake—
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 Noticing the grim look returning to Subaru’s face, Flop stepped around in front of him with those words.
 
 Bringing Subaru to an involuntary halt, Flop pointed a finger at the space between his own eyebrows.
 
-“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, my good husband? Then you must invite a fortunate match!”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must invite a fortunate match!”
 
 “Well…”
 
@@ -750,7 +750,7 @@ Trading that light back-and-forth, Subaru and Flop rounded the corner onto the s
 
 With a sweep of his hand, Flop indicated a tucked-away tavern near the end of the alley.
 
-“Were yours a large caravan, hiring a whole squad of guards would be the way to go; since it is just you, your wife, and your little niece, however, a massive entourage would hardly suit. And much as I’d love to help further, my sister and I cannot accompany you beyond Guaral!”
+“Were yours a large caravan, hiring a whole squad of guards would be the way to go; since it is just husband-kun, the missus, and niece-chan, however, a massive entourage would hardly suit. And much as I’d love to help further, my sister and I cannot accompany you beyond Guaral!”
 
 “Though I kinda feel like if I asked nicely enough, Medium-san might actually tag along…”
 
@@ -760,11 +760,11 @@ Weighing trust and safety on the scales, Flop and Medium would honestly have bee
 
 “Wait—what if, in a pinch, I hired both of them to defect with us straight across the border to Lugunica, where they could fulfill the mercantile success story Otto never quite pulled off…”
 
-“Heeeey, my good husband? Are you quite alright there?”
+“Heeeey, husband-kun? Are you quite alright there?”
 
 In front of a scheming Subaru, Flop waved a hand before his face to check on him.
 
-Snap out of his reverie with a “Sorry,” Subaru scratched his head. Wild as the passing thought had been, hiring the two of them directly was starting to sound like not half bad an idea.
+Snapping out of his reverie with a “Sorry,” Subaru scratched his head. Wild as the passing thought had been, hiring the two of them directly was starting to sound like not half bad an idea.
 
 Even if he felt bad bringing it up right after Flop had walked him all the way to the tavern—
 
@@ -778,7 +778,7 @@ Just as he started to get the words out—
 
 ***
 
-“—My good husband, a scowl like that simply won’t do!”
+“—Husband-kun, a scowl like that simply won’t do!”
 
 “…Huh?”
 
@@ -786,7 +786,7 @@ All of a sudden, as though he had just blinked, his field of vision snapped to a
 
 Directly in front of Subaru, Flop was pointing a finger at the space between his own eyebrows. Lecturing a halted Subaru, he rubbed the spot between his brows in circles with his finger.
 
-“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, my good husband? Then you must invite a fortunate match!”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must invite a fortunate match!”
 
 “————”
 

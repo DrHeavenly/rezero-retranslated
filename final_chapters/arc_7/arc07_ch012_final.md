@@ -16,7 +16,7 @@ A curse of *death*, never to be untangled, endlessly intertwined, knotted togeth
 
 A greedy curse-mark declaring this life already spoken for, refusing to hand it over to anyone else.
 
-Curses of malice that by rights ought to eat away at his life interfered with one another, hated one another, refused to surrender their prize to the other, resisted, and fought to claim it. —And in the end, arrived at a contradictory answer.
+Curses of malice that by rights ought to eat away at his life interfered with one another, hated one another, refused to surrender their prize to the other, resisted, and fought to claim it.—And in the end, arrived at a contradictory answer.
 
 The curses refused to let this vessel die.
 
@@ -54,7 +54,7 @@ Even so, knowledge on that level alone—
 
 “Is solely to demonstrate our courage and strength. We know it well, O kin.”
 
-“Indeed, show it to the fullest. The pride and martial prowess of the People of Shudraq—the brave warriors who once rode side by side with the Emperor hailed as the Martial Emperor and mowed down every foe before them.”
+“Indeed, show it to the fullest. The pride and martial prowess of the People of Shudraq—the brave warriors who once rode side by side with the Emperor hailed as the Warrior Emperor and mowed down every foe before them.”
 
 Drifting in and out of sleep, a heavy languor settled over him as though he were floating in warm water.
 
@@ -80,7 +80,7 @@ Feeling all of it swell strangely, unmistakably, with himself at its center—
 
 *Splat*—something cold and soaking wet landed square across his face, making Subaru’s whole body jolt in shock.
 
-Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white. —No, that was the answer to the wet sensation.
+Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white.—No, that was the answer to the wet sensation.
 
 Draped over Subaru’s face was a soaked rag that had barely been wrung out at all.
 
@@ -104,7 +104,7 @@ Evidently it had not been torture after all; in his cleared sight, the sky peeke
 
 Giggling brightly and declaring all that in a high-pitched voice was the girl with the tips of her black hair dyed pink—yes, Utakata.
 
-One of the People of Shudraq, and the girl he had met back at the settlement. —And also the one who had once killed Subaru with a poisoned arrow.
+One of the People of Shudraq, and the girl he had met back at the settlement.—And also the one who had once killed Subaru with a poisoned arrow.
 
 Granted, judging by that beaming smile, they were on friendly terms this time around, leaving no need to worry about having his life snuffed out by a poisoned arrow like before.
 
@@ -190,13 +190,13 @@ Dumbfounded, Subaru clenched and unclenched that clean right fist, then gingerly
 
 The sense of touch, the range of motion, everything worked without a hitch—completely normal.
 
-Even the black markings that had originally been left on that right hand were gone, leaving Subaru’s right arm clean—the very same right arm of the “Little Girl User” that had been put through the wringer for a year of life in another world.
+Even the black markings that had originally been left on that right hand were gone, leaving Subaru’s right arm clean—the very same right arm of the *Lolimancer* that had been put through the wringer for a year of life in another world.
 
-“Wait, who’re you calling the ‘Little Girl User’!”
+“Wait, who’re you calling the *Lolimancer*!”
 
 “—I heard shouting and came to see, and what drivel are you spouting now?”
 
-As a flustered Subaru checked over his intact right hand, someone walked up to him. —No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.
+As a flustered Subaru checked over his intact right hand, someone walked up to him.—No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.
 
 This was the man’s voice—namely—
 
@@ -322,7 +322,9 @@ Letting out an exasperated sigh at Subaru’s words, Abel gave a jerk of his chi
 
 “No, I can manage… If I leaned on your shoulder, Utakata, the height difference would probably make it even rougher on me.”
 
-Offering a wry smile to Utakata as she peered up into his face with concern, Subaru took a deep breath and somehow forced himself upright. Dragging his feet, he caught up to Abel walking ahead of him.
+Offering a wry smile to Utakata as she peered up into his face with concern.
+
+Subaru took a deep breath and somehow forced himself upright. Dragging his feet, he caught up to Abel walking ahead of him.
 
 “————”
 
@@ -348,7 +350,7 @@ Black smoke billowed into the sky from an encampment wrapped in flames—the fie
 
 —What reached his ears were battle cries, the song of victory shaking the very air.
 
-“—Kh!!”
+“—Hk!!”
 
 Raising fierce war cries and singing an unfamiliar song high and clear were the brown-skinned female warriors with bows slung over their backs, racing freely across the length and breadth of the battlefield.
 
@@ -356,7 +358,7 @@ Caught in a surprise attack by the People of Shudraq, the imperial soldiers’ e
 
 “This… is…”
 
-“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout. —An unsightly display for those who call themselves Sword Wolves.”
+“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout.—An unsightly display for those who call themselves Sword Wolves.”
 
 “————”
 
@@ -382,7 +384,7 @@ Grabbing Abel with his newly restored right arm, he glared into the man’s eyes
 
 “—Then did you imagine your wish would be granted without bloodshed?”
 
-“—Kh.”
+“—Hk.”
 
 Into Subaru, who had tried to tear into him in a surge of fury, Abel bit straight back. Carved apart by the razor edge of that tongue, Subaru could not find a single word to say in return.
 
@@ -394,7 +396,7 @@ He had thought it could be granted without bloodshed. He had believed it could b
 
 Because—
 
-“Allow me to rephrase it for you, Natsuki Subaru. —Did you imagine your wish would be granted without the shedding of any blood save your own?”
+“Allow me to rephrase it for you, Natsuki Subaru.—Did you imagine your wish would be granted without the shedding of any blood save your own?”
 
 “—Ah.”
 
@@ -418,7 +420,7 @@ Even after coming to another world, Natsuki Subaru’s moral compass remained th
 
 He could not accept the ways and common sense of the battlefield as normal.
 
-“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. Bearing all things upon my back, I advance toward the richer path. —A hero cannot do that.”
+“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. Bearing all things upon my back, I advance toward the richer path.—A hero cannot do that.”
 
 “Wh-what the hell… what is it you’re trying to do…?”
 
@@ -426,21 +428,21 @@ Strength draining from his fingers, Subaru sank back to his knees on the spot, u
 
 This was the man who had challenged the Rite of Blood and Life beside him and helped snatch victory from it. Their conversational tempo meshed surprisingly well, and their chemistry was hardly bad. Yet Subaru had no idea what went on inside his head.
 
-And how could he? —How could anyone come to understand someone who would not even show his own face?
+And how could he?—How could anyone come to understand someone who would not even show his own face?
 
 “How am I supposed to understand a guy who won’t even show his face…”
 
-“My face, is it. —Then I shall show you.”
+“My face, is it.—Then I shall show you.”
 
 Subaru was not even given time to let out a “Huh?” of surprise.
 
-Hearing Subaru’s desperate, mosquito-faint protest, Abel raised a hand to his own face. And as his fingers undid the ragged knot of the cloth mask wrapped around his head, a gust of wind blew across the bluff.
+Hearing Subaru’s desperate, barely audible protest, Abel raised a hand to his own face. And as his fingers undid the ragged knot of the cloth mask wrapped around his head, a gust of wind blew across the bluff.
 
 Caught by the strong wind, the mask whipped free and sailed into the air.
 
 Flying, flying, it soared out over the encampment-turned-battlefield, riding the wind bound for the distant horizon farther and farther away—
 
-“Perhaps it will fly all the way to the imperial capital. —To the capital where stands the throne upon which I ought to sit.”
+“Perhaps it will fly all the way to the imperial capital.—To the capital where stands the throne upon which I ought to sit.”
 
 “————”
 
@@ -478,7 +480,7 @@ Before he could grasp what that name signified—
 
 “—Abel! Subaru!”
 
-“—Kh.”
+“—Hk.”
 
 What snapped Subaru out of his paralysis was a sharp voice calling out to them.
 
@@ -512,7 +514,7 @@ And cradled under the arm of the beaming Holly was—
 
 “Mustn’t thrash arooound~. Poor Kuna still hasn’t woken up after getting sent flyiiing~.”
 
-“Doing whatever you please…! Please let go of me! What do you intend to do with me?!”
+“You are doing whatever you please…! Please let go of me! What do you intend to do with me?!”
 
 “Geez, what a handful of a girl who won’t listen to a word people saaay~.”
 
@@ -546,7 +548,7 @@ Because Rem was alive right here, speaking to him—and that alone was enough.
 
 “Rem…”
 
-“—Kh, you really are thoroughly—”
+“—Hk, you really are thoroughly—”
 
 Slapped hard across the cheek, Subaru paid it no mind and pulled Rem’s body into a tight embrace. Snatched out of Holly’s hold and drawn against Subaru’s chest, Rem blinked in surprise before flushing crimson with anger.
 
@@ -574,7 +576,7 @@ Meeting Rem’s gaze, Mizelda slowly shook her head from side to side.
 
 “Subaru’s wounds run deep; they are not something that will mend with treatment. Sheer willpower has kept him standing until now, and even that will soon give out.”
 
-“Give out… how can you say that so suddenly…!”
+“Give out… why would that happen so suddenly…!”
 
 “——? Because he has reclaimed his woman, of course.”
 
@@ -618,7 +620,9 @@ His memory was growing hazy, his consciousness slipping away, and he could not q
 
 So to the girl on the verge of tears before his eyes, he gave the answer straight from his heart.
 
-Because she had asked him, *Why?*
+“Why?”
+
+Because that was what she had asked him.
 
 “—Because I want you to be happy.”
 
@@ -628,7 +632,7 @@ Because she had asked him, *Why?*
 
 Surrounded by so much love, standing in the same place as the people she cherished most, he wanted her to smile.
 
-Like a flower coming into bloom, like a cloudless blue sky, like the stars shining dazzingly far, far across the heavens, he wanted her to smile.
+Like a flower coming into bloom, like a cloudless blue sky, like the stars shining dazzlingly far, far across the heavens, he wanted her to smile.
 
 He just wanted her to smile.
 
@@ -758,7 +762,7 @@ The unprecedented political upheaval that had befallen the mighty Sacred Vollach
 
 However—
 
-“Prime Minister Berstetz, the turncoat Nine Divine Generals, and the foolish imperial soldiers who know not their pinnacle.”
+“Chancellor Berstetz, the turncoat Nine Divine Generals, and the foolish imperial soldiers who know not their pinnacle.”
 
 Atop the hill swept by heat-laden winds, the man—Abel—turned to face the distant west, toward the imperial capital.
 
@@ -768,4 +772,4 @@ The heart of the Sacred Vollachian Empire, the imperial capital of Lupugana, whe
 
 And then—
 
-“Since you have gone to the trouble of surviving, you shall keep me company, Natsuki Subaru. —In order to take back the Vollachian Empire into my hands.”
+“Since you have gone to the trouble of surviving, you shall keep me company, Natsuki Subaru.—In order to take back the Vollachian Empire into my hands.”

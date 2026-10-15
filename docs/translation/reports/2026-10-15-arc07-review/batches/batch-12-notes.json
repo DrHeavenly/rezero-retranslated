@@ -1,0 +1,159 @@
+{
+  "batch_id": "batch-12",
+  "reviewer": {
+    "agent": "/root/arc07_review_12",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch061",
+      "final_sha256": "69f26e01ff0de8cd6124b2b870b81c4fda411413cc8bc5ef19c0efd9c277bebf",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L223–227 (level/template exchange), L345–363 (phonetic parsing of Gladiator Island), and L631–635 (Medium/Yorna comparison).",
+      "findings": [
+        {
+          "id": "batch12-061-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 223,
+          "quote": "A template line you hardly ever hear even in this day and age…",
+          "problem": "Cecilus immediately asks about “Le-vel” as well as “Tem-plate,” but Subaru has not said “level” in English. The follow-up is left responding to a word absent from the preceding line.",
+          "evidence": "Japanese ch061 L223 contains レベルのテンプレート発言; L225 repeats both れべる and てんぷれえと. English L225 and L227 still explain both words.",
+          "suggestion": "Retain “level” in Subaru’s preceding remark, for example “A level of stock cliché you hardly ever hear these days…”"
+        },
+        {
+          "id": "batch12-061-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "medium",
+          "line": 355,
+          "quote": "Kendo Koto—that meant—,",
+          "problem": "The Japanese phonetic form appears without introduction after L349 already translated the same utterance as “Gladiator Island.” This makes the parsing beat read like an unexplained new term instead of Subaru deciphering the title.",
+          "evidence": "Japanese L349 says ケンドコトウ, L355 repeats ケンドコトウ, and L357 resolves it into 剣奴、孤島. English L349 and L357 both give the English title, while only L355 keeps the Japanese sounds.",
+          "suggestion": "Keep this staged deciphering consistent: either introduce the phonetic form at L349 as well, or use an English parsing bridge at L355. Coordinator judgment needed on preserving the source device."
+        },
+        {
+          "id": "batch12-061-03",
+          "category": "grammar",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 633,
+          "quote": "If she learned that Louis was a Sin Archbishop, just like Medium, she too would change her mind.",
+          "problem": "“Just like Medium” attaches most naturally to Louis being a Sin Archbishop, creating the false suggestion that Medium is one too. The intended comparison concerns Yorna changing her mind.",
+          "evidence": "Japanese L633: ルイが大罪司教だと知ったら、ミディアムのように彼女だって考えを変えてしまう。 L631 identifies Medium as someone who regards Louis as dangerous.",
+          "suggestion": "Move the comparison beside its intended predicate: “If she learned that Louis was a Sin Archbishop, she too would change her mind, just as Medium had.”"
+        }
+      ],
+      "mechanical_assessment": "No automated errors. Source/English body units match (374/374); scene dividers match (2/2). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    },
+    {
+      "chapter": "arc07_ch062",
+      "final_sha256": "d1bc2e6f82a9d82dfc10b80489e33c9f84fda32f443cf0edb3aaf202e033bc71",
+      "complete_english_read": true,
+      "source_scope": "None; English grammar findings only.",
+      "findings": [
+        {
+          "id": "batch12-062-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 31,
+          "quote": "Subaru dropped his shoulders in slump.",
+          "problem": "The count noun “slump” is missing its article, leaving an ungrammatical phrase.",
+          "evidence": "English L31; this is ordinary narration rather than a marked speech fragment.",
+          "suggestion": "Use “in a slump,” or minimally recast as “Subaru’s shoulders slumped.”"
+        },
+        {
+          "id": "batch12-062-02",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 103,
+          "quote": "someone he could actually talk to besides Fake Cecilus had showed up.",
+          "problem": "The past-perfect construction uses the simple past “showed” where the past participle “shown” is required.",
+          "evidence": "English L103, narration.",
+          "suggestion": "Change “had showed up” to “had shown up.”"
+        }
+      ],
+      "mechanical_assessment": "No automated errors. Source/English body units match (208/208); scene dividers match (1/1). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    },
+    {
+      "chapter": "arc07_ch063",
+      "final_sha256": "b0afc72b93eddc5514f8534832b5f3cae07a8adb12fa24981282dd735e189bb8",
+      "complete_english_read": true,
+      "source_scope": "None; English grammar finding only.",
+      "findings": [
+        {
+          "id": "batch12-063-01",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 367,
+          "quote": "What a… what an utter foolishness.",
+          "problem": "“Foolishness” is uncountable in this construction; the articles make the exclamation ungrammatical.",
+          "evidence": "English L367. This is Idra’s otherwise grammatical formal speech, not an established dialect construction.",
+          "suggestion": "Use “What… what utter foolishness.”"
+        }
+      ],
+      "mechanical_assessment": "No automated errors. Source/English body units match (431/431); scene dividers match (3/3). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    },
+    {
+      "chapter": "arc07_ch064",
+      "final_sha256": "8165a4bfd86e0b0114a7295e50006de0848ef42fb411f8db49c79c4dae62803a",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L3 and L337 and the prepared reference spelling for Olbart’s surname.",
+      "findings": [
+        {
+          "id": "batch12-064-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 3,
+          "quote": "Olbart Dunkelkenn.",
+          "problem": "The surname has an extra terminal n compared with the supplied reference spelling. It recurs at L337.",
+          "evidence": "Prepared references.md L163 lists “Olbart Dunkelken (the Wicked Elder).” Japanese ch064 L3/L337 both have ダンクルケン.",
+          "suggestion": "Align both occurrences with the supplied “Olbart Dunkelken” spelling, subject to the coordinator’s global spelling decision."
+        }
+      ],
+      "mechanical_assessment": "No automated errors. Source/English body units match (388/388); scene dividers match (8/8). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    },
+    {
+      "chapter": "arc07_ch065",
+      "final_sha256": "ad55c71f1bc7cc1ce0232fcc9caeeffdbfcf37ad1dda78423b82d8761a51dded",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L133–139 to resolve the pronoun in Cecilus’s reply.",
+      "findings": [
+        {
+          "id": "batch12-065-01",
+          "category": "identity",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 137,
+          "quote": "Ahaha, she just called me someone insisting that I am!",
+          "problem": "The preceding “insisting” remark is Subaru’s, but Cecilus attributes it to “she,” making the speaker/actor reference wrong.",
+          "evidence": "English L135 is Subaru’s answer to Tanza, “he’s a boy who cried wolf insisting that he is.” Japanese L137 uses the actor-neutral 言い張ってるって言われちゃいましたよ and gives no basis for attributing the remark to Tanza.",
+          "suggestion": "Change “she” to “he,” or use “I just got called someone insisting that I am!” to preserve the source’s neutral attribution."
+        }
+      ],
+      "mechanical_assessment": "No automated errors. Source/English body units match (311/311); scene dividers match (1/1). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    },
+    {
+      "chapter": "arc07_ch066",
+      "final_sha256": "0b02c601a15751b1731876fa319d704eb67ad474e8d9752c672e8133832306c4",
+      "complete_english_read": true,
+      "source_scope": "None; no source check was needed for a specific suspected defect.",
+      "findings": [],
+      "mechanical_assessment": "No automated errors. Source/English body units match (376/376); scene dividers match (1/1). Full English reading reached EOF; no visible truncation, missing scene boundary, or accidental duplicated passage. Matching counts do not establish bilingual completeness.",
+      "notes": "English read completely from the assigned draft snapshot; no chapter edits or acceptance performed."
+    }
+  ],
+  "cross_chapter_findings": [],
+  "completed": true
+}

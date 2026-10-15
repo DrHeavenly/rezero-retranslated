@@ -1,0 +1,230 @@
+{
+  "batch_id": "batch-14",
+  "reviewer": {
+    "agent": "/root/arc07_review_14",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch073",
+      "final_sha256": "f9d080a6899fba0747c6c36fae33a3dfa9c649d85729420015ce89caf988b8d6",
+      "complete_english_read": true,
+      "source_scope": "none",
+      "findings": [],
+      "mechanical_assessment": "No checker errors. Source/English body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch074",
+      "final_sha256": "b2fd162c282f82ef5d4bc7b1694b11013cc0ae61186f176b56e090d5f2c01108",
+      "complete_english_read": true,
+      "source_scope": "none; obvious English foreign-word and spacing defects only",
+      "findings": [
+        {
+          "id": "14-074-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 437,
+          "quote": "Managing to saisir that single one-in-ten chance",
+          "problem": "The French infinitive saisir is an accidental foreign-word intrusion in an English sentence.",
+          "evidence": "English line 435 describes the chance of survival; line 437 requires an English verb.",
+          "suggestion": "Replace saisir with seize."
+        },
+        {
+          "id": "14-074-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 507,
+          "quote": "the knife that had justlopped off Idra’s arm",
+          "problem": "Missing word space joins just and lopped.",
+          "evidence": "English line 507.",
+          "suggestion": "Insert a space: just lopped."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Source/English body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch075",
+      "final_sha256": "23627a4b1f43b660395f983cdca7db0510286a31e9f984068c222adf1b4570b4",
+      "complete_english_read": true,
+      "source_scope": "Japanese lines 173, 589, 1191, and 1237 checked for actor, malformed adjective, relief idiom, and aligned wordless beat",
+      "findings": [
+        {
+          "id": "14-075-01",
+          "category": "grammar",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 173,
+          "quote": "Glared at by her red eye, she pointed a finger at his appearance.",
+          "problem": "The opening participle attaches to she, making Arakiya the recipient of her own glare; Cecilus is the person being glared at.",
+          "evidence": "Japanese line 173: 赤い瞳で睨まれて、姿形のことを指摘される。 The viewpoint recipient is Cecilus; surrounding English lines 171 and 175 identify her accusation and his response.",
+          "suggestion": "Make Cecilus the grammatical recipient, or use a finite clause saying she glared at him and pointed at his appearance."
+        },
+        {
+          "id": "14-075-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 589,
+          "quote": "in airesome, bothered tone",
+          "problem": "Airesome is not the intended English adjective, and the article is fused into it.",
+          "evidence": "Japanese line 589: そう億劫そうに言い放つトッド describes Todd speaking with annoyance/reluctance.",
+          "suggestion": "Replace the malformed phrase with a minimal source-supported phrase such as in a weary, bothered tone."
+        },
+        {
+          "id": "14-075-03",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 1187,
+          "quote": "Yeah, they cleared out.Even for them",
+          "problem": "Missing space after the full stop.",
+          "evidence": "English line 1187.",
+          "suggestion": "Insert a space after out."
+        },
+        {
+          "id": "14-075-04",
+          "category": "source-meaning",
+          "severity": "low",
+          "confidence": "high",
+          "line": 1191,
+          "quote": "Gently stroking her chest in relief",
+          "problem": "The relief idiom is rendered as a physical chest-stroking action.",
+          "evidence": "Japanese line 1191: そっと自分の胸を撫で下ろした少女、タンザは作戦の成功に安堵を噛みしめていた。 Project idiom record glossary/idiom_register.md:7 (also present in the ch77 scoped packet) approves let out a breath of relief and excludes stroked her chest in relief.",
+          "suggestion": "Express Tanza’s relief without inventing a chest-stroking gesture."
+        },
+        {
+          "id": "14-075-05",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 1237,
+          "quote": "“—?”",
+          "problem": "The aligned wordless question beat has one em dash where the source has two. No words or paragraph are missing.",
+          "evidence": "Japanese line 1237: 「――？」; English line 1237: “—?”. Body-unit and divider counts match.",
+          "suggestion": "Restore the two-dash beat if enforcing the output profile: “——?”."
+        }
+      ],
+      "mechanical_assessment": "One aligned wordless-beat flag, at paragraph 618: Japanese 「――？」 becomes English “—?” at line 1237. This is a real dash-count discrepancy only, not missing content or a merge cascade. All body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": ""
+    },
+    {
+      "chapter": "arc07_ch076",
+      "final_sha256": "d1e3088b57d692111caee997307b814c96c9ac8a920eb3aee2dcfe449851107c",
+      "complete_english_read": true,
+      "source_scope": "Japanese line 369 checked for rank terminology",
+      "findings": [],
+      "mechanical_assessment": "No checker errors. Source/English body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": "Rank terminology is addressed in cross_chapter_findings."
+    },
+    {
+      "chapter": "arc07_ch077",
+      "final_sha256": "3fc90eb93732fb6ac2c24db409e1b84caf0ec342aad5ffb487c6a8221d65b829",
+      "complete_english_read": true,
+      "source_scope": "Japanese lines 641, 667, and 673 checked for rank terminology and relief idiom",
+      "findings": [
+        {
+          "id": "14-077-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 41,
+          "quote": "Petra looked quitecross.",
+          "problem": "Missing word space between quite and cross.",
+          "evidence": "English line 41.",
+          "suggestion": "Insert a space: quite cross."
+        },
+        {
+          "id": "14-077-02",
+          "category": "source-meaning",
+          "severity": "low",
+          "confidence": "high",
+          "line": 667,
+          "quote": "Seeing Frederica stroke her chest in relief",
+          "problem": "The relief idiom has become a literal chest-stroking gesture.",
+          "evidence": "Japanese line 667: 安堵に胸を撫で下ろすフレデリカの様子に. Scoped references.md quotes glossary/idiom_register.md:7, which explicitly excludes stroked her chest in relief.",
+          "suggestion": "Use a natural expression of Frederica’s relief without the literal gesture."
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Source/English body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": "Rank terminology is addressed in cross_chapter_findings."
+    },
+    {
+      "chapter": "arc07_ch078",
+      "final_sha256": "04c9936a150fcd9f55c12c99f8a2072f26db76ec9e7a1ff2762f067842ab5e03",
+      "complete_english_read": true,
+      "source_scope": "Japanese lines 185, 187, 309, 323, 337, 545, 743, and 833 checked for surname, ranks, aligned wordless beat, city name, and grammar context",
+      "findings": [
+        {
+          "id": "14-078-01",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 185,
+          "quote": "Olbart Dunkelkenn’s technique",
+          "problem": "The surname has an extra final n relative to the supplied name record.",
+          "evidence": "Scoped references.md, glossary/if_routes.md:10: Olbart Dunkelken; Japanese line 185: オルバルト・ダンクルケン.",
+          "suggestion": "Use the supplied spelling Dunkelken."
+        },
+        {
+          "id": "14-078-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 545,
+          "quote": "“—?”",
+          "problem": "The aligned wordless question beat loses one source dash; this is not an omission of dialogue or a paragraph-alignment cascade.",
+          "evidence": "Japanese line 545: 「――？」; English line 545: “—?”. Body-unit and divider counts match.",
+          "suggestion": "Restore the two-dash beat if enforcing the output profile: “——?”."
+        },
+        {
+          "id": "14-078-03",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 743,
+          "quote": "slain in Pristella",
+          "problem": "The place name drops the e found in the project spelling Priestella.",
+          "evidence": "Supplied GLOSSARY.md:17 uses Priestella (in the ch77 packet); English ch78 line 743 uses Pristella. Japanese line 743: プリステラ.",
+          "suggestion": "Use the project spelling Priestella."
+        },
+        {
+          "id": "14-078-04",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 833,
+          "quote": "apologized in an slightly off-kilter exchange",
+          "problem": "Wrong indefinite article before slightly.",
+          "evidence": "English line 833.",
+          "suggestion": "Use a slightly off-kilter exchange."
+        }
+      ],
+      "mechanical_assessment": "One aligned wordless-beat flag, at paragraph 272: Japanese 「――？」 becomes English “—?” at line 545. This is a real dash-count discrepancy only, not missing content or a merge cascade. All body-unit and scene-divider counts match; full English reading found no apparent truncation or scene loss.",
+      "notes": "Rank terminology is addressed in cross_chapter_findings."
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "14-CROSS-01",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "line": 369,
+      "quote": "between the wish of a First-Class General and a whim of mine",
+      "problem": "Ch76–78 use First-Class General / Second-Class General for contemporary Arc 7 一将 / 二将, drifting from the scoped Arc 7 rank choices. The packet’s First-Class/Second-Class exception is explicitly scoped to Arc 9’s historical system.",
+      "evidence": "Ch76 line 369 / JP 369 一将; ch77 lines 641, 673 / JP 二将; ch78 lines 187, 309, 323, 337 / JP 一将 and 二将. Supplied glossary/arc_7.md:22 settles First/Second/Third General, and glossary/if_routes.md:21 explicitly includes vocative use. GLOSSARY.md:23 scopes First-Class/Second-Class to Arc 9.",
+      "suggestion": "Coordinator should reconcile these occurrences to First General / Second General unless a newer overriding project choice exists.",
+      "chapters": [
+        "arc07_ch076",
+        "arc07_ch077",
+        "arc07_ch078"
+      ]
+    }
+  ],
+  "completed": true
+}

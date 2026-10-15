@@ -1,0 +1,11 @@
+{
+  "reviewed": 116,
+  "total": 116,
+  "completed": true,
+  "chapter_findings": 247,
+  "decisions": {
+    "approve": 245,
+    "defer": 5,
+    "merge": 12
+  }
+}

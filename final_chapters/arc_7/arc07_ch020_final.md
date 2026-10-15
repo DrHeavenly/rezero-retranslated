@@ -94,7 +94,7 @@ At the now-burned imperial field camp outside the forest, the overall commander 
 
 Until now, Subaru had assumed that since the camp had been burned to the ground, its commander had perished in the raid as well.
 
-“Those stationed at the forest camp were mere foot soldiers and field officers. From the outset, to keep the true objective of the military operation concealed, the men on the ground were given only the barest minimum of information… Against a minor forest tribe, a Second-Rank General would never take the field at the front line in person.”
+“Those stationed at the forest camp were mere foot soldiers and field officers. From the outset, to keep the true objective of the military operation concealed, the men on the ground were given only the barest minimum of information… Against a minor forest tribe, a Second General would never take the field at the front line in person.”
 
 “Wait—so the top commander was sitting safely back inside the city walls from the very start?!”
 
@@ -106,9 +106,9 @@ With malicious precision, Abel shoved the very responsibility Subaru wanted to l
 
 Grinding his teeth, Subaru pressed a hand over his mouth.
 
-Either way, that meant this Second-Rank General Zikr was almost certainly commanding the garrison inside Guaral right now.
+Either way, that meant this Second General Zikr was almost certainly commanding the garrison inside Guaral right now.
 
-According to what he had heard earlier, the general officer ranks of the Empire ran from First-Rank General at the top, down through Second-Rank General and Third-Rank General—which meant a Second-Rank General sitting one rung below the very top had to be a heavyweight commander.
+According to what he had heard earlier, the general officer ranks of the Empire ran from First General at the top, down through Second General and Third General—which meant a Second General sitting one rung below the very top had to be a heavyweight commander.
 
 “So let me get this straight: not only are we massively outnumbered, the enemy commander sitting behind those walls is one of the highest-ranking generals in the Empire—and because we poked the hornet’s nest today, the whole garrison is on high alert?!”
 
@@ -260,7 +260,7 @@ Slapping his knee, Subaru sprang to his feet on the spot. Drawing every eye in t
 
 Having been left spinning in the dust by the rapid-fire twists of the conversation, Flop blinked and pointed a finger at his own nose with a “Hmm?”
 
-“Wh-wh-what is it, my good husband?! Truth be told, right now I am at the absolute peak of bewilderment and confusion, leaving my feelings in a thoroughgoing jumble! Without being able to follow a single thread of the backstory, I can only sense that the conversation has reached a dramatic climax!”
+“Wh-wh-what is it, husband-kun?! Truth be told, right now I am at the absolute peak of bewilderment and confusion, leaving my feelings in a thoroughgoing jumble! Without being able to follow a single thread of the backstory, I can only sense that the conversation has reached a dramatic climax!”
 
 “Sorry for leaving you out of the loop, except let me double-check one thing with you right now. It’s about what you mentioned back in Guaral—that official proclamation from the imperial capital, or rather from the Emperor.”
 
@@ -268,7 +268,7 @@ Having been left spinning in the dust by the rapid-fire twists of the conversati
 
 When Flop snapped his fingers in recognition, Subaru nodded eagerly.
 
-Because the trauma of getting butchered five times in a row by Todd immediately afterward had burned itself across his brain, that earlier street conversation with Flop had nearly been buried underneath it.
+Because the six fierce rounds of attack and defense against Todd immediately afterward had burned themselves across his brain, that earlier street conversation with Flop had nearly been buried underneath it.
 
 Smoothing down his long golden bangs as he recalled the topic, Flop nodded.
 
@@ -302,9 +302,9 @@ Sitting with one knee drawn up, Abel laughed through his nose at Subaru’s chal
 
 Harsh as Abel’s rebuke was, Subaru knew in his gut that his own objection was grasping at straws.
 
-The idea that the masked man sitting before him was a delusional impostor playing Emperor, and that Subaru, the People of Shudraq, and the imperial army hunting him had all been fooled by a madman’s lie, simply did not hold water.
+The idea that the masked man sitting before him was an impostor playing Emperor, and that Subaru and the People of Shudraq had all been fooled by his lies, was as hopeless as it was hard to believe.
 
-Abel had commanded the Shudraq with pinpoint brilliance, used the camp layout drawn from Subaru to rout an imperial force without a single loss, and read every move in Guaral days in advance. You could not write that off as the ravings of a lunatic.
+Abel had used the Shudraq’s strength and the information drawn from Subaru to win their battle against the imperial soldiers. You could not write that off as the ravings of a lunatic.
 
 “Okay, fine—then what’s going on in the imperial capital?! If the Emperor is taking personal command there, he can’t very well do that without showing his face in public!”
 
@@ -326,13 +326,13 @@ Then the only problem on Subaru’s plate would have been winning back the trust
 
 All they would have had to do was make a quiet, steady trek across the border back to Lugunica to reunite with Emilia and the others. Instead, by some twisted alignment of fate, they were stuck in the middle of a coup d’état.
 
-“Um, um, pardon me, my good husband!”
+“Um, um, pardon me, husband-kun!”
 
 Timidly raising a hand to interrupt the scowling Subaru was Flop.
 
 Furrowing the brow of his handsome face and tilting his head at an almost forty-five-degree angle, the merchant spoke:
 
-“Listening to the two of you go back and forth just now, I couldn’t help noticing that you and Mister Village Chief seem to be having a most extraordinary conversation! Truth be told, I was already quite startled by the joke about bringing down the city of Guaral, and now…”
+“Listening to the two of you go back and forth just now, I couldn’t help noticing that you and village-chief-kun seem to be having a most extraordinary conversation! Truth be told, I was already quite startled by the joke about bringing down the city of Guaral, and now…”
 
 “Joke… well, set that part aside for a second. Look, Flop-san, I was planning to explain everything to you properly, except—”
 
@@ -342,17 +342,17 @@ Saying that, Flop leveled a dramatic pointing finger straight at Abel.
 
 And declared—
 
-“The preposterous conclusion that this masked Mister Village Chief sitting right here is none other than His Excellency the Emperor himself!”
+“The preposterous conclusion that this masked village-chief-kun sitting right here is none other than His Excellency the Emperor himself!”
 
 “————”
 
-“My, my, my? When everyone goes dead silent like that, it puts a fellow in a rather tight spot, my good husband! Thankfully, I have a well-earned reputation for jumping to hasty conclusions, so I possess the mental flexibility to retract that wild guess at a moment’s notice…”
+“My, my, my? When everyone goes dead silent like that, it puts a fellow in a rather tight spot, husband-kun! Thankfully, I have a well-earned reputation for jumping to hasty conclusions, so I possess the mental flexibility to retract that wild guess at a moment’s notice…”
 
 “—You really have put on a textbook display of bad faith, Natsuki Subaru.”
 
 If they had intended to keep Abel’s identity a secret from Flop, arguing about body doubles in the imperial palace right in front of him had been a colossal blunder.
 
-Listening from three feet away, Flop had naturally connected the dots on his own. And seeing Flop arrive at the truth unprompted, Abel directed a look of open disgust not at Flop, and rather squarely at Subaru.
+Listening from three feet away, Flop had naturally connected the dots on his own. And seeing Flop arrive at the truth unprompted, Abel directed a look of open disgust not at Flop, but rather squarely at Subaru.
 
 With contempt in his eyes, Abel branded Subaru’s handling of the merchant *bad faith*—calling him out for dragging Flop all the way to the Shudraq settlement without telling him a single word of what he was walking into.
 
@@ -380,17 +380,17 @@ Exposing the softheartedness that had made Subaru try to shield Flop and Medium 
 
 “I…”
 
-“—Might I have permission to interrupt the thread for a moment myself, Mister Village Chief?!”
+“—Might I have permission to interrupt the thread for a moment myself, village-chief-kun?!”
 
 As Subaru’s throat locked up, Flop cheerfully raised a hand to step into the breach.
 
 Scooting forward on his knees, Flop plopped down cross-legged directly across the fire from Abel, facing the *oni mask* squarely head-on.
 
-“Or perhaps ‘Mister Village Chief’ is off the mark after all! How ought I to address you?”
+“Or perhaps ‘village-chief-kun’ is off the mark after all! How ought I to address you?”
 
 “At present, I hold no title. I go by the name of Abel, though you may call me whatever you like.”
 
-“Is that so! Since it has a nice ring to it, allow me to stick with Mister Village Chief for now! Assuming the ladies around us have no objection, of course?”
+“Is that so! Since it has a nice ring to it, allow me to stick with village-chief-kun for now! Assuming the ladies around us have no objection, of course?”
 
 “None at all—you are a handsome fellow. Anything is permitted.”
 
@@ -398,7 +398,7 @@ Scooting forward on his knees, Flop plopped down cross-legged directly across th
 
 Leaving the now-customary sisterly routine between Mizelda and Taritta aside, Flop beamed with a “Much obliged!” Still smiling broadly, he slapped both palms down onto his knees.
 
-“While the fact that no one has denied my wild guess is frankly terrifying, allow me to return to the question you asked me earlier! Mister Village Chief, you asked whether I knew of any unguarded ways into the city of Guaral…”
+“While the fact that no one has denied my wild guess is frankly terrifying, allow me to return to the question you asked me earlier! Village-chief-kun, you asked whether I knew of any unguarded ways into the city of Guaral…”
 
 “Indeed I did. Do you know of any, merchant?”
 
@@ -420,7 +420,7 @@ Which meant Flop had just looked the Emperor of Vollachia dead in the eye and to
 
 “…Do you understand what it means to give me that answer?”
 
-“Of course I do, Mister Village Chief Who Is Nobody In Particular! If your aim is to start a battle, I refuse to be a party to it. I have no wish to see my own knowledge used to bring harm upon others.”
+“Of course I do, village-chief-kun Who Is Nobody In Particular! If your aim is to start a battle, I refuse to be a party to it. I have no wish to see my own knowledge used to bring harm upon others.”
 
 “A pipe dream. In waking reality, malice and violence fall upon you without the slightest regard for your personal wishes. Do you mean to thrust your open palm out at every blade swung your way and politely ask it to withdraw?”
 
@@ -430,13 +430,13 @@ Which meant Flop had just looked the Emperor of Vollachia dead in the eye and to
 
 As Abel spoke those words, a freezing, bone-piercing pressure radiated from his entire frame.
 
-It was a crushing weight born not of raw mana or martial aura, and rather of the sheer magnitude of the man’s existence as a ruler. Both Rem and the Shudraq warriors—any one of whom could have overpowered Abel in a physical brawl—held their breath and stiffened where they sat.
+It was a crushing weight born not of raw mana or martial aura, but rather of the sheer magnitude of the man’s existence as a ruler. Both Rem and the Shudraq warriors—any one of whom could have overpowered Abel in a physical brawl—held their breath and stiffened where they sat.
 
 Subaru felt his lungs lock up as if squeezed in a vise. And Flop was sitting right at ground zero of that pressure.
 
 Yet even as he took the full brunt of the Emperor’s crushing majesty head-on—
 
-“Even in a country of wolves, sheep still live and breathe! When a wolf snaps at my backside, I hop aboard my ox-cart with my sister and run for all I’m worth. That is how I have lived every day of my life down to today, Mister Village Chief.”
+“Even in a country of wolves, sheep still live and breathe! When a wolf snaps at my backside, I hop aboard my ox-cart with my sister and run for all I’m worth. That is how I have lived every day of my life down to today, village-chief-kun.”
 
 “————”
 
@@ -634,15 +634,17 @@ Here he stood, forced to face those earnest pale-blue eyes head-on.
 
 During the opening stretch of the negotiations Subaru had witnessed before getting booted out, Flop had lived up to every word of his self-proclaimed stubbornness.
 
-The sticking point, naturally, was casualties inside Guaral—Flop refused to hand over the route if a single citizen or soldier in the city was going to be killed as a result.
+The sticking point, naturally, was harm within Guaral—to people and property alike, Flop made clear that he would not compromise.
 
-Even when Abel offered to keep casualties to the barest minimum required to seize the command post, Flop had refused to budge.
+Even when Abel offered to reduce harm to people as far as possible, Flop had refused to budge.
 
 A complete stalemate.
 
 And truth be told, watching Flop dig his heels in against bloodshed had been a quiet relief to Subaru.
 
-Seeing that he was not the only person in this camp who hated the idea of war and was willing to argue back against Abel.
+Hating the idea of war and arguing back against Abel.
+
+There was someone like that in this camp besides Subaru himself.
 
 Except—
 
@@ -746,7 +748,7 @@ Or at the very least, Subaru had always striven with everything he had never to 
 
 Because long ago, he had decided in his heart that Rem was the one person in front of whom he was allowed to show his weakness.
 
-Yet leaning on that old promise now—dumping the crushing weight of Natsuki Subaru’s insecurities onto a Rem who had lost her memories and was stranded in a terrifying foreign land—was unforgivable selfishness.
+Yet that did not mean he wanted to burden Rem with the weight of Natsuki Subaru when she had lost her memories and was stranded, lonely and without support, in a foreign land.
 
 “————”
 
@@ -766,15 +768,15 @@ Haltingly, choosing each word with care, Rem spoke.
 
 It was a tone she had never once used with Subaru since opening her eyes in this land.
 
-Words spoken out of genuine care to keep from hurting him—and to tell him the truth of what she had been thinking.
+Words spoken with care to avoid hurting Subaru, the very person she had reason to be wary of.
 
-Nor did it sound like a white lie offered out of pity to stop him from crying.
+Her voice made him believe she was not merely making something up in desperation. Though perhaps even that was only Subaru’s hope.
 
 “Then why did you…”
 
 Clinging to that slender thread of hope, Subaru swallowed hard and waited for her to go on.
 
-What had been going through Rem’s mind back at the inn when she left their bags packed?
+What had Rem thought, wished for, and believed when she said that?
 
 Still unsure whether he was ready to hear the answer, wanting only to hear her voice a little longer, Subaru opened his mouth to ask—
 
@@ -820,7 +822,7 @@ Sin Archbishop, incarnation of evil, Gluttony, Louis Arneb.
 
 When it came to labels condemning the golden-haired girl standing in front of him, he had an endless supply of damning titles at the ready. Yet the monster to whom every one of those labels applied refused to line up with the child before his eyes.
 
-That wicked girl inside the Corridor of Memories had never tried to save Subaru, worried over Rem, or smiled without a trace of guile.
+That wicked girl had never tried to save Subaru, worried over him, or smiled at him without a trace of guile.
 
 Whereas this girl—
 
@@ -854,7 +856,7 @@ Stroking the head of Louis Arneb—one third of the very Sin Archbishop of Glutt
 
 Holding Louis’s small frame against her side, Rem murmured that observation, leaving Subaru silent.
 
-Perhaps that had been part of why Rem had kept her bags packed at the inn in Guaral—wondering whether she needed to take Louis away from a Subaru who looked at the child with such inexplicable hostility.
+Was this a continuation of what she had left unsaid earlier—of the true reason she had begun to reveal for keeping her bags packed at the inn in Guaral?
 
 Yet Rem did not press that point any further, simply holding the smiling Louis close against her hip.
 
@@ -868,17 +870,21 @@ Asking Rem directly what she wished for, and what she wanted him to do.
 
 Steeling himself against the terror that her answer might be something completely beyond his power to grant, he waited.
 
-Taking a quiet breath at his question, Rem answered:
+At his question, Rem held her breath for a moment:
 
 “…I do not want it to become a war.”
 
-That part, Subaru understood completely. Back when the imperial field camp had been burned down, she had slapped him across the face thinking he had ordered the massacre.
+So she said.
+
+That part, Subaru understood completely. Back when the imperial field camp had been burned down, she had angrily confronted him thinking he had directed it.
 
 Rem hated war and bloodshed. That much was an unwavering constant.
 
-So far, her feelings matched Subaru’s own to the letter.
+So far, he could accept that her position had not changed.
 
-Right on the heels of that statement, however, Rem continued:
+Yet just as Subaru was beginning to accept that her position had not changed, Rem continued.
+
+She said—
 
 “At the same time, I do not believe we can simply keep running away forever, either. I think what Flop-san said in there is unrealistic. And…”
 
@@ -894,9 +900,9 @@ Agreeing with Flop that she did not want anyone to die in a battle, while simult
 
 And truth be told, it was the exact same impossible wish screaming inside Subaru’s own chest.
 
-He did not want to fight a war. Yet they could not run away.
+He did not want to fight a war. Yet they had to fight.
 
-He did not want to see a single life lost. Yet a fortified city full of enemies stood squarely across their only road home.
+He did not want to take anyone’s life. Yet he faced a battle in which he would have no choice.
 
 Caught between two mutually exclusive realities with no middle ground in sight—
 
@@ -918,9 +924,11 @@ She asked him almost as though clinging to him for an answer.
 
 The instant those words struck his ears, Subaru froze as if hit by a bolt of lightning.
 
-It was—by any rational measure—an outrageously unfair demand.
+It was an outrageously, outrageously unfair demand.
 
-After spending the past ten days treating him like a suspicious criminal, criticizing every move he made, and rejecting both Flop’s pacifism and Abel’s war, she was turning to Natsuki Subaru and asking him to pull a third option out of thin air that satisfied every impossible condition at once.
+A demand even worse than anything from Subaru, who had defined himself as cowardly and underhanded.
+
+Not wanting to fight, yet knowing they had no choice: Rem was asking Subaru for a third answer that followed neither option.
 
 Why on earth would she ask that of him?
 
@@ -948,7 +956,7 @@ He had to smash this dead-end reality to pieces and build a third road with his 
 
 Flop O’Connell, who rejected bloodshed and refused to surrender his knowledge.
 
-Vincent Abellux, who embraced bloodshed as inevitable to reclaim his throne.
+Vincent Abellux, who prepared for unavoidable battle to win his survival.
 
 Two men holding the only two rational answers the rules of this country allowed.
 
@@ -978,11 +986,13 @@ Think, scheme, turn every assumption inside out, and seize the one thread that t
 
 In a world where every single person around him outclassed him in raw strength and skill, the only weapons left to Natsuki Subaru were refusal to die and shameless, underhanded ingenuity.
 
-If so, if so, if so—
+If so, if so, if so, if so—
 
 “—Ah.”
 
-Having walked out of that assembly hall ten minutes ago crushed by helplessness and defeat, Subaru felt a single bolt of inspiration strike straight across his brain.
+Crushed by helplessness and defeat, Subaru had walked out of that assembly hall with no idea what to do.
+
+Now a single bolt of inspiration struck straight across his brain.
 
 Grabbing hold of an idea that sounded at first blush like an outrageous prank, Subaru rapidly turned it over from every angle, testing whether it could be forged into a concrete operational plan.
 
@@ -1004,7 +1014,7 @@ Keeping one hand on his chin as he murmured her name, Subaru made Rem straighten
 
 She did not speak a word in reply, somehow sensing that he was not asking a question.
 
-Taking a quiet, steady breath, Subaru lowered his hand, looked straight into her pale-blue eyes, and smiled:
+Without noticing Rem’s response, Subaru quietly held his breath and continued:
 
 “What I’d do in this spot—I just found the answer.”
 
@@ -1040,10 +1050,14 @@ Narrowing his chillingly handsome eyes into a razor-sharp glare, Abel gave a sli
 
 “What?”
 
-Looking down with immense satisfaction as Abel knitted his shapely brows at the insult, Subaru turned on his heel to face Flop across the fire.
+Subaru looked down with immense satisfaction as Abel knitted his shapely brows at the insult.
 
-Still blinking in astonishment at the reveal of the young Emperor’s bare face and the sudden shift in Subaru’s demeanor, Flop called out a bewildered “My good husband?”
+Then he turned to face Flop across the fire.
 
-And to the two men—Emperor and merchant alike—looking up at him with two very different brands of skepticism, Subaru laid his card on the table:
+Still blinking in astonishment at the reveal of the young Emperor’s bare face and the sudden shift in Subaru’s demeanor, Flop called out a bewildered “Husband-kun?”
+
+And to the two men looking up at him with two different brands of skepticism, Subaru spoke.
+
+He said—
 
 “—I’ve got a plan to make the fortified city of Guaral surrender without shedding a single drop of blood. If we can take the city without bloodshed, that gives both of you room to shake hands on a deal, doesn’t it?”

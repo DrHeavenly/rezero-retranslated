@@ -266,7 +266,7 @@ If Subaru and Al’s worst fears were on the mark, their opening pitch must have
 
 And seated them in the exact same room as none other than Vincent’s party, at that.
 
-“First-Rank General Yorna, that posture of yours before His Excellency is unforgivable lèse-majesté by any measure! What do you think you are doing?!”
+“First General Yorna, that posture of yours before His Excellency is unforgivable lèse-majesté by any measure! What do you think you are doing?!”
 
 “Hm?”
 

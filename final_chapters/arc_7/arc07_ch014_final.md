@@ -12,7 +12,7 @@ True, even in another world, this was the very first time Subaru had met a membe
 
 By the time Subaru was summoned to this other world, the entire royal family of the Kingdom of Lugunica had already succumbed to illness. Felt, who was suspected of being a surviving member of the royal bloodline, did not count—partly because Felt herself refused to acknowledge it, and mostly because she lacked a single royal bone in her body.
 
-By that measure, the highest-ranking people Subaru had met in this world up to now were probably the members of the Council of Wise Men he had seen at the Royal Selection assembly, or Crusch, who held the title of Duchess.
+By that measure, the highest-ranking people Subaru had met in this world up to now were probably the members of the Sage Council he had seen at the Royal Selection assembly, or Crusch, who held the title of Duchess.
 
 Roswaal, who held the rank of Margrave, stood fairly high up the ladder as well. —Which raised the question of what rank Emilia, as a candidate competing in the Royal Selection to become the next ruler, actually corresponded to.
 
@@ -70,7 +70,7 @@ Even so, Abel’s face rang no bells whatsoever for Subaru—not even for a Suba
 
 “Is that really how it works? You’re the guy at the very top of the country, and yet your face…”
 
-“There is no reason the likes of you would know it. From the outset, my face is seldom seen outside the imperial capital. There are far too many in this country whocovet my head.”
+“There is no reason the likes of you would know it. From the outset, my face is seldom seen outside the imperial capital. There are far too many in this country who covet my head.”
 
 “For self-defense, you mean? Have you bought yourself that many grudges?”
 
@@ -262,7 +262,7 @@ Yet the number of lives lost right here exceeded all of those unavoidable casual
 
 And the ones fighting had not been witchbeasts or incarnations of pure evil—it had been human beings slaughtering human beings.
 
-Not monsters beyond reason, and people who could have understood one another had they only talked.
+Not monsters beyond reason, but people who could have understood one another had they only talked.
 
 “Why do you have to kill them…?”
 
@@ -332,7 +332,7 @@ At the lone Emperor closing one eye as their gazes crossed.
 
 “I haven’t thanked you yet. …Methods aside, thank you for rescuing Rem. I’m grateful to you for that.”
 
-“I rescued not only that girl, and the other one alongside her as well.”
+“I rescued not only that girl, but also the other one alongside her.”
 
 “That second one was uncalled for. …Thanks to that, my biggest headache gets put on hold for a while longer.”
 

@@ -66,7 +66,7 @@ Had Olbart broken his own non-aggression rule and sniped them from afar the seco
 
 Sensing the fierce wariness radiating from the silent Subaru, Olbart shrugged his small shoulders. Flashing a toothy grin at Al’s follow-up jab, the old man laughed it off without a shred of shame.
 
-Naturally, Al too fell into a sullen silence at Olbart’sshameless banter.
+Naturally, Al too fell into a sullen silence at Olbart’s shameless banter.
 
 In any case—
 
@@ -198,7 +198,11 @@ And if Olbart had been pulling some sadistic prank just to watch the hope drain 
 
 “Knowing that old geezer’s personality, he definitely would’ve popped up in front of us to gloat before finishing us off.”
 
-Which meant if the killer waiting outside the inn *wasn’t* Olbart—
+If Olbart had wanted to toy with their emotions out of sheer spite, surely he would have wanted to see their disappointment and despair with his own eyes.
+
+Without that, Subaru could think of no reason for Olbart to kill them outside the inn.
+
+Which meant—
 
 “Then what the heck killed us out there…?”
 
@@ -356,9 +360,9 @@ Right when Subaru felt completely cornered, Taritta and Medium stepped up to bac
 
 After all, what Taritta and Medium were agreeing to wasn’t anything unreasonable—just keeping their weapons ready and their eyes peeled against an ambush when stepping outside.
 
-The only person still refusing to budge was Abel, purely out of his ingrained habit of dismissing anything without hard proof.
+The only reason Subaru could think of for Abel’s reluctance was that he simply disliked Subaru.
 
-“If you won’t take my gut feeling at face value, Abel, then… I’ll prove to you right now that I know what I’m talking about!”
+“If it’s me you don’t like, Abel, then… I’ll prove to you right now that I know what I’m talking about!”
 
 “Proof, you say?”
 
@@ -408,7 +412,7 @@ Taritta, Medium, and Al were all thoroughly on edge now and primed to expect an 
 
 And if the lethal crimson flash waiting outside was something too fast even for their heightened reflexes to block—
 
-—then Subaru would just have to throw his own body out front as a canary in the coal mine to find out where the shot was coming from.
+—then Subaru would just have to put his own body on the line and somehow do something about it.
 
 “We don’t have a single second to waste arguing! Everyone, grab your gear!”
 
@@ -420,7 +424,9 @@ Hearing Abel finally drop the confrontation and move the plan forward made Subar
 
 The fact that basic cooperation felt like a minor miracle really said everything about His Excellency’s people skills.
 
-Without wasting another breath, Subaru laid out the trick behind Olbart’s first hiding spot—
+In any case, Subaru decided to answer honestly.
+
+Olbart’s first hiding spot was—
 
 ***
 
@@ -470,7 +476,9 @@ So Abel acting like his usual high-handed self was almost reassuring in its own 
 
 “————”
 
-As Taritta and Medium offered the exact same observations on the riddle as last time, Subaru jumped in to steer the next step.
+Taritta and Medium offered the exact same observations on the riddle as last time.
+
+To move their discussion forward, Subaru wanted to carry out Abel’s plan, which had never borne fruit in the previous loop. They had originally intended to head for a busy tavern.
 
 In the previous loop, they had decided to head for a busy tavern—and died on the main street along the way.
 
@@ -524,11 +532,11 @@ Almost as if he were having to relearn how to deal with Abel from scratch.
 
 Right in the middle of answering Al’s lighthearted question as they walked down the back stairs, Subaru’s train of thought ground to a dead halt.
 
-The reason Subaru had known right away that Olbart would hide at the starting line was that someone very dear to him had pulled that exact same looping-hallway trick on him when they first met.
+Part of the reason Subaru had known Olbart would hide in the first room was that this was exactly the sort of trick someone of his type would pull.
 
-Someone he had thought of with a warm smile inside his head literally five minutes ago in the previous loop.
+But someone had pulled that same trick before Olbart.
 
-So why was her name suddenly refusing to come to his tongue?!
+So Subaru should have remembered it clearly.
 
 “Drawing a blank, bro? Forgetting names is supposed to be what happens when you get old, y’know. Getting rejuvenated into a kid and *still* having senior moments makes zero sense, man.”
 

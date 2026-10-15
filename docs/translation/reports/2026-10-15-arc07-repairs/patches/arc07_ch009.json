@@ -1,0 +1,508 @@
+{
+  "chapter": "arc07_ch009",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "arc07_ch009-p001",
+      "before": "as hestalked toward Subaru",
+      "after": "as he stalked toward Subaru",
+      "reason": "Repair missing word space.",
+      "source_units": [
+        167
+      ],
+      "finding_ids": [
+        "02-009-01"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p002",
+      "before": "patheticly",
+      "after": "pathetically",
+      "reason": "Repair spelling.",
+      "source_units": [
+        234
+      ],
+      "finding_ids": [
+        "02-009-02"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p003",
+      "before": "Trying to play the part of a dazed, grateful castaway just as he had the first time, Subaru broke off as Todd suddenly thrust an open palm straight in front of Subaru’s face.",
+      "after": "Trying to play the part of a dazed, grateful castaway, Subaru first took stock of the situation.\n\nBut Todd cut him off by suddenly thrusting an open palm straight in front of Subaru’s face.",
+      "reason": "Separate Subaru’s attempted act from Todd’s interruption, preserving the two source paragraphs.",
+      "source_units": [
+        94,
+        95
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p004",
+      "before": "Not just handing Subaru over as a punching bag to keep Jamal happy—Todd intended to kill Subaru here and then interrogate Rem and Louis next.",
+      "after": "Not just handing Subaru over as a punching bag to keep Jamal happy—Todd intended to kill Subaru here and then find out their intentions another way.\n\nThe ones he would use for that were Rem—and Louis too, for what she was worth.",
+      "reason": "Restore separate source paragraph identifying Rem and Louis as the alternative information source.",
+      "source_units": [
+        168,
+        169
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p005",
+      "before": "Robbed of his target for the second time in ten minutes, Jamal pivoted and kicked a wooden tent support hard enough to make the canvas shudder.",
+      "after": "Robbed of an outlet for his anger, Jamal pivoted and kicked a nearby wooden fence.",
+      "reason": "The source identifies a wooden fence, not a tent support.",
+      "source_units": [
+        190
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p006",
+      "before": "Regardless of who held the higher military rank on paper, Todd was the one steering the decisions here—and convincing Todd was the only way out.",
+      "after": "Regardless of who held the higher military rank on paper, Todd was the one steering the decisions here—and convincing Todd was the only way out. The strong trampled the weak: he would follow the customs of the imperial way itself.",
+      "reason": "Restore the imperial-way explanation linking the action to the chapter title.",
+      "source_units": [
+        243
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p007",
+      "before": "Throwing up his hands as Todd patted his shoulder with a reassuring “Trust me, trust me,” Jamal backed off.\n\nLooking back down at Subaru as he kept his head bowed low over the dirt, Todd spoke quietly.\n\n“One thing’s for sure: the guy’s desperate to protect a life here. —Whether it’s his own life or somebody else’s, well, who knows.”",
+      "after": "In the end, just as Subaru had intended, Todd persuaded Jamal to back down.\n\nTalking him down, Todd patted his shoulder with a reassuring “Trust me, trust me.”\n\n“One thing’s for sure: the guy’s desperate to protect a life here.—Whether it’s his own life or somebody else’s, well, who knows.”\n\nHe said it while looking at Subaru, who kept his head bowed low over the dirt.",
+      "reason": "Restore four source paragraphs and place the dialogue attribution after its line.",
+      "source_units": [
+        255,
+        256,
+        257,
+        258
+      ],
+      "finding_ids": [
+        "02-009-06"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p008",
+      "before": "And because showing any concern for Rem in front of Todd would instantly hand Todd a hostage to use against him, Subaru could not afford to say a single comforting word to clear up her confusion.",
+      "after": "And since correcting that impression would serve no purpose beyond sparing Subaru’s feelings, he could make no move to clear up her misunderstanding here.",
+      "reason": "Restore the stated reason he cannot correct Rem’s perception; the draft substitutes hostage strategy from a later passage.",
+      "source_units": [
+        274
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p009",
+      "before": "Right now, the role keeping him alive was that of a self-serving rat who cared about nothing and no one beyond his own skin. If Todd suspected for a second that Rem was Subaru’s real weakness, Rem would be dragged out of that cage and used as leverage before Subaru could blink.",
+      "after": "Right now, the role keeping him alive was that of a self-serving rat who would sell his comrades to save his own skin. Naturally, he had to show no affection for Rem or Louis either, caring a hundred percent about himself.",
+      "reason": "Retain the required performance and restore its explicit application to both girls; hostage rationale remains in the next paragraph.",
+      "source_units": [
+        280
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p010",
+      "before": "A textbook traitor’s bargain, except for the small detail that Subaru had no idea where the village was.",
+      "after": "As a success story for a servile traitor, it would earn a passing grade.\n\nExcept for the small detail that Subaru had no idea where the village was.",
+      "reason": "Restore two source paragraphs separating assessment from the impossible premise.",
+      "source_units": [
+        288,
+        289
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p011",
+      "before": "“If you bought those two girls just for cover, wouldn’t ditching ’em now be the smart move? Tell you what, pal—if you don’t need ’em anymore, I’ll take ’em off your hands once we wrap this job up…”\n\n“Whoa, getting ahead of yourself there, aren’t you, pal? Looking forward to payday is great and all, but don’t forget your own neck stays on the chopping block until you actually deliver that village to us. Worry about your own skin before you worry about offloading your baggage.”",
+      "after": "“Wouldn’t ditching them be the smart move? I did buy them, after all. If you don’t need them, I’ll take them off your hands once we wrap this job up…”\n\n“Whoa, getting ahead of yourself there, aren’t you, pal? Looking forward to what comes after is great and all, but don’t forget whether you’re saved depends on whether you actually do the job properly. Worry about your own skin before you worry about what happens to those girls.”",
+      "reason": "Subaru proposes reclaiming girls he claims to have bought; Todd responds by warning Subaru that survival comes first.",
+      "source_units": [
+        290,
+        291
+      ],
+      "finding_ids": [
+        "02-009-03"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p012",
+      "before": "Catching himself before his reflexive urge to snap at Todd’s offer gave away how much Rem meant to him, Subaru forced an obsequious chuckle and rubbed his manacled hands together.\n\nSatisfied with that answer, Todd gave a casual wave toward Rem inside the iron cage.",
+      "after": "Realizing that pressing the point would give away how much Rem meant to him, Subaru immediately changed tack.\n\nHis manacles kept him from rubbing his hands together, but he responded to Todd with that same obsequious attitude. Fortunately, Todd did not press him further, giving a casual wave toward Rem inside the iron cage.",
+      "reason": "Restore the source’s actor logic and explicit inability to rub shackled hands.",
+      "source_units": [
+        293,
+        294
+      ],
+      "finding_ids": [
+        "02-009-03",
+        "02-009-04"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p013",
+      "before": "Getting entangled any deeper with the imperial army could only end in disaster—for Subaru, for Rem, and for everyone around them.",
+      "after": "Getting any closer than necessary to people from the Vollachian Empire was something he ought to avoid.\n\nSubaru and the others were in an extremely complicated position. One wrong move could turn this into something far beyond an individual problem.",
+      "reason": "Restore the distinct warning about wider consequences of their complex position.",
+      "source_units": [
+        303,
+        304
+      ],
+      "finding_ids": [
+        "02-009-05"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p014",
+      "before": "As Todd called out to the twenty-man detachment and Jamal barked over him to assert his command, Subaru set his jaw and stepped out through the camp gates toward the jungle.",
+      "after": "As Subaru steeled himself, Todd called out to his comrades and led him along.\n\nAmid the imperial soldiers’ answering calls, Jamal barked out his protest in open anger.",
+      "reason": "Restore both narrative paragraphs and the soldiers’ explicit response.",
+      "source_units": [
+        307,
+        308
+      ],
+      "finding_ids": [
+        "02-009-06"
+      ]
+    },
+    {
+      "id": "arc07_ch009-p015",
+      "before": "From the first step under the canopy, Subaru was walking a tightrope with no net.",
+      "after": "He was betting on this bluff without even being sure who the People of Shudraq really were.",
+      "reason": "Restore uncertainty about the tribe’s identity in place of a generic tightrope metaphor.",
+      "source_units": [
+        312
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p016",
+      "before": "While he was outnumbered twenty to one, even the light armor the imperial soldiers wore weighed them down more than Subaru’s cloth outfit. If he could create a distraction, slip into the dense undergrowth, and lose them in the trees, he might be able to double back to the camp ahead of the detachment, unlock Rem’s cage from the outside, and escape with her.\n\nIn fact, crude as that plan was, it was the only play he had.",
+      "after": "While he was outnumbered twenty to one, even the light armor the imperial soldiers wore weighed them down more than Subaru’s cloth outfit. If he could create a distraction, slip into the dense undergrowth, and lose them in the trees, he might be able to double back to the camp ahead of the detachment, unlock Rem’s cage from the outside, and escape with her. In fact, crude as that plan was, it was the only play he had.",
+      "reason": "Rejoin the single source paragraph split into two English blocks.",
+      "source_units": [
+        315
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p017",
+      "before": "Even for a scouting force, twenty men felt thin for marching into the stronghold of a warrior tribe that had kept the imperial army at bay.",
+      "after": "The imperial detachment numbered roughly twenty. Even with a guide, that hardly seemed enough to search this vast forest.",
+      "reason": "Restore the concern about searching a vast forest, rather than inventing a stronghold that had kept the army at bay.",
+      "source_units": [
+        338
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p018",
+      "before": "Every time Jamal opened his mouth, the man managed to hand Subaru ten fresh reasons to despise him.\n\nWorse yet, knowing that Second General Zikr in command of the main camp had a reputation as a womanizer meant leaving Rem behind in that camp for long was even more dangerous than Subaru had thought.",
+      "after": "Whether Jamal simply hated Subaru that much or not, his voice and stare were hostile at every turn.\n\nAnd since his relationship with Rem was bad too, letting Jamal have the deciding vote could leave Subaru facing the worst possible outcome.",
+      "reason": "Restore Jamal as the source of decision-making risk; the draft substitutes an unsupported claim that Zikr commands the camp.",
+      "source_units": [
+        351,
+        352
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p019",
+      "before": "Learning that the two of them were future brothers-in-law explained why Jamal always backed down when Todd pressed him, though Subaru had no room left in his chest to care about their family tree.\n\nBecause inside his own heart, Subaru had already crossed the line.",
+      "after": "Learning a little of the two men’s relationship left Subaru with no room to care about their family tree. Because inside his own heart, Subaru had already crossed the line.",
+      "reason": "Restore one source paragraph currently split in two.",
+      "source_units": [
+        359
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p020",
+      "before": "And to save Rem, Natsuki Subaru had already resolved to feed this entire patrol to the jaws of death.",
+      "after": "And to save Rem, Natsuki Subaru had resolved to harm Todd and the others.",
+      "reason": "Source commits to inflicting harm; the draft upgrades this to a settled intention to kill the entire patrol.",
+      "source_units": [
+        362
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p021",
+      "before": "Charging into the brush with a battle cry, the soldier swung his steel blade down at the massive, coiling shadow—a ten-meter-long green-scaled serpent with a twisted white horn jutting from its brow.\n\nTo imperial soldiers who had marched into the Buddheim Jungle with no idea that Witchbeasts lurked beneath its canopy, the appearance of a ten-meter horned serpent was a bolt from the blue.",
+      "after": "Charging into the brush with a battle cry, the soldier swung his steel blade down at the massive, coiling shadow—a ten-meter-long green-scaled serpent.\n\nTo imperial soldiers who had marched into the Buddheim Jungle with no idea that Witchbeasts lurked beneath its canopy, the appearance of a serpent of the same kind Subaru had encountered was a bolt from the blue.",
+      "reason": "Remove unsupported horn description and restore identification as the same kind Subaru previously met.",
+      "source_units": [
+        375,
+        376
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p022",
+      "before": "Left undisturbed, Witchbeasts always homed in on the person reeking of the Witch’s Miasma above all else—yet the instant another fighter dealt them a direct blow, their aggro snapped onto whoever had just attacked them. That rule had held true for the Wolgarm, for the White Whale, and for the giant serpent back in the previous loop when the Hunter’s arrow pierced its flank.",
+      "after": "Left undisturbed, Witchbeasts usually homed in on Subaru and his Miasma—yet the instant another fighter dealt them a direct blow, their aggro snapped onto whoever had just attacked them. That rule held true for the White Whale and for the giant serpent alike.\n\nThe White Whale had targeted Wilhelm as he cut into it, and the giant serpent had turned its fangs on the Hunter whose arrow pierced it.",
+      "reason": "Restore separate example paragraph and the missing Wilhelm example; remove unsupported Wolgarm example.",
+      "source_units": [
+        382,
+        383
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p023",
+      "before": "As the serpent lunged at the column with venom dripping from its jaws, Jamal cursed aloud and yanked twin swords from his belt. Kicking off the dirt with startling agility for a man of his bulk, Jamal leapt straight into the fray, parrying the serpent’s strike with a display of genuine swordsmanship.",
+      "after": "Facing the roaring serpent’s hostility, Jamal cursed in a voice shaking with anger and drew his twin swords. He leapt straight into the fray with surprising agility and courage, hinting at his considerable skill.",
+      "reason": "Remove invented venom, parry, and bulk; retain the source-supported unexpected bravery and skill.",
+      "source_units": [
+        386
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p024",
+      "before": "This exact collision was what Subaru had spent the last two hours marching around the jungle to trigger.",
+      "after": "This exact collision was what Subaru had spent hours marching around the jungle to trigger.",
+      "reason": "The source says several hours without specifying exactly two.",
+      "source_units": [
+        388
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p025",
+      "before": "Pivoting on his heel to bolt into the brush, Subaru felt an icy prickle of pure dread stab into the nape of his neck—and without stopping to think, he threw himself flat on his face.",
+      "after": "Pivoting on his heel to bolt into the brush, Subaru felt an icy prickle of pure dread stab into the nape of his neck—and without stopping to think, he ducked his head without a thought for appearances.",
+      "reason": "Restore ducking rather than an invented fall, preserving the next action’s physical continuity.",
+      "source_units": [
+        394
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p026",
+      "before": "Leaving the blade dangling from the shallow wound in his back, Subaru sucked in ragged breaths and ran for his life.",
+      "after": "Leaving the blade dangling from the wound in his back, Subaru sucked in ragged breaths and ran for his life.",
+      "reason": "Remove unsupported claim that the knife wound is shallow.",
+      "source_units": [
+        409
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p027",
+      "before": "Behind him echoed the crashes and shouts of the imperial patrol battling the giant serpent, yet all Subaru could think about was putting trees between himself and Todd before the man broke free to hunt him down.",
+      "after": "Behind him echoed the crashes and shouts of the imperial patrol battling the giant serpent, yet Subaru was desperate to avoid both other Witchbeasts and pursuit by Todd.",
+      "reason": "Restore the omitted second danger, other Witchbeasts.",
+      "source_units": [
+        410
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p028",
+      "before": "Reaching a trembling hand forward through the trees as if grasping for that fragile dream—",
+      "after": "The days she should have had, those precious days, and then—",
+      "reason": "Restore the missing wish for the time Rem should have lived; hand-reaching belongs after the next utterance.",
+      "source_units": [
+        417
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p029",
+      "before": "Subaru’s next step came down on empty air.",
+      "after": "Reaching a trembling hand forward as if grasping for that fragile dream, Subaru’s next step came down on empty air.",
+      "reason": "Restore the hand-reaching action to its source paragraph after the utterance.",
+      "source_units": [
+        419
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p030",
+      "before": "Falling, and falling, and falling—as the fragile dream in his chest popped like a soap bubble in the dark.",
+      "after": "He just kept falling.\n\nFalling, and falling—as the fragile dream in his chest popped like a soap bubble in the dark.",
+      "reason": "Restore the isolated falling paragraph before the dream-breaking image.",
+      "source_units": [
+        422,
+        423
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p031",
+      "before": "Processing the haughty, archaic voice raining down on him from above, Subaru braced himself against the throbbing ache in his shoulder and slowly levered himself upright a second time.",
+      "after": "As Subaru checked himself in disbelief and let that mutter slip, a haughty voice rained down on him.\n\nProcessing what it had said, Subaru braced himself against the pain that would return and slowly levered himself upright a second time.",
+      "reason": "Restore separate reaction and movement paragraphs.",
+      "source_units": [
+        440,
+        441
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p032",
+      "before": "“——Kkh!?”",
+      "after": "“——Hkk!?”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        103
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p033",
+      "before": "Which meant—\n\n“——Kh!”",
+      "after": "Which meant—\n\n“——Hk!”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        172
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p034",
+      "before": "“—Kh! Stop right there! What are you doing with that person!?”",
+      "after": "“—Hk! Stop right there! What are you doing with that person!?”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        260
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p035",
+      "before": "“—Kh!? The stench has grown even worse than before… What on earth is this?”",
+      "after": "“—Hk!? The stench has grown even worse than before… What on earth is this?”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        271
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p036",
+      "before": "“——Kh!?”",
+      "after": "“——Hk!?”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        369
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p037",
+      "before": "“————Kkh!!”",
+      "after": "“————Hkk!!”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        379
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p038",
+      "before": "“—Kh, a Witchbeast!? Nobody said anything about that!!”",
+      "after": "“—Hk, a Witchbeast!? Nobody said anything about that!!”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        385
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p039",
+      "before": "“——Kh.”",
+      "after": "“——Hk.”",
+      "reason": "Apply the scoped Hk/Hkk glottal-choke spelling.",
+      "source_units": [
+        396
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p040",
+      "before": "Standing amid the chaos of the serpent’s attack while every other soldier looked at the monster, Todd alone had his cold, unblinking eyes locked dead on Subaru.\n\n“——Kh!”",
+      "after": "Standing amid the chaos of the serpent’s attack while every other soldier looked at the monster, Todd alone had his cold, unblinking eyes locked dead on Subaru.\n\n“——Hk!”",
+      "reason": "Apply the scoped Hk spelling at the second repeated choke.",
+      "source_units": [
+        400,
+        401
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p041",
+      "before": "Like ripping off an unhealed scab to expose raw flesh to freezing air, the torment dragged on without mercy. —His soul touched a reality from which nothing could shield it.",
+      "after": "Like ripping off an unhealed scab to expose raw flesh to freezing air, the torment dragged on without mercy.—His soul touched a reality from which nothing could shield it.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        2
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p042",
+      "before": "Even if Return by Death had rewound the world before the fire was lit, nothing could erase what his words had caused in that timeline. —Because Subaru himself would remember it for as long as he lived.",
+      "after": "Even if Return by Death had rewound the world before the fire was lit, nothing could erase what his words had caused in that timeline.—Because Subaru himself would remember it for as long as he lived.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        79
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p043",
+      "before": "“Because the second I took the blindfold off him and he looked at my face, he looked at me with eyes that were trying to figure out how to use me. Fear or nerves from a newly woken prisoner, I get. Crying or begging, sure. —But looking at your captor like a tool you’re planning to steer? No normal prisoner does that.”",
+      "after": "“Because the second I took the blindfold off him and he looked at my face, he looked at me with eyes that were trying to figure out how to use me. Fear or nerves from a newly woken prisoner, I get. Crying or begging, sure.—But looking at your captor like a tool you’re planning to steer? No normal prisoner does that.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        142
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p044",
+      "before": "Any lingering hope from the last loop of befriending Todd and hitching a peaceful ride out on a supply wagon was dead and buried. —Whether they smiled at you as friends or pointed blades at you as enemies, the soldiers of this camp were lethal poison.",
+      "after": "Any lingering hope from the last loop of befriending Todd and hitching a peaceful ride out on a supply wagon was dead and buried.—Whether they smiled at you as friends or pointed blades at you as enemies, the soldiers of this camp were lethal poison.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        301
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p045",
+      "before": "On paper, their objective was to locate the hidden settlement of the People of Shudraq. —In reality, their guide had made the whole story up on the spot and had no clue where any settlement lay.",
+      "after": "On paper, their objective was to locate the hidden settlement of the People of Shudraq.—In reality, their guide had made the whole story up on the spot and had no clue where any settlement lay.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        311
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p046",
+      "before": "And because they reacted like trained soldiers and attacked the monster on sight, they sealed their own doom. —Because until that soldier’s blade struck its scales, the Witchbeast had not been hunting the imperial patrol at all.",
+      "after": "And because they reacted like trained soldiers and attacked the monster on sight, they sealed their own doom.—Because until that soldier’s blade struck its scales, the Witchbeast had not been hunting the imperial patrol at all.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        377
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch009-p047",
+      "before": "“To think I would be graced with the sight of your witless face a second time. —Natsuki Subaru.”",
+      "after": "“To think I would be graced with the sight of your witless face a second time.—Natsuki Subaru.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        447
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

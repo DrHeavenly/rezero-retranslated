@@ -1,0 +1,26 @@
+{
+  "chapter": "arc07_ch025",
+  "candidate_sha256": "d3487fbdcfc946945a0ae5f3c655c76b1e69294486a01b4cd170aab1fa66b523",
+  "complete_source_comparison": true,
+  "findings": [
+    {
+      "id": "arc07_ch025-v01",
+      "before": "Arakiya bared her teeth at Abel, swinging like a pendulum from his lifeline.",
+      "after": "Arakiya bared her teeth at Abel, who swung like a pendulum from his lifeline.",
+      "reason": "The source explicitly makes Abel the person swinging from the lifeline (振り子のように揺られるアベル). The restored English participial clause can instead attach to its grammatical subject Arakiya; an explicit relative clause preserves the actor.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch025_jp.md:L195"
+      ]
+    },
+    {
+      "id": "arc07_ch025-v02",
+      "before": "With healing magic so scarce, they also needed first aid that did not rely on magic.",
+      "after": "With so few people able to use healing magic, they also needed first aid that did not rely on magic.",
+      "reason": "治癒魔法を使えるものが貴重 identifies the scarce resource as people who can use healing magic. The restoration currently shifts that limitation to healing magic itself.",
+      "source_units": [
+        "raws_jp/arc_7/arc07_ch025_jp.md:L515"
+      ]
+    }
+  ],
+  "unresolved_material_issues": []
+}

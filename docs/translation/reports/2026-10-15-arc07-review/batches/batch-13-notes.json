@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-13",
+  "reviewer": {
+    "agent": "/root/arc07_review_13",
+    "effort": "medium"
+  },
+  "scope": "complete English reading; focused mechanical/consistency audit; targeted Japanese checks",
+  "chapters": [
+    {
+      "chapter": "arc07_ch067",
+      "final_sha256": "63b253e865498d009d8f71fe10fcd9c25b4ac71e4a08cf9ba8e39bdd36782c89",
+      "complete_english_read": true,
+      "source_scope": "None; complete English reading only.",
+      "findings": [],
+      "mechanical_assessment": "No checker errors. Source and English body-unit totals agree (233 each), and divider counts agree (3 each). The English read found no indication of a large omission.",
+      "notes": "No actionable defect identified."
+    },
+    {
+      "chapter": "arc07_ch068",
+      "final_sha256": "6b9c4062094ced34d7c027f3e4b2d3dc5c183a36d211c83f786f75ce5bf0e6f3",
+      "complete_english_read": true,
+      "source_scope": "Compared Japanese and English body units 130 and 239 and neighboring context to resolve both wordless-beat flags.",
+      "findings": [
+        {
+          "id": "B13-068-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 261,
+          "quote": "“—?”",
+          "problem": "The aligned isolated question beat has one dash where the source has two, contrary to the output profile’s explicit dash-count requirement.",
+          "evidence": "Japanese L261: 「――？」. Body unit 130 aligns exactly; the question mark and quotation are preserved.",
+          "suggestion": "Restore the second em dash if enforcing the saved output profile."
+        },
+        {
+          "id": "B13-068-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 479,
+          "quote": "“—?”",
+          "problem": "The aligned isolated question beat again compresses two source dashes to one.",
+          "evidence": "Japanese L479: 「――？」. Body unit 239 aligns exactly; the surrounding prose is present.",
+          "suggestion": "Restore the second em dash if enforcing the saved output profile."
+        }
+      ],
+      "mechanical_assessment": "Both checker flags are genuine local dash-count mismatches, not alignment cascades or omissions. Source and English each have 354 body units and three dividers.",
+      "notes": "No missing material identified at the flagged positions."
+    },
+    {
+      "chapter": "arc07_ch069",
+      "final_sha256": "78a2c0ebc9b2651a344281a268d92e165dbcf2f8b59fb02d80c6eab9045b66f4",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese rank/address lines 375, 423, 469 and 473; checked the carriage arrival passage around L321–325. The repeated paragraph at English L197/L855 is source-supported per coordinator-provided comparison.",
+      "findings": [],
+      "mechanical_assessment": "No checker errors. Source and English body-unit totals agree (439 each), and divider counts agree (3 each). The English read found no indication of a large omission.",
+      "notes": "Preserve the identical Weitz dialogue at English L197/L855: its repetition is intentional and matches the identical source repetition. Rank drift is recorded once under cross_chapter_findings."
+    },
+    {
+      "chapter": "arc07_ch070",
+      "final_sha256": "49ae4efdc8409d5f56f31167ead5b2d9c0f61b17d432e7e76ed7860f82e2d971",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L577 and immediate explanatory context for Todd’s vigilance.",
+      "findings": [
+        {
+          "id": "B13-070-01",
+          "category": "source-meaning",
+          "severity": "medium",
+          "confidence": "high",
+          "line": 577,
+          "quote": "While his eyes remained sharp and unguarded",
+          "problem": "“Unguarded” reverses the source’s description of Todd’s watchfulness, even though “sharp” partly points the reader in the correct direction.",
+          "evidence": "Japanese L577: 油断のない目つきだが、近付いてくる足取りには躊躇がない (his gaze is vigilant/without carelessness, but his approaching steps do not hesitate).",
+          "suggestion": "Replace “unguarded” with “watchful” or “guarded.”"
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Source and English body-unit totals agree (346 each), and divider counts agree (3 each). The English read found no indication of a large omission.",
+      "notes": "No structural or omission concern identified in the English read."
+    },
+    {
+      "chapter": "arc07_ch071",
+      "final_sha256": "39e77e03b606c3ff227d099b61291660eb23fd1a56c119f16aa7dbb83419321d",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L313 (idiom), L385 (name and rank), L567 and L633, plus rank/address occurrences at L157,185,231,247,291,309.",
+      "findings": [
+        {
+          "id": "B13-071-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 567,
+          "quote": "lying in agrisly state",
+          "problem": "A missing space joins the article and adjective.",
+          "evidence": "English L567; the intended phrase is “a grisly state.”",
+          "suggestion": "Insert a space: “a grisly.”"
+        },
+        {
+          "id": "B13-071-02",
+          "category": "consistency",
+          "severity": "low",
+          "confidence": "high",
+          "line": 385,
+          "quote": "Groovy Gumlet",
+          "problem": "The surname differs from the spelling in this chapter’s reference packet.",
+          "evidence": "Prepared references.md, glossary/if_routes.md:10, lists “Groovy Gamlet”; Japanese L385 names グルービー・ガムレット.",
+          "suggestion": "Use “Groovy Gamlet” if retaining the project spelling."
+        },
+        {
+          "id": "B13-071-03",
+          "category": "source-meaning",
+          "severity": "low",
+          "confidence": "high",
+          "line": 313,
+          "quote": "On that count, my ears are burning.",
+          "problem": "“My ears are burning” conventionally means someone is talking about the speaker; here Todd is conceding that Gustav’s criticism stings or hits home. The following sentence helps, but the substituted idiom gives a different cue.",
+          "evidence": "Japanese L313: 「それに関しちゃ耳が痛い。重々、痛感してるさ」. Prepared glossary/idiom_register.md:35 explains 耳が痛い as criticism hitting home/stinging.",
+          "suggestion": "Use “That hits home” or “That stings,” leaving the following admission intact."
+        },
+        {
+          "id": "B13-071-04",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 633,
+          "quote": "had so neat and tidily arranged",
+          "problem": "“Neat” is used where an adverb modifying “arranged” is required, and is ungrammatically coordinated with “tidily.”",
+          "evidence": "English L633; Japanese L633 has 几帳面に整えた (meticulously arranged).",
+          "suggestion": "Change “neat” to “neatly.”"
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Source and English body-unit totals agree (333 each), and divider counts agree (8 each). The English read found no indication of a large omission.",
+      "notes": "Consecutive scene dividers at L329/L331 are retained; the supplied checker reports a matching eight-divider sequence. Rank drift is recorded once under cross_chapter_findings."
+    },
+    {
+      "chapter": "arc07_ch072",
+      "final_sha256": "bf3bcaac8b4b906c47351594a2a262ec9387c18a420bebab2e496f3d10ef4e3a",
+      "complete_english_read": true,
+      "source_scope": "Checked Japanese L133 and L605 for rank terminology; inspected Japanese counterparts at L135,421,451 for the English mechanical/grammar defects.",
+      "findings": [
+        {
+          "id": "B13-072-01",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 135,
+          "quote": "emotionallyheated",
+          "problem": "A missing space joins two words.",
+          "evidence": "English L135.",
+          "suggestion": "Insert a space: “emotionally heated.”"
+        },
+        {
+          "id": "B13-072-02",
+          "category": "mechanics",
+          "severity": "low",
+          "confidence": "high",
+          "line": 421,
+          "quote": "a hesitant,walking-on-eggshells air",
+          "problem": "The comma is missing its following space.",
+          "evidence": "English L421.",
+          "suggestion": "Insert a space after the comma."
+        },
+        {
+          "id": "B13-072-03",
+          "category": "grammar",
+          "severity": "low",
+          "confidence": "high",
+          "line": 451,
+          "quote": "was an truly admirable",
+          "problem": "The article “an” is incorrect before the consonant sound in “truly.”",
+          "evidence": "English L451.",
+          "suggestion": "Change “an” to “a.”"
+        }
+      ],
+      "mechanical_assessment": "No checker errors. Source and English body-unit totals agree (445 each), and divider counts agree (2 each). The English read found no indication of a large omission.",
+      "notes": "Rank drift is recorded once under cross_chapter_findings."
+    }
+  ],
+  "cross_chapter_findings": [
+    {
+      "id": "B13-CROSS-01",
+      "category": "consistency",
+      "severity": "medium",
+      "confidence": "high",
+      "line": 375,
+      "quote": "First-Class General Arakiya",
+      "problem": "Chapters 69, 71 and 72 use “First-Class General” for the Arc 7 一将 rank. Their scoped Arc 7/IF reference records settle it as “First General,” including vocative address. The packet’s “First-Class General” decision is explicitly scoped to the distinct Arc 9 historical rank system.",
+      "evidence": "arc07_ch069 L375/423/469/473; arc07_ch071 L157/185/231/247/291/309/385; arc07_ch072 L133/605. Japanese checks confirm 一将 at these positions. Prepared references: glossary/arc_7.md:22 and glossary/if_routes.md:21 versus the explicitly Arc 9-scoped GLOSSARY.md:23.",
+      "suggestion": "Reconcile against the project-wide current Arc 7 rank decision; if the packet remains authoritative, use “First General” consistently at these occurrences.",
+      "chapters": [
+        "arc07_ch069",
+        "arc07_ch071",
+        "arc07_ch072"
+      ]
+    }
+  ],
+  "completed": true
+}

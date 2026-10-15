@@ -1,0 +1,274 @@
+{
+  "chapter": "arc07_ch012",
+  "complete_source_comparison": true,
+  "patches": [
+    {
+      "id": "arc07_ch012-p001",
+      "before": "the Martial Emperor",
+      "after": "the Warrior Emperor",
+      "reason": "Use the scoped title for 武帝.",
+      "source_units": [
+        28
+      ],
+      "finding_ids": [
+        "02-012-02"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p002",
+      "before": "the “Little Girl User”",
+      "after": "the *Lolimancer*",
+      "reason": "Use the established conceptual epithet.",
+      "source_units": [
+        96
+      ],
+      "finding_ids": [
+        "02-012-03"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p003",
+      "before": "the ‘Little Girl User’",
+      "after": "the *Lolimancer*",
+      "reason": "Use the established conceptual epithet.",
+      "source_units": [
+        97
+      ],
+      "finding_ids": [
+        "02-012-03"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p004",
+      "before": "dazzingly",
+      "after": "dazzlingly",
+      "reason": "Repair spelling.",
+      "source_units": [
+        317
+      ],
+      "finding_ids": [
+        "02-012-01"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p005",
+      "before": "Prime Minister Berstetz",
+      "after": "Chancellor Berstetz",
+      "reason": "Use the fixed rendering of 宰相.",
+      "source_units": [
+        382
+      ],
+      "finding_ids": [
+        "02-012-04"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p006",
+      "before": "Offering a wry smile to Utakata as she peered up into his face with concern, Subaru took a deep breath and somehow forced himself upright. Dragging his feet, he caught up to Abel walking ahead of him.",
+      "after": "Offering a wry smile to Utakata as she peered up into his face with concern.\n\nSubaru took a deep breath and somehow forced himself upright. Dragging his feet, he caught up to Abel walking ahead of him.",
+      "reason": "Restore the two source paragraphs.",
+      "source_units": [
+        162,
+        163
+      ],
+      "finding_ids": [
+        "02-012-05"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p007",
+      "before": "Because she had asked him, *Why?*",
+      "after": "“Why?”\n\nBecause that was what she had asked him.",
+      "reason": "Restore isolated quoted question and following narration as separate paragraphs.",
+      "source_units": [
+        311,
+        312
+      ],
+      "finding_ids": [
+        "02-012-05"
+      ]
+    },
+    {
+      "id": "arc07_ch012-p008",
+      "before": "mosquito-faint protest",
+      "after": "barely audible protest",
+      "reason": "Apply the scoped nonliteral rendering of 蚊の鳴くような.",
+      "source_units": [
+        219
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p009",
+      "before": "“Doing whatever you please…! Please let go of me! What do you intend to do with me?!”",
+      "after": "“You are doing whatever you please…! Please let go of me! What do you intend to do with me?!”",
+      "reason": "Restore Rem’s complete polite clause instead of a verbless fragment.",
+      "source_units": [
+        258
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p010",
+      "before": "“Give out… how can you say that so suddenly…!”",
+      "after": "“Give out… why would that happen so suddenly…!”",
+      "reason": "Rem asks why his strength will fail suddenly; she is not asking why Mizelda suddenly said it.",
+      "source_units": [
+        289
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p011",
+      "before": "“—Kh!!”",
+      "after": "“—Hk!!”",
+      "reason": "Apply the scoped Hk spelling for a voiced glottal choke.",
+      "source_units": [
+        176
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p012",
+      "before": "“—Then did you imagine your wish would be granted without bloodshed?”\n\n“—Kh.”",
+      "after": "“—Then did you imagine your wish would be granted without bloodshed?”\n\n“—Hk.”",
+      "reason": "Apply the scoped Hk spelling for a voiced glottal choke.",
+      "source_units": [
+        193
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p013",
+      "before": "“—Kh, you really are thoroughly—”",
+      "after": "“—Hk, you really are thoroughly—”",
+      "reason": "Apply the scoped Hk spelling for a voiced glottal choke.",
+      "source_units": [
+        275
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p014",
+      "before": "“—Abel! Subaru!”\n\n“—Kh.”",
+      "after": "“—Abel! Subaru!”\n\n“—Hk.”",
+      "reason": "Apply the scoped Hk spelling at the second repeated choke.",
+      "source_units": [
+        240,
+        241
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p015",
+      "before": "Curses of malice that by rights ought to eat away at his life interfered with one another, hated one another, refused to surrender their prize to the other, resisted, and fought to claim it. —And in the end, arrived at a contradictory answer.",
+      "after": "Curses of malice that by rights ought to eat away at his life interfered with one another, hated one another, refused to surrender their prize to the other, resisted, and fought to claim it.—And in the end, arrived at a contradictory answer.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        9
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p016",
+      "before": "Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white. —No, that was the answer to the wet sensation.",
+      "after": "Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white.—No, that was the answer to the wet sensation.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        41
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p017",
+      "before": "One of the People of Shudraq, and the girl he had met back at the settlement. —And also the one who had once killed Subaru with a poisoned arrow.",
+      "after": "One of the People of Shudraq, and the girl he had met back at the settlement.—And also the one who had once killed Subaru with a poisoned arrow.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        53
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p018",
+      "before": "As a flustered Subaru checked over his intact right hand, someone walked up to him. —No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.",
+      "after": "As a flustered Subaru checked over his intact right hand, someone walked up to him.—No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        99
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p019",
+      "before": "“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout. —An unsightly display for those who call themselves Sword Wolves.”",
+      "after": "“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout.—An unsightly display for those who call themselves Sword Wolves.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        180
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p020",
+      "before": "“Allow me to rephrase it for you, Natsuki Subaru. —Did you imagine your wish would be granted without the shedding of any blood save your own?”",
+      "after": "“Allow me to rephrase it for you, Natsuki Subaru.—Did you imagine your wish would be granted without the shedding of any blood save your own?”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        199
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p021",
+      "before": "“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. Bearing all things upon my back, I advance toward the richer path. —A hero cannot do that.”",
+      "after": "“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. Bearing all things upon my back, I advance toward the richer path.—A hero cannot do that.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        211
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p022",
+      "before": "And how could he? —How could anyone come to understand someone who would not even show his own face?",
+      "after": "And how could he?—How could anyone come to understand someone who would not even show his own face?",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        215
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p023",
+      "before": "“My face, is it. —Then I shall show you.”",
+      "after": "“My face, is it.—Then I shall show you.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        217
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p024",
+      "before": "“Perhaps it will fly all the way to the imperial capital. —To the capital where stands the throne upon which I ought to sit.”",
+      "after": "“Perhaps it will fly all the way to the imperial capital.—To the capital where stands the throne upon which I ought to sit.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        222
+      ],
+      "finding_ids": []
+    },
+    {
+      "id": "arc07_ch012-p025",
+      "before": "“Since you have gone to the trouble of surviving, you shall keep me company, Natsuki Subaru. —In order to take back the Vollachian Empire into my hands.”",
+      "after": "“Since you have gone to the trouble of surviving, you shall keep me company, Natsuki Subaru.—In order to take back the Vollachian Empire into my hands.”",
+      "reason": "Close em dashes as required by output.md.",
+      "source_units": [
+        387
+      ],
+      "finding_ids": []
+    }
+  ],
+  "uncertainties": []
+}

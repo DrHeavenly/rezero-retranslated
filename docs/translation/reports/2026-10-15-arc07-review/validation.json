@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "verified_utc": "2026-10-15T20:03:43.456904+00:00",
+  "reports": 20,
+  "covered_files": 116,
+  "expected_files": 116,
+  "complete_english_reads": 116,
+  "chapter_findings": 247,
+  "cross_chapter_notes": 18,
+  "coordinator_decisions": {
+    "approve": 245,
+    "defer": 5,
+    "merge": 12
+  },
+  "approved_chapter_findings": 242,
+  "deferred_chapter_findings": 5,
+  "approved_local_severity": {
+    "low": 204,
+    "medium": 33,
+    "high": 5
+  },
+  "source_and_final_bytes_unchanged": true,
+  "reference_and_profile_snapshots_unchanged": true,
+  "all_locators_valid": true,
+  "all_findings_adjudicated": true,
+  "production_handoffs_or_reviewed_candidates_created": [],
+  "issues": []
+}
