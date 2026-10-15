@@ -46,7 +46,7 @@ export default function ChapterToc({ entries }: { entries: ChapterEntry[] }) {
           <li key={first.slug} className="toc-branch">
             <div className="toc-branch-head">
               <h3 id={labelId}>B chapters <span>{chapterNumber(first)}{first !== last ? `–${chapterNumber(last)}` : ""}</span></h3>
-              <p>Parallel perspectives from elsewhere in the story, in the original publication order.</p>
+              <p>Parallel perspectives from elsewhere in the story.</p>
             </div>
             <ol aria-labelledby={labelId}>
               {group.entries.map((entry) => <ChapterRow key={entry.slug} entry={entry} />)}
