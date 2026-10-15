@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "approved_on": "2026-10-14",
+  "approved_on": "2026-10-15",
   "approved_by": "repository owner via Codex chat",
-  "reason": "Explicit authorization to publish the exact saved Arc 7 chapters 1–47 without production acceptance receipts.",
-  "commit": "e81848a623151059e6beae96e15e363b230361c5",
+  "reason": "Explicit owner authorization to show all reviewed Arc 7 chapters 1–110 and the six B variants on the website, without creating production acceptance receipts.",
+  "commit": "4927bbe8a033be62c924d3ef96e82b90422ad817",
   "entries": [
     {
       "source_path": "raws_jp/arc_7/arc07_ch001_jp.md",
@@ -544,6 +544,420 @@
       "final_path": "final_chapters/arc_7/arc07_ch047_final.md",
       "source_sha256": "6ccaa5562b6322c2d5e2c9fc3fdb83eb928c86beb054aeb806230d7f66675fa7",
       "output_sha256": "d58ebd4743d96d321669e8a54e9a7bbd4e1c18bc62d56b7e0035d306d4505db4"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch048_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch048_final.md",
+      "source_sha256": "e61d2dab5014ee152c5eed2d650e996692d5df1b5669aa509c70e009802018c6",
+      "output_sha256": "0acd260a1c50ddc4d7977840e20ef5bf34f22de70d379b8bda8c81d4c6266c41"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch049_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch049_final.md",
+      "source_sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669",
+      "output_sha256": "24e4ddb9a720c37297516bff3956b95bd3bea779dd3496e6cffeeb313f6ac9c0"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch050_final.md",
+      "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
+      "output_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch051_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch051_final.md",
+      "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
+      "output_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch052_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch052_final.md",
+      "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
+      "output_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch053_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch053_final.md",
+      "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+      "output_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch054_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch054_final.md",
+      "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
+      "output_sha256": "fd0f0af6e3db07936c405dc26a1318353123e71ba2a99481ec97de4abd33a72f"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch054b_final.md",
+      "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
+      "output_sha256": "a680601ae477fff1874b5ad6ac0008ea0801ea660ae94493bb480c16c0ce33ca"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch055_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch055_final.md",
+      "source_sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc",
+      "output_sha256": "6cfcfc7acb6c4a8ed45e3232fa7ac9d3069cb1110b6ed187e0087b167d425ea3"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch055b_final.md",
+      "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
+      "output_sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch056_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch056_final.md",
+      "source_sha256": "17ac90f642936b2341d091d50e4ea65e3b14f8475e9d00dbb022c6c374d7083e",
+      "output_sha256": "3596a146d7c71be653f3d7bab32b19fe8476f140d2c40e7afefac0ec2c0294c9"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch056b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch056b_final.md",
+      "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+      "output_sha256": "1d08558cee0e215ef38a0a8144d9c594137ee6073dd8d3e0eca5b69a7149695e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch057_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch057_final.md",
+      "source_sha256": "0334dcb613e48f9f3dcd21ffdffa30fee3319deba1e85ba204d92c7141dd401f",
+      "output_sha256": "f5294b6879a7c93613e31017f98acf93db6089586da8c723c0cbf8b22dbe75ed"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch057b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch057b_final.md",
+      "source_sha256": "2ec2f43f4c28df9f8764d80f742e85218fdf37b5c72f621d7f8c630d572bfc2e",
+      "output_sha256": "7f27e85d993c23e6178371a6ca1e3e05dcba3cab2a6e990160af75f97d6fb7d2"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch058_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch058_final.md",
+      "source_sha256": "507731289e00f23b5ce0e6cbf44a0753fc17f0f5bd49afd25d5c97bdcb28c9c2",
+      "output_sha256": "c5b136fe75b335d6e206010f8e4b58336d7c52094ed2d16b2a88ee70daf0e68b"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch058b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch058b_final.md",
+      "source_sha256": "adbd0b518f19349137ecc3c0c002bcf9973a40c68d0a7612aacf7f240c8a1d2f",
+      "output_sha256": "de2feb78efa5d2ee285f3a55c2cf4ff86af75b4814a738c99a258b0f679da17e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch059_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch059_final.md",
+      "source_sha256": "3ebc85e28efa0fe5ffd070d758e4b0dfa32de0a6b47a8a11ffa11b67423dc147",
+      "output_sha256": "36512051a9b28276a6444da166601a2bf36bcdb725fa286f7bf3419fcd2e880e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch059b_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch059b_final.md",
+      "source_sha256": "34396d2c4d977ebaa641b8efc491a0ea2c310a37832cbd233ad8814475b2e0f2",
+      "output_sha256": "559ded340bf9c75bb182aa702ce520c4b1b1b826b7ee916c777cfd26613e771e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch060_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch060_final.md",
+      "source_sha256": "1ca013c7dbfee1f4a08d0d62d3fb6d9d0eded2113df87167767e285b8a314707",
+      "output_sha256": "2d49815c5849aca7fbc7e32d54b69449640329088e8019c5b93ae772a65dc1e1"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch061_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch061_final.md",
+      "source_sha256": "37a603f6daa05b06ae8a8000acd7d8d65c23b43e78ebd6af21094adc6a9bbd1c",
+      "output_sha256": "364a518d025bb9bd3ab627ef9027fbb818a5794d821eb512ecf6fb3b85f6e8b6"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch062_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch062_final.md",
+      "source_sha256": "1d23a005856a31efcf639a37a85fd7bfacb27049cb4b15663510876f4ab4ef70",
+      "output_sha256": "fa09df3d48065391d67f2473d897242ab965c6ad1f61b0b4cdaae56dc454435e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch063_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch063_final.md",
+      "source_sha256": "657d1e48629eedb3881d3b983052fa51a412d4e720f55612bb858bf1702ea39f",
+      "output_sha256": "3e4f3cad118029d5059e6aa54c249ee87b6084ff7e81d05b7a78af263e2353e2"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch064_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch064_final.md",
+      "source_sha256": "53b6e905c27f2d9f8da3ba1e1fd001a79f3e217d28b3960d49e6663c8ef2a762",
+      "output_sha256": "8a7b393e3fac8e664d869869efecab6e5f8b2dfbe749849410d7efdd1a9ee26c"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch065_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch065_final.md",
+      "source_sha256": "2826738123cf07eb22079f4ccc2ec95c69fb363ff2103f09b7071b88c2852d77",
+      "output_sha256": "c4a765edb5d7cc73e844026e3de34ce78bce50d176f44a822f300d3036c76188"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch066_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch066_final.md",
+      "source_sha256": "967602c93254a550ea6735ed558c2b075d8ba071bc91b134b9c78ba67d56ce1f",
+      "output_sha256": "0b02c601a15751b1731876fa319d704eb67ad474e8d9752c672e8133832306c4"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch067_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch067_final.md",
+      "source_sha256": "fdac3a2ab749905e4869070d4f580aeb50e7e9b058c233c783330a4a63934052",
+      "output_sha256": "63b253e865498d009d8f71fe10fcd9c25b4ac71e4a08cf9ba8e39bdd36782c89"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch068_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch068_final.md",
+      "source_sha256": "562135159ad5e7de5e7859125b110e72451f90fcfdbd1ace82ccaaba34c3ac2a",
+      "output_sha256": "853af7bd5c5d7940be753693277efe103027241bb60d668e0aa3bf642ee615c8"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch069_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch069_final.md",
+      "source_sha256": "4c44c25bcf916045a713a41d8da250a0908384d66fa27fb95f316239b085a99d",
+      "output_sha256": "975dd4059d4dc38cf10124400805c70de42025c86236c6aeeeefbee454e8fb33"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch070_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch070_final.md",
+      "source_sha256": "162bd8da03b3ae1fdc34ae1678a3f9394b5aa0781db082e59ed5c5e7a1cf95e1",
+      "output_sha256": "0dffb26668660474277836e5f8ef2445329b9764a452457be683b2ccbbf6d5c3"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch071_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch071_final.md",
+      "source_sha256": "d5d93e6b653f0db84f907612e10f3f22908962f744d9cd06120277354f1e6b90",
+      "output_sha256": "2014224916736f1c5e29edc702a278b1160586bbf4c062b6112ed45f01cdb2cd"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch072_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch072_final.md",
+      "source_sha256": "851489c0a2c92393cfa96478c1855f2c0d554e560a453f77074866902274a25f",
+      "output_sha256": "913e352fe8a6ab479502793cb224e8d6cb9ee888073949462958c3619cfc8da9"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch073_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch073_final.md",
+      "source_sha256": "444749f31b53826dee4baa37242be6979dcf7f84fa1531e2375b9f314bffb863",
+      "output_sha256": "f9d080a6899fba0747c6c36fae33a3dfa9c649d85729420015ce89caf988b8d6"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch074_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch074_final.md",
+      "source_sha256": "b272d176514eb9fb8bef0cc4e23b7b5ca480c1d2cd0827d1a4c6df2b4cc094b2",
+      "output_sha256": "0835a755c6228eb573ac031db7f6bbc72f59052906fb761f58487c62f291863f"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch075_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch075_final.md",
+      "source_sha256": "13df38a4714e6685ded4a6c0de0fea675856dd38eb31747ba20dd082f64f15fa",
+      "output_sha256": "a275e5710da9fbd96d433c9964c8affe95ea859a72f83c82c65d09955c1c42e8"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch076_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch076_final.md",
+      "source_sha256": "6679d1ece386dda5530898e089dcdd8c25ac201d4d182fc3f1259e32fa878df7",
+      "output_sha256": "9b584b486a3ec458773028bfe01295fb8f276e4daee06dee5534deded0dab402"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch077_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch077_final.md",
+      "source_sha256": "fb2eaf46b61d1ac963e5c0a53c6c1729d4e6263ad076b9e1ba4f1057c9f0ff8c",
+      "output_sha256": "08f2e3a35dbb23d96507ea6de09059f3b03392d75a510f58b82c0a4c78f1bc91"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch078_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch078_final.md",
+      "source_sha256": "3032705afd467703812147b97237836bc39d3e40a1712f3799a9256de47267d3",
+      "output_sha256": "277674816e9c1d2f20f59b64caec7584237b9620a409b7d5118ebf9060a4cb84"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch079_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch079_final.md",
+      "source_sha256": "a3296fd0bfa5da0d2dc13304ec0ff6c8b087df42bdc0a79645223d20e62874f6",
+      "output_sha256": "9ad686d473d2e25aad2ad567bc447510c0cc93dfd43adda0b171db53ca9f3dab"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch080_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch080_final.md",
+      "source_sha256": "3e64a99ebe736338d8a658a7b35a0d4abcd10b577cecb8468a640e0922d1082e",
+      "output_sha256": "33f9f95970ef0d1836fbdcf7c4925b22cd9a22e490def7605986a25f1a7f30da"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch081_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch081_final.md",
+      "source_sha256": "498d8f16220a6834ae924395e93ba510e1849082e9ff707b5964648324d9a8d6",
+      "output_sha256": "7d2d91140cd5575aa43cac101cf003bb648ff610566789fc72307095a9f3fb3b"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch082_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch082_final.md",
+      "source_sha256": "d72b0a9112ee857e107cff510d666784e56d27f581c33af4fec710150b0fb482",
+      "output_sha256": "9a5fb33587d9417e20ea19b5fad59f4e0e0494fec7808181c14fb3639de2d06a"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch083_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch083_final.md",
+      "source_sha256": "a034299014fdf0506c20bdf99b15abdc5766359965bc75fb823e76cf2ffd212d",
+      "output_sha256": "2252b3945e43768d01e39a0d8a1abf295339712ae8879d621599d8a41369ba8e"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch084_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch084_final.md",
+      "source_sha256": "8340e383334ec420145b47c5571a6b3bf72890ca48a42c3cf16b88d4b6412c9f",
+      "output_sha256": "f2aa9a6c29affc44e8f782fd9fc80a412f0455ebfd6c2a3f6c37721f8b61a85b"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch085_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch085_final.md",
+      "source_sha256": "7123eeae44f8d43fef360fb85f0e6cc3ad0051f3d782af112e93e78e9a9d492f",
+      "output_sha256": "71edc5d8a3fdd39837a298586d647e713a8b51548a8dab585e31d3250050f636"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch086_final.md",
+      "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
+      "output_sha256": "f0320e399b474cce8662006b139bc8b1c5add1119d47bd6c9e054190b1b09a02"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch087_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch087_final.md",
+      "source_sha256": "7f116f2cde63a410f96a041d4dae3f89d9e43bf08f863ff23a6ce925407b2f42",
+      "output_sha256": "f22fbc3f3e3e234b27efa7c170a50a80c1b30af7d47f4ea619d9f98e7d697287"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch088_final.md",
+      "source_sha256": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25",
+      "output_sha256": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch089_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch089_final.md",
+      "source_sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b",
+      "output_sha256": "0dd9dc43fc203cdb8ea7245745675c6d7ff7f62a617b99a426a4b470f82bccf6"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch090_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch090_final.md",
+      "source_sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a",
+      "output_sha256": "6d026bd0f097df4edfd11e96d14e9ffa90c0e0e3cbde0bde0d063aa965b28fe3"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch091_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch091_final.md",
+      "source_sha256": "2ab3115238e3fc42a88447a5164f341e6860cc583eada96d559c4d9894d0c22b",
+      "output_sha256": "aaadc3e7cfa259db808c4fd704cceb14f936a76d647dea2af25f2a0428016e9b"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch092_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch092_final.md",
+      "source_sha256": "28f5f5575b8fe1bc90fc3d3c10097342ecba788afca41c258e7f442cfda70561",
+      "output_sha256": "6803ee9b617ecef6584cf0354543d3fdb1db6b792843abdca65456ef7ae0d9d5"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch093_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch093_final.md",
+      "source_sha256": "51bd2a334bb0e0ce98e223497d88a243218482e0249f6f93fb87f882e83686ac",
+      "output_sha256": "4f7e793f774f7b5bc4e756b542715adeff82dfb55c46c5e42f33d978d7153570"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch094_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch094_final.md",
+      "source_sha256": "bf924b39ad7379e51350c85c58d53ad4e1a5f855e71d0ec6c4c9c8ae8733e77e",
+      "output_sha256": "d1d8d5ea2da4abf814beca5d5eff6104cd05da4bb7d27353be46aceb29363fac"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch095_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch095_final.md",
+      "source_sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111",
+      "output_sha256": "f437f7c03df03689f560c898044729c1f74be82c4ffefd15c7bf93568e5e383a"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch096_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch096_final.md",
+      "source_sha256": "fbbabe01e615b82829f3772851d78ff85cbfaee98829c6b2429317fa9a59a5d4",
+      "output_sha256": "f82d16d9e75a7cab8b67961f3dd3ca51b6e7ca4f5083ef391e277f1e56099c83"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch097_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch097_final.md",
+      "source_sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
+      "output_sha256": "7aee1723ed3e40f1338d7e836a3fc4ae468e7aaa8c22d17f1076dc47314d044f"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch098_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch098_final.md",
+      "source_sha256": "aed169a0db995508cfa985f22c07c3bd1ecae49fb93d6671d8a28872f532b993",
+      "output_sha256": "76e1f54603754f87e42ff511c2576bd89793235ab0c858605d486e7c3ce1f013"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch099_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch099_final.md",
+      "source_sha256": "e6f4aa3471ad0724f3beb0ba0b8e2a546447bada58badeb0cc3f078575fabeda",
+      "output_sha256": "5af6a0e4f81562d3c173a2bab550769340c79ae83e92b44ada633351fa925722"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch100_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch100_final.md",
+      "source_sha256": "30538963a6ff54d4a58b1d539233c4352f7976101cea8507aa21e69510a66b14",
+      "output_sha256": "33960358b07a9e28401d1ceeaee0d7aec4cbd631d19c67d5aaf2543d43692732"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch101_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch101_final.md",
+      "source_sha256": "85814a03e34fae1687578a8fab9f8eacf156019a1aa1067775c40d0d5f955fac",
+      "output_sha256": "f2e13fc259206eccf61e7e9c49bb39d26fb318afb5a278d45e2b8d101d49a6a4"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch102_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch102_final.md",
+      "source_sha256": "8a19b1c84dbc2c0274647adf19bcae186464fe33c4955cc4bde8e6af3f945cc9",
+      "output_sha256": "bec31a92b30918fd5a39ea09bed4a99cd25a7bf6bd55d1db13f9f66f84c82ea5"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch103_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch103_final.md",
+      "source_sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f",
+      "output_sha256": "2ba13b1048d3b591f66ab09860ac6b06368abbf94fbf285e4f5a3d4899d4e4f1"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch104_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch104_final.md",
+      "source_sha256": "b1c586900c0f6b2c6d3f9b7a81c29d794d9686eaea7d8a89aa165b5bfc86963d",
+      "output_sha256": "623a229be547cdb535d395c58e5e09cf8adf67f01d26311dffb4e1b43d986420"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch105_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch105_final.md",
+      "source_sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70",
+      "output_sha256": "be06592f58f504af5bf301259eeb5058b837db50eff22a17a4a3aae78c00128c"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch106_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch106_final.md",
+      "source_sha256": "2fd3aed351939343d3051f663609c52d8717707084d45e2ef1e3addcb5918322",
+      "output_sha256": "12381c61a49566d98ad622c01ba0e6afd8139e8c263e82283f161bb577a4f013"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch107_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch107_final.md",
+      "source_sha256": "b8680ab62b53b3aef870aa14561f2f21b1c7a44f4fe28e8601e30e73daf45492",
+      "output_sha256": "eac044b43bac33c5eb1a3a49b0b9fedd62ef4ab83f7a9f50f55920a403dc2d87"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch108_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch108_final.md",
+      "source_sha256": "ec88e2f30779caa9dd7701fdb178d727efaa862f11c34694ac028c812c12be67",
+      "output_sha256": "3fe85cec7291bbc2665508c0bf3f2fc5125c093195f11d86909d518d79a97d04"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch109_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch109_final.md",
+      "source_sha256": "103e844b5583444d2b669df0a1821f9a3fa2398ca6f50eb88df229e2917a7139",
+      "output_sha256": "b1af4182533dcbfca7f6d734e116f529b527c6e82c7cad1c72311daccdc5df0c"
+    },
+    {
+      "source_path": "raws_jp/arc_7/arc07_ch110_jp.md",
+      "final_path": "final_chapters/arc_7/arc07_ch110_final.md",
+      "source_sha256": "d2e81a066ce10572b0b4ad426d27c30007f2637bab679975f368db798f6b6be3",
+      "output_sha256": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794"
     }
   ]
 }
