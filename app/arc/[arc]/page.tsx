@@ -52,7 +52,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
             <h1>{arc.name ?? arc.shortTitle}</h1>
             <p className="arc-facts">
               {arc.chapterCount > 0
-                ? `${arc.chapterCount} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far. ${formatWords(words)}, ${formatAbout(words)} of reading.`
+                ? `${arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${arc.chapterCount} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}. ${formatWords(words)}, ${formatAbout(words)} of reading.`
                 : "Nothing from this arc is translated yet."}
             </p>
             <div className="hero-actions">
@@ -68,7 +68,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
       <div className="shell arc-contents">
         {arc.entries.length
           ? <><h2>Chapters</h2><ChapterToc entries={arc.entries} /></>
-          : <p className="nothing-yet">Chapters will show up here as they’re finished. Until then, the arc is on <a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Syosetu</a> in the original Japanese.</p>}
+          : <p className="nothing-yet">Chapters go up here as they’re finished. Until then, the arc is on <a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Syosetu</a> in the original Japanese.</p>}
 
         <nav className="arc-neighbours" aria-label="Other arcs">
           {prevArc ? <Link href={`/arc/${prevArc.arcSlug}`}>Previous arc<strong>{prevArc.name ?? prevArc.title}</strong></Link> : <span />}

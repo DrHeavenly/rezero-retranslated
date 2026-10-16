@@ -12,6 +12,7 @@ export default function LibraryPage() {
   const arcs = getArcs();
   const open = arcs.filter((arc) => arc.chapterCount > 0);
   const sealed = arcs.filter((arc) => arc.chapterCount === 0);
+  const done = open.filter((arc) => arc.complete);
   const chapters = open.reduce((total, arc) => total + arc.chapterCount, 0);
   const words = open.reduce((total, arc) => total + arc.entries.reduce((sum, e) => sum + e.wordCount, 0), 0);
   const first = open[0]?.entries[0];
@@ -33,7 +34,9 @@ export default function LibraryPage() {
 
       <div className="shell">
         <p className="so-far">
-          So far: <strong>{chapters} {chapters === 1 ? "chapter" : "chapters"}</strong> of {open.map((a) => `Arc ${a.arc}`).join(" and ")}, {formatAbout(words)} of reading.
+          {done.length === open.length && open.length > 0
+            ? <>{open.map((a) => `Arc ${a.arc}`).join(" and ")} {open.length === 1 ? "is" : "are"} complete: <strong>{chapters} chapters</strong>, {formatAbout(words)} of reading.</>
+            : <>So far: <strong>{chapters} {chapters === 1 ? "chapter" : "chapters"}</strong> of {open.map((a) => `Arc ${a.arc}`).join(" and ")}, {formatAbout(words)} of reading.</>}
           {sealed.length > 0 && ` Arcs ${sealed[0].arc} to ${sealed[sealed.length - 1].arc} come after.`}
         </p>
       </div>
@@ -52,7 +55,7 @@ export default function LibraryPage() {
                     <span className="arc-num">Arc {arc.arc}</span>
                     <Link href={`/arc/${arc.arcSlug}`}>{arc.name ?? arc.title}</Link>
                   </h3>
-                  <p>{say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} {arc.chapterCount === 1 ? "chapter" : "chapters"} so far, {formatAbout(arcWords)}</p>
+                  <p>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
                 </div>
                 <ChapterToc entries={arc.entries} />
               </div>
@@ -62,13 +65,13 @@ export default function LibraryPage() {
 
         {sealed.length > 0 && (
           <ul className="sealed" aria-label="Arcs not translated yet">
-            {sealed.map((arc) => (
+            {sealed.map((arc, i) => (
               <li key={arc.arc} className="sealed-arc" data-arc={arc.arc}>
                 {arc.nameJa && <Genko text={arc.nameJa} rows={6} cell={30} />}
                 <div>
                   <p className="arc-num">Arc {arc.arc}</p>
                   <h3><Link href={`/arc/${arc.arcSlug}`}>{arc.name ?? arc.title}</Link></h3>
-                  <p>Not translated yet.</p>
+                  <p>{i === 0 && arcs.find((a) => a.arc === arc.arc - 1)?.complete ? "Up next." : "Not translated yet."}</p>
                 </div>
               </li>
             ))}

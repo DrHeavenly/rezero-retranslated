@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getAllChapters, getChapter, getAdjacentChapters } from "@/lib/chapters";
+import { getAllChapters, getArcs, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import { arcFullTitle, arcShortTitle } from "@/lib/arcs";
 import ChapterProse from "@/components/ChapterProse";
 import StoryMeta from "@/components/StoryMeta";
@@ -39,6 +39,9 @@ export default async function ChapterPage({
   const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(entry.filePath);
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
+  const arcs = getArcs();
+  const arcDone = !next && arcs.find((a) => a.arc === entry.arc)?.complete;
+  const nextArc = arcs.find((a) => a.arc === entry.arc + 1);
   const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel}`);
 
   return (
@@ -72,7 +75,9 @@ export default async function ChapterPage({
               <span className="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span>
             </Link>
           )}
-          {!next && <p className="nothing-yet" style={{ marginTop: 32 }}>This is the newest chapter. The next one goes up when it’s been checked.</p>}
+          {!next && (arcDone
+            ? <p className="nothing-yet" style={{ marginTop: 32 }}>That’s the end of {arcFullTitle(entry.arc)}.{nextArc && <> <Link href={`/arc/${nextArc.arcSlug}`}>{arcFullTitle(nextArc.arc)}</Link> is next.</>}</p>
+            : <p className="nothing-yet" style={{ marginTop: 32 }}>This is the newest chapter. The next one goes up as soon as it’s finished.</p>)}
           <div className="after-links">
             {prev ? <Link href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous: {prev.title}</Link> : <Link href={`/arc/${entry.arcSlug}`}>All of {arcShortTitle(entry.arc)}</Link>}
             <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read this chapter in Japanese<span className="sr-only"> (opens in a new tab)</span></a>

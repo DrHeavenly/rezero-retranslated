@@ -45,6 +45,8 @@ export interface ArcSummary {
   /** The arc's Japanese title, e.g. "狼の国" */
   nameJa?: string;
   chapterCount: number;
+  /** Every main chapter in the arc's raws has a published translation. */
+  complete: boolean;
   entries: ChapterEntry[];
 }
 
@@ -128,6 +130,25 @@ function splitHeading(heading: string): { kindLabel: string; title: string } {
 }
 
 /**
+ * Some finals set the whole title in quotation marks and others don't. Unless the
+ * Japanese title is itself quoted, drop the wrapping marks so the library reads evenly.
+ */
+function unquoteTitle(title: string, titleJa?: string): string {
+  if (titleJa && /^[「『"“]/.test(titleJa)) return title;
+  const m = title.match(/^[“"](.+)[”"]$/);
+  return m && !/[“”"]/.test(m[1]) ? m[1] : title;
+}
+
+/** How many main chapters the arc has in raws_jp, or 0 where none are on disk. */
+function rawChapterCount(arc: number): number {
+  try {
+    return fs.readdirSync(path.join(REPO_ROOT, "raws_jp", `arc_${arc}`)).filter((name) => /^arc\d+_ch\d+[a-z]?_jp\.md$/i.test(name)).length;
+  } catch {
+    return 0;
+  }
+}
+
+/**
  * The source title, read from the raw associated with this published final: the first
  * line of a raw is "第七章１　『洗礼』", and the part in 『』 is the title.
  */
@@ -177,7 +198,11 @@ function parseFile(filePath: string): ChapterEntry {
   }
   while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
 
-  const { kindLabel, title } = splitHeading(heading);
+  const split = splitHeading(heading);
+  const titleJa = sourceTitle(filePath);
+  const title = unquoteTitle(split.title, titleJa);
+  const kindLabel = split.kindLabel;
+  if (title !== split.title) heading = `${kindLabel} — ${title}`;
   const body = bodyLines.join("\n");
 
   return {
@@ -189,7 +214,7 @@ function parseFile(filePath: string): ChapterEntry {
     heading,
     title,
     kindLabel,
-    titleJa: sourceTitle(filePath),
+    titleJa,
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
@@ -232,6 +257,7 @@ export function getArcs(): ArcSummary[] {
     .sort((a, b) => a - b)
     .map((arc) => {
       const entries = byArc.get(arc) ?? [];
+      const raws = rawChapterCount(arc);
       return {
         arc,
         arcSlug: entries[0]?.arcSlug ?? String(arc).padStart(2, "0"),
@@ -240,6 +266,7 @@ export function getArcs(): ArcSummary[] {
         name: arcName(arc),
         nameJa: arcNameJa(arc),
         chapterCount: entries.length,
+        complete: raws > 0 && entries.filter((e) => e.kind === "chapter").length >= raws,
         entries,
       };
     });
