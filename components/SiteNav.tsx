@@ -5,12 +5,11 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import SearchPalette from "@/components/SearchPalette";
 import type { SearchItem } from "@/lib/chapters";
-import { useTheme, setTheme, type Theme } from "@/lib/readingPrefs";
 
 const tabs = [
   { href: "/", label: "Library" },
-  { href: "/start", label: "Start here" },
-  { href: "/updates", label: "Updates" },
+  { href: "/if", label: "IF routes" },
+  { href: "/about", label: "About" },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -18,12 +17,11 @@ function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-export default function SiteNav({ index, hasIf = false }: { index: SearchItem[]; hasIf?: boolean }) {
+export default function SiteNav({ index }: { index: SearchItem[] }) {
   const pathname = usePathname();
-  const theme = useTheme();
-  const dark = theme === "dark";
+  const [dark, setDark] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const reading = /^\/arc\/[^/]+\/(?:ch|int)/.test(pathname) || pathname.startsWith("/if/");
+  useEffect(() => { setDark(document.documentElement.dataset.theme === "dark"); }, []);
 
   // "/" and ⌘K/Ctrl-K open search from anywhere, so a reader deep in a chapter
   // can look one up without reaching for the mouse.
@@ -44,16 +42,18 @@ export default function SiteNav({ index, hasIf = false }: { index: SearchItem[];
   }, [index.length]);
 
   function toggleTheme() {
-    const current = document.documentElement.dataset.theme as Theme;
-    setTheme(current === "light" ? "dark" : current === "dark" ? "warm" : "light");
+    const next = !dark;
+    setDark(next);
+    document.documentElement.dataset.theme = next ? "dark" : "light";
+    try { localStorage.setItem("rezero-theme", next ? "dark" : "light"); } catch { /* preferences are optional */ }
   }
 
-  const links = [...tabs, ...(hasIf ? [{ href: "/if", label: "IF routes" }] : [])].map(({ href, label }) => (
+  const links = tabs.map(({ href, label }) => (
     <Link key={href} href={href} className="nav-link" aria-current={isActive(pathname, href) ? "page" : undefined}>{label}</Link>
   ));
 
   return (
-    <header className="site-header" data-reader={reading}>
+    <header className="site-header">
       <div className="shell header-inner">
         <Link href="/" className="wordmark" aria-label="Re:Zero Re:Translated, home">
           {/* 訳: "translation", in a single manuscript square. */}
@@ -69,7 +69,7 @@ export default function SiteNav({ index, hasIf = false }: { index: SearchItem[];
               <kbd aria-hidden="true">/</kbd>
             </button>
           )}
-          <button type="button" className="icon-btn" onClick={toggleTheme} aria-label="Change reading theme" title="Light, dark, or warm theme">
+          <button type="button" className="icon-btn" onClick={toggleTheme} aria-label={dark ? "Use light theme" : "Use dark theme"} title={dark ? "Use light theme" : "Use dark theme"}>
             {dark
               ? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
               : <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" /></svg>}

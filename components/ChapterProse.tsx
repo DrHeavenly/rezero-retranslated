@@ -4,7 +4,6 @@ import { useMemo } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import { Ornament } from "@/components/art/Sigil";
 import { useDialogueAssist } from "@/lib/readingPrefs";
-import { passageHash } from "@/lib/passage";
 
 type MarkdownNode = {
   type?: string;
@@ -43,24 +42,6 @@ function speakerPlugin(speakers: string[]) {
   };
 }
 
-function passagePlugin() {
-  return (tree: MarkdownNode) => {
-    const seen = new Map<string, number>();
-    const text = (node: MarkdownNode): string => node.value ?? node.children?.map(text).join("") ?? "";
-    function visit(node: MarkdownNode) {
-      if (node.type === "paragraph") {
-        const hash = passageHash(text(node));
-        const occurrence = (seen.get(hash) ?? 0) + 1;
-        seen.set(hash, occurrence);
-        node.data ??= {};
-        node.data.hProperties = { ...node.data.hProperties, id: `p-${hash}-${occurrence}` };
-      }
-      node.children?.forEach(visit);
-    }
-    visit(tree);
-  };
-}
-
 /* The reading column is monochrome on purpose. A speaker label, a quoted block
    and a scene break all still need to be told apart from the prose around them,
    but they are told apart typographically — by small caps, by an indent, by a
@@ -83,8 +64,7 @@ function proseComponents(enabled: boolean): Components {
     p: ({ children, node }) => {
       const speaker = node?.properties?.["data-dialogue-speaker"];
       return (
-        <p id={typeof node?.properties?.id === "string" ? node.properties.id : undefined} data-passage="">
-          {typeof node?.properties?.id === "string" && <a className="paragraph-anchor" href={`#${node.properties.id}`} tabIndex={-1} aria-hidden="true">¶</a>}
+        <p>
           {enabled && typeof speaker === "string" && (
             /* Real capitals at a reduced size rather than `all-small-caps`:
                Source Serif 4's Google build ships tnum but not smcp, so the
@@ -113,7 +93,7 @@ function proseComponents(enabled: boolean): Components {
 export default function ChapterProse({ markdown, speakers }: { markdown: string; speakers: string[] }) {
   const enabled = useDialogueAssist();
   const components = useMemo(() => proseComponents(enabled), [enabled]);
-  const remarkPlugins = useMemo(() => speakers.length ? [passagePlugin, speakerPlugin(speakers)] : [passagePlugin], [speakers]);
+  const remarkPlugins = useMemo(() => speakers.length ? [speakerPlugin(speakers)] : [], [speakers]);
 
   return (
     // Type size belongs to `.prose-body` in globals.css, which is where the

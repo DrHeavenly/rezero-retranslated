@@ -13,10 +13,6 @@ npm run dev
 
 Open http://localhost:3000/ for the library or http://localhost:3000/arc/07/ch001 for the first chapter. For production: `npm run build`, then `npm run start`. The app uses Next.js 16, React 19, TypeScript and Tailwind 4. Fonts are bundled with their license. No environment variables are required to read local content.
 
-The library has compact arc summaries, grouped chapter lists, exact chapter jumps, Japanese-title search, and optional title hiding. The reader saves paragraph-level progress locally and marks completion only when requested. Old visit-based progress migrates as opened chapters. Reading history can be exported and imported between devices.
-
-Arc pages offer versioned EPUB downloads and explicit offline saving. Offline copies include only chapters already published by the existing gate; refreshing a saved arc preserves the old copy until the replacement is complete. Passage reports copy text to the clipboard and do not send messages or link to the private repository. Public canonical links default to `https://rezero-retranslated.vercel.app`; set `NEXT_PUBLIC_SITE_URL` to use a different public host.
-
 ## Produce a translation
 
 Use the `translate-chapter` or `translate-batch` skill in `.claude/skills/` (shared through `.agents/skills/`). The [worker protocol](docs/translation/workflow.md) defines source preparation, separate writer/reviewer handoffs and acceptance. `python3 tools/translation.py --help` lists the commands; `python3 tools/batch_status.py` shows remaining numbered chapters and IF parts without reading chapter prose.
@@ -33,9 +29,6 @@ Experiments stay in `evals/runs/` and cannot become production finals. Names and
 python3 tools/test_instruments.py
 npm run lint
 npm run build
-npm run test:reader
 ```
-
-For the browser regression suite, build first, install Chromium with `npx playwright install chromium`, then run `npm run test:reader:browser`. On a machine with Google Chrome installed, use `PLAYWRIGHT_CHANNEL=chrome npm run test:reader:browser` instead. Tests start a local production server on port 3100 and use isolated browser profiles. They cover mobile entry, catalog order, search, bookmarks, completion, preferences, copy-only reports, EPUB validity, canonical URLs, and offline recovery.
 
 The instrument suite checks run isolation, supported formatting, provenance, stale handoffs, replacements, matching Python/TypeScript receipt decisions and site exception boundaries. It does not measure semantic translation quality. The [decision study](archive/2026-10-06-reset/evaluations/runs/S20261006-finalists/REPORT.md) records the small GPT-6.1-Sol comparison that motivated this workflow; it does not establish universal model optimality.

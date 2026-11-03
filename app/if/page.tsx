@@ -5,7 +5,7 @@ import { formatMinutes } from "@/lib/readingStats";
 import EmptyCollection from "@/components/EmptyCollection";
 import { ReadMark } from "@/components/ReadingProgress";
 
-export function generateMetadata(): Metadata { return { title: "IF routes", alternates: { canonical: "/if" }, robots: { index: getIfStories().length > 0, follow: true } }; }
+export const metadata: Metadata = { title: "IF routes" };
 
 export default function IfPage() {
   const stories = getIfStories();
@@ -14,7 +14,7 @@ export default function IfPage() {
       <EmptyCollection
         mark="if"
         title="No IF routes yet."
-        description="No IF routes are available in this edition yet."
+        description="IF routes are side stories where one choice goes the other way and the story never comes back. They’ll be listed here once they’re translated."
       />
     );
   }
@@ -28,7 +28,7 @@ export default function IfPage() {
             <Link className="route-row" href={`/if/${s.story}`}>
               <span>
                 <h2>{s.label}</h2>
-                {s.blurb && <p className="spoiler-title">{s.blurb}</p>}
+                {s.blurb && <p>{s.blurb}</p>}
               </span>
               <span className="toc-side"><ReadMark href={`/if/${s.story}`} /><span>{formatMinutes(s.wordCount)}</span></span>
             </Link>

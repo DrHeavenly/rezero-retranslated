@@ -8,9 +8,8 @@ import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import IfSigil from "@/components/art/IfSigil";
 import { ifAccent } from "@/lib/palette";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
-import ReaderBar from "@/components/ReaderBar";
-import PassageActions from "@/components/PassageActions";
-import { VisitRecorder, CompletionButton } from "@/components/ReadingProgress";
+import ReadingOptions from "@/components/ReadingOptions";
+import { VisitRecorder } from "@/components/ReadingProgress";
 
 export function generateStaticParams() {
   return getIfStories().map((s) => ({ story: s.story }));
@@ -23,7 +22,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { story } = await params;
   const s = getIfStory(story);
-  return { title: s ? s.label : "IF route", alternates: { canonical: s ? `/if/${s.story}` : undefined } };
+  return { title: s ? s.heading : "IF route" };
 }
 
 export default async function IfStoryPage({ params }: { params: Promise<{ story: string }> }) {
@@ -34,36 +33,32 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
   const sourceUrl = ifSourceUrl(story.story) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(story.filePath);
   const href = `/if/${story.story}`;
-  const identity = { href, title: story.title, kindLabel: story.label, context: "IF routes", revision: story.revision };
 
   return (
     <main className="reader">
-      <VisitRecorder {...identity} />
+      <VisitRecorder href={href} title={story.title} kindLabel={story.label} context="IF routes" />
       <div className="measure">
-        <header className="reader-head" id="chapter-top">
+        <header className="reader-head">
           <p className="reader-crumb"><Link href="/if">IF routes</Link>, {story.label}</p>
           <div className="reader-title">
             <div>
               <h1>{story.title}</h1>
-              <StoryMeta wordCount={story.wordCount} />
+              <StoryMeta blurb={story.blurb} wordCount={story.wordCount} />
             </div>
             <IfSigil story={story.story} size={88} style={{ color: ifAccent(story.story) }} />
           </div>
         </header>
 
-      </div>
-      <ReaderBar label={story.label} contentsHref="/if" hasSpeakerMap={speakers.length > 0} />
-      <div className="measure">
+        <ReadingOptions hasSpeakerMap={speakers.length > 0} />
+
         <ChapterProse markdown={story.body} speakers={speakers} />
 
         <footer className="chapter-end">
           <p className="end-line">End of {story.label}</p>
-          <div className="completion-action"><CompletionButton {...identity} /></div>
           <div className="after-links">
             <Link href="/if">All IF routes</Link>
-            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{ifSourceUrl(story.story) ? "This route in Japanese" : "Japanese novel index"} ↗</a>
+            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read this route in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
           </div>
-          <PassageActions href={href} label={story.label} revision={story.revision} />
         </footer>
       </div>
     </main>

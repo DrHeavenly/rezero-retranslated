@@ -3,7 +3,6 @@ import path from "node:path";
 import type { SearchItem } from "@/lib/chapters";
 import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
-import { createHash } from "node:crypto";
 
 /**
  * Static data layer for IF-route stories (alternate-timeline side stories),
@@ -30,7 +29,6 @@ export interface IfStory {
   /** Prose word count, for the length figures on the index and reading page */
   wordCount: number;
   filePath: string;
-  revision: string;
 }
 
 const REPO_ROOT = process.cwd();
@@ -175,7 +173,6 @@ function parseFile(filePath: string): IfStory {
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
-    revision: createHash("sha256").update(raw).digest("hex").slice(0, 12),
   };
 }
 
