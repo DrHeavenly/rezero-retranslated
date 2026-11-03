@@ -2,7 +2,7 @@
 
 import { useMemo, useSyncExternalStore } from "react";
 
-/* Where the reader left off, and which chapters they have opened. Both live in
+/* Where the reader left off, and which chapters they have finished. Both live in
    localStorage only: nothing leaves the browser, and a reader without storage
    simply sees no "continue" card and no read marks. */
 
@@ -13,8 +13,17 @@ export interface LastRead {
   context: string;
 }
 
+export interface ReadingPosition {
+  paragraph: string;
+  /** Fraction of the paragraph above the reading line, independent of text size. */
+  offset: number;
+}
+
 const LAST_KEY = "rezero-last-read";
-const READ_KEY = "rezero-read";
+const positionKey = (href: string) => `rezero-position:${href}`;
+// The old rezero-read key counted visits; keep it untouched, but never treat
+// those visits as completed chapters.
+const READ_KEY = "rezero-completed";
 const CHANGE = "rezero-progress-change";
 
 function subscribe(callback: () => void) {
@@ -53,6 +62,33 @@ export function useLastRead(): LastRead | null {
   }, [raw]);
 }
 
+function parsePosition(raw: string | null): ReadingPosition | null {
+  try {
+    const value = JSON.parse(raw ?? "null") as ReadingPosition | null;
+    return value && typeof value.paragraph === "string" && /^p-\d+$/.test(value.paragraph) && Number.isFinite(value.offset) && value.offset >= 0 && value.offset <= 1 ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+export function getReadingPosition(href: string): ReadingPosition | null {
+  return parsePosition(read(positionKey(href)));
+}
+
+export function useReadingPosition(href?: string): ReadingPosition | null {
+  const raw = useRaw(positionKey(href ?? ""));
+  return useMemo(() => parsePosition(raw), [raw]);
+}
+
+export function saveReadingPosition(entry: LastRead, position: ReadingPosition) {
+  try {
+    window.localStorage.setItem(positionKey(entry.href), JSON.stringify(position));
+    recordVisit(entry);
+  } catch {
+    /* progress is optional */
+  }
+}
+
 export function useReadSet(): Set<string> {
   const raw = useRaw(READ_KEY);
   return useMemo(() => {
@@ -68,12 +104,20 @@ export function useReadSet(): Set<string> {
 export function recordVisit(entry: LastRead) {
   try {
     window.localStorage.setItem(LAST_KEY, JSON.stringify(entry));
-    const current = JSON.parse(read(READ_KEY) ?? "[]");
-    const list: string[] = Array.isArray(current) ? current : [];
-    if (!list.includes(entry.href)) {
-      list.push(entry.href);
-      window.localStorage.setItem(READ_KEY, JSON.stringify(list));
-    }
+    window.dispatchEvent(new Event(CHANGE));
+  } catch {
+    /* progress is optional */
+  }
+}
+
+export function setCompleted(href: string, completed: boolean) {
+  try {
+    let current: unknown;
+    try { current = JSON.parse(read(READ_KEY) ?? "[]"); } catch { current = []; }
+    const list = new Set<string>(Array.isArray(current) ? current.filter((value) => typeof value === "string") : []);
+    if (completed) list.add(href);
+    else list.delete(href);
+    window.localStorage.setItem(READ_KEY, JSON.stringify([...list]));
     window.dispatchEvent(new Event(CHANGE));
   } catch {
     /* progress is optional */

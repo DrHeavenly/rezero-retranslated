@@ -49,16 +49,19 @@ export default function LibraryPage() {
           return (
             <section key={arc.arc} id={`arc-${arc.arc}`} className="arc-block" data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`}>
               {arc.nameJa && <Genko text={arc.nameJa} cell={52} />}
-              <div>
-                <div className="arc-head">
-                  <h3 id={`arc-${arc.arc}-title`}>
-                    <span className="arc-num">Arc {arc.arc}</span>
-                    <Link href={`/arc/${arc.arcSlug}`}>{arc.name ?? arc.title}</Link>
-                  </h3>
-                  <p>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
-                </div>
+              <details className="arc-details">
+                <summary className="arc-summary">
+                  <div className="arc-head">
+                    <h3 id={`arc-${arc.arc}-title`}>
+                      <span className="arc-num">Arc {arc.arc}</span>
+                      {arc.name ?? arc.title}
+                    </h3>
+                    <p>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
+                  </div>
+                </summary>
+                <p className="arc-overview"><Link href={`/arc/${arc.arcSlug}`}>Arc overview</Link></p>
                 <ChapterToc entries={arc.entries} />
-              </div>
+              </details>
             </section>
           );
         })}

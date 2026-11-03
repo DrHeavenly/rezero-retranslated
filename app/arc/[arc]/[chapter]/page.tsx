@@ -8,7 +8,9 @@ import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
-import { VisitRecorder } from "@/components/ReadingProgress";
+import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
+import ReadingPositionRecorder from "@/components/ReadingPosition";
+import PassageReport from "@/components/PassageReport";
 import Genko from "@/components/Genko";
 import { formatMinutes } from "@/lib/readingStats";
 
@@ -47,6 +49,7 @@ export default async function ChapterPage({
   return (
     <main className="reader" data-arc={entry.arc}>
       <VisitRecorder href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
+      <ReadingPositionRecorder key={href} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
       <div className="measure">
         <header className="reader-head">
           <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
@@ -65,6 +68,7 @@ export default async function ChapterPage({
 
         <footer className="chapter-end">
           <p className="end-line">End of {entry.kindLabel}</p>
+          <ChapterCompletion key={href} href={href} />
           {next && (
             <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next">
               <span>
@@ -81,6 +85,7 @@ export default async function ChapterPage({
           <div className="after-links">
             {prev ? <Link href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous: {prev.title}</Link> : <Link href={`/arc/${entry.arcSlug}`}>All of {arcShortTitle(entry.arc)}</Link>}
             <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read this chapter in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
+            <PassageReport key={href} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
           </div>
         </footer>
       </div>

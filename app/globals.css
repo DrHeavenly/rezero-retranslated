@@ -186,6 +186,14 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .arc-head h3 a:hover { color: var(--arc); }
 .arc-head .arc-num { display: block; margin-bottom: 6px; font-size: 18px; font-weight: 500; color: var(--arc); }
 .arc-head p { font-size: 16px; color: var(--soft); }
+.arc-summary { display: flex; align-items: center; gap: 24px; cursor: pointer; list-style: none; }
+.arc-summary::-webkit-details-marker { display: none; }
+.arc-summary .arc-head { flex: 1; margin-bottom: 0; }
+.arc-summary::after { content: ""; flex-shrink: 0; width: 10px; height: 10px; margin: 0 4px 6px; border-right: 1.5px solid var(--soft); border-bottom: 1.5px solid var(--soft); transform: rotate(45deg); }
+.arc-details[open] > .arc-summary::after { transform: rotate(225deg); margin-bottom: -6px; }
+.arc-summary:hover h3 { color: var(--arc); }
+.arc-overview { margin: 20px 0 12px; font-size: 15px; color: var(--soft); }
+.arc-overview a:hover { color: var(--arc); }
 
 .toc { border-top: 1px solid var(--rule-strong); }
 .toc-row { display: grid; grid-template-columns: 3.5ch minmax(0, 1fr) auto; align-items: baseline; gap: 20px; padding: 16px 8px; border-bottom: 1px solid var(--rule); }
@@ -266,6 +274,10 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .chapter-end { margin-top: 80px; }
 .end-line { display: flex; align-items: center; gap: 16px; font-size: 17px; color: var(--soft); }
 .end-line::before, .end-line::after { content: ""; flex: 1; height: 1px; background: var(--rule-strong); }
+.chapter-completion { margin-top: 8px; text-align: center; }
+.chapter-completion button { min-height: 44px; padding: 4px 8px; border: 0; background: transparent; font-size: 15px; color: var(--soft); cursor: pointer; }
+.chapter-completion button:hover { color: var(--ink); }
+.chapter-completion button[aria-pressed="true"] { color: var(--arc, var(--shu)); }
 .next-chapter { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; margin-top: 40px; padding: 28px 32px; border-radius: 8px; background: var(--ink); color: var(--on-ink); }
 .next-chapter .next-where { display: block; font-size: 16px; color: color-mix(in srgb, var(--on-ink) 70%, transparent); }
 .next-chapter strong { display: block; margin-top: 6px; font-size: 34px; line-height: 1.1; font-weight: 600; letter-spacing: -.02em; }
@@ -276,6 +288,19 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .after-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; margin-top: 24px; font-size: 17px; }
 .after-links a { color: var(--soft); }
 .after-links a:hover { color: var(--ink); }
+.passage-report-link { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--soft); }
+.passage-report-link:hover { color: var(--ink); }
+.passage-report-selection { position: fixed; z-index: 45; bottom: calc(16px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); min-height: 44px; padding: 10px 18px; border: 1px solid var(--rule-strong); border-radius: 6px; background: var(--sheet); color: var(--ink); box-shadow: 0 4px 20px #0002; }
+.passage-dialog { position: fixed; inset: 0; margin: auto; width: min(36rem, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow: auto; padding: 24px; border: 1px solid var(--rule-strong); border-radius: 8px; background: var(--paper); color: var(--body); }
+.passage-dialog::backdrop { background: #0008; }
+.passage-dialog form { display: grid; gap: 20px; }
+.passage-dialog-head, .passage-dialog-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.passage-dialog-head h2 { font-size: 26px; line-height: 1.2; }
+.passage-dialog .report-field { display: grid; gap: 8px; }
+.passage-dialog label .quiet { display: inline; }
+.passage-dialog textarea { display: block; width: 100%; min-height: 6em; padding: 10px 12px; resize: vertical; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--sheet); color: var(--ink); font: inherit; font-size: 16px; line-height: 1.5; }
+.passage-dialog .passage-report-output { min-height: 14em; }
+.passage-dialog-actions [role="status"] { font-size: 15px; color: var(--soft); }
 
 @media (max-width: 640px) {
   .prose-body { font-size: calc(1.125rem * var(--text-zoom)); line-height: 1.7; }

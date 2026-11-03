@@ -64,7 +64,7 @@ function proseComponents(enabled: boolean): Components {
     p: ({ children, node }) => {
       const speaker = node?.properties?.["data-dialogue-speaker"];
       return (
-        <p>
+        <p id={typeof node?.position?.start.offset === "number" ? `p-${node.position.start.offset}` : undefined} data-reader-paragraph="">
           {enabled && typeof speaker === "string" && (
             /* Real capitals at a reduced size rather than `all-small-caps`:
                Source Serif 4's Google build ships tnum but not smcp, so the

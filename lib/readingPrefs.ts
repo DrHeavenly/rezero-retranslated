@@ -12,6 +12,7 @@ function createPreference<T>(
   fallback: T,
 ) {
   const changeEvent = `${storageKey}-change`;
+  let sessionValue = fallback;
 
   function subscribe(callback: () => void) {
     const onStorage = (event: StorageEvent) => {
@@ -25,14 +26,19 @@ function createPreference<T>(
     };
   }
 
-  const getSnapshot = () => read(window.localStorage.getItem(storageKey));
+  const getSnapshot = () => {
+    try { return read(window.localStorage.getItem(storageKey)); }
+    catch { return sessionValue; }
+  };
 
   return {
     // The server has no localStorage, so every preference renders at its
     // fallback and corrects itself on hydration.
     useValue: () => useSyncExternalStore(subscribe, getSnapshot, () => fallback),
     setValue(value: T) {
-      window.localStorage.setItem(storageKey, String(value));
+      sessionValue = value;
+      try { window.localStorage.setItem(storageKey, String(value)); }
+      catch { /* Reading controls still work for this session. */ }
       window.dispatchEvent(new Event(changeEvent));
     },
   };
