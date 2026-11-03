@@ -39,3 +39,5 @@ __pycache__/
 /archive/legacy/
 /translations/work/
 /evals/runs/
+/test-results/
+/playwright-report/

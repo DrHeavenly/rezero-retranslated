@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile chapter reading depth</title>
+<style>
+html, body { margin: 0; color: var(--foreground); font-family: var(--font-sans); }
+#chapter-depth { display: grid; gap: 8px; }
+#chapter-depth h3, #chapter-depth p { margin: 0; font-size: inherit; font-weight: 400; }
+#chapter-depth h3 { font-weight: 500; }
+#chapter-depth .context { color: var(--muted-foreground); }
+#chapter-depth svg { display: block; width: 100%; height: 230px; overflow: visible; }
+#chapter-depth svg text { fill: var(--foreground); font-family: var(--font-sans); font-size: 12px; }
+#chapter-depth .frame, #chapter-depth .screen-line { fill: none; stroke: var(--border); stroke-width: 1; }
+#chapter-depth .screen-line { stroke: var(--foreground); stroke-dasharray: 3 4; opacity: .55; }
+#chapter-depth .bar { fill: var(--chart-1); }
+</style>
+</head>
+<body>
+<div id="chapter-depth">
+  <h3>Mobile: where the chapter prose begins</h3>
+  <p class="context">Arc 7, Chapter 1 · 390 × 844 viewport · default settings</p>
+  <svg role="img" aria-label="Our local site starts the prose at 622 CSS pixels below the page top, and Witch Cult Translations at 1686 pixels. The first screen ends at 844 pixels. This is a single-chapter layout observation, not loading speed."></svg>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('chapter-depth');
+  const svg = root.querySelector('svg');
+  const data = [{ label: 'Our local site', value: 622 }, { label: 'Witch Cult Translations', value: 1686 }];
+  const limit = Math.ceil(Math.max(...data.map(d => d.value)) * 1.05 / 100) * 100;
+  function draw() {
+    const width = svg.clientWidth;
+    if (!width) return;
+    const left = 32, right = width - 12, span = right - left;
+    const x = value => left + value / limit * span;
+    svg.setAttribute('viewBox', `0 0 ${width} 230`);
+    let marks = `<rect class="frame" x="${left}" y="15" width="${span}" height="146"/>`;
+    data.forEach((d, i) => {
+      const row = 35 + i * 75;
+      marks += `<text x="${left + 8}" y="${row}">${d.label}</text>`;
+      marks += `<text x="${right - 8}" y="${row}" text-anchor="end">${d.value.toLocaleString()} px</text>`;
+      marks += `<rect class="bar" x="${left}" y="${row + 10}" width="${x(d.value) - left}" height="24"/>`;
+    });
+    [45, 120].forEach(y => { marks += `<line class="screen-line" x1="${x(844)}" x2="${x(844)}" y1="${y}" y2="${y + 24}"/>`; });
+    marks += `<text x="${left}" y="180">0</text>`;
+    marks += `<text x="${x(844)}" y="180" text-anchor="middle">844 · first screen</text>`;
+    marks += `<text x="${right}" y="180" text-anchor="end">${limit.toLocaleString()}</text>`;
+    marks += `<text class="axis-title" data-axis="x" x="${left + span / 2}" y="211" text-anchor="middle">Distance below page top (CSS px)</text>`;
+    marks += `<text class="axis-title" data-axis="y" x="13" y="88" text-anchor="middle" transform="rotate(-90 13 88)">Site</text>`;
+    svg.innerHTML = marks;
+  }
+  new ResizeObserver(draw).observe(svg);
+  draw();
+})();
+</script>
+</body>
+</html>

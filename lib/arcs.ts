@@ -1,6 +1,11 @@
 /** Canonical project arc titles and the library sections opened for this edition. */
 export const LIBRARY_ARCS = [7, 8, 9, 10] as const;
 
+export const ARC_DESCRIPTIONS: Record<number, string> = {
+  7: "A new country, unfamiliar rules, and the long road home.",
+  8: "The story in the Empire continues.",
+};
+
 const ARC_NAMES: Record<number, string> = {
   1: "The Tumultuous First Day", // 怒涛の一日目
   2: "The Turbulent Week", // 激動の一週間

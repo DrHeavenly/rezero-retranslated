@@ -1,108 +1,34 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import {
-  TEXT_ZOOM_MAX,
-  TEXT_ZOOM_MIN,
-  TEXT_ZOOM_STEP,
-  setDialogueAssist,
-  setTextZoom,
-  useDialogueAssist,
-  useTextZoom,
-} from "@/lib/readingPrefs";
-
-/* Reading settings, as one quiet line under the chapter title. Both are
-   presentation only: neither touches the text. */
+import { useEffect, useRef, useState } from "react";
+import { setDialogueAssist, setHideTitles, setLineHeight, setReadingFont, setReadingWidth, setTextZoom, setTheme,
+  useDialogueAssist, useHideTitles, useLineHeight, useReadingFont, useReadingWidth, useTextZoom, useTheme, TEXT_ZOOM_MAX, TEXT_ZOOM_MIN, type Theme } from "@/lib/readingPrefs";
 
 export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
-  const dialogue = useDialogueAssist();
-  const zoom = useTextZoom();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
-
-  // Text size multiplies into the prose from the document element, which is
-  // also where the pre-paint script in the root layout sets it — so the
-  // chapter is already at the reader's size on the first frame.
+  const zoom = useTextZoom(), font = useReadingFont(), spacing = useLineHeight(), width = useReadingWidth(), theme = useTheme(), spoilers = useHideTitles(), dialogue = useDialogueAssist();
+  const [open, setOpen] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    document.documentElement.style.setProperty("--text-zoom", String(zoom));
-  }, [zoom]);
-
-  return (
-    <div className="reading-tools" role="group" aria-label="Reading settings">
-      <span className="tool">
-        Text size
-        <Step
-          direction={-1}
-          label="Smaller text"
-          disabled={!mounted || zoom <= TEXT_ZOOM_MIN}
-          onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)}
-        />
-        <span aria-live="polite" className="tool-value">
-          {mounted ? `${Math.round(zoom * 100)}%` : "100%"}
-        </span>
-        <Step
-          direction={1}
-          label="Larger text"
-          disabled={!mounted || zoom >= TEXT_ZOOM_MAX}
-          onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)}
-        />
-      </span>
-
-      {hasSpeakerMap && (
-        <Switch
-          label="Show who's speaking"
-          enabled={dialogue}
-          disabled={!mounted}
-          onToggle={() => setDialogueAssist(!dialogue)}
-        />
-      )}
-    </div>
-  );
-}
-
-/* One step of the text size: goes dim rather than disappearing at either limit. */
-function Step({
-  direction,
-  label,
-  disabled,
-  onPress,
-}: {
-  direction: -1 | 1;
-  label: string;
-  disabled: boolean;
-  onPress: () => void;
-}) {
-  return (
-    <button type="button" aria-label={label} disabled={disabled} onClick={onPress} className="tool-step">
-      <span aria-hidden="true">{direction === 1 ? "+" : "−"}</span>
-    </button>
-  );
-}
-
-function Switch({
-  label,
-  enabled,
-  disabled,
-  onToggle,
-}: {
-  label: string;
-  enabled: boolean;
-  disabled: boolean;
-  onToggle: () => void;
-}) {
-  return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={enabled}
-      disabled={disabled}
-      onClick={onToggle}
-      className="tool-switch"
-      title="Adds speaker names before lines of dialogue. The translation itself doesn't change."
-    >
-      <span aria-hidden="true" className="track"><span className="thumb" /></span>
-      <span>{label}</span>
-    </button>
-  );
+    if (!open) return;
+    const overflow = document.body.style.overflow;
+    dialog.current?.showModal(); document.body.style.overflow = "hidden";
+    return () => { document.body.style.overflow = overflow; trigger.current?.focus(); };
+  }, [open]);
+  return <>
+    <button ref={trigger} type="button" className="quiet-button settings-trigger" onClick={() => setOpen(true)} aria-label="Reading settings" aria-haspopup="dialog"><span aria-hidden="true">Aa</span> <span>Reading settings</span></button>
+    {open && <dialog ref={dialog} className="reader-settings" aria-labelledby="settings-title" onCancel={(event) => { event.preventDefault(); setOpen(false); }}>
+      <div className="dialog-heading"><h2 id="settings-title">Reading settings</h2><button type="button" className="quiet-button" onClick={() => setOpen(false)}>Close</button></div>
+      <div className="settings-grid">
+        <div className="size-setting"><span>Text size</span><div className="tool"><button type="button" className="tool-step" aria-label="Smaller text" disabled={zoom <= TEXT_ZOOM_MIN} onClick={() => setTextZoom(zoom - .1)}>−</button><output>{Math.round(zoom * 100)}%</output><button type="button" className="tool-step" aria-label="Larger text" disabled={zoom >= TEXT_ZOOM_MAX} onClick={() => setTextZoom(zoom + .1)}>+</button></div></div>
+        <label>Typeface<select value={font} onChange={(event) => setReadingFont(event.target.value as "serif" | "sans")}><option value="serif">Serif</option><option value="sans">Sans serif</option></select></label>
+        <label>Line spacing<select value={spacing} onChange={(event) => setLineHeight(Number(event.target.value))}><option value={1.5}>Compact</option><option value={1.72}>Comfortable</option><option value={2}>Spacious</option></select></label>
+        <label>Column width<select value={width} onChange={(event) => setReadingWidth(Number(event.target.value))}><option value={34}>Narrow</option><option value={42}>Standard</option><option value={50}>Wide</option></select></label>
+        <label>Theme<select value={theme} onChange={(event) => setTheme(event.target.value as Theme | "system")}><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option><option value="warm">Warm</option></select></label>
+        <label className="setting-check"><input type="checkbox" checked={spoilers} onChange={(event) => setHideTitles(event.target.checked)} />Hide chapter titles while browsing</label>
+        {hasSpeakerMap && <label className="setting-check"><input type="checkbox" checked={dialogue} onChange={(event) => setDialogueAssist(event.target.checked)} />Show who’s speaking</label>}
+      </div>
+      <button type="button" className="quiet-button" onClick={() => { setTextZoom(1); setReadingFont("serif"); setLineHeight(1.72); setReadingWidth(42); }}>Reset text settings</button>
+    </dialog>}
+  </>;
 }

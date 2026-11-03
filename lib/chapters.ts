@@ -3,6 +3,10 @@ import path from "node:path";
 import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
 import { isPublishedFinal, publicationSourcePath } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
+import { createHash } from "node:crypto";
+import { expectedChapters, isArcConcluded } from "@/lib/sourceCatalog";
+import { publicationDates } from "@/lib/publicationMetadata";
+import { chapterSourceUrl } from "@/lib/source";
 
 /**
  * Static data layer: reads accepted or explicitly approved *_final.md files at build time only.
@@ -31,6 +35,10 @@ export interface ChapterEntry {
   /** Prose word count, for the length figures on the reading page */
   wordCount: number;
   filePath: string;
+  revision: string;
+  publishedAt?: string;
+  revisedAt?: string;
+  sourceUrl?: string;
 }
 
 export interface ArcSummary {
@@ -45,6 +53,10 @@ export interface ArcSummary {
   /** The arc's Japanese title, e.g. "狼の国" */
   nameJa?: string;
   chapterCount: number;
+  mainCount: number;
+  variantCount: number;
+  interludeCount: number;
+  expectedCount: number;
   /** Every main chapter in the arc's raws has a published translation. */
   complete: boolean;
   entries: ChapterEntry[];
@@ -64,6 +76,7 @@ export interface SearchItem {
   arc?: number;
   number?: number;
   kind?: ChapterKind;
+  slug?: string;
 }
 
 const REPO_ROOT = process.cwd();
@@ -139,15 +152,6 @@ function unquoteTitle(title: string, titleJa?: string): string {
   return m && !/[“”"]/.test(m[1]) ? m[1] : title;
 }
 
-/** How many main chapters the arc has in raws_jp, or 0 where none are on disk. */
-function rawChapterCount(arc: number): number {
-  try {
-    return fs.readdirSync(path.join(REPO_ROOT, "raws_jp", `arc_${arc}`)).filter((name) => /^arc\d+_ch\d+[a-z]?_jp\.md$/i.test(name)).length;
-  } catch {
-    return 0;
-  }
-}
-
 /**
  * The source title, read from the raw associated with this published final: the first
  * line of a raw is "第七章１　『洗礼』", and the part in 『』 is the title.
@@ -156,7 +160,7 @@ function sourceTitle(finalPath: string): string | undefined {
   try {
     const sourcePath = publicationSourcePath(finalPath);
     if (!sourcePath) return undefined;
-    const raw = fs.readFileSync(path.join(REPO_ROOT, sourcePath), "utf-8");
+    const raw = fs.readFileSync(path.join(REPO_ROOT, "raws_jp", sourcePath.slice("raws_jp/".length)), "utf-8");
     const first = raw.split(/\r?\n/).find((line) => line.trim()) ?? "";
     return first.match(/『(.+)』/)?.[1];
   } catch {
@@ -218,6 +222,9 @@ function parseFile(filePath: string): ChapterEntry {
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
+    revision: createHash("sha256").update(raw).digest("hex").slice(0, 12),
+    sourceUrl: chapterSourceUrl(arc, kind, number, numberSlug.match(/[a-z]$/i)?.[0] || ""),
+    ...publicationDates(filePath),
   };
 }
 
@@ -257,7 +264,8 @@ export function getArcs(): ArcSummary[] {
     .sort((a, b) => a - b)
     .map((arc) => {
       const entries = byArc.get(arc) ?? [];
-      const raws = rawChapterCount(arc);
+      const expected = expectedChapters(arc);
+      const published = new Set(entries.filter((e) => e.kind === "chapter").map((e) => e.slug));
       return {
         arc,
         arcSlug: entries[0]?.arcSlug ?? String(arc).padStart(2, "0"),
@@ -266,7 +274,11 @@ export function getArcs(): ArcSummary[] {
         name: arcName(arc),
         nameJa: arcNameJa(arc),
         chapterCount: entries.length,
-        complete: raws > 0 && entries.filter((e) => e.kind === "chapter").length >= raws,
+        mainCount: entries.filter((e) => e.kind === "chapter" && !/[a-z]$/i.test(e.slug)).length,
+        variantCount: entries.filter((e) => e.kind === "chapter" && /[a-z]$/i.test(e.slug)).length,
+        interludeCount: entries.filter((e) => e.kind === "interlude").length,
+        expectedCount: expected.length,
+        complete: isArcConcluded(arc) && expected.length > 0 && expected.every((e) => published.has(e.slug)),
         entries,
       };
     });
@@ -305,5 +317,17 @@ export function getSearchIndex(): SearchItem[] {
     arc: e.arc,
     number: e.number,
     kind: e.kind,
+    slug: e.slug,
   }));
+}
+
+export function arcCountLabel(arc: ArcSummary): string {
+  const counts = [`${arc.mainCount} chapters`];
+  if (arc.variantCount) counts.push(`${arc.variantCount} B chapters`);
+  if (arc.interludeCount) counts.push(`${arc.interludeCount} ${arc.interludeCount === 1 ? "interlude" : "interludes"}`);
+  return counts.join(" + ");
+}
+
+export function arcVersion(arc: ArcSummary): string {
+  return createHash("sha256").update(arc.entries.map((entry) => entry.revision).join(":")).digest("hex").slice(0, 12);
 }
