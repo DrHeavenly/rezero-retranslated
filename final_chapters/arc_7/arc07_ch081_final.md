@@ -1,4 +1,4 @@
-# Chapter 81 — “The Heroine and the Clown”
+# Chapter 81 — The Heroine and the Clown
 
 —Under the rule of its current Emperor, Vincent Vollachia, the Sacred Vollachian Empire had entered an era of peace unprecedented since the founding of the nation.
 
@@ -108,7 +108,7 @@ Since the sword scar across her cheek had also been dealt to her by her father r
 
 Roswaal had first become acquainted with her back in his teens—when Serina had visited the Kingdom of Lugunica on business, and he had lent a hand in resolving a dispute that broke out there.
 
-To put it simply, he had saved Serina’s life when she was targeted by assassins, and furthermore exposed that the attack had been ordered by her own father who viewed her as a threat, forging a surprisingly deep tie with House Dracroy.
+To put it simply, he had saved Serina’s life when she was targeted by assassins, and furthermore exposed that the attack had been ordered by her own father who resented her presence, forging a surprisingly deep tie with House Dracroy.
 
 That said, since Serina’s personality hadn’t changed a bit before or after that harrowing ordeal, her fierce, flame-like way of being was clearly something she had been born with.
 
@@ -122,7 +122,7 @@ Every last bit of Roswaal’s life existed solely for the sake of the wish sunk 
 
 At present, Roswaal and Ram had parted ways with Emilia’s group to visit the domain of High Countess Dracroy in the northwestern part of the Empire, holding an audience with its lord, Serina Dracroy.
 
-Needless to say, the purpose of their visit was securing Subaru and Rem, who had vanished from the Pleiades Watchtower and been flung far into the lands of the Empire—though as far as Roswaal himself was concerned, securing Subaru alone would have sufficed, he wasn’t foolish enough to speak that thought aloud.
+Needless to say, the purpose of their visit was securing Subaru and Rem, who had vanished from the Pleiades Watchtower and were thought to have been flung far into the lands of the Empire—though as far as Roswaal himself was concerned, securing Subaru alone would have sufficed, he wasn’t foolish enough to speak that thought aloud.
 
 In any case, theirs was a journey to bring their missing family members back to the Kingdom.
 
@@ -154,7 +154,7 @@ And what she had just pointed out was indeed one of the possibilities Roswaal ha
 
 By the time Roswaal and his party entered the Empire, the embers of rebellion were already sending up smoke. And the firefighting efforts that had always stamped out such sparks at the sign stage up to now had failed to bear fruit.
 
-If one judged that the odds of this escalating into a full-scale civil war were high, then naturally there had to be a driving cause behind it.
+If one judged that the odds of this escalating into a full-scale rebellion were high, then naturally there had to be a cause to rally behind.
 
 And that cause was—,
 
@@ -198,7 +198,7 @@ Because while Serina didn’t pour her lifeblood into brewing tea, she poured ev
 
 “Hmm…”
 
-Pressing him to cut off any avenue of retreat, as Roswaal met his old friend’s green eyes, he noticed Ram beside him glancing at his profile.
+As Serina pressed him, cutting off any avenue of retreat, Roswaal met his old friend’s green eyes and noticed Ram beside him glancing at his profile.
 
 Sensitive to the shift in the room’s atmosphere, she too had surely picked up on how badly things could go depending on how he answered.
 
@@ -258,7 +258,7 @@ However, not every citizen of the Empire was nearly as reasonable as she was.
 
 Although he shrugged his shoulders playfully as he said it, Roswaal’s own strategic value on a battlefield was nothing to scoff at, either.
 
-Even if he couldn’t match the “Sword Saint,” simply flying through the sky and raining down magic was enough to wipe out thousands of rank-and-file soldiers single-handedly. Given a favorable battlefield, he could even push an entire front line back all by himself.
+Even if he couldn’t match the “Sword Saint,” simply flying through the sky and raining down magic was enough to wipe out thousands of rank-and-file soldiers single-handedly. Given a favorable battlefield, he could even break through the front line all by himself.
 
 “Unlike the stories about the ‘Sword Saint,’ that part I can believe without a second thought. Since I’ve seen a glimpse of it with my own two eyes, after all.”
 
@@ -282,7 +282,7 @@ And the exact same restriction applied to Emilia, who was currently operating se
 
 “In her case, however, there is always the risk that she will lose her temper on the spot and forget all about it.”
 
-“Thaaaaat part will have to rely on the children traveling with her, mind you. Well, given the circumstances, even Garfiel ought to be able to act as a brake, so there is no need to worry overly much, no need at all.”
+“Thaaaaat part will have to rely on the children traveling with her, mind you. Well, given the circumstances, even Garfiel ought to be able to act as a brake, so no need to worry overly much, no need to worry overly much.”
 
 In fact, had he not trusted them to manage that much, he never could have split the party into two groups in the first place.
 
@@ -300,7 +300,7 @@ Beside Roswaal and Ram’s exchange, Serina leaned forward from her backrest and
 
 Narrowing her eyes ever so slightly, Serina murmured that in a quiet voice.
 
-Nothing in his own plans matched that phrasing, making Roswaal furrow his brow at the odd note in her voice. Before he could ask what she meant by it, however, Ram nodded with a “Yes,”
+Unable to think what she meant, Roswaal furrowed his brow at the odd note in her voice. Before he could ask what she meant by it, however, Ram nodded with a “Yes,”
 
 “There is someone we must bring back no matter what. Someone who, to Ram, is as dear as life itself.”
 
@@ -348,7 +348,7 @@ What lay beyond the immediate rebellion that had already broken out was the star
 
 So long as the rebel faction had a sound head on its shoulders and harbored no reckless ambitions of picking a fight with the Kingdom, the war between the two nations and the rivers of blood Roswaal had spoken of could be avoided.
 
-Naturally, if the Emperor’s side cleanly suppressed the rebellion first, nothing could be simpler.
+Naturally, if the Emperor’s side cleanly suppressed the rebellion, nothing could be better.
 
 “However this civil war may be settled, having its spearhead turned toward Lugunica afterward would put us in a bind. A conflict with the Empire is an event not included in my schedule, you see.”
 
@@ -398,7 +398,7 @@ As for what she “saw,” Roswaal had a terrible feeling about it.
 
 “Sounds like you’re curious about how I got to know this man. Going by the look of things, the two of you have known each other for a fair number of years yourselves…”
 
-“It has been ten years to the day.”
+“It has been exactly ten years.”
 
 “Then my acquaintance with him runs a little longer than yours. Ram, can you hold your liquor?”
 
@@ -418,7 +418,7 @@ Apparently, they were about to plunge headfirst into drinking over stories from 
 
 Giving up on persuading Serina when she refused to listen, Roswaal looked toward Ram for help.
 
-Just as Roswaal wanted to bring Subaru back, Ram had come to the Empire to bring back her other half, Rem. Having answered Serina’s probing questions so earnestly earlier, surely Ram would steer this woman whose mind was now set on liquor back toward a productive discussion.
+Just as Roswaal wanted to bring Subaru back, Ram had come to the Empire to bring back her other half, Rem. Having answered Serina’s probing questions so earnestly earlier, perhaps Ram could steer this woman whose mind was now set on liquor back toward a productive discussion.
 
 However—,
 
@@ -442,9 +442,9 @@ From the moment he decided to visit an old friend and ask for her help, he had b
 
 “As it happens, another guest of mine just left right before the two of you arrived. Because she was quite the lively companion, I was just about to feel rather lonely here.”
 
-“Were you on close terms with that guest as well?”
+“Were you on close terms with those guests as well?”
 
-“Strictly speaking, the one I was close friends with was that guest’s late husband, but yes. She ought to be back before long, so I’ll introduce you when she returns. For now, more importantly—”
+“Strictly speaking, the one I was close friends with was that guest’s husband, but yes. She ought to be back before long, so I’ll introduce you when she returns. For now, more importantly—”
 
 Rising to her feet, Serina walked over to a display cabinet in the corner of the room. When she opened its doors, bottles of liquor of all shapes and sizes were lined up inside, offering a glimpse of her refined tastes as a connoisseur.
 

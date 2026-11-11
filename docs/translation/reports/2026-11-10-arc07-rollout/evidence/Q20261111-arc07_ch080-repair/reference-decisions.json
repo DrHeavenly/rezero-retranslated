@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "pending": 0,
+  "decisions": [
+    {
+      "source_term": "\u30b5\u30f3\u30c9\u30e9\u30fb\u30d9\u30cd\u30c7\u30a3\u30af\u30c8",
+      "english": "Sandra Benedict",
+      "decision": "adopt",
+      "record": "glossary/arc_7.md",
+      "basis": "Independent complete-source reviewer supports retained candidate form; no conflicting canonical entry found.",
+      "candidate_byte_changes_required": false
+    },
+    {
+      "source_term": "\u8328\u306e\u6212\u3081",
+      "english": "Curse of Thorns",
+      "decision": "adopt",
+      "record": "glossary/arc_7.md",
+      "basis": "Independent complete-source reviewer supports retained candidate form; no conflicting canonical entry found.",
+      "candidate_byte_changes_required": false
+    }
+  ],
+  "reviewer_reconciled": true,
+  "frozen_packet_unchanged": true,
+  "output_sha256": "3dffaa39c36611a9f6fe7f79c7536a72dbc37a1cf5bf867003daacf6e4506bc8",
+  "basis": "Reviewed candidate already uses each adopted form; no text changes or frozen-reference changes."
+}

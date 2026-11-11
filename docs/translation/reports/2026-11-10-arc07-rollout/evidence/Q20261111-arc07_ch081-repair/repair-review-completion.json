@@ -1,0 +1,144 @@
+{
+  "disposition": "repair_sufficient",
+  "unresolved_count": 0,
+  "reviewer_identity": {
+    "assigned_role": "q081_review",
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "basis": "runtime disclosure in session instructions"
+    }
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch081_jp.md",
+    "sha256": "498d8f16220a6834ae924395e93ba510e1849082e9ff707b5964648324d9a8d6"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch081-repair/repair-stage1.md",
+    "sha256": "05a1bd80166c28f93148c1d3bda46f5d7c16fc86ce628f4e01b64c4cde2fef9d"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch081-repair/reviewed.md",
+    "sha256": "3be707fefd71081ee5ec133e16afa9840af98a51446dfa9aa29a89099479202d"
+  },
+  "findings": [
+    {
+      "id": "Q081-R01",
+      "reason": "At source line 201, Serina is the actor pressing Roswaal and blocking his escape. The English fronted participial clause dangled onto Roswaal, obscuring the actor. Made Serina the explicit subject; preserved Roswaal meeting her eyes and noticing Ram watching his profile.",
+      "status": "corrected",
+      "source_line_range": [
+        201,
+        201
+      ],
+      "input_line_range": [
+        201,
+        201
+      ],
+      "output_line_range": [
+        201,
+        201
+      ]
+    }
+  ],
+  "reference_proposals": [
+    {
+      "source_term": "灼熱公",
+      "proposed_english": "Scorching Lord",
+      "source_lines": [
+        39,
+        41,
+        191
+      ],
+      "reason": "Retained source-supported epithet; no record returned by targeted Scorching lookup. Propose recording this title for Serina.",
+      "shared_reference_edited": false
+    },
+    {
+      "source_term": "親竜儀",
+      "proposed_english": "Dragonfriend Ceremony",
+      "source_lines": [
+        365
+      ],
+      "reason": "Retained source-supported ritual title, consistent with the settled Dragonfriend Kingdom rendering. Targeted Dragonfriend lookup returned no ritual-specific record.",
+      "shared_reference_edited": false
+    },
+    {
+      "source_term": "ナツミ・シュバルツ",
+      "proposed_english": "Natsumi Schwarz",
+      "source_lines": [
+        465
+      ],
+      "reason": "Retained name as supplied at the final reveal; targeted Natsumi lookup returned no record. Propose recording the spelling without resolving the identity.",
+      "shared_reference_edited": false
+    }
+  ],
+  "coverage": {
+    "unit": "arc07_ch081",
+    "unit_count": 1,
+    "complete_source_comparison": true,
+    "source_line_ranges": [
+      [
+        1,
+        465
+      ]
+    ],
+    "source_body_paragraph_count": 232,
+    "input_english_read_before_source_comparison": true,
+    "input_line_ranges": [
+      [
+        1,
+        465
+      ]
+    ],
+    "final_complete_english_read": true,
+    "output_line_ranges": [
+      [
+        1,
+        465
+      ]
+    ],
+    "changed_passage_source_recheck": {
+      "source_line_ranges": [
+        [
+          197,
+          205
+        ]
+      ],
+      "output_line_ranges": [
+        [
+          201,
+          201
+        ]
+      ],
+      "complete": true
+    },
+    "omissions": [],
+    "display_truncation_retrieval": "Initial combined English display was truncated. Explicitly retrieved English lines 1–165, 166–330, 331–465 before source comparison. References explicitly retrieved 1–94, 95–240, 241–322. Japanese explicitly retrieved 1–200, 201–340, 341–465. Final English reread retrieved the same three complete ranges without truncation.",
+    "repairer_findings_consulted": false
+  },
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch081-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "report_path": "translations/work/Q20261111-arc07_ch081-repair/checks.json",
+    "semantic_accuracy": "not measured by this command",
+    "body_paragraph_alignment": {
+      "source": 232,
+      "output": 232
+    },
+    "changed_paragraph_count": 1
+  },
+  "provenance": {
+    "writer_provenance": "unavailable as specified in assignment",
+    "acceptance_performed": false,
+    "writer_json_created": false,
+    "reviewer_json_created": false,
+    "authorship_attestation_created": false
+  },
+  "telemetry": null
+}

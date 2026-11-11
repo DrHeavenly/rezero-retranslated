@@ -192,3 +192,12 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 062 (settled 2026-11-11)
 
 - **Gustav’s 本職 → this officer** — carry the source-marked military self-designation in Arc 7, matching the existing shared register in glossary/if_routes.md. His ordinary 私 and unmarked implicit first person remain ordinary first person; do not add the device where absent.
+
+## Rollout reference reconciliation — chapters 079–081
+
+- **Sandra Benedict** (サンドラ・ベネディクト) — project spelling retained and independently source-reviewed in ch. 79/80; preserve the source’s timing of names and identity disclosures.
+- **Curse of Thorns** (茨の戒め) — ch. 80’s named curse; use the source’s conceptual italics where applicable. Do not collapse it into bodily resurrection.
+- **Scorching Lord** (灼熱公) — Serina’s epithet in ch. 81; retain the source’s title/name distinction.
+- **Dragonfriend Ceremony** (親竜儀) — ritual title in ch. 81, consistent with the Dragonfriend Kingdom.
+- **Natsumi Schwarz** (ナツミ・シュバルツ) — source-disclosed name in ch. 81; do not add an identity explanation.
+- **Tinoss** (ティノス) — retained project spelling for the name in Garfiel’s ch. 79 proverb. The kana do not uniquely determine the Latin spelling; do not invent an identity or explanation.

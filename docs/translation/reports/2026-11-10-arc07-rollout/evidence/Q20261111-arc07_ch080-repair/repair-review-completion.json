@@ -1,0 +1,200 @@
+{
+  "disposition": "pass",
+  "unresolved_count": 0,
+  "reference_proposals": [
+    {
+      "japanese": "サンドラ・ベネディクト",
+      "english": "Sandra Benedict",
+      "decision": "adopt",
+      "source_lines": [
+        469,
+        469
+      ],
+      "rationale": "The source explicitly names サンドラ・ベネディクト at line 469 following the account of Yorna’s preceding life as Priscilla’s mother. Sandra directly fits サンドラ; Benedict matches the established Priska Benedict surname returned from glossary/if_routes.md:10. No additional identity is inserted before the source names her.",
+      "reviewed_output_uses_form": true,
+      "adoption_requires_byte_change": false
+    },
+    {
+      "japanese": "茨の戒め",
+      "english": "Curse of Thorns",
+      "decision": "adopt",
+      "source_lines": [
+        429,
+        465,
+        501
+      ],
+      "rationale": "The complete explanation expressly calls this a curse: it binds the departed soul to repeated earthly reincarnations until undone. Thorns preserves 茨 and its connection with the King of Thorns; Curse renders the binding supernatural force in this context. The entangling and undoing language at line 465 retains the restraint sense of 戒め. It is explicitly distinguished from bodily resurrection at lines 443–453.",
+      "reviewed_output_uses_form": true,
+      "adoption_requires_byte_change": false
+    }
+  ],
+  "findings": [],
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch080_jp.md",
+    "sha256": "3e64a99ebe736338d8a658a7b35a0d4abcd10b577cecb8468a640e0922d1082e",
+    "bytes": 32160,
+    "lines": 519
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch080-repair/repair-stage1.md",
+    "sha256": "3dffaa39c36611a9f6fe7f79c7536a72dbc37a1cf5bf867003daacf6e4506bc8",
+    "bytes": 31206,
+    "lines": 519
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch080-repair/reviewed.md",
+    "sha256": "3dffaa39c36611a9f6fe7f79c7536a72dbc37a1cf5bf867003daacf6e4506bc8",
+    "bytes": 31206,
+    "lines": 519
+  },
+  "reviewer_identity": {
+    "role": "q080_review",
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "identity_basis": "Runtime-provided model and effort; no separate provider telemetry available."
+  },
+  "coverage": {
+    "unit": "arc07_ch080",
+    "complete_source": true,
+    "source_line_ranges": [
+      [
+        1,
+        519
+      ]
+    ],
+    "input_line_ranges": [
+      [
+        1,
+        519
+      ]
+    ],
+    "output_line_ranges": [
+      [
+        1,
+        519
+      ]
+    ],
+    "comparison_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        519
+      ]
+    ],
+    "omissions": [],
+    "nonblank_units": 260,
+    "body_paragraphs_including_wordless_beats": 257,
+    "title_count": 1,
+    "scene_break_count": 2,
+    "scene_break_lines": [
+      159,
+      467
+    ],
+    "paragraph_alignment": "All 260 nonblank source units correspond to English units on the same numbered lines.",
+    "initial_english_read_complete": true,
+    "every_japanese_paragraph_compared": true,
+    "final_english_read_complete": true,
+    "final_english_read_ranges": [
+      [
+        1,
+        259
+      ],
+      [
+        260,
+        519
+      ]
+    ],
+    "truncated_displays": false,
+    "changed_passage_source_recheck": {
+      "changed_passages": 0,
+      "status": "not applicable: no byte changes"
+    },
+    "proposal_passages_source_rechecked": [
+      [
+        429,
+        465
+      ],
+      [
+        469,
+        471
+      ],
+      [
+        501,
+        517
+      ]
+    ]
+  },
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch080-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "normalization_changed_candidate": false,
+    "semantic_accuracy": "Independently reviewed against complete Japanese; not measured by mechanical command."
+  },
+  "proposal_adjudications": [
+    {
+      "japanese": "サンドラ・ベネディクト",
+      "english": "Sandra Benedict",
+      "decision": "adopt",
+      "source_lines": [
+        469,
+        469
+      ],
+      "rationale": "The source explicitly names サンドラ・ベネディクト at line 469 following the account of Yorna’s preceding life as Priscilla’s mother. Sandra directly fits サンドラ; Benedict matches the established Priska Benedict surname returned from glossary/if_routes.md:10. No additional identity is inserted before the source names her.",
+      "reviewed_output_uses_form": true,
+      "adoption_requires_byte_change": false
+    },
+    {
+      "japanese": "茨の戒め",
+      "english": "Curse of Thorns",
+      "decision": "adopt",
+      "source_lines": [
+        429,
+        465,
+        501
+      ],
+      "rationale": "The complete explanation expressly calls this a curse: it binds the departed soul to repeated earthly reincarnations until undone. Thorns preserves 茨 and its connection with the King of Thorns; Curse renders the binding supernatural force in this context. The entangling and undoing language at line 465 retains the restraint sense of 戒め. It is explicitly distinguished from bodily resurrection at lines 443–453.",
+      "reviewed_output_uses_form": true,
+      "adoption_requires_byte_change": false
+    }
+  ],
+  "reference_lookups": {
+    "tool": "tools/references.py",
+    "queries": [
+      "グルービー モグロ プリスカ ベネディクト サンドラ 茨の戒め 不死王の秘蹟 オド・ラグナ 狼人 土鼠人",
+      "Groovy",
+      "Moguro",
+      "Priska",
+      "Benedict",
+      "Sandra",
+      "Curse of Thorns",
+      "Sacrament",
+      "Od Lagna",
+      "wolfkin",
+      "molekin"
+    ],
+    "relevant_records": [
+      "glossary/if_routes.md:10",
+      "GLOSSARY.md:22"
+    ],
+    "shared_references_modified": false
+  },
+  "byte_changes": 0,
+  "provenance_limitation": "Saved repair lacks writer provenance. This review does not establish writer provenance or authorize acceptance.",
+  "telemetry": null
+}

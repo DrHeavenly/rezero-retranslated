@@ -34,11 +34,11 @@ Toward that end, Subaru had deliberately used the name of someone Emilia and the
 
 And Zikr had met Subaru while he was going by that alias.
 
-Which was why Zikr was referring to Subaru as “Natsumi.” That was what had gotten tangled up inside Emilia’s head.
+Which was probably why Zikr was referring to Subaru as “Natsumi.” That was what had gotten tangled up inside Emilia’s head.
 
 “Wait a second? In that case, why is he calling him ‘Miss’ Natsumi, though…”
 
-“Speak, mop-head. It is almost time for Betty to go back to sleep again, I suppose.”
+“Speak, mop-head, in fact. It is almost time for Betty to go back to sleep again, I suppose.”
 
 “Ah, right. That’s right. I’m sorry—right now I need to put Beatrice first.”
 
@@ -104,7 +104,7 @@ Both because Abel, Zikr, and the others had risen in rebellion against him like 
 
 Emilia too had learned that the reason no major wars had broken out in the Vollachian Empire over the past several years was thanks to the achievements of Emperor Vincent Vollachia. Whatever Vincent himself felt inside, at the very least, he had kept building a world without war.
 
-And now that peace had been shattered: if he lost, his country would be stolen from him, and even if he won, he would have been forced to fight his own people.
+And now that peace had been shattered: if he lost, his country would be stolen from him, and even if he won, he himself would still have ended up fighting.
 
 “Like this, it’s as if the moment someone got angry, it was already decided that things would end painfully.”
 
@@ -140,7 +140,7 @@ And to Emilia, that difference felt like the revulsion Abel harbored toward Suba
 
 “—Zikr, coordinate with those who have begun raising voices of rebellion. Fan a stronger wind and build the blaze higher. Until the black smoke reaches the imperial capital itself.”
 
-“Are you certain, sir? Under our original plan, the ‘Nine Divine Generals’ were…”
+“Are you certain, sir? Under our original plan, the *Nine Divine Generals* were…”
 
 “That was strictly a secondary objective. What matters is establishing the overall theater of war. While Groovy’s and Moguro’s stances warrant concern, the situation has changed.”
 
@@ -158,7 +158,7 @@ Either way—,
 
 ***
 
-“Emilia, be careful, I suppose. No matter how far we go, in this country, the only ones who truly care about Subaru for Subaru’s own sake are Betty and the rest of us, in fact.”
+“Emilia, be careful, in fact. No matter how far we go, in this country, the only ones who truly care about Subaru for Subaru’s own sake are Betty and the rest of us, I suppose.”
 
 After the meeting in the great hall wrapped up, right before drifting back off to sleep, Beatrice had left Emilia with those words.
 
@@ -166,7 +166,7 @@ Although the discussion had bounced all over the place, when narrowing the focus
 
 “Because Subaru isn’t the sort of boy who can just sit back and take it easy while everyone around him is fighting because of him.”
 
-“Indeed, I suppose.”
+“Indeed, in fact.”
 
 Otto and Abel had reasoned that whichever side of the Empire captured him, Subaru’s life was guaranteed. Since that was what the smart people concluded, it was probably true as far as it went.
 
@@ -188,7 +188,7 @@ Making sure to clearly communicate their goals and policy ahead of time was impo
 
 If you didn’t let people know whether you would be home in time for dinner, the meal Frederica and Petra worked hard to cook might go to waste.
 
-“Subaru always used to say that *ho-ren-so*—reporting, contacting, and consulting—is super important, too. Though I still don’t really get what spinach has to do with it…”
+“Subaru always used to say that *ho-ren-so* is important, too. Though I don’t really know what *horenso* is…”
 
 “Building your case on such shaky knowledge, you certainly have nerve bringing this talk to me. Was that nerve of yours cultivated by your experiences being persecuted as a half-devil?”
 
@@ -224,7 +224,7 @@ As Priscilla closed one eye and gestured for her to go on, Emilia nodded.
 
 Having left the city hall behind, Emilia walked side by side with her down the street. Neither her attendant Schult nor Al was anywhere to be seen, and as Emilia glanced around looking for the two of them,
 
-“It’s been that way ever since the Royal Selection began. You say mean things, Priscilla, and you cut people off mid-sentence, buuut you always have a proper conversation with them. You lend them an ear, don’t you.”
+“It’s been that way ever since the Royal Selection began. You say mean things, Priscilla, and you cut people off mid-sentence, but you always have a proper conversation with them. You lend them an ear, don’t you.”
 
 “Even I cannot fathom every last thing in this world by myself. How could I not be curious to hear what manner of drivel might fly out of the mouths of those other than myself?”
 
@@ -286,7 +286,7 @@ Even so, if Priscilla was the person Emilia thought she was—,
 
 Even when she flatly dismissed something as pointless, she never used brute force to silence the other person.
 
-Though Emilia couldn’t help feeling she was taking slight advantage of the fact that Priscilla wasn’t the type to stoop to that.
+Though Emilia couldn’t help feeling she was taking slight advantage of Priscilla’s position, which made it difficult for her to do that.
 
 In any event,
 
@@ -304,11 +304,11 @@ In any event,
 
 Given a sidelong glance from those crimson eyes, Emilia twisted her lips at not getting a straight answer.
 
-While she probably wasn’t being praised, unless she knew specifically what she had gotten wrong, she couldn’t fix it even if she wanted to.
+While her words probably weren’t very welcome, unless she knew specifically what she had gotten wrong, she couldn’t fix it even if she wanted to.
 
 Since Priscilla getting along well with Abel and Zikr had to be right, was asking her to pass Emilia’s camp’s policy along to everyone else the part that was wrong?
 
-Even so, Emilia felt that having Priscilla tell them was much better than going to tell Abel herself.
+Even so, Emilia felt that having Priscilla tell them was much better than Emilia and her companions going to tell them directly.
 
 After all—,
 
@@ -322,7 +322,7 @@ Holding her open fan over her mouth, Priscilla let out a small chuckle in her th
 
 “To be disliked by the likes of you, who even tries making conversation with me—that man’s awkwardness truly knows no bounds.”
 
-“Mhm, I don’t dislike him. I just felt like he might be a little hard for me to get along with, is all.”
+“Hmph, I don’t dislike him. I just felt like he might be a little hard for me to get along with, is all.”
 
 “An accumulation of finding someone difficult or unpleasant is precisely what people call liking or disliking. Still, it is only natural that the lot of you would judge Abel so. —Because your reading of him is doubtless correct.”
 
@@ -346,7 +346,7 @@ Naturally, the reunited mother and daughter must have stayed behind to talk abou
 
 “Fool. Do not lump me together with yourself. I doubt it, yet don’t tell me the reason you came sidling up to me was because you felt some sense of kinship over that?”
 
-“Not that I didn’t feel a little bit of that, buuut is that wrong? Wait—does that mean Yorna-san is the mother who raised you, Priscilla? If so, that surprises me too! Because I was also…”
+“Not that I didn’t feel a little bit of that, but is that wrong? Wait—does that mean Yorna-san is the mother who raised you, Priscilla? If so, that surprises me too. Because I was also…”
 
 “Do not make me call you a fool over and over again, fool. You are jumping to conclusions there as well.”
 
@@ -374,7 +374,7 @@ After a brief pause of silence, however, Priscilla spoke:
 
 “An old tale. Do you know of it?”
 
-“Um, yes, I know it. Because Milady Petra likes stories like that.”
+“Um, yes, I know it. Well, because Milady Petra likes stories like that.”
 
 At the title that unexpectedly slipped from Priscilla’s lips, Emilia blinked her eyes wide and nodded.
 
@@ -382,7 +382,7 @@ She had been taught that “Iris and the King of Thorns” was one of the old le
 
 Although Emilia had only heard a brief summary of it from Petra, it was apparently a love story between an ancient Vollachian Emperor called the “King of Thorns” and a girl named “Iris.”
 
-Unfortunately, Petra had told Emilia she was still a little too young to appreciate the romance of it—,
+Unfortunately, Petra had told Emilia she was still unable to appreciate what made it interesting—,
 
 “What about that story? Is it a story you like, Priscilla?”
 
@@ -390,7 +390,7 @@ Unfortunately, Petra had told Emilia she was still a little too young to appreci
 
 “Connected to… the mother-daughter relationship between you and Yorna-san, and an old fairy tale?”
 
-“—Iris and the King of Thorns joined hands and guided a civil war engulfing the many races of the Empire to an end. However, right before the two lovers whose hearts beat as one could be wed, they were struck down by betrayal, bringing the curtain down upon the tale.”
+“—Iris and the King of Thorns joined hands and guided a civil war engulfing the many races of the Empire to an end. However, right before the two lovers whose hearts beat as one could be wed, they were betrayed, bringing the curtain down upon the tale.”
 
 “…It’s a sad story, isn’t it.”
 
@@ -440,17 +440,17 @@ Which was—,
 
 “A dead person’s… soul?”
 
-“While I hear there also exists a secret art called the ‘Sacrament of the Immortal King’ that revives even the dead, whether it truly exists is considered dubious at best. This ‘Curse of Thorns,’ however, can be called a curse born of undying, unquenchable love.”
+“While I hear there also exists a secret art called the *Sacrament of the Immortal King* that revives even the dead, whether it truly exists is considered dubious at best. This *Curse of Thorns*, however, can be called a curse born of undying, unquenchable love.”
 
-While talk of reviving the dead was startling enough, what mattered here wasn’t that, but the other secret art she had called a “curse.”
+While talk of reviving the dead was startling enough, what mattered here wasn’t that, but the other secret art she had called a *curse*.
 
-What became of the souls of the dead was something that had come up at the Pleiades Watchtower as well, with the “Tomes of the Dead” into which the memories of the deceased were burned.
+What became of the souls of the dead was something that had come up at the Pleiades Watchtower as well, with the *Tomes of the Dead* into which the memories of the deceased were burned.
 
-And the existence of those “Tomes of the Dead” left no doubt that a soul truly existed inside human beings.
+And the existence of those *Tomes of the Dead* left no doubt that a soul truly existed inside human beings.
 
 “Wait—what does dragging a soul back down to the earth mean? Does it mean coming back to life?”
 
-“It does not work out so conveniently. The body of the dead Iris had been torn to pieces; even if her soul returned, it could not sustain life within it. In the first place, the ‘Curse of Thorns’ possesses no such power.”
+“It does not work out so conveniently. The body of the dead Iris had been torn to pieces; even if her soul returned, it could not sustain life within it. In the first place, the *Curse of Thorns* possesses no such power.”
 
 “Then what happens to it? If there’s no body left—”
 
@@ -458,7 +458,7 @@ If there was no body for the returned soul to enter, where was the soul supposed
 
 At Emilia’s question, Priscilla slowly lowered her gaze. Turning away from the sky, her crimson eyes fixed squarely upon Emilia’s violet-blue eyes, and—,
 
-“Need you even ask? If a soul does not return to Od Lagna, it returns to the earth without undergoing its proper cleansing and enters the next vessel. —One might call it rebirth, or reincarnation.”
+“Need you even ask? If a soul does not return to Od Lagna, it returns to the earth without undergoing the treatment it would normally receive and enters the next vessel. —One might call it rebirth, or reincarnation.”
 
 “————”
 
@@ -488,7 +488,7 @@ Only natural. —Not even the mistress of the demon city could easily take in st
 
 Lowering her eyes at Abel’s reply, her long eyelashes trembling, Yorna fell into thought as well.
 
-Her unexpected reunion with Priscilla had sent massive ripples spreading through Yorna’s heart. Because it was a reality she had written off as forever impossible, unable to hold onto even a shred of hope, let alone expectation.
+Her unexpected reunion with Priscilla had sent great, great ripples spreading through Yorna’s heart. Because it was a reality she had written off as forever impossible, unable to hold onto even a shred of hope, let alone expectation.
 
 Having that impossibility overturned and standing face-to-face with Priscilla alive and well was a joy beyond Yorna’s wildest dreams, while at the same time it must have been a terrifying gamble for Abel.
 
