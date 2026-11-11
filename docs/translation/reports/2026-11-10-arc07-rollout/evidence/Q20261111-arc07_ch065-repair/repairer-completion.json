@@ -1,0 +1,298 @@
+{
+  "logical_assignment": "q065_repairer",
+  "runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "host": "T3 Code through the Codex harness",
+    "basis": "exposed runtime_info"
+  },
+  "configured": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "coverage": {
+    "english_read_first": true,
+    "english_input_lines": [
+      1,
+      623
+    ],
+    "japanese_source_lines": [
+      1,
+      623
+    ],
+    "source_body_units": 311,
+    "english_body_units": 311,
+    "full_source_self_comparison": true,
+    "candidate_english_read": true,
+    "candidate_english_lines": [
+      1,
+      623
+    ],
+    "changed_passages_rechecked_against_source": true
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch065_jp.md",
+    "sha256": "2826738123cf07eb22079f4ccc2ec95c69fb363ff2103f09b7071b88c2852d77"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch065-repair/draft.md",
+    "sha256": "c4a765edb5d7cc73e844026e3de34ce78bce50d176f44a822f300d3036c76188",
+    "preserved_byte_for_byte": true
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch065-repair/repair-stage1.md",
+    "sha256": "8ef81aacfab95d74ec89beee2e768e15c35b93cbc05f36b14cb993e1b59b339f",
+    "actual_final_filename": "arc07_ch065_final.md"
+  },
+  "complete_source_comparison": true,
+  "changes": [
+    {
+      "id": "q065-r01",
+      "source_line": 67,
+      "reasons": [
+        "見つかっていないか expresses fear of discovery by Abel, reinforced by the following sentence about protection; clarify the direction of the concern."
+      ],
+      "before": "He was anxious about whether everyone he’d been separated from—especially Louis—had been found by the mean-spirited Abel.",
+      "after": "He was anxious that everyone he’d been separated from—especially Louis—might have been found by the mean-spirited Abel."
+    },
+    {
+      "id": "q065-r02",
+      "source_line": 87,
+      "reasons": [
+        "俺とタンザ identifies Subaru as speaker and includes him among those who fell into the lake."
+      ],
+      "before": "Apparently you and Tanza had fallen into the lake.",
+      "after": "Apparently Tanza and I had fallen into the lake."
+    },
+    {
+      "id": "q065-r03",
+      "source_line": 27,
+      "reasons": [
+        "Restore the explicit repeated connective それにそれに in Cecilus’s speech."
+      ],
+      "before": "Besides, whether this girl would actually wake up",
+      "after": "Besides, besides, whether this girl would actually wake up"
+    },
+    {
+      "id": "q065-r04",
+      "source_line": 99,
+      "reasons": [
+        "Restore the explicit でもでも repetition in Cecilus’s speech."
+      ],
+      "before": "Still, I think that raises your manliness factor",
+      "after": "Still, still, I think that raises your manliness factor"
+    },
+    {
+      "id": "q065-r05",
+      "source_line": 173,
+      "reasons": [
+        "諦めて means conceding; giving up the ghost introduces death or cessation not present in this sentence."
+      ],
+      "before": "Giving up the ghost, the lying Fake Cecilus",
+      "after": "Giving up, the lying Fake Cecilus"
+    },
+    {
+      "id": "q065-r06",
+      "source_line": 101,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "story-brain, Ceci, buuut I think",
+      "after": "story-brain, Ceci, but I think"
+    },
+    {
+      "id": "q065-r07",
+      "source_line": 137,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "reasoned with, buuut doesn’t",
+      "after": "reasoned with, but doesn’t"
+    },
+    {
+      "id": "q065-r08",
+      "source_line": 175,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "brother after parting ways with me, buuut going",
+      "after": "brother after parting ways with me, but going"
+    },
+    {
+      "id": "q065-r09",
+      "source_line": 219,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "scared to ask this, buuut Ceci",
+      "after": "scared to ask this, but Ceci"
+    },
+    {
+      "id": "q065-r10",
+      "source_line": 259,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "super confused, buuut things",
+      "after": "super confused, but things"
+    },
+    {
+      "id": "q065-r11",
+      "source_line": 485,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "not to use words, buuut if",
+      "after": "not to use words, but if"
+    },
+    {
+      "id": "q065-r12",
+      "source_line": 495,
+      "reasons": [
+        "Remove an added drawn-out vowel without corresponding source elongation; retain the wording and register."
+      ],
+      "before": "what that means, buuut it has",
+      "after": "what that means, but it has"
+    },
+    {
+      "id": "q065-r13",
+      "source_line": 383,
+      "reasons": [
+        "メスガキ explicitly makes Hiain’s insult gendered; restore the marked address without changing its target."
+      ],
+      "before": "Hey, you little brat, keep spouting nonsense",
+      "after": "Hey, you bratty little girl, keep spouting nonsense"
+    },
+    {
+      "id": "q065-r14",
+      "source_line": 401,
+      "reasons": [
+        "Restore the repeated 朝飯前 pivot from figurative ease to literal before breakfast; repeating piece of cake obscured this literary device."
+      ],
+      "before": "Getting milk from kids who couldn’t drink it was a piece of cake, and brushing his teeth before breakfast was a piece of cake too—that was the battle style of the school food fighter, Natsuki Subaru.",
+      "after": "Getting milk from kids who couldn’t drink it was something he could do before breakfast, and brushing his teeth was something he did before breakfast too—that was the battle style of the school food fighter, Natsuki Subaru."
+    },
+    {
+      "id": "q065-r15",
+      "source_line": 427,
+      "reasons": [
+        "After 骨以外を処理して, the 残骸 is the remaining bone; scraps incorrectly suggests uneaten meat."
+      ],
+      "before": "Polishing off everything on the bone-in meat except the bone and spitting the scraps onto the plate, Subaru looked at Weitz.",
+      "after": "Polishing off the meat and spitting the remaining bone onto the plate, Subaru looked at Weitz."
+    },
+    {
+      "id": "q065-r16",
+      "source_line": 571,
+      "reasons": [
+        "Restore the speaker’s uncertainty marked by かな."
+      ],
+      "before": "that would’ve made an even ten ‘units’ killed by that thing.",
+      "after": "that would’ve made an even ten ‘units’ killed by that thing, I think."
+    },
+    {
+      "id": "q065-r17",
+      "source_line": 239,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, as required by output.md."
+      ],
+      "before": "“infantilization,”",
+      "after": "*infantilization*,",
+      "occurrences": 1,
+      "source_lines": [
+        239
+      ]
+    },
+    {
+      "id": "q065-r18",
+      "source_line": 245,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, as required by output.md."
+      ],
+      "before": "“infantilized”",
+      "after": "*infantilized*",
+      "occurrences": 1,
+      "source_lines": [
+        245
+      ]
+    },
+    {
+      "id": "q065-r19",
+      "source_line": 373,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, as required by output.md."
+      ],
+      "before": "‘unit’",
+      "after": "*unit*",
+      "occurrences": 6,
+      "source_lines": [
+        373,
+        447,
+        455,
+        607
+      ]
+    },
+    {
+      "id": "q065-r20",
+      "source_line": 569,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, as required by output.md."
+      ],
+      "before": "‘units’",
+      "after": "*units*",
+      "occurrences": 2,
+      "source_lines": [
+        569,
+        571
+      ]
+    },
+    {
+      "id": "q065-r21",
+      "source_line": 263,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, retaining sentence punctuation, as required by output.md."
+      ],
+      "before": "“infantilized.”",
+      "after": "*infantilized*."
+    },
+    {
+      "id": "q065-r22",
+      "source_line": 457,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, retaining sentence punctuation, as required by output.md."
+      ],
+      "before": "‘unit,’",
+      "after": "*unit*,"
+    },
+    {
+      "id": "q065-r23",
+      "source_line": 617,
+      "reasons": [
+        "Use italics for source-bracketed conceptual terminology, retaining sentence punctuation, as required by output.md."
+      ],
+      "before": "“unit”",
+      "after": "*unit*"
+    },
+    {
+      "id": "q065-r24",
+      "source_line": 383,
+      "reasons": [
+        "Restore the two explicitly drawn-out がぁ endings in Hiain’s defiant denials; keep one stretch for each source token."
+      ],
+      "before": "Haaah!? I didn’t say that!? Dunno anything about that!?",
+      "after": "Haaah!? I didn’t say thaaat!? Dunno anything about thaaat!?"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "repair_extent": "localized source-supported corrections; chapter structure and sound prose retained; no rebuilding",
+  "disposition": "ready_for_separate_fresh_full_source_review",
+  "mechanical": {
+    "errors": [],
+    "source_body_units": 311,
+    "english_body_units": 311,
+    "source_dividers": 1,
+    "english_dividers": 1
+  },
+  "actual_telemetry": null
+}

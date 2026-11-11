@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "created_utc": "2026-11-11T21:01:14.100072+00:00",
+  "source_path": "raws_jp/arc_7/arc07_ch064_jp.md",
+  "source_sha256": "53b6e905c27f2d9f8da3ba1e1fd001a79f3e217d28b3960d49e6663c8ef2a762",
+  "final_path": "final_chapters/arc_7/arc07_ch064_final.md",
+  "reference_sha256": "79c374685920fa7262496c528f7e5779c800d7946b25ccf286360fd65c481b8f",
+  "profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  }
+}

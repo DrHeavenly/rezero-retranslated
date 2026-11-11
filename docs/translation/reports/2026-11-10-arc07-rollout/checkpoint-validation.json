@@ -1,12 +1,12 @@
 {
-  "checked_utc": "2026-11-11T21:01:00.882805+00:00",
+  "checked_utc": "2026-11-11T21:07:44.301058+00:00",
   "all_116_raw_source_hashes_unchanged": true,
   "current_completed_finals_match_recorded_hashes": true,
   "production_acceptance_predicates_pass": true,
   "saved_repairs_match_existing_publication_exceptions": true,
   "all_completed_have_backups": true,
   "all_completed_final_mechanical_checks_pass": true,
-  "completed_count": 14,
+  "completed_count": 17,
   "semantic_review_scope": "Separate complete bilingual source review recorded for each; attestations are coverage records, not proof of infallibility.",
   "current_runs": {
     "arc07_ch056": "translations/work/Q20261110-arc07_ch056-repair",
@@ -22,7 +22,10 @@
     "arc07_ch060": "translations/work/Q20261111-arc07_ch060-repair",
     "arc07_ch061": "translations/work/Q20261111-arc07_ch061-repair",
     "arc07_ch062": "translations/work/Q20261111-arc07_ch062-repair",
-    "arc07_ch063": "translations/work/Q20261111-arc07_ch063-repair"
+    "arc07_ch063": "translations/work/Q20261111-arc07_ch063-repair",
+    "arc07_ch064": "translations/work/Q20261111-arc07_ch064-repair",
+    "arc07_ch065": "translations/work/Q20261111-arc07_ch065-repair",
+    "arc07_ch066": "translations/work/Q20261111-arc07_ch066-repair"
   },
   "telemetry": "Actual worker tokens unavailable."
 }

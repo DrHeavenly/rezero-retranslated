@@ -1,0 +1,69 @@
+{
+  "logical_assignment": "q065_review",
+  "actual_runtime_identity": {
+    "provider": "OpenAI",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "harness": "Codex harness through T3 Code",
+    "invocation_id": null
+  },
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "complete_source_review": true,
+  "coverage": {
+    "english_read_first": true,
+    "english_input": "repair-stage1.md",
+    "english_complete": true,
+    "japanese_complete": true,
+    "source_line_range": [
+      1,
+      623
+    ],
+    "comparison": "All English read before Japanese; every Japanese paragraph compared against the English, including heading, scene break, dialogue and isolated wordless beats. Changes rechecked against source after normalization.",
+    "segmentation": null
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch065_jp.md",
+    "sha256": "2826738123cf07eb22079f4ccc2ec95c69fb363ff2103f09b7071b88c2852d77"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch065-repair/repair-stage1.md",
+    "sha256": "8ef81aacfab95d74ec89beee2e768e15c35b93cbc05f36b14cb993e1b59b339f"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch065-repair/reviewed.md",
+    "sha256": "327d14471fe6475c7f58910c29fd5b4ffa39f0b8043eba6319911d3ecb6a7de9"
+  },
+  "changes": [
+    {
+      "finding_id": "q065_review_001",
+      "source_line": 41,
+      "reason": "気力のあるなし concerns willpower; removed the unsupported additional claim about stamina."
+    },
+    {
+      "finding_id": "q065_review_002",
+      "source_line": 179,
+      "reason": "心外 expresses offense at the accusation, not embarrassment; corrected “How mortifying!” to “How insulting!” while preserving the following doubled phrase."
+    }
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "repair_vs_fresh_disposition": {
+    "disposition": "saved_repair_independent_complete_bilingual_review",
+    "original_writer_provenance_available": false,
+    "production_attestation": false,
+    "acceptance_performed": false,
+    "coordinator_action": "Reconcile any proposals and determine exact-byte acceptance; this completion does not restore original writer provenance."
+  },
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch065-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "exact_checked_output_sha256": "327d14471fe6475c7f58910c29fd5b4ffa39f0b8043eba6319911d3ecb6a7de9"
+  },
+  "checked_output_sha256": "327d14471fe6475c7f58910c29fd5b4ffa39f0b8043eba6319911d3ecb6a7de9",
+  "telemetry": null
+}

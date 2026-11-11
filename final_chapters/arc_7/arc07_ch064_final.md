@@ -4,7 +4,7 @@
 
 A secret *shinobi* art that interfered with another person’s Od, drastically regressing their physical growth to infantilize them.
 
-Every living creature was nothing more than a vessel for the Od that turned nothingness into existence. Depending on the shape of the Od, the appropriate size and shape of the vessel differed as well.
+Every living creature was nothing more than a vessel for the Od that came into being from nothingness. Depending on the shape of the Od, the appropriate size and shape of the vessel differed as well.
 
 Therefore, all living creatures took on different forms and shapes, existing as distinct lives.
 
@@ -38,7 +38,7 @@ Fear was there. Tension was there, too. Anxiety was there, too.
 
 Every negative emotion he could possibly think of was probably all there inside him.
 
-Yet a burning anger welled up hot enough to incinerate every last one of those negative emotions, bundling them all together, neatly folding and wrapping them up, and burning them to ashes.
+Yet a hot anger welled up, enough to burn every last one of those negative emotions, burn them all together, and burn them to nothing after neatly folding and wrapping them up.
 
 “Shit, dammit, why the hell is this happening to me…!”
 
@@ -72,7 +72,7 @@ However, because he had properly heard Subaru’s shout, he immediately understo
 
 The problem was—,
 
-“H-hand over the sword! I shall slay that gladiator beast… hk!”
+“H-hand over the sword! That gladiator beast—I shall… hk!”
 
 Snapping back to his senses right after, the rust-haired man tried to snatch the sword Weitz had secured right from the side.
 
@@ -108,7 +108,7 @@ With a light toss, the thrown sword landed squarely against the chest of Hiain, 
 
 “Huh?”
 
-“————Grrr!”
+“————Hkk”
 
 “H-hyaaaaah—hk!!”
 
@@ -140,11 +140,11 @@ It was a wall that rose up to divide the circular gladiator arena cleanly into t
 
 However—,
 
-“————Grrr!”
+“————Hkk”
 
 This time, he had gotten the direction to drive it wrong and failed.
 
-With the lion on the near side of the raised grating, the barrier had only narrowed the space where Subaru could flee. With its hunting ground shrunk, the lion felt as though its body had doubled in size, and caught in its blood-smeared maw were the mangled remains of what had once been Hiain.
+With the lion on the near side of the raised grating, the barrier had only narrowed the space where Subaru could flee. With its hunting ground shrunk, the lion seemed twice as large, and caught in its blood-smeared maw were the mangled remains of what had once been Hiain.
 
 “Gwaah!”
 
@@ -216,7 +216,7 @@ Behind the lion squeezing its way through from the other side of the grating lay
 
 They had almost no chance of winning left. —Even so, Idra hadn’t abandoned Subaru and run away. That was a first.
 
-“————Roooaaar!!”
+“————Hkk!!”
 
 “Idra, here it comes!”
 
@@ -282,17 +282,17 @@ Unaccustomed to lying, he couldn’t even keep it up until the end. In the first
 
 It would be exposed later anyway. Sure enough, Subaru had seen right through it immediately. Albeit by cheating.
 
-—Joining forces with a backstabber, a coward, and a fraud, he would survive this “Sparka.”
+—Joining forces with a sneak, a coward, and a fraud, he would survive this “Sparka.”
 
 “Next…!” “Next.” “Next!!” “Next time for sure!” “I’ll get it next time… hk!” “Next time…!” “Next time will work…!” “Next!” “The next one…” “—Next time for sure.” “Neeext—!!”
 
-To survive, the contradiction of piling up “deaths” stacked higher and higher.
+To survive, the contradiction of piling up *deaths* stacked higher and higher.
 
 It hurt, it was agonizing, it was scary, it was painful, he wanted to quit, wanted to cry, wanted to scream, wanted to howl, wanted to lament, wanted to wail, wanted to throw it all away, wanted to refuse, wanted to regret, wanted to give up—he would not give up.
 
 Plucking away the possibilities one by one.
 
-Out of infinite possibilities, crushing the paths that hit dead ends—crushing them, crushing them, crushing and crushing and crushing them.
+Out of infinite possibilities, crushing the paths that hit dead ends—crushing them, crushing and crushing and crushing them.
 
 Into the uncharted path that surely lay beyond all the ones he crushed, he wedged his small body forward.
 
@@ -304,7 +304,7 @@ Naturally, Subaru died the exact same number of times, and even so, he raised hi
 
 “—Next time!!”
 
-Roaring that back at the insensitive voice, bathed head to toe in the oncoming claws and in “death,” Natsuki Subaru still refused to give up.
+Roaring that back at the insensitive voice, bathed head to toe in the oncoming claws and in *death*, Natsuki Subaru still refused to give up.
 
 Because, because, because—,
 
@@ -334,7 +334,7 @@ Because, because, because—,
 
 —It was an all too ironic outcome.
 
-The damage of “infantilization” brought about by the technique of the “Wicked Elder,” Olbart Dunkelken, had turned Natsuki Subaru into a child’s body and regressed even what little intellect he had.
+The damage of *infantilization* brought about by the technique of the “Wicked Elder,” Olbart Dunkelken, had turned Natsuki Subaru into a child’s body and regressed even what little intellect he had.
 
 Gradually fading knowledge and memories reforged Subaru into a weak, fragile boy.
 
@@ -344,13 +344,13 @@ For *shinobi* who used every means available to accomplish their objectives, it 
 
 As a matter of fact, memories peeled away from Subaru and grew faint, while precious faces receded into the distance.
 
-And thus, Natsuki Subaru danced right back to being a young child of around ten years old, matching his outward appearance.
+And thus, Natsuki Subaru returned to being a young child of around ten years old, matching his outward appearance.
 
-Around ten years old—back to the era when Natsuki Subaru had once been a “child prodigy.”
+Around ten years old—back to the era when Natsuki Subaru had once been a *child prodigy*.
 
 “Next.”
 
-Once upon a time, Natsuki Subaru had been a “child prodigy.”
+Once upon a time, Natsuki Subaru had been a *child prodigy*.
 
 Whether he had actually been a being overflowing with enough talent to be called a genius child was beside the point. What mattered was that none other than Subaru himself had possessed that self-affirmation.
 
@@ -362,7 +362,7 @@ Pulling along the children around him, he had never stopped believing that his h
 
 As he grew older, that self-affirmation had been worn down by reality and lost.
 
-As the fact of being number one at everything he tried vanished, what remained beneath Subaru was not a sense of omnipotence, but only helplessness and impatience, hiding the shining stars behind a cloudy sky.
+As the fact of being number one at everything he tried vanished, what Subaru was left with was not a sense of omnipotence, but only helplessness and impatience, hiding the shining stars behind a cloudy sky.
 
 Along with the growth of his stature, Natsuki Subaru had lost his confidence.
 
@@ -382,7 +382,7 @@ By regressing mentally to match a rejuvenated body, a person was supposed to bec
 
 “Next.”
 
-Once upon a time, Natsuki Subaru had been a “child prodigy.”
+Once upon a time, Natsuki Subaru had been a *child prodigy*.
 
 Knowing neither defeat nor resignation, knowing nothing of dreams failing to come true, of failing to reach even when trying his hardest, of regretting his own lack of strength, of lamenting dead ends, or of sulking and throwing everything away.
 
@@ -428,9 +428,9 @@ With its horns broken off and disciplined specifically for the “Sparka,” in 
 
 Because of that, it took the initiative to aim for opponents holding weapons, moving to eliminate dangerous presences first.
 
-However, because it had the bad habit of repeating that single-minded pattern, one could imagine that by passing the weapon amongst themselves, the members of a “unit” could scatter its targeting.
+However, because it had the bad habit of repeating that single-minded pattern, one could imagine that by passing the weapon amongst themselves, the members of a *unit* could scatter its targeting.
 
-Mind you, it was far from rare for a “unit” to fail to see through that on their first encounter and suffer the fate of total annihilation.
+Mind you, it was far from rare for a *unit* to fail to see through that on their first encounter and suffer the fate of total annihilation.
 
 Being able to see through that much alone guaranteed a certain degree of excellence.
 
@@ -440,7 +440,7 @@ Even so, the sight unfolding this time was unprecedented.
 
 While everyone else lost their voices, a single boy clapped his hands and welcomed the sight.
 
-Tying his long blue hair back behind his head, he was a figure whose charming features were colored by a bright smile. Feigning ignorance of Gustav’s orders, the boy cheered on the “unit” putting up a fierce fight in the gladiator arena.
+Tying his long blue hair back behind his head, he was a figure whose charming features were colored by a bright smile. Feigning ignorance of Gustav’s orders, the boy cheered on the *unit* putting up a fierce fight in the gladiator arena.
 
 Whether that cheering had any effect was unknown, yet while dodging the gladiator beast’s attacks by a paper-thin margin, the four challenging the “Sparka” continued their desperate struggle.
 
@@ -452,7 +452,7 @@ Following the boy’s instructions, the three men who kept moving were desperate
 
 Naturally, they had the freedom not to listen to the boy’s instructions. Yet so long as the boy’s instructions saved their lives from the gladiator beast time and time again, that freedom remained sealed away.
 
-And thus, centered around the young boy, the “unit” coordinated seamlessly like a single living creature.
+And thus, centered around the young boy, the *unit* coordinated seamlessly like a single living creature.
 
 Whether their remaining entirely on the defensive despite that was due to the hopeless difference in fighting strength, or else—.
 
@@ -464,7 +464,7 @@ In the hearts of the gladiators looking down upon the battle, the exact same exp
 
 —Anger, a boiling, surging anger heated Subaru’s soul.
 
-As “deaths” piled up, pain and fear were painted over and over until his hands, feet, and internal organs shriveled up. Whenever he closed his eyes, the lion’s face, fangs, and maw that he had seen up close so many times flashed behind his eyelids.
+As *deaths* piled up, pain and fear were painted over and over until his hands, feet, and internal organs shriveled up. Whenever he closed his eyes, the lion’s face, fangs, and maw that he had seen up close so many times flashed behind his eyelids.
 
 Unfathomable terror washed over him. Yet surging up right alongside it was—anger.
 
@@ -482,7 +482,7 @@ Scrambling across the ground on all fours at breakneck speed, Hiain hurled the s
 
 As Weitz narrowly snatched the spinning sword out of mid-air, Subaru opened his mouth to call out the next escape route, only for his eyes to fly wide.
 
-“————Roooaaar!”
+“————Hkk”
 
 The roaring lion, whose legs had been chasing the fleeing Hiain right up until a second ago, skidded to a halt just on the far side of the line dividing the circular gladiator arena in half.
 
@@ -498,7 +498,7 @@ Even though that alone couldn’t possibly have conveyed everything, Weitz readi
 
 And Subaru, too, sprinted with unsightly desperation toward the wall.
 
-“————Roooaaar!!”
+“————Hkk!!”
 
 Within a pace that felt maddeningly slow—one step, two steps—the lion roared behind him.
 
@@ -538,9 +538,9 @@ A weapon not a single one of them could wield properly—yet there was no rule s
 
 Nor was there any rule against two people hoisting it up together and swinging it down onto an immobilized opponent.
 
-“————Grrr!”
+“————Hkk”
 
-A full-powered, two-man blow from the greatsword dropped straight down onto the lion’s neck protruding through the iron grating. As the greatsword plunged deep into the thick beast’s neck, the lion’s shriek echoed into the sky.
+A full-powered, two-man blow from the greatsword dropped straight down onto the lion’s neck protruding through the iron grating. As the greatsword plunged deep into the beast’s thick neck, the lion’s shriek echoed into the sky.
 
 Blood gushed out as the lion thrashed wildly, refusing death.
 
@@ -552,7 +552,7 @@ Weeping and yelling, Hiain and Idra threw their weight onto the greatsword, bury
 
 After being killed by those claws and fangs over and over and over again—.
 
-“————Roooaaar!”
+“————Hkk!”
 
 “Gaah!?”
 
@@ -590,7 +590,7 @@ And then—,
 
 Scrambling back to their feet, Hiain and Idra threw themselves onto the greatsword Subaru was hanging from.
 
-With the strength of three people—or about two and a half people—the greatsword gouged deep into the lion’s neck. As Weitz pinned its foreleg down hard, all four members of the “unit” combined their strength to sever the lion’s neck.
+With the strength of three people—or about two and a half people—the greatsword gouged deep into the lion’s neck. As Weitz pinned its foreleg down hard, all four members of the *unit* combined their strength to try to sever the lion’s neck.
 
 Roaring, the lion writhed its massive frame, making the iron grating screech violently.
 
@@ -598,7 +598,7 @@ No better chance than this would ever come around again. *Can’t lose, don’t 
 
 And yet, even so—,
 
-“————Roooaaar!”
+“————Hkk”
 
 “Uwaaaah—hk!!”
 
@@ -616,7 +616,7 @@ Even though he thought that, his body refused to obey. And it seemed not just Su
 
 Even after doing all this, the liveliest one left was still the lion.
 
-“————Grrr.”
+“————Hkk”
 
 With the sword still buried halfway through its neck, the lion let out a low growl.
 
@@ -648,7 +648,7 @@ As the severed head hit the ground with a heavy thud, the lion’s body slowly t
 
 Like an ambush, a small shadow dropping from the sky had stomped down onto the greatsword, driving it all the way through.
 
-And with that, she had lopped the lion’s head clean off.
+And with that, the lion’s head had been lopped clean off.
 
 As for the one who had pulled that off—,
 
@@ -662,7 +662,7 @@ He couldn’t answer a thing. Only, when he turned his neck to look around, the 
 
 In other words—,
 
-“—That is enough! Well done surviving the ‘Sparka’!! By my official authority, I hereby welcome you gentlemen as members of the Gladiator Island!”
+“—That is enough! Well done surviving the ‘Sparka’!! By the authority of this officer, I hereby welcome you gentlemen as members of the Gladiator Island!”
 
 Ringing out loud and high, Gustav’s booming declaration announced the end of the battle.
 
@@ -686,9 +686,9 @@ Listening to the cheers of those men, Subaru flopped flat onto his back on the g
 
 Seeing Tanza’s surprised face and her round eyes growing even rounder, Subaru remained sprawled on his back, exhaled a long, long breath, and continued.
 
-“For now, I’m Natsuki Schwarz—nice to meet you. There’s a whole lot I wanna talk about, buuut…”
+“For now, I’m Natsuki Schwarz—nice to meet you. There’s a whole lot I wanna talk about, but…”
 
-“There is, however?”
+“But…?”
 
 “…I want you to let me rest a little.”
 
@@ -736,7 +736,7 @@ As though he had never insisted that if the two he fished out—Schwarz and Tanz
 
 “In fact, it turned out completely fine, didn’t it? From my perspective, it was a welcome offer. Since I’m not the sort of person to be lost in vain in a place like this!”
 
-“Your logic is beyond my comprehension. Aside from that, what did you do during the final scene?”
+“Your logic is beyond this officer’s comprehension. Aside from that, what did you do during the final scene?”
 
 To Cecilus, who puffed out his thin chest and laughed, Gustav posed a question.
 
@@ -746,7 +746,7 @@ Considering what had happened immediately afterward, he could roughly guess, how
 
 “Did you go to wake the girl?”
 
-“Oh come on, if you already know, there’s no need to ask, is there? In the first place, Gustav-san, you were the one who said a ‘unit’ is a group of five and that if she didn’t wake up, they’d have to do it short-handed. Conversely, doesn’t that mean once she woke up, she was free to join in at any time?”
+“Oh come on, if you already know, there’s no need to ask, is there? In the first place, Gustav-san, you were the one who said a *unit* is a group of five and that if she didn’t wake up, they’d have to do it short-handed. Conversely, doesn’t that mean once she woke up, she was free to join in at any time?”
 
 Closing one eye, Cecilus looked up at the towering Gustav with an “Or else,”
 
@@ -764,7 +764,7 @@ Schwarz, who had contributed the most to the victory, along with the three men, 
 
 Looking out of place, the girl seemed to be following along after them for the time being.
 
-“Single-handedly keeping every member of his ‘unit’ alive, hm.”
+“Single-handedly keeping every member of his *unit* alive, hm.”
 
 While it was an outcome that could not have been reached had any one of them been missing, it went without saying who had demonstrated the greatest strength.
 

@@ -1,0 +1,347 @@
+{
+  "logical_assignment": "q066_repairer",
+  "actual_runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "runtime": "T3 Code through the Codex harness",
+    "identity_evidence": "Exposed developer runtime_info"
+  },
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "coverage": {
+    "complete_original_english_read_first": true,
+    "source_lines_compared": [
+      1,
+      753
+    ],
+    "source_body_units_compared": 376,
+    "source_dividers_compared": 1,
+    "complete_candidate_english_read": true,
+    "changed_passages_rechecked_against_source": true
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch066_jp.md",
+    "sha256": "967602c93254a550ea6735ed558c2b075d8ba071bc91b134b9c78ba67d56ce1f"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch066-repair/draft.md",
+    "sha256": "0b02c601a15751b1731876fa319d704eb67ad474e8d9752c672e8133832306c4"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch066-repair/repair-stage1.md",
+    "sha256": "13fb7ac3666d6f170243e7350371dcfec93f3cda46d5d9019da405110a9f1da9"
+  },
+  "actual_final_filename": "arc07_ch066_final.md",
+  "complete_source_comparison": true,
+  "changes": [
+    {
+      "id": "q066-r005",
+      "source_line": 5,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r009",
+      "source_line": 9,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r029",
+      "source_line": 29,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r035",
+      "source_line": 35,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r071",
+      "source_line": 71,
+      "reasons": [
+        "Apply the scoped 魂婚術 → Soul Marriage Art decision and preserve conceptual brackets as italics."
+      ]
+    },
+    {
+      "id": "q066-r093",
+      "source_line": 93,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r099",
+      "source_line": 99,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r133",
+      "source_line": 133,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r137",
+      "source_line": 137,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r141",
+      "source_line": 141,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r145",
+      "source_line": 145,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r147",
+      "source_line": 147,
+      "reasons": [
+        "The source counts four effective participants including Subaru, not four plus Subaru.",
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r157",
+      "source_line": 157,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r193",
+      "source_line": 193,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r219",
+      "source_line": 219,
+      "reasons": [
+        "Attach built atop the island to the arena as in the source; repair the confusing unattached English modifier."
+      ]
+    },
+    {
+      "id": "q066-r229",
+      "source_line": 229,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r305",
+      "source_line": 305,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r321",
+      "source_line": 321,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r345",
+      "source_line": 345,
+      "reasons": [
+        "The source says 雷光; remove the added color qualifier."
+      ]
+    },
+    {
+      "id": "q066-r359",
+      "source_line": 359,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r365",
+      "source_line": 365,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r367",
+      "source_line": 367,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r425",
+      "source_line": 425,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r459",
+      "source_line": 459,
+      "reasons": [
+        "片端から describes taking up successive stories, not reading each from beginning to end."
+      ]
+    },
+    {
+      "id": "q066-r485",
+      "source_line": 485,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r511",
+      "source_line": 511,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r531",
+      "source_line": 531,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r575",
+      "source_line": 575,
+      "reasons": [
+        "Keep the person as the one who stalls later; the obstacle itself is not the thing stalled."
+      ]
+    },
+    {
+      "id": "q066-r579",
+      "source_line": 579,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r581",
+      "source_line": 581,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r643",
+      "source_line": 643,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r647",
+      "source_line": 647,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r685",
+      "source_line": 685,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r693",
+      "source_line": 693,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r697",
+      "source_line": 697,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r707",
+      "source_line": 707,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r711",
+      "source_line": 711,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r719",
+      "source_line": 719,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r721",
+      "source_line": 721,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    },
+    {
+      "id": "q066-r749",
+      "source_line": 749,
+      "reasons": [
+        "Render source-marked conceptual brackets in italics under the assigned output profile."
+      ]
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "repair_extent": {
+    "classification": "localized_source_supported_corrections",
+    "substantive_correction_source_lines": [
+      71,
+      147,
+      219,
+      345,
+      459,
+      575
+    ],
+    "total_changed_body_paragraphs": 40,
+    "other_changes": "Assigned output-profile italics for source-marked conceptual brackets; existing prose retained.",
+    "rebuild_performed": false
+  },
+  "disposition": "repair_complete_ready_for_separate_fresh_full_source_review",
+  "mechanical_check": {
+    "passed": true,
+    "actual_final_filename": "arc07_ch066_final.md",
+    "errors": [],
+    "source_body_units": 376,
+    "english_body_units": 376,
+    "source_dividers": 1,
+    "english_dividers": 1
+  },
+  "draft_preserved_byte_for_byte": true,
+  "actual_telemetry": null
+}

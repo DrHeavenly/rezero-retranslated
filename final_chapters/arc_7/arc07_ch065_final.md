@@ -24,7 +24,7 @@ Thinking of how the boy had callously tried to hear Subaru’s dying words dozen
 
 “…Even so, if Ceci hadn’t woken Tanza up at the very end, we wouldn’t have made it.”
 
-“Aah, no need to feel indebted to me over that. The moment you cornered it that far, it was your win, Bassu—that final push was just a little bonus. Besides, whether this girl would actually wake up was a gamble anyway!”
+“Aah, no need to feel indebted to me over that. The moment you cornered it that far, it was your win, Bassu—that final push was just a little bonus. Besides, besides, whether this girl would actually wake up was a gamble anyway!”
 
 “I apologize for causing you concern.”
 
@@ -38,7 +38,7 @@ If Fake Cecilus hadn’t woken Tanza up at the end, and if Tanza hadn’t lopped
 
 “Who knows how many more times I would’ve failed.”
 
-Of course, since it was a battle he couldn’t quit until he succeeded, giving up wasn’t an option. Even so, having or lacking stamina and willpower affected the outcome enormously.
+Of course, since it was a battle he couldn’t quit until he succeeded, giving up wasn’t an option. Even so, having or lacking willpower affected the outcome enormously.
 
 Moreover, depending on how things went, it was entirely possible they wouldn’t have been able to survive with everyone intact.
 
@@ -64,7 +64,7 @@ Returning to the original topic, Tanza looked terribly pitiful as she cast her f
 
 Worrying about one’s family and hometown was only natural, and Subaru shared that exact same feeling. Hearing that Chaosflame had fallen into a terrible state while Subaru didn’t know about it made it all the more urgent.
 
-He was anxious about whether everyone he’d been separated from—especially Louis—had been found by the mean-spirited Abel.
+He was anxious that everyone he’d been separated from—especially Louis—might have been found by the mean-spirited Abel.
 
 If Yorna was with them, he figured she was surely protecting Louis, though.
 
@@ -84,7 +84,7 @@ Still, he couldn’t afford to dawdle around idly.
 
 “Fished us out…?”
 
-“You don’t have to worry too much about it. Apparently you and Tanza had fallen into the lake.”
+“You don’t have to worry too much about it. Apparently Tanza and I had fallen into the lake.”
 
 Come to think of it, he had a hazy memory of swimming desperately so as not to drown.
 
@@ -96,9 +96,9 @@ A backstabber, a coward, and a fraud—while you couldn’t exactly call their p
 
 “Yeah, just like how I have my reasons for being a superman.”
 
-“Oh my, what a face brimming with confidence! Still, I think that raises your manliness factor way higher and looks great on you. Getting tossed around by the situation and fretting over this and that is the behavior of a minor extra or the peanut gallery! I need Bassu to stand tall and majestic!”
+“Oh my, what a face brimming with confidence! Still, still, I think that raises your manliness factor way higher and looks great on you. Getting tossed around by the situation and fretting over this and that is the behavior of a minor extra or the peanut gallery! I need Bassu to stand tall and majestic!”
 
-“Not that I’m planning to play along with your story-brain, Ceci, buuut I think so too.”
+“Not that I’m planning to play along with your story-brain, Ceci, but I think so too.”
 
 In the first place, moping around too much wasn’t good.
 
@@ -134,7 +134,7 @@ Once she had drawn Subaru’s gaze toward herself, she gestured toward Fake Ceci
 
 “Hm? Aah, he’s a boy who cried wolf insisting that he is.”
 
-“Ahaha, he just called me someone insisting that I am! Also, what do you mean by ‘boy who cried wolf’? If you mean a werewolf, please stop badmouthing me. Sure, there are parts of me that can’t be reasoned with, buuut doesn’t that just amount to a dangerous charm?”
+“Ahaha, he just called me someone insisting that I am! Also, what do you mean by ‘boy who cried wolf’? If you mean a werewolf, please stop badmouthing me. Sure, there are parts of me that can’t be reasoned with, but doesn’t that just amount to a dangerous charm?”
 
 “Sorry, I have no idea what you’re talking about.”
 
@@ -170,13 +170,13 @@ At the words of Tanza, who had seen both that Cecilus over there and this Fake C
 
 He hadn’t considered that possibility. Or rather, it was only natural that he hadn’t. Since Subaru didn’t know the real Cecilus, he couldn’t judge whether they looked alike or not.
 
-However, having someone here who knew the real one spelled the end of his luck. Giving up the ghost, the lying Fake Cecilus would quietly admit to the lie he had told—,
+However, having someone here who knew the real one spelled the end of his luck. Giving up, the lying Fake Cecilus would quietly admit to the lie he had told—,
 
-“No, no, you’ve got that wrong. I’m an only child and I don’t have any look-alike brothers! Of course, there’s a chance my dad made a younger brother after parting ways with me, buuut going by the flow of the conversation just now, if I had one it’d have to be an older brother, right?”
+“No, no, you’ve got that wrong. I’m an only child and I don’t have any look-alike brothers! Of course, there’s a chance my dad made a younger brother after parting ways with me, but going by the flow of the conversation just now, if I had one it’d have to be an older brother, right?”
 
 “Yeah, though you really don’t know when to give up…”
 
-“How mortifying! Still, still, I have grounds for it! Grounds for why having either an older brother or a younger brother would both be strange for me!”
+“How insulting! Still, still, I have grounds for it! Grounds for why having either an older brother or a younger brother would both be strange for me!”
 
 Watched by Subaru and Tanza with flat, unimpressed eyes, Fake Cecilus folded his arms and pouted. Just how convincing were the supposed grounds of this pouting Fake Cecilus going to be?
 
@@ -216,7 +216,7 @@ Yet if he did believe him, then Fake Cecilus had no brothers, leaving only Tanza
 
 And if one believed both that testimony and Fake Cecilus’s own self-awareness to the letter—,
 
-“I’m kinda scared to ask this, buuut Ceci, could it be that your body shrank?”
+“I’m kinda scared to ask this, but Ceci, could it be that your body shrank?”
 
 While it was a possibility he wanted to deny if possible, it was something he couldn’t avoid asking.
 
@@ -236,13 +236,13 @@ At that remark of his, Subaru furrowed his brows, thoroughly stumped.
 
 Was he playing dumb or not, and if he was playing dumb, was it conscious or unconscious?
 
-Since Subaru himself could acutely feel things slipping out of his memory bit by bit due to the effects of “infantilization,” it was possible Fake Cecilus had forgotten all sorts of things for the exact same reason.
+Since Subaru himself could acutely feel things slipping out of his memory bit by bit due to the effects of *infantilization*, it was possible Fake Cecilus had forgotten all sorts of things for the exact same reason.
 
 Yet compared to Subaru, who still remembered more than he had forgotten, that would mean Fake Cecilus had forgotten even the fact that he himself had shrunk.
 
 Could something like that really happen?
 
-If Fake Cecilus had been “infantilized” just like Subaru, was Fake Cecilus’s current mental state where Subaru himself was headed in the end?
+If Fake Cecilus had been *infantilized* just like Subaru, was Fake Cecilus’s current mental state where Subaru himself was headed in the end?
 
 “Th-that bastard of an old geezer…! Wait, does that mean Ceci got turned small by Olbart-san too…!?”
 
@@ -256,11 +256,11 @@ Naturally, that made him inclined to think the one who had shrunk Fake Cecilus w
 
 “S-Schwarz-sama, are you quite alright? You appear to be rather confused…”
 
-“…I’m fine. I’m super confused, buuut things have come together super clearly in my head.”
+“…I’m fine. I’m super confused, but things have come together super clearly in my head.”
 
 Listening only to the thoughts spilling out of his mouth might make them sound scattered, yet inside Subaru’s head, the situation had roughly narrowed down to two possibilities.
 
-One was the “Olbart Shitty Geezer Theory,” in which this Fake Cecilus was the real Cecilus Segmunt after being “infantilized.”
+One was the “Olbart Shitty Geezer Theory,” in which this Fake Cecilus was the real Cecilus Segmunt after being *infantilized*.
 
 And the other was the “Fake Cecilus Shitty Brat Theory,” in which he had taken advantage of looking like the real Cecilus to elevate his boy-who-cried-wolf act into a convincingly lifelike lie.
 
@@ -370,7 +370,7 @@ At the words of Tanza, who had sat down in the chair on the opposite side of Fak
 
 Meeting that gaze, Idra gave a deep nod with a “Yeah,”
 
-“As I said a moment ago, it is thanks to you that we are safe and sound like this. On the night a ‘unit’ survives its first ‘Sparka,’ it is treated to a feast. We felt it would be wrong for you not to receive your share of it.”
+“As I said a moment ago, it is thanks to you that we are safe and sound like this. On the night a *unit* survives its first ‘Sparka,’ it is treated to a feast. We felt it would be wrong for you not to receive your share of it.”
 
 “For the record, I’m the one who suggested it…”
 
@@ -380,7 +380,7 @@ Taking turns, they explained the reason why the large platter of food had been s
 
 “Was that so? Going by my memory, I believe the one who first said he would feel guilty eating it all by ourselves was Hiain-sama.”
 
-“Haaah!? I didn’t say that!? Dunno anything about that!? Hey, you little brat, keep spouting nonsense and I won’t let you off!”
+“Haaah!? I didn’t say thaaat!? Dunno anything about thaaat!? Hey, you bratty little girl, keep spouting nonsense and I won’t let you off!”
 
 “Drop it, Hiain. As if you could beat Tanza. She is the girl who lopped off Guiltylowe’s head.”
 
@@ -398,7 +398,7 @@ Including the dishonest lizardkin, this was proof of gratitude from every single
 
 “No need to worry. Despite how I look, I was a famous school food fighter known for devouring the school lunches of kids who were absent!”
 
-Getting milk from kids who couldn’t drink it was a piece of cake, and brushing his teeth before breakfast was a piece of cake too—that was the battle style of the school food fighter, Natsuki Subaru.
+Getting milk from kids who couldn’t drink it was something he could do before breakfast, and brushing his teeth was something he did before breakfast too—that was the battle style of the school food fighter, Natsuki Subaru.
 
 Though the meat was cold and tough, the heavy seasoning wasn’t bad, and he had no complaints. Above all, the fact that it was a feast everyone had saved for Subaru was the best spice of all.
 
@@ -424,7 +424,7 @@ Reflexively, he nearly dropped the bone-in meat in his hand, before Fake Cecilus
 
 “Yes. As of now, we have received no such notice. It simply seems to mean that we do not know when we might receive word of a deathmatch.”
 
-Polishing off everything on the bone-in meat except the bone and spitting the scraps onto the plate, Subaru looked at Weitz. Hearing what Fake Cecilus and Tanza had added, Weitz nodded.
+Polishing off the meat and spitting the remaining bone onto the plate, Subaru looked at Weitz. Hearing what Fake Cecilus and Tanza had added, Weitz nodded.
 
 “That’s what I said…”
 
@@ -444,7 +444,7 @@ Subaru had thought of him as the cruel, violent rules of the Vollachian Empire p
 
 “Or maybe he just prefers doing things slowly bit by bit rather than all at once?”
 
-“You can tell he’s not the type to get things over with in one go, yeah. In fact, if Bassu hadn’t woken up, he might have treated the three of you here as a ‘unit’ and run the ‘Sparka’ anyway! Had it turned out like that, you might have been holding this dinner party with much gloomier faces!”
+“You can tell he’s not the type to get things over with in one go, yeah. In fact, if Bassu hadn’t woken up, he might have treated the three of you here as a *unit* and run the ‘Sparka’ anyway! Had it turned out like that, you might have been holding this dinner party with much gloomier faces!”
 
 “Th-that ain’t funny! In the first place, why the hell are you sitting over here anyway!?”
 
@@ -452,9 +452,9 @@ Pointing a finger right at the face of Fake Cecilus as the boy laughed off Subar
 
 Indeed, now that he mentioned it, that was true. While Fake Cecilus had technically put in a good word for Subaru and Tanza to land on the island, when it came down to it, that was the extent of their relationship.
 
-“From what I hear, every gladiator here participates in a ‘unit’ at least once for the ‘Sparka.’ Depending on their performance afterward, a ‘unit’ may be dissolved, yet what about your ‘unit’…?”
+“From what I hear, every gladiator here participates in a *unit* at least once for the ‘Sparka.’ Depending on their performance afterward, a *unit* may be dissolved, yet what about your *unit*…?”
 
-“Aah, if you’re asking about my ‘unit,’ don’t worry about it. Everyone besides me died, and fortunately, I’m already a gladiator on the side that gets assigned solo deathmatches!”
+“Aah, if you’re asking about my *unit*, don’t worry about it. Everyone besides me died, and fortunately, I’m already a gladiator on the side that gets assigned solo deathmatches!”
 
 “What…?”
 
@@ -482,7 +482,7 @@ Told something so sharp it felt as though the boy was reading his mind, Subaru g
 
 And then—,
 
-“…You said not to use words, buuut if I need a killer catchphrase, doesn’t that mean I need words too?”
+“…You said not to use words, but if I need a killer catchphrase, doesn’t that mean I need words too?”
 
 “Huh, you’re right! That doesn’t quite land cleanly, does it! For someone like me to make such a blunder!”
 
@@ -492,7 +492,7 @@ Widening his eyes into perfect circles, Fake Cecilus leaned way back against the
 
 “A-aah, roger.”
 
-“Ro-ger? I have no idea what that means, buuut it has a dashing ring to it! Well then, roger!”
+“Ro-ger? I have no idea what that means, but it has a dashing ring to it! Well then, roger!”
 
 Breezily misinterpreting the word, Fake Cecilus raised a hand and bolted off before anyone could stop him.
 
@@ -566,9 +566,9 @@ However, there was no mocking nuance to it; they spoke as though genuinely prais
 
 Not prying deeply into Tanza’s words as she gave a bow, the men were broad-minded in just the right way. Animatedly gesturing as they recounted how Subaru and the others had fought in the “Sparka,”
 
-“Still, that was a hell of a feat. Quite a few ‘units’ got wiped out by that gladiator beast… the shadow lion.”
+“Still, that was a hell of a feat. Quite a few *units* got wiped out by that gladiator beast… the shadow lion.”
 
-“If you guys had been wiped out, that would’ve made an even ten ‘units’ killed by that thing. Lately, one brutal ‘Sparka’ after another keeps coming.”
+“If you guys had been wiped out, that would’ve made an even ten *units* killed by that thing, I think. Lately, one brutal ‘Sparka’ after another keeps coming.”
 
 “Probably Governor Gustav-dono’s thinking. Once you’re welcomed in as a gladiator, you’re treated well, making the entrance the harshest part… Makes the next spectacle terrifying to think about.”
 
@@ -604,7 +604,7 @@ Continuing with a “Does that mean,” Subaru asked,
 
 “Yeah.”
 
-“In his first ‘Sparka,’ that guy stood by watching his own ‘unit’ get wiped out without lifting a finger, and only after all his allies were gone did he casually kill the gladiator beast with his bare hands.”
+“In his first ‘Sparka,’ that guy stood by watching his own *unit* get wiped out without lifting a finger, and only after all his allies were gone did he casually kill the gladiator beast with his bare hands.”
 
 “————”
 
@@ -614,7 +614,7 @@ As he spoke, the tough guy mixed visceral distrust into his face and voice, glan
 
 And the tough guy speaking directly to him wasn’t the only one with that look in his eyes.
 
-Aside from the comrades of Subaru’s “unit” who didn’t know him, every single person present in the hall shared that exact same look.
+Aside from the comrades of Subaru’s *unit* who didn’t know him, every single person present in the hall shared that exact same look.
 
 A figure who acted friendly toward Subaru and showed off his incomprehensible story-brain to a tiresome degree, only to nonchalantly ask for the dying Subaru’s last words, and to top it all off, have fierce revulsion directed at him by gladiators living side by side with death every day.
 
