@@ -16,7 +16,7 @@ And so—,
 
 “Ce… ci…”
 
-“Going by the look of things, you’ve had quite the rough time on your end too, haven’t you? Lizardkin-san is dead right over there, and at this rate, the little deer-lady and your other ‘unit’ friends have probably been wiped out as well.”
+“Going by the look of things, you’ve had quite the rough time on your end too, haven’t you? Lizardkin-san is dead right over there, and at this rate, have the little deer-lady and your other ‘unit’ friends been wiped out as well?”
 
 “—Hk.”
 
@@ -170,7 +170,7 @@ However—,
 
 “That! What is with… that form of yours… hk!”
 
-She glared at him with her red eye and pointed a finger at his appearance.
+She glared at him with her red eye and questioned his appearance.
 
 Even when she asked what was with his form, the one who had crisply roasted half of him like this was none other than her.
 
@@ -182,7 +182,7 @@ Even when she asked what was with his form, the one who had crisply roasted half
 
 As he spoke, Cecilus nodded while twirling the eyepatch he had snatched from her mid-battle around an upright finger of his right hand.
 
-For whatever reason, his memories up until he had started rampaging on the Gladiator Island were hazy. Just as he had told Subaru earlier, that was the plain truth. And it was also true that he didn’t really mind it. Even so, right when he had been figuring there must be something behind it, she had shown up wearing a knowing look on her face.
+For whatever reason, his memories up until he had started rampaging on the Gladiator Island were hazy. Just as Subaru had asked him earlier, that was the plain truth. And it was also true that he didn’t really mind it. Even so, right when he had been figuring there must be something behind it, she had shown up wearing a knowing look on her face.
 
 If she had been part of those vanished memories, that felt like a bit of a waste. Against someone who could fight this well, he couldn’t help feeling a flicker of expectation.
 
@@ -220,7 +220,7 @@ At his stance signaling an end to the conversation and inviting a dialogue in a 
 
 Brought face-to-face with the lightless red eye behind it, Cecilus gave a wry smile.
 
-“Come at me seriously, please. —You always only fry one side of your sunny-side-up eggs.”
+“Come at me seriously, please. —You always leave your fried eggs half-cooked.”
 
 “—Hk!”
 
@@ -400,9 +400,9 @@ Come to think of it, there was one more person right here whom he had deceived w
 
 “————”
 
-“That story about being the Emperor’s secret child is a complete lie. I’m the kid of an admirable, super cool dad, buuut… I’m not the Emperor’s kid at all.”
+“That story about being the Emperor’s secret child is a complete lie. I’m the kid of an admirable, super cool dad, but… I’m not the Emperor’s kid at all.”
 
-Hanging his head, Subaru confessed of his own accord the lie he had so cheaply leaned on and the false expectations he had wearingly donned.
+Hanging his head, Subaru confessed of his own accord the lie he had so readily tried to rely on and the expectations he had falsified.
 
 If only he had done this sooner—no, he never should have told a lie like that from the very start.
 
@@ -638,7 +638,7 @@ Before the two battered children, Todd shrugged his shoulders.
 
 Refusing to rise to the provocation, never letting his guard drop an inch, and never holding back even when his opponent was a child.
 
-Truly, he was a relentless headache of an opponent through and through, making it feel only natural that they had been driven into a corner. At the same time, however, another thought struck Subaru. Being that cautious, scheming that constantly, and never trusting even his own strength—.
+Truly, he was a relentless headache of an opponent through and through, making it feel only natural that they had been driven into a corner. At the same time, however, another thought struck Subaru. Being that cautious, scheming that constantly, and never overestimating himself—.
 
 “You try to handle every single thing all by yourself, don’t you.”
 
@@ -798,7 +798,7 @@ Color returned to the world, the vanished ringing in his ears roared back to lif
 
 Neither Todd nor Tanza could possibly have understood why Subaru clutched hard at his chest and groaned.
 
-However, both of them immediately noticed the change that followed right after.
+However, both of them must have immediately noticed the change that followed right after.
 
 “What the…!?”
 
@@ -812,7 +812,7 @@ Worked up into an abnormal frenzy, with a ferocity that sounded as though they h
 
 In a split second, sensing danger, Todd immediately deduced that the cause lay with Subaru.
 
-Even Todd hadn’t been able to grasp the meaning of the “Return by Death” Subaru had shouted. Yet writing it off as something he didn’t need to understand, he immediately put his murderous intent into action.
+Even Todd seemed unable to grasp the meaning of the “Return by Death” Subaru had shouted. Yet writing it off as something he didn’t need to understand, he immediately put his murderous intent into action.
 
 While keeping a wary eye on Tanza’s counterattack, Todd lunged fiercely straight at them.
 
@@ -838,7 +838,7 @@ The one who had shoved her out of the way was Subaru, who had been shielded behi
 
 For a split second, Todd’s pupils contracted, yet the momentum of the axe did not stop as it followed all the way through.
 
-At the exact instant the approaching blade was about to take Subaru’s head clean off—.
+At the exact instant the slowly approaching blade was about to take Subaru’s head clean off—.
 
 “—Hk!?”
 
@@ -848,7 +848,7 @@ Blown back and rolling across the ground, Todd sprang right back to his feet. Ye
 
 “Cough… What was… that just now… hk.”
 
-Blinking wildly, unable to grasp what had just hit him, Todd stared in shock.
+Unable to grasp what had just hit him, Todd was completely bewildered.
 
 Pointing a finger straight at Todd, Subaru said—,
 
@@ -882,7 +882,7 @@ And using the Authority of “Sloth” for the first time in ages was as harsh a
 
 Though either way, whether his nosebleed stopped or not didn’t make much difference now.
 
-Todd’s final axe swing had shattered Subaru’s right shoulder and bitten deep into his flesh.
+Todd’s final axe swing had shattered Subaru’s right shoulder, leaving the blade embedded in it.
 
 The only reason he hadn’t blacked out on the spot was proof that Subaru’s life had already drifted too far away for pain or anything else to matter anymore.
 
@@ -904,7 +904,7 @@ Not because he had any grand plan in mind. He simply felt he had to leave Tanza 
 
 “Ceci is… over there, fighting Arakiya…”
 
-“I-I understand…! I understand, I know, so please…”
+“I-I understand…! I understand, I understand, so…”
 
 “Don’t… need to worry… about Todd… anymore.”
 
@@ -946,9 +946,9 @@ And that was more than enough.
 
 Holding tight to that more-than-enough wish, and to everything he felt in this exact instant—,
 
-“—I’ll save… everyone.”
+“—Everyone… I’ll…”
 
-—*I’ll save them all, no matter what.*
+—*Save them.*
 
 With that resolve as his final breath, Natsuki Subaru’s life burned out—.
 
@@ -980,7 +980,7 @@ Even so—,
 
 “—I love you.”
 
-“I know, properly. —I know.”
+“I know, too. I really do. —I know.”
 
 There are things you only finally understand after nearly letting go of them.
 
@@ -1092,7 +1092,7 @@ Worst comes to worst, if the Governor refused to cooperate, retrieving the curse
 
 If the man had misplaced pride in his work and raised a fuss, it would be a pain.
 
-Having him quietly, smoothly cooperate in slaughtering the gladiators without incident would be ideal. That way, Todd could wrap up the job, fulfill the purpose of this trip, and head home as fast as possible.
+Having him quietly, smoothly cooperate in slaughtering the gladiators without incident would be ideal. That way, he could wrap up the job, fulfill the purpose of this trip, and head home as fast as possible.
 
 “Kachua…”
 
@@ -1150,7 +1150,7 @@ Not losing their driver for the trip back was a help, and noticing that somethin
 
 “Looks like Chancellor Berstetz’s fears were right on the money.”
 
-Answering her brief call like that, Todd drove the windhorses in reverse, retreating back the way they had come.
+Answering her brief call like that, Todd drove the windhorses back the way they had come.
 
 Having the drawbridge raised behind them would be disastrous. There was no guarantee that the people operating the drawbridge on the far shore weren’t in league with the island’s side, either.
 
@@ -1190,7 +1190,7 @@ As someone who knew firsthand the catastrophe that unfolded if they were let ins
 
 Beside Subaru, who was shading his eyes with a hand to gaze out at the drawbridge, the kimono-clad girl stepped up. Quietly letting out a breath of relief, the girl—Tanza—savored the success of their plan.
 
-Both horns atop her head were completely intact, and there wasn’t a single scratch on her porcelain child’s skin.
+Both horns atop her head were completely intact, and there were no visible injuries on her porcelain child’s skin.
 
 With nothing wrong with her whatsoever, she was a hale, hearty, and devoted Perfect Tanza.
 
@@ -1224,7 +1224,7 @@ Beneath Subaru’s flat stare, the lizardkin—Hiain—gave a twitching grimace 
 
 “Nugah!?”
 
-Betrayed by both men flanking him—Idra and Weitz—Hiain blinked his eyes wildly.
+Betrayed by both men flanking him—Idra and Weitz—Hiain was thrown completely by it.
 
 At Hiain’s reaction, Idra gave a wry smile while Weitz snorted. Looking at the three of them standing side by side like that filled Subaru’s chest with deep emotion, too.
 
@@ -1264,7 +1264,7 @@ Feeling the overwhelming presence of the massive man slowly striding toward them
 
 “Will you believe me now?”
 
-“I have no objection. The time has come to fulfill the imperial mandate His Excellency the Emperor entrusted to me. Namely—”
+“I have no objection. The time has come to fulfill the imperial mandate His Excellency the Emperor entrusted to this officer. Namely—”
 
 “Namely?”
 
@@ -1282,7 +1282,7 @@ When Subaru glanced back, Weitz closed one eye and jerked his chin,
 
 “Having it decided for us that all the gladiators are obeying on someone else’s say-so rubs me the wrong way… Even if it comes from the Governor running the island…”
 
-“Weitz Rogn, I shall bear your opinion in mind. However, there are matters that take precedence over individual will. I must ask that you not forget I possess the means to make you obey.”
+“Weitz Rogn, I shall bear your opinion in mind. However, there are matters that take precedence over individual will. I must ask that you not forget this officer possesses the means to make you obey.”
 
 “Wanna test that…?”
 
@@ -1350,7 +1350,7 @@ Because—,
 
 “—I wanted to see that exact look on your face, Ceci.”
 
-Up until now, Cecilus had left Subaru swinging at empty air at every crucial turn.
+Up until now, Cecilus had left Subaru coming up empty at every crucial turn.
 
 While Subaru wasn’t stupid enough to cross a dangerous bridge just to get back at him for that, after thinking it over from every angle, he had concluded that for better or worse, this would be the most effective move on Cecilus.
 
@@ -1404,7 +1404,7 @@ At the cheerful laugh and spirited words of Cecilus, Subaru nodded with a “Yea
 
 Then, starting with Cecilus, Subaru looked out across Hiain, Weitz, and Idra of his “unit,” across all the gladiators, and met the eyes of Gustav and the guards he led.
 
-Together with the comrades who had united as one at the end of a harrowing, grueling ordeal—,
+Together with the comrades who had united as one at the end of a harrowing, harrowing ordeal—,
 
 “—Let’s roll, everyone! We’re gonna march straight to the imperial capital and punch my shitty old man right across the face!!”
 

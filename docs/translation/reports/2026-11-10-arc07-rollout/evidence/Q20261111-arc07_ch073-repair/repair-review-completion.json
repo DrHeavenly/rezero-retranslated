@@ -1,0 +1,117 @@
+{
+  "task_id": "q073_review",
+  "completed_at_utc": "2026-11-11T21:48:36.231194+00:00",
+  "identity": {
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "basis": "session runtime information"
+    },
+    "matches_configured": true
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch073_jp.md",
+    "sha256": "444749f31b53826dee4baa37242be6979dcf7f84fa1531e2375b9f314bffb863"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch073-repair/repair-stage1.md",
+    "sha256": "adac5783ba4a88f5449f7a5fbf94c5506586604f52a72da279d09dcc0ae89d16"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch073-repair/reviewed.md",
+    "sha256": "b51fafb136a6124f056246af077c35ef16e457c92ac898c0576e64b02171cd3e"
+  },
+  "coverage": {
+    "complete_english_input_read_before_source_comparison": true,
+    "source_comparison_complete": true,
+    "source_line_ranges_read": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        440
+      ],
+      [
+        441,
+        613
+      ]
+    ],
+    "source_lines": 613,
+    "nonempty_source_blocks_including_title_and_scene_breaks": 307,
+    "body_paragraphs": 302,
+    "scene_breaks": 4,
+    "omitted_ranges": [],
+    "display_truncated_ranges": [],
+    "complete_final_english_read": true,
+    "changed_passages_source_rechecked": true,
+    "source_recheck_line_ranges": [
+      [
+        129,
+        139
+      ],
+      [
+        273,
+        283
+      ]
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q073-R01",
+      "source_line": 133,
+      "output_line": 133,
+      "status": "resolved",
+      "category": "injury_meaning",
+      "reason": "The source explicitly describes wounds from the gladiator beast’s sharp wings on Weitz’s back. The candidate grouped wings with rubble as objects pelting him; corrected to distinguish the debris impact and wing cuts."
+    },
+    {
+      "id": "Q073-R02",
+      "source_line": 279,
+      "output_line": 279,
+      "status": "resolved",
+      "category": "literary_device",
+      "reason": "The source breaks the connective internally after three complete repetitions, conveying faltering thought. Restored an internal hesitation instead of leaving another uninterrupted connective."
+    }
+  ],
+  "finding_count": 2,
+  "resolved_count": 2,
+  "unresolved_count": 0,
+  "unresolved_issues": [],
+  "proposals": [],
+  "targeted_reference_lookups": {
+    "tool": "tools/references.py",
+    "queries": [
+      "ヴァイツ ログン グララシア ヒアイン ヌル グスタフ スパルカ 剣闘獣",
+      "Weitz Rogn Glarasia Hiain Null Gustav Sparka gladiator beast glossary/if_routes.md",
+      "Weitz",
+      "Glarasia",
+      "Hiain",
+      "Null",
+      "Gustav",
+      "Sparka"
+    ],
+    "useful_results": [
+      "GLOSSARY.md:9 confirms Glarasia",
+      "glossary/if_routes.md:10 confirms Gustav Morello"
+    ],
+    "note": "Other queries returned no applicable name record. Candidate spellings retained; no invented canonical claim or shared-reference edit."
+  },
+  "disposition": "repair_sufficient",
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch073-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "paragraph_alignment_verified": true
+  },
+  "provenance_limitation": "Saved repair lacks original writer provenance. This report records only the present independent source review; it supplies no original writer provenance or acceptance.",
+  "telemetry": null
+}

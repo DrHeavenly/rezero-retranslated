@@ -1,4 +1,4 @@
-# Chapter 74 — “Idra Missanga”
+# Chapter 74 — Idra Missanga
 
 Footsteps—footsteps steadily padding closer—made Subaru’s heart cringe.
 
@@ -6,13 +6,13 @@ He had to stop the massacre triggered by Todd and Arakiya, who had arrived from 
 
 Desperately, earnestly, he had flailed with everything he had to brush aside the malice and absurdity raining down upon them. He had flailed and flailed, kept on flailing, and yet the worst-case scenario had happened anyway.
 
-A restart point anchored in “death” that kept getting pushed further and further forward.
+A restart point anchored in *death* that kept getting pushed further and further forward.
 
-At this moment, what Subaru feared most of all was not “death” itself. It was the reality that became locked in stone whenever Subaru met “death” and moved past a moment in time.
+At this moment, what Subaru feared most of all was not *death* itself. It was the reality that became locked in stone whenever Subaru met *death* and moved past a moment in time.
 
 —Having lives he could no longer save slip through his fingers was what he had feared most of all.
 
-And having that inescapable “death” of someone else pad steadily closer was the worst nightmare of all.
+And having that inescapable *death* of someone else pad steadily closer—most of all.
 
 “Aaaaaaah—hk!!”
 
@@ -102,9 +102,9 @@ When Gustav’s head was blown clean off alongside that listless vocal cue, Suba
 
 He could never, ever afford to die anymore. If he died and the point he returned to lay after Gustav had already been murdered, it would lock in stone that Gustav’s life could never be saved.
 
-Once someone’s “death” was locked in stone, it was the exact same thing as Subaru having murdered them himself.
+Once someone’s *death* was locked in stone, it was the exact same thing as Subaru having murdered them himself.
 
-Locking in a world where someone could not be saved—no matter whose hand had dealt that “death”—was a murder committed by Natsuki Subaru.
+Locking in a world where someone could not be saved—no matter whose hand had dealt that *death*—was a murder committed by Natsuki Subaru.
 
 That was why he had fought so desperately not to die.
 
@@ -122,7 +122,7 @@ That that illusion was nothing more than an illusion had been proven by Subaru�
 
 ***
 
-Just how many “deaths” had he met by now?
+Just how many *deaths* had he met by now?
 
 “What good does vanishing right in front of my eyes do you?”
 
@@ -142,7 +142,7 @@ Tanza had already been hurled away by Todd’s hand, falling out through the hol
 
 The world had already been pushed forward to the point where Tanza’s falling scream was echoing away.
 
-Both Weitz—whose arm and face had been ruined before he was swallowed up by the collapsing corridor alongside the frog Witchbeast—and Tanza—who had been flung outside while trying to shield Subaru—had been “locked” into a reality beyond his reach.
+Both Weitz—whose arm and face had been ruined before he was swallowed up by the collapsing corridor alongside the frog Witchbeast—and Tanza—who had been flung outside while trying to shield Subaru—had been *locked* into a reality beyond his reach.
 
 And all that remained was—,
 
@@ -176,7 +176,7 @@ He had no idea what it was made of, and the material didn’t matter anyway.
 
 What mattered was that it held a massive, cruel power inside it.
 
-If this was the key needed to activate the “Curse Rule” and the very thing Todd wanted to get his hands on, he could use it.
+If this was the key needed to activate the *Curse Rule* and the very thing Todd wanted to get his hands on, he could use it.
 
 It ought to be able to serve as a second chance to make the man listen.
 
@@ -320,11 +320,11 @@ However—,
 
 Not a single villager showed up at the appointed place, and instead, preparations for an armed uprising were “discovered” inside Idra’s home.
 
-Hauled out in chains and dragged before the lord for an unwanted trial, Idra had desperately pleaded his innocence, yet not a single villager stepped forward to defend him.
+Hauled away and dragged before the lord for an unwanted trial, Idra had desperately pleaded his innocence, yet not a single villager stepped forward to defend him.
 
 The man and his cousin had orchestrated the entire thing from start to finish.
 
-Rather than the honest Idra, the villagers had chosen a liar who promised them a cut of the profits.
+Rather than the honest Idra, the villagers had chosen a liar who gave them a cut of the profits.
 
 He hadn’t stood a single shred of a chance.
 
@@ -506,7 +506,7 @@ However—,
 
 Clicking his tongue and whipping around, the man hurled the knife that had just lopped off Idra’s arm.
 
-It was thrown straight behind the man, aimed at Schwarz crawling along the ground—no, at the shimmering patch of scenery that wasn’t there anymore, fleeing with Schwarz hoisted on its back.
+It was thrown straight behind the man, aimed at Schwarz crawling along the ground—no, Schwarz was no longer there; it was aimed at the shifting patch of scenery fleeing with Schwarz hoisted on its back.
 
 Hiain.
 
@@ -516,7 +516,7 @@ With his right arm gone and his left arm useless, he bit straight into the man�
 
 “Buh.”
 
-Slammed in the chest by a backward elbow strike, his stumbling body was kicked to the ground. Yet the impact of hitting the ground popped his dislocated left shoulder back into its socket, trading searing agony for the ability to move his left arm again.
+Slammed in the chest by a backward elbow strike, his stumbling body was kicked to the ground. Yet his left arm, struck in the fall, could move again at the cost of searing agony. His dislocated shoulder had popped back into its socket.
 
 And right beside that left arm lay the axe the man had dropped—one miracle after another.
 
@@ -556,7 +556,7 @@ Swinging the axe up with his single left hand, bleeding profusely, Idra shouted 
 
 “Don’t know you.”
 
-Squeezing out every last drop of strength he had left right now, Idra charged straight at the stony-faced man.
+Squeezing out every last drop of strength he had left right now, Idra charged straight at the unimpressed man.
 
 —He was glad that thanks to Schwarz that day, he hadn’t had to become a liar.
 
@@ -572,7 +572,7 @@ Battered as Subaru was, the body carrying him was in far worse shape.
 
 Gripped around the waist hard enough to hurt, Subaru dug his fingernails into the other’s body. He couldn’t even tell where he was scratching. The body he dug his nails into already looked like a complete mess.
 
-Not just covered in wounds, but its colors, its patterns—everything about it was a scrambled mess.
+It wasn’t a matter of being covered in wounds; its colors, its patterns—everything about it was a scrambled mess.
 
 Camouflaging into every piece of surrounding scenery indiscriminately, to the point where it no longer knew what the right color was supposed to be. Running on in that state, the body abruptly lost its strength and pitched forward onto its face.
 
@@ -598,7 +598,7 @@ If Subaru died, he would fly back to right before Idra’s skull was split open.
 
 Or maybe it would already be after his skull was split. —No, since they had leapt outside to keep his skull from being split, it might be right before they fell, or right after, or in midair.
 
-Falling without all three of them dying had been nigh impossible no matter how he tried it, and just when he felt like it had finally worked for the very first time, Todd had come.
+Getting all three of them through the fall alive had been difficult no matter how he tried it, and just when he felt like it had finally worked for the very first time, Todd had come.
 
 Idra’s voice, and Hiain’s breathing, felt so far away.
 
@@ -612,7 +612,7 @@ The reason he sounded like he was trying to talk while lifting his face out of w
 
 Subaru had to do it. Even if he wasn’t a doctor, he had to.
 
-“L-life… I heard a long time ago… that it plucks the prettiest ones first, like flowers…”
+“L-lives… I heard a long time ago… get plucked like flowers, prettiest ones first…”
 
 “D-don’t talk… I’m coming right now, right this second… hk.”
 
@@ -628,7 +628,7 @@ And yet, his body barely moved forward an inch.
 
 Barely moving forward, unable to reach him.
 
-“…Guess me going first… ain’t so bad, huh.”
+“…Guess it’s better… if I go first, huh.”
 
 Slower than a crawling turtle. At an agonizingly slow pace, with movements smaller than an ant’s, he crawled.
 
@@ -672,4 +672,4 @@ He couldn’t turn around toward the voice behind him. Straining with every ounc
 
 Circling around to the front on his own—Cecilus peered down into Subaru’s face and said that.
 
-With the entire left half of his body charred pitch-black, the “Blue Lightning” smiled without a care in the world.
+With the entire left half of his body charred pitch-black, the Blue Lightning smiled without a care in the world.

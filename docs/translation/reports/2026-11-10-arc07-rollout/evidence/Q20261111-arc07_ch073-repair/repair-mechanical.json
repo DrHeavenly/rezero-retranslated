@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "tools/translation.py",
+    "check",
+    "translations/work/Q20261111-arc07_ch073-repair",
+    "--normalize"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+  "stderr": "",
+  "pre_normalization_sha256": "adac5783ba4a88f5449f7a5fbf94c5506586604f52a72da279d09dcc0ae89d16",
+  "post_normalization_sha256": "adac5783ba4a88f5449f7a5fbf94c5506586604f52a72da279d09dcc0ae89d16"
+}

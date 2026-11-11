@@ -1,0 +1,119 @@
+[
+  {
+    "id": "R001",
+    "source_lines": [
+      1,
+      9,
+      11,
+      15,
+      105,
+      107,
+      125,
+      145,
+      179,
+      675
+    ],
+    "reason": "Output-profile treatment of title and bracketed concepts/epithet.",
+    "status": "repaired",
+    "source_units": [
+      1,
+      5,
+      6,
+      8,
+      53,
+      54,
+      63,
+      73,
+      90,
+      338
+    ]
+  },
+  {
+    "id": "R002",
+    "source_lines": [
+      323
+    ],
+    "reason": "引っ立てられ states being hauled away; chains are not specified.",
+    "status": "repaired",
+    "source_units": [
+      162
+    ]
+  },
+  {
+    "id": "R003",
+    "source_lines": [
+      327
+    ],
+    "reason": "利益を寄越す describes supplying profits, rather than merely promising them.",
+    "status": "repaired",
+    "source_units": [
+      164
+    ]
+  },
+  {
+    "id": "R004",
+    "source_lines": [
+      509
+    ],
+    "reason": "もうそこにはいない refers to Schwarz no longer crawling at that spot, not the moving camouflage having disappeared.",
+    "status": "repaired",
+    "source_units": [
+      255
+    ]
+  },
+  {
+    "id": "R005",
+    "source_lines": [
+      519
+    ],
+    "reason": "激痛の代わりに動く preserves movement regained at the cost of pain, not pain exchanged away.",
+    "status": "repaired",
+    "source_units": [
+      260
+    ]
+  },
+  {
+    "id": "R006",
+    "source_lines": [
+      559
+    ],
+    "reason": "白けた顔 expresses being unimpressed rather than a stony affect.",
+    "status": "repaired",
+    "source_units": [
+      280
+    ]
+  },
+  {
+    "id": "R007",
+    "source_lines": [
+      575
+    ],
+    "reason": "傷だらけとかではなく distinguishes the visual confusion from wounds; it does not add wounds as one part of that confusion.",
+    "status": "repaired",
+    "source_units": [
+      288
+    ]
+  },
+  {
+    "id": "R008",
+    "source_lines": [
+      615
+    ],
+    "reason": "命 is the topic being plucked like flowers; life is not an agent plucking other lives.",
+    "status": "repaired",
+    "source_units": [
+      308
+    ]
+  },
+  {
+    "id": "R009",
+    "source_lines": [
+      631
+    ],
+    "reason": "マシ retains a comparative judgment that his going first is better.",
+    "status": "repaired",
+    "source_units": [
+      316
+    ]
+  }
+]

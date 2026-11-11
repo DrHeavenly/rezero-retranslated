@@ -1,0 +1,257 @@
+[
+  {
+    "id": "F001",
+    "source_lines": [
+      3
+    ],
+    "reason": "思っていない states his belief; never once adds a lifetime absolute.",
+    "before": "—Weitz Rogn had never once thought he could live or die a decent, honest life.",
+    "after": "—Weitz Rogn did not think he could live or die a decent, honest life.",
+    "status": "repaired"
+  },
+  {
+    "id": "F002",
+    "source_lines": [
+      131
+    ],
+    "reason": "お前を leaves the action unsaid; restore the interrupted object-only utterance.",
+    "before": "“I’ll stop you… hk!”",
+    "after": "“You… hk!”",
+    "status": "repaired"
+  },
+  {
+    "id": "F003",
+    "source_lines": [
+      195
+    ],
+    "reason": "一言 is a word/remark, without the added finality of last.",
+    "before": "he felt like saying one last thing to them.",
+    "after": "he felt like saying something to them.",
+    "status": "repaired"
+  },
+  {
+    "id": "F004",
+    "source_lines": [
+      301
+    ],
+    "reason": "死んではいけなかった is retrospective regret after the death, matching the closing recurrence.",
+    "before": "He must not die. Weitz must not die.",
+    "after": "He should not have died. Weitz should not have died.",
+    "status": "repaired"
+  },
+  {
+    "id": "F005",
+    "source_lines": [
+      369
+    ],
+    "reason": "失敗失敗 names his failure rather than apologizing; preserve the doubling.",
+    "before": "“Dodged it, huh—my bad, my bad. That said—”",
+    "after": "“Dodged it, huh—my mistake, my mistake. That said—”",
+    "status": "repaired"
+  },
+  {
+    "id": "F006",
+    "source_lines": [
+      375
+    ],
+    "reason": "高速移動したわけじゃない denies the actual movement, not his capacity.",
+    "before": "Even so, it wasn’t as though he could move at high speed.",
+    "after": "But he hadn’t moved at high speed.",
+    "status": "repaired"
+  },
+  {
+    "id": "F007",
+    "source_lines": [
+      433
+    ],
+    "reason": "何かあったか leaves an anxious question; remove the asserted must-have inference.",
+    "before": "And the fact that Tanza hadn’t come back after being thrown off meant something must have happened to her after falling from so high up.",
+    "after": "Had Tanza not come back after being thrown off because something had happened to her after falling from so high up?",
+    "status": "repaired"
+  },
+  {
+    "id": "F008",
+    "source_lines": [
+      511
+    ],
+    "reason": "大勢 has no numeric range.",
+    "before": "scores of gladiators",
+    "after": "many gladiators",
+    "status": "repaired"
+  },
+  {
+    "id": "F009",
+    "source_lines": [
+      545
+    ],
+    "reason": "Restore 失敗失敗 with the same doubled rendering as line 369.",
+    "before": "“My bad, my bad—can’t let my guard down around you for a single second.”",
+    "after": "“My mistake, my mistake—can’t let my guard down around you for a single second.”",
+    "status": "repaired"
+  },
+  {
+    "id": "F010",
+    "source_lines": [
+      549
+    ],
+    "reason": "たぶん is probably; almost certainly strengthens the uncertainty.",
+    "before": "had almost certainly destroyed something vital inside his chest.",
+    "after": "had probably destroyed something vital inside his chest.",
+    "status": "repaired"
+  },
+  {
+    "id": "F011",
+    "source_lines": [
+      579
+    ],
+    "reason": "The source gives a scream exploding in his throat without asserting silence.",
+    "before": "Subaru let a silent scream explode in the back of his throat.",
+    "after": "Subaru let a scream explode in the back of his throat.",
+    "status": "repaired"
+  },
+  {
+    "id": "F012",
+    "source_lines": [
+      581
+    ],
+    "reason": "死んでない means not dead, without the immortality implication of undying.",
+    "before": "An unsplit head, an unpained chest, and an undying life were right there.",
+    "after": "An unsplit head, an unpained chest, and a life that hadn’t ended were right there.",
+    "status": "repaired"
+  },
+  {
+    "id": "F013",
+    "source_lines": [
+      595
+    ],
+    "reason": "情けない、情けない repeats the same word; restore that repetition.",
+    "before": "a pathetic, miserable “Ah.”",
+    "after": "a pathetic, pathetic “Ah.”",
+    "status": "repaired"
+  },
+  {
+    "id": "F014",
+    "source_lines": [
+      39,
+      51,
+      59,
+      83,
+      87,
+      353,
+      403,
+      459,
+      503,
+      505,
+      609,
+      613
+    ],
+    "reason": "Apply frozen output profile: conceptual source brackets use italics; proper names/titles stay roman.",
+    "passages": [
+      {
+        "source_lines": [
+          39
+        ],
+        "before": "let go of being “ordinary.”",
+        "after": "let go of being *ordinary*."
+      },
+      {
+        "source_lines": [
+          51
+        ],
+        "before": "cast out from “ordinary” life",
+        "after": "cast out from *ordinary* life"
+      },
+      {
+        "source_lines": [
+          59
+        ],
+        "before": "troublesome “subhuman”",
+        "after": "troublesome *subhuman*"
+      },
+      {
+        "source_lines": [
+          83
+        ],
+        "before": "Someday, as an “ordinary”—.",
+        "after": "Someday, as an *ordinary*—."
+      },
+      {
+        "source_lines": [
+          87
+        ],
+        "before": "as an “ordinary” human being.",
+        "after": "as an *ordinary* human being."
+      },
+      {
+        "source_lines": [
+          353
+        ],
+        "before": "the “lie” that Subaru",
+        "after": "the *lie* that Subaru"
+      },
+      {
+        "source_lines": [
+          403
+        ],
+        "before": "in the “Sparka”",
+        "after": "in the Sparka"
+      },
+      {
+        "source_lines": [
+          459
+        ],
+        "before": "his “unit” comrades",
+        "after": "his *unit* comrades"
+      },
+      {
+        "source_lines": [
+          503
+        ],
+        "before": "“Natsumi Schwarz”",
+        "after": "Natsumi Schwarz"
+      },
+      {
+        "source_lines": [
+          505
+        ],
+        "before": "the option of “not killing him”",
+        "after": "the option of *not killing him*"
+      },
+      {
+        "source_lines": [
+          609
+        ],
+        "before": "redoing from “death,”",
+        "after": "redoing from *death*,"
+      },
+      {
+        "source_lines": [
+          613
+        ],
+        "before": "Subaru’s “heart”",
+        "after": "Subaru’s *heart*"
+      }
+    ],
+    "status": "repaired"
+  },
+  {
+    "id": "F015",
+    "source_lines": [
+      513
+    ],
+    "reason": "みんなみんな repeats the same universal quantifier; retain that repetition.",
+    "before": "Every single one of them had died. They had died, and—",
+    "after": "All of them, all of them, had died. They had died, and—",
+    "status": "repaired"
+  },
+  {
+    "id": "F016",
+    "source_lines": [
+      605
+    ],
+    "reason": "Both clauses repeat 死んではいけなかった, retrospective prohibition/regret; preserve their matching past form without invented back there.",
+    "before": "He must not die. Subaru must not have died back there.",
+    "after": "He should not have died. Subaru should not have died.",
+    "status": "repaired"
+  }
+]

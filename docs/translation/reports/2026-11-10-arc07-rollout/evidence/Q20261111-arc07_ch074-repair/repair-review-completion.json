@@ -1,0 +1,91 @@
+{
+  "reviewer_id": "q074_review",
+  "review_type": "fresh_independent_complete_source_bilingual_repair_review",
+  "completed_at_utc": "2026-11-11T21:48:20.646686+00:00",
+  "identity": {
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual_identity_basis": "Runtime information supplied to this session",
+    "telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch074_jp.md",
+    "sha256": "b272d176514eb9fb8bef0cc4e23b7b5ca480c1d2cd0827d1a4c6df2b4cc094b2"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch074-repair/repair-stage1.md",
+    "sha256": "7748425e80693655b937079c70713350fca226f3896bee016172d7d1513f4faf",
+    "expected_sha256": "7748425e80693655b937079c70713350fca226f3896bee016172d7d1513f4faf",
+    "hash_matched": true
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch074-repair/reviewed.md",
+    "sha256": "abdc5edbcce30596c0088a7601df1708ecd9fa76b5a5fb8cb7beb78459b82c7c"
+  },
+  "coverage": {
+    "english_input_complete_read_before_source": true,
+    "complete_japanese_paragraph_comparison": true,
+    "source_line_range": [
+      1,
+      675
+    ],
+    "source_nonblank_units_including_title_and_breaks": 338,
+    "source_body_paragraphs_compared": 331,
+    "source_scene_breaks": 6,
+    "source_title_compared": true,
+    "source_omissions": [],
+    "review_coverage_omissions": [],
+    "final_complete_english_read": true,
+    "final_read_note": "Read all normalized reviewed English, then reread the final local refinement in context.",
+    "changed_passages_source_rechecked": true
+  },
+  "finding_count": 2,
+  "findings": [
+    {
+      "id": "Q074-R01",
+      "status": "corrected",
+      "source_lines": [
+        15
+      ],
+      "output_lines": [
+        15
+      ],
+      "category": "literary_device_and_added_meaning",
+      "reason": "The source ends this fear statement elliptically at its superlative. Removed the added nightmare metaphor and restored the unfinished statement."
+    },
+    {
+      "id": "Q074-R02",
+      "status": "corrected",
+      "source_lines": [
+        601
+      ],
+      "output_lines": [
+        601
+      ],
+      "category": "degree_and_quantifier_scope",
+      "reason": "The source describes difficulty, not near impossibility, in ensuring that all three survive the fall. Restored the degree and made the all-three survival scope explicit while retaining the tentative impression of first success."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "reference_proposals": [],
+  "targeted_reference_lookups": [],
+  "disposition": "repair_sufficient",
+  "disposition_scope": "Source accuracy of this reviewed repair only; does not supply missing writer provenance or authorize production acceptance.",
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch074-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command"
+  },
+  "provenance_limitation": "Saved repair lacks writer provenance, as stated in the assignment; no writer/reviewer acceptance identity files or authorship attestation generated.",
+  "telemetry": null
+}

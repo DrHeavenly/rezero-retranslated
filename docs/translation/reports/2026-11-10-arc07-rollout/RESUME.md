@@ -4,13 +4,13 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Resumed by user instruction “Resume plan.” Chapters 070/071/072 have been independently reviewed and applied. Next wave: 073/074/075, gpt-6.1-sol high. Exact worker/task links are in state.json. Each viable candidate requires a separate fresh full-source reviewer before saved-repair acceptance. Do not duplicate active workers.**
+**Ongoing rollout resumed by user instruction “Resume plan.” Read state.json for exact active phases and workers; never duplicate active tasks.**
 
-**23 of 116 main identities improved (19.8%); 93 remain.** Four fresh production translations: **042, 056B, 057, 086**. Nineteen saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072**. Every applied candidate has a separate complete bilingual review, passing exact-byte mechanical checks and original backup. Saved repairs preserve their publication exceptions and do not manufacture production provenance.
+**26 of 116 main identities improved (22.4%); 90 remain.** Four fresh production translations: **042, 056B, 057, 086**. 22 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 074, 073, 075**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
 
-Current prepared wave: **073/074/075**, exact inventory identities verified. All 116 sources are indexed in chapter-inventory.json. Extras are excluded. Unexamined chapters are not certified sound. checkpoint-validation.json verifies all 23 completed finals, acceptance/publication status, backups, mechanical checks and unchanged hashes of all 116 Japanese sources.
+Latest completed wave: **073/074/075**. Next wave: **076/077/078**, subject to exact inventory verification. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and active worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies the completed 26-source checkpoint, including publication status, final/backup hashes, mechanics and unchanged hashes of all 116 Japanese sources.
 
-The current 056B receipt points to Q20261110-arc07_ch056b-name-revision (canonical Serina spelling, real original writer provenance). Earlier 042 repair was rejected as pervasive reconstruction; never accept it. Latest 067/068/069 records and all other exact runs, hashes and backups are in state.json; evidence/ archives the worker reports and acceptance evidence. Generated work remains local under translations/work/. Existing benchmark/trial files and the earlier quality-plan file remain untracked and outside production.
+The current 056B receipt points to Q20261110-arc07_ch056b-name-revision (canonical Serina spelling, real original writer provenance). Earlier 042 repair was rejected as pervasive reconstruction; never accept it. evidence/ archives actual worker reports and acceptance evidence; generated prose stays local under translations/work/. Worker 073 review summary misclassified one unit as a scene break; coordinator-coverage-note.json preserves the clarification and confirms complete 307-unit coverage with 3 actual breaks. Existing benchmark/trial/quality-plan files stay outside production.
 
 ## Operating decisions
 

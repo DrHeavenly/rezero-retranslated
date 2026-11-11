@@ -1,6 +1,6 @@
 # Chapter 73 — “Weitz Rogn”
 
-—Weitz Rogn had never once thought he could live or die a decent, honest life.
+—Weitz Rogn did not think he could live or die a decent, honest life.
 
 The world at large had a habit of underestimating the word “ordinary.”
 
@@ -36,7 +36,7 @@ And even if someone did wear long sleeves, everyone immediately knew it was beca
 
 The moment the mark of a criminal was inked into him, living the way he had before became impossible.
 
-Not that his life before had been anything grand, yet that was the moment he had let go of being “ordinary.”
+Not that his life before had been anything grand, yet that was the moment he had let go of being *ordinary*.
 
 Shut out of working at any legitimate workshop, Weitz had turned to theft to earn his daily bread, stealing and fencing materials until he became a real criminal in the end.
 
@@ -48,7 +48,7 @@ Which probably just meant he had become what he was always bound to become.
 
 “If I’m something repulsive, then fine by me…”
 
-Branded with tattoos as a criminal, cast out from “ordinary” life in everyone’s eyes. Even as he committed crimes to earn his daily keep, he couldn’t get along with others any better than before.
+Branded with tattoos as a criminal, cast out from *ordinary* life in everyone’s eyes. Even as he committed crimes to earn his daily keep, he couldn’t get along with others any better than before.
 
 In that case, he might as well cut off all tiresome human ties right from the start.
 
@@ -56,7 +56,7 @@ With his own hands, he had expanded the tattoos that had only covered his forear
 
 The tattoos on his forearms were the mark of a criminal, yet the tattoos covering his whole body were the mark of a danger no one should come near.
 
-*Be afraid, cower, and get out of my way, every last one of you.* The pathetic man who had been abandoned by everyone and fallen into crime was gone; all that remained was a troublesome “subhuman” with nothing left to lose.
+*Be afraid, cower, and get out of my way, every last one of you.* The pathetic man who had been abandoned by everyone and fallen into crime was gone; all that remained was a troublesome *subhuman* with nothing left to lose.
 
 And so—,
 
@@ -80,11 +80,11 @@ Whatever happened, he didn’t care. He had zero intention of dying.
 
 No matter whom he had to sacrifice or outmaneuver, he would survive, and someday—
 
-Someday, as an “ordinary”—.
+Someday, as an *ordinary*—.
 
 “—Weitz! Grab a sword! I’m counting on you!!”
 
-—He had wanted to be treated as an “ordinary” human being.
+—He had wanted to be treated as an *ordinary* human being.
 
 ***
 
@@ -128,9 +128,9 @@ Bursting through the shattered wall, what the monstrous bird’s beak speared wa
 
 The severed head of the decapitated guard—that was what the monstrous bird had crashed into the corridor after. Weitz didn’t know what that meant, and he had no time to think about it.
 
-“I’ll stop you… hk!”
+“You… hk!”
 
-Pelted across his back by fragments of the exploding wall and the razor-sharp wings of the gladiator beast from the tremendous impact half a step behind him, Weitz gritted his teeth and never took his eyes off the man.
+With his back battered by fragments of the exploding wall and slashed by the gladiator beast’s razor-sharp wings in the tremendous impact half a step behind him, Weitz gritted his teeth and never took his eyes off the man.
 
 Even after hearing who Schwarz was, instead of bowing down, the man’s murderous intent had only sharpened—he was dangerous.
 
@@ -192,7 +192,7 @@ Beyond the man decapitating the monstrous bird, atop the half-collapsed corridor
 
 Though some had stumbled back and fallen on their rears, all of them had apparently escaped the monstrous bird’s charge. Weitz was a little surprised at himself for feeling relieved by that.
 
-Surprised as he was, looking at them staring dazedly back at him, he felt like saying one last thing to them.
+Surprised as he was, looking at them staring dazedly back at him, he felt like saying something to them.
 
 His mangled left arm hurt. And for some reason, the right side of his face had started hurting too.
 
@@ -276,7 +276,7 @@ By kicking the severed head toward them, Todd had tried to drag Subaru and the o
 
 Yet it hadn’t played out that way. Because, because, because.
 
-Because—.
+Be… cause—.
 
 “Weitz…”
 
@@ -298,7 +298,7 @@ To the fact that Weitz was already dead beyond all help.
 
 “A-aaaaah—hk!!”
 
-He must not die. Weitz must not die.
+He should not have died. Weitz should not have died.
 
 He shouldn’t have stood up against this terrifying Todd to protect Subaru and the others. He shouldn’t have defied this monster who killed anyone who defied him.
 
@@ -350,7 +350,7 @@ And with Tanza gone after standing in his way, there was no one left to protect 
 
 Glaring at Todd as the man turned back around, the one who shouted that was Idra.
 
-With bloodshot eyes and his good-natured features burning with rage, his outcry condemned Todd for not wavering even when told the “lie” that Subaru was the Vollachian Emperor’s illegitimate child.
+With bloodshot eyes and his good-natured features burning with rage, his outcry condemned Todd for not wavering even when told the *lie* that Subaru was the Vollachian Emperor’s illegitimate child.
 
 However, Todd’s answer to that outcry was simple.
 
@@ -366,13 +366,13 @@ Subaru had tried to lean on an easy shortcut of an option.
 
 And as payback for that, he had fallen straight into this nightmare.
 
-“Dodged it, huh—my bad, my bad. That said—”
+“Dodged it, huh—my mistake, my mistake. That said—”
 
 Readying his axe again, Todd turned sideways with an exasperated look. At the end of his gaze, right beside Idra and Subaru sitting on the floor, was Hiain camouflaged into the surrounding scenery.
 
 Blended into the broken floor and wall, you couldn’t tell Hiain was there just by looking.
 
-Even so, it wasn’t as though he could move at high speed.
+But he hadn’t moved at high speed.
 
 “What good does vanishing right in front of my eyes do you?”
 
@@ -400,7 +400,7 @@ Tearing his eyes away from the murdered Hiain’s corpse, Idra rose to his feet 
 
 Pointing a finger at the man who had just killed his comrade right in front of him, his teeth chattering, Idra glared at Todd with a face flushing red with rage, paling blue with terror, and wavering white between the two.
 
-The lie he had once told in the “Sparka” to rally Subaru and the others and steel his own nerve.
+The lie he had once told in the Sparka to rally Subaru and the others and steel his own nerve.
 
 Unlike Subaru’s cheap shortcut of a lie, carrying his own ideal that wore the name of a lie.
 
@@ -430,7 +430,7 @@ As Idra pitched forward onto his face, Todd wrenched his knife free from the bod
 
 Beyond them, Weitz’s corpse lay buried beneath the rubble of the collapsed floor.
 
-And the fact that Tanza hadn’t come back after being thrown off meant something must have happened to her after falling from so high up. Come to think of it, wasn’t the giant frog that had fallen alongside Weitz down there too?
+Had Tanza not come back after being thrown off because something had happened to her after falling from so high up? Come to think of it, wasn’t the giant frog that had fallen alongside Weitz down there too?
 
 If so, Tanza, along with all the gladiators on this island—.
 
@@ -456,7 +456,7 @@ Even Todd had seriously considered the possibility that Subaru might actually be
 
 If he had considered the possibility that Subaru was the Emperor’s son, there should have been room to consider their demand.
 
-The reason Subaru had gone along with this plan and ridden on Tanza and the others’ misunderstanding was because he had thought it the best way to rally the spirits of his “unit” comrades, and because he had held onto a faint sliver of hope.
+The reason Subaru had gone along with this plan and ridden on Tanza and the others’ misunderstanding was because he had thought it the best way to rally the spirits of his *unit* comrades, and because he had held onto a faint sliver of hope.
 
 The possibility that Todd might choose waving a white flag to survive over an all-out bloodbath.
 
@@ -500,17 +500,17 @@ To think the idea of keeping him alive would actually come out of Todd’s mouth
 
 He thought the full-grown Subaru was the shrunken Subaru’s older brother.
 
-What was more, since Subaru dimly remembered using a similar alias while cross-dressing in front of Todd, the man might be suspecting a connection to “Natsumi Schwarz” as well.
+What was more, since Subaru dimly remembered using a similar alias while cross-dressing in front of Todd, the man might be suspecting a connection to Natsumi Schwarz as well.
 
-Either way, if the option of “not killing him” had just been born inside Todd’s head—.
+Either way, if the option of *not killing him* had just been born inside Todd’s head—.
 
 “————”
 
 The deaths of Weitz, Hiain, and Idra lay sprawled right beside him.
 
-When he closed his eyes, the deaths of Gustav and Old Man Null rose up in his mind too. Along with the deaths and corpses of scores of gladiators he had seen along the way.
+When he closed his eyes, the deaths of Gustav and Old Man Null rose up in his mind too. Along with the deaths and corpses of many gladiators he had seen along the way.
 
-Every single one of them had died. They had died, and—
+All of them, all of them, had died. They had died, and—
 
 —And Subaru could not afford to die here.
 
@@ -542,11 +542,11 @@ And alongside that wild shriek in his head, Subaru’s own mouth tore open in a 
 
 “Gyah, giiiih!”
 
-“My bad, my bad—can’t let my guard down around you for a single second.”
+“My mistake, my mistake—can’t let my guard down around you for a single second.”
 
 Driven deep into Subaru’s chest was a knife far too large for his body.
 
-It wasn’t a matter of pulling it out or leaving it in—it was simply too big. Impaled. The blade driven into him had almost certainly destroyed something vital inside his chest.
+It wasn’t a matter of pulling it out or leaving it in—it was simply too big. Impaled. The blade driven into him had probably destroyed something vital inside his chest.
 
 Blood bubbles foamed at the corner of his mouth, and drooling red saliva, Subaru’s body convulsed.
 
@@ -576,9 +576,9 @@ The falling blade of the axe smashed through Subaru’s hands, his head beneath 
 
 His skull split open, everything inside him spilling out.
 
-Feeling as though he had just seen that horrific sight, Subaru let a silent scream explode in the back of his throat. Reaching trembling hands up to his head, both palms touched his skull.
+Feeling as though he had just seen that horrific sight, Subaru let a scream explode in the back of his throat. Reaching trembling hands up to his head, both palms touched his skull.
 
-It wasn’t split open. An unsplit head, an unpained chest, and an undying life were right there.
+It wasn’t split open. An unsplit head, an unpained chest, and a life that hadn’t ended were right there.
 
 Confirming that, Subaru breathed a sigh of relief and raised his face, only to see—,
 
@@ -592,7 +592,7 @@ With his left arm mangled into pulp by an axe, his right eye impaled by a knife,
 
 Weitz’s bloodstained lips trembled as the words spilled out.
 
-Seeing that, Subaru let out a pathetic, miserable “Ah.”
+Seeing that, Subaru let out a pathetic, pathetic “Ah.”
 
 “The first guy… who ever said… he trusted me…”
 
@@ -602,12 +602,12 @@ Spilling those faint words, Weitz’s body tipped sideways and fell.
 
 Weitz’s body, which could never, ever be saved anymore no matter how far Subaru reached out his hand or what he did.
 
-He must not die. Subaru must not have died back there.
+He should not have died. Subaru should not have died.
 
 He must not have locked it in.
 
-Subaru’s starting point for redoing from “death,” which kept getting pushed further and further forward—.
+Subaru’s starting point for redoing from *death*, which kept getting pushed further and further forward—.
 
 “Aaaaaaah—hk!!”
 
-—Because the moment someone appeared whom he could never save no matter what, Natsuki Subaru’s “heart” would shatter.
+—Because the moment someone appeared whom he could never save no matter what, Natsuki Subaru’s *heart* would shatter.
