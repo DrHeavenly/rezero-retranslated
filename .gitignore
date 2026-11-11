@@ -40,5 +40,10 @@ __pycache__/
 /translations/work/
 /evals/runs/
 
+# Local evaluation artifacts and rollout planning
+/evals/benchmarks/
+/evals/trials/
+/docs/translation/reports/2026-11-10-arc07-quality-plan.md
+
 # One local brief for the next session; see the handoff skill.
 /handoff.md
