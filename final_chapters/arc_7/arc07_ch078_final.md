@@ -1,4 +1,4 @@
-# Chapter 78 — “An Explosive Reunion”
+# Chapter 78 — An Explosive Reunion
 
 Breathing hard, being careful not to jostle the head of the girl cradled in her arms, she ran as though flying on the wind.
 
@@ -66,7 +66,7 @@ While using magic for all sorts of things was fairly common in the Kingdom, appa
 
 As Mizelda’s lips relaxed into a smile, Emilia smiled back with an “Is that so.”
 
-The name “Taritta,” which she had heard several times before, was the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the demon city to the southeast—,
+The name “Taritta,” which she had heard several times before, should have been the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the demon city to the southeast—,
 
 “—! Right, that’s right! The people who went south have come back, haven’t they?”
 
@@ -74,7 +74,7 @@ Although her mind had gotten sidetracked for a moment, that was the whole reason
 
 Adjusting her hold on Beatrice in her arms, Emilia swept her gaze all around the top-floor hall.
 
-Here and there stood unfamiliar faces dressed in travel gear, proof that those who had made the carriage journey to the fortified city had arrived.
+Here and there stood unfamiliar faces dressed in travel gear, presumably proof that those who had made the carriage journey to the fortified city had arrived.
 
 And among them—,
 
@@ -192,7 +192,7 @@ Hearing that explanation, Zikr gently brought a hand to his chin with a look of 
 
 “Those who remained behind are bewildered. Stunned to see that you have shrunk.”
 
-“Me? …Ah! Right! Sorry, sorry, everyone! I got so used to being shrunk that I totally forgot, buuut I got turned super tiny! Right along with Subaru-chin and the others!”
+“Me? …Ah! Right! Sorry, sorry, everyone! I got so used to being shrunk that I totally forgot, but I got turned super tiny! Right along with Subaru-chin and the others!”
 
 Raising a hand with her small body, Medium explained her situation. While hearing that didn’t ring any bells for Otto, the original imperial group seemed to nod in understanding.
 
@@ -218,7 +218,7 @@ In any event—,
 
 “Uuh, aah-uh.”
 
-“No, I don’t think it’s your fault. I was reaaally disappointed that Subaru wasn’t here, buuut this is no time to be moping around. Subaru is the one having a much harder time right now, after all.”
+“No, I don’t think it’s your fault. I was reaaally disappointed that Subaru wasn’t here, but this is no time to be moping around. Subaru is the one having a much harder time right now, after all.”
 
 “Uuh…”
 
@@ -262,13 +262,13 @@ Having been present on the ground himself, Otto felt that keeping the city from 
 
 “Did I not see you fuming with rage yourself upon hearing your brother had been carried off?”
 
-“An-chan tried super hard before getting carried off, too! If an-chan hadn’t let himself get taken, things definitely would’ve been way worse! That’s my an-chan for you! Looking cool even when he gets kidnapped!”
+“An-chan tried super hard getting carried off, too! If an-chan hadn’t let himself get taken, things definitely would’ve been way worse! That’s my an-chan for you! Looking cool even when he gets kidnapped!”
 
 Snapping fiercely back at Abel’s remark was Medium.
 
 Going by the flow of the conversation, her older brother must be the traveling merchant who had been carried off alongside Rem. Mizelda had mentioned he was a gentle, friendly, handsome man.
 
-And according to Kuna and Holly, the fact that the man and Rem had allowed themselves to be taken captive had indeed been the decisive factor that made the enemy “Nine Divine General” withdraw her flying dragons.
+And according to Kuna and Holly, the fact that the man and Rem had allowed themselves to be taken captive had indeed been the decisive factor that made the enemy Nine Divine General withdraw her flying dragons.
 
 Which meant Medium’s brother-loving defense wasn’t far from the truth at all.
 
@@ -284,7 +284,7 @@ Of course, having only just returned from the demon city, Abel had no way of kno
 
 Those smoothly delivered words were surely not the result of being moved by Medium’s protest.
 
-They were words he had intended to offer Zikr from the start. From the very beginning, he had never intended to blame Zikr for the damage Guaral had suffered.
+They were words he had intended to offer Zikr from the start. From the very beginning, he probably had never intended to blame Zikr for the damage Guaral had suffered.
 
 “…Abel-chin, you’ve got a rotten personality!”
 
@@ -314,7 +314,7 @@ Most likely, it had slipped from the lips of someone among the assembled crowd. 
 
 —Yorna Mishigure.
 
-The ruler of the demon city of Chaosflame, and a member of the Empire’s strongest martial order, the “Nine Divine Generals.” As well as one of the absolute linchpins holding the key to victory or defeat in this upheaval.
+The ruler of the demon city of Chaosflame, and a member of the Empire’s strongest martial order, the Nine Divine Generals. As well as one of the absolute linchpins holding the key to victory or defeat in this upheaval.
 
 Winning her to their side would form a massive core capable of shaking the very foundations of this vast Empire.
 
@@ -330,7 +330,7 @@ Having begun speaking in a solemn tone, Zikr blinked his eyes in surprise at Yor
 
 Even though this was hardly the time for it, his gaze drifted toward Medium and another tall woman standing nearby. A brown-skinned woman dressed in somewhat masculine attire—she must be the Taritta they had spoken of.
 
-Both of them answered Zikr’s gaze with smiles and nods. For Zikr, whose gentlemanly demeanor toward women had earned him the title of the “Womanizer,” that praise must have felt both ticklish and delightful.
+Both of them answered Zikr’s gaze with smiles and nods. For Zikr, whose gentlemanly demeanor toward women had earned him the title of the Womanizer, that praise may have felt both ticklish and delightful.
 
 Giving a polite cough of “Ahem” to compose himself anew,
 
@@ -410,7 +410,7 @@ It was neither what Otto had feared she might blurt out, nor what Abel had been 
 
 “Wishful thinking devoid of any persuasive basis, is it? That such a thing is your basis is disappointing.”
 
-“Really? I think believing in someone is a reaaally good and important thing, though. When someone believes in you, it gives you peace of mind, and when you’re trusted, it gives you strength. Is it different for you?”
+“Really? I think believing in someone is a reaaally good and important thing, though. Being able to believe in someone gives you peace of mind, and being trusted gives you strength. Is it different for you?”
 
 “At the end of the day, a state of mind is merely a state of mind. It can never serve as a decisive factor beyond that.”
 
@@ -440,7 +440,7 @@ Faster than she could finish her sentence, however, a single girl stirred. The g
 
 “-sama!”
 
-Within the arms cradling her, the girl—Beatrice—opened eyes marked with distinctive butterfly patterns. Her own eyes flying wide, Emilia called her name, and Frederica hurriedly tacked an honorific onto the end of it.
+Within the arms cradling her, the girl—Beatrice—opened eyes marked with distinctive patterns. Her own eyes flying wide, Emilia called her name, and Frederica hurriedly tacked an honorific onto the end of it.
 
 Whether that managed to salvage their cover story or not, Beatrice’s words had the immediate effect of drawing the attention of Abel and everyone else who didn’t know their circumstances.
 
@@ -490,7 +490,7 @@ Glancing sideways at the two of them, drawing the eyes of the unfamiliar adults 
 
 Pointed at in turn by Medium’s finger, Garfiel and Frederica each reacted in their own way.
 
-Still, since no one objected to Medium’s claim, her story wasn’t a lie. Hard as it was to believe, a bizarre phenomenon where people’s bodies were shrunk down had apparently occurred.
+Still, since no one objected to Medium’s claim, her story probably wasn’t a lie. Hard as it was to believe, a bizarre phenomenon where people’s bodies were shrunk down had apparently occurred.
 
 And worse yet—,
 
@@ -504,7 +504,7 @@ Praying inside that he had misheard, Otto nonetheless knew from experience that 
 
 Oblivious to how Otto felt, Medium cheerfully nodded with a “Yep, sure was~!”
 
-“Subaru-chin got shrunk just like me! Maybe even a little bit smaller? Anyway, he got turned super tiny! Buuut I heard he teamed up with Yorna-chan to teach that scary old man a lesson too, so Subaru-chin is amazing!”
+“Subaru-chin got shrunk just like me! Maybe even a little bit smaller? Anyway, he got turned super tiny! But I heard he teamed up with Yorna-chan to teach that scary old man a lesson too, so Subaru-chin is amazing!”
 
 “Yes, Subaru is amazing!”
 
@@ -570,7 +570,7 @@ At the sound of that shout, the girl tilted her head and hopped in the air in st
 
 Having the reprimand turned squarely on him, right as Otto frowned in confusion, something in the back of his head clamored for attention.
 
-That nagging itch that had been tugging at his mind ever since he first laid eyes on that girl—refusing to coalesce into a clear shape until now—rapidly snapped into focus in light of Beatrice’s reaction.
+That nagging itch that had been tugging at his mind ever since he first laid eyes on that girl—refusing to coalesce into a clear shape until now—gradually began to come into focus in light of Beatrice’s reaction.
 
 Yes, Otto recognized that girl. And in the Empire, which he was visiting for practically the very first time, it was a familiarity that never should have been possible—.
 
@@ -588,7 +588,7 @@ As Emilia dropped Beatrice’s cover title in her confusion over their reaction,
 
 Because there was no longer any need to leave their confusion as mere confusion.
 
-“—She is ‘Gluttony,’ in fact.”
+“—She is *Gluttony*, in fact.”
 
 “Huh…?”
 
@@ -598,13 +598,13 @@ Emilia was not the only one who froze; everyone whom that voice reached stiffene
 
 And so, everyone present heard the truth of who that girl was.
 
-“That girl is the Sin Archbishop of ‘Gluttony’… the girl who called herself Louis Arneb, I suppose.”
+“That girl is the Sin Archbishop of *Gluttony*… the girl who called herself Louis Arneb, I suppose.”
 
 ***
 
 —The instant Beatrice spoke those words, an explosive, hair-trigger tension took hold of the hall.
 
-“You’ve gotta be shittin’ me. A Sin Archbishop—what the hell are ya thinkin’!?”
+“You’ve gotta be kiddin’ me. A Sin Archbishop—what the hell are ya thinkin’!?”
 
 As Beatrice’s declaration echoed through the room, shock, terror, and confusion naturally spread across the hall.
 
@@ -616,7 +616,7 @@ Cracking his knuckles and baring his fangs, Garfiel stepped out in front.
 
 Narrowing the pupils of his green eyes into slits, Garfiel glared daggers straight at Louis.
 
-“And ‘Gluttony,’ of all bastards!? That’s one of the bastards hoggin’ the very top of the list of assholes my amazing self and the others wanna beat into the dirt! Is this what you call the imperial way!?”
+“And *Gluttony*, of all people!? That’s one of the bastards hoggin’ the very top of the list of people my amazing self and the others wanna beat into the dirt! Is this what you call the imperial way!?”
 
 “W-wait! You’ve got it wrong! Louis-chan isn’t a bad girl!”
 
@@ -626,9 +626,9 @@ Admirable as her determination to protect the girl behind her was, there was no 
 
 “You claim she isn’t a bad girl—are you being serious? Just so you know, I had both of these legs painfully gouged open by her. The scars are still left in plain sight; would you like me to show them to you?”
 
-“That was… m-maybe that wasn’t Louis-chan, buuut some other girl…”
+“That was… m-maybe that wasn’t Louis-chan, but some other girl…”
 
-“Unfortunately for that theory, she stated her name loud and clear before leaving. And I’m far from her only victim… there are more than you could possibly count. Both among our own family, and among the families of our allies.”
+“Unfortunately for that theory, she stated her name loud and clear before leaving. And I’m far from her only victim… there are more than you could possibly count. Both among our own people, and among our allies’ people.”
 
 “B-but, even so, even so… hk.”
 
@@ -640,13 +640,13 @@ For starters, there shouldn’t be a single human being in this entire world cap
 
 That was just how thoroughly reviled Sin Archbishops and Witch Cultists were.
 
-Which was precisely why Emilia, whose outward features were two peas in a pod with the “Witch of Envy” who had started it all, was constantly subjected to ridicule as chasing a pipe dream.
+Which was precisely why Emilia, whose outward features were two peas in a pod with the Witch of Envy who had started it all, was constantly subjected to ridicule as chasing a pipe dream.
 
-“Maybe the old Louis-chan was like that… buuut the Louis-chan right now is different!”
+“Maybe the old Louis-chan was like that… but the Louis-chan right now is different!”
 
 “Different from before, huh? On what damn basis are ya sayin’ that!?”
 
-“Because! She got along great with an-chan, and Subaru-chin, and Rem-chan, too! And she’s been together with me this whole time… and she hasn’t done a single bad thing! Not even one!”
+“Because! She got along great with an-chan, and Subaru-chin, and Rem-chan, too! And she’s been together with me this whole time… and she hasn’t done a single bad thing! She hasn’t!”
 
 “—With Natsuki-san?”
 
@@ -660,9 +660,9 @@ Subaru had been traveling together with Louis. —Surely it wasn’t because Sub
 
 To the anxious Petra, Otto ruled out that fear based on the evidence they had gathered.
 
-With a Sin Archbishop of “Gluttony” right here in the room and having traveled alongside Subaru, the scariest possibility was certainly that Subaru had had his “memories” stolen away.
+With a Sin Archbishop of *Gluttony* right here in the room and having traveled alongside Subaru, the scariest possibility was certainly that Subaru had had his *memories* stolen away.
 
-Since everyone still remembered Subaru, there was no fear that his “name” had been eaten, whereas “memories” were something only the victim themselves would notice missing.
+Since everyone still remembered Subaru, there was probably no fear that his *name* had been eaten, whereas with *memories*, it came down to the victim’s own awareness.
 
 However—,
 
@@ -672,19 +672,19 @@ However—,
 
 At Emilia’s words arriving at the exact same conclusion, Petra finally showed a look of relief.
 
-Even so, while that served as proof that Subaru’s “memories” hadn’t been eaten, it could hardly serve as grounds for deciding what to do with Louis standing right here in front of them.
+Even so, while that served as proof that Subaru’s *memories* hadn’t been eaten, it could hardly serve as grounds for deciding what to do with Louis standing right here in front of them.
 
 Of course, the question of why Subaru hadn’t done anything about Louis remained—,
 
 “Knowing Natsuki-san, he probably couldn’t bring himself to lay a hand on a girl who looks so young. —Or perhaps he was worried about the conditions required to undo her Authority.”
 
-“We discussed that before, didn’t we. How even if we defeat the Sin Archbishop of ‘Gluttony,’ there is no guarantee that everything stolen away by them will automatically return.”
+“We discussed that before, didn’t we. How even if we defeat the Sin Archbishop of *Gluttony*, there is no guarantee that everything stolen away by them will automatically return.”
 
 “It’s a headache, to be sure, yet that would explain why he didn’t do anything rash.”
 
-Just as Garfiel had said, defeating the Sin Archbishops of “Gluttony” was an unyielding, dearest wish for Otto’s camp, for the Royal Selection candidates, and for the world at large.
+Just as Garfiel had said, defeating the Sin Archbishops of *Gluttony* was an unyielding, dearest wish for Otto’s camp, for the Royal Selection candidates, and for the world at large.
 
-However, that wasn’t driven by simple revenge; recovering the damage wrought by “Gluttony” was their true objective.
+However, that wasn’t driven by simple revenge; recovering the damage wrought by *Gluttony* was their true objective.
 
 If taking Louis’s life restored all the victims of her Authority back to normal, there would be no problem.
 
@@ -710,7 +710,7 @@ Having stayed silent while watching the situation unfold, Abel turned his gaze t
 
 “What would you have me say? Dealing with that thing falls within your domain, does it not?”
 
-“Buuut I’m not good enough with words to convince them by myself!”
+“But I’m not good enough with words to convince them by myself!”
 
 “Do not foist the blame for your own inadequacy onto me. In the first place, it is unnecessary.”
 
@@ -738,9 +738,9 @@ Since they had traveled to Guaral from the demon city together with Louis in the
 
 “I hear that the fortified city of Garkla still hasn’t fully recovered from its wounds to this day.”
 
-A major city of the Empire said to have been destroyed when the Witch Cult’s Sin Archbishop of “Greed” went on a rampage.
+A major city of the Empire said to have been destroyed when the Witch Cult’s Sin Archbishop of *Greed* went on a rampage.
 
-While the perpetrator, “Greed,” had been slain in Priestella, it was common knowledge across the entire world that the Witch Cult wasn’t picky about where it rampaged. Naturally, in the Empire as well.
+While the perpetrator, *Greed*, had been slain in Priestella, it was common knowledge across the entire world that the Witch Cult wasn’t picky about where it rampaged. Naturally, in the Empire as well.
 
 Despite that, leaving Louis roaming loose was unthinkable.
 
@@ -778,7 +778,7 @@ Although Otto didn’t know all the details of the sisters’ relationship, Mize
 
 Needless to say, Otto and his group had no room to find that heartwarming right now.
 
-“Overlooking a Sin Archbishop, and ‘Gluttony’ of all things, is out of the question, in fact. The lot of you need to cool your heads, I suppose.”
+“Overlooking a Sin Archbishop, and *Gluttony* of all things, is out of the question, in fact. The lot of you need to cool your heads, I suppose.”
 
 In Emilia’s arms, strength poured into Beatrice’s voice.
 
@@ -828,7 +828,7 @@ To the point where being able to write her off flatly as an enemy almost would h
 
 “Fool. Had I not arrived, you would have been making snow fall all over again by now. Let me be clear: no matter how cold you make it, I shall not cease baring my shoulders. Yet cold is still cold.”
 
-“I’m sorry about that, buuut…”
+“I’m sorry about that, but…”
 
 To the entering Priscilla, Emilia apologized in a slightly off-kilter exchange.
 
@@ -838,7 +838,7 @@ It was because the high-pitched clatter of something hard hitting the floor echo
 
 “—Yorna-chan?”
 
-Turning her head to murmur that was Medium, looking up at the woman standing right behind her. At Yorna’s feet, where Medium’s blue eyes looked down, lay a single kiseru.
+Turning her head to murmur that was Medium, looking up at the woman standing right in front of her. At Yorna’s feet, where Medium’s blue eyes looked down, lay a single kiseru.
 
 The exquisite pipe, clearly no cheap trinket, that Yorna had been twirling in her hand moments ago.
 

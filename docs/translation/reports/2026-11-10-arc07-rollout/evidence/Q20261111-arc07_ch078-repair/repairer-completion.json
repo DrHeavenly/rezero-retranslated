@@ -1,0 +1,642 @@
+{
+  "task_id": "q078_repairer",
+  "run": "translations/work/Q20261111-arc07_ch078-repair",
+  "disposition": "repair_sufficient",
+  "identity": {
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "matches_configured": true
+  },
+  "coverage": {
+    "initial_complete_english_read": true,
+    "complete_japanese_comparison": true,
+    "final_complete_candidate_read": true,
+    "changed_passages_source_rechecked": true,
+    "source_line_ranges": [
+      [
+        1,
+        879
+      ]
+    ],
+    "input_line_ranges": [
+      [
+        1,
+        879
+      ]
+    ],
+    "output_line_ranges": [
+      [
+        1,
+        879
+      ]
+    ],
+    "unit_definition": "Each nonblank source paragraph is one unit; heading and two scene breaks included. Unit k is line 2*k-1.",
+    "source_unit_ranges": [
+      [
+        1,
+        440
+      ]
+    ],
+    "compared_body_paragraph_count": 437,
+    "heading_count": 1,
+    "scene_break_count": 2,
+    "omissions": [],
+    "display_truncation_retrievals": [
+      {
+        "file": "draft.md",
+        "line_ranges": [
+          [
+            1,
+            280
+          ],
+          [
+            281,
+            590
+          ],
+          [
+            591,
+            879
+          ]
+        ]
+      },
+      {
+        "file": "raws_jp/arc_7/arc07_ch078_jp.md",
+        "line_ranges": [
+          [
+            545,
+            605
+          ]
+        ],
+        "reason": "Explicitly retrieved overlap containing the display-truncated source section."
+      }
+    ],
+    "candidate_final_read_ranges": [
+      [
+        1,
+        300
+      ],
+      [
+        301,
+        600
+      ],
+      [
+        601,
+        879
+      ]
+    ],
+    "final_formatting_followup_read": "All 34 final changed lines reread with paired Japanese after final normalization."
+  },
+  "hashes": {
+    "algorithm": "SHA256",
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch078_jp.md",
+      "sha256": "3032705afd467703812147b97237836bc39d3e40a1712f3799a9256de47267d3"
+    },
+    "input": {
+      "path": "translations/work/Q20261111-arc07_ch078-repair/draft.md",
+      "sha256": "277674816e9c1d2f20f59b64caec7584237b9620a409b7d5118ebf9060a4cb84"
+    },
+    "output": {
+      "path": "translations/work/Q20261111-arc07_ch078-repair/repair-stage1.md",
+      "sha256": "722bc985b40e66a7db0af2bed88e62623db27e51dee81b890c08f55d8e56f0e5"
+    }
+  },
+  "findings": [
+    {
+      "id": "F001",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          69,
+          69
+        ]
+      ],
+      "unit_ranges": [
+        [
+          35,
+          35
+        ]
+      ],
+      "reason": "Restore はず: Emilia recalls Taritta’s identity inferentially.",
+      "status": "repaired"
+    },
+    {
+      "id": "F002",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          77,
+          77
+        ]
+      ],
+      "unit_ranges": [
+        [
+          39,
+          39
+        ]
+      ],
+      "reason": "Restore だろう: arrivals inferred from unfamiliar travelers.",
+      "status": "repaired"
+    },
+    {
+      "id": "F003",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          265,
+          265
+        ]
+      ],
+      "unit_ranges": [
+        [
+          133,
+          133
+        ]
+      ],
+      "reason": "Remove added before: Medium credits her brother’s effort in being taken away.",
+      "status": "repaired"
+    },
+    {
+      "id": "F004",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          287,
+          287
+        ]
+      ],
+      "unit_ranges": [
+        [
+          144,
+          144
+        ]
+      ],
+      "reason": "Restore だろう on Abel’s inferred original intent.",
+      "status": "repaired"
+    },
+    {
+      "id": "F005",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          333,
+          333
+        ]
+      ],
+      "unit_ranges": [
+        [
+          167,
+          167
+        ]
+      ],
+      "reason": "Restore かもしれない rather than must on Zikr’s feelings.",
+      "status": "repaired"
+    },
+    {
+      "id": "F006",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          413,
+          413
+        ]
+      ],
+      "unit_ranges": [
+        [
+          207,
+          207
+        ]
+      ],
+      "reason": "Restore the distinction between being able to trust and being trusted.",
+      "status": "repaired"
+    },
+    {
+      "id": "F007",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          443,
+          443
+        ]
+      ],
+      "unit_ranges": [
+        [
+          222,
+          222
+        ]
+      ],
+      "reason": "Remove butterfly identification absent from this source paragraph.",
+      "status": "repaired"
+    },
+    {
+      "id": "F008",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          493,
+          493
+        ]
+      ],
+      "unit_ranges": [
+        [
+          247,
+          247
+        ]
+      ],
+      "reason": "Restore だろう on the deduction that Medium’s account is true.",
+      "status": "repaired"
+    },
+    {
+      "id": "F009",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          573,
+          573
+        ]
+      ],
+      "unit_ranges": [
+        [
+          287,
+          287
+        ]
+      ],
+      "reason": "Restore 徐々に and onset: recognition gradually begins, rather than suddenly snapping into focus.",
+      "status": "repaired"
+    },
+    {
+      "id": "F010",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          631,
+          631
+        ]
+      ],
+      "unit_ranges": [
+        [
+          316,
+          316
+        ]
+      ],
+      "reason": "Render 身内 as each camp’s people without inventing family relationships.",
+      "status": "repaired"
+    },
+    {
+      "id": "F011",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          665,
+          665
+        ]
+      ],
+      "unit_ranges": [
+        [
+          333,
+          333
+        ]
+      ],
+      "reason": "Restore おそらく and render personal awareness of memory loss without the added exclusive only.",
+      "status": "repaired"
+    },
+    {
+      "id": "F012",
+      "category": "source_accuracy",
+      "source_line_ranges": [
+        [
+          841,
+          841
+        ]
+      ],
+      "unit_ranges": [
+        [
+          421,
+          421
+        ]
+      ],
+      "reason": "Correct すぐ前: Yorna stands in front of Medium.",
+      "status": "repaired"
+    },
+    {
+      "id": "F013",
+      "category": "voice_device",
+      "source_line_ranges": [
+        [
+          195,
+          195
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          629,
+          629
+        ],
+        [
+          645,
+          645
+        ],
+        [
+          713,
+          713
+        ],
+        [
+          831,
+          831
+        ]
+      ],
+      "unit_ranges": [
+        [
+          98,
+          98
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          323,
+          323
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          416,
+          416
+        ]
+      ],
+      "reason": "Remove invented conjunction elongations without source counterparts. Preserve the source-marked reaaally tokens and Medium’s actual lengthenings.",
+      "status": "repaired"
+    },
+    {
+      "id": "F014",
+      "category": "output_format",
+      "source_line_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          643,
+          643
+        ]
+      ],
+      "unit_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          322,
+          322
+        ]
+      ],
+      "reason": "Apply the supplied title format: roman chapter and proper titles without added quotation marks.",
+      "status": "repaired"
+    },
+    {
+      "id": "F015",
+      "category": "output_format",
+      "source_line_ranges": [
+        [
+          591,
+          591
+        ],
+        [
+          601,
+          601
+        ],
+        [
+          619,
+          619
+        ],
+        [
+          663,
+          663
+        ],
+        [
+          665,
+          665
+        ],
+        [
+          675,
+          675
+        ],
+        [
+          681,
+          681
+        ],
+        [
+          685,
+          685
+        ],
+        [
+          687,
+          687
+        ],
+        [
+          741,
+          741
+        ],
+        [
+          743,
+          743
+        ],
+        [
+          781,
+          781
+        ]
+      ],
+      "unit_ranges": [
+        [
+          296,
+          296
+        ],
+        [
+          301,
+          301
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          332,
+          332
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          338,
+          338
+        ],
+        [
+          341,
+          341
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          371,
+          371
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          391,
+          391
+        ]
+      ],
+      "reason": "Apply italics to conceptual bracketed terms, including punctuation-adjacent occurrences.",
+      "status": "repaired"
+    }
+  ],
+  "finding_count": 15,
+  "changed_line_count": 34,
+  "changed_line_numbers": [
+    1,
+    69,
+    77,
+    195,
+    221,
+    265,
+    271,
+    287,
+    317,
+    333,
+    413,
+    443,
+    493,
+    507,
+    573,
+    591,
+    601,
+    619,
+    629,
+    631,
+    643,
+    645,
+    663,
+    665,
+    675,
+    681,
+    685,
+    687,
+    713,
+    741,
+    743,
+    781,
+    831,
+    841
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "reference_lookups": [
+    {
+      "query": "Priska",
+      "match": "glossary/if_routes.md:10",
+      "result": "Existing Priska spelling confirmed; retain source withholding and do not add surname."
+    },
+    {
+      "query": "Garkla",
+      "match": "GLOSSARY.md:9",
+      "result": "Existing Garkla spelling confirmed."
+    },
+    {
+      "queries": [
+        "プリスカ",
+        "ガークラ",
+        "プリスカ ガークラ Priska Garkla"
+      ],
+      "result": "No matching records."
+    }
+  ],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch078-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalized_bytes_synchronized_to": "repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "source_input_output_structure": {
+      "line_counts": [
+        879,
+        879,
+        879
+      ],
+      "nonblank_unit_counts": [
+        440,
+        440,
+        440
+      ]
+    }
+  },
+  "telemetry": {
+    "elapsed_seconds": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "tool_tokens": null,
+    "cost": null,
+    "note": "No reliable run-level usage or duration telemetry exposed; no estimates substituted."
+  }
+}

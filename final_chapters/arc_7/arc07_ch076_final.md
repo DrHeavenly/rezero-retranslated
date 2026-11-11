@@ -1,14 +1,14 @@
-# Chapter 76 — “A Chance Meeting in the Imperial Capital”
+# Chapter 76 — A Chance Meeting in the Imperial Capital
 
 Rem spotted the woman while she was taking a walk through the mansion where she was being held under house arrest.
 
-During the battle for the fortified city of Guaral, in order to treat the wounded Flop O’Connell, Rem had been carried away from the city alongside him—brought to the imperial capital and placed under house arrest inside a mansion that boasted some of the grandest majesty in the entire city.
+During the battle for the fortified city of Guaral, in order to treat the wounded Flop O’Connell, Rem had been carried away from the city alongside him—brought to the imperial capital and placed under house arrest inside a mansion that likely boasted some of the grandest majesty in the entire city.
 
 Even though it was called house arrest, however, the position Rem found herself in allowed her a fair degree of freedom.
 
 She was neither locked inside a cramped room or dungeon, nor subjected to excessive violence or verbal abuse. While it could hardly be called peaceful, perhaps it could be called uneventful treatment.
 
-Meals were prepared for her three times a day, and times for bathing were offered as well. In a sense, there was no denying it was more comfortable than living in the settlement of the “People of Shudraq.”
+Meals were prepared for her at every mealtime, and times for bathing were offered as well. In a sense, there was no denying it was more comfortable than living in the settlement of the People of Shudraq.
 
 That said, even if she wasn’t locked in a cell, she wasn’t free to come and go outside the mansion, and her movements were watched by the soldiers on guard duty—the private soldiers of the mansion’s master, Berstetz Fondalfon—so it wasn’t enough to make her forget her captivity.
 
@@ -24,7 +24,7 @@ Louis, Medium, and the boy named Natsuki Subaru—.
 
 Rem heard that faint voice right as her chest was aching with those thoughts.
 
-Turning her face toward the voice, she spotted an unfamiliar figure out in the garden at the center of the mansion—a courtyard meant less for maintaining lush greenery and more as a landing pad for flying dragons.
+Turning her face toward the voice, she spotted an unfamiliar figure out in the garden at the center of the mansion—a courtyard likely intended less for maintaining lush greenery and more for boarding and alighting from flying dragons.
 
 Although she hadn’t met every single soldier and servant working at the mansion, she could tell at a single glance that this person belonged to neither group.
 
@@ -36,7 +36,7 @@ A fair-skinned woman with rich, wavy brown hair parted into twin tails on either
 
 Where her trembling arms were straining with all their might was the very wheel of the wheeled chair—the wheelchair—she sat in. The framework of the wheels was built with large outer rims so that the person sitting in the chair could turn them by hand to move either forward or backward.
 
-However, one of those wheels had caught in a drainage groove at the edge of the walkway, leaving her stuck fast and unable to budge an inch.
+However, one of those wheels had caught in a groove at the edge of the walkway, leaving her stuck fast and unable to budge an inch.
 
 “————”
 
@@ -130,7 +130,7 @@ Even so—,
 
 “For that person to go to such lengths…”
 
-Rem didn’t think he could do something like that, nor did she think he ought to.
+Rem didn’t think he could do something like that, nor did she think he ought to be able to.
 
 Over a short span of time, she had been shown time and again how he was tormented by absurdity amid his own powerlessness, desperately struggling to resist. How he kept shouldering everything onto his own back, telling himself he had to handle it all alone.
 
@@ -188,7 +188,7 @@ Yet the true terror of Berstetz, who didn’t shy away from underhanded ploys or
 
 “With you taken hostage, Kachua-san, your family must be terribly worried, must they not.”
 
-“…Who knows about that. As far as that guy’s concerned, someone like me might just be a replaceable tool. I-if I get in the way, he might ditch me on the spot.”
+“…Who knows about that. As far as that guy’s concerned, someone like me might just be a replaceable tool. I-if I get in the way, he might ditch me on the spot…”
 
 Averting her gaze, Kachua spat those words out in reply to Rem.
 
@@ -202,13 +202,13 @@ Rem didn’t know what sort of person Kachua was badmouthing and trying to keep 
 
 A lie told because she didn’t want to harbor excessive expectations or trust toward that person.
 
-A lie born precisely because she was afraid to admit either that the other person considered her irreplaceable, or that the other person was irreplaceable to her.
+A lie born precisely because she did not want to admit either that the other person considered her irreplaceable, or that the other person was irreplaceable to her.
 
-Not a lie meant to deceive someone else, but a lie meant squarely to deceive “herself.”
+Not a lie meant to deceive someone else, but a lie meant squarely to deceive *herself*.
 
 “Kachua-san, shall we talk a little longer?”
 
-“W-what are you… If we do something selfish like that, the Chancellor will…”
+“W-what… Doing something selfish like that, the Chancellor…”
 
 “I do not think you will be scolded. Even if you are scolded, when that time comes, please tell him that I forced my way upon you.”
 
@@ -218,7 +218,7 @@ Her lips trembling, Kachua tried to brush Rem off. Quickly circling behind Kachu
 
 While pushing the wheelchair, Rem could also use it to support her own weight. This way, she could walk without falling even without using her cane, making it a surprisingly convenient arrangement.
 
-“D-doing whatever you please… Why would I ever talk with someone like you…”
+“D-doing whatever you please… I would never, with someone like you…”
 
 “Which way is your room, Kachua-san? My room is on the west side.”
 
@@ -230,7 +230,7 @@ Hearing Kachua’s faint reply, Rem began pushing the wheelchair down the walkwa
 
 While Rem was well aware she was pushing things forward a little forcefully, she didn’t hesitate to press her advantage here.
 
-Not because she had any calculating ulterior motive like thinking Kachua held some vital secret of this mansion, or that befriending her would reveal a way out of this dead end.
+She had little in the way of calculating ulterior motives, such as thinking Kachua held some vital secret of this mansion, or that befriending her would reveal a way out of this dead end.
 
 Most likely, Kachua’s presence wouldn’t be of any practical use in moving the overall situation.
 
@@ -244,7 +244,7 @@ She held the conviction and resolve that she must not remain a weak person who s
 
 And so, Rem struggled forward. Even without knowing the right method, in her own way.
 
-‘—No one can escape from oneself. Never forget my words, and apply yourself diligently.’
+“—No one can escape from oneself. Never forget my words, and apply yourself diligently.”
 
 There were things she ought to do rather than simply denying her own powerless self.
 
@@ -302,9 +302,9 @@ What was more, though someone might scold him for failing to read the room, Flop
 
 Not that Flop had lived his whole life up to now without ever telling a lie. Precisely because he lacked physical strength, he prided himself on having relied on the power of words more than anyone else in the Empire.
 
-Even so, the sole reason he didn’t want to try wrapping Madelline around his finger was because she genuinely, purely treasured a “family member” whom Flop knew very well.
+Even so, the sole reason he didn’t want to try wrapping Madelline around his finger was because she genuinely, purely treasured a *family member* whom Flop knew very well.
 
-Though another “family member” of his would probably roll his eyes and call it a foolish way to live.
+Though another *family member* of his would probably roll their eyes and call it a foolish way to live.
 
 “Still, since that’s my way of life, there’s no helping it.”
 
@@ -314,7 +314,7 @@ And so today as well, he was supposed to fight a battle of wits and eloquence wi
 
 However, it did not play out that way. Because—,
 
-“Miss Madelline? Don’t tell me you came to pester me for the rest of yesterday’s story? Right where I left off on the cliffhanger of ‘When Kariillon flew through the sky for the very first time, what were the shocking words Ballroy spoke?’—”
+“Miss Madelline? Don’t tell me you came to pester me for the rest of yesterday’s story? Right where I left off on the cliffhanger of ‘When Kariyon flew through the sky for the very first time, what were the shocking words Balleroy spoke?’—”
 
 “—An intriguing topic, to be sure, yet not a tale for the present moment.”
 
@@ -366,7 +366,7 @@ And yet, Flop knew full well that the man standing before him was not Abel himse
 
 “While I am dreadfully ashamed of my own lack of study, you really do resemble him down to the last detail. I suppose that unless the resemblance goes that far, one could never fulfill the role of a body double.”
 
-“If you wag your tongue so carelessly, I shall have no choice but to seal that mouth of yours shut. The sole reason you are being sheltered like this is nothing more than the wish of the ‘Flying Dragon General,’ Madelline Eschart. Yet between the wish of a First General and a whim of mine, which way the scales tip is easy enough to fathom, is it not?”
+“If you wag your tongue so carelessly, I shall have no choice but to seal that mouth of yours shut. The sole reason you are being sheltered like this is nothing more than the wish of the Flying Dragon General, Madelline Eschart. Yet between the wish of a First General and a whim of mine, which way the scales tip is easy enough to fathom, is it not?”
 
 “Mind my tongue—I shall take your warning to heart, indeed I shall! Whether I can put that warning into practice, however, I cannot promise! After all, my feelings inside are terribly complicated right now! There are all sorts of things I want to say to that face of yours!”
 
@@ -428,7 +428,7 @@ Even as Flop mulled over what that implied—,
 
 “…If you mean to tell me to watch my mouth, taking my voice might make more sense, don’t you think?”
 
-Delivering an answer guaranteed to provoke his anger even further, Flop stared right back at Vincent with his gripped face squished out of shape.
+Delivering an answer likely to provoke his anger even further, Flop stared right back at Vincent with his gripped face squished out of shape.
 
 For a split second, Vincent narrowed his dark eyes at that reply, yet the emotion that flickered deep within his pupils was shaken off without ever surfacing.
 
@@ -510,7 +510,7 @@ Under what circumstances he had seen Abel face-to-face and exchanged words with 
 
 While Flop was worried about Medium, Taritta, and Subaru who ought to have been at Abel’s side, digging into that here seemed unlikely to yield any answers.
 
-At the very least, when they met face-to-face, Vincent evidently hadn’t been able to finish Abel off.
+At the very least, when they met face-to-face, Vincent evidently hadn’t been able to do anything to Abel.
 
 Had he managed to do so, it wouldn’t have been strange for him to have declared victory long ago. It was hard to imagine him being in such poor taste as to come here just to gloat over that, and hiding the fact while carrying on this conversation would have been in equally poor taste, which meant it was neither.
 
@@ -534,17 +534,17 @@ If Vincent’s ambitions were realized and his usurpation of the throne succeede
 
 Was that what Flop wished for?
 
-Did he wish for the man involved in the death of his treasured “family member,” Ballroy Temeglyph, to be robbed of everything he had and lose his life?
+Did he wish for the man involved in the death of his treasured *family member*, Balleroy Temeglyph, to be robbed of everything he had and lose his life?
 
-“Up until now, has there ever been a time when I didn’t know what I myself wanted…?”
+“Up until now, a time when I didn’t know what I myself wanted…”
 
 Starting to wonder if there had ever been such a time, Flop immediately reconsidered.
 
-He didn’t even need to search his memory. Before meeting Ballroy and the others, Flop himself had lived with the sole, single-minded wish of protecting Medium, unable to wish for anything beyond that.
+He didn’t even need to search his memory. Before meeting Balleroy and the others, Flop himself had lived with the sole, single-minded wish of protecting Medium, unable to wish for anything beyond that.
 
 He was the exact same now as he had been back then. And if so, the way to find his answer was the exact same as back then, too.
 
-‘You guys can choose whatever the hell you want.’
+“You guys can choose whatever you want.”
 
 He remembered how a gruff voice had given his back a push with those words.
 
@@ -558,4 +558,4 @@ At that question, wearing a faint twist at the corner of his mouth that gave an 
 
 And what he said was—,
 
-“—About the ‘Great Disaster,’ and the law of ruin that it brings.”
+“—About the Great Disaster, and the law of ruin that it brings.”

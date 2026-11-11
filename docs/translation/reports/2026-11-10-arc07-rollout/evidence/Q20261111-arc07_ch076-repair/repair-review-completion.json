@@ -1,0 +1,219 @@
+{
+  "reviewer_id": "q076_review",
+  "role": "fresh independent full-source bilingual reviewer",
+  "configured_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "actual_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "runtime instructions"
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch076_jp.md",
+    "sha256": "6679d1ece386dda5530898e089dcdd8c25ac201d4d182fc3f1259e32fa878df7"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch076-repair/repair-stage1.md",
+    "sha256": "3c6e6c7720b0986986d0f74748f29da8bad738a49f6f17f39b42740a7633d6c0"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch076-repair/reviewed.md",
+    "sha256": "5f95e75a7f3f7ac688d5792f164ec186953b3a97a319bcc1137d1c3f57f6f9e4"
+  },
+  "coverage": {
+    "complete_source": true,
+    "complete_initial_english_read": true,
+    "complete_final_english_read": true,
+    "source_line_ranges": [
+      [
+        1,
+        561
+      ]
+    ],
+    "input_line_ranges": [
+      [
+        1,
+        561
+      ]
+    ],
+    "output_line_ranges": [
+      [
+        1,
+        561
+      ]
+    ],
+    "unit_definition": "Sequential nonempty source paragraphs, including the title and scene break; aligned one-to-one with English.",
+    "total_units": 281,
+    "reviewed_unit_ranges": [
+      [
+        1,
+        281
+      ]
+    ],
+    "body_paragraphs": 279,
+    "initial_english_retrievals": [
+      [
+        1,
+        280
+      ],
+      [
+        281,
+        561
+      ]
+    ],
+    "source_comparison_retrievals": [
+      [
+        1,
+        190
+      ],
+      [
+        191,
+        380
+      ],
+      [
+        381,
+        561
+      ]
+    ],
+    "final_english_retrievals": [
+      [
+        1,
+        190
+      ],
+      [
+        191,
+        380
+      ],
+      [
+        381,
+        561
+      ]
+    ],
+    "changed_passage_source_rechecks": [
+      [
+        9,
+        13
+      ],
+      [
+        127,
+        139
+      ],
+      [
+        303,
+        309
+      ]
+    ],
+    "display_truncated_sections": [],
+    "omissions": [],
+    "skipped_unit_ranges": []
+  },
+  "findings": [
+    {
+      "id": "Q076-R001",
+      "status": "corrected",
+      "source_lines": [
+        11,
+        11
+      ],
+      "output_lines": [
+        11,
+        11
+      ],
+      "unit_range": [
+        6,
+        6
+      ],
+      "reason": "毎食 specifies every meal, without specifying three meals per day. Removed the unsupported numerical detail.",
+      "before": "Meals were prepared for her three times a day, and times for bathing were offered as well. In a sense, there was no denying it was more comfortable than living in the settlement of the People of Shudraq.",
+      "after": "Meals were prepared for her at every mealtime, and times for bathing were offered as well. In a sense, there was no denying it was more comfortable than living in the settlement of the People of Shudraq."
+    },
+    {
+      "id": "Q076-R002",
+      "status": "corrected",
+      "source_lines": [
+        133,
+        133
+      ],
+      "output_lines": [
+        133,
+        133
+      ],
+      "unit_range": [
+        67,
+        67
+      ],
+      "reason": "できるべき retains ability under the normative judgment. Restored ought to be able to rather than a judgment only about whether Subaru should act.",
+      "before": "Rem didn’t think he could do something like that, nor did she think he ought to.",
+      "after": "Rem didn’t think he could do something like that, nor did she think he ought to be able to."
+    },
+    {
+      "id": "Q076-R003",
+      "status": "corrected",
+      "source_lines": [
+        307,
+        307
+      ],
+      "output_lines": [
+        307,
+        307
+      ],
+      "unit_range": [
+        154,
+        154
+      ],
+      "reason": "また別の『身内』 leaves this other family member unidentified and ungendered. Replaced the supplied masculine pronoun with singular their.",
+      "before": "Though another *family member* of his would probably roll his eyes and call it a foolish way to live.",
+      "after": "Though another *family member* of his would probably roll their eyes and call it a foolish way to live."
+    }
+  ],
+  "finding_count": 3,
+  "corrected_count": 3,
+  "changed_paragraph_count": 3,
+  "unresolved_count": 0,
+  "unresolved": [],
+  "reference_lookups": [
+    {
+      "query": "ベルステツ フォンダルフォン 飛竜将",
+      "result": "No records returned."
+    },
+    {
+      "query": "Berstetz",
+      "result": "glossary/if_routes.md:10 confirms Berstetz Fondalfon; :48 supplies scoped register."
+    },
+    {
+      "query": "Flying Dragon",
+      "result": "glossary/if_routes.md:10 confirms Madelline Eschart / Flying Dragon General; distinct Flying Dragon Tamer record also returned."
+    }
+  ],
+  "proposals": [],
+  "disposition": "repair_sufficient",
+  "disposition_reason": "Complete-source comparison found only the three localized corrections recorded above; no material unresolved source issue requires a fresh translation.",
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch076-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "additional_validation": {
+      "line_counts_match": true,
+      "nonempty_line_positions_match": true,
+      "changed_lines": [
+        11,
+        133,
+        307
+      ],
+      "input_sha256_matches_assignment": true
+    }
+  },
+  "provenance_limitation": "Saved repair lacks original writer provenance. This completion report is a review report only; no writer.json, reviewer.json, authorship attestation or acceptance was created.",
+  "telemetry": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "elapsed_seconds": null,
+    "cost": null
+  }
+}

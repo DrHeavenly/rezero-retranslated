@@ -1,18 +1,18 @@
-# Chapter 77 — “A Trick of Fate”
+# Chapter 77 — A Trick of Fate
 
 “—That concludes the report on the damage caused by the flying dragon raid.”
 
 At Otto’s explanation as he tapped the stack of documents in his hand, Emilia lowered her brows in sorrow.
 
-The “Flying Dragon Disaster” that had struck the fortified city of Guaral—after several days spent occupied with repairing the town and tending to the injured until things had finally settled down, the full tally had just been reported.
+The *Flying Dragon Disaster* that had struck the fortified city of Guaral—after several days spent occupied with repairing the town and tending to the injured until things had finally settled down, the full tally had just been reported.
 
 Even to Emilia’s eyes, the state of the city was dreadful.
 
 The splendid defensive walls that had encircled the city had been smashed apart, and massive boulders dropped from high in the sky still lay strewn all across the city streets. Damage to the buildings was heavy as well, with fewer than half remaining unscathed. Not a few people had lost their lives, and even the private house with the crushed second floor where Emilia and her group were lodging was a home whose residents would never return.
 
-“If only we had…”
+“Just a little…”
 
-*If only we had arrived just a little sooner.*
+If only we had arrived sooner.
 
 That regret pricked sharply at Emilia’s chest like a needle—,
 
@@ -20,11 +20,11 @@ That regret pricked sharply at Emilia’s chest like a needle—,
 
 Reading what was inside Emilia’s heart, Otto flatly cut that thought short. As Emilia shrank back slightly at his sharpness, Otto jerked his chin to point outside the window,
 
-“The only reason we were allowed to ride ahead of the main group back then was because that flock of flying dragons flew right overhead in the first place. Without that, the option of hurrying ahead wouldn’t have existed at all. Which means…”
+“The only reason I allowed anyone to go ahead back then was because that flock of flying dragons overtook us in the first place. Without that, the option of hurrying ahead wouldn’t have existed at all. Which means…”
 
 “Which means?”
 
-“It means there was no way we could have prevented it beforehand. It’s a matter of cause and effect. You can’t have one without the other. Agonizing over that is downright illogical, wouldn’t you say?”
+“It means there was no way we could have prevented it beforehand. It’s a matter of cause and effect. You can’t have it both ways. Agonizing over that is downright illogical, wouldn’t you say?”
 
 Slowly shaking his head, Otto stated that, and Emilia gave a wry smile.
 
@@ -50,11 +50,11 @@ After all, she was—,
 
 “—Hearing that from my employer, Milady Petra, pains my heart too, you know.”
 
-Just as Otto sighed, Petra had been entrusted with the role of the “young lady employer” heading Emilia’s party.
+Just as Otto sighed, Petra had been entrusted with the role of the *young lady employer* heading Emilia’s party.
 
 —Searching for the missing Subaru and Rem, Emilia’s party had entered the Vollachian Empire.
 
-After navigating twists, turns, and all manner of hardships to reach the Empire, just as they had known from the start, crossing the border through official channels had proven impossible, resulting in them sneaking into the country illegally.
+After navigating twists, turns, and all manner of hardships to reach the Empire, just as they had known from the start, crossing the border through official channels had proven difficult, resulting in them sneaking into the country illegally.
 
 In doing so, since it would turn into a massive incident if Emilia’s or Roswaal’s true identities were exposed, each of them had taken on an alias and concocted a cover story for the purpose of their journey as well.
 
@@ -64,7 +64,7 @@ As a result, Emilia had been assigned the role of a bodyguard under the name “
 
 “Strictly speaking, the cover story for why we came to the Empire is for the sake of Milady Beatrice’s recovery… And in actual fact, since recovering our main target will accomplish that exact goal, it isn’t a complete lie, either.”
 
-“I get that, buuut somehow… ah, never mind.”
+“I get that, but somehow… ah, never mind.”
 
 “When you stop halfway through like that, it’s going to bug me, so I’d honestly rather you just said it outright.”
 
@@ -102,7 +102,7 @@ Mizelda, whom Emilia had also spoken with, was a very strong and friendly woman.
 
 Though for some reason, the way she treated Otto versus Garfiel was noticeably different, which made Emilia curious.
 
-“I understand why she likes Otto-kun’s face, buuut Garfiel is cute too…”
+“I understand why she likes Otto-kun’s face, but Garfiel is cute too…”
 
 “Maybe it’s because Garf-san is always wrinkling his brow and the bridge of his nose. Plus, he’s been edgy from being separated from Ram-neesama.”
 
@@ -162,13 +162,13 @@ To Garfiel’s eyes, however, rather than any admirable desire to guard the peac
 
 The reek of booze wafting off his back and the empty liquor bottles rolling around his feet were proof enough of that.
 
-During the Flying Dragon Disaster, while Heinkel had apparently fought like a demon against the swarming flying dragons, when faced with one of the “Nine Divine Generals,” he had suffered a crushing defeat.
+During the Flying Dragon Disaster, while Heinkel had apparently fought like a demon against the swarming flying dragons, when faced with one of the Nine Divine Generals, he had suffered a crushing defeat.
 
-Though that pint-sized Schult had bent over backward defending Heinkel, Utakata had stated bluntly that “he couldn’t do a single thiiing,” so that was surely the truth.
+Though that pint-sized Schult had bent over backward defending Heinkel, Utakata had stated bluntly that “he couldn’t do a thing,” so that was surely the truth.
 
 As proof of that, while Garfiel had been making the rounds casting healing magic on the wounded, one of the most critically injured patients who had taken the most work was Heinkel. Having been beaten to a pulp, without Garfiel’s healing magic, the man would still be laid up flat on his back in bed right now.
 
-“You tryin’ to say clicking your tongue just now is your idea of thanks, or what? That’s a hell of a lot different from common sense where my amazing self comes from, oi.”
+“You tryin’ to say clickin’ your tongue just now is your idea of thanks, or what? That’s a hell of a lot different from common sense where my amazing self comes from, oi.”
 
 Even while taking the man’s circumstances into account, Garfiel spat out that jeer.
 
@@ -176,7 +176,7 @@ Garfiel knew what it was like to lose, too. Because he understood how bitter tha
 
 Still, when the guy couldn’t even muster basic manners, it made him want to toss out at least a barb or two. Especially when Garfiel didn’t have a single good impression of Heinkel to begin with.
 
-“This here’s the Empire. Maybe they’ve got some common sense I dunno about, buuut… you’re from the Kingdom, ain’t ya? And word is you’re the old man of that ‘Sword Saint,’ too.”
+“This here’s the Empire. Maybe they’ve got some common sense I dunno about, but… you’re from the Kingdom, ain’t ya? And word is you’re the old man of that Sword Saint, too.”
 
 “————”
 
@@ -210,17 +210,17 @@ Above all, the section that had suffered the worst damage in the entire city was
 
 While the western wall that had taken the initial assault was in rough shape too, this side was on another level entirely. Far from just the wall, an entire district had been flattened into bare earth.
 
-“Heard Emilia-sama… no, Emily and that princess called Priscilla went toe-to-toe with one of the ‘Nine Divine Generals’ here, buuut…”
+“Heard Emilia-sama… no, Emily and that princess called Priscilla went toe-to-toe with one of the Nine Divine Generals here.”
 
 Just how fierce that battle had been was laid bare by the devastation below.
 
 Most of the buildings retained none of their original shape, everything swept flat by a tremendous shockwave.
 
-A clash against a dragonkin of the “Nine Divine Generals,” and the blinding white light that had brought the fight to its conclusion—Garfiel too had been buffeted by that shockwave inside the city, and Emilia had described its true nature thus:
+A clash against a dragonkin of the Nine Divine Generals, and the blinding white light that had brought the fight to its conclusion—Garfiel too had been buffeted by that shockwave inside the city, and Emilia had described its true nature thus:
 
 “—The roar of a Dragon.”
 
-While sharing the dragon lineage of earth dragons, water dragons, and flying dragons, a “Dragon” stood a full tier above them all.
+While sharing the dragon lineage of earth dragons, water dragons, and flying dragons, a *Dragon* stood a full tier above them all.
 
 A Dragon possessing power said to lie outside the very laws of the world had upended everything with a single breath.
 
@@ -230,13 +230,13 @@ Had Emilia and Priscilla not stood against it, the damage might have spread wide
 
 Even as he praised Emilia’s—and while he was at it, Priscilla’s—accomplishment, a bitter feeling sat heavy in his chest.
 
-Because he hadn’t been able to accompany them to the Pleiades Watchtower, Garfiel had missed the chance to come face-to-face with the “Divine Dragon” Volcanica whom Emilia had met. Not only that, this time around, despite being right here in the exact same city, he had missed out on encountering another “Dragon” as well.
+Because he hadn’t been able to accompany them to the Pleiades Watchtower, Garfiel had missed the chance to come face-to-face with the Divine Dragon Volcanica whom Emilia had met. Not only that, this time around, despite being right here in the exact same city, he had missed out on encountering another *Dragon* as well.
 
 To put it in Subaru’s style, he had to admit his luck of the draw was rotten.
 
 “————”
 
-Not that he was sulking just because he hadn’t gotten to meet a legendary “Dragon” spoken of since ancient times.
+Not that he was sulking just because he hadn’t gotten to meet a legendary *Dragon* spoken of since ancient times.
 
 Fighting formidable enemies and bringing them down was Garfiel’s role. Defeating those who tried to thwart their camp’s goals and fulfilling his duty as their vanguard fighter—that was what he was here for.
 
@@ -264,7 +264,7 @@ Getting dragged into some massive commotion without a moment’s rest even in th
 
 Signs of a great war engulfing the fortified city—no, the entirety of the Vollachian Empire.
 
-Just what kind of karma did a guy have to string together to land smack-dab in the middle of a mess like that? Even so, Garfiel knew. Surely, it was the natural result of Subaru being true to himself.
+Just what kind of karma did a guy have to string together to land smack-dab in the middle of a mess like that? Even so, Garfiel thought. Surely, it was the natural result of Subaru being true to himself.
 
 Struggling with everything he had to get back to Emilia and the others in the Kingdom, connecting with the people he met along the way, unable to abandon those people, and keeping on running without stopping.
 
@@ -286,7 +286,7 @@ Glaring irritably over at him, the red-haired man hooked a finger into the corne
 
 “From a loudmouthed brat, is that the best comeback you’ve got? I was here first. Know your place.”
 
-“—Hk, a guy who chickened out against one of the ‘Nine Divine Generals’ ain’t got no business talkin’ high and mighty!”
+“—Hk, a guy who chickened out against one of the Nine Divine Generals ain’t got no business talkin’ high and mighty!”
 
 Hating the idea of getting talked down like earlier, Garfiel barked that back at the top of his lungs.
 
@@ -304,27 +304,27 @@ Putting the bottle in his hand to his lips and gulping down its contents, Heinke
 
 With the air of a man who had been forsaken by the world itself and given up on everything.
 
-“…Your opponent was one of the ‘Nine Divine Generals.’ They’re the strongest martial monsters in the Empire, so ain’t it only natural ya couldn’t beat ’em, old man?”
+“…Your opponent was one of the Nine Divine Generals. They’re the strongest martial monsters in the Empire, so ain’t it only natural ya couldn’t beat ’em, old man?”
 
 Unable to stomach watching how pathetic the man looked, those words of comfort slipped out of his mouth.
 
-Even as he said them, Garfiel was appalled at himself for having the nerve to say that after what he had just shouted. Right after insulting the man for losing to one of the “Nine Divine Generals,” now he was comforting him that losing was only natural.
+Even as he said them, Garfiel was appalled at himself for having the nerve to say that after what he had just shouted. Right after insulting the man for losing to one of the Nine Divine Generals, now he was comforting him that losing was only natural.
 
 It made zero sense, and probably didn’t serve as comfort at all. Had Garfiel been in Heinkel’s shoes and been told the same thing, he might have flown into a blind rage.
 
 However, at Garfiel’s attempt at comfort, Heinkel gave a servile laugh,
 
-“Whether I could beat her or not, I had a role to fulfill. All the more so when I’m here hoping to feed off the scraps of Miss Priscilla’s journey. …Heh, heh, what a masterpiece of a joke.”
+“Whether I could win or not, I had a role to fulfill. All the more so when I’m here hoping to feed off the scraps of Miss Priscilla’s journey. …Heh, heh, what a masterpiece of a joke.”
 
 “A masterpiece, huh?”
 
-“What I’ve been chasing after for over a dozen years keeps slipping right through my fingers. Goes to show a bed-wetter’s rotten nature can’t be changed no matter how far he goes.”
+“What I’ve been chasing after for ten-odd years keeps slipping right through my fingers. Goes to show a bed-wetter’s rotten nature can’t be changed no matter how far he goes.”
 
 As Heinkel’s self-mockery refused to stop, the way Garfiel looked at him shifted.
 
 At first, the impression Garfiel had held of him was revulsion and hostility over the outrageous stunt Heinkel had pulled back in the Watergate City. And right when he had thought that impression had been confirmed in short order, watching the man curse himself like this changed his impression once again.
 
-Standing there was a weak, worn-out, pitiful excuse of a man.
+Standing there was a weak, worn-out, pitiful man.
 
 The words spilling from his mouth were blades aimed at both himself and others alike, their jagged edges painful to listen to. Had they been aimed solely at others, Garfiel could have gotten away with simply despising him.
 
@@ -372,9 +372,9 @@ Across how many long years had the emotions swirling deep within those twin pupi
 
 “Just what the hell happened to give ya eyes like that?”
 
-Heinkel had said that the defeat he suffered against one of the “Nine Divine Generals” had soured Priscilla’s mood.
+Heinkel had said that the defeat he suffered against one of the Nine Divine Generals had soured Priscilla’s mood.
 
-While Garfiel didn’t know the full story, being chewed out for lacking strength just because you couldn’t put up a good fight against one of the “Nine Divine Generals” struck Garfiel as way too heartless.
+While Garfiel didn’t know the full story, being chewed out for lacking strength just because you couldn’t put up a good fight against one of the Nine Divine Generals struck Garfiel as way too heartless.
 
 At the very least, from the standpoint of Garfiel, who hadn’t even managed to reach the battlefield in time to fight.
 
@@ -388,7 +388,7 @@ And then—,
 
 Despite having been gulping down booze right up until a moment ago, Heinkel’s lips were bone-dry as that hoarse voice spilled out.
 
-Even so, sensing that meaningful words were finally about to follow, Garfiel clenched his back teeth and strained to hear what the wavering man would say next.
+Even so, sensing that meaningful words had finally come, Garfiel clenched his back teeth and strained to hear what the wavering man would say next.
 
 However, the words Garfiel waited for were cut short once again.
 
@@ -400,7 +400,7 @@ Held by the collar, the focus in Heinkel’s pupils slipped away from Garfiel on
 
 Just as Garfiel bristled with impatience at that,
 
-“A carriage.”
+“A horse-drawn carriage.”
 
 At the word that followed, Garfiel had no choice but to look back over his shoulder too.
 
@@ -408,13 +408,13 @@ At the word that followed, Garfiel had no choice but to look back over his shoul
 
 To the south of the city, which Garfiel had turned his back on to grab Heinkel—from far beyond that horizon, a tiny shadow could indeed be seen heading straight toward them.
 
-Even squinting hard, Garfiel could barely tell whether it was a dragon carriage or a horse-drawn carriage, yet if he took Heinkel’s word that it was a carriage, that meant—,
+Even squinting hard, Garfiel couldn’t quite tell whether it was a dragon carriage or a horse-drawn carriage, yet if he took Heinkel’s word that it was horse-drawn, that meant—,
 
 “—Hah, looks like the lot who went out have made their grand return.”
 
 As Garfiel sucked in a breath, Heinkel confirmed his exact thought in different words.
 
-Although the shadow still looked no bigger than the tip of a fingernail, its gradually emerging outline might very well be the carriage carrying the missing person Garfiel had been waiting so long to see.
+Although the shadow still looked no bigger than the tip of a fingernail, its gradually emerging outline might very well be the horse-drawn carriage carrying the missing person Garfiel had been waiting so long to see.
 
 “Oi, let go, brat.”
 
@@ -438,7 +438,7 @@ For a split second, Garfiel hesitated over whether to call out to that retreatin
 
 Wanting to sprint straight toward the shadow approaching from beyond the horizon right this very instant.
 
-“Miss your chance and you’ll regret it forever, you know? You’ll end up chasing after their final words for the rest of your life.”
+“Miss your chance and you’ll regret it forever, you know? You’ll end up chasing after those final words for the rest of your life.”
 
 Leaving only that parting remark behind, Heinkel leapt down from the rampart ahead of Garfiel. Landing inside the city with surprising steadiness, he headed straight toward the center of town.
 
@@ -452,7 +452,7 @@ Shelving the thorn in his chest for later, Garfiel leapt down from the rampart o
 
 Landing outside the city walls, using the spring of his bent knees straightening out, Garfiel bolted forward. Exploding off his back foot, faster than the wind, he sprinted in a dead straight line toward the approaching shadow.
 
-“Cap’n… hk!”
+“Cap’n… Hk!”
 
 Through the gaps between his sharp fangs, Garfiel’s irrepressible emotion spilled out.
 
@@ -476,7 +476,7 @@ Having expected to come face-to-face with Subaru right away without any confusio
 
 Considering the reason Subaru’s group had departed the fortified city, a sight like this was certainly one possibility, yet in his excitement Garfiel hadn’t thought that far ahead.
 
-Either way, before Garfiel as he stood overwhelmed in his tracks, at the very head of the caravan rolling down the road toward the city, a grand carriage drawn by splendid windhorses pulled up with imposing dignity.
+Either way, before Garfiel as he stood overwhelmed in his tracks, at the very head of the caravan rolling down the road toward the city, a carriage drawn by splendid windhorses approached with imposing dignity.
 
 And then—,
 
@@ -508,9 +508,9 @@ So for now, she quietly indulged in the kindness of a high-ranking commander wit
 
 In fact, as one would expect of someone who took the initiative to brew it himself, Zikr’s skill at making tea was splendid.
 
-“Are the ‘Generals’ of the Empire skilled at things like this as well?”
+“Are the Generals of the Empire skilled at things like this as well?”
 
-“Haha, I am honored by your praise. Though I cannot vouch for the taste of tea brewed by the other ‘Generals.’ In my case, I was thoroughly drilled in it back at my family home by my many older and younger sisters.”
+“Haha, I am honored by your praise. Though I cannot vouch for the taste of tea brewed by the other Generals. In my case, I was thoroughly drilled in it back at my family home by my many older and younger sisters.”
 
 “My goodness. In that case, I must offer my thanks to your older and younger sisters, Zikr-sama. For allowing me to enjoy such delicious tea even in the middle of such hectic circumstances.”
 
@@ -520,7 +520,7 @@ Because Zikr’s casual compliment carried no ulterior motive behind it, Frederi
 
 True to his word, perhaps it was the influence of having grown up surrounded by so many sisters. His attitude in praising women carried such a deep, genuine reverence that it almost made her feel ticklish.
 
-At first, when she had been told that the representative of the city was a man known as the “Womanizer,” she had been forced to approach him with no small amount of tension and wariness.
+At first, when she had been told that the representative of the city was a man known as the Womanizer, she had been forced to approach him with no small amount of tension and wariness.
 
 “After all, it would be terrible if anything were to happen to Emily, Milady Petra, or Milady Beatrice.”
 
@@ -536,7 +536,7 @@ Keeping to herself an impression that would have made Otto’s voice crack with 
 
 Joking thoughts aside, Frederica had been helped immensely by Otto’s presence here.
 
-After all, in Emilia’s current party, the responsibility resting on the shoulders of the two eldest members, Frederica and Otto, was quite heavy. —Because they were currently operating separately from Roswaal and Ram.
+After all, in Emilia’s current party, the responsibility resting on the shoulders of the two senior members, Frederica and Otto, was quite heavy. —Because they were currently operating separately from Roswaal and Ram.
 
 “————”
 
@@ -558,7 +558,7 @@ Picturing Emilia’s spirited enthusiasm as she declared that she was the eldest
 
 If seniority by age were strictly applied to the Emilia camp, the eldest would be Puck and Beatrice, followed next by Emilia herself.
 
-Separated from Subaru and facing a severe shortage of mana replenishment, Beatrice was staying in an “energy-saving” mode to curb her consumption, spending most of each day asleep. Because of that, Emilia—the next oldest—had stepped up determined to do her best.
+Separated from Subaru and facing a severe shortage of mana replenishment, Beatrice was staying in an *energy-saving* mode to curb her consumption, spending most of each day asleep. Because of that, Emilia—the next oldest—had stepped up determined to do her best.
 
 Naturally, while final decisions were entrusted to Emilia, the deliberations leading up to them were carefully worked out primarily among Frederica, Otto, and Petra.
 
@@ -574,7 +574,7 @@ Wondering whether a woman sharing the exact same name as one Frederica remembere
 
 In the end, the one who had deduced that the name spreading through the rumors was a message from Subaru himself was Otto.
 
-‘That man has a habit of thinking cross-dressing is an all-purpose solution to everything, you see… Honestly, the scary part is that since it actually seems to be working to no small degree, it’s only going to encourage that delusion of his.’
+“That man has a habit of thinking cross-dressing is an all-purpose solution to everything, you see… Honestly, the scary part is that since it actually seems to be working to no small degree, it’s only going to encourage that delusion of his.”
 
 So Otto had remarked, wearing an expression halfway between exasperation and acceptance.
 
@@ -588,7 +588,7 @@ In any event—,
 
 “—Yes, truly.”
 
-Enjoying the aroma of the tea while lost in thought, Frederica nodded back at Zikr.
+Zikr nodded to Frederica as she enjoyed the aroma of the tea, lost in thought.
 
 Just as he said, their reunion with the two they were searching for—or at the very least, with Subaru—looked set to come true before long.
 
@@ -604,17 +604,17 @@ At Zikr’s words as he lowered his eyes, Frederica slowly shook her head.
 
 By the time Frederica’s group had reached the city, not only was Subaru gone, but Rem was gone as well. Worse yet, Rem had been taken right in the middle of the Flying Dragon Disaster.
 
-In order to make the “Nine Divine General” attacking the city withdraw, she had offered herself up as a hostage.
+In order to make the member of the Nine Divine Generals attacking the city withdraw, she had offered herself up as a hostage.
 
 “—. Right upon waking from her long sleep, she leaves zero doubt that she is Ram’s younger sister.”
 
 Even as she worried for Rem’s safety, Frederica’s lips voiced that impression.
 
-Because Rem had had her “name” and “memories” stolen away by the Authority of the Sin Archbishop of “Gluttony,” Frederica did not remember her. At the very least, she had no memories shared with the awakened girl.
+Because Rem had had her *name* and *memories* stolen away by the Authority of the Sin Archbishop of Gluttony, Frederica did not remember her. At the very least, she had no memories shared with the awakened girl.
 
 All she knew was the personality she had heard described from Subaru’s lips, and the fact that her appearance was identical to her twin sister Ram’s. Apparently, however, she shared Ram’s fearless nerve as well.
 
-Otherwise, she never could have stood her ground without yielding an inch in negotiations against one of the “Nine Divine Generals” to save a city facing ruin.
+Otherwise, she never could have stood her ground without yielding an inch in negotiations against one of the Nine Divine Generals to save a city facing ruin.
 
 “————”
 
@@ -642,7 +642,7 @@ Just as he said, the scars left on the fortified city by the flying dragons were
 
 It was at the exact instant Frederica opened her mouth to answer Zikr.
 
-A sharp voice—taut not with panic, but with a different kind of urgency—rang out through the city hall. Pounding up the stairs, one of Zikr’s subordinates came rushing toward them.
+A sharp voice—taut with an emotion other than desperation—rang out through the city hall. Pounding up the stairs, one of Zikr’s subordinates came rushing toward them.
 
 To Zikr, who turned around with a “What is it?”, the soldier clapped palm to fist before his chest in salute,
 
@@ -674,7 +674,7 @@ However—,
 
 Cutting across Frederica’s reply, the imperial soldier spoke up first. Worse yet, his hesitant preface carried an unsettling weight that made Frederica catch her breath in spite of herself.
 
-Seeming to feel the exact same misgiving, Zikr turned his eyes back toward his subordinate and asked, “What is the matter?” in a slightly lowered voice.
+Seeming to feel the exact same misgiving, Zikr turned his eyes back toward his subordinate, who had spoken in a low voice, and asked, “What is the matter?” in a slightly lowered voice.
 
 After a brief flicker of hesitation, the subordinate answered—,
 
