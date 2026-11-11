@@ -44,7 +44,7 @@ Even though the boy had watched right before his eyes as his argument fired Suba
 
 “Then let’s hear it! If it’s some lame excuse…”
 
-“Because even without watching, I already knew how it would turn out, didn’t I? You’d shut the beast down completely, Bassu, and that’d be the end of it! In that case, there was no reason for me to go watch, especially since I didn’t have my life bet on it this time!”
+“Because even without watching, I already knew how it would turn out, didn’t I? You’d shut the beast down completely, Bassu, and that’d be the end of it! In that case, there was no reason for me to go watch, especially since I didn’t have my life bet on it!”
 
 “————”
 
@@ -84,7 +84,7 @@ That fact alone made Subaru feel bad toward Gustav. Sharing the exact same opini
 
 “Aren’t you following a rather unconvincing train of thought there? Even so, since you admitted your fault, let’s leave it at everything here being Bassu’s fault!”
 
-“To the extent that he voiced an apology, in my official assessment Schwarz has shown greater solemnity. Furthermore, I have no recollection of granting Segmunt permission to enter this room.”
+“To the extent that he voiced an apology, in this officer’s assessment Schwarz has shown greater solemnity. Furthermore, this officer has no recollection of granting Segmunt permission to enter this room.”
 
 “Huh, really? Then why’s Ceci in here?”
 
@@ -118,7 +118,7 @@ Faced with the sheer audacity of Fake Cecilus puffing out his chest with an *Ahe
 
 In the end, without any change to the members in the room, Subaru stepped directly in front of Gustav. Clasping his hands behind his head, Fake Cecilus leaned his back against the wall to watch over them.
 
-It made for a truly bizarre “actor” observation day.
+It made for a truly bizarre *actor* observation day.
 
 “Setting Ceci in the back aside, the reason you called me here is—”
 
@@ -132,11 +132,11 @@ Under the rules of the Gladiator Island, after a warning came disciplinary punis
 
 At Subaru’s observation, without twitching a muscle of his expression, Gustav replied,
 
-“Schwarz, before my very eyes, you made remarks threatening to disrupt the order of the Gladiator Island. You ignored my warning, and therefore I was compelled to administer disciplinary punishment. You are aware of this, yes?”
+“Schwarz, before this officer’s very eyes, you made remarks threatening to disrupt the order of the Gladiator Island. You ignored my warning, and therefore I was compelled to administer disciplinary punishment. You are aware of this, yes?”
 
 “…Yeah, I am.”
 
-“Then swear before me that you will never utter such words again. —Plans that defy the judgment of His Excellency the Emperor, such as plotting to escape from this island.”
+“Then swear before this officer that you will never utter such words again. —Plans that defy the judgment of His Excellency the Emperor, such as plotting to escape from this island.”
 
 His expression remained motionless. Neither the look in his eyes nor the color of his pupils changed. The tone of his voice possessed the stillness of a massive boulder, yet carried an overwhelming pressure.
 
@@ -158,7 +158,7 @@ Gustav didn’t look like he intended to let Subaru leave without extracting a f
 
 Coming from someone who happened to personally know the man Gustav called His Excellency the Emperor.
 
-“I have no personal connection with His Excellency the Emperor. My position is strictly that of a Governor entrusted with the administration of this island. Devoting myself to my duties is only natural given my official position.”
+“I have no personal connection with His Excellency the Emperor. My position is strictly that of a Governor entrusted with the administration of this island. Devoting myself to my duties is only natural given this officer’s position.”
 
 “So being this dead serious is just your personality?”
 
@@ -172,9 +172,9 @@ Without getting to know Gustav better, there was no way to tell.
 
 “In Gustav-san’s case, doesn’t look like five or ten loops would be enough to get into his good graces…”
 
-Behind the success of Subaru’s actions up to this point, he figured there had been a sort of “suspension bridge effect” born from being placed in extreme life-or-death situations together.
+Behind the success of Subaru’s actions up to this point, he figured there had been a sort of *suspension bridge effect* born from being placed in extreme life-or-death situations together.
 
-In the middle of the life-or-death “Sparka,” pulled along by the knowing words of Subaru, everyone who had no leeway left had spilled their personal circumstances as though grasping at a lifeline.
+In the middle of the life-or-death “Sparka,” pulled along by the knowing words of Subaru, everyone who had no leeway left had spilled their personal circumstances as though being led by the hand.
 
 Being able to get to know them had been the single biggest reason Natsuki Subaru had managed to break through the “Sparka.”
 
@@ -184,13 +184,13 @@ Outside of the “Sparka,” however, using that method was quite difficult.
 
 “Nothing, just wondering what it’d take to melt your heart of ice, Gustav-san.”
 
-“There is no correlation between a heart and ice. I request that you refrain from speaking in the manner of Segmunt. So as not to increase the seeds of my vexation.”
+“There is no correlation between a heart and ice. I request that you refrain from speaking in the manner of Segmunt. So as not to increase the seeds of this officer’s vexation.”
 
 Answered dead seriously even when he cracked wise, Subaru sensed Fake Cecilus stifling a laugh behind him.
 
 Cooperating as a pair to ignore him, Subaru and Gustav looked each other in the face. And then, they returned to the question Subaru still hadn’t answered.
 
-“I shall have you swear anew, Schwarz. So long as you operate as a gladiator of this island, you will obey me as Governor. —And refrain from any conduct that defies the will of His Excellency the Emperor.”
+“I shall have you swear anew, Schwarz. So long as you operate as a gladiator of this island, you will obey this officer as Governor. —And refrain from any conduct that defies the will of His Excellency the Emperor.”
 
 “————”
 
@@ -246,11 +246,11 @@ Stomping his feet in place, Fake Cecilus couldn’t stop laughing.
 
 And even with Fake Cecilus’s roaring laughter throwing cold water on the tension, the words of refusal Subaru had thrust at Gustav did not vanish into thin air.
 
-“Schwarz, I warned you, and when you did not retract your view, I administered disciplinary punishment. Not only that, even when granted a second opportunity to mend your attitude, you still boast that you have no intention of mending it, yes?”
+“Schwarz, this officer warned you, and when you did not retract your view, I administered disciplinary punishment. Not only that, even when granted a second opportunity to mend your attitude, you still boast that you have no intention of mending it, yes?”
 
 “…Yeah. It’s not that I dislike you, Gustav-san. What I hate is the Empire.”
 
-“Regarding personal likes and dislikes, I do not possess the right to twist another’s subjectivity.”
+“Regarding personal likes and dislikes, this officer does not possess the right to twist another’s subjectivity.”
 
 Though Gustav was saying between the lines that he didn’t care if he himself was disliked, it was the truth that Subaru didn’t dislike Gustav. He didn’t know the man well enough to decide whether he liked or disliked him yet.
 
@@ -272,7 +272,7 @@ Which meant—,
 
 “Are you gonna punish me with what comes after warnings and disciplinary punishment, Gustav-san?”
 
-“—. Should you refuse to retract your opinion, in the worst case, in accordance with the authority vested in me, I shall have no choice but to do so.”
+“—. Should you refuse to retract your opinion, in the worst case, in accordance with the authority vested in this officer, this officer shall have no choice but to do so.”
 
 “I see. …Then why don’t you do it?”
 
@@ -332,7 +332,7 @@ Yet what Gustav chose was neither of those, instead remaining silent.
 
 “…You don’t want to let the gladiators die if you can help it, Gustav-san. Even so, you can’t have the gladiators turning rebellious or getting carried away, either. And you’re using the ‘Sparka’ for that purpose. Thinking of it that way makes everything fit together.”
 
-“Your logic sounds coherent. However, it does not constitute rational proof that I will not activate the Curse Rule. It is what one calls wishful thinking on your part.”
+“Your logic sounds coherent. However, it does not constitute rational proof that this officer will not activate the Curse Rule. It is what one calls wishful thinking on your part.”
 
 “I’ve got one more piece of evidence. …Ceci right here, who’s rebellious and completely full of himself.”
 
@@ -346,7 +346,7 @@ Naturally, warnings and disciplinary punishments must have been handed down to F
 
 “And yet, Ceci is completely fine. While there’s a chance Ceci is your big favorite and getting special favoritism from you, Gustav-san, somehow I doubt that’s the case with you.”
 
-“Astute of you. I hold no favorable impression toward Segmunt. Though I have zero intention of allowing personal likes or dislikes to be reflected in my official authority.”
+“Astute of you. This officer holds no favorable impression toward Segmunt. Though I have zero intention of allowing personal likes or dislikes to be reflected in my official authority.”
 
 “Well, well, well? Could it be we’re talking about how I’m disliked here? Man oh man, sorry for stealing the center of attention everywhere I go!”
 
@@ -448,7 +448,7 @@ Just like that medicine brand said to be made half of kindness, it was no exagge
 
 And precisely because of that, his exchange of questions and answers with Gustav just now carried huge meaning.
 
-“Hating to admit you’re right rubs me the wrong way, Ceci, buuut I definitely got the reaction I wanted.”
+“It bugs me that you’re right, Ceci, buuut I definitely got the reaction I wanted.”
 
 “Being assigned to the next disciplinary punishment, you mean? Or else…”
 
@@ -468,7 +468,7 @@ Even if, to verify that fact, Subaru had been handed the disciplinary punishment
 
 Answering Fake Cecilus’s wild guesses, Subaru ran his tongue over the back of his molars.
 
-Just like with today’s “Sparka,” if he was going to participate in another “Sparka,” he would probably end up relying on this “medicine” again. While there was no helping it, the thought depressed him.
+Just like with today’s “Sparka,” if he was going to participate in another “Sparka,” he would probably end up relying on this *medicine* again. While there was no helping it, the thought depressed him.
 
 In any case—,
 
@@ -484,7 +484,7 @@ Chatting like that, Subaru and Fake Cecilus had descended to the level housing t
 
 Calling out to Subaru like that was Tanza, standing at the edge of a group occupying the center table of the great hall.
 
-Inside the great hall used as a dining space where Subaru and Fake Cecilus had arrived stood the largest crowd of gladiators Subaru had seen yet, and right at the center of them all were the members of Subaru’s “unit.”
+Inside the great hall used as a dining space where Subaru and Fake Cecilus had arrived stood the largest crowd of gladiators Subaru had seen yet, and right at the center of them all were the members of Subaru’s *unit*.
 
 Seeing Weitz, who disliked fraternizing, the easily flustered Idra, and the reserved Tanza standing in a position like that gave off a strange impression. Though for Hiain, who had a loud voice and a blustering personality, being in a spot like that didn’t feel all that strange.
 
@@ -498,7 +498,7 @@ Asked the crowd that, for some reason, had fallen dead silent the instant Subaru
 
 “————”
 
-Falling silent, they were staring fixedly at Subaru and Cecilus—no, staring fixedly at *Subaru*.
+Falling silent, they were staring fixedly at Subaru and his companion—no, staring fixedly at *Subaru*.
 
 That was the very first thing that felt off. Had they been looking at Fake Cecilus and falling silent, Subaru would have understood why they were reacting like that.
 
@@ -608,7 +608,7 @@ Her pupils wavered wide, and her round cheeks tensed taut. And while Tanza’s r
 
 “T-told you so, didn’t I!? How about that—do you still think I’m crazy now? Huh, oi!”
 
-Led by the members of Subaru’s “unit,” the gladiators across the great hall erupted into an uproar all at once.
+Led by the members of Subaru’s *unit*, the gladiators across the great hall erupted into an uproar all at once.
 
 Watching them exchange glances with one another and break into noisy chatter left Subaru thoroughly bewildered. Just what on earth was making everyone this shocked?
 
@@ -626,7 +626,7 @@ To the anxious-looking Subaru, the first one to speak up was Weitz.
 
 Though Weitz had fearsome tattoos etched across his face and entire body, the words he declared were surely meant out of concern for Subaru, trying to put him at ease.
 
-“I-I am of the exact same opinion. Or rather, it all makes sense now. More than ever, I am of a mind to cooperate with you, bast… with you, Schwarz.”
+“I-I am of the exact same opinion. Or rather, it all makes sense now. More than ever, I am of a mind to cooperate with you… with you, Schwarz.”
 
 “Yeah, yeah, damn straight! What’s the problem, you bastards!? Nothing about this guy changes! He’s a gladiator just like us, and my sworn brother!”
 
@@ -640,7 +640,7 @@ Setting Idra aside, Hiain’s attitude made Subaru blink in disbelief, however�
 
 “Oh, guidance of the Sword Wolf we revere! Give thanks for today’s bounty and fate bringing us together!”
 
-Triggered by the words of the three men from his “unit,” the hushed gladiators exploded into cheers.
+Triggered by the words of the three men from his *unit*, the hushed gladiators exploded into cheers.
 
 Reverberating across the great hall, their voices rang out at a deafening volume that felt ready to shake the entire Gladiator Island, making Subaru’s bewilderment spin round and round even faster.
 
@@ -678,7 +678,7 @@ Watching from afar as the large crowd shouted and celebrated noisily together, T
 
 A boy who looked identical to someone she knew in every way except his height and the length of his limbs. Not knowing how much of the circumstances he was aware of, she hesitated to bare her heart to him.
 
-Both regarding the shocking true identity of that black-haired boy brought to light by Hiain, and regarding Tanza’s own complicated feelings toward someone like that.
+Both regarding the shocking background of that black-haired boy as reported by Hiain, and regarding Tanza’s own complicated feelings toward someone like that.
 
 “Lady Yorna…”
 

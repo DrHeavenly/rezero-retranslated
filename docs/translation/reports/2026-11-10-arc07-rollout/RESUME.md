@@ -1,12 +1,16 @@
 # Resume the Arc 7 quality rollout
 
-Read **state.json first** for actual worker phases and paths, then inspect the active-agent inventory and completion files. The user authorized ongoing main-arc repair/retranslation on November 10, 2026 and requested easy resumption. Monetary figures are intentionally excluded. The user manages allowance and will warn when their session limit approaches; no reliable account-limit meter is exposed to the coordinator. Do not automatically redeem resets.
+Read **state.json first** for exact phases, paths and worker identities. User authorized ongoing main-arc repair/retranslation, then requested a natural stopping point on November 11, 2026. Monetary figures are excluded; user manages allowance and warns near the session limit. Do not automatically redeem resets.
 
 ## Current checkpoint
 
-Seventeen unique chapters are applied: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065 and 066** as saved repairs with separate complete bilingual reviews; **042, 056B, 057 and 086** as fresh production translations with separate complete bilingual reviews and acceptance receipts. All originals have backups. The current 056B receipt points to Q20261110-arc07_ch056b-name-revision, which corrects the missed canonical Serina spelling while retaining actual original writer provenance. The earlier 042 repair attempt was rejected as pervasive reconstruction; its report is diagnostic only and must never be accepted.
+**Stopped at the user’s requested natural checkpoint after completing 067/068/069. No active workers; no later chapters started. Resume only on a later user instruction.**
 
-**Resumed at user request November 11, 2026. 058/058B and 059/059B/060 are repaired, separately reviewed and applied; 061/062/063 are repaired, separately reviewed and applied; 064/065/066 are repaired, separately reviewed and applied; next wave 067/068/069. Consult state.json and live worker inventory before dispatch.** Exact runs, hashes, receipts, repairs and backups are in state.json. Next wave is **067/068/069**. User has resumed work. All 116 main identities are indexed in chapter-inventory.json; seventeen are improved and 99 remain. Extras are excluded. No unexamined chapter is certified sound. checkpoint-validation.json records the completed final checks, publication/acceptance status, backups and unchanged hashes of all 116 Japanese sources.
+**20 of 116 main identities improved (17.2%); 96 remain.** Four fresh production translations: **042, 056B, 057, 086**. Sixteen saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069**. Every applied candidate has a separate complete bilingual review, passing exact-byte mechanical checks and original backup. Saved repairs preserve their publication exceptions and do not manufacture production provenance.
+
+Next wave on resume: **070/071/072**, subject to exact inventory identities. All 116 sources are indexed in chapter-inventory.json. Extras are excluded. Unexamined chapters are not certified sound. checkpoint-validation.json records completed final hashes, acceptance/publication status, backups, mechanical checks and unchanged hashes of all 116 Japanese sources.
+
+The current 056B receipt points to Q20261110-arc07_ch056b-name-revision (canonical Serina spelling, real original writer provenance). Earlier 042 repair was rejected as pervasive reconstruction; never accept it. Latest 067/068/069 records and all other exact runs, hashes and backups are in state.json; evidence/ archives the worker reports and acceptance evidence. Generated work remains local under translations/work/. Existing benchmark/trial files and the earlier quality-plan file remain untracked and outside production.
 
 ## Operating decisions
 

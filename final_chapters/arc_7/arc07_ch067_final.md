@@ -14,7 +14,7 @@ Having spent a long time working as a medic since then, he had made it through n
 
 Thanks to that, he had learned how to stitch up wounds and mix simple medicines, flashing his yellowed teeth in a grin as he said he’d probably be set for life as a medic until the day he died.
 
-Making Old Man Null’s face twist that badly made Subaru feel bad for him, too.
+Subaru, too, felt sorry for having made Old Man Null’s face twist that badly.
 
 Even so, if Subaru wanted to realize what he wanted to do—what he *had* to pull off—on this island, that was something he simply couldn’t do without.
 
@@ -38,7 +38,7 @@ Of course, he forcibly solved that missing stride by leaping out two steps faste
 
 And so—,
 
-“—That is enough! Well done surviving the ‘Sparka’!! By my official authority, I hereby welcome you gentlemen as members of the Gladiator Island!”
+“—That is enough! Well done surviving the *Sparka*!! By the authority of this officer, I hereby welcome you gentlemen as members of the Gladiator Island!”
 
 Reverberating across the arena, the deep command praised the conclusion of the fierce battle waged on the sand.
 
@@ -54,7 +54,7 @@ And besides that—,
 
 Breathing heavily with his shoulders heaving, Subaru looked up at the figure of Gustav standing in the VIP box.
 
-Folding his four burly arms, the ruler of the island had overseen the conclusion of the “Sparka.” While he gave off the impression of an inflexible stickler, Subaru hadn’t expected his closing declaration to be identical word for word.
+Folding his four burly arms, the ruler of the island had overseen the conclusion of the *Sparka*. While he gave off the impression of an inflexible stickler, Subaru hadn’t expected his closing declaration to be identical word for word.
 
 Since it was hard to imagine that this time and Subaru’s first time were a mere coincidence, it made him figure Gustav’s speech was probably the exact same every single time.
 
@@ -94,7 +94,7 @@ As Subaru watched Gustav walk away, someone came sprinting up and called his nam
 
 With the scales all over his body standing on end, he grabbed Subaru’s shoulders with his large webbed fingers,
 
-“What the hell were you thinking!? No, in the first place, how the hell did you end up in the ‘Sparka’…”
+“What the hell were you thinking!? No, in the first place, how the hell did you end up in the *Sparka*…”
 
 “Disciplinary punishment—punishment.”
 
@@ -106,25 +106,25 @@ Having asked multiple gladiators about it, Subaru had properly corroborated this
 
 Everyone seemed to know about Gustav’s desire not to needlessly reduce the number of gladiators if he could help it, and their understanding of the established rules was universal.
 
-Disciplinary punishment—namely, forced participation in a “Sparka” being held for an unrelated “unit.”
+Disciplinary punishment—namely, forced participation in a *Sparka* being held for an unrelated *unit*.
 
-“Since the ‘Sparka’ is strictly a rite of passage for newcomers becoming gladiators, people who’ve already become gladiators once don’t participate in it. They’ve got their own ‘unit’ already, and no reason to do it anyway.”
+“Since the *Sparka* is strictly a rite of passage for newcomers becoming gladiators, people who’ve already become gladiators once don’t participate in it. They’ve got their own *unit* already, and no reason to do it anyway.”
 
-On top of that, a “unit” formed for a “Sparka” was thrown together at random from whichever members entered the Gladiator Island at that time. In other words, you couldn’t pick based on compatibility or personal preference.
+On top of that, a *unit* formed for a *Sparka* was thrown together at random from whichever members entered the Gladiator Island at that time. In other words, you couldn’t pick based on compatibility or personal preference.
 
 Grouped together with strangers whose capabilities, strengths, and backgrounds you barely knew, you had to coordinate with them to break through a gladiator beast or die trying—such was the brutal ordeal.
 
 A dangerous deathmatch with zero merit to participating and a sky-high chance of dying.
 
-Every gladiator agreed with one voice that the “Sparka” was the harshest deathmatch on the Gladiator Island.
+Every gladiator agreed with one voice that the *Sparka* was the harshest deathmatch on the Gladiator Island.
 
 “Well, right now because of Ceci, it seems everyone’s consensus has shifted to thinking a deathmatch assigned against Ceci is the absolute worst, though.”
 
-“—. Okay, I get *how* you got mixed into the ‘Sparka.’ Still…”
+“—. Okay, I get *how* you got mixed into the *Sparka*. Still…”
 
 “Still?”
 
-“In the first place! Why the hell did you take a punishment like that!? Getting mixed into the ‘Sparka’ right after we talked up on that platform makes no damn sense, does it!? Almost like…”
+“In the first place! Why the hell did you take a punishment like that!? Getting mixed into the *Sparka* right after we talked up on that platform makes no damn sense, does it!? Almost like…”
 
 Cutting off his raised voice right there, Hiain let his gaze dart around.
 
@@ -136,7 +136,7 @@ At the way he hesitated to voice the words that came next, Subaru shrugged his s
 
 “You’re not wrong. If I hadn’t been here, they all would’ve been killed.”
 
-In fact, even with Subaru there, the state of the battle had been a complete mess at first.
+In fact, even with Subaru there, the state of the battle had been a complete mess.
 
 Because in order to unite as one with guys even less suited to fighting than Hiain, Subaru had had to start by becoming a comrade to a group of lizardkin who stuck tightly to their own kind.
 
@@ -198,11 +198,11 @@ Covering his mouth with a hand as he turned around, Subaru was scolded with fier
 
 Faced with the young girl’s vehement protest, Subaru shook his head side to side even as he was overwhelmed. Yet Tanza wore a look that wasn’t the least bit convinced by that excuse.
 
-“Your sudden participation in the ‘Sparka’ startled me greatly. And to hear that it was the result of picking a fight with Governor Gustav of your own accord—I can only think that you do not value your own life.”
+“Your sudden participation in the *Sparka* startled me greatly. And to hear that it was the result of picking a fight with Governor Gustav of your own accord—I can only think that you do not value your own life.”
 
 “Like I said, thinking I don’t value my life is a misunderstanding. I don’t think there’s anyone out there who knows how precious life is better than me, y’know? Isn’t that why I saved Hiain’s comrades, too?”
 
-“I am speaking of your *own* life. …While it is fortunate that you managed to save them in the end, even from my perspective there were numerous perilous moments. This was nothing short of a miracle.”
+“I am speaking of your *own* life. …While it is fortunate that you managed to save them in the end, even from my perspective there were numerous perilous moments. This was simply a miracle.”
 
 “A miracle, huh.”
 
@@ -210,7 +210,7 @@ Lowering the tone of her voice, Tanza rebuked Subaru’s recklessness from a rea
 
 Just as she said, it was surely true that there had been plenty of nail-biting moments to watch from the stands. He understood why Tanza wanted to call it a miracle, too. —Even so, that wasn’t what it was.
 
-“Miracles are something handed down by God, buuut this is something I seized myself.”
+“Miracles are something handed down by God, but this is something I seized myself.”
 
 So this wasn’t a miracle or anything of the sort.
 
@@ -254,7 +254,7 @@ Tucked away there was the last resort Subaru had asked Old Man Null to compound 
 
 Ruining this winning loop he had seized through desperate attempts with a careless slip-up was out of the question. He had to be extra careful not to die from a stupid blunder now.
 
-—Thinking that, Subaru pushed the packet of “medicine” securely behind his back tooth.
+—Thinking that, Subaru pushed the packet of *medicine* securely behind his back tooth.
 
 ***
 
@@ -266,9 +266,9 @@ At Hiain’s grim-faced report, Tanza drooped the outer corners of her round eye
 
 Even when you braced yourself for the worst-case scenario, the shock of being told it was actually true didn’t soften one bit. Just like how even when you knew you were about to trip and fall, falling still hurt.
 
-With the “Sparka” over, Orson and the others—who had safely survived and been welcomed in as gladiators—were currently being led around by the guards for a tour of the island’s facilities and their communal room.
+With the *Sparka* over, Orson and the others—who had safely survived and been welcomed in as gladiators—were reportedly being led around by the guards for a tour of the island’s facilities and their communal room.
 
-Even though they were old comrades, since Hiain belonged to a different “unit” from them, he hadn’t been allowed to tag along, and so he had quietly showed his face in the room belonging to Subaru and the others of his own “unit.”
+Even though they were old comrades, since Hiain belonged to a different *unit* from them, he hadn’t been allowed to tag along, and so he had quietly showed his face in the room belonging to Subaru and the others of his own *unit*.
 
 And thus, he had brought back the story Subaru had wanted to hear.
 
@@ -280,7 +280,7 @@ And thus, he had brought back the story Subaru had wanted to hear.
 
 Even though Subaru pretty much meant it, Hiain folded his arms and turned his face away like that.
 
-Still, seeing that Hiain had sorted out his feelings and given some thought to what objective Subaru had in mind when he jumped into the “Sparka” made Subaru genuinely happy.
+Still, seeing that Hiain had sorted out his feelings and given some thought to what objective Subaru had in mind when he jumped into the *Sparka* made Subaru genuinely happy.
 
 And the reason Hiain’s expression looked somewhat brighter was surely because he had been able to hear what mattered most directly from Orson and the others.
 
@@ -290,9 +290,9 @@ Namely—,
 
 “Both God and fate are cold-hearted, y’know. So I saved them instead. …Wanna say we did it together?”
 
-“Heh, how the hell would that work? The only one who actually fought in the ‘Sparka’ was you.”
+“Heh, how the hell would that work? The only one who actually fought in the *Sparka* was you.”
 
-“Like saying you got down on your hands and knees with snot running down your face, Hiain, begging *Please save them, I’m begging you, Schwarz-sama!* or something…”
+“Like saying you bowed down with your forehead to the ground and snot running down your face, Hiain, begging *Please save them, I’m begging you, Schwarz-sama!* or something…”
 
 “Save the sleep-talking for when you’re asleep!”
 
@@ -304,11 +304,11 @@ Seeing her looking down after hearing the news about Chaosflame, Hiain called ou
 
 “…Chaosflame is my hometown. Right up until the brink of its collapse, I was in the city…”
 
-“I-is that right… Well, that’s, uh, that’s rough, huh.”
+“I-is that right… Well, that’s, uh, that’s…”
 
 Thrown off by the unexpected reply, Hiain’s eyes darted around. Though his weakness for sudden curveballs showed right through, he quickly raised his voice with a “Still, y’know!”
 
-“Sure, sounds like the city itself got wrecked, buuut word is the folks living there weren’t wiped out. Apparently the people from the city moved together in one big group to another place… uh, though there’s a catch.”
+“Sure, sounds like the city itself got wrecked, but word is the folks living there weren’t wiped out. Apparently the people from the city moved together in one big group to another place… uh, though there’s a catch.”
 
 “A catch, you say…?”
 
@@ -318,7 +318,7 @@ Prefacing it like that, Hiain hesitated over his next words. Even so, both Tanza
 
 Picking up on that, Hiain let out a heavy sigh,
 
-“Seems like a huge rebellion has broken out on the outside. Word is the folks from Chaosflame have joined up with that rebellion. Well, since they say the top brass of the Demon City was rebelling all the time anyway, the city getting blown away was probably the result of pulling something stupid like… Eek!”
+“Seems like a huge rebellion has broken out on the outside. Word is the folks from Chaosflame have joined up with that rebellion. Well, since they say the one at the top of the Demon City was rebelling all the time anyway, the city getting blown away was probably the result of pulling something stupid like… Eek!”
 
 “—Lady Yorna is not foolish.”
 
@@ -332,7 +332,7 @@ Assuming they could believe everything Orson and the others had passed along thr
 
 “Even if Chaosflame is gone, Yorna-san and the people of the city are okay. And if a rebellion is the talk of the country, it sounds like Abel and the others are safe and sound, too.”
 
-A war aimed at retaking the imperial capital couldn’t possibly move forward if Abel were gone.
+A war aimed at retaking the imperial capital probably couldn’t move forward if Abel were gone.
 
 Which meant Abel had survived. Subaru hoped Medium, Taritta, and Al were safe as well. —And that Louis, too, was safe by Yorna’s side.
 
@@ -340,7 +340,7 @@ Which meant Abel had survived. Subaru hoped Medium, Taritta, and Al were safe as
 
 Catching even fragmentary glimpses of the situation outside only made his urge to get off this island grow stronger.
 
-Not only was he worried about everyone from Chaosflame, he was worried about the people in Guaral whom Yorna, Abel, and the others would surely try to link back up with—especially Rem.
+Not only was he worried about everyone from Chaosflame, he was worried about the people in Guaral whom Yorna, Abel, and the others would probably try to link back up with—especially Rem.
 
 Though he had a sinking feeling that if she found out he had shrunk, she would get awfully mad at him again.
 
@@ -354,7 +354,7 @@ In any case—,
 
 “We’re the ones who got… uh, no, long as you get it.”
 
-Thanked by Subaru, Hiain mumbled awkwardly in reply. Giving a small laugh at that response, Subaru was just about to follow up with Tanza when:
+Thanked by Subaru, Hiain mumbled awkwardly in reply. Giving a small laugh at that response, Subaru was just about to comfort Tanza when:
 
 “—Schwarz, the Governor has summoned you.”
 
@@ -374,11 +374,11 @@ Looking toward the guard, she asked,
 
 At Subaru’s wisecrack as he winked one eye, the middle-aged guard twisted his lips.
 
-His attitude made it blatantly obvious that he wasn’t fond of Subaru. Which was only natural. This guard had been present during the scene where Subaru had spoken with Gustav right before the “Sparka.”
+His attitude made it blatantly obvious that he wasn’t fond of Subaru. Which was only natural. This guard had been present during the scene where Subaru had spoken with Gustav right before the *Sparka*.
 
-Because he was someone who had witnessed the trigger for Subaru participating in the “Sparka”—in other words, the moment Subaru had made himself the target of disciplinary punishment. From his perspective, Subaru must have seemed impossible to figure out.
+Because he was someone who had witnessed the trigger for Subaru participating in the *Sparka*—in other words, the moment Subaru had made himself the target of disciplinary punishment. From his perspective, Subaru must have seemed impossible to figure out.
 
-A crazy child who went out of his way to get himself thrown into the “Sparka.”
+A crazy child who went out of his way to get himself thrown into the *Sparka*.
 
 “Well, I’ll be right back. Wait here like a good girl, Tanza.”
 
@@ -394,7 +394,7 @@ Right then, Hiain called out “Schwarz” to Subaru’s back.
 
 “Hm? Something up?”
 
-“Ah, nah… Watch your step out there, man. Even with someone like you, if our ‘unit’ loses a head, we’re the ones who end up in a bind.”
+“Ah, nah… Watch your step out there, man. Even with someone like you, if our *unit* loses a head, we’re the ones who end up in a bind.”
 
 At those roundabout words of concern, Subaru blinked in surprise. Snorting with a “Pfft” right after, he nodded back to Hiain.
 
@@ -414,9 +414,9 @@ Told between the lines not to piss him off with unnecessary remarks, Subaru shee
 
 “Oi, what the hell did that Schwarz pull this time…”
 
-“He was just led away by a guard—did he do something else besides the ‘Sparka’?”
+“He was just led away by a guard—did he do something else besides the *Sparka*?”
 
-Poking their heads into the room where Tanza and Hiain remained were Weitz and Idra. Both of them had also watched Subaru’s “Sparka” from the spectator seating.
+Poking their heads into the room where Tanza and Hiain remained were Weitz and Idra. Both of them had also watched Subaru’s *Sparka* from the spectator seating.
 
 Naturally, they had a mountain of things they wanted to ask Subaru after he had pulled such a reckless stunt.
 
@@ -432,17 +432,17 @@ At the words of the downcast Tanza, Weitz and Idra exchanged glances and sighed.
 
 Listening to the three of them talk, Hiain remained dead silent. Though it was hard to read the complexion of a lizardkin, his darting eyes were clearly agonizing over something.
 
-As a result, called out to by all three of them with a “Hiain” and a “Hiain-sama,”
+As a result, called out to by all three of them with “Hiain,” “Hiain,” and “Hiain-sama,”
 
 “What’s with that look on your face…”
 
-“Nah, uh… Y-you guys realized it too, right—that Schwarz got himself mixed into the ‘Sparka’ on purpose…?”
+“Nah, uh… Y-you guys realized it too, right—that Schwarz got himself mixed into the *Sparka* on purpose…?”
 
 “Well… anyone who saw how he acted down there would think so.”
 
 As Idra answered Hiain’s halting words, Tanza and Weitz nodded in agreement.
 
-That was roughly the shared consensus of every gladiator who had watched that battle in the gladiator arena. And in everyone’s eyes, without Subaru’s performance, today’s “Sparka” could never have been cleared.
+That was roughly the shared consensus of every gladiator who had watched that battle in the gladiator arena. And in everyone’s eyes, without Subaru’s performance, today’s *Sparka* could never have been cleared.
 
 “I don’t know what the hell he was thinking pulling a stunt like that, though…”
 
@@ -454,13 +454,13 @@ That was roughly the shared consensus of every gladiator who had watched that ba
 
 *…I might have an idea*, the other three could tell how his sentence was going to end.
 
-Not *why* Subaru had participated in the “Sparka,” but *how* Subaru had participated in the “Sparka” and survived it. Setting Tanza aside, for Weitz and Idra, that was a question they couldn’t brush off as someone else’s business.
+Not *why* Subaru had participated in the *Sparka*, but *how* Subaru had participated in the *Sparka* and survived it. Setting Tanza aside, for Weitz and Idra, that was a question they couldn’t brush off as someone else’s business.
 
 Directed with gazes of intense interest because of that, Hiain gulped down his saliva.
 
 And then—,
 
-“This is, uh, something I just heard from the guys who arrived from the outside… Apparently out there, rumors are going around that the Emperor’s illegitimate child is hiding out somewhere. And about that kid—”
+“This is, uh, something I just heard from the guys who arrived from the outside… Apparently out there, rumors are going around that the Emperor’s illegitimate child is somewhere out there. And about that kid—”
 
 “————”
 

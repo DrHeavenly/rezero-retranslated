@@ -8,7 +8,7 @@ What had been anticlimactic for Subaru as well was that neither had a third “S
 
 Regular deathmatches were a sort of practice match meant to keep the gladiators from losing their edge in preparation for spectacles.
 
-Even if they were called practice matches, however, the fact remained that letting your guard down could easily get you killed, and there was also a certain dangerous individual around who would kill his opponents even if they didn’t let their guard down.
+Even if they were called practice matches, however, the fact remained that letting your guard down could easily get you killed, and there was also a certain dangerous individual around who could get people killed even if they didn’t let their guard down.
 
 And unlike with the “Sparka,” when it came to those regular deathmatches, even if Subaru took a disciplinary punishment, interfering in them looked like it would be difficult, so in a sense it was a relief that none had been held.
 
@@ -42,7 +42,7 @@ In this vein, the number of people calling out to Subaru brightly and amicably h
 
 Just like with his impression of Hiain, from Subaru’s perspective, this was more than welcome. The more people he could talk to, the easier it became to gather the information Subaru wanted.
 
-For the time being, now that he could safely forget about worrying over Gustav’s “Curse Rule,” the piece of information Subaru wanted most of all was—,
+For the time being, now that he could safely forget about worrying over Gustav’s *Curse Rule*, the piece of information Subaru wanted most of all was—,
 
 “—The drawbridge’s control tower.”
 
@@ -54,7 +54,7 @@ Right now, that was the information Subaru wanted most.
 
 The control tower itself stood grandly right at the foot of the island side of the drawbridge.
 
-While there weren’t any guards stationed around it in particular, the entrance was locked with a very sturdy padlock, meaning that without getting his hands on that key, the massive metal door couldn’t be opened.
+While there weren’t any guards stationed around it in particular, the entrance was secured with a very sturdy lock, meaning that without getting his hands on that key, the massive metal door couldn’t be opened.
 
 Though he had been probing into the whereabouts of the key over the past few days, since Gustav apparently operated the drawbridge himself, the odds were sky-high that Gustav carried the key around on his person.
 
@@ -70,7 +70,7 @@ Of course, if Subaru fought him once, he could gauge whether Gustav was strong o
 
 While their respective positions as gladiator and administrator placed Subaru and Gustav in an adversarial dynamic on paper, personally, Subaru didn’t dislike Gustav.
 
-Rather, in an Empire filled with so many people who couldn’t be reasoned with, Gustav had never once raised his voice at Subaru and could actually hold a proper conversation, giving Subaru a favorable impression of him as a rare, reasonable adult.
+Rather, in an Empire filled with so many people who couldn’t be reasoned with, Gustav had never once raised his voice at Subaru and could actually hold a proper conversation, giving Subaru a favorable impression of him as a rare person he could actually talk to.
 
 At the very least, he was a whole lot better than Fake Cecilus, who kept loitering right along the borderline between friend and foe.
 
@@ -92,7 +92,7 @@ Scratching his head, Subaru muttered that, twisting his lips at how steep the ro
 
 To obtain information on the drawbridge, the people Subaru had been probing were those on the management side—namely, the guards keeping watch over the gladiators.
 
-Compared to the gladiators on the island, the guards obeying Gustav at the top were few in number, yet they carried the air of seasoned imperial soldiers, showing little weakness or room to exploit.
+Compared to the gladiators on the island, the guards obeying Gustav at the top were few in number, yet they carried the air of strong imperial soldiers, showing little weakness or room to exploit.
 
 Gustav’s training and discipline seemed to reach every corner, for even when the child Subaru struck up a conversation with them, far from relaxing their guard, the guards only seemed to stiffen up further. Subaru had a sneaking suspicion that the precedent set by Fake Cecilus—a child even less cute than Subaru—was playing a part in that.
 
@@ -166,7 +166,7 @@ At Weitz’s words, Subaru reflexively glanced around to make sure no one else w
 
 What Weitz had just said was skating right on the edge for a gladiator on the Gladiator Island. If a nasty-tempered guard overheard him, it would be more than enough excuse to hand down a warning.
 
-Even without that, because Weitz belonged to the same “unit” as Subaru, he was probably already being watched with stricter eyes than the other gladiators.
+Even without that, because Weitz belonged to the same *unit* as Subaru, he was probably already being watched with stricter eyes than the other gladiators.
 
 “Um, Weitz, I think it’s better not to say careless stuff like that out loud. While I don’t mind for myself, there’s no telling how the people around us might take it.”
 
@@ -220,7 +220,7 @@ Right at the instant Subaru arrived at that conclusion:
 
 With a heavy, rumbling tremor that felt as though the depths of the earth were shaking and a low groan echoing through the floor, Subaru and Weitz reached the exact same conclusion and exchanged glances.
 
-Aside from the gladiator arena and the drawbridge, no contraption massive enough to shake the entire Gladiator Island existed. And since the passage leading to the gladiator arena was currently blocked off right behind Subaru and Weitz, naturally the only candidate left was the drawbridge.
+Aside from the gladiator arena and the drawbridge, no contraption massive enough to shake the entire Gladiator Island existed. And since Subaru and Weitz themselves were currently blocking the passage leading to the gladiator arena, naturally the only candidate left was the drawbridge.
 
 “More new people…”
 
@@ -234,7 +234,7 @@ As if to reassure him that there was nothing to worry about.
 
 Whether that smile had worked or not, with Weitz turning his back, Subaru couldn’t read his thoughts. Still, following behind the man who never wasted words, Subaru and Weitz climbed from the island’s lower level up to the middle level, heading out to the high lookout platform overlooking the drawbridge.
 
-“If possible, I’d really like to see the moment they unlock and open the tower entrance, too…”
+“If possible, I’d really like to see them opening and closing the tower entrance, too…”
 
 “Schwarz-sama, over here.”
 
@@ -296,7 +296,7 @@ Which was why having Weitz lose his patience and jump the gun here would put the
 
 “If that is the case…”
 
-“I’m thinking through all sorts of angles, so it’s fine. You don’t have to believe in me, buuut please believe in my determination that I have people I absolutely need to see again.”
+“I’m thinking through all sorts of angles, so it’s fine. You don’t have to believe in me, but please believe in my determination that I have people I absolutely need to see again.”
 
 Including why he was keeping secrets from Weitz, when Subaru said that, Tanza fell silent. Lowering her eyes slightly, she continued with a “The ones you wish to see,”
 
@@ -308,7 +308,7 @@ Tilting his head at a question that caught slightly on his ears, Subaru answered
 
 Hearing that, Tanza moved her lips as though she still wanted to say something more. Before she could, however, Weitz pointed down toward the drawbridge below with a “Look…”
 
-Activated from both the near side and the far shore, the drawbridge locked together as the newest residents of the Gladiator Island made their way across toward them.
+Activated from both the near side and the far shore, the drawbridge was moving as the newest residents of the Gladiator Island made their way across toward them.
 
 “Wonder what kind of people the newcomers are…? Surely it won’t be acquaintances of yours or Idra’s this time around, Weitz.”
 
@@ -318,7 +318,7 @@ Activated from both the near side and the far shore, the drawbridge locked toget
 
 Right as he was about to finish saying *that*, the carriage crossing the drawbridge came clearly into view.
 
-While it was a carriage pulled by an armored black gale horse, what differed slightly from the one three days ago was how quietly the passengers riding it were behaving.
+While it was a carriage pulled by an armored black gale horse, what differed slightly from the one three days ago was the passengers’ behavior.
 
 Whereas last time, Hiain’s comrades Orson and the others had apparently ridden quietly inside the carriage, the party arriving this time was different. —Someone was standing right on top of the carriage roof.
 
@@ -352,7 +352,7 @@ That carriage—or at the very least, the woman standing on its roof—was no ca
 
 Because her true identity was—,
 
-“—Her name isn’t coming to mind right away, buuut she’s one of the ‘Nine Divine Generals.’”
+“—Her name isn’t coming to mind right away, but she’s one of the ‘Nine Divine Generals.’”
 
 Because she was that absurdly strong silver-haired woman wearing an eyepatch who had gone on a massive rampage in Guaral before.
 
@@ -394,7 +394,7 @@ Crushing every last scheme underfoot and kicking aside all of Subaru’s prepara
 
 “Schwarz-sama, please do not be overly pessimistic. Since they are emissaries from the imperial capital, it should not mean they are here to do anything to us directly. Assuming they are enemies—”
 
-“Is jumping the gun, huh. Yeah, yeah, you’re right. You’re right, buuut…”
+“Is jumping the gun, huh. Yeah, yeah, you’re right. You’re right, but…”
 
 “————”
 
@@ -442,7 +442,7 @@ While it was an event in terrible taste, word had it that it served a purpose in
 
 “If it’s a spectacle, d-does that mean we’re gonna be forced to fight again…!? Still, with a rebellion breaking out and everything in chaos out there, would they really hold one at a time like this!?”
 
-“One could also think *precisely* because it is a time like this. Precisely when the Empire is shaken, for the purpose of tightening the resolve that citizens of the Empire must be strong…”
+“One could also think *precisely* because it is a time like this. Precisely when the Empire is shaken, to reinforce the principle of *let the people of the Empire be mighty*…”
 
 “The thinking of His Excellency the Emperor, huh…”
 
@@ -460,13 +460,13 @@ Subaru knew that the Emperor issuing instructions in the imperial capital was a 
 
 While both the real one and the fake had been in Chaosflame, given that a rebel army was currently active, it seemed unlikely that Abel had reclaimed his throne without Subaru knowing about it.
 
-Which meant any instructions coming from the imperial capital reflected the thinking of the fake Emperor. And it was hard to imagine that fake Emperor—who could think on virtually the exact same level as Abel, Vincent himself—making a pointless move.
+Which meant any instructions coming from the imperial capital reflected the thinking of the fake Emperor. And it was hard to imagine that fake Emperor, Vincent—who could think on virtually the exact same level as Abel—making a pointless move.
 
 “There’s definitely gotta be some reason behind it.”
 
 Indeed, a reason for sending one of the “Nine Divine Generals” at a critical time like this not after Abel, who was supposed to be the real Emperor, but to a remote lake island that felt left behind by the rest of the world.
 
-“Regarding First General Arakiya, she did not barge in with a large force of soldiers, did she?”
+“Regarding First General Arakiya, she did not barge in with a large group, did she?”
 
 “Yeah…”
 
@@ -492,7 +492,7 @@ Drawing their attention toward himself with his loud shout, the gray-scaled liza
 
 “Even if we stay behind here, sooner or later we’ll be forced to fight something and die anyway, you gutless coward…”
 
-“Even so, that ain’t gonna happen today or tomorrow, is it!? Schwarz… you’re staying too, right, brother!?”
+“Even so, that ain’t gonna happen today or tomorrow, is it!? Schwarz… you’re here too, brother!”
 
 “I’m not planning to stay behind here forever, either. Or rather, I have zero intention of sticking around long.”
 
@@ -544,9 +544,9 @@ While he couldn’t tell them the whole truth yet, Subaru puffing out his chest 
 
 Even if Arakiya’s objective as an emissary remained a complete mystery—.
 
-“I’ll definitely find a way for us to get off this island. So when that time comes—”
+“I’ll definitely find a way for us to get off this island. So—”
 
-*I want you to lend me your strength.* —Yes, that was how he had intended to continue.
+*When that time comes, I want you to lend me your strength.*—Yes, that was how he had intended to continue.
 
 Yet Subaru’s words could not continue.
 
@@ -568,7 +568,7 @@ With a heavy thud, Hiain’s body collapsed limply onto the floor of the communa
 
 He looked just like a cicada, Subaru thought. A cicada flipped onto its back on the road in the middle of summer.
 
-Moving just like a dying cicada, Hiain lay there.
+Moving just like a dying cicada, Hiain…
 
 —And it wasn’t just Hiain.
 
@@ -650,7 +650,7 @@ Left behind on an island where everyone had suddenly died without warning, bleed
 
 And so, toward the voice of someone who might give him an answer, Subaru turned around—and there:
 
-“—What’re you doing in a place like this, kid?”
+“—What’re you doing in a place like this, pal?”
 
 Standing right there was a man who froze Subaru’s fleeting sense of relief solid in a single instant.
 
@@ -674,7 +674,7 @@ For Subaru, whose memory drawers were supposed to be getting harder and harder t
 
 As for why that name was so important:
 
-“—. How the hell do you know my name, kid?”
+“—. How do you know my name, pal?”
 
 Because the man who completely flipped his demeanor at a single mention of his name and closed the distance between them was a lethally dangerous individual.
 
@@ -690,7 +690,7 @@ With his face pressed flat against the wall of the building, the rough stone scr
 
 Snorting lightly, Todd sniffed the scent of Subaru’s hair.
 
-“You’ve got a smell awfully similar to a scary bastard I know, kid.”
+“You’ve got a smell awfully similar to a scary guy I know, pal.”
 
 Spoken to in that low voice, Subaru felt a chill run down his spine wondering who he was talking about. It was a combination of feeling as though he himself were being talked about, mixed with visceral revulsion toward Todd.
 
@@ -708,7 +708,7 @@ That was stupid. Just because they had fled together didn’t automatically mean
 
 “Why did you… to everyone…”
 
-“Kill ’em, you ask? Not answering that. From where I’m standing, you still being alive is the miscalculation here. Well, even if I left you alone, it’d probably just be a matter of time anyway.”
+“Kill ’em, you ask? Not answering that. From where I’m standing, pal, you still being alive is the miscalculation here. Well, even if I left you alone, it’d probably just be a matter of time anyway.”
 
 “—Ugh.”
 
@@ -748,11 +748,11 @@ Having the inside of his mouth rummaged through roughly and forcibly made Subaru
 
 And right alongside the regurgitated food, he yanked it out.
 
-“…What the hell is this? Don’t tell me—poison?”
+“…What’s this? Don’t tell me—poison?”
 
 “————”
 
-“Oi, oi, what kind of brat are you? Going out of your way to hide poison inside your mouth means it’s for killing yourself when push comes to shove, right? Treating your own life so cheaply is messed up in the head, y’know.”
+“Hey, hey, what kind of brat are you? Going out of your way to hide poison inside your mouth means it’s for killing yourself when push comes to shove, right? Treating your own life so cheaply is messed up in the head, y’know.”
 
 Wiping his soiled fingers clean on Subaru’s clothes, Todd shamelessly said that.
 
@@ -766,19 +766,19 @@ Practically saying that suicide was an utterly ridiculous idea.
 
 “Yeah, as long as you die for me, suicide works fine too. Saves me from dirtying my knife.”
 
-As proof of his words, Todd shrugged his shoulders and popped the packet of “medicine” right back inside Subaru’s mouth.
+As proof of his words, Todd shrugged his shoulders and popped the packet of *medicine* right back inside Subaru’s mouth.
 
 Considerately setting it right atop his back molars, he placed it where biting down hard would tear the packet open. Doing that would leak the contents out and extinguish Subaru’s life. Knowing full well what it would do.
 
-“Either way works for me. Long as you wind up dead, kid.”
+“Either way works for me. Long as you wind up dead, pal.”
 
 Grabbed by the shoulder, Subaru was spun around.
 
 With Todd standing directly in front of him, Subaru had his back pinned against the wall. Though he wanted to land at least one blow back on Todd somehow, the strength was draining rapidly from his body as numbness set in.
 
-Slowly, the exact same “death” that had claimed Tanza and the others was eating away at Subaru.
+Slowly, the exact same *death* that had claimed Tanza and the others was eating away at Subaru.
 
-Even if he had no idea why it was coming over him so slowly, bit by bit.
+Even if he had no idea why it was coming over him slowly, so slowly.
 
 “Time running out, suicide, or the knife.”
 
@@ -800,7 +800,7 @@ Why was Todd still alive? Why was Subaru dying too?
 
 Tasting an agony that felt like it was clawing his chest to shreds, Subaru bit down hard on his back molars.
 
-The packet tore open, leaking the “medicine” inside out into his mouth. Slowly seeping across his tongue and between the gaps of his teeth, it flowed in, flowed in, and then—.
+The packet tore open, leaking the *medicine* inside out into his mouth. Slowly seeping across his tongue and between the gaps of his teeth, it flowed in, flowed in, and then—.
 
 “—Bwah!”
 
@@ -830,7 +830,7 @@ From the pain alone, he wanted to die.
 
 From the agony alone, he wanted to die.
 
-“You really are messed up in the head, kid.”
+“You’re messed up in the head, pal.”
 
 Flopping and thrashing like a fish hauled out of water, he hurtled toward death.
 
@@ -842,9 +842,9 @@ No longer understanding anything. Understanding nothing at—.
 
 The voice sounded far away, his consciousness flying off toward the white, toward the white.
 
-Even so, right up to the very end, right to the end, the pain, the agony, and the blood, the blood-blood-blood, blooood-blood-blood-blood, b-b-b-b, b—.
+Even so, right up to the very end, right to the end, the pain, the agony, and the blood, the blood-blood-blood, blooood-blood-blood-blood-blood, b-b-b-b, b—.
 
-With a *pop*, blood, his eyes, couldn’t see, ugh.
+With a *pop*, blood, his eyes, see—ugh.
 
 ***
 
@@ -870,10 +870,10 @@ Hugging his own body right on the spot, Subaru opened his mouth wide and screame
 
 Screaming and screaming, he tried to drive the poison out from inside himself. Tried to drive out the poison that was no longer supposed to be inside his body. The lethal poison that still felt like it lingered inside him.
 
-The virulent poison that tormented Subaru, tormented him, and never failed to kill him.
+The virulent poison that tormented Subaru, tormented him, intent on killing him without fail.
 
 No matter how many times he tasted it—.
 
 “Guh, hiu, aaah-uuuuh-aaaaah…!”
 
-The “death” brought about by that medicine stood as the warden of the final fortress from which he must never flee into easy escape, reminding Subaru that there was no such thing as an easy way to die.
+The *death* brought about by that medicine stood as the warden of the last bastion he must never flee to, reminding Subaru that there was no such thing as an easy way to die.

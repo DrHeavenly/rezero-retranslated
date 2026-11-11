@@ -1,0 +1,75 @@
+{
+  "logical_assignment": "q069_review",
+  "actual_runtime_identity": {
+    "agent_path": "/root",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "harness": "Codex",
+    "application": "T3 Code",
+    "runtime_id": null
+  },
+  "configured": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "complete_source_review": true,
+  "coverage": {
+    "english_read_first": true,
+    "english_input_lines": "1–879 (entire file)",
+    "japanese_compared_lines": "1–879 (entire file)",
+    "all_paragraphs_compared": true,
+    "changed_passages_rechecked": true,
+    "omitted_sections": []
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch069_jp.md",
+    "sha256": "4c44c25bcf916045a713a41d8da250a0908384d66fa27fb95f316239b085a99d"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch069-repair/repair-stage1.md",
+    "sha256": "4c2728f1b0bce2fba297472f6b42785d314a93dd21349b4801c4bab0e10ee03b"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch069-repair/reviewed.md",
+    "sha256": "067473eaebc01a613f6e151c0c3e8f27a55392bdfc3bd29e8fe027ba1152c1cc"
+  },
+  "changes": [
+    {
+      "finding_id": "q069_review_001",
+      "source_line": "95",
+      "reason": "強めの帝国兵 describes strong imperial soldiers; seasoned introduced experience in place of the stated strength."
+    },
+    {
+      "finding_id": "q069_review_002",
+      "source_line": "495",
+      "reason": "兄弟もいるだろが invokes Subaru being present as reassurance; removed the added question asking whether he intends to stay."
+    },
+    {
+      "finding_id": "q069_review_003",
+      "source_line": "845",
+      "reason": "Restored the fifth blood token in 血ぃ血血血血 to preserve the exact escalating repetition."
+    },
+    {
+      "finding_id": "q069_review_004",
+      "source_line": "847",
+      "reason": "見え breaks off without completing the predicate; removed the supplied negative conclusion and retained a fragmented unfinished perception."
+    }
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "repair_vs_fresh_disposition": {
+    "disposition": "saved_repair_reviewed_candidate",
+    "fresh_translation_needed_for_source_accuracy": false,
+    "reason": "Complete independent bilingual comparison supports retaining the saved repair with four minimal corrections. Original writer provenance is unavailable; this report supplies no production attestation or acceptance authorization."
+  },
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch069-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "exact_checked_output_sha256": "067473eaebc01a613f6e151c0c3e8f27a55392bdfc3bd29e8fe027ba1152c1cc"
+  },
+  "telemetry": null
+}
