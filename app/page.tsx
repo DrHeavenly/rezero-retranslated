@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { getArcs } from "@/lib/chapters";
 import Genko from "@/components/Genko";
-import ChapterToc from "@/components/ChapterToc";
 import { ContinueLink } from "@/components/ReadingProgress";
 import { formatAbout } from "@/lib/readingStats";
 
@@ -47,34 +46,28 @@ export default function LibraryPage() {
         {open.map((arc) => {
           const arcWords = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
           return (
-            <section key={arc.arc} id={`arc-${arc.arc}`} className="arc-block" data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`}>
+            <Link key={arc.arc} href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className="arc-block" data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
               {arc.nameJa && <Genko text={arc.nameJa} cell={52} />}
-              <details className="arc-details">
-                <summary className="arc-summary">
-                  <div className="arc-head">
-                    <h3 id={`arc-${arc.arc}-title`}>
-                      <span className="arc-num">Arc {arc.arc}</span>
-                      {arc.name ?? arc.title}
-                    </h3>
-                    <p>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
-                  </div>
-                </summary>
-                <p className="arc-overview"><Link href={`/arc/${arc.arcSlug}`}>Arc overview</Link></p>
-                <ChapterToc entries={arc.entries} />
-              </details>
-            </section>
+              <div className="arc-head">
+                <h3 id={`arc-${arc.arc}-title`}>
+                  <span className="arc-num">Arc {arc.arc}</span>
+                  {arc.name ?? arc.title}
+                </h3>
+                <p id={`arc-${arc.arc}-meta`}>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
+              </div>
+            </Link>
           );
         })}
 
         {sealed.length > 0 && (
           <ul className="sealed" aria-label="Arcs not translated yet">
-            {sealed.map((arc, i) => (
+            {sealed.map((arc) => (
               <li key={arc.arc} className="sealed-arc" data-arc={arc.arc}>
                 {arc.nameJa && <Genko text={arc.nameJa} rows={6} cell={30} />}
                 <div>
                   <p className="arc-num">Arc {arc.arc}</p>
                   <h3><Link href={`/arc/${arc.arcSlug}`}>{arc.name ?? arc.title}</Link></h3>
-                  <p>{i === 0 && arcs.find((a) => a.arc === arc.arc - 1)?.complete ? "Up next." : "Not translated yet."}</p>
+                  <p>Not translated yet.</p>
                 </div>
               </li>
             ))}

@@ -180,20 +180,12 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .arcs { padding-top: 88px; }
 .arcs > h2 { font-size: 40px; letter-spacing: -.02em; }
 .arc-block { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 56px; margin-top: 48px; padding-top: 48px; border-top: 1px solid var(--rule); }
-.arc-block .genko { --line: color-mix(in srgb, var(--arc) 45%, transparent); --genko-ink: var(--arc); position: sticky; top: calc(var(--header-h) + 32px); align-self: start; }
-.arc-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 20px; }
+.arc-block .genko { --line: color-mix(in srgb, var(--arc) 45%, transparent); --genko-ink: var(--arc); align-self: start; }
+.arc-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
 .arc-head h3 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; }
-.arc-head h3 a:hover { color: var(--arc); }
+.arc-block:hover h3, .arc-block:focus-visible h3 { color: var(--arc); }
 .arc-head .arc-num { display: block; margin-bottom: 6px; font-size: 18px; font-weight: 500; color: var(--arc); }
 .arc-head p { font-size: 16px; color: var(--soft); }
-.arc-summary { display: flex; align-items: center; gap: 24px; cursor: pointer; list-style: none; }
-.arc-summary::-webkit-details-marker { display: none; }
-.arc-summary .arc-head { flex: 1; margin-bottom: 0; }
-.arc-summary::after { content: ""; flex-shrink: 0; width: 10px; height: 10px; margin: 0 4px 6px; border-right: 1.5px solid var(--soft); border-bottom: 1.5px solid var(--soft); transform: rotate(45deg); }
-.arc-details[open] > .arc-summary::after { transform: rotate(225deg); margin-bottom: -6px; }
-.arc-summary:hover h3 { color: var(--arc); }
-.arc-overview { margin: 20px 0 12px; font-size: 15px; color: var(--soft); }
-.arc-overview a:hover { color: var(--arc); }
 
 .toc { border-top: 1px solid var(--rule-strong); }
 .toc-row { display: grid; grid-template-columns: 3.5ch minmax(0, 1fr) auto; align-items: baseline; gap: 20px; padding: 16px 8px; border-bottom: 1px solid var(--rule); }
@@ -366,7 +358,6 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding: 48px 0 56px; }
   .hero-genko { justify-self: start; order: -1; }
   .arc-block { grid-template-columns: 1fr; gap: 24px; }
-  .arc-block .genko { position: static; }
   .sealed { grid-template-columns: 1fr; gap: 32px; }
   .arc-title-inner { grid-template-columns: 1fr; gap: 32px; min-height: 0; padding-bottom: 48px; }
   .arc-title-inner .genko { order: -1; justify-self: start; }
