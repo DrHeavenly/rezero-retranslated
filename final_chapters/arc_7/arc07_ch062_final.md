@@ -8,7 +8,7 @@ Struck by a shock far more vivid than being doused with ice water, he involuntar
 
 “Wh-what do you mean by that? Saying you don’t know the reason you’re here…”
 
-“Nothing more and nothing less than just what it sounds like! By the time I noticed, I had been thrown onto this Gladiator Island, with both the context before and after and my prospects ahead completely blank—in a real bind, you see. Well, since this place is fairly livable for me, it’s not troubling enough to call a huge bind, buuut I figured I’d put it that way for dramatic effect.”
+“Nothing more and nothing less than just what it sounds like! By the time I noticed, I had been thrown onto this Gladiator Island, with both the context before and after and my prospects ahead completely blank—in a real bind, you see. Well, since this place is fairly livable for me, it’s not troubling enough to call a huge bind, but I figured I’d put it that way.”
 
 “————”
 
@@ -74,7 +74,7 @@ That most conspicuous trait was—,
 
 “Hey there, Gustav-san! Wearing a splendid outfit again this morning, aren’t you! Paying attention to every corner of one’s grooming is the basics of a gentleman—truly an attitude worth emulating, I think!”
 
-“You may keep your flattery; I am glad to see you looking as needlessly healthy as ever yourself. A being such as you ought to be worn down exclusively in the gladiator arena—so I, in my fairness, strictly judge.”
+“You may keep your flattery; I am glad to see you looking as needlessly healthy as ever yourself. A being such as you ought to be worn down in the gladiator arena above all—so I, in my fairness, strictly judge.”
 
 Saying that, the huge man—the figure called Gustav—exhaled a long breath at Fake Cecilus’s breezy words, folding his thick “four” arms as he replied.
 
@@ -92,7 +92,7 @@ Leaving Subaru’s struggle aside, Fake Cecilus laughed at Gustav’s words with
 
 “I’m deeply obliged for your consideration! I understand what you’re saying too, Gustav-san! Even supposing I were to die, it ought to be on the battlefield. Having someone sensible as the island master is a huge help—I really am a man blessed with good fortune!”
 
-“Mixing public duty with private sentiment is an impediment to order. There is no reason I, in my official capacity, would ever commit such folly.”
+“Mixing public duty with private sentiment is an impediment to order. There is no reason this officer would ever commit such folly.”
 
 “Yes, yes, I understand completely! Huge thanks for Governor Gustav’s consideration~!”
 
@@ -112,7 +112,7 @@ As Subaru involuntarily gulped down his saliva, Fake Cecilus clapped his hands b
 
 “Right, right, he finally woke up for us! And since he was worried about the young lady he brought along, I brought him over here. However, apparently the sleeping young lady wasn’t the young lady he was hoping for, so all sorts of misunderstandings seem to have cropped up. Right as he was parrying that shock and the story was about to unfold from here!—that’s right where we were.”
 
-“Thank you for the explanation. However, I believe I ordered you to bring him to me first thing once he woke up. That was the condition upon which I granted permission for this boy and girl to land upon the island, was it not?”
+“Thank you for the explanation. However, I believe I ordered you to bring him to this officer first thing once he woke up. That was the condition upon which this officer granted permission for this boy and girl to land upon the island, was it not?”
 
 “Was it? Sorry about that, I tend to be forgetful.”
 
@@ -120,7 +120,7 @@ As Subaru involuntarily gulped down his saliva, Fake Cecilus clapped his hands b
 
 At Fake Cecilus’s nonchalant reply, Gustav silently rubbed the space between his eyebrows with a finger.
 
-Then, far closer to the sky than Subaru and Cecilus, the man glared up at the ceiling, muttering to himself to remind himself: “I am the keeper of order, I do not mix public duty with private sentiment…”
+Then, far closer to the sky than Subaru and Cecilus, the man glared up at the ceiling, muttering to himself to remind himself: “This officer is the keeper of order, and does not mix public duty with private sentiment…”
 
 While Subaru didn’t really know what his relationship with Fake Cecilus was, he was probably being put through a lot of trouble by him.
 
@@ -134,7 +134,7 @@ Realizing that, though he felt bad for Gustav, Subaru felt a little relieved.
 
 Since Fake Cecilus probably bore no ill will, there was no point harping on it.
 
-Told that by Subaru, Fake Cecilus pouted his lips in dissatisfaction with a “Cheh.” Having safely processed his annoyance with the boy in the meantime, Gustav turned squarely back toward Subaru.
+Told that by Subaru, Fake Cecilus pouted his lips in dissatisfaction with a “Cheh.” Apparently having dealt with his annoyance with the boy in the meantime, Gustav turned squarely back toward Subaru.
 
 And then—,
 
@@ -152,7 +152,7 @@ In other words, a prime example of an adult you could reason with.
 
 As if backing up Subaru’s expectations, Gustav gave a deep, solemn nod,
 
-“I am Gustav Morello, entrusted with the administration of this island by His Excellency Emperor Vincent Vollachia, seventy-seventh Emperor of the Sacred Vollachian Empire. Are you able to state your name and affiliation?”
+“This officer is Gustav Morello, entrusted with the administration of this island by His Excellency Emperor Vincent Vollachia, seventy-seventh Emperor of the Sacred Vollachian Empire. Are you able to state your name and affiliation?”
 
 Politely giving his own position and name, he faced Subaru squarely.
 
@@ -176,7 +176,7 @@ What could be hidden ought to be kept hidden. Even if Cecilus, upon hearing Suba
 
 “I think Ceci has Ceci’s own logic for it. Would you like to ask him to make sure?”
 
-“—. No, let us refrain. Considering the duties entrusted to me, I have no time to waste on fruitless lines of thought. While I am no sage, I do wish to be prudent.”
+“—. No, let us refrain. Considering the duties entrusted to this officer, there is no time to waste on fruitless lines of thought. While this officer is no sage, I do wish to be prudent.”
 
 Shaking his head side to side, Gustav made a judgment that was prudent from Subaru’s perspective as well.
 
@@ -188,7 +188,7 @@ Regardless—,
 
 “Stamina… I feel like I’m maybe a little tired. Still, um, thank you very much for saving us and all.”
 
-“Let me correct one point, Schwarz. The one who saved you was not I, but Segmunt standing there. I merely approved accepting the two of you onto the island under a condition.”
+“Let me correct one point, Schwarz. The one who saved you was not this officer, but Segmunt standing there. This officer merely approved accepting the two of you onto the island under a condition.”
 
 “I-I see.”
 
@@ -212,7 +212,7 @@ Going by what Fake Cecilus said, this island and the Demon City were located a h
 
 That fact alone should make him understand that what had happened to Subaru and Tanza was an emergency. That being sent flying all the way from the Demon City to this island was no ordinary occurrence.
 
-“I know it’s selfish to say something like this right after being saved, buuut we can’t stay behind here for long. Our comrades are surely looking for us! If possible, I want to let them know we’re safe and meet back up with them right away.”
+“I know it’s selfish to say something like this right after being saved, but we can’t stay behind here for long. Our comrades are surely looking for us! If possible, I want to let them know we’re safe and meet back up with them right away.”
 
 If possible, leaving this place together with Tanza was the ideal.
 
@@ -230,7 +230,7 @@ As Subaru leaned forward and began raising his voice, massive palms stopped him.
 
 Past those right hands, while simultaneously stroking his chin and head with his two left hands, Gustav said,
 
-“I have understood your claim. Broadly speaking, it can be said that I have grasped the circumstances in which you are placed as well. With that established, you must listen to what I have to say in turn. That is what is called fairness.”
+“I have understood your claim. Broadly speaking, it can be said that I have grasped the circumstances in which you are placed as well. With that established, you must listen to what this officer has to say in turn. That is what is called fairness.”
 
 “Fairness…”
 
@@ -242,17 +242,17 @@ To someone in an impatient position, talk of fairness and impartiality sounded t
 
 At Subaru’s reaction, Gustav closed one eye with a “Very well.”
 
-“You remember what I told you a moment ago, do you not? That the one who saved you was Segmunt, and that my permitting you and the girl to land upon the island came with a condition attached.”
+“You remember what this officer told you a moment ago, do you not? That the one who saved you was Segmunt, and that this officer’s permitting you and the girl to land upon the island came with a condition attached.”
 
-“That… yes, I remember, buuut…”
+“That… yes, I remember, but…”
 
 Because his attention had gone toward the part about being saved, he hadn’t paid much mind to the part about a condition. Yet Gustav had definitely said that to Subaru in his heavy voice.
 
 Still, what could that condition be? The condition for letting Subaru and Tanza ashore on the island.
 
-“Schwarz, you possess sound judgment, knowledge sufficient to converse without difficulty, the upbringing to use polite speech toward me, an evaluation of good health from the medic’s diagnosis, and the fact that your self-reported physical condition shows nothing amiss. Any objections?”
+“Schwarz, you possess sound judgment, knowledge sufficient to converse without difficulty, the upbringing to use polite speech toward this officer, an evaluation of good health from the medic’s diagnosis, and the fact that your self-reported physical condition shows nothing amiss. Any objections?”
 
-“When you rattle all of that off at once it makes my head spin, buuut… I probably don’t have any objections.”
+“When you rattle all of that off at once it makes my head spin, but… I probably don’t have any objections.”
 
 “‘Probably’ is an opinion somewhat lacking in persuasiveness. Is it not simply a matter of whether you do, or do not?”
 
@@ -276,7 +276,7 @@ In Subaru’s stead—,
 
 “Indeed. Given that the girl has not awoken, we shall begin with one fewer participant than stipulated by the regulations.”
 
-“Oh dear, oh my, did I just poke a hornet’s nest!?”
+“Oh dear, oh my, that backfired!?”
 
 Leaving the bewildered Subaru aside, the one conversing with Gustav was Fake Cecilus.
 
@@ -302,7 +302,7 @@ Any event held in a place like that was guaranteed to be something terrifying or
 
 “Wait, Gustav-san! Why do we have to enter the Sparka!? We didn’t come to this island of our own accord!”
 
-“Prisoners of war, slaves, criminals… While the circumstances of those who land upon this Ginunhive vary, almost no one comes here because they wish to. And my role is solely to lay down order upon this Gladiator Island filled with outlaws, and carry out my duties with all my might for the sake of His Excellency’s wish.”
+“Prisoners of war, slaves, criminals… While the circumstances of those who land upon this Ginunhive vary, almost no one comes here because they wish to. And this officer’s role is solely to lay down order upon this Gladiator Island filled with outlaws, and carry out my duties with all my might for the sake of His Excellency’s wish.”
 
 “His Excellency… What’s the Emperor’s wish?”
 
@@ -344,7 +344,7 @@ Slowly shaking his head side to side, Gustav gripped the shoulder of Subaru as t
 
 Caught in a palm that could easily engulf his entire head, Subaru could not resist. For a second, he considered resisting by force and running away from here, however—,
 
-“I wouldn’t recommend going about it that way, Bassu. You’ll probably just run into an even worse time and that’ll be the end of it. Though rather than grandmotherly concern on my part, this ends up being a request driven more by the feeling that it’d be boring if that happened!”
+“I wouldn’t recommend going about it that way, Bassu. You’ll probably just run into an even worse time and that’ll be the end of it. Though rather than well-meant concern on my part, this ends up being a request driven more by the feeling that it’d be boring if that happened!”
 
 “Thanks for sharing your feelings. Drop dead, Ceci.”
 
@@ -358,7 +358,7 @@ In any case, Subaru was being forced to participate in an awful event called the
 
 If he refused, he would be turned into fish food, and if he quietly did as he was told—,
 
-“Once you prove your qualification, as Governor, I shall take responsibility for welcoming you as a gladiator.”
+“Once you prove your qualification, as Governor, this officer shall take responsibility for welcoming you as a gladiator.”
 
 “…Well, isn’t that just peachy.”
 
@@ -404,7 +404,7 @@ And that at this rate, even if their birthdays were different, the date of their
 
 Declaring that in a booming voice was Gustav Morello, looking down upon the gladiator arena from a special box seat atop the high wall—the Governor of the Gladiator Island of Ginunhive, and the man who presided over the spectacles of this place.
 
-And right beneath Gustav’s feet—as the iron grating of the passage that sent warriors out into the gladiator arena rose open, a hideous monstrosity slowly, steadily emerged from out of the darkness.
+And right beneath Gustav’s feet—as the gate of the passage that sent warriors out into the gladiator arena opened, a hideous monstrosity slowly, slowly emerged from out of the darkness.
 
 The face of a lion equipped with red eyes, and four hooved legs like a deer’s. Twisted horns and fangs, a terrifyingly long tail, and a colossal bulk that made even the giant Gustav look small.
 

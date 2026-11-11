@@ -1,0 +1,198 @@
+{
+  "logical_assignment": "q063_repairer",
+  "status": "complete",
+  "changes": [
+    {
+      "id": 1,
+      "source_line": 39,
+      "reasons": [
+        "Remove invented vowel elongation; the source has no drawn-out token."
+      ],
+      "before": "“…Gustav-san, everyone’s saying this, buuut…”",
+      "after": "“…Gustav-san, everyone’s saying this, but…”"
+    },
+    {
+      "id": 2,
+      "source_line": 41,
+      "reasons": [
+        "Restore the single 本職 self-reference at 本職の耳 using the supplied reference form; retain unmarked first-person clauses."
+      ],
+      "before": "“I hear them, Schwarz. Unlike my arms, my ears number only two, just like yours, yet I consider them fully capable of fulfilling their role. Along with this head of mine, of which I have only one.”",
+      "after": "“I hear them, Schwarz. Unlike my arms, this officer’s ears number only two, just like yours, yet I consider them fully capable of fulfilling their role. Along with this head of mine, of which I have only one.”"
+    },
+    {
+      "id": 3,
+      "source_line": 45,
+      "reasons": [
+        "Restore 本職 rather than neutralizing it to my."
+      ],
+      "before": "“—Be silent. To interrupt my words is tantamount to interrupting the will of His Excellency the Emperor.”",
+      "after": "“—Be silent. To interrupt this officer’s words is tantamount to interrupting the will of His Excellency the Emperor.”"
+    },
+    {
+      "id": 4,
+      "source_line": 85,
+      "reasons": [
+        "Carry 本職 as the marked self-reference; remove the invented limitation to an official capacity."
+      ],
+      "before": "That is all I can convey in my official capacity.",
+      "after": "That is all this officer can convey."
+    },
+    {
+      "id": 5,
+      "source_line": 131,
+      "reasons": [
+        "縁起悪ぃ treats the failed warrior as an ill omen, rather than commenting on his misfortune."
+      ],
+      "before": "Talk about bad luck!",
+      "after": "You’re bad luck!"
+    },
+    {
+      "id": 6,
+      "source_line": 137,
+      "reasons": [
+        "Render 耳を貸さない as the ordinary refusal to listen, per scoped idiom guidance."
+      ],
+      "before": "However, neither the lizardkin nor the tattooed man lent an ear to the words of the rust-haired man who had stepped between them.",
+      "after": "However, neither the lizardkin nor the tattooed man listened to a word the rust-haired man said as he stepped between them."
+    },
+    {
+      "id": 7,
+      "source_line": 143,
+      "reasons": [
+        "Restore both marked 本職 self-references."
+      ],
+      "before": "“Schwarz, there is nothing more for me to say. My intent is as I have already conveyed.",
+      "after": "“Schwarz, there is nothing more for this officer to say. This officer’s intent is as already conveyed."
+    },
+    {
+      "id": 8,
+      "source_line": 391,
+      "reasons": [
+        "頭が回らない describes inability to think, not a head refusing to spin."
+      ],
+      "before": "Everything was happening so fast that his head refused to spin at all.",
+      "after": "Everything was happening so fast that he couldn’t think straight at all."
+    },
+    {
+      "id": 9,
+      "source_line": 401,
+      "reasons": [
+        "Preserve the source’s unfinished thought; do not supply a can’t-die predicate absent from the Japanese."
+      ],
+      "before": "*…can’t die in a place like this*, Subaru tried to squeeze out in a trembling voice.",
+      "after": "*…in a place like this*, Subaru tried to squeeze out in a trembling voice."
+    },
+    {
+      "id": 10,
+      "source_line": 449,
+      "reasons": [
+        "父さんみたいにはいきません concerns not managing as his father does, rather than hereditary resemblance; remove unsupported elongation."
+      ],
+      "before": "I thought you could pull it off, buuut I guess I don’t take after my dad after all.",
+      "after": "I thought you could pull it off, but I guess I can’t manage it like my dad after all."
+    },
+    {
+      "id": 11,
+      "source_line": 493,
+      "reasons": [
+        "Use the supplied ordinary idiomatic rendering of 不幸中の幸い."
+      ],
+      "before": "The one silver lining in his misfortune was that",
+      "after": "The small mercy was that"
+    },
+    {
+      "id": 12,
+      "source_line": 535,
+      "reasons": [
+        "Repair translation-caused English confusion while preserving the remark breaking through his fearful paralysis."
+      ],
+      "before": "Yet to remain trapped in anxiety and fear, that was a remark he could not let slide.",
+      "after": "Yet that was a remark he could not let slide, even caught in anxiety and fear."
+    },
+    {
+      "id": 13,
+      "source_line": 593,
+      "reasons": [
+        "Remove the added brat address, absent from 余計な、ことを."
+      ],
+      "before": "“Meddling… brat…! If you had only quietly done as I told you!”",
+      "after": "“Such… meddling…! If you had only quietly done as I told you!”"
+    },
+    {
+      "id": 14,
+      "source_line": 93,
+      "reasons": [
+        "Carry source conceptual brackets as italics under the assigned output profile."
+      ],
+      "before": "Our ‘unit’ is…",
+      "after": "Our *unit* is…"
+    },
+    {
+      "id": 15,
+      "source_line": 95,
+      "reasons": [
+        "Carry source conceptual brackets as italics under the assigned output profile."
+      ],
+      "before": "As for your ‘unit,’ its fifth member",
+      "after": "As for your *unit*, its fifth member"
+    },
+    {
+      "id": 16,
+      "source_line": 851,
+      "reasons": [
+        "Carry source conceptual brackets as italics under the assigned output profile."
+      ],
+      "before": "the “dangerous ones” first",
+      "after": "the *dangerous ones* first"
+    }
+  ],
+  "runtime_identity": {
+    "agent_id": "/root",
+    "thread_id": null
+  },
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch063_jp.md",
+    "sha256": "657d1e48629eedb3881d3b983052fa51a412d4e720f55612bb858bf1702ea39f"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch063-repair/draft.md",
+    "sha256": "3e4f3cad118029d5059e6aa54c249ee87b6084ff7e81d05b7a78af263e2353e2"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch063-repair/repair-stage1.md",
+    "sha256": "ad6c0e9b2b51cf6e5b12ae9253cf596a192bff8bf6baa518b66725cc6a0f92e2"
+  },
+  "actual_final_filename": "arc07_ch063_final.md",
+  "coverage": {
+    "complete_english_input_read_before_japanese": true,
+    "source_lines_compared": [
+      1,
+      863
+    ],
+    "source_body_units_compared": 431,
+    "complete_candidate_english_read": true,
+    "changed_passages_recompared_to_source": true
+  },
+  "complete_source_comparison": true,
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "repair_extent": {
+    "classification": "localized",
+    "changed_body_paragraphs": 16,
+    "total_body_units": 431,
+    "rebuilt": false
+  },
+  "disposition": "ready_for_fresh_full_source_review",
+  "mechanical": {
+    "errors": [],
+    "source_body_units": 431,
+    "english_body_units": 431,
+    "source_dividers": 3,
+    "english_dividers": 3
+  },
+  "draft_preserved_byte_for_byte": true,
+  "actual_telemetry": null
+}

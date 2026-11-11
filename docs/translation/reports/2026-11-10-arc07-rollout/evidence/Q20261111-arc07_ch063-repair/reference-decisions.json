@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "pending": 0,
+  "decisions": [],
+  "basis": "Independent complete bilingual review; coordinator reconciled any proposals.",
+  "reviewer_reconciled": true,
+  "frozen_packet_unchanged": true,
+  "output_sha256": "795d12f0963887bc43d913122db77225aa47b730a324c5e78213393b8e902dc1"
+}

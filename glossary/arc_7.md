@@ -188,3 +188,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **上級伯 → High Count / High Countess** — transparent project rank rendering; Serina is **High Countess** in ch. 59B. Do not import palatine jurisdiction absent from the source.
 - **バルロイ → Balleroy**; full project form **Balleroy Temeglyph** — Arc 7 uses Balleroy (as distinguished from Bartroy above); retain the Temeglyph surname also recorded with legacy Balroy in glossary/arc_6.md. Preserve source naming scope.
 - Retain **Jamal Aurélie** and **Miles** as project spellings in ch. 59B, independently checked against the source; no external canonical Latin spelling is claimed. Do not expand a name before the source does.
+
+## Quality rollout: ch 062 (settled 2026-11-11)
+
+- **Gustav’s 本職 → this officer** — carry the source-marked military self-designation in Arc 7, matching the existing shared register in glossary/if_routes.md. His ordinary 私 and unmarked implicit first person remain ordinary first person; do not add the device where absent.

@@ -26,7 +26,7 @@ In other words—,
 
 “I missed my chance to turn back…”
 
-The once-in-a-lifetime chance for a comeback that he had piled hardship upon hardship to somehow seize. Even though it had been the result of literally going through lethal agony over and over again, it had slipped right through these fingers.
+The chance for a comeback that he had piled hardship upon hardship to somehow seize. Even though it had been the result of literally going through lethal agony over and over again, it had slipped right through these fingers.
 
 For the sake of what he had let go of, just how great a sacrifice had been paid?
 
@@ -38,9 +38,9 @@ In an instant, a jolt snapped back through his hazy consciousness, and Subaru cl
 
 The memories rushing back led straight to the abnormal crisis he had run into in the Demon City, and the dangerous game of tag with Olbart where he had been put through an even worse hell.
 
-Having wrested victory atop a pile of countless “deaths,” Subaru was supposed to have succeeded in claiming the victor’s crown—having his “infantilization” undone.
+Having wrested victory atop a pile of countless *deaths*, Subaru was supposed to have succeeded in claiming the victor’s crown—having his *infantilization* undone.
 
-He remembered Olbart touching his chest to undo Subaru’s “infantilization,” too.
+He remembered Olbart touching his chest to undo Subaru’s *infantilization*, too.
 
 And the very next instant, right when he thought words of love had been whispered in his ear—,
 
@@ -116,7 +116,7 @@ And that was—,
 
 ***
 
-—The grave effects of “infantilization” were eating away at Natsuki Subaru in both body and mind.
+—The grave effects of *infantilization* were eating away at Natsuki Subaru in both body and mind.
 
 The physical effects were easy to understand: right now, true to his appearance, Subaru possessed only the physical abilities of a ten-year-old child. Not only his arm and leg strength, but his stamina and explosiveness had regressed to pre-puberty levels.
 
@@ -150,7 +150,7 @@ The emotion mingling relief and melancholy was probably close to homesickness, h
 
 No matter how much he lamented, he couldn’t borrow the strength of everyone who wasn’t here.
 
-Evaporating his tears with the friction of his sleeve, Subaru earnestly returned to the main issue at hand. Unless he did so, the chance to reunite with everyone truly would never come around.
+Evaporating his tears with friction, Subaru earnestly returned to the main issue at hand. Unless he did so, the chance to reunite with everyone truly would never come around.
 
 What mattered right now was neither the weakness of his head nor the budding homesickness inside him. He had to look squarely at the heart of the problem.
 
@@ -302,7 +302,7 @@ Which meant—,
 
 Once he set Cecilus aside as the object of his interest, what surfaced next were questions about his situation.
 
-Right as he was about to have Olbart undo his “infantilization,” Subaru’s consciousness had gone blank—no, had been swallowed up by something much darker and wiped away.
+Right as he was about to have Olbart undo his *infantilization*, Subaru’s consciousness had gone blank—no, had been swallowed up by something much darker and wiped away.
 
 Yet one look was enough to tell that he hadn’t simply fainted with nothing else happening.
 
@@ -334,7 +334,7 @@ However, since there had also been a case of someone acting friendly at first on
 
 Viewed in that light, happening to run into the O’Connell siblings while he was with Rem had been a stroke of good luck uncharacteristic of Subaru. Perhaps one of the greatest strokes of luck in his entire life.
 
-Back then, Flop had been the one to call out to them first, hadn’t he? Most likely, Subaru and Rem together had looked far too pitiful to pass by.
+Back then, Flop had been the one to call out to them first, hadn’t he? Most likely, Subaru, traveling with Rem, had looked far too pitiful to pass by.
 
 “Ceci, Ceci, is it… What a special ring to it! What a mysterious sound! Looking back, I’ve never had the experience of being called by a nickname before, so it has a deep, fresh flavor to it.”
 
@@ -346,19 +346,19 @@ While Subaru had picked a rather simplistic nickname on a whim, since the boy wa
 
 “Chaosflame… You mean the Demon City? Yeah, not at all. In fact, within the Empire, they’re on complete opposite sides, east and west! Just like I told you, this is the Gladiator Island of Ginunhive.”
 
-“Kendo Koto…”
+“Gladiator Island…”
 
 Rolling the unfamiliar word *Ginunhive* around on his tongue, Subaru twisted his lips.
 
 Leaving the place name aside, the title attached to it gave him a bad feeling. If Chaosflame was called the “Demon City” because so many demi-humans lived there, there had to be a reason a title like that was attached to Ginunhive too.
 
-Kendo Koto—that meant—,
+Gladiator Island—that meant—,
 
 “—Gladiator… Island?”
 
 The image of the word “gladiator” was easy to picture, and sounded familiar too.
 
-If he remembered right—yes, it must have been the word Al occasionally grumbled about. That somewhere, as a gladiator, he had spent over ten years going through lethal hell every day.
+If he remembered right—yes, it must have been the word Al occasionally grumbled about. That somewhere, as a gladiator, he had spent over ten years going through lethal hell.
 
 And that even while losing his left arm, he had somehow survived and escaped from that environment.
 
@@ -468,11 +468,11 @@ Because if he tried to understand the boy’s claim at face value, that would me
 
 “Otherwise it wouldn’t be any fun! Leaving the star actor cooped up in the wings to rot would be an unthinkable blasphemy in any halfway decent script!”
 
-—Wouldn’t that mean Vollachia’s strongest, the “Blue Lightning,” had stage-play brain?!
+—Wouldn’t that mean Vollachia’s strongest, the “Blue Lightning,” had stories on the brain?!
 
 ***
 
-A boy with stage-play brain craving turbulent drama, Cecilus Segmunt talked a mile a minute.
+With stories on the brain and a craving for turbulent drama, Cecilus Segmunt talked a mile a minute.
 
 So much so that Subaru suspected if you left him alone, he would keep chattering away nonstop forever.
 
@@ -516,7 +516,7 @@ Honestly, Subaru’s feelings toward Louis were a hopeless, tangled mess, howeve
 
 “Before I come up with that answer, I have no intention of abandoning you. Besides, maybe with your power…”
 
-If Louis’s “teleportation” could be used, they might be able to get off this dangerous island.
+If Louis’s *teleportation* could be used, they might be able to get off this dangerous island.
 
 While he didn’t yet know the layout of the whole island, and the only person he had met here was Cecilus, going by what the boy said, this was unmistakably the worst possible environment for children to spend time in.
 
@@ -606,7 +606,7 @@ Yet even without a reply, one look was enough to tell. The girl who was neither 
 
 “Oh my? Could it be I went and did something wrong again?”
 
-Shown a sleeping face completely different from what he had pictured, behind the astonished Subaru, Cecilus played dumb.
+Shown a sleeping face completely different from what he had pictured, behind the astonished Subaru, Cecilus made a clueless remark.
 
 Of course, it wasn’t his fault. It wasn’t his fault, and yet—,
 
@@ -630,7 +630,7 @@ Putting a hand to his head, Subaru worried over the safety of the unseen Louis.
 
 Because he had revealed her true identity, Abel, Al, and Medium viewed Louis as dangerous. While Yorna might protect Louis, that was only because she didn’t know her true identity.
 
-If she learned that Louis was a Sin Archbishop, just like Medium, she too would change her mind.
+If Yorna learned that Louis was a Sin Archbishop, she too would change her mind, as Medium had.
 
 And he couldn’t find a single reason why Abel and the others would keep Louis’s true identity hidden from her.
 
@@ -676,7 +676,7 @@ Though it was an unfamiliar term, when told it was the biggest problem of all, h
 
 To Subaru as he furrowed his brows, Cecilus said, “Yes,” tucking both hands into the sleeves of his kimono,
 
-“A rule of curses—namely, the ‘Curse Rule.’ A very troublesome and powerful pact laid down by the island master who rules this Gladiator Island. Break it, and you die! Defy it, and you die! Resist it, and you die! —A curse of death!”
+“A rule of curses—namely, the ‘Curse Rule.’ A very troublesome and powerful rule laid down by the island master who rules this Gladiator Island. Break it, and you die! Defy it, and you die! Resist it, and you die! —A curse of death!”
 
 “…Ah.”
 
@@ -690,7 +690,7 @@ His flippant phrasing lacked any seriousness at all, yet to laugh it off as a li
 
 “Yes, that’s right. Otherwise, even I would’ve left this place ages ago. Sure, the Witchbeasts in the lake are formidable enemies, buuut if I feel like it, I can run right across the top of the water, you see. Do you know how to run on water? Before your right foot sinks, you put your left foot out…”
 
-To the dumbfounded Subaru, Cecilus launched into a worn-out tall tale.
+To the dumbfounded Subaru, Cecilus launched into a worn-out theory.
 
 That was supposed to be the ninja method for running on water, though among the superhumans of this world there were probably plenty who could actually pull it off. Or rather, now was no time to be escaping reality like that.
 
@@ -702,7 +702,7 @@ That was supposed to be the ninja method for running on water, though among the 
 
 Having his clinging words denied, Subaru involuntarily held his breath.
 
-Whenever he heard the word “curse,” nothing but bad memories welled up inside Subaru. And sure enough, it looked practically guaranteed that those memories were about to be painted over in an even worse form.
+Whenever he heard the word *curse*, nothing but bad memories welled up inside Subaru. And sure enough, it looked practically guaranteed that those memories were about to be painted over in an even worse form.
 
 “You’ve gotta be… kidding me… hk.”
 
@@ -726,9 +726,9 @@ Thinking that because he was one of the Vollachian Empire’s Nine Divine Genera
 
 It was a truly opportunistic, childish idea, nothing more than a spur-of-the-moment impulse.
 
-And for that very reason, Subaru’s hopes swung and missed as usual.
+And for that very reason, Subaru’s hopes came to nothing as usual.
 
-By way of an obvious question that Subaru might have arrived at on his own had his thinking not been dulled by “infantilization.”
+By way of an obvious question that Subaru might have arrived at on his own had his thinking not been dulled by *infantilization*.
 
 Namely—,
 

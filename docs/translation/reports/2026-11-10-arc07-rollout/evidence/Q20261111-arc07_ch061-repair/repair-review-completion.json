@@ -1,0 +1,84 @@
+{
+  "logical_assignment": "q061_review",
+  "chapter_id": "arc07_ch061",
+  "actual_runtime_identity": {
+    "agent_id": "/root",
+    "runtime": "T3 Code through the Codex harness",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "identity_basis": "Runtime and multi-agent identity supplied by system/developer context; no execution telemetry available."
+  },
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "actual_telemetry": null,
+  "complete_source_review": true,
+  "coverage": {
+    "english_read_first": true,
+    "english_input_lines": [
+      1,
+      749
+    ],
+    "japanese_compared_lines": [
+      1,
+      749
+    ],
+    "source_nonempty_blocks": 375,
+    "reviewed_nonempty_blocks": 375,
+    "title_blocks": 1,
+    "scene_break_blocks": 2,
+    "body_blocks": 372,
+    "all_japanese_paragraphs_compared": true,
+    "changed_passages_rechecked": true,
+    "description": "Read the complete English candidate before reading Japanese. Compared every source paragraph, title, scene break, dialogue line and wordless beat against the candidate. Rechecked both corrections in source context. No archived/evaluation prose, writer doctrine or external reference lookup used."
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch061_jp.md",
+    "sha256": "37a603f6daa05b06ae8a8000acd7d8d65c23b43e78ebd6af21094adc6a9bbd1c"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch061-repair/repair-stage1.md",
+    "sha256": "a5c24a4f5f2c793ebf93ad3abf86ca8a34aee1c93d7d25f402a0e214f2311fa0"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch061-repair/reviewed.md",
+    "sha256": "79478d6091afecfe953c9b45f28515ec8472468659ee16e7f185decbd23cb1ba"
+  },
+  "changes": [
+    {
+      "finding_id": "q061_review_001",
+      "source_line": 337,
+      "reason": "The subject of レムと一緒のスバルがよほど見てられなかった is Subaru, who was with Rem. Restrict the pitiful appearance to Subaru rather than asserting that both Subaru and Rem looked pitiful.",
+      "before": "Most likely, Subaru and Rem together had looked far too pitiful to pass by.",
+      "after": "Most likely, Subaru, traveling with Rem, had looked far too pitiful to pass by."
+    },
+    {
+      "finding_id": "q061_review_002",
+      "source_line": 361,
+      "reason": "Remove the added frequency “every day.” The source recalls spending over ten years as a gladiator undergoing near-death suffering, without specifying daily frequency.",
+      "before": "he had spent over ten years going through lethal hell every day.",
+      "after": "he had spent over ten years going through lethal hell."
+    }
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "repair_vs_fresh_disposition": {
+    "disposition": "retain_saved_repair_with_minimal_corrections",
+    "fresh_retranslation_required": false,
+    "reason": "Complete independent bilingual comparison supports retaining this saved repair with the two recorded local corrections. This review establishes review coverage of these exact bytes, not original writer provenance.",
+    "production_attestation_issued": false,
+    "original_writer_provenance_available": false,
+    "acceptance": "Coordinator must settle proposals and exact-byte acceptance; no acceptance performed."
+  },
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch061-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "exact_checked_output": {
+      "path": "./translations/work/Q20261111-arc07_ch061-repair/reviewed.md",
+      "sha256": "79478d6091afecfe953c9b45f28515ec8472468659ee16e7f185decbd23cb1ba"
+    }
+  }
+}

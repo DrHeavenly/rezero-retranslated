@@ -36,13 +36,13 @@ For Subaru, who hadn’t quite grasped either the details of the “Sparka” or
 
 Apparently, Subaru had betrayed the expectations of those three, and their dissatisfaction over that was being vented at Gustav.
 
-“…Gustav-san, everyone’s saying this, buuut…”
+“…Gustav-san, everyone’s saying this, but…”
 
-“I hear them, Schwarz. Unlike my arms, my ears number only two, just like yours, yet I consider them fully capable of fulfilling their role. Along with this head of mine, of which I have only one.”
+“I hear them, Schwarz. Unlike my arms, this officer’s ears number only two, just like yours, yet I consider them fully capable of fulfilling their role. Along with this head of mine, of which I have only one.”
 
 “If that is the case—”
 
-“—Be silent. To interrupt my words is tantamount to interrupting the will of His Excellency the Emperor.”
+“—Be silent. To interrupt this officer’s words is tantamount to interrupting the will of His Excellency the Emperor.”
 
 With that single statement, the rust-haired man’s ensuing words were crushed flat.
 
@@ -82,7 +82,7 @@ At any rate, it looked like their team play was set to start from the absolute w
 
 “Just what on earth do you intend to make us fight?”
 
-“I will not say trained gladiators. Between you lot and them, it would not even be a match. That is all I can convey in my official capacity. —For an enemy does not always appear beneath the sun.”
+“I will not say trained gladiators. Between you lot and them, it would not even be a match. That is all this officer can convey. —For an enemy does not always appear beneath the sun.”
 
 “—? A riddle? What poor taste.”
 
@@ -90,9 +90,9 @@ At Gustav’s words, the rust-haired man twisted the corner of his mouth in repl
 
 Then, exhaling a small breath, he continued with a “So then,”
 
-“Even if you force silence upon us, allow me to ask only this. Supposing that child is our fourth, what happens to the fifth? Our ‘unit’ is…”
+“Even if you force silence upon us, allow me to ask only this. Supposing that child is our fourth, what happens to the fifth? Our *unit* is…”
 
-“As for your ‘unit,’ its fifth member remains asleep in the infirmary. So long as that individual does not awaken, you shall challenge the ‘Sparka’ with only the personnel present here.”
+“As for your *unit*, its fifth member remains asleep in the infirmary. So long as that individual does not awaken, you shall challenge the ‘Sparka’ with only the personnel present here.”
 
 “Are you sane, Governor…!?”
 
@@ -128,19 +128,19 @@ Apparently displeased with that exchange between Subaru and the rust-haired man,
 
 “What good will fighting amongst ourselves do! I understand that you are backed into a corner, yet listen to me! Before coming here, I was a warrior who served a person of noble birth! If you follow my instructions…”
 
-“Shut your trap! You were a warrior, huh? Then why the hell are you stuck here!? Because you lost and got taken prisoner, ain’t it!? Talk about bad luck!”
+“Shut your trap! You were a warrior, huh? Then why the hell are you stuck here!? Because you lost and got taken prisoner, ain’t it!? You’re bad luck!”
 
 “There is nothing more foolish than currying favor with others and entrusting them with your life. No one controls my fate…”
 
 “Y-you bastards…!”
 
-However, neither the lizardkin nor the tattooed man lent an ear to the words of the rust-haired man who had stepped between them.
+However, neither the lizardkin nor the tattooed man listened to a word the rust-haired man said as he stepped between them.
 
 On top of that, talked back to by the pair, the rust-haired man turned bright red in the face and began losing his temper. While Subaru didn’t know what awaited them ahead, this was definitely not a good situation.
 
 “G-Gustav-san…”
 
-“Schwarz, there is nothing more for me to say. My intent is as I have already conveyed. Every last drop of blood shed upon this Gladiator Island shall be used for the prosperity of the Empire. Every last drop.”
+“Schwarz, there is nothing more for this officer to say. This officer’s intent is as already conveyed. Every last drop of blood shed upon this Gladiator Island shall be used for the prosperity of the Empire. Every last drop.”
 
 “…Even if you rephrase it for me, I don’t get what you mean.”
 
@@ -388,7 +388,7 @@ Receiving that gaze, the lion gave a low growl, kicking off the ground with its 
 
 “U-uuh… hk.”
 
-Everything was happening so fast that his head refused to spin at all.
+Everything was happening so fast that he couldn’t think straight at all.
 
 If one of his dependable comrades had been here, would they have thought of a way through this?
 
@@ -398,7 +398,7 @@ If any of his comrades had been here, could they have done something?
 
 “I…”
 
-*…can’t die in a place like this*, Subaru tried to squeeze out in a trembling voice.
+*…in a place like this*, Subaru tried to squeeze out in a trembling voice.
 
 Yet he couldn’t. Not because the lion reached them faster than he could say it—no.
 
@@ -446,7 +446,7 @@ Meanwhile, the voice had come from atop the wall, where a figure was looking dow
 
 A boy with his blue hair tied back and an awfully punchable, cheeky face.
 
-“Sorry about that, looks like I misjudged things. I thought you could pull it off, buuut I guess I don’t take after my dad after all. Seems I don’t have an eye for people!”
+“Sorry about that, looks like I misjudged things. I thought you could pull it off, but I guess I can’t manage it like my dad after all. Seems I don’t have an eye for people!”
 
 “A-ah…”
 
@@ -490,7 +490,7 @@ Stalking over to Subaru, whom it had left as the last of the four fighting it, t
 
 Even though the bones throughout his entire body were already shattered to pieces, the lion’s fangs tore into his body from every angle.
 
-The one silver lining in his misfortune was that because his body was already mashed to a pulp well past the point of feeling pain, being chewed up and shredded only made him think *Well, this sucks*.
+The small mercy was that because his body was already mashed to a pulp well past the point of feeling pain, being chewed up and shredded only made him think *Well, this sucks*.
 
 For the rest, he tried doing his best to get stuck in its throat, yet he couldn’t pull that off either.
 
@@ -532,7 +532,7 @@ Naturally, however, their attention converged on the smaller sword. Ignoring the
 
 As the conversation he had heard just moments ago continued matter-of-factly, anxiety began boiling up inside Subaru.
 
-Yet to remain trapped in anxiety and fear, that was a remark he could not let slide.
+Yet that was a remark he could not let slide, even caught in anxiety and fear.
 
 “—That’s a lie.”
 
@@ -590,7 +590,7 @@ While the rust-haired man ran toward the sword, going the opposite way, the liza
 
 Having lost two fingers, the tattooed man crouched down clutching his right hand, while Subaru’s knees knocked violently together before a situation even worse than last time.
 
-“Meddling… brat…! If you had only quietly done as I told you!”
+“Such… meddling…! If you had only quietly done as I told you!”
 
 Leaving Subaru and the others behind, the bloodshot-eyed rust-haired man reached the smaller sword.
 
@@ -750,7 +750,7 @@ There was no leniency there that might let him off the hook—nothing but feroci
 
 Calling out from behind him in the spectator seating of the gladiator arena was Fake Cecilus, who had been watching this pathetic fight. Looking down at Subaru sitting flat on his rear,
 
-“Like awakening a hidden power, or unsealing a forbidden technique triggered by the tragic death of a comrade—that sort of thing! Does it look likely? Or does it look unlikely?”
+“Like awakening a hidden power, or unleashing a sealed technique triggered by the tragic death of a comrade—that sort of thing! Does it look likely? Or does it look unlikely?”
 
 “…There isn’t anything like that.”
 
@@ -806,7 +806,7 @@ Onto Subaru, whose eyes had widened upon reaching understanding, the lion standi
 
 His head was crushed, his shoulders were crushed, his torso was crushed, his rear was crushed, everything was crushed.
 
-When a human body slowly took an attack of a weight and speed it could not withstand, that was how a body broke apart—Subaru savored that sensation as though it had happened to someone else.
+When a human body took an attack of a weight and speed it could not withstand, that was how it slowly broke apart—Subaru savored that sensation as though it had happened to someone else.
 
 Of course, he couldn’t truly treat it as someone else’s problem.
 
@@ -848,7 +848,7 @@ That exact instant, without waiting for Gustav’s command, the gladiator beast 
 
 Fake Cecilus’s riddle-like words were burned into Subaru’s mind alongside the pain.
 
-Yes, that was right. If Subaru were the lion, he would aim for the “dangerous ones” first. For example, in this place, the one holding a weapon.
+Yes, that was right. If Subaru were the lion, he would aim for the *dangerous ones* first. For example, in this place, the one holding a weapon.
 
 “————Roooaaar!”
 

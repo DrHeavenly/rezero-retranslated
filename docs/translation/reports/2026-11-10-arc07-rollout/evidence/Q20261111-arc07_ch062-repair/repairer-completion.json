@@ -1,0 +1,207 @@
+{
+  "logical_assignment": "q062_repairer",
+  "actual_runtime_identity": {
+    "agent_id": "/root",
+    "thread_id": null
+  },
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "changes": [
+    {
+      "id": 1,
+      "source_line": 11,
+      "reasons": [
+        "Remove an invented motive: そういう風に言っておこうかなと does not specify dramatic effect."
+      ]
+    },
+    {
+      "id": 2,
+      "source_line": 77,
+      "reasons": [
+        "こそ emphasizes the arena as the fitting place; it does not impose exclusive location."
+      ]
+    },
+    {
+      "id": 3,
+      "source_line": 95,
+      "reasons": [
+        "Preserve Gustav’s marked 本職 self-designation rather than paraphrasing it into an ordinary first person."
+      ]
+    },
+    {
+      "id": 4,
+      "source_line": 115,
+      "reasons": [
+        "Restore both marked 本職 references; retain the prior-order reminder and condition."
+      ]
+    },
+    {
+      "id": 5,
+      "source_line": 123,
+      "reasons": [
+        "Preserve 本職 in Gustav’s self-reminder."
+      ]
+    },
+    {
+      "id": 6,
+      "source_line": 155,
+      "reasons": [
+        "Preserve 本職 in the formal self-introduction."
+      ]
+    },
+    {
+      "id": 7,
+      "source_line": 179,
+      "reasons": [
+        "Preserve both 本職 self-designations and the distinction between knowledge and prudent conduct."
+      ]
+    },
+    {
+      "id": 8,
+      "source_line": 191,
+      "reasons": [
+        "Preserve both 本職 self-designations."
+      ]
+    },
+    {
+      "id": 9,
+      "source_line": 215,
+      "reasons": [
+        "Remove invented vowel elongation: けど has no source elongation here."
+      ]
+    },
+    {
+      "id": 10,
+      "source_line": 233,
+      "reasons": [
+        "Preserve 本職 self-designation."
+      ]
+    },
+    {
+      "id": 11,
+      "source_line": 245,
+      "reasons": [
+        "Preserve both 本職 self-designations."
+      ]
+    },
+    {
+      "id": 12,
+      "source_line": 247,
+      "reasons": [
+        "Remove invented vowel elongation: けど has no source elongation here."
+      ]
+    },
+    {
+      "id": 13,
+      "source_line": 253,
+      "reasons": [
+        "Preserve 本職 self-designation."
+      ]
+    },
+    {
+      "id": 14,
+      "source_line": 255,
+      "reasons": [
+        "Remove invented vowel elongation: けど has no source elongation here."
+      ]
+    },
+    {
+      "id": 15,
+      "source_line": 279,
+      "reasons": [
+        "藪蛇 refers to worsening matters through one’s intervention, not provoking anger; apply the scoped idiom reference."
+      ]
+    },
+    {
+      "id": 16,
+      "source_line": 305,
+      "reasons": [
+        "Preserve 本職 self-designation."
+      ]
+    },
+    {
+      "id": 17,
+      "source_line": 347,
+      "reasons": [
+        "老婆心 is an idiom for solicitous concern, not literal grandmotherly characterization."
+      ]
+    },
+    {
+      "id": 18,
+      "source_line": 361,
+      "reasons": [
+        "Preserve 本職 self-designation."
+      ]
+    },
+    {
+      "id": 19,
+      "source_line": 407,
+      "reasons": [
+        "Remove unsupported iron material and upward opening direction; restore ゆっくり、ゆっくり repetition."
+      ]
+    }
+  ],
+  "schema": 1,
+  "completed_utc": "2026-11-11T20:56:35.347444+00:00",
+  "scope": "source-based-repair-only",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch062_jp.md",
+    "sha256": "1d23a005856a31efcf639a37a85fd7bfacb27049cb4b15663510876f4ab4ef70"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch062-repair/draft.md",
+    "sha256": "fa09df3d48065391d67f2473d897242ab965c6ad1f61b0b4cdaae56dc454435e"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch062-repair/repair-stage1.md",
+    "sha256": "9fb09b82b23b681dd40763016afc5c237a11dd8d43ba1d6ea2b5f3843b2a680c"
+  },
+  "actual_final_filename": "arc07_ch062_final.md",
+  "coverage": {
+    "complete_english_read_before_japanese": true,
+    "complete_japanese_compared": true,
+    "source_lines": "1–417",
+    "source_body_units": 208,
+    "complete_candidate_english_read": true,
+    "source_self_comparison_completed": true
+  },
+  "complete_source_comparison": true,
+  "reference_proposals": [
+    {
+      "id": 1,
+      "reference": "glossary/if_routes.md:48; glossary/arc_7.md",
+      "proposal": "Extend the existing Gustav 本職 → “this officer” rendering explicitly to Arc 7 where the source uses 本職, retaining ordinary “I” for his 私 and unmarked implicit first person.",
+      "source_lines": [
+        95,
+        115,
+        123,
+        155,
+        179,
+        191,
+        233,
+        245,
+        253,
+        305,
+        361
+      ],
+      "blocking": false
+    }
+  ],
+  "unresolved_count": 0,
+  "repair_extent": {
+    "classification": "localized_corrections",
+    "changed_paragraphs": 19,
+    "chapter_rebuilt": false,
+    "description": "Retained chapter prose; restored explicit military self-designation, removed invented details/elongations, corrected idioms and arena-gate staging, and restored repeated pacing."
+  },
+  "disposition": "ready_for_fresh_full_source_review",
+  "mechanical_check": {
+    "errors": [],
+    "source_body_units": 208,
+    "english_body_units": 208,
+    "source_dividers": 1,
+    "english_dividers": 1
+  },
+  "draft_preserved_byte_for_byte": true,
+  "actual_telemetry": null
+}
