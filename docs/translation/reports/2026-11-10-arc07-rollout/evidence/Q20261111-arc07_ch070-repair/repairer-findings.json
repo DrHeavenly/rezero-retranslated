@@ -1,0 +1,145 @@
+[
+  {
+    "id": "F001",
+    "source_lines": [
+      11
+    ],
+    "input_lines": [
+      11
+    ],
+    "reason": "薬の――即効性のある『劇薬』 interrupts and replaces the euphemistic medicine with the actual potent drug; restore the source self-correction and remove the added true.",
+    "status": "repaired"
+  },
+  {
+    "id": "F002",
+    "source_lines": [
+      207
+    ],
+    "input_lines": [
+      207
+    ],
+    "reason": "たぶん、そこに違いもなかったと思う explicitly qualifies Subaru’s inference.",
+    "status": "repaired"
+  },
+  {
+    "id": "F003",
+    "source_lines": [
+      241
+    ],
+    "input_lines": [
+      241
+    ],
+    "reason": "首謀者だろう remains a conjecture at this point.",
+    "status": "repaired"
+  },
+  {
+    "id": "F004",
+    "source_lines": [
+      297
+    ],
+    "input_lines": [
+      297
+    ],
+    "reason": "他に、他に他に他に他に repeats five times.",
+    "status": "repaired"
+  },
+  {
+    "id": "F005",
+    "source_lines": [
+      317
+    ],
+    "input_lines": [
+      317
+    ],
+    "reason": "が is unelongated; remove an invented vowel elongation.",
+    "status": "repaired"
+  },
+  {
+    "id": "F006",
+    "source_lines": [
+      325
+    ],
+    "input_lines": [
+      325
+    ],
+    "reason": "じゃなく is unelongated; remove an invented vowel elongation.",
+    "status": "repaired"
+  },
+  {
+    "id": "F007",
+    "source_lines": [
+      397
+    ],
+    "input_lines": [
+      397
+    ],
+    "reason": "無条件に僕を味方にできるかと問いましたが refers to Cecilus’s own immediately preceding question, not a question asked by Subaru.",
+    "status": "repaired"
+  },
+  {
+    "id": "F008",
+    "source_lines": [
+      497
+    ],
+    "input_lines": [
+      497
+    ],
+    "reason": "血で汚れた袖を隠すように腕に巻いて makes the sleeves the object wrapped around the arms.",
+    "status": "repaired"
+  },
+  {
+    "id": "F009",
+    "source_lines": [
+      555
+    ],
+    "input_lines": [
+      555
+    ],
+    "reason": "お前さん must retain Todd’s prescribed pal address, not an invented kid address.",
+    "status": "repaired"
+  },
+  {
+    "id": "F010",
+    "source_lines": [
+      621
+    ],
+    "input_lines": [
+      621
+    ],
+    "reason": "かなり低かった means quite low; near zero overstates the exclusion.",
+    "status": "repaired"
+  },
+  {
+    "id": "F011",
+    "source_lines": [
+      637
+    ],
+    "input_lines": [
+      637
+    ],
+    "reason": "もう、どこにもいないはず preserves the viewpoint qualification should, rather than making an unqualified statement.",
+    "status": "repaired"
+  },
+  {
+    "id": "F012",
+    "source_lines": [
+      655
+    ],
+    "input_lines": [
+      655
+    ],
+    "reason": "深々と埋まった states depth without specifying penetration to the hilt.",
+    "status": "repaired"
+  },
+  {
+    "id": "F013",
+    "source_lines": [
+      687
+    ],
+    "input_lines": [
+      687
+    ],
+    "reason": "じ―― begins the interrupted 呪則 (Curse Rule) rather than repeating the English word thing; preserve the interruption.",
+    "status": "repaired"
+  }
+]

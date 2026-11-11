@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "pending": 0,
+  "decisions": [],
+  "basis": "No new proposals; frozen scoped references used in separate complete bilingual reviews.",
+  "reviewer_reconciled": true,
+  "frozen_packet_unchanged": true,
+  "output_sha256": "2d9baa97e75738c43464579f81398fa2520f9d519f7269840b816ed75564943d"
+}

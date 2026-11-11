@@ -1,6 +1,6 @@
 # Chapter 70 — One Thing
 
-—In asking Old Man Null for the “medicine,” what had mattered most of all was certainty.
+—In asking Old Man Null for the *medicine*, what had mattered most of all was certainty.
 
 From the start, Old Man Null wasn’t someone who had diligently studied medicine.
 
@@ -8,7 +8,7 @@ He was simply an amateur who had been allowed in and out of the infirmary while 
 
 Even the people on the island’s management side wouldn’t hand potent chemicals capable of serving as either strong medicine or deadly poison over to Old Man Null, who was still one of the gladiators himself.
 
-So asking Old Man Null to compound a true fast-acting lethal poison had been impossible from the outset.
+So asking Old Man Null to compound medicine—a fast-acting *lethal drug*—had been impossible from the outset.
 
 All Old Man Null had been able to make was a toxic concoction mixed from whatever medicines he could get his hands on, killing the person who took it by throwing the blood flow throughout their entire body into violent chaos.
 
@@ -34,7 +34,7 @@ Even if Natsuki Subaru himself could be put on the back burner, Natsuki Subaru�
 
 And so—,
 
-“…Even if I feel bad for Old Man Null after lying to him that I’d use it on enemies in the ‘Sparka’…”
+“…Even if I feel bad for Old Man Null after lying to him that I’d use it on enemies in the Sparka…”
 
 Even if Natsuki Subaru had to taste the agony of hell itself, he would never pull back the hand he had reached out.
 
@@ -68,13 +68,13 @@ Being able to act without treating something dirty as dirty was genuinely admira
 
 Having his snot and tears roughly wiped off, Subaru raised a hand to his dazed head.
 
-Little by little, the shocking past of his death drained away, allowing him to accept the sluggish present in which he was alive. This drawn-out switching of gears in his consciousness happened almost every single time Subaru died by the “medicine.”
+Little by little, the shocking past of his death drained away, allowing him to accept the sluggish present in which he was alive. This drawn-out switching of gears in his consciousness happened almost every single time Subaru died by the *medicine*.
 
-While he kept the “poison” tucked behind his back teeth as a trump card to ensure certain death, surprisingly enough, its turn to be used didn’t come around very often among Subaru’s causes of death on the Gladiator Island.
+While he kept the *poison* tucked behind his back teeth as a trump card to ensure certain death, surprisingly enough, its turn to be used didn’t come around very often among Subaru’s causes of death on the Gladiator Island.
 
-During the “Sparka,” his deaths had overwhelmingly been by the claws and fangs of the gladiator beasts.
+During the Sparka, his deaths had overwhelmingly been by the claws and fangs of the gladiator beasts.
 
-Only when even those hadn’t finished him off cleanly, or when he had managed to clear a fight while letting casualties happen, had he been forced to have this “medicine” fulfill its role.
+Only when even those hadn’t finished him off cleanly, or when he had managed to clear a fight while letting casualties happen, had he been forced to have this *medicine* fulfill its role.
 
 That was the torment Natsuki Subaru had to bear upon his own shoulders.
 
@@ -124,7 +124,7 @@ Even when he fired himself up like that, however, his thoughts stalled on the qu
 
 Under the guise of emissaries from the imperial capital, Todd and Arakiya had set foot onto the Gladiator Island.
 
-Having one of the “Nine Divine Generals” whom he had previously fought stand in his way was headache enough on its own, yet adding that devil in human skin Todd into the mix turned it into the worst possible nightmare.
+Having one of the Nine Divine Generals whom he had previously fought stand in his way was headache enough on its own, yet adding that devil in human skin Todd into the mix turned it into the worst possible nightmare.
 
 In the first place, why were Todd and Arakiya traveling together?
 
@@ -136,7 +136,7 @@ The final chapter of Subaru’s history with Todd had taken place in the city wi
 
 After that, when the rampaging Arakiya had been beaten by the red-clad Priscilla and captured, someone had broken Arakiya out, and Subaru had suspected that culprit was Todd.
 
-Seeing the two of them together now meant that hunch of his had been right on the money.
+Seeing the two of them together now probably meant that hunch of his had been right on the money.
 
 “Shit, after talking about how he just wanted to go home to his fiancée, why the hell is he here!? If he’d just quietly tucked his tail and gone back to his hometown… That lying bastard…!”
 
@@ -146,7 +146,7 @@ Having done so, he drew in a deep breath, exhaled, breathed in, and breathed out
 
 And then—,
 
-“The sacrifices for the next ‘Sparka,’ huh…”
+“The sacrifices for the next Sparka, huh…”
 
 “Not necessarily. Weitz, mind helping me out with something real quick?”
 
@@ -154,7 +154,7 @@ And then—,
 
 Feeling the vibrations through the soles of his feet, when Subaru asked that, the tattoos across Weitz’s face twisted.
 
-The words Weitz had spoken to him right at this exact timing. Even though his head had been in a panic from the lingering aftereffects of the “medicine,” the impact of those words had been big enough that he remembered them clearly.
+The words Weitz had spoken to him right at this exact timing. Even though his head had been in a panic from the lingering aftereffects of the *medicine*, the impact of those words had been big enough that he remembered them clearly.
 
 “Simply lending me your strength, right? So lend me your strength.”
 
@@ -170,13 +170,13 @@ Silently thanking Weitz’s personality from the bottom of his heart—,
 
 ***
 
-—Natsuki Subaru’s sole weapon, the Authority of “Return by Death.”
+—Natsuki Subaru’s sole weapon, the Authority of *Return by Death*.
 
 Ever since coming to the Vollachian Empire and overcoming various obstacles along the way, it had clearly begun suffering a malfunction.
 
-The single biggest cause that came to mind was the “infantilization” currently afflicting Subaru.
+The single biggest cause that came to mind was the *infantilization* currently afflicting Subaru.
 
-Ever since his body had shrunk down like this, “Return by Death” had been acting completely abnormal.
+Ever since his body had shrunk down like this, *Return by Death* had been acting completely abnormal.
 
 The prime example of that had been those worst ten seconds in the Crimson Lapis Castle of Chaosflame.
 
@@ -204,7 +204,7 @@ Both of those were outcomes Subaru wanted to avoid at all costs.
 
 It had happened right in the middle of Subaru confiding in his group that he intended to escape from the Gladiator Island.
 
-Hiain, Weitz, and Idra had collapsed one after another, and Tanza had been no exception. Every single one of them had died in the exact same way, with no discernible difference among them.
+Hiain, Weitz, and Idra had collapsed one after another, and Tanza had been no exception. Every single one of them had died in the same way; he thought there probably had been no difference among them.
 
 And in terms of sharing the exact same cause of death, the other fallen gladiators had—no, wait.
 
@@ -226,9 +226,9 @@ Since it was hard to imagine Todd was merely toughing that out, Todd had been ex
 
 Though he hadn’t set out with that goal in mind, he had ended up confirming the corpses of just about everyone he knew by face.
 
-Not only Tanza and the others who had collapsed right in front of him, but Orson and his group whom he had saved in the second “Sparka,” Old Man Null who stayed in the infirmary, and the familiar guard known for his brusque, salty treatment.
+Not only Tanza and the others who had collapsed right in front of him, but Orson and his group whom he had saved in the second Sparka, Old Man Null who stayed in the infirmary, and the familiar guard known for his brusque, salty treatment.
 
-Every single one of them had bled from the face and stopped moving.
+Every one of them, every last one, had bled from the face and stopped moving.
 
 “Wait—there are three faces I didn’t see.”
 
@@ -238,7 +238,7 @@ Every single one of them had bled from the face and stopped moving.
 
 Of course, since Subaru didn’t know the face of every gladiator on the island, he couldn’t say with absolute certainty that every last person had died. Even so, those three had definitely not been among the bodies he saw.
 
-Arakiya was on Todd’s side. Since she was an ally of Todd, who was surely the mastermind behind that massacre, her not dying in the middle of it was only natural.
+Arakiya was on Todd’s side. Since she was an ally of Todd, who was probably the mastermind behind that massacre, her not dying in the middle of it was only natural.
 
 Still, what about the other two?
 
@@ -252,7 +252,7 @@ Right as he remembered those two special individuals, a bolt of lightning flashe
 
 While he had suspected poison gas or magic as the method behind the massacre that had swept through the island, one more possibility—faint though it was—floated up in his mind.
 
-Something that held massive influence exclusively upon this Gladiator Island—the “Curse Rule.”
+Something that held massive influence exclusively upon this Gladiator Island—the *Curse Rule*.
 
 The shackle that bound the gladiators of the Gladiator Island of Ginunhive hand and foot in invisible captivity.
 
@@ -294,7 +294,7 @@ Doing something different right before it hit? —Wrong, Weitz had died.
 
 A difference in race? —Wrong, Hiain and Idra had died side by side.
 
-Being from another world? Having lived in the Kingdom? Being in a contract with a super cute spirit? Being constantly stalked by a “Witch”? Being shrunk smaller than his original body by “infantilization”? What else, what else, what else, what else was there?
+Being from another world? Having lived in the Kingdom? Being in a contract with a super cute spirit? Being constantly stalked by a *Witch*? Being shrunk smaller than his original body by *infantilization*? What else, what else, what else, what else, what else was there?
 
 —What was the one thing where Subaru alone differed from everyone else here?
 
@@ -314,7 +314,7 @@ At the boy’s usual breezy attitude, Subaru blinked his eyes several times.
 
 “C-Ceci…?”
 
-“Yes, that’s me—what’s with that reaction? You’re wearing a look as though my being here is some earth-shattering, outrageous plot twist! Sure, since I’m the star actor of this world, I understand feeling a bit intimidated, buuut I thought you and I had been spending our time at a distance where we can chat and touch, Bassu!”
+“Yes, that’s me—what’s with that reaction? You’re wearing a look as though my being here is some earth-shattering, outrageous plot twist! Sure, since I’m the star actor of this world, I understand feeling a bit intimidated, but I thought you and I had been spending our time at a distance where we can chat and touch, Bassu!”
 
 *Just like this*, Fake Cecilus stepped right up in front of him, peering up into Subaru’s face from close enough to feel his breath.
 
@@ -322,7 +322,7 @@ At a demeanor and gestures that hadn’t changed in the slightest, Subaru involu
 
 Stepping right into the space beside the retreating Subaru, Fake Cecilus casually gazed down at the scenery below—looking out from the high lookout platform Subaru had climbed up to toward the drawbridge that had already sunk back beneath the lake.
 
-“Apparently, the dragon carriage this time wasn’t carrying participants for the next ‘Sparka,’ buuut a different sort of guest altogether! It’s the talk of the whole island inside right now.”
+“Apparently, the dragon carriage this time wasn’t carrying participants for the next Sparka, but a different sort of guest altogether! It’s the talk of the whole island inside right now.”
 
 “…Yeah, sounds like they’re emissaries from the imperial capital. Though I don’t know what they came here for.”
 
@@ -364,7 +364,7 @@ His resolve that he wouldn’t lose, and must never lose.
 
 “Ceci, something outrageous is about to happen on this island. Most likely, the guys who just arrived from the imperial capital are gonna pull it. While I can’t tell you specifically what it is…”
 
-“Going by how grave you look, it must be an event too ghastly to even speak aloud… A desperate crisis for that deer-girl and the members of Bassu’s ‘unit.’ Or rather, a fatal deathtrap, perhaps?”
+“Going by how grave you look, it must be an event too ghastly to even speak aloud… A desperate crisis for that deer-girl and the members of Bassu’s *unit*. Or rather, a fatal deathtrap, perhaps?”
 
 “—Hk.”
 
@@ -388,13 +388,13 @@ Feeling a blade-like chill in those narrow blue eyes, Subaru caught his breath.
 
 To the silent Subaru, Fake Cecilus flashed a sharp grin,
 
-“—Right here, right now.”
+“—Right here, right here.”
 
 Hurling those words straight at Subaru, he spun around on the spot and spread both arms wide.
 
 As though treating this high lookout platform halfway up the Gladiator Island—overlooking half the island and the lake—as his stage. Looking up at the sky, Fake Cecilus opened his mouth wide—,
 
-“Right here is the true watershed moment! You asked whether you could make me your ally unconditionally, so allow me to tell you that the way to fulfill that condition is this very instant!”
+“Right here is the true watershed moment! I asked whether you could make me your ally unconditionally, so allow me to tell you that the way to fulfill that condition is this very instant!”
 
 “Right now, this very instant…”
 
@@ -448,7 +448,7 @@ It had begun—the massacre.
 
 While Subaru had spent his time sorting out the situation and mulling over possibilities like this.
 
-“Death” was raging across everyone on the island, reaping lives without exception.
+*Death* was raging across everyone on the island, reaping lives without exception.
 
 Yes, without exception—.
 
@@ -482,19 +482,19 @@ Yet the scariest thing of all about Cecilus wasn’t that.
 
 “————”
 
-Even while understanding that what was bearing down on him right before his eyes was “death,” there was no hesitation in Cecilus’s answer.
+Even while understanding that what was bearing down on him right before his eyes was *death*, there was no hesitation in Cecilus’s answer.
 
 No hesitation, no bewilderment, no fear, no anxiety, no tension, and no regret.
 
 Unlike Subaru, there shouldn’t have been anything waiting for him beyond death.
 
-And yet, Cecilus lacked the fear of “death” that every living creature was supposed to dread most of all.
+And yet, Cecilus lacked the fear of *death* that every living creature was supposed to dread most of all.
 
-Without ever showing a single sign of fearing “death”—,
+Without ever showing a single sign of fearing *death*—,
 
 “————”
 
-Lowering the hand pressing his nose and wrapping his arms together as though to hide his bloodstained sleeves, Cecilus stopped moving with his back still leaning against the railing.
+Lowering the hand pressing his nose and wrapping his bloodstained sleeves around his arms as though to hide them, Cecilus stopped moving with his back still leaning against the railing.
 
 With his head bowed and his eyelids closed, he didn’t twitch another muscle.
 
@@ -504,7 +504,7 @@ And then—,
 
 “Cough!”
 
-As the hand pressed to his coughing mouth was stained red with blood, “death” closed in right beside Subaru as well.
+As the hand pressed to his coughing mouth was stained red with blood, *death* closed in right beside Subaru as well.
 
 ***
 
@@ -552,7 +552,7 @@ Toward that revolting Grim Reaper, Subaru raised a trembling middle finger.
 
 And then—,
 
-“—What’re you doing in a place like this, kid?”
+“—What’re you doing in a place like this, pal?”
 
 In the middle level of the isolated island, inside the place called the courtyard, the Grim Reaper cracked the bones in his neck and muttered that.
 
@@ -582,7 +582,7 @@ Without any joke or figure of speech, Subaru was already on the verge of death. 
 
 Which simply meant that while Todd was cunning and prudent, he was no coward.
 
-—In contrast, Subaru, who in his stupidity had overlooked a girl’s “death,” thought hard.
+—In contrast, Subaru, who in his stupidity had overlooked a girl’s *death*, thought hard.
 
 Even if Todd showing up where Subaru waited had gone according to his wish, there was no telling whether what unfolded from here would go as he hoped.
 
@@ -618,7 +618,7 @@ Poison gas was out. Subaru crossed that option out inside his head.
 
 The reason he had bumped into Cecilus up on the high lookout platform halfway up the island was that Subaru had deliberately chosen to camp out there. —Thinking that if the answer to the massacre was poison gas, a windswept high platform might be safe.
 
-In the end, however, neither Subaru nor Cecilus had escaped the effects of the massacre. The moment people out in the open air outside the island’s interior had collapsed too, the odds of it being poison gas had dropped to near zero.
+In the end, however, neither Subaru nor Cecilus had escaped the effects of the massacre. The moment people out in the open air outside the island’s interior had collapsed too, the odds of it being poison gas had become quite low.
 
 Which meant the remaining possibility was—,
 
@@ -630,11 +630,11 @@ If he could just get certainty on that, next time, next time he could handle it 
 
 If he could just get certainty—.
 
-*“—Right here, right now.”*
+*“—Right here, right here.”*
 
 In that instant, an auditory hallucination seized control of Subaru’s mind.
 
-The voice of the star actor who was no longer anywhere among the living breathed heat into Subaru’s fading thoughts.
+The voice of the star actor who should no longer have been anywhere breathed heat into Subaru’s fading thoughts.
 
 And as though spurred on by that heat, he opened his mouth—,
 
@@ -652,7 +652,7 @@ A murderous intent so thick and syrupy that had Subaru looked at it while sane, 
 
 “Kah.”
 
-Thrust forward, the cold blade buried itself deep to the hilt in Subaru’s chest.
+Thrust forward, the cold blade buried itself deep in Subaru’s chest.
 
 Without a millimeter of mercy, the knife churned up everything vital inside his chest, twisting to make sure he could never be saved before being wrenched back out.
 
@@ -660,9 +660,9 @@ Gushing blood splashed out, staining Todd’s expressionless face with fresh red
 
 “—Bwoh.”
 
-Stabbed and wrenched free, the momentum sent his body collapsing onto the hard ground. Flooding up his throat with a force he had never experienced before, the blood he coughed up with a wet gurgle had the packet of “medicine” mixed right into it.
+Stabbed and wrenched free, the momentum sent his body collapsing onto the hard ground. Flooding up his throat with a force he had never experienced before, the blood he coughed up with a wet gurgle had the packet of *medicine* mixed right into it.
 
-Though he had tried to bite down on it, he had failed to tear the packet open. Even so, this was a wound that didn’t need the “medicine.”
+Though he had tried to bite down on it, he had failed to tear the packet open. Even so, this was a wound that didn’t need the *medicine*.
 
 “Out of your mouth—are you insane?”
 
@@ -684,10 +684,10 @@ Changing his complexion, prioritizing it above all else, Todd had rushed to kill
 
 And because of that, Subaru had seized it.
 
-“Th—”
+“Cu—”
 
 Seized it, seized it, and with that, he died.
 
 In exchange for dying, he had seized it.
 
-—That what killed the Gladiator Island of Ginunhive was the “Curse Rule” that was not supposed to exist.
+—That what killed the Gladiator Island of Ginunhive was the *Curse Rule* that was not supposed to exist.

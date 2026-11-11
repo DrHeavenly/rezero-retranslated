@@ -1,0 +1,108 @@
+{
+  "draft_sha256": "2014224916736f1c5e29edc702a278b1160586bbf4c062b6112ed45f01cdb2cd",
+  "input_sha256": "b67fe2cb8797d011dcb174d800246f59ba27f03d3d6652fc3a826e2855d71629",
+  "findings": [
+    {
+      "id": "R001",
+      "paragraph_1_based_including_title_and_scene_breaks": 50,
+      "reason": "一秒以下 includes exactly one second; restore the inclusive threshold.",
+      "status": "corrected"
+    },
+    {
+      "id": "R002",
+      "paragraph_1_based_including_title_and_scene_breaks": 97,
+      "reason": "大きな、大きな repeats the same adjective for emphasis; restore the repetition.",
+      "status": "corrected"
+    },
+    {
+      "id": "R003",
+      "paragraph_1_based_including_title_and_scene_breaks": 127,
+      "reason": "押印もちゃんとされているようだ is an impression from Subaru’s restricted viewpoint; retain the uncertainty.",
+      "status": "corrected"
+    },
+    {
+      "id": "R004",
+      "paragraph_1_based_including_title_and_scene_breaks": 193,
+      "reason": "渡された states transfer, without asserting inheritance or a handed-down tradition.",
+      "status": "corrected"
+    },
+    {
+      "id": "R005",
+      "paragraph_1_based_including_title_and_scene_breaks": 232,
+      "reason": "それは、それはまさしく repeats the demonstrative at the recognition of Abel’s foresight; preserve this rhetorical repetition.",
+      "status": "corrected"
+    }
+  ],
+  "schema": 1,
+  "reviewer_id": "q071_review",
+  "completed_utc": "2026-11-11T21:40:32.579562+00:00",
+  "configured_runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "actual_runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "Session runtime declaration; no independent provider telemetry available."
+  },
+  "source_path": "raws_jp/arc_7/arc07_ch071_jp.md",
+  "source_sha256": "d5d93e6b653f0db84f907612e10f3f22908962f744d9cd06120277354f1e6b90",
+  "input_path": "translations/work/Q20261111-arc07_ch071-repair/repair-stage1.md",
+  "output_path": "translations/work/Q20261111-arc07_ch071-repair/reviewed.md",
+  "output_sha256": "2d9baa97e75738c43464579f81398fa2520f9d519f7269840b816ed75564943d",
+  "review_scope": "complete-source-review",
+  "coverage": {
+    "entire_english_candidate_read_before_source_comparison": true,
+    "every_japanese_paragraph_compared": true,
+    "source_units_including_title": 334,
+    "english_units_including_title": 334,
+    "body_prose_and_dialogue_paragraphs": 325,
+    "scene_breaks": 8,
+    "title_reviewed": true,
+    "covered_source_unit_range_inclusive": [
+      1,
+      334
+    ],
+    "omissions": [],
+    "complete_final_english_read": true,
+    "changed_passages_rechecked_against_source": true
+  },
+  "finding_count": 5,
+  "unresolved_count": 0,
+  "unresolved_issues": [],
+  "reference_proposals": [],
+  "targeted_reference_lookups": [],
+  "reference_note": "Frozen references.md supplied the imperial names and registers needed for this comparison; no additional lookup was needed.",
+  "disposition": "repair_sufficient",
+  "disposition_reason": "The complete candidate conveys the complete source, including its withheld information, changing assessments, and final pursuit. Five local corrections suffice; no source passage requires fresh translation.",
+  "mechanical_result": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch071-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_error_count": 0,
+    "errors": [],
+    "source_body_units": 333,
+    "english_body_units": 333,
+    "source_dividers": 8,
+    "english_dividers": 8,
+    "checks_path": "translations/work/Q20261111-arc07_ch071-repair/checks.json",
+    "checks_sha256": "fc86fe6ae720cc71a0beb8248be168c92ed8f0868d64aeb02fbc8adba0756eda",
+    "semantic_accuracy": "not measured by this command"
+  },
+  "telemetry": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "elapsed_seconds": null,
+    "cost": null
+  },
+  "provenance_limit": "Original writer provenance is unavailable. This report records only this independent review and its corrections; it does not establish original authorship or production acceptance.",
+  "preservation": {
+    "draft_unchanged": true,
+    "repair_stage1_unchanged": true,
+    "writer_json_written": false,
+    "reviewer_json_written": false,
+    "accepted": false,
+    "repairer_findings_read": false
+  }
+}

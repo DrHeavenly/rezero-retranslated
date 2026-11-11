@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "scope": "requested-saved-repairs",
+  "agent": "thread:delegated-task:command%3Amcp%3A2f198a0b-8836-4191-b3e5-5aa4575424e8%3Adelegate-task%3A2c9a88fe-bfcb-44ed-8e0b-90df76c5dd50",
+  "logical_agent": "q071_repairer",
+  "authorization": "User: Resume plan. Resumed authorized ongoing main Arc 7 source repair/retranslation on November 11, 2026.",
+  "finding_ids": [
+    "Q071-F01",
+    "Q071-F02",
+    "Q071-F03",
+    "Q071-F04",
+    "Q071-F05",
+    "Q071-F06",
+    "Q071-F07",
+    "Q071-F08",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005"
+  ],
+  "finding_evidence": [
+    "repairer-completion.json",
+    "repair-review-completion.json",
+    "reference-decisions.json"
+  ],
+  "source_sha256": "d5d93e6b653f0db84f907612e10f3f22908962f744d9cd06120277354f1e6b90",
+  "reference_sha256": "f7c83d97d78f68ff16d1901fc54099bf0f2c177f661078ffeabef38ef1068fef",
+  "baseline_sha256": "2014224916736f1c5e29edc702a278b1160586bbf4c062b6112ed45f01cdb2cd",
+  "output_sha256": "2d9baa97e75738c43464579f81398fa2520f9d519f7269840b816ed75564943d",
+  "unresolved_material_issues": 0,
+  "actual_review_scope": "Complete-source repair followed by separate fresh complete bilingual review; no original authorship invented.",
+  "independent_reviewer": "thread:delegated-task:command%3Amcp%3A2f198a0b-8836-4191-b3e5-5aa4575424e8%3Adelegate-task%3A7500c4d4-2bc3-4a12-9c59-decbe2526791",
+  "logical_reviewer": "q071_review",
+  "dispatch_identity_basis": "Separate actual T3 child thread ids from delegate_task metadata.",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "prepared_utc": "2026-11-11T21:41:18.008995+00:00"
+}

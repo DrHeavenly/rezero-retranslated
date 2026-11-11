@@ -1,0 +1,191 @@
+{
+  "reviewer_id": "q070_review",
+  "run": "translations/work/Q20261111-arc07_ch070-repair",
+  "review_kind": "independent full-source bilingual saved-repair review",
+  "configured_runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "actual_runtime_identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "runtime information supplied to this session; no separate provider telemetry available"
+  },
+  "identity_matches_configuration": true,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch070_jp.md",
+    "sha256": "162bd8da03b3ae1fdc34ae1678a3f9394b5aa0781db082e59ed5c5e7a1cf95e1"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch070-repair/repair-stage1.md",
+    "sha256": "8b39c470f5532849244f550ad20bfd74cff1b8d0877877ab20541c5339c1da91",
+    "expected_sha256": "8b39c470f5532849244f550ad20bfd74cff1b8d0877877ab20541c5339c1da91",
+    "expected_hash_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch070-repair/reviewed.md",
+    "sha256": "91f63d86acd0db138c60657fb3115e17a4d152c43c24b1168425fa3206e3ff2c"
+  },
+  "frozen_inputs": {
+    "profiles/02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "profiles/output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+    "references.md": "6f209eef38e11df9f36f8d713d22104a0193d99227266ab996d8e49c2127d20f"
+  },
+  "coverage": {
+    "complete_english_input_read_before_source_comparison": true,
+    "source_line_ranges": [
+      [
+        1,
+        693
+      ]
+    ],
+    "source_unit_definition": "Each nonblank source line is one unit, including title and scene breaks.",
+    "source_unit_ranges": [
+      [
+        1,
+        347
+      ]
+    ],
+    "total_source_units": 347,
+    "body_paragraphs_compared": 343,
+    "title_units": 1,
+    "scene_break_units": 3,
+    "omitted_source_line_ranges": [],
+    "omitted_source_unit_ranges": [],
+    "complete_output_english_read": true,
+    "changed_passages_rechecked_against_source": true,
+    "changed_lines": [
+      3,
+      11,
+      37,
+      71,
+      73,
+      75,
+      77,
+      127,
+      139,
+      149,
+      157,
+      173,
+      177,
+      179,
+      229,
+      231,
+      255,
+      297,
+      325,
+      367,
+      391,
+      451,
+      485,
+      491,
+      493,
+      507,
+      585,
+      633,
+      663,
+      665,
+      693
+    ],
+    "paragraph_structure_preserved": true
+  },
+  "findings": [
+    {
+      "id": "Q070-R01",
+      "status": "resolved",
+      "source_lines": [
+        139
+      ],
+      "category": "uncertainty",
+      "reason": "The source concludes with darou; the candidate stated the inference categorically. Restored an explicit probability cue."
+    },
+    {
+      "id": "Q070-R02",
+      "status": "resolved",
+      "source_lines": [
+        231
+      ],
+      "category": "repetition",
+      "reason": "The doubled minna minna was compressed into one totalizing expression. Restored the repeated reference to everyone."
+    },
+    {
+      "id": "Q070-R03",
+      "status": "resolved",
+      "source_lines": [
+        391,
+        633
+      ],
+      "category": "repeated literary motif",
+      "reason": "Koko is repeated at both the original utterance and its later recollection. The candidate replaced the second spatial cue with a temporal cue. Restored identical repeated wording at both locations."
+    },
+    {
+      "id": "Q070-R04",
+      "status": "resolved",
+      "source_lines": [
+        3,
+        11,
+        71,
+        73,
+        77,
+        157,
+        173,
+        177,
+        179,
+        255,
+        297,
+        367,
+        451,
+        485,
+        491,
+        493,
+        507,
+        585,
+        663,
+        665,
+        693
+      ],
+      "category": "frozen output profile",
+      "reason": "Conceptual terms marked with source double brackets used quotation marks instead of the required italics. Corrected typography at the marked occurrences without changing terms or prose."
+    },
+    {
+      "id": "Q070-R05",
+      "status": "resolved",
+      "source_lines": [
+        37,
+        75,
+        127,
+        149,
+        229,
+        325
+      ],
+      "category": "frozen output profile",
+      "reason": "Proper titles marked with source double brackets retained quotation marks. Applied the required roman Title Case treatment to Sparka and the Nine Divine Generals."
+    }
+  ],
+  "finding_count": 5,
+  "resolved_count": 5,
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "disposition": "repair_sufficient",
+  "disposition_reason": "Complete comparison found localized correctable differences; the candidate supports a saved repair without fresh translation.",
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch070-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    }
+  },
+  "telemetry": null,
+  "provenance_limits": "This report records this independent review only. Original writer provenance is unavailable; no original authorship or production acceptance is attested.",
+  "scope": {
+    "repairer_findings_consulted": false,
+    "other_chapter_prose_consulted": false,
+    "archives_or_evals_consulted": false,
+    "shared_references_modified": false,
+    "reference_lookup_needed": false,
+    "acceptance_performed": false
+  }
+}

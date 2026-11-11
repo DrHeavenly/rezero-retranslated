@@ -1,6 +1,6 @@
-# Chapter 71 — “Water”
+# Chapter 71 — Water
 
-—The massacre of the Gladiator Island through the activation of the “Curse Rule,” something that must never be allowed to happen.
+—The massacre of the Gladiator Island through the activation of the *Curse Rule*, something that must never be allowed to happen.
 
 In the final instant, what had claimed Subaru’s life was the sharpness of a cold knife.
 
@@ -74,7 +74,7 @@ Weitz, who had been worrying over Subaru, was startled by the tremor rising up f
 
 He knew, yet there was a massive problem.
 
-—The grace period before the drawbridge began moving was shorter than in his previous redo from “death.”
+—The grace period before the drawbridge began moving was shorter than in his previous redo from *death*.
 
 ***
 
@@ -88,7 +88,7 @@ So no matter how nasty the reality you’re up against, you must never shut your
 
 “————”
 
-The abnormality afflicting Subaru’s Authority of “Return by Death” was still hard at work wreaking havoc.
+The abnormality afflicting Subaru’s Authority of *Return by Death* was still hard at work wreaking havoc.
 
 Not only had it set an uncharacteristic restart point, but this time a slight shift in time—a shortening of his grace period by a dozen or so seconds—had occurred.
 
@@ -96,9 +96,9 @@ It was an abnormality different from the previous cases where his grace period h
 
 This time it had been a dozen or so seconds, yet there was no guarantee it wouldn’t grow shorter still.
 
-If this abnormality kept compounding over and over until the time left before he died shrank to less than a single second, or if he became unable to “Return by Death” at all, what could Subaru possibly do?
+If this abnormality kept compounding over and over until the time left before he died shrank to a single second or less, or if he became unable to *Return by Death* at all, what could Subaru possibly do?
 
-Even if he didn’t want to treat “Return by Death” as a premise, he factored “Return by Death” into his calculations when devising a plan.
+Even if he didn’t want to treat *Return by Death* as a premise, he factored *Return by Death* into his calculations when devising a plan.
 
 Shrunken as he was now, Subaru was even more powerless than before he had lost his height. This land of the Empire was not nearly kind enough to let him sit back and coddle himself.
 
@@ -134,7 +134,7 @@ And that piece of information Hiain couldn’t ignore was—,
 
 Impatient and on edge, what Hiain cared about was the island’s spectacle—putting the gladiators’ deathmatches on display, the number-one reason Ginunhive was run in the first place.
 
-Having survived the “Sparka” and now having an environment where dying was unlikely even in the training deathmatches between fellow gladiators, the greatest danger to their lives was that spectacle.
+Having survived the *Sparka* and now having an environment where dying was unlikely even in the training deathmatches between fellow gladiators, the greatest danger to their lives was that spectacle.
 
 Pretending there was intel on that spectacle to be had, Subaru had enlisted Hiain’s help.
 
@@ -180,7 +180,7 @@ Especially not toward the bookshelf in the corner of the room.
 
 ***
 
-“—. It is an office. Everything necessary for my official duties is present. Is your purpose an inspection?”
+“—. It is an office. Everything necessary for this officer is present. Is your purpose an inspection?”
 
 “Not at all. I’m here as First General Arakiya’s attendant. The ‘General’ is fiercely particular about people, so she has no subordinates other than me.”
 
@@ -190,7 +190,7 @@ Especially not toward the bookshelf in the corner of the room.
 
 When Gustav closed the door and headed to his work desk, Todd shrugged his shoulders. Maintaining his expression even at Arakiya’s follow-up remark, he slowly sat down on the sofa.
 
-With that, his line of sight shifted away from the bookshelf, and Subaru breathed a huge, massive sigh of relief inside.
+With that, his line of sight shifted away from the bookshelf, and Subaru breathed a huge, huge sigh of relief inside.
 
 That had been an insanely tense moment.
 
@@ -204,7 +204,7 @@ So Subaru had been terrified to the bottom of his heart that they might be spott
 
 Having asked Weitz to stall the newly arrived dragon carriage, Subaru had snuck into Gustav’s office together with Hiain in the meantime, hiding under camouflage—that was Subaru’s current situation.
 
-While there was precedent for the stalling itself going smoothly, whether the camouflage would be seen through or not was something he couldn’t know without trying. Even though he felt he had grasped the mechanism of Hiain’s camouflage during the first “Sparka” and their conversations afterward, certainty was another matter entirely.
+While there was precedent for the stalling itself going smoothly, whether the camouflage would be seen through or not was something he couldn’t know without trying. Even though he felt he had grasped the mechanism of Hiain’s camouflage during the first *Sparka* and their conversations afterward, certainty was another matter entirely.
 
 The precision of Hiain’s camouflage was affected less by his physical or mental state than by whether he had the nerve to stay completely still. So long as he had the guts to remain motionless on the spot, blended into the scenery, he was practically an invisible man. And Subaru, held tight in his arms with his small body, received the exact same effect.
 
@@ -212,25 +212,25 @@ However, the instant he moved, the atmosphere of his camouflaged scales would fa
 
 In the battle against that lion-like gladiator beast, that cowardice of his had gotten him killed several times over. What killed Hiain’s greatest strength was none other than Hiain’s own weak heart.
 
-—This time around, however, he had managed to address and improve upon that weakness in the camouflage.
+—This time around, however, he should have managed to address that weakness in the camouflage.
 
-‘So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the “Nine Divine Generals” and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—’
+“So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the ‘Nine Divine Generals’ and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—”
 
-‘B-besides…?’
+“B-besides…?”
 
-‘—You’ve got me with you.’
+“—You’ve got me with you.”
 
 Beforehand, right before slipping into the office, Subaru had looked him dead in the eye and told him that.
 
 Even if they were the words of a cheeky kid with short arms and legs whose voice hadn’t even broken yet, to Hiain, whose own life and comrades’ lives had been saved by him, they reached home. They had genuinely seemed to resonate with him.
 
-—And so, for the “first time,” Hiain’s camouflage was not seen through.
+—And so, for the *first time*, Hiain’s camouflage was not seen through.
 
 What lay ahead—why Arakiya had brought her adjutant Todd to this island, and what kind of talk they were about to have with Gustav—was beginning for the very first time.
 
 “First General Arakiya, will you not take a seat?”
 
-“…Standing. Also, restless.”
+“…Standing. Besides, because I’m restless.”
 
 “Restless?”
 
@@ -242,7 +242,7 @@ Even so, perhaps the reason the sight of Todd with his superior officer standing
 
 Though when the guy would come straight in for the kill the instant Hiain’s camouflage warped even slightly, not being on high alert against him was asking the impossible—.
 
-“If that suits you, I have no objection. Now then, what is the purpose of this visit?”
+“If that suits you, this officer has no objection. Now then, what is the purpose of this visit?”
 
 “I appreciate getting straight down to business. We’re not looking to drag this out for long, either. First General, may I hand over the letter?”
 
@@ -250,7 +250,7 @@ Though when the guy would come straight in for the kill the instant Hiain’s ca
 
 “Much obliged. Governor, here is a missive from the Chancellor in the imperial capital.”
 
-Leaving aside Arakiya, who was literally standing there like an ornament, Todd pulled a letter from his breast pocket and handed it over to Gustav. In Gustav’s hands, the letter was sealed with wax and properly stamped with a seal indicating the sender.
+Leaving aside Arakiya, who was literally standing there like an ornament, Todd pulled a letter from his breast pocket and handed it over to Gustav. In Gustav’s hands, the letter was sealed with wax and appeared to be properly stamped with a seal indicating the sender.
 
 Though from where Subaru was hiding, he couldn’t make out the emblem on the seal itself.
 
@@ -366,7 +366,7 @@ Dropping his gaze to the letter, Gustav’s expression did not budge. How Todd�
 
 “—. By reducing the risk of needless death, drilling the fundamentals of combat into them, and having them stand side by side rather than outmaneuvering one another, the quality of the surviving gladiators improves.”
 
-Even so, in the quiet tone with which Gustav answered that the Gladiator Island had been run according to his own philosophy, Subaru felt a faint note of pride.
+Even so, in the quiet tone with which Gustav answered that the Gladiator Island had been run according to his own philosophy, Subaru thought he sensed a note of pride.
 
 Rather than treating the gladiators as mere spectacles, Gustav had trained them, raised them, and reshaped the rules of the island so they would meet the standards of the Emperor and the citizenry of the Empire.
 
@@ -382,7 +382,7 @@ An insensitive question that completely ignored the flow of the conversation—o
 
 Yet Gustav did not object, and Todd took it in stride as only natural.
 
-“I’ve heard about the Curse Rule that makes disposing of them convenient. Word is you have a curse tool handed down to you by First General Groovy Gamlet of the ‘Nine Divine Generals,’ don’t you? One that can wipe them all out in one fell swoop.”
+“I’ve heard about the Curse Rule that makes disposing of them convenient. Word is you have a curse tool given to you by First General Groovy Gamlet of the ‘Nine Divine Generals,’ don’t you? One that can wipe them all out in one fell swoop.”
 
 ***
 
@@ -432,7 +432,7 @@ Subaru couldn’t understand what was happening, either. Gustav had refused the 
 
 Why? Because—,
 
-“—I was commanded by His Excellency the Emperor. To devote myself to cultivating gladiators tempered in both mind and body in preparation for times of crisis.”
+“—This officer was commanded by His Excellency the Emperor. To devote every effort to cultivating gladiators tempered in both mind and body in preparation for times of crisis.”
 
 “The Chancellor’s seal is a reflection of the will of His Excellency the Emperor. Are you saying there’s a discrepancy with what you were ordered beforehand and you can’t make the call? The written order is genuine, you know.”
 
@@ -456,11 +456,11 @@ Cutting Todd off, Gustav stated the basis for his choice. Speaking of the time s
 
 And that was—,
 
-“His Excellency the Emperor spoke thus to me: ‘—Even should an order come from me, do not disobey this first command.’”
+“His Excellency the Emperor spoke thus to this officer: ‘—Even should an order come from me, do not disobey this first command.’”
 
 “————”
 
-Those were words that served as an exact guiding compass for Gustav when placed in this very situation.
+Those words, those words served as an exact guiding compass for Gustav when placed in this very situation.
 
 Words that had anticipated Gustav being placed in this exact position—a command that could never have existed without foresight bordering on precognition, for which calling it thorough preparation wouldn’t even begin to suffice.
 
@@ -468,7 +468,7 @@ A piece set in place for the future by the Vollachian Emperor, Vincent—no, by 
 
 “Because you have a past order from His Excellency the Emperor, you can’t obey a present order from His Excellency the Emperor, is that it?”
 
-“He also told me there was no need to know the particulars. I am of the same mind. Regardless of whether I possess knowledge of the circumstances, the role I must fulfill does not change.”
+“He also told me there was no need to know the particulars. This officer is of the same mind. Regardless of knowledge of the circumstances, the role this officer must fulfill does not change.”
 
 Shaking his head, Gustav answered Todd’s question with unyielding resolve.
 
@@ -570,19 +570,19 @@ There was neither pity nor sympathy in his voice. Only flat, exasperated disbeli
 
 “Thinking you can put up a fight against a monster is crazy.”
 
-Todd’s mutter as he tilted his head surely referred to Arakiya, who had killed Gustav in a single breath.
+Todd’s mutter as he tilted his head probably referred to Arakiya, who had killed Gustav in a single breath.
 
-Yet to both Gustav who had lost his life and Subaru who was present in the room, it felt impossible not to think that “monster” referred to Todd himself.
+Yet to both Gustav who had lost his life and Subaru who was present in the room, it felt impossible not to think that *monster* referred to Todd himself.
 
 “————”
 
-—And no matter what it took, he had to steal that curse tool away from that “monster.”
+—And no matter what it took, he had to steal that curse tool away from that *monster*.
 
 “Arakiya, give me some water. Once I wash the blood off, we’ll take care of the guys on the island—”
 
 Wanting to wash his bloodstained knife and hands after cutting open Gustav’s corpse, Todd turned his attention toward Arakiya.
 
-Setting the curse tool in his hand down onto the work desk for a moment, Todd looked toward Arakiya.
+Setting the curse tool in his hand down onto the work desk for a moment, Todd turned toward Arakiya—
 
 —By pure instinct, Subaru judged that it was now or never.
 
@@ -640,7 +640,7 @@ Watching the contents of the room pour out one after another through the shatter
 
 Peering down outside the ruined office below, a length of white cloth was tied along the exterior wall overlooking the drop.
 
-Rigged so that by grabbing hold of it and sliding one’s hands down, a person could descend safely to the level below.
+Rigged so that by grabbing hold of it and sliding one’s hands down, a person could descend below.
 
 “This…”
 

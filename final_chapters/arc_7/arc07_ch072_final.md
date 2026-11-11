@@ -1,4 +1,4 @@
-# Chapter 72 — “An Absurd Rumor”
+# Chapter 72 — An Absurd Rumor
 
 —Leaving a bedsheet hanging outside the office window had been an insurance policy prepared for the worst-case scenario.
 
@@ -6,7 +6,7 @@ During the meeting in the office between Gustav and the emissaries Arakiya and T
 
 What had been needed was knowing the events that would unfold and the words that would be spoken, the blind spot where they needed to hide, how to keep Hiain calm, and securing an escape route.
 
-They had to deceive that meticulous Todd and Arakiya, one of the “Nine Divine Generals.”
+They had to deceive that meticulous Todd and Arakiya, one of the Nine Divine Generals.
 
 Opponents who casually pulled off stunts straight out of a manga character’s playbook, like sensing someone’s presence. To throw those off, Subaru had relentlessly taken every possible measure he could.
 
@@ -46,9 +46,9 @@ Still, there was no denying he had acted without thinking through what came next
 
 “If we run blindly, we’ll get spotted right away! Hurry!”
 
-Between the two options of “run” and “hide” that flashed through his mind, he immediately chose to hide.
+Between the two options of *run* and *hide* that flashed through his mind, he immediately chose to hide.
 
-Now that they had made enemies of Todd and Arakiya, whichever he chose, they were standing right next to “death” either way. In that case, he chose the option that offered a clearer view of what lay ahead.
+Now that they had made enemies of Todd and Arakiya, whichever he chose, they were standing right next to *death* either way. In that case, he chose the option that offered a clearer view of what lay ahead.
 
 If they ran, they would have to keep running nonstop.
 
@@ -56,7 +56,7 @@ If they hid, however, they could keep thinking of their next move while holding 
 
 “————”
 
-Pulling the wide-eyed Hiain by the arm, Subaru dove behind the shrubbery in the corner of the courtyard. There, Hiain activated his camouflage, covering Subaru with his body to hide them from view.
+Pulling the bewildered Hiain by the arm, Subaru dove behind the shrubbery in the corner of the courtyard. There, Hiain activated his camouflage, covering Subaru with his body to hide them from view.
 
 Against his back, Subaru could feel Hiain’s heart hammering at a frantic pace inside the body pressing down on him.
 
@@ -76,7 +76,7 @@ Even if they could hide behind someone’s awareness when their presence wasn’
 
 There was nothing Subaru himself could do. Yet they couldn’t afford to be found.
 
-Not just because he had obtained the curse tool that could either kill or save everyone on the island.
+It was not because he had obtained the curse tool that could either kill or save everyone on the island.
 
 For a far more urgent reason directly tied to Natsuki Subaru’s very way of being, he could not afford to be found, and could not afford to die.
 
@@ -100,7 +100,7 @@ Even if “rules” were something Arakiya would snort at—,
 
 Right before curses could fill Subaru’s head—which was also right before Arakiya reached the shrubbery—the gravelly voices of several men split the air of the courtyard.
 
-Looking over, five gladiators had lumbered into the courtyard; most likely, a “unit” that had heard the sound of Arakiya blowing apart Gustav’s room had come to gawk at the commotion.
+Looking over, five gladiators had lumbered into the courtyard; most likely, a *unit* that had heard the sound of Arakiya blowing apart Gustav’s room had come to gawk at the commotion.
 
 Their attention was fixed on Gustav’s office with its wall blown out, and on the unfamiliar beautiful girl standing in the courtyard, Arakiya.
 
@@ -144,9 +144,9 @@ In the first place, the moment anyone caught them even once, it was all over for
 
 Which meant—,
 
-“—Now, let the ‘Sparka’ begin!!”
+“—Now, let the Sparka begin!!”
 
-The wicked custom of the Gladiator Island of Ginunhive, the “Rite of Blood and Life,” was beginning with the entire island as its stage.
+The wicked custom of the Gladiator Island of Ginunhive, the Rite of Blood and Life, was beginning with the entire island as its stage.
 
 “Arakiya!”
 
@@ -190,7 +190,7 @@ Though since the end result was identical, it couldn’t have made much differen
 
 With their heads destroyed, the gladiators collapsed limply to the ground.
 
-Only a moment later did Subaru realize that her murmur as she watched the falling gladiators was the answer to their question from earlier. His mind had been far too busy for that.
+Only after a while did Subaru realize that her murmur as she watched the falling gladiators was the answer to their question from earlier. His mind had been far too busy for that.
 
 Busy trying to process what the monster named Arakiya had just done.
 
@@ -200,7 +200,7 @@ The advice Todd had given Arakiya back when Gustav was killed. *Conjure the wate
 
 Because of that, the gladiators’ heads had been blown apart from the inside by water materializing within them.
 
-“One cup’s… worth…”
+“One cup’s worth…”
 
 As she spoke, Arakiya fiddled with the tip of the branch in her hand using her other hand.
 
@@ -222,11 +222,11 @@ And that meant—,
 
 “Under orders. —Told not to talk to people about to die.”
 
-Turning around, the victims of Arakiya the “Spirit Eater” were about to multiply.
+Turning around, the victims of Arakiya the Spirit Eater were about to multiply.
 
 And just like that, it had begun.
 
-—A massacre of the Gladiator Island driven by a cause entirely different from the activation of the “Curse Rule.”
+—A massacre of the Gladiator Island driven by a cause entirely different from the activation of the *Curse Rule*.
 
 ***
 
@@ -234,7 +234,7 @@ The situation Todd had set in motion was so nightmarish it was hard to believe h
 
 One after another, Arakiya slaughtered gladiators indiscriminately.
 
-Naturally, facing off against one of the “Nine Divine Generals,” not a single person could land so much as a scratch on her. Simply entering her field of vision was a calamity tantamount to instant death.
+Naturally, facing off against one of the Nine Divine Generals, not a single person could land so much as a scratch on her. Simply entering her field of vision was a calamity tantamount to instant death.
 
 If Subaru remembered right, Arakiya could also wield tornadoes and explosive flames, so the fact that she wasn’t using large-scale attacks that would engulf the whole island was the sole, truly minuscule mercy.
 
@@ -252,7 +252,7 @@ Being misunderstood by the guards like that was bad enough, yet the biggest prob
 
 All across the chaotic island, angry roars and screams like that kept ringing out nonstop.
 
-The unleashed gladiator beasts—the beasts used as enemies in the “Sparka”—were, so far as Subaru had seen, all Witchbeasts whose horns had been snapped so they obeyed the guards.
+The unleashed gladiator beasts—the beasts used as enemies in the Sparka—were, so far as Subaru had seen, all Witchbeasts whose horns had been snapped so they obeyed the guards.
 
 Following the orders of the guards obeying Todd, the gladiator beasts were combing the island in search of Subaru and Hiain. —However, gladiator beasts couldn’t tell one gladiator apart from another.
 
@@ -340,7 +340,7 @@ Yet no matter how many times they ran and hid, they simply couldn’t win.
 
 “Hmph, so you didn’t croak either, lizard bastard…”
 
-Before Old Man Null’s corpse, Idra and Weitz came rushing in to join the crestfallen Subaru and the others. All the members of his “unit” who had helped him sneak into the office were now gathered together.
+Before Old Man Null’s corpse, Idra and Weitz came rushing in to join the crestfallen Subaru and the others. All the members of his *unit* who had helped him sneak into the office were now gathered together.
 
 Given the state of the island, managing to link up without any of them dying felt like a miracle.
 
@@ -376,13 +376,13 @@ Though Subaru regretted snapping like that, as Tanza lowered her eyes, her react
 
 Which struck Subaru as a little odd.
 
-Surely no one here could possibly know about Subaru’s constitution—how every time he used “Return by Death,” the miasma connected to the “Witch” apparently grew stronger around him.
+Surely no one here could possibly know about Subaru’s constitution—how every time he used *Return by Death*, the miasma connected to the Witch apparently grew stronger around him.
 
 “Now then, what should we do? If Governor Gustav is dead, the Curse Rule binding us must have vanished as well. Shall we raise the drawbridge and head outside the island?”
 
 “D-don’t be stupid! We don’t have the key for that! Besides, if we start moving the drawbridge, we’ll get picked off like sitting ducks right away!”
 
-“Then do we make enemies of everyone on the island and keep fighting…? If one of the ‘Nine Divine Generals’ is among the enemy, sooner or later… we have no way out…”
+“Then do we make enemies of everyone on the island and keep fighting…? If one of the Nine Divine Generals is among the enemy, sooner or later… we have no way out…”
 
 As Idra and the others debated how to break through the situation, Subaru turned his thoughts toward that as well.
 
@@ -394,13 +394,13 @@ At the same time, just as Weitz said, staying cooped up on the island was a losi
 
 And above all—,
 
-“—Gustav-san…”
+“—Gustav-san, too…”
 
 Old Man Null, too, along with the gladiators who had fallen victim to Arakiya and were still losing their lives one after another across the island right this moment—if things stayed like this, Subaru would be living on in a world where they remained dead.
 
 That was something Subaru could not bear.
 
-Even if he had succeeded in retrieving the curse tool and eliminated the threat of the Curse Rule, deciding that this was “good enough” and moving on was not what Natsuki Subaru was about.
+Even if he had succeeded in retrieving the curse tool and eliminated the threat of the Curse Rule, deciding that this was *the best* and moving on was not what Natsuki Subaru was about.
 
 —That was not the path the son of Natsuki Kenichi ought to choose.
 
@@ -484,7 +484,7 @@ Along with the fact that it had come from a complete and utter misunderstanding.
 
 “W-wait, hold on a second… Why on earth would I be the Emperor’s kid?”
 
-“Judgment, leadership, and survival skills unimaginable for someone so young. In the ‘Sparka,’ it was you who saved us and Hiain’s comrades, Schwarz.”
+“Judgment, leadership, and survival skills unimaginable for someone so young. In the Sparka, it was you who saved us and Hiain’s comrades, Schwarz.”
 
 “That was…”
 
@@ -504,7 +504,7 @@ For that matter, if they had been laboring under a misunderstanding like that—
 
 As Tanza stated that quietly while holding down the hem of her kimono, Subaru was struck speechless.
 
-She was talking about back in Chaosflame. True enough, in his shrunken state, Subaru had been together with Abel while the man wore that ridiculous mask.
+She was talking about back in Chaos Flame. True enough, in his shrunken state, Subaru had been together with Abel while the man wore that ridiculous mask.
 
 Since Tanza was Yorna’s attendant, it wasn’t strange at all for her to know the truth.
 
@@ -516,15 +516,15 @@ And she had connected that to Idra and the others’ misunderstanding?
 
 Subaru’s guess had been that Tanza had conspired with Olbart to pull various strings behind the scenes.
 
-Because he figured she had done it to protect Yorna, he didn’t really feel like holding it against her. And Olbart wasn’t the type to reveal his hand even to an accomplice.
+Because he figured she had done it to protect Yorna, he didn’t really feel like holding it against her. And Olbart probably would not reveal his hand even to an accomplice.
 
-Which meant Tanza didn’t know that Subaru was the shrunken form of “Natsumi Schwarz.”
+Which meant Tanza didn’t know that Subaru was the shrunken form of Natsumi Schwarz.
 
 In that case—,
 
 “Tanza, who did you think I was…?”
 
-“—. A child born between that black-haired woman and His Excellency the Emperor.”
+“—. Between that black-haired woman and His Excellency the Emperor…”
 
 “————”
 
@@ -536,7 +536,7 @@ He couldn’t present a single shred of proof. Short of Subaru suddenly shooting
 
 “…Why is this story about the Emperor’s secret child such a hot topic anyway?”
 
-“—. Right now, outside the island, a rebel army has risen up against His Excellency the Emperor. And the one held up as the figurehead of that rebel army is…”
+“—. Right now, outside the island, a rebel army has reportedly risen up against His Excellency the Emperor. And the one held up as the figurehead of that rebel army is…”
 
 “The Emperor’s secret child?”
 
@@ -554,9 +554,9 @@ And Subaru could easily picture who had framed it that way, and how.
 
 Right away, Subaru realized this was a setup and a rumor spread by Abel himself.
 
-And he also realized it wasn’t just Abel messing with him, but served both as a rallying cause for the civil war itself and as a way to search for Subaru after he had gone missing from Chaosflame.
+And he also realized it probably served as a rallying cause for the civil war itself and as a way to search for Subaru after he had gone missing from Chaos Flame, rather than Abel messing with him.
 
-Most likely, the rumor existed because Abel figured Subaru wasn’t dead. Though Subaru would never say out loud that Abel “believed” he wasn’t dead even if you pried his mouth open.
+Most likely, the rumor existed because Abel figured Subaru wasn’t dead. Though Subaru would never say out loud that Abel *believed* he wasn’t dead even if you pried his mouth open.
 
 “————”
 
@@ -574,7 +574,7 @@ And so—,
 
 To remind him of what was already painfully obvious—that they were out of time—Tanza called his name.
 
-Sensing a faint trace of reverence mixed into that call, Subaru looked around at the faces of everyone in his “unit.”
+Sensing a faint trace of reverence mixed into that call, Subaru looked around at the faces of everyone in his *unit*.
 
 He looked around at them, and made up his mind. —To fulfill what was being asked of him in this current situation.
 
@@ -588,7 +588,7 @@ Up in the office, he had blown off the head of the uncooperative Governor and li
 
 Of course, if it were simply a matter of wiping out everyone on the island, Arakiya alone was overkill.
 
-Contrary to how empty-headed she was, that “Nine Divine General” who didn’t have a brain to think for herself possessed overwhelming power, and if she felt like it, she could engulf the entire island in flames.
+Contrary to how empty-headed she was, that Nine Divine General who didn’t have a brain to think for herself possessed overwhelming power, and if she felt like it, she could engulf the entire island in flames.
 
 Since doing that would put Todd in a bind, he had told her not to.
 
@@ -658,7 +658,7 @@ A corpse was a corpse; once they were dead, he could cross them off his mind.
 
 At Todd’s question, one of the two guards following behind him fell silent.
 
-They were two of the guards who had come running immediately after Todd had sent Arakiya out of the office and declared the “Sparka.” While he was keeping them in line by dangling the shackle of the Curse Rule over their heads, since they had a ready-made excuse, their strange reluctance when they ought to just obey gladly was baffling.
+They were two of the guards who had come running immediately after Todd had sent Arakiya out of the office and declared the Sparka. While he was keeping them in line by dangling the shackle of the Curse Rule over their heads, since they had a ready-made excuse, their strange reluctance when they ought to just obey gladly was baffling.
 
 Todd was the one making them do it, so they could just pin the blame on Todd.
 
@@ -672,7 +672,7 @@ Since they were still carrying out his orders while wearing guilty looks on thei
 
 Patting the shoulder of the young guard who still wore a bitter expression and flashing him a smile, Todd sighed inwardly. —Wearing a uniform versus not wearing one—since that was literally the only difference between them, these guys ought to be grateful.
 
-Every guard on the Gladiator Island was a former imperial soldier with a record that could easily have landed them here as a gladiator instead.
+Every guard on the Gladiator Island was an imperial soldier with a record that could easily have landed them here as a gladiator instead.
 
 A penal colony where half-baked washouts who had disobeyed orders, assaulted fellow soldiers, or failed to follow the iron code were shipped off.
 
@@ -688,7 +688,7 @@ Most likely, that too was either a safety valve prepared by the dead Gustav, or 
 
 “Both the bastards eager to start a war and the ones rising up to meet them are out of their minds. Please, just don’t disturb the peace and quiet between me and Kachua…”
 
-Both the signs of rebellion that had broken out in the fortified city and the events in the demon city of Chaosflame afterward were nothing more than irritating noise to Todd.
+Both the signs of rebellion that had broken out in the fortified city and the events in the demon city of Chaos Flame afterward were nothing more than irritating noise to Todd.
 
 If it made the country easier to live in, the person sitting at the top of the Empire could change for all he cared, and if not, things could stay the way they were.
 
@@ -698,9 +698,9 @@ So long as nothing happened and his peaceful days with the woman he loved contin
 
 Recalling the rebellion made a terrifying figure cross Todd’s mind.
 
-A “child of war” who loved war and was loved by war in return. Ideally, the bastard would drop dead somewhere in the middle of some fierce battle, though there was no telling how things would actually play out.
+A *child of war* who loved war and was loved by war in return. Ideally, the bastard would drop dead somewhere in the middle of some fierce battle, though there was no telling how things would actually play out.
 
-Given his position, if he was siding with the rebel army, then once this disaster spread, that guy would show up.
+Given his position, if he was siding with the rebel army, then once that calamity spread, that guy would show up.
 
 And if that guy started rampaging, Todd would take Kachua and get as far away from there as—.
 
@@ -826,7 +826,7 @@ At the girl’s dignified, almost heroic appeal, Todd closed one eye.
 
 Setting aside how they had secured a way to gather information inside the island, just as the girl said, the world at large was gossiping away to its heart’s content.
 
-Regarding the rebel army too, there were all sorts of stories flying around, including that one of the “Nine Divine Generals” had already joined them.
+Regarding the rebel army too, there were all sorts of stories flying around, including that one of the Nine Divine Generals had already joined them.
 
 And among those rumors were some truly absurd ones—.
 
