@@ -40,6 +40,9 @@ export default function Genko({
   className?: string;
   style?: CSSProperties;
 }) {
+  // Manuscript squares suit Japanese text; Latin-only source titles stay horizontal.
+  if (!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text)) return null;
+
   const all = cells(text);
   const perColumn = rows ?? all.length;
   const columns: string[][] = [];

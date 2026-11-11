@@ -214,7 +214,9 @@ function parseFile(filePath: string): ChapterEntry {
     heading,
     title,
     kindLabel,
-    titleJa,
+    // Some source titles are already English. Avoid repeating the displayed title
+    // in the TOC, search results and reader decoration.
+    titleJa: titleJa?.normalize("NFKC").toLocaleLowerCase() === title.normalize("NFKC").toLocaleLowerCase() ? undefined : titleJa,
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
