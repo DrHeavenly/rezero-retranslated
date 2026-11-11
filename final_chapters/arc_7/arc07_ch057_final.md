@@ -1,14 +1,14 @@
-# Chapter 57 — Cannot Live Wisely
+# Chapter 57 — Unable to Live Wisely
 
-—He was inside a dark, dark space.
+—I am in a dark, dark space.
 
 Drifting. Wandering. Tossed about. Trampled underfoot.
 
-It felt just as though his own body, centered on his torso, had had its four limbs and his head from the neck up severed apart, each floating in a separate place, swept along, rocked, and toyed with.
+It is as though my four limbs and everything above my neck have been severed from my torso, each floating somewhere different, swept along, rocked back and forth, toyed with.
 
-As for what had happened, or what had occurred, his memories were terribly vague.
+My memories of what happened, of what took place, are terribly vague.
 
-Everywhere was pitch black, making him wonder why he had been thrown into a space with nothing at all like this.
+Everywhere is pitch-black, and I find myself wondering why I have been thrown into this space where there is nothing at all.
 
 ——.
 
@@ -18,582 +18,582 @@ Everywhere was pitch black, making him wonder why he had been thrown into a spac
 
 ————————————.
 
-Nothing came to mind.
+Nothing comes to mind.
 
-There was no reason at all for him to be trapped in a place like this, his head and limbs severed apart, floating adrift.
+There is no reason for me to be trapped here, floating with my head and limbs cut off.
 
-In that case, wasn’t there no reason he had to stay in a place like this in the first place?
+Then surely there is no reason I have to be here in the first place.
 
-*“—I love you.”*
+“—I love you.”
 
-Every time a thought like that crossed his mind, a faint voice holding his thoughts back reached his ears.
+Every time that thought crosses my mind, a faint voice catches hold of it.
 
-Whether it was raspy or simply far away, it was a voice hard to make out. Yet it was an earnest voice that made him instinctively want to strain his ears, tilt his head toward it, and catch every word.
+A voice that is hard to hear, whether because it is hoarse or simply far away. But it is an urgent voice, one that makes me instinctively want to listen closely, to turn my head toward it and hear what it says.
 
-*“—I love you. I love you. I love you.”*
+“—I love you. I love you. I love you.”
 
-Every time he heard that voice, his thoughts right up to a moment ago were reset, returning to zero.
+Every time I hear it, the thoughts I was having are reset, brought back to zero.
 
-Whether he ought to call that bothersome, or something that couldn’t be helped—he couldn’t even tell which was right.
+I cannot even tell whether I should call that a nuisance or something that cannot be helped, which of those is right.
 
-Still, as he repeated that over and over, a new challenge was born: wondering if there was some way to do something about how distant that voice sounded.
+But as it happens over and over, a new problem begins to take shape: is there something I can do about how far away that voice is?
 
-*“—I love you. I love you. I love you. I love you. I love you.”*
+“—I love you. I love you. I love you. I love you. I love you.”
 
-As if to cut off even that thought, the number of faint, appealing voices grew.
+As though to interrupt even that thought, the faint voice calls out more and more often.
 
-Yet that had the opposite effect. Because wanting to hear that voice, wanting to go to the side of that voice’s owner, was the very reason this thought had begun, trying to reach one from zero.
+But that has the opposite effect. Wanting to hear that voice, wanting to go to its owner, is the very reason this thought began, the reason it is trying to get from zero to one.
 
-Therefore—,
+So—
 
 “Someone…”
 
-With his limbs and head severed from his torso, unable to move a muscle, he couldn’t do a thing on his own.
+With my limbs and head severed from my torso, unable to move, there is nothing I can do.
 
-So he wanted to rely on the strength of those around him who might be able to do something even in this situation.
+So I want to rely on the strength of those around me, on someone who might be able to do something even in this situation.
 
-Was there someone—anyone—out there?
+Someone. Was there someone?
 
-Someone who might lend him a hand even in a hopeless situation like this.
+Someone who might lend me a hand even in a hopeless situation like this.
 
-Had there been someone who had treated him kindly?
+Was there someone who was kind to me?
 
-If that someone came along with him, surely the answer would come too.
+If that someone came with me, surely there would be an answer, too.
 
-—And so, in order to reach the voice echoing from afar, he stretched out his hand.
+—So, to reach that voice echoing from far away, I reach out my hand.
 
 ***
 
-“—Hk.”
+“——!”
 
-“Ooh? That one just now had a real punch behind it.”
+“Oh? That was a pretty spirited blow just now.”
 
-An especially loud, powerful roar reverberated out, the tremor traveling through the ground to reach the two at the inn as well.
+A particularly loud and powerful crash rang out, its vibrations traveling through the ground to the two in the inn.
 
-Outside the window, the rampaging colossal black shadow was slowly eroding the Demon City from its center, taking it into itself, chewing it up, and turning it into something that no longer existed in this world.
+Outside the window, the enormous black shadow rampaged. It slowly ate into the demon city from its center, drew it inside itself, chewed it up, and turned it into something that had never existed in this world.
 
-That—that was surely the worst, most horrific nightmare feared by every existence in this world.
+That was, that surely was, the lowest, most terrible nightmare anything in this world could fear.
 
-An embodiment of the end that anyone who caught a single glimpse of it could not help recalling.
+The embodiment of an end that anyone who saw it, even once, would have no choice but to picture.
 
-And Al understood that the one who knew the terror brought about by that end better than anyone else on his skin—no, in his very soul—was none other than himself.
+And Al understood that he, of all people, knew the fear that end brought better than anyone, in his very skin—no, in his soul.
 
-In order to break through the situation, Abel, Medium, and the others had set out in motion.
+Abel, Medium, and the others had set out to find a way through this situation.
 
-Far from moving together with them, here he was in this pathetic state, clutching his trembling head and crouching on the floor. How could he possibly have had the nerve to claim he would tag along and be of use?
+Far from going with them, here he was, crouching with his trembling head in his hands. What gall he had had, saying he would come along, that he would help.
 
-“I… I…”
+“I’m… I’m…”
 
-Had he tagged along like this solely to feel in his bones just how powerless he was?
+Had he come all this way just to be made painfully aware of his own helplessness?
 
-If so, what on earth had he even come here for in the first place—.
+If so, what had he even come here for—?
 
-“Good grief, here I bust my hump hurrying back, and the only one here is a single young buck shaking in his boots and crouching on the floor, huh? Well, if His Excellency were still here, that’d be a problem in its own right, though.”
-
-“————”
-
-“Even so, the fact that Cufman is duking it out with that thing means just what you’d think, right? Means His Excellency ordered him to do it, so does His Excellency have no intention of running away? Do you know, squirt?”
-
-Saying that, Olbart stomped casually over to him and tossed out a question.
-
-Cracking the bones in his neck, the small-statured old man bent at the waist to peer into the face of the crouching Al. With a brain numb with terror, Al barely managed to chew over the content of that question.
-
-Not present here, the fake Emperor, Vincent, had reached some sort of agreement with Abel—,
-
-“W-with that little lady called Tanza…”
-
-“Tanza—you mean that deer girl, huh. Makes it even harder to tell what he’s thinking, buuut… His Excellency tends to be a man of too few words, y’see. Wish he’d at least leave behind a memo or something on what he plans to do next.”
-
-“Y-you’re…”
-
-“Hm?”
-
-Listening to Al, Olbart made a scowl and stood up straight. Determined not to let the slightly retreating eccentric old man slip away, Al pushed his trembling tongue and throat to the limit to form words.
-
-Having returned to this place, what did Olbart intend to do from here on out?
-
-“Are you… planning to duke it out with that thing?”
-
-“Whoa, whoa, don’t talk crazy.”
-
-“Eh…”
-
-At Olbart’s nonchalant answer, Al was involuntarily struck dumb.
-
-Before Al as he stared with wide, transfixed eyes, Olbart pointed outside the window.
-
-“C’mon, one look oughta tell you. That thing is seriously bad news. It already took my right hand with it, and I got no desire to pull a dangerous stunt like that.”
+“Good grief. I hustle all the way back here, and all I find is one young fellow crouchin’ around scared out of his wits. Well, His Excellency bein’ here would’ve been a problem in its own right.”
 
 “————”
 
-“The only reason I came back here was ‘cause if His Excellency happened to still be here, I’d have to haul him out. If he ain’t here, I gotta find where he is and get him away, buuut… do you know where His Excellency went off to with the deer girl?”
+“Still, if Cufman’s out there fightin’ that thing, it means His Excellency told him to, eh? Does His Excellency have no intention of runnin’? You know anythin’ about it?”
 
-Asked by the aloof Olbart, Al shook his head side to side right where he crouched.
+Olbart put the question to him as he came lumbering closer.
 
-It was no lie, but simple fact. Ever since that black shadow had swallowed the Crimson Lapis Castle and overflowed, almost none of the exchange that had unfolded between Abel and the others in this inn remained in his memory.
+The diminutive old man cracked his neck, then bent at the waist to peer into Al’s face as he crouched there. With a brain numbed by fear, Al barely managed to digest what he had been asked.
 
-All he barely remembered was Cufman leaping out the window on orders, and Vincent leaving in the company of Tanza. And that Abel had left the useless Al behind, while Medium had worried over Al until the very end—that was all.
+The false emperor who was absent from this place, Vincent, had come to some sort of agreement with Abel—
 
-“In that case, this is a real headache in earnest. Looks like the folks in town have gotten all fired up at that fox girl’s call to arms too, which cranks up the difficulty of looking for His Excellency alone… And I don’t really wanna stick around long in a deathtrap like this, either.”
+“He went with… a girl called T-Tanza…”
 
-“—Hk, wh-what do you mean by that? Don’t tell me you’re gonna run away?”
+“Tanza, that’d be the deer girl. Now I’ve got even less idea what he’s thinkin’… His Excellency’s got a habit of leavin’ things unsaid. Least he could do is leave a note sayin’ what he plans to do next.”
 
-Feeling the flow of his thoughts heading toward an unbelievable conclusion, Al’s voice cracked.
+“Wh-what about you?”
 
-Under Al’s astonished gaze, however, Olbart calmly shrugged his shoulders with a “Can’t be helped, right?”
+“Hmm?”
 
-“Doesn’t feel like something you can do anything about, and where there’s life, there’s hope, right? What matters to me is my own life and my dream. Ain’t got no reason to stay planted here.”
+Having heard Al’s answer, Olbart straightened with a frown. Unwilling to let the uncanny old man get even that little bit farther away, Al forced his trembling tongue and throat to form words.
 
-“Th-the Emperor’s still out there! The Emperor you’re supposed to protect, old man…”
+Olbart had returned here. What did he intend to do now?
 
-“The fact that His Excellency is thinking for himself and moving on his own means that’s what His Excellency figures is best, right? If he’s counting on getting my help right here, then His Excellency hasn’t got a good read on me either. Which would put his title of Wise Emperor to shame.”
+“Are you… planning to fight that thing?”
 
-“Ah… hk.”
+“Hey, now, don’t be ridiculous.”
 
-“I won’t steer you wrong either, squirt, so you oughta run away too. Even if you stake your life here, there ain’t a single thing to be gained from it. Living wisely is how you win in the end.”
+“Huh…?”
 
-Olbart’s philosophy was something bloodthirsty and rock-solid, blending the cutthroat iron-and-blood code of Vollachia together with the lifetime he had survived as a *shinobi*.
+That breezy answer left Al speechless in spite of himself.
 
-It was something that nothing an outsider like Al said could ever change. —No, most likely, there was no one in the world who could object to Olbart’s way of thinking other than Olbart himself.
+As Al stared at him, frozen and wide-eyed, Olbart pointed out the window.
 
-Letting others dictate and twist one’s own life must never happen.
-
-For that very reason, the man named Olbart Dunkelken reigned as the strongest *shinobi*. He was a *shinobi* perfected by creating nothing precious to himself, and no other person toward whom he inclined his heart.
-
-Within him, neither the title of First General, nor his position as head of the *shinobi*, nor any sense of mission that he must protect the Emperor carried any weight at all.
-
-It was not freedom. It was lawlessness. —The world’s supreme “outlaw”: that was his true nature.
-
-That way of thinking could not be moved. Could not be shaken. Not by anyone.
-
-In that case, arguing back and forth with him over his philosophy here would truly gain nothing at all.
+“Come on, one look oughta tell you. That thing’s seriously bad news. It’s already taken my right hand, too. I don’t wanna do anythin’ that dangerous.”
 
 “————”
 
-Grinding his back teeth hard—fiercely hard—Al lowered the arm he had been pressing against his ear.
+“Only came back here ’cause I’d have to get His Excellency out if he happened to be here. If he ain’t, I’ve gotta find him and get him away… You don’t know where His Excellency went with the deer girl?”
 
-The roaring explosions and earth tremors reaching his ears, along with the war cries of the Demon City’s residents standing up to the black shadow, reverberated as though staging a living hell on earth, shaking Al’s heart to its core.
+Questioned by the nonchalant Olbart, Al shook his head.
 
-His heart felt ready to crack. His head felt ready to shatter. His soul felt ready to scatter into mist.
+It was the truth, not a lie. After that black shadow swallowed Crimson Lapis Castle and flooded out, he remembered almost none of what Abel and the others had said to one another at this inn.
 
-Yet it hadn’t. Not yet, it hadn’t. And if it hadn’t—
+Barely, he remembered Cufman rushing outside as ordered, and Vincent leaving with Tanza. He remembered Abel leaving the useless Al behind, and Medium worrying about him until the very end. That was all.
 
-“…Old man, let me ask you one thing.”
+“Well, that does put me in a real bind. The fox girl’s given the word, and it looks like the townsfolk’ve gotten all fired up, too. Makes it harder to find just His Excellency… I don’t much wanna stick around in this killin’ field, either.”
 
-“—? What’s that?”
+“—Wh-what’s that supposed to mean? Don’t tell me you’re running away?”
 
-“That—that mass of black shadow has something to do with bro, doesn’t it?”
+Feeling his train of thought heading toward an unbelievable conclusion, Al’s voice cracked.
 
-Clenching his teeth hard enough to taste blood, Al spun his voice while hiding its trembling for just a moment.
+But faced with Al’s astonished stare, Olbart merely shrugged, unperturbed. “Can’t be helped.”
 
-Perhaps reading that do-or-die expression of Al’s—hidden behind his cloth mask and not clearly visible—from the look in his eyes and the tone of his voice, Olbart touched his own beard with his left hand,
+“Don’t look like there’s anythin’ I can do about that, and none of it means a thing if you’re dead. What matters to me is my own life and my dream. Got no reason to stand my ground.”
 
-“Yeah, that’s right. To my eyes, that shadow looked like it came pouring right out from inside the squirt.”
+“Th-the emperor’s here! The emperor you’re supposed to protect, old man…”
+
+“If His Excellency’s thinkin’ and actin’ for himself, then he must be doin’ what he thinks is best. If he’s countin’ on my help here, then he doesn’t understand me, either. He’d be lettin’ that title of Wise Emperor down.”
+
+“Ah…!”
+
+“You’d best run, too. I’m tellin’ you for your own good. There’s nothin’ to gain from riskin’ your neck here. Live wisely, and you win. That’s how it works.”
+
+Olbart’s philosophy was something bloody and unshakable, a blend of Vollachia’s brutal iron-and-blood code and the lifetime he had survived as a shinobi.
+
+It was something Al, an outsider, could never change, whatever he said.—No, most likely there was no one but Olbart himself who had any say in the way Olbart thought.
+
+He must never let another person control his life, never let them twist it.
+
+That was precisely why the man named Olbart Dunkelken reigned supreme as the strongest shinobi. He was a shinobi perfected by having nothing precious to him, no one else he cared about, nothing at all.
+
+There was no weight given to his title of First General, his position as head of the shinobi, or his sense of duty to protect the emperor.
+
+He was not free. He was lawless.—One of the greatest *outlaws* in the world. That was what he truly was.
+
+That way of thinking could not be shifted. Could not be shaken. By anyone.
+
+Then arguing back and forth over his philosophy here really would gain nothing.
 
 “————”
 
-“Hearing that, have you made up your mind on what you’re gonna do, squirt?”
+Grinding his back teeth hard, so hard, Al lowered the arm he had been holding against his ear.
 
-Squeezing his eyes shut, Al chewed over the words Olbart had told him.
+The crashes and the rumbling of the earth, the battle cries of the demon city’s residents as they stood against the black shadow, all resounded like an accompaniment to hell on earth, shaking Al’s heart.
 
-He had already known it, yet beneath that black shadow was Natsuki Subaru. —No, at the very center of all of it was Natsuki Subaru.
+His heart felt about to crack. His head felt about to shatter. His soul felt about to scatter into mist.
 
-In that case—in that case, Al had to raise his face, prepared to crack his own back teeth in two.
+But they had not. Not yet. And if they had not—
 
-If Natsuki Subaru was over there, then Aldebaran had to go there.
+“…Old man, tell me one thing.”
 
-“You told me to live wisely, didn’t you, old man?”
+“—? What is it?”
 
-“Yeah, sure did. That’s how I see it.”
+“That… that mass of black shadow has something to do with bro, right?”
 
-“Still, I don’t see it that way. Old man, your way of living ain’t a wise way of living—it’s a dirty, cowardly way of living. —And I don’t wanna become a cowardly adult.”
+Clenching his teeth until he tasted blood, Al spoke, hiding the tremor in his voice for just that moment.
 
-With a heavy *thud*, a loud sound rang out.
+Perhaps Olbart discerned Al’s desperate expression—hidden by his face covering, impossible to see clearly—from his eyes and the sound of his voice. He touched his beard with his left hand.
 
-Not from outside, but right beside Al. Al had slammed his own fist into the floor, using that pain and momentum to push his body up. Leaning his raised body against the wall, by hook or by crook he got to his feet.
+“Yeah, that’s right. To my eyes, that shadow looked like it came out of the boy.”
 
-His knees trembled, his heart cowered, and he was mentally battered from head to toe without even having fought—and yet—.
+“————”
 
-“Now ain’t the time to be sitting on my ass… I wouldn’t be able to face my parents like this… hk!”
+“Now you’ve heard that, made up your mind what you’re gonna do?”
 
-Planting his hand against the wall to stand up, Al bared his teeth beneath his cloth mask.
+Al squeezed his eyes shut, taking in what Olbart had told him.
 
-Seeing that do-or-die demeanor and hearing that blood-spitting cry, Olbart raised his long, bushy eyebrows. Closing one eye at the back of Al as he glared out the window and howled,
+He had known it, but Natsuki Subaru was beneath that black shadow.—No, Natsuki Subaru was at the center of it all.
 
-“Your spirit’s fine and dandy, buuut do you actually have any prospect of winning if you duke it out with that thing?”
+Then, then Al had to lift his head, even if it meant cracking his back teeth.
 
-“Hell no! Ain’t nobody who can beat that thing! Even if I challenged it ten thousand times, I couldn’t beat it! The only one who can beat that thing… the only one who can beat it is Natsuki Subaru!”
+If Natsuki Subaru was there, Aldebaran had to go there.
 
-Swinging his arm wide and slapping the window frame, Al whipped around.
+“You told me to live wisely, old man.”
 
-Fixing the eccentric old man head-on, his eyes blazing fiercely, Al stepped forward,
+“Yeah, I did. That’s what I think.”
+
+“Well, I don’t agree. Old man, the way you live isn’t wise. It’s underhanded.—I don’t wanna be an underhanded adult.”
+
+There was a loud thump.
+
+It came from right beside Al, not from outside. Al had slammed his fist into the floor, using the pain and the momentum to haul himself up. He leaned against the wall and somehow, somehow got to his feet.
+
+His knees shook, his heart cowered, and though he had not even fought, his mind was battered all over. Even so—
+
+“I can’t sit around here… I couldn’t face my parents…!”
+
+Standing with his hand against the wall, Al bared his teeth beneath his face covering.
+
+At the sight of that desperation, at that cry that sounded as though he were coughing up blood, Olbart raised his long, bushy eyebrows. He closed one eye at Al’s back as Al glared out the window and roared.
+
+“Love the spirit, but you got any hope of beatin’ that thing if you fight it?”
+
+“No! Nobody could ever win! I couldn’t beat it if I tried ten thousand times! The only one who can beat it… the only one who can beat it is Natsuki Subaru!”
+
+Swinging his arm, Al struck the window frame and turned.
+
+He faced the uncanny old man head-on, stepping forward with eyes blazing.
 
 “Old man!”
 
-“Whoa, whoa, getting all fired up now. Just so you know, if you’re asking me to help out, the answer’s no…”
+“All right, all right, you’re gettin’ worked up. Just so you know, if you want me to help, no tha—”
 
-“Don’t need it! Instead, hurry up and turn me back to normal, you damn geezer.”
+“Don’t need it! Just hurry up and change me back, you old bastard.”
 
 “————”
 
-“If it’s time to run away you want, I’ll buy it for you. So give me back my Authority!”
+“I’ll buy you time to run. So give me back my Authority!”
 
-Stretching his short right hand straight out, Al howled that at Olbart.
+Thrusting his short right arm straight out, Al roared those words at Olbart.
 
-A beast-like roar, a lament-like wail, and a sense of mission burning like wildfire—at Al’s cry mingling all of those together, Olbart’s breath caught.
+A beast’s roar, a grieving wail, and a sense of duty burning like a flame—all were mingled in Al’s cry, and Olbart caught his breath.
 
-Then, slowly shaking his head side to side, the eccentric old man said,
+Then the uncanny old man slowly shook his head.
 
-“Well, if you’re going out of your way to volunteer as a sacrificial pawn, I got no objections. Originally, that match was that squirt’s win anyway, so I gotta keep my promise.”
+“Well, if you’re offerin’ to be a sacrificial pawn, I’ve got no objections. The boy won our contest to begin with, so I’ve gotta keep my promise.”
 
-“Bro’s… win?”
+“Bro… won?”
 
-“Yeah, that’s right. That squirt managed to catch me fair and square in a game of tag. Figured that was mighty impressive of him.”
+“Sure did. That boy actually managed to catch me in our game of chase. Thought it was pretty impressive.”
 
-As he spoke, Olbart shook his left wrist and approached, and Al met him head-on.
+Olbart approached, flicking his left wrist as he spoke, and Al met him head-on.
 
-Hearing what Olbart said, beyond his heartbeat pounding like a bomb going off, Al felt a single note of relief and admiration ring out.
+Hearing Olbart’s account, Al felt a single note of relief and admiration ring out beyond the pounding that sounded like bombs going off.
 
-While Al had been terrified even by the sound of the wind and left unable to move, Subaru had stuck to his guns, forced a head-on showdown with Olbart, and even snatched victory in the end.
+While Al had been so frightened of even the sound of the wind that he could not move, Subaru had carried through on his original intent, brought Olbart into a head-on confrontation, and even snatched victory in the end.
 
-Surely, beyond having piled up defeats that could never have ended at just one—,
+Surely, after more defeats than one attempt could ever have brought—
 
-“I’m just asking this outta curiosity, y’know.”
+“Just askin’ out of curiosity.”
 
-Suddenly, a raspy voice cut into that pounding heartbeat, and Al looked silently at the other man.
+A hoarse voice suddenly cut into that heartbeat, and Al silently looked at the other man.
 
-Baring his teeth in a grin at that unwelcome gaze, Olbart gently pressed his outstretched left hand against Al’s chest.
+Olbart bared his teeth in a grin at the unwelcoming stare, gently reaching out his left hand and resting it on Al’s chest.
 
-And then—,
+And then—
 
-“Against an opponent you can’t beat even if you challenge it ten thousand times, just how do you plan on challenging it?”
+“How do you plan to take on somethin’ you couldn’t beat even if you tried ten thousand times?”
 
-“Shut your trap, you damn geezer. —Even if it takes a million times, I’ll go die until it’s done.”
+“Shut up, you old bastard.—I’ll go die a million times if I have to.”
 
 ***
 
-“The new ‘Stargazer’ who has inherited the Mandate of Heaven to prevent the ‘Great Disaster.’”
+“You, the new *Stargazer* who has inherited the heavenly command to prevent the Great Disaster.”
 
-The instant she was pointed out like that, Taritta’s world lurched violently.
+The moment he pointed that out, Taritta’s world lurched violently.
 
-The rampaging “Great Disaster” was shaking the Demon City, and earth-rumbling roars rang out without pause. Yet the illusion that the footing beneath her was crumbling away was by no means caused by them.
+The rampaging Great Disaster was shaking the demon city, and roars like the rumbling of the earth could be heard without end. But none of that was the reason she felt the ground giving way beneath her.
 
-Because the observation of the man in the *oni mask* right in front of her—Abel—had pierced straight into the depths of her heart.
+It was because the words of the man in the oni mask before her—Abel—had pierced deep into her heart.
 
 “Star… gazer…?”
 
-Staying close beside the staggering Taritta and gently supporting her, Medium murmured the unfamiliar word inside her mouth as if testing how it sounded.
+Beside the unsteady Taritta, gently supporting her, Medium murmured the unfamiliar word as though trying it out in her mouth.
 
-To someone who didn’t know it, it was a word they had no connection to, and no need to ever know.
+It was a word that meant nothing to those who did not know it, a word they had no need to know.
 
-Indeed, had Taritta simply been able to go on living uneventfully in her home forest as one of the People of Shudraq, she never would have needed to have anything to do with it at all.
+In fact, if Taritta herself had been able to go on living peacefully in the forest of her homeland as one of the People of Shudraq, she would never have needed to have anything to do with it.
 
-However—,
+But—
 
-“I… am…”
+“I…”
 
-“Abel-chin! Geez, I don’t get any of this at all! What are you talking about!”
+“Abel-chin! Come on, I don’t understand any of this! What are you talking about?!”
 
-In place of Taritta, whose voice was trembling, Medium snapped at Abel.
+Instead of Taritta, whose voice was trembling, it was Medium who rounded on Abel.
 
-Even with her body shrunk down, having lost none of her fighting spirit, she puffed out her flattened chest and glared head-on at Abel as if shielding Taritta behind her.
+Though her body had been shrunk, she had lost none of her fighting spirit. Thrusting out her now flatter chest, she faced Abel squarely and glared at him, as though shielding Taritta.
 
-“What’s that ‘Stargazer’ thing mean? Why would Taritta-chan become that?”
+“What’s this *Stargazer* thing? Why does that make Taritta-chan one?”
 
-“—. A ‘Stargazer’ refers to one who bears the role of foreseeing the future from the alignment and guidance of the stars. No, rather than a role, calling it karma would be more accurate.”
+“—. A *Stargazer* is one who bears the role of foreseeing the future through the movement and guidance of the stars. No, rather than a role, it would be more accurate to call it a fated burden.”
 
-“…Aren’t you making it sound complicated on purpose?”
+“…Are you making it hard to understand on purpose?”
 
-“I have no such intention.”
+“That is not my intention.”
 
-At the words of Medium, who scowled as she struggled to understand, Abel let out a small sigh.
+Abel let out a small breath at the words of Medium, who frowned as she struggled to understand.
 
-Then, past Medium, Abel called out, “Taritta,” once more. As Taritta’s shoulders jumped involuntarily, Abel fixed her squarely from the front,
+Then Abel called past Medium once again. “Taritta.” Taritta’s shoulders jumped involuntarily, and he fixed her with a direct stare.
 
-“To begin with, the reason I was driven from the imperial capital and the ‘Stargazers’ are closely intertwined. Broadly speaking, you too must know the content of it, Taritta.”
+“To begin with, the reason I was driven from the imperial capital is closely connected to the *Stargazers*. Taritta, you likely know the substance of that as well.”
 
-“Th-the content, you say…”
+“Th-the substance…?”
 
-“Needless to say, that which foresaw the ruin of the Empire. You knew of it. —Therefore, you targeted my life in the Buddheim Jungle, did you not?”
+“The foretelling of the Empire’s destruction, of course. You knew of it.—Hence your attempt on my life in the Buddheim Jungle.”
 
-“—Hk.”
+“——!”
 
-As Abel folded his arms and stated that matter-of-factly, Taritta stiffened her cheeks and looked down.
+As Abel folded his arms and stated it without emotion, Taritta’s cheeks stiffened and she lowered her gaze.
 
-While the shock of being called a “Stargazer” had nearly overshadowed it, the fact Abel had pointed out right before that was impossible to let slide past her ears either.
+The shock of being called a *Stargazer* had almost obscured it, but the fact Abel had pointed out just before that was something she could not possibly have missed, either.
 
-He had definitely said it. —Calling Taritta the hunter of the jungle.
+He had said it, unmistakably.—He had called Taritta the hunter in the jungle.
 
-Asking whether she regretted having failed to finish him off.
+He had asked whether she regretted failing to finish him off.
 
-Namely—,
+In other words—
 
 “Since when…”
 
 “————”
 
-“Since when did you realize that I had been targeting you…?”
+“Since when have you known I was after you…?”
 
-“Taritta-chan!?”
+“Taritta-chan?!”
 
-Looking down, unable to meet Abel’s eyes, Taritta posed that question.
+Taritta asked the question with her head lowered, unable to look Abel in the eye.
 
-Hearing Taritta’s words, Medium let out an aghast cry. Which was only natural. Hearing that question made it obvious that there was no room to deny Abel’s accusation.
+Hearing her words, Medium let out a gasp of astonishment. Of course she did. That question made it plain there was no room for denying Abel’s accusation.
 
-It was a confession to the fact that Taritta had targeted Abel’s life with her bow and arrow.
+It was a confession that Taritta had tried to take Abel’s life with her bow and arrows.
 
-“The foresight of a ‘Stargazer’… the so-called Mandate of Heaven, is broadly shared among ‘Stargazers.’ In that case, it was predictable that pursuers who knew the Mandate of Heaven would be set upon me after I escaped the imperial capital. In addition,”
+“The *Stargazers’* foretellings… their so-called heavenly commands are, for the most part, shared among the *Stargazers*. Thus, I could predict that pursuers who knew the heavenly command would come after me once I fled the imperial capital. In addition—”
 
-“In… addition?”
+“In addition?”
 
-“Anyone who knows the workings of the throne could infer that those I would turn to would be the People of Shudraq. And that nine times out of ten, there would be an assassin among the Shudraq as well.”
+“Anyone who knows how the throne works could surmise that I would turn to the People of Shudraq. And that, in all likelihood, there would be an assassin among the Shudraq.”
 
 “————”
 
-“Though what gave me firm proof of the assassin’s existence was when you mistook Natsuki Subaru for me and targeted him instead.”
+“Though I only gained proof of the assassin’s existence when you mistook Natsuki Subaru for me and targeted him.”
 
-Hearing the logic Abel laid out, Taritta clenched the hem of her clothes tight.
+As she listened to Abel lay out his reasoning, Taritta tightly gripped the hem of her clothes.
 
-It was the truth. Living at the edge of the Empire, Taritta had had no way of knowing the face of the Emperor of Vollachia. All she had known were the physical traits of black hair and dark eyes.
+It was true. Living on the fringes of the Empire, Taritta had had no way to know what the Vollachian emperor looked like. All she knew were the features of his appearance: black hair and black eyes.
 
-Never had she imagined that two people possessing such rare traits would appear in the forest on that exact same day.
+How could she have imagined that two people with such unusual features would appear in the forest at the same time that day?
 
-“In the cage at the settlement, your reaction upon seeing the two of us—both me and that fellow—held captive was unmistakable. …At heart, you are far too honest to serve as a minion of the spectators.”
+“Your reaction when you saw the two of us, him and me, imprisoned in the village cage was quite telling.… You are too honest at heart to serve as the spectator’s pawn.”
 
 “—Ah.”
 
-“You accompanied us both in the subsequent capture of Guaral and on the journey to the Demon City, yet you made no move whatsoever to obey the Mandate of Heaven. Why is that?”
+“After that, you accompanied me both in the capture of Guaral and on the journey to the demon city, yet you made no attempt whatsoever to obey the heavenly command. Why?”
 
 “————”
 
-“Why did you refuse to obey the Mandate of Heaven? I hear that the karma of a ‘Stargazer’ is not something one can resist even knowing what it is. I do not believe you possess the strength of will required to resist that karma.”
+“Why did you refuse to obey the heavenly command? I am told that even those who understand the *Stargazers’* fated burden cannot resist it. I do not believe you possess the will to defy that burden.”
 
-Had she possessed such a strong will, such self-mastery, Taritta wouldn’t have accompanied them on this journey in the first place.
+If she had possessed such strong will, such self-mastery, Taritta would never have joined this journey in the first place.
 
-Abel’s assessment was harsh, yet accurate. Accurate enough to draw blood.
+Abel’s assessment was harsh, but correct. Correct enough to draw blood.
 
-Taritta did not have the strength to cast aside the Mandate of Heaven of her own accord.
+Taritta did not have the strength to cast aside the heavenly command of her own accord.
 
-Had she been capable of that, she would have cast aside a burden like this much, much sooner.
+If she could have done that, she would have thrown away this burden much, much sooner.
 
-Unless one obeyed the Mandate of Heaven, the “Great Disaster” would destroy the Empire—had she not known that—.
+If she had not known that failing to obey the heavenly command would let the Great Disaster destroy the Empire—
 
-“—Geez! I don’t get any of this at all!”
+“—Come on! I don’t understand any of this!”
 
-The agonizing Taritta, and Abel refusing to relent in his questioning.
+Taritta, tormented, and Abel, relentless in his questioning.
 
-Sandwiched between the two of them yet left completely out of the loop, Medium exploded. Spreading both arms wide to shield Taritta behind her back, she glared at Abel with her blue eyes.
+Caught between them and yet kept out of the conversation, Medium exploded. She spread both arms to shield Taritta behind her, glaring at Abel with her blue eyes.
 
-“I don’t know a single thing about you getting targeted, Abel-chin, or about it being Taritta-chan! First of all, if Taritta-chan had seriously meant to do it, you would’ve been done in ages ago, Abel-chin! Right?”
+“I don’t know anything about you being targeted, Abel-chin, or about Taritta-chan being the one who did it! Anyway, if Taritta-chan had wanted to do it, you’d have been done for ages ago! Right?”
 
-“You—learn to mince your words a little.”
+“You could stand to be a little more tactful.”
 
-“Right!? Could you actually get away from Taritta-chan, Abel-chin?”
+“Right?! Abel-chin, could you get away from Taritta-chan?”
 
-At Medium’s forceful words, Abel carved a bitter look around his mouth.
+Medium’s forceful words carved a bitter line around Abel’s mouth.
 
-He likely couldn’t deny what she said. However, the question regarding that very point had already been posed to Taritta by Abel himself.
+He probably could not deny what she had said. But Abel had already put the question concerning that very point to Taritta.
 
-Namely, just as Medium said, if she could have done it had she wanted to, why hadn’t she?
+In other words, just as Medium said, she could have done it if she had wanted to. So why had she not?
 
-That was—,
+That was—
 
-“…Because I could not find any meaning in it.”
+“…Because I could not… see the point.”
 
-“—. Saving the Empire from ruin—do you require a reason greater than that?”
+“—. Saving the Empire from destruction. Do you require a reason beyond that?”
 
-“I did not know that you were the Emperor, nor the circumstances by which you were driven from the imperial capital…! Because I—the one who is a ‘Stargazer’ is not—”
+“I…! I did not know you were the emperor, or why you had been driven out of the imperial capital…! Because I… the *Stargazer* is not me—”
 
-The anguish she had kept locked away deep inside her chest all this time opened its mouth and overflowed.
+The torment she had kept shut away deep in her heart broke open and overflowed.
 
-Under the questioning of none other than Abel, the anguish she had hesitated for so long to put into words.
+Under questioning from none other than Abel himself, the torment she had spent so long wondering whether to put into words.
 
-However, faster than it could take clear shape as words—,
+But before it could take clear shape in words—
 
 “—Nooo!!”
 
-Widening her eyes, Medium screamed, and in a split second Taritta and Abel’s awareness snapped upward.
+Medium cried out, her eyes wide, and Taritta and Abel’s attention instantly turned upward.
 
-Immediately after, directly above the building where the three of them stood, black darkness moved to cover them—no, that wasn’t it. It was not merely spreading black darkness, but a colossal black arm.
+A moment later, black darkness seemed to cover the space directly above the building where the three stood—no, that was not it. It was not merely a spread of black darkness, but a gigantic black arm.
 
-Equipped with five fingers, it stretched straight out and swung down from directly overhead toward the building.
+Complete with five fingers, it stretched straight out, then swung down on the building from directly overhead.
 
-As though to smash the three people present here flat—no, as though to snatch them up in its colossal hand.
+As though to crush the three of them there—no, as though to seize them in that enormous hand.
 
-“—Hk, Medium! Abel!”
+“—! Medium! Abel!”
 
-The instant she saw it closing in, all superfluous thoughts vanished from inside Taritta’s head.
+The moment she saw it bearing down on them, all extraneous thoughts vanished from Taritta’s mind.
 
-The scene of interrogation from moments ago was wiped away; moving as her instincts demanded, Taritta scooped up Medium in front of her, hoisted Abel onto her shoulder, and leapt straight backward.
+The scene of accusation that had continued until that instant disappeared. Taritta moved as her instincts demanded, scooping up Medium in front of her, slinging Abel over her shoulder, and leaping straight back.
 
-Trying just like that to escape the reach of the colossal black arm. —Yet it wasn’t enough.
+She tried to escape the huge black arm’s reach like that.—But it was not enough.
 
-Hooked by the falling fingertips, they were about to be stripped from this world with no way to resist.
+They would be caught by the descending fingertips, helplessly taken from this world, every last bit of them.
 
-“As if I shall let you—!!”
+“I shall not let you—!!”
 
-Yet a hair’s breadth before the colossal arm could reach Taritta and the others, a massive bulk wedged itself with ferocious momentum between the three of them and the colossal arm overhead.
+But just before the huge arm reached Taritta and the others, an enormous mass hurtled into the gap between the arm and their heads.
 
-It was a section of the castle rampart, tightly ensnared in deep-green thorny vines and ripped straight up from the ground.
+It was a section of castle wall, torn free and tightly bound in green thorns.
 
-Carrying tremendous centrifugal force, that massive bulk became a canopy to protect Taritta and the other two, moving to catch the falling colossal arm.
+With tremendous centrifugal force, that enormous wall became a canopy to protect the three of them, seeking to catch the huge arm as it fell.
 
-Needless to say, it was not something that could be stopped by that alone.
+Of course, it was not something that could be stopped like that.
 
-The moment the colossal black arm touched the castle wall, the stone unraveled as easily as spun sugar, vanishing before their very eyes like a leaf devoured by insects.
+When the huge black arm touched the wall, it unraveled as easily as spun sugar, vanishing before their eyes like a leaf being devoured by tiny winged insects.
 
-However—,
+But—
 
-“In my city, I shall allow no further outrage than this—!”
+“I shall suffer no further outrages in my city—!”
 
-Diving directly beneath the vanishing castle wall, a woman in a kimono, the beast ears atop her head perked straight up, kicked her long leg straight overhead, thrusting the castle wall upward into the colossal arm.
+A woman in a kimono darted directly beneath the vanishing wall. Her animal ears standing straight up on her head, she kicked one long leg upward, driving the wall up against the huge arm.
 
-A shockwave punched clean through, causing the building where she had planted her pivot foot to collapse. Yet showing just how tremendous the power of the woman’s kick was, the strike through the castle wall made the colossal arm bend back, halting its erosion.
+A shock wave tore through, bringing down the building beneath her supporting foot. But such was the power of that woman’s kick that the blow, delivered through the wall, bent the huge arm and halted its encroachment.
 
-Though only for a single instant.
+Only for an instant.
 
-Even so, having that single instant was more than enough.
+Even so, that instant was enough.
 
-“—Hk, we made it out!”
+“—We’re clear!”
 
-Escaping the reach of the colossal arm by the skin of their teeth, Taritta scraped her heels across the ground as she exhaled.
+Barely escaping the huge arm’s reach, Taritta let out a breath, her heels gouging the ground.
 
-Released from her arms, Medium and Abel landed on the ground as well. Raising their faces, the three of them watched the building that had been their foothold moments ago get swallowed up by the shadow.
+Released from her arms, Medium and Abel also alighted on the ground. The three looked up to see the building on which they had stood moments earlier being swallowed by shadow.
 
-“Wh-what about Yorna-chan…!?”
+“Wh-what about Yorna-chan…?!”
 
-“She is unharmed. Though she appears to be pursued even more fiercely than before.”
+“She is safe. Though she appears to be pursued more fiercely than before.”
 
-To Medium as her gaze darted all around, Abel tilted his chin in reply.
+As Medium looked frantically around, Abel answered with a jerk of his chin.
 
-Beyond where he directed her gaze, leaping about while pursued by the raging shadows was the kimono-clad woman who had unleashed that devastating blow a moment ago—so she was Yorna Mishigure.
+In the direction he indicated, the kimono-clad woman who had delivered that powerful blow was leaping about, pursued by the raging shadow.—So that was Yorna Mishigure.
 
-It was the strength of a transcendent being worthy of a seat among the Nine Divine Generals.
+The power of a transcendent, worthy of a place among the Nine Divine Generals.
 
-Taritta understood why Abel had wished to bring an existence like her over to his side. Someone of her caliber could surely accept even a fate that swayed the course of the world with ease.
+It was easy to see why Abel had wanted someone like her on his side. Someone with strength like hers could surely accept with ease even a destiny that would sway the course of the world.
 
-Without hesitating right before the decisive moment, the way Taritta did.
+Without hesitating when the moment came, as Taritta did.
 
-“You saved me again, Taritta.”
+“You have saved me again, Taritta.”
 
-As if seeing right through Taritta’s hesitation, Abel looked down at the kneeling Taritta.
+Abel looked at the kneeling Taritta as though seeing through that hesitation.
 
-For a reason separate from her physical exertion moments ago, Taritta couldn’t steady her breathing. Yet it seemed Abel had no intention of letting Taritta rest in either body or mind.
+Taritta could not calm her breathing, for reasons other than her exertions just now. But it appeared Abel had no intention of allowing her either mind or body any rest.
 
-“Had you not stretched out your hand, I might have lost my life without your lifting a finger. Did you save me even so because the Mandate of Heaven cannot be fulfilled unless you dirty your own hands?”
+“Had you not reached out, I might have died without any effort on your part. Did you save me nonetheless because you cannot fulfill the heavenly command without dirtying your own hands?”
 
-“N-no, that is wrong…!”
+“N-no, that is not it…!”
 
 “Then why? Your actions lack consistency—”
 
-“More importantly, shouldn’t you be saying ‘thank you for saving me’ first!?”
+“Before any of that, you should thank her for saving you!”
 
-As Taritta was rebuked for her inconsistent actions and left at a loss for words, Medium came to her rescue once again.
+Once again, Medium rescued Taritta, who was at a loss for words under the accusation of acting inconsistently.
 
-Her beautiful golden hair disheveled, Medium thrust a finger right in Abel’s face. Despite the difference in height between them, Medium refused to bend or stop pressing her point.
+Her beautiful golden hair disheveled, Medium was pointing a finger right in front of Abel’s face. There was a difference in their heights, but even so, Medium would not bend, would not stop insisting.
 
-“Both me and you, Abel-chin, would’ve died if Taritta-chan hadn’t saved us, y’know? First you’ve gotta say thank you. Taritta-chan, thank yooou~!”
+“Abel-chin and I would both be dead if Taritta-chan hadn’t saved us, you know? You’ve gotta thank her first. Taritta-chan, thank yooou!”
 
-“Eh, eh…”
+“Uh, uh…”
 
-“And only after doing that do we talk about what you were saying! What’s your deal, Abel-chin? What are you telling Taritta-chan you want her to do?”
+“Then we can get back to this! Abel-chin, what’s your problem? What are you telling Taritta-chan you want her to do?”
 
-Whipping around to thank Taritta, Medium whipped right back around to face Abel.
+Medium whipped around to thank her, then whipped back to face Abel.
 
-Because her questioning lagged several laps behind the exchange between Abel and Taritta, Abel let out a sigh as if unable to keep pace with her level of comprehension.
+Her questioning lagged several laps behind Abel and Taritta’s exchange, and Abel sighed, unable to go on humoring her confusion.
 
-“I have already conveyed that to Taritta. There is no need to obtain your understanding.”
+“I have already conveyed that to Taritta. I have no need for your understanding.”
 
-“If I don’t understand, I’m gonna keep getting in your way until I do, y’know? Is that really okay with you!?”
+“Well, if I don’t understand, I’m gonna keep getting in the way until I do. Are you okay with that?!”
 
-“—. In order to quell that ‘Great Disaster,’ I must lose my life. That is the future read by the ‘Stargazer,’ and the Mandate of Heaven handed down to Taritta.”
+“—. To quell that Great Disaster, I must lose my life. That is the future the *Stargazers* have read, the heavenly command bestowed upon Taritta.”
 
-“—? Even hearing that, it doesn’t make any sense! Why would that huge black shadow quiet down if you died, Abel-chin? That’s just weird!”
+“—? I still don’t understand, even hearing it. Why would that huge black shadow settle down if you died, Abel-chin? That doesn’t make sense!”
 
-At Medium’s persistent appeal, Taritta bit the inside of her cheek hard.
+At Medium’s insistent protest, Taritta bit hard on the inside of her cheek.
 
-True, she understood the foresight that as a result of fulfilling the Mandate of Heaven, the Empire would be spared from ruin. How specifically that would be brought about, even Taritta did not know.
+Certainly, she understood the foretelling that fulfilling the heavenly command would avert the Empire’s destruction. But just how that outcome would be brought about was something even Taritta did not know.
 
-Yet pointing that out would only make Medium realize Abel’s ruthlessness all the more—.
+Yet pointing that out would only make Medium feel Abel’s coldheartedness all the more—
 
-“—Weird, is it.”
+“—It makes no sense, you say.”
 
-However, that conjecture of Taritta’s was halted by the ring of Abel’s next words.
+But the sound of Abel’s next words brought Taritta’s conjecture to a halt.
 
-Before Medium, who was baring her teeth and insisting, “It’s weird!”, Abel placed a hand to his mouth and repeated, “Weird,” once more.
+Medium bared her teeth and insisted, “It doesn’t make sense!” Before her, Abel put a hand to his mouth and repeated it once again. “No sense.”
 
 “Taritta.”
 
 “Ah, wh-what is it?”
 
-“Your Mandate of Heaven is to take my life in order to spare the Empire from ruin. Is there any discrepancy?”
+“Your heavenly command is to take my life in order to avert the Empire’s destruction. Is that correct?”
 
-“—Hk.”
+“——”
 
-At the renewed question, while hesitating, Taritta nodded her head vertically.
+Hesitantly, Taritta nodded at the renewed question.
 
-That was what she had heard. The Mandate of Heaven that was said to be necessary, yet which she had been completely unable to put into practice.
+That was what she had been told. That it was necessary—the heavenly command she had been utterly unable to put into action.
 
-After confirming that, however, Abel followed up with a “Then,”
+But after confirming it, Abel went on, “Then—”
 
-“Is the ruin you know of unmistakably that thing over there?”
+“Is that, beyond any doubt, the destruction you know of?”
 
-“Eh…”
+“Huh…?”
 
-“I know there was a foresight of a ‘Great Disaster’ that would bring about the ruin of the Empire. However, are you certain that that thing is it? Is there no discrepancy?”
+“I know there was a foretelling of the Great Disaster that would bring about the Empire’s destruction. But you are certain that is what we see there. Is that correct?”
 
-Asked that, Taritta set her thoughts racing, wondering what meaning lay behind his question.
+Asked that, Taritta tried to work out what meaning the question could have.
 
-That black shadow gradually expanding from the center of the Demon City—if one did not call that horrific, terrifying, awe-inspiring existence the “Great Disaster,” what on earth would one call it?
+That black shadow, gradually spreading from the center of the demon city—that hideous, terrifying thing that inspired such dread. What could it be called if not the Great Disaster?
 
-The nightmarish sight shown to her over and over, time and time again.
+The scenes in the nightmare she was made to see again and again and again.
 
-The nightmare appealing to her every single night not to forget had made Taritta envision the coming moment of ruin countless times. That thing was unmistakably its manifestation, and yet—,
+Every night, that nightmare urged her not to forget, making Taritta envision the moment of destruction that would one day come, over and over. That thing was the very manifestation of it, and yet—
 
-“Whether that is the ‘Great Disaster’ or not…”
+“Whether that is the Great Disaster…”
 
-“Is not something you can know for certain, is it. Then what of another ‘Stargazer’?”
+“Is something you have no way of knowing. Then what of another *Stargazer*?”
 
 “Another…”
 
-Even told that, all Taritta could do was let her eyes dart about.
+Even at those words, all Taritta could do was let her gaze wander.
 
-Abel had said that “Stargazers” shared a connection with one another, yet Taritta was an exception. —No, even the word exception wasn’t right. Because her very foundation was different to begin with.
+Abel had said the *Stargazers* were connected to one another, but Taritta was an exception.—No, even calling her an exception was wrong. The very premise was different.
 
-Which meant Taritta had no idea of any other “Stargazer”—
+So there was no other *Stargazer* Taritta could think of.
 
 “Ah…”
 
-When it came to another “Stargazer,” she had run right into one just a little while ago.
+But someone who might be a *Stargazer*—she had encountered just such a person only moments earlier.
 
 “————”
 
-That gentle-looking man who had never dropped his aloof attitude, that unpleasant figure who hadn’t even given his name, had been so well-versed in her circumstances and had called Taritta the “Defilement of the Shudraq.”
+That delicate-looking man who never dropped his nonchalant manner, that unpleasant individual who had not even given his name, had been so well informed about the situation and had called Taritta the *Defilement of Shudraq*.
 
-He had known of Taritta’s sin. Most likely, through the connection shared among “Stargazers.”
+He had known Taritta’s sin. Probably through the connection between *Stargazers*.
 
-And upon seeing that “Great Disaster,” what had that man, who was a “Stargazer,” said?
+And that man, a *Stargazer*, what had he said when he saw that Great Disaster?
 
-Yes, if she remembered right, that man had said—,
+Yes, if she recalled correctly, that man had said—
 
-“He said… that thing was outside his department…”
+“That it… was outside his purview…”
 
-“—. So the ‘Stargazer’ stated thus, did he. I see.”
+“—. A *Stargazer* said that, did he? I see.”
 
 “Abel-chin?”
 
-Hearing the words Taritta let slip in a daze, Abel nodded and turned his back.
+At the words Taritta let slip in a daze, Abel nodded and turned his back.
 
-Furrowing her brows at his demeanor, Medium circled around in front of Abel and peered up into his face. Then, with a start, Medium widened her round eyes.
+Frowning at his behavior, Medium circled around in front of Abel and peered into his face. Then her round eyes widened in shock.
 
-The reason for her surprise became clear from Abel’s reaction an instant later as well.
+The reason for her surprise was clear from Abel’s reaction a moment later.
 
-Placing a palm over his own face covered by the *oni mask*, fixing his gaze on the “Great Disaster” continuing to rampage at the center of the Demon City—no, on the pitch blackness swallowing everything in its path, Abel said,
+Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the demon city—no, at the pitch-black darkness swallowing everything.
 
-“—So it is something separate from the ruin of the Empire, from that ‘Great Disaster.’”
+“—So this is distinct from the Empire’s destruction, from that Great Disaster.”
 
-Murmuring that, Abel let out a faint rumble in his throat and exhaled a short breath.
+Murmuring those words, Abel let a faint sound rise in his throat and exhaled briefly.
 
-To Taritta, who could not see his expression, that sounded just as though he had laughed.
+To Taritta, who could not see his expression, it sounded as though he had laughed.
 
-“In that case, there is no reason to stumble partway along the road. —You shall vanish from the board, uninvited one.”
+“Then there is no reason to stumble on the way.—You shall be removed from the board, interloper.”

@@ -1,0 +1,67 @@
+{
+  "role": "reviewer",
+  "agent": "/root/q042_review",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "configured_identity": {
+    "agent": "/root/q042_review",
+    "model": "gpt-6.1-sol",
+    "effort": "high"
+  },
+  "complete": true,
+  "full_source_coverage": {
+    "source": "raws_jp/arc_7/arc07_ch042_jp.md",
+    "line_start": 1,
+    "line_end": 555,
+    "english_first": true,
+    "all_source_paragraphs_compared": true
+  },
+  "candidate": "reviewed.md",
+  "candidate_sha256": "01e818f99727f4099ec08599185f39ec10f4e1e7eabb0e57146b130233441651",
+  "draft_sha256": "01e818f99727f4099ec08599185f39ec10f4e1e7eabb0e57146b130233441651",
+  "draft_unchanged": true,
+  "changes": [],
+  "change_reason": "No source-supported correction was necessary after complete English-first and bilingual review; accurate natural prose retained without a stylistic quota.",
+  "terminology_assessment": [
+    {
+      "source_lines": [
+        137,
+        159,
+        491,
+        501
+      ],
+      "source": "紅瑠璃城",
+      "english": "Crimson Lapis Castle",
+      "decision": "retain",
+      "reason": "Faithful rendering of the supplied compound proper title; no conflicting scoped reference supplied."
+    },
+    {
+      "source_lines": [
+        83,
+        137,
+        161,
+        285
+      ],
+      "source": "幼児化",
+      "english": "infantilization / infantilized",
+      "decision": "retain",
+      "reason": "Technical conceptual label accurately conveys the change into children; surrounding physical-shrinkage and restoration context makes the intended physical sense clear."
+    }
+  ],
+  "unresolved_issues": [],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "reference_lookups": [],
+  "material_remaining_weakness": null,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261110-arc07_ch042-fresh --normalize",
+    "blocking_errors": 0,
+    "checks": []
+  },
+  "timestamps": {
+    "review_started_at": null,
+    "review_completed_at": "2026-11-11T05:23:18.014010+00:00",
+    "record_created_at": "2026-11-11T05:23:18.014010+00:00"
+  },
+  "token_telemetry": null
+}

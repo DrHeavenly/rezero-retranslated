@@ -1,0 +1,85 @@
+{
+  "role": "reviewer",
+  "agent": "/root/q056b_review",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "review_completed_at": "2026-11-11T05:26:13.333515+00:00",
+  "record_created_at": "2026-11-11T05:26:13.333515+00:00",
+  "review_started_at": null,
+  "review_started_at_note": "Initial tool invocation timestamp was not available as explicit telemetry.",
+  "actual_token_telemetry": null,
+  "candidate": "reviewed.md",
+  "candidate_sha256": "d0d5ba13d0ef0d2e06815c65fffad7dc1a42cdc748dbe33fd95926d05b036a63",
+  "source": "raws_jp/arc_7/arc07_ch056b_jp.md",
+  "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+  "source_coverage": {
+    "complete": true,
+    "nonempty_source_blocks_including_heading": 508,
+    "source_units_zero_based": [
+      0,
+      507
+    ],
+    "english_read_first": true,
+    "entire_source_compared": true,
+    "truncated_read_recovered": "English draft full read was truncated; missing middle recovered with lines 385–650 before Japanese comparison. Japanese read in contiguous line spans 1–350, 351–700, 701–end, without truncation.",
+    "unread_sections": []
+  },
+  "necessary_changes": [
+    {
+      "source_unit_zero_based": 192,
+      "raw_line": 385,
+      "change": "earth dragon’s maw → dragon’s maw",
+      "reason": "Contextual handling of an internal source anomaly. In the same source unit, 羽ばたく飛竜 introduces the attacker opening its jaws toward Priscilla; the second sentence uses the demonstrative その地竜 for that same attacker. Unit 193 immediately continues the unbroken fangs/sword/throat/death action and names it 飛竜. There is no new participant or intervening transition. Neutral dragon preserves the unambiguous referent and avoids an unsupported earth/flying subtype switch without asserting the replacement flying subtype. This does not literally preserve 地. Raw is unchanged."
+    }
+  ],
+  "anomaly_handling": {
+    "source_unit_zero_based": 192,
+    "raw_line": 385,
+    "raw_token": "地竜",
+    "assessment": "Internal noun inconsistency amid explicit flying-dragon identification; contextual referent unambiguous.",
+    "translation": "dragon’s maw",
+    "raw_edited": false,
+    "material_uncertainty": false
+  },
+  "terminology_assessment": {
+    "Schult / Heinkel / Serena": "Retained; Japanese シュルト / ハインケル / セリーナ and supplied canonical spelling fit.",
+    "winged blade": "Retained for 飛翼刃; descriptive and consistent with source throwing-weapon account.",
+    "Soul Marriage Art": "Retained, italicized for conceptual 『魂婚術』.",
+    "Flying Dragon Tamer": "Retained, italicized for conceptual 『飛竜繰り』.",
+    "Flop addresses": "Retained distinctions Redhead-san, butler-kun, Miss Utakata, Miss Madelline, Princess-kun, ball-head-kun, the missus.",
+    "Shu / Pu": "Retained Utakata’s clipped シュー / プー. Uu remains her own self-reference.",
+    "foxkin": "Retained 狐人; interrupted きつね… / びと？ remains Fox… / Kin?, matching timing and intelligible formation of foxkin.",
+    "Madelline self-reference": "Retained this dragon for her self-referential 竜; plural/generic dragons remain contextual.",
+    "Madelline voice": "Retained mind for っちゃ only after the raw register break; earlier plain speech stays plain.",
+    "Rem and Holly devices": "Checked polite Rem dialogue and requests; Holly’s ノー tokens remain one final-word elongation apiece without tilde.",
+    "Emilia device": "Final すごーく retains reaaally."
+  },
+  "proposals": [
+    {
+      "scope": "glossary/arc_7.md recurring terminology",
+      "proposal": "Confirm winged blade (飛翼刃), Soul Marriage Art (魂婚術), Flying Dragon Tamer (飛竜繰り), foxkin (狐人), and Utakata clipped Shu (シュー, Schult) / Pu (プー, Priscilla).",
+      "status": "Coordinator reconciliation only; no shared references edited."
+    }
+  ],
+  "targeted_canonical_lookups": [],
+  "canonical_information_disclosure": "No additional reference files or outside English were consulted. Canonical Madelline spelling/dragonkin/voice precedent and recently settled terms were supplied in coordinator handoff; source and scoped references controlled comparison.",
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261110-arc07_ch056b-fresh --normalize",
+    "blocking_errors": 0,
+    "source_accuracy_claim": false
+  },
+  "attestation": {
+    "role": "reviewer",
+    "agent": "/root/q056b_review",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "complete": true,
+    "unresolved_material_issues": 0,
+    "recorded": true
+  },
+  "unresolved_issues": [],
+  "material_remaining_weakness": null,
+  "draft_edited": false,
+  "source_edited": false,
+  "accepted": false
+}

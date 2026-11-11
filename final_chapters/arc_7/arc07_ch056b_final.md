@@ -1,658 +1,658 @@
-# Chapter 56B — “The Flying Dragon Disaster”
+# Chapter 56B — The Flying Dragon Disaster
 
-—The instant he saw the figure of the girl standing amidst the clouds of dust and smoke, an alarm bell rang inside Flop’s head.
+—The moment he saw the girl standing amid the dust, alarm bells rang in Flop’s head.
 
-Not the real alarm bells clanging throughout Guaral, but an alarm bell struck by his own survival instinct as a living creature. It rang out clamorously, loud enough to make his head ache.
+Not the real alarm bells pealing throughout Guaral, but those sounded by his own survival instinct as a living creature. They clamored so loudly his head ached.
 
-Simply put, unlike Medium, Flop was not someone who could fight.
+To be perfectly frank, Flop was no fighter, unlike Medium.
 
-Even when he had tried to train his body a little, he had given up right away, and he had never thought of stealing away the role his younger sister had thought through and chosen in her own way after realizing that stroking her brother’s bruises had actually been causing him pain.
+Even his modest attempts to train his body had ended in failure, and he had no desire to take away the role his little sister had thought out and chosen for herself, once she realized that stroking her brother’s wounds had actually been hurting him.
 
-Therefore, he possessed neither a warrior’s intuition nor a martial artist’s eye.
+And so he possessed neither a warrior’s instincts nor a martial artist’s discerning eye.
 
-Even so—,
+Even so—
 
-“That girl is bad news.”
+“That girl is trouble.”
 
-As the girl pulled her feet out of the crater opened by the impact of her fall, he swallowed bitter saliva.
+He swallowed bitter saliva as the girl pulled her feet out of the hole her landing had gouged.
 
 “————”
 
-Narrowing the pupils of her golden eyes, the short-statured girl glared down at Flop and the others.
+The short girl narrowed the pupils of her golden eyes, looking down upon Flop and the others.
 
-Looking to be two or three years older than Schult and Utakata, the aura she wore did not fall short of Medium’s or Mizelda’s—no, of something far more dangerous than that.
+She appeared to be two or three years older than Schult and Utakata, but the air about her rivaled Medium’s or Mizelda’s—no, something far more dangerous.
 
-So much so that it felt close to the threat of the one of the “Nine Divine Generals” who had taken Mizelda’s leg.
+Indeed, it felt close to the menace of the member of the Nine Divine Generals who had taken Mizelda’s leg.
 
-“…Redhead-san, do you think you can create an opening somehow? One way or another, I want to let at least butler-kun and Miss Utakata escape.”
+“…Redhead-san, could you make an opening somehow? I want to get butler-kun and Miss Utakata away, at least.”
 
-The one to whom Flop made that whispered proposal was Heinkel, the sole person on the spot capable of serving as fighting strength.
+Flop whispered his proposal to Heinkel, the only person here who might be of use in a fight.
 
-Having cut down flying dragons and demonstrated his swordsmanship, he would surely be far more helpful in protecting Utakata and Schult than Flop acting as a meat shield.
+He had demonstrated his swordsmanship by cutting down a flying dragon. Surely he could do far more to help protect Utakata and the others than Flop could by acting as a shield of flesh.
 
-Ideally speaking, if Heinkel were strong enough to defeat that girl, nothing could be better, however.
+Ideally, of course, it would be wonderful if Heinkel were strong enough to defeat that girl.
 
 “—Hk.”
 
 “Redhead-san?”
 
-Keeping his guard up toward the girl, Flop wondered at the unresponsive Heinkel.
+Still wary of the girl, Flop wondered why Heinkel had not answered.
 
-While he hesitated to take his eyes off the threat right in front of them, coordinating with Heinkel was the top priority. Steeling his resolve, Flop stole a brief glance at Heinkel’s state.
+He hesitated to look away from the threat before him, but coordinating with Heinkel took priority. Gathering his resolve, Flop stole a glance at him.
 
-—Heinkel had his eyes wide open, beads of cold, greasy sweat covering his pale face.
+—Heinkel’s eyes were wide, and his pallid face was streaming with clammy sweat.
 
 “H-Heinkel-sama? Are you all right, sir?”
 
-“Ugh, ah…”
+“U… ah…”
 
-Flop noticing Heinkel’s abnormality and Schult noticing it happened at almost the exact same time.
+Flop and Schult noticed the change in Heinkel at almost the same instant.
 
-At the young child’s words as Schult voiced his worry for Heinkel aloud, the red-haired swordsman stiffened his cheeks, letting a soundless gasp escape his throat.
+Schult voiced his concern for Heinkel aloud. At the small boy’s words, the red-haired swordsman’s cheeks stiffened, and an inarticulate sound escaped his throat.
 
-From the side, Flop could not tell whether that reaction meant he knew the girl’s identity. Regardless of whether he did or not, however, there was one unmistakable fact.
+From the side, it was impossible to tell whether his reaction meant he knew who the girl was. Either way, however, one fact was patently clear.
 
-Namely—,
+Namely—
 
-“What’s with you? Are you scared?”
+“What is it? Are you scared?”
 
-The gaze of the narrow-eyed girl was looking down at the feet of Heinkel as he stood rooted to the spot. At his legs, which were trembling so badly at the knees that even staying standing looked uncertain.
+The girl’s narrowed gaze was directed at the feet of the motionless Heinkel. At his legs, both knees shaking so badly that even his ability to stay upright was in doubt.
 
-Present there was timidity and terror plain for anyone’s eyes to see—namely, despair.
+What lay there was fear and terror plain for anyone to see—in other words, despair.
 
-“Well, well! Young miss whom I’m seeing for the first time, could I ask you to hear me out for just a moment!”
+“Hello, hello! Young lady, we have never met, but might I have a moment of your time?”
 
-Catching a single glimpse of Heinkel’s despair, Flop immediately raised his voice loud.
+The instant Flop saw Heinkel’s despair, he raised his voice.
 
-Instantly, Heinkel’s and Schult’s shoulders jumped, and the suspicious eyes of the girl in front of them turned this way. Although a gaze alone could not kill, the sense of pressure she gave off made it feel as though it would be no wonder if hers could.
+Heinkel’s and Schult’s shoulders jumped, and the girl before them turned her suspicious eyes toward him. A look could not kill, but the pressure of hers made it seem entirely possible.
 
-Even so, rousing his spirits, Flop relaxed his cheeks, spread both hands wide, and formed a smile.
+Still, Flop rallied his courage, relaxed his cheeks, and spread both hands with a smile.
 
-“I am Flop O’Connell, a humble peddler by trade, you see. I’ve been swallowed up by quite a dreadful situation here and am thoroughly bewildered. You seem to know the circumstances much better than I do, don’t you?”
+“My name is Flop O’Connell, a humble traveling merchant. I’ve been caught up in rather a dreadful situation, and I’m at quite a loss. You seem to know more about what’s going on than I do?”
 
-“—. Collateral damage, huh? Then you’re out of luck.”
+“—Caught in the middle? Then you’re unlucky.”
 
-“Hoh, being told I’m out of luck isn’t something I’m used to hearing. There are plenty of things I lack, buuut having luck on my side is my one point of pride. Why do you say someone like me is unlucky?”
+“Oh, unlucky is not something I’m accustomed to being called. There are many things I lack, but luck is the one thing I pride myself on possessing. What makes me so unfortunate?”
 
-“I have permission to kill every last human in this city. That’s what the old geezer told me.”
+“I’m allowed to kill everyone in this city. That’s what the old geezer told me.”
 
-“Every last one, in the city.”
+“Everyone in the city.”
 
-At the girl jerking her small chin to indicate their surroundings as she answered, Flop gave a wry smile. Deep down, of course, he was far from smiling wryly, panicking for all he was worth.
+The girl jerked her little chin to indicate their surroundings as she answered, and Flop gave a strained smile. Inwardly, however, he was far beyond strained smiles; he was in a tremendous panic.
 
-If her objective was wiping out the city’s residents, where was there any room for negotiation?
+If her aim was to wipe out every inhabitant of the city, where was there room to negotiate?
 
-If only he could have a talk with the “old geezer” who had ordered her to do this, however.
+If only he could speak to this *old geezer* who had given her orders.
 
-“So far as I’ve heard, it seems that old-geezer-san said wiping out the city was a mistake, you know. How about asking the friends and comrades who came along with you once more?”
+“From what I heard, that old gentleman seems to have said wiping out the city was a mistake. Why don’t you check again with the friends or companions you’ve brought along?”
 
-“I have no friends or comrades. All the dragons have are kin, and enemies. —You’re mocking the dragons, aren’t you. Looks like you don’t know fear.”
+“I have no friends or companions. This dragon has only kin and enemies. —You’re making fun of this dragon. You seem to know no fear.”
 
-“Mocking you? Perish the thought! I’d like to get along with you, I tell you. For starters, I’d love to hear your name. Isn’t that right?”
+“Making fun of you? Nothing of the sort! I’d like us to be friends. So much so that I’d like to start by asking your name. Isn’t that right?”
 
-“T-that is right, ma’am! We would like to know your name, ma’am! I am Schult, ma’am!”
+“Y-yes, indeed, sir! I would like to know your name, miss! My name is Schult!”
 
-To the girl whose mood was starting to sour, Flop clapped his hands and sought agreement from his allies. Playing along with that, Schult raised a hand and gave his own name.
+As the girl’s temper began to sour, Flop clapped his hands and appealed to his allies for support. Schult took his cue, raising a hand and introducing himself.
 
-Having received self-introductions from both Flop and Schult, the girl furrowed the brows of her lovely face,
+Now that both Flop and Schult had introduced themselves to her, the girl furrowed the brow of her lovely face.
 
-“—Madelline Eschart. This dragon is one of the ‘Nine Divine Generals.’”
+“—Madelline Eschart. This dragon is one of the Nine Divine Generals.”
 
-“Nine… hk.”
+“Nin—Hk…”
 
-At the title of the girl—Madelline—who had matter-of-factly given her name in return, Heinkel was struck speechless.
+Heinkel was struck speechless by the title the girl—Madelline—gave in her matter-of-fact introduction.
 
-His knees, which had been trembling merely from facing her, only grew worse upon hearing the title backing up her strength. It seemed like a miracle that he had not fallen flat on his backside.
+His knees had been shaking merely from facing her; now, hearing a title that confirmed her strength, they only grew worse. It was a miracle he did not fall on his backside.
 
-For his part, Flop could not laugh at Heinkel. Because the opponent he had considered as dangerous as one of the “Nine Divine Generals” had turned out to literally be one of the “Nine Divine Generals.”
+Nor could Flop laugh at Heinkel. The person he had considered as dangerous as one of the Nine Divine Generals actually was one of the Nine Divine Generals.
 
-What was more—,
+And what was more—
 
 “—Miss Utakata.”
 
-Observing a change in the situation, Flop quietly called the name of the one who had caused that change.
+Noticing a change in the situation, Flop quietly called the name of the person responsible.
 
-Called by Flop, the girl—Utakata—was fixing Madelline in front of them with her gaze, already in motion. Unstrapping the bow from her back, she nocked an arrow and aimed squarely at Madelline.
+The girl he called, Utakata, had moved with her eyes fixed on Madelline before them. She had taken the bow from her back, nocked an arrow, and aimed at Madelline.
 
-The distance between them was seven or eight meters, a range where even her skill would not miss.
+Seven or eight meters separated them, a distance at which even she would not miss.
 
-Even so, if asked whether that gave them the upper hand, that was not the case at all.
+That did not mean, however, that they had gained an advantage. Far from it.
 
-“That enemy’s the top of the flock of flying dragons. Same as Mi before, same as Ta now. Beat that enemy, and the fighting ends.”
+“That enemy’s the top of the flying dragons’ pack. Like Mi used to be, and Ta is now. Beat that enemy, and the fighting stops.”
 
-“I-is that so, ma’am!?”
+“I-is that so, miss!?”
 
-“Most likely, Miss Utakata’s thinking is right. Assuming no other ‘Nine Divine Generals’ besides her have come here, that is.”
+“Miss Utakata is probably right. Provided no other members of the Nine Divine Generals have come with her.”
 
-When Flop stole a glance at her, Madelline did not interject into that exchange.
+Flop glanced at Madelline, but she did not interrupt.
 
-Going by her attitude up to now, she was a girl who showed a fair bit of reaction to their words. If they said something blatantly wrong, it would only be natural for her to show some sort of reaction.
+Judging by her behavior so far, she was a girl who responded reasonably readily to what they said. Had they said something plainly wrong, some sort of reaction would have been more natural.
 
-In other words, the attack on this walled city was being led by Madelline. Utakata’s assessment that defeating her would make the flying dragons pull back was surely on the mark.
+In other words, Madelline was leading the attack on this fortified city. Utakata was probably right that defeating her would allow them to make the flying dragons withdraw.
 
-The only problem was that doing so seemed utterly impossible.
+The sole problem was that it seemed utterly impossible.
 
-“You’re a warrior, you’re a warrior too, and you… aren’t running away. A warrior.”
+“You’re a warrior. You’re a warrior too. And you… aren’t running. A warrior.”
 
-“Eh… Do you mean me, ma’am?”
+“Huh… you mean me, miss?”
 
-“Yeah. You’re a warrior too.”
+“Yes. You’re a warrior too.”
 
-Abruptly pointed at and evaluated thus, Schult widened his round eyes.
+Schult’s eyes widened at being abruptly pointed to and judged that way.
 
-Having startled Schult, Madelline pointed her small hand at Utakata, Flop, and Schult in turn, pronouncing the three of them “warriors.”
+Having startled Schult, Madelline pointed her small hand at Utakata, Flop, and Schult in turn, calling all three of them *warriors*.
 
-Just like that, Madelline’s finger turned toward the last one left, Heinkel—,
+Then her finger turned toward the last of them, Heinkel—
 
-“You’re no warrior. Even though you killed dragons, you’re a coward.”
+“You’re no warrior. You killed a dragon, yet you’re a coward.”
 
-“Guh… hk.”
+“Gh… Hk.”
 
-“Draw your sword. This dragon will crush you. By the full weight of the blood you spilled.”
+“Draw your sword. This dragon will strike you down. With all the weight of the blood you spilled.”
 
-As she spoke, Madelline slowly took a single step forward toward them.
+As she spoke, Madelline slowly took one step toward them.
 
-Then, steadily and inexorably, paying no mind to being aimed at by Utakata’s arrow, Madelline’s feet closed the distance, heading straight for Heinkel, who had killed flying dragons.
+Then she strode on, paying no heed to Utakata’s arrow aimed at her, closing the distance to Heinkel, who had killed the flying dragon.
 
-“—Hit!”
+“—Hit her!”
 
-Simultaneously with her shout, Utakata’s arrow was loosed, aiming straight for Madelline’s chest. Yet flying straight and true, it was caught cleanly between two fingers of Madelline’s raised hand.
+With that cry, Utakata loosed her arrow at Madelline’s chest. But the arrow flying straight toward her was caught between two fingers of her upraised hand.
 
-Madelline did not even look toward Utakata. Her gaze was locked dead ahead on Heinkel.
+Madelline did not so much as look at Utakata. Her gaze was fixed squarely on Heinkel.
 
 “Redhead-san!”
 
 “Heinkel-sama!”
 
-Sensing the danger, Flop shouted, and Schult tried to pull Heinkel’s arm back. With Schult’s lack of strength, however, Heinkel did not budge an inch.
+Flop shouted at the danger, and Schult tried to tug Heinkel’s arm. But the boy lacked the strength to budge him.
 
-Instead, letting out a low groan at the approaching Madelline, Heinkel shook off Schult’s arm pulling at him and shoved him away.
+Instead, a sound rose in Heinkel’s throat as Madelline approached, and he shook off Schult’s hand, pushing him away.
 
-Schult landed flat on his backside, and Heinkel clenched his back teeth.
+Schult landed on his backside, and Heinkel clenched his back teeth.
 
-“Oh, oooaah… hk!”
+“O-oooaaah…!”
 
-Fierce, tremendous strength gathered in Heinkel’s hand gripping his sword. His jaw-clenching cheeks flushed red, the blood pumping to rouse himself trying to crush the cowardice shaking his legs head-on.
+Heinkel gripped his sword harder and harder. His cheeks reddened as he ground his teeth, his blood surging to rouse him, to crush head-on the cowardice trembling through his legs.
 
-Still without slowing her pace, Madelline closed the distance to Heinkel.
+Still, Madelline did not stop, drawing ever closer to Heinkel.
 
-Compared to a flying dragon, she was a girl incomparably tiny in size.
+Compared to a flying dragon, the girl was incomparably small.
 
-Against that approaching girl, Heinkel readied a single strike staking everything on his swordsmanship—.
+Against that approaching girl, Heinkel staked his swordsmanship on a single blow—
 
 “—Oh.”
 
-With a high metallic clatter, the sword slipped from Heinkel’s trembling hand and tumbled to the ground.
+With a high-pitched clang, the sword fell from Heinkel’s trembling hand.
 
-At the exact instant he should have unleashed a technique with everything he had, his arm had failed to rise, dropping his sword instead.
+At the instant he should have unleashed his all-out sword strike, his arm had failed to rise, and he had dropped the blade.
 
-And then—,
+And then—
 
-“Just as I thought, you’re no warrior.”
+“Just as I thought. You’re no warrior.”
 
-Utterly filled with contempt, Madelline’s words were slammed alongside her fist squarely into the side of Heinkel’s face.
+Madelline’s utterly contemptuous words struck Heinkel across the face along with her fist.
 
-The single blow battered Heinkel’s sturdy tall frame, sending the red-haired swordsman flying sideways with tremendous force. Crashing into a stone building with his entire body, the stone wall cracked in the shape of his silhouette.
+The blow battered his tall, muscular body, sending the red-haired swordsman hurtling sideways with terrifying force. His entire body slammed into a stone building, cracking the wall in the shape of a man.
 
-Wreathed in a gale-force wind, a single punch made Heinkel’s eyes roll back into his head.
+That punch, wreathed in a furious gale, made Heinkel’s eyes roll back with a single strike.
 
-Having driven a blow with her fist every bit as powerful in impact and roar as the boulders repeatedly dropped on the city by the flying dragons, Madelline’s anger was still not appeased.
+She had delivered a blow with her fist equal in impact and thunder to the flying dragons’ repeated bombardment of the city, yet Madelline’s anger was not spent.
 
-“Hah.”
+“Kah.”
 
-As Heinkel pitched forward, Madelline’s other fist smashed straight through the bridge of his nose. Slammed into the wall back-of-the-head first, the girl’s kick pierced into his torso as it rebounded off the stone.
+As Heinkel toppled forward, Madelline drove her other fist into his face. The back of his head slammed into the wall; as his body rebounded, the girl buried a kick in his torso.
 
-The impact blasted right through, making the house exposed to the destruction behind Heinkel collapse with a thunderous crash. Grabbing Heinkel’s leg as he was swallowed up by the dust cloud, Madelline hurled him by sheer brute force in the opposite direction.
+The impact traveled straight through him, and the house behind Heinkel collapsed with a crash. Seizing his leg as he was engulfed in dust, Madelline hurled him bodily in the opposite direction.
 
-Landing on his back on the street pavement, Heinkel’s body tumbled violently end over end. Across the street from the house that had just collapsed, the building on the opposite side caught him hard.
+Heinkel landed on his back in the street, rolling violently across the ground. This time, the building opposite the house that had just collapsed, on the other side of the street, stopped him hard.
 
-Windows shattered to pieces from the impact, the flying shards raining down upon Heinkel. Cutting countless small gashes across his entire body, the fallen Heinkel did not twitch a muscle.
+The impact shattered its windows, and the fragments rained down over Heinkel. Covered in tiny cuts, he lay without so much as a twitch.
 
 “————”
 
-Had it been Flop, that attack would have killed him on the spot.
+Those attacks would have killed Flop.
 
-Even besides Flop, it was an attack that would kill most human beings. Pummeled by a barrage of blows that even Medium might not have been able to withstand, whether Heinkel was alive or dead was unknown.
+They would have killed most people besides Flop, too. Pummeled by attacks even Medium might not have survived, Heinkel’s fate was unknown.
 
-However, Madelline, who lived by battle, would never permit such a half-baked conclusion.
+But Madelline, who made fighting her trade, would not permit such an inconclusive finish.
 
-“Craven.”
+“Craven wretch.”
 
-Murmuring in a voice that did not hide her scorn, Madelline’s hand reached toward her own back. A button on the pack slung there was undone, and immediately after, the item housed inside unfolded with a metallic clack.
+Muttering with undisguised scorn, Madelline reached behind her. She unfastened a button on the bag strapped to her back, and the item inside snapped open.
 
-It was a folded, razor-sharp blade, a long, massive weapon shaped like a pair of scissors opened wide. Flop remembered seeing something similar used in hunts by nomadic tribes who roamed the wide, grand plains.
+It was a sharp, folded blade—a long weapon shaped like a pair of scissors spread wide. Flop remembered seeing something similar used in hunting by nomads who roamed the vast, majestic grasslands.
 
-Called a “flying-wing blade,” when thrown by a skilled hand, it was a throwing weapon that circled across dozens of meters and spun right back to the thrower’s hand.
+Called a *winged blade*, it was a throwing weapon that, in skilled hands, could arc across dozens of meters and come spinning back to its wielder.
 
-However, the one Madelline had carried on her back was as large as her petite height, an edgy, specialized weapon fitted with grips for uses other than throwing as well.
+But the one Madelline carried was an innovative weapon as large as her diminutive self, fitted with a grip for uses beyond throwing.
 
-Mercilessly, she turned it toward Heinkel lying sprawled on the ground. Bare-handed punches alone had left him in that state. If he were struck with a weapon in her hands, surely nothing of his original shape would remain.
+She mercilessly turned it on Heinkel, sprawled on the ground. Her bare fists had reduced him to that state. If she struck him with a weapon, surely nothing recognizable would remain.
 
-“Won’t you stop there, Miss Madelline? I understand your anger. Having your comrades killed, you must be burning with rage. Even so, the side that was attacked has no choice but to say that fighting back when attacked can’t be helped.”
+“Please stop, Miss Madelline. I understand your anger. One of your companions was killed, and you must be burning with rage. But if one is attacked, one must defend oneself—or so those under attack must argue.”
 
-Biting his lip tight to brace himself, Flop spoke thus to Madelline’s back. Holding the flying-wing blade in hand, she answered Flop without turning around with a “Don’t get the wrong idea,”
+Biting his lip to steel himself, Flop addressed Madelline’s back. Still turned away, winged blade in hand, she replied, “Don’t misunderstand.”
 
-“Dragons are the greatest creatures in this world. If you lot bare your fangs at those dragons, it’s only natural that you get exterminated. And on top of that—”
+“Dragons are the greatest living beings in this world. If you bare your fangs at those dragons, of course you’ll be exterminated. And…”
 
-“On top of that?”
+“And?”
 
-“Having it done by a craven like this—how could I ever forgive that?”
+“How could I forgive one being killed by a craven like this?”
 
-As Madelline’s golden eyes wavered with rage, Flop grasped the reason for her irritation.
+Anger flickered in Madelline’s golden eyes, and Flop understood the reason for her irritation.
 
-Naturally, she was angry that allied flying dragons had been killed, yet even bigger than that was the fact that Heinkel, who had done it, had dropped his sword and been unable to fight.
+Naturally, she was angry that a flying dragon on her side had been killed. But the greater cause was that Heinkel, the man who had done it, had dropped his sword and failed to fight.
 
-She was furious that her comrades had been killed by an opponent beneath notice.
+She was furious that her kin had been killed by someone so utterly insignificant.
 
-Because that was an insult not only to Heinkel, but to the lives of the flying dragons he had killed—,
+That was an insult not only to Heinkel, but to the life of the flying dragon he had killed—
 
 “Uah!”
 
 “Uh!”
 
-In a split second, faster than Flop could move to stop Madelline’s action, Madelline kicked pebbles off the ground toward them. Striking the leg of Flop as he started to move and the arm of Utakata as she tried to nock her next arrow, they thwarted their actions.
+In a flash, before Flop could move to stop her, Madelline kicked pebbles from the ground toward them. They struck Flop in the leg as he started forward and Utakata in the arm as she tried to nock her next arrow, thwarting them both.
 
-In that instant, Madelline swung the flying-wing blade overhead, moving to smash Heinkel flat below her eyes.
+In the meantime, Madelline raised her winged blade to crush Heinkel beneath her.
 
-However—,
+But—
 
-“N-no, you must not—hk!”
+“N-no, you mustn’t—!”
 
-Unlike the pair struck by the pebbles, Schult, who had been outside her wariness, lunged in recklessly. Spreading both arms wide, the young boy wedged himself between Madelline and Heinkel.
+Unlike the two struck by pebbles, Schult had escaped her notice, and now he threw himself forward in desperation. Spreading his arms, the little boy forced his way between Madelline and Heinkel.
 
-Schult’s small body draped itself over Heinkel, becoming an all-too-fleeting eave defying the storm.
+Schult’s small body covered Heinkel’s, a shelter far too frail to withstand the storm.
 
-However, Madelline was not kind enough to stay her hand upon seeing the boy’s recklessness.
+But Madelline was not kind enough to stay her hand at the sight of the boy’s recklessness.
 
-“Either way, I won’t leave a single one of you alive.”
+“No one’s going to live anyway.”
 
-Madelline’s eyes narrowed, and the flying-wing blade was brought crashing down upon Schult’s head.
+Madelline narrowed her eyes, and the winged blade came crashing down upon Schult’s head.
 
 ***
 
-“—Rem! You holding up all right!?”
+“—Rem! Are you safe!?”
 
-Throwing open the great double doors, a slender woman who had burst into the mansion raised her voice.
+A slender woman flung open the great doors and called out as she rushed into the mansion.
 
-Raising her face at that familiar voice, Rem, who had been rushing about the hall, answered with a “Yes!”
+At the familiar voice, Rem looked up from hurrying about the hall and answered, “Yes!”
 
-“Kuna-san! And Holly-san too!”
+“Kuna-san! And Holly-san!”
 
-“So glad you’re saaafe! Geez, the whole town is in a huge uproar everywhere and it’s awfuuul!”
+“I’m so glad you’re saaafe! The whole town’s in such an uproar, it’s terriiible!”
 
-Directly in front of the wide-eyed Rem, coming running over with two sets of footsteps—one light and one heavy—were the pair from the “People of Shudraq” stationed in the city, Kuna and Holly.
+With her eyes wide, Rem watched two members of the People of Shudraq stationed in the city, Kuna and Holly, run toward her, one set of footsteps light, the other heavy.
 
-Hearing the voices of the two of them, Rem relaxed the corners of her eyes in slight relief,
+Hearing their voices, Rem’s eyes softened with a little relief.
 
-“I am glad that the two of you are safe as well. Are you injured anywhere?”
+“I am glad you are both safe, too. Are you hurt?”
 
-“We’re doing just fine, for now anyway. Just…”
+“We’re doin’ fine, for now. Only…”
 
-“…Everyone’s gotten all banged uuup.”
+“…Everyone’s hurt so baaadly.”
 
-Lowering the pitch of their voices, the pair looked around the hall where Rem had been rushing about and murmured thus.
+Their voices lowered as they murmured, surveying the hall Rem had been rushing about.
 
-All around the three of them, residents who had suffered harm and been injured in the chaos breaking out across the city were being carried in one after another, giving the hall the appearance of a treatment clinic where volunteers were helping tend to their wounds.
+All around them, residents injured in the chaos that had overtaken the city were being carried in one after another. Volunteers helped treat them, making the place resemble a treatment clinic.
 
-So long as the wounds suffered were shallow, they could be dealt with using sutures and bandages. However, in cases where someone had suffered a grave, life-threatening wound—,
+If a wound was shallow, stitches or bandages would suffice. But if someone had suffered a grave, life-threatening injury—
 
-“Because I am the one who must answer them…”
+“I have to answer that need…”
 
-Biting her lip tight, Rem clenched her own hand.
+Rem bit her lip hard and clenched her hand.
 
-On her right hand, opposite the one gripping her cane, blood that did not belong to Rem herself was already caked thick. Blood plastered on so heavily that no matter how much she wiped and wiped, it could not be wiped away.
+Her right hand, the one not holding her cane, was already crusted with blood that was not her own. Blood caked on so thickly that no matter how often she wiped it, she could not wipe it away.
 
-Right after Rem and Priscilla had spotted the flock of flying dragons from the bathhouse balcony, the black dots closing in from afar had turned into a threat in the blink of an eye and begun their attack on the city.
+Soon after Rem and Priscilla spotted the flock of flying dragons from the bath’s terrace, the black specks approaching from afar had rapidly become a threat and begun attacking the city.
 
-Some of the flying dragons dropped massive boulders from the sky, while other flying dragons snatched fleeing people up from the ground, carrying out a cruel hunt by likewise hurling them down from high up in the air.
+Some of the flying dragons dropped boulders from the sky. Others hunted cruelly, snatching fleeing people off the ground and likewise dropping them from great heights.
 
-Against either attack, citizens who possessed no strength to fight were nothing more than easy prey.
+Against either form of attack, civilians with no power to fight were nothing more than ideal prey.
 
-People exposed to such harm coming rushing in to use this place as an evacuation shelter and treatment clinic was the reason for the mansion’s current gruesome state.
+The victims were rushing to this mansion as both shelter and treatment clinic. That was the reason for its present dreadful state.
 
-Rem had thought Priscilla would surely be furious if the mansion ended up in a state like this, however—,
+Rem had thought Priscilla would be furious to see it like this, but—
 
-*“From the very beginning, I requisitioned this mansion in order to establish the whereabouts of our precious healer clearly and securely. I have already ordered Zikr and the others to send the wounded here.”*
+“I commandeered this mansion in the first place to establish a clear, well-fortified location for our precious healer. I have also ordered Zikr and the others to send the wounded here.”
 
-*“I-is that how it was…!?”*
+“I-is that what you were doing…!?”
 
-*“What is it, did you seriously imagine I seized the mansion purely for the sake of the bathhouse? Properly speaking, it was for the sake of both the bathhouse and the spaciousness of the mansion.”*
+“What, did you actually believe I seized the mansion for its bath? To be precise, I sought both the bath and the mansion’s ample space.”
 
-—Such an exchange had taken place, it should be added.
+Let it be added that this exchange had taken place.
 
-In any case, Priscilla permitted bringing the injured into the mansion. Apparently, she had already passed word of it to Zikr, Mizelda, and the other key figures in the city as well.
+At any rate, Priscilla permitted the injured to be brought into the mansion. Apparently, she had informed Zikr, Mizelda, and the other leading figures in the city as well.
 
-“Why she did not tell me, the most important person involved, I do not understand, however…!”
+“Then I do not understand why she did not tell me, the person it all depends on…!”
 
-Since she doubted she would get a decent answer back, Rem had not pressed her on that point.
+Rem did not pursue the matter, since she doubted she would receive a decent answer.
 
-Above all, Rem had no time to spare for Priscilla’s childishness or playful mischief. After all, injured people requiring Rem’s hands were being carried in non-stop, one after another.
+Above all, Rem had no time to indulge Priscilla’s childish whims or mischief. Injured people who needed her hands were being carried in one after another, without a pause.
 
-“As for the two of you, Kuna-san and Holly-san…”
+“Kuna-san, Holly-san, the two of you…”
 
-“The chieftain… Ah! Not anymooore! The former chieftain, Mizelda, told us to cooome!”
+“The chief… Ah! She’s not the chief anymooore! The old chief, Mizelda, told us to cooome!”
 
-“More dead folks means morale drops. Losing folks who can fight is bad news too, so we’re on babysittin’ duty for Rem, basically. More importantly…”
+“More deaths’ll lower morale. Can’t have fewer people able to fight, either, so we’re here to babysit you. More to the point…”
 
-Cutting off her words once there, Kuna narrowed her slit-like eyes. As Rem stiffened slightly at that sharp presence, Kuna jerked her chin toward the mansion packed with the injured,
+Kuna broke off, narrowing her long eyes. Rem stiffened a little at her sharp air, and Kuna jerked her chin toward the mansion full of wounded.
 
-“What about that princess you’re looking after? Don’t tell me she’s kicking back in her room with all this ruckus going on.”
+“Where’s that princess lookin’ after you? Don’t tell me she’s loungin’ in her room with all this goin’ on.”
 
-“If she is, she’s a huge sleepyheaaad. Even if I was sleeping on a full stomach, with all this noise even I would wake uuup.”
+“If she is, she’s such a sleepyheeead. Even I’d wake up with all this noise, even if I was asleep with a full beeelly.”
 
-Questioned by two standards of slightly differing urgency, Rem shook her head side to side at the pair’s doubt.
+Asked this by the two women, whose measures of urgency differed somewhat, Rem shook her head.
 
-Certainly, Priscilla possessed a haughty, arrogant, thoroughly self-centered personality, so Rem could understand the pair worrying about her whims, however.
+Certainly, Priscilla was arrogance incarnate and selfish to the core, and Rem could understand their concern over her capriciousness.
 
-“Despite how she acts, Priscilla-san is a surprisingly reliable person.”
+“Priscilla-san is surprisingly dependable, despite appearances.”
 
-It happened immediately after Rem evaluated the unseen Priscilla thus.
+It was just after Rem offered that appraisal of the absent Priscilla.
 
-“——Hkk!!”
+“—Hkk!!”
 
-With a high whistling sound like a gale tearing between buildings, something plummeted headfirst into the mansion’s front courtyard.
+With a high-pitched sound like a powerful wind rushing between buildings, something plummeted into the mansion’s front garden.
 
-Sending up a tremendous cloud of dust and tearing up the lawn was the massive body of a winged dragon that had failed its landing from high in the sky. Measuring roughly four meters across with its wings spread wide, the flying dragon botched its landing with an unsightliness as though it had just flown through the sky for the very first time.
+The huge body of a winged dragon gouged up the lawn in a tremendous cloud of dust, having failed to land from above. With a wingspan of roughly four meters, the flying dragon bungled its landing as clumsily as if it had only just learned to fly.
 
-Small wonder, however.
+But that was hardly surprising.
 
-Even the basics of landing that it would ordinarily have judged by experience and instinct could hardly be performed properly with its head smashed flat.
+With its head smashed flat, even the fundamentals of landing, which it would ordinarily have judged through experience or instinct, could hardly have served it well.
 
-And right beside the corpse of the crashed flying dragon, a figure from the heavens touched down. With the hem of her red dress fluttering and a crimson treasured sword hanging in her hand was the beauty—Priscilla.
+Then a figure landed from the sky beside the fallen flying dragon’s corpse. Her red skirts fluttering, a crimson jeweled sword hanging from her hand, it was the beautiful Priscilla.
 
-“Using me as a vanguard to clear the way, is it. This debt will cost you dearly, Rem.”
+“To use me to clear your path. This debt shall cost you dearly, Rem.”
 
-“Thank you very much. With my heartfelt gratitude, I shall wash your hair.”
+“Thank you very much. I will wash your hair with my heartfelt gratitude.”
 
-“What audacity, thinking to settle it with that. I forgive you. It pleases me.”
+“What audacity, to think that will settle it. I permit it. You please me.”
 
-Responding magnanimously through the open double doors, Priscilla accepted Rem’s answer.
+Responding magnanimously through the open doors, Priscilla accepted Rem’s answer.
 
-For some time now, making full use of her extraordinary physical abilities like that, Priscilla had been cutting down the flying dragons flying in to target the mansion, turning the tables on them.
+For some time now, Priscilla had been using her extraordinary physical abilities like this to cut down the flying dragons attacking the mansion, slaying them in return.
 
-Witnessing a glimpse of that firsthand, even Kuna and Holly could not hide their astonishment.
+Witnessing part of that performance, even Kuna and Holly could not conceal their astonishment.
 
-At the pair’s reaction, for whatever reason Rem felt a tiny bit proud. Even so, Priscilla facing the flying dragons was not entirely without points of concern.
+For some reason, their reactions made Rem feel a little proud. Still, Priscilla’s confrontation with the flying dragons was not entirely free of worry.
 
-The greatest factor behind that was the beautiful red treasured sword she held in her hand—,
+The greatest cause was the beautiful red jeweled sword in her hand—
 
-“Priscilla-san, how is the condition of the Yang Sword…”
+“Priscilla-san, how is the Yang Sword…”
 
-“As you can see, the sun disk is clouded. For a short while now, this is a dull blade that cannot be called a sword. Then again—”
+“As you see, the sun has dimmed. For a little while, this is a blunt thing unworthy of the name of sword. Though…”
 
-Revealing some sort of malfunction with the “Yang Sword,” Priscilla turned around to look behind her.
+Revealing some sort of trouble with the Yang Sword, Priscilla turned around.
 
-In a split second, a flapping flying dragon aimed for Priscilla’s back, opening its jaws wide to sink its fangs ferociously into her. Straight into the flying dragon’s maw, Priscilla mercilessly thrust the dulled Yang Sword.
+At that instant, a flying dragon flapped toward her back, opening its mouth to sink its fangs into her. Priscilla mercilessly drove the dulled Yang Sword into the dragon’s maw.
 
-Fangs snapped, the tip of the Yang Sword pierced straight through the back of the flying dragon’s throat, and carried by its own momentum, the dragon breathed its last.
+Its fangs snapped, the Yang Sword’s tip pierced deep through the flying dragon’s throat, and the dragon died with its momentum carrying it on.
 
-“In my hands, even with a dull blade that cannot cut, winged dragons are nothing to speak of.”
+“In my hands, even with a blunt blade that cannot cut, a winged dragon is nothing.”
 
-Swinging her sword, Priscilla flung the massive body of the slain flying dragon to the edge of the courtyard. Having effortlessly driven back the threat, she then noticed Kuna and Holly standing beside Rem.
+With a swing of her sword, Priscilla tossed the huge corpse of the flying dragon to the edge of the garden. Having effortlessly repelled the threat, she noticed Kuna and Holly standing beside Rem.
 
-“The Shudraq, is it. You have come to protect Rem, no doubt.”
+“Shudraq. You have come to protect Rem, have you not?”
 
-“Priscilla-san, the two of them came to help the injured…”
+“Priscilla-san, they have come to help the injured…”
 
-“Do not mistake the essence of things with pretty words. Of what use are the wounded on a battlefield? Who holds the greatest value here? If not me, it is you.”
+“Do not let pretty words blind you to the truth. What use are the wounded on a battlefield? Who here has the greatest value? If it is not I, then it is you.”
 
 “—Hk.”
 
-Having her objection snapped cleanly back at her, Rem choked on her breath. Affirming Priscilla’s ruthless assessment, however, Kuna nodded with a “That’s right.”
+Her objection sharply rebuffed, Rem’s throat tightened. But as if to affirm Priscilla’s cold assessment, Kuna nodded. “That’s right.”
 
-“Protecting Rem is our job. And Rem’s job is…”
+“Protectin’ you’s our job. And your job is…”
 
-“Making sure as few people die as possibleee!”
+“To make sure as few people as possible diiie!”
 
-Holly’s cheerful words backed up Kuna’s quiet words.
+Holly’s cheerful words lent support to Kuna’s quiet ones.
 
-Burned by the pair’s words and Priscilla’s gaze, Rem deeply admonished herself. Feeling sorry for herself that she was not in such an important position belonged to yesterday and no further.
+Burned by their words and Priscilla’s gaze, Rem sternly admonished herself. The days when she could pity herself for having no particularly important place had ended yesterday.
 
-She could no longer indulge herself in her position. Above all, Rem herself had wished for this.
+She could no longer take refuge in her position. Above all, Rem herself had wished for this.
 
-“I will fight my own battle. Kuna-san, Holly-san, please take care of me!”
+“I will fight my own battle. Kuna-san, Holly-san, I am counting on you!”
 
 “Yeah.”
 
-“Leave it to uuus!”
+“Leave it to meee!”
 
-To Rem’s resolve-filled answer, Kuna and Holly nodded with reliable smiles.
+Kuna and Holly answered Rem’s resolve with nods and reassuring smiles.
 
-Feeling her spirits lifted by the two of them, Rem looked toward Priscilla. Priscilla had been defending the mansion until guards capable of protecting Rem arrived, however—,
+Her spirits buoyed by the two women, Rem looked toward Priscilla. She had been defending the mansion until guards capable of protecting Rem arrived, but—
 
-“You are going out, are you not.”
+“You are leaving, are you not.”
 
-“It would appear there are many fronts that cannot hold without me. If it is Zikr, he doubtless knows how to parcel out insufficient fighting strength, yet it falls short for defying the enemy’s main force.”
+“It seems there are many situations which cannot be resolved without me. Zikr should understand how to deploy his insufficient forces, but they will not suffice against the enemy’s main strength.”
 
-“By the enemy’s main force, you mean…”
+“The enemy’s main strength…”
 
-“—Needless to say, one of the ‘Nine Divine Generals,’ no doubt.”
+“—One of the Nine Divine Generals, of course.”
 
-At Priscilla’s answer with one eye closed, Rem gulped in her throat.
+At Priscilla’s answer, delivered with one eye closed, Rem swallowed.
 
-The existence of the “Nine Divine Generals” was a crucial factor swaying the tide of war in this Empire. In order to secure even a single one more of them, Subaru, Abel, and the others had set off for Chaosflame.
+The Nine Divine Generals were a crucial factor determining the course of the conflict in this Empire. Subaru, Abel, and the others had set out for Chaos Flame to secure as many of them as possible.
 
-Despite that, for one of the “Nine Divine Generals” to attack this city meant—
+And yet one of the Nine Divine Generals was attacking this city.
 
-“Naturally, this one too is doubtless one who has sided with the enemy camp. More and more, the situation in which Abel is placed appears to be at a disadvantage. What a loose foundation he built for himself.”
+“Naturally, this must be another who has sided with our opponents. Abel’s position appears to be growing ever worse. What a flimsy foundation he built for himself.”
 
-“Regarding that point, because I do not know much about how Abel-san worked, I cannot say anything. If he spent his days acting like that, I believe it must have been very hard on those around him, however…”
+“I cannot comment on that, since I do not know much about Abel-san’s work. But if he always behaved like that, I imagine those around him had a difficult time…”
 
-While Rem had various thoughts about Subaru, she did not think Abel’s attitude was anything praiseworthy either. Conspicuously high-handed on the grounds of his cleverness, foresight, and familiarity with the circumstances, Abel was someone the memoryless Rem struggled to deal with.
+Rem had various misgivings about Subaru, but she did not consider Abel’s attitude praiseworthy either. His conspicuously high-handed behavior, justified by his intelligence, foresight, and knowledge of their circumstances, made him difficult for Rem to deal with, lacking as she did any memories to stand on.
 
-If he had stood at the pinnacle of the nation, surely there had been a great many people around him. She could hardly imagine that every last one of them had understood Abel’s thinking and readily obeyed him.
+If he had stood at the pinnacle of a nation, he must have had many people around him. She could scarcely believe all of them understood Abel’s thoughts and readily obeyed.
 
-And so, a rebellion had been raised against him. However—,
+That was why a rebellion had occurred. But—
 
-“Using that as a reason to let something this terrible pass unchallenged…!”
+“To think that could justify allowing something this terrible…!”
 
-*It must never be allowed*, appealed the gaze of Rem as she built herself up atop a fragile foundation.
+It must not be allowed. So said the gaze of Rem, who was building herself upon a fragile foundation.
 
-At that single voice squeezed out by Rem, whatever Priscilla thought of it, she let out a soft “Hmph” of a laugh. When Rem widened her eyes at that reaction, Priscilla turned her back as though that smile had never happened,
+Whatever she thought of Rem’s strained cry, Priscilla gave a soft chuckle. When Rem’s eyes widened at that reaction, Priscilla turned her back as if she had never smiled.
 
-“This flock of flying dragons cannot be explained by a mere ‘flying-dragon handler.’ In all likelihood, it is without fail a First General who sprouted while I was away. Going by what that Serina said, it would be the one called the ‘Flying Dragon General.’”
+“This flock of flying dragons cannot be explained by a *Flying Dragon Tamer*. Almost certainly, this is a First General who sprang up in my absence. According to that wretch Serina, it should be someone called the Flying Dragon General.”
 
-“If I recall, ‘Nine’… Is that person somewhere in this town as well…”
+“If I recall correctly, the Nine… That person is somewhere in this city, too…”
 
-“—City Hall.”
+“—The city hall.”
 
 “————”
 
-“Unless the enemy is a fool, they will aim there. After all, cutting straight across the sky leads directly to that spot. There is no reason for them to go out of their way to overlook the command post.”
+“If the enemy is not a fool, that is where they will strike. After all, they need only cross the sky to reach it in a straight line. There is no reason to deliberately overlook the command post.”
 
-Told that as though it were only natural, for a brief instant a blank space slipped into Rem’s consciousness.
+At words spoken as though they were only obvious, Rem’s mind went blank for an instant.
 
-Once information flowed into that blank space, however, her chest was immediately struck by the urgency of the situation. And what made Rem panic on top of that was Priscilla’s unhurried attitude.
+But as information flowed into that blank, the urgency of the situation struck her in the chest. And what flustered Rem further was Priscilla’s unhurried manner.
 
-“T-the command post being attacked is a terrible crisis, is it not!? Priscilla-san!”
+“I-if the command post is going to be attacked, that is a serious problem! Priscilla-san!”
 
-“Fool. Plump though he may be, Zikr too is a ‘General’ of the Empire despite appearances. He will not die in vain for nothing. Nor is he foolish enough to keep only those who cannot fight by his side.”
+“Fool. Plump though he may be, Zikr is an imperial General. He will not simply die to no purpose. Nor is he foolish enough to surround himself with those who cannot fight.”
 
-“That is… ah. S-speaking of those who cannot fight, what about Schult-san!?”
+“That is… ah. S-speaking of those who cannot fight, Schult-san!”
 
-The thought of the boy who had left the mansion before she and Priscilla began bathing made Rem grow frantic.
+The thought of the boy who had left the mansion before she and Priscilla began bathing sent Rem into a panic.
 
-Earnest yet clumsy, Schult was a fragile existence who possessed even less strength than those who needed Rem’s help.
+Earnest but clumsy, Schult was a fragile being with even less strength than those who needed Rem’s help.
 
-And that Schult had been cast out into the middle of this utterly chaotic city.
+And that Schult had been cast out into this city in utter turmoil.
 
-If he had linked up with some reliable adult, that would be fine, yet if he had not—
+She hoped he had met up with an adult he could rely on, but if he had not…
 
-“Priscilla-san! Please hurry, please go quickly!”
+“Priscilla-san! Please go, quickly, quickly!”
 
-“Your duty ought to be earnestly praying for my safety, at the very least. To begin with, even without your fretting so, Schult will not die so easily.”
+“At the very least, your duty should be to pray devotedly for my safety. In any case, there is no need for such haste. Schult will not die so easily.”
 
-“Eh…?”
+“Huh…?”
 
-Snorting at Rem as she frantically waved her hands, Priscilla answered thus with a casual air.
+Priscilla snorted at Rem’s frantic wave, answering as though it were nothing.
 
-Not understanding the meaning of Priscilla’s words, Rem furrowed her brows. Naturally, Kuna and Holly too wore faces with no inkling of what she meant, picturing the exact same young child in bewilderment.
+Rem frowned, unable to understand what she meant. Naturally, Kuna and Holly looked equally bewildered, picturing the same little boy without a clue as to her meaning.
 
-When cuteness and earnestness were Schult’s only weapons, on what grounds could she pronounce him safe?
+On what grounds did she pronounce Schult safe, when his only weapons were his cuteness and earnestness?
 
-Bathed in the questioning gazes of Rem and the others, Priscilla rested a hand on the mansion doors, moving to keep the flying dragons’ raid away from this place as she said,
+Under their questioning gazes, Priscilla laid a hand on the mansion’s door. As she moved to shut them away from the flying dragons’ onslaught, she said—
 
-“—Because through that adorableness and earnestness of his, that boy won my favor.”
+“—For he has won my favor with that loveliness and devotion.”
 
-So she answered, and the doors of the mansion closed shut.
+And with that answer, the mansion’s doors closed.
 
 ***
 
-A fierce, dull thud echoed out, and Flop tasted the sensation of his soul being shattered by his own helplessness.
+A violent, dull sound rang out, and Flop felt his own helplessness shatter his soul.
 
-His feet stopped by the pain of the pebble, it was a tragedy where he had not even been able to reach out a hand.
+A tragedy in which pain from a pebble had stopped him in his tracks, leaving him unable even to reach out a hand.
 
-It was an ending from which he wanted to squeeze his eyes shut, turn his face away, and distance himself—yet Flop did not do so. He felt that doing so would be running away from the responsibility of his helplessness in being unable to do anything.
+He wished he could simply close his eyes and turn his face away from that outcome, but Flop did neither. To him, that would be shirking responsibility for his own inability to do anything.
 
-At the very least, he had to see the result of what he had done, and what he had failed to do, through to the end.
+At the very least, he had to witness the outcome of what he had done, and what he had failed to do.
 
-Because he held that modest resolve, Flop did not avert his eyes.
+It was that modest resolve which kept Flop from looking away.
 
-And then—,
+And then—
 
-“…What’s with you?”
+“…What are you?”
 
-Having swung the flying-wing blade in her hand down, Madelline had intended to cleave her prey in two with its razor-sharp edge.
+Madelline had swung down the winged blade in her hands, seeking to cleave her prey in two with its sharp edge.
 
-Unmistakably, she had tried to slice both the despised Heinkel and Schult, who had tried to shield him, cleanly in half together. She had certainly not stayed her hand partway through.
+Without question, she had tried to cut both Heinkel, whom she scorned, and Schult, who sought to protect him, clean in half. Nor had she halted her hand partway through.
 
-And yet—,
+And yet—
 
-“Uuh, uuuuh…!”
+“Ngh, nnghh…!”
 
-Draped tightly over the fallen Heinkel, Schult clenched his teeth and groaned.
+Schult lay over the fallen Heinkel, groaning through tightly clenched teeth.
 
-His body had neither been torn apart nor crushed flat. Yet Madelline’s blow ought to have squarely caught the back of Schult’s head and smashed it to pieces.
+His body had been neither torn apart nor crushed. Yet Madelline’s blow had certainly struck the back of Schult’s head and should have shattered it.
 
-In fact, Flop too had seen it score a direct hit, and had heard the dull sound of impact with his own ears.
+Indeed, Flop had seen the direct hit with his own eyes and heard the dull impact with his own ears.
 
-However, what had echoed out had strictly been a dull thud.
+But a dull sound was all that had rung out.
 
 “——?”
 
-Comparing her own weapon and the back of Schult’s head with a puzzled look, Madelline tilted her head. And keeping her head tilted, Madelline brought the flying-wing blade crashing down onto Schult once again.
+Madelline tilted her head, looking curiously from her weapon to the back of Schult’s head and back again. Then, her head still tilted, she brought the winged blade down on him once more.
 
-Once, twice, three times, four times, over and over in rapid succession—,
+Once, twice, three times, four—again and again in quick succession—
 
-“W-won’t you stop!? You can see he’s in pain!”
+“S-stop that! You’re hurting him!”
 
-“That’s what’s weird! This dragon meant to kill him. Why isn’t he dying?”
+“That’s what’s strange! This dragon meant to kill him. Why isn’t he dying?”
 
-“That’s… maybe deep down you don’t actually want to kill people, and that feeling is making you slacken the strength in your hands right before the weapon hits… Gwah!”
+“Well… perhaps your wish not to kill anyone is making you loosen your grip just before the weapon hits… gah!”
 
-“Don’t mock the dragons!”
+“Don’t make fun of this dragon!”
 
-Saying it made no sense at all, Madelline’s anger turned upon Flop.
+Madelline’s anger at the incomprehensible situation turned upon Flop.
 
-Kicking a rock larger than the pebble that had stopped Flop’s movements earlier, she slammed it into Flop’s chest and sent him flying backward.
+She kicked a stone larger than the pebbles she had used to stop him earlier, striking Flop in the chest and knocking him backward.
 
-Feeling his sternum creak, Flop became unable to breathe properly.
+His breastbone creaked, and Flop could no longer breathe properly.
 
-Even so—,
+But—
 
-“I-it hurts, it hurts, ma’am… hk.”
+“I-it hurts, it hurts…!”
 
-As a matter of fact, despite being beaten over and over with a razor-sharp blade, Schult was groaning in pain without losing his life. That bizarre occurrence finally lit the fuse on Madelline’s temper.
+The fact remained that, despite being struck repeatedly with a sharp blade, Schult was moaning in pain but still alive. At last, that bizarre occurrence set fire to Madelline’s temper.
 
-Grinding her fangs, Madelline grabbed Schult’s peach-colored hair with her hand and hauled his body up.
+Madelline ground her teeth, seized Schult by his pink hair, and hauled him up.
 
-And then,
+Then—
 
-“Just what are you hiding… hk.”
+“What in the world are you hiding…?”
 
-“~~Hk.”
+“Nnngh!”
 
-Hauled up by brute force, Schult’s throat let out a pained cry. Yet the reaction of Madelline as she turned eyes burning with rage upon Schult surpassed even that.
+Wrenched upright, Schult gave a cry of anguish. But Madelline’s reaction as she turned her furious eyes upon him surpassed even that.
 
-Widening her golden eyes, Madelline’s lips trembled violently. Through eyes watering from pain, Flop too witnessed the reason she had reacted like that firsthand.
+Madelline’s golden eyes widened, her lips trembling. Flop, his own eyes watering with pain, also witnessed the reason for her reaction.
 
-A dramatic change had taken place in the appearance of Schult after he was hauled up.
+A dramatic change had come over Schult as he was pulled upright.
 
-And that change was—,
+That change was—
 
-“—Shu’s eyes are burning.”
+“—Shu, your eyes are burning.”
 
-The concise description voiced by Utakata, who had seen the exact same thing, hit the nail on the head.
+Utakata, who saw the same thing, put it plainly and accurately.
 
-While Utakata’s observation made no sense at first glance, no other description came to mind. Even from Flop’s eyes, he was in the exact state her words described.
+Her observation seemed nonsensical at first, but no other way of describing it came to mind. In Flop’s eyes, too, it was literally true.
 
-Of all things, both of Schult’s red eyes had lit up with flickering flames.
+Incredibly, flickering flames had kindled in both of Schult’s red eyes.
 
-“Eh, eh, eh…”
+“Huh, huh, huh…”
 
-However, Schult himself, who had been pointed out like that, seemed unaware of it, blinking his eyes with a face that did not understand the reaction of those around him. Sweeping his gaze around just like that, in order to check his own face that everyone was staring at, Schult peered into the blade of the flying-wing blade thrust before him.
+Schult himself, however, seemed unaware of this. He blinked, unable to understand the reactions around him. Then he looked about and peered into the winged blade held before him, trying to inspect the face everyone was staring at.
 
-Although Schult’s face reflected in the curved blade must have been distorted, the flames burning in his twin eyes appeared to be clearly visible.
+The curved blade must have distorted his reflection, but he seemed to see clearly the flames burning in his eyes.
 
-“W-what is this, ma’am!? H-hot! Ah! It is not hot, ma’am!”
+“W-what is this!? Ah, it is hot! Ah! It is not hot!”
 
-Putting his hands to his own face, Schult appealed that he could not feel the heat of the flames at all.
+Putting his hands to his face, Schult protested that he could not feel the flames.
 
-Apparently his face had not suddenly burst into flames, yet the cause of it was utterly unknown. However, Flop and the others were the only ones bewildered that it made no sense.
+Apparently, his face had not suddenly been burned, but the cause was utterly unknown. Yet Flop and the others were the only ones bewildered by its meaning.
 
-Peering into Schult’s face and stiffening her cheeks in astonishment, Madelline recognized the flames burning in the young child’s twin eyes.
+Peering into Schult’s face with her own cheeks stiff in astonishment, Madelline recognized the flames burning in the little boy’s eyes.
 
-And so, she shouted out what she recognized:
+And so she shouted what had come to mind.
 
-“Don’t tell me you’re kin to that fox person, datcha!?”
+“Don’t tell me you’re kin to that foxkin, mind!?”
 
 “Fox…”
 
-“…person?”
+“Kin?”
 
 “——?”
 
-At the shout of the shaken Madelline, the three who had no inkling of what she meant blinked their eyes.
+The three blinked at the agitated Madelline’s cry, which meant nothing to them.
 
-Leaving them no room to wonder at Madelline’s tone of voice suddenly breaking down just now, she was struck by fierce shock and confusion as she stared at Schult.
+She had no attention to spare for the sudden lapse in her own manner of speaking. Struck by intense surprise and confusion, she stared at Schult.
 
-Her hand gripping Schult let go, and with a “Wah,” the boy pitched forward and fell. Before the boy draped over Heinkel once again, Madelline kicked hard off the ground.
+Her hand released him, and the boy toppled forward with a “Wah!” As he fell over Heinkel once again, Madelline kicked the ground hard before him.
 
 “————”
 
-In a single breath, Madelline’s figure leapt high into the sky above the street.
+In a single breath, Madelline sprang into the air above the street.
 
-From the suddenness and momentum of it, to Flop it even looked as though her figure had vanished into thin air. However, the ground she had stomped caved in violently, and the building she used as a foothold to gain acceleration collapsed.
+So sudden and swift was her movement that to Flop she seemed to vanish. But the ground she had kicked caved in violently, and the building she had used as a foothold to gain speed collapsed.
 
-Rising straight up into the sky like that, with both arms Madelline swung the flying-wing blade high overhead with all her might.
+Having risen into the sky, Madelline drew the winged blade back with all the strength of both arms.
 
-“Getting in the dragon’s way again, datcha…! Disappear, datcha, nuisance—!!”
+“Getting in this dragon’s way again, mind…! Disappear, you nuisance, mind—!!”
 
-As her cry of rejection echoed high and loud, the downward-swung flying-wing blade hurtled ferociously toward the ground.
+Her cry of rejection rang high, and the winged blade she swung down hurtled savagely toward the ground.
 
-While the mechanism was the same as the flying dragons dropping boulders, the power poured into it was on a different order of magnitude altogether. Above all, unlike the massive boulders dropped without aiming, the blade was aiming to cleave Schult’s body cleanly in two.
+The principle was the same as the flying dragons’ bombardment, but the force behind it was orders of magnitude greater. More importantly, unlike the boulders hurled without a precise aim, the blade was meant to split Schult’s body in two.
 
-By whatever principle, Schult’s body had grown tough and sturdy.
+Through some unknown means, Schult’s body had become sturdy.
 
-When he had been beaten over and over, however, Schult had said that it hurt. He had not acquired an invincible body where the impact did not get through at all.
+But as he had been struck again and again, Schult had said it hurt. He had not become invincible, impervious to the impacts.
 
-Much less when, no matter how sturdy his body might be, a child had cried out that *it hurts*—,
+Besides, however sturdy his body might be, if a child cried that he was in pain—
 
-“If I don’t go, Medium will be furious with me!”
+“Medium will be angry with me if I don’t go to him!”
 
-Enduring the creaking pain in his chest, Flop dashed toward Schult on impulse.
+Enduring the creaking pain in his chest, Flop had rushed toward Schult before he knew it.
 
-He did not know how much of a shield his own body would be against that attack. Yet if it weakened the momentum by even the tiniest fraction and saved Schult, that would be more than enough.
+He did not know how much of a shield his body could offer against that attack. But if it slowed the weapon even a little and Schult survived, that would be more than enough.
 
-With no room to think any further than that, Flop exposed his body to the threat of the flying-wing blade,
+Without even the leisure to think that far, Flop exposed himself to the winged blade’s menace.
 
 “—Well done.”
 
-For whatever reason, that voice—which was not particularly loud—was heard with crystal clarity, and a fierce light of impact clashing against impact seared Flop’s eyes.
+Somehow, though the voice was not particularly loud, he heard it clearly, and a fierce light born of colliding impacts seared Flop’s eyes.
 
 “————”
 
-It was the brilliance born from a bright-red treasured sword colliding dead-on from the side against the flying-wing blade plummeting straight down from overhead as it spun at high speed.
+That radiance came from a brilliant red jeweled sword striking the winged blade directly from the side as it spun down at high speed from overhead.
 
-Crimson light exploded silently, giving Flop the illusion that his entire body had been bathed in a gust of wind.
+Crimson light burst soundlessly, and Flop felt as though wind had swept over his entire body.
 
-When that passed, what sounded next was the dull thud of flesh striking flesh.
+When it was over, the next thing he heard was the dull sound of flesh striking flesh.
 
-“——Hk.”
+“—Hk.”
 
-Looking up, a figure glided down at an angle with a pained groan and crashed straight into a building on the ground. Only after a considerable delay did Flop realize that the one who had spectacularly demolished the stone building with her own body was Madelline.
+Looking up, he saw a figure gliding diagonally through the air with a pained cry, crashing into a building on the ground. Only much later did Flop realize it was Madelline who had spectacularly demolished the stone building with her body.
 
-And the one who had done it was a bright-red beauty touching down before the breathless Flop and the others—,
+And the one responsible was the beautiful woman in vivid red who landed before Flop and the others as they caught their breath—
 
 “Princess-kun!”
 
@@ -660,356 +660,356 @@ And the one who had done it was a bright-red beauty touching down before the bre
 
 “Pu.”
 
-“You understand full well, do you not. At a time like this, what ought to be shouted is praise for me.”
+“So you do understand. At such a time, the cries you raise should be in praise of me.”
 
-Speaking thus, the one who leisurely brushed off the hem of her dress was Priscilla.
+As she spoke, Priscilla calmly brushed off her skirts.
 
-Even under circumstances where the city was being attacked by flying dragons and one of the “Nine Divine Generals” had sortied in person, her unchanging attitude and way of being were irreplaceably reliable.
+Even with the city under attack by flying dragons and one of the Nine Divine Generals deployed, her unchanged attitude and bearing were reassuring beyond anything else.
 
-In fact, she had struck down that Madelline in a single blow and rescued Flop and the others from a mortal crisis.
+Indeed, she had struck that very Madelline and rescued Flop and the others from mortal danger.
 
-“Even so, I never expected she would be held up in a place like this. Naturally, I assumed she would aim for City Hall first.”
+“Still, I never imagined there would be a delay in a place like this. I assumed the city hall would be the first destination.”
 
-“Why yes, we were just hesitating over whether to do that ourselves, you see. Whether we ought to head for the mansion where princess-kun and the missus are, or City Hall where fuzzy-head-kun is…”
+“Ah, I was just wondering whether to do that. Whether to go to the mansion where you and the missus are, Princess-kun, or the city hall where ball-head-kun is…”
 
-“Not that. I mean the target of that First General who attacked the city.”
+“That is not what I mean. I speak of the objective of that First General who attacked the city.”
 
-Jerking her chin to cut off Flop’s words, Priscilla indicated the spot where Madelline had crashed.
+Cutting Flop off, Priscilla jerked her chin toward the place where Madelline had fallen.
 
-Hearing that, Flop’s thoughts wandered for a moment, yet deciding that point was unimportant at this immediate instant, he readily let it go and called out to Priscilla with a “Princess-kun.”
+Flop hesitated in his thoughts for an instant, then readily put it aside as unimportant at the moment and addressed her. “Princess-kun.”
 
-“Thank you for saving us. I’ll take butler-kun and Miss Utakata and evacuate, buuut I’d like you to tell us where we ought to head. We have to take redhead-san along with us, too.”
+“Thank you for saving us. I’m going to take butler-kun and Miss Utakata to safety, but I’d like you to tell me where we should go. We have to bring Redhead-san, too.”
 
-“Hoh, you are capable of setting priorities suitably, then? In that case, aim for the mansion. That will doubtless be safer than City Hall, where attacks will be concentrated. And also—”
+“Oh? You can choose your priorities reasonably well. Then make for the mansion. It should be safer than the city hall, where the attacks will be concentrated. Also…”
 
-Briefly, Priscilla’s gaze shifted past Flop to look at Heinkel lying collapsed on the ground behind him. Narrowing her crimson eyes, Priscilla let out a small sigh,
+Priscilla’s gaze flicked past Flop to Heinkel, lying on the ground behind him. Her crimson eyes narrowed, and she let out a small breath.
 
-“You may leave that one behind if you wish. If he is of no use, then that is all he amounts to.”
+“You may leave that where it is. If it is of no use, that is all there is to it.”
 
-“Unfortunately, we can’t very well do that. Redhead-san will be fighting strength once he wakes up, and above all, your precious butler-kun went through pain to protect him.”
+“I’m afraid I can’t. Redhead-san will be able to fight when he wakes up, and above all, your precious butler-kun suffered pain to protect him.”
 
 “————”
 
-When Flop conveyed that, Priscilla’s gaze glided over toward Schult.
+At Flop’s words, Priscilla’s gaze slid toward Schult.
 
-Saved at the very last moment by his mistress’s arrival, the overcome Schult had his eyes brimming full of tears. Since both of those eyes were still burning all the while, it was a grand commotion of wet and burning at the same time.
+Saved by his mistress’s arrival at the very last moment, Schult’s eyes were brimming with tears of emotion. Since both eyes were still burning, they were a lively spectacle of wetness and fire.
 
-However, Schult voiced no anxiety over the mysterious phenomenon that had befallen his own body, instead tightly gripping the leg of the fallen Heinkel,
+Yet Schult voiced no fears about the mysterious change that had come over him. Instead, he tightly gripped the fallen Heinkel’s leg.
 
-“I-I shall carry Heinkel-sama along, ma’am…! While Priscilla-sama…”
+“I-I will take Heinkel-sama with us…! Priscilla-sama, you…”
 
-“I have something that must be done. You understand as well, no doubt.”
+“There is something I must do. You understand that as well.”
 
-“Yes, ma’am. Something amazing that only Priscilla-sama can do, ma’am…!”
+“Yes, I do. Something amazing that only you can do, Priscilla-sama…!”
 
-How did Schult’s earnest trust resonate with Priscilla?
+How did Schult’s brave, devoted trust sound to Priscilla?
 
-Without changing her expression, Priscilla simply nodded quietly to accept Schult’s words. Turning her gaze toward the alleyway just like that,
+Her expression unchanged, Priscilla merely nodded quietly, accepting his words. Then she turned her gaze toward an alley.
 
-“Avoid the main street, and slip through the side streets beside tall buildings. Schult, you remember the way, do you not.”
+“Avoid the main streets and take the side lanes beside tall buildings. Schult, you remember the way.”
 
-“Yes, ma’am! I properly took a stroll every single day, ma’am!”
+“Yes, ma’am! I have been taking my walks every day, just as I should!”
 
-“I commend you.”
+“You have my praise.”
 
-Rewarding Schult’s efforts with brief words, Priscilla turned her back on them.
+Acknowledging Schult’s efforts in a few words, Priscilla turned her back on them.
 
-It was an unmistakable attitude saying there was no time to talk any further. Flop’s instincts too were appealing that lingering here was unwise.
+It was a clear indication that there was no more time to talk. Flop’s instincts were also telling him that lingering was unwise.
 
-Although staying by Priscilla’s side would surely protect them from the threat of the flying dragons.
+Though staying near Priscilla would protect them from the flying dragons’ menace.
 
-“Butler-kun, please lead the way. I’ll hoist redhead-san up and carry him somehow. And Miss Utakata, please keep watch along the road. You must be used to it from hunting—I’m counting on you!”
+“Butler-kun, if you would lead the way. I’ll manage to carry Redhead-san somehow. And Miss Utakata, keep watch along the way. You must be used to that from hunting. I’d like to count on you!”
 
-“U-understood, sir! I shall do my best to guide us, sir!”
+“U-understood, sir! I will do my best to guide us!”
 
-“…Uu got it too.”
+“…Uu understands, too.”
 
-Though Utakata showed a moment’s hesitation at running away, upon being given a role, she nodded.
+Utakata, who had hesitated for a moment over fleeing, nodded once she was given a role.
 
-With that, the division of roles was complete. All that remained was—,
+Their tasks were now assigned. All that remained—
 
-“Princess-kun! Thank you once again!”
+“Princess-kun! Thank you again!”
 
-“I have no need of thanks. Only words praising me will suffice.”
+“I have no need of thanks. Words in praise of me will suffice.”
 
-With her back still turned, Priscilla answered Flop’s thanks thus. Smiling wryly at that decisive attitude, Flop hoisted up the body of the fallen Heinkel.
+Still turned away, Priscilla answered Flop’s thanks. With a strained smile at her decisive manner, he hoisted Heinkel’s fallen body onto his shoulders.
 
-With his well-trained tall frame, the man’s body was terribly heavy, yet having practiced carrying Medium to run away in an emergency paid off. Hoisting him across both shoulders like baggage, Flop could somehow move.
+Tall and well-muscled, Heinkel was very heavy, but Flop’s practice carrying Medium away in case of an emergency had paid off. With the man slung across both shoulders like a load of goods, he could just about move.
 
-“We must not forget this either, sir.”
+“We must not forget this, either.”
 
-Picking up the sword Heinkel had dropped, Schult gripped it tightly in his slender hands.
+Schult picked up Heinkel’s fallen sword, gripping it tightly in his slender hands.
 
-Exchanging glances and nodding to one another, Flop and the children dashed into the alleyway and headed for the mansion.
+Then they looked at one another and nodded, and Flop and the others ran into the alley toward the mansion.
 
-And right before they moved completely out of earshot—,
+Before they had gone too far—
 
-“Priscilla-sama! Surely this fire too… Thank you very much, ma’am!”
+“Priscilla-sama! I am sure these flames are your doing, too… Thank you very much!”
 
-Opening his burning eyes as wide as they would go, Schult’s voice of gratitude was cast toward Priscilla.
+Opening his burning eyes as wide as he could, Schult called his thanks to Priscilla.
 
 ***
 
-—After Schult and the others had noisily and hurriedly departed.
+—And so, after Schult and the others had hurried noisily away.
 
-“Schult, and that one was called Flop, was it. To have been present in a crisis alongside those who can be of use, that man too is a fellow with the devil’s own luck.”
+“Schult, and was that one called Flop? To have people of use at his side in a crisis, he too is a man with the devil’s own luck.”
 
-In the now-deserted street, Priscilla quietly murmured thus.
+Alone in the street, Priscilla murmured quietly.
 
-Those were words evaluating neither Schult, who had lit flames in his twin eyes, nor Flop, who had made up for his lack of strength with quick wits, nor Utakata, who possessed mettle beyond her years, but the last one remaining.
+Her appraisal was neither of Schult with fire kindled in his eyes, nor Flop, who made up for his weakness with quick thinking, nor Utakata, whose mettle surpassed her small stature. It was of the last of them.
 
-In a situation where he would unmistakably have died, he had survived. It was nothing other than rotten luck.
+He had survived a situation that should certainly have killed him. That was nothing but the devil’s own luck.
 
-Then again—,
+Though—
 
-“Whether one who cannot die when he ought to die can be called blessed with luck is dubious indeed.”
+“Whether one who cannot die when he ought can be said to be blessed with luck is another question.”
 
-Not pity, yet something close to pity was poured into her words.
+Her words held something that was not pity, yet came close to it.
 
-Melting into the battlefield wind heavy with the scent of blood, it vanished without being heard by anyone.
+It dissolved into the battlefield wind, scented with blood, and vanished unheard.
 
-At that exact instant—,
+At that instant—
 
 “————”
 
-With a sharp crack, the jeweled ornament adorning Priscilla’s orange hair shattered to pieces.
+With a crack, the ornament adorning Priscilla’s orange hair shattered.
 
-Far from a fragile part breaking off, the gem-studded hair ornament cracked all at once across its entirety, shattering into fine dust.
+It was no mere fragile portion of the jeweled hair ornament breaking. The entire piece cracked all at once and shattered into fragments.
 
-Instantly, Priscilla’s bound-up long hair spilled open, flowing in waves down her back.
+Immediately, Priscilla’s bound-up long hair spread loose, flowing in waves down her back.
 
-And then—,
+And then—
 
-“—So you didn’t die either, datcha.”
+“—You don’t die either, mind?”
 
-Slowly, with the sound of rubble being kicked aside, a shadow appeared in the street.
+A figure slowly emerged into the street, scattering rubble with the sound of her steps.
 
-At the sight of the being covered from head to toe in dust, yet lively and unharmed in body—with two black horns sprouting from her head—Priscilla narrowed her eyes,
+Her entire body was coated in dust, yet the body itself was in perfect health—and at the sight of the two black horns rising from her head, Priscilla narrowed her eyes.
 
-“A dragonkin, is it. Such an ancient relic—from where on earth did they drag you out?”
+“A dragonkin, then. Where in the world did they dig up such an antique?”
 
-“Looking down on the dragons, datcha? Don’t think you’ll get off easy, datcha.”
+“Belittling this dragon, mind? Don’t think you’ll get away with it, mind.”
 
-Baring her fangs at Priscilla’s words, the girl—Madelline—narrowed the pupils of her eyes like a dragon’s.
+Baring her teeth at Priscilla’s words, the girl—Madelline—narrowed her pupils like a dragon’s.
 
-Feeling the demonic aura radiating from that petite frame like a gust of wind, Priscilla gently smoothed back her loosened hair with a hand,
+Feeling the fierce menace pouring from that tiny frame like a wind, Priscilla gently smoothed her loosened hair with one hand.
 
-“Does my not dying displease you that much?”
+“Does it displease you so much that I will not die?”
 
-“I definitely crushed those swollen tits of yours, datcha. If there were a bunch of people who don’t die even when their heart gets crushed, I couldn’t stand for it, datcha.”
+“I should have crushed those swollen breasts of yours, mind. I can’t stand having more than one person who won’t die even with their heart crushed, mind.”
 
-“—Even when my heart gets crushed, is it.”
+“—Even with their heart crushed, you say.”
 
-Sighing at Madelline’s way of putting it, Priscilla looked down at her own pointed-out chest.
+Exhaling at Madelline’s words, Priscilla looked down at her own chest.
 
-By design of her waist-cinching dress, Priscilla’s ample bosom was emphasized even more than usual, and Madelline’s blow had indeed reached this proud chest of hers.
+Her dress’s cinched waist emphasized Priscilla’s ample bosom more than usual, and Madelline’s blow had indeed reached that proud chest of hers.
 
-Although Schult and the others had likely been unable to see it, their clash in midair had been an even trade of blows.
+Schult and the others had probably been unable to see it, but the exchange in midair had left both sides hurt.
 
-Just as Priscilla’s strike had sent Madelline flying, Madelline’s counterattack had likewise fiercely battered Priscilla’s chest.
+Just as Priscilla’s blow had sent Madelline flying, Madelline’s counterstrike had struck Priscilla’s chest with tremendous force.
 
-If Priscilla looked completely unharmed at present, that was because—,
+If Priscilla now appeared entirely unharmed, that was because—
 
-“It would appear that even inanimate objects begrudge my being lost from this world.”
+“It seems even inanimate objects would grieve to lose me from this world.”
 
-“—‘Soul Marriage,’ datcha.”
+“—*Soul Marriage Art*, mind.”
 
-At the word unexpectedly flying out of Madelline’s mouth, Priscilla raised a brow.
+Priscilla’s brow stirred at the unexpected term from Madelline’s lips.
 
-Keeping her glare fixed on Priscilla, Madelline pointed toward the buildings down the street—no, past them, far past them, toward the distant, far-off southeast,
+Still glaring at Priscilla, Madelline pointed at the buildings along the street—no, beyond them, far beyond them, far, far away to the southeast.
 
-“The exact same as that fox person, datcha. Are you acquaintances, datcha?”
+“The same as that foxkin, mind. You know her, mind?”
 
-“I do not know them. If you know of something that shares similarities with this of mine, then that side is doubtless a ‘rip-off’ of me. I am the ‘original.’”
+“I do not. If you know of something akin to this power of mine, then it must be a *knockoff* of me. I am the *original*.”
 
 “——?”
 
 “Do you not understand?”
 
-Having unfamiliar words tossed at her, confusion surfaced on Madelline’s face. Therefore, to clear up that confusion for her, Priscilla decided to make matters simple.
+The unfamiliar words cast confusion over Madelline’s face. Thus, to clear that confusion away, Priscilla decided to make things simple for her.
 
-Namely—,
+Namely—
 
-“Just like that opponent you struggle to deal with, you cannot defeat me.”
+“You can no more defeat me than you can that opponent you fear.”
 
-“—Hk, making a fool of the dragons, datcha!?”
+“—Hk, making a fool of this dragon, mind!?”
 
-“Fool. As if I would pick and choose based on who it is. —I am above, and all else is below.”
+“Fool. Why should I discriminate? —I stand above. All others stand below.”
 
-The instant she answered thus with a smile, Madelline’s rage crossed its critical point.
+The instant she answered with a smile, Madelline’s anger passed its breaking point.
 
-Flushing her face red and making her golden eyes blaze, the dragonkin roared, her threat surging right before Priscilla’s eyes.
+Her face reddening and her golden eyes gleaming, the dragonkin roared, her menace closing in before Priscilla’s eyes.
 
-Facing that head-on, Priscilla glanced briefly up at the sky.
+Facing her head-on, Priscilla glanced at the sky.
 
-Searching the sky—no, searching for the hilt of the crimson treasured sword that used that sky as its scabbard,
+At the sky—no, searching for the hilt of the crimson jeweled sword for which that sky served as a scabbard.
 
-“Daylight has ended, has it. This may take a bit of trouble.”
+“The daylight has ended. This may prove somewhat troublesome.”
 
 ***
 
-—Impact and destruction began in one corner of the walled city, and did not end in one corner.
+—Impact and destruction began in one quarter of the fortified city, and did not end there.
 
 “————”
 
-At first, the fierce battle that had begun on the southern side of the city triggered a chain reaction of collapsing densely packed buildings, sending up clouds of dust and smoke that seemed to attest to the ferocity of the disaster wrought by the flying dragons.
+At first, the fierce battle that began in the city’s south brought the closely packed buildings crashing down one after another. Raising clouds of dust, it seemed to speak of the dreadful force of the flying dragons’ disaster.
 
-However, what plunged the southern part of the walled city into a state of annihilation was not the flying dragon disaster.
+But what had devastated the southern part of the fortified city was no disaster wrought by flying dragons.
 
-Needless to say, the hunt of the flying dragons dropping massive boulders from high in the sky and trampling the ground below was a calamity in its own right.
+Of course, the flying dragons’ hunt, dropping boulders from above and trampling the ground below, was calamity itself.
 
-Whenever people fleeing in terror from the raining boulders appeared, the claws and fangs of gliding flying dragons mercilessly tore them apart and crunched them to pieces, mass-producing corpses across the streets.
+When people fled in fear of the falling rocks, the claws and fangs of gliding flying dragons tore them apart and crushed them mercilessly, filling the streets with corpses.
 
-There were people who fought back as well. Some drew bows against the flying dragons, pulling off counterattacks that brought them crashing to the ground.
+Some people resisted. Some even struck back, shooting at the flying dragons with bows and bringing them to the ground.
 
-Yet the vast majority of the people were exposed to one-sided attacks by the flying dragons, able only to cry out for help.
+Most, however, could do nothing but endure the flying dragons’ one-sided attacks and plead for rescue.
 
-That was how immense and staggering the damage wrought by the flying dragons was.
+So immense and staggering was the harm the flying dragons wrought.
 
-However, that fierce battle was so destructive that even those flying dragons avoided going anywhere near it.
+Yet the fierce battle was so destructive that even those flying dragons avoided drawing near.
 
-“Gih, aaaaaaaaah—hk!!”
+“Gyaaaaaah—!!”
 
-Bounding through the air as she howled, what the petite figure gripped in both hands was the mighty flying-wing blade.
+A tiny figure leaped with a roar, an enormous winged blade gripped in both hands.
 
-Its angled blades skillfully sliced through the resistance of wind and air, spinning back to its original position whenever thrown. While it was a throwing weapon with which a master could even lop off the head of distant prey, here it was being hurled with ferocious momentum, flying back and forth as it mowed down everything in its path.
+The angled blade deftly cut through wind and air resistance, returning to its starting point in a spin when thrown. In a master’s hands, this throwing weapon could take the head off distant prey. Now it was being hurled with ferocious force, flying back and forth and mowing down everything in its path.
 
-In weight, sharpness, and destructive power alike, it bore no comparison to an ordinary small flying-wing blade.
+Its weight, sharpness, and destructive power were all beyond comparison with an ordinary small winged blade.
 
-If a conventional flying-wing blade was roughly the size of a one-handed sword, this one was the size of two greatswords joined together, and on top of that, its weight was heavier than ten greatswords melted down together.
+If a conventional winged blade was about the size of a one-handed sword, this one was like two greatswords joined together. Moreover, it weighed more than ten greatswords melted down and cast into one.
 
-Long ago, ten holy swords and magic swords possessing special power had been forged in this world.
+Once, ten sacred swords, demon swords, and the like, possessed of special powers, had been brought into this world.
 
-Wrought from the metal said to have been used to forge those blades, that armament displayed its power to the fullest as a weapon far more ferocious than it looked.
+Made from the metal said to have been used to forge them, this weapon displayed its might to the full as a far more vicious instrument of war than its appearance suggested.
 
-With every single throw unleashed, a range of dozens of meters was mowed flat, indiscriminately devouring buildings, living creatures, and whatever else lay in its path.
+Every throw flattened an area dozens of meters across, devouring everything in its path indiscriminately, whether buildings or living beings.
 
-A ruinous tactic that could only exist through the extraordinary physical strength of a dragonkin and a mentality that paid zero heed to surrounding collateral damage—that was the reason the south of the walled city had been annihilated.
+It was a ruinous tactic that could only be made possible by a dragonkin’s outrageous physical strength and an utter disregard for damage to the surroundings. That was the reason the fortified city’s south had been devastated.
 
-Those resisting the flying dragons across various parts of the city, with no leeway to look at the ground, could not notice it.
+Those fighting the flying dragons across the city, with no time to spare a glance at the ground, could not notice it.
 
-Of course, the roaring booms and earth tremors reached them as well, yet busy looking up at the sky and exchanging shouts with whoever stood beside them, they paid no heed to that devastation.
+Of course, the thunderous crashes and tremors reached them too. But occupied with looking up at the sky and exchanging words with someone at their side, they paid that devastation no heed.
 
-And that was a blessing in disguise.
+And that was a small mercy.
 
-Had they witnessed that overwhelming destruction firsthand, they would surely have forgotten even to cling to the thin thread of survival and fallen to their knees.
+Had they witnessed that overwhelming destruction, they would have forgotten even to cling to the slender thread of survival and sunk to their knees.
 
-To that extent, the existence of a rampaging dragonkin was a disaster of a different breed altogether from the disaster wrought by the flying dragons.
+Such was the difference between the calamity of a rampaging dragonkin and the disaster wrought by the flying dragons.
 
-For a single city to be attacked simultaneously by two natural disasters was nothing short of a nightmare.
+For one city to suffer two natural cataclysms at once was nothing short of a nightmare.
 
-Much less when one of those natural disasters was being caused solely to destroy a single person.
-
-“————”
-
-Kicking off the ground as though dancing, Priscilla continued to dodge the rampaging Madelline’s attacks.
-
-While a dragonkin’s physical abilities were not to be underestimated, there was no finesse to Madelline’s way of fighting. She had never studied martial arts of any kind. Likely because she looked down upon humans as inferior.
-
-“Then again, I have never studied martial arts either.”
-
-If Priscilla had any familiarity with them, it went no further than having closely observed the movements of those who used swords. Aside from that, she had a complete grasp of how her own body was built and how it moved.
-
-If there was a reason she could wield the Yang Sword like a master, that could truly be called the reason.
-
-At present, however, when she could not draw the Yang Sword, each and every blow from Madelline was a genuine threat.
+All the more so when one of those cataclysms was being unleashed to destroy a single person.
 
 “————”
 
-Daylight ended, and the sun disk clouded over.
+Kicking off the ground as though dancing, Priscilla continued to evade the rampaging Madelline’s attacks.
 
-Wielding the “Yang Sword” had its own corresponding rules. The sun did not continue shining at all times. Half the day it shared its role with the moon, requiring time to store up its power as well.
+A dragonkin’s physical prowess was not to be underestimated, but Madelline’s fighting lacked finesse. She had never studied any martial art whatsoever. Probably because she scorned humans as inferior.
 
-If there was a sun that continued shining at all times, it was none other than Priscilla herself.
+“Though I, too, have never studied any martial art.”
 
-Even so—,
+If Priscilla had any experience, it was only that she had watched the movements of someone wielding a sword closely. Beyond that, she understood perfectly the nature of her own body and how it moved.
 
-“The longer this takes, the deeper the wounds will grow, is it.”
+If there was a reason she could wield the Yang Sword like a master, that was precisely it.
 
-Against Madelline’s attacks, Priscilla was responding with caution. Naturally, lacking the decisive trump card of the Yang Sword was part of why she could not push through, yet the sheer vitality of a dragonkin weighed on her mind as well.
+At present, however, unable to draw the Yang Sword, she was threatened by each and every one of Madelline’s blows.
 
-If she failed to kill her in a single strike, the likelihood was high that Madelline’s counterattack would reach Priscilla.
+“————”
 
-An even trade of blows like the first one was not something she could repeat over and over.
+The daylight ended, and the sun dimmed.
 
-And the longer settling the match was put off like this, the further the damage to the walled city would spread.
+Wielding the Yang Sword came with its own rules. The sun did not shine forever. Half the day belonged to the moon, and the sun needed time to gather strength.
 
-Just as the southern part of the city had been annihilated by Madelline’s direct destruction, in other areas attacks by the flying dragons were raining down one after another, and casualties were still continuing to mount.
+If there was a sun that shone forever, it was none other than Priscilla herself.
 
-On top of that—,
+Even so—
 
-“——Hkk.”
+“The longer this takes, the deeper the wounds will grow.”
 
-Catching the flying-wing blade as it spun back to her, Madelline planted both feet on the ground, brimming with fighting spirit. Rising ever higher, the dragon’s dominating aura traveled through the air, rousing the flying dragons in the sky above the city.
+Priscilla was responding cautiously to Madelline’s attacks. Of course, the lack of the Yang Sword as a decisive weapon was one reason she could not press through, but the dragonkin’s formidable vitality was another concern.
 
-In humans it would be called boosting morale, yet boiling up the instincts of a ferocious species that lived in the wild produced an effect that ought to be called a frenzy.
+If she failed to kill Madelline in a single strike, there was a strong chance of a counterattack reaching Priscilla.
 
-If the ferocity of the flying dragons increased and the volume of their attacks grew, they would literally become impossible to handle.
+She could not repeat their first mutually wounding exchange over and over.
 
-Before that happened, she wanted to move the situation forward. And for that—,
+And the longer the conclusion was postponed, the more damage the fortified city would suffer.
+
+Just as Madelline’s direct destruction had devastated the city’s south, elsewhere the flying dragons’ attacks rained down one after another, and the numbers of dead and injured continued to rise.
+
+On top of that—
+
+“—Hkk.”
+
+Madelline caught the returning winged blade, both feet planted on the ground, her fighting spirit burning. The dragon’s ever-growing force of will traveled through the air, rousing the flying dragons in the skies over the city.
+
+Among humans, the phenomenon would be called a rise in morale. But this stirred the instincts of a ferocious species living in the wild, producing an effect better called a frenzy.
+
+As the flying dragons grew more vicious and attacked more often, they would quite literally become impossible to handle.
+
+She wanted to change the situation before that happened. To do so—
 
 “One more move is needed.”
 
-Some grand move to shift this situation.
+Some great move that would change this situation.
 
 “————”
 
-Dodging Madelline’s attack and leaping a wide distance back, Priscilla stood amidst the collapsed cityscape.
+Evading Madelline’s attack, Priscilla leaped far back and stood amid the ruined streets.
 
-Extolled as a walled city, the town whose very sturdiness had surely been the pride of its residents and the pillar of their peace of mind was unrecognizable now, and even after driving back this calamity, rebuilding it would not be easy.
+The city renowned as a fortified city, whose sturdy defenses had surely been its residents’ pride and the pillar of their peace, was unrecognizable. Even after this calamity was repelled, rebuilding would be no easy matter.
 
-However, all of that was a question for after driving back the great disaster right before her eyes.
+But all of that was a concern for after she had driven back the great calamity before her.
 
-“Next time, I’ll hit you… hk.”
+“Next time, I’ll hit you…!”
 
-Repeating her broad, sweeping attacks only to have them dodged every time, Madelline growled like a beast.
+Madelline growled like a beast, having repeatedly launched broad, crude attacks only to see them neatly evaded.
 
-Even so, by continuing to unleash attacks that missed, she too was gradually adjusting her tactics. Against an enemy with little will to learn it would be fine, yet otherwise an opponent grew even in the middle of a battle.
+Yet, as she continued to miss, she was gradually adjusting her tactics. She would prefer an enemy with little desire to learn, but otherwise her opponent would grow even while they fought.
 
-Before Priscilla, who wanted to avoid letting her grow any further, Madelline exhaled a white breath.
+Before Priscilla, who wished to prevent any further growth, Madelline exhaled a white breath.
 
-Circulating dragon’s blood throughout her entire body, her rising body temperature made steam waft from the girl’s petite frame.
+Dragon blood circulated through her whole body, her rising temperature sending steam from the girl’s tiny frame.
 
-Coupled with her white breath, her figure even looked as though it were wreathed in white smoke—,
+Together with her white breath, it almost made her look as though she were enveloped in white smoke—
 
 “—No.”
 
-*Something is odd*, Priscilla closed one eye and stared fixedly at Madelline.
+Something was wrong. Priscilla closed one eye and stared at Madelline.
 
-That the battle had dragged on and activated her dragon’s blood made sense. That the budding emotions of the dragonkin Madelline were inviting the frenzy of the flying dragons was clear as well.
+It made sense that a prolonged battle would quicken the dragon’s blood. It was also clear that the burgeoning emotions of Madelline, a dragonkin, were driving the flying dragons into a frenzy.
 
-Yet in the climate of this Vollachian Empire, for one’s exhaled breath to cloud white—
+But for her breath to mist white in the climate of this Vollachian Empire…
 
-Much less—,
+Let alone—
 
 “For snow to fall is impossible.”
 
-Priscilla remarked upon the white flakes fluttering slowly down at the edge of her vision.
+Priscilla spoke of the white fragments drifting slowly down at the edge of her vision.
 
-Little by little, yet unmistakably increasing in number, it was snow falling down upon the walled city as the majority of the eaves protecting its people were being lost.
+Little by little, yet unmistakably, they increased in number: snow falling upon the fortified city, where most of the roofs sheltering its people were being lost.
 
-The word *rare* did not even begin to cover it; it could be called a natural disaster of a sort.
+*Unusual* was an insufficient word. It could be called a kind of natural cataclysm.
 
-In Vollachia, people who had never laid eyes upon snow in their lives were far from few.
+In Vollachia, many people had never seen snow.
 
-Earlier, it was stated that for a single city to be attacked simultaneously by two natural disasters was nothing short of a nightmare.
+It was said that for one city to suffer two natural cataclysms at once was nothing short of a nightmare.
 
-Yet what if a new natural disaster—a third one—piled on top of that?
+But what if a new cataclysm, a third, were added to them?
 
-Would that be a nightmare, or else—,
+Would that be a nightmare, or—
 
-“—That is far enough.”
+“—That’s far enough.”
 
-Across the ground where cold gifts dropped from the heavens were slowly piling up, a voice echoed out.
+A voice rang out over the ground where the cold gifts from heaven were slowly settling.
 
-Like the ringing of a silver bell, a beautiful resonance with a firm core running through it.
+A beautiful sound, firm at its heart, like the ringing of a silver bell.
 
-—If a third natural disaster piled on top, would that be a nightmare?
+—If a third natural cataclysm were added, would that be a nightmare?
 
-—Or could it instead become a grand move?
+—Or could it be the great move that was needed?
 
-“I’m in a big hurry, but I can’t overlook this. —Because I’m reaaally angry right now.”
+“I’m in a huge hurry, but I can’t overlook this. —Because I’m reaaally angry.”
 
-In that place where everything had been struck by a great disaster, a silver-haired girl’s footsteps rang out.
+The footsteps of a silver-haired girl rang out in that place where great calamity had struck everything.
 
-Searching for her missing knight, the “Witch” bringing snow in her wake had arrived at the walled city.
+Searching for her missing knight, a *witch* had come to the fortified city with snow in her wake.

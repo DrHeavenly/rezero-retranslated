@@ -1,0 +1,95 @@
+{
+  "task": "Arc 7 Chapter 57 complete-source production review",
+  "reviewer": {
+    "agent": "/root/q057_review",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "identity_basis": "configured native task identity supplied by coordinator"
+  },
+  "status": "complete",
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_compared": true,
+    "source": "raws_jp/arc_7/arc07_ch057_jp.md",
+    "source_lines_inclusive": [
+      1,
+      599
+    ],
+    "source_nonblank_units_including_heading_and_dividers": 300,
+    "all_source_paragraphs_and_dividers_compared": true,
+    "truncated_reads": false,
+    "final_bytes_rechecked": true
+  },
+  "candidate": "reviewed.md",
+  "candidate_sha256": "2e1d3d1a5b1f0abcf09c0337665e634438de38a5478735968d6c5079cd65c273",
+  "necessary_changes": [],
+  "change_assessment": "No necessary fidelity, actor, omission, coherence, register, voice or literary-device correction identified after comparing every source paragraph. reviewed.md is byte-identical to draft.md; no stylistic edits imposed.",
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261110-arc07_ch057-fresh --normalize",
+    "blocking_errors": 0,
+    "checks": []
+  },
+  "unresolved_count": 0,
+  "unresolved_issues": [],
+  "lexical_assessment": [
+    {
+      "source": "タンザ",
+      "rendering": "Tanza",
+      "assessment": "Source-faithful name romanization; no conflicting canonical reference found in narrowly targeted lookup."
+    },
+    {
+      "source": "星詠み",
+      "rendering": "Stargazer",
+      "assessment": "Existing shared role label confirmed in glossary/arc_7.md:165 and glossary/if_routes.md:10. Bracket-marked role occurrences use italics; Medium’s kana-only hesitant repetition remains plain. No character identity supplied ahead of the source."
+    },
+    {
+      "source": "天命",
+      "rendering": "heavenly command",
+      "assessment": "Fits the imperative prophetic assignment discussed in this source. Retain contextually; no automatic global pin proposed."
+    },
+    {
+      "source": "宿業",
+      "rendering": "fated burden",
+      "assessment": "Fits Abel’s contrast between a role and an inescapable burden. Retain contextually; no automatic global pin proposed."
+    },
+    {
+      "source": "兄弟",
+      "rendering": "bro",
+      "assessment": "Fits Al’s familiar address/reference to Subaru in this chapter; not Medium’s distinct an-chan."
+    },
+    {
+      "source": "シュドラクの穢れ",
+      "rendering": "Defilement of Shudraq",
+      "assessment": "Retains the accusatory defilement label and source withholding about Taritta’s sin; conceptual bracketed label is italicized."
+    }
+  ],
+  "reference_lookups": {
+    "scope": [
+      "GLOSSARY.md",
+      "REZERO_KNOWLEDGE_BASE.md",
+      "glossary/"
+    ],
+    "targets": [
+      "Aldebaran/Al",
+      "星詠み",
+      "天命",
+      "宿業",
+      "タンザ/Tanza",
+      "カフマ/Cufman",
+      "ヨルナ",
+      "オルバルト",
+      "シュドラクの穢れ",
+      "兄弟",
+      "鬼面/鬼の面"
+    ],
+    "findings": "Confirmed Aldebaran/Al identity; canonical Cufman, Olbart Dunkelken, Yorna Mishigure; existing Stargazer role label; source-specific bracket rules for oni mask. No external lookup or other chapter prose consulted."
+  },
+  "reference_proposals": "Retain writer choices as source-faithful within their stated scopes. Stargazer is already canonical. Coordinator may reconcile name/lexical proposals; generic terms should not become universal pins solely from this chapter.",
+  "material_remaining_weakness": "None identified during this complete source comparison.",
+  "timestamps": {
+    "started_at": null,
+    "started_at_note": "Start timestamp was not instrumented; not reconstructed.",
+    "completed_at": "2026-11-11T05:37:25.658665+00:00"
+  },
+  "token_telemetry": null
+}

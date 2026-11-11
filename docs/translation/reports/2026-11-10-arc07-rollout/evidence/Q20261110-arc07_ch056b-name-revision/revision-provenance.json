@@ -1,0 +1,15 @@
+{
+  "scope": "Shared name reconciliation after complete production source review",
+  "authorization": "User authorized ongoing Arc7 improvements and exact acceptance workflow.",
+  "origin_run": "translations/work/Q20261110-arc07_ch056b-fresh",
+  "origin_receipt": "final_chapters/arc_7/arc07_ch056b_final.md.acceptance.json",
+  "origin_receipt_sha256": "e5e7ef2d54f9e2fdab0c6cfb35ef66d372deeb57861ede737b929602aef24cb9",
+  "original_writer_retained": "/root/q056b_writer",
+  "original_writer_record_sha256": "1942463dd5f2274e3026985dcc264b80e670d8c7580736fbfb4b902e3ef311f1",
+  "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+  "reference_sha256": "a066cd258898e867457b4f0504ef70eb8764f5e37acba899ec7edfb3bc4e93c0",
+  "original_source_reference_hashes_match": true,
+  "frozen_packet_reused_without_modification": true,
+  "baseline_sha256": "d0d5ba13d0ef0d2e06815c65fffad7dc1a42cdc748dbe33fd95926d05b036a63",
+  "instruction": "Reconcile Serena to pre-existing canonical Serina Dracroy; preserve original writer provenance and re-attest independent reviewer after actual changed-context check. No original receipt or source was modified."
+}

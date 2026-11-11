@@ -1,4 +1,4 @@
-# Chapter 57B — “I Do Not Mind Being Called a Great Fool”
+# Chapter 57B — I Do Not Mind Being Called a Great Fool
 
 —When Natsuki Subaru’s whereabouts became unknown, Emilia panicked more than she ever had in her entire life.
 
@@ -12,9 +12,9 @@ Of course, even if they were alive, there was still the possibility that they we
 
 Rather, since he had to save the sleeping Rem in an unfamiliar land, it was an absolute certainty that Subaru would push himself recklessly. And yet neither Emilia nor Beatrice could be there by Subaru’s side for him, which threw her into a massive panic.
 
-“We have to find Subaru and Rem for them quickly…!”
+“We have to find Subaru and Rem quickly…!”
 
-With that determination, Emilia and the party who had gone to capture the Pleiades Watchtower sprang into action.
+With that determination, Emilia and the party who had gone to take on the Pleiades Watchtower sprang into action.
 
 First, they had to look for some way to slip into the Vollachian Empire to the south, where Subaru had likely been sent flying—that nation which currently prohibited travel to and from the Kingdom of Lugunica.
 
@@ -38,7 +38,7 @@ Speaking thus in an easygoing tone, Anastasia had promised to lend her strength.
 
 Even knowing this was not the time for such thoughts, Emilia felt she could hardly wait for the day that promise—searching for Subaru too, of course, but also the promise to become friends with her—would be fulfilled.
 
-And then—,
+And then—
 
 “If Anastasia-sama plans to cross over from Kararagi, then our best bet would simply be to look for a way across the border with Vollachia, wouldn’t you saaaay?”
 
@@ -58,7 +58,7 @@ Hesitating to broach the subject before speaking up like that was Otto, who had 
 
 Having been recuperating in the Watergate City of Priestella, he had come back together with Garfiel, who had stayed behind with him, and shown a path of hope toward the difficult problem agonizing Emilia and the others.
 
-However, to put that method bluntly—,
+However, to put that method bluntly—
 
 “—Smuggling ourselves across the border. From Pikhtatt… one of the five major cities in the south of Lugunica, the town where my family home is located, I may be able to arrange a means of slipping inside.”
 
@@ -82,7 +82,7 @@ More than anything else, Emilia was proudest of all of that.
 
 Having her hand squeezed tightly by the small hand of Beatrice, who was anxious over being separated from Subaru, Emilia had squeezed it gently and firmly back in reply.
 
-And so, after getting into a scuffle in Otto’s hometown with an old acquaintance targeting Otto’s life, Petra’s gutsy negotiations with a group that guided border-smuggling crossings, and a bride commotion over Frederica’s special constitution, the party had crossed the border in search of Subaru and Rem—,
+And so, after getting into a scuffle in Otto’s hometown with an old acquaintance targeting Otto’s life, Petra’s gutsy negotiations with a group that guided border-smuggling crossings, and a bride commotion over Frederica’s special constitution, the party had crossed the border in search of Subaru and Rem—
 
 “—That is far enough.”
 
@@ -104,7 +104,7 @@ Yet even Emilia herself, who thought that way, could not think of any way to sto
 
 So Emilia decided to feel frustrated with all her might, and never forget this frustration.
 
-And for that—,
+And for that—
 
 “—Ice Age.”
 
@@ -118,9 +118,9 @@ She could not afford to carelessly botch the adjustment and freeze this town sol
 
 What Emilia had to do was bring an unendurable ice season to this land of the Empire that knew no cold.
 
-For bone-chillingly cold winds, accumulating white snow crystals, and a magic-ice season that dyed exhaled breath white to blanket this walled city struck by the flying dragon disaster.
+Bone-chillingly cold winds, accumulating white snow crystals, and a season of magical ice that dyed exhaled breath white had to blanket this walled city struck by the flying dragon disaster.
 
-Once she did that—,
+Once she did that—
 
 “Dragon species are weak to the cold. Much more so when it comes to flying dragons that know nothing of freezing cold; its harshness will tell all the more noticeably upon their wings.”
 
@@ -130,13 +130,13 @@ Glancing over that way, Emilia nodded with a “Yes.”
 
 “Right before I dashed out, Petra-chan told me that flying dragons are weak to the cold. She’s reaaally studious, so she gets knowledgeable about the Empire right away too.”
 
-“You relied upon the wisdom of a servant, then. Small wonder I was made to think you had played a sensible move for a half-devil with no wit to turn over.”
+“You relied upon the wisdom of a servant, then. Small wonder I was made to think you had played a sensible move for a half-devil with no wits to exercise.”
 
 “You don’t have to phrase it like that. Besides, how do you know I’m a half-elf… Huh?”
 
 Pouting her lips at the other party’s way of speaking, Emilia widened her violet-blue eyes.
 
-Clad in a red dress, with long orange hair fluttering in the cold wind—although her hairstyle differed from the figure in Emilia’s memories, standing there was—,
+Clad in a red dress, with long orange hair fluttering in the cold wind—although her hairstyle differed from the figure in Emilia’s memories, standing there was—
 
 “Eh, Priscilla? Why are you in a place like this? This isn’t Lugunica, you know?”
 
@@ -150,21 +150,21 @@ Even so, she could not simply stand around being surprised. The method by which 
 
 She had to make sure she stated that clearly to Priscilla.
 
-However—,
+However—
 
 “—! Priscilla, look out!”
 
 Cutting off the words she was speaking, Emilia shouted a warning to Priscilla.
 
-The next instant, clicking her tongue with a “Tch,” Priscilla leapt back as a blade spinning with ferocious momentum—the flying-wing blade—gouged out the spot where she had just been standing.
+The next instant, clicking her tongue with a “Tch,” Priscilla leapt back as a blade spinning with ferocious momentum—the winged blade—gouged out the spot where she had just been standing.
 
 The battered city wall on the verge of collapse was shaved cleanly down by the sharpness of the blade, ironically sparing it from collapsing by a miracle. Having dodged the blade, Priscilla too set the hem of her dress fluttering as she touched down closer to Emilia this time, right beside her.
 
-And then—,
+And then—
 
-“One after another, what’s the deal with you lot, datcha.”
+“One after another, what’s the deal with you lot, mind.”
 
-Catching the flying-wing blade in one hand as it returned to her grip, a girl’s voice heavy with wrath reached Emilia.
+The girl caught the winged blade in one hand as it returned to her grip, and her voice, heavy with wrath, reached Emilia.
 
 Looking down, amidst the destroyed cityscape, a girl with horns standing all alone in the street had her eyes blazing as she glared up at Emilia and Priscilla lined up side by side.
 
@@ -176,15 +176,15 @@ Therefore, pointing a finger squarely at the girl, Emilia declared:
 
 Although she had nearly blurted out her real name in the heat of the moment, she succeeded in giving the alias they had agreed upon beforehand. At Emilia’s bold declaration, Priscilla narrowed her eyes, while the girl to whom she had introduced herself sharpened the wariness in her eyes and murmured, “A spirit arts user…”
 
-“The same as that dog person, datcha…?”
+“The same as that dogkin, mind…?”
 
-“If the one you are thinking of is Arakiya, that one is a ‘Spirit Eater’ and not a spirit arts user. You are mistaken, Madelline Eschart.”
+“If the one you are thinking of is Arakiya, that one is a Spirit Eater and not a spirit arts user. You are mistaken, Madelline Eschart.”
 
 “Guh… hk.”
 
 As though she had read the thoughts of the girl—Madelline—Priscilla’s correction stiffened her cheeks. However, what had just been said contained something Emilia could not let slip past her ears either.
 
-“What’s a ‘Spirit Eater’? What do they do to spirits?”
+“What’s a Spirit Eater? What do they do to spirits?”
 
 “Just as it sounds, they devour spirits. An existence that takes that power into themselves and wields it to the fullest. The art is almost entirely lost, and even in the Empire there is only Arakiya or so.”
 
@@ -192,13 +192,13 @@ As though she had read the thoughts of the girl—Madelline—Priscilla’s corr
 
 For Emilia, who was a spirit arts user and contracted with numerous lesser spirits herself, it was an unbelievable story.
 
-If Puck or Beatrice were to run into that “Spirit Eater,” would Puck and Beatrice get their bodies chewed on too? Just thinking about it made her feel sorry for them.
+If Puck or Beatrice were to run into that Spirit Eater, would Puck and Beatrice get their bodies chewed on too? Just thinking about it made her feel sorry for them.
 
 Still, rather than worrying over something that had not happened, the problem right in front of her took priority now.
 
 “Are you Madelline-chan?”
 
-“…Don’t underestimate the dragons, half-devil.”
+“…Don’t underestimate this dragon, half-devil.”
 
 “Then let’s talk this through properly, Madelline. You’re the one making those flying dragons attack the town, aren’t you? I want you to stop that, right this instant.”
 
@@ -220,9 +220,9 @@ Perhaps Otto, Ram, or Petra could have talked things over more skillfully. Yet w
 
 Having been the first to arrive on the scene, Emilia would do what she could with everything she had.
 
-Even if, as a result—,
+Even if, as a result—
 
-“Making demands of a dragon—you’re way too full of yourself, datcha, human…!”
+“Making requests of this dragon—you’re way too full of yourself, mind, human…!”
 
 Yes, even if she ended up making Madelline’s anger explode like that.
 
@@ -246,47 +246,47 @@ At that reaction from Priscilla, Emilia nodded,
 
 “Do not belittle my conduct as a display of childishness, mere half-devil.”
 
-Trading sharp words, Priscilla took the hair clasp from Emilia’s hand, gathered up her own loosely scattered long hair, and fastened it in place. With the click of the ice clasp locking together, Priscilla’s aura returned to its familiar state, and Emilia too turned back to face Madelline below her eyes.
+Making a cutting remark, Priscilla took the hair clasp from Emilia’s hand, gathered up her own loosely scattered long hair, and fastened it in place. With the click of the ice clasp locking together, Priscilla’s aura returned to its familiar state, and Emilia too turned back to face Madelline below her eyes.
 
-And then—,
+And then—
 
-“—I’m sick and tired of fools who don’t know fear when facing a dragon, datcha.”
+“—I’m sick and tired of fools who don’t know fear when facing this dragon, mind.”
 
 “Just a little while ago, I had a big fight with a huge Dragon, you know. So—”
 
 “——Hk.”
 
-“Even if you want me to be scared of you, I can’t be scared of you for you!”
+“Even if you want me to be scared of you, I can’t be scared just for you!”
 
 To the intimidation of Madelline baring her white fangs, Emilia answered clearly thus.
 
-Immediately after, Madelline’s eyes narrowed like an earth dragon’s, and the flying-wing blade in her hand was hurled ferociously toward Emilia and Priscilla at tremendous speed and momentum.
+Immediately after, Madelline’s eyes narrowed like an earth dragon’s, and the winged blade in her hand was hurled ferociously toward Emilia and Priscilla at tremendous speed and momentum.
 
 Seeing it hurtling in as it spun, Emilia created a great warhammer of ice in both hands.
 
-Matching the spin of that flying-wing blade, Emilia timed an upward swing of her ice hammer from directly underneath to bat it away.
+Matching the spin of that winged blade, Emilia timed an upward swing of her ice hammer from directly underneath to bat it away.
 
 “Hup, hyaah!!”
 
-Fierce recoil slammed into both hands as Emilia stepped in deep and swung the ice hammer hard upward. Barely deflecting the trajectory of the flying-wing blade, the single blow sent the blade whistling past overhead above Emilia and Priscilla.
+Fierce recoil slammed into both hands as Emilia stepped in deep and swung the ice hammer hard upward. Barely deflecting the trajectory of the winged blade, the single blow sent the blade whistling past overhead above Emilia and Priscilla.
 
 From its unbelievable destructive power, however, the ice hammer shattered to pieces, and Emilia looked down at her own hands,
 
 “What amazing strength… She might be way stronger than I am… hk.”
 
-“Of course, datcha! Comparing a dragon and a human by the same yardstick is the mistake—”
+“Of course, mind! Comparing a dragon and a human by the same yardstick is the mistake—”
 
 Stepping forward with her petite frame, Madelline triumphed over the wincing Emilia. —Directly overhead above that Madelline, a block of ice larger than City Hall plummeted from the heavens.
 
 “——Hk!?”
 
-Choking on her breath at the sudden appearance of the ice block and its sheer scale and weight, Madelline’s figure was crushed flat beneath it.
+Choking on her breath at the sudden appearance of the ice block and its sheer scale and weight, Madelline’s figure was crushed beneath it.
 
 A freezing shockwave overflowed in all directions with her at the center, white winds blowing away rubble and half-collapsed buildings to wreak massive destruction.
 
-“With what mouth did you tell her not to destroy the town?”
+“How can you tell her not to destroy the town after that?”
 
-“Eh! B-but the spot right there was already broken anyway, so…”
+“Eh! But the spot right there was already broken anyway, so…”
 
 “What a broad, careless way of looking at things. No doubt your servants have heavy hearts indeed. Even so, you too will finally understand now.”
 
@@ -314,7 +314,7 @@ Was it truly reality, or else some manner of illusion?
 
 “——Hkk!!”
 
-Pouring in enough strength to stomp the ground to pieces, the petite dragonkin hurled whirling “death.”
+Pouring in enough strength to stomp the ground to pieces, the petite dragonkin hurled whirling *death*.
 
 Tracing an arc and mowing down everything in its path, contrary to its tyrannical threat, the flying blade of destruction beautifully tailored and sliced the world apart.
 
@@ -322,11 +322,11 @@ Had this been a single painting, to the aesthetic eye of an ordinary person it m
 
 To that extent, Madelline Eschart’s rage was a refined, instinctive rampage.
 
-And yet—,
+And yet—
 
 “Priscilla! Here, for you!”
 
-Creating ice footholds in midair and sending her silver hair dancing as she dodged the hurled flying-wing blade, the heavenly beauty waved a hand toward the ground, freezing the street that had lost its original shape solid.
+Creating ice footholds in midair and sending her silver hair dancing as she dodged the hurled winged blade, the heavenly beauty waved a hand toward the ground, freezing the street that had lost its original shape solid.
 
 The freezing earth heaved upward, giving birth to an ice sword with beautiful ornamentation.
 
@@ -342,11 +342,11 @@ Just like that, Madelline reached her hand out toward Priscilla as she closed in
 
 “Toyaah!!”
 
-Refusing to allow that outrage, both legs of Emilia dropping straight down from directly overhead struck Madelline.
+Refusing to allow that outrage, Emilia dropped straight down from overhead and struck Madelline with both feet.
 
 Clad in ice greaves on both legs as she spun and brought her heels crashing down, Emilia’s merciless attack smashing both of the girl’s shoulders made the sturdy Madelline stagger a step.
 
-In a split second—,
+In a split second—
 
 “Please!”
 
@@ -354,13 +354,13 @@ In a split second—,
 
 As the landed Emilia pressed both hands to the ground, Priscilla snatched up the twin swords of ice born there, vaulting right over the crouching Emilia to slash at Madelline.
 
-Right hand and left hand, the blades of ice gripped by Priscilla closed in on Madelline from differing angles, and catching them on the fly with the elongated claws of both hands, a high-pitched metallic screech echoed out.
+Right hand and left hand, the blades of ice gripped by Priscilla closed in on Madelline from differing angles. Madelline caught them with the elongated claws of both hands, and a high-pitched clang echoed out.
 
 “Don’t get cocky… hk!?”
 
 “Eryaah!”
 
-Having knocked the twin swords aside, right into the face of Madelline as she moved to counterattack, the spearhead of an ice lance slipped past right beside Priscilla’s head. As Madelline tilted her body aside on reflex, Emilia stepped forward in trade with Priscilla, thrusting out the ice spear at a speed too fast for the eye to follow.
+As Madelline knocked the twin swords aside and moved to counterattack, the spearhead of an ice lance slipped past right beside Priscilla’s head and thrust toward Madelline’s face. Madelline tilted her body aside on reflex, while Emilia stepped forward in Priscilla’s place, thrusting out the ice spear at a speed too fast for the eye to follow.
 
 “Switch.”
 
@@ -368,7 +368,7 @@ No sooner had Madelline weathered that spear than Priscilla stepped up next to u
 
 Sending the hem of her red dress swirling, fluidly wielding the blue-gleaming twin swords of ice, Priscilla’s sword dance across the white, freezing world battered Madelline’s entire body, forcing her back.
 
-“—Why, why, why, why, why, datcha!?”
+“—Why, why, why, why, why, mind!?”
 
 Pressed hard dealing with Priscilla’s twin swords, Madelline shrieked at finding herself entirely on the defensive.
 
@@ -380,7 +380,7 @@ Leaping out without leaving her a moment to catch her breath, Emilia created ice
 
 —Priscilla with skill, and Emilia with power, completely sealed off Madelline’s offense and defense.
 
-Sweeping wide with the flying-wing blade, slamming it down, swinging it around, and hurling it out.
+Madelline swept wide with the winged blade, slammed it down, swung it around, and hurled it.
 
 The innate physical abilities of a dragonkin bore no comparison to frail humans and the like. Even demi-humans somewhat sturdier than humans were no different from withered branches before a dragonkin.
 
@@ -394,15 +394,15 @@ Dragonkin were not demi-humans. From the very root, they differed from species c
 
 Dragonkin were not human. —And yet, why were things refusing to go her way like this?
 
-“Just what are you two, datcha… What the heck are you, datcha!”
+“Just what are you two, mind… What the heck are you, mind!”
 
 Attacks driven by rage kept swinging through empty air, until even the rage she spat out ran dry.
 
-And what remained after the dragon’s rage ran dry was an unsightly, cracking lament of the dragon. Swinging the gripped flying-wing blade in a horizontal sweep, Emilia ducked low and Priscilla leapt high to dodge it.
+And what remained after the dragon’s rage ran dry was an unsightly, cracking lament of the dragon. She swung the winged blade in a horizontal sweep; Emilia ducked low and Priscilla leapt high to dodge it.
 
 Splitting high and low into two directions, the pair answered Madelline’s lament in unison.
 
-Asked just what they were—,
+Asked just what they were—
 
 “—Emily!”
 
@@ -416,7 +416,7 @@ Across the ground where unceasing snow had piled in a thin layer during the batt
 
 “————”
 
-Having left Madelline’s hands, the flying-wing blade went hurtling into the city wall behind them, and the wall that had continued to protect the walled city from threats to the south finally ended its duty.
+Having left Madelline’s hands, the winged blade went hurtling into the city wall behind them, and the wall that had continued to protect the walled city from threats to the south finally ended its duty.
 
 With the city wall collapsing with a deafening roar as the final note, Emilia slowly raised her body, fixing her gaze without letting her guard down upon the pile of rubble under which Madelline lay buried.
 
@@ -430,7 +430,7 @@ Watching the twin swords crumble into dust inside the hands of Priscilla as she 
 
 Meeting Emilia’s gaze with her crimson eyes, Priscilla replied,
 
-“I am saying that for a dragonkin who holds a seat among the ‘Nine Divine Generals’ on top of that, is this all she amounts to?”
+“I am saying that for a dragonkin who holds a seat among the Nine Divine Generals on top of that, is this all she amounts to?”
 
 “About that—not just those ‘Nine Divine Generals,’ but what is a ‘dragonkin’? They’re demi-humans, right?”
 
@@ -446,13 +446,13 @@ As Emilia hesitantly broached that, Priscilla raised her brows slightly. Then, g
 
 At Priscilla’s reaction showing zero intention of believing her, Emilia hurriedly argued back. Right away, however, remembering what had to take priority with an “Oh no,” Emilia said,
 
-“If we beat her, we have to make Madelline stop the flying dragons!”
+“If we’ve beaten her, we have to make Madelline stop the flying dragons!”
 
 “In this cold, the sluggish flying dragons will all be hunted down before long anyway.”
 
 “People are in danger even during that time! Even Subaru and Rem might be in danger right now…”
 
-“—Hmph.”
+“—Hmm.”
 
 Bolting past Priscilla’s side, Emilia headed toward the rubble where Madelline lay buried. At the exchange traded over her departing back, Priscilla furrowed her shapely brows.
 
@@ -472,7 +472,7 @@ Just how vast was the immense mana Emilia possessed? Though within a limited ran
 
 Needless to say, what was prized in Vollachia was not necessarily revered in Lugunica. If she simply decided to live in Vollachia instead, she could avoid wasting her time in vain.
 
-Then again, her nature aside, with Emilia’s personality she could never survive in Vollachia—,
+Then again, her nature aside, with Emilia’s personality she could never survive in Vollachia—
 
 “————”
 
@@ -480,7 +480,7 @@ Right as Priscilla was tracing those thoughts across the sky, her eyes flickered
 
 Her jewel-like crimson eyes flickered because she had caught a slight sense of wrongness in the vast sky she looked up at.
 
-And Priscilla grasping the true nature of that wrongness happened at the exact same time as—,
+And Priscilla grasping the true nature of that wrongness happened at the exact same time as—
 
 “Found you! Madelline, I’ll get you out right now. But you have to quietly listen to what we…”
 
@@ -500,7 +500,7 @@ She murmured only a single word—a name.
 
 “—Mezoreia.”
 
-—The next instant, the roar of a “Dragon” from above the clouds rained destruction down upon the earth.
+—The next instant, the roar of a *Dragon* from above the clouds rained destruction down upon the earth.
 
 ***
 
@@ -508,11 +508,11 @@ The split second white light was unleashed from the heavens, Emilia and Priscill
 
 Without a sound, without a signal, a tower of ice was created, and atop the spire extending up from the ground, two beauties—silver and crimson—danced into place.
 
-At the summit of the tower that had shot more than ten meters above the ground in an instant, Emilia raised both hands toward the sky, crafting a colossal canopy of ice across the range where the white light was projected to strike.
+At the summit of the tower that had shot a dozen or so meters above the ground in an instant, Emilia raised both hands toward the sky, crafting a colossal canopy of ice across the range where the white light was projected to strike.
 
 Inside the canopy thus created, she layered another canopy one size smaller, and inside that yet another canopy one size smaller still—repeating and stacking them until six canopies of ice covered the sky.
 
-And behind Emilia as she assembled her defense of ice and snow, Priscilla reached her smooth fingers into empty air, drawing forth the “Yang Sword” that used space itself as its scabbard.
+And behind Emilia as she assembled her defense of ice and snow, Priscilla reached her smooth fingers into empty air, drawing forth the Yang Sword that used space itself as its scabbard.
 
 A peerless treasured sword adorned with a brilliant red glow and numerous eye-catching jewels—yet the light overflowing from within it was incomparably fainter than when at full strength.
 
@@ -526,9 +526,9 @@ At the instant each received the light and was pierced through, the angle of the
 
 Minuscule shifts at the first, second, and third canopies became a modest shift by the fourth and fifth, and at the split second the sixth canopy was shattered, the angle at which the light entered had unmistakably changed.
 
-Straight down, the white light fell upon the tower of ice, upon the pair standing at its summit.
+The white light fell straight toward the tower of ice, toward the pair standing at its summit.
 
-Rising to meet it, a crimson gleam flashed out in a beautiful, vivid, and defiant single stroke—,
+Rising to meet it, a crimson gleam flashed out in a beautiful, vivid, and defiant single stroke—
 
 ***
 
@@ -576,15 +576,15 @@ Having all of that ruined by a single blast like that would be too much to bear.
 
 “Just what on earth…”
 
-As Flop surveyed the state of his surroundings, a voice groaned painfully and raised its face.
+As Flop surveyed the state of his surroundings, he heard someone speak as she raised her face with a pained expression.
 
 Looking over, it was Rem peeking her face out from the back of the hall. Having been tending to the critically injured who required healing magic, she too was one of those left dizzy by the impact a moment ago.
 
 Leaning on her cane, Rem grimaced as she peered outside through a window to see what had happened.
 
-Flop too braced himself in case something even more terrifying had occurred than flying dragons attacking in a flock or one of the “Nine Divine Generals” rampaging with all her might.
+Flop too braced himself in case something even more terrifying had occurred than flying dragons attacking in a flock or one of the Nine Divine Generals rampaging with all her might.
 
-That very instant—,
+That very instant—
 
 “—Oh no, hk!”
 
@@ -606,11 +606,11 @@ Not only had the surrounding temperature suddenly dropped sharply, but a breatht
 
 Reasoning paradoxically that this meant it was not a dream, Flop shook his head side to side.
 
-“Flop-san, please help me. Unless we carry this girl inside…”
+“Flop-san, please help me. We have to carry this girl inside…”
 
 “Mhm, got it. Even beneath a mysterious sky like this, the only things we can do are the things we’re capable of doing. So with everything we have—”
 
-*We have to do them*, Flop turned toward her, moving to help Rem. Flop’s blue eyes flew wide open, and his words broke off partway through.
+*We have to do them.* Flop turned toward her, moving to help Rem. His blue eyes flew wide open, and his words broke off partway through.
 
 The reason was plain to see, lying right behind Rem as she asked him for help.
 

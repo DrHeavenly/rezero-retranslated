@@ -1,0 +1,120 @@
+{
+  "role": "writer",
+  "agent": "/root/q086_writer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "started_utc": "2026-11-11T05:05:31Z",
+  "started_utc_basis": "First recorded UTC clock observation, immediately after initial assigned-input reads.",
+  "completed_utc": "2026-11-11T05:10:26.141273Z",
+  "complete": true,
+  "draft": "draft.md",
+  "source": "raws_jp/arc_7/arc07_ch086_jp.md",
+  "self_check": {
+    "whole_source_comparison_complete": true,
+    "scope": "All 223 source paragraphs including title, all scene dividers, isolated wordless beats, dialogue, and final sentence; compared against draft in aligned two-part read.",
+    "english_read_complete": true,
+    "english_read_scope": "Entire complete English draft, after self-comparison repairs, for speaker continuity, references, grammar, register and readability.",
+    "paragraphs_source": 223,
+    "paragraphs_draft": 223,
+    "mechanical_check": "python3 tools/translation.py check translations/work/Q20261110-arc07_ch086-fresh --normalize",
+    "blocking_errors": 0
+  },
+  "unresolved_count": 0,
+  "unresolved": [],
+  "reference_proposals": [
+    {
+      "jp": "イズメイル",
+      "proposed": "Izmail",
+      "scope": "Arc 7 chapter 86 champion; no canonical reference match found."
+    },
+    {
+      "jp": "巨眼",
+      "proposed": "Great Eye",
+      "scope": "Izmail’s epithet; roman Title Case."
+    },
+    {
+      "jp": "単眼族",
+      "proposed": "one-eyed folk",
+      "scope": "Race designation."
+    },
+    {
+      "jp": "魔眼族",
+      "proposed": "magic-eyed folk",
+      "scope": "Race designation."
+    },
+    {
+      "jp": "人馬人",
+      "proposed": "centaurs",
+      "scope": "Race designation; source explains human/equine halves."
+    },
+    {
+      "jp": "翼人",
+      "proposed": "winged folk",
+      "scope": "Race designation."
+    },
+    {
+      "jp": "光人",
+      "proposed": "light-folk",
+      "scope": "Race designation."
+    },
+    {
+      "jp": "虫籠族",
+      "proposed": "insect-cage folk",
+      "scope": "Cufman’s people."
+    },
+    {
+      "jp": "魔石砲",
+      "proposed": "magic-stone cannon",
+      "scope": "Weapon terminology."
+    },
+    {
+      "jp": "飛翼刃",
+      "proposed": "winged blade",
+      "scope": "Weapon description; unbracketed in source."
+    },
+    {
+      "jp": "水晶宮",
+      "proposed": "Crystal Palace",
+      "scope": "Imperial palace name."
+    },
+    {
+      "jp": "土の加護",
+      "proposed": "Divine Protection of Earth",
+      "scope": "Inscribed wall protection; retains supplied Divine Protection terminology."
+    },
+    {
+      "jp": "ゴージャスタイガー",
+      "proposed": "Gorgeous Tiger",
+      "scope": "Garfiel’s self-introduced epithet."
+    }
+  ],
+  "targeted_lookups": [
+    {
+      "method": "rg targeted lexical search",
+      "files": [
+        "GLOSSARY.md",
+        "REZERO_KNOWLEDGE_BASE.md",
+        "glossary/"
+      ],
+      "queries": [
+        "イズメイル",
+        "Ismail",
+        "Kafma",
+        "カフマ",
+        "イルルクス",
+        "単眼族",
+        "魔眼族",
+        "虫籠族",
+        "飛翼刃",
+        "光人",
+        "翼人",
+        "魔石砲",
+        "水晶宮"
+      ],
+      "result": "Only matching canonical record: glossary/if_routes.md:17 requires Cufman Iluluks, explicitly not Kafma. Applied. No other requested lexical matches found."
+    }
+  ],
+  "token_telemetry": null,
+  "token_telemetry_note": "No actual token usage telemetry exposed to this writer.",
+  "isolation": "Read only assigned writer/output profiles, references.md, immutable Japanese source, targeted canonical reference matches, and own draft. Did not read reviewer instructions, accepted/historical English, evaluation candidates or findings."
+}

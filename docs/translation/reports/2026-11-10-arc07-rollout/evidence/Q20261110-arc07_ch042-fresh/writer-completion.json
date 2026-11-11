@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "scope": {
+    "source": "raws_jp/arc_7/arc07_ch042_jp.md",
+    "chapter": "Arc 7 Chapter 42",
+    "complete_source": true,
+    "draft": "draft.md"
+  },
+  "agent": "/root/q042_writer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "identity_basis": "Native configured spawn identity supplied by coordinator; canonical task identity from runtime.",
+  "timestamps": {
+    "first_recorded_utc": "2026-11-11T05:16:16Z",
+    "first_recorded_event": "Completed initial full source/reference reading and recorded UTC clock; exact turn-start telemetry unavailable.",
+    "completed_utc": "2026-11-11T05:21:39.379789Z"
+  },
+  "validation": {
+    "full_source_read": true,
+    "full_source_comparison": true,
+    "full_continuous_english_read": true,
+    "aligned_nonblank_units_including_title_and_divider": 278,
+    "mechanical_command": "python3 tools/translation.py check translations/work/Q20261110-arc07_ch042-fresh --normalize",
+    "blocking_errors": 0
+  },
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "reference_proposals": [
+    {
+      "jp": "紅瑠璃城",
+      "en": "Crimson Lapis Castle",
+      "note": "Used consistently as a descriptive proper name; supplied references and narrow canonical lookup had no entry. Coordinator should reconcile with global place-name choices."
+    },
+    {
+      "jp": "幼児化",
+      "en": "infantilization",
+      "note": "Used italic conceptual form where source is bracketed; supplied references and narrow canonical lookup had no entry."
+    }
+  ],
+  "additional_lookups": [
+    {
+      "paths": [
+        "GLOSSARY.md",
+        "REZERO_KNOWLEDGE_BASE.md",
+        "glossary/arc_7.md"
+      ],
+      "query": "紅瑠璃|Crimson Lapis|幼児化|infantil|シノビ|shinobi",
+      "result": "Only GLOSSARY.md:25 common-noun first-appearance italics instruction matched; applied to shinobi."
+    }
+  ],
+  "input_isolation": {
+    "read_writer_profile": true,
+    "read_output_profile": true,
+    "read_supplied_references": true,
+    "read_entire_japanese_source": true,
+    "read_reviewer_profile": false,
+    "read_saved_or_historical_english": false,
+    "read_experiment_or_evaluation_material": false
+  },
+  "token_telemetry": null,
+  "token_telemetry_note": "Actual per-agent token telemetry is not exposed in this runtime; no estimated count substituted.",
+  "draft_sha256": "01e818f99727f4099ec08599185f39ec10f4e1e7eabb0e57146b130233441651"
+}

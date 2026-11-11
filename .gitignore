@@ -39,3 +39,6 @@ __pycache__/
 /archive/legacy/
 /translations/work/
 /evals/runs/
+
+# One local brief for the next session; see the handoff skill.
+/handoff.md

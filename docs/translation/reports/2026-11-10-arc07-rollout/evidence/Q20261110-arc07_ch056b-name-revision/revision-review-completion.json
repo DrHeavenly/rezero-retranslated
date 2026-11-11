@@ -1,0 +1,81 @@
+{
+  "role": "reviewer",
+  "agent": "/root/q056b_review",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "completed_at": "2026-11-11T05:33:11.905654+00:00",
+  "record_created_at": "2026-11-11T05:33:11.905654+00:00",
+  "actual_token_telemetry": null,
+  "scope": "Shared-reference name reconciliation in source unit 226 only; not a new independent full-source reread.",
+  "candidate": "reviewed.md",
+  "candidate_sha256": "558e17ee44e513af97b377e73d084fcc0542dfb0c1a95ccd4fd6bb7d7a800e4a",
+  "baseline_sha256": "d0d5ba13d0ef0d2e06815c65fffad7dc1a42cdc748dbe33fd95926d05b036a63",
+  "baseline_matches_original_completed_review_bytes": true,
+  "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+  "reference_sha256": "a066cd258898e867457b4f0504ef70eb8764f5e37acba899ec7edfb3bc4e93c0",
+  "prior_full_review": "translations/work/Q20261110-arc07_ch056b-fresh/reviewer-completion.json",
+  "prior_full_review_record_sha256": "aa1576f392bca80caa1312f251a674a4117d906a95ce748075575be501f77ff8",
+  "whole_source_coverage": {
+    "complete": true,
+    "basis": "My own prior full English-first bilingual comparison of all 508 source blocks, reused for the exact identical source, frozen references, reviewer/output profiles, original draft, and previously reviewed baseline bytes. Hash equality was checked in this follow-up. Only one spelling replacement differentiates this candidate from that completed reviewed baseline.",
+    "source_blocks_including_heading": 508,
+    "current_bilingual_context_checked_zero_based": [
+      224,
+      229
+    ],
+    "fresh_whole_source_reread": false,
+    "stand_by_prior_coverage": true
+  },
+  "changes": [
+    {
+      "source_unit_zero_based": 226,
+      "raw_line": 453,
+      "before": "According to that wretch Serena,",
+      "after": "According to that wretch Serina,",
+      "reason": "セリーナ is the same name as canonical Serina Dracroy. Existing GLOSSARY.md line 9 fixes Serina; targeted Japanese lexical lookup verifies the full spelling セリーナ・ドラクロイ at arc07_ch057b raw line 465 and arc09_ch001 raw line 261. The entire changed paragraph and adjacent bilingual context were checked; no actor, information, rank, or register change."
+    }
+  ],
+  "canonical_lookups": [
+    {
+      "path": "GLOSSARY.md",
+      "line": 9,
+      "finding": "Existing Serina Dracroy spelling."
+    },
+    {
+      "path": "raws_jp/arc_7/arc07_ch057b_jp.md",
+      "line": 465,
+      "scope": "Targeted name-containing paragraph only; no English prose consulted."
+    },
+    {
+      "path": "raws_jp/arc_9/arc09_ch001_jp.md",
+      "line": 261,
+      "scope": "Targeted name-containing paragraph only; no English prose consulted."
+    }
+  ],
+  "frozen_packet": "Unchanged; exact hashes compared with original run.",
+  "draft_edited": false,
+  "raw_edited": false,
+  "accepted": false,
+  "source_anomaly": {
+    "source_unit_zero_based": 192,
+    "raw_line": 385,
+    "treatment": "Prior contextual neutral dragon’s maw retained unchanged; internal 地竜/飛竜 anomaly handling and rationale remain as recorded in prior reviewer-completion.json."
+  },
+  "mechanical_check": {
+    "normalize": true,
+    "blocking_errors": 0
+  },
+  "attestation": {
+    "recorded": true,
+    "complete": true,
+    "unresolved_material_issues": 0
+  },
+  "unresolved_issues": [],
+  "material_remaining_weakness": null,
+  "proposals": [
+    {
+      "proposal": "Use existing canonical Serina Dracroy for セリーナ; supersedes prior reviewer retention of Serena.",
+      "status": "Applied to this candidate only; no shared-reference edit by reviewer."
+    }
+  ]
+}

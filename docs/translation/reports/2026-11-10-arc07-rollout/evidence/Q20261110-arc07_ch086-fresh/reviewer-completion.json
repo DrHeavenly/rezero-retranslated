@@ -1,0 +1,47 @@
+{
+  "role": "reviewer",
+  "agent": "/root/q086_review",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "started_utc": "2026-11-11T05:10:57Z",
+  "completed_utc": "2026-11-11T05:12:48.731635Z",
+  "full_source_coverage": {
+    "complete": true,
+    "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
+    "source_line_range": [
+      1,
+      445
+    ],
+    "source_blocks_including_title": 223,
+    "reviewed_blocks_including_title": 223,
+    "read_english_first": true,
+    "all_source_paragraphs_compared": true,
+    "scene_breaks_and_wordless_beats_preserved": true
+  },
+  "necessary_changes": [
+    {
+      "source_line": 185,
+      "reason": "Preserve Arakiya’s declaration of her own intended action rather than an apparent command to another actor."
+    },
+    {
+      "source_line": 395,
+      "reason": "Clarify that Cufman got the new insect ready in time; avoid implying that he personally arrived in time."
+    },
+    {
+      "source_line": 397,
+      "reason": "Retain the relief carried by the chest-stroking idiom together with its literal body-action device."
+    }
+  ],
+  "unresolved_issues": [],
+  "reference_proposals": [],
+  "lookups": [],
+  "retranslation_weakness": null,
+  "reviewed_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
+  "draft_sha256": "9dd806ba4dceb3d4151365fe6c6f738419de8f92fb9d420ec9795c98fc0da21f",
+  "mechanical_check": {
+    "blocking_errors": 0,
+    "normalized_then_rechecked": true
+  },
+  "actual_token_telemetry": null,
+  "actual_token_telemetry_note": "Native agent tool did not expose token telemetry."
+}

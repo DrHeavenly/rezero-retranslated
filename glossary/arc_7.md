@@ -131,3 +131,42 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - ゲンコ (Medium) → **"knuckle rap"** — lowercase common noun (ch. 16 l.585).
 - Holly's ノー rule — **confirmed durable**: ch. 16 is a second confirming data point (2 sites, both ノー, 0 ノ～), alongside ch. 15's exclusive use. The ch. 14→onward shift is not incidental; the standing rule above holds.
 - 目を光らせる → read as the **vigilance idiom** ("kept a sharp eye"), never a description of eye shape (ch. 16 l.17; recorded in case it recurs).
+
+## Quality rollout: ch 086 (settled 2026-11-10)
+
+- **Izmail** (イズメイル); **Great Eye** (巨眼) — the champion's name and epithet in ch. 86; roman Title Case. Project transliteration, checked in the complete-source production review.
+- **単眼族 → one-eyed folk**; **魔眼族 → magic-eyed folk** — distinct peoples in ch. 86; preserve the distinction.
+- **人馬人 → centaurs**; **翼人 → winged folk**; **光人 → light-folk**; **虫籠族 → insect-cage folk** — source-specific people designations in ch. 86. Do not substitute these for different Japanese people names.
+- **土の加護 → Divine Protection of Earth** — the protection named in ch. 86; follows the shared Divine Protection terminology.
+- **ゴージャスタイガー → Gorgeous Tiger** — Garfiel's self-introduced epithet in ch. 86.
+
+## Quality rollout: ch 042 (settled 2026-11-10)
+
+- **紅瑠璃城 → Crimson Lapis Castle** — the castle's proper name in ch. 42.
+- **幼児化 → infantilization** — physical regression to childhood in ch. 42; preserve the distinction from rejuvenation in general.
+
+## Quality rollout: ch 056B (settled 2026-11-10)
+
+- **Schult** (シュルト), **Heinkel** (ハインケル), **Serina** (セリーナ; full name セリーナ・ドラクロイ → **Serina Dracroy**) — use the existing canonical **Serina Dracroy** in GLOSSARY.md; the initial ch. 56B proposal "Serena" was a missed canonical match and is superseded.
+- **飛翼刃 → winged blade** — a weapon-type term; follow the source's bracket distinction rather than treating every occurrence as a proper name.
+- **魂婚術 → Soul Marriage Art** — retain the 術 component; bare 魂婚 remains **Soul Marriage**. Follow the source's conceptual brackets for italics.
+- **飛竜繰り → Flying Dragon Tamer** — the role in ch. 56B; follow the source's conceptual brackets for italics.
+- **狐人 → foxkin** — lowercase species noun. Retain the interrupted **Fox… / Kin?** echo when the source splits 狐 / 人 in ch. 56B.
+- Utakata's **シュー / プー → Shu / Pu** — clipped addresses for Schult / Priscilla in ch. 56B.
+- Madelline's self-reference **竜 → this dragon** — preserve the marked self-reference where the source uses it; the existing source-marked っちゃ → **…, mind** rule also applies.
+- Flop's ch. 56B addresses **お姫くん / 執事くん / 赤毛さん / 毬頭くん → Princess-kun / butler-kun / Redhead-san / ball-head-kun** — retain each source honorific distinction.
+
+## Shared imperial names: Japanese lookup aliases
+
+- **カフマ → Cufman Iluluks / Cufman** — existing canonical spelling from glossary/if_routes.md; never Kafma. Do not supply the full name before the source does.
+- **オルバルト → Olbart Dunkelken / Olbart** — existing canonical spelling and **Ka-ka-kakka!** laugh from glossary/if_routes.md; preserve source naming scope.
+- **ヨルナ → Yorna Mishigure / Yorna** — existing canonical spelling; source-marked ありんす uses the elevated old-fashioned courtesan register settled in glossary/if_routes.md.
+- **マデリン → Madelline Eschart / Madelline** — existing canonical spelling; source-marked っちゃ → **…, mind** from glossary/if_routes.md. Preserve source naming scope.
+- **星詠み → Stargazer** — existing shared role label. Follow source/output rules for brackets and typography; the role alone does not identify a character by name.
+
+## Quality rollout: ch 057 (settled 2026-11-10)
+
+- **タンザ → Tanza** — project romanization, checked in the complete-source production review.
+- **天命 → heavenly command** — the repeated command term in the ch. 57 Stargazer discussion; preserve the source's distinction from **宿業 → fated burden** in Abel's contrast. Other contexts remain source-governed.
+- Al's **兄弟 → bro** when addressing/referring to Subaru in ch. 57 — colloquial register, not a claim of literal kinship.
+- **『シュドラクの穢れ』 → *Defilement of Shudraq*** — the recalled conceptual label in ch. 57. Preserve the source's withheld attribution.

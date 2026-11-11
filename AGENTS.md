@@ -11,3 +11,5 @@ Only `tools/translation.py accept` places finals and receipts in `final_chapters
 Historical translations and records are in `archive/`; they never publish. Evaluation stays in `evals/`. Optional dialogue maps run only on explicit request after prose editing. Reading notes are spoiler-bearing targeted context, never user-facing.
 
 Skills live in `.claude/skills/`; `.agents/skills/` is its symlink. After tool changes run `python3 tools/test_instruments.py`. Site work reads application code, not translation doctrine.
+
+Session handoffs use the local, ignored `handoff.md` at the repository root. Use the `handoff` skill when explicitly asked to write or resume one. Keep durable plans, decisions and evidence in the project docs; the brief points to them. Verify the handoff's branch/commit and any active work before resuming, and clear it when its work is finished.

@@ -1,0 +1,13 @@
+{
+  "role": "reviewer",
+  "agent": "/root/q086_review",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "scope": "complete-source-review",
+  "completed_utc": "2026-11-11T05:12:48.707212+00:00",
+  "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
+  "reference_sha256": "10ef28bfe46ba868f1c4259f8e53e4c24a165bebd65dc9d33438eccee4fff77a",
+  "output_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
+  "unresolved_material_issues": 0,
+  "draft_sha256": "9dd806ba4dceb3d4151365fe6c6f738419de8f92fb9d420ec9795c98fc0da21f"
+}

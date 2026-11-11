@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "coordinator": "/root",
+  "settled_utc": "2026-11-11T05:26:54.993414+00:00",
+  "decisions": [
+    {
+      "jp": "シュルト",
+      "en": "Schult",
+      "scope": "Canonical name proposal; no record found in supplied or targeted canonical reference search.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "ハインケル",
+      "en": "Heinkel",
+      "scope": "Canonical name proposal; no record found in supplied or targeted canonical reference search.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "セリーナ",
+      "en": "Serena",
+      "scope": "Name proposal in Priscilla dialogue.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "飛翼刃",
+      "en": "winged blade",
+      "scope": "Weapon-type common noun; italicized first bracketed naming occurrence, plain thereafter; provisional for reconciliation.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "魂婚術",
+      "en": "Soul Marriage Art",
+      "scope": "Technical conceptual term, italic at bracketed occurrence; provisional source-specific choice, retains 術 distinction.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "飛竜繰り",
+      "en": "Flying Dragon Tamer",
+      "scope": "Bracketed conceptual role, italic in this occurrence.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "お姫くん / 執事くん / 赤毛さん / 毬頭くん",
+      "en": "Princess-kun / butler-kun / Redhead-san / ball-head-kun",
+      "scope": "Flop addresses; preserves honorific distinction.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "シュー / プー",
+      "en": "Shu / Pu",
+      "scope": "Utakata clipped-name additions for Schult / Priscilla.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "狐人",
+      "en": "foxkin",
+      "scope": "Species noun formed on supplied dragonkin precedent.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    },
+    {
+      "jp": "竜 (Madelline self-reference)",
+      "en": "this dragon",
+      "scope": "Retains marked self-reference, including before dialect emerges.",
+      "decision": "approved-source-scoped-reference",
+      "basis": "Complete-source writer self-comparison and separate fresh full bilingual review; no conflicting canonical record found.",
+      "changes_to_candidate_required": false
+    }
+  ],
+  "shared_records": "glossary/arc_7.md section Quality rollout: ch 056B",
+  "source_anomaly": {
+    "unit_zero_based": 192,
+    "raw_line": 385,
+    "decision": "Approve reviewer contextual neutral dragon noun; exact rationale in reviewer-completion.json. Japanese unchanged; this is not literal preservation of 地."
+  },
+  "frozen_packet_unchanged": true,
+  "later_canonical_correction": {
+    "jp": "セリーナ",
+    "superseded_proposal": "Serena",
+    "canonical": "Serina",
+    "basis": "Previously existing GLOSSARY.md:9 Serina Dracroy",
+    "applied_revision": "translations/work/Q20261110-arc07_ch056b-name-revision"
+  }
+}
