@@ -1,0 +1,455 @@
+{
+  "schema": "repairer-completion-v1",
+  "role": "complete_source_bilingual_repairer",
+  "task_id": "/root/q058b_repairer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "actual_model_telemetry": null,
+  "token_telemetry": null,
+  "status": "repair_complete_pending_fresh_full_review",
+  "complete_source_comparison": true,
+  "english_read_first": true,
+  "coverage": "Complete 591-line English read first in two nontruncated blocks, followed by every Japanese paragraph across all 591 source lines; source comparison and repair changes rechecked.",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch058b_jp.md",
+    "sha256": "adbd0b518f19349137ecc3c0c002bcf9973a40c68d0a7612aacf7f240c8a1d2f",
+    "line_count": 591
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch058b-repair/draft.md",
+    "sha256": "de2feb78efa5d2ee285f3a55c2cf4ff86af75b4814a738c99a258b0f679da17e"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch058b-repair/repair-stage1.md",
+    "sha256": "ebd092afefd13aaaab37b9633a7b0082f69305446a8a31357169cfa92ead82ed"
+  },
+  "references": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch058b-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch058b-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch058b-repair/references.md",
+      "sha256": "c3eb348eb865eb190790404376b5f0efda230f1eb24b3510f6fd822261ac1eed"
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "changes": [
+    {
+      "id": "Q058B-repair-001",
+      "source_unit": 0,
+      "source_line": 1,
+      "reasons": [
+        "Remove enclosing title quotes under output profile."
+      ]
+    },
+    {
+      "id": "Q058B-repair-002",
+      "source_unit": 4,
+      "source_line": 9,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-003",
+      "source_unit": 8,
+      "source_line": 17,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-004",
+      "source_unit": 9,
+      "source_line": 19,
+      "reasons": [
+        "Raw モノ does not identify the intended mate as a human man; preserve withholding."
+      ]
+    },
+    {
+      "id": "Q058B-repair-005",
+      "source_unit": 10,
+      "source_line": 21,
+      "reasons": [
+        "運ばないと expresses an obligation, not an incomplete unless conditional."
+      ]
+    },
+    {
+      "id": "Q058B-repair-006",
+      "source_unit": 17,
+      "source_line": 35,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-007",
+      "source_unit": 20,
+      "source_line": 41,
+      "reasons": [
+        "Replace incoherent no shallow sharpness with deep sharp claw wound; preserve actor and sensation."
+      ]
+    },
+    {
+      "id": "Q058B-repair-008",
+      "source_unit": 24,
+      "source_line": 49,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-009",
+      "source_unit": 27,
+      "source_line": 55,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-010",
+      "source_unit": 34,
+      "source_line": 69,
+      "reasons": [
+        "Preserve compressed unpunctuated latter repetitions and full stop; do not add interruption dash."
+      ]
+    },
+    {
+      "id": "Q058B-repair-011",
+      "source_unit": 54,
+      "source_line": 109,
+      "reasons": [
+        "首 is neck, not collar; restore girl as actor."
+      ]
+    },
+    {
+      "id": "Q058B-repair-012",
+      "source_unit": 55,
+      "source_line": 111,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-013",
+      "source_unit": 56,
+      "source_line": 113,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-014",
+      "source_unit": 58,
+      "source_line": 117,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-015",
+      "source_unit": 60,
+      "source_line": 121,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-016",
+      "source_unit": 66,
+      "source_line": 133,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-017",
+      "source_unit": 70,
+      "source_line": 141,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-018",
+      "source_unit": 72,
+      "source_line": 145,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-019",
+      "source_unit": 86,
+      "source_line": 173,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-020",
+      "source_unit": 92,
+      "source_line": 185,
+      "reasons": [
+        "Repair unexplained imperative; retain all source healing operations and life as object."
+      ]
+    },
+    {
+      "id": "Q058B-repair-021",
+      "source_unit": 125,
+      "source_line": 251,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-022",
+      "source_unit": 133,
+      "source_line": 267,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-023",
+      "source_unit": 137,
+      "source_line": 275,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-024",
+      "source_unit": 139,
+      "source_line": 279,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-025",
+      "source_unit": 143,
+      "source_line": 287,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-026",
+      "source_unit": 145,
+      "source_line": 291,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-027",
+      "source_unit": 149,
+      "source_line": 299,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-028",
+      "source_unit": 150,
+      "source_line": 301,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-029",
+      "source_unit": 152,
+      "source_line": 305,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-030",
+      "source_unit": 156,
+      "source_line": 313,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-031",
+      "source_unit": 157,
+      "source_line": 315,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device.",
+        "Carry the second source-marked っちゃ, omitted in saved English."
+      ]
+    },
+    {
+      "id": "Q058B-repair-032",
+      "source_unit": 165,
+      "source_line": 331,
+      "reasons": [
+        "Resolve confusing pronoun it while preserving that only Rem can retain his life."
+      ]
+    },
+    {
+      "id": "Q058B-repair-033",
+      "source_unit": 184,
+      "source_line": 369,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-034",
+      "source_unit": 189,
+      "source_line": 379,
+      "reasons": [
+        "鬼気 here is terrifying presence, not a claim of a demonic magical aura."
+      ]
+    },
+    {
+      "id": "Q058B-repair-035",
+      "source_unit": 191,
+      "source_line": 383,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-036",
+      "source_unit": 200,
+      "source_line": 401,
+      "reasons": [
+        "Retain source fragmented direct object わたし、を rather than supplying a conditional absent at this point."
+      ]
+    },
+    {
+      "id": "Q058B-repair-037",
+      "source_unit": 201,
+      "source_line": 403,
+      "reasons": [
+        "Carry source-marked Madelline っちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q058B-repair-038",
+      "source_unit": 203,
+      "source_line": 407,
+      "reasons": [
+        "Remove dangling modifier that could make Madelline the strangled subject."
+      ]
+    },
+    {
+      "id": "Q058B-repair-039",
+      "source_unit": 209,
+      "source_line": 419,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-040",
+      "source_unit": 221,
+      "source_line": 443,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-041",
+      "source_unit": 226,
+      "source_line": 453,
+      "reasons": [
+        "Supplied proper technique title in 『』 uses roman Title Case without quotes."
+      ]
+    },
+    {
+      "id": "Q058B-repair-042",
+      "source_unit": 228,
+      "source_line": 457,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-043",
+      "source_unit": 232,
+      "source_line": 465,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-044",
+      "source_unit": 280,
+      "source_line": 561,
+      "reasons": [
+        "Remove comma after interruption dash while retaining source paragraph and suspended construction."
+      ]
+    },
+    {
+      "id": "Q058B-repair-045",
+      "source_unit": 283,
+      "source_line": 567,
+      "reasons": [
+        "Supplied proper title in 『』 uses roman Title Case without quotes."
+      ]
+    },
+    {
+      "id": "Q058B-repair-046",
+      "source_unit": 289,
+      "source_line": 579,
+      "reasons": [
+        "Supplied proper title in 『』 uses roman Title Case without quotes."
+      ]
+    },
+    {
+      "id": "Q058B-repair-047",
+      "source_unit": 293,
+      "source_line": 587,
+      "reasons": [
+        "Supplied proper title in 『』 uses roman Title Case without quotes."
+      ]
+    }
+  ],
+  "repair_extent": {
+    "changed_units_including_title": 47,
+    "total_units_including_title_and_dividers": 296,
+    "description": "Localized corrections; majority of sound saved prose retained, no chapter rebuild."
+  },
+  "disposition": "repair_viable_complete_for_independent_review",
+  "targeted_lookups": [
+    {
+      "files": [
+        "GLOSSARY.md",
+        "REZERO_KNOWLEDGE_BASE.md",
+        "glossary/arc_7.md",
+        "glossary/if_routes.md"
+      ],
+      "query": "カリヨン|Kari|Cloud Dragon|Flying Dragon General|半魔|half-devil|dragonkin|Cloud",
+      "result": "Confirmed proper titles Cloud Dragon and Flying Dragon General. No canonical カリヨン name record found; retained existing transparent Kariyon romanization."
+    }
+  ],
+  "reference_proposals": [
+    {
+      "source_token": "カリヨン",
+      "candidate": "Kariyon",
+      "proposal": "Retain existing source-faithful Kariyon romanization; consider shared record. Canonical spelling absent from targeted local records. This is a spelling decision, not semantic uncertainty."
+    }
+  ],
+  "mechanical_check": {
+    "errors": [],
+    "source_body_units": 295,
+    "english_body_units": 295,
+    "source_dividers": 4,
+    "english_dividers": 4
+  },
+  "completed_at_utc": "2026-11-11T20:44:09.487140+00:00",
+  "attestation_scope": "Repair-stage complete comparison only. No production writer/reviewer attestation or acceptance performed."
+}

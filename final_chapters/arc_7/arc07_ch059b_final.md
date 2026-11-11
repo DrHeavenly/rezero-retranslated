@@ -1,4 +1,4 @@
-# Chapter 59B — “Flop O’Connell”
+# Chapter 59B — Flop O’Connell
 
 “—Treasure your own life, Flop. Self-sacrifice is what a great fool does.”
 
@@ -34,7 +34,7 @@ Making his voice and gestures big, his expressions and mannerisms exaggerated. F
 
 *This is the role I must fulfill in this place.*
 
-Amidst dizzying pain, Flop had told himself that—,
+Amidst dizzying pain, Flop had told himself that—
 
 “Like hell it is, you blockhead.”
 
@@ -54,13 +54,13 @@ That rude first impression of Flop’s, however, that person—Miles—betrayed 
 
 “Originally, I came out of this exact same institution as you lot. Well, it was a rotten place back in my day, too. So I ran away as fast as my legs could carry me and survived by sipping muddy water.”
 
-At night, to keep them from running away while asleep, a crude lock was fastened to the door of the children’s room.
+At night, the door to the children’s room was secured with a crude lock to keep them from escaping.
 
 Having roughly smashed that lock and peered inside, Miles had clicked his tongue in extreme irritation upon seeing nearly twenty children crammed into the cramped room.
 
 After that, letting the children—who were startled and frightened by the appearance of an unfamiliar adult—out of the room, he had left behind a single “Wait here” and headed for the adults’ quarters.
 
-And then—,
+And then—
 
 “Every single day was a toss-up between living and dying, but somehow or other I picked up a stroke of luck. And after a few years passed, when I suddenly remembered my loathsome home sweet home… I find this.”
 
@@ -106,7 +106,7 @@ Looking around at the children who had come outside the institution after finish
 
 Receiving that rough-and-ready invitation from Miles, the children exchanged glances.
 
-Surfacing on their faces were anxiety and bewilderment. Miles had said that even whether they came along or not was up to them, yet that was a “choice” that Flop and the others had never possessed up to now.
+Surfacing on their faces were anxiety and bewilderment. Miles had said that even whether they came along or not was up to them, yet that was a *choice* that Flop and the others had never possessed up to now.
 
 For children who had always obeyed the instructions of adults until now, there had never been any right to choose anything. Handed that right out of the blue, they could only fluster while holding onto it.
 
@@ -128,7 +128,7 @@ They had done something outrageous.
 
 Or else been swept up into something outrageous, a sense of regret tormented his chest.
 
-However—,
+However—
 
 “Good night, an-chan.”
 
@@ -152,7 +152,7 @@ Keeping his guard up until the receding silhouettes shrank to the size of specks
 
 Although the reason was unknown, the flock of flying dragons had withdrawn. Since City Hall had not completely fallen, there were two possible reasons for their withdrawal—either they had achieved their operational objective, or they had judged achieving it too difficult.
 
-From Zikr’s perspective, the latter was preferable.
+From Zikr’s perspective, the former was preferable.
 
 Even picking through the numerous dramatic events that had occurred during barely an hour of fierce offense and defense, objectively speaking, the likelihood of the former seemed high.
 
@@ -168,11 +168,11 @@ Then again, that in itself had worked in Zikr and his forces’ favor.
 
 Flying dragons were weak to sudden changes in temperature, especially cold, visibly reducing the enemy’s troublesome aerial fighting strength. Without that, the casualties would surely have been far greater and deeper.
 
-However—,
+However—
 
 “Just what on earth was that white light…”
 
-Uncontrollable, desperate destruction had wiped the southern part of the city flat.
+Destruction beyond all hope of stopping it had wiped the southern part of the city flat.
 
 Even the term *natural disaster* was too mild for it; in a sense, it was a scene straight out of the end of the world. Even without follow-up damage after it, that single blast had dealt the city a heavy enough blow.
 
@@ -184,7 +184,7 @@ Therefore, Zikr conjectured that something had happened on the attacking enemy�
 
 In place of Zikr and his men, whose hands had been tied defending the city, had someone dealt a heavy blow to the enemy? In that case, the leading candidates were Mizelda, who led the Shudraq, or Priscilla, who had a proven track record of driving back the First General Arakiya.
 
-Whichever of the two had accomplished it—,
+Whichever of the two had accomplished it—
 
 “Truly, women are wonderful. However, I do not wish to take the shame of being protected behind a woman’s shadow for granted.”
 
@@ -192,11 +192,11 @@ That women were superior beings was no indulgence excusing Zikr for falling shor
 
 Even while revering and admiring the wonderfulness of women, one must take one’s own failings as a warning to oneself.
 
-In any event—,
+In any event—
 
 “Exposed to such a fierce onslaught, our advance preparations proved their worth.”
 
-“…When capturing a walled city, using flying dragons is the standard move. Even so, I ought to have anticipated that the ‘Flying Dragon General’ herself would be sent rather than a mere flying dragon corps.”
+“…When capturing a walled city, using flying dragons is the standard move. Even so, I ought to have anticipated that the Flying Dragon General herself would be sent rather than a mere flying dragon corps.”
 
 At the words of a staff officer who had been wounded and was bleeding from the head, Zikr shook his head side to side.
 
@@ -250,7 +250,7 @@ If those swords were turned upon Zikr’s men, casualties would be more than con
 
 To Zikr as he broached the subject, the man replied with a prickly voice and attitude. Far from backing down, he pointed one of the two swords in his hands straight at Zikr, letting out a ferocious “Hah” of a laugh,
 
-“Telling me to quietly surrender, are you? That’s no different from what the rest of these guys are saying, Second General ‘Womanizer’-dono.”
+“Telling me to quietly surrender, are you? That’s no different from what the rest of these guys are saying, Second General *Womanizer*-dono.”
 
 “You bastard! Dare you mock Second General Zikr!?”
 
@@ -268,7 +268,7 @@ The instant he heard Zikr’s answer, however, the man’s attitude turned blata
 
 With a demonic aura overflowing from his entire body and a piercing glint in his eye—having his right eye covered by an eyepatch, the man poured every last bit of his emotion into his left eye as he glared at Zikr.
 
-“Big words coming shamelessly out of the mouth of a rebel ‘General’ who betrayed His Excellency the Emperor and the Empire to side with the enemy…! If it were me, I wouldn’t be able to stomach that shamelessness and would slit my own belly open.”
+“Big words coming shamelessly out of the mouth of a rebel *General* who betrayed His Excellency the Emperor and the Empire to side with the enemy…! If it were me, I wouldn’t be able to stomach that shamelessness and would slit my own belly open.”
 
 “————”
 
@@ -276,7 +276,7 @@ At the man’s remark showing that the wellspring of his fierce hostility lay in
 
 Locked in the underground dungeon, this soldier must have been one of those who had disobeyed the order to surrender and resisted to the bitter end when Vincent captured Guaral through his scheme. Namely, he could be called someone possessing an exceptionally strong sense of belonging to the Empire’s way.
 
-In that case—,
+In that case—
 
 “If I were to tell you that, just like you, I have sworn unchanging loyalty to the Empire and to His Excellency the Emperor, would you be willing to lend an ear to what I have to say?”
 
@@ -288,7 +288,7 @@ As the swords clattered across the floor with a high-pitched ring, the now-unarm
 
 “May I take that to mean you will hear me out?”
 
-“For now, I’ll hold off on going on a suicide rampage. Though if I went all out, looks like I could at least take the head of a traitor ‘General’…”
+“For now, I’ll hold off on going on a suicide rampage. Though if I went all out, looks like I could at least take the head of a traitor *General*…”
 
 Looking slowly all around him, the man cast a provocative gaze over Zikr’s subordinates. Although their wariness heightened under that look, the man snorted with a “Heh,”
 
@@ -304,19 +304,19 @@ So he stated his name and rank.
 
 Accepting that posture, Zikr too drew his chin deeply in.
 
-“Jamal, is it. As you likely know, I am Zikr Osman. Granted the rank of a Second General of the Empire, I am also called the ‘Womanizer.’ Then again—”
+“Jamal, is it. As you likely know, I am Zikr Osman. Granted the rank of a Second General of the Empire, I am also called the *Womanizer*. Then again…”
 
 “Huh?”
 
-“As I am now, being called a ‘Coward’ rouses my spirits far more.”
+“As I am now, being called a *Coward* rouses my spirits far more.”
 
 That epithet, which he had once considered a disgrace, had come to shine with a special brilliance inside Zikr.
 
-Hearing Zikr’s answer, the man—Jamal—twisted his face in incomprehension. Skilled though he was in a fight, he looked to be the sort who was not fond of using or twisting his head.
+Hearing Zikr’s answer, the man—Jamal—twisted his face in incomprehension. Skilled though he was in a fight, he looked to be the sort who was not good at thinking or racking his brains.
 
 If so, explaining the justice of their cause might well incline him to lend an ear to their side.
 
-Right then—,
+Right then—
 
 “—Excuse me, would the representative of this city happen to be right here?”
 
@@ -328,17 +328,17 @@ Even so, turning around at the unfamiliar voice, Zikr furrowed his round brows.
 
 The owner of the voice had shown himself on the stairs connecting the top floor serving as the command post with the floor below. Raising both hands to show he bore no hostility, the gray-haired young man swept his gaze around,
 
-“Would you be the ‘General,’ Zikr Osman-san?”
+“Would you be the *General*, Zikr Osman-san?”
 
-From among those clad in the exact same red uniform, he had unhesitatingly singled Zikr out as the “General.”
+From among those clad in the exact same red uniform, he had unhesitatingly singled Zikr out as the *General*.
 
-Needless to say, with the cloak draped over his shoulders and the rank insignia on his collar, spotting Zikr as the highest-ranking person here was simple enough. —The question was the nerve it took to point him out.
+Needless to say, with the cloak draped over his shoulders and the rank insignia on his shoulder, spotting Zikr as the highest-ranking person here was simple enough. —The question was the nerve it took to point him out.
 
 The pluck to show his face in a command post where fighting had raged until moments ago and call out an unfamiliar commander by name. Modest in bearing yet unafraid, the young man made Zikr wonder at his affiliation.
 
 Since he had not been among the residents of the city, it stood to reason that he had slipped in during the middle of the battle.
 
-In that case, the most plausible explanation was—,
+In that case, the most plausible explanation was—
 
 “A messenger from the imperial capital… a courier sent to us, perhaps?”
 
@@ -398,11 +398,11 @@ Then, taking off the green hat he wore and holding it against his chest in a bow
 
 “My name is Otto Suwen. —I am searching for a friend, and my friend’s younger sister.”
 
-With eyes like an ever-vigilant hyena’s, he spoke his objective.
+He stated his objective with eyes like those of a hyena one could never afford to underestimate.
 
 ***
 
-—Miles’s master, Countess Palatine Serina Dracroy, was a fierce heroine.
+—Miles’s master, High Countess Serina Dracroy, was a fierce heroine.
 
 Competing fiercely among the upper echelons of the Imperial nobility despite her youth, she abided by the iron-and-blood code that embodied the Empire’s way, placing heavy weight on a meritocracy that promoted those of ability.
 
@@ -424,7 +424,7 @@ In particular, the influence he received from the philosophy Miles casually voic
 
 Had Miles not taken them out into the outside world, Flop would never have had any way of knowing that ways of looking at and grasping things that he had never even imagined existed in this world.
 
-Above all—,
+Above all—
 
 “Ooh, fellow newcomers, I take it. Were you folks picked up by Miles-nii, too?”
 
@@ -476,7 +476,7 @@ The threat of their claws and fangs, the breadth of their tactics using their wi
 
 Truthfully, she could not understand the thinking of those who sought to tame and prize such dangerous creatures. She could not help feeling that they were irreconcilable enemies—creatures that were simply pure danger, just like the giant serpent they had run into in the jungle.
 
-However—,
+However—
 
 “————”
 
@@ -522,7 +522,7 @@ Before Rem as she drew her chin in, the old man sat down in the chair with unhur
 
 Facing Rem squarely from across the table just like that, he stroked his own chin with his fingers,
 
-“Have you heard nothing about this humble one?”
+“Have you heard nothing about this servant?”
 
 “No, nothing. Other than to heal him, to rest, and that she will kill me if I do anything on my own, nothing at all.”
 
@@ -532,7 +532,7 @@ Placed under house arrest with guards attached to her and strict orders not to r
 
 At Rem’s answer, the old man nodded with an “I see,”
 
-“There was somewhat of a problem with that attitude toward a guest. This humble one shall give First General Madelline a word of caution as well.”
+“There was somewhat of a problem with that attitude toward a guest. This servant shall give First General Madelline a word of caution as well.”
 
 “…You can caution her?”
 
@@ -546,11 +546,11 @@ Stubborn and headstrong, though Rem had been saved by the fact that she had just
 
 Having stated her impression that far, Rem placed one hand over her other hand.
 
-Thinking about it calmly, she began to feel ashamed of herself for what sort of face she was making while saying this. As someone who had once refused to listen to what another person said and snapped their fingers herself.
+Thinking about it calmly, she began to feel ashamed of having the nerve to say this, when she herself had once refused to listen to someone and broken their fingers.
 
 At the sight of Rem reflecting on her own conduct like that, however, the old man let out a small “Heh” of a laugh,
 
-“Surprisingly enough, one cannot call that mistaken. It is a painful truth for this humble one’s ears as well. In fact, on this occasion too, she failed to properly follow instructions. Then again—”
+“Surprisingly enough, one cannot call that mistaken. It is a painful truth for this servant’s ears as well. In fact, on this occasion too, she failed to properly follow instructions. Then again—”
 
 “————”
 
@@ -558,13 +558,13 @@ At the sight of Rem reflecting on her own conduct like that, however, the old ma
 
 Keeping his lips relaxed, the old man nonetheless erased the resonance of a smile from his tone of voice.
 
-Pierced by an appraising glint from behind narrow slits where his eyes could not be seen, Rem held her breath slightly. Eloquently, that gaze regarded Rem as that “other factor.”
+Pierced by an appraising glint from behind narrow slits where his eyes could not be seen, Rem held her breath slightly. Eloquently, that gaze regarded Rem as that *other factor*.
 
 And it said that she had invited an undesirable outcome for the old man before her eyes.
 
 “…Who are you?”
 
-“Pardon my late introduction. In this Sacred Vollachian Empire, this humble one has been entrusted by His Excellency the Emperor with the office of Chancellor, and is called Berstetz Fondalfon.”
+“Pardon my late introduction. In this Sacred Vollachian Empire, this servant has been entrusted by His Excellency the Emperor with the office of Chancellor, and is called Berstetz Fondalfon.”
 
 “The Chancellor, Berstetz…”
 
@@ -576,7 +576,7 @@ She remembered hearing both that name and that office before.
 
 “Then you are…”
 
-“Yes. —This humble one is the enemy of His Excellency Vincent Abellux.”
+“Yes. —This servant is the enemy of His Excellency Vincent Abellux.”
 
 “————”
 
@@ -594,7 +594,7 @@ There was no room to doubt the black-haired boy’s decisiveness and his habit o
 
 In that sense, it had been for the best that he was not in the city when it was attacked by the flying dragons. She could not imagine he could have done anything about that either, and it would only have added more needless wounds to him.
 
-Only—,
+Only—
 
 “————”
 
@@ -622,7 +622,7 @@ Even so, being told that the rebellion had not been raised because of Abel’s p
 
 She had witnessed a great deal of blood and death firsthand in the walled city. Neither the dead, nor Rem herself, could ever accept that the catalyst for all of that had merely been Abel’s foul personality.
 
-Therefore—,
+Therefore—
 
 “Are you saying that you banished Abel-san because he is unfit to be Emperor?”
 
@@ -640,17 +640,17 @@ While she did not know the finer details, Rem too felt that those were the quali
 
 And that those were surely needed by the one who held the highest position in the nation as well.
 
-Yet to that—,
+Yet to that—
 
 “Come to think of it, I had not yet asked your name, Healer-dono.”
 
 “…I am told it is Rem.”
 
-“Hmph.”
+“Hmm.”
 
 Partly out of antipathy toward Berstetz, she ended up giving her name as hearsay.
 
-Even Rem had already accepted by now that her own name was “Rem.” Ever since she had firmly given her name to Priscilla—or perhaps ever since she had permitted Subaru to call her that.
+Even Rem had already accepted by now that her own name was *Rem*. Ever since she had firmly given her name to Priscilla—or perhaps ever since she had permitted Subaru to call her that.
 
 In any event, rolling that name of Rem’s across his tongue, Berstetz let out a small sigh,
 
@@ -688,7 +688,7 @@ Before Rem as she let out a raspy breath, Berstetz cut his words off right there
 
 Then, hiding his pupils back behind his eyelids once more, the old man looked at Rem.
 
-“Pardon me. Becoming a rebel is a first for this humble one as well, so I must admit I am rather on edge.”
+“Pardon me. Becoming a rebel is a first for this servant as well, so I must admit I am rather on edge.”
 
 “…Why did you tell me what you just said?”
 
@@ -714,11 +714,11 @@ It was an answer that was not a lie, yet did not seem to be the whole truth eith
 
 Toward Rem as she sought the rest of the answer, however, Berstetz seemed to have decided not to spare any further time. Slowly, the old man rose from the chair in which he had settled himself.
 
-“While I would like to speak with you a little longer, even someone like this humble one has duties that must be done. Although I shall put you through inconvenience for a while longer, I shall instruct those of the mansion to accommodate you as much as possible, so please make yourself comfortable.”
+“While I would like to speak with you a little longer, even someone like this servant has duties that must be done. Although I shall put you through inconvenience for a while longer, I shall instruct those of the mansion to accommodate you as much as possible, so please make yourself comfortable.”
 
 “…What are you to Madelline-san, Berstetz-san?”
 
-“A collaborator would be the most fitting term. Needless to say, from her perspective, her impression is likely that she is making use of a clever human. This mansion, too, belongs to this humble one.”
+“A collaborator would be the most fitting term. Needless to say, from her perspective, her impression is likely that she is making use of a clever human. This mansion, too, belongs to this servant.”
 
 As Berstetz shrugged his surprisingly sturdy shoulders in answer, Rem looked around the room and out at the courtyard.
 
@@ -744,7 +744,7 @@ Ferocious and terrifying though the flying dragons were, riding atop one’s bac
 
 Naturally, given the circumstances, she had had no leeway to enjoy it, yet being carried from Guaral to their destination in less than a single day made her wonder what all their travels up to now had even been.
 
-While treating the injured Flop along the way, the place to which Madelline had brought them was—,
+While treating the injured Flop along the way, the place to which Madelline had brought them was—
 
 “—The imperial capital, Lupugana.”
 
@@ -770,7 +770,7 @@ Spending a brief instant sorting out his thoughts, he immediately observed his s
 
 It was his habit as a peddler who frequently camped out in the open. Of course, keeping watch was handled by his younger sister, whose senses were far sharper than his own, yet that was no excuse to slack off completely.
 
-Slow reactions on his part could mean the difference between life and death. Therefore, being a light, alert sleeper was a skill he had naturally acquired as an art of survival, however—,
+Slow reactions on his part could mean the difference between life and death. Therefore, waking up quickly and alertly was a skill he had naturally acquired as an art of survival, however—
 
 “This place is… Uguuh!”
 
@@ -796,17 +796,17 @@ Hearing a high-pitched voice behind him as he wrestled with the bed, Flop tried 
 
 As Flop flopped about like a fish out of water, a deep sigh echoed at the sight of him,
 
-“It’s the dragon. Your wounds are still in the middle of healing, so quit thrashing around for no reason.”
+“This dragon. Your wounds are still in the middle of healing, so quit thrashing around for no reason.”
 
 Looking at the person who had walked over to the side of the bed as she spoke, Flop let out an “Ah” of a breath.
 
-Sky-blue hair, golden eyes, and two black horns sprouting from her head—it was the girl, Madelline. A First General of the Empire, and the being called the “Flying Dragon General” who had attacked the walled city.
+Sky-blue hair, golden eyes, and two black horns sprouting from her head—it was the girl, Madelline. A First General of the Empire, and the being called the Flying Dragon General who had attacked the walled city.
 
-And in Flop’s final memory—,
+And in Flop’s final memory—
 
 “If I recall, I went through quite a bit of pain getting scratched by your claws…”
 
-“That’s right. The dragon’s claws gouged your life. …That girl healed you, datcha.”
+“That’s right. This dragon’s claws tore into your very life. …That girl healed you, mind.”
 
 “That girl… Aah.”
 
@@ -826,17 +826,17 @@ Glancing sidelong at the motion of that finger, Madelline’s awkward expression
 
 “Well, how about it, Miss Madelline? That face you’re wearing looks dissatisfied, or like you’re pouting. My younger sister often fidgets and pouts just like that, you see. Because she’s so big and tall, the way she doesn’t look modest at all even when she’s fidgeting is adorable, buuut are you that type too?”
 
-“…datcha.”
+“…Mind.”
 
 “Mhm? What was that?”
 
-“The town is fine, datcha! I didn’t finish destroying it, datcha! Happy now, datcha!?”
+“The town is fine, mind! I didn’t finish destroying it, mind! Happy now, mind!?”
 
 Baring her sharp fangs, Madelline bellowed thunderously back at Flop’s words. Tasting the illusion of being bathed from head to toe in a ferocious blast of breath, Flop let out a long sigh of relief.
 
 Judging by the state of Guaral in Flop’s last memories, *fine* could hardly be called an accurate word for it, yet Madelline had said she did not finish destroying it.
 
-In that case—,
+In that case—
 
 “The missus made good use of my life for me, didn’t she…”
 
@@ -850,11 +850,11 @@ Although he had not known whether the peace-loving Rem could make such a ruthles
 
 “Where is the missus who healed my wounds?”
 
-“…I brought her back here together with you, datcha. That was the dragon’s condition, and that girl swallowed it. The dragon keeps promises. And you’re gonna keep your promise to the dragon too, datcha.”
+“…I brought her back here together with you, mind. That was this dragon’s condition, and that girl accepted it. This dragon keeps promises. And you’re gonna keep your promise to this dragon too, mind.”
 
 “Promise…”
 
-“This, datcha.”
+“This, mind.”
 
 Relieved upon hearing of Rem’s safety, Flop saw something thrust right before his eyes: a red-painted beast-fang ornament—no, a dragon-fang ornament.
 
@@ -872,13 +872,13 @@ Reaching out a hand, Flop tried to take the fang back. Effortlessly dodging Flop
 
 At that name, Flop caught his breath, and Madelline continued further:
 
-“This is Kariyon’s fang, datcha. Why do you have it, datcha?”
+“This is Kariyon’s fang, mind. Why do you have it, mind?”
 
 *Kariyon*—Madelline had spoken the name twice, leaving no room for mishearing.
 
-He could never have misheard it. After all, that name was—,
+He could never have misheard it. After all, that name was—
 
-“Answer me, datcha! Why do you have Kariyon’s fang…”
+“Answer me, mind! Why do you have Kariyon’s fang…”
 
 “When Kariyon was born, I was right there on the spot too. I helped come up with that little one’s name together with them, you know. Together with Miles-nii, and Balleroy.”
 
@@ -898,7 +898,7 @@ From her reaction and the fact that she knew Kariyon’s name, Flop too formed s
 
 “—Ah.”
 
-“You’re the girl who became ‘Nine’ as Balleroy’s successor. Could it be that you knew Balleroy and Kariyon from before?”
+“You’re the girl who became the Nine as Balleroy’s successor. Could it be that you knew Balleroy and Kariyon from before?”
 
 Madelline’s reaction was painful to watch, making his chest ache as though he were cornering a girl who looked so young.
 
@@ -908,25 +908,25 @@ Therefore, he had no hesitation in cornering Madelline and drawing out the thoug
 
 —Balleroy Temeglyph.
 
-One of the “Nine Divine Generals” of the Vollachian Empire, a sworn brother to Flop and Medium, a rebel who had raised the banner of revolt against the Emperor and lost his life, and that kind, beloved man who had loved his prized dragon Kariyon and Flop’s benefactor Miles from the bottom of his heart.
+One of the Nine Divine Generals of the Vollachian Empire, a sworn brother to Flop and Medium, a rebel who had raised the banner of revolt against the Emperor and lost his life, and that kind, beloved man who had loved his prized dragon Kariyon and Flop’s benefactor Miles from the bottom of his heart.
 
 What sort of relationship had existed between him and Madelline?
 
-And then—,
+And then—
 
-“Why did you become one of the ‘Nine Divine Generals’?”
+“Why did you become one of the Nine Divine Generals?”
 
-“—Revenge, datcha.”
+“—Revenge, mind.”
 
 There was a single beat of hesitation before she returned her answer, yet the word spat out was crystal clear.
 
-Her lips trembling and her eyes wide open, Madelline’s expression slowly shifted, and in her golden eyes dwelled the exact same fierce passion as that shifting expression—blazing wrath.
+Her lips trembling and her eyes wide open, Madelline’s expression slowly shifted, and in her golden eyes dwelled the exact same violent emotion as that shifting expression—blazing wrath.
 
 The fierce rage of the girl who commanded dragons scorched the entire body of Flop as he lay upon the bed.
 
 Madelline’s anger was fierce enough to give him that very illusion.
 
-For the sake of revenge, Madelline revealed, she had taken a seat among the “Nine Divine Generals.”
+For the sake of revenge, Madelline revealed, she had taken a seat among the Nine Divine Generals.
 
 Flop too had his own thoughts regarding the word *revenge*. —Because to Flop, that was the goal of his life. However, the target of Flop’s revenge was not an individual, but the world itself.
 
@@ -934,15 +934,15 @@ Revenge upon the very world that forced someone to bend their knees.
 
 Yet the anger dwelling in Madelline’s eyes was completely different from that.
 
-The fierce passion burning in her golden eyes knew the exact target toward which its spearhead ought to be aimed.
+The violent emotion burning in her golden eyes knew the exact target toward which its spearhead ought to be aimed.
 
 “Whose revenge do you wish to exact?”
 
-“…Revenge for Balleroy—for the man who was supposed to become the dragon’s mate, datcha.”
+“…Revenge for Balleroy—for the man who was supposed to become this dragon’s mate, mind.”
 
 “————”
 
-“The dragon will never forgive the one who killed the dragon’s husband, datcha. And for that—”
+“This dragon will never forgive the one who killed this dragon’s husband, mind. And for that—”
 
 To fulfill the revenge of the dead Balleroy, Madelline answered, her petite frame brimming with rage.
 
@@ -950,7 +950,7 @@ How Balleroy and Madelline had met, what experiences they had gone through, and 
 
 He did understand, however, that Madelline regretted and mourned his death from the bottom of her heart.
 
-And so, and so, and so—,
+And so, and so, and so—
 
 “—Who do you say killed Balleroy? How will your revenge be fulfilled?”
 
@@ -964,7 +964,7 @@ She did not know how to grieve. A being who commanded flying dragons and hid tre
 
 And that was the exact same as Flop, who had forgotten how to cry.
 
-Therefore—,
+Therefore—
 
 “The one who got Balleroy killed is—”
 
@@ -988,7 +988,7 @@ Whenever he closed his eyes, even now he could recall the faces of those preciou
 
 *“Nah, that stuff ain’t cut out for me, I tell ya. Spending time right here with Miles-nii, Flop, Middy, and the rest suits me way better. Right?”*
 
-On the day of their departure, the exchange between Balleroy, who had gone out of his way to drop by from afar, and Miles, who had stayed up late into the night for them—such fond memories came flooding back.
+On the day of their departure, the exchange between Balleroy, who had gone out of his way to drop by from afar, and Miles, who must have had a late night—such fond memories came flooding back.
 
 Waving their hands wide, he and Medium had left behind the land that had looked after them for so long, and then—.
 
@@ -996,6 +996,6 @@ And then, Flop O’Connell arrived at the imperial capital, lighting a gleam in 
 
 With that gleam lit in his eyes, his lips spun words.
 
-They were—,
+They were—
 
 “—So you are the one who killed Balleroy. Village-chief-kun… no, Emperor Vincent Vollachia.”

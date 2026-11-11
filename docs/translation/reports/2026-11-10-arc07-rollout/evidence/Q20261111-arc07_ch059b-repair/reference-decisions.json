@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "pending": 0,
+  "decisions": [
+    "上級伯 → High Countess for Serina",
+    "Balleroy Temeglyph as scoped Arc7 form",
+    "Retain Jamal Aurélie and Miles as project spellings, no external canonical claim"
+  ],
+  "basis": "Independent complete bilingual review; shared choices in glossary/arc_7.md ch059/059B",
+  "reviewer_reconciled": true,
+  "frozen_packet_unchanged": true,
+  "output_sha256": "494ac7399cef2376353cc70afbc61f30f1605de538395f93340cfffc40a47a57"
+}

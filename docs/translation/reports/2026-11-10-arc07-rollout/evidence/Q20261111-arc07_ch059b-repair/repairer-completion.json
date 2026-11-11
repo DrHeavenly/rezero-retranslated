@@ -1,0 +1,645 @@
+{
+  "schema": "repairer-completion-v1",
+  "agent": "/root/q059b_repairer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "actual_model_telemetry": null,
+  "token_telemetry": null,
+  "complete_english_read": true,
+  "english_read_first": true,
+  "complete_source_comparison": true,
+  "coverage": "All 1001 English lines read in four nontruncated blocks before all 1001 Japanese lines in four nontruncated blocks; all changed paragraphs rechecked in source context. Complete candidate English then read in 1–340, 341–680, 681–1001 blocks; final localized corrections and full diff rechecked against source.",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch059b_jp.md",
+    "sha256": "34396d2c4d977ebaa641b8efc491a0ea2c310a37832cbd233ad8814475b2e0f2"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch059b-repair/draft.md",
+    "sha256": "559ded340bf9c75bb182aa702ce520c4b1b1b826b7ee916c777cfd26613e771e"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch059b-repair/repair-stage1.md",
+    "sha256": "a2750a2178ba08412d34a3ef92d792f7a1eab6a658c726f01a1c7fa7f84c94e4"
+  },
+  "references": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/references.md",
+      "sha256": "713d038ec3fb3f6377833c96b0a454bbb8889c4a63bb443c8723522dd59dce67"
+    }
+  ],
+  "changes": [
+    {
+      "id": "Q059B-repair-001",
+      "source_line": 1,
+      "source_unit": 0,
+      "reasons": [
+        "Use required unquoted H1 title."
+      ]
+    },
+    {
+      "id": "Q059B-repair-002",
+      "source_line": 37,
+      "source_unit": 18,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-003",
+      "source_line": 57,
+      "source_unit": 28,
+      "reasons": [
+        "Clarify that the lock prevents nighttime escape, rather than running while asleep."
+      ]
+    },
+    {
+      "id": "Q059B-repair-004",
+      "source_line": 63,
+      "source_unit": 31,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-005",
+      "source_line": 109,
+      "source_unit": 54,
+      "reasons": [
+        "Preserve conceptual brackets as italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-006",
+      "source_line": 131,
+      "source_unit": 65,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-007",
+      "source_line": 155,
+      "source_unit": 77,
+      "reasons": [
+        "Render explicit 前者; retain the source’s contextual tension rather than silently reversing it."
+      ]
+    },
+    {
+      "id": "Q059B-repair-008",
+      "source_line": 171,
+      "source_unit": 85,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-009",
+      "source_line": 187,
+      "source_unit": 93,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-010",
+      "source_line": 195,
+      "source_unit": 97,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-011",
+      "source_line": 199,
+      "source_unit": 99,
+      "reasons": [
+        "Use supplied proper title in roman Title Case."
+      ]
+    },
+    {
+      "id": "Q059B-repair-012",
+      "source_line": 253,
+      "source_unit": 126,
+      "reasons": [
+        "Preserve conceptual epithet brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-013",
+      "source_line": 271,
+      "source_unit": 135,
+      "reasons": [
+        "Preserve conceptual role brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-014",
+      "source_line": 279,
+      "source_unit": 139,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-015",
+      "source_line": 291,
+      "source_unit": 145,
+      "reasons": [
+        "Preserve conceptual role brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-016",
+      "source_line": 307,
+      "source_unit": 153,
+      "reasons": [
+        "Preserve conceptual epithet brackets in italics.",
+        "Do not add an interruption dash absent from source もっとも."
+      ]
+    },
+    {
+      "id": "Q059B-repair-017",
+      "source_line": 311,
+      "source_unit": 155,
+      "reasons": [
+        "Preserve conceptual epithet brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-018",
+      "source_line": 315,
+      "source_unit": 157,
+      "reasons": [
+        "Render paired head idioms as thought, not physical twisting."
+      ]
+    },
+    {
+      "id": "Q059B-repair-019",
+      "source_line": 319,
+      "source_unit": 159,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-020",
+      "source_line": 331,
+      "source_unit": 165,
+      "reasons": [
+        "Preserve conceptual role brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-021",
+      "source_line": 333,
+      "source_unit": 166,
+      "reasons": [
+        "Preserve conceptual role brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-022",
+      "source_line": 335,
+      "source_unit": 167,
+      "reasons": [
+        "肩口 places the insignia on the shoulder, not collar."
+      ]
+    },
+    {
+      "id": "Q059B-repair-023",
+      "source_line": 341,
+      "source_unit": 170,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-024",
+      "source_line": 405,
+      "source_unit": 202,
+      "reasons": [
+        "Render 上級伯 transparently; Palatine imports a different rank not present in the source. Scoped proposal pending coordinator."
+      ]
+    },
+    {
+      "id": "Q059B-repair-025",
+      "source_line": 427,
+      "source_unit": 213,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-026",
+      "source_line": 479,
+      "source_unit": 239,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-027",
+      "source_line": 525,
+      "source_unit": 262,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-028",
+      "source_line": 535,
+      "source_unit": 267,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-029",
+      "source_line": 549,
+      "source_unit": 274,
+      "reasons": [
+        "Render どんな顔をして idiomatically and make finger-breaking explicit, avoiding the finger-snapping gesture reading."
+      ]
+    },
+    {
+      "id": "Q059B-repair-030",
+      "source_line": 553,
+      "source_unit": 276,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-031",
+      "source_line": 561,
+      "source_unit": 280,
+      "reasons": [
+        "Preserve conceptual brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-032",
+      "source_line": 567,
+      "source_unit": 283,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-033",
+      "source_line": 579,
+      "source_unit": 289,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-034",
+      "source_line": 597,
+      "source_unit": 298,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-035",
+      "source_line": 625,
+      "source_unit": 312,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-036",
+      "source_line": 643,
+      "source_unit": 321,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-037",
+      "source_line": 649,
+      "source_unit": 324,
+      "reasons": [
+        "ふむ is considering, not a dismissive snort."
+      ]
+    },
+    {
+      "id": "Q059B-repair-038",
+      "source_line": 653,
+      "source_unit": 326,
+      "reasons": [
+        "Preserve conceptual name brackets in italics."
+      ]
+    },
+    {
+      "id": "Q059B-repair-039",
+      "source_line": 691,
+      "source_unit": 345,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-040",
+      "source_line": 717,
+      "source_unit": 358,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-041",
+      "source_line": 721,
+      "source_unit": 360,
+      "reasons": [
+        "Apply settled source-marked 私奴 → this servant."
+      ]
+    },
+    {
+      "id": "Q059B-repair-042",
+      "source_line": 747,
+      "source_unit": 373,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-043",
+      "source_line": 773,
+      "source_unit": 386,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash.",
+        "寝起きをよく means waking readily, not sleeping lightly."
+      ]
+    },
+    {
+      "id": "Q059B-repair-044",
+      "source_line": 799,
+      "source_unit": 399,
+      "reasons": [
+        "Retain Madelline’s marked dragon self-reference."
+      ]
+    },
+    {
+      "id": "Q059B-repair-045",
+      "source_line": 803,
+      "source_unit": 401,
+      "reasons": [
+        "Use supplied proper title in roman Title Case."
+      ]
+    },
+    {
+      "id": "Q059B-repair-046",
+      "source_line": 805,
+      "source_unit": 402,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-047",
+      "source_line": 809,
+      "source_unit": 404,
+      "reasons": [
+        "Retain marked dragon self-reference and settled source-marked っちゃ → mind; clarify the life-directed claw metaphor in English."
+      ]
+    },
+    {
+      "id": "Q059B-repair-048",
+      "source_line": 829,
+      "source_unit": 414,
+      "reasons": [
+        "Carry isolated source-marked だっちゃ with settled mind device."
+      ]
+    },
+    {
+      "id": "Q059B-repair-049",
+      "source_line": 833,
+      "source_unit": 416,
+      "reasons": [
+        "Apply settled source-marked mind once at each of the three っちゃ sites."
+      ]
+    },
+    {
+      "id": "Q059B-repair-050",
+      "source_line": 839,
+      "source_unit": 419,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-051",
+      "source_line": 853,
+      "source_unit": 426,
+      "reasons": [
+        "Retain three marked self-references, apply two source-marked mind devices, and render condition acceptance idiomatically."
+      ]
+    },
+    {
+      "id": "Q059B-repair-052",
+      "source_line": 857,
+      "source_unit": 428,
+      "reasons": [
+        "Apply settled source-marked っちゃ → mind."
+      ]
+    },
+    {
+      "id": "Q059B-repair-053",
+      "source_line": 875,
+      "source_unit": 437,
+      "reasons": [
+        "Apply settled source-marked mind at both sites."
+      ]
+    },
+    {
+      "id": "Q059B-repair-054",
+      "source_line": 879,
+      "source_unit": 439,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-055",
+      "source_line": 881,
+      "source_unit": 440,
+      "reasons": [
+        "Apply settled source-marked っちゃ → mind."
+      ]
+    },
+    {
+      "id": "Q059B-repair-056",
+      "source_line": 901,
+      "source_unit": 450,
+      "reasons": [
+        "Use supplied proper seat title the Nine."
+      ]
+    },
+    {
+      "id": "Q059B-repair-057",
+      "source_line": 911,
+      "source_unit": 455,
+      "reasons": [
+        "Use supplied proper title in roman Title Case."
+      ]
+    },
+    {
+      "id": "Q059B-repair-058",
+      "source_line": 915,
+      "source_unit": 457,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-059",
+      "source_line": 917,
+      "source_unit": 458,
+      "reasons": [
+        "Use supplied proper title in roman Title Case."
+      ]
+    },
+    {
+      "id": "Q059B-repair-060",
+      "source_line": 919,
+      "source_unit": 459,
+      "reasons": [
+        "Apply settled source-marked っちゃ → mind."
+      ]
+    },
+    {
+      "id": "Q059B-repair-061",
+      "source_line": 923,
+      "source_unit": 461,
+      "reasons": [
+        "Render 激情 as violent emotion rather than false-friend passion."
+      ]
+    },
+    {
+      "id": "Q059B-repair-062",
+      "source_line": 929,
+      "source_unit": 464,
+      "reasons": [
+        "Use supplied proper title in roman Title Case."
+      ]
+    },
+    {
+      "id": "Q059B-repair-063",
+      "source_line": 937,
+      "source_unit": 468,
+      "reasons": [
+        "Render 激情 as violent emotion rather than false-friend passion."
+      ]
+    },
+    {
+      "id": "Q059B-repair-064",
+      "source_line": 941,
+      "source_unit": 470,
+      "reasons": [
+        "Retain marked self-reference and source-marked mind; source explicitly identifies a man here."
+      ]
+    },
+    {
+      "id": "Q059B-repair-065",
+      "source_line": 945,
+      "source_unit": 472,
+      "reasons": [
+        "Retain both marked self-references and source-marked mind."
+      ]
+    },
+    {
+      "id": "Q059B-repair-066",
+      "source_line": 953,
+      "source_unit": 476,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-067",
+      "source_line": 967,
+      "source_unit": 483,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    },
+    {
+      "id": "Q059B-repair-068",
+      "source_line": 991,
+      "source_unit": 495,
+      "reasons": [
+        "Retain the source’s conjectural はず and remove invented beneficiary for them."
+      ]
+    },
+    {
+      "id": "Q059B-repair-069",
+      "source_line": 999,
+      "source_unit": 499,
+      "reasons": [
+        "Remove comma after a source interruption/transition dash."
+      ]
+    }
+  ],
+  "reference_proposals": [
+    {
+      "source_token": "上級伯",
+      "proposed_english": "High Countess (Serina)",
+      "source_line": 405,
+      "reason": "Transparent upper/senior count rank; saved Palatine imports a different rank. No canonical local rank record found.",
+      "coordinator_reconciliation_pending": true
+    },
+    {
+      "source_token": "バルロイ・テメグリフ",
+      "proposed_english": "Balleroy Temeglyph",
+      "source_lines": [
+        469,
+        909
+      ],
+      "basis": "Existing saved full form retained; coordinator reports legacy glossary/arc_6.md:12 Balroy Temeglyph, scoped glossary/arc_7.md:7 explicitly Balleroy distinct from Bartroy. Scoped first-name record governs; surname retained consistent with reported legacy record.",
+      "coordinator_reconciliation_pending": true
+    }
+  ],
+  "source_uncertainty": [
+    {
+      "source_line": 155,
+      "note": "Raw explicitly says former is preferable, despite context suggesting latter. Preserved former; no silent source correction."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "repair_extent": {
+    "changed_units_including_title": 69,
+    "total_units_including_title": 501,
+    "description": "Localized repair; systematic output typography and settled voice, with a few fidelity/English coherence corrections. Sound prose retained, no rebuild."
+  },
+  "disposition": "repair_viable_complete_for_independent_review",
+  "mechanical_check": {
+    "errors": [],
+    "source_body_units": 500,
+    "english_body_units": 500,
+    "source_dividers": 4,
+    "english_dividers": 4
+  },
+  "targeted_lookup": [
+    "glossary/if_routes.md:10/48; glossary/arc_7.md:7/24 (names/register only)"
+  ],
+  "completed_utc": "2026-11-11T20:51:06.963915+00:00",
+  "complete_candidate_english_read": true,
+  "name_provenance": {
+    "Jamal Aurélie": "Existing saved spelling for ジャマル・オーレリー retained as transparent project rendering, no canonical local surname match found.",
+    "Miles": "Existing saved spelling for マイルズ retained as transparent romanization, no canonical local record found.",
+    "Serina Dracroy": "Existing canonical local full spelling matches exact source.",
+    "Kariyon": "New settled scoped project romanization in frozen packet."
+  }
+}

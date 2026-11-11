@@ -1,4 +1,4 @@
-# Chapter 58B — “Those Who Have Nowhere to Turn”
+# Chapter 58B — Those Who Have Nowhere to Turn
 
 —It was a humiliation.
 
@@ -6,7 +6,7 @@ Her clenched fangs creaked, her viscera boiled with rage, and her soul cracked w
 
 Toyed with by inferior humans, cornered without even accomplishing what she had to do, and forced to play even the trump card she knew she ought not to play—just what was she doing?
 
-“How unsightly, datcha.”
+“How unsightly, mind.”
 
 A state to which a being who was a dragonkin must never easily be reduced, a disgrace she had helplessly laid bare.
 
@@ -14,11 +14,11 @@ Had any other dragonkin been around, they would surely have covered their faces 
 
 However, nothing of the sort would happen.
 
-There were no other dragonkin. Madelline was always alone. And so—,
+There were no other dragonkin. Madelline was always alone. And so—
 
-—And so no matter what, she had to kill the one who had killed the man she had wished to make her mate.
+—And so no matter what, she had to kill the one who had killed the being she had wished to make her mate.
 
-“Flop-san, please help me. Unless we carry this girl inside…”
+“Flop-san, please help me. We have to carry this girl inside…”
 
 At the edge of her hazy consciousness, she heard someone’s voice saying that.
 
@@ -32,13 +32,13 @@ Those women who had unleashed frighteningly precise coordination seared Madellin
 
 Raising her body as though guided, she reached her arm out toward the direction of the voice.
 
-To tear apart the slender back right before her eyes, and then—,
+To tear apart the slender back right before her eyes, and then—
 
 “I do not mind being called a great fool.”
 
 A different voice belonging to someone else reached her ears, and the next instant the figure before her eyes traded places.
 
-The slender back was shoved away, and someone else slender stepped right in front of her. Toward that person, her claws were swung through, the sensation of no shallow sharpness gouging through flesh rebounding into her hand.
+The slender back was shoved away, and someone else slender stepped right in front of her. Her claws slashed at that person, and the sensation of sharp claws gouging deep into flesh rebounded into her hand.
 
 “————”
 
@@ -46,13 +46,13 @@ Blood sprayed, and struck by a dragonkin’s physical strength, the slender figu
 
 She did not think *Got them*. Ironically, the lack of resistance made her realize that the slender body she had torn apart was not the target of the hatred scorching her viscera.
 
-Even so—,
+Even so—
 
 “Next, who wants to… hk.”
 
 *…be torn apart by my claws?* Baring her fangs, she moved to howl.
 
-Kicking aside the body of the person she had just struck down, she moved to surrender herself to the ferocity seeking her next prey. And looking down at the figure of the fallen person—,
+Kicking aside the body of the person she had just struck down, she moved to surrender herself to the ferocity seeking her next prey. And looking down at the figure of the fallen person—
 
 “…Eh?”
 
@@ -66,7 +66,7 @@ The fallen man’s torn-open, bared thin chest. Smeared in blood there was an or
 
 —No, that was no beast’s fang.
 
-That was, that was, that was, that was, that was, that was, that was—
+That was, that was, that was that was that was that was that was.
 
 ***
 
@@ -106,19 +106,19 @@ As Rem tried to approach Flop, however, she was blocked by the girl’s slender 
 
 Draining of all color at the thought that she might intend to deal Flop the finishing blow, Rem felt the blood run cold throughout her entire body.
 
-Just like that, the girl’s arm grabbed Flop by the collar and roughly hauled his body up.
+Just like that, the girl grabbed Flop by the neck and roughly hauled his body up.
 
-And then—,
+And then—
 
-“You, why do you have a dragon’s fang… why do you have Kariyon’s fang hanging from your neck, datcha!?”
+“You, why do you have a dragon’s fang… why do you have Kariyon’s fang hanging from your neck, mind!?”
 
 With desperation and anguish dwelling in her profile, the girl asked that question like a shriek.
 
-For an instant, not understanding the meaning of the question, Rem’s thoughts ground to a halt. Even during that pause, however, the girl kept pressing the closed-eyed Flop with a “Why, datcha!?”
+For an instant, not understanding the meaning of the question, Rem’s thoughts ground to a halt. Even during that pause, however, the girl kept pressing the closed-eyed Flop with a “Why, mind!?”
 
 There was no reply from Flop to her question, his consciousness remaining sunk in darkness. However, blood was flowing endlessly from the wounds on his hauled-up body, leaving no doubt that the remaining embers of his life were growing weak.
 
-“Answer me, datcha! Answer me! If you can’t do that… hk.”
+“Answer me, mind! Answer me! If you can’t do that… hk.”
 
 “P-please stop! He is unconscious! He will die!”
 
@@ -130,7 +130,7 @@ When Flop’s life hung in the balance, how could she afford to be overwhelmed?
 
 “Please let me treat him right away! Otherwise, Flop-san will…”
 
-“What good will tending to his wounds do, datcha!? If he’s gonna die anyway, before he dies…”
+“What good will tending to his wounds do, mind!? If he’s gonna die anyway, before he dies…”
 
 “I will cast healing magic on him! I can use healing magic!”
 
@@ -138,11 +138,11 @@ At Rem’s desperate plea, the strength in the girl’s arm slackened slightly.
 
 Mere first aid had no way of saving the mortally wounded Flop. When it came to healing magic, however, that was another story altogether. For the very first time, the girl’s golden eyes properly reflected Rem.
 
-“…Can you save him, datcha?”
+“…Can you save him, mind?”
 
 “—. I will do it. No matter what…!”
 
-“Then hurry up and do it, datcha.”
+“Then hurry up and do it, mind.”
 
 Rather than trusting Rem’s words, perhaps she had simply understood that there was no other way.
 
@@ -170,7 +170,7 @@ And right on top of that came treating Flop, who had fallen to the brink of deat
 
 As Rem concentrated like that, Priscilla’s words suddenly surfaced in her mind. It was the advice she had given to Rem as she pondered her memories, her way of being, and the role she ought to fulfill.
 
-Words spoken during the intervals of the days she had spent by Priscilla’s side after parting ways with Subaru and the others to remain in the town—,
+Words spoken during the intervals of the days she had spent by Priscilla’s side after parting ways with Subaru and the others to remain in the town—
 
 *“Look not upon the wound, but upon the life itself. In any event, circulating through the body of a living creature is not blood alone, but various things invisible to the eye. What healing arts ought to grasp lies beyond that.”*
 
@@ -182,7 +182,7 @@ Words spoken during the intervals of the days she had spent by Priscilla’s sid
 
 “—Look upon the life itself.”
 
-Rather than the agonizing wounds themselves, stem or amplify the very life of Flop that was flowing out and had to be kept inside, and tether his life back together.
+Rather than focusing on the agonizing wounds themselves, she had to stem the flow of Flop’s very life as it drained away, keep it inside him, or amplify it, and tether his life back together.
 
 Merely filling in gouged flesh, closing wounds, and soothing pain was not what healing arts were.
 
@@ -248,7 +248,7 @@ The phrasing *heal me completely* was strange.
 
 Even though he was not stopping her from healing him, he was trying to stop her from healing him all the way to the end. Yet unless she healed him all the way to the end, Flop’s life would remain in jeopardy.
 
-There was a limit to Rem’s mana as well. In the first place, she did not understand the meaning of doing such a thing. Properly save Flop’s life first, and then—,
+There was a limit to Rem’s mana as well. In the first place, she did not understand the meaning of doing such a thing. Properly save Flop’s life first, and then—
 
 “—Ah.”
 
@@ -264,7 +264,7 @@ Not a single thing about the situation had taken a turn for the better. Even if 
 
 And that plea of Flop’s brought a certain possibility to mind for Rem.
 
-Namely—,
+Namely—
 
 “—Who are you, and where are you from?”
 
@@ -272,11 +272,11 @@ Without turning around, Rem asked that question of the girl behind her.
 
 Although she had not looked at her face as she spoke, the girl surely understood that the target of Rem’s question was her. Immediately, the sound of the girl grinding her fangs rang out,
 
-“You’re in no position to be asking stuff like that, datcha. If you’ve got time to worry about other things, hurry up and heal that man, datcha!”
+“You’re in no position to be asking stuff like that, mind. If you’ve got time to worry about other things, hurry up and heal that man, mind!”
 
 “I want to heal him as well! However…”
 
-“However what, datcha!?”
+“However what, mind!?”
 
 “However! Because I am wondering who you are and where you are from, I cannot concentrate. At this rate, my magic might not hold.”
 
@@ -284,11 +284,11 @@ Unable to come up with an excuse on the spot, Rem ended up making a terribly chi
 
 At Rem’s clumsy argument, however, the girl exhaled a rough breath,
 
-“…It’s Madelline, datcha.”
+“…It’s Madelline, mind.”
 
 “…Who did you say?”
 
-“Madelline Eschart! A First General of the Empire, datcha!”
+“Madelline Eschart! A First General of the Empire, mind!”
 
 In a tone of voice somewhere between anger and impatience, the girl—Madelline—answered Rem’s question thus.
 
@@ -296,13 +296,13 @@ While Rem was surprised that an answer had come back at all, an even greater sho
 
 And that understanding matched the suspicion of the possibility that had sprouted inside Rem.
 
-In other words—,
+In other words—
 
-“—? You, what are you doing, datcha? Why…”
+“—? You, what are you doing, mind? Why…”
 
 “————”
 
-“Why did you stop treating that man, datcha!?”
+“Why did you stop treating that man, mind!?”
 
 Taking a single deep breath, Rem pulled back the hands she had held over Flop’s wounds.
 
@@ -310,9 +310,9 @@ Naturally, the healing art mending Flop’s wounds was interrupted, and Madellin
 
 Intimidated by that physical strength, Rem nonetheless stared stoutly back at Madelline.
 
-And then—,
+And then—
 
-“Answer me, datcha! What do you think you’re doing, you!”
+“Answer me, mind! What do you think you’re doing, you, mind!”
 
 “—. If I am to continue treating Flop-san, there is a condition.”
 
@@ -328,7 +328,7 @@ Thus, to the girl leading the flock of flying dragons, she proposed a negotiatio
 
 Rem had interpreted those baffling words of Flop’s as being meant for her to do this.
 
-Although she did not know the reason, Madelline was fixated on Flop’s survival. There was a reason in Flop for her fixation, and as things stood, only Rem could keep it in this world.
+Although she did not know the reason, Madelline was fixated on Flop’s survival. Flop held the reason for her fixation, and as things stood, only Rem could keep him alive.
 
 Using Flop’s life as a shield in a negotiation to make her stop the attack on the city.
 
@@ -366,7 +366,7 @@ She could not look to the outside for a breakthrough here. Everything rested on 
 
 “Madelline-san, time is—”
 
-“—There’s a limit to looking down on the dragons, datcha.”
+“—There’s a limit to looking down on this dragon, mind.”
 
 “Guh… hk.”
 
@@ -376,11 +376,11 @@ Madelline’s small hand pinned Rem’s neck, keeping her from uttering another 
 
 Golden eyes burning with rage cursed Rem’s reckless bravado in thrusting conditions at her.
 
-Bathed in a terrifyingly mighty demonic aura bearing no comparison to her young appearance, Rem’s heart shrank back in terror, making her want to retract her impulsive act right this instant.
+Bathed in a terrifyingly powerful menace bearing no comparison to her young appearance, Rem’s heart shrank back in terror, making her want to retract her impulsive act right this instant.
 
 An impulse welled up to beg forgiveness for having acted above her station and prostrate herself on the ground.
 
-However—,
+However—
 
 “————”
 
@@ -398,13 +398,13 @@ Telling herself she could never look down and give up.
 
 That she had not decided to stay behind here with such indulgent thinking and soft resolve.
 
-“Even if… you…”
+“Me…”
 
-“What is it, datcha.”
+“What is it, mind.”
 
 “Even if you kill me… it is your loss…”
 
-Even as she was being strangled, at Rem’s gasping declaration, Madelline widened her eyes.
+Madelline’s eyes widened at the declaration Rem gasped out while being strangled.
 
 If Madelline gave in to her rage and killed Rem here, she would lose the chance to exchange words with Flop forever.
 
@@ -416,7 +416,7 @@ As a First General of the Empire, fulfilling the role ordered of her was surely 
 
 There were words Madelline desperately wanted to exchange with Flop no matter what. Something she wanted to confirm. Just how important confirming that was to Madelline—
 
-Because Rem saw enough value in that to stake a gamble upon it—,
+Because Rem saw enough value in that to stake a gamble upon it—
 
 “—What will you do?”
 
@@ -440,7 +440,7 @@ When she stretched her arms out from her cramped posture, the sense of pressure 
 
 Only then did she realize that it had not been her imagination, and that she really had been buried beneath rubble, making complete sense of why it had been so hard to breathe.
 
-Nodding to herself, she thought back on why she had been buried beneath rubble in the first place—,
+Nodding to herself, she thought back on why she had been buried beneath rubble in the first place—
 
 “—That’s right. Together with Priscilla, I was fighting Madelline, and…”
 
@@ -450,11 +450,11 @@ Spread out there was a cityscape of ruins that had become far too bleak and barr
 
 At a state looking as though gathered fallen leaves had been scattered by a gale, Emilia drew a small breath.
 
-The white snow fluttering down was the influence of the freezing space Emilia had crafted—her finishing move that Subaru had named “Ice Age.”
+The white snow fluttering down was the influence of the freezing space Emilia had crafted—her finishing move that Subaru had named Ice Age.
 
 What had dyed Emilia’s consciousness white, however, had been something else white falling from the sky.
 
-That had been—,
+That had been—
 
 “—An aura similar to Volcanica’s.”
 
@@ -462,7 +462,7 @@ The white light that had poured down from above the clouds onto the earth had be
 
 Even without knowing what was coming, acting on split-second instinct in concert with Priscilla, Emilia had put up shields of ice to meet that white light.
 
-Even those shields of ice stacked in multiple layers had been shattered, and at the very end Priscilla’s red treasured sword had flashed out—,
+Even those shields of ice stacked in multiple layers had been shattered, and at the very end Priscilla’s red treasured sword had flashed out—
 
 “And after that, I got buried… Oh no! What about Priscilla!?”
 
@@ -558,13 +558,13 @@ Rather, the ones in danger had been Emilia and Priscilla.
 
 Had Madelline kept fighting alongside the flying dragons, she could easily have continued the battle much longer.
 
-And yet—,
+And yet—
 
 “In that case, it doubtless means a reason arose that forced her to pull back.”
 
 “A reason she had to pull back? What could that be?”
 
-“Even I cannot see through all things. Either an order to retreat came down to Madelline on the grounds that the existence of the ‘Cloud Dragon’ was exposed. Or else…”
+“Even I cannot see through all things. Either an order to retreat came down to Madelline on the grounds that the existence of the Cloud Dragon was exposed. Or else…”
 
 Placing a hand to her lips, Priscilla mused thus as Emilia waited for the rest of her words.
 
@@ -576,7 +576,7 @@ Keeping Emilia’s anticipation waiting for a few seconds, Priscilla watched the
 
 —The truth of Priscilla’s conjecture would come to light after the flock of flying dragons had departed.
 
-Driving the walled city to the brink of ruin and inflicting casualties upon numerous residents and defending soldiers had been the flock of flying dragons, and the assault of the “Flying Dragon General” Madelline Eschart who led them.
+Driving the walled city to the brink of ruin and inflicting casualties upon numerous residents and defending soldiers had been the flock of flying dragons, and the assault of the Flying Dragon General Madelline Eschart who led them.
 
 Added to that were the arrival of a harsh ice season unheard of in the Vollachian Empire, and the terrifying white light from above the clouds that had wrought destruction across the entire city—amidst despair where everyone had thought the ruin of the city was inescapable, those threats had abruptly departed, leaving the city reeling at its unexpected narrow escape from death.
 
@@ -584,7 +584,7 @@ Even to begin rebuilding, they first had to confirm the depth of the wounds suff
 
 Before the survivors of the walled city began moving toward those tasks, there is one sole fact that must be added.
 
-Taking the flock of flying dragons with her, the “Flying Dragon General” Madelline Eschart had withdrawn.
+Taking the flock of flying dragons with her, the Flying Dragon General Madelline Eschart had withdrawn.
 
 From the walled city from which she had flown away together with the flying dragons, at that exact same time, two people had vanished.
 

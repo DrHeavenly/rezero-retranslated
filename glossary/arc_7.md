@@ -170,3 +170,21 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **天命 → heavenly command** — the repeated command term in the ch. 57 Stargazer discussion; preserve the source's distinction from **宿業 → fated burden** in Abel's contrast. Other contexts remain source-governed.
 - Al's **兄弟 → bro** when addressing/referring to Subaru in ch. 57 — colloquial register, not a claim of literal kinship.
 - **『シュドラクの穢れ』 → *Defilement of Shudraq*** — the recalled conceptual label in ch. 57. Preserve the source's withheld attribution.
+
+## Quality rollout: ch 058B (settled 2026-11-11)
+
+- **カリヨン → Kariyon** — source-supported project romanization, retained from the saved chapter and checked in the separate complete-source review. No canonical Latin spelling was found in targeted local references. Preserve source naming scope.
+
+## Quality rollout: ch 058 Louis vocalization (settled 2026-11-11)
+
+- Exact raw **ううあああうううう → Uuh-aaah-uuuuh** (ch. 58 L397), retaining terminal punctuation. This is a narrow exception to the closed chōonpu table: the continuous scream has three vowel runs of 2/3/4 letters, without chōonpu. Preserve the continuous runs; do not split it into nine staccato short calls. Other cries remain governed by the compositional table.
+
+## Quality rollout: ch 059 (settled 2026-11-11)
+
+- **マリウリ → Mariuli** — source-supported project romanization, retained from the saved chapter and independently checked. No external canonical Latin spelling claimed.
+
+## Quality rollout: ch 059B (settled 2026-11-11)
+
+- **上級伯 → High Count / High Countess** — transparent project rank rendering; Serina is **High Countess** in ch. 59B. Do not import palatine jurisdiction absent from the source.
+- **バルロイ → Balleroy**; full project form **Balleroy Temeglyph** — Arc 7 uses Balleroy (as distinguished from Bartroy above); retain the Temeglyph surname also recorded with legacy Balroy in glossary/arc_6.md. Preserve source naming scope.
+- Retain **Jamal Aurélie** and **Miles** as project spellings in ch. 59B, independently checked against the source; no external canonical Latin spelling is claimed. Do not expand a name before the source does.

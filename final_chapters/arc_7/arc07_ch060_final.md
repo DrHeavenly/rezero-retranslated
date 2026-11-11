@@ -1,10 +1,10 @@
 # Chapter 60 — Sowing the Seeds of Turmoil
 
-“—Yorna Mishigure intends to abandon the Demon City and destroy that ‘Great Disaster.’ With her Soul Marriage technique, she may well pull it off, yet there is no certainty.”
+“—Yorna Mishigure intends to abandon the Demon City and destroy that Great Disaster. With her *Soul Marriage Art*, she may well pull it off, yet there is no certainty.”
 
 “…If by some chance, offering up the Demon City is not enough?”
 
-“Should that happen, with no means left to stop it, the ‘Great Disaster’ will swallow the entire Empire. Or perhaps spread its damage even further beyond, outside the Empire’s borders—starting from this Demon City.”
+“Should that happen, with no means left to stop it, the Great Disaster will swallow the entire Empire. Or perhaps spread its damage even further beyond, outside the Empire’s borders—starting from this Demon City.”
 
 “————”
 
@@ -24,7 +24,7 @@
 
 “————”
 
-“In seeking to destroy the ‘Great Disaster,’ Yorna Mishigure too will suffer tremendous recoil. When she slams the Demon City into the ‘Great Disaster’ before it has fully grown, if even that falls short—”
+“In seeking to destroy the Great Disaster, Yorna Mishigure too will suffer tremendous recoil. When she slams the Demon City into the Great Disaster before it has fully grown, if even that falls short—”
 
 “—Then I shall.”
 
@@ -52,17 +52,17 @@ Because she was conscious that she was loved by Yorna more deeply than anyone el
 
 By Yorna’s side, she had supported Yorna, been cherished by her, been spoken to by her, helped her, thought of her, and prayed for her.
 
-Loving Yorna, and being loved by Yorna in return, was the very quality needed to receive the blessing of the Soul Marriage technique to the fullest—yet there was no calculation in Tanza’s love for Yorna.
+Loving Yorna, and being loved by Yorna in return, was the very quality needed to receive the blessing of the *Soul Marriage Art* to the fullest—yet there was no calculation in Tanza’s love for Yorna.
 
 Someone with a knowing look might say that love seeks nothing in return.
 
 However, Tanza thought thus: —That the feeling of loving someone is itself the reward.
 
-Thinking of that person, and the pounding of a heart growing warm from it, was the very reward of “love.”
+Thinking of that person, and the pounding of a heart growing warm from it, was the very reward of *love*.
 
 In that case, Tanza had to answer the reward she had been given with every last bit of this small body of hers.
 
-Because that was—,
+Because that was—
 
 “The very reason I was given this life of mine.”
 
@@ -90,11 +90,11 @@ Having had the city Yorna loved slammed straight into it, it was a stubborn obse
 
 If the reason to flinch was fear, what ruled Tanza’s chest was nothing of the sort.
 
-Therefore, using the rubble as footholds, Tanza leapt forward, charging head-on toward the wavering “Great Disaster.”
+Therefore, using the rubble as footholds, Tanza leapt forward, charging head-on toward the wavering Great Disaster.
 
 If she looked back, it would become a lingering regret. She knew it would become a curse.
 
-Even so—,
+Even so—
 
 “Tanza—!”
 
@@ -102,11 +102,11 @@ Hearing the person she loved call out her name like that, Tanza’s gaze turned 
 
 She saw Yorna fallen on the ground, stretching her hand out toward her. Painfully, a single arrow had pierced through her leg, and Tanza understood that the figure readying a bow far off in the distance was the one who had done it.
 
-Without that arrow, Yorna would have come rushing straight toward the “Great Disaster,” toward Tanza.
+Without that arrow, Yorna would have come rushing straight toward the Great Disaster, toward Tanza.
 
 Thinking that she wouldn’t have been able to go through with her desperate resolve if that had happened, Tanza silently thanked the archer.
 
-And then—,
+And then—
 
 “—Yorna-sama.”
 
@@ -134,7 +134,7 @@ And the calamity they had defied with an all-out war had vanished without a trac
 
 Everyone who had taken part in the battle knew that this was the fruit of the trump card played by the mistress of the Demon City, Yorna Mishigure, and that the one who had given the final push had been a young girl who staked her own life.
 
-In other words—,
+In other words—
 
 “—We were saved by that girl. How spineless I am.”
 
@@ -166,9 +166,9 @@ Of course, dealing with those refugees and Yorna Mishigure, who would surely lea
 
 “N-no, I did not mean it in that sense…”
 
-Protested against as insensitive, Cufman flinched slightly at Medium’s vehemence. Just like Cufman, however, a languid voice tossed him a lifeline: “Miss Medium.”
+Protested against as insensitive, Cufman flinched slightly at Medium’s vehemence. However, a languid voice tossed him a lifeline: “Miss Medium.”
 
-Looking over, it belonged to a one-armed figure walking slowly toward them—,
+Looking over, they saw a one-armed figure walking slowly toward them—
 
 “What he just said is that big bro’s own way of showing consideration. Saying he’s got more important things to do, so he ain’t gonna cross blades with us. Calling it a day here with that, right?”
 
@@ -182,7 +182,7 @@ Then, pointing at her own face, she said,
 
 “Al-chin, you actually found your helmet?”
 
-“Yeah, somehow. It was rolling around near where the inn used to be, which was a silver lining in this mess. Well, I already knew that so long as I found it, it wouldn’t be broken.”
+“Yeah, somehow. It was rolling around near where the inn used to be, which was a small mercy in this mess. Well, I already knew that so long as I found it, it wouldn’t be broken.”
 
 “—? You mean it’s super sturdy?”
 
@@ -194,7 +194,7 @@ Noticing that stare, Al tilted his head with a “What’s up?”
 
 “Your stance is that you ain’t gonna cross blades with us, right? Course, we feel the exact same way… Or rather, we’re so wiped out we ain’t in any shape for it anyway.”
 
-“During the battle just now, your instructions were splendid. How did you read the movements of that ‘Great Disaster’?”
+“During the battle just now, your instructions were splendid. How did you read the movements of that Great Disaster?”
 
 “Trade secret. If I don’t tell you, are you gonna call off the truce?”
 
@@ -226,7 +226,7 @@ Hearing Al’s answer, Medium gently lowered her eyes.
 
 Looking at Medium as she bowed her head with a pained expression, Al fiddled with the seam of his helmet with a finger,
 
-“Probably won’t make sense to you, and probably won’t be any comfort either, buuut… if that girl Tanza hadn’t done what she did, every last one of us would’ve been wiped out. Guaranteed.”
+“Probably won’t make sense to you, and probably won’t be any comfort either, but… if that girl Tanza hadn’t done what she did, every last one of us would’ve been wiped out. Guaranteed.”
 
 “Maybe we could’ve tried even harder, though.”
 
@@ -250,9 +250,9 @@ The English words Al added on top once again didn’t make sense to Medium.
 
 Piles of rubble, the wreckage of buildings, and a bottomless crater born in the aftermath of the fierce battle.
 
-Atop high ground commanding a sweeping view of the deep scars left behind by the Demon City of Chaosflame’s all-out war to destroy the “Great Disaster,” that man appeared beside the standing Yorna.
+Atop high ground commanding a sweeping view of the deep scars left behind by the Demon City of Chaosflame’s all-out war to destroy the Great Disaster, that man appeared beside the standing Yorna.
 
-Hiding his features behind an *oni mask*, Abel asked after her thoughts in a tone of voice that betrayed not a shred of emotion.
+Hiding his features behind an oni mask, Abel asked after her thoughts in a tone of voice that betrayed not a shred of emotion.
 
 Walking slowly across the rubble toward her, Abel looked out upon the exact same sight as Yorna, yet without inserting the slightest emotion into his voice, said,
 
@@ -264,7 +264,7 @@ Walking slowly across the rubble toward her, Abel looked out upon the exact same
 
 “————”
 
-He neither wished for nor offered comfort or sympathy. This man was someone who had chosen that way of being.
+He did not seek comfort or sympathy. This man was someone who had chosen that way of being.
 
 Since Yorna understood that full well too, she held back the urge to bristle at his attitude. Above all, turning hostile toward him out of emotional sentiment here would gain Yorna nothing at all.
 
@@ -294,7 +294,7 @@ Some had shaved off their own scales, some had gathered their own feathers, and 
 
 To Yorna, those were things more precious than rare gems or treasures, and having received such things from them, she had always felt she must live up to their love.
 
-And yet—,
+And yet—
 
 “I cannot break my promise to them any further…”
 
@@ -308,7 +308,7 @@ Now that the functions of the Demon City had been lost, a place to take in the d
 
 Abel’s proposal was forceful, an unreasonable demand that pushed hardship onto others. Yet Yorna equally had her own order of priorities. Saving those she loved first was Yorna’s priority.
 
-As for what remained—,
+As for what remained—
 
 “In your personal letter, were you serious that you are prepared to grant my wish?”
 
@@ -316,7 +316,7 @@ As for what remained—,
 
 “Think it over…”
 
-“Whether you will prioritize your own long-held wish, or that so-called ‘love’ of yours.”
+“Whether you will prioritize your own long-held wish, or that so-called *love* of yours.”
 
 Whether Abel’s emotionless words—which sounded like a warning—stemmed from goodwill or ill will, Yorna could not decipher.
 
@@ -328,7 +328,7 @@ Whether she could give them eaves for shelter tomorrow and light a lamp for thei
 
 Joining hands with Abel, dragging Vincent Vollachia—no, the impostor impersonating him—down from the throne, and making Abel fulfill the promise in his personal letter.
 
-And the content of that promise to be fulfilled—,
+And the content of that promise to be fulfilled—
 
 “—Who ever heard of a child dying before her parent, Tanza?”
 
@@ -336,13 +336,13 @@ At the choice of the beloved child who had sealed her own fate, the purple smoke
 
 ***
 
-Watching the rising purple smoke from afar, Taritta met the man in the *oni mask* walking down from beneath it.
+Watching the rising purple smoke from afar, Taritta met the man in the oni mask walking down from beneath it.
 
 Being met by her, Abel gave a small snort at the figure of Taritta standing stiffly in place,
 
 “If you are worried about the leg you shot through, that is a needless concern. The wound has already begun to heal. By tomorrow it will be back to normal.”
 
-“…That is good to hear. Though that was not all that weighed on my mind.”
+“…That is good to hear. Though that was not what weighed on my mind.”
 
 “Hoh.”
 
@@ -356,7 +356,7 @@ Needless to say, Taritta was acutely aware of that weight as well.
 
 In that final instant, having had the choice entrusted to her, Taritta had committed her decision to an arrow.
 
-Had she obeyed the Mandate of Heaven as a “Stargazer” left behind by Mariuli, Taritta ought to have shot Abel through the heart with that arrow. While she couldn’t even imagine what chain of cause and effect would have quelled the “Great Disaster” as a result, it was a fact that among the choices Taritta held, it had been a compelling possibility.
+Had she obeyed the heavenly command Mariuli had left behind as a Stargazer, Taritta ought to have shot Abel through the heart with that arrow. While she couldn’t even imagine what chain of cause and effect would have quelled the Great Disaster as a result, it was a fact that among the choices Taritta held, it had been a compelling possibility.
 
 However, doing so would have meant obeying the stars that had turned the Mariuli she treasured so dearly into an unknown existence—unmistakably a flesh-rending decision.
 
@@ -364,29 +364,29 @@ However, doing so would have meant obeying the stars that had turned the Mariuli
 
 Taritta hated the stars that had changed Mariuli. And so, she had refused to obey the stars.
 
-For Taritta, who found comfort in being ordered by someone else, being shown the way, and doing as she was told, perhaps a Mandate of Heaven could have been called the ultimate match for her nature.
+For Taritta, who found comfort in being ordered by someone else, being shown the way, and doing as she was told, perhaps a heavenly command could have been called the ultimate match for her nature.
 
 Yet Taritta and the stars had met in the worst possible way.
 
 Had the stars spoken to Taritta from the very beginning rather than to Mariuli, Taritta might have lived for the stars. Yet it had not turned out that way.
 
-Therefore—,
+Therefore—
 
 “—At that moment, I pushed the back of the deerkin girl running without hesitation.”
 
-As a result, by whatever method, the girl had given birth to a light that destroyed that “Great Disaster” from within.
+As a result, by whatever method, the girl had given birth to a light that destroyed that Great Disaster from within.
 
 In exchange, the girl’s life had been scattered away, and no small amount of damage had blown away the land where the Demon City once stood. Yet couldn’t it be said that she had protected what she wished to protect?
 
 “For all that, your complexion looks poor.”
 
-“…Was I in the right, I wonder? Refusing to obey the Mandate of Heaven, and not shooting you.”
+“…Was I in the right, I wonder? Refusing to obey the heavenly command, and not shooting you.”
 
 “Standing in the position of the one not shot, I am hardly going to tell you that you ought to have shot me. Nor does the right or wrong of your decision lie on a horizon for me to speak on. Though it is a trite turn of phrase, the correctness of one’s own choice can only be proven through one’s subsequent actions.”
 
 “…Those do not sound like words that belong to you.”
 
-“Likely not. *Iris and the King of Thorns*… It is a quote from a classic.”
+“Likely not. Iris and the King of Thorns… It is a quote from a classic.”
 
 Speaking of something Taritta did not know, Abel shook his head side to side with a “You do not need to understand it.”
 
@@ -396,7 +396,7 @@ Then, looking Taritta up and down from head to toe,
 
 “I do not clearly know. However, I wish to return to that city and exchange words with my elder sister and my kin. And with the daughter of my soul sister, who is no longer in this world.”
 
-“A soul sister, and an entrusted Mandate of Heaven, is it. …Your explanation that you yourself are not a ‘Stargazer’ makes logical sense as well. What an increasingly loathsome lot they are.”
+“A soul sister, and an entrusted heavenly command, is it. …Your explanation that you yourself are not a Stargazer makes logical sense as well. What an increasingly loathsome lot they are.”
 
 “Loathsome…”
 
@@ -410,7 +410,7 @@ What resilient people they were, Taritta felt with honest admiration at the way 
 
 Recalling how the Demon City had come to be, surely they had been persecuted, oppressed, and grown used to losing things. Even taking that into account, it was admirable.
 
-However—,
+However—
 
 “Are you going to drag them into your war?”
 
@@ -420,7 +420,7 @@ At that brief, definitive answer, Taritta involuntarily blanched.
 
 With zero hesitation in him, Abel gazed out at the people striving to live on in the devastated land, clicking his heels as if to say he must carry through the original objective for which he had come to Chaosflame.
 
-Right then—,
+Right then—
 
 “—Even if that’s your view, Abel-chan, will the folks around you quietly go along with it? Even for that fox-eared big sis, emotionally speaking, wouldn’t it be tough for her to side with us right now?”
 
@@ -430,7 +430,7 @@ Though he had been out of sight for a while, seeing him with his familiar helmet
 
 Beside Al was Medium, who fixed Abel with her big, round blue eyes,
 
-“I feel the exact same way as Al-chin. I’d be happy if Yorna-chan became our ally, buuut after something like this happened to Tanza-chan and the city…”
+“I feel the exact same way as Al-chin. I’d be happy if Yorna-chan became our ally, but after something like this happened to Tanza-chan and the city…”
 
 “You think Yorna Mishigure will be unable to follow us when we brought along the existence at the center of that calamity? That is a thought steeped far too deeply in sentimentality. She has already made up her mind.”
 
@@ -452,7 +452,7 @@ Even so, the reason Abel did not doubt Yorna’s will in the slightest was:
 
 “Even if there’s no other road, there are other ways of phrasing it! Why can’t you understand that!”
 
-As Medium raised her voice and pressed him, Abel turned cold eyes on her from behind his *oni mask*.
+As Medium raised her voice and pressed him, Abel turned cold eyes on her from behind his oni mask.
 
 For Taritta’s part, while she worried whether Abel might hand down a ruthless judgment toward Medium’s plea, Taritta’s own sympathies leaned toward Medium’s side as well.
 
@@ -478,11 +478,11 @@ At the topic Al broached, Taritta could feel the dry air pull faintly taut.
 
 It was a topic everyone knew they had to discuss, and at the same time a topic that left them in an uncertain frame of mind over how to even begin discussing it.
 
-After all—,
+After all—
 
 “I wonder where Subaru-chin went…”
 
-Medium’s gloomy murmur spoke of the small-scale casualty wrought by the “Great Disaster.”
+Medium’s gloomy murmur spoke of the small-scale casualty wrought by the Great Disaster.
 
 Compared to the fact that an entire major city boasted by the Empire had vanished completely and the lives of two Emperors had been endangered, it was a casualty that might be called all too minor.
 
@@ -500,15 +500,15 @@ Clicking his tongue, Al voiced that he believed Olbart’s testimony.
 
 While Taritta too had a poor impression of the eccentric old man, it was also a fact that he had no reason to speak falsehoods. Since his account matched Yorna’s, it was likely the truth.
 
-Suddenly crossing Taritta’s mind were Mariuli’s dying words: *“the traveler with black hair and dark eyes.”*
+Suddenly crossing Taritta’s mind were Mariuli’s dying words: *the traveler with black hair and dark eyes*.
 
-When she had first spotted Subaru in the forest and targeted his life, she had had no doubts. Afterward, upon learning of the existence of Abel held captive in the settlement and his true identity, she had believed without a doubt that she had mistaken her target, and yet—,
+When she had first spotted Subaru in the forest and targeted his life, she had had no doubts. Afterward, upon learning of the existence of Abel held captive in the settlement and his true identity, she had believed without a doubt that she had mistaken her target, and yet—
 
 “What if…”
 
-What if the bearer of the “Great Disaster” foreseen by Mariuli, by the “Stargazer,” had been not Abel, but Subaru after all?
+What if the bearer of the Great Disaster foreseen by Mariuli, by the Stargazer, had been not Abel, but Subaru after all?
 
-And wasn’t that the very reason that “Great Disaster” had overflowed with Subaru at its center?
+And wasn’t that the very reason that Great Disaster had overflowed with Subaru at its center?
 
 That suspicion tormented Taritta’s chest without cease.
 
@@ -530,7 +530,7 @@ Abel’s matter-of-fact manner of speaking collided head-on with Medium’s emot
 
 For Taritta’s part, her sympathies leaned toward Medium here as well. Yet when it came to whether Subaru, who had been at the very center of that calamity, could have survived, she didn’t feel she could hold out much hope.
 
-Likely because living a daily life of hunting and touching upon the life and death of living creatures was everyday reality to her.
+Likely because hunting and encountering the life and death of living creatures was everyday reality to her.
 
 While the Shudraq were brave warriors, even daily hunting was a matter of life and death. At times, they took the desperate counterattack of a cornered beast, and comrades lost their lives.
 
@@ -560,7 +560,7 @@ Abel too dismissed it in a single breath with a “Do not talk nonsense,”
 
 “I have no time to lend an ear to your drivel. If you wish to play the clown, do it in front of Priscilla.”
 
-“I’d love nothing more than to do just that, buuut since the Princess ain’t here, can’t be helped. And while we’re on the subject of things that can’t be helped, there’s something I wanna ask you too, Abel-chan.”
+“I’d love nothing more than to do just that, but since the Princess ain’t here, can’t be helped. And while we’re on the subject of things that can’t be helped, there’s something I wanna ask you too, Abel-chan.”
 
 “What is it?”
 
@@ -568,9 +568,9 @@ Abel too dismissed it in a single breath with a “Do not talk nonsense,”
 
 Touching the chin of the helmet he wore, Al questioned Abel’s thoughts. Even so, Abel’s opinion seemed practically decided already. After all, he was the one who had started the exchange in a tone asking if they were sane to believe Subaru had survived.
 
-Naturally, Abel couldn’t possibly think Subaru, who had been inside the “Great Disaster,” had survived—,
+Naturally, Abel couldn’t possibly think Subaru, who had been inside the Great Disaster, had survived—
 
-“—Given that that thing was not the true ‘Great Disaster,’ he likely still has a role left to fulfill. And if he possesses the ability for it, considering him dead would be premature.”
+“—Given that that thing was not the Great Disaster, he likely still has a role left to fulfill. And if he possesses the ability for it, considering him dead would be premature.”
 
 “Eh…”
 
@@ -592,13 +592,13 @@ Exchanging glances, Taritta and Medium hurried after him. Tilting his head, Al f
 
 “I merely told you that if you believe he survived, you should present a basis other than emotional sentiment. I consider there to be a reason for him to have survived. Therefore, I consider him to have survived. That is all.”
 
-“~~Hk!”
+“Nngh!”
 
 At Abel’s answer devoid of gentleness, Medium flushed red and voiced her dissatisfaction. Though against Abel, who didn’t even look back, it had zero effect.
 
-Leading the three of them along like that, Abel’s feet finally stopped a short walk ahead. It was right in front of the great crater torn open in the ruins of the Demon City by the blown-away “Great Disaster.”
+Leading the three of them along like that, Abel’s feet finally stopped a short walk ahead. It was right in front of the great crater torn open in the ruins of the Demon City by the blown-away Great Disaster.
 
-Right there—,
+Right there—
 
 “Uah-uh…”
 
@@ -618,7 +618,7 @@ Scratching at the ground and shoving rubble aside, the girl kept searching endle
 
 Gazing at little Louis’s back, Taritta and Al rode their respective thoughts out on a sigh.
 
-While Taritta hadn’t been looking, Al’s attitude toward Louis had grown terribly prickly. Still, since the one who had protected Louis from the final impact blowing away the “Great Disaster” had been Al, Taritta couldn’t quite decipher the relationship between them.
+While Taritta hadn’t been looking, Al’s attitude toward Louis had grown terribly prickly. Still, since the one who had protected Louis from the final impact blowing away the Great Disaster had been Al, Taritta couldn’t quite decipher the relationship between them.
 
 Poking at it right now probably wouldn’t make anyone happy. Vaguely sensing that, Taritta refrained from asking any probing questions.
 
@@ -626,11 +626,11 @@ Poking at it right now probably wouldn’t make anyone happy. Vaguely sensing th
 
 “Uh… aah-uh!”
 
-Behind Louis as she was held in Medium’s arms stood Abel. Turning back toward the gaze looking down from behind the *oni mask*, Louis made a face somewhere between anger and sadness.
+Behind Louis as she was held in Medium’s arms stood Abel. Turning back toward the gaze looking down from behind the oni mask, Louis made a face somewhere between anger and sadness.
 
 It looked both as though she were blaming Abel, and as though she were appealing to him not to stop her.
 
-Not caring if it was the former, and turning a deaf ear if it was the latter, Abel tilted his chin from beside Louis toward the great crater—,
+Not caring if it was the former, and turning a deaf ear if it was the latter, Abel tilted his chin from beside Louis toward the great crater—
 
 “Tracking that fellow down will take considerable effort. At the very least, he is not going to turn up from your scratching at the dirt alone. —To begin with, there is no telling where he was sent flying to.”
 
@@ -638,13 +638,13 @@ Not caring if it was the former, and turning a deaf ear if it was the latter, Ab
 
 “Even if you search like a broken record, you will not stumble across him that way. Understand that.”
 
-“Uuh! Uuuh!”
+“Uuh! Uh-uuh!”
 
 At Abel’s cold, clinical words, Louis flushed bright red and opened her mouth in fierce protest.
 
 From her momentum and vehemence, it was clear she was determined never to give up on searching for Subaru, and to find him no matter what.
 
-And then—,
+And then—
 
 “Abel-chin, do you have a way to look for Subaru-chin?”
 
@@ -674,7 +674,7 @@ Just like Medium, Taritta was not the quickest on the uptake. The only differenc
 
 In any case, even with Abel intending to speak plainly, a lack of background knowledge kept Taritta from arriving at an understanding.
 
-However—,
+However—
 
 “—Uah-uh, ah-uh-ah-uh?”
 
@@ -692,9 +692,9 @@ Receiving that, even though Abel surely didn’t know her exact meaning word for
 
 As Abel answered Al’s question, Medium glared at him with a sharp gaze once more. As if anticipating Medium’s pressing, Abel let out a sigh and continued.
 
-Namely—,
+Namely—
 
-“—That the illegitimate child of Vincent Vollachia, a cursed child with black hair and dark eyes, is aiming for his royal father’s throne. Truly, a reenactment of *the Guillotine of Magritza*.”
+“—That the illegitimate child of Vincent Vollachia, a cursed child with black hair and dark eyes, is aiming for his royal father’s throne. Truly, a reenactment of the Magritza Guillotine.”
 
 ***
 
@@ -704,13 +704,13 @@ Namely—,
 
 Forcibly pushing his soaking-wet body forward, he pulled himself toward the ground where his fingers had barely managed to hook on. Once he let go of this sensation, there would be no coming back.
 
-Literally, it was a struggle for dear life.
+Literally, it was a life-or-death struggle—no, a struggle for life.
 
 Pitch-black water, a body of water with nowhere to escape, robbed him of body heat and stamina at a tremendous rate, making him taste the sensation of breathing his last over and over again. He couldn’t even tell anymore which had been dream and which had been reality.
 
 He felt as though he had been chomped on by huge fish shadows time and again. He felt as though his breath had given out, his lungs filling to the brim with bitter water as he drowned to death tasting blood. And there might have been times when he lost consciousness from the loss of body heat and stamina, his life slipping away as if falling asleep.
 
-Repeating that, piling it up, twisting through it, at long, long last—,
+Repeating that, piling it up, twisting through it, at long, long last—
 
 “Ah, bwah… hk.”
 
@@ -720,13 +720,13 @@ Opposite his right hand gripping the shore, in his left arm he held something he
 
 Before he had understood what it was, he had failed several times. He had let it go.
 
-Yet once he understood what it was, he could never, ever let it go. And because he had piled failure upon failure over and over without giving up—,
+Yet once he understood what it was, he could never, ever let it go. And because he had piled failure upon failure over and over without giving up—
 
 “————”
 
 Ahead of himself, he pushed what he held in his left arm up onto the shore.
 
-Though small in size, she was still heavy. It had been bad luck that he wasn’t in top condition, and that neither of them was dressed for swimming.
+Though small in size, it was still heavy. It had been bad luck that he wasn’t in top condition, and that neither of them was dressed for swimming.
 
 In particular, her outfit was a kimono, which had far more fabric than ordinary clothes. And having more fabric meant soaking up that much more water.
 
@@ -734,7 +734,7 @@ He hoped she would forgive him for stripping off part of her kimono partway thro
 
 Also, when he had pulled her close, his flank and the nape of his neck had been sharply gouged. That had been caused by the splendid deer antlers growing from her head. —With this pain, he hoped they could call it even.
 
-As for what remained—,
+As for what remained—
 
 “Ugh, guh… hk.”
 
@@ -744,13 +744,13 @@ Yet perhaps because the thread of his tension had snapped the moment he got her 
 
 His reeling head and unceasing tinnitus screamed at him that he couldn’t stay like this.
 
-It was the precursor to blacking out. And losing consciousness right here meant “death.”
+It was the precursor to blacking out. And losing consciousness right here meant *death*.
 
 If his tension broke and his willpower to see this through at all costs was severed, he would be forced to keep repeating dream and reality all over again just to draw this stroke of luck a second time.
 
 Hating that thought above all else, the harder and harder he tried to steady his consciousness,
 
-The whiter his mind grew, until at last, the hand gripping the shore slipped loose—,
+The whiter his mind grew, until at last, the hand gripping the shore slipped loose—
 
 “—Whoops, careful there.”
 
@@ -758,7 +758,7 @@ In an instant, someone grabbed the hand that had slipped from the shore and was 
 
 His wrist gripped tightly by slender fingers, his sinking body was hauled up onto the shore. His face surfaced from the water, and gasping for breath, at the edge of his fading consciousness he looked at the other person.
 
-Wondering who on earth had grabbed his arm, however—,
+Wondering who on earth had grabbed his arm, however—
 
 “Aah, let’s not do that. Your consciousness is on the verge of fading out any second now, isn’t it? Ending like that would be a bit anticlimactic. If we’re going to do this, I’d much rather start things off more dramatically!”
 

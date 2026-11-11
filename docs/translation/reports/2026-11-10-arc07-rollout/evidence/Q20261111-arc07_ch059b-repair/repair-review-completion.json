@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "record_type": "repair-review-completion",
+  "chapter_id": "arc07_ch059b",
+  "agent": "/root/q059b_review",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "actual_backend_model_telemetry": null,
+  "token_telemetry": null,
+  "telemetry_note": "Configured inherited model/effort supplied by coordinator; no backend identity or token telemetry exposed.",
+  "review_kind": "fresh independent complete-source bilingual review of saved repair",
+  "english_read_first": true,
+  "complete_source_review": true,
+  "coverage": "Read complete 1001-line candidate English in three nontruncated blocks (1–340,341–680,681–1040), then read and compared complete 1001-line Japanese in the same blocks. Read frozen reviewer/output profiles and scoped packet. Rechecked both changed paragraphs in source context after editing.",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch059b_jp.md",
+    "sha256": "34396d2c4d977ebaa641b8efc491a0ea2c310a37832cbd233ad8814475b2e0f2",
+    "line_count": 1001
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch059b-repair/repair-stage1.md",
+    "sha256": "a2750a2178ba08412d34a3ef92d792f7a1eab6a658c726f01a1c7fa7f84c94e4"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch059b-repair/reviewed.md",
+    "sha256": "494ac7399cef2376353cc70afbc61f30f1605de538395f93340cfffc40a47a57"
+  },
+  "references": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch059b-repair/references.md",
+      "sha256": "713d038ec3fb3f6377833c96b0a454bbb8889c4a63bb443c8723522dd59dce67"
+    }
+  ],
+  "changes": [
+    {
+      "finding_id": "Q059B-review-001",
+      "source_line": 175,
+      "source_unit": 87,
+      "reason": "絶望的な破壊 describes destruction beyond hope, not destruction acting desperately; repaired the local meaning while retaining unstoppable devastation."
+    },
+    {
+      "finding_id": "Q059B-review-002",
+      "source_line": 401,
+      "source_unit": 200,
+      "reason": "油断ならない describes the hyena-like speaker as someone one cannot safely underestimate, not eyes that are ever-vigilant; restored the direction of the vigilance implication."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved_material_issues": 0,
+  "reference_proposals": [],
+  "reference_reconciliation": {
+    "authority": "Coordinator /root binding message, recorded glossary/arc_7.md ch059B",
+    "decisions": [
+      {
+        "source_token": "上級伯",
+        "english": "High Countess for Serina",
+        "basis": "Transparent rank; no palatine jurisdiction supplied."
+      },
+      {
+        "source_token": "バルロイ・テメグリフ",
+        "english": "Balleroy Temeglyph",
+        "basis": "Scoped Arc7 Balleroy and retained legacy surname; source naming scope preserved."
+      },
+      {
+        "source_token": "ジャマル・オーレリー / マイルズ",
+        "english": "Jamal Aurélie / Miles",
+        "basis": "Retained source-supported project spellings; no externally canonical claim."
+      },
+      {
+        "source_token": "カリヨン",
+        "english": "Kariyon",
+        "basis": "Previously settled scoped Arc7 project romanization."
+      }
+    ],
+    "candidate_conforms": true,
+    "frozen_packet_unchanged": true,
+    "checked_output_sha256": "494ac7399cef2376353cc70afbc61f30f1605de538395f93340cfffc40a47a57"
+  },
+  "targeted_lookup": [
+    {
+      "files": [
+        "glossary/arc_7.md",
+        "glossary/arc_6.md",
+        "GLOSSARY.md",
+        "REZERO_KNOWLEDGE_BASE.md"
+      ],
+      "purpose": "Name/rank and shared-choice lookup; source naming scope checked",
+      "result": "Scoped Arc7 Balleroy, Serina, Kariyon and coordinator rank/name records confirmed; legacy arc6 Balroy spelling noted."
+    }
+  ],
+  "source_tension_retained": {
+    "source_line": 145,
+    "source_token": "前者",
+    "decision": "Retain former exactly despite contextual tension; source not silently corrected."
+  },
+  "repair_vs_fresh_disposition": {
+    "recommendation": "retain repaired candidate",
+    "fresh_rewrite_needed": false,
+    "reason": "Full comparison identified two local remaining meaning defects, corrected. Sound prose retained with complete source coverage."
+  },
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch059b-repair --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "source_body_units": 500,
+    "english_body_units": 500,
+    "source_dividers": 4,
+    "english_dividers": 4,
+    "output_sha256": "494ac7399cef2376353cc70afbc61f30f1605de538395f93340cfffc40a47a57"
+  },
+  "original_provenance_limit": "Saved-repair review only; no writer.json/reviewer.json or production attestations created, no acceptance or final placement performed.",
+  "completed_utc": "2026-11-11T20:53:10.424531+00:00"
+}
