@@ -1,4 +1,4 @@
-# Chapter 88 — “An Airhole”
+# Chapter 88 — An Opening
 
 —The siege of the imperial capital Lupugana began with a fierce battle in which neither side held anything back.
 
@@ -140,7 +140,7 @@ And then—
 
 “That is underhanded. Staying silent until we brought it up ourselves.”
 
-“It is a truth that naturally connects into a single line once one traces the logic. Setting your own sluggish wits on the shelf to revile me as base is what one calls arrogance.”
+“It is a truth that naturally connects into a single line once one traces the logic. Ignoring your own sluggish wits to revile me as base is what one calls arrogance.”
 
 “In that case, please tell me. You said there were two places to which Madelline-san, the ‘Flying Dragon General,’ might return—the Chancellor’s place in the imperial capital, and one other. Yet you spoke only of the imperial capital so that Emily would not notice the other one.”
 
@@ -244,7 +244,7 @@ Breathing a sigh of relief, Emilia stroked her chest.
 
 “Hah, ain’t nothin’ worth bein’ thanked over. More importantly, what the hell were you two—Emily and Miss Petra—talkin’ about?”
 
-“Um, all sorts of things, but… thanks to Miss Petra, I didn’t get talked around in circles. I wasn’t talked around in circles, right?”
+“Um, all sorts of things, but… thanks to Miss Petra, I didn’t get talked into anything. I didn’t get talked into anything, right?”
 
 “Yes, you were fine, Emily. You were so reliable it surprised me.”
 
@@ -254,7 +254,7 @@ In front of Otto and Garfiel, Emilia and Petra, having joined forces, shared a h
 
 Otto lowered the corners of his eyes warmly at the sight of the two of them, yet he then said, “Abel-san,” and faced the oni-masked man across the strategy table.
 
-“I can largely imagine what you were discussing with Emily and Petra. If Rem-san was carried off by a ‘Nine Divine General’ and her destination is the imperial capital Lupugana, then we have already been placed in a position hostile to the Empire—was that not the talk?”
+“I can largely imagine what you were discussing with Emily and Petra. If Rem-san was carried off by one of the ‘Nine Divine Generals’ and her destination is the imperial capital Lupugana, then we have already been placed in a position hostile to the Empire—was that not the talk?”
 
 “—! Amazing! Otto-kun, were you secretly listening?”
 
@@ -344,7 +344,7 @@ Taking over from Otto’s remark, Garfiel folded his arms and declared. When Emi
 
 Beside Emilia as she knitted her brows, Petra murmured as though she had realized something. Then she sharpened her round eyes and glared at Abel just as Otto had.
 
-“A boy with black hair and black eyes… They do not know whether he is the Emperor’s real illegitimate child, so the soldiers cannot carelessly lay a hand on him.”
+“A boy with black hair and black eyes… They do not know whether he is the Emperor’s real secret child, so the soldiers cannot carelessly lay a hand on him.”
 
 “Y-yes, that’s right. So Subaru is safe, and…”
 
@@ -368,7 +368,7 @@ When Emilia arrived at the conclusion, Abel nodded deeply as though he had been 
 
 Yet Abel himself merely shrugged his shoulders at Petra’s anger.
 
-“I already told you. Your existence was outside my expectations. A rumor spread strictly to fan the existence of the insurgents merely happened to function in such a way.”
+“I already told you. Your existence was outside my expectations. A rumor spread strictly to bolster the insurgents merely happened to function in such a way.”
 
 “—Hk!”
 
@@ -422,7 +422,7 @@ Even so, if that was the highest possibility, then it was just as everyone said.
 
 “Ah, that’s right! Um, what should we do, Miss Petra? Is it alright to go with what I decided?”
 
-“—. Yes, that is fine, Emily. Truthfully, I hate how it feels as though everything is going just as that person wanted, though.”
+“—. Yes, that’s fine, Emily. Honestly, I hate how it feels as though everything is going just as that person wanted, though.”
 
 Petra glared fixedly toward Abel, yet immediately softened her expression.
 
@@ -522,7 +522,7 @@ Haltingly pouring her utmost sincerity into her words, Medium bowed her head all
 
 Yet Medium did not even notice such a thing.
 
-“Please! Abel-chin is acting like that, so Emily-chan and everyone, please help us too!”
+“Please! Abel-chin may act like that, but Emily-chan and everyone, please help us too!”
 
 With all her might, Medium made her voice tremble so.
 
@@ -546,7 +546,7 @@ And so, the angry voices of the two young girls scolded Abel, who could not brin
 
 In all honesty, they did not know just how far Abel had calculated to construct the board.
 
-Perhaps, just as they had discussed with Petra, both Subaru’s situation and Rem’s situation were altogether according to Abel’s calculations, or perhaps all of it really was mere coincidence.
+Perhaps, just as Abel had said to Petra, both Subaru’s situation and Rem’s situation were altogether according to Abel’s calculations, or perhaps all of it really was mere coincidence.
 
 If there was one thing that could be said—
 
@@ -554,9 +554,9 @@ If there was one thing that could be said—
 
 “Yes, I think doing as Otto-san says is best too. …What about Dudley?”
 
-“For the time being, it seems his side has also managed to rendezvous with the acquaintance who was their minor objective… High Count Dracroy, and apparently the High Count in question is eager for the rebellion.”
+“For the time being, it seems his side has also managed to rendezvous with the acquaintance who was their minor objective… High Countess Dracroy, and apparently the High Countess in question is eager for the rebellion.”
 
-“Then that High Count and Dudley… Roswaal is also heading to the imperial capital?”
+“Then that High Countess and Dudley… Roswaal is also heading to the imperial capital?”
 
 “So it appears.—We can afford to let our guard down even less now.”
 
@@ -594,7 +594,7 @@ Therefore—
 
 “If we hadn’t been in the Empire, we might have just furrowed our brows and let this pass by as something happening in a neighboring country. However—”
 
-“However?”
+“But?”
 
 “Because we are here, and have become acquainted with the people taking part in the battle, even if we could run away from here, it wouldn’t end with just furrowing our brows anymore.”
 
@@ -630,7 +630,7 @@ And then—
 
 “I’m sorry, Otto-kun. Ever since we came to the Empire… no, ever since before we came to the Empire, when it became clear we had to go save Subaru and Rem, you’ve been working your hardest for us this whole time.”
 
-“…Because that is my role. Therefore, please do not change your thinking on account of me—”
+“…Because that is my role. So, about changing your thinking on my account—”
 
 “Yes, I know.—Because what we need is our full strength. And because our full strength needs Otto-kun, I’m going to have you keep doing your best until we can meet Subaru and Rem. Even if Otto-kun collapses, I’ll forcibly carry you on my back. So—”
 
@@ -644,7 +644,7 @@ For that sake—
 
 ***
 
-“—Let’s blow an airhole right through this battle!”
+“—Let’s blast an opening in this battle.”
 
 A fierce, freezing wind howled, filling the green grasslands of Vollachia with white air.
 
@@ -680,7 +680,7 @@ Looking up at the opponent standing there, Emilia pointed her finger sharply and
 
 “Yes! It’s me again, Madelline! Just a passing spirit arts user, Emily!”
 
-“What an infuriating girl, mind. In our battle the other day, that you cannot beat a dragon—”
+“What an infuriating girl, mind. The battle the other day should have taught you that you cannot beat this dragon—”
 
 Grinding her teeth hard, Madelline’s expression changed into something ghastly and fierce.
 

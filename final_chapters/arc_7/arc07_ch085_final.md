@@ -4,7 +4,7 @@
 
 At the prickly sensation of the air growing taut around them, Rem murmured quietly to herself.
 
-Dry air and a cold wind—carried in from outside, they seemed faintly tinged with human anxiety, irritation, and the restless heat that welled up on a battlefield.
+Dry air and a cold wind—carried in from outside, they seemed faintly tinged with human anxiety, irritation, and the feelings that welled up on a battlefield.
 
 Brief though her time there had been, Rem had experienced a battlefield firsthand more than once.
 
@@ -14,7 +14,7 @@ And surely all of that was being driven by the current state of the war outside.
 
 “The rebel army has the upper hand… Right now, I hear rebellions are breaking out in all sorts of places across the Empire. And that the imperial army has its hands full dealing with them, unable to make any decisive moves.”
 
-Ironically enough, what had sparked that simultaneous uprising of rebels across the land was the battle for the fortified city of Guaral where Rem and Flop had been carried off to the imperial capital—the news that a ragtag rebel force had managed to weather a full-scale assault by the imperial army that had even deployed one of the “Nine Divine Generals.”
+Ironically enough, what had sparked that simultaneous uprising of rebels across the land was the battle for the fortified city of Guaral where Rem and Flop had been carried off to the imperial capital—the news that a ragtag rebel force had barely weathered a full-scale assault by the imperial army that had even deployed one of the “Nine Divine Generals.”
 
 To Rem, who knew the truth that Abel leading the rebel army was the real Emperor, calling them “the rebel army” was confusing, yet by all accounts that resistance movement was expanding steadily day by day.
 
@@ -32,7 +32,7 @@ Nor about the other factor getting the rebels all fired up.
 
 “————”
 
-Behind the unprecedented surge of the rebel uprising lay another major reason besides the narrow victory at the fortified city: the news that the ruler of the demon city of Chaosflame, First General Yorna Mishigure, had joined forces with them.
+Behind the unprecedented surge of the rebel uprising lay another major reason besides the narrow victory at the fortified city: the news that the ruler of the demon city of Chaos Flame, First General Yorna Mishigure, had joined forces with them.
 
 The defection of a First General known as much for her overwhelming strength as for her fickle nature had lit a fire under the rebels’ momentum.
 
@@ -42,7 +42,7 @@ And securing her allegiance had been Abel’s original plan from the start, as w
 
 In everything that had unfolded there, just how much of a role had Subaru actually played?
 
-Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit to herself that her own words lacked conviction. The only way Subaru would ever be completely useless was if you gagged his mouth and tied him down hand and foot.
+Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit to herself that her own words lacked conviction. The only way Subaru would ever be completely useless was if all his words and actions were suppressed.
 
 And since she couldn’t picture Subaru keeping his mouth shut and sitting still for even a second, he must have contributed in some way or another. —Perhaps even in winning that First General over to their side.
 
@@ -62,7 +62,7 @@ In all likelihood, he had calculated all the way to the rebellion expanding and 
 
 And Subaru, too, was being used as a pawn to bring Abel’s grand plan to fruition.
 
-Doubtless, not even Subaru had been told the full scope of the plan. Strictly speaking, Subaru was nothing more than a convenient piece being used for Abel’s ends. —And as for why Subaru went along with it anyway, Rem couldn’t claim she didn’t know the reason.
+Doubtless, not even Subaru had been told the full scope of the plan. Strictly speaking, Subaru was nothing more than a convenient piece being used for Abel’s ends. —As for the reason for that, Rem couldn’t claim she didn’t understand.
 
 She wasn’t shameless enough to play dumb and avert her eyes from that truth.
 
@@ -118,7 +118,7 @@ Biting her nail, Kachua’s resentful gaze glared both at her own reflection in 
 
 Granted, what she had just told Kachua was a bit of an exaggeration.
 
-Even without her “memories,” Rem had long since accepted that this face wasn’t a stranger’s, but her own. She couldn’t go on snapping and biting at everything she saw and touched forever.
+Even without her *memories*, Rem had long since accepted that this face wasn’t a stranger’s, but her own. She couldn’t go on snapping and biting at everything she saw and touched forever.
 
 If she doubted even the goodwill shown to her by Louis, the People of Shudraq, Medium, Flop, Priscilla, and Schult, what would be left inside her empty self?
 
@@ -236,7 +236,7 @@ Dropping her gaze, Kachua intertwined the fingers of both hands in her lap and m
 
 The death of Kachua’s older brother wasn’t news to Rem. He must have been someone deeply precious to Kachua. She frequently brought up her dead brother like this whenever they talked.
 
-The outbreak of the rebellion started by Abel had led directly to the death of Kachua’s brother. For all Rem knew, his death might even have occurred in the very battle Rem herself had been involved in.
+Some part of Abel’s recent rebellion had brought about the death of Kachua’s brother. For all Rem knew, his death might even have occurred in the very battle Rem herself had been involved in.
 
 If someone close to Rem lost their life, she too would surely come to hate war. Even right now, she wished there were no such thing as war.
 
@@ -258,9 +258,9 @@ Even if those enemies were soldiers who had originally been his own loyal subjec
 
 In the first place, it wasn’t as though Rem had been inspired by or agreed with Abel’s ideology.
 
-Originally, Rem had been held captive at the imperial army’s camp, and Subaru had borrowed the strength of Abel and the People of Shudraq to get her out of there. To pay back that debt, Subaru had cooperated with them—and while Rem had ended up traveling alongside them by extension, she herself held no personal obligation to Abel’s cause.
+Originally, Rem had been held captive at the imperial army’s camp, and Subaru had borrowed the strength of Abel and the People of Shudraq to get her out of there. To pay back that debt, Subaru had cooperated with them—and while Rem had ended up traveling alongside them by extension, she herself should have had no such obligation.
 
-Yes—*she held no obligation* was already in the past tense.
+Yes—*she should have had no obligation* was already in the past tense.
 
 “Louis-chan, Priscilla-san, Mizelda-san and her people, and Flop-san…”
 
@@ -286,9 +286,9 @@ Kachua’s sour reaction was understandable enough. Shy around strangers and dis
 
 From her perspective, having more and more strangers brought into the mansion one after another was deeply unwelcome. Especially when those strangers were rebel figureheads rounded up from across the provinces.
 
-“There’s a whole crowd of them over there now, buuut do you think the real one is actually in there? Among them, His Excellency the Emperor’s…”
+“There’s a whole crowd of them over there now, but do you think the real one is actually in there? Among them, His Excellency the Emperor’s…”
 
-“—Illegitimate child.”
+“—Secret child.”
 
 “…Well, since the secret’s already out in the open, he’s not really hidden anymore, though.”
 
@@ -342,9 +342,9 @@ Setting aside whether Abel actually had a child or not, Rem had arrived at that 
 
 Hearing Rem’s assessment, Kachua asked, “Why do you think that?” in a low voice. Giving a small nod at her upward glance, Rem looked out toward the direction of the annex,
 
-“Those held captive in the annex are the ‘Crown Princes’ who took part in rebellions across the provinces… or at the very least, the boys who claimed that title.”
+“I hear those held captive in the annex are the ‘Crown Princes’ who took part in rebellions across the provinces… or at the very least, the boys who claimed that title.”
 
-“I-I heard that much too, buuut… what about it?”
+“I-I heard that much too, but… wh-what about it?”
 
 “Claiming to be the child of His Excellency the Emperor to incite a rebellion, only to be captured right away—does that not seem far too thoughtless?”
 
@@ -362,21 +362,21 @@ And if father and son were working together to topple the fake Emperor, it was h
 
 Not even Rem would claim her own intuition was infallible.
 
-Abel wasn’t omnipotent, either. Through some unforeseen fluke, even someone related to him might end up captured by the enemy and pinned down. Losing a battle and being taken prisoner as a figurehead, however, was another story entirely.
+Abel wasn’t omnipotent, either. Through some unforeseen fluke, even he might end up captured by the enemy and pinned down. Losing a battle and being taken prisoner, however, was another story entirely.
 
-Unless getting captured itself was part of some grand scheme, she couldn’t imagine any of the “Crown Princes” sitting in the annex right now pulling off a ploy like that.
+She would reconsider if getting captured itself had been part of the plan, but could she really expect any of the “Crown Princes” in the annex to be plotting that?
 
 “Y-you sure sound confident about that. …Just what is His Excellency the Emperor to you, anyway?”
 
 “—. I have never even met him, you know. And I believe the man himself would insist upon the same. Even so, when it comes to the ‘Crown Princes’ in the annex, I suspect not a few people share my opinion.”
 
-“You mean they’re just fakes propped up on palanquins? Why would anyone do something so treasonous just to…”
+“You mean they’re just being propped up as figureheads and pretending? Why would anyone do something so treasonous just to…”
 
 “…It is a convenient pretext for gathering troops, is it not.”
 
 Claiming to shelter the flesh-and-blood child of the Emperor was the ultimate rallying cry for challenging the throne.
 
-From what Rem had heard, in the history of the Vollachian Empire, there had never once been a precedent of the throne changing hands through outside usurpation. Even so, the creed of the Empire did not forbid seizing the throne by force.
+From what Rem had heard, in the history of the Vollachian Empire, there had never once been a precedent of the throne changing hands through usurpation. Even so, the creed of the Empire did not forbid seizing the throne by force.
 
 Seize the imperial capital, take the throne, and sever the Emperor’s head, and the victor became the next Emperor.
 
@@ -384,7 +384,7 @@ And as an excuse to gather the manpower required to pull that off, hoisting up a
 
 “All the more so because this ‘Crown Prince’ has never once been unveiled in public. Since nothing is known of him beyond having black hair and black eyes, anyone who makes the claim first wins.”
 
-“…And what about the bastards who started claiming it?”
+“…And what about the people who started claiming it?”
 
 “They would be accomplices in treason, I suppose…”
 
@@ -426,7 +426,7 @@ Having made direct eye contact with the speaker, Kachua had frozen solid on the 
 
 “Ah, ugh…”
 
-“Don’t make grating noises. Don’t do unsightly things. In the presence of a dragon, it is irreverent.”
+“Don’t make grating noises. Don’t do unsightly things. In the presence of this dragon, it is irreverent.”
 
 As Kachua let out a hoarse gasp with her eyes wide, the cold voice struck her again. As though her entire body had been crushed in a fist by that voice alone, Kachua’s throat couldn’t even manage a reply.
 
@@ -436,7 +436,7 @@ Standing there was—,
 
 “—Madelline-san.”
 
-“Healer girl, what are you doing in a place like this? You have a job to do. Did you get carried away while the dragon was away?”
+“Healer girl, what are you doing in a place like this? You have a job to do. Did you get carried away while this dragon was away?”
 
 “I had no such intention.”
 
@@ -452,19 +452,19 @@ Standing proudly in the courtyard, Madelline was splattered from head to toe in 
 
 “All that blood—are you injured?”
 
-“Don’t change the subject. The dragon told you to heal that man’s wounds.”
+“Don’t change the subject. This dragon told you to heal that man’s wounds.”
 
 “I am not changing the subject. Flop-san’s wounds are progressing properly step by step. More importantly, please answer me. What is all that blood…”
 
-“—. It’s not the dragon’s blood. It’s their blood.”
+“—. It’s not this dragon’s blood. It’s their blood.”
 
-Scowling in annoyance, Madelline tugged at her blood-caked clothes in answer to Rem’s question. The dry crackling sound it made was because the dried blood had glued the fabric straight to her skin.
+Scowling in annoyance, Madelline tugged at her blood-caked clothes in answer to Rem’s question. Was the dry crackling sound because the dried blood had glued the fabric to her skin?
 
-At the sheer volume of blood—and hearing her call all of it spray from her victims—Rem sucked in a breath. Just how could one hurt others, or how many people did one have to slaughter, to end up drenched in that much blood?
+At the sheer volume of blood—and hearing her call all of it spray from her victims—Rem sucked in a breath. Just how could one hurt others, or how many people did one have to injure, to end up drenched in that much blood?
 
 “Have you come back from a battle?”
 
-“A battle is something you fight against an opponent you recognize as an equal. Do you think there’s anything out there that stands as an equal to a dragon? What the dragon was doing was hunting. A hunt with annoying rules attached.”
+“A battle is something you fight against an opponent you recognize as an equal. Do you think there’s anything out there that stands as an equal to this dragon? What this dragon was doing was hunting. A hunt with annoying rules attached.”
 
 “Annoying rules…”
 
@@ -474,9 +474,9 @@ Faced with Madelline’s blunt statement, Rem couldn’t offer a careless reply.
 
 Even so, that made it clear that Madelline was the one tasked with rounding up the captive “Crown Princes” held in the annex from battlefields across the provinces.
 
-And the one ordering the capture of those “Crown Princes” was unmistakably Berstetz.
+And presumably, the one ordering the capture of those “Crown Princes” was Berstetz.
 
-Considering the original pretext for his rebellion, if Abel actually did have an illegitimate child out there, the foundational reason for Berstetz’s coup would vanish into thin air.
+Considering the original pretext for his rebellion, if Abel actually did have a secret child out there, the foundational reason for Berstetz’s coup would vanish into thin air.
 
 Whether Berstetz feared that possibility or secretly welcomed it, Rem couldn’t tell.
 
@@ -492,7 +492,7 @@ In any event—,
 
 “Then have you returned today in order to place another ‘Crown Prince’ into the annex? Or to check whether I have been neglecting my duties as Flop-san’s healer?”
 
-“Chatter, chatter—does the dragon have any reason to stand here chatting with you? Don’t get carried away. Even without you around anymore, there are plenty of other healers in the imperial capital…”
+“Chatter, chatter—does this dragon have any reason to stand here chatting with you? Don’t get carried away. Even without you around anymore, there are plenty of other healers in the imperial capital…”
 
 “Would those other healers keep their mouths shut? The fact that the Chancellor has not brought any of them into this estate suggests that finding such a healer is no simple matter, does it not?”
 
@@ -512,19 +512,19 @@ Her already pale face draining even whiter, Kachua faced Madelline through the w
 
 “K-Kachua-san…”
 
-“She’s an idiot, buuut having her around is better than nothing, so please stop, please… Um, I’ll make sure! I’ll make sure she does her job properly! I’ll make her heal that blond guy, too… hk!”
+“She’s an idiot, but having her around is better than nothing, so please stop, please… Um, I’ll make sure! I’ll make sure she does her job properly! I’ll make her heal that blond guy, too… hk!”
 
 As Kachua desperately scrambled for words to appease her, Rem quietly caught her breath. At Kachua’s frantic outburst, Madelline narrowed her eyes and stared intently down at her.
 
-Bracing herself to shield Kachua with her own body if a murderous glint crossed those golden eyes, Rem waited for Madelline’s next move.
+Bracing herself to shield Kachua with her own body if something terribly dangerous flashed in those eyes, Rem waited for Madelline’s next move.
 
 And then—,
 
-“—A weakling like you shouldn’t defy a dragon. There won’t be a next time.”
+“—A weakling like you shouldn’t defy this dragon. There won’t be a next time.”
 
 “Hiu.”
 
-Resting a hand on the stone windowsill, Madelline spoke those flat words as she crushed the stone in her grip. With a loud crunch, the masonry crumbled like sand between her fingers, making Kachua’s throat squeak in terror.
+Resting a hand on the stone windowsill, Madelline spoke those flat words as she crushed the stone in her grip. With a loud crunch, she effortlessly crushed the stone, making Kachua’s throat squeak in terror.
 
 Even while finding Kachua’s interruption annoying, however, Madelline had apparently decided to let it slide this once. She had decided to let it slide, and yet—,
 
@@ -534,7 +534,7 @@ Even while finding Kachua’s interruption annoying, however, Madelline had appa
 
 “Kachua-san! However…”
 
-“No ‘howevers,’ just shut up and stop! Die! Stop it!”
+“No ‘howevers,’ just stop! Die! Stop it!”
 
 As Rem planted her cane to face Madelline again, Kachua rammed her wheelchair straight into her. Because it was a feeble bump, even Rem easily held her ground, yet when Kachua reached out her arms with a desperate look on her face to cling to her, Rem couldn’t bring herself to shake her off.
 
@@ -546,7 +546,7 @@ As Rem gave up on pressing the protest, Madelline gave a snort and turned her ba
 
 “Please wait. Where are you going?”
 
-“To that man’s room. The dragon has something to say to that man.”
+“To that man’s room. This dragon has something to say to that man.”
 
 “If you are going to see Flop-san, please wash off that blood and change your clothes first. Since he is an injured patient, you must be considerate of his feelings as well. Please think about it.”
 
@@ -554,7 +554,7 @@ As Rem gave up on pressing the protest, Madelline gave a snort and turned her ba
 
 To the back about to walk away, Rem spoke up without flinching. As Madelline scowled in displeasure all over again, Kachua yanked frantically on Rem’s sleeve with a hissed “Die!”
 
-However, Rem couldn’t afford to die here, nor could she let Flop die of shock.
+However, Rem couldn’t afford to die here, nor could she let Flop die.
 
 Walking into a sickroom drenched head to toe in dried blood was the height of filth and poor hygiene. Whatever common sense dictated among dragonkin or in the Empire, on that point alone Rem refused to budge an inch.
 
@@ -572,7 +572,7 @@ Even so, Madelline evidently understood that she shouldn’t brush Rem’s deman
 
 Rem couldn’t help wondering if Flop might someday manage to win Madelline over to their side entirely at this rate.
 
-“Don’t look at a dragon with scheming eyes, girl. —Whatever you plot, it’s pointless.”
+“Don’t look at this dragon with scheming eyes, girl. —Whatever you plot, it’s pointless.”
 
 “I do not believe anyone can say for certain that it is pointless. Whatever one may try to do.”
 
@@ -588,7 +588,7 @@ And so, she spelled out the exact meaning of what she had just started to say.
 
 She spoke.
 
-“The time to settle things with the lot defying the Emperor is close at hand, mind. That’s why the dragon was called back here. —And your role only lasts until then, mind,” she said.
+“The time to settle things with the lot defying the Emperor is close at hand, mind. That’s why this dragon was called back here. —And your role only lasts until then, mind,” she said.
 
 ***
 
@@ -610,7 +610,7 @@ Biting her nail as she kept glancing anxiously out the window after the departed
 
 What worried them both was the decisive battle between the imperial army and the rebel army—when and where it would take place.
 
-*Close at hand*—Madelline’s words made it clear the clash was imminent. Yet where would it be fought? Was there a single location suited to fighting an all-out, decisive showdown?
+*Close at hand*—Madelline’s words suggested the clash was approaching. Yet where would it be fought? Was there a single location suited to fighting an all-out, decisive showdown?
 
 With rebels rising up across every province of the Empire and battlefields scattered all over the map, if there was one place where preparations could be made to wipe them all out in a single stroke, it had to be—.
 
@@ -630,7 +630,7 @@ Unlike Rem, who had braced her resolve to a certain degree, Rem had forced Kachu
 
 “Getting used to being spoken ill of is foolish. Therefore, no matter how many times someone says such things to you, I will argue back the exact same way every single time.”
 
-Listening to Kachua put herself down never left a good taste in Rem’s mouth. Even so, Kachua had her own reasons and thoughts behind her self-deprecation. A blade turned against a friend by someone else, however, was something Rem could not stand by and watch.
+Listening to Kachua put herself down never left a good taste in Rem’s mouth. Even so, Kachua had her own reasons and thoughts behind her self-deprecation. A blade turned by someone against another person, however, was something Rem could not stand by and watch.
 
 —Though looking back at her own past attitudes, she knew all too well how selfish it was of her to say that.
 
@@ -644,7 +644,7 @@ Then, glaring sharply up at Rem with tear-filled eyes, she bit her nail.
 
 “I-I don’t care anymore… What do I care about an idiot like you! I-I’m quitting. I’m quitting right now! We’re not friends anymore. I’m calling it off from my side…!”
 
-“No, the right to choose whether we stop or not belongs to me. You cannot do that, you know.”
+“No, the right to choose whether we stop or not should belong to me. You cannot do that, you know.”
 
 “Who ever heard of a one-sided rule like that!?”
 

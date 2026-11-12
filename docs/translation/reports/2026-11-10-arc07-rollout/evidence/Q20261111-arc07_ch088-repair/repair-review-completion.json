@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "worker_id": "q088_review",
+  "role": "fresh_independent_complete_bilingual_reviewer",
+  "chapter": "arc07_ch088",
+  "disposition": "saved_repair_sufficient_after_minimal_review_corrections",
+  "saved_repair_sufficient": true,
+  "fresh_translation_required": false,
+  "identity": {
+    "configured": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "actual": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "basis": "Assignment and current session runtime identify gpt-6.1-sol high; no independent provider-side verification or telemetry.",
+    "worked_without_delegates": true,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "artifacts": {
+    "source": {
+      "path": "./raws_jp/arc_7/arc07_ch088_jp.md",
+      "sha256": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25"
+    },
+    "input": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md",
+      "sha256": "a518f2eba75fd8e29149ef9ff8c54e27d95a6e57a2c454c05821bafe021dd527"
+    },
+    "output": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/reviewed.md",
+      "sha256": "f4b43f26849e0b0b3f9e184561915d575c55038402df143bc04e410b483496c2"
+    },
+    "run": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/run.json",
+      "sha256": "853907c7450ea24bc7d7328b9cec06b1e5c3b0dacf8a65cd0b7d382fc7500ac4"
+    },
+    "references": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/references.md",
+      "sha256": "9a1e09f1208f03b4cee247635ffdaeb92bdafcf8824d592cc7be8b550bf29a1d"
+    },
+    "reviser_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "repairer_completion": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/repairer-completion.json",
+      "sha256": "9c40006a2de0b18989547d54d5f4f932187e60d269bfcd4f1ecac392112e220e"
+    }
+  },
+  "coverage": {
+    "reading_order": "Read the complete assigned English candidate first, then compared every Japanese paragraph against it. Read repairer-completion.json only after independent complete comparison. Rechecked all final changed passages against Japanese and read complete final English.",
+    "english_read_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        691
+      ]
+    ],
+    "english_lines_read": 691,
+    "japanese_comparison_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        691
+      ]
+    ],
+    "japanese_lines_compared": 691,
+    "final_english_read_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        691
+      ]
+    ],
+    "final_read_note": "L131 was restored to the already-read input during final read because the original already preserved the suspended inference; no final correction there.",
+    "nonempty_units": {
+      "source": 346,
+      "input": 346,
+      "output": 346
+    },
+    "source_nonempty_units": 346,
+    "input_nonempty_units": 346,
+    "output_nonempty_units": 346,
+    "heading_units": 1,
+    "body_paragraphs_compared": 343,
+    "body_paragraphs_output": 343,
+    "scene_breaks": {
+      "source_lines": [
+        543,
+        645
+      ],
+      "output_lines": [
+        543,
+        645
+      ]
+    },
+    "wordless_beats": {
+      "count": 8,
+      "lines": [
+        41,
+        93,
+        147,
+        191,
+        293,
+        459,
+        489,
+        637
+      ],
+      "source_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "output_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "omitted_source_lines": [],
+    "omitted_source_paragraphs": 0,
+    "uncompared_source_paragraphs": 0,
+    "changed_passages_rechecked_lines": [
+      257,
+      549,
+      633
+    ],
+    "all_changed_passages_rechecked": true,
+    "scope_note": "Only assigned reviewer/output profiles, scoped references, run manifest, assigned complete English/Japanese, repairer completion after comparison, and generated review files read. No targeted glossary lookup needed. Initial combined profile/reference output was truncated; references were subsequently reread completely in bounded ranges 1–190 and 191–375. Chapter reads were bounded and untruncated."
+  },
+  "findings": [
+    {
+      "id": "Q088-V002",
+      "category": "terminology",
+      "reason": "九神将 denotes the Nine Divine Generals; English needs one of the plural group rather than the malformed singular title.",
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/reviewed.md",
+      "source_lines": [
+        257,
+        257
+      ],
+      "input_lines": [
+        257,
+        257
+      ],
+      "output_lines": [
+        257,
+        257
+      ],
+      "before": "by a ‘Nine Divine General’",
+      "after": "by one of the ‘Nine Divine Generals’",
+      "resolution": "corrected",
+      "unresolved": false
+    },
+    {
+      "id": "Q088-V003",
+      "category": "actor",
+      "reason": "ペトラに話していた recalls Abel’s preceding hypothetical claims to Petra (L375), not a collective discussion with her.",
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/reviewed.md",
+      "source_lines": [
+        549,
+        549
+      ],
+      "input_lines": [
+        549,
+        549
+      ],
+      "output_lines": [
+        549,
+        549
+      ],
+      "before": "just as they had discussed with Petra",
+      "after": "just as Abel had said to Petra",
+      "resolution": "corrected",
+      "unresolved": false
+    },
+    {
+      "id": "Q088-V004",
+      "category": "interrupted_utterance",
+      "reason": "The Japanese stops at 僕がどうとかで考えを before its governing verb. Removed the completed prohibition and request supplied by English, retaining the interrupted topic.",
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/reviewed.md",
+      "source_lines": [
+        633,
+        633
+      ],
+      "input_lines": [
+        633,
+        633
+      ],
+      "output_lines": [
+        633,
+        633
+      ],
+      "before": "Therefore, please do not change your thinking on account of me—",
+      "after": "So, about changing your thinking on my account—",
+      "resolution": "corrected",
+      "unresolved": false
+    }
+  ],
+  "finding_count": 3,
+  "repairer_reconciliation": {
+    "performed_after_independent_comparison": true,
+    "input_hash_matches_repairer_output": true,
+    "findings": [
+      {
+        "id": "Q088-R001",
+        "resolution": "supported_retained",
+        "reason": "風穴 is appropriately rendered as an opening in the title."
+      },
+      {
+        "id": "Q088-R002",
+        "resolution": "supported_retained",
+        "reason": "棚に上げ is correctly carried as ignoring one’s own fault."
+      },
+      {
+        "id": "Q088-R003",
+        "resolution": "supported_retained",
+        "reason": "言いくるめられる is persuasion/manipulation; the repeated self-check remains."
+      },
+      {
+        "id": "Q088-R004",
+        "resolution": "supported_retained",
+        "reason": "隠し子 supports secret child without asserting illegitimacy."
+      },
+      {
+        "id": "Q088-R005",
+        "resolution": "supported_retained",
+        "reason": "The rumor is intended to encourage/bolster the insurgents; the repaired relation is sound."
+      },
+      {
+        "id": "Q088-R006",
+        "resolution": "supported_retained",
+        "reason": "Petra’s familiar reply to Emily supports the repaired contractions."
+      },
+      {
+        "id": "Q088-R007",
+        "resolution": "supported_retained",
+        "reason": "あんなだけど is concessive; the repair correctly preserves that relation."
+      },
+      {
+        "id": "Q088-R008",
+        "resolution": "supported_retained",
+        "reason": "High Countess Dracroy follows the supplied scoped canonical rank."
+      },
+      {
+        "id": "Q088-R009",
+        "resolution": "supported_retained",
+        "reason": "The repeated High Countess rank is consistent with the supplied reference."
+      },
+      {
+        "id": "Q088-R010",
+        "resolution": "supported_retained",
+        "reason": "Garfiel’s short clipped interjection supports But rather than However."
+      },
+      {
+        "id": "Q088-R011",
+        "resolution": "supported_retained",
+        "reason": "The breakthrough idiom and chapter title are appropriately connected."
+      },
+      {
+        "id": "Q088-R012",
+        "resolution": "supported_retained",
+        "reason": "Madelline’s 竜 self-reference is restored; the interrupted reproach is intelligible without changing its contextual sense."
+      }
+    ],
+    "note": "Reconciliation assesses the saved repairs against the assigned source and references, not original worker provenance or unobserved original workflow."
+  },
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch088-repair --normalize",
+    "candidate_checked": "reviewed.md",
+    "exit_code": 0,
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalization_changed_bytes": false,
+    "final_sha256": "f4b43f26849e0b0b3f9e184561915d575c55038402df143bc04e410b483496c2",
+    "protected_inputs_unchanged": true,
+    "protected_input_hashes": {
+      "raws_jp/arc_7/arc07_ch088_jp.md": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25",
+      "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md": "a518f2eba75fd8e29149ef9ff8c54e27d95a6e57a2c454c05821bafe021dd527",
+      "translations/work/Q20261111-arc07_ch088-repair/draft.md": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55",
+      "translations/work/Q20261111-arc07_ch088-repair/references.md": "9a1e09f1208f03b4cee247635ffdaeb92bdafcf8824d592cc7be8b550bf29a1d",
+      "translations/work/Q20261111-arc07_ch088-repair/run.json": "853907c7450ea24bc7d7328b9cec06b1e5c3b0dacf8a65cd0b7d382fc7500ac4",
+      "translations/work/Q20261111-arc07_ch088-repair/profiles/02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "translations/work/Q20261111-arc07_ch088-repair/profiles/output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "translations/work/Q20261111-arc07_ch088-repair/repairer-completion.json": "9c40006a2de0b18989547d54d5f4f932187e60d269bfcd4f1ecac392112e220e"
+    },
+    "source_matches_manifest": true,
+    "line_structure_preserved": true,
+    "accept_invoked": false,
+    "commit_created": false,
+    "finals_or_receipts_modified": false,
+    "shared_references_modified": false,
+    "tools_modified": false,
+    "test_instruments_run": false,
+    "test_instruments_reason": "No tool changes."
+  },
+  "limitations": [
+    "Complete bilingual review is a judgment-based source comparison; the mechanical command does not measure semantic accuracy.",
+    "Original writer/reviewer identities and prior workflow were not independently verified."
+  ],
+  "telemetry": null
+}

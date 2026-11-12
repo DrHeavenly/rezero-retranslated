@@ -1,0 +1,471 @@
+{
+  "schema": 1,
+  "worker_id": "q088_repairer",
+  "role": "source_repairer",
+  "chapter": "arc07_ch088",
+  "disposition": "repaired",
+  "fresh_translation_required": false,
+  "identity": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "Configured identity supplied in the assignment and session runtime; no independent provider-side verification.",
+    "worked_without_delegates": true,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "artifacts": {
+    "source": {
+      "path": "./raws_jp/arc_7/arc07_ch088_jp.md",
+      "sha256": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25"
+    },
+    "input": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "sha256": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55"
+    },
+    "output": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md",
+      "sha256": "a518f2eba75fd8e29149ef9ff8c54e27d95a6e57a2c454c05821bafe021dd527"
+    },
+    "run": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/run.json",
+      "sha256": "853907c7450ea24bc7d7328b9cec06b1e5c3b0dacf8a65cd0b7d382fc7500ac4"
+    },
+    "references": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/references.md",
+      "sha256": "9a1e09f1208f03b4cee247635ffdaeb92bdafcf8824d592cc7be8b550bf29a1d"
+    },
+    "reviser_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch088-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "reading_order": "Complete English draft read first; then scoped references and complete Japanese source compared with the already-read draft; then every edited passage rechecked against Japanese.",
+    "english_read_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        470
+      ],
+      [
+        471,
+        691
+      ]
+    ],
+    "english_lines_read": 691,
+    "japanese_comparison_ranges": [
+      [
+        1,
+        175
+      ],
+      [
+        176,
+        350
+      ],
+      [
+        351,
+        525
+      ],
+      [
+        526,
+        691
+      ]
+    ],
+    "japanese_lines_compared": 691,
+    "source_nonempty_units": 346,
+    "input_nonempty_units": 346,
+    "output_nonempty_units": 346,
+    "body_paragraphs_compared": 343,
+    "body_paragraphs_output": 343,
+    "heading_units": 1,
+    "scene_breaks": {
+      "source_lines": [
+        543,
+        645
+      ],
+      "output_lines": [
+        543,
+        645
+      ]
+    },
+    "wordless_beats": {
+      "count": 8,
+      "lines": [
+        41,
+        93,
+        147,
+        191,
+        293,
+        459,
+        489,
+        637
+      ],
+      "source_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "output_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "omitted_source_lines": [],
+    "omitted_source_paragraphs": 0,
+    "uncompared_source_paragraphs": 0,
+    "changed_passages_rechecked_lines": [
+      1,
+      143,
+      247,
+      347,
+      371,
+      425,
+      525,
+      557,
+      559,
+      597,
+      647,
+      683
+    ],
+    "all_changed_passages_rechecked": true,
+    "scope_note": "Read only the assigned profiles, references, run manifest, complete English draft and Japanese source; generated repair artifacts were read for verification. No outside chapter prose, alternate role profiles, archives, evaluations, reading notes or shared glossary lookup."
+  },
+  "findings": [
+    {
+      "id": "Q088-R001",
+      "category": "meaning",
+      "description": "The title 風穴 is an opening that breaks through an obstruction; “airhole” misleadingly suggests a ventilation or breathing hole.",
+      "source_lines": [
+        1,
+        1
+      ],
+      "input_lines": [
+        1,
+        1
+      ],
+      "output_lines": [
+        1,
+        1
+      ],
+      "before": "# Chapter 88 — “An Airhole”",
+      "after": "# Chapter 88 — An Opening",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R002",
+      "category": "idiom",
+      "description": "Replaced the opaque literal “setting ... on the shelf” with the meaning of 棚に上げ: ignoring one’s own fault while blaming another.",
+      "source_lines": [
+        143,
+        143
+      ],
+      "input_lines": [
+        143,
+        143
+      ],
+      "output_lines": [
+        143,
+        143
+      ],
+      "before": "“It is a truth that naturally connects into a single line once one traces the logic. Setting your own sluggish wits on the shelf to revile me as base is what one calls arrogance.”",
+      "after": "“It is a truth that naturally connects into a single line once one traces the logic. Ignoring your own sluggish wits to revile me as base is what one calls arrogance.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R003",
+      "category": "meaning",
+      "description": "言いくるめられる concerns being persuaded or manipulated; “talked around in circles” instead describes confusion. Preserved the repeated self-check.",
+      "source_lines": [
+        247,
+        247
+      ],
+      "input_lines": [
+        247,
+        247
+      ],
+      "output_lines": [
+        247,
+        247
+      ],
+      "before": "“Um, all sorts of things, but… thanks to Miss Petra, I didn’t get talked around in circles. I wasn’t talked around in circles, right?”",
+      "after": "“Um, all sorts of things, but… thanks to Miss Petra, I didn’t get talked into anything. I didn’t get talked into anything, right?”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R004",
+      "category": "unsupported_implication",
+      "description": "隠し子 establishes a concealed child, not necessarily birth outside marriage; removed the unsupported illegitimacy claim.",
+      "source_lines": [
+        347,
+        347
+      ],
+      "input_lines": [
+        347,
+        347
+      ],
+      "output_lines": [
+        347,
+        347
+      ],
+      "before": "“A boy with black hair and black eyes… They do not know whether he is the Emperor’s real illegitimate child, so the soldiers cannot carelessly lay a hand on him.”",
+      "after": "“A boy with black hair and black eyes… They do not know whether he is the Emperor’s real secret child, so the soldiers cannot carelessly lay a hand on him.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R005",
+      "category": "translation_caused_confusion",
+      "description": "“Fan the existence of the insurgents” leaves the rumor’s intended function unclear; rendered 叛徒の存在を煽る as bolstering the insurgents.",
+      "source_lines": [
+        371,
+        371
+      ],
+      "input_lines": [
+        371,
+        371
+      ],
+      "output_lines": [
+        371,
+        371
+      ],
+      "before": "“I already told you. Your existence was outside my expectations. A rumor spread strictly to fan the existence of the insurgents merely happened to function in such a way.”",
+      "after": "“I already told you. Your existence was outside my expectations. A rumor spread strictly to bolster the insurgents merely happened to function in such a way.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R006",
+      "category": "register",
+      "description": "Restored Petra’s plain, familiar reply to Emily (うん、大丈夫だよ ... 嫌だけど), which the draft had shifted into formal, uncontracted speech.",
+      "source_lines": [
+        425,
+        425
+      ],
+      "input_lines": [
+        425,
+        425
+      ],
+      "output_lines": [
+        425,
+        425
+      ],
+      "before": "“—. Yes, that is fine, Emily. Truthfully, I hate how it feels as though everything is going just as that person wanted, though.”",
+      "after": "“—. Yes, that’s fine, Emily. Honestly, I hate how it feels as though everything is going just as that person wanted, though.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R007",
+      "category": "logical_relation",
+      "description": "あんなだけど is concessive: Medium asks for help despite Abel’s behavior. The draft’s “so” incorrectly made that behavior the reason for helping.",
+      "source_lines": [
+        525,
+        525
+      ],
+      "input_lines": [
+        525,
+        525
+      ],
+      "output_lines": [
+        525,
+        525
+      ],
+      "before": "“Please! Abel-chin is acting like that, so Emily-chan and everyone, please help us too!”",
+      "after": "“Please! Abel-chin may act like that, but Emily-chan and everyone, please help us too!”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R008",
+      "category": "reference",
+      "description": "Applied the supplied reference’s High Countess for Dracroy; the draft’s male rank conflicts with the scoped canonical choice.",
+      "source_lines": [
+        557,
+        557
+      ],
+      "input_lines": [
+        557,
+        557
+      ],
+      "output_lines": [
+        557,
+        557
+      ],
+      "before": "“For the time being, it seems his side has also managed to rendezvous with the acquaintance who was their minor objective… High Count Dracroy, and apparently the High Count in question is eager for the rebellion.”",
+      "after": "“For the time being, it seems his side has also managed to rendezvous with the acquaintance who was their minor objective… High Countess Dracroy, and apparently the High Countess in question is eager for the rebellion.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R009",
+      "category": "reference",
+      "description": "Kept the repeated reference to Dracroy consistent with the supplied High Countess rank.",
+      "source_lines": [
+        559,
+        559
+      ],
+      "input_lines": [
+        559,
+        559
+      ],
+      "output_lines": [
+        559,
+        559
+      ],
+      "before": "“Then that High Count and Dudley… Roswaal is also heading to the imperial capital?”",
+      "after": "“Then that High Countess and Dudley… Roswaal is also heading to the imperial capital?”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R010",
+      "category": "register",
+      "description": "This short interjection is Garfiel’s clipped ッけど, not formal narration; “However?” incorrectly raises his register.",
+      "source_lines": [
+        597,
+        597
+      ],
+      "input_lines": [
+        597,
+        597
+      ],
+      "output_lines": [
+        597,
+        597
+      ],
+      "before": "“However?”",
+      "after": "“But?”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R011",
+      "category": "idiom",
+      "description": "風穴を開ける means creating a breakthrough here; replaced the confusing “blow an airhole” and aligned the recurring phrase with the chapter title.",
+      "source_lines": [
+        647,
+        647
+      ],
+      "input_lines": [
+        647,
+        647
+      ],
+      "output_lines": [
+        647,
+        647
+      ],
+      "before": "“—Let’s blow an airhole right through this battle!”",
+      "after": "“—Let’s blast an opening in this battle.”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    },
+    {
+      "id": "Q088-R012",
+      "category": "self_reference",
+      "description": "Restored Madelline’s source-marked 竜 self-reference as “this dragon” per the supplied reference and made the interrupted reproach intelligible in English.",
+      "source_lines": [
+        683,
+        683
+      ],
+      "input_lines": [
+        683,
+        683
+      ],
+      "output_lines": [
+        683,
+        683
+      ],
+      "before": "“What an infuriating girl, mind. In our battle the other day, that you cannot beat a dragon—”",
+      "after": "“What an infuriating girl, mind. The battle the other day should have taught you that you cannot beat this dragon—”",
+      "resolution": "repaired",
+      "unresolved": false,
+      "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
+      "input_path": "translations/work/Q20261111-arc07_ch088-repair/draft.md",
+      "output_path": "translations/work/Q20261111-arc07_ch088-repair/repair-stage1.md"
+    }
+  ],
+  "finding_count": 12,
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch088-repair --normalize",
+    "candidate_checked": "reviewed.md",
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalization_changed_bytes": false,
+    "normalized_bytes_synchronized_to": "repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "draft_sha256_before": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55",
+    "draft_sha256_after": "6b492abda377d4f9e977c8e7b4930ddfe56a01e64c1412d0621a89023b172d55",
+    "draft_unchanged": true,
+    "source_matches_manifest": true,
+    "frozen_references_and_read_profiles_match_manifest": true,
+    "line_structure_preserved": true,
+    "accept_invoked": false,
+    "commit_created": false,
+    "finals_or_receipts_modified": false,
+    "shared_references_modified": false,
+    "tools_modified": false,
+    "test_instruments_run": false,
+    "test_instruments_reason": "No tool changes."
+  },
+  "telemetry": null,
+  "next_step": "Separate fresh complete-source review of repair-stage1.md; this repair completion does not attest acceptance or original worker provenance."
+}

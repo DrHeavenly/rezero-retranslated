@@ -1,4 +1,4 @@
-# Chapter 87 — “Showdown at the Apex”
+# Chapter 87 — Showdown at the Apex
 
 The siege of the imperial capital Lupugana by the rebel army—it did not begin with insurgents gathered from every region cooperating and uniting as one to strike down Emperor Vincent Vollachia.
 
@@ -16,7 +16,7 @@ However—
 
 In the innermost depths of the imperial capital Lupugana, seated upon the throne in the audience chamber of the Crystal Palace, Vincent narrowed his dark eyes as he received reports of the all-out clash with the insurgents that had begun.
 
-A situation in which the capital was surrounded by the rebel army and being invaded across an overwhelming disparity in military strength. Despite being placed in a predicament unprecedented even in imperial history, there was no trace of fear or impatience upon his cold, peerless visage.
+A situation in which the imperial capital was surrounded by the rebel army and being invaded across an overwhelming disparity in military strength. Despite being placed in a predicament unprecedented even in imperial history, there was no trace of fear or impatience upon his cold, peerless visage.
 
 That was largely owing to the element of analysis he had just spoken aloud himself.
 
@@ -58,7 +58,7 @@ That deed had been the result of Vincent Vollachia—no, of Vincent Abellux acti
 
 “Hrm? Both of you giving me such stern looks together… Myself, did I say something uncalled for?”
 
-Saying so, the effeminate man who shrugged his shoulders with a breezy air as the gazes of the highest summit of the Empire—Vincent and Berstetz—turned upon him was a heretical existence permitted entry and exit to the Crystal Palace regardless of rank: the “Stargazer” Ubilluk.
+Saying so, the slender, gentle-looking man who shrugged his shoulders with a breezy air as the gazes of the highest summit of the Empire—Vincent and Berstetz—turned upon him was a heretical existence permitted entry and exit to the Crystal Palace regardless of rank: the Stargazer Ubilluk.
 
 Simpering, Ubilluk had not suddenly barged into the conversation. He had been present where Vincent and Berstetz were speaking from the very beginning, merely refraining from interjecting.
 
@@ -66,7 +66,7 @@ Even so—
 
 “Even if no one else is present, is that not a matter one should refrain from speaking of so casually?”
 
-“Ah, putting the qualifier ‘real’ on it was uncalled for, wasn’t it? It is no wonder His Excellency the Emperor and His Excellency the Chancellor are displeased. It’s just, if I don’t vent it once in a while, I feel as though I might accidentally blurt it out.—Right this very moment, wouldn’t that be terrible toward the soldiers risking their lives to defend the imperial capital?”
+“Ah, putting the qualifier ‘real’ on it was uncalled for, wasn’t it? It is no wonder His Excellency the Emperor and His Excellency the Chancellor are displeased. It’s just, if I don’t vent it once in a while, I feel as though I might accidentally blurt it out.—Right this very moment, wouldn’t that be terribly unfair to the soldiers risking their lives to defend the imperial capital?”
 
 “————”
 
@@ -76,7 +76,7 @@ Pressing a hand to his mouth, Ubilluk brazenly voiced the exact matter for which
 
 He was a man prized on account of his ability, yet his demeanor was the very frivolity of a jester itself. However, it would be troublesome if the office of a jester were mistaken for a mere license for tomfoolery.
 
-Even if his ability as a “Stargazer” was exceptional—
+Even if his ability as a Stargazer was exceptional—
 
 “That does not mean the insolence you have piled up will be wiped clean. Once what has transpired thus far bears fruit, I shall lop off your head with my own hands.”
 
@@ -86,15 +86,15 @@ Even when pierced by a gaze from the throne, Ubilluk received that look with a s
 
 “Myself, I find His Excellency the Chancellor much scarier. He looks as though he hides hell itself within him.”
 
-“To fear someone such as this servant is most unlike a ‘Stargazer.’ Why not inquire of the stars whether someone like this servant is even worth fearing?”
+“To fear someone such as this servant is most unlike a Stargazer. Why not inquire of the stars whether someone like this servant is even worth fearing?”
 
 “My apologies, Your Excellency the Chancellor. The stars look down upon the earth from the high heavens, and unless one dazzles and asserts oneself, they will not deign to look.”
 
-Things of no consequence were not reflected in the future seen by a “Stargazer.”
+Things of no consequence were not reflected in the future seen by a Stargazer.
 
-Whether that was a facade or his true sentiment was impossible to read from Ubilluk’s words and deeds. However, setting aside his idle prattle in normal times, Ubilluk’s words when following his role as a “Stargazer” could not be ignored.
+Whether that was a facade or his true sentiment was impossible to read from Ubilluk’s words and deeds. However, setting aside his idle prattle in normal times, Ubilluk’s words when following his role as a Stargazer could not be ignored.
 
-It had been nine years since Ubilluk began serving the Vollachian Empire as a “Stargazer”—or rather, it could be said that his track record had been built up for the sake of this very moment.
+It had been nine years since Ubilluk began serving the Vollachian Empire as a Stargazer—or rather, it could be said that his track record had been built up for the sake of this very moment.
 
 “—Whoops.”
 
@@ -116,7 +116,7 @@ As Ubilluk’s attention turned to the battle outside from the tremor and he til
 
 “Ahhh~”
 
-“Was there any such thing, ‘Stargazer’?”
+“Was there any such thing, Stargazer?”
 
 Narrowing his dark eyes, Vincent quietly asked. At that question, Ubilluk gave a wry smile and scratched his cheek with a finger.
 
@@ -126,15 +126,15 @@ Narrowing his dark eyes, Vincent quietly asked. At that question, Ubilluk gave a
 
 Berstetz brought Ubilluk’s wry smile to a close with those words.
 
-Ubilluk fell silent with an awkward look on his face, yet there was no sense of having put him in his place. In the first place, regardless of the presence or absence of Ubilluk’s “Stargazer” readings, such a thing was a foregone conclusion.
+Ubilluk fell silent with an awkward look on his face, yet there was no sense of having put him in his place. In the first place, regardless of the presence or absence of Ubilluk’s Stargazer readings, such a thing was a foregone conclusion.
 
 Certainly, every last one of the insurgents was coming to take the head of Vincent sitting upon this throne. To that end, each tribe would send forth its strongest warrior and seek to claim supremacy.
 
 However, that very notion was mistaken from the root, and the vast majority of them were laboring under a misconception right from the start.
 
-Naturally so.—Just what on earth did they think the “Nine Divine Generals” were?
+Naturally so.—Just what on earth did they think the Nine Divine Generals were?
 
-“If they measure by so small a yardstick as the heroes of each tribe, they will surely err. By what standard do they think I selected the First Generals—the ‘Nine Divine Generals’—in the first place?”
+“If they measure by so small a yardstick as the heroes of each tribe, they will surely err. By what standard do they think I selected the First Generals—the Nine Divine Generals—in the first place?”
 
 What Vincent Vollachia had gathered were the strongest existences in the Vollachian Empire.
 
@@ -142,11 +142,11 @@ Unattached heroes scattered across the various regions of the Empire could not e
 
 No matter what it took, he placed them close at hand, granted them positions befitting their true ability, and prepared for the future.
 
-The very moment a hero failed to meet Vincent’s eye, they were inferior to a monster.
+The very moment a hero failed to meet Vincent’s standards, they were inferior to a monster.
 
-—The Emperor of the Sacred Vollachian Empire had assembled “monsters” with whom mere heroes could not contend.
+—The Emperor of the Sacred Vollachian Empire had assembled *monsters* with whom mere heroes could not contend.
 
-At the five apexes of the star-shaped ramparts defending the impregnable city of the imperial capital Lupugana—land that had not once permitted the intrusion of foreign enemies since the founding of the Empire—those “monsters” stood in wait.
+At the five apexes of the star-shaped ramparts defending the impregnable city of the imperial capital Lupugana—land that had not once permitted the intrusion of foreign enemies since the founding of the Empire—those *monsters* stood in wait.
 
 Those transcendent beings, none inferior to the next, would mercilessly smash the gathered, arrogant heroes to pieces. By witnessing that scene of devastation, even those with blood rushing to their heads were bound to realize it.
 
@@ -156,7 +156,7 @@ That they had averted their eyes from reality and been dreaming a mad, frantic d
 
 “Most likely so. What will you do, then?”
 
-“With the principal ‘Generals’ already in the midst of choosing their battlefields, I am well aware there is no stage for someone such as this servant to step onto… yet merely waiting is difficult to bear.”
+“With the principal Generals already in the midst of choosing their battlefields, I am well aware there is no stage for someone such as this servant to step onto… yet merely waiting is difficult to bear.”
 
 “Ho-ho, my word, for someone of Your Excellency the Chancellor’s stature to be so hot-blooded.”
 
@@ -182,7 +182,7 @@ Receiving that silence, Ubilluk nodded with an “I knew it.”
 
 “Sad? Are you capable of comprehending such a human emotion?”
 
-“What a cruel way to put it. It hurts, almost as though I am being told that myself, I am not human. Really, compared to ‘One’ or ‘Two,’ I think I am far more sensible, don’t you?”
+“What a cruel way to put it. It hurts, almost as though I am being told that myself, I am not human. Really, compared to One or Two, I think I am far more sensible, don’t you?”
 
 “If you bring up that wretch Cecilus as an example, the odds are against him in almost any topic. Arakiya, too, is a girl who lives by the logic of a beast rather than a person, yet insofar as she has decided upon an owner, she can be managed. However—”
 
@@ -198,19 +198,19 @@ Doing so made him look as though he were grieving or in pain. An imitation of em
 
 With an expression that did not betray that impression, Ubilluk placed a hand over his chest.
 
-“By your logic, would all the ‘Stargazers’ who have the same role as me… who have lent an ear to the mandate of heaven, be treated as dolls?”
+“By your logic, would all the Stargazers who have the same role as me… who have lent an ear to the heavenly command, be treated as dolls?”
 
-“I do not know any ‘Stargazer’ other than you. I have no way to answer.”
+“I do not know any Stargazer other than you. I have no way to answer.”
 
-“Come now, you don’t have to tell such a lie. Myself, I do not believe I am trusted to that extent. Naturally, you must have hunted down ‘Stargazers’ all across the country and put them to torture.”
+“Come now, you don’t have to tell such a lie. Myself, I do not believe I am trusted to that extent. Naturally, you must have hunted down Stargazers all across the country and put them to torture.”
 
 “————”
 
-“Looking only at me and jumping to conclusions about what a ‘Stargazer’ is—myself, I believe you would never do anything so lacking in forethought.”
+“Looking only at me and jumping to conclusions about what a Stargazer is—myself, I believe you would never do anything so lacking in forethought.”
 
 Before Ubilluk’s leading probe, Vincent did not move a muscle of his expression.
 
-He said neither that the man’s observation was fact nor that it was mistaken. He had merely obtained the conviction alone that every single “Stargazer” granted the mandate of heaven harbored an abnormality in their mind without exception.
+He said neither that the man’s observation was fact nor that it was mistaken. He had merely obtained the conviction alone that every single Stargazer granted the heavenly command harbored an abnormality in their mind without exception.
 
 Though he had no intention of going out of his way to voice how he had obtained that conviction.
 
@@ -222,23 +222,23 @@ As he spoke, Ubilluk pulled further on the hand hooked at his collar, exposing h
 
 It was the scar from when Ubilluk had once pressed a branding iron to his own chest and burned out the magic eye that had been there.
 
-Despite being of the Magic-Eye clan, he had burned out the magic eye that was his very reason for existing.—It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.
+Despite being of the magic-eyed folk, he had burned out the magic eye that was his very reason for existing.—It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.
 
 Therefore—
 
-“I do not ask a proper exchange of words from you. Merely answer with care.”
+“I do not expect sensible answers from you. Merely answer with care.”
 
 “Whatever you wish.”
 
-“There is no whisper of a new mandate of heaven in your ears. There is no mistake in that, is there?”
+“There is no whisper of a new heavenly command in your ears. There is no mistake in that, is there?”
 
-“—Yes. Myself, I do not tell lies. No new mandate of heaven has been handed down. In the first place, there has never been a precedent of the next mandate of heaven being handed down before the time of the mandate already given has arrived, however…”
+“—Yes. Myself, I do not tell lies. No new heavenly command has been handed down. In the first place, there has never been a precedent of the next heavenly command being handed down before the time of the heavenly command already given has arrived, however…”
 
 Slowly shaking his head from side to side, Ubilluk smiled.
 
 Wearing a truly inorganic smile devoid of either joy or humility, he continued.
 
-“The dispensation of heaven will not overturn the board you have constructed.—Roughly every human being in the Empire is in the palm of your hand.”
+“The dispensation of heaven will not overturn the board you have constructed.—Virtually every human being in the Empire is in the palm of your hand.”
 
 “————”
 
@@ -306,9 +306,9 @@ A forest produced by a single human being—he revised his recognition, realizin
 
 “What!?”
 
-Clenching his teeth hard enough to creak, Garfiel took the surging waves of briars and swung his foot down hard. Through the sole of his slammed boot, a section of the rampart serving as their foothold heaved upward; beyond the briars, Cufman’s foothold tilted, throwing the wide-eyed “General” off balance.
+Clenching his teeth hard enough to creak, Garfiel took the surging waves of briars and swung his foot down hard. Through the sole of his slammed boot, a section of the rampart serving as their foothold heaved upward; beyond the briars, Cufman’s foothold tilted, throwing the wide-eyed General off balance.
 
-It was the effect of Garfiel’s “Divine Protection of Earth Spirits.” Originally a Divine Protection that granted power from the earth and conversely allowed interference with it, the scope of what constituted “earth” depended heavily upon the interpretation of the holder.
+It was the effect of Garfiel’s Divine Protection of Earth Spirits. Originally a Divine Protection that granted power from the earth and conversely allowed interference with it, the scope of what constituted “earth” depended heavily upon the interpretation of the holder.
 
 In Garfiel’s case, so long as it was a foothold upon which his feet were planted solidly, it was the earth.
 
@@ -316,7 +316,7 @@ In Garfiel’s case, so long as it was a foothold upon which his feet were plant
 
 It would be a different story aboard a dragon ship carried by flying dragons, for which the Vollachian Empire was renowned, but so long as it wasn’t that, Garfiel could convince himself that the ground beneath him was the earth.
 
-The tilting beneath Cufman’s feet did not stop at once; the foothold heaved upward a second and third time in pursuit of him, and the male of the Insect-Cage clan dealt with it while leaping backward. During that opening, knocking aside the briars whose offensive precision had been disrupted, Garfiel advanced—forging ahead even as the briars tore into his cheek and shoulder where he failed to parry them.
+The tilting beneath Cufman’s feet did not stop at once; the foothold heaved upward a second and third time in pursuit of him, and the male of the insect-cage folk dealt with it while leaping backward. During that opening, knocking aside the briars whose offensive precision had been disrupted, Garfiel advanced—forging ahead even as the briars tore into his cheek and shoulder where he failed to parry them.
 
 Bright red blood scattered and sharp pain carved across his entire body, yet the distance shrank, and shrank.
 
@@ -340,7 +340,7 @@ Forcibly wrenching himself around toward the direction where his awareness had b
 
 A roaring backfist lashed out, slamming toward the face of Cufman as he appeared beside him. Cufman defended against it with both arms snapped upward—and covering both of those arms was a black carapace.
 
-Just like Garfiel’s gauntlets, it was protection to guard himself. Yet briars, wings, ribs, and now a carapace made four distinct types of supernatural ability already. Just how many “insects” had he taken into his body?
+Just like Garfiel’s gauntlets, it was protection to guard himself. Yet briars, wings, ribs, and now a carapace made four distinct types of supernatural ability already. Just how many *insects* had he taken into his body?
 
 “Sh—hk!”
 
@@ -366,13 +366,13 @@ Snatching the leg of the leaping man, Garfiel forcibly slammed him down onto the
 
 Atop the wall, Garfiel ran while kicking up clouds of dust, and Cufman’s back spurted blood as one wing, then two, were torn to shreds. Riding that momentum, in a single breath—
 
-—In that split second, forcibly beating the wings on his back to float his body upward, Cufman’s chest opened wide. Beyond the protruding ribs, Garfiel’s eyes met a golden “insect” nestled inside his chest.
+—In that split second, forcibly beating the wings on his back to float his body upward, Cufman’s chest opened wide. Beyond the protruding ribs, Garfiel’s eyes met a golden *insect* nestled inside his chest.
 
 “————”
 
 Obeying the plea of every survival instinct in his body, he abandoned Cufman’s body and leaped straight to the side. That was the right call. The exact spot where Garfiel had been moments before—everything along the line of fire of the golden insect—was gouged out whole, hollowing a circular crater into the top of the rampart. Having the fine hairs on his skin sheared away as well, Garfiel felt a chill run down his spine.
 
-“—I shall admit my lack of foresight.”
+“—I shall admit my limited knowledge.”
 
 “Huh?”
 
@@ -394,13 +394,13 @@ From his perspective, the thought that people from another country—and people 
 
 “When they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”
 
-That was what Otto, remaining behind at the main camp, had told Garfiel until his mouth went sour before Garfiel leaped onto the battlefield like this.
+That was what Otto, remaining behind at the main camp, had told Garfiel over and over before Garfiel leaped onto the battlefield like this.
 
 Because Cufman had given his name, Garfiel had already given his own name in return, but if he let slip any further information, there was a chance the sharp-looking Cufman would piece all of it together.
 
 He certainly couldn’t turn the Empire’s civil war into a great war involving the Kingdom right here.
 
-“Sorry, but I ain’t plannin’ on sayin’ anythin’ besides my name. Even that’s pushin’ it right to the limit. Like ‘Mistaken Kurulkiack,’ y’know.”
+“Sorry, but I ain’t plannin’ on sayin’ anythin’ besides my name. Even that’s pushin’ it right to the limit. Like *Mistaken Kurulkiack*, y’know.”
 
 “—. Even if you keep your mouth shut, there is no doubt that you are the possessor of extraordinary skill. All the more reason why I, too, find it regrettable.”
 
@@ -426,9 +426,9 @@ His heart throbbed heavily, its pounding loud and critical.—Hearing that treme
 
 “If you were going to trade blows with me at point-blank range, you ought to have avoided taking hits.”
 
-Speaking to Garfiel, whose teeth chattered at the roots as he shed tears of blood, Cufman thrust out his own hand. At the tips of Cufman’s five bent fingers, what could be seen were white, wriggling tubes of “insects.”
+Speaking to Garfiel, whose teeth chattered at the roots as he shed tears of blood, Cufman thrust out his own hand. At the tips of Cufman’s five bent fingers, what could be seen were white, wriggling tubes of *insects*.
 
-Into the wounds suffered from the briars, the “insects” had planted eggs from their tubes. Those had hatched inside Garfiel’s body and were crawling around inside him.
+Into the wounds suffered from the briars, the *insects* had planted eggs from their tubes. Those had hatched inside Garfiel’s body and were crawling around inside him.
 
 “Guh, aoooohhh…”
 
@@ -440,11 +440,11 @@ A powerful wave of healing wrapped Garfiel’s body in pale light, forcibly clos
 
 “—Hk, ah, oah!”
 
-“The objective of the ‘insects’ circulating through your body is not to inflict wounds, but to make your body their seedbed.—Even if you can heal wounds, you cannot heal transformation.”
+“The objective of the *insects* circulating through your body is not to inflict wounds, but to make your body their seedbed.—Even if you can heal wounds, you cannot heal transformation.”
 
 Cufman’s cruel declaration—the unhealing affliction proved that it was correct.
 
-Raising gasping cries of agony, Garfiel cursed the result as he clawed at his own chest, realizing that he had instead sealed off the escape route for the “insects” inside his body.
+Raising gasping cries of agony, Garfiel cursed the result as he clawed at his own chest, realizing that he had instead sealed off the escape route for the *insects* inside his body.
 
 His breathing grew labored, and his vision was dyed bright red. Unable to bear watching Garfiel writhe in agony like that, Cufman stepped forward with a heavy-hearted expression.
 
@@ -472,21 +472,21 @@ For a death cry, something far too faint leaked from his throat, and helplessly,
 
 ***
 
-—In a battle against the “Insect-Cage clan,” avoiding every lethal surprise attack on first sight is impossible.
+—In a battle against the insect-cage folk, avoiding every lethal surprise attack on first sight is impossible.
 
-The creatures called “insects” that they placed within their bodies had achieved evolution and growth largely transcending the framework of human imagination, and the abilities they manifested could be described as infinitely varied.
+The creatures called *insects* that they placed within their bodies had achieved evolution and growth largely transcending the framework of human imagination, and the abilities they manifested could be described as infinitely varied.
 
-In addition, since resonating with the “insects” raised inside one’s own body and honing one’s techniques could prompt even further transformations, no two identical warriors were ever born even among members of the Insect-Cage clan.
+In addition, since resonating with the *insects* raised inside one’s own body and honing one’s techniques could prompt even further transformations, no two identical warriors were ever born even among members of the insect-cage folk.
 
-Much less Cufman Iluluks, who was a prodigy born of the Insect-Cage clan.
+Much less Cufman Iluluks, who was a prodigy born of the insect-cage folk.
 
-Having refused an offered promotion to the “Nine Divine Generals” on account of his own convictions and philosophy, Cufman’s prowess was acknowledged even by Emperor Vincent as being in no way inferior to a First General.
+Having refused an offered promotion to the Nine Divine Generals on account of his own convictions and philosophy, Cufman’s prowess was acknowledged even by Emperor Vincent as being in no way inferior to a First General.
 
 As a warrior of Vollachia, he was an extraordinary figure permitted to stand alongside those at the summit.
 
-Naturally, having been born into the Insect-Cage clan, he felt neither hesitation nor guilt in borrowing the power of “insects” and displaying their abilities as his own techniques.
+Naturally, having been born into the insect-cage folk, he felt neither hesitation nor guilt in borrowing the power of *insects* and displaying their abilities as his own techniques.
 
-Including the power of the “insects,” that was the strength of the warrior named Cufman Iluluks.
+Including the power of the *insects*, that was the strength of the warrior named Cufman Iluluks.
 
 Even so—
 
@@ -498,11 +498,11 @@ Therefore, he had used a forbidden trump card to finish off his opponent in the 
 
 “————”
 
-The ritual of placing “insects” into the body was something carried out only after painstaking preparation, even for the Insect-Cage clan.
+The ritual of placing *insects* into the body was something carried out only after painstaking preparation, even for the insect-cage folk.
 
-From the time they were newborn infants, bodily modifications assuming the future insertion of “insects” were performed, and the ritual was forbidden until they reached twelve years of age. Namely, placing an “insect” inside the body required a minimum of twelve years of preparation.
+From the time they were newborn infants, bodily modifications assuming the future insertion of *insects* were performed, and the ritual was forbidden until they reached twelve years of age. Namely, placing an *insect* inside the body required a minimum of twelve years of preparation.
 
-If an “insect” was implanted while skipping that process, the target’s physical body could not withstand it.
+If an *insect* was implanted while skipping that process, the target’s physical body could not withstand it.
 
 Therefore—
 
@@ -514,7 +514,7 @@ He had beaten back the initial assault of the centaurs, but a second wave would 
 
 “—Hk, what!?”
 
-Standing like a wrathful guardian deity and about to rouse the briar “insects” circulating through his body, Cufman widened his eyes at a roaring sound that occurred right nearby—a tremendous impact like an explosion.
+Standing with his feet planted wide and about to rouse the briar *insects* circulating through his body, Cufman widened his eyes at a roaring sound that occurred right nearby—a tremendous impact like an explosion.
 
 For an instant, he suspected the rebel army had brought out some kind of weapon to collapse the ramparts, yet Cufman immediately understood that to be a misconception.
 
@@ -530,13 +530,13 @@ A berserker in the form of an enlarged ferocious beast, his entire body wreathed
 
 ***
 
-That the place he had landed was atop a grassy field was a silver lining in misfortune.
+That the place he had landed was atop a grassy field was a small mercy.
 
 Had his back struck the top of the rampart, he might not have been able to wrench forth the strength to stand back up. Thanks to falling onto the soil, the earth had sided with Garfiel.
 
 Even so, the damage his physical body had suffered was grave, and his cracked skull and the sensation of his insides being churned up were beckoning Garfiel’s life toward death moment by moment.
 
-A cracked head could be healed with healing magic. However, to activate healing magic, the “insects” were in the way. Because those “insects” were not an attack, they could not be removed with healing magic. In the first place, there was no time to use healing magic and the “insects” were in the way and his head was split open and blood blood blood blood.
+A cracked head could be healed with healing magic. However, to activate healing magic, the *insects* were in the way. Because those *insects* were not an attack, they could not be removed with healing magic. In the first place, there was no time to use healing magic and the *insects* were in the way and his head was split open and blood blood blood blood.
 
 “Gah, oh.”
 
@@ -544,9 +544,9 @@ Clenching his back teeth and tethering his precarious life together, he stopped 
 
 It was a cracked head to begin with. There was no way it could be relied upon. What was needed was the instinct to live—obeying that, forcibly moving his body, and then.
 
-And then, the magic stone cannon prepared atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the magic stone loaded inside it and crushed it inside his belly.
+And then, from a magic stone cannon set atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the stone loaded inside and crushed it in his belly.
 
-In that instant, the stored scorching mana swelled up inside Garfiel, burning the “insects.” Once the “insects” were burned away, all that remained in Garfiel were horrific wounds.
+In that instant, the stored scorching mana swelled up inside Garfiel, burning the *insects*. Once the *insects* were burned away, all that remained in Garfiel were horrific wounds.
 
 —No, wounds, and the enemy alone.
 
@@ -590,4 +590,4 @@ It was truly as though substantiating the snag harbored by the Emperor upon the 
 
 “————”
 
-—It was the first arrow of a fissure carving an immovable heavenly fall into the history of the Empire.
+—It was an arrow opening a rift, inscribing an inexorable fall from heaven into the history of the Empire.

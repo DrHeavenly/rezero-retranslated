@@ -1,0 +1,1173 @@
+{
+  "schema": 1,
+  "role": "source_repairer",
+  "worker_id": "q087_repairer",
+  "disposition": "repaired",
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "basis": "Runtime configuration supplied in this session; no independent provider telemetry observed.",
+    "provider_telemetry": null,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "paths_and_sha256": {
+    "raws_jp/arc_7/arc07_ch087_jp.md": "7f116f2cde63a410f96a041d4dae3f89d9e43bf08f863ff23a6ce925407b2f42",
+    "translations/work/Q20261111-arc07_ch087-repair/draft.md": "f22fbc3f3e3e234b27efa7c170a50a80c1b30af7d47f4ea619d9f98e7d697287",
+    "translations/work/Q20261111-arc07_ch087-repair/repair-stage1.md": "ed9e40f8de2715fb01fd0fab9bd3c260e72b3f7b4748ce458047734f8a8821d4",
+    "translations/work/Q20261111-arc07_ch087-repair/references.md": "bf79ac9c086bb4faa2a6b5a8025a8b38c0d9330c864b51ab0c093f71a1924305",
+    "translations/work/Q20261111-arc07_ch087-repair/profiles/02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "translations/work/Q20261111-arc07_ch087-repair/profiles/output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+    "translations/work/Q20261111-arc07_ch087-repair/run.json": "396d7d3be18429780aea5ae55d8a8997fb39dc382cac207b895663e95000a757"
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English draft",
+      "complete Japanese source with paragraph comparison",
+      "changed-passage source recheck"
+    ],
+    "english_read_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        400
+      ],
+      [
+        401,
+        593
+      ]
+    ],
+    "japanese_comparison_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        400
+      ],
+      [
+        401,
+        593
+      ]
+    ],
+    "english_lines": 593,
+    "japanese_lines": 593,
+    "output_lines": 593,
+    "english_nonempty_blocks": 297,
+    "japanese_nonempty_blocks": 297,
+    "output_nonempty_blocks": 297,
+    "omitted_source_lines": [],
+    "omitted_source_paragraphs": 0,
+    "compared_nonempty_blocks": 297,
+    "scene_break_lines": [
+      259,
+      461,
+      473,
+      531
+    ],
+    "wordless_beat_lines": [
+      27,
+      57,
+      71,
+      207,
+      243,
+      371,
+      499,
+      591
+    ],
+    "wordless_beats_preserved": true,
+    "changed_passages_rechecked_source_lines": [
+      1,
+      19,
+      61,
+      79,
+      89,
+      95,
+      97,
+      103,
+      119,
+      129,
+      135,
+      137,
+      145,
+      147,
+      149,
+      159,
+      181,
+      185,
+      201,
+      203,
+      205,
+      209,
+      213,
+      225,
+      229,
+      233,
+      235,
+      241,
+      305,
+      309,
+      311,
+      319,
+      343,
+      369,
+      375,
+      403,
+      429,
+      431,
+      443,
+      447,
+      475,
+      477,
+      479,
+      481,
+      483,
+      487,
+      489,
+      501,
+      503,
+      505,
+      517,
+      533,
+      539,
+      547,
+      549,
+      593
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q087-R001",
+      "description": "Remove quotation marks enclosing the chapter title under the output heading convention.",
+      "source_lines": [
+        1,
+        1
+      ],
+      "input_lines": [
+        1,
+        1
+      ],
+      "output_lines": [
+        1,
+        1
+      ],
+      "input_text": "# Chapter 87 — “Showdown at the Apex”",
+      "output_text": "# Chapter 87 — Showdown at the Apex",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R002",
+      "description": "Restore the scoped imperial-capital designation for 都 in this Lupugana reference.",
+      "source_lines": [
+        19,
+        19
+      ],
+      "input_lines": [
+        19,
+        19
+      ],
+      "output_lines": [
+        19,
+        19
+      ],
+      "input_text": "A situation in which the capital was surrounded by the rebel army and being invaded across an overwhelming disparity in military strength. Despite being placed in a predicament unprecedented even in imperial history, there was no trace of fear or impatience upon his cold, peerless visage.",
+      "output_text": "A situation in which the imperial capital was surrounded by the rebel army and being invaded across an overwhelming disparity in military strength. Despite being placed in a predicament unprecedented even in imperial history, there was no trace of fear or impatience upon his cold, peerless visage.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R003",
+      "description": "優男 describes a delicate, gentle-looking man; effeminate adds an unsupported gendered characterization. Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        61,
+        61
+      ],
+      "input_lines": [
+        61,
+        61
+      ],
+      "output_lines": [
+        61,
+        61
+      ],
+      "input_text": "Saying so, the effeminate man who shrugged his shoulders with a breezy air as the gazes of the highest summit of the Empire—Vincent and Berstetz—turned upon him was a heretical existence permitted entry and exit to the Crystal Palace regardless of rank: the “Stargazer” Ubilluk.",
+      "output_text": "Saying so, the slender, gentle-looking man who shrugged his shoulders with a breezy air as the gazes of the highest summit of the Empire—Vincent and Berstetz—turned upon him was a heretical existence permitted entry and exit to the Crystal Palace regardless of rank: the Stargazer Ubilluk.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R005",
+      "description": "目に適わなかった means failing his standards, not merely failing to attract his notice.",
+      "source_lines": [
+        145,
+        145
+      ],
+      "input_lines": [
+        145,
+        145
+      ],
+      "output_lines": [
+        145,
+        145
+      ],
+      "input_text": "The very moment a hero failed to meet Vincent’s eye, they were inferior to a monster.",
+      "output_text": "The very moment a hero failed to meet Vincent’s standards, they were inferior to a monster.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R007",
+      "description": "Use the supplied heavenly command rendering for the repeated 天命 term in the Stargazer discussion. Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        201,
+        201
+      ],
+      "input_lines": [
+        201,
+        201
+      ],
+      "output_lines": [
+        201,
+        201
+      ],
+      "input_text": "“By your logic, would all the ‘Stargazers’ who have the same role as me… who have lent an ear to the mandate of heaven, be treated as dolls?”",
+      "output_text": "“By your logic, would all the Stargazers who have the same role as me… who have lent an ear to the heavenly command, be treated as dolls?”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R008",
+      "description": "Use the supplied heavenly command rendering for the repeated 天命 term in the Stargazer discussion. Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        213,
+        213
+      ],
+      "input_lines": [
+        213,
+        213
+      ],
+      "output_lines": [
+        213,
+        213
+      ],
+      "input_text": "He said neither that the man’s observation was fact nor that it was mistaken. He had merely obtained the conviction alone that every single “Stargazer” granted the mandate of heaven harbored an abnormality in their mind without exception.",
+      "output_text": "He said neither that the man’s observation was fact nor that it was mistaken. He had merely obtained the conviction alone that every single Stargazer granted the heavenly command harbored an abnormality in their mind without exception.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R009",
+      "description": "Use the supplied heavenly command rendering for the repeated 天命 term in the Stargazer discussion.",
+      "source_lines": [
+        233,
+        233
+      ],
+      "input_lines": [
+        233,
+        233
+      ],
+      "output_lines": [
+        233,
+        233
+      ],
+      "input_text": "“There is no whisper of a new mandate of heaven in your ears. There is no mistake in that, is there?”",
+      "output_text": "“There is no whisper of a new heavenly command in your ears. There is no mistake in that, is there?”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R010",
+      "description": "Use the supplied heavenly command rendering for the repeated 天命 term in the Stargazer discussion.",
+      "source_lines": [
+        235,
+        235
+      ],
+      "input_lines": [
+        235,
+        235
+      ],
+      "output_lines": [
+        235,
+        235
+      ],
+      "input_text": "“—Yes. Myself, I do not tell lies. No new mandate of heaven has been handed down. In the first place, there has never been a precedent of the next mandate of heaven being handed down before the time of the mandate already given has arrived, however…”",
+      "output_text": "“—Yes. Myself, I do not tell lies. No new heavenly command has been handed down. In the first place, there has never been a precedent of the next heavenly command being handed down before the time of the heavenly command already given has arrived, however…”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R011",
+      "description": "Apply the supplied 魔眼族 people designation without changing the destruction of Ubilluk’s magic eye.",
+      "source_lines": [
+        225,
+        225
+      ],
+      "input_lines": [
+        225,
+        225
+      ],
+      "output_lines": [
+        225,
+        225
+      ],
+      "input_text": "Despite being of the Magic-Eye clan, he had burned out the magic eye that was his very reason for existing.—It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.",
+      "output_text": "Despite being of the magic-eyed folk, he had burned out the magic eye that was his very reason for existing.—It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R012",
+      "description": "真っ当な受け答え concerns sensible responses; replace the vague exchange of words with an expectation of sensible answers.",
+      "source_lines": [
+        229,
+        229
+      ],
+      "input_lines": [
+        229,
+        229
+      ],
+      "output_lines": [
+        229,
+        229
+      ],
+      "input_text": "“I do not ask a proper exchange of words from you. Merely answer with care.”",
+      "output_text": "“I do not expect sensible answers from you. Merely answer with care.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R013",
+      "description": "およそ qualifies the scope of the assertion; “roughly every” gives the universal claim an unclear English quantifier.",
+      "source_lines": [
+        241,
+        241
+      ],
+      "input_lines": [
+        241,
+        241
+      ],
+      "output_lines": [
+        241,
+        241
+      ],
+      "input_text": "“The dispensation of heaven will not overturn the board you have constructed.—Roughly every human being in the Empire is in the palm of your hand.”",
+      "output_text": "“The dispensation of heaven will not overturn the board you have constructed.—Virtually every human being in the Empire is in the palm of your hand.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R015",
+      "description": "見識不足 here is failure to know of Garfiel, explicitly explained in line 385, not lack of foresight.",
+      "source_lines": [
+        375,
+        375
+      ],
+      "input_lines": [
+        375,
+        375
+      ],
+      "output_lines": [
+        375,
+        375
+      ],
+      "input_text": "“—I shall admit my lack of foresight.”",
+      "output_text": "“—I shall admit my limited knowledge.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R016",
+      "description": "Italicize the invented 『見違えたクルルキアック』 saying as a conceptual term; retain the baseline wording because its allusive meaning is not established here.",
+      "source_lines": [
+        403,
+        403
+      ],
+      "input_lines": [
+        403,
+        403
+      ],
+      "output_lines": [
+        403,
+        403
+      ],
+      "input_text": "“Sorry, but I ain’t plannin’ on sayin’ anythin’ besides my name. Even that’s pushin’ it right to the limit. Like ‘Mistaken Kurulkiack,’ y’know.”",
+      "output_text": "“Sorry, but I ain’t plannin’ on sayin’ anythin’ besides my name. Even that’s pushin’ it right to the limit. Like *Mistaken Kurulkiack*, y’know.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R017",
+      "description": "Apply the supplied 不幸中の幸い rendering and remove the literal misfortune construction.",
+      "source_lines": [
+        533,
+        533
+      ],
+      "input_lines": [
+        533,
+        533
+      ],
+      "output_lines": [
+        533,
+        533
+      ],
+      "input_text": "That the place he had landed was atop a grassy field was a silver lining in misfortune.",
+      "output_text": "That the place he had landed was atop a grassy field was a small mercy.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R018",
+      "description": "Repair the dangling cannon construction: Garfiel swallows its loaded stone, while the cannon remains the defensive emplacement.",
+      "source_lines": [
+        547,
+        547
+      ],
+      "input_lines": [
+        547,
+        547
+      ],
+      "output_lines": [
+        547,
+        547
+      ],
+      "input_text": "And then, the magic stone cannon prepared atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the magic stone loaded inside it and crushed it inside his belly.",
+      "output_text": "And then, from a magic stone cannon set atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the stone loaded inside and crushed it in his belly.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R019",
+      "description": "Replace the unintelligible “first arrow of a fissure carving an immovable heavenly fall” with the source’s arrow/rift/fall image; 動かし難い qualifies the inexorable fall, not a physically immovable object.",
+      "source_lines": [
+        593,
+        593
+      ],
+      "input_lines": [
+        593,
+        593
+      ],
+      "output_lines": [
+        593,
+        593
+      ],
+      "input_text": "—It was the first arrow of a fissure carving an immovable heavenly fall into the history of the Empire.",
+      "output_text": "—It was an arrow opening a rift, inscribing an inexorable fall from heaven into the history of the Empire.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R021",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        79,
+        79
+      ],
+      "input_lines": [
+        79,
+        79
+      ],
+      "output_lines": [
+        79,
+        79
+      ],
+      "input_text": "Even if his ability as a “Stargazer” was exceptional—",
+      "output_text": "Even if his ability as a Stargazer was exceptional—",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R022",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        95,
+        95
+      ],
+      "input_lines": [
+        95,
+        95
+      ],
+      "output_lines": [
+        95,
+        95
+      ],
+      "input_text": "Whether that was a facade or his true sentiment was impossible to read from Ubilluk’s words and deeds. However, setting aside his idle prattle in normal times, Ubilluk’s words when following his role as a “Stargazer” could not be ignored.",
+      "output_text": "Whether that was a facade or his true sentiment was impossible to read from Ubilluk’s words and deeds. However, setting aside his idle prattle in normal times, Ubilluk’s words when following his role as a Stargazer could not be ignored.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R023",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        97,
+        97
+      ],
+      "input_lines": [
+        97,
+        97
+      ],
+      "output_lines": [
+        97,
+        97
+      ],
+      "input_text": "It had been nine years since Ubilluk began serving the Vollachian Empire as a “Stargazer”—or rather, it could be said that his track record had been built up for the sake of this very moment.",
+      "output_text": "It had been nine years since Ubilluk began serving the Vollachian Empire as a Stargazer—or rather, it could be said that his track record had been built up for the sake of this very moment.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R024",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        119,
+        119
+      ],
+      "input_lines": [
+        119,
+        119
+      ],
+      "output_lines": [
+        119,
+        119
+      ],
+      "input_text": "“Was there any such thing, ‘Stargazer’?”",
+      "output_text": "“Was there any such thing, Stargazer?”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R025",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        129,
+        129
+      ],
+      "input_lines": [
+        129,
+        129
+      ],
+      "output_lines": [
+        129,
+        129
+      ],
+      "input_text": "Ubilluk fell silent with an awkward look on his face, yet there was no sense of having put him in his place. In the first place, regardless of the presence or absence of Ubilluk’s “Stargazer” readings, such a thing was a foregone conclusion.",
+      "output_text": "Ubilluk fell silent with an awkward look on his face, yet there was no sense of having put him in his place. In the first place, regardless of the presence or absence of Ubilluk’s Stargazer readings, such a thing was a foregone conclusion.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R026",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        135,
+        135
+      ],
+      "input_lines": [
+        135,
+        135
+      ],
+      "output_lines": [
+        135,
+        135
+      ],
+      "input_text": "Naturally so.—Just what on earth did they think the “Nine Divine Generals” were?",
+      "output_text": "Naturally so.—Just what on earth did they think the Nine Divine Generals were?",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R027",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        137,
+        137
+      ],
+      "input_lines": [
+        137,
+        137
+      ],
+      "output_lines": [
+        137,
+        137
+      ],
+      "input_text": "“If they measure by so small a yardstick as the heroes of each tribe, they will surely err. By what standard do they think I selected the First Generals—the ‘Nine Divine Generals’—in the first place?”",
+      "output_text": "“If they measure by so small a yardstick as the heroes of each tribe, they will surely err. By what standard do they think I selected the First Generals—the Nine Divine Generals—in the first place?”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R028",
+      "description": "Apply scoped output/reference conventions: italicize conceptual 『怪物』.",
+      "source_lines": [
+        147,
+        147
+      ],
+      "input_lines": [
+        147,
+        147
+      ],
+      "output_lines": [
+        147,
+        147
+      ],
+      "input_text": "—The Emperor of the Sacred Vollachian Empire had assembled “monsters” with whom mere heroes could not contend.",
+      "output_text": "—The Emperor of the Sacred Vollachian Empire had assembled *monsters* with whom mere heroes could not contend.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R029",
+      "description": "Apply scoped output/reference conventions: italicize conceptual 『怪物』.",
+      "source_lines": [
+        149,
+        149
+      ],
+      "input_lines": [
+        149,
+        149
+      ],
+      "output_lines": [
+        149,
+        149
+      ],
+      "input_text": "At the five apexes of the star-shaped ramparts defending the impregnable city of the imperial capital Lupugana—land that had not once permitted the intrusion of foreign enemies since the founding of the Empire—those “monsters” stood in wait.",
+      "output_text": "At the five apexes of the star-shaped ramparts defending the impregnable city of the imperial capital Lupugana—land that had not once permitted the intrusion of foreign enemies since the founding of the Empire—those *monsters* stood in wait.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R030",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        159,
+        159
+      ],
+      "input_lines": [
+        159,
+        159
+      ],
+      "output_lines": [
+        159,
+        159
+      ],
+      "input_text": "“With the principal ‘Generals’ already in the midst of choosing their battlefields, I am well aware there is no stage for someone such as this servant to step onto… yet merely waiting is difficult to bear.”",
+      "output_text": "“With the principal Generals already in the midst of choosing their battlefields, I am well aware there is no stage for someone such as this servant to step onto… yet merely waiting is difficult to bear.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R031",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        185,
+        185
+      ],
+      "input_lines": [
+        185,
+        185
+      ],
+      "output_lines": [
+        185,
+        185
+      ],
+      "input_text": "“What a cruel way to put it. It hurts, almost as though I am being told that myself, I am not human. Really, compared to ‘One’ or ‘Two,’ I think I am far more sensible, don’t you?”",
+      "output_text": "“What a cruel way to put it. It hurts, almost as though I am being told that myself, I am not human. Really, compared to One or Two, I think I am far more sensible, don’t you?”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R033",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        203,
+        203
+      ],
+      "input_lines": [
+        203,
+        203
+      ],
+      "output_lines": [
+        203,
+        203
+      ],
+      "input_text": "“I do not know any ‘Stargazer’ other than you. I have no way to answer.”",
+      "output_text": "“I do not know any Stargazer other than you. I have no way to answer.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R034",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        205,
+        205
+      ],
+      "input_lines": [
+        205,
+        205
+      ],
+      "output_lines": [
+        205,
+        205
+      ],
+      "input_text": "“Come now, you don’t have to tell such a lie. Myself, I do not believe I am trusted to that extent. Naturally, you must have hunted down ‘Stargazers’ all across the country and put them to torture.”",
+      "output_text": "“Come now, you don’t have to tell such a lie. Myself, I do not believe I am trusted to that extent. Naturally, you must have hunted down Stargazers all across the country and put them to torture.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R035",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        209,
+        209
+      ],
+      "input_lines": [
+        209,
+        209
+      ],
+      "output_lines": [
+        209,
+        209
+      ],
+      "input_text": "“Looking only at me and jumping to conclusions about what a ‘Stargazer’ is—myself, I believe you would never do anything so lacking in forethought.”",
+      "output_text": "“Looking only at me and jumping to conclusions about what a Stargazer is—myself, I believe you would never do anything so lacking in forethought.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R037",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        309,
+        309
+      ],
+      "input_lines": [
+        309,
+        309
+      ],
+      "output_lines": [
+        309,
+        309
+      ],
+      "input_text": "Clenching his teeth hard enough to creak, Garfiel took the surging waves of briars and swung his foot down hard. Through the sole of his slammed boot, a section of the rampart serving as their foothold heaved upward; beyond the briars, Cufman’s foothold tilted, throwing the wide-eyed “General” off balance.",
+      "output_text": "Clenching his teeth hard enough to creak, Garfiel took the surging waves of briars and swung his foot down hard. Through the sole of his slammed boot, a section of the rampart serving as their foothold heaved upward; beyond the briars, Cufman’s foothold tilted, throwing the wide-eyed General off balance.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R038",
+      "description": "Apply scoped output/reference conventions: use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        319,
+        319
+      ],
+      "input_lines": [
+        319,
+        319
+      ],
+      "output_lines": [
+        319,
+        319
+      ],
+      "input_text": "The tilting beneath Cufman’s feet did not stop at once; the foothold heaved upward a second and third time in pursuit of him, and the male of the Insect-Cage clan dealt with it while leaping backward. During that opening, knocking aside the briars whose offensive precision had been disrupted, Garfiel advanced—forging ahead even as the briars tore into his cheek and shoulder where he failed to parry them.",
+      "output_text": "The tilting beneath Cufman’s feet did not stop at once; the foothold heaved upward a second and third time in pursuit of him, and the male of the insect-cage folk dealt with it while leaping backward. During that opening, knocking aside the briars whose offensive precision had been disrupted, Garfiel advanced—forging ahead even as the briars tore into his cheek and shoulder where he failed to parry them.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R039",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        343,
+        343
+      ],
+      "input_lines": [
+        343,
+        343
+      ],
+      "output_lines": [
+        343,
+        343
+      ],
+      "input_text": "Just like Garfiel’s gauntlets, it was protection to guard himself. Yet briars, wings, ribs, and now a carapace made four distinct types of supernatural ability already. Just how many “insects” had he taken into his body?",
+      "output_text": "Just like Garfiel’s gauntlets, it was protection to guard himself. Yet briars, wings, ribs, and now a carapace made four distinct types of supernatural ability already. Just how many *insects* had he taken into his body?",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R040",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        369,
+        369
+      ],
+      "input_lines": [
+        369,
+        369
+      ],
+      "output_lines": [
+        369,
+        369
+      ],
+      "input_text": "—In that split second, forcibly beating the wings on his back to float his body upward, Cufman’s chest opened wide. Beyond the protruding ribs, Garfiel’s eyes met a golden “insect” nestled inside his chest.",
+      "output_text": "—In that split second, forcibly beating the wings on his back to float his body upward, Cufman’s chest opened wide. Beyond the protruding ribs, Garfiel’s eyes met a golden *insect* nestled inside his chest.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R041",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        431,
+        431
+      ],
+      "input_lines": [
+        431,
+        431
+      ],
+      "output_lines": [
+        431,
+        431
+      ],
+      "input_text": "Into the wounds suffered from the briars, the “insects” had planted eggs from their tubes. Those had hatched inside Garfiel’s body and were crawling around inside him.",
+      "output_text": "Into the wounds suffered from the briars, the *insects* had planted eggs from their tubes. Those had hatched inside Garfiel’s body and were crawling around inside him.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R042",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        443,
+        443
+      ],
+      "input_lines": [
+        443,
+        443
+      ],
+      "output_lines": [
+        443,
+        443
+      ],
+      "input_text": "“The objective of the ‘insects’ circulating through your body is not to inflict wounds, but to make your body their seedbed.—Even if you can heal wounds, you cannot heal transformation.”",
+      "output_text": "“The objective of the *insects* circulating through your body is not to inflict wounds, but to make your body their seedbed.—Even if you can heal wounds, you cannot heal transformation.”",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R043",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        447,
+        447
+      ],
+      "input_lines": [
+        447,
+        447
+      ],
+      "output_lines": [
+        447,
+        447
+      ],
+      "input_text": "Raising gasping cries of agony, Garfiel cursed the result as he clawed at his own chest, realizing that he had instead sealed off the escape route for the “insects” inside his body.",
+      "output_text": "Raising gasping cries of agony, Garfiel cursed the result as he clawed at his own chest, realizing that he had instead sealed off the escape route for the *insects* inside his body.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R044",
+      "description": "Apply scoped output/reference conventions: use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        475,
+        475
+      ],
+      "input_lines": [
+        475,
+        475
+      ],
+      "output_lines": [
+        475,
+        475
+      ],
+      "input_text": "—In a battle against the “Insect-Cage clan,” avoiding every lethal surprise attack on first sight is impossible.",
+      "output_text": "—In a battle against the insect-cage folk, avoiding every lethal surprise attack on first sight is impossible.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R045",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        477,
+        477
+      ],
+      "input_lines": [
+        477,
+        477
+      ],
+      "output_lines": [
+        477,
+        477
+      ],
+      "input_text": "The creatures called “insects” that they placed within their bodies had achieved evolution and growth largely transcending the framework of human imagination, and the abilities they manifested could be described as infinitely varied.",
+      "output_text": "The creatures called *insects* that they placed within their bodies had achieved evolution and growth largely transcending the framework of human imagination, and the abilities they manifested could be described as infinitely varied.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R046",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term; use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        479,
+        479
+      ],
+      "input_lines": [
+        479,
+        479
+      ],
+      "output_lines": [
+        479,
+        479
+      ],
+      "input_text": "In addition, since resonating with the “insects” raised inside one’s own body and honing one’s techniques could prompt even further transformations, no two identical warriors were ever born even among members of the Insect-Cage clan.",
+      "output_text": "In addition, since resonating with the *insects* raised inside one’s own body and honing one’s techniques could prompt even further transformations, no two identical warriors were ever born even among members of the insect-cage folk.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R047",
+      "description": "Apply scoped output/reference conventions: use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        481,
+        481
+      ],
+      "input_lines": [
+        481,
+        481
+      ],
+      "output_lines": [
+        481,
+        481
+      ],
+      "input_text": "Much less Cufman Iluluks, who was a prodigy born of the Insect-Cage clan.",
+      "output_text": "Much less Cufman Iluluks, who was a prodigy born of the insect-cage folk.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R048",
+      "description": "Apply scoped output/reference conventions: render the source-marked role/title in roman Title Case without quotation marks.",
+      "source_lines": [
+        483,
+        483
+      ],
+      "input_lines": [
+        483,
+        483
+      ],
+      "output_lines": [
+        483,
+        483
+      ],
+      "input_text": "Having refused an offered promotion to the “Nine Divine Generals” on account of his own convictions and philosophy, Cufman’s prowess was acknowledged even by Emperor Vincent as being in no way inferior to a First General.",
+      "output_text": "Having refused an offered promotion to the Nine Divine Generals on account of his own convictions and philosophy, Cufman’s prowess was acknowledged even by Emperor Vincent as being in no way inferior to a First General.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R049",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term; use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        487,
+        487
+      ],
+      "input_lines": [
+        487,
+        487
+      ],
+      "output_lines": [
+        487,
+        487
+      ],
+      "input_text": "Naturally, having been born into the Insect-Cage clan, he felt neither hesitation nor guilt in borrowing the power of “insects” and displaying their abilities as his own techniques.",
+      "output_text": "Naturally, having been born into the insect-cage folk, he felt neither hesitation nor guilt in borrowing the power of *insects* and displaying their abilities as his own techniques.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R050",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term; use the supplied insect-cage folk designation for 虫籠族.",
+      "source_lines": [
+        501,
+        501
+      ],
+      "input_lines": [
+        501,
+        501
+      ],
+      "output_lines": [
+        501,
+        501
+      ],
+      "input_text": "The ritual of placing “insects” into the body was something carried out only after painstaking preparation, even for the Insect-Cage clan.",
+      "output_text": "The ritual of placing *insects* into the body was something carried out only after painstaking preparation, even for the insect-cage folk.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R051",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        503,
+        503
+      ],
+      "input_lines": [
+        503,
+        503
+      ],
+      "output_lines": [
+        503,
+        503
+      ],
+      "input_text": "From the time they were newborn infants, bodily modifications assuming the future insertion of “insects” were performed, and the ritual was forbidden until they reached twelve years of age. Namely, placing an “insect” inside the body required a minimum of twelve years of preparation.",
+      "output_text": "From the time they were newborn infants, bodily modifications assuming the future insertion of *insects* were performed, and the ritual was forbidden until they reached twelve years of age. Namely, placing an *insect* inside the body required a minimum of twelve years of preparation.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R052",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        505,
+        505
+      ],
+      "input_lines": [
+        505,
+        505
+      ],
+      "output_lines": [
+        505,
+        505
+      ],
+      "input_text": "If an “insect” was implanted while skipping that process, the target’s physical body could not withstand it.",
+      "output_text": "If an *insect* was implanted while skipping that process, the target’s physical body could not withstand it.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R053",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        517,
+        517
+      ],
+      "input_lines": [
+        517,
+        517
+      ],
+      "output_lines": [
+        517,
+        517
+      ],
+      "input_text": "Standing like a wrathful guardian deity and about to rouse the briar “insects” circulating through his body, Cufman widened his eyes at a roaring sound that occurred right nearby—a tremendous impact like an explosion.",
+      "output_text": "Standing like a wrathful guardian deity and about to rouse the briar *insects* circulating through his body, Cufman widened his eyes at a roaring sound that occurred right nearby—a tremendous impact like an explosion.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R054",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        539,
+        539
+      ],
+      "input_lines": [
+        539,
+        539
+      ],
+      "output_lines": [
+        539,
+        539
+      ],
+      "input_text": "A cracked head could be healed with healing magic. However, to activate healing magic, the “insects” were in the way. Because those “insects” were not an attack, they could not be removed with healing magic. In the first place, there was no time to use healing magic and the “insects” were in the way and his head was split open and blood blood blood blood.",
+      "output_text": "A cracked head could be healed with healing magic. However, to activate healing magic, the *insects* were in the way. Because those *insects* were not an attack, they could not be removed with healing magic. In the first place, there was no time to use healing magic and the *insects* were in the way and his head was split open and blood blood blood blood.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R055",
+      "description": "Apply scoped output/reference conventions: italicize the conceptual 『虫』 term.",
+      "source_lines": [
+        549,
+        549
+      ],
+      "input_lines": [
+        549,
+        549
+      ],
+      "output_lines": [
+        549,
+        549
+      ],
+      "input_text": "In that instant, the stored scorching mana swelled up inside Garfiel, burning the “insects.” Once the “insects” were burned away, all that remained in Garfiel were horrific wounds.",
+      "output_text": "In that instant, the stored scorching mana swelled up inside Garfiel, burning the *insects*. Once the *insects* were burned away, all that remained in Garfiel were horrific wounds.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q087-R056",
+      "description": "Render the source-marked Stargazer role in roman Title Case without quotation marks.",
+      "source_lines": [
+        89,
+        89
+      ],
+      "input_lines": [
+        89,
+        89
+      ],
+      "output_lines": [
+        89,
+        89
+      ],
+      "resolution": "repaired",
+      "input_text": "“To fear someone such as this servant is most unlike a ‘Stargazer.’ Why not inquire of the stars whether someone like this servant is even worth fearing?”",
+      "output_text": "“To fear someone such as this servant is most unlike a Stargazer. Why not inquire of the stars whether someone like this servant is even worth fearing?”"
+    },
+    {
+      "id": "Q087-R057",
+      "description": "Render the named Divine Protection in roman Title Case without quotation marks.",
+      "source_lines": [
+        311,
+        311
+      ],
+      "input_lines": [
+        311,
+        311
+      ],
+      "output_lines": [
+        311,
+        311
+      ],
+      "resolution": "repaired",
+      "input_text": "It was the effect of Garfiel’s “Divine Protection of Earth Spirits.” Originally a Divine Protection that granted power from the earth and conversely allowed interference with it, the scope of what constituted “earth” depended heavily upon the interpretation of the holder.",
+      "output_text": "It was the effect of Garfiel’s Divine Protection of Earth Spirits. Originally a Divine Protection that granted power from the earth and conversely allowed interference with it, the scope of what constituted “earth” depended heavily upon the interpretation of the holder."
+    },
+    {
+      "id": "Q087-R058",
+      "description": "Italicize conceptual 『虫』 in the description of the tubes at Cufman’s fingertips.",
+      "source_lines": [
+        429,
+        429
+      ],
+      "input_lines": [
+        429,
+        429
+      ],
+      "output_lines": [
+        429,
+        429
+      ],
+      "resolution": "repaired",
+      "input_text": "Speaking to Garfiel, whose teeth chattered at the roots as he shed tears of blood, Cufman thrust out his own hand. At the tips of Cufman’s five bent fingers, what could be seen were white, wriggling tubes of “insects.”",
+      "output_text": "Speaking to Garfiel, whose teeth chattered at the roots as he shed tears of blood, Cufman thrust out his own hand. At the tips of Cufman’s five bent fingers, what could be seen were white, wriggling tubes of *insects*."
+    },
+    {
+      "id": "Q087-R059",
+      "description": "Italicize conceptual 『虫』 in the statement defining Cufman’s strength.",
+      "source_lines": [
+        489,
+        489
+      ],
+      "input_lines": [
+        489,
+        489
+      ],
+      "output_lines": [
+        489,
+        489
+      ],
+      "resolution": "repaired",
+      "input_text": "Including the power of the “insects,” that was the strength of the warrior named Cufman Iluluks.",
+      "output_text": "Including the power of the *insects*, that was the strength of the warrior named Cufman Iluluks."
+    }
+  ],
+  "finding_count": 53,
+  "changed_line_count": 53,
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch087-repair --normalize",
+    "invocations": 2,
+    "both_exit_codes": 0,
+    "both_blocking_errors": 0,
+    "both_checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "candidate_checked": "temporary reviewed.md",
+    "normalized_bytes_synchronized_to": "repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "draft_sha256_before": "f22fbc3f3e3e234b27efa7c170a50a80c1b30af7d47f4ea619d9f98e7d697287",
+    "draft_sha256_after": "f22fbc3f3e3e234b27efa7c170a50a80c1b30af7d47f4ea619d9f98e7d697287",
+    "draft_unchanged": true,
+    "source_and_frozen_read_reference_hashes_match_manifest": true
+  },
+  "telemetry": null,
+  "fresh_complete_source_review": "pending separate reviewer; this record attests only this repairer’s work",
+  "accepted": false
+}
