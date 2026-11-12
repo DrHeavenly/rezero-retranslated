@@ -4,7 +4,7 @@
 
 Peering behind the tilted shelf, Subaru grimaced at his own handiwork.
 
-With his butler jacket off and his shirt sleeves rolled up, Subaru looked the part of a cleaner—except his actual work deserved “Apprentice” or “Bungler” tacked onto the front of the title.
+With his butler jacket off and his shirt sleeves rolled up, Subaru looked the part of a cleaner—except his actual work deserved *Apprentice* or *Bungler* tacked onto the front of the title.
 
 Putting his natural knack for odd jobs to work, he had started getting the hang of his chores around the mansion.
 
@@ -76,7 +76,7 @@ It almost left him unsure whether his workplace was blessed or he had merely bra
 
 “Heh, bouncing right back is one of my strong suits. So, where should I start?”
 
-“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bedposts and the underside of the mat…”
+“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bed legs and the underside of the mat…”
 
 “A barrage heavy enough to knock me flat on my face!”
 
@@ -110,7 +110,7 @@ That, too, was an everyday scene among the maids and servants of Roswaal’s man
 
 A brief sensation of floating in midair, followed by the jolt of hard earth slamming into him.
 
-Knowing he was falling had let him break his fall, yet the impact still knocked the wind out of him.
+Knowing he was falling had let him break his fall, yet the impact was still considerable.
 
 Worse still was the unexpected follow-up from a thick branch lying right where he rolled. It gouged hard into his shoulder blade, bringing involuntary tears to his eyes from the sharp pain.
 
@@ -150,7 +150,7 @@ Minor traps meant to trip him up or twist his ankle did little real damage and b
 
 The trouble was the sheer number of them, forcing him to watch every single step whenever he crossed patches of thick grass or deep leaf litter.
 
-“With Rem’s arm strength, she can punch a one-foot pitfall into the dirt in a single strike, and that’s a real headache… Talk about a raw gap in natural physical specs.”
+“With Rem’s arm strength, she can punch a pitfall just big enough for one foot into the dirt in a single strike, and that’s a real headache… Talk about a raw gap in natural physical specs.”
 
 Mixed in among those minor traps were medium-scale ones meant to halt him in his tracks, like the vine snare that had just hoisted him into the air or deadfalls rigged with fallen logs.
 
@@ -184,7 +184,7 @@ Having sprung the large trap in front of him, Subaru held his breath for a momen
 
 Scanning his surroundings carefully, he searched for the next path Rem had taken after rigging this trap. To find it, he had to pick up the scant traces she had tried her hardest not to leave behind.
 
-Granted, it was possible she had left no trace at all, but in her current state Rem did not quite have the margin for perfection. And so—
+Granted, it was possible she had left no trace at all, but in her current state Rem did not quite have the ability or the margin for perfection. And so—
 
 “—There.”
 
@@ -192,7 +192,7 @@ Between the trees where the trap had been rigged, he spotted a small patch where
 
 Unconnected to the large trap itself, it looked like a tiny scratch—the sort of mark a cat might leave clawing at a house pillar. Yet childlike little marks like this had guided Subaru all the way here.
 
-In short, it was a trace left by her dead weight.
+In short, it was a trace left by her *dead weight*.
 
 “————”
 
@@ -208,7 +208,7 @@ Even as he seized on that welcome clue to aid his pursuit, Subaru’s mood remai
 
 How could it not? The fact that Louis’s presence was inadvertently helping him was nothing he could rejoice over, given what that vile Sin Archbishop was to them.
 
-Even if Louis had not been the one who directly ate Rem’s Name and Memories, the three siblings who served as the Sin Archbishops of Gluttony shared the exact same guilt. Not one of them got off lighter than the others.
+Even if Louis had not been the one who directly ate Rem’s *Name* and *Memories*, the three siblings who served as the Sin Archbishops of *Gluttony* shared the exact same guilt. Not one of them got off lighter than the others.
 
 Whether she had lacked a body of her own or lost her way in life mattered not at all.
 
@@ -222,7 +222,7 @@ To begin with—
 
 Picturing what it would take to catch up to Rem and argue over what to do with Louis, Subaru bit his lip at the fresh surge of anger over how unfair all of this was.
 
-He had braced himself for the possibility that an awakened Rem might still be missing her Memories or her Name.
+He had braced himself for the possibility that an awakened Rem might still be missing her *Memories* or her *Name*.
 
 Of course, having the old Rem come back whole and sound would have been best of all, yet with Crusch and Julius as precedents, he had known better than to count on Rem waking up completely unchanged.
 
@@ -250,7 +250,7 @@ And it turned that cruelty not only on Subaru, but on the people precious to him
 
 Clenching his back teeth hard, Subaru slapped both cheeks with all his might.
 
-The sharp sting and impact rattled his skull, forcing the weak-kneed self-pity of a moment ago to the back of his mind.
+The sharp sting and impact rattled his skull, temporarily forcing the weak-kneed self-pity of a moment ago to the back of his mind.
 
 Yes, fate always pointed him down the hardest road.
 
@@ -282,13 +282,13 @@ As the sheer number of traps proved, Rem was well aware of Subaru’s pursuit.
 
 Otherwise, there would have been no reason to lay this many traps. She would have rigged a few early on just in case and put everything else into putting distance between them.
 
-The reason she kept setting traps instead was that she was certain Subaru was still on her heels. And the reason Rem could be so certain of Subaru’s pursuit had to be the Witch’s Lingering Scent.
+The reason she kept setting traps instead was that she was certain Subaru was still on her heels. And the reason Rem could be so certain of Subaru’s pursuit was probably the Witch’s Lingering Scent.
 
 “Just how bad is the stench coming off my body right now…?”
 
-He sniffed at his own sleeve, and while he caught the smell of sand and sweat, he could not smell anything foul enough to turn stomachs. People said it was hard to notice your own body odor, of course, but the real problem here was that the Witch’s Lingering Scent could only be sensed by those capable of sensing it.
+He sniffed at his own arm, and while he caught the smell of sand and sweat, he could not smell anything foul enough to turn stomachs. People said it was hard to notice your own body odor, of course, but the real problem here was that the Witch’s Lingering Scent could only be sensed by those capable of sensing it.
 
-Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after Return by Death and with how frequently he died.
+Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after *Return by Death* and with how frequently he died.
 
 And over the past half-day, Subaru had stacked up count after count of *Natsuki Subaru × 2* inside the Watchtower before being flung straight out here.
 
@@ -320,11 +320,11 @@ Most likely, while Rem had her hands full rigging traps, Louis—left sitting ne
 
 After a string of hard-to-spot clues, finding one this obvious was a relief.
 
-“Thank goodness she left a big one. If Rem spots these and covers them up, my leads will…”
+“Thank goodness it was still there. If Rem spots these and covers them up, my leads will…”
 
 Go cold—Subaru stopped mid-sentence.
 
-Turning back to the tree he had just passed, he took another look at the trunk with the stripped bark. It was a thick, sturdy tree, and the peeled patch sat in a conspicuously visible spot.
+Returning to the tree he had just passed, he took another look at the trunk with the stripped bark. It was a thick, sturdy tree, and the peeled patch sat in a conspicuously visible spot.
 
 Could Rem really have overlooked a mark this blatant?
 
@@ -368,7 +368,7 @@ He almost wanted to applaud a move so worthy of Rem, except—
 
 Laying a psychological trap and stopping her pursuer in his tracks with it would have been ideal for her.
 
-Yet the Rem whom Subaru knew was attentive and hardworking, with a cute face and voice whose mere movements warmed his chest, and above all—
+Yet the Rem whom Subaru knew was attentive and hardworking, had a cute face and voice, warmed his chest just by earnestly going about her tasks, and above all—
 
 “Once her patience runs out, she comes in to finish it herself. —Isn’t that right, Rem!”
 
@@ -376,7 +376,7 @@ Shouting that, Subaru spun around and looked up into the branches of the tree wi
 
 At that exact moment—
 
-“——Kh!!”
+“—Hk!!”
 
 Teeth clenched tight, Rem lunged straight down at Subaru from the branches above.
 
@@ -404,7 +404,7 @@ Honestly, both the fact that she could move like that with legs that would not o
 
 “W-wait, Rem, just listen to me…”
 
-“You are exhausting!”
+“You keep repeating yourself!”
 
 Caught across the face by her swinging arm, Subaru felt blood trickle from his nose. Even through that bloodied plea, however, the furious Rem refused to hear a word.
 
@@ -436,7 +436,7 @@ Even as he pleaded his case, however, the wariness in Rem’s eyes did not fade 
 
 Honestly, anything to do with the Witches never brought him a single shred of good luck.
 
-“Between the smell and the way I look, I know I make a terrible first impression. For what it’s worth, I’ve had to put up with being me for eighteen years now. So please, let me start over.”
+“There’s the smell, and I know I make a terrible first impression. For what it’s worth, I’ve had to put up with being me for eighteen years now. So please, let me start over.”
 
 “…Start over?”
 
@@ -486,7 +486,7 @@ Before a gaze that condemned him as pure evil, Subaru lost his voice.
 
 As her words sank into his brain, Subaru realized that right from his very first move—in a way that had nothing whatsoever to do with the Witch’s Lingering Scent—he had fatally mishandled his chance to earn Rem’s trust.
 
-Neither the glare he had inherited from his father nor the lingering scent forced upon him against his will had been the true reason he had lost Rem’s trust.
+Neither the glare he had inherited nor the lingering scent forced upon him against his will had been the true reason he had lost Rem’s trust.
 
 Not through anything he carried on him, but through his own actions, Subaru himself had shattered her trust.
 
@@ -504,13 +504,13 @@ Apologize for trying to abandon a child?
 
 Try to explain that he had had a good reason for it?
 
-Pour out the whole truth that that little girl was a monster in child’s clothing?
+Pour out the whole truth that she was a little monster?
 
 Whichever he chose, he could not see any of them changing the distrust burning in Rem’s eyes right now.
 
-And worst of all, it was the irreversible consequence of a choice Subaru had already locked in before Return by Death updated his checkpoint.
+And it was already the consequence of Subaru’s actions, fixed in place by *Return by Death*.
 
-“—You have nothing left to say, do you.”
+“—You have stopped speaking, have you not.”
 
 Seeing Subaru’s eyes darting about, his cheeks stiff, and no words coming from his mouth, Rem lost patience with him.
 
@@ -542,4 +542,4 @@ Faster than the thought *Incoming* could even form, Subaru lunged and tackled Re
 
 It happened the exact instant he wrapped his arms around her small frame to shield her.
 
-—Loosed from a warbow, an arrow screamed past right over their heads, punching dead center through the trunk of a massive tree and blasting it apart.
+—Loosed from a warbow, an arrow passed right over their heads, punching dead center through the trunk of a massive tree and blasting it apart.

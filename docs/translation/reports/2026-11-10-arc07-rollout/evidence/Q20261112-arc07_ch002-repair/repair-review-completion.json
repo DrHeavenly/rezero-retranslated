@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "worker": "q002_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "actual_model_telemetry": null,
+  "actual_reasoning_effort_telemetry": null,
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch002_jp.md",
+    "sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282"
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+    "sha256": "caa7426906ffb640a56f527139ddb45f2a765489bdf457d099b224c84f3b483f"
+  },
+  "output": {
+    "path": "./translations/work/Q20261112-arc07_ch002-repair/reviewed.md",
+    "sha256": "0d096b7f545854d87e70b03a1c0be0eebe685be76a3fbe1d411bcb63ae3cccdd"
+  },
+  "input_sha256_matches_required": true,
+  "frozen_references": {
+    "path": "./translations/work/Q20261112-arc07_ch002-repair/references.md",
+    "sha256": "aacd218a00945acd4fa70134c316d469b7aa5dc2365829e330880a6a757b5f73"
+  },
+  "frozen_profiles": {
+    "02_revising.md": {
+      "path": "./translations/work/Q20261112-arc07_ch002-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "./translations/work/Q20261112-arc07_ch002-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "frozen_run": {
+    "path": "./translations/work/Q20261112-arc07_ch002-repair/run.json",
+    "sha256": "0d52134fb7f545af3e773eebbce90289ca9ba258787529f6e87683a3c8d9fc2e"
+  },
+  "coverage": {
+    "order": "Complete English candidate read first; then complete independent Japanese comparison; only then repairer reference_proposals field inspected.",
+    "english_first_read_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        713
+      ]
+    ],
+    "japanese_comparison_read_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        713
+      ]
+    ],
+    "reads_bounded_and_untruncated": true,
+    "english_input_totals": {
+      "total_lines": 713,
+      "nonblank_blocks": 357,
+      "heading_count": 1,
+      "prose_paragraphs": 344,
+      "wordless_beat_count": 9,
+      "scene_divider_count": 3,
+      "body_paragraphs_including_wordless_beats": 353,
+      "scene_divider_lines": [
+        91,
+        409,
+        543
+      ],
+      "wordless_beat_lines": [
+        59,
+        167,
+        227,
+        289,
+        339,
+        381,
+        441,
+        503,
+        581
+      ],
+      "wordless_beat_dash_count_each": 4
+    },
+    "japanese_source_totals": {
+      "total_lines": 713,
+      "nonblank_blocks": 357,
+      "heading_count": 1,
+      "prose_paragraphs": 344,
+      "wordless_beat_count": 9,
+      "scene_divider_count": 3,
+      "body_paragraphs_including_wordless_beats": 353,
+      "scene_divider_lines": [
+        91,
+        409,
+        543
+      ],
+      "wordless_beat_lines": [
+        59,
+        167,
+        227,
+        289,
+        339,
+        381,
+        441,
+        503,
+        581
+      ],
+      "wordless_beat_dash_count_each": 4
+    },
+    "english_output_totals": {
+      "total_lines": 713,
+      "nonblank_blocks": 357,
+      "heading_count": 1,
+      "prose_paragraphs": 344,
+      "wordless_beat_count": 9,
+      "scene_divider_count": 3,
+      "body_paragraphs_including_wordless_beats": 353,
+      "scene_divider_lines": [
+        91,
+        409,
+        543
+      ],
+      "wordless_beat_lines": [
+        59,
+        167,
+        227,
+        289,
+        339,
+        381,
+        441,
+        503,
+        581
+      ],
+      "wordless_beat_dash_count_each": 4
+    },
+    "paragraph_comparison": "All 353 body paragraphs, including nine isolated wordless beats, compared in order against their same-line English counterparts. All three dividers and heading checked separately. Prose paragraph totals include dialogue and voiced chokes, but exclude wordless beats, dividers and heading.",
+    "criteria": [
+      "omission/addition",
+      "mistranslation",
+      "speaker/agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph/divider/wordless-beat structure",
+      "early-chapter knowledge horizon and temporal viewpoint"
+    ],
+    "changed_passage_recheck_ranges": {
+      "japanese": [
+        [
+          209,
+          217
+        ]
+      ],
+      "english_final": [
+        [
+          209,
+          217
+        ]
+      ]
+    },
+    "final_diff_verified": "Exactly one paragraph changed, line 213; all other candidate bytes retained."
+  },
+  "findings": [
+    {
+      "id": "Q002-V001",
+      "category": "literary-device-and-relationship-meaning",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch002-repair/reviewed.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "raw": "だから、レムに片思いしてる俺のレーダーに引っかかってくれねぇんだ",
+      "before": "So my one-sided radar for Rem won’t pick either of them up.",
+      "after": "So Rem won’t show up on my radar when my love for her is one-sided.",
+      "reason": "片思い describes Subaru’s unreciprocated feelings for Rem, playing against the reciprocal ally requirement explained at 209. The candidate attaches one-sided to the radar instead and collapses the emotional device into a technical summary about both girls. Restore the explicit one-sided-love wording without changing Subaru’s current explanation into an objectively verified rule.",
+      "resolution": "corrected; rechecked against Japanese 209–217; no other paragraph changed"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q002-VP001",
+      "kind": "disposition_on_repairer_proposal",
+      "repairer_proposal_id": "Q002-P001",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "raw": "ぜんこきゅうっ！",
+      "proposed_rendering": "Zenkokyuu!",
+      "scope": "Arc 7 chapter 002 impact cry only",
+      "disposition": "supported_nonblocking_scoped_rendering; coordinator may reconcile",
+      "reason": "Independent comparison found the romanized impact cry compatible with the kana and the packet’s precedent for romanized nonsense impact cries. Retaining it avoids assigning an unverified semantic expansion. This does not establish its origin or any allusion; do not generalize beyond this occurrence.",
+      "shared_files_edited": false
+    }
+  ],
+  "counts": {
+    "findings": 1,
+    "corrected_findings": 1,
+    "reference_proposals": 1,
+    "new_shared_reference_proposals": 0,
+    "repairer_proposal_dispositions": 1
+  },
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch002-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_output_sha256": "0d096b7f545854d87e70b03a1c0be0eebe685be76a3fbe1d411bcb63ae3cccdd",
+    "post_check_diff_and_structure_verified": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Review is an independent bilingual judgment, not a mechanical proof of semantic accuracy.",
+    "No model or reasoning telemetry beyond the configured session identity is available.",
+    "No external origin/allusion was verified for the line-31 impact cry; scoped romanization is sufficient here.",
+    "Only the assigned profiles, references, run metadata, English input and Japanese source were read for the comparison. After comparison, only reference_proposals from repairer-completion.json was inspected. No original draft, prior repair findings, other chapter prose, archive or evaluation prose was consulted."
+  ],
+  "acceptance_performed": false,
+  "commits_performed": false
+}

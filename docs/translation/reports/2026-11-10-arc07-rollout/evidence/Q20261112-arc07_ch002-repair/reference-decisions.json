@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    {
+      "id": "Q002-P001",
+      "decision": "approved_occurrence_scope",
+      "term": "ぜんこきゅうっ！ → Zenkokyuu! at ch. 2 L31",
+      "basis": "Repairer and separate fresh complete-source reviewer support a romanized impact cry. No origin, allusion or semantic expansion established; preserve occurrence scope.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    },
+    {
+      "id": "Q002-VP001",
+      "decision": "approved_occurrence_scope",
+      "term": "ぜんこきゅうっ！ → Zenkokyuu! at ch. 2 L31",
+      "basis": "Repairer and separate fresh complete-source reviewer support a romanized impact cry. No origin, allusion or semantic expansion established; preserve occurrence scope.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

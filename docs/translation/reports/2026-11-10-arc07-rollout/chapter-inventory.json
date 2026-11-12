@@ -11,11 +11,13 @@
       "source_sha256": "b904bc08e8894ae9cb4b96b46bb6072fc98e07dba0ccbdb0de33deac9f3ff3d1",
       "initial_final_sha256": "655fc3f95164219e9edb5c567fe0602d1ad78204324c373f75e77acd6d391b6c",
       "initial_acceptance_state": "stale",
-      "rollout_state": "not-started",
+      "rollout_state": "saved-repair-applied",
       "priority_group": "earlier-half",
-      "route": null,
+      "route": "repair",
       "benchmark_verified_findings": {},
-      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound."
+      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound.",
+      "run": "translations/work/Q20261112-arc07_ch001-repair",
+      "output_sha256": "8784a793e854568999ba081f92eb89e9272879e4e161439171546789cc9612bb"
     },
     {
       "identity": "arc07_ch002",
@@ -25,14 +27,16 @@
       "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
       "initial_final_sha256": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1",
       "initial_acceptance_state": "stale",
-      "rollout_state": "not-started",
+      "rollout_state": "saved-repair-applied",
       "priority_group": "earlier-half",
-      "route": null,
+      "route": "repair",
       "benchmark_verified_findings": {
         "minor": 4,
         "major": 2
       },
-      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound."
+      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound.",
+      "run": "translations/work/Q20261112-arc07_ch002-repair",
+      "output_sha256": "0d096b7f545854d87e70b03a1c0be0eebe685be76a3fbe1d411bcb63ae3cccdd"
     },
     {
       "identity": "arc07_ch003",
@@ -42,11 +46,13 @@
       "source_sha256": "3ef264f31dc692b3bfe734d8e9d2fc16eb2ec9ee86e9bff4f9c1c9db6df9fb8c",
       "initial_final_sha256": "8f0efeb296866b7f252d68db8d4ab6ddd651dd4517c545fa2de147878d4328c8",
       "initial_acceptance_state": "stale",
-      "rollout_state": "not-started",
+      "rollout_state": "saved-repair-applied",
       "priority_group": "earlier-half",
-      "route": null,
+      "route": "repair",
       "benchmark_verified_findings": {},
-      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound."
+      "benchmark_note": "Primary baseline verified findings, not exhaustive error counts; zero means no listed findings or no sample, not certified sound.",
+      "run": "translations/work/Q20261112-arc07_ch003-repair",
+      "output_sha256": "eb6c54251db6b8b7ed81831e237be87769f784efe04d66516a54f8481f58d438"
     },
     {
       "identity": "arc07_ch004",
@@ -1781,11 +1787,11 @@
       "output_sha256": "802d4ae9f1f3cdd3228b1267e544a6c4356a04e54bf40eb4c4a24f23c6b1603c"
     }
   ],
-  "updated_utc": "2026-11-12T21:38:20.435950+00:00",
+  "updated_utc": "2026-11-12T21:46:10.116884+00:00",
   "checkpoint_summary": {
     "production_accepted_fresh_sources": 4,
-    "saved_source_repairs": 56,
-    "unique_sources_improved": 60,
-    "remaining_main_identities": 56
+    "saved_source_repairs": 59,
+    "unique_sources_improved": 63,
+    "remaining_main_identities": 53
   }
 }

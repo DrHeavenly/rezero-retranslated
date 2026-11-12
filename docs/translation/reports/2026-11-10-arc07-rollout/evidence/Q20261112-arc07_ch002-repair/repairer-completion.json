@@ -1,0 +1,634 @@
+{
+  "schema": 1,
+  "worker": "q002_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high"
+  },
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+    "sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+    "sha256": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+    "sha256": "caa7426906ffb640a56f527139ddb45f2a765489bdf457d099b224c84f3b483f"
+  },
+  "frozen_hashes": {
+    "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
+    "reference_packet": {
+      "path": "translations/work/Q20261112-arc07_ch002-repair/references.md",
+      "sha256": "aacd218a00945acd4fa70134c316d469b7aa5dc2365829e330880a6a757b5f73"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch002-repair/run.json",
+      "sha256": "0d52134fb7f545af3e773eebbce90289ca9ba258787529f6e87683a3c8d9fc2e"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input",
+      "complete Japanese comparison",
+      "changed-passage Japanese recheck"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+      "ranges_inclusive": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          713
+        ]
+      ],
+      "actual_lines": 713,
+      "covered_lines": 713
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+      "ranges_inclusive": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          713
+        ]
+      ],
+      "actual_lines": 713,
+      "covered_lines": 713,
+      "source_body_paragraphs": 353,
+      "scene_dividers": {
+        "count": 3,
+        "lines": [
+          91,
+          409,
+          543
+        ]
+      },
+      "wordless_beats": {
+        "count": 9,
+        "lines": [
+          59,
+          167,
+          227,
+          289,
+          339,
+          381,
+          441,
+          503,
+          581
+        ],
+        "dash_count_each": 4
+      }
+    },
+    "input_and_output_structure": {
+      "actual_lines_each": 713,
+      "body_paragraphs_each": 353,
+      "body_paragraphs_include_wordless_beats": true,
+      "nonwordless_body_paragraphs_each": 344,
+      "scene_dividers_each": 3,
+      "scene_divider_lines": [
+        91,
+        409,
+        543
+      ],
+      "wordless_beats_each": 9,
+      "wordless_beat_lines": [
+        59,
+        167,
+        227,
+        289,
+        339,
+        381,
+        441,
+        503,
+        581
+      ],
+      "dash_count_each": 4
+    },
+    "changed_passage_recheck_lines": [
+      31,
+      65,
+      73,
+      267,
+      283,
+      467,
+      555,
+      563,
+      599,
+      605,
+      607,
+      627,
+      669,
+      689,
+      691
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q002-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "before": "“All the air in my body—!”",
+      "after": "“Zenkokyuu!”",
+      "reason": "ぜんこきゅうっ！ is an impact cry; the draft invents a statement about all the air in his body. Preserve the cry without assigning that meaning.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "before": "“All joking aside, that understanding is dead on, in fact. Left as you are, the mana steadily building up inside you will ruin your health, and before long that stagnant mana will make you go boom, I suppose.”",
+      "after": "“All joking aside, that understanding is dead on, in fact. Left as you are, the mana gradually, gradually building up inside you will ruin your health, and before long that stagnant mana will make you go boom, I suppose.”",
+      "reason": "徐々に徐々に repeats the gradual accumulation; restore the repetition lost in “steadily.”",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "before": "Hearing Beatrice’s walk-off-home-run of an idea, Subaru sprang to his feet and scooped her small body straight up into the air.",
+      "after": "Hearing Beatrice’s game-turning home run of an idea, Subaru sprang to his feet and scooped her small body straight up into the air.",
+      "reason": "逆転ホームラン is a home run that reverses the score, not specifically a game-ending walk-off.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "before": "“——Kh!”",
+      "after": "“—Hk”",
+      "reason": "Apply the frozen voiced-glottal-choke convention to ――ッ; remove the added exclamation absent from the source.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "before": "Directly ahead of Subaru as he stepped out of the trees, through a break in the grassland, stretched a vast horizon. The sky looked startlingly high and distant, giving him the dizzying illusion that he might be sucked straight up into it if he was not careful of his footing.",
+      "after": "Directly ahead of Subaru as he stepped out of the trees, through a break in the grassland, stretched a vast horizon. The sky looked startlingly high and distant, and the strange illusion that he might be sucked into it made his footing unsteady.",
+      "reason": "The illusion causes his footing to become unsteady; the draft instead makes being sucked up conditional on carelessness.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "before": "“——Kh!?”",
+      "after": "“—Hk!?”",
+      "reason": "Apply the frozen Hk convention to the isolated glottal choke ――っ！？.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "before": "“Fool. Why would I spend my precious time merely to mock a clown like you? —That girl, she is quick on her feet, is she not?”",
+      "after": "“Fool. Why would I spend my precious time merely to mock a clown like you? —That girl, she is reasonably quick-witted, is she not?”",
+      "reason": "頭はそれなりに回る asks about her intelligence, not her speed on her feet; this grounds the ensuing deduction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "before": "Assessing what needed doing, placing the right people in the right roles, and acting without hesitation—even in battle, she had read Subaru’s breathing and matched his movements without a single word spoken between them.",
+      "after": "She placed the right people in the right roles with their abilities in mind, and acted. —Even in battle, she had read Subaru’s breathing and matched his movements without a single word spoken between them.",
+      "reason": "Restore the explicit ability-based placement in 適切な人員を能力を見据えて配置し、動く; remove added “without hesitation.”",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          599,
+          599
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          599,
+          599
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          599,
+          599
+        ]
+      },
+      "before": "Among wild foxes and rabbits, there were animals that deliberately left tracks before doubling back and leaping into a thicket to throw predators off the scent.",
+      "after": "Among wild foxes and rabbits, there were animals that deliberately left tracks before leaping into a thicket partway along to throw predators off the scent.",
+      "reason": "The source describes leaving tracks and leaping into cover partway; it does not say the animals double back.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "before": "“In such cases, the direction chosen by the quarry is almost always the exact opposite. Psychologically as well, choosing the path that puts the greatest distance between oneself and the pursuer is only sound reason. —Do you understand?”",
+      "after": "“In such cases, the direction chosen by the quarry is often the exact opposite. Psychologically as well, choosing the path that puts the greatest distance between oneself and the pursuer is only sound reason. —Do you understand?”",
+      "reason": "往々にして indicates often, not the near-certainty of “almost always.”",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          607,
+          607
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          607,
+          607
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          607,
+          607
+        ]
+      },
+      "before": "“…Frustrating as hell, but it adds up. Damn it! Rem, you clever girl!”",
+      "after": "“…Frustrating, but it adds up. Damn it! That Rem!”",
+      "reason": "レムの奴！ expresses frustration at Rem; “you clever girl” supplies praise absent from the utterance, and “as hell” adds an oath before the existing damn it.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "before": "“That’s a massive help, seriously, but… are you sure? I don’t have anything to give you in return.”",
+      "after": "“That’s a massive help, seriously, but… are you sure? I haven’t given you anything in return.”",
+      "reason": "何にも返せてねぇ says he has not repaid anything, rather than asserting he has nothing available to give.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          669,
+          669
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          669,
+          669
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          669,
+          669
+        ]
+      },
+      "before": "Wondering about that as he ran, Subaru hurried back out into the original clearing. Then, deliberately searching the area opposite where Rem had flipped him over—",
+      "after": "Wondering about that as he ran, Subaru hurried back out into the original clearing. Then, deliberately searching around the spot where Rem had flipped him over—",
+      "reason": "周辺 means the area around where he was toppled; “opposite where” invents a direction before he finds the tracks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          689,
+          689
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          689,
+          689
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          689,
+          689
+        ]
+      },
+      "before": "“——Kh!?”",
+      "after": "“—Hk!?”",
+      "reason": "Apply the frozen Hk convention to the isolated voiced choke ――ッ！？.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q002-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          691,
+          691
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/draft.md",
+        "lines": [
+          691,
+          691
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch002-repair/repair-stage1.md",
+        "lines": [
+          691,
+          691
+        ]
+      },
+      "before": "Right beneath Subaru’s feet as he focused on the muddy tracks, a taut vine snapped free. Launching the heavy branch it had held bent back with full recoil, a vicious sideways sweep slammed straight into Subaru’s flank.",
+      "after": "Right beneath Subaru’s feet as he focused on the muddy tracks, a knotted vine was severed. Launching the heavy branch it had held bent back with full recoil, a vicious sideways sweep slammed straight into Subaru’s flank.",
+      "reason": "結ばれた蔦が切られる presents a tied vine being cut, rather than merely coming free. Preserve the passive without naming a cutter.",
+      "resolution": "corrected_in_candidate"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q002-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch002_jp.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "raw": "ぜんこきゅうっ！",
+      "proposed_rendering": "Zenkokyuu!",
+      "scope": "Arc 7 chapter 002 impact cry only",
+      "reason": "The existing “All the air in my body” supplies a semantic expansion not established by the kana. Candidate retains the cry as romanized sound, following the packet’s precedent for other Subaru impact cries. No external origin or allusion was verified. Coordinator may pin this scoped spelling after the independent review.",
+      "status": "proposed_nonblocking",
+      "shared_files_edited": false
+    }
+  ],
+  "unresolved_count": 0,
+  "checks": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch002-repair --normalize",
+    "invocations": 2,
+    "exit_code_each": [
+      0,
+      0
+    ],
+    "result_each": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "candidate_selection": "Copied stage1 bytes to temporary reviewed.md for each check; synchronized normalized reviewed.md bytes to stage1 and removed reviewed.md.",
+    "normalization_changed_bytes": false,
+    "final_sync_changed_bytes": false,
+    "temporary_reviewed_removed": true,
+    "draft_sha256_after": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1",
+    "draft_byte_identical_to_input": true
+  },
+  "verification_scope": {
+    "full_source_comparison": true,
+    "source_rechecked_after_final_wording_edits": [
+      65,
+      73,
+      563
+    ],
+    "all_other_changes_rechecked_against_source_before_final_check": true,
+    "scope": "Only this chapter and frozen supplied packet; no historical, evaluation, benchmark, or other chapter prose consulted. No acceptance or commits.",
+    "limitations": [
+      "Mechanical check returned no individual check entries and makes no semantic-accuracy measurement.",
+      "The unusual cry at source line 31 is preserved phonetically; its possible allusion remains unverified and is disclosed in Q002-P001.",
+      "This is the source repairer report, not an independent fresh-review attestation."
+    ]
+  }
+}

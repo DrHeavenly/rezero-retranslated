@@ -232,3 +232,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 - Utakata’s **フレー → Fre** — clipped address for Frederica in ch. 110 (Q110-P001 / Q110-VP001). Preserve Utakata’s clipped form rather than expanding it.
 - **天命 → heavenly command** also applies to the ch. 110 Stargazer proclamation (Q110-VP002), extending the settled ch. 57/109 scope. Preserve the source’s withholding about the unnamed bearer.
+
+## Quality rollout: ch 002 (settled 2026-11-12)
+
+- Exact impact cry **ぜんこきゅうっ！ → Zenkokyuu!** at ch. 2 L31 (Q002-P001 / Q002-VP001). Retain this occurrence as a romanized cry; no semantic expansion, origin or allusion is established. Do not generalize this spelling beyond this occurrence.

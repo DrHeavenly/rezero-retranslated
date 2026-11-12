@@ -28,7 +28,7 @@ Before, they had clashed often, and she had seemed like an aloof neighborhood ki
 
 “Listen! Seriously! I suppose!”
 
-“All the air in my body—!”
+“Zenkokyuu!”
 
 Murmuring from the heart, Subaru was blasted flying by the shockwave from Beatrice’s raised hand. As he plastered against the wall and slid down in a heap, she gave an exasperated shrug.
 
@@ -62,7 +62,7 @@ He had completely ignored the warnings of Ferris, who had been in charge of repa
 
 When she averted her eyes and fell awkwardly silent, Subaru’s voice pitched up. Seeing his expression finally turn serious, Beatrice raised a finger with a “Listen well, I suppose.”
 
-“All joking aside, that understanding is dead on, in fact. Left as you are, the mana steadily building up inside you will ruin your health, and before long that stagnant mana will make you go boom, I suppose.”
+“All joking aside, that understanding is dead on, in fact. Left as you are, the mana gradually, gradually building up inside you will ruin your health, and before long that stagnant mana will make you go boom, I suppose.”
 
 “That’s way too scary! Isn’t there some way to deal with it!?”
 
@@ -70,7 +70,7 @@ When she averted her eyes and fell awkwardly silent, Subaru’s voice pitched up
 
 “—You’ll take care of the mana building up inside me!”
 
-Hearing Beatrice’s walk-off-home-run of an idea, Subaru sprang to his feet and scooped her small body straight up into the air.
+Hearing Beatrice’s game-turning home run of an idea, Subaru sprang to his feet and scooped her small body straight up into the air.
 
 Holding Beatrice aloft as she let out a startled “Nkyah!?”, Subaru spun around and around on the spot.
 
@@ -210,7 +210,7 @@ Put simply, the ally radar was powered on, but nothing was showing up on the scr
 
 —The fact that he could not sense the location of Louis, who was likely moving with Rem, was proof enough of that.
 
-“Even by mistake, there’s no way in hell I’d count her as an ally. So my one-sided radar for Rem won’t pick either of them up.”
+“Even by mistake, there’s no way in hell I’d count her as an ally. So Rem won’t show up on my radar when my love for her is one-sided.”
 
 Now more than ever, he bitterly regretted how badly his first exchange with Rem had gone.
 
@@ -264,7 +264,7 @@ The stability Ram had shown in remaining unchanged even when Rem’s existence h
 
 A Rem who was no longer Ram’s sister, untouched by either pride or inferiority as an oni, and who felt nothing whatsoever for Natsuki Subaru—
 
-“——Kh!”
+“—Hk”
 
 The instant he pictured it, a burning ache seared through Subaru’s chest, and he planted a foot hard against the ground.
 
@@ -280,7 +280,7 @@ It resembled the first clearing, but the height of the grass underfoot was diffe
 
 Compared to the first plain, the grass here grew slightly taller. Moreover, while that first clearing had been enclosed three hundred and sixty degrees around by forest, here the woods lay only behind him where he had just emerged.
 
-Directly ahead of Subaru as he stepped out of the trees, through a break in the grassland, stretched a vast horizon. The sky looked startlingly high and distant, giving him the dizzying illusion that he might be sucked straight up into it if he was not careful of his footing.
+Directly ahead of Subaru as he stepped out of the trees, through a break in the grassland, stretched a vast horizon. The sky looked startlingly high and distant, and the strange illusion that he might be sucked into it made his footing unsteady.
 
 Yet that high, distant sky was not the only thing that caught Subaru’s eye.
 
@@ -464,7 +464,7 @@ Measured against Reinhard, Garfiel, Wilhelm, or Julius, whom Subaru knew firstha
 
 “Or else I used Concealment to render myself unseen.”
 
-“——Kh!?”
+“—Hk!?”
 
 The very next instant, the man standing right in front of him vanished from Subaru’s sight, making him gasp.
 
@@ -552,7 +552,7 @@ That Rem’s memories were in disarray, that she had choked Subaru out and fled,
 
 “Yeah, I know I was a huge idiot. But don’t tell me that’s all you’ve got to say—just digging up my freshest humiliating failure to mock me and calling it a day…”
 
-“Fool. Why would I spend my precious time merely to mock a clown like you? —That girl, she is quick on her feet, is she not?”
+“Fool. Why would I spend my precious time merely to mock a clown like you? —That girl, she is reasonably quick-witted, is she not?”
 
 “Uh, yeah, I’d say so.”
 
@@ -560,7 +560,7 @@ Overborne by the masked man’s presence, Subaru nodded meekly.
 
 Rem shone in every part of daily life as an all-purpose maid, and a reputation like that was never earned through housework skills alone.
 
-Assessing what needed doing, placing the right people in the right roles, and acting without hesitation—even in battle, she had read Subaru’s breathing and matched his movements without a single word spoken between them.
+She placed the right people in the right roles with their abilities in mind, and acted. —Even in battle, she had read Subaru’s breathing and matched his movements without a single word spoken between them.
 
 Rem was sharp. Even if her memories had been lost—
 
@@ -596,15 +596,15 @@ It was a reference that would mean nothing to the masked man, but Subaru said it
 
 In point of fact, the masked man’s deduction made complete sense. Looking back on it now, the trail left across the grass had been almost too obvious—practically begging to be followed.
 
-Among wild foxes and rabbits, there were animals that deliberately left tracks before doubling back and leaping into a thicket to throw predators off the scent.
+Among wild foxes and rabbits, there were animals that deliberately left tracks before leaping into a thicket partway along to throw predators off the scent.
 
 What if the trail Rem had left across the grass was the exact same trick—a cunning trap laid to deceive Subaru?
 
 “So she sent me off one way while she went the other…?”
 
-“In such cases, the direction chosen by the quarry is almost always the exact opposite. Psychologically as well, choosing the path that puts the greatest distance between oneself and the pursuer is only sound reason. —Do you understand?”
+“In such cases, the direction chosen by the quarry is often the exact opposite. Psychologically as well, choosing the path that puts the greatest distance between oneself and the pursuer is only sound reason. —Do you understand?”
 
-“…Frustrating as hell, but it adds up. Damn it! Rem, you clever girl!”
+“…Frustrating, but it adds up. Damn it! That Rem!”
 
 If, just as the masked man said, she had laid those tracks as a blatant decoy, then the odds were high she had fled into the woods in the exact opposite direction.
 
@@ -624,7 +624,7 @@ When Subaru stared at it wide-eyed, the masked man shrugged his shoulders.
 
 “This is hardly a forest you can brave with a single whip. See that you use it well.”
 
-“That’s a massive help, seriously, but… are you sure? I don’t have anything to give you in return.”
+“That’s a massive help, seriously, but… are you sure? I haven’t given you anything in return.”
 
 “It matters not. Even I feel a whim to bestow charity now and then. Or will you use that knife to strip me of every last belonging I carry?”
 
@@ -666,7 +666,7 @@ Ordinarily, abusing a knife of this size like that would have chipped the blade 
 
 “The clothes he had on looked expensive too… Just who was that guy?”
 
-Wondering about that as he ran, Subaru hurried back out into the original clearing. Then, deliberately searching the area opposite where Rem had flipped him over—
+Wondering about that as he ran, Subaru hurried back out into the original clearing. Then, deliberately searching around the spot where Rem had flipped him over—
 
 “—Found it. This has gotta be the real trail.”
 
@@ -686,9 +686,9 @@ Certain he could catch up to Rem now, Subaru lunged forward to follow the footpr
 
 It happened the very next instant.
 
-“——Kh!?”
+“—Hk!?”
 
-Right beneath Subaru’s feet as he focused on the muddy tracks, a taut vine snapped free. Launching the heavy branch it had held bent back with full recoil, a vicious sideways sweep slammed straight into Subaru’s flank.
+Right beneath Subaru’s feet as he focused on the muddy tracks, a knotted vine was severed. Launching the heavy branch it had held bent back with full recoil, a vicious sideways sweep slammed straight into Subaru’s flank.
 
 “Ghoah!”
 

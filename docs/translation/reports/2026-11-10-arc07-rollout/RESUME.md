@@ -4,11 +4,11 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Resumed by user instruction on November 12, 2026. Source 110 is complete after separate fresh full-source review, reference reconciliation and saved-repair application. Continue earlier identities in exact inventory order, beginning 001/002/003. See state.json for current phases and active task links.**
+**Resumed by user instruction on November 12, 2026. Source 110 and wave 001/002/003 are complete after separate fresh full-source reviews, reference reconciliation and saved-repair application. Continue earlier identities in exact inventory order, beginning 004/005/006. See state.json for current phases and active task links.**
 
-**60 of 116 main identities improved (51.7%); 56 remain.** Four fresh production translations: **042, 056B, 057, 086**. 56 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
+**63 of 116 main identities improved (54.3%); 53 remain.** Four fresh production translations: **042, 056B, 057, 086**. 59 saved repairs: **001, 002, 003, 056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
 
-Latest completed source: **110**. Next wave: **001/002/003**, subject to source/baseline hash verification; continue remaining earlier identities in exact inventory order. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 60 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
+Latest completed wave: **001/002/003**. Next wave: **004/005/006**, subject to source/baseline hash verification; continue remaining earlier identities in exact inventory order. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 63 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
 
 The previous session completed 082–094 (086 was already complete) in four waves: 082/083/084, 085/087/088, 089/090/091, 092/093/094. Q082-P001 distinguishes technique “flying dragon taming” from practitioner role “Flying Dragon Tamer”; Q094-P001 scopes Utakata’s “Zu” to Zikr. Both glossary decisions already matched reviewed bytes; frozen packets remain unchanged. The 082 repairer finding-description limitation is preserved in coordinator-evidence-note.json; the separate full-source review verified the exact final candidate. The 089 reviewer records apparent source textual slips at line 335 and retains the contextual reading without changing the raw.
 
@@ -27,6 +27,8 @@ Wave 107–109: 156/46/79 repair findings; independent review recorded 4/3/9 fur
 This resumed session completed **095–109**, 15 saved repairs in five fully reviewed waves. All work is applied, with backups and archived evidence. No tool code changed. User has since resumed; continue under the current state.json instruction.
 
 Source 110: 72 repair findings, three further fresh-review corrections, zero unresolved issues. Utakata’s Fre address for Frederica and heavenly command in the Stargazer proclamation are scoped in glossary/arc_7.md. Reviewed bytes already matched adopted choices; frozen packets remain unchanged. All later-half identities are now improved.
+
+Wave 001–003: 29/15/14 repair findings, followed by 7/1/5 further independent-review findings; zero unresolved issues. The source-scoped Zenkokyuu! impact cry at ch. 2 L31 is recorded in glossary/arc_7.md (Q002-P001 / Q002-VP001), without claiming an origin or allusion. Reviewed bytes already matched; frozen packets remain unchanged.
 
 ## Operating decisions
 
