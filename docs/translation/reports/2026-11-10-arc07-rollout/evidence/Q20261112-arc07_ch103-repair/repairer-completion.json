@@ -1,0 +1,1136 @@
+{
+  "schema": 1,
+  "worker": "q103_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "telemetry": null,
+    "actual_provider_model_telemetry": null,
+    "actual_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+    "sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+    "sha256": "2ba13b1048d3b591f66ab09860ac6b06368abbf94fbf285e4f5a3d4899d4e4f1",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+    "sha256": "31eeb162d3cff30376fe0f8772c041e4b98a7f634d2d021e7ad5264ad6f32654"
+  },
+  "report_path": "translations/work/Q20261112-arc07_ch103-repair/repairer-completion.json",
+  "frozen": {
+    "source_sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f",
+    "reference_path": "translations/work/Q20261112-arc07_ch103-repair/references.md",
+    "reference_sha256": "e4bee71adac72b06aaa2479b9cd642b941465a023c0f0e1f831f433e716a9f6d",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_path": "translations/work/Q20261112-arc07_ch103-repair/run.json",
+    "run_sha256": "66f7337b6c08420c30babe26a7ecd0b97029c01a40b620124f84ec23299e8c7f",
+    "all_recorded_frozen_hashes_match": true,
+    "profile_01_access": "hashed only; prose not read"
+  },
+  "coverage": {
+    "reading_order": [
+      "frozen reviewer/output profiles, references and run metadata",
+      "complete English input",
+      "complete Japanese source",
+      "changed passages rechecked against Japanese"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          359
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "actual_lines": 359,
+        "nonempty_lines": 180,
+        "header_count": 1,
+        "body_paragraphs_including_wordless_beats": 178,
+        "body_paragraphs_excluding_wordless_beats": 173,
+        "scene_divider_count": 1,
+        "scene_divider_lines": [
+          179
+        ],
+        "wordless_beat_count": 5,
+        "wordless_beat_lines": [
+          27,
+          117,
+          161,
+          233,
+          257
+        ],
+        "wordless_beat_dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          359
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "actual_lines": 359,
+        "nonempty_lines": 180,
+        "header_count": 1,
+        "body_paragraphs_including_wordless_beats": 178,
+        "body_paragraphs_excluding_wordless_beats": 173,
+        "scene_divider_count": 1,
+        "scene_divider_lines": [
+          179
+        ],
+        "wordless_beat_count": 5,
+        "wordless_beat_lines": [
+          27,
+          117,
+          161,
+          233,
+          257
+        ],
+        "wordless_beat_dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "candidate_structure": {
+      "actual_lines": 359,
+      "nonempty_lines": 180,
+      "header_count": 1,
+      "body_paragraphs_including_wordless_beats": 178,
+      "body_paragraphs_excluding_wordless_beats": 173,
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        179
+      ],
+      "wordless_beat_count": 5,
+      "wordless_beat_lines": [
+        27,
+        117,
+        161,
+        233,
+        257
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "changed_passage_recheck_lines": [
+      1,
+      47,
+      69,
+      71,
+      91,
+      109,
+      111,
+      113,
+      159,
+      173,
+      175,
+      185,
+      187,
+      209,
+      211,
+      213,
+      227,
+      231,
+      253,
+      255,
+      267,
+      273,
+      287,
+      295,
+      311,
+      317,
+      327,
+      345,
+      351,
+      353,
+      359
+    ],
+    "wordless_beats_preserved_exactly": true,
+    "scene_divider_preserved": true
+  },
+  "findings": [
+    {
+      "id": "Q103-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "source_excerpt": "第七章１０３　『星の秒読み』",
+      "before": "# Chapter 103 — “Countdown of the Stars”",
+      "after": "# Chapter 103 — Countdown of the Stars",
+      "reason": "Follow the supplied H1 format without enclosing title quotes.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "source_excerpt": "　だが、不十分な『記憶』が理由で周囲に迷惑をかけている自分が、いつまでも不自由な足をそのままにしてはおけないと、歩く練習はずっと続けていたのだ。",
+      "before": "However, feeling that someone who was already causing trouble for those around her due to her incomplete “memories” could not simply leave her impaired legs as they were forever, she had quietly continued practicing her walking all along.",
+      "after": "However, feeling that someone who was already causing trouble for those around her due to her incomplete *memories* could not simply leave her impaired legs as they were forever, she had quietly continued practicing her walking all along.",
+      "reason": "Render conceptual 記憶 brackets as italics.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "source_excerpt": "　故に、部屋を抜け出したレムの目的は、同じ敷地内にある離れ――そこで囚われている各地から集められた『皇太子』、彼らとの接触だった。",
+      "before": "Therefore, Rem’s objective in slipping out of her room was the annex on the same grounds—making contact with the “Crown Princes” gathered from across the land who were imprisoned there.",
+      "after": "Therefore, Rem’s objective in slipping out of her room was the annex on the same grounds—making contact with the *Crown Princes* gathered from across the land who were imprisoned there.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "source_excerpt": "　聞いた話では、『黒髪の皇太子』は反乱の旗頭として祭り上げられていた立場だ。実際にアベルの実子とは考えにくいが、現状の帝国に思うところがあるだろう。",
+      "before": "From what she had heard, the “black-haired Crown Prince” had been propped up as the figurehead of the rebellion. It was hard to imagine they were actually Abel’s biological children, yet they surely had their own thoughts regarding the current state of the Empire.",
+      "after": "From what she had heard, the *black-haired Crown Prince* had been propped up as the figurehead of the rebellion. It was hard to imagine they were actually Abel’s biological children, yet they surely had their own thoughts regarding the current state of the Empire.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          91,
+          91
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          91,
+          91
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          91,
+          91
+        ]
+      },
+      "source_excerpt": "　かなり遠く、その詳細まではレムには知る由もないが、ちょうどこのとき、帝都を守る星型の城壁の頂点に、『雲龍』メゾレイアが降臨し、『精霊喰らい』アラキアが雲を炎で焼き尽くし、モグロ・ハガネそのものである城壁が立ち上がっていた。",
+      "before": "It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the “Cloud Dragon” Mezoreia had descended upon an apex of the star-shaped walls defending the imperial capital, the “Spirit Eater” Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.",
+      "after": "It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the Cloud Dragon Mezoreia had descended upon an apex of the star-shaped walls defending the imperial capital, the Spirit Eater Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "source_excerpt": "「隠し扉……？　いったい、何が」",
+      "before": "“A hidden door…? What on earth could be there?”",
+      "after": "“A hidden door…? What on earth…”",
+      "reason": "Preserve the unfinished spoken question, completed in the following narration.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "source_excerpt": "　あるのか、と頭の中に疑問が生じ、レムはしばしの逡巡に囚われる。",
+      "before": "The question arose in her mind, and Rem was caught in a brief moment of hesitation.",
+      "after": "…could be there? The question arose in her mind, and Rem was caught in a brief moment of hesitation.",
+      "reason": "Restore あるのか in narration, preserving the cross-paragraph question device.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "source_excerpt": "　事前に立てた目標は、離れの『皇太子』との接触だ。そちらの方が明確に、状況を打開する手掛かりが手に入る可能性が高い。",
+      "before": "The goal she had set beforehand was making contact with the “Crown Princes” in the annex. That path clearly carried a higher probability of yielding a clue to break through their predicament.",
+      "after": "The goal she had set beforehand was making contact with the *Crown Princes* in the annex. That path clearly carried a higher probability of yielding a clue to break through their predicament.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "source_excerpt": "　声に込められた切実な響きは、強く強く、我が身を顧みない忠心で満たされている。",
+      "before": "The earnest ring filling that voice was brimming, fiercely and overwhelmingly, with selfless loyalty.",
+      "after": "The earnest ring filling that voice was brimming with strong, strong, selfless loyalty.",
+      "reason": "Restore 強く強く as emphatic repetition rather than two different intensifiers.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "source_excerpt": "　それは確か、このヴォラキア帝国で最強と名高い存在、『九神将』の一人の――。",
+      "before": "Unless she was mistaken, that was the name of one of the “Nine Divine Generals,” renowned as the strongest in this Vollachia Empire—",
+      "after": "Unless she was mistaken, that was the name of one of the Nine Divine Generals, renowned as the strongest in this Vollachia Empire—",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "source_excerpt": "「閣下を、『大災』から、お守りしなくては――」",
+      "before": "“I must protect His Excellency… from the ‘Great Disaster’—”",
+      "after": "“I must protect His Excellency… from the Great Disaster—”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "source_excerpt": "　援軍として西の彼方から現れたセリーナの飛竜隊、『飛竜繰り』の技能を有する一流の飛竜乗りたちの参戦により、戦場の制空圏は一挙にこちら側へ傾いた。",
+      "before": "With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite dragon riders possessing the skill of “Flying Dragon Handling”—air superiority over the battlefield had tilted decisively toward their side in a single stroke.",
+      "after": "With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite dragon riders possessing the skill of *flying dragon taming*—air superiority over the battlefield had tilted decisively toward their side in a single stroke.",
+      "reason": "Apply frozen technique rendering of 飛竜繰りの技能, distinct from practitioner role.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "source_excerpt": "　無論、『雲龍』や『精霊喰らい』の存在を理由に、飛竜乗りの分が悪い戦場もあるが、戦場の全域を支配下に置くまでの必要はない。",
+      "before": "Of course, due to the presence of the “Cloud Dragon” and the “Spirit Eater,” there were battlegrounds where the dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.",
+      "after": "Of course, due to the presence of the Cloud Dragon and the Spirit Eater, there were battlegrounds where the dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          209,
+          209
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          209,
+          209
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          209,
+          209
+        ]
+      },
+      "source_excerpt": "「『黒髪の皇太子』、その話を広めたのはお前だ。そして、その『皇太子』とは絶賛大暴れの真っ最中の、あの集団を率いるもののことではないか？」",
+      "before": "“You were the one who spread the tale of the ‘black-haired Crown Prince.’ And is that ‘Crown Prince’ not the very one leading that group currently running completely wild out there?”",
+      "after": "“You were the one who spread the tale of the *black-haired Crown Prince*. And is that *Crown Prince* not the very one leading that group currently running completely wild out there?”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "source_excerpt": "「つまり、貴様は戦場で乱痴気騒ぎを起こすあれらが、皇帝の落とし胤だと？」",
+      "before": "“In other words, you mean to say those rowdies raising a drunken ruckus on the battlefield are the Emperor’s illegitimate child?”",
+      "after": "“In other words, you mean to say those rowdies raising a wild ruckus on the battlefield are the Emperor’s illegitimate child?”",
+      "reason": "乱痴気騒ぎ describes riotous conduct; drunkenness is not established here.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "source_excerpt": "「いいや、失敬。それは言葉の綾というものだ。『黒髪の皇太子』が、本当に閣下の御子であると私は思っていない。おそらく、閣下に御子はいないからな」",
+      "before": "“No, pardon me. That was merely a figure of speech. I do not believe the ‘black-haired Crown Prince’ is truly His Excellency’s royal child. Because in all likelihood, His Excellency has no children.”",
+      "after": "“No, pardon me. That was merely a figure of speech. I do not believe the *black-haired Crown Prince* is truly His Excellency’s royal child. Because in all likelihood, His Excellency has no children.”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "source_excerpt": "　セリーナはヴォラキアでも有数の上級伯であり、その能力と野心を高く評価しているからこそ、この決戦においても必要な戦力の一つに数えていた。が、アベルの理解できない基準で物事を判断するなら、それも一考の余地ありだ。",
+      "before": "Serina was one of the foremost Counts Palatine in Vollachia, and it was precisely because he thought highly of her ability and ambition that he had counted her among the necessary forces for this decisive battle. Yet if she judged matters by standards incomprehensible to Abel, that assessment might warrant reconsideration.",
+      "after": "Serina was one of the foremost High Countesses in Vollachia, and it was precisely because he thought highly of her ability and ambition that he had counted her among the necessary forces for this decisive battle. Yet if she judged matters by standards incomprehensible to Abel, that assessment might warrant reconsideration.",
+      "reason": "Use frozen High Countess for 上級伯; no palatine jurisdiction is stated.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "source_excerpt": "「冗談ではないが、それは一番大きな根拠というだけだ。閣下が私に誘惑されなかった点は悔しくもあるが、同時に暗示してもいる」",
+      "before": "“I am not joking, though that is merely the most personal piece of evidence to me. While it is vexing that His Excellency was not seduced by me, at the same time it implies something else.”",
+      "after": "“I am not joking, though that is merely the biggest piece of evidence. While it is vexing that His Excellency was not seduced by me, at the same time it implies something else.”",
+      "reason": "一番大きな根拠 is the biggest evidence, not the most personal evidence.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "source_excerpt": "「どういう意図で、お前は『皇太子』の存在をでっち上げた？　この戦いにこちらが勝利したあと、空の玉座に誰を座らせ、帝国をどうするつもりだ？」",
+      "before": "“With what intent did you fabricate the existence of the ‘Crown Prince’? Once our side wins this battle, whom do you intend to seat upon the empty throne, and what do you intend to do with the Empire?”",
+      "after": "“With what intent did you fabricate the existence of the *Crown Prince*? Once our side wins this battle, whom do you intend to seat upon the empty throne, and what do you intend to do with the Empire?”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "source_excerpt": "　――ヴォラキア帝国の行く末を、あの『皇太子』に委ねるつもりか問うている。",
+      "before": "—She was asking whether he intended to entrust the future of the Vollachia Empire to that “Crown Prince.”",
+      "after": "—She was asking whether he intended to entrust the future of the Vollachia Empire to that *Crown Prince*.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "source_excerpt": "「あの『皇太子』が本物……閣下の落とし胤ということではなく、この巨大な内乱を牽引するお前の本命であると考えるからだ。戦後、お前とあの『皇太子』が結ぶなら、帝国の未来を誰に問うべきかは明白じゃないか」",
+      "before": "“Because I believe that ‘Crown Prince’ is the real one… not in the sense of being His Excellency’s illegitimate child, but in the sense of being the true trump card of you, the man driving this massive rebellion. If you and that ‘Crown Prince’ join hands after the war, is it not obvious whom I should ask about the Empire’s future?”",
+      "after": "“Because I believe that *Crown Prince* is the real one… not in the sense of being His Excellency’s illegitimate child, but in the sense of being the true trump card of you, the man driving this massive rebellion. If you and that *Crown Prince* join hands after the war, is it not obvious whom I should ask about the Empire’s future?”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "source_excerpt": "　同時に、自分の顔を覆った面――『認識阻害』の効果があるとはいえ、その効力のあまりの高さに、我が事ながら感心する。",
+      "before": "At the same time, he could not help admiring—even though it was his own doing—the sheer potency of the mask covering his face, despite knowing it carried the effect of “Recognition Inhibition.”",
+      "after": "At the same time, he could not help admiring the sheer potency of the mask covering his own face, despite knowing it carried the effect of *recognition inhibition*.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks. 我が事ながら expresses admiration even in his own case, not an assertion that the mask’s effectiveness was his own doing.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "source_excerpt": "『皇太子』を名乗る存在を擁立し、それに玉座を与えて実権を握る。可能なら、どこかで傀儡の皇帝も弑逆し、改めて自分で玉座を得ることもできるだろう。",
+      "before": "Propping up an entity claiming to be the “Crown Prince,” granting them the throne, and seizing real power behind the scenes. If possible, one could even assassinate the puppet Emperor somewhere down the line and claim the throne for oneself anew.",
+      "after": "Propping up an entity claiming to be the *Crown Prince*, granting them the throne, and seizing real power behind the scenes. If possible, one could even assassinate the puppet Emperor somewhere down the line and claim the throne for oneself anew.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "source_excerpt": "「全てではない。貴様の言う通り、『黒髪の皇太子』の存在を広めたのは、戦場で暴れているあれを見つけ出す目論見だった。ただ、比重が違う」",
+      "before": "“Not entirely. Just as you say, spreading the existence of the ‘black-haired Crown Prince’ was a scheme to flush out that one currently rampaging across the battlefield. Only, the weight of priorities differs.”",
+      "after": "“Not entirely. Just as you say, spreading the existence of the *black-haired Crown Prince* was a scheme to find that one currently rampaging across the battlefield. Only, the weight of priorities differs.”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks. 見つけ出す means find him; it does not state driving him out of concealment.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "source_excerpt": "　セリーナが『皇太子』と呼び、今も西の戦場を荒らしているだろう人物。",
+      "before": "The person whom Serina called the “Crown Prince,” and who was surely tearing up the western battlefield even now.",
+      "after": "The person whom Serina called the *Crown Prince*, and who was surely tearing up the western battlefield even now.",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "source_excerpt": "　――否、それは憎悪と、そう言い換えた方が適切かもしれない激情だった。",
+      "before": "—No, it was a fierce passion that might more aptly be called hatred.",
+      "after": "—No, it was a violent emotion that might more aptly be called hatred.",
+      "reason": "激情 is violent emotion here, reclassified as hatred; passion violates the frozen false-friends entry.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "source_excerpt": "「いやー、こうまで歓迎されるだなんて思いませんでした。ぼかぁ、人気者ですねえ」",
+      "before": "“Man oh man, I never expected to receive quite this warm a welcome. I sure am popular, aren’t I?”",
+      "after": "“Man oh man, I never expected to receive quite this warm a welcome. Myself, I… sure am popular, aren’t I?”",
+      "reason": "Restore frozen “Myself, I…” for source-marked ぼかぁ.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          345,
+          345
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          345,
+          345
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          345,
+          345
+        ]
+      },
+      "source_excerpt": "「あーれれ、ひどい言われようだなぁ。ぼかぁ、傷付きましたよ？」",
+      "before": "“Oh my, what a harsh way to put it. You really hurt my feelings, you know?”",
+      "after": "“Oh my, what a harsh way to put it. Myself, I… am hurt, you know?”",
+      "reason": "Restore ぼかぁ self-reference; 傷付きました does not explicitly assign a second-person agent.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "source_excerpt": "「何故、お前がここにいる？　お前は『星詠み』の――」",
+      "before": "“Why are you here? You are the ‘Stargazer’—”",
+      "after": "“Why are you here? You are the *Stargazer*—”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          353,
+          353
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          353,
+          353
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          353,
+          353
+        ]
+      },
+      "source_excerpt": "「――ウビルク、ですよ。お見知りおきを、ドラクロイ上級伯。もっとも」",
+      "before": "“—Ubilluk, at your service. Please remember the name, Countess Palatine Dracroy. Though, of course…”",
+      "after": "“—Ubilluk, at your service. Please remember the name, High Countess Dracroy. Though, of course…”",
+      "reason": "Use frozen High Countess for 上級伯, without palatine jurisdiction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q103-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch103_jp.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/draft.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "source_excerpt": "「――『大災』のあとでも、あなたが生き残っていたらの話ですけーどね？」",
+      "before": "“—That is only assuming you are still alive *after* the ‘Great Disaster,’ thooough?”",
+      "after": "“—That is only assuming you are still alive *after* the Great Disaster, thooough?”",
+      "reason": "Apply source-bracket typography: conceptual labels italicized; named titles/events roman, without added quote marks.",
+      "resolution": "corrected_in_candidate"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch103-repair --normalize",
+    "invocations": [
+      {
+        "exit_code": 0,
+        "result": {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        },
+        "scope": "initial stage1 before final L273 meaning correction"
+      },
+      {
+        "exit_code": 0,
+        "result": {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        },
+        "scope": "final stage1 bytes"
+      }
+    ],
+    "staging": "Copied candidate to temporary reviewed.md; ran normalize/check; synchronized reviewed.md bytes back to repair-stage1.md; removed reviewed.md.",
+    "final_normalization_changed_bytes": false,
+    "temporary_reviewed_removed": true
+  },
+  "verification_scope": {
+    "semantic": "Full English-first reading followed by complete Japanese paragraph comparison by this repairer; all edited paragraphs rechecked against Japanese.",
+    "mechanical": "Line and paragraph positions, divider, wordless-beat dash counts, frozen hashes, immutable input hash and tool-reported blocking checks.",
+    "acceptance_performed": false,
+    "commits_created": false,
+    "shared_references_modified": false,
+    "independent_review_performed": false
+  },
+  "limitations": [
+    "The mechanical command explicitly does not measure semantic accuracy and returned an empty checks list.",
+    "This report attests only this repairer’s work; a separate fresh reviewer has not yet reviewed these exact candidate bytes.",
+    "Provider telemetry was unavailable; configured model and effort are reported from the supplied runtime configuration."
+  ]
+}

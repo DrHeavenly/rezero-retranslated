@@ -1,0 +1,615 @@
+{
+  "schema": 1,
+  "worker": "q102_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null,
+    "token_usage_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+    "sha256": "8a19b1c84dbc2c0274647adf19bcae186464fe33c4955cc4bde8e6af3f945cc9"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+    "sha256": "64508bf052de63c35ceccf340a7dc14be541829ac64af6a54fb6dffd4e12af08",
+    "required_sha256_verified": true
+  },
+  "final_output": {
+    "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+    "sha256": "b276eb88e03b2e8aa5d9c59a07b21566a1a63e890d695f45191657a84644be95"
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch102-repair/run.json",
+      "sha256": "e7181cd83c1d787f6b704b6eb9396f005f211f2c7abf092720426dc846737412"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch102-repair/references.md",
+      "sha256": "c78e3f40d62db81cd57bd97f1836bf0e79f732288599ea204f29b6fe4841a1c3",
+      "matches_run": true
+    },
+    "profiles": [
+      {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "matches_run": true,
+        "content_read": false
+      },
+      {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run": true,
+        "content_read": true
+      },
+      {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run": true,
+        "content_read": true
+      }
+    ]
+  },
+  "coverage": {
+    "method": "Complete English read first, followed by complete Japanese comparison with the English; no original draft or repairer findings read. Only repairer reference_proposals inspected after independent comparison. All changed passages then rechecked against source and output profile.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+      "line_ranges": [
+        [
+          1,
+          251
+        ],
+        [
+          252,
+          501
+        ]
+      ],
+      "total_lines": 501,
+      "nonblank_blocks": 251,
+      "body_paragraphs_including_dialogue_and_wordless_beats": 247,
+      "scene_dividers": 3,
+      "headings": 1
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          350
+        ],
+        [
+          351,
+          501
+        ]
+      ],
+      "total_lines": 501,
+      "nonblank_blocks": 251,
+      "body_paragraphs_including_dialogue_and_wordless_beats": 247,
+      "scene_dividers": 3,
+      "headings": 1,
+      "all_source_paragraphs_compared": true
+    },
+    "inspection_dimensions": [
+      "omissions and additions",
+      "meaning",
+      "speaker and agency",
+      "withheld identities and uncertainty",
+      "voice and literary devices",
+      "paragraphs, scene divisions and wordless dash counts"
+    ],
+    "changed_passages_rechecked": true,
+    "wordless_beat_source_lines": [
+      237,
+      327,
+      343,
+      469,
+      491
+    ],
+    "wordless_beat_output_lines": [
+      237,
+      327,
+      343,
+      469,
+      491
+    ],
+    "wordless_beat_total": 5,
+    "scene_divider_source_lines": [
+      99,
+      181,
+      431
+    ],
+    "scene_divider_output_lines": [
+      99,
+      181,
+      431
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q102-V001",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "source_text": "第七章１０２　『覚悟の壁』",
+      "before": "# Chapter 102 — “The Wall of Resolve”",
+      "after": "# Chapter 102 — The Wall of Resolve",
+      "reason": "Output profile requires the chapter title in the H1 without quotation wrappers.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V002",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "source_text": "　ひたすら『当然』を突き詰めた結果、思いつく抜け穴を全部潰し、取り得る手段は可能な限り網羅し、できるだけ物事を悲観的に考えて失策を減らしておく。",
+      "before": "As a result of single-mindedly pursuing what was “natural,” he crushed every loophole he could think of, covered as many possible measures as he could, and thought about things as pessimistically as possible to minimize blunders.",
+      "after": "As a result of single-mindedly pursuing what was *natural*, he crushed every loophole he could think of, covered as many possible measures as he could, and thought about things as pessimistically as possible to minimize blunders.",
+      "reason": "Conceptual source emphasis 『当然』 takes italics under the output profile.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V003",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "source_text": "　前述の通り、トッドは自分が『特別』だとはまるで考えていないが、あの男はそこのところのタガが外れている。――凡庸なのに、異常だった。",
+      "before": "As mentioned before, Todd did not think of himself as “special” in the slightest, yet that man had a screw loose in that department. —Despite being mediocre, he was abnormal.",
+      "after": "As mentioned before, Todd did not think of himself as *special* in the slightest, yet that man had a screw loose in that department. —Despite being mediocre, he was abnormal.",
+      "reason": "Conceptual source emphasis 『特別』 takes italics.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V004",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "source_text": "　正直、堅固な防壁と一騎当千の『九神将』たちを抱えながら、帝国軍が数だけが取り柄の叛徒に食い下がられている最大の理由はそれだとトッドは考えていた。",
+      "before": "Frankly, Todd believed that was the single greatest reason why the Imperial Army, despite possessing stout defensive walls and the peerless “Nine Divine Generals,” was being doggedly matched by rebels whose only merit was numbers.",
+      "after": "Frankly, Todd believed that was the single greatest reason why the Imperial Army, despite possessing stout defensive walls and the peerless Nine Divine Generals, was being doggedly matched by rebels whose only merit was numbers.",
+      "reason": "The supplied proper title inside 『』 is roman Title Case, without quotation wrappers.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V005",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "source_text": "　そういう意味で、この戦いの流れを決める役割を負っているのが、戦場で『血管』の立場に徹している、最優先で排除すべき敵なのだ。",
+      "before": "In that sense, the ones bearing the role that decided the flow of this battle were the enemies thoroughly serving as “blood vessels” on the battlefield, who had to be eliminated with top priority.",
+      "after": "In that sense, the ones bearing the role that decided the flow of this battle were the enemies thoroughly serving as *blood vessels* on the battlefield, who had to be eliminated with top priority.",
+      "reason": "The conceptual metaphor 『血管』 takes italics.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V006",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "source_text": "　相対する三者の顔ぶれは先に並べた通りだが、この三人のいずれがトッドの警戒する『血管』に当たるのか、確証らしい確証は皆無。",
+      "before": "The three facing him were as listed earlier, yet he had zero hard proof as to which of the three corresponded to the “blood vessel” he was wary of.",
+      "after": "The three facing him were as listed earlier, yet he had zero hard proof as to which of the three corresponded to the *blood vessel* he was wary of.",
+      "reason": "The repeated conceptual metaphor 『血管』 takes italics.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V007",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "source_text": "　見た目は十代前半、『飛竜将』マデリン・エッシャルトも外見はそう変わらないが、一目で生き物としての次元が違うとわかる彼女と違い、女児はどちらも人間だろう。",
+      "before": "They looked to be in their early teens; the “Flying Dragon General” Madelline Eschart did not look much different in outward appearance, yet unlike her—who could be recognized at a glance as a creature of a different dimension—both girls were presumably human.",
+      "after": "They looked to be in their early teens; the Flying Dragon General Madelline Eschart did not look much different in outward appearance, yet unlike her—who could be recognized at a glance as a creature of a different dimension—both girls were presumably human.",
+      "reason": "Proper title inside 『』 is roman Title Case, without quotation wrappers.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V008",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "source_text": "　一方、真正面からトッドと言葉を交わす優男――彼も戦士の面構えではないが、現状、トッドの想定する『血管』の印象に最も近いのは彼だ。",
+      "before": "Meanwhile, the gentle-featured man trading words squarely with Todd—he did not have the face of a warrior either, yet at present, he came closest to Todd’s image of the “blood vessel.”",
+      "after": "Meanwhile, the gentle-featured man trading words squarely with Todd—he did not have the face of a warrior either, yet at present, he came closest to Todd’s image of the *blood vessel*.",
+      "reason": "The repeated conceptual metaphor 『血管』 takes italics; terminal punctuation remains outside the emphasis.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V009",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "source_text": "『言霊の加護』を用い、この帝都攻防戦の戦域を支配する。",
+      "before": "Using the “Divine Protection of Soul Language” to dominate the combat zone of this battle for the imperial capital.",
+      "after": "Using the Divine Protection of Soul Language to dominate the combat zone of this battle for the imperial capital.",
+      "reason": "The supplied named ability is roman Title Case, without quotation wrappers.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V010",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "source_text": "『言霊の加護』の力と、オットーの聴覚をペトラの陽魔法で拡大する合わせ技――刻一刻と変わる戦場の形勢や布陣を把握し、現在進行形で情報を提供し続ける。",
+      "before": "The combined technique of the power of the “Divine Protection of Soul Language” and amplifying Otto’s hearing with Petra’s Yang magic—grasping the ever-changing situation and formations of the battlefield moment by moment, and continuously providing intelligence in real time.",
+      "after": "The combined technique of the power of the Divine Protection of Soul Language and amplifying Otto’s hearing with Petra’s Yang magic—grasping the ever-changing situation and formations of the battlefield moment by moment, and continuously providing intelligence in real time.",
+      "reason": "The repeated named ability is roman Title Case, without quotation wrappers.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V011",
+      "category": "meaning_precision",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "source_text": "「必要なのは、ナツキさんとレムさんを連れ帰る結果だけ。……あと、犠牲なしで」",
+      "before": "“All we need is the result of bringing Natsuki-san and Rem-san back. …And with zero casualties among our own.”",
+      "after": "“All we need is the result of bringing Natsuki-san and Rem-san back. …And without losing anyone on our side.”",
+      "reason": "犠牲なし concerns losing people; casualty can include wounds. L301 explicitly accepts injuries provided all three survive, so use unambiguous loss-of-life wording.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V012",
+      "category": "meaning_precision",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          123,
+          123
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          123,
+          123
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          123,
+          123
+        ]
+      },
+      "source_text": "　スバルとレムを連れ帰るため、身内に犠牲が出ては本末転倒。",
+      "before": "To suffer casualties among their own group in order to bring Subaru and Rem back would defeat the entire purpose.",
+      "after": "To lose someone from their own group in order to bring Subaru and Rem back would defeat the entire purpose.",
+      "reason": "身内に犠牲が出て refers to a life sacrificed, consistent with L121 and the explicit acceptance of injuries at L301.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V013",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          239,
+          239
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          239,
+          239
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          239,
+          239
+        ]
+      },
+      "source_text": "　指先から放たれた白光、それは飛び込んでくる男――ではなく、その斜め後ろの地面に向かっていく。それは不自然にならない程度に偽装された、『七番』の仕掛け。",
+      "before": "The white light loosed from her fingertip headed not for the lunging man—but toward the ground diagonally behind him. Camouflaged just enough not to look unnatural, that was the trap at “Number Seven.”",
+      "after": "The white light loosed from her fingertip headed not for the lunging man—but toward the ground diagonally behind him. Camouflaged just enough not to look unnatural, that was the trap at *Number Seven*.",
+      "reason": "The bracketed trap designation 『七番』 is a conceptual label, not spoken quotation.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    },
+    {
+      "id": "Q102-V014",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/repair-stage1.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch102-repair/reviewed.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "source_text": "『チャンネル』とやらを開いて索敵するオットーと、それを補佐するペトラが狙われたときのため、用意しておいた十個の罠。",
+      "before": "Ten traps they had prepared in advance in case Otto, who opened what he called “channels” to scout for enemies, and Petra, who assisted him, were targeted.",
+      "after": "Ten traps they had prepared in advance in case Otto, who opened what he called *channels* to scout for enemies, and Petra, who assisted him, were targeted.",
+      "reason": "The source conceptual label 『チャンネル』 takes italics.",
+      "resolution": "corrected; rechecked against Japanese source and frozen output profile"
+    }
+  ],
+  "finding_count": 14,
+  "reference_proposals": [
+    {
+      "id": "Q102-VP001",
+      "term": "青龍刀",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch102_jp.md",
+        "lines": [
+          481,
+          481
+        ]
+      },
+      "proposed_rendering": "broadsword",
+      "scope": "Generic weapon-type rendering for Al in chapter 102; do not infer a proper weapon name.",
+      "reason": "The source uses an unbracketed weapon-type noun. Broadsword preserves the generic designation; Blue Dragon Sword would misleadingly suggest a named weapon. No external canonical claim is made.",
+      "relation_to_repairer_proposal": "Independently found candidate rendering acceptable; supports Q102-P001 after post-comparison inspection of its reference_proposals field.",
+      "status": "proposed_for_coordinator_reconciliation",
+      "shared_files_edited": false
+    }
+  ],
+  "repairer_proposal_dispositions": [
+    {
+      "id": "Q102-P001",
+      "disposition": "supported",
+      "review_proposal_id": "Q102-VP001",
+      "reason": "Source L481 supports a generic weapon type; retain broadsword in this candidate. Any durable shared terminology decision remains with the coordinator."
+    }
+  ],
+  "reference_proposal_count": 1,
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch102-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "post_check_output_sha256": "b276eb88e03b2e8aa5d9c59a07b21566a1a63e890d695f45191657a84644be95",
+    "additional_direct_checks": {
+      "source_hash_matches_run": true,
+      "input_hash_matches_assignment": true,
+      "frozen_reference_and_profile_hashes_match_run": true,
+      "line_count": 501,
+      "nonblank_block_count": 251,
+      "paragraph_alignment_preserved": true,
+      "scene_divider_positions_match": true,
+      "wordless_beat_positions_and_four_dash_counts_match": true,
+      "all_recorded_after_passages_match_final_bytes": true
+    }
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checks do not measure semantic accuracy; the semantic disposition rests on this complete-source bilingual review.",
+    "No independent backend model, effort, or token telemetry is available; requested configuration and runtime model information are recorded without invented telemetry.",
+    "Shared terminology proposal requires coordinator reconciliation; no glossary, acceptance record, final chapter, or provenance attestation was written."
+  ]
+}

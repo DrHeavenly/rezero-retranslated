@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    {
+      "id": "Q102-P001",
+      "decision": "approved_scoped",
+      "term": "青龍刀 → broadsword",
+      "basis": "Both repairer and separate fresh complete-source reviewer support the generic weapon-type reading; no conflicting canonical record found. Preserve ordinary lowercase rather than inventing a proper weapon name.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    },
+    {
+      "id": "Q102-VP001",
+      "decision": "approved_scoped",
+      "term": "青龍刀 → broadsword",
+      "basis": "Both repairer and separate fresh complete-source reviewer support the generic weapon-type reading; no conflicting canonical record found. Preserve ordinary lowercase rather than inventing a proper weapon name.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

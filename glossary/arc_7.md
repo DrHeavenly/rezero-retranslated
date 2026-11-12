@@ -213,3 +213,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **ムルキア・ヴォラキア → Mulkia Vollachia**, **ヴィヴァ → Viva**, **グッダ・ディアルモ → Gudda Dialmo** — retained source-compatible project spellings in ch. 98, supported by separate complete-source review; no external canonical Latin spelling is claimed. Preserve the source’s naming scope.
 - **腑分け → Dissector**, **大敗帝 → Emperor of Great Defeat**, **虎狩 → Tiger Hunter** — the source-local epithets in ch. 98. Follow the output profile for proper titles.
 - Ch. 98 roster spellings: **ヒアイン → Hiain**, **ヴァイツ → Weitz**, **イドラ → Idra**, **オーソン → Orson**, **ヌル → Null**, **レックス → Rex**, **ミルザック → Milzac**, **カシュー → Cashew**, **モイゾ → Moizo**, **ディロイ → Diloy**, **クリグキン → Krigkin**, **コドロー → Codrow**, **フェンメル → Fenmel**, **ジョズロ → Jozro**. Retain these source-compatible project forms, checked by the repairer and separate complete-source reviewer. **Idra** agrees with the existing global **Idra Missanga** record; do not supply that surname before the source does. Targeted shared-index search found no conflicting records for the other names; no external canonical spelling is claimed.
+
+## Quality rollout: ch 102 (settled 2026-11-12)
+
+- **青龍刀 → broadsword** — generic weapon type for Al in ch. 102, supported by the repairer and separate complete-source reviewer (Q102-P001 / Q102-VP001). Use ordinary roman lowercase; do not turn it into a proper weapon name such as Blue Dragon Sword. No external canonical English naming is claimed.

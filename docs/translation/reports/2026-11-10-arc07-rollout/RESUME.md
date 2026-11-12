@@ -4,11 +4,11 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Resumed by user instruction on November 12, 2026. Waves 095–100 are complete with separate fresh reviews, reference reconciliation, checks and saved-repair application. Next wave: 101/102/103. See state.json for active task links and exact phases. The prior stopping checkpoint remains the last completed validation.**
+**Resumed by user instruction on November 12, 2026. Waves 095–103 are complete with separate fresh reviews, reference reconciliation, checks and saved-repair application. Next wave: 104/105/106. See state.json for active task links and exact phases. checkpoint-validation.json records the latest completed-wave validation.**
 
-**50 of 116 main identities improved (43.1%); 66 remain.** Four fresh production translations: **042, 056B, 057, 086**. 46 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
+**53 of 116 main identities improved (45.7%); 63 remain.** Four fresh production translations: **042, 056B, 057, 086**. 49 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 102, 103**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
 
-Latest completed wave: **098/099/100**. Next wave: **101/102/103**, subject to source/baseline hash verification. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 50 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
+Latest completed wave: **101/102/103**. Next wave: **104/105/106**, subject to source/baseline hash verification. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 53 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
 
 The previous session completed 082–094 (086 was already complete) in four waves: 082/083/084, 085/087/088, 089/090/091, 092/093/094. Q082-P001 distinguishes technique “flying dragon taming” from practitioner role “Flying Dragon Tamer”; Q094-P001 scopes Utakata’s “Zu” to Zikr. Both glossary decisions already matched reviewed bytes; frozen packets remain unchanged. The 082 repairer finding-description limitation is preserved in coordinator-evidence-note.json; the separate full-source review verified the exact final candidate. The 089 reviewer records apparent source textual slips at line 335 and retains the contextual reading without changing the raw.
 
@@ -17,6 +17,8 @@ The current 056B receipt points to Q20261110-arc07_ch056b-name-revision (canonic
 November 12 wave 095–097: 32/21/15 repair findings, followed by separate complete-source reviews with 1/0/2 further corrections. No unresolved issues. Q096-P001 / Q096-VP001 settled **魔晶砲 → Magic Crystal Cannon** in glossary/arc_7.md; reviewed bytes already matched, so frozen packets and candidates remained unchanged.
 
 Wave 098–100: 11/33/19 repair findings, followed by separate complete-source reviews with 2/4/2 further corrections. No unresolved issues. Flow Method, Magical Excitation, and chapter 98 names/epithets/roster retained as scoped project forms after shared-index reconciliation; Idra agrees with the global record. Reviewed bytes already match all settled forms; frozen packets remain unchanged.
+
+Wave 101–103: 11/6/31 repair findings and 3/14/5 further fresh-review corrections; zero unresolved issues. Q102-P001 / Q102-VP001 settled generic **青龍刀 → broadsword** for Al. Reviewed bytes already matched; frozen packets were not changed.
 
 ## Operating decisions
 

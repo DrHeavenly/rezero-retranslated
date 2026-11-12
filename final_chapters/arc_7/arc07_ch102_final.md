@@ -1,10 +1,10 @@
-# Chapter 102 — “The Wall of Resolve”
+# Chapter 102 — The Wall of Resolve
 
 —Todd Fang did not consider himself particularly cautious or meticulous.
 
-As a result of single-mindedly pursuing what was “natural,” he crushed every loophole he could think of, covered as many possible measures as he could, and thought about things as pessimistically as possible to minimize blunders.
+As a result of single-mindedly pursuing what was *natural*, he crushed every loophole he could think of, covered as many possible measures as he could, and thought about things as pessimistically as possible to minimize blunders.
 
-Even after doing all that, if an opponent had prepared a strategy, action, or trump card beyond the reach of his imagination, he would probably be helplessness itself and get taken out anticlimactically.
+Even after doing all that, if an opponent had prepared a strategy, action, or trump card beyond the reach of his imagination, he would probably be utterly helpless and get taken out anticlimactically.
 
 He understood that much was the compromise between his innate abilities and reality.
 
@@ -20,7 +20,7 @@ His streak of bad luck had started when he was assigned to the detachment dispat
 
 The man and woman who had come washing down the river near their encampment—setting the woman aside, it was fair to say the man was the trigger for every single piece of misfortune that had befallen Todd up to today.
 
-As mentioned before, Todd did not think of himself as “special” in the slightest, yet that man had a screw loose in that department. —Despite being mediocre, he was abnormal.
+As mentioned before, Todd did not think of himself as *special* in the slightest, yet that man had a screw loose in that department. —Despite being mediocre, he was abnormal.
 
 They had exchanged few words and been in contact for only a short time, yet the man himself had zero self-awareness of that fact.
 
@@ -54,27 +54,27 @@ Originally, Todd had left his post and infiltrated enemy lines to dispose of an 
 
 In a group battle on this massive a scale, the accurate handling of intelligence was a lifeline.
 
-Frankly, Todd believed that was the single greatest reason why the Imperial Army, despite possessing stout defensive walls and the peerless “Nine Divine Generals,” was being doggedly matched by rebels whose only merit was numbers.
+Frankly, Todd believed that was the single greatest reason why the Imperial Army, despite possessing stout defensive walls and the peerless Nine Divine Generals, was being doggedly matched by rebels whose only merit was numbers.
 
 Put in terms of the human body, a group’s commander was the head or the heart. Crushing either would be fatal, which was why everyone naturally tried to guard them. Yet no matter how hard the head or heart exerted itself, the body could not stand if the vessels circulating flowing blood failed to function.
 
-In that sense, the ones bearing the role that decided the flow of this battle were the enemies thoroughly serving as “blood vessels” on the battlefield, who had to be eliminated with top priority.
+In that sense, the ones bearing the role that decided the flow of this battle were the enemies thoroughly serving as *blood vessels* on the battlefield, who had to be eliminated with top priority.
 
 “It’d be easy to say ‘Even women and children on a battlefield are fair game,’ but that’d make things way too harsh for the residents of the imperial capital. Besides, that’s a bit too convenient, isn’t it?”
 
 Exchanging words he ought not to have bothered exchanging, Todd sized up his opponents.
 
-The three facing him were as listed earlier, yet he had zero hard proof as to which of the three corresponded to the “blood vessel” he was wary of.
+The three facing him were as listed earlier, yet he had zero hard proof as to which of the three corresponded to the *blood vessel* he was wary of.
 
 The ones who looked visibly out of place on a battlefield were the two still-young girls.
 
-They looked to be in their early teens; the “Flying Dragon General” Madelline Eschart did not look much different in outward appearance, yet unlike her—who could be recognized at a glance as a creature of a different dimension—both girls were presumably human.
+They looked to be in their early teens; the Flying Dragon General Madelline Eschart did not look much different in outward appearance, yet unlike her—who could be recognized at a glance as a creature of a different dimension—both girls were presumably human.
 
 However, the very fact that beings who ought not to be here were present served as a factor making him suspect that the girls were beings who *had* to be here.
 
 “If you were just non-combatants left behind on the battlefield, that logic of yours might fly, pal. But I don’t consider anyone doing work on a battlefield a non-combatant.”
 
-Meanwhile, the gentle-featured man trading words squarely with Todd—he did not have the face of a warrior either, yet at present, he came closest to Todd’s image of the “blood vessel.”
+Meanwhile, the gentle-featured man trading words squarely with Todd—he did not have the face of a warrior either, yet at present, he came closest to Todd’s image of the *blood vessel*.
 
 In terms of physical powerlessness, his aura was not much different from the girls’, yet there was something off about his eyes. Behind his slender face hid a shrewd glint, the kind that would casually use his own life as a tool.
 
@@ -104,11 +104,11 @@ The fact that Natsuki Subaru and Rem had vanished without a trace, landing them 
 
 What Petra had chided him for just moments ago was also a matter demanding deep reflection.
 
-Using the “Divine Protection of Soul Language” to dominate the combat zone of this battle for the imperial capital.
+Using the Divine Protection of Soul Language to dominate the combat zone of this battle for the imperial capital.
 
 That policy, which he had declared with grand bravado and carried out with Petra’s help, had completely transformed the tide of the battlefield, setting aside any bias or conceit.
 
-The combined technique of the power of the “Divine Protection of Soul Language” and amplifying Otto’s hearing with Petra’s Yang magic—grasping the ever-changing situation and formations of the battlefield moment by moment, and continuously providing intelligence in real time.
+The combined technique of the power of the Divine Protection of Soul Language and amplifying Otto’s hearing with Petra’s Yang magic—grasping the ever-changing situation and formations of the battlefield moment by moment, and continuously providing intelligence in real time.
 
 Of course, gathered intelligence would be a wasted treasure if it could not be utilized accurately, yet setting his personality aside, in terms of ability Abel had met Otto’s expectations and wielded it brilliantly.
 
@@ -118,9 +118,9 @@ In any case, nothing that happened inside the Vollachia Empire could be leaked t
 
 Had this taken place inside the Kingdom of Lugunica, it might have been worth publicizing openly, yet recognition for achievements in the Empire was nothing more than an unnecessary danger. Therefore, recognition was secondary.
 
-“All we need is the result of bringing Natsuki-san and Rem-san back. …And with zero casualties among our own.”
+“All we need is the result of bringing Natsuki-san and Rem-san back. …And without losing anyone on our side.”
 
-To suffer casualties among their own group in order to bring Subaru and Rem back would defeat the entire purpose.
+To lose someone from their own group in order to bring Subaru and Rem back would defeat the entire purpose.
 
 That was the bare minimum premise of this journey, and at the same time the ultimate premise. —No, to be precise, it should be called the *only* premise, not the ultimate one.
 
@@ -236,7 +236,7 @@ Even so, that was enough.
 
 “————”
 
-The white light loosed from her fingertip headed not for the lunging man—but toward the ground diagonally behind him. Camouflaged just enough not to look unnatural, that was the trap at “Number Seven.”
+The white light loosed from her fingertip headed not for the lunging man—but toward the ground diagonally behind him. Camouflaged just enough not to look unnatural, that was the trap at *Number Seven*.
 
 Inflicting a burn on the man was not the goal. —The aim was to ignite what had been planted there.
 
@@ -244,7 +244,7 @@ Inflicting a burn on the man was not the goal. —The aim was to ignite what had
 
 Otto’s specialty: a ground trap using fire magic stones.
 
-Ten traps they had prepared in advance in case Otto, who opened what he called “channels” to scout for enemies, and Petra, who assisted him, were targeted.
+Ten traps they had prepared in advance in case Otto, who opened what he called *channels* to scout for enemies, and Petra, who assisted him, were targeted.
 
 Because of the limited amount of magic stones they could carry and the fact that they had been moving around while scouting, it could not be called a flawless setup. Even so, the almost spitefully thorough preparation of Otto—who had said, “We never know what might come in handy”—bared its fangs, and the ground exploded behind the man.
 
@@ -266,7 +266,7 @@ The blonde girl, not much different in height from Petra, nonetheless slashed in
 
 His attention cleanly diverted, the man clicked his tongue, twisted his wrist, and deflected Medium’s blow on the fly with his axe. Having weathered each other’s opening strikes, it looked as though they would reset—
 
-“Not done yet! Not done yet! Not done yeeeet!!”
+“Not done yet! Not done yet! Not done-done-done!!”
 
 Or so one might have thought, yet Medium was not taking such a timid stance at all.
 
@@ -406,7 +406,7 @@ Only, what she could declare with absolute certainty was—
 
 “I hate you!”
 
-“I’m of the exact same opinion!”
+“Same here!”
 
 Clenching her small fists tight, Petra shouted, and in answer to her cry a small shadow flew.
 
@@ -436,7 +436,7 @@ Strictly speaking, Medium did think about all sorts of things.
 
 She was always worried about her big brother Flop O’Connell, and at the same time she trusted him completely. Hearing that he had been taken away from the walled city had filled her with enough shock and worry to nearly burst her chest, yet her own body had shrunk too, and if her brother found out about that, he would surely be in a frantic tizzy himself.
 
-So she figured their worry and their trust canceled each other out evenly.
+So she figured they were even when it came to worrying about and trusting each other.
 
 “Sister of mine! It seems we pull much better answers when we think with our hearts rather than our heads. You especially have that kind of air about you, so you would do well to remember it!”
 
@@ -478,13 +478,13 @@ Catching a faint scent of steel in her nose, Medium let out a small breath.
 
 As Medium murmured that the way her brother taught her had saved her skin yet again, the person who had deflected the axe meant to take her life answered her.
 
-What had been swung was a Blue Dragon Sword equipped with a blade just as thick as the deflected axe—and gripping it was a person of utterly peculiar, and in Medium’s book highly rated, appearance.
+What had been swung was a broadsword equipped with a blade just as thick as the deflected axe—and gripping it was a person of utterly peculiar, and in Medium’s book highly rated, appearance.
 
 “And you are, pal…?”
 
 Looking at the figure who had stepped between them, the man who had been denied a sure kill on Medium moved his lips in displeasure.
 
-To that man, the intruder—a one-armed drifter hiding his face beneath a jet-black helmet—tossed out, “Sorry to butt in right when you were on a roll, buddy,” and continued,
+To that man, the intruder—a one-armed drifter hiding his face beneath a jet-black helmet—tossed out, “Sorry to butt in right when you were on a roll,” and continued,
 
 “I was wonderin’ where things were dicey as hell, and turns out the darkest place really is right under the candle. Man, not bein’ able to see an inch ahead ’cause of the dark is seriously a pain.”
 

@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "worker": "q103_review",
+  "role": "independent-full-source-reviewer",
+  "completed_utc": "2026-11-12T20:09:07.567391+00:00",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "provider_reported_model": null,
+    "provider_reported_effort": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch103_jp.md",
+    "sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f"
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+    "sha256": "31eeb162d3cff30376fe0f8772c041e4b98a7f634d2d021e7ad5264ad6f32654",
+    "expected_sha256": "31eeb162d3cff30376fe0f8772c041e4b98a7f634d2d021e7ad5264ad6f32654",
+    "hash_verified": true
+  },
+  "final_output": {
+    "path": "./translations/work/Q20261112-arc07_ch103-repair/reviewed.md",
+    "sha256": "5bb9e4f98e0b3e4a9b7dc06be32d501146c3fe11d1e535d3d790d852daf2bad4"
+  },
+  "frozen_inputs": {
+    "run_path": "./translations/work/Q20261112-arc07_ch103-repair/run.json",
+    "run_sha256": "66f7337b6c08420c30babe26a7ecd0b97029c01a40b620124f84ec23299e8c7f",
+    "reference_path": "./translations/work/Q20261112-arc07_ch103-repair/references.md",
+    "reference_sha256": "e4bee71adac72b06aaa2479b9cd642b941465a023c0f0e1f831f433e716a9f6d",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "hashes_match_run_manifest": true,
+    "writer_profile_content_read": false
+  },
+  "coverage": {
+    "sequence": [
+      "read permitted reviewer/output profiles, frozen references and run manifest",
+      "read complete English candidate before any Japanese prose",
+      "compare complete Japanese source with English candidate paragraph by paragraph",
+      "inspect only repairer-completion.json reference_proposals after independent comparison",
+      "make localized corrections and recheck all five against Japanese",
+      "run mechanical check with normalization and verify final output hash"
+    ],
+    "english_first": {
+      "path": "./translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          359
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "lines": 359,
+        "nonempty_units": 180,
+        "body_units_including_divider": 179,
+        "prose_and_dialogue_units": 178,
+        "title_units": 1,
+        "divider_units": 1,
+        "isolated_wordless_beats": 5,
+        "unicode_characters": 23195,
+        "bytes": 23731
+      }
+    },
+    "full_japanese_comparison": {
+      "path": "./raws_jp/arc_7/arc07_ch103_jp.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          359
+        ]
+      ],
+      "body_unit_range": [
+        1,
+        179
+      ],
+      "complete": true,
+      "totals": {
+        "lines": 359,
+        "nonempty_units": 180,
+        "body_units_including_divider": 179,
+        "prose_and_dialogue_units": 178,
+        "title_units": 1,
+        "divider_units": 1,
+        "isolated_wordless_beats": 5,
+        "unicode_characters": 8356,
+        "bytes": 24350
+      }
+    },
+    "final_output_totals": {
+      "lines": 359,
+      "nonempty_units": 180,
+      "body_units_including_divider": 179,
+      "prose_and_dialogue_units": 178,
+      "title_units": 1,
+      "divider_units": 1,
+      "isolated_wordless_beats": 5,
+      "unicode_characters": 23168,
+      "bytes": 23702
+    },
+    "changed_passages_rechecked_source_lines": [
+      43,
+      131,
+      143,
+      243,
+      267
+    ],
+    "review_dimensions": [
+      "omissions and additions",
+      "meaning",
+      "speakers and agency",
+      "identity withholding and ambiguity",
+      "voice and literary devices",
+      "paragraphs, scene break, wordless beats and dash counts"
+    ],
+    "bounded_reads_untruncated": true
+  },
+  "findings": [
+    {
+      "id": "Q103-V001",
+      "source_location": "raws_jp/arc_7/arc07_ch103_jp.md:43",
+      "input_location": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md:43",
+      "output_location": "translations/work/Q20261112-arc07_ch103-repair/reviewed.md:43",
+      "before": "I had intended to prepare for an emergency, though…",
+      "after": "I thought I had prepared for an emergency, but…",
+      "reason": "備えていたつもりでしたが reports what she thought she had prepared for, rather than an intention to prepare.",
+      "resolution": "corrected; rechecked against the Japanese source and adjacent context"
+    },
+    {
+      "id": "Q103-V002",
+      "source_location": "raws_jp/arc_7/arc07_ch103_jp.md:131",
+      "input_location": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md:131",
+      "output_location": "translations/work/Q20261112-arc07_ch103-repair/reviewed.md:131",
+      "before": "a dimly lit, unilluminated space",
+      "after": "a dim space without any lights",
+      "reason": "明かりのない薄暗い空間 is a dim space with no lighting; the candidate simultaneously called it lit and unilluminated.",
+      "resolution": "corrected; rechecked against the Japanese source and adjacent context"
+    },
+    {
+      "id": "Q103-V003",
+      "source_location": "raws_jp/arc_7/arc07_ch103_jp.md:143",
+      "input_location": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md:143",
+      "output_location": "translations/work/Q20261112-arc07_ch103-repair/reviewed.md:143",
+      "before": "Though it was pitch-dark without a single light",
+      "after": "Though it was dark without a single light",
+      "reason": "明かりのない暗がり does not assert total absence of visibility; the next sentence explicitly allows dim visual perception.",
+      "resolution": "corrected; rechecked against the Japanese source and adjacent context"
+    },
+    {
+      "id": "Q103-V004",
+      "source_location": "raws_jp/arc_7/arc07_ch103_jp.md:243",
+      "input_location": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md:243",
+      "output_location": "translations/work/Q20261112-arc07_ch103-repair/reviewed.md:243",
+      "before": "speaks volumes of just how bracingly straightforward our nation’s nature is",
+      "after": "says a great deal about the splendid state our nation is in",
+      "reason": "晴れ晴れしい ironically praises the country’s condition; straightforwardness is not asserted by the source.",
+      "resolution": "corrected; rechecked against the Japanese source and adjacent context"
+    },
+    {
+      "id": "Q103-V005",
+      "source_location": "raws_jp/arc_7/arc07_ch103_jp.md:267",
+      "input_location": "translations/work/Q20261112-arc07_ch103-repair/repair-stage1.md:267",
+      "output_location": "translations/work/Q20261112-arc07_ch103-repair/reviewed.md:267",
+      "before": "the true trump card of you, the man driving this massive rebellion",
+      "after": "the one truly backed by you, the man driving this massive rebellion",
+      "reason": "本命 here is the person she believes Abel truly backs for the throne, as developed in lines 253–287; trump card changes the political conjecture into a tactical one.",
+      "resolution": "corrected; rechecked against the Japanese source and adjacent context"
+    }
+  ],
+  "finding_count": 5,
+  "reference_proposals": [],
+  "reference_proposal_count": 0,
+  "repairer_reference_proposals_disposition": {
+    "inspected_field_only": "reference_proposals",
+    "input_proposals": [],
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch103-repair --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "result": {
+      "errors": [],
+      "source_body_units": 179,
+      "english_body_units": 179,
+      "source_dividers": 1,
+      "english_dividers": 1,
+      "schema": 1,
+      "checked_utc": "2026-11-12T20:08:30.643345+00:00",
+      "candidate": "reviewed.md",
+      "output_sha256": "5bb9e4f98e0b3e4a9b7dc06be32d501146c3fe11d1e535d3d790d852daf2bad4",
+      "source_sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f",
+      "reference_sha256": "e4bee71adac72b06aaa2479b9cd642b941465a023c0f0e1f831f433e716a9f6d",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_bytes_match_checked_sha256": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Independent bilingual review is a human-style semantic assessment; mechanical checking does not measure source accuracy.",
+    "No external canonical authority was consulted. Targeted tools/references.py lookups confirmed existing project spellings for Goz, Ubilluk, Mezoreia and Moguro.",
+    "Provider telemetry beyond the configured model and effort was unavailable; unavailable values are null."
+  ],
+  "scope": {
+    "original_draft_read": false,
+    "prior_repair_findings_read": false,
+    "other_chapter_history_eval_benchmark_prose_read": false,
+    "subagents_used": false,
+    "acceptance_performed": false,
+    "commits_created": false,
+    "writer_or_reviewer_attestations_created": false,
+    "tool_generated_check_file": "./translations/work/Q20261112-arc07_ch103-repair/checks.json"
+  }
+}

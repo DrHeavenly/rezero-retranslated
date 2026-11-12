@@ -1,4 +1,4 @@
-# Chapter 103 — “Countdown of the Stars”
+# Chapter 103 — Countdown of the Stars
 
 —As earth-shattering tremors rocked the world, the sky was cleft in two between white and red, and the clash of lives gave rise to phenomena resembling a cataclysm of heaven and earth, Rem made her decision.
 
@@ -40,11 +40,11 @@ Thanks to her care in making no sound, the guards had not noticed Rem’s covert
 
 Yes—if Rem had truly still been a girl who could not walk freely without a cane.
 
-“I had intended to prepare for an emergency, though…”
+“I thought I had prepared for an emergency, but…”
 
 Of course, it was not as though Rem had been lying all this time when she complained of her impaired legs and used a cane.
 
-However, feeling that someone who was already causing trouble for those around her due to her incomplete “memories” could not simply leave her impaired legs as they were forever, she had quietly continued practicing her walking all along.
+However, feeling that someone who was already causing trouble for those around her due to her incomplete *memories* could not simply leave her impaired legs as they were forever, she had quietly continued practicing her walking all along.
 
 When those efforts bore fruit and she regained a fair bit of strength in her legs, a thought had occurred to her. —Perhaps letting people go on thinking her legs were bad might prove useful.
 
@@ -66,9 +66,9 @@ Having emerged onto the roof, Rem’s goal was not to escape from the mansion.
 
 That was a tempting option to be sure, yet Flop was also imprisoned in the mansion alongside Rem. She could not simply slip out all by herself, and in the first place, a high wall surrounded the grounds of the building. Unlike the roof, scaling that wall would be difficult, and she saw no point in even considering it.
 
-Therefore, Rem’s objective in slipping out of her room was the annex on the same grounds—making contact with the “Crown Princes” gathered from across the land who were imprisoned there.
+Therefore, Rem’s objective in slipping out of her room was the annex on the same grounds—making contact with the *Crown Princes* gathered from across the land who were imprisoned there.
 
-From what she had heard, the “black-haired Crown Prince” had been propped up as the figurehead of the rebellion. It was hard to imagine they were actually Abel’s biological children, yet they surely had their own thoughts regarding the current state of the Empire.
+From what she had heard, the *black-haired Crown Prince* had been propped up as the figurehead of the rebellion. It was hard to imagine they were actually Abel’s biological children, yet they surely had their own thoughts regarding the current state of the Empire.
 
 If she could make contact with them, a glimmer of hope might appear for breaking through the situation in which Rem was placed.
 
@@ -88,7 +88,7 @@ All of a sudden, an anomaly erupting in the distant sky made Rem’s body jolt v
 
 At the edge of her vision, amid the battle unfolding across the city walls of the imperial capital, Rem witnessed the sky looking down upon it all transforming into an abnormal spectacle, and she caught her breath.
 
-It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the “Cloud Dragon” Mezoreia had descended upon an apex of the star-shaped walls defending the imperial capital, the “Spirit Eater” Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.
+It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the Cloud Dragon Mezoreia had descended upon an apex of the star-shaped walls defending the imperial capital, the Spirit Eater Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.
 
 Even without knowing the full reality, Rem sensed those crises by instinct and stiffened. And right at that moment, the strength drained from the foot she had planted on the roof.
 
@@ -106,11 +106,11 @@ Her target, the annex, was still far off, and her dangling here had been nothing
 
 Even for Rem, who had been permitted relatively free movement inside the mansion and had looked around various places, this was the first time she had laid eyes on it—a door located in a restricted sector just like the annex. By circling the mansion along the rooftops, she had wandered into a sector she ordinarily could not reach.
 
-“A hidden door…? What on earth could be there?”
+“A hidden door…? What on earth…”
 
-The question arose in her mind, and Rem was caught in a brief moment of hesitation.
+…could be there? The question arose in her mind, and Rem was caught in a brief moment of hesitation.
 
-The goal she had set beforehand was making contact with the “Crown Princes” in the annex. That path clearly carried a higher probability of yielding a clue to break through their predicament.
+The goal she had set beforehand was making contact with the *Crown Princes* in the annex. That path clearly carried a higher probability of yielding a clue to break through their predicament.
 
 On the other hand, this unplanned hidden door could very well turn out to be a letdown—nothing more than a wine cellar after all that buildup. Was it really worth taking the risk to venture inside?
 
@@ -128,7 +128,7 @@ The fact that the door was unlocked was likely not out of carelessness, but beca
 
 Originally, this was a place never meant to be visited by uninvited guests. And since Rem, who at least nominally held the status of an invited guest of the manor, had arrived here, no one had any right to complain.
 
-Greeted by a dimly lit, unilluminated space where cool air wafted up the stairs from below, Rem swallowed a small breath and headed downstairs with one hand against the wall.
+Greeted by a dim space without any lights where cool air wafted up the stairs from below, Rem swallowed a small breath and headed downstairs with one hand against the wall.
 
 There was every possibility that something tremendously terrifying lay in wait below.
 
@@ -140,7 +140,7 @@ However—
 
 Driven by a certain inexplicable conviction, Rem called out into the darkness of the underground chamber she had reached.
 
-Though it was pitch-dark without a single light, she could tell by feel that the cellar was not particularly large. And deep in the back of that space, which she could only dimly make out, she sensed a massive presence.
+Though it was dark without a single light, she could tell by feel that the cellar was not particularly large. And deep in the back of that space, which she could only dimly make out, she sensed a massive presence.
 
 Massive, though not in the sense that a monster was lurking there.
 
@@ -156,7 +156,7 @@ And upon hearing Rem’s question, that figure spoke—
 
 A low voice the color of blood painfully shook the cracked air of the cellar.
 
-The earnest ring filling that voice was brimming, fiercely and overwhelmingly, with selfless loyalty.
+The earnest ring filling that voice was brimming with strong, strong, selfless loyalty.
 
 “————”
 
@@ -170,9 +170,9 @@ One beat late, Rem realized that the murmured words were likely his name.
 
 And that the sound of it rang a bell in her memory.
 
-Unless she was mistaken, that was the name of one of the “Nine Divine Generals,” renowned as the strongest in this Vollachia Empire—
+Unless she was mistaken, that was the name of one of the Nine Divine Generals, renowned as the strongest in this Vollachia Empire—
 
-“I must protect His Excellency… from the ‘Great Disaster’—”
+“I must protect His Excellency… from the Great Disaster—”
 
 Like a very lion, the man contorted his scar-covered face and let out a valiant groan.
 
@@ -182,9 +182,9 @@ Like a very lion, the man contorted his scar-covered face and let out a valiant 
 
 In the main camp of the rebel army during the battle for the imperial capital, asked that question by the formidable heroine Serina Dracroy as she stood with arms folded, gazing up at the sky over the battle, Abel slowly raised his *oni*-masked face.
 
-With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite dragon riders possessing the skill of “Flying Dragon Handling”—air superiority over the battlefield had tilted decisively toward their side in a single stroke.
+With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite dragon riders possessing the skill of *flying dragon taming*—air superiority over the battlefield had tilted decisively toward their side in a single stroke.
 
-Of course, due to the presence of the “Cloud Dragon” and the “Spirit Eater,” there were battlegrounds where the dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.
+Of course, due to the presence of the Cloud Dragon and the Spirit Eater, there were battlegrounds where the dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.
 
 All that was needed was a single breach; even the famously impregnable city walls of the imperial capital would begin to crumble from a single hole.
 
@@ -206,11 +206,11 @@ Although he had an inkling as to who led those unplanned reinforcements, he foun
 
 That, no doubt, was what had led to Serina’s opening remark.
 
-“You were the one who spread the tale of the ‘black-haired Crown Prince.’ And is that ‘Crown Prince’ not the very one leading that group currently running completely wild out there?”
+“You were the one who spread the tale of the *black-haired Crown Prince*. And is that *Crown Prince* not the very one leading that group currently running completely wild out there?”
 
-“In other words, you mean to say those rowdies raising a drunken ruckus on the battlefield are the Emperor’s illegitimate child?”
+“In other words, you mean to say those rowdies raising a wild ruckus on the battlefield are the Emperor’s illegitimate child?”
 
-“No, pardon me. That was merely a figure of speech. I do not believe the ‘black-haired Crown Prince’ is truly His Excellency’s royal child. Because in all likelihood, His Excellency has no children.”
+“No, pardon me. That was merely a figure of speech. I do not believe the *black-haired Crown Prince* is truly His Excellency’s royal child. Because in all likelihood, His Excellency has no children.”
 
 Shaking her head at Abel’s words, Serina answered with strange confidence. When Abel knitted his brows at that assured reply, she continued with a “Why, after all,”
 
@@ -224,11 +224,11 @@ Shaking her head at Abel’s words, Serina answered with strange confidence. Whe
 
 Presented with reasoning rather difficult to accept as hard evidence, Abel’s eyes hardened.
 
-Serina was one of the foremost Counts Palatine in Vollachia, and it was precisely because he thought highly of her ability and ambition that he had counted her among the necessary forces for this decisive battle. Yet if she judged matters by standards incomprehensible to Abel, that assessment might warrant reconsideration.
+Serina was one of the foremost High Countesses in Vollachia, and it was precisely because he thought highly of her ability and ambition that he had counted her among the necessary forces for this decisive battle. Yet if she judged matters by standards incomprehensible to Abel, that assessment might warrant reconsideration.
 
 Seeing Abel’s gaze probing for her true intent, Serina unfolded her arms with a “Wait” and raised one hand.
 
-“I am not joking, though that is merely the most personal piece of evidence to me. While it is vexing that His Excellency was not seduced by me, at the same time it implies something else.”
+“I am not joking, though that is merely the biggest piece of evidence. While it is vexing that His Excellency was not seduced by me, at the same time it implies something else.”
 
 “————”
 
@@ -240,7 +240,7 @@ Watching the silent Abel, Serina continued with a “For is that not so?”
 
 “Or he is intentionally not siring children.”
 
-“Precisely. In either case, I cannot believe any ‘Crown Prince’ exists. Therefore, any talk of an illegitimate child is dubious from the very outset. That such a dubious tale could spark an internal war of this magnitude speaks volumes of just how bracingly straightforward our nation’s nature is.”
+“Precisely. In either case, I cannot believe any ‘Crown Prince’ exists. Therefore, any talk of an illegitimate child is dubious from the very outset. That such a dubious tale could spark an internal war of this magnitude says a great deal about the splendid state our nation is in.”
 
 Curving her cheek slightly, Serina shaped a smile of genuine amusement.
 
@@ -250,9 +250,9 @@ People of her breed were capable of affirming their own thoughts without needing
 
 In other words, what she wanted from Abel was not affirmation, but—
 
-“With what intent did you fabricate the existence of the ‘Crown Prince’? Once our side wins this battle, whom do you intend to seat upon the empty throne, and what do you intend to do with the Empire?”
+“With what intent did you fabricate the existence of the *Crown Prince*? Once our side wins this battle, whom do you intend to seat upon the empty throne, and what do you intend to do with the Empire?”
 
-—She was asking whether he intended to entrust the future of the Vollachia Empire to that “Crown Prince.”
+—She was asking whether he intended to entrust the future of the Vollachia Empire to that *Crown Prince*.
 
 “————”
 
@@ -264,13 +264,13 @@ Naturally, because one fought intending to win, a vision that kept the postwar l
 
 “Why ask me?”
 
-“Because I believe that ‘Crown Prince’ is the real one… not in the sense of being His Excellency’s illegitimate child, but in the sense of being the true trump card of you, the man driving this massive rebellion. If you and that ‘Crown Prince’ join hands after the war, is it not obvious whom I should ask about the Empire’s future?”
+“Because I believe that *Crown Prince* is the real one… not in the sense of being His Excellency’s illegitimate child, but in the sense of being the one truly backed by you, the man driving this massive rebellion. If you and that *Crown Prince* join hands after the war, is it not obvious whom I should ask about the Empire’s future?”
 
 “—Hah.”
 
 Hearing Serina’s train of thought, a breath escaped Abel’s mouth.
 
-At the same time, he could not help admiring—even though it was his own doing—the sheer potency of the mask covering his face, despite knowing it carried the effect of “Recognition Inhibition.”
+At the same time, he could not help admiring the sheer potency of the mask covering his own face, despite knowing it carried the effect of *recognition inhibition*.
 
 He admired just how thoroughly it concealed both his true identity and his true feelings.
 
@@ -284,7 +284,7 @@ At Abel’s manner of speaking, Serina curled her lip in dissatisfaction.
 
 Yet just as he had said, he was impressed by her insight. If one assumed solely that Abel’s objective lay in winning this rebellion and seizing the throne of the Vollachia Empire, her line of thought was entirely natural.
 
-Propping up an entity claiming to be the “Crown Prince,” granting them the throne, and seizing real power behind the scenes. If possible, one could even assassinate the puppet Emperor somewhere down the line and claim the throne for oneself anew.
+Propping up an entity claiming to be the *Crown Prince*, granting them the throne, and seizing real power behind the scenes. If possible, one could even assassinate the puppet Emperor somewhere down the line and claim the throne for oneself anew.
 
 However—
 
@@ -292,7 +292,7 @@ However—
 
 “Then you mean to say my conjecture missed the mark entirely?”
 
-“Not entirely. Just as you say, spreading the existence of the ‘black-haired Crown Prince’ was a scheme to flush out that one currently rampaging across the battlefield. Only, the weight of priorities differs.”
+“Not entirely. Just as you say, spreading the existence of the *black-haired Crown Prince* was a scheme to find that one currently rampaging across the battlefield. Only, the weight of priorities differs.”
 
 “The weight of priorities?”
 
@@ -308,13 +308,13 @@ He had nipped that bud—at the cost of a small measure of his own inner satisfa
 
 “Cast aside hesitation and mercy alike, and make maximum use of that softness of yours. Only then will you truly be in your element. —Natsuki Subaru.”
 
-The person whom Serina called the “Crown Prince,” and who was surely tearing up the western battlefield even now.
+The person whom Serina called the *Crown Prince*, and who was surely tearing up the western battlefield even now.
 
 Even within Abel’s memories, the figure of the owner of the name upon his lips refused to stay still. Between his bare face, his crossdressing, and now the form of a small child, he was a restless fellow even in memory.
 
 Picturing Subaru scurrying about in whatever situation he was thrown into, dashing around with his softness and greenness laid bare, Abel twisted his lips. With strong revulsion.
 
-—No, it was a fierce passion that might more aptly be called hatred.
+—No, it was a violent emotion that might more aptly be called hatred.
 
 “—Who goes there!”
 
@@ -324,7 +324,7 @@ Several soldiers guarding the main camp had drawn their weapons, baring intense 
 
 Raising both empty hands, that figure looked around at the faces of the soldiers pointing their weapons at him and gave a dopey grin.
 
-“Man oh man, I never expected to receive quite this warm a welcome. I sure am popular, aren’t I?”
+“Man oh man, I never expected to receive quite this warm a welcome. Myself, I… sure am popular, aren’t I?”
 
 “Cut the crap! Where the hell did you come from?!”
 
@@ -342,18 +342,18 @@ Therefore—
 
 “Even if you handed him a blade, he could do nothing with it. He is a jester whose only merit lies in playing with words.”
 
-“Oh my, what a harsh way to put it. You really hurt my feelings, you know?”
+“Oh my, what a harsh way to put it. Myself, I… am hurt, you know?”
 
 Calling out to the wary soldiers, Abel had them lower their weapons. Objecting to that description, however, the rescued gentle-featured man pouted and protested to Abel.
 
 Beside Abel, Serina too turned a dubious gaze toward the newcomer.
 
-“Why are you here? You are the ‘Stargazer’—”
+“Why are you here? You are the *Stargazer*—”
 
-“—Ubilluk, at your service. Please remember the name, Countess Palatine Dracroy. Though, of course…”
+“—Ubilluk, at your service. Please remember the name, High Countess Dracroy. Though, of course…”
 
 Giving his name, the gentle-featured man—Ubilluk—smiled bewitchingly with his eerily well-proportioned features.
 
 Ubilluk, who ought to have been in the imperial capital—and inside the Crystal Palace at that—paused for maximum dramatic effect, drawing it out, drawing it out, drawing it out, before delivering the rest of his words.
 
-“—That is only assuming you are still alive *after* the ‘Great Disaster,’ thooough?”
+“—That is only assuming you are still alive *after* the Great Disaster, thooough?”
