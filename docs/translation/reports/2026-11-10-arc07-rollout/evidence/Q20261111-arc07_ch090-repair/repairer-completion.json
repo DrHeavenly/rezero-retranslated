@@ -1,0 +1,972 @@
+{
+  "schema": 1,
+  "worker_id": "q090_repairer",
+  "role": "source_repairer",
+  "disposition": "repaired",
+  "fresh_translation_required": false,
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "basis": "Session runtime configuration supplied in task and developer context; no independent backend attestation.",
+    "original_writer_identity": null,
+    "original_reviewer_identity": null,
+    "delegates_used": false
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+    "sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+    "sha256": "6d026bd0f097df4edfd11e96d14e9ffa90c0e0e3cbde0bde0d063aa965b28fe3"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+    "sha256": "31ff8640a8b9b49bb3a690070284c604dd214e10ff572e3cec4b320c7cd70e08"
+  },
+  "frozen_inputs": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/references.md",
+      "sha256": "b09e8c6437dac1562ce46b671010c06b5992ec9a8b32ec3a03423a41745a80d6"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/run.json",
+      "sha256": "4ad05ad4d54042ca07bde39484d5d12be531734e03239caa1cbbf9b23dda6404"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  ],
+  "coverage": {
+    "reading_order": [
+      "complete English draft",
+      "complete Japanese with paragraph-by-paragraph comparison",
+      "changed passages rechecked against Japanese"
+    ],
+    "english_initial_read_ranges": [
+      [
+        1,
+        225
+      ],
+      [
+        226,
+        445
+      ]
+    ],
+    "japanese_complete_comparison_ranges": [
+      [
+        1,
+        160
+      ],
+      [
+        161,
+        310
+      ],
+      [
+        311,
+        445
+      ]
+    ],
+    "english_lines_read": 445,
+    "japanese_lines_compared": 445,
+    "source_nonempty_blocks": 223,
+    "input_nonempty_blocks": 223,
+    "output_nonempty_blocks": 223,
+    "body_paragraphs_compared": 221,
+    "heading_count": 1,
+    "scene_break_lines": [
+      165
+    ],
+    "wordless_beats": {
+      "145": 4,
+      "169": 4,
+      "219": 4,
+      "231": 4,
+      "319": 4,
+      "347": 4,
+      "387": 4,
+      "421": 4
+    },
+    "omitted_source_ranges": [],
+    "omitted_input_ranges": [],
+    "omitted_paragraphs": 0,
+    "changed_line_numbers_rechecked": [
+      1,
+      3,
+      5,
+      23,
+      31,
+      53,
+      57,
+      73,
+      83,
+      125,
+      177,
+      183,
+      187,
+      195,
+      197,
+      199,
+      207,
+      213,
+      225,
+      233,
+      235,
+      243,
+      297,
+      327,
+      331,
+      359,
+      391,
+      423,
+      431
+    ],
+    "changed_paragraphs": 29,
+    "complete_source_comparison": true
+  },
+  "findings": [
+    {
+      "id": "Q090-R001",
+      "description": "Restores willingness to accept even small details in 構わぬ; the draft instead dismisses them.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“Return the conversation to the battle situation. Have the lookouts report. What must be prioritized are the third and fourth apexes… Even trivial details do not matter. From those, we will deduce the guardians.”",
+      "after": "“Return the conversation to the battle situation. Have the lookouts report. What must be prioritized are the third and fourth apexes… Even trivial details will do. From those, we will deduce the guardians.”"
+    },
+    {
+      "id": "Q090-R002",
+      "description": "Renders 死力を尽くす as exerting all her strength; “mortal strength” obscures the limit Otto will not allow Emilia to reach.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Given their abilities as combatants, the ones who would take on the fighting against dangerous enemies were Emilia and Garfiel. However, they could not allow Emilia to fight to the point of exhausting her mortal strength.",
+      "after": "Given their abilities as combatants, the ones who would take on the fighting against dangerous enemies were Emilia and Garfiel. However, they could not allow Emilia to fight to the very limits of her strength."
+    },
+    {
+      "id": "Q090-R003",
+      "description": "Repairs the literal stock-market rendering of 成長株, which describes Petra’s promise.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Petra, who had the highest growth stock in the entire camp, was growing sharper and more resilient by the day.",
+      "after": "Petra, who showed the greatest potential for growth in the entire camp, was growing sharper and more resilient by the day."
+    },
+    {
+      "id": "Q090-R004",
+      "description": "Renders 身を切る覚悟 as accepting personal sacrifice, rather than an intention to cut his flesh.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“Even I am not trying to compete with him over the volume of blood shed. Unlike Garfiel, I would die of blood loss much more easily, after all. Still, I ought to have the resolve to carve into my own flesh.”",
+      "after": "“Even I am not trying to compete with him over the volume of blood shed. Unlike Garfiel, I would die of blood loss much more easily, after all. Still, I ought to be prepared to make sacrifices myself.”"
+    },
+    {
+      "id": "Q090-R005",
+      "description": "Restores the narration’s callback to the personal-sacrifice idiom at line 331.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Having forced upon himself the resolve to carve into his own flesh earlier, Otto caught his breath at Petra’s words.",
+      "after": "Having earlier forced himself to resolve to make sacrifices, Otto caught his breath at Petra’s words."
+    },
+    {
+      "id": "Q090-R006",
+      "description": "Repairs a mixed English idiom that obscures 頭の回転が速い.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“No, um, yes. I think of you as a girl with a very quick head on her shoulders, Petra-chan.”",
+      "after": "“No, um, yes. I think of you as a very quick-witted girl, Petra-chan.”"
+    },
+    {
+      "id": "Q090-R007",
+      "description": "Restores idiomatic 目をつむる, his deliberate overlooking before the next paragraph reveals the trembling hand; removes the added act of reflecting.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Closing his eyes at the sight of Petra laughing so brightly and deciding to help him, Otto reflected.",
+      "after": "At the sight of Petra smiling so brightly and deciding to help him, Otto chose to turn a blind eye."
+    },
+    {
+      "id": "Q090-R008",
+      "description": "Applies the reference’s seat designation with its article instead of a quoted numeral.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“—There is no mistake! Straight ahead, at the first apex, ‘Two,’ Arakiya!!”",
+      "after": "“—There is no mistake! Straight ahead, at the first apex, the Two, Arakiya!!”"
+    },
+    {
+      "id": "Q090-R009",
+      "description": "Applies the reference’s seat designation with its article, retaining the report’s uncertainty.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“Presumed to be ‘Nine,’ Madelline Eschart, at the second apex! A flock of flying dragons is circling overhead!”",
+      "after": "“Presumed to be the Nine, Madelline Eschart, at the second apex! A flock of flying dragons is circling overhead!”"
+    },
+    {
+      "id": "Q090-R010",
+      "description": "Removes extra quotation marks around the H1 title to match the output profile.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "resolution": "repaired",
+      "before": "# Chapter 90 — “The Cradle of Hell”",
+      "after": "# Chapter 90 — The Cradle of Hell"
+    },
+    {
+      "id": "Q090-R011",
+      "description": "Sets the supplied title General in roman type without quotation marks, as required by the output profile.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "resolution": "repaired",
+      "before": "From the perspective of a man who had fulfilled the role of a “General” as a Second General of the Empire and still held deep loyalty toward Vollachia even now, the imperial capital could be called the armor protecting the heart he ought to guard.",
+      "after": "From the perspective of a man who had fulfilled the role of a General as a Second General of the Empire and still held deep loyalty toward Vollachia even now, the imperial capital could be called the armor protecting the heart he ought to guard."
+    },
+    {
+      "id": "Q090-R012",
+      "description": "Sets the supplied title General in roman type without quotation marks, as required by the output profile.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Even Zikr, a “General” of standing, mourned the hypothetical death of Goz.",
+      "after": "Even Zikr, a General of standing, mourned the hypothetical death of Goz."
+    },
+    {
+      "id": "Q090-R013",
+      "description": "Sets the supplied group title in roman type without inner quotation marks, per the output profile.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "resolution": "repaired",
+      "before": "“This is the decisive battle for the defense of the imperial capital. Even though the outbreak of hostilities came earlier than anticipated, just how many of the ‘Nine Divine Generals’ have been recalled, I wonder.”",
+      "after": "“This is the decisive battle for the defense of the imperial capital. Even though the outbreak of hostilities came earlier than anticipated, just how many of the Nine Divine Generals have been recalled, I wonder.”"
+    },
+    {
+      "id": "Q090-R014",
+      "description": "Sets the supplied group title in roman type without quotation marks, retaining sentence punctuation.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          57,
+          57
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Provided, however, that the water dousing them was something that woke their eyes rather than closing them forever—and if they confronted the “Nine Divine Generals,” even that would not be easily granted.",
+      "after": "Provided, however, that the water dousing them was something that woke their eyes rather than closing them forever—and if they confronted the Nine Divine Generals, even that would not be easily granted."
+    },
+    {
+      "id": "Q090-R015",
+      "description": "Italicizes the conceptual bracketed 大抵 per the output profile, retaining the comma.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "resolution": "repaired",
+      "before": "When it came to reading each other’s intentions, there was no room for him to lose against most opponents. However, his opponent this time fell outside the framework of “most,” and in addition was the enemy who knew the color of Abel’s own intentions better than anyone thus far.",
+      "after": "When it came to reading each other’s intentions, there was no room for him to lose against most opponents. However, his opponent this time fell outside the framework of *most*, and in addition was the enemy who knew the color of Abel’s own intentions better than anyone thus far."
+    },
+    {
+      "id": "Q090-R016",
+      "description": "Sets the supplied epithet in roman type without quotation marks, per the output profile.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          125,
+          125
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          125,
+          125
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          125,
+          125
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Without letting a trace of such emotion bleed into his profile, the man called the “Womanizer” exchanged a look with Medium, prefacing his words with “How about we do this, then?”",
+      "after": "Without letting a trace of such emotion bleed into his profile, the man called the Womanizer exchanged a look with Medium, prefacing his words with “How about we do this, then?”"
+    },
+    {
+      "id": "Q090-R017",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks; the conceptual label is italicized and its sentence stop retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "resolution": "repaired",
+      "before": "The “Divine Protection of Soul Language” that Otto possessed was, among the myriad Divine Protections existing in the world, one of the foremost spoken of as a “dud.”",
+      "after": "The Divine Protection of Soul Language that Otto possessed was, among the myriad Divine Protections existing in the world, one of the foremost spoken of as a *dud*."
+    },
+    {
+      "id": "Q090-R018",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "resolution": "repaired",
+      "before": "For a child unable to establish a firm sense of self, there was no way to define itself other than through the existences around it, yet for a holder of the “Divine Protection of Soul Language,” the breadth of those surroundings was far too wide.",
+      "after": "For a child unable to establish a firm sense of self, there was no way to define itself other than through the existences around it, yet for a holder of the Divine Protection of Soul Language, the breadth of those surroundings was far too wide."
+    },
+    {
+      "id": "Q090-R019",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          187,
+          187
+        ]
+      },
+      "resolution": "repaired",
+      "before": "To put it plainly, a child possessing the “Divine Protection of Soul Language” could not even distinguish between human voices, animal voices, insect voices, the sound of the wind, the sound of the rain, and the ringing in their own ears.",
+      "after": "To put it plainly, a child possessing the Divine Protection of Soul Language could not even distinguish between human voices, animal voices, insect voices, the sound of the wind, the sound of the rain, and the ringing in their own ears."
+    },
+    {
+      "id": "Q090-R020",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "resolution": "repaired",
+      "before": "However, even after establishing that initial sense of self as a living creature, the ordeal of a holder of the “Divine Protection of Soul Language” did not end. Rather, the true trial began from there.",
+      "after": "However, even after establishing that initial sense of self as a living creature, the ordeal of a holder of the Divine Protection of Soul Language did not end. Rather, the true trial began from there."
+    },
+    {
+      "id": "Q090-R021",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "resolution": "repaired",
+      "before": "In exchange for being able to exchange words with everything around them, a holder of the “Divine Protection of Soul Language” carried the constant danger of becoming isolated from everything around them. The inability to hold a sense of belonging was the greatest cause of that.",
+      "after": "In exchange for being able to exchange words with everything around them, a holder of the Divine Protection of Soul Language carried the constant danger of becoming isolated from everything around them. The inability to hold a sense of belonging was the greatest cause of that."
+    },
+    {
+      "id": "Q090-R022",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Assuming that speaking, touching, and cultivating bonds formed the foundation of life, a holder of the “Divine Protection of Soul Language” could build relationships with literally any living creature.",
+      "after": "Assuming that speaking, touching, and cultivating bonds formed the foundation of life, a holder of the Divine Protection of Soul Language could build relationships with literally any living creature."
+    },
+    {
+      "id": "Q090-R023",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          207,
+          207
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          207,
+          207
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          207,
+          207
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Therefore, every past holder of the “Divine Protection of Soul Language” across the generations had died young.",
+      "after": "Therefore, every past holder of the Divine Protection of Soul Language across the generations had died young."
+    },
+    {
+      "id": "Q090-R024",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "resolution": "repaired",
+      "before": "In fact, he had never once heard a story of a holder of the “Divine Protection of Soul Language” growing to maturity and achieving greatness.",
+      "after": "In fact, he had never once heard a story of a holder of the Divine Protection of Soul Language growing to maturity and achieving greatness."
+    },
+    {
+      "id": "Q090-R025",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks, with existing punctuation retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "resolution": "repaired",
+      "before": "A realm that many holders of the “Divine Protection of Soul Language” had failed to reach: adjusting the strength of the Divine Protection’s effect.",
+      "after": "A realm that many holders of the Divine Protection of Soul Language had failed to reach: adjusting the strength of the Divine Protection’s effect."
+    },
+    {
+      "id": "Q090-R026",
+      "description": "Applies output-profile typography: the named Divine Protection is roman without quotation marks; the conceptual label is italicized and its sentence stop retained.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Previously, when Subaru had pestered him into talking about the “Divine Protection of Soul Language,” he had called this a “channel.” Following that term, which Otto had felt did not have a bad ring to it, he had opened the channel wide.",
+      "after": "Previously, when Subaru had pestered him into talking about the Divine Protection of Soul Language, he had called this a *channel*. Following that term, which Otto had felt did not have a bad ring to it, he had opened the channel wide."
+    },
+    {
+      "id": "Q090-R027",
+      "description": "Italicizes source-bracketed voice terms as conceptual emphasis rather than using quotation marks; retains sentence punctuation.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Every one of the countless “voices” flying into Otto’s ears and brain like that was something connected to the battlefield centered around this imperial capital. While many of them, accompanied by revulsion and loathing, terror and rage, were useless, he scrutinized them all evenly across the board.",
+      "after": "Every one of the countless *voices* flying into Otto’s ears and brain like that was something connected to the battlefield centered around this imperial capital. While many of them, accompanied by revulsion and loathing, terror and rage, were useless, he scrutinized them all evenly across the board."
+    },
+    {
+      "id": "Q090-R028",
+      "description": "Italicizes source-bracketed voice terms as conceptual emphasis rather than using quotation marks; retains sentence punctuation.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          297,
+          297
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          297,
+          297
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          297,
+          297
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Suddenly, amid the overflowing torrent of meaningless “voices,” a clear “voice” reached his ears, and he blinked.",
+      "after": "Suddenly, amid the overflowing torrent of meaningless *voices*, a clear *voice* reached his ears, and he blinked."
+    },
+    {
+      "id": "Q090-R029",
+      "description": "Italicizes source-bracketed voice terms as conceptual emphasis rather than using quotation marks; retains sentence punctuation.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "resolution": "repaired",
+      "before": "Even now, whenever he opened the channel, countless “voices” came flying in. Amid that ferocious momentum threatening to sweep him away, however, Petra’s hand anchored the nearly swept-away Otto in place.",
+      "after": "Even now, whenever he opened the channel, countless *voices* came flying in. Amid that ferocious momentum threatening to sweep him away, however, Petra’s hand anchored the nearly swept-away Otto in place."
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch090-repair --normalize",
+    "candidate": "reviewed.md",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "checks_returned": [],
+    "semantic_accuracy": "not measured by this command",
+    "normalization": "Copied normalized reviewed.md bytes to repair-stage1.md and verified byte equality before deleting temporary reviewed.md.",
+    "earlier_attempt": "An in-memory replacement assertion failed before writing any files. The following check selected draft.md, reported zero blocking errors and left its SHA256 unchanged. The corrected repair was then written to reviewed.md and checked successfully.",
+    "additional_verification": [
+      "source hash matches run.json",
+      "draft hash equals original baseline",
+      "frozen reference and assigned profile hashes match run.json",
+      "all 445 line positions and blank-line occupancy preserved",
+      "scene break and isolated wordless dash counts preserved",
+      "all changed paragraphs rechecked against source"
+    ],
+    "draft_unchanged": true,
+    "source_unchanged": true,
+    "reference_and_assigned_profiles_unchanged": true,
+    "temporary_reviewed_removed": true
+  },
+  "telemetry": null,
+  "next_step": "Separate fresh complete-source review; no acceptance performed."
+}

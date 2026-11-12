@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "role": "complete_bilingual_reviewer",
+  "worker_id": "q091_review",
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model": "gpt-6.1-sol",
+    "actual_reasoning_effort": "high",
+    "basis": "Task assignment and runtime instructions identify gpt-6.1-sol with high reasoning effort. Actual identity is reported on that basis, without independent provider telemetry.",
+    "original_writer_attestation": null,
+    "original_reviewer_attestation": null
+  },
+  "files": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch091_jp.md",
+      "sha256": "2ab3115238e3fc42a88447a5164f341e6860cc583eada96d559c4d9894d0c22b"
+    },
+    "input": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/repair-stage1.md",
+      "sha256": "6be47e928cf2a8764b23631bfd0b43a148c1925d2d1b8d9328a3b730edbc85f6"
+    },
+    "output": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/reviewed.md",
+      "sha256": "1d562ab641470af3515fb3872d23ee6a2c2c3374e336cccfeab423713fcbbb73"
+    },
+    "references": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/references.md",
+      "sha256": "9a4fc2a08ee4a6b7401eb0db67fe21539650371223e94afdebe4a99fbec31639"
+    },
+    "run": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/run.json",
+      "sha256": "fb7fe2b79d0ed996d31ea90dade1297fe8f550876ab2c12c8516b1a8319eb5e9"
+    },
+    "revision_profile": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output_profile": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "repairer_completion": {
+      "path": "translations/work/Q20261111-arc07_ch091-repair/repairer-completion.json",
+      "sha256": "1c001f404114dea21545ec5c92163101be0b5f727b32b334ebdf3a77554c3df3"
+    }
+  },
+  "coverage": {
+    "english_first": true,
+    "english_read_ranges": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        293
+      ]
+    ],
+    "japanese_read_and_comparison_ranges": [
+      [
+        1,
+        160
+      ],
+      [
+        161,
+        293
+      ]
+    ],
+    "complete_source_comparison": true,
+    "source_line_count": 293,
+    "input_line_count": 293,
+    "output_line_count": 293,
+    "source_nonempty_units": 147,
+    "input_nonempty_units": 147,
+    "output_nonempty_units": 147,
+    "heading_units": 1,
+    "scene_break_units": 1,
+    "scene_break_lines": [
+      207
+    ],
+    "body_paragraph_units": 145,
+    "omitted_source_ranges": [],
+    "omitted_paragraph_count": 0,
+    "wordless_beat_lines": [
+      5,
+      63,
+      133
+    ],
+    "wordless_beat_dash_counts": {
+      "5": 4,
+      "63": 4,
+      "133": 4
+    },
+    "changed_lines": [
+      285
+    ],
+    "changed_passage_source_recheck_ranges": [
+      [
+        279,
+        293
+      ]
+    ],
+    "final_english_read_ranges": [
+      [
+        1,
+        160
+      ],
+      [
+        161,
+        293
+      ]
+    ],
+    "reads_truncated": false,
+    "repairer_report_read_only_after_independent_complete_comparison": true,
+    "targeted_glossary_lookups": []
+  },
+  "findings": [
+    {
+      "id": "Q091-V001",
+      "category": "source_meaning",
+      "reason": "やられっ放し describes repeatedly being outdone, with the two chieftains overwhelmed by others’ capabilities. The candidate substitutes surprise as the explicit predicate, narrowing the comparison to their emotional reaction.",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch091_jp.md",
+        "lines": [
+          285
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261111-arc07_ch091-repair/repair-stage1.md",
+        "lines": [
+          285
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261111-arc07_ch091-repair/reviewed.md",
+        "lines": [
+          285
+        ]
+      },
+      "before": "we end up on the receiving end of surprises far too often.",
+      "after": "we end up being outdone far too often.",
+      "resolution": "Corrected predicate; retained surrounding voice and paragraph. Rechecked against source lines 279–293.",
+      "status": "resolved"
+    }
+  ],
+  "repairer_reconciliation": {
+    "basis": "Repair-stage1 and complete source independently compared before reading repairer-completion.json. Original draft prose was not read; prior before-text exists only as excerpts in that report.",
+    "items": [
+      {
+        "id": "Q091-R001",
+        "result": "retained",
+        "reason": "Current heading follows the frozen output profile."
+      },
+      {
+        "id": "Q091-R002",
+        "result": "retained",
+        "reason": "Out of balance accurately conveys 偏った mixed human/beast nature in context."
+      },
+      {
+        "id": "Q091-R003",
+        "result": "retained",
+        "reason": "The current line conveys vigorous use of transformed limbs without suggesting literal limb vocalization."
+      },
+      {
+        "id": "Q091-R004",
+        "result": "retained",
+        "reason": "Being bested is the relevant sense of 遅れを取る here. Falling behind can also be idiomatic English; the current rendering removes that ambiguity."
+      },
+      {
+        "id": "Q091-R005",
+        "result": "retained",
+        "reason": "Avenge our defeat accurately conveys 雪辱を晴らす. The earlier phrase is not inherently unintelligible, but the saved repair is source-supported."
+      },
+      {
+        "id": "Q091-R006",
+        "result": "retained",
+        "reason": "Open a breach conveys the military sense of 風穴が開く and continues the preceding hole/levee image."
+      },
+      {
+        "id": "Q091-R007",
+        "result": "retained",
+        "reason": "Unquoted proper titles conform to the output profile; member of the Nine Divine Generals correctly handles singular references."
+      },
+      {
+        "id": "Q091-R008",
+        "result": "retained",
+        "reason": "Italic monsters follows the output profile for conceptual bracketed labels."
+      }
+    ]
+  },
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "disposition": "saved_repair_sufficient_after_review_correction",
+  "saved_repair_sufficient": true,
+  "fresh_translation_required": false,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch091-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_sha256": "1d562ab641470af3515fb3872d23ee6a2c2c3374e336cccfeab423713fcbbb73",
+    "candidate_diff_lines": [
+      285
+    ],
+    "normalization_introduced_additional_changes": false,
+    "input_and_draft_hashes_unchanged": true,
+    "source_and_read_frozen_profiles_reference_hashes_match_run": true,
+    "acceptance_performed": false,
+    "tool_code_changed": false
+  },
+  "limitations": [
+    "Identity is based on task/runtime configuration, not independently observed provider telemetry.",
+    "Mechanical checking does not establish semantic accuracy; that judgment rests on this complete bilingual comparison.",
+    "No claim is made about original writer/reviewer identity or their reading coverage."
+  ],
+  "telemetry": null
+}

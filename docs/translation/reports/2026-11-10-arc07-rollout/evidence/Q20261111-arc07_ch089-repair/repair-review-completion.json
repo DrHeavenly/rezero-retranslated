@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "role": "complete_bilingual_reviewer",
+  "identity": "q089_review",
+  "identity_configuration_basis": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model": "gpt-6.1-sol",
+    "actual_reasoning_effort": "high",
+    "basis": "Task assignment and active runtime identify gpt-6.1-sol with high reasoning effort; no independently observed provider telemetry. This session performed the review itself without delegates.",
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch089_jp.md",
+    "sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch089-repair/repair-stage1.md",
+    "sha256": "3855e4ca6229a19d21a2f503099ae6831624a4f1cb1f6370a54ac9cb8d32cea0"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch089-repair/reviewed.md",
+    "sha256": "773f54c163a112b9a1ecdbae32c74fef714cd065ce619208958740ba0d93c6ba"
+  },
+  "coverage": {
+    "english_read_first": true,
+    "english_complete": true,
+    "english_read_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        527
+      ]
+    ],
+    "japanese_complete": true,
+    "complete_source_comparison_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        527
+      ]
+    ],
+    "bounded_outputs_truncated": false,
+    "unit_definition": "One nonempty blank-line-delimited block. Body units exclude H1 and the two scene breaks; include dialogue and wordless beats.",
+    "source": {
+      "lines": 527,
+      "nonempty_blocks": 264
+    },
+    "input": {
+      "lines": 527,
+      "nonempty_blocks": 264
+    },
+    "output": {
+      "lines": 527,
+      "nonempty_blocks": 264
+    },
+    "source_body_units": 261,
+    "input_body_units": 261,
+    "output_body_units": 261,
+    "scene_breaks": 2,
+    "omitted_source_units": 0,
+    "uncompared_source_units": 0,
+    "omissions": [],
+    "changed_passage_source_recheck_lines": [
+      81,
+      159,
+      213
+    ],
+    "final_complete_english_read_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        527
+      ]
+    ],
+    "wordless_beats": {
+      "lines": [
+        209,
+        307,
+        383
+      ],
+      "source_and_output_dash_counts": [
+        4,
+        4,
+        4
+      ],
+      "preserved": true
+    },
+    "changed_line_count": 3
+  },
+  "findings": [
+    {
+      "id": "Q089-RV001",
+      "category": "agreement",
+      "reason": "The grammatical subject is the singular chieftain (族長), not the plural people designation.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch089_jp.md",
+        "lines": [
+          81,
+          81
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/repair-stage1.md",
+        "lines": [
+          81,
+          81
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/reviewed.md",
+        "lines": [
+          81,
+          81
+        ]
+      },
+      "resolution": "Changed were called to was called.",
+      "status": "resolved",
+      "unresolved": false
+    },
+    {
+      "id": "Q089-RV002",
+      "category": "grammar",
+      "reason": "Everyone of is malformed English for the source’s 虫籠族の誰もが; the individual membership sense must remain clear.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch089_jp.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/repair-stage1.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/reviewed.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "resolution": "Changed everyone of to every member of.",
+      "status": "resolved",
+      "unresolved": false
+    },
+    {
+      "id": "Q089-RV003",
+      "category": "referent",
+      "reason": "The source contrasts 頭部の外傷 with その内側, locating the insect damage inside the head; general insides blurs that anatomical reference.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch089_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch089-repair/reviewed.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "resolution": "Specified the inside of his head; retained the separate head trauma and insect damage.",
+      "status": "resolved",
+      "unresolved": false
+    }
+  ],
+  "repairer_reconciliation": {
+    "path": "translations/work/Q20261111-arc07_ch089-repair/repairer-completion.json",
+    "sha256": "a73458b24c09e15b23c5b29e9576dfcfdb658a1e53ba0bbfe6ba2c199724e507",
+    "read_only_after_independent_full_comparison": true,
+    "basis": "Reconciled reported repair outcomes against the independently compared stage1 candidate and Japanese. Original draft prose was not consulted; this does not attest the original worker’s actions or original wording.",
+    "findings": [
+      {
+        "id": "Q089-R001",
+        "outcome": "Retained title format."
+      },
+      {
+        "id": "Q089-R002",
+        "outcome": "Canonical insect-cage folk retained; residual chieftain agreement corrected in Q089-RV001."
+      },
+      {
+        "id": "Q089-R003",
+        "outcome": "Distinct one-eyed folk and magic-eyed folk retained."
+      },
+      {
+        "id": "Q089-R004",
+        "outcome": "Canonical light-folk retained."
+      },
+      {
+        "id": "Q089-R005",
+        "outcome": "Emotional response remains attached to the execution decision; retained."
+      },
+      {
+        "id": "Q089-R006",
+        "outcome": "Healing magic is the non-harming means in context; retained."
+      },
+      {
+        "id": "Q089-R007",
+        "outcome": "Fortification breach meaning retained."
+      },
+      {
+        "id": "Q089-R008",
+        "outcome": "Colloquial returned monster label retained."
+      },
+      {
+        "id": "Q089-R009",
+        "outcome": "Conceptual italics and roman proper titles retained."
+      }
+    ]
+  },
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "disposition": "saved_repair_sufficient",
+  "fresh_translation_required": false,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch089-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_output_sha256": "773f54c163a112b9a1ecdbae32c74fef714cd065ce619208958740ba0d93c6ba",
+    "changed_passages_rechecked_after_normalization": true,
+    "final_english_read_after_normalization": true,
+    "source_hash_matches_run": true,
+    "input_hash_matches_repairer_output": true,
+    "draft_hash_matches_repairer_input": true,
+    "read_profile_hashes_match_run": {
+      "02_revising.md": true,
+      "output.md": true
+    },
+    "reference_hash_matches_run": true
+  },
+  "limitations": [
+    "No original writer or reviewer identity or work is attested.",
+    "Mechanical check establishes only its stated properties.",
+    "Source line 335 contains apparent textual slips (怪物でないことを否定 and 叶わなくなえれば); retained the contextual reading already present, supported by lines 317–343.",
+    "Targeted lookup for the remaining people labels, Kurgan and Abyss in GLOSSARY.md, glossary/arc_7.md and glossary/if_routes.md returned no matching canonical records; existing source-consistent renderings retained."
+  ],
+  "telemetry": null,
+  "accepted": false
+}

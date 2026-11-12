@@ -1,4 +1,4 @@
-# Chapter 91 — “Racing Across the Battlefield”
+# Chapter 91 — Racing Across the Battlefield
 
 Casting off the garments she wore, she stretched out to the fullest the limbs she normally took care to keep ladylike at all times.
 
@@ -20,7 +20,7 @@ Indeed, a truly desperate battlefield that placed her own life in peril had like
 
 Because she had spent time that was, in a sense, so peaceful, she was forced to realize it whether she liked it or not.
 
-That the blood flowing within her, where the natures of human and beast intermingled, was something biased. And that unless she maintained that awareness and consciousness, she would all too easily lose sight of what was precious to her.
+That the blood flowing within her, where the natures of human and beast intermingled, was out of balance. And that unless she maintained that awareness and consciousness, she would all too easily lose sight of what was precious to her.
 
 What troubled Frederica was something akin to a fate bound to her half-beast body.
 
@@ -30,7 +30,7 @@ Feeling as though the wellspring of the blood that formed her was terribly base 
 
 “—Then again, this is no time to be wallowing in self-pity. Not in a situation where Garf and Emilia-sama, as well as Petra and Otto-sama, are working so hard.”
 
-Cutting short her dialogue with her inner self, Frederica made her beast-transformed limbs growl and faced forward.
+Cutting short her dialogue with her inner self, Frederica put her beast-transformed limbs powerfully to work and faced forward.
 
 Both the exaltation tossing her about and her anxiety toward a situation where the road ahead remained unseen were negative emotions invited by the instability of where Frederica placed herself—her standing within the camp.
 
@@ -44,7 +44,7 @@ Garfiel possessed impeccable prowess as a martial officer, and even in a neighbo
 
 Though she murmured so as if pouting, the growth of the girl she doted on like a younger sister was a source of pride for Frederica. That a sense of loneliness accompanied it was akin to a touch of indulgence on her own part.
 
-Using the “Divine Protection of Soul Language” to listen to the voices of every living creature surrounding this battlefield, Otto was likely acquiring more information than anyone else in this great upheaval.
+Using the Divine Protection of Soul Language to listen to the voices of every living creature surrounding this battlefield, Otto was likely acquiring more information than anyone else in this great upheaval.
 
 Standing by at his side, Petra must have been casting her newly learned Yang magic—magic that tended to enhance mental and physical functions—upon both herself and Otto, alleviating the backlash from the excessive use of his Divine Protection while also lending her strength in sorting through the information.
 
@@ -74,7 +74,7 @@ The other insurgents who had begun fighting without waiting for the arrival of t
 
 However, it was Otto’s and Abel’s assessment that even that frustrating situation would not last forever, and the signs of that shift had already begun to appear.
 
-What had met the insurgents who rode the momentum of rebellion and charged up against the imperial capital in a single breathless rush were the “monsters”—the handpicked elite directly under the Emperor who ruled this Empire.
+What had met the insurgents who rode the momentum of rebellion and charged up against the imperial capital in a single breathless rush were the *monsters*—the handpicked elite directly under the Emperor who ruled this Empire.
 
 Having had that prowess slammed into them head-on, the insurgents too must have had cold water doused over their heads.
 
@@ -108,7 +108,7 @@ The reason Frederica had transformed into a beast and was racing around a battle
 
 Having been struggling to press the attack out of wariness toward the enemies guarding the five apexes of the star-shaped citadel, as well as fear of getting tangled in a melee with the insurgents who had attacked ahead of them, Taritta leaned forward.
 
-While the combat strength of the “People of Shudraq” was formidable, the true essence of their prowess lay strictly in group warfare—and showed its true worth only when conditions akin to a hunt were prepared.
+While the combat strength of the People of Shudraq was formidable, the true essence of their prowess lay strictly in group warfare—and showed its true worth only when conditions akin to a hunt were prepared.
 
 In an open-field pitched battle, they could not make full use of their strengths.
 
@@ -128,7 +128,7 @@ There was no doubt that powerful existences guarding the imperial capital were s
 
 “—. Dolls of stone appear to be moving.”
 
-“Steel-folk? Yet there ought to be only a single ‘Nine Divine General.’”
+“Steel-folk? Yet there ought to be only a single member of the Nine Divine Generals.”
 
 “————”
 
@@ -140,17 +140,17 @@ Even accounting for their being a tribe that made hunting its livelihood, she fe
 
 “Frederica, what did Abel and his people say about the dolls?”
 
-“—Ah, yes, um, according to Abel-sama’s account, those are the forces of Moguro Hagane, one of the ‘Nine Divine Generals.’”
+“—Ah, yes, um, according to Abel-sama’s account, those are the forces of Moguro Hagane, one of the Nine Divine Generals.”
 
-“The ‘Nine Divine Generals’…”
+“The Nine Divine Generals…”
 
 Hearing that term, Taritta stiffened her cheeks as she looked into the distance.
 
 Even Frederica understood to a painful degree the reason for the slight tinge of anxiety mixed into her murmur.
 
-Naturally, so long as she was participating in the decisive battle at the imperial capital, Taritta too must have considered the possibility of clashing with the “Nine Divine Generals.” Yet even when one had considered the possibility, there remained anxieties that could not be wiped away.
+Naturally, so long as she was participating in the decisive battle at the imperial capital, Taritta too must have considered the possibility of clashing with the Nine Divine Generals. Yet even when one had considered the possibility, there remained anxieties that could not be wiped away.
 
-Just as the fear toward the “Sword Saint” did not vanish even when one knew he was there.
+Just as the fear toward the Sword Saint did not vanish even when one knew he was there.
 
 “Do not worry, Taritta.”
 
@@ -158,7 +158,7 @@ Just as the fear toward the “Sword Saint” did not vanish even when one knew 
 
 Yet at the sight of her younger sister bracing herself so tensely, the one who grinned was Mizelda. Making her intense eyes gleam brightly, she clapped her younger sister’s shoulder with spirited vigor.
 
-“Even if our opponent is a ‘Nine Divine General,’ we will never fall behind a second time. If it is that ‘Nine Divine General,’ we clear our dishonor; if it is a different ‘Nine Divine General,’ we vent our spite. Is there any problem, hm?”
+“Even if our opponent is one of the Nine Divine Generals, we will never be bested again. If it is that member of the Nine Divine Generals, we avenge our defeat; if it is a different member of the Nine Divine Generals, we vent our spite. Is there any problem, hm?”
 
 Shrugging her shoulders, Mizelda showed her right leg—the one where the section below the knee had been replaced with a wooden peg—and asked Taritta so.
 
@@ -182,7 +182,7 @@ Nodding in satisfaction at Taritta, whose face now showed firm resolve, Mizelda 
 
 “One small hole brings down the levee, hm.”
 
-“Yes.—An airhole will open.”
+“Yes.—We will open a breach.”
 
 That very thing was the policy of the Emilia camp, and what Frederica had to accomplish.
 
@@ -250,7 +250,7 @@ To Jamal, who was stamping his feet impatiently, Mizelda revealed the message Fr
 
 Switching gears quickly, Jamal raised his voice roughly like that and immediately began rounding up the soldiers in the same circumstances as himself—those who had joined their side in the fortified city.
 
-His voice was loud, his intent was clear, and he had genuine strength of arm. Surprisingly enough, did he have the makings of a “General”?
+His voice was loud, his intent was clear, and he had genuine strength of arm. Surprisingly enough, did he have the makings of a General?
 
 Watching Jamal’s back, Taritta too moved so as not to fall behind.
 
@@ -282,7 +282,7 @@ Did that mean she—whose account of being a half-elf was still fresh in Taritta
 
 Perhaps because she had experienced something beyond her imagination, Taritta felt a slight tremor and gently hugged her own shoulders.
 
-“Truly, the world is a wide place. With both the Chieftain and the former Chieftain of Shudraq together, we end up on the receiving end of surprises far too often. This snow is one. And furthermore—”
+“Truly, the world is a wide place. With both the Chieftain and the former Chieftain of Shudraq together, we end up being outdone far too often. This snow is one. And furthermore—”
 
 Having been looking up at the sky from which the snow was falling, Mizelda turned her gaze in another direction. It was toward the grass Frederica had been treading until moments ago, and the direction in which she had vanished.
 

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "saved-repair",
+  "applied_utc": "2026-11-12T03:11:52.073627+00:00",
+  "production_acceptance": false,
+  "source_path": "raws_jp/arc_7/arc07_ch089_jp.md",
+  "final_path": "final_chapters/arc_7/arc07_ch089_final.md",
+  "baseline_sha256": "0dd9dc43fc203cdb8ea7245745675c6d7ff7f62a617b99a426a4b470f82bccf6",
+  "output_sha256": "773f54c163a112b9a1ecdbae32c74fef714cd065ce619208958740ba0d93c6ba",
+  "source_sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b",
+  "backup_path": "archive/superseded/Q20261111-arc07_ch089-repair",
+  "evidence": {
+    "schema": 1,
+    "scope": "requested-saved-repairs",
+    "agent": "thread:delegated-task:command%3Amcp%3Aaa3d1a80-c790-444d-a879-970e87f44cb8%3Adelegate-task%3A9070968c-1229-45fb-82ea-bf88ef9a6c32",
+    "logical_agent": "q089_repairer",
+    "authorization": "User: Resume plan. Authorized ongoing main Arc 7 source repair/retranslation resumed November 11, 2026.",
+    "finding_ids": [
+      "Q089-R001",
+      "Q089-R002",
+      "Q089-R003",
+      "Q089-R004",
+      "Q089-R005",
+      "Q089-R006",
+      "Q089-R007",
+      "Q089-R008",
+      "Q089-R009",
+      "Q089-RV001",
+      "Q089-RV002",
+      "Q089-RV003"
+    ],
+    "finding_evidence": [
+      "repairer-completion.json",
+      "repair-review-completion.json",
+      "reference-decisions.json"
+    ],
+    "source_sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b",
+    "reference_sha256": "82b8557ea80f1c54a61aa433b30a537b0149551e3aecd059b5aa52f1159272d2",
+    "baseline_sha256": "0dd9dc43fc203cdb8ea7245745675c6d7ff7f62a617b99a426a4b470f82bccf6",
+    "output_sha256": "773f54c163a112b9a1ecdbae32c74fef714cd065ce619208958740ba0d93c6ba",
+    "unresolved_material_issues": 0,
+    "actual_review_scope": "Complete-source repair followed by separate fresh complete bilingual review; no original authorship invented.",
+    "independent_reviewer": "thread:delegated-task:command%3Amcp%3Aaa3d1a80-c790-444d-a879-970e87f44cb8%3Adelegate-task%3A3047aed4-cd05-4874-bad0-4837d102673f",
+    "logical_reviewer": "q089_review",
+    "dispatch_identity_basis": "Separate actual T3 child thread IDs from delegate_task metadata.",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "prepared_utc": "2026-11-12T03:11:51.981636+00:00"
+  }
+}

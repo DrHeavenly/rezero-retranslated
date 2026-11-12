@@ -1,0 +1,1000 @@
+{
+  "schema": 1,
+  "worker_id": "q090_review",
+  "role": "fresh_independent_complete_bilingual_reviewer",
+  "disposition": "saved_repair_sufficient_after_minimal_correction",
+  "fresh_translation_required": false,
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model": "gpt-6.1-sol",
+    "actual_reasoning_effort": "high",
+    "configured_identity_basis": "Explicit task assignment and developer runtime_info.",
+    "actual_identity_basis": "Session runtime_info identifies gpt-6.1-sol high; no independent backend attestation or telemetry was available.",
+    "original_writer_identity": null,
+    "original_reviewer_identity": null,
+    "delegates_used": false
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+    "sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+    "sha256": "31ff8640a8b9b49bb3a690070284c604dd214e10ff572e3cec4b320c7cd70e08"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+    "sha256": "f37225c5ef16de4e6d34e003073b50afe265bebface3800ba0ec640f2199136c"
+  },
+  "frozen_inputs": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/draft.md",
+      "sha256": "6d026bd0f097df4edfd11e96d14e9ffa90c0e0e3cbde0bde0d063aa965b28fe3"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/references.md",
+      "sha256": "b09e8c6437dac1562ce46b671010c06b5992ec9a8b32ec3a03423a41745a80d6"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/run.json",
+      "sha256": "4ad05ad4d54042ca07bde39484d5d12be531734e03239caa1cbbf9b23dda6404"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch090-repair/repairer-completion.json",
+      "sha256": "f21edfbecccac267acc1b8a45b912cffb8e0fcb4412a88841454b6e73708eed7"
+    }
+  ],
+  "coverage": {
+    "reading_order": [
+      "assigned reviewer/output profiles, references and run metadata",
+      "complete English candidate first",
+      "complete Japanese with full English comparison",
+      "repairer completion reconciliation after independent comparison",
+      "changed passage rechecked against Japanese after normalization",
+      "complete final English read"
+    ],
+    "english_initial_read_ranges": [
+      [
+        1,
+        225
+      ],
+      [
+        226,
+        445
+      ]
+    ],
+    "japanese_complete_comparison_ranges": [
+      [
+        1,
+        165
+      ],
+      [
+        166,
+        305
+      ],
+      [
+        306,
+        445
+      ]
+    ],
+    "english_final_read_ranges": [
+      [
+        1,
+        225
+      ],
+      [
+        226,
+        445
+      ]
+    ],
+    "english_lines_read": 445,
+    "japanese_lines_compared": 445,
+    "final_english_lines_read": 445,
+    "source_nonempty_blocks": 223,
+    "input_nonempty_blocks": 223,
+    "output_nonempty_blocks": 223,
+    "body_paragraphs_compared": 221,
+    "heading_count": 1,
+    "scene_break_lines": [
+      165
+    ],
+    "isolated_wordless_beats": [
+      {
+        "source_line": 145,
+        "output_line": 145,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 169,
+        "output_line": 169,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 219,
+        "output_line": 219,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 231,
+        "output_line": 231,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 319,
+        "output_line": 319,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 347,
+        "output_line": 347,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 387,
+        "output_line": 387,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      },
+      {
+        "source_line": 421,
+        "output_line": 421,
+        "source_dash_glyph_count": 4,
+        "output_em_dash_count": 4
+      }
+    ],
+    "omitted_source_ranges": [],
+    "omitted_input_ranges": [],
+    "omitted_paragraphs": 0,
+    "complete_source_comparison": true,
+    "changed_line_numbers_rechecked": [
+      25
+    ],
+    "changed_paragraphs": 1
+  },
+  "findings": [
+    {
+      "id": "Q090-QR001",
+      "category": "semantic_nuance",
+      "reason": "曲がりなりにも concedes an imperfect or nominal claim to the title; it does not itself assert illegitimacy. The input makes that concession an explicit judgment of legitimacy.",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "resolution": "corrected_to_concessive_after_a_fashion",
+      "before": "He had likely never once imagined finding himself in a position where he had to assault and bring down that imperial capital to strike down the figure on the throne calling himself Emperor, however illegitimately.",
+      "after": "He had likely never once imagined finding himself in a position where he had to assault and bring down that imperial capital to strike down the figure on the throne who, after a fashion, called himself Emperor."
+    }
+  ],
+  "repairer_reconciliation": {
+    "read_only_after_independent_full_comparison": true,
+    "path": "translations/work/Q20261111-arc07_ch090-repair/repairer-completion.json",
+    "sha256": "f21edfbecccac267acc1b8a45b912cffb8e0fcb4412a88841454b6e73708eed7",
+    "finding_count": 29,
+    "findings": [
+      {
+        "id": "Q090-R001",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            31,
+            31
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            31,
+            31
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            31,
+            31
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Even trivial details will do correctly preserves permission to report small details."
+      },
+      {
+        "id": "Q090-R002",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            243,
+            243
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            243,
+            243
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            243,
+            243
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "The very limits of her strength preserves the prohibited all-out exertion."
+      },
+      {
+        "id": "Q090-R003",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            327,
+            327
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            327,
+            327
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            327,
+            327
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Potential for growth correctly renders the figurative description of Petra."
+      },
+      {
+        "id": "Q090-R004",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            331,
+            331
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            331,
+            331
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            331,
+            331
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Personal sacrifice preserves the idiom and the contrast with literal blood loss."
+      },
+      {
+        "id": "Q090-R005",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            391,
+            391
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            391,
+            391
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            391,
+            391
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "The narration correctly recalls the personal-sacrifice resolve."
+      },
+      {
+        "id": "Q090-R006",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            359,
+            359
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            359,
+            359
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            359,
+            359
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Quick-witted correctly renders mental agility."
+      },
+      {
+        "id": "Q090-R007",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            431,
+            431
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            431,
+            431
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            431,
+            431
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Deliberate overlooking fits the following trembling-hand observation; the original added reflection is absent."
+      },
+      {
+        "id": "Q090-R008",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "The Two preserves the reported seat and Arakiya identity."
+      },
+      {
+        "id": "Q090-R009",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            5,
+            5
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            5,
+            5
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            5,
+            5
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "The Nine preserves the reported seat and the report remains explicitly conjectural."
+      },
+      {
+        "id": "Q090-R010",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Single chapter H1 follows the supplied output format."
+      },
+      {
+        "id": "Q090-R011",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            23,
+            23
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            23,
+            23
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            23,
+            23
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "General is a supplied title and remains roman."
+      },
+      {
+        "id": "Q090-R012",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            73,
+            73
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            73,
+            73
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            73,
+            73
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "General is a supplied title and remains roman."
+      },
+      {
+        "id": "Q090-R013",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            53,
+            53
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            53,
+            53
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            53,
+            53
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Nine Divine Generals is a supplied group title and remains roman."
+      },
+      {
+        "id": "Q090-R014",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            57,
+            57
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            57,
+            57
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            57,
+            57
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Nine Divine Generals remains roman and the conditional danger is intact."
+      },
+      {
+        "id": "Q090-R015",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            83,
+            83
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            83,
+            83
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            83,
+            83
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Italic most carries the source-bracketed conceptual distinction."
+      },
+      {
+        "id": "Q090-R016",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            125,
+            125
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            125,
+            125
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            125,
+            125
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Womanizer is a supplied epithet and remains roman."
+      },
+      {
+        "id": "Q090-R017",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            177,
+            177
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            177,
+            177
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            177,
+            177
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; the bracketed evaluative label is italic."
+      },
+      {
+        "id": "Q090-R018",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            183,
+            183
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            183,
+            183
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            183,
+            183
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R019",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            187,
+            187
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            187,
+            187
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            187,
+            187
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R020",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            195,
+            195
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            195,
+            195
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            195,
+            195
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R021",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            197,
+            197
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            197,
+            197
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            197,
+            197
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R022",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            199,
+            199
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            199,
+            199
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            199,
+            199
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R023",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            207,
+            207
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            207,
+            207
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            207,
+            207
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R024",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            213,
+            213
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            213,
+            213
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            213,
+            213
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R025",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            225,
+            225
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            225,
+            225
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            225,
+            225
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; source meaning and local punctuation are retained."
+      },
+      {
+        "id": "Q090-R026",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            233,
+            233
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            233,
+            233
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            233,
+            233
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Named Divine Protection remains roman; the bracketed conceptual channel label is italic."
+      },
+      {
+        "id": "Q090-R027",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            235,
+            235
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            235,
+            235
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            235,
+            235
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Italic voices retains source-bracketed emphasis without altering paragraph coverage."
+      },
+      {
+        "id": "Q090-R028",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            297,
+            297
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            297,
+            297
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            297,
+            297
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Both bracketed voice terms retain conceptual emphasis."
+      },
+      {
+        "id": "Q090-R029",
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch090_jp.md",
+          "lines": [
+            423,
+            423
+          ]
+        },
+        "review_input": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/repair-stage1.md",
+          "lines": [
+            423,
+            423
+          ]
+        },
+        "review_output": {
+          "path": "translations/work/Q20261111-arc07_ch090-repair/reviewed.md",
+          "lines": [
+            423,
+            423
+          ]
+        },
+        "resolution": "confirmed_in_saved_candidate",
+        "reason": "Italic voices retains source-bracketed emphasis and Petra remains the anchoring actor."
+      }
+    ],
+    "basis": "Confirmed the supplied repairs against the independently read complete source and candidate; no original-writer or original-reviewer attestations adopted."
+  },
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch090-repair --normalize",
+    "candidate": "reviewed.md",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "checks_returned": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_sha256": "f37225c5ef16de4e6d34e003073b50afe265bebface3800ba0ec640f2199136c",
+    "preserved_input_hashes_verified": true,
+    "all_line_positions_and_blank_line_occupancy_preserved": true,
+    "scene_break_and_wordless_dash_counts_preserved": true,
+    "draft_unchanged": true,
+    "source_unchanged": true,
+    "repair_stage1_unchanged": true,
+    "frozen_profiles_references_run_and_repairer_completion_unchanged": true,
+    "normalization_introduced_additional_changes": false,
+    "acceptance_performed": false,
+    "commit_performed": false
+  },
+  "limitations": [
+    "Actual model/effort identity is based on supplied runtime context, not independently measured.",
+    "The mechanical checker does not establish semantic accuracy.",
+    "The revise-chapters SKILL.md was read before the assigned packet; this was an additional instruction-file read outside the user-listed packet. No other role profile, unassigned chapter prose, archive, evaluation, benchmark, trial or reading note was consulted.",
+    "The initial repairer JSON display was truncated; all 29 findings were subsequently read through an untruncated structured extraction. Complete English and Japanese reads were bounded and untruncated."
+  ],
+  "additional_targeted_lookup": {
+    "path": "glossary/if_routes.md",
+    "lines": [
+      10,
+      17,
+      48
+    ],
+    "purpose": "Confirm canonical imperial names; search also returned the matching register line."
+  },
+  "telemetry": null
+}

@@ -1,8 +1,8 @@
-# Chapter 90 — “The Cradle of Hell”
+# Chapter 90 — The Cradle of Hell
 
-“—There is no mistake! Straight ahead, at the first apex, ‘Two,’ Arakiya!!”
+“—There is no mistake! Straight ahead, at the first apex, the Two, Arakiya!!”
 
-“Presumed to be ‘Nine,’ Madelline Eschart, at the second apex! A flock of flying dragons is circling overhead!”
+“Presumed to be the Nine, Madelline Eschart, at the second apex! A flock of flying dragons is circling overhead!”
 
 “Third apex, guardian unconfirmed!”
 
@@ -20,15 +20,15 @@ In the decisive battle for the imperial capital that had finally begun, if one c
 
 Inside a makeshift command post, while writing the reported battle situation onto a spread-out map, Zikr Osman shook his distinctively coiffed head from side to side and furrowed his brow.
 
-From the perspective of a man who had fulfilled the role of a “General” as a Second General of the Empire and still held deep loyalty toward Vollachia even now, the imperial capital could be called the armor protecting the heart he ought to guard.
+From the perspective of a man who had fulfilled the role of a General as a Second General of the Empire and still held deep loyalty toward Vollachia even now, the imperial capital could be called the armor protecting the heart he ought to guard.
 
-He had likely never once imagined finding himself in a position where he had to assault and bring down that imperial capital to strike down the figure on the throne calling himself Emperor, however illegitimately.
+He had likely never once imagined finding himself in a position where he had to assault and bring down that imperial capital to strike down the figure on the throne who, after a fashion, called himself Emperor.
 
 “However, the situation will not wait for your whining to subside.—No, that is not limited to you alone. No matter who one may be, time alone passes equally.”
 
 “Lord Abel…”
 
-“Return the conversation to the battle situation. Have the lookouts report. What must be prioritized are the third and fourth apexes… Even trivial details do not matter. From those, we will deduce the guardians.”
+“Return the conversation to the battle situation. Have the lookouts report. What must be prioritized are the third and fourth apexes… Even trivial details will do. From those, we will deduce the guardians.”
 
 “Yes, sir! Reinforce the lookouts on the third and fourth! Without a doubt, First Generals have taken the field!”
 
@@ -50,11 +50,11 @@ Above all—
 
 “—The very existences that throw the ratio of fighting strength into the greatest turmoil are the peerless warriors worth a thousand men each.”
 
-“This is the decisive battle for the defense of the imperial capital. Even though the outbreak of hostilities came earlier than anticipated, just how many of the ‘Nine Divine Generals’ have been recalled, I wonder.”
+“This is the decisive battle for the defense of the imperial capital. Even though the outbreak of hostilities came earlier than anticipated, just how many of the Nine Divine Generals have been recalled, I wonder.”
 
 Even if the insurgents were a disorderly mob through and through, once they were struck on the head and doused with cold water, a moment in which they were willing to lend an ear would surely come around. When that happened, they could be incorporated into tactics and brought into formation.
 
-Provided, however, that the water dousing them was something that woke their eyes rather than closing them forever—and if they confronted the “Nine Divine Generals,” even that would not be easily granted.
+Provided, however, that the water dousing them was something that woke their eyes rather than closing them forever—and if they confronted the Nine Divine Generals, even that would not be easily granted.
 
 “At a minimum, the participation of Arakiya, Madelline Eschart, and Moguro Hagane is beyond doubt. In terms of sheer ability alone, Cufman Iluluks is also equivalent to a First General. There is a possibility that Olbart Dunkelken might refuse the summons on the grounds of his arm injury, yet that hope is slim.”
 
@@ -70,7 +70,7 @@ Gathering extraordinary support from the soldiers on account of his high command
 
 “…I do not wish to think about it. Had I been over there without knowing the circumstances, I too would surely have taken up my sword for the sake of First General Goz, even if it meant becoming a soldier resigned to death.”
 
-Even Zikr, a “General” of standing, mourned the hypothetical death of Goz.
+Even Zikr, a General of standing, mourned the hypothetical death of Goz.
 
 That was a feat made possible by the trust and track record Goz Ralphon had built, and in fact, were the enemy to pull that off, it would be an unorthodox stratagem requiring them to reassess the fighting strength of the regular soldiers.
 
@@ -80,7 +80,7 @@ However, if they had any intention of carrying that out, right before the outbre
 
 Setting his thoughts racing and pressing a hand to the rim of his mask, Abel sought to probe his opponent’s designs.
 
-When it came to reading each other’s intentions, there was no room for him to lose against most opponents. However, his opponent this time fell outside the framework of “most,” and in addition was the enemy who knew the color of Abel’s own intentions better than anyone thus far.
+When it came to reading each other’s intentions, there was no room for him to lose against most opponents. However, his opponent this time fell outside the framework of *most*, and in addition was the enemy who knew the color of Abel’s own intentions better than anyone thus far.
 
 Much as he would like to say the conditions were the same for his own side, when the conditions for victory differed, the available options changed as well. Just as Abel was locked in a staring match with the map—
 
@@ -122,7 +122,7 @@ Stepping between the downward gaze and the upward gaze—the staring match betwe
 
 As commander, Zikr too grasped the unpredictable battle situation. Having to deal with an unreasonable Medium despite that must have been an agonizing trial.
 
-Without letting a trace of such emotion bleed into his profile, the man called the “Womanizer” exchanged a look with Medium, prefacing his words with “How about we do this, then?”
+Without letting a trace of such emotion bleed into his profile, the man called the Womanizer exchanged a look with Medium, prefacing his words with “How about we do this, then?”
 
 “That impregnable rampart is composed of five apexes. The capture of the imperial capital cannot be accomplished while ignoring those apexes. At the very least, let us unravel information on the enemy and eliminate the ambiguities before resuming this discussion—”
 
@@ -174,17 +174,17 @@ From the right and from the left, from above and from below, from the front and 
 
 It was the second coming of the cradle of hell in which he had once spent the days when he was barely old enough to understand the world around him, and could even be called a triumphant return to a nostalgic homeland.
 
-The “Divine Protection of Soul Language” that Otto possessed was, among the myriad Divine Protections existing in the world, one of the foremost spoken of as a “dud.”
+The Divine Protection of Soul Language that Otto possessed was, among the myriad Divine Protections existing in the world, one of the foremost spoken of as a *dud*.
 
 Making it possible to comprehend the languages of all living things and exchange words with them, this Divine Protection had far too many defects as a sword bestowed upon one at birth.
 
 First, a newborn child possessed neither ego nor self-awareness, and its very self was indistinct.
 
-For a child unable to establish a firm sense of self, there was no way to define itself other than through the existences around it, yet for a holder of the “Divine Protection of Soul Language,” the breadth of those surroundings was far too wide.
+For a child unable to establish a firm sense of self, there was no way to define itself other than through the existences around it, yet for a holder of the Divine Protection of Soul Language, the breadth of those surroundings was far too wide.
 
 It was not a matter of up, down, left, right, or depth—it was literally everything in existence.
 
-To put it plainly, a child possessing the “Divine Protection of Soul Language” could not even distinguish between human voices, animal voices, insect voices, the sound of the wind, the sound of the rain, and the ringing in their own ears.
+To put it plainly, a child possessing the Divine Protection of Soul Language could not even distinguish between human voices, animal voices, insect voices, the sound of the wind, the sound of the rain, and the ringing in their own ears.
 
 A creature with both judgment and attention scattered to such a degree could not even manage to stay alive.
 
@@ -192,11 +192,11 @@ That Otto had been able to pass through that period without dying was thanks to 
 
 An affluent livelihood and loving parents, an older brother and younger brother who did not cast out a sibling who could barely communicate as a nuisance—the existence of such a devoted family had kept Otto alive.
 
-However, even after establishing that initial sense of self as a living creature, the ordeal of a holder of the “Divine Protection of Soul Language” did not end. Rather, the true trial began from there.
+However, even after establishing that initial sense of self as a living creature, the ordeal of a holder of the Divine Protection of Soul Language did not end. Rather, the true trial began from there.
 
-In exchange for being able to exchange words with everything around them, a holder of the “Divine Protection of Soul Language” carried the constant danger of becoming isolated from everything around them. The inability to hold a sense of belonging was the greatest cause of that.
+In exchange for being able to exchange words with everything around them, a holder of the Divine Protection of Soul Language carried the constant danger of becoming isolated from everything around them. The inability to hold a sense of belonging was the greatest cause of that.
 
-Assuming that speaking, touching, and cultivating bonds formed the foundation of life, a holder of the “Divine Protection of Soul Language” could build relationships with literally any living creature.
+Assuming that speaking, touching, and cultivating bonds formed the foundation of life, a holder of the Divine Protection of Soul Language could build relationships with literally any living creature.
 
 There was no need to limit the counterparts one interacted with to human beings.
 
@@ -204,13 +204,13 @@ One could communicate with any animal, any insect, or even fish. A Divine Protec
 
 In the prison of the question of what one was, one could become eternally alone.
 
-Therefore, every past holder of the “Divine Protection of Soul Language” across the generations had died young.
+Therefore, every past holder of the Divine Protection of Soul Language across the generations had died young.
 
 Otto did not even want to think about how many holders of the Divine Protection had died without ever being able to speak their own names, let alone realizing the power of their Divine Protection and making it known to those around them.
 
 Amid unending torrential rain, amid unceasing gales, amid the sense of helplessness of knowing one would never be understood, what value could anyone find in living?
 
-In fact, he had never once heard a story of a holder of the “Divine Protection of Soul Language” growing to maturity and achieving greatness.
+In fact, he had never once heard a story of a holder of the Divine Protection of Soul Language growing to maturity and achieving greatness.
 
 And Otto understood the feelings that led to that outcome more than well enough.
 
@@ -222,7 +222,7 @@ In that nostalgic hell, Otto consciously narrowed the sights of the voices to wh
 
 It was the same knack as picking up only the voices speaking of topics related or interesting to oneself from among the multitude of voices in a bustling crowd or a party venue where throngs of people came and went.
 
-A realm that many holders of the “Divine Protection of Soul Language” had failed to reach: adjusting the strength of the Divine Protection’s effect.
+A realm that many holders of the Divine Protection of Soul Language had failed to reach: adjusting the strength of the Divine Protection’s effect.
 
 For Divine Protections of the constantly active variety, one could ease their influence by adjusting the strength of their effect. Otto too normally kept his set to the weakest level so that his head would not be completely buried in words.
 
@@ -230,9 +230,9 @@ He turned up the volume of that weakened Divine Protection, pulling its strength
 
 “————”
 
-Previously, when Subaru had pestered him into talking about the “Divine Protection of Soul Language,” he had called this a “channel.” Following that term, which Otto had felt did not have a bad ring to it, he had opened the channel wide.
+Previously, when Subaru had pestered him into talking about the Divine Protection of Soul Language, he had called this a *channel*. Following that term, which Otto had felt did not have a bad ring to it, he had opened the channel wide.
 
-Every one of the countless “voices” flying into Otto’s ears and brain like that was something connected to the battlefield centered around this imperial capital. While many of them, accompanied by revulsion and loathing, terror and rage, were useless, he scrutinized them all evenly across the board.
+Every one of the countless *voices* flying into Otto’s ears and brain like that was something connected to the battlefield centered around this imperial capital. While many of them, accompanied by revulsion and loathing, terror and rage, were useless, he scrutinized them all evenly across the board.
 
 After all—
 
@@ -240,7 +240,7 @@ After all—
 
 When Emilia had made the decision to challenge the decisive battle at the imperial capital, Otto had concluded that the one who would end up shouldering the toughest role in this battle was Garfiel.
 
-Given their abilities as combatants, the ones who would take on the fighting against dangerous enemies were Emilia and Garfiel. However, they could not allow Emilia to fight to the point of exhausting her mortal strength.
+Given their abilities as combatants, the ones who would take on the fighting against dangerous enemies were Emilia and Garfiel. However, they could not allow Emilia to fight to the very limits of her strength.
 
 Needless to say, even before recovering Subaru and Rem, Emilia’s life was the highest priority.
 
@@ -294,7 +294,7 @@ Therefore—
 
 “—Otto-san, sometimes you become a really big idiot, don’t you?”
 
-Suddenly, amid the overflowing torrent of meaningless “voices,” a clear “voice” reached his ears, and he blinked.
+Suddenly, amid the overflowing torrent of meaningless *voices*, a clear *voice* reached his ears, and he blinked.
 
 In an instant, the sound of hell’s rain and its raging gales receded; narrowing the channel and turning around, Otto met eyes with Petra, who was standing before him with the corners of her brows lowered in exasperation.
 
@@ -324,11 +324,11 @@ Glared at by Petra with flat, unimpressed eyes, Otto scratched his head with a �
 
 While it differed slightly from what he had meant to say, Petra’s observation was correct in the broad sense. Given how clever she was, she might have understood Otto’s true feelings and rephrased them into simpler terms.
 
-Petra, who had the highest growth stock in the entire camp, was growing sharper and more resilient by the day.
+Petra, who showed the greatest potential for growth in the entire camp, was growing sharper and more resilient by the day.
 
 “Even if you bleed a lot from your nose, Otto-san, I do not think you can become the same as Garf-san.”
 
-“Even I am not trying to compete with him over the volume of blood shed. Unlike Garfiel, I would die of blood loss much more easily, after all. Still, I ought to have the resolve to carve into my own flesh.”
+“Even I am not trying to compete with him over the volume of blood shed. Unlike Garfiel, I would die of blood loss much more easily, after all. Still, I ought to be prepared to make sacrifices myself.”
 
 “Because you were the one who told everyone to go, Otto-san?”
 
@@ -356,7 +356,7 @@ With a “Good grief,” Petra put a hand to her bright brown hair and stared at
 
 “I do not think I am as slow-witted a girl as you think I am, Otto-san.”
 
-“No, um, yes. I think of you as a girl with a very quick head on her shoulders, Petra-chan.”
+“No, um, yes. I think of you as a very quick-witted girl, Petra-chan.”
 
 “And I think you are not as smart as you think you are, Otto-san.”
 
@@ -388,7 +388,7 @@ Immediately, the ringing echoing inside Otto’s head eased ever so slightly.
 
 “Otto-san, I understand too that right now is the time to push ourselves hard. However, suffering painful experiences does not make you admirable in proportion to how much you suffer.”
 
-Having forced upon himself the resolve to carve into his own flesh earlier, Otto caught his breath at Petra’s words.
+Having earlier forced himself to resolve to make sacrifices, Otto caught his breath at Petra’s words.
 
 Seeing Otto like that, Petra let out a small sigh.
 
@@ -420,7 +420,7 @@ Smiling sweetly, Petra brought pressure to bear on Otto. He yielded to that pres
 
 “————”
 
-Even now, whenever he opened the channel, countless “voices” came flying in. Amid that ferocious momentum threatening to sweep him away, however, Petra’s hand anchored the nearly swept-away Otto in place.
+Even now, whenever he opened the channel, countless *voices* came flying in. Amid that ferocious momentum threatening to sweep him away, however, Petra’s hand anchored the nearly swept-away Otto in place.
 
 Making him feel that it might be alright to lend his ear just a little farther, and to just a few more voices.
 
@@ -428,7 +428,7 @@ Making him feel that it might be alright to lend his ear just a little farther, 
 
 “Yes! Rather than you bleeding from the nose all by yourself, Otto-san, it makes me much happier to be asked to bleed from the nose together with you. Though I do not want a nosebleed!”
 
-Closing his eyes at the sight of Petra laughing so brightly and deciding to help him, Otto reflected.
+At the sight of Petra smiling so brightly and deciding to help him, Otto chose to turn a blind eye.
 
 There was no way this clever girl had failed to notice that her tightly clasped hand was trembling ever so slightly.
 
