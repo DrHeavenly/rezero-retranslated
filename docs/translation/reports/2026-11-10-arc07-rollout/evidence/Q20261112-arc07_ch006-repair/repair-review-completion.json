@@ -1,0 +1,449 @@
+{
+  "schema": 1,
+  "worker": "q006_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "requested configuration; runtime identifies gpt-6.1-sol with high reasoning effort",
+    "telemetry": null
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch006_jp.md",
+    "sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523"
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+    "sha256": "a81ed6370f6cb5d01563ea5aff900f60d2356a14263dc7f6fcaac1504c70be46",
+    "required_sha256_verified": true
+  },
+  "output": {
+    "path": "./translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+    "sha256": "fe1af72bea248c2fc833c82a1de4b6f47315e4859a3ccc5f8b02745711bcf32b"
+  },
+  "frozen": {
+    "references": {
+      "path": "./translations/work/Q20261112-arc07_ch006-repair/references.md",
+      "sha256": "4a67f9afaceb74136ee2e8941103f5c58cca1948aaf51545cca87fea6be3f6f6",
+      "matches_run": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "./translations/work/Q20261112-arc07_ch006-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "matches_run": true,
+        "access": "hash verification only; prose not read"
+      },
+      "02_revising.md": {
+        "path": "./translations/work/Q20261112-arc07_ch006-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run": true,
+        "access": "read"
+      },
+      "output.md": {
+        "path": "./translations/work/Q20261112-arc07_ch006-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run": true,
+        "access": "read"
+      }
+    }
+  },
+  "run_manifest": {
+    "path": "./translations/work/Q20261112-arc07_ch006-repair/run.json",
+    "sha256": "84a22abb050fed036cb0823215d7d9de776e3780c4c75376c93cf9e82bccc0c6"
+  },
+  "coverage": {
+    "order": "complete English candidate first, then complete Japanese source comparison",
+    "english_first_bounded_read_ranges": [
+      [
+        1,
+        250
+      ],
+      [
+        251,
+        500
+      ],
+      [
+        501,
+        721
+      ]
+    ],
+    "japanese_bounded_read_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        721
+      ]
+    ],
+    "all_reads_untruncated": true,
+    "english_input_totals": {
+      "total_lines": 721,
+      "blank_lines": 360,
+      "nonblank_blocks": 361,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        109,
+        381
+      ],
+      "wordless_beats": 9,
+      "wordless_beat_details": [
+        {
+          "line": 117,
+          "dash_count": 4
+        },
+        {
+          "line": 137,
+          "dash_count": 4
+        },
+        {
+          "line": 249,
+          "dash_count": 4
+        },
+        {
+          "line": 315,
+          "dash_count": 4
+        },
+        {
+          "line": 359,
+          "dash_count": 4
+        },
+        {
+          "line": 433,
+          "dash_count": 4
+        },
+        {
+          "line": 547,
+          "dash_count": 4
+        },
+        {
+          "line": 585,
+          "dash_count": 4
+        },
+        {
+          "line": 641,
+          "dash_count": 4
+        }
+      ],
+      "prose_paragraphs": 349,
+      "body_blocks_including_dividers_and_wordless_beats": 360
+    },
+    "japanese_source_totals": {
+      "total_lines": 721,
+      "blank_lines": 360,
+      "nonblank_blocks": 361,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        109,
+        381
+      ],
+      "wordless_beats": 9,
+      "wordless_beat_details": [
+        {
+          "line": 117,
+          "dash_count": 4
+        },
+        {
+          "line": 137,
+          "dash_count": 4
+        },
+        {
+          "line": 249,
+          "dash_count": 4
+        },
+        {
+          "line": 315,
+          "dash_count": 4
+        },
+        {
+          "line": 359,
+          "dash_count": 4
+        },
+        {
+          "line": 433,
+          "dash_count": 4
+        },
+        {
+          "line": 547,
+          "dash_count": 4
+        },
+        {
+          "line": 585,
+          "dash_count": 4
+        },
+        {
+          "line": 641,
+          "dash_count": 4
+        }
+      ],
+      "prose_paragraphs": 349,
+      "body_blocks_including_dividers_and_wordless_beats": 360
+    },
+    "final_output_totals": {
+      "total_lines": 721,
+      "blank_lines": 360,
+      "nonblank_blocks": 361,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        109,
+        381
+      ],
+      "wordless_beats": 9,
+      "wordless_beat_details": [
+        {
+          "line": 117,
+          "dash_count": 4
+        },
+        {
+          "line": 137,
+          "dash_count": 4
+        },
+        {
+          "line": 249,
+          "dash_count": 4
+        },
+        {
+          "line": 315,
+          "dash_count": 4
+        },
+        {
+          "line": 359,
+          "dash_count": 4
+        },
+        {
+          "line": 433,
+          "dash_count": 4
+        },
+        {
+          "line": 547,
+          "dash_count": 4
+        },
+        {
+          "line": 585,
+          "dash_count": 4
+        },
+        {
+          "line": 641,
+          "dash_count": 4
+        }
+      ],
+      "prose_paragraphs": 349,
+      "body_blocks_including_dividers_and_wordless_beats": 360
+    },
+    "comparison": "Every prose paragraph, scene divider and isolated wordless beat compared. Title and all body blocks covered; no skipped source ranges. Examined omissions/additions, meaning, speaker and agency, register, uncertainty, withheld identity, literary devices and structure. Sound prose retained. No later-chapter identity imported.",
+    "changed_passages_rechecked_source_lines": [
+      65,
+      177,
+      185,
+      549,
+      571,
+      687
+    ],
+    "post_normalization_changed_passages_verified": true
+  },
+  "findings": [
+    {
+      "id": "Q006-V001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "before": "Hearing the distant note in Otto’s voice, Subaru and Garfiel exchanged a look.",
+      "after": "Hearing Otto murmur with a distant look in his eyes, Subaru and Garfiel exchanged a look.",
+      "reason": "遠い目をした describes Otto’s eyes, not a quality of his voice. Restore the visual cue.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    },
+    {
+      "id": "Q006-V002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "before": "grinding a heavy boot heel down onto his splinted fingers",
+      "after": "grinding a heavy boot heel down onto his injured fingers",
+      "reason": "The source identifies the injured area and a boot; it does not identify a splint. Remove that added physical detail.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    },
+    {
+      "id": "Q006-V003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "before": "And if three of his fingers are already snapped, snapping the other two won’t make much difference…",
+      "after": "And if three of his fingers are already snapped, then the other two…",
+      "reason": "The threat breaks off after あと二本も. Preserve the unfinished threat rather than supply the assessment that two more breaks make little difference.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    },
+    {
+      "id": "Q006-V004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "before": "Wander off on your own without an escort, and the next unit over will just haul you right back in.",
+      "after": "Wander around carelessly, and another camp’s soldiers will haul you in.",
+      "reason": "下手にうろちょろしてると warns against careless wandering; the source does not state an escort condition or identify the next unit.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    },
+    {
+      "id": "Q006-V005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "before": "a supply convoy’s heading back to the nearest town",
+      "after": "a supply convoy’s heading to a nearby town",
+      "reason": "近くの町 means a nearby town; neither a return journey nor the nearest town is specified.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    },
+    {
+      "id": "Q006-V006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/reviewed.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "before": "Subaru’s worst fear turned out to be a needless worry.",
+      "after": "Subaru’s worst fear seemed to have been a needless worry.",
+      "reason": "杞憂に終わったようだった retains an appearance/inference qualifier. Preserve that uncertainty within Subaru’s present knowledge horizon.",
+      "resolution": "corrected; rechecked against the Japanese source"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_proposal_disposition": {
+    "accessed_after_independent_comparison": true,
+    "field_read": "reference_proposals only",
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch006-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_bytes_hashed_after_normalization": true,
+    "independent_structure_check": "passed: title count, total lines, prose count, divider positions, wordless beat positions and dash counts match the source"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical command reported no semantic checks; bilingual conclusions come from this complete manual source comparison.",
+    "No independent provider telemetry was available; no writer or earlier reviewer provenance is asserted.",
+    "No canonical lookup was needed; reference packet used only within this chapter’s knowledge horizon."
+  ]
+}

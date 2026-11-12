@@ -4,7 +4,7 @@
 
 Right after a sharp jolt shot through his right hand, the grip of the whip he was holding was wrenched clean from his fingers.
 
-He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with an “Abeshi!”
+He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with an “abeshi!”
 
 “Ow, ow, ow…”
 
@@ -108,7 +108,7 @@ Getting past Clind’s interference to snag the firewood and yank it back to his
 
 “Strike where you aim, snare what you target, and achieve the result you intend. Rather than relying on sword or spear, you must realize the true worth of having chosen the whip. Meaningless.”
 
-“Ack! Agh! Gah! Damn it! Knocking every shot away without even breaking a sweat! You don’t have to tell me that! For a guy with nothing going for him but a little low cunning, this is the only path I’ve… gwah!?”
+“Ack! Agh! Gah! Damn it! Knocking every shot away without even breaking a sweat! You don’t have to tell me that! The only way to put my low cunning to use is this… gwah!?”
 
 As Subaru tried to yank his deflected whip back, Clind’s whip snared its tip in midair.
 
@@ -122,7 +122,7 @@ By the time he realized it, it was already too late. The very next instant, pull
 
 Frederica rushed over to Subaru as he pitched forward onto the dirt yet again. Having planted his face square into the ground this time, he had blood dripping steadily from his nose.
 
-Hurriedly pressing the hand towel to his nose for him, Frederica glared up at Clind.
+Frederica hurriedly pressed the hand towel to his nose for him.
 
 “Clind, this is going much too far no matter how you look at it!”
 
@@ -142,7 +142,7 @@ Seeing that, Frederica pressed her lips tightly together.
 
 “Men really are just as stubbornly foolish as Garf…”
 
-“If I matched him in brawn instead of just brains, life would be a whole lot easier, but since that’s not happening, here we are.”
+“If I matched him in brawn instead of just foolishness, life would be a whole lot easier, but since that’s not happening, here we are.”
 
 Pinching his nose and blowing clots of blood out one nostril at a time, Subaru forcibly stemmed the nosebleed.
 
@@ -190,7 +190,7 @@ Feeling a chill sharp enough to draw blood on contact, Subaru asked hesitantly, 
 
 Smoothing down the skirt of her maid uniform, she looked back at Subaru.
 
-“I have made up my mind. I shall cheer for the success of your special training with all my heart, Subaru-sama. By all means, please wipe that cool look right off Clind’s face.”
+“I have made up my mind. I shall cheer for the success of your special training with all my heart, Subaru-sama. By all means, please make Clind bawl instead of looking so cool.”
 
 “That’s a pretty tall order you’re handing me…!”
 
@@ -226,7 +226,7 @@ In his arms, he felt Rem’s soft, warm body.
 
 His own arms and legs were still attached. Somehow, he had managed to dodge the arrow’s direct hit. Knowing that much was a passing grade for this second.
 
-“Wh-what are you doing all of a sudden—kh!”
+“Wh-what are you doing all of a sudden—Hk!”
 
 “Keep quiet or you’ll bite your tongue!”
 
@@ -252,7 +252,7 @@ Rolling, rolling, and rolling some more—all of a sudden, the ground vanished b
 
 The sensation of falling lasted only an instant before the earth caught the two of them at the bottom.
 
-A wide pit piled with fallen trunks and loose earth—it was the very pitfall Rem had dug to bury Subaru alive.
+A wide pit piled with fallen trunks and loose earth—it was the very pitfall Rem had dug to trap Subaru.
 
 By deliberately rolling straight into that pit, he had broken their attacker’s line of sight.
 
@@ -272,7 +272,7 @@ With cold sweat beading on his forehead, Subaru pulled his three broken fingers 
 
 That it had been the fingers of his left hand was a small mercy. Had it been his dominant right hand—the hand he used to wield his whip—his combat capability would have dropped to the level of a grade-schooler.
 
-“A dangerous hunter… Are they not an accomplice of yours?”
+“A dangerous hunter… Are they not on your side?”
 
 “What kind of ally fires covering shots like that!? And covering fire for what, anyway… Whoa!?”
 
@@ -280,7 +280,7 @@ The instant he cautiously poked his head up toward the rim of the pit to check o
 
 Evidently, in order to get a clean shot at Subaru and Rem, the Hunter had started clearing away the obstacles blocking their line of fire. They had already deduced that Subaru’s side had no ranged attacks to answer with.
 
-“Normally, once a sniper’s position gets compromised, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”
+“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”
 
 “—. That was the power of a bow and arrow? I cannot believe it. Something like that is not normal.”
 
@@ -298,7 +298,7 @@ Grinding his back teeth hard enough to crack against the agony, Subaru forced hi
 
 It was hard to imagine that this Hunter and the Hunter who had killed him in the previous loop were two different people.
 
-Both had attacked Subaru on sight, and both wielded the same monstrous warbow. The real question was whether running into them had been a coincidence or a targeted ambush.
+Both had attacked Subaru, and both wielded the same monstrous warbow. The real question was whether running into them had been a coincidence or a targeted ambush.
 
 Either way, the question of why the shot had come at that exact moment remained.
 
@@ -312,7 +312,7 @@ Granted, if they had fallen from the sky like that, leaving Rem aside, Subaru’
 
 “Maybe they’re targeting suspicious outsiders who dropped into that clearing…”
 
-Or else this forest was private territory, and the archer was using extreme force to drive off trespassers. Though given the deadly precision of those shots, chalking it up to a hunter who was just bad at holding back felt like wishful thinking.
+Or else this forest was private territory, and the archer was using extreme force to drive off trespassers. Perhaps the Hunter, for all their accuracy with a bow, was simply bad at holding back.
 
 “If that’s all it is, maybe we can talk this out! Hey! We’re not here to fight! We only ended up in these woods by accident—”
 
@@ -324,7 +324,7 @@ The answer to Subaru’s call for a ceasefire was another arrow that gouged a cr
 
 With destructive power fierce enough to blow away his bickering with Rem in an instant, the archer would finish clearing the cover above them before long and turn their fangs directly on the two of them inside the pit.
 
-“It would seem they are not someone who can be reasoned with…”
+“They do not seem to be someone who can be reasoned with, do they…”
 
 “If we’re dealing with a bow, we’ve gotta watch out for arcing shots dropping in from above too… And if they camp out waiting for us for hours like a real sniper… No, wait—a bow isn’t a rifle with a scope. You can’t hold a warbow drawn for hours on end, right?”
 
@@ -388,7 +388,7 @@ He could understand the logic of it. It was the answer of a fundamentally good p
 
 “That’s… wait, I’m—”
 
-“Save your excuses. We have no time. Even so, I refuse any order that tells me to flee by myself. And to begin with, we cannot leave that girl behind either.”
+“I do not need your excuses. We have no time. Even so, I refuse any order that tells me to flee by myself. And to begin with, we cannot leave that girl behind either.”
 
 Turning her gaze away from the stunned Subaru, Rem looked up toward the rim of the pit.
 
@@ -430,7 +430,7 @@ It was not even a question of sizing up the gap in strength between himself and 
 
 In this world, practically everyone he ran into was stronger than Subaru anyway, so assuming every opponent outclassed him was the soundest form of self-defense.
 
-Which meant running away always came first. And when he could not run right away—
+Which meant running away always came first. And if he could not run—
 
 “We use everything we’ve got on hand. Rem, I know you hate my guts right now, but lend me a hand.”
 
@@ -456,19 +456,19 @@ The very next instant, an arrow hurtling in at terrifying speed slammed dead cen
 
 “Uoooooh!!”
 
-Not waiting for the splinters to settle, Subaru scrambled up out of the pit and kicked off hard against the torn earth.
+Leaving it behind, Subaru scrambled up out of the pit and kicked off hard against the torn earth.
 
 No matter how confident the Hunter was in their marksmanship, there was a limit to how fast a bow could fire. Unlike a gun, an archer had to nock the next arrow, draw the string, and take aim.
 
 That brief window between shots would give Subaru his slim margin for survival—
 
-“—Too fast!!”
+“—That is too fast!!”
 
 It came the exact instant Subaru hauled himself out of the pit and kicked off on his very first stride.
 
-Measured in seconds, barely two seconds had passed since the first shot blew the decoy log apart—yet for a master Hunter, two seconds was more than enough to loose the next arrow.
+Measured in seconds, barely two seconds had passed since the first shot sent the decoy log flying—yet for a master Hunter, two seconds was more than enough to loose the next arrow.
 
-“——Kh.”
+“——Hk.”
 
 Right on the heels of Rem’s warning shout, the ground directly behind Subaru’s heels exploded upward.
 
@@ -502,7 +502,7 @@ Leaping clear of the shockwave from an arrow that blasted the dirt right beneath
 
 Once she treated someone as an enemy, not knowing the meaning of holding back was one of Rem’s defining charms.
 
-Simply being hurled by her slender arms turned rocks gathered from the pit into lethal artillery shells.
+The rocks they had gathered just in case became deadly weapons simply by being hurled by her slender arms.
 
 “And while Rem’s buying me time—kh!”
 
@@ -518,11 +518,11 @@ Yet as he reached his hands out toward her, a fierce wave of revulsion rose up i
 
 No matter how innocent her sleeping face looked, this was a Sin Archbishop.
 
-An unforgivable monster who had ruined countless lives—
+An unforgivable villain—
 
 “Please do not stop moving!!”
 
-“——Kh!”
+“——Hk!”
 
 Rem’s urgent shout shattered his hesitation.
 
@@ -534,23 +534,23 @@ Directly in front of Subaru as he burst out from behind the trunk, a dark shadow
 
 He was supposed to be retracing the exact path he had just sprinted across from the pit. Nothing like this had been here seconds ago—thinking that, Subaru looked up at the shadow towering over him. —And his breath froze in his throat.
 
-“————Kkh!!”
+“————Hkk!!”
 
 Having slithered soundlessly through the forest to rear up before Subaru, the massive shadow was a giant serpent nearly ten meters long.
 
 Covered head to tail in overlapping green scales, the great snake glared down at him with yellow eyes. And spotting the twisted white horn jutting from the sudden intruder’s forehead, Subaru knew at once what it was.
 
-“A Witchbeast—kh!!”
+“A Witchbeast—Hk!!”
 
 Confronted with its towering bulk at point-blank range, Subaru cursed his own idiotic oversight.
 
-He had noted it himself not ten minutes ago: right now, he was giving off the thickest cloud of the Witch’s Lingering Scent since the day he was summoned to this world.
+He had been aware of it himself: right now, he was giving off the thickest cloud of the Witch’s Lingering Scent since the day he was summoned to this world.
 
 Which meant, just as in the Augria Sand Dunes and so many times before, Witchbeasts were guaranteed to be drawn straight to him.
 
 And a dark, untraveled jungle like this was prime Witchbeast territory.
 
-“————Kkh.”
+“————Hkk”
 
 Unhinging its cavernous jaws wide, the giant serpent locked its sights on Subaru.
 
@@ -568,7 +568,7 @@ Spending a fraction of an instant on those useless thoughts, Subaru hunched his 
 
 Cursing his own body for reflexively twisting to shield Louis even now, he braced to be swallowed headfirst into the serpent’s gaping maw—
 
-“————Kkh!?”
+“————Hkk!?”
 
 “Uwah?”
 

@@ -1,0 +1,782 @@
+{
+  "schema": 1,
+  "worker": "q004_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+    "sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+    "sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+    "sha256": "91db29b53af1ac80a782c381b67b97844be50736c2ef335fa6ef90bfc00fcb0a"
+  },
+  "frozen_hashes": {
+    "source_sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8",
+    "reference_sha256": "555d15a3af0e967222402d0ff84b0cf8ace7c285a906672e16a7d9077674c35f",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json_sha256": "eab4027698fdee1d297eecaaf15a1124bf67afc70ded88ff213e3840b9c0580b"
+  },
+  "coverage": {
+    "reading_order": "Complete English first, then complete Japanese comparison. Changed passages rechecked against Japanese after mechanical normalization.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+      "read_ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          460
+        ],
+        [
+          461,
+          579
+        ]
+      ],
+      "total_lines": 579,
+      "body_paragraphs": 287,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        217,
+        443
+      ],
+      "wordless_beats": 5,
+      "wordless_beat_lines": [
+        23,
+        169,
+        223,
+        349,
+        513
+      ]
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+      "read_ranges": [
+        [
+          1,
+          215
+        ],
+        [
+          216,
+          441
+        ],
+        [
+          442,
+          579
+        ]
+      ],
+      "total_lines": 579,
+      "body_paragraphs": 287,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        217,
+        443
+      ],
+      "wordless_beats": 5,
+      "wordless_beat_lines": [
+        23,
+        169,
+        223,
+        349,
+        513
+      ]
+    },
+    "output": {
+      "total_lines": 579,
+      "body_paragraphs": 287,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        217,
+        443
+      ],
+      "wordless_beats": 5,
+      "wordless_beat_lines": [
+        23,
+        169,
+        223,
+        349,
+        513
+      ]
+    },
+    "changed_source_lines_rechecked": [
+      7,
+      111,
+      145,
+      193,
+      229,
+      255,
+      275,
+      283,
+      315,
+      327,
+      391,
+      433,
+      465,
+      471,
+      505,
+      521,
+      525,
+      537,
+      543,
+      547,
+      553,
+      571
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q004-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "before": "He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with an “Abeshi!”",
+      "after": "He reflexively tightened his grip to resist, yet he was no match for the force yanking it away; instead, he pitched forward off balance and landed flat on the dirt with an “abeshi!”",
+      "reason": "Apply the frozen lowercase spelling for Subaru’s あべし impact cry.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "before": "“Ack! Agh! Gah! Damn it! Knocking every shot away without even breaking a sweat! You don’t have to tell me that! For a guy with nothing going for him but a little low cunning, this is the only path I’ve… gwah!?”",
+      "after": "“Ack! Agh! Gah! Damn it! Knocking every shot away without even breaking a sweat! You don’t have to tell me that! The only way to put my low cunning to use is this… gwah!?”",
+      "reason": "小賢しさを活かす道 describes a way to use his cunning; it does not assert that cunning is his sole positive attribute.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "before": "“If I matched him in brawn instead of just brains, life would be a whole lot easier, but since that’s not happening, here we are.”",
+      "after": "“If I matched him in brawn instead of just foolishness, life would be a whole lot easier, but since that’s not happening, here we are.”",
+      "reason": "馬鹿さ is foolishness, not brains; preserve the self-deprecating response to Frederica.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "before": "“I have made up my mind. I shall cheer for the success of your special training with all my heart, Subaru-sama. By all means, please wipe that cool look right off Clind’s face.”",
+      "after": "“I have made up my mind. I shall cheer for the success of your special training with all my heart, Subaru-sama. By all means, please make Clind bawl instead of looking so cool.”",
+      "reason": "ほえ面を掻かせる asks him to make Clind bawl, beyond merely removing a cool expression.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "before": "“Wh-what are you doing all of a sudden—kh!”",
+      "after": "“Wh-what are you doing all of a sudden—Hk!”",
+      "reason": "Preserve the voiced glottal cutoff っ using the frozen Hk spelling.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "before": "A wide pit piled with fallen trunks and loose earth—it was the very pitfall Rem had dug to bury Subaru alive.",
+      "after": "A wide pit piled with fallen trunks and loose earth—it was the very pitfall Rem had dug to trap Subaru.",
+      "reason": "陥れる identifies a trap, without specifying burial alive in this paragraph.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "before": "“A dangerous hunter… Are they not an accomplice of yours?”",
+      "after": "“A dangerous hunter… Are they not on your side?”",
+      "reason": "味方 means someone on his side; accomplice adds criminal complicity.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "before": "“Normally, once a sniper’s position gets compromised, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”",
+      "after": "“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”",
+      "reason": "存在がバレた concerns discovery of the sniper’s presence, not necessarily the sniper’s location.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          315,
+          315
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          315,
+          315
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          315,
+          315
+        ]
+      },
+      "before": "Or else this forest was private territory, and the archer was using extreme force to drive off trespassers. Though given the deadly precision of those shots, chalking it up to a hunter who was just bad at holding back felt like wishful thinking.",
+      "after": "Or else this forest was private territory, and the archer was using extreme force to drive off trespassers. Perhaps the Hunter, for all their accuracy with a bow, was simply bad at holding back.",
+      "reason": "The source offers poor restraint as a possible interpretation; the draft dismisses it as wishful thinking.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "before": "“It would seem they are not someone who can be reasoned with…”",
+      "after": "“They do not seem to be someone who can be reasoned with, do they…”",
+      "reason": "Carry the source’s sentence-final ね through one tag, per the frozen Rem profile.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "before": "“Save your excuses. We have no time. Even so, I refuse any order that tells me to flee by myself. And to begin with, we cannot leave that girl behind either.”",
+      "after": "“I do not need your excuses. We have no time. Even so, I refuse any order that tells me to flee by myself. And to begin with, we cannot leave that girl behind either.”",
+      "reason": "言い訳は結構です is a complete polite declarative; restore that register rather than a bare imperative.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          433,
+          433
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          433,
+          433
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          433,
+          433
+        ]
+      },
+      "before": "Which meant running away always came first. And when he could not run right away—",
+      "after": "Which meant running away always came first. And if he could not run—",
+      "reason": "もしも逃げられないなら is conditional inability to escape; remove the added temporary qualifier.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "before": "“—Too fast!!”",
+      "after": "“—That is too fast!!”",
+      "reason": "早いです is Rem’s complete polite warning; restore a complete English clause.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "before": "“——Kh.”",
+      "after": "“——Hk.”",
+      "reason": "Use the frozen Hk spelling for the lone voiced glottal cutoff.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "before": "Simply being hurled by her slender arms turned rocks gathered from the pit into lethal artillery shells.",
+      "after": "The rocks they had gathered just in case became deadly weapons simply by being hurled by her slender arms.",
+      "reason": "Restore 念のため, the precautionary gathering; the paragraph does not specify gathering from the pit or call the stones artillery shells.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          521,
+          521
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          521,
+          521
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          521,
+          521
+        ]
+      },
+      "before": "An unforgivable monster who had ruined countless lives—",
+      "after": "An unforgivable villain—",
+      "reason": "The source calls her an unforgivable villain here; remove the added clause about countless ruined lives.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          525,
+          525
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          525,
+          525
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          525,
+          525
+        ]
+      },
+      "before": "“——Kh!”",
+      "after": "“——Hk!”",
+      "reason": "Use the frozen Hk spelling for the lone voiced glottal cutoff.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "before": "“————Kkh!!”",
+      "after": "“————Hkk!!”",
+      "reason": "Carry doubled ッッ as Hkk, preserving the four source dashes and exclamations.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "before": "“A Witchbeast—kh!!”",
+      "after": "“A Witchbeast—Hk!!”",
+      "reason": "Use the frozen Hk spelling for the lone voiced glottal cutoff.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          547,
+          547
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          547,
+          547
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          547,
+          547
+        ]
+      },
+      "before": "He had noted it himself not ten minutes ago: right now, he was giving off the thickest cloud of the Witch’s Lingering Scent since the day he was summoned to this world.",
+      "after": "He had been aware of it himself: right now, he was giving off the thickest cloud of the Witch’s Lingering Scent since the day he was summoned to this world.",
+      "reason": "The source recalls his awareness without stating that it occurred less than ten minutes earlier.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          553,
+          553
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          553,
+          553
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          553,
+          553
+        ]
+      },
+      "before": "“————Kkh.”",
+      "after": "“————Hkk”",
+      "reason": "Carry doubled ッッ as Hkk and preserve the source’s absence of terminal punctuation.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    },
+    {
+      "id": "Q004-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch004_jp.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/draft.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch004-repair/repair-stage1.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "before": "“————Kkh!?”",
+      "after": "“————Hkk!?”",
+      "reason": "Carry doubled ッッ as Hkk, preserving the four source dashes and !? punctuation.",
+      "resolution": "corrected; rechecked against Japanese after normalization"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch004-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied stage1 to temporary reviewed.md, ran check, synchronized normalized bytes back to stage1, and removed reviewed.md. Normalization made no byte changes.",
+    "draft_sha256_before": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
+    "draft_sha256_after": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
+    "draft_byte_identical": true,
+    "temporary_reviewed_removed": true
+  },
+  "verification_scope": {
+    "source_comparison": "All 287 source body paragraphs, both dividers and all five isolated wordless beats compared against the English. Paragraph order and one-to-one structure retained.",
+    "limitations": [
+      "Mechanical command returned no individual checks and explicitly does not measure semantic accuracy.",
+      "This is the repairer’s candidate; the separate fresh reviewer has not reviewed these bytes.",
+      "No original writer/reviewer identity or model telemetry was available or attested."
+    ],
+    "acceptance_performed": false
+  }
+}

@@ -1,0 +1,1259 @@
+{
+  "schema": 1,
+  "worker": "q006_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "actual_model_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+    "sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+    "sha256": "dc8c7e88b4930db8fdfa3f67194796dc63a74d28b72f972d2746b9ded7e95691"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+    "sha256": "a81ed6370f6cb5d01563ea5aff900f60d2356a14263dc7f6fcaac1504c70be46"
+  },
+  "frozen_hashes": {
+    "source_sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523",
+    "reference_sha256": "4a67f9afaceb74136ee2e8941103f5c58cca1948aaf51545cca87fea6be3f6f6",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "verified_read_files": {
+      "translations/work/Q20261112-arc07_ch006-repair/profiles/02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "translations/work/Q20261112-arc07_ch006-repair/profiles/output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "translations/work/Q20261112-arc07_ch006-repair/references.md": "4a67f9afaceb74136ee2e8941103f5c58cca1948aaf51545cca87fea6be3f6f6",
+      "translations/work/Q20261112-arc07_ch006-repair/run.json": "84a22abb050fed036cb0823215d7d9de776e3780c4c75376c93cf9e82bccc0c6"
+    },
+    "note": "01_translating.md hash is recorded from frozen run.json only; its contents were not read."
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input first",
+      "complete Japanese source second; all body paragraphs compared"
+    ],
+    "input": {
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          721
+        ]
+      ],
+      "total_lines": 721,
+      "body_paragraphs": 358,
+      "scene_dividers": [
+        109,
+        381
+      ],
+      "scene_divider_count": 2,
+      "wordless_beats": [
+        117,
+        137,
+        249,
+        315,
+        359,
+        433,
+        547,
+        585,
+        641
+      ],
+      "wordless_beat_count": 9
+    },
+    "source": {
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          721
+        ]
+      ],
+      "total_lines": 721,
+      "body_paragraphs": 358,
+      "scene_dividers": [
+        109,
+        381
+      ],
+      "scene_divider_count": 2,
+      "wordless_beats": [
+        117,
+        137,
+        249,
+        315,
+        359,
+        433,
+        547,
+        585,
+        641
+      ],
+      "wordless_beat_count": 9
+    },
+    "paragraph_alignment": "Every nonempty source body line aligns with the same-numbered input/output line; scene dividers and isolated wordless beats preserved.",
+    "output": {
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          721
+        ]
+      ],
+      "total_lines": 721,
+      "body_paragraphs": 358,
+      "scene_dividers": [
+        109,
+        381
+      ],
+      "scene_divider_count": 2,
+      "wordless_beats": [
+        117,
+        137,
+        249,
+        315,
+        359,
+        433,
+        547,
+        585,
+        641
+      ],
+      "wordless_beat_count": 9
+    },
+    "body_paragraph_definition": "Nonempty body blocks excluding the H1 and two scene dividers; 358 includes the nine isolated wordless beats, leaving 349 other body blocks."
+  },
+  "findings": [
+    {
+      "id": "Q006-R001",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "before": "If you polled the entire camp on who would be the most dangerous enemy to cross, everyone would probably name Otto in unanimous agreement.",
+      "after": "If you polled the entire camp on who was the most formidable, everyone would probably name Otto in unanimous agreement.",
+      "reason": "The camp ranks who is most formidable; the source does not frame Otto as a hypothetical enemy.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R002",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "before": "“Garfiel, advance your merchant diagonally to the right. Let’s show him what a merchant can really do.”",
+      "after": "“Garfiel, advance your merchant diagonally forward to the right. Let’s show him what a merchant can really do.”",
+      "reason": "Restores forward movement in 右斜めに前進.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R003",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "before": "Stripped of his weapons and tools, deprived of his freedom, and held captive by strangers whose motives he did not know. Just as Otto had said, it was a situation where bracing oneself for Death was only natural.",
+      "after": "Stripped of his weapons and tools, deprived of his freedom, and held captive by strangers whose motives he did not know. Just as Otto had said, it was a situation where bracing oneself for *death* was only natural.",
+      "reason": "『死』 marks an emphasized concept; preserve that device without implying a proper name.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R004",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "before": "All around him, the place where Subaru was being held looked just like a field encampment pitched for battle in a historical drama.",
+      "after": "All around him, the place where Subaru was being held looked just like a field encampment pitched for battle in a taiga drama.",
+      "reason": "Retains the source’s specific 大河ドラマ reference, following the scoped term.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R005",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "before": "At Subaru’s quiet question, the man crouching in front of him—the young man who had stopped the rough soldier from shoving a boot into Subaru’s mouth—closed one eye with an easy smile.",
+      "after": "At Subaru’s quiet question, the man crouching in front of him—the young man who apparently had stopped the brute who had shoved a boot into Subaru’s mouth—closed one eye.",
+      "reason": "The boot assault already happened; Todd apparently stopped the assailant. Restores らしい uncertainty and removes the added smile.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R006",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          133,
+          133
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          133,
+          133
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          133,
+          133
+        ]
+      },
+      "before": "With bright orange hair, he looked a year or two older than Subaru. His smile was affable enough, though given the circumstances, it did nothing to ease Subaru’s tension.",
+      "after": "With bright orange hair, he looked a little older than Subaru. His smile was affable enough, though given the circumstances, it did nothing to ease Subaru’s tension.",
+      "reason": "少し年上 gives no numerical age difference.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R007",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "before": "“Stubborn, aren’t you. Not that I dislike that in a guy. …They’re safe, pal, both of ’em. Doing just fine. In fact, a little too lively for our own good.”",
+      "after": "“Stubborn, aren’t you. Not that I dislike that in a guy. …They’re safe, safe. Both of ’em are doing just fine. In fact, a little too lively.”",
+      "reason": "Preserves the repeated 無事 reassurance and removes an unsupported pal address.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R008",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "before": "“Tch. Thank Todd for keeping all five fingers attached. Makes me sick.”",
+      "after": "“Tch. Thank Todd. Makes me sick.”",
+      "reason": "The source orders gratitude to Todd without specifying that all five fingers remain attached.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R009",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          205,
+          205
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          205,
+          205
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          205,
+          205
+        ]
+      },
+      "before": "“Well, when they went to haul you in, that girl you were with put up one hell of a fight. Put half the men in his squad out of commission, and left Jamal’s pride as squad leader in tatters.”",
+      "after": "“Well, pal, apparently that girl you were with put up one hell of a fight. Put half the men in his squad out of commission, and left Jamal’s pride as squad leader in tatters.”",
+      "reason": "Restores Todd’s marked お前さん address as pal and the secondhand uncertainty of 抵抗されたらしくて; removes the added description of hauling them in.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R010",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          227,
+          227
+        ]
+      },
+      "before": "“Just answer honestly and you’ll let me see Rem, right? …What do you wanna know?”",
+      "after": "“I just have to answer honestly, right? …What do you wanna know?”",
+      "reason": "Removes Subaru’s added restatement of the reunion bargain; his source line simply agrees to answer honestly.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R011",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "before": "“That reaction tells me everything I need to know. You’ve got nothing to do with ’em.”",
+      "after": "“That reaction tells me everything I need to know, pal. You’ve got nothing to do with ’em.”",
+      "reason": "Restores the marked お前さん address.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R012",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "before": "From the camp where Subaru was being held, an unbroken sea of green stretched all the way to the horizon on both left and right. If it ran just as deep from north to south, it might genuinely rival the Amazon rainforest.",
+      "after": "From the camp where Subaru was being held, an unbroken sea of green stretched all the way to the horizon on both left and right. If it ran just as deep into the distance, it might genuinely rival the Amazon rainforest.",
+      "reason": "The source compares depth to breadth without establishing compass directions.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R013",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "before": "And just as Subaru was thinking that over—",
+      "after": "And as Subaru was feeling sympathy for Todd and his fiancée—",
+      "reason": "Restores the explicit sympathy for both Todd and his fiancée in this transition.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R014",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          349,
+          349
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          349,
+          349
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          349,
+          349
+        ]
+      },
+      "before": "“Because that knife bears the national crest of the Sword Wolf, pal. From what I’ve heard, blades like that are bestowed directly by His Excellency the Emperor upon his retainers. Which means you come from a distinguished house yourself, don’t you?”",
+      "after": "“Because that knife bears the national crest of the Sword Wolf, pal. From what I’ve heard, blades like that are bestowed directly by the Emperor upon his retainers. Which means you come from a distinguished house yourself, don’t you?”",
+      "reason": "皇帝 here has no 閣下 title; removes the added honorific.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R015",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          363,
+          363
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          363,
+          363
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          363,
+          363
+        ]
+      },
+      "before": "The rows of tents, the campfires, the jeering soldiers, the sprawling jungle—and there, flying beside the largest pavilion at the center of the camp, a blue banner snapping in the wind.",
+      "after": "The rows of tents, the campfires, the jeering soldiers, the sprawling jungle—and there, flying beside a large tent, a blue banner snapping in the wind.",
+      "reason": "The source gives a large tent, without locating it at the camp center or calling it the largest.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R016",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          389,
+          389
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          389,
+          389
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          389,
+          389
+        ]
+      },
+      "before": "One of the Four Great Nations upholding the balance of power across the continent alongside the Kingdom of Lugunica, the Vollachian Empire was the largest nation by landmass, dominating the entire southern half of the known map.",
+      "after": "One of the Four Great Nations upholding the balance of power across the continent alongside the Kingdom of Lugunica, the Vollachian Empire was the largest nation by landmass, dominating the south of the world map.",
+      "reason": "The source says the south, not an exact half of the mapped world.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R017",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          391,
+          391
+        ]
+      },
+      "before": "Blessed with a warm climate and fertile soil far richer than the frozen north of Gusteko or the hills of Kararagi to the west, Vollachia had nonetheless built its entire society around a creed of survival of the fittest.",
+      "after": "Blessed with fertile land, a warm climate, and richer soil than Gusteko to the north or Kararagi to the west, Vollachia had apparently developed a system of *survival of the fittest* as a matter of course.",
+      "reason": "Restores the apparent, taken-for-granted development of 弱肉強食 rather than the draft’s contrary nonetheless relationship; removes unsupported frozen-north and hills detail and marks the conceptual term.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R018",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          401,
+          401
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          401,
+          401
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          401,
+          401
+        ]
+      },
+      "before": "Hearing Subaru’s stunned murmur, Todd raised his brows slightly—and then straightened.",
+      "after": "Hearing Subaru’s stunned murmur, Todd raised his brows slightly.",
+      "reason": "Removes the added straightening gesture.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R019",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          439,
+          439
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          439,
+          439
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          439,
+          439
+        ]
+      },
+      "before": "Even since then, however, border skirmishes had broken out sporadically, leaving the two nations locked in an ongoing cold war to this day. Right before the start of the Royal Selection was proclaimed, the Kingdom had reportedly had to send envoys to secure a non-aggression pact just to keep the Empire from invading while the throne was vacant.",
+      "after": "Even since then, however, small skirmishes had broken out sporadically, leaving the two nations locked in an ongoing cold war to this day. Before the start of the Royal Selection was proclaimed, Subaru had heard, arrangements had been made to keep the Empire from taking the opportunity to launch a war.",
+      "reason": "The source gives prior arrangements, not dispatched envoys, an explicitly named non-aggression pact, or the stated throne-vacancy rationale.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R020",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          443,
+          443
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          443,
+          443
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          443,
+          443
+        ]
+      },
+      "before": "If he were dealing with a level-headed imperial nobleman in the capital, maybe they could talk diplomacy—but this was a frontline field camp at the edge of a jungle. —Leaving Todd aside, could he really expect hot-blooded soldiers like Jamal to treat him as an honored foreign guest?",
+      "after": "If he were dealing with a level-headed imperial nobleman, that might be one thing—but this was a frontline field camp. —Leaving Todd aside, could he really expect hot-blooded soldiers like Jamal to treat him as an honored foreign guest?",
+      "reason": "Removes invented capital location and diplomacy speculation from the hypothetical.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R021",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "before": "Looked at that way, the fact that the companion with him was an amnesiac Rem who did not remember their affiliation either was a small mercy—truly a tiny sliver of mercy buried at the bottom of a mountain of misfortune.",
+      "after": "Looked at that way, the fact that the companion with him was an amnesiac Rem who did not remember their affiliation either was a small mercy—truly a tiny mercy amid misfortune upon misfortune upon misfortune.",
+      "reason": "Restores the emphatic threefold 不幸 repetition.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R022",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "before": "Perhaps a high-ranking imperial official with a broader view of politics might respect diplomatic channels, yet—",
+      "after": "Perhaps a sensible imperial citizen might respect his standing, yet—",
+      "reason": "良識的な帝国人 does not specify high office, rank, or a broader political outlook.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R023",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          491,
+          491
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          491,
+          491
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          491,
+          491
+        ]
+      },
+      "before": "Trying to sprint with his ankles hobbled together tangled his feet up on the third step and sent him pitching headlong. With his hands still tied behind his back and unable to break his fall, Subaru slammed face-first into the iron bars of the cage.",
+      "after": "Trying to sprint with his ankles hobbled together tangled his feet up and sent him pitching headlong. With his hands still tied behind his back and unable to break his fall, Subaru slammed face-first into the iron bars of the cage.",
+      "reason": "Removes the invented third-step timing of the fall.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R024",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          507,
+          507
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          507,
+          507
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          507,
+          507
+        ]
+      },
+      "before": "Even so, just having her pale-blue eyes fixed on him made a quiet sigh of relief slip from Subaru’s chest—which only made Rem’s cheeks stiffen further behind the bars.",
+      "after": "Even so, just having her pale-blue eyes fixed on him made a quiet sigh tinged with happiness slip from Subaru’s chest—which only made Rem’s cheeks stiffen further behind the bars.",
+      "reason": "嬉しさ specifies happiness rather than relief.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R025",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          519,
+          519
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          519,
+          519
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          519,
+          519
+        ]
+      },
+      "before": "In a twisted way, that stubbornness was classic Rem too.",
+      "after": "In its own way, you could say that too was like Rem, only ever bold on her own ground.",
+      "reason": "Restores the 内弁慶 characterization and the qualified 言えなくもない assessment, using the scoped idiom guidance.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R026",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          533,
+          533
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          533,
+          533
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          533,
+          533
+        ]
+      },
+      "before": "“Like I told you earlier, pal, she beat half of Jamal’s squad black and blue. If we didn’t at least keep her behind bars after that, the men wouldn’t stand for it. Don’t worry, nobody’s gonna lay a finger on her.”",
+      "after": "“Like I told you earlier, she beat Jamal’s squad black and blue. If we didn’t at least keep her behind bars after that, we couldn’t save face. Don’t worry, we won’t harm her.”",
+      "reason": "Restores face-saving as the reason for confinement rather than unrest among the men, and removes the added pal address.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R027",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          543,
+          543
+        ]
+      },
+      "before": "“Wait—you’re untying me just like that?”",
+      "after": "“You’re going to let me go just like that?”",
+      "reason": "解放 asks whether he is being released, which Todd’s next line denies; merely untying him is already visible.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R028",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          551,
+          551
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          551,
+          551
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          551,
+          551
+        ]
+      },
+      "before": "To cordon off a jungle that vast, imperial encampments had to be stationed all along its perimeter.",
+      "after": "That probably meant encampments were scattered at various points to take on that vast jungle.",
+      "reason": "Restores Subaru’s inferred understanding (という意味だろう), without asserting a perimeter cordon.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R029",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          575,
+          575
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          575,
+          575
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          575,
+          575
+        ]
+      },
+      "before": "Feeding over a hundred fighting men in the field took a steady stream of food and supplies. Since a camp couldn’t forage all of that locally, supply units hauling provisions back and forth from town were every bit as vital as the combat squads.",
+      "after": "Feeding a large number of people took substantial amounts of food and water. Since a camp couldn’t obtain all of that locally, units hauling those supplies were every bit as vital as the combat squads.",
+      "reason": "Restores explicit water alongside food in the supply explanation.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R030",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          577,
+          577
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          577,
+          577
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          577,
+          577
+        ]
+      },
+      "before": "Hitching a ride out with the next supply run was a genuinely practical way out of the war zone.",
+      "after": "So this camp had people assigned to that role too, and Todd was recommending that Subaru and the girls accompany them.",
+      "reason": "Restores the paragraph’s actual explanatory content: this camp has supply personnel, whom Todd recommends accompanying.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R031",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          591,
+          591
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          591,
+          591
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          591,
+          591
+        ]
+      },
+      "before": "“Still, you two really have a funny dynamic, don’t you, pal? What’s the story between you?”",
+      "after": "“Still, you pals really have a funny dynamic, don’t you? What’s the story between you?”",
+      "reason": "Restores the prescribed plural お前さんたち → you pals.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R032",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "before": "“Call us wandering travelers who got swept down the river. Rem here is someone precious to me, and the other kid who washed up with us is a total stranger.”",
+      "after": "“Ah, think of us as wanderers or travelers. Rem here is someone precious to me, and the other kid who was with us is a total stranger.”",
+      "reason": "Removes the added river explanation; Subaru offers loose wanderer/traveler labels.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R033",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "before": "“Honestly I wouldn’t mind skipping it, sure, but that’s not the problem right now! Hey, Todd-san! Where did they take that blonde girl for treatment!? Which tent!?”",
+      "after": "“Honestly I wouldn’t mind skipping it, sure, but that’s not the problem right now! Hey, Todd-san! Where’s Louis getting treated!? Which tent!?”",
+      "reason": "Restores Subaru’s spoken use of Louis’s name rather than substituting an unnamed blonde girl.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R034",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "before": "“Never mind why—if she wakes up right, everybody in this camp is dead!”",
+      "after": "“Never mind why—everybody’s going to die!”",
+      "reason": "Removes the added conditional explanation about her waking up, which Subaru does not tell Todd here.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R035",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          637,
+          637
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          637,
+          637
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          637,
+          637
+        ]
+      },
+      "before": "“…What is wrong with that man? Dragging me from one thing to the next without end.”",
+      "after": "“…What is wrong with that man? He keeps dragging me from one thing to the next.”",
+      "reason": "Restores a complete clause for Rem’s continuing complaint rather than a verbless English fragment.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R036",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "before": "What if whatever had broken Louis’s mind wasn’t permanent—and receiving healing magic restored her sanity, bringing her back as a full-fledged Sin Archbishop of Gluttony right in the middle of this camp?",
+      "after": "What if Louis, who for some reason seemed to have lost her sanity, returned to normal through treatment and revived as one of the Sin Archbishops of *Gluttony*?",
+      "reason": "Preserves apparent rather than confirmed mental state and membership among multiple Sin Archbishops of Gluttony; avoids bringing healing magic into this paragraph before the source does.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R037",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          685,
+          685
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          685,
+          685
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          685,
+          685
+        ]
+      },
+      "before": "Assuming they had used healing magic on her head had nearly stopped his heart, but plain bandages and salve were hardly going to cure whatever had scrambled her mind.",
+      "after": "Assuming they would heal her wound with magic had sent him into a panic, but that method was hardly going to heal the part of her he did not want healed.",
+      "reason": "Removes the invented salve and preserves Subaru’s distinction between wound care and unwanted mental recovery.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    },
+    {
+      "id": "Q006-R038",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch006_jp.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/draft.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch006-repair/repair-stage1.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "before": "“…Well, beats sitting around doing nothing—or getting force-fed another boot,” he muttered.",
+      "after": "“…Well, beats being told to do nothing—or getting force-fed another boot,” he muttered.",
+      "reason": "何もするなって言われたり is being told to do nothing, rather than simply sitting idle.",
+      "resolution": "corrected; rechecked against the cited Japanese passage"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "verification": {
+    "status": "completed",
+    "limitations": [
+      "Source accuracy is a repairer judgment; the separate fresh reviewer has not yet reviewed this candidate.",
+      "No original writer/reviewer identity or attestations were available or inferred.",
+      "No external name lookup was needed."
+    ],
+    "mechanical_check": {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch006-repair --normalize",
+      "returncode": 0,
+      "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+      "stderr": "",
+      "selected_candidate": "reviewed.md",
+      "normalized_bytes_changed": false
+    },
+    "semantic_scope": "Complete English-first read followed by comparison of all 358 Japanese body blocks, including nine isolated wordless beats, plus both scene dividers and title. Every changed passage rechecked against its source after edits; no independent polishing pass.",
+    "draft_byte_identical": true,
+    "frozen_read_files_hashes_unchanged": true,
+    "temporary_reviewed_removed": true,
+    "normalization_note": "Stage1 was copied to reviewed.md; resulting bytes synchronized back to stage1. Draft was never normalized.",
+    "disposition_basis": "38 local findings affect individual lines; the existing prose, full paragraph order and scene structure remain usable. No whole-chapter reconstruction was needed.",
+    "output_structure": {
+      "total_lines": 721,
+      "nonempty_body_blocks": 358,
+      "scene_dividers": 2,
+      "wordless_beats": 9,
+      "wordless_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "token_usage": null,
+  "elapsed_time": null
+}
