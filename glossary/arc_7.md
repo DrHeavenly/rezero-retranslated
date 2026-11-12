@@ -205,3 +205,11 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 096 (settled 2026-11-12)
 
 - **魔晶砲 → Magic Crystal Cannon** — the palace weapon named in ch. 96. Retain the consistent project rendering, supported by the repairer and separate complete-source reviewer (Q096-P001 / Q096-VP001). Follow source naming scope; do not add an explanation of its workings.
+
+## Quality rollout: ch 098–099 (settled 2026-11-12)
+
+- **流法 → Flow Method** — the mana-control technique described in ch. 98–99; retained project term, supported by both repairers and separate complete-source reviewers. Use conceptual italics where the source brackets it, subject to the output profile.
+- **魔装励起 → Magical Excitation** — the induced enhancement described in ch. 99; retained project term, independently source-reviewed. Preserve the source’s qualifications and explanation; no external canonical English naming is claimed.
+- **ムルキア・ヴォラキア → Mulkia Vollachia**, **ヴィヴァ → Viva**, **グッダ・ディアルモ → Gudda Dialmo** — retained source-compatible project spellings in ch. 98, supported by separate complete-source review; no external canonical Latin spelling is claimed. Preserve the source’s naming scope.
+- **腑分け → Dissector**, **大敗帝 → Emperor of Great Defeat**, **虎狩 → Tiger Hunter** — the source-local epithets in ch. 98. Follow the output profile for proper titles.
+- Ch. 98 roster spellings: **ヒアイン → Hiain**, **ヴァイツ → Weitz**, **イドラ → Idra**, **オーソン → Orson**, **ヌル → Null**, **レックス → Rex**, **ミルザック → Milzac**, **カシュー → Cashew**, **モイゾ → Moizo**, **ディロイ → Diloy**, **クリグキン → Krigkin**, **コドロー → Codrow**, **フェンメル → Fenmel**, **ジョズロ → Jozro**. Retain these source-compatible project forms, checked by the repairer and separate complete-source reviewer. **Idra** agrees with the existing global **Idra Missanga** record; do not supply that surname before the source does. Targeted shared-index search found no conflicting records for the other names; no external canonical spelling is claimed.

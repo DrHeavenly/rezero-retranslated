@@ -1,12 +1,12 @@
-# Chapter 98 — “The Pleiades Battalion”
+# Chapter 98 — The Pleiades Battalion
 
 —The Kingdom of Lugunica, the Vollachian Empire, the Holy Kingdom of Gusteko, and the Kararagi City-States.
 
 Within each of the countries generally called the Four Great Nations, a unique culture suited to its own land had developed. While the dragon-loving spirit of the Kingdom of Lugunica and the spirit worship of the Holy Kingdom of Gusteko were prime examples, the Four Great Nations had walked completely different paths as though by design.
 
-That was not limited solely to national customs and culture; the exact same could be said of the quality of their “warriors.”
+That was not limited solely to national customs and culture; the exact same could be said of the quality of their *warriors*.
 
-In the Vollachian Empire, “magic” had scarcely developed at all.
+In the Vollachian Empire, *magic* had scarcely developed at all.
 
 Even across national borders, people were still people, and aptitudes such as the gates housed within their physical bodies were no different from those in other countries, yet compared even to Lugunica or Kararagi, the Empire lagged far behind the others in that field.
 
@@ -22,11 +22,11 @@ While such a remark unbecoming of a spirit arts user could not be affirmed acros
 
 Though this was a fact prone to inviting misunderstanding and not explicitly codified in writing, the uses for the mana housed within a human body were not limited to magic alone.
 
-Just as it was used in spirit arts, curse arts, and the activation of certain “Meteors,” no small number of a warrior’s martial arts were built upon mana as their foundation.
+Just as it was used in spirit arts, curse arts, and the activation of certain *Meteors*, no small number of a warrior’s martial arts were built upon mana as their foundation.
 
 Much more so when it came to a first-rate warrior: using mana to enhance one’s own physical body was the natural law of things.
 
-Whenever someone occasionally possessed extraordinary physical abilities compared to an ordinary person, the mechanism behind it was the handling of the mana circulating within their body—a technique called the “Flow Method” when performed consciously, and it was through employing that technique that such feats were achieved.
+Whenever someone occasionally possessed extraordinary physical abilities compared to an ordinary person, the mechanism behind it was the handling of the mana circulating within their body—a technique called the *Flow Method* when performed consciously, and it was through employing that technique that such feats were achieved.
 
 However—
 
@@ -38,9 +38,9 @@ Were someone to follow that figure with their eyes from the side, it was extraor
 
 What was abnormal was none other than the blue-haired boy racing flat-out across the battlefield like that.
 
-Following the explanation moments ago, the boy’s sprint—effortlessly stepping clean past the realm of ordinary mortals—was unquestionably something that drew from the stream of the “Flow Method.” However, behind the boy’s youthfulness and razor-sharp good looks, not a trace of daily accumulation spent diligently mastering such techniques could be seen.
+Following the explanation moments ago, the boy’s sprint—effortlessly stepping clean past the realm of ordinary mortals—was unquestionably something that drew from the stream of the *Flow Method*. However, behind the boy’s youthfulness and razor-sharp good looks, not a trace of daily accumulation spent diligently mastering such techniques could be seen.
 
-Rarely in this world, there existed beings like this.—Beings who wielded the “Flow Method,” said to be the very pinnacle of martial arts, unconsciously from the day they were born, leaving those bound by logic and principle far behind in the dust.
+Rarely in this world, there existed beings like this.—Beings who wielded the *Flow Method*, said to be the very pinnacle of martial arts, unconsciously from the day they were born, leaving those bound by logic and principle far behind in the dust.
 
 Racing down the hill in a single breath, seeking the honor of the first spear, the boy plunged into the battlefield.
 
@@ -72,7 +72,7 @@ On a battlefield, the provisionally correct answer when someone appeared without
 
 Though even if he had, the boy still would have been faster, and for that matter could have pointed out ten or twenty other demerits in his form.
 
-“Ah, and if by chance those words just now weren’t asking my affiliation, but slipped out because you couldn’t tell what on earth I was at all, then my apologies for coming on way too strong like a bolt of lightning!”
+“Ah, and if by chance those words just now weren’t asking my affiliation, but slipped out because you couldn’t tell what on earth I was at all, then my apologies for being so overwhelmingly lightning-like!”
 
 Behind the boy rattling on at breakneck speed, the soldier rolled his eyes back in his head and collapsed on the spot. In passing, the boy had driven a sharp knife-hand strike squarely into his neck. He had thought he could take the man’s head clean off, yet it lacked the power.
 
@@ -100,11 +100,11 @@ Above all—
 
 At the boy glaring across the surroundings from the center of the collapsed imperial soldiers, the crowd caught its breath.
 
-Warriors who had been clashing weapons in a life-or-death lock of blades had, on both sides alike, been swallowed up by the boy’s presence and robbed of their time—namely, of their very lives as protagonists.
+Warriors who had been clashing weapons in a life-or-death lock of blades had, on both sides alike, been swallowed up by the boy’s presence and robbed of their time—namely, of their very lives.
 
 “Mhm, truly the highest bliss an actor could ask for…”
 
-Stealing away the lives of others as the center of attention. From that tangible sensation, the boy derived unmistakable satisfaction.
+Stealing away the lives of others. From that tangible sensation, the boy derived unmistakable satisfaction.
 
 To the boy savoring that sense of accomplishment, among the warriors robbed of their time, one of the crudely armed men on the side opposing the imperial soldiers who had been knocked down in droves opened his mouth with a “Hey, you.”
 
@@ -128,7 +128,7 @@ The figure of the boy grinning carefree vanished into thin air, sliding this tim
 
 No sooner had his blue hair danced and sharp sounds of impact echoed out than the warriors’ consciousness vanished without even a pained groan escaping their lips. That rampage was truly like a storm—no:
 
-“The ‘Blue Lightning’…”
+“The Blue Lightning…”
 
 “Oh my, splendid! Because that is the exact moniker I was thinking of taking for myself!”
 
@@ -176,11 +176,11 @@ Therefore, the reason the smile on the boy’s lips grew wider still was not bec
 
 ***
 
-Here, one very unfortunate fact regarding “magic” must be told.
+Here, one very unfortunate fact regarding *magic* must be told.
 
-While the background that magic technology had not developed in the Vollachian Empire, and that only physical martial arts and techniques like the “Flow Method” had developed instead, has already been explained, this is a separate issue from that.
+While the background that magic technology had not developed in the Vollachian Empire, and that only physical martial arts and techniques like the *Flow Method* had developed instead, has already been explained, this is a separate issue from that.
 
-It lies in the reason why, within this world’s magic system divided into six attributes, “Yang magic” and “Yin magic”—which have few practitioners to begin with—are looked down upon for reasons beyond the difficulty of advancing research into them.
+It lies in the reason why, within this world’s magic system divided into six attributes, *Yang magic* and *Yin magic*—which have few practitioners to begin with—are looked down upon for reasons beyond the difficulty of advancing research into them.
 
 The Fire attribute, which manipulates heat to create flames or ice.
 
@@ -194,7 +194,7 @@ Compared to those four attributes, each of which has a clear direction that make
 
 While strictly speaking a mistaken understanding, the fact that such an image has taken root is also a major factor in why the development of each respective magic of the Yin and Yang attributes has failed to advance to this day.
 
-And surprising though it may sound, the one that has continually received evaluations as a dud or useless above all is the “Yang attribute”—that very power to enhance abilities.
+And surprising though it may sound, the one that has continually received evaluations as a dud or useless above all is the *Yang attribute*—that very power to enhance abilities.
 
 Once one learns the main effects of Yang magic, there are likely many who would want to ask why it receives such an evaluation.
 
@@ -222,7 +222,7 @@ Bearing the aforementioned drawbacks firmly in mind, he paired Yang magic users 
 
 However, the result was a disastrous spectacle: strong soldiers premised on being enhanced were struck down before Yang magic could even be cast on them, the crucial mages themselves varied wildly in skill, and because the corps failed to function as a cohesive army, they were driven into a corner by superior numbers, placing even the Emperor’s own life in mortal peril.
 
-Ultimately, while that war ended when Viva the “Dissector,” a close aide to the Vollachian Emperor of the time, struck down the enemy general, due to the sheer scale of the defeat, Mulkia Vollachia ended up having the dishonorable moniker of the “Emperor of Great Defeat” carved into history.
+Ultimately, while that war ended when Viva the Dissector, a close aide to the Vollachian Emperor of the time, struck down the enemy general, due to the sheer scale of the defeat, Mulkia Vollachia ended up having the dishonorable moniker of the Emperor of Great Defeat carved into history.
 
 Given such a precedent, in Vollachia the value of Yang magic—and by extension magic as a whole—was belittled, inviting the result that the ideology holding the mastery of martial arts to be the true proof of a strong soldier spread ever wider.
 
@@ -240,7 +240,7 @@ Drawing in a deep breath, a boy’s still-high-pitched voice was raised loud ato
 
 With that boy at the center, deployed abreast across the crest of the hill were warriors—a contingent numbering no fewer than several thousand, raising aloft one after another banners meant to express the unity and ambition of their group.
 
-Beside the boy, hoisting a great banner that served as a symbol of fighting spirit never to be lowered, was a man with a body covered in tattoos, supported by a gray-scaled lizardkin and an unassuming-looking man with a sharp, dignified glint in his eyes.
+Beside the boy, hoisting a great banner that served as a symbol of fighting spirit never to be lowered, was a man with a body covered in tattoos, with a gray-scaled lizardkin and an unassuming-looking man with a sharp, dignified glint in his eyes helping him hold it.
 
 Painted upon the raised banners was a star-shaped mark recognizable even from afar.
 
@@ -266,7 +266,7 @@ Leading those banners and the gathered comrades, the black-haired boy—Natsuki 
 
 The war cry raised in unison made the very sky tremble, and a tremendous fighting spirit blazed out across the battlefield.
 
-Cradled in the arms of the shouting Subaru, Beatrice covered her ears and widened her eyes. Louis likewise clung to Subaru, yet those two girls were the only ones surprised.
+Cradled in the arms of the shouting Subaru, Beatrice covered her ears and widened her eyes. Louis likewise leaped onto Subaru, yet those two girls were the only ones surprised.
 
 “—We are invincible!!”
 
@@ -300,23 +300,23 @@ Among them, those who could not brush it off as someone else’s affair were the
 
 “Even so—”
 
-Resolving that they could not allow themselves to crumble before sheer spirit here, the one who stood his ground was Second General of the Empire Gudda Dialmo, the “Tiger Hunter.”
+Resolving that they could not allow themselves to crumble before sheer spirit here, the one who stood his ground was Second General of the Empire Gudda Dialmo, the Tiger Hunter.
 
-Though momentarily cowed by the suddenness of their appearance and the height of their morale, the training of the imperial soldiers—of the “Tiger Hunter’s” subordinates—was not so low as to be done in by a cheap parlor trick like that.
+Though momentarily cowed by the suddenness of their appearance and the height of their morale, the training of the imperial soldiers—of the Tiger Hunter’s subordinates—was not so low as to be done in by an unconventional tactic like that.
 
 Above all, looking out across this entire battlefield, the exhaustion of Gudda and his subordinates was at an absolute minimum.
 
 While the imperial capital was exposed to a fierce encirclement net, the ferocious attacks being mounted against the other apexes had shown virtually no effect here at this fourth apex.
 
-Unmistakably, that was the achievement of Olbart Dunkelken, who had reigned as the guardian of this fourth apex—a military result that displayed the true worth of the “Wicked Elder.”
+Unmistakably, that was the achievement of Olbart Dunkelken, who had reigned as the guardian of this fourth apex—a military result that displayed the true worth of the Wicked Elder.
 
 “In the first place, sweepin’ the enemy’s legs out from under ‘em before they even reach here is the right answer, ain’t it? Whether it’s water or weapons, cuttin’ off what they can’t fight without is the textbook rule of war, y’know.”
 
-In the “Wicked Elder,” as he stated the reason the enemy’s offensive was overwhelmingly weaker here compared to the other apexes, lay a cruelty that sent a chill down the spines of officers and men alike at the thought of how terrifying it would be if he were not on their side.
+In the Wicked Elder, as he stated the reason the enemy’s offensive was overwhelmingly weaker here compared to the other apexes, lay a cruelty that sent a chill down the spines of officers and men alike at the thought of how terrifying it would be if he were not on their side.
 
 However, once another apex was on the verge of being breached, even that Olbart had had to rush over there to fulfill his duty of defending the imperial capital.
 
-Consequently, the current fourth apex stood in a state lacking the “Nine Divine Generals,” the Empire’s highest fighting strength.
+Consequently, the current fourth apex stood in a state lacking the Nine Divine Generals, the Empire’s highest fighting strength.
 
 They had to have Olbart’s parting gift—the superhuman *shinobi* he had trained—deal with the flying dragon corps that had appeared from the exact same western sky as the surging army on the ground.
 
@@ -326,15 +326,15 @@ And against the contingent charging furiously across the ground—
 
 “—We shall meet them with every ounce of our strength!”
 
-As he spoke, Gudda Dialmo hoisted onto his shoulders the two iron clubs synonymous with his moniker of the “Tiger Hunter”—each a mass of solid iron weighing close to a hundred kilograms—and glared at the enemy straight ahead.
+As he spoke, Gudda Dialmo hoisted onto his shoulders the two iron clubs synonymous with his moniker of the Tiger Hunter—each a mass of solid iron weighing close to a hundred kilograms—and glared at the enemy straight ahead.
 
 Gudda’s moniker stemmed from when, back when he was still a Third General, he had annihilated a pack of tiger-kin who had committed every manner of atrocity within the country, taking the head of the enemy boss who had killed the Second General serving as his commander.
 
-At the end of that fierce slaughter, across Gudda’s muscular frame towering over two meters tall, white tiger claw marks carved vertically from his head down to his belly remained, and from the tale of that fierce battle, before long he had come to be called by the name of the “Tiger Hunter.”
+At the end of that fierce slaughter, across Gudda’s muscular frame towering over two meters tall, white tiger claw marks carved vertically from his head down to his belly remained, and from the tale of that fierce battle, before long he had come to be called by the name of the Tiger Hunter.
 
-Even inside an army on the verge of collapse after having its “General” struck down, Gudda’s fighting spirit had never broken.
+Even inside an army on the verge of collapse after having its General struck down, Gudda’s fighting spirit had never broken.
 
-If so, when they held the advantage in numbers and carried what they ought to carry behind their backs, who among them would lose heart now?
+If so, when they held the advantage in numbers and had something behind them they were duty-bound to protect, who among them would lose heart now?
 
 “Meet their charge!!”
 
@@ -352,13 +352,13 @@ A black-haired boy, holding a girl in his arms, was staring straight at them wit
 
 At the sight of the boy charging in neither because he had bolted ahead rashly nor out of impatience, but as though standing at the very front were the most natural thing in the world, for a split second a thought crossed Gudda’s mind.
 
-A boy with black hair and black eyes—matching the rumor of the “Black-Haired Crown Prince” spread prior to the outbreak of war.
+A boy with black hair and black eyes—that rumor of the Black-Haired Crown Prince spread before the war…
 
 “—Hk!”
 
 Crushing the rising thought between his back teeth, Gudda focused his mind on what he had to do.
 
-Exploiting that absurd rumor, the insurgents had prepared a whole crowd of “Black-Haired Crown Princes” and foolishly challenged this decisive battle at the imperial capital. Therefore, the “Generals” charged with the duty of defending the imperial capital—no, the officers and soldiers alike—had all resolved in their hearts as one:
+Exploiting that absurd rumor, the insurgents had prepared a whole crowd of Black-Haired Crown Princes and foolishly challenged this decisive battle at the imperial capital. Therefore, the Generals charged with the duty of defending the imperial capital—no, the officers and soldiers alike—had all resolved in their hearts as one:
 
 Whether the black-haired children were genuine or fake did not matter in the slightest.—The Emperor we revere is one and only one.
 
@@ -368,13 +368,13 @@ Swinging his two super-heavy iron clubs high overhead, Gudda raised a war cry li
 
 Straight ahead were the boy riding the red windhorse and the insurgents trailing behind him.
 
-Seeking to sweep them all away in a single stroke, Gudda, as a “General” himself, drove a blow straight at the enemy’s nose. The downward-swung strike raised a tremendous boom of impact, bursting weak eardrums.
+Seeking to sweep them all away in a single stroke, Gudda, as a General himself, drove a blow straight at the enemy’s nose. The downward-swung strike raised a tremendous boom of impact, bursting weak eardrums.
 
 In Gudda’s thick arms, too, there was the solid resistance of a clean hit—and Gudda’s eyes flew wide open.
 
 The black-haired boy he was supposed to have smashed flat together with his windhorse—yet what his iron clubs had caught was neither the boy, nor the red windhorse he rode, but—
 
-“Because protecting Schwarz is my current duty in my official capacity.”
+“Because protecting Schwarz is this officer’s current duty.”
 
 A frame even larger than Gudda’s own, and four thick, brawny arms—with the great shields held in those hands, the man had caught the single blow—no, both blows—of Gudda’s iron clubs head-on.
 
@@ -388,7 +388,7 @@ Sliding right into that split second of stagnation—
 
 That muffled yet valiant voice, brimming with fierce pride and self-confidence, drove a bone-rattling blow squarely into Gudda’s torso, launching his giant frame high into the sky.
 
-Spilling a pained “Kah!” as he looked down, the one who had dealt Gudda that single blow was a man with tattoos covering his entire body, wielding a great warhammer swung with both hands.
+Looking down with a pained “Kah!”, Gudda saw that the man who had struck him had tattoos covering his entire body and wielded a great warhammer with both hands.
 
 The man had trained his body, sure. Yet with that build and those amateurish movements, how had Gudda himself been sent flying?—No, what demanded the question of “how” was not only what had happened to Gudda himself.
 
@@ -400,11 +400,11 @@ He had trained his subordinates hard enough that even if Gudda’s own head were
 
 All at once, before they could even put up a proper resistance, the imperial soldiers were smashed apart by the offensive power of the surging pack of insurgents and completely pulverized.
 
-At that all-too-shocking sight, a fierce emotion surpassing even the day he had watched his “General’s” head bitten to pieces right before his eyes dominated Gudda’s entire body—
+At that all-too-shocking sight, a fierce emotion surpassing even the day he had watched his General’s head bitten to pieces right before his eyes dominated Gudda’s entire body—
 
 “—This is absurd.”
 
-Before an incomprehensible sight, even a battle-hardened “General” was made to leak a raspy breath of disbelief.
+Before an incomprehensible sight, even a battle-hardened General was made to leak a raspy breath of disbelief.
 
 ***
 
@@ -420,11 +420,11 @@ And that very thing was the answer that tailored the Pleiades Battalion into an 
 
 Do you recall the lengthy lecture given earlier regarding the drawbacks of Yang magic?
 
-Heavily dependent on the caster’s skill and capacity, and frequently throwing the recipients’ coordination out of step, its deployment in group warfare had been a folly that carved the stigma of the “Emperor of Great Defeat” onto a past Emperor, and one that even Vincent Vollachia, hailed as a wise Emperor, had promptly abandoned at the consideration stage.
+Heavily dependent on the caster’s skill and capacity, and frequently throwing the recipients’ coordination out of step, its deployment in group warfare had been a folly that carved the stigma of the Emperor of Great Defeat onto a past Emperor, and one that even Vincent Vollachia, hailed as a wise Emperor, had promptly abandoned at the consideration stage.
 
 Yet what if, supposing, such a thing as this were possible?
 
-Bestowing an enhancement of uniform efficacy across every single member of a force numbering in the hundreds or thousands, while every last one of them lacked original combat strength or technical skill to begin with and thus suffered no gap between their normal selves and their newly strengthened selves.
+Bestowing an enhancement of uniform efficacy across every single member of a force numbering in the hundreds or thousands, while every last one of them had little combat strength or technical skill to begin with and thus suffered no gap between their normal selves and their newly strengthened selves.
 
 And without needing to line up the same number of Yang magic users as the number of troops.—If conditions like such a dream or miracle were met, would it not become feasible in reality?
 
@@ -432,14 +432,14 @@ It was a pipe dream that Vincent Vollachia, were he to hear of it, would snort a
 
 A mass of coincidences that could only hold together in this wartime, in this situation, and under these exact circumstances.
 
-A miracle that could only be brought about by those who acknowledged Natsuki Subaru—no, “Natsuki Schwarz”—as their center, were sincerely regarded by him as comrades, and sincerely believed in him as their comrade from the bottom of their hearts.
+A miracle that could only be brought about by those who acknowledged Natsuki Subaru—no, Natsuki Schwarz—as their center, were sincerely regarded by him as comrades, and sincerely believed in him as their comrade from the bottom of their hearts.
 
-—Sharing the Yang-attribute enhancement cast upon Subaru as an individual across every single comrade acting alongside him through the effect of “Cor Leonis.”
+—Sharing the Yang-attribute enhancement cast upon Subaru as an individual across every single comrade acting alongside him through the effect of *Cor Leonis*.
 
-Abusing the power of the “Little King”—originally meant to share wounds and burdens—to wield together with the comrades supporting the king a power too immense for the king to handle alone.
+Abusing the power of the *Little King*—originally meant to share wounds and burdens—to wield together with the comrades supporting the king a power too immense for the king to handle alone.
 
 Therefore, the Pleiades Battalion—
 
 “—I love you guys, everyone!!”
 
-Remaking several thousand “noncombatants” walking alongside Natsuki Subaru into a peerless army, they began to steamroll every battlefield of this siege of the imperial capital.
+Remaking several thousand *noncombatants* walking alongside Natsuki Subaru into a peerless army, they began to steamroll every battlefield of this siege of the imperial capital.

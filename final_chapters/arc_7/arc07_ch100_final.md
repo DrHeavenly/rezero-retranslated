@@ -1,14 +1,14 @@
-# Chapter 100 — “Ever-Changing Apexes”
+# Chapter 100 — Ever-Changing Apexes
 
 —The senility of the “Cloud Dragon” Mezoreia.
 
 That astonishing fact that had come to light had driven Emilia into a terribly difficult predicament.
 
-“Back with Volcanica, the goal wasn’t to defeat him, but to finish the ‘Examinations,’ so I could do my best, though…”
+“Back with Volcanica, the goal wasn’t to defeat him, but to finish the Examinations, so I could do my best, though…”
 
 The scene with the “Divine Dragon” Volcanica, whom she had encountered on the first floor at the topmost tier of the Pleiades Watchtower, had been settled by touching the stone monument at the very top of the top of the tower.
 
-While Emilia herself still lacked confidence as to whether that had truly been the right way to settle Volcanica’s “Examinations,” the Dragon who had lived since ancient times had given Emilia one of his claws as proof.
+While Emilia herself still lacked confidence as to whether that had truly been the right way to settle Volcanica’s Examinations, the Dragon who had lived since ancient times had given Emilia one of his claws as proof.
 
 And so, she had accepted that for the time being, she had been acknowledged.
 
@@ -74,7 +74,7 @@ What looked like it might serve as a clue was—
 
 “—Madelline! Listen to what I have to say already!”
 
-“Shut up, mind! Don’t talk to a dragon so familiarly, mind!!”
+“Shut up, mind! Don’t talk to this dragon so familiarly, mind!!”
 
 Ahead of her as she turned around, her sole ray of hope violently brushed Emilia’s outstretched hand aside.
 
@@ -90,7 +90,7 @@ With eyes dyed in madness, Madelline’s small body was wreathed in white steam.
 
 Madelline’s body temperature had risen to an outrageous degree, and the falling snow melted and vanished the instant it touched her—no, before it even touched Madelline at all.
 
-The exact same thing was happening around Mezoreia as well, meaning her “Copycat Puck” strategy was not working well against the two of them.
+The exact same thing was happening around Mezoreia as well, meaning her *Copycat Puck* strategy was not working well against the two of them.
 
 In that case—
 
@@ -132,7 +132,7 @@ Needless to say, even so, Emilia’s stamina was steadily being whittled away, a
 
 Even so—
 
-“You…!”
+“Y… you…!”
 
 “I’m sorry, Madelline. I think it would be much better to talk things over with you properly. However, if you won’t lend me an ear, right now I have no choice but to make you stay quiet!”
 
@@ -186,11 +186,11 @@ Whether he could even see what stood right before his eyes or not, Emilia’s sp
 
 Thereupon—
 
-“—I am Mezoreia. Answering the voice of my beloved child…”
+“—I am Mezoreia. Answering the voice of my beloved child”
 
 “…Huh?”
 
-“The voice of… my beloved child… answering… the voice…”
+“My beloved child’s voice… the voice… answering…”
 
 Mezoreia’s words, which he had done nothing but repeat over and over no matter what she said to him, broke off halfway through, faltering haltingly until the continuation suddenly failed to come out altogether.
 
@@ -226,7 +226,7 @@ It was because the fierce emotion housed within that voice was the spitting imag
 
 Yes, as if to substantiate the surprise of the stiffening Emilia, the Dragon continued:
 
-“A dragon has no words to speak with you, mind.”
+“This dragon has no words to speak with you, mind.”
 
 “Madelli—”
 
@@ -244,7 +244,7 @@ Needless to say, the ones who received the greatest impact from that battalion w
 
 However, even if not a direct impact, the sector that received an even greater influence from the changes before and after the Pleiades Battalion’s entry into the war could be said to be the third apex.
 
-Originally, in order to make the “Magic Crystal Cannon”—one of the trump cards of the imperial capital Lupugana—miss its mark in vain, the forces sent into the third apex had been meant to serve as sacrificial pawns.
+Originally, in order to make the “Magic Crystal Cannon”—one of the trump cards of the imperial capital Lupugana—fire to no purpose, the forces sent into the third apex had been meant to serve as sacrificial pawns.
 
 Having heard the strategy from Abel, Zikr had prepared himself to become a sacrifice as well. While a portion of their forces—the “People of Shudraq”—had escaped the line of fire of the Magic Crystal Cannon through his maneuvering, compared to the casualties that ought to have been inflicted at the third apex, even that was no more than a trivial difference.
 
@@ -254,7 +254,7 @@ The moment those forces survived without being lost, the underlying premise of A
 
 As a result—
 
-“—So that is Countess Palatine Serina Dracroy’s flying dragon corps.”
+“—So that is High Countess Serina Dracroy’s flying dragon corps.”
 
 In the midst of the melee against the dolls of stone blocks, swinging his saber, Zikr murmured atop his beloved mare Lady.
 
@@ -274,11 +274,11 @@ Even for Zikr, who was a Second General of the Empire and was acquainted with �
 
 Even so, the violence of sheer numbers was difficult to overcome, and having been thoroughly overwhelmed by that volume in the fortified city had left a deep thorn in his heart. Now, that perception was overturned once more.
 
-Witnessing with his own eyes, for better or worse, the unshakeable prowess of the Empire’s traditional “Dragon-Handling.”
+Witnessing with his own eyes, for better or worse, the unshakeable prowess of the Empire’s traditional *flying dragon taming*.
 
 “Now that His Excellency’s scheme has borne fruit, I too must follow through.”
 
-Once Abel played his hand, committing Countess Palatine Dracroy’s flying dragon corps and weakening the air superiority of the flock of flying dragons dominating the sky, Zikr too secured the leeway to survey his surroundings.
+Once Abel played his hand, committing High Countess Dracroy’s flying dragon corps and weakening the air superiority of the flock of flying dragons dominating the sky, Zikr too secured the leeway to survey his surroundings.
 
 Though he had charged in at the very head of the vanguard for the sake of morale, once a battle turned into a chaotic melee, Zikr could never be called capable as an individual combatant. Issuing timely formation orders, he pressed deeper into the enemy’s bosom.
 
@@ -358,7 +358,7 @@ And just as the band of Shudraq was about to storm in high spirits onto the very
 
 A cold, dry voice sounded behind them, making Taritta and Mizelda whip their heads around.
 
-Reflexively, Taritta nocked an arrow to her bow, while Mizelda too dropped her stance low on guard. That was how abrupt the newcomer’s appearance had been—someone skilled enough to make even the “People of Shudraq” heighten their vigilance to the limit.
+Reflexively, Taritta nocked an arrow to her bow and also dropped her stance low on guard. That was how abrupt the newcomer’s appearance had been—someone skilled enough to make even the “People of Shudraq” heighten their vigilance to the limit.
 
 However, the vigilance of Taritta and the others melted away like ice the moment they laid eyes upon the figure of the person who had appeared.
 
@@ -498,13 +498,13 @@ Told so by Olbart as the old man cupped a hand to his ear, Garfiel realized how 
 
 Unmistakably, the footsteps of a multitude—and a multitude concealing extraordinary power, at that—were shaking the earth, transmitting through both his eardrums and the soles of his feet as they sought to repaint the atmosphere of this battlefield.
 
-“Wait, are you serious? Baring your neck wide open in front of me is way too gutsy, ain’t it?”
+“Wait, are you serious? Leaving yourself wide open in front of me is way too gutsy, ain’t it?”
 
 In that split second, explosive charges that Olbart had tossed into that opening detonated to the left and right of Garfiel’s head.
 
 A thunderous roar and red light spread out accompanied by scorching heat, displaying enough force to easily turn a human being to dust as Garfiel’s figure vanished inside the explosive flames.
 
-“That oughta quiet him down a little—”
+“That oughta do a little—”
 
 It happened immediately after Olbart narrowed his eyes at the burning flames.
 
@@ -534,11 +534,11 @@ A cold death sentence—feeling a chill stroke down his spine at the sensation o
 
 “—Your chest.”
 
-In a split second, guided by the voice that reached his ears, he brought both fists together before his chest in selfless reflex.
+In a split second, guided by the voice that reached his ears, he brought both fists together before his chest without thinking.
 
 A raspy voice groaned a faint “Nuh” in an unbroken chain with the destructive sound of shattering steel.
 
-What the fists brought together before his chest had shattered was a thrust-out blade—Olbart’s lunge unleashed straight ahead of Garfiel to pierce his heart, a hidden blade serving in place of his missing right forearm.
+What the fists brought together before his chest had shattered was a thrust-out blade—Olbart’s lunge unleashed straight ahead of Garfiel to pierce his heart, a hidden blade serving in place of his missing right arm.
 
 With the tip of that blade buried shallowly in his chest, Garfiel’s body skidded backward.
 
@@ -598,7 +598,7 @@ Deepening a smile every bit as vicious as the enemy’s, he declared so.
 
 ***
 
-—The instant the light inhabited by willpower was unleashed, Emilia envisioned her own “death.”
+—The instant the light inhabited by willpower was unleashed, Emilia envisioned her own *death*.
 
 Strong-willed, she knew she must never lose hope under any circumstances.
 
@@ -660,13 +660,13 @@ Having unleashed its breath, Mezoreia’s head was tilted diagonally upward.
 
 It was not that the Dragon had had second thoughts at the last moment. The direction of its neck had been forcibly wrenched aside.—By the impact of a weapon that had slammed into its face from the side: the winged blade.
 
-“Wait, isn’t that the one I threw way over there earlier…?”
+“That should be the one I threw way over there earlier…”
 
 It was Madelline’s favored weapon, the winged blade that Emilia had tried to throw back at her only to accidentally hurl far off into the distance.
 
 And now it had slammed squarely into Mezoreia’s face. Thinking “No way,” Emilia opened her eyes wide.
 
-“Don’t tell me the one I threw earlier only just now boomeranged back?”
+“Don’t tell me the one I threw earlier only just now came back?”
 
 “Hahahaha! Now that is a wonderfully dreamy and splendid imagination you’ve got there! Regrettably, however, that isn’t it! Since it was sticking out of the ground over there, I simply kicked it flying over here!”
 

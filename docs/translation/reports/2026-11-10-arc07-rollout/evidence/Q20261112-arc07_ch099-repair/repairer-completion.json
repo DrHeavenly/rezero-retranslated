@@ -1,0 +1,1378 @@
+{
+  "schema": 1,
+  "kind": "repairer_completion",
+  "worker": "q099_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "telemetry": null,
+    "provider_request_id": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+    "sha256": "e6f4aa3471ad0724f3beb0ba0b8e2a546447bada58badeb0cc3f078575fabeda"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+    "sha256": "5af6a0e4f81562d3c173a2bab550769340c79ae83e92b44ada633351fa925722"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+    "sha256": "f9155df909f203df4a47ebdef4beb97803dd002cbb4725d0c173a69629663556"
+  },
+  "frozen": {
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch099-repair/run.json",
+      "sha256": "ccb4451efcfd04c7ad79020182dc8678780e93cecb0e453ef8a82be675831f53"
+    },
+    "source_sha256": "e6f4aa3471ad0724f3beb0ba0b8e2a546447bada58badeb0cc3f078575fabeda",
+    "source_matches_run": true,
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch099-repair/references.md",
+      "sha256": "09d70f247c93f9f5d79d1619b6cac5849d21b3805b57a89761ca62c763defb67"
+    },
+    "references_match_run": true,
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "expected_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "matches_frozen_metadata": true,
+        "content_read": false
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "expected_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_frozen_metadata": true,
+        "content_read": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "expected_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_frozen_metadata": true,
+        "content_read": true
+      }
+    }
+  },
+  "coverage": {
+    "order": "Complete English draft first, then complete Japanese source comparison. All changed passages rechecked against Japanese after edits and normalization synchronization.",
+    "english_first": {
+      "total_lines": 371,
+      "read_ranges_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          371
+        ]
+      ],
+      "covered_lines": 371,
+      "nonempty_lines": 186,
+      "body_paragraphs_including_wordless_beats": 183,
+      "body_paragraphs_excluding_wordless_beats": 181,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        125,
+        251
+      ],
+      "wordless_beats": 2,
+      "wordless_beat_details": [
+        {
+          "line": 189,
+          "dash_count": 4
+        },
+        {
+          "line": 331,
+          "dash_count": 4
+        }
+      ]
+    },
+    "japanese": {
+      "total_lines": 371,
+      "read_ranges_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          371
+        ]
+      ],
+      "covered_lines": 371,
+      "nonempty_lines": 186,
+      "body_paragraphs_including_wordless_beats": 183,
+      "body_paragraphs_excluding_wordless_beats": 181,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        125,
+        251
+      ],
+      "wordless_beats": 2,
+      "wordless_beat_details": [
+        {
+          "line": 189,
+          "dash_count": 4
+        },
+        {
+          "line": 331,
+          "dash_count": 4
+        }
+      ]
+    },
+    "candidate": {
+      "total_lines": 371,
+      "read_ranges_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          371
+        ]
+      ],
+      "covered_lines": 371,
+      "nonempty_lines": 186,
+      "body_paragraphs_including_wordless_beats": 183,
+      "body_paragraphs_excluding_wordless_beats": 181,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        125,
+        251
+      ],
+      "wordless_beats": 2,
+      "wordless_beat_details": [
+        {
+          "line": 189,
+          "dash_count": 4
+        },
+        {
+          "line": 331,
+          "dash_count": 4
+        }
+      ]
+    },
+    "paragraph_alignment": "One source body paragraph per candidate body paragraph at the same line; title and both dividers aligned.",
+    "changed_passages_rechecked": [
+      1,
+      3,
+      9,
+      13,
+      23,
+      25,
+      27,
+      31,
+      33,
+      35,
+      37,
+      45,
+      47,
+      53,
+      57,
+      59,
+      93,
+      95,
+      97,
+      105,
+      111,
+      139,
+      155,
+      165,
+      167,
+      179,
+      221,
+      239,
+      241,
+      255,
+      265,
+      301,
+      333,
+      341,
+      343,
+      353,
+      361,
+      363,
+      371
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q099-R001",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            1
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            1
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            1
+          ]
+        }
+      ],
+      "before": "# Chapter 99 — “That Which Rules the Sky”",
+      "after": "# Chapter 99 — That Which Rules the Sky",
+      "occurrences": 1,
+      "reason": "Apply the frozen numbered-title format without adding quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R002",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            3
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            3
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            3
+          ]
+        }
+      ],
+      "before": "“war cry.”",
+      "after": "*war cry*.",
+      "occurrences": 1,
+      "reason": "Render the source conceptual bracket as italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R003",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            9
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            9
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            9
+          ]
+        }
+      ],
+      "before": "words of “magic.”",
+      "after": "words of *magic*.",
+      "occurrences": 1,
+      "reason": "Preserve the conceptual emphasis on magic using the output profile.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R004",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "before": "“Pleiades Battalion”",
+      "after": "Pleiades Battalion",
+      "occurrences": 1,
+      "reason": "Render the supplied organization title in roman type without added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R005",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            25,
+            35,
+            37,
+            45,
+            57
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            25,
+            35,
+            37,
+            45,
+            57
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            25,
+            35,
+            37,
+            45,
+            57
+          ]
+        }
+      ],
+      "before": "“Magical Excitation”",
+      "after": "*Magical Excitation*",
+      "occurrences": 5,
+      "reason": "Use italics for the source conceptual technique label, consistently with its repeated references.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R006",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            23,
+            95
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            23,
+            95
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            23,
+            95
+          ]
+        }
+      ],
+      "before": "“Witch”",
+      "after": "Witch",
+      "occurrences": 2,
+      "reason": "Render the supplied title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R007",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            23
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            23
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            23
+          ]
+        }
+      ],
+      "before": "“daydream”",
+      "after": "*daydream*",
+      "occurrences": 1,
+      "reason": "Retain the source conceptual emphasis in the required typography.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R008",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            25,
+            33,
+            47
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            25,
+            33,
+            47
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            25,
+            33,
+            47
+          ]
+        }
+      ],
+      "before": "“Flow Method”",
+      "after": "*Flow Method*",
+      "occurrences": 3,
+      "reason": "Render the conceptual technique label in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R009",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            27
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            27
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            27
+          ]
+        }
+      ],
+      "before": "“hysterical strength in a crisis,”",
+      "after": "“pure adrenaline,”",
+      "occurrences": 1,
+      "reason": "Use the scoped approved idiom rendering for 火事場の馬鹿力.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R010",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            59
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            59
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            59
+          ]
+        }
+      ],
+      "before": "quite literally “melted” away",
+      "after": "quite literally *melted* away",
+      "occurrences": 1,
+      "reason": "Preserve the bracketed literary emphasis with the required italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R011",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            97
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            97
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            97
+          ]
+        }
+      ],
+      "before": "Authority of the “Little King.”",
+      "after": "Authority of the *Little King*.",
+      "occurrences": 1,
+      "reason": "Preserve the conceptual Cor Leonis term using italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R012",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            165
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            165
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            165
+          ]
+        }
+      ],
+      "before": "“Recognition Inhibition”",
+      "after": "*Recognition Inhibition*",
+      "occurrences": 1,
+      "reason": "Use italics for the source conceptual effect.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R013",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            139
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            139
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            139
+          ]
+        }
+      ],
+      "before": "Countesses Palatine",
+      "after": "High Countesses",
+      "occurrences": 1,
+      "reason": "Apply the frozen 上級伯 rank; palatine jurisdiction is not in the source.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R014",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            179,
+            241
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            179,
+            241
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            179,
+            241
+          ]
+        }
+      ],
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "occurrences": 2,
+      "reason": "Apply the frozen 上級伯 rank without importing palatine jurisdiction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R015",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            167
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            167
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            167
+          ]
+        }
+      ],
+      "before": "“Scorching Lady”",
+      "after": "Scorching Lord",
+      "occurrences": 1,
+      "reason": "Restore the frozen 灼熱公 epithet.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R016",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            221
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            221
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            221
+          ]
+        }
+      ],
+      "before": "‘Black-Haired Crown Princes’",
+      "after": "Black-Haired Crown Princes",
+      "occurrences": 1,
+      "reason": "Render the supplied title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R017",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            239
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            239
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            239
+          ]
+        }
+      ],
+      "before": "“Black-Haired Crown Prince”",
+      "after": "Black-Haired Crown Prince",
+      "occurrences": 1,
+      "reason": "Render the supplied title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R018",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            265
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            265
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            265
+          ]
+        }
+      ],
+      "before": "“Nine Divine Generals”",
+      "after": "Nine Divine Generals",
+      "occurrences": 1,
+      "reason": "Render the supplied group title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R019",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            343,
+            371
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            343,
+            371
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            343,
+            371
+          ]
+        }
+      ],
+      "before": "“Divine Dragon”",
+      "after": "Divine Dragon",
+      "occurrences": 2,
+      "reason": "Render the supplied title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R020",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            353,
+            371
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            353,
+            371
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            353,
+            371
+          ]
+        }
+      ],
+      "before": "“Cloud Dragon”",
+      "after": "Cloud Dragon",
+      "occurrences": 2,
+      "reason": "Render the supplied title in roman type.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R021",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            93
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            93
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            93
+          ]
+        }
+      ],
+      "before": "“Magical Excitation,”",
+      "after": "*Magical Excitation*,",
+      "occurrences": 1,
+      "reason": "Use italics for the conceptual technique label while retaining sentence punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R022",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            31
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            31
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            31
+          ]
+        }
+      ],
+      "before": "“Flow Method.”",
+      "after": "*Flow Method*.",
+      "occurrences": 1,
+      "reason": "Use italics for the conceptual technique label while retaining sentence punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R023",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            255
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            255
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            255
+          ]
+        }
+      ],
+      "before": "“Nine Divine Generals,”",
+      "after": "Nine Divine Generals,",
+      "occurrences": 1,
+      "reason": "Render the supplied group title in roman type, retaining sentence punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R024",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            111
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            111
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            111
+          ]
+        }
+      ],
+      "before": "“If the enemy’s momentum has been broken, Betty will hinder their regrouping, I suppose.”",
+      "after": "“If the enemy’s momentum has been broken, I’ll hinder their regrouping, I suppose.”",
+      "occurrences": 1,
+      "reason": "No ベティー self-name occurs here; retain the actual かしら marker.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R025",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            105
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            105
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            105
+          ]
+        }
+      ],
+      "before": "Beatrice—being supplied with the mana she had depleted through their long-awaited reunion—affirmed the situation whole.",
+      "after": "Beatrice—having her depleted mana replenished through their long-awaited reunion—affirmed the situation whole.",
+      "occurrences": 1,
+      "reason": "The reunion enables replenishment; the input incorrectly makes it the cause of depletion.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R026",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            155
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            155
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            155
+          ]
+        }
+      ],
+      "before": "“Don’t tell me you refuse to join hands with someone who hides his face?”",
+      "after": "“Do not tell me you refuse to join hands with someone who hides his face?”",
+      "occurrences": 1,
+      "reason": "This is Abel addressing Serina, not Serina speaking; preserve his contraction-free imperious register.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R027",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            301
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            301
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            301
+          ]
+        }
+      ],
+      "before": "“Because I’m making it colder and colder and colder.”",
+      "after": "“Because I’m making it colder and colder, colder and colder.”",
+      "occurrences": 1,
+      "reason": "Preserve the doubled どんどんどんどん in Emilia’s explanation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R028",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            333
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            333
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            333
+          ]
+        }
+      ],
+      "before": "worked hard to make it super hard",
+      "after": "worked hard to make it hard",
+      "occurrences": 1,
+      "reason": "Remove an unsupported extra intensifier; 頑張って describes her effort.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R029",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            341
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            341
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            341
+          ]
+        }
+      ],
+      "before": "as though dancing a lively dance",
+      "after": "as though dancing",
+      "occurrences": 1,
+      "reason": "The source gives a dance simile without specifying a lively dance.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R030",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            343
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            343
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            343
+          ]
+        }
+      ],
+      "before": "never broke eye contact with her opponent",
+      "after": "never took her eyes off her opponent",
+      "occurrences": 1,
+      "reason": "視線を切らない describes maintaining visual tracking, not reciprocal eye contact.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R031",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            361
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            361
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            361
+          ]
+        }
+      ],
+      "before": "looked down at the tiny Emilia on the ground with its white eyes",
+      "after": "looked down at the tiny Emilia on the ground",
+      "occurrences": 1,
+      "reason": "The source does not state an eye color; white describes the scales earlier.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R032",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            53
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            53
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            53
+          ]
+        }
+      ],
+      "before": "supposedly lost “Magical Excitation.”",
+      "after": "supposedly lost *Magical Excitation*.",
+      "occurrences": 1,
+      "reason": "Use italics for the conceptual technique label while retaining sentence punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q099-R033",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+          "lines": [
+            363
+          ]
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/draft.md",
+          "lines": [
+            363
+          ]
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+          "lines": [
+            363
+          ]
+        }
+      ],
+      "before": "Emilia bit her lip",
+      "after": "Emilia clenched her teeth",
+      "occurrences": 1,
+      "reason": "歯を噛んだ describes clenching teeth, not biting her lip.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q099-P001",
+      "source_locations": [
+        19,
+        25,
+        35,
+        37,
+        45,
+        53,
+        57,
+        93
+      ],
+      "term": "魔装励起",
+      "proposed_english": "Magical Excitation",
+      "scope": "Arc 7 chapter 099 technique label; provisional retention of input wording, conceptual italics outside spoken utterance.",
+      "reason": "No matching record returned by the targeted canonical lookup. Coordinator should reconcile the recurring technical name before accepting the wave.",
+      "shared_files_edited": false
+    },
+    {
+      "id": "Q099-P002",
+      "source_locations": [
+        25,
+        31,
+        33,
+        47
+      ],
+      "term": "流法",
+      "proposed_english": "Flow Method",
+      "scope": "Arc 7 chapter 099 mana-based physical-enhancement technique; provisional retention of input wording with conceptual italics.",
+      "reason": "No matching record returned by the targeted canonical lookup. Coordinator should reconcile this recurring term before accepting the wave.",
+      "shared_files_edited": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_checks": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch099-repair --normalize",
+    "executions": 2,
+    "final_checked_candidate_sha256": "f9155df909f203df4a47ebdef4beb97803dd002cbb4725d0c173a69629663556",
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied stage1 bytes to temporary reviewed.md, ran normalization/check, synchronized reviewed bytes to stage1, and removed reviewed.md. Repeated after final corrections.",
+    "normalization_changed_bytes": false,
+    "temporary_reviewed_removed": true
+  },
+  "verification": {
+    "original_draft_sha256_before": "5af6a0e4f81562d3c173a2bab550769340c79ae83e92b44ada633351fa925722",
+    "original_draft_sha256_after": "5af6a0e4f81562d3c173a2bab550769340c79ae83e92b44ada633351fa925722",
+    "draft_byte_identity_verified": true,
+    "source_and_reference_hashes_verified": true,
+    "all_profile_hashes_verified": true,
+    "writer_only_profile": "01_translating.md was hashed only; its contents were not consulted.",
+    "verification_scope": "Full bilingual comparison, source-bound changed-passage recheck, paragraph/divider/wordless-beat alignment, frozen hashes, original draft hash, and the stated mechanical check. No acceptance, commits, or writer/reviewer attestations."
+  },
+  "limitations": [
+    {
+      "source_line": 259,
+      "detail": "The Japanese itself gives an awkward causal link between rough instructions / inability to distinguish friend from foe and the negative statement that indiscriminate damage like Guaral is not occurring. Retained the source polarity and causal connection rather than silently reversing it."
+    },
+    "Technical name proposals retain the existing input renderings provisionally; the targeted lookup supplied no canonical records.",
+    "This repairer report is not the separate fresh reviewer approval. Mechanical checks do not establish semantic accuracy."
+  ],
+  "targeted_reference_lookup": {
+    "command": "python3 tools/references.py '魔装励起 流法 疾風馬 メゾレイア 認識阻害 プレアデス戦団 黒髪の皇太子'",
+    "result": "No matching reference records returned."
+  }
+}

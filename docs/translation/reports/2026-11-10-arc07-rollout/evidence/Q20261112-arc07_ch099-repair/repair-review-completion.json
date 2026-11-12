@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "worker": "q099_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "requested configuration and session runtime instructions",
+    "unavailable_telemetry": null,
+    "provider_reported_model": null,
+    "provider_reported_effort": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch099_jp.md",
+    "sha256": "e6f4aa3471ad0724f3beb0ba0b8e2a546447bada58badeb0cc3f078575fabeda",
+    "matches_frozen_run": true,
+    "totals": {
+      "lines": 371,
+      "nonempty_lines": 186,
+      "blank_lines": 185,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "body_paragraphs_including_wordless_beats": 183,
+      "isolated_wordless_beats": 2,
+      "unicode_characters": 9463,
+      "utf8_bytes": 27647,
+      "whitespace_tokens_not_japanese_word_count": 197
+    }
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+    "sha256": "f9155df909f203df4a47ebdef4beb97803dd002cbb4725d0c173a69629663556",
+    "required_sha256": "f9155df909f203df4a47ebdef4beb97803dd002cbb4725d0c173a69629663556",
+    "required_hash_verified": true,
+    "totals": {
+      "lines": 371,
+      "nonempty_lines": 186,
+      "blank_lines": 185,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "body_paragraphs_including_wordless_beats": 183,
+      "isolated_wordless_beats": 2,
+      "unicode_characters": 28284,
+      "utf8_bytes": 28814,
+      "whitespace_tokens_not_japanese_word_count": 4740
+    }
+  },
+  "final_output": {
+    "path": "./translations/work/Q20261112-arc07_ch099-repair/reviewed.md",
+    "sha256": "b4e9b299ff97b0fcc9effdaaed8fec32f5e60ba2c5f28d0e027ad9a48b9ced6d",
+    "totals": {
+      "lines": 371,
+      "nonempty_lines": 186,
+      "blank_lines": 185,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "body_paragraphs_including_wordless_beats": 183,
+      "isolated_wordless_beats": 2,
+      "unicode_characters": 28287,
+      "utf8_bytes": 28817,
+      "whitespace_tokens_not_japanese_word_count": 4738
+    }
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "./translations/work/Q20261112-arc07_ch099-repair/run.json",
+      "sha256": "ccb4451efcfd04c7ad79020182dc8678780e93cecb0e453ef8a82be675831f53"
+    },
+    "references": {
+      "path": "./translations/work/Q20261112-arc07_ch099-repair/references.md",
+      "sha256": "09d70f247c93f9f5d79d1619b6cac5849d21b3805b57a89761ca62c763defb67",
+      "matches_frozen_run": true
+    },
+    "read_profiles": {
+      "02_revising.md": {
+        "path": "./translations/work/Q20261112-arc07_ch099-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_frozen_run": true
+      },
+      "output.md": {
+        "path": "./translations/work/Q20261112-arc07_ch099-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_frozen_run": true
+      }
+    },
+    "all_profile_sha256_recorded_in_run": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "writer_profile_read": false
+  },
+  "coverage": {
+    "order": "Complete English candidate first, then complete Japanese comparison, then repairer reference_proposals only.",
+    "english_first": {
+      "path": "./translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+      "ranges_inclusive": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          371
+        ]
+      ],
+      "completed": true
+    },
+    "full_japanese_comparison": {
+      "path": "./raws_jp/arc_7/arc07_ch099_jp.md",
+      "ranges_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          250
+        ],
+        [
+          251,
+          371
+        ]
+      ],
+      "completed": true,
+      "all_body_paragraphs_compared": 183
+    },
+    "inspection_dimensions": [
+      "omissions and additions",
+      "meaning and qualifications",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "character voice and literary devices",
+      "paragraph boundaries",
+      "scene dividers",
+      "isolated wordless beats and dash counts"
+    ],
+    "changed_passages_rechecked_source_lines": [
+      35,
+      57,
+      255,
+      369
+    ],
+    "additional_prose_consulted": false
+  },
+  "findings": [
+    {
+      "id": "Q099-V001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+        "line": 35
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+        "line": 35
+      },
+      "before": "What mattered was that *Magical Excitation* was a method of forcibly releasing a human being’s limiter, and the fact that it was currently active across every single member of the Pleiades Battalion numbering in the thousands.",
+      "after": "What mattered was that *Magical Excitation* was a method of forcibly releasing a human being’s limiter, and the fact that it was currently active across every single member of the Pleiades Battalion numbering more than several thousand.",
+      "reason": "数千人を超える explicitly places the total above several thousand, rather than merely somewhere in the thousands.",
+      "resolution": "corrected_in_reviewed_md; changed passage rechecked against Japanese at the cited line",
+      "status": "resolved"
+    },
+    {
+      "id": "Q099-V002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+        "line": 57
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+        "line": 57
+      },
+      "before": "Expressed in terms of Yang magic, the effect of the activated *Magical Excitation* was a rule-breaking state of multiple overlapping enhancements: sharpening their five senses, drastically boosting their physical abilities, sending the toughness of their bodies skyrocketing, and heightening even their thinking speed and reaction time at a dizzying pace.",
+      "after": "Expressed in terms of Yang magic, the effect of the activated *Magical Excitation* was a rule-breaking state of multiple overlapping enhancements: sharpening their five senses, drastically boosting their physical abilities, sending the toughness of their bodies skyrocketing, and heightening even their thinking ability and reaction speed at a dizzying pace.",
+      "reason": "思考力 denotes thinking ability; only 反応速度 explicitly denotes speed.",
+      "resolution": "corrected_in_reviewed_md; changed passage rechecked against Japanese at the cited line",
+      "status": "resolved"
+    },
+    {
+      "id": "Q099-V003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+        "line": 255
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+        "line": 255
+      },
+      "before": "The reinforcements that had arrived there, the flying dragons viewed with hostility by Serina Dracroy—the one commanding those wild dragons was the dragonkin and member of the Nine Divine Generals, Madelline Eschart.",
+      "after": "Serina Dracroy, who had arrived there as reinforcements, regarded those flying dragons with hostility—the one commanding them was the dragonkin and member of the Nine Divine Generals, Madelline Eschart.",
+      "reason": "そこに訪れた援軍 identifies Serina, while the flying dragons are the objects of her hostility. The candidate dangling apposition instead appears to identify those dragons as the reinforcements arriving at the insurgent main camp.",
+      "resolution": "corrected_in_reviewed_md; changed passage rechecked against Japanese at the cited line",
+      "status": "resolved"
+    },
+    {
+      "id": "Q099-V004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch099_jp.md",
+        "line": 369
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261112-arc07_ch099-repair/repair-stage1.md",
+        "line": 369
+      },
+      "before": "“Just like Volcanica, he’s so old he’s forgotten everything!”",
+      "after": "“Just like Volcanica, you’re so old you’ve forgotten everything!”",
+      "reason": "The Japanese supplies no gendered pronoun for Mezoreia. Continue Emilia’s direct appeal to Mezoreia without introducing a male identity unsupported by this source or the frozen references.",
+      "resolution": "corrected_in_reviewed_md; changed passage rechecked against Japanese at the cited line",
+      "status": "resolved"
+    }
+  ],
+  "finding_count": 4,
+  "reference_proposals": [
+    {
+      "id": "Q099-VP001",
+      "term": "魔装励起",
+      "proposed_english": "Magical Excitation",
+      "source_lines": [
+        19,
+        25,
+        35,
+        37,
+        45,
+        53,
+        57,
+        93,
+        95
+      ],
+      "reason": "A provisional label for the forcibly induced mana-based enhancement described in this source. Exact Japanese targeted reference lookup returned no canonical record. Current English is serviceable and retained; shared canonical naming remains for coordinator reconciliation.",
+      "disposition": "retain_provisionally_and_reconcile_shared_term",
+      "shared_files_edited": false
+    },
+    {
+      "id": "Q099-VP002",
+      "term": "流法",
+      "proposed_english": "Flow Method",
+      "source_lines": [
+        25,
+        31,
+        33,
+        47
+      ],
+      "reason": "Source describes using circulating bodily mana for physical enhancement. Exact Japanese targeted reference lookup returned no canonical record. The retained English reflects the source description; shared naming remains for coordinator reconciliation.",
+      "disposition": "retain_provisionally_and_reconcile_shared_term",
+      "shared_files_edited": false
+    }
+  ],
+  "reference_proposal_count": 2,
+  "repairer_proposal_dispositions": [
+    {
+      "id": "Q099-P001",
+      "disposition": "supported_provisional_retention_pending_coordinator_reconciliation",
+      "reviewer_proposal": "Q099-VP001",
+      "reason": "Independent source comparison supports a label for the explained enhancement phenomenon; no canonical record found by own targeted lookup. This does not establish a canonical English name."
+    },
+    {
+      "id": "Q099-P002",
+      "disposition": "supported_provisional_retention_pending_coordinator_reconciliation",
+      "reviewer_proposal": "Q099-VP002",
+      "reason": "Independent source comparison supports the mana-flow technique description; no canonical record found by own targeted lookup. This does not establish a canonical English name."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved_findings": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch099-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "checked_output_sha256": "b4e9b299ff97b0fcc9effdaaed8fec32f5e60ba2c5f28d0e027ad9a48b9ced6d",
+    "final_bytes_unchanged_since_check": true,
+    "additional_structural_verification": {
+      "source_and_output_lines": 371,
+      "blank_line_positions_identical": true,
+      "scene_divider_lines": [
+        125,
+        251
+      ],
+      "wordless_beats": [
+        {
+          "line": 189,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 331,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        }
+      ],
+      "changed_lines_only": [
+        35,
+        57,
+        255,
+        369
+      ]
+    }
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Review is a human-style bilingual model judgment; the mechanical checker does not measure semantic accuracy.",
+    "No provider execution telemetry is available beyond the session configuration; unavailable fields are null.",
+    "The frozen writer profile hash is reproduced from run.json; its contents were not read, per reviewer scope.",
+    "Technical-name proposals require coordinator reconciliation before acceptance. No acceptance, provenance attestations, commits, or shared-reference edits were performed."
+  ]
+}

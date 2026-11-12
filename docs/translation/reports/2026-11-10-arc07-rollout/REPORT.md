@@ -1,3 +1,9 @@
+# Current progress — November 12, 2026, after 098–100
+
+**50 of 116 main identities improved; 66 remain**: four fresh production translations and 46 saved repairs. Latest wave **098/099/100** passed separate fresh complete-source review, shared-reference reconciliation and exact-byte mechanics, then was applied with original backups. Repair findings: 11/33/19; further reviewer corrections: 2/4/2; unresolved: zero. Names, epithets, Flow Method and Magical Excitation are settled as scoped project forms in glossary/arc_7.md; reviewed bytes already matched. All 116 raw hashes and 50 final/backup hashes, mechanics and publication predicates verified. Next wave: **101/102/103**. Current authority: RESUME.md and state.json.
+
+The following earlier checkpoint reports are retained as historical evidence; their counts and next-wave instructions are superseded above.
+
 # Current progress — November 12, 2026
 
 User resumed the rollout. **47 of 116 main identities improved; 69 remain**: four fresh production translations and 43 saved repairs. Latest wave **095/096/097** passed separate fresh complete-source bilingual review, reference reconciliation and exact-byte mechanics, then was applied through `accept --replace --saved-repair` with original backups. Repairer findings: 32/21/15; further reviewer corrections: 1/0/2; unresolved: zero. **Magic Crystal Cannon** terminology is settled in glossary/arc_7.md. All 116 raw hashes and 47 completed final/backup hashes, publication predicates and mechanical checks verified. Next wave: **098/099/100**. Current authority: RESUME.md, state.json, chapter-inventory.json and checkpoint-validation.json.
