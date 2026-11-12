@@ -1,4 +1,4 @@
-# Chapter 92 — “A Feud Rekindled”
+# Chapter 92 — A Feud Rekindled
 
 —The air screamed, and little by little, the world grew sluggish.
 
@@ -60,7 +60,7 @@ On a midday battlefield where blue skies and sunlight were still peeking through
 
 “Everyone! Get away from here! I’m going to try reaaally hard right here!”
 
-Pushing through physical bodies that refused to obey them, a voice struck the astonished blade-metal folk.
+A voice struck the astonished blade-metal folk as they forced their unresponsive bodies to move.
 
 Amid that freezing air that made even gripping a weapon difficult, they saw a figure striding across the grassland with long steps, silver hair trailing in the wind as she advanced.
 
@@ -74,9 +74,9 @@ The astonishment of the shuddering blade-metal folk continued still.
 
 At the sight of the silver-haired girl stepping forward, the voice that rained down belonged to a petite figure standing atop the rampart—a dragonkin with two black horns sprouting from her head, Madelline Eschart.
 
-Reigning in the seat of “Nine” among the Empire’s First Generals, she was the “monster” who had smashed the battle line of the blade-metal folk apart with a single sweep.
+Reigning in the seat of the Nine among the Empire’s First Generals, she was the *monster* who had smashed the battle line of the blade-metal folk apart with a single sweep.
 
-In the hand of Madelline as she looked down below in irritation was gripped an armament far too large for her stature—a “winged blade”—and she was a wielder who freely manipulated that weapon, which boasted a weight far greater than its appearance suggested.
+In the hand of Madelline as she looked down below in irritation was gripped an armament far too large for her stature—a *winged blade*—and she was a wielder who freely manipulated that weapon, which boasted a weight far greater than its appearance suggested.
 
 An existence that was a rare species even in an Empire where demi-human races mingled together, the dragonkin possessed an intimidating presence that pinned opponents in place merely by facing them and forced the weak of heart to their knees.
 
@@ -100,7 +100,7 @@ Unrelated to their blood chilling from the drop in temperature, a warrior’s tr
 
 And then—
 
-“What an infuriating girl, mind. In our battle the other day, that you cannot beat a dragon—”
+“What an infuriating girl, mind. Our battle the other day should have taught you that you cannot beat this dragon—”
 
 Madelline’s expression, which one could even praise as adorable, shifted into something ghastly and fierce.
 
@@ -118,7 +118,7 @@ As the massive block of ice slammed into the rampart, Emilia nodded inwardly wit
 
 With the battle between the rebel army surrounding the imperial capital and the regular army seeking to defend the imperial capital having begun, Emilia’s head had gotten into quite a topsy-turvy mess.
 
-Let’s try as hard as we can, and reduce the number of people who end up dying together.
+Let’s all try as hard as we can to reduce the number of people who end up dying.
 
 That was the policy Emilia had set forth, and the goal that her companions had accepted without objection even while knowing how difficult it would be.
 
@@ -158,7 +158,7 @@ To Emilia, the look on Otto’s face at that moment had somehow seemed like the 
 
 Because Petra had told her that, Emilia had been able to put her full trust in her and break into a run.
 
-“Emily! I’m headin’ this way! Let’s blow a huge airhole right through ‘em!”
+“Emily! I’m headin’ this way! Let’s blast a damn big hole right through ’em!”
 
 Exchanging vows to fight hard with the spirited Garfiel, they had parted ways mid-route and headed for their respective apexes.
 
@@ -244,7 +244,7 @@ Out of the corner of her eye, watching the shattering ice turn into fragments, i
 
 “A painful lesson… That last part surprised me, but Priscilla and I were just about to win, weren’t we? Please don’t tell lies.”
 
-“—Hk, don’t underestimate a dragon, mind, half-devil!”
+“—Hk, don’t underestimate this dragon, mind, half-devil!”
 
 Angering her eyes at Emilia’s rebuttal, Madelline bent her knees to leap down from the rampart. Widening her eyes at that motion, Emilia glanced briefly at the surroundings, and then—
 
@@ -342,7 +342,7 @@ Pulling the winged blade out of the ground, Madelline glared sulkily at her, loo
 
 “That woman? …Ah, do you mean Priscilla?”
 
-“Do you think a dragon bothers remembering human names? I mean that red woman, mind.”
+“Do you think this dragon bothers remembering human names? I mean that red woman, mind.”
 
 “That’s Priscilla. And I’m Emily. Priscilla said there’s someone she wants to meet.”
 
@@ -376,7 +376,7 @@ She felt as though she were being doubted, yet Emilia was bad at lying. Feeling 
 
 “Wait, really…?”
 
-“Whatever a little girl like you is thinking has nothing to do with a dragon.—It’s infuriating that that red woman isn’t here, mind, though if that’s how it is, it’s convenient enough, mind.”
+“Whatever a little girl like you is thinking has nothing to do with this dragon.—It’s infuriating that that red woman isn’t here, mind, though if that’s how it is, it’s convenient enough, mind.”
 
 As she spoke, Madelline’s entire body slowly began to give off steam.
 
@@ -386,7 +386,7 @@ Bathed in that visible fighting spirit, Emilia reflexively created twin swords i
 
 At the sight of Emilia readying them on guard, Madelline laughed ferociously.
 
-“One by one, I’ll make a bloodbath of you lot who made a mockery of a dragon.”
+“One by one, I’ll make a bloodbath of you lot who made a mockery of this dragon.”
 
 Making her golden eyes gleam brightly, she charged straight at her.
 
@@ -430,7 +430,7 @@ Looking down over the battlefield with a *kiseru* in one hand, Yorna Mishigure b
 
 Deliberately starting a small fire himself to tighten up thoughts grown slack from peace—while that was certainly the sort of thing the Emperor might do, it was hardly something he would pull off to the point of relinquishing the throne himself.
 
-Had she not known the truth of this affair and been summoned as one of the “Nine Divine Generals” reigning over the Demon City, which side would she have joined, she wondered.
+Had she not known the truth of this affair and been summoned as one of the Nine Divine Generals reigning over the Demon City, which side would she have joined, she wondered.
 
 “Then again, there is no leisure to steep myself in fruitless sentimentality.—I have my own duty to fulfill.”
 
@@ -440,19 +440,19 @@ Vincent Vollachia, the true Emperor, had laid peace across this Empire. As for w
 
 If so, Yorna thought to herself.
 
-“My beloved children, and the people living upon the land of the Empire whom His Excellency loved.”
+“My beloved children, and the people living in the Empire His Excellency loved.”
 
 Her beloved children who continued to adore her even after she had foolishly lost the Demon City and failed to display the majesty she ought to have shown.
 
 The people of the Empire loved by the man with whom she had once shared mutual love, and for whom her affection remained undying even now.
 
-And above all, she wished for a world worthy of the child with whom she had shared her very soul.
+And above all, she wished for something worthy of the world in which her own child, with whom she had shared her soul, lived.
 
 And therefore—
 
 “—Rather than a future built by a false Emperor, I desire the peace maintained by the true Emperor.”
 
-As she spoke, twirling her kiseru, clods of earth slowly began to swirl in a spiral around Yorna. It was Yorna’s technique of imparting the “Soul Marriage Technique” to inorganic matter and bending it to her will.
+As she spoke, twirling her kiseru, clods of earth slowly began to swirl in a spiral around Yorna. It was Yorna’s technique of imparting the *Soul Marriage Art* to inorganic matter and bending it to her will.
 
 Owing to the capacity of her soul, it was a technique that no one else could ever imitate—though unlike the Demon City, where she had spent long, intimate years steeping the land in her feelings, the movement of the imperial capital’s earth was sluggish.
 
@@ -464,7 +464,7 @@ Straight ahead, Yorna’s gaze looking up at the apex of the rampart traveled ev
 
 The reason was simple and obvious: the opponent she ought to pierce with her gaze was flying freely through the sky of the battlefield at a position higher than the rampart.
 
-Turning her legs below the knees into flames, the “Spirit Eater” who concealed ruin within her slender frame—
+Turning her legs below the knees into flames, the Spirit Eater who concealed ruin within her slender frame—
 
 “—Yorna.”
 
@@ -514,7 +514,7 @@ Returned a relentless retort for every word she spoke, Yorna was left nonplussed
 
 Just like that, her crimson gaze turned toward Arakiya overhead.
 
-The reason Yorna had been ordered to take on Arakiya, who stood among the strongest of the “Nine Divine Generals,” was that everyone knew none other than Yorna could serve as her match.
+The reason Yorna had been ordered to take on Arakiya, who stood among the strongest of the Nine Divine Generals, was that everyone knew none other than Yorna could serve as her match.
 
 Despite that, the reason the prudent Priscilla had come to this place on foot was that, setting aside such factors as fighting strength and tactics, she had a reason to confront Arakiya.
 
@@ -530,19 +530,19 @@ The profile of Priscilla as she asked the question was cool and incisive, her ga
 
 At that gentle question adorned in severity, Arakiya caught her breath and nodded.
 
-“I will take Princess back.—I will kill His Excellency, and Princess will be the true Emperor.”
+“I will take Princess back.—I will kill His Excellency. Princess… the true Emperor.”
 
-“So you desire the formal settlement of the ‘Rite of Imperial Selection.’ That too is fine.”
+“So you desire the formal settlement of the *Rite of Imperial Selection*. That too is fine.”
 
 Hearing Arakiya’s answer, Priscilla closed the fan in her hand. Tucking it away into the cleavage of her chest, she raised her freed hand to the sky and drew forth a crimson treasured sword from thin air.
 
-Around its blade, emitting heat intense enough to make the air visibly shimmer, was the “Yang Sword” that only the Emperor of Vollachia was permitted to wield—and despite herself, Yorna too gazed at it in fascination.
+Emitting heat intense enough to make the air around its blade visibly shimmer, it was the Yang Sword that only the Emperor of Vollachia was permitted to wield—and despite herself, Yorna too gazed at it in fascination.
 
 Feeling as though the beloved man who had once wielded that crimson treasured sword had come back to life behind her eyelids.
 
 “This is no time to be gazing in fascination, Mother.”
 
-“—. From one to ten, rattling off whatever pleases you… Even if I did not raise you afterward, how did you end up growing up like that?”
+“—. From start to finish, rattling off whatever pleases you… Even if I did not raise you, how did you end up growing up like that?”
 
 “Who knows. There is no reason for why I am myself. Also, there was one thing I neglected to mention.”
 
@@ -562,7 +562,7 @@ Swelling flames covered the sky completely, plummeting down as an immense mass o
 
 Beyond it, dyeing the world in a single shade of red, Arakiya cried out.
 
-“I will take Princess back, with my own strength!!—That is what I was taught!”
+“I will take Princess back, with my own strength!!—That is what I was taught.”
 
 ***
 
@@ -570,13 +570,13 @@ Watching from afar as the flames unleashed by Arakiya flamboyantly scorched the 
 
 “—There’s no doubt the opening move worked, but…”
 
-Massive firepower that snapped the noses of the charging insurgents right off—those who served as the first spear were always figures whose strength was recognized.
+Massive firepower that snapped the noses of the charging insurgents right off—those who led the charge were always figures whose strength was recognized.
 
 When those figures were burned away helplessly without a thing they could do, there was no way a pack capable of maintaining its morale could exist.
 
 For that reason, among the five apexes guarding the star-shaped ramparts, Todd had read that the apex to which he had been assigned—the one possessing Arakiya—would be the safest place where the enemy’s attacks would weaken the most.
 
-In fact, Todd’s reading had hit the mark: after the Cyclops clan who had stormed in were wiped out, the attacks of the insurgents who feared Arakiya had grown sparse, making it practically a won battle.
+In fact, Todd’s reading had hit the mark: after the one-eyed folk who had stormed in were wiped out, the attacks of the insurgents who feared Arakiya had grown sparse, making it practically a won battle.
 
 What had changed that atmosphere was the arrival of a delayed second wave joining the repelled first wave of insurgents.
 

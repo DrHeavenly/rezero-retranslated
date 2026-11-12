@@ -22,7 +22,7 @@ However—
 
 Looking up in an effort to somehow reach the target rampart—the third apex that had been called the opening in the enemy’s formation—Kuna felt a sense of despair at the sheer number and nature of the enemy soldiers deployed there.
 
-Word was that the one guarding the third apex was Moguro Hagane, one of the “Nine Divine Generals.”
+Word was that the one guarding the third apex was Moguro Hagane, one of the Nine Divine Generals.
 
 Fortunately, perhaps, the figure of Moguro himself was nowhere to be seen on the rampart. Was that because they had not yet reached Moguro, or was Moguro himself in another location?
 
@@ -42,7 +42,7 @@ Raising a voice like a shriek, Holly pulled arrows from the quiver on Kuna’s b
 
 Clicking her tongue as she put distance between herself and the enemy, Kuna cursed Abel, who had issued the order.
 
-Though she knew of him only by rumor, Moguro Hagane was a special demi-human called a “steel-folk.” Unlike the blade-metal folk whose bodies were partially metallized, he was an existence said to have an entire body made of minerals.
+Though she knew of him only by rumor, Moguro Hagane was a special demi-human called a *steel-folk*. Unlike the blade-metal folk whose bodies were partially metallized, he was an existence said to have an entire body made of minerals.
 
 If so, did that mean the countless stone dolls before their eyes were all steel-folk as well?
 
@@ -68,7 +68,7 @@ Before that happened—
 
 Kicking off the grass of the farmland turned into a battlefield, the two of them were forced to shoot while on the run. When Kuna turned around at the voice Holly raised in the midst of that, an astonishing sight leaped into her field of vision.
 
-A figure stood stock-still on the battlefield as stone dolls surged upon her, slamming down arms made of stone blocks. Just when it seemed the person bathed in the blow would be knocked down to lie in a pool of blood—
+A figure stood stock-still on the battlefield as stone dolls surged upon them, slamming down arms made of stone blocks. Just when it seemed the person bathed in the blow would be knocked down to lie in a pool of blood—
 
 “—Dolls made of stone, do not get in my way!!”
 
@@ -90,7 +90,7 @@ Yet what truly left Kuna and Holly dumbstruck was neither of the two.
 
 “————”
 
-A sturdy broadsword howled, and the stone dolls swept aside were blown away with a thunderous roar.
+A mighty sword howled, and the stone dolls swept aside were blown away with a thunderous roar.
 
 It was a rough, violent slash that could hardly be called vivid. Yet when dealing with stone dolls that required outright destruction to be stopped in their tracks, it could be called swordsmanship that made more sense than anything else.
 
@@ -134,15 +134,15 @@ Calling out the names of the two of them and racing across the grassland as thou
 
 Narrowing her eyes, Taritta guessed Kuna’s awkward unease right on the mark.
 
-Mizelda’s younger sister, who had succeeded to the seat of Chieftain of the “People of Shudraq”—the Taritta of before had been a withdrawn, indecisive girl whose timidity stood out more than caution.
+Mizelda’s younger sister, who had succeeded to the seat of Chieftain of the People of Shudraq—the Taritta of before had been a withdrawn, indecisive girl whose timidity stood out more than caution.
 
 However, it seemed her experience accompanying the journey to the Demon City Chaosflame as a condition for succeeding as Chieftain had been huge; her timidity had receded into the background, and she had come to acquire a supple strength.
 
 Her observation just now must have gone hand in hand with that.
 
-“Chieftain, don’t you find him scaaary?”
+“Chieftain, don’t you find him eeerie?”
 
-“I think ‘scary’ is a bit too direct, though… So long as it is a fact that he is fighting desperately and serves as fighting strength, I have no objection to fighting alongside him.”
+“I think ‘eerie’ is a bit too direct, though… So long as it is a fact that he is fighting desperately and serves as fighting strength, I have no objection to fighting alongside him.”
 
 “Ain’t that a dignified answer. …I’m fine with that too.”
 
@@ -154,7 +154,7 @@ As Kuna evaluated her so, Taritta glanced at the quiver on Kuna’s back.
 
 “Your arrows have decreased quite a bit. When you see an opening, recover the fallen arrows. It is better not to use too many arrows on a single one.”
 
-“In theory, sure, buuut…”
+“In theory, sure, but…”
 
 “They just won’t die in one shoooot!”
 
@@ -184,7 +184,7 @@ As one of the People of Shudraq, the sheer purity of the Chieftain sisters actua
 
 At the opinion of the grave-faced Taritta, Kuna jerked her chin toward Mizelda rampaging on the front line.
 
-Having replaced one leg with a prosthetic, the former Chieftain had yielded her position to her younger sister and was rampaging around lightly unburdened; at that rate, if a “Nine Divine General” appeared from the enemy camp, she was guaranteed to be the very first to clash with them.
+Having replaced one leg with a prosthetic, the former Chieftain had yielded her position to her younger sister and was rampaging around lightly unburdened; at that rate, if a Nine Divine General appeared from the enemy camp, she was guaranteed to be the very first to clash with them.
 
 Even missing a leg, if it was Mizelda, she would put up a good fight against any big shot—
 
@@ -302,7 +302,7 @@ Receiving it from that person was what had value. Everything other than what he 
 
 “—Hk!”
 
-Slamming a sword strike into the eerie stone dolls creeping up in silence before his eyes, he sliced two of them cleanly in half vertically together. Smashing the face of one lunging from the side—perhaps intending to exploit the opening of his wide swing—with the tip of his scabbard, he skewered and killed the next one behind it with his drawn-back beloved sword, “Astrea.”
+Slamming a sword strike into the eerie stone dolls creeping up in silence before his eyes, he sliced two of them cleanly in half vertically together. Smashing the face of one lunging from the side—perhaps intending to exploit the opening of his wide swing—with the tip of his scabbard, he skewered and killed the next one behind it with his drawn-back beloved sword, Astrea.
 
 Faceless opponents, movements merely programmed into them—against this sort of crowd, he could cut down as many as he pleased.
 
@@ -322,7 +322,7 @@ What did he want to prove with this sword? What did he want to obtain? What did 
 
 “————”
 
-Once the main threat came down to sheer volume, those around him began capturing ground one after another as well.
+Once sheer numbers became the main threat, those around him also began to overcome the enemy, one after another.
 
 Standing out at the fore were Heinkel, the hunting-tribe woman wielding clubs in her hands, and the eye-patched twin-sword user wielding fluid swordsmanship ill-suited to his face. Yet the hunting-tribe warriors who mainly used bows boldly pushed up the battle line under their Chieftain’s orders, and the other insurgents who had once fallen back were each regaining their momentum as well.
 
@@ -366,7 +366,7 @@ By that alone, Heinkel’s entire body froze stiff.
 
 All the various thoughts that had crossed his mind until a moment ago—about emptying his mind, about his own desires, about making up for his blunders—were painted over in solid white and vanished from sight.
 
-All he knew was that he had run straight into it.—A threat against which he could not lift a finger.
+All he knew was that he had run straight into it.—A threat against which he was utterly powerless.
 
 And that was—
 
@@ -382,21 +382,21 @@ In the apex of the star-shaped rampart—in that thick wall itself, called the t
 
 “—Ah.”
 
-In the field of vision of Heinkel as a breath escaped him, across the rampart stretching wide to the left and right, countless “lights” were born.—No, whether they ought to be called “lights” was a matter where opinions would differ.
+In the field of vision of Heinkel as a breath escaped him, across the rampart stretching wide to the left and right, countless *lights* were born.—No, whether they ought to be called *lights* was a matter where opinions would differ.
 
-The “lights” born upon the rampart were fist-sized, brightly shining green spheres, appearing at first glance to be harmless things that posed no danger.
+The *lights* born upon the rampart were fist-sized, brightly shining green spheres, appearing at first glance to be harmless things that posed no danger.
 
 However, they had not originally been on the rampart.
 
-Upon a wall where nothing had been, countless spherical “lights” suddenly sprouted. To Heinkel, they looked just like the eyes of a living creature. He felt as though his eyes had met all of those “lights” at once.
+Upon a wall where nothing had been, countless spherical *lights* suddenly sprouted. To Heinkel, they looked just like the eyes of a living creature. He felt as though his eyes had met all of those *lights* at once.
 
-Terrified, he felt as though all of those “lights” had glared at him in unison.
+Terrified, he felt as though all of those *lights* had glared at him in unison.
 
 “Hii—”
 
 In that instant, Heinkel’s entire body shrank back, the strength gripping his sword slackened—
 
-“Blow away.”
+“You will go flying.”
 
 In a split second, contrary to the monotone voice, clad in an unbelievable roar and a raging gale, a colossal stone fist caught the leaping Heinkel and launched him skyward.
 
@@ -404,11 +404,11 @@ In a split second, contrary to the monotone voice, clad in an unbelievable roar 
 
 Struck evenly across his entire body from head to toe, Heinkel was blown helplessly into the sky.
 
-Suffering a beating well described as being scattered like pins—just like what he himself had been doing to the stone dolls until moments ago—Heinkel, spraying blood as he flew through the air, saw it.
+Suffering a beating best described as being swept aside—just like what he himself had been doing to the stone dolls until moments ago—Heinkel, spraying blood as he flew through the air, saw it.
 
 Amid his spinning vision, the state of the ground below transformed completely. It was not the result of the blown-away Heinkel’s consciousness growing hazy, but an unmistakable change from which one could not avert one’s eyes—
 
-“—‘Eight’ of the Nine Divine Generals, Moguro Hagane.”
+“—Number Eight of the Nine Divine Generals, Moguro Hagane.”
 
 The etiquette of a warrior upon the battlefield, a grand declaration of his own name—yet the scale of it differed far too much from the norm.
 
@@ -416,4 +416,4 @@ The etiquette of a warrior upon the battlefield, a grand declaration of his own 
 
 The star-shaped rampart they were supposed to capture—the third apex itself—moved.
 
-That very rampart was the mighty existence who had given his name as Moguro Hagane, one of the “Nine Divine Generals.”
+That very rampart was the mighty existence who had given his name as Moguro Hagane, one of the Nine Divine Generals.

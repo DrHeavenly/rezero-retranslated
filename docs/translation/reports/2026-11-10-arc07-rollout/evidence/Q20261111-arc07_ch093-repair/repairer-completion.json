@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "worker_id": "q093_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs_complete",
+  "fresh_translation_required": false,
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "basis": "Session configuration supplied for this task; no independent backend telemetry observed.",
+    "telemetry": null,
+    "delegates_used": false,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+    "sha256": "51bd2a334bb0e0ce98e223497d88a243218482e0249f6f93fb87f882e83686ac"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+    "sha256": "4f7e793f774f7b5bc4e756b542715adeff82dfb55c46c5e42f33d978d7153570"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+    "sha256": "648e2b3ac374e49579248ea1900900ec34867be061b2f1252ee867cc18c8825b"
+  },
+  "assigned_context": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/references.md",
+      "sha256": "d77171de008064f515fe6def26aa6a70e0f5df467b2a3155bdf07dee923debb1"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/run.json",
+      "sha256": "ed7abe882b990defc488d3e0f24be070b6d3f771e8ab94754135bb655e436bbf"
+    }
+  ],
+  "coverage": {
+    "reading_order": [
+      "complete English draft",
+      "complete Japanese with paragraph-by-paragraph comparison",
+      "changed-passage source/input/output recheck"
+    ],
+    "english_read_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 210
+      },
+      {
+        "start_line": 211,
+        "end_line": 419
+      }
+    ],
+    "japanese_read_and_comparison_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 140
+      },
+      {
+        "start_line": 141,
+        "end_line": 280
+      },
+      {
+        "start_line": 281,
+        "end_line": 419
+      }
+    ],
+    "source_line_count": 419,
+    "input_line_count": 419,
+    "output_line_count": 419,
+    "source_nonempty_blocks": 210,
+    "input_nonempty_blocks": 210,
+    "output_nonempty_blocks": 210,
+    "body_paragraph_count_each": 208,
+    "headings_each": 1,
+    "scene_breaks_each": 1,
+    "wordless_beat_lines": [
+      91,
+      193,
+      323,
+      359,
+      415
+    ],
+    "wordless_beat_dash_counts_each": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "changed_lines": [
+      25,
+      45,
+      93,
+      137,
+      143,
+      145,
+      157,
+      187,
+      305,
+      325,
+      385,
+      387,
+      391,
+      393,
+      399,
+      407,
+      411,
+      419
+    ],
+    "changed_line_count": 18,
+    "rechecked_changed_lines_against_source": true,
+    "final_additional_recheck_lines": [
+      399
+    ],
+    "omitted_source_paragraphs": 0,
+    "uncompared_source_ranges": [],
+    "truncated_reads": false,
+    "targeted_glossary_lookups": []
+  },
+  "findings": [
+    {
+      "id": "Q093-R001",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 25
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 137
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 187
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 411
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 419
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 25
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 137
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 187
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 411
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 419
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 25
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 137
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 187
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 411
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 419
+        }
+      ],
+      "reason": "The output profile calls for supplied proper titles in roman Title Case; the draft retained Japanese title brackets as English quotation marks.",
+      "resolution": "Removed quotation marks around Nine Divine Generals / Nine Divine General, People of Shudraq, and rank Eight at these sites; wording and identities retained."
+    },
+    {
+      "id": "Q093-R002",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 45
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 45
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 45
+        }
+      ],
+      "reason": "The bracketed species concept 鋼人 requires conceptual italics under the assigned output profile.",
+      "resolution": "Changed quoted steel-folk to italic steel-folk, retaining its distinction from blade-metal folk."
+    },
+    {
+      "id": "Q093-R003",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 93
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 93
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 93
+        }
+      ],
+      "reason": "剛剣 characterizes the strength of the sword or stroke, without specifying a broad blade.",
+      "resolution": "Replaced sturdy broadsword with mighty sword."
+    },
+    {
+      "id": "Q093-R004",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 143
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 145
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 143
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 145
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 143
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 145
+        }
+      ],
+      "reason": "不気味 describes eeriness or uncanniness, which Taritta repeats; scary reduces that specific characterization to general fear.",
+      "resolution": "Used eeerie in Holly’s question and eerie in Taritta’s quotation, preserving Holly’s one final-word vowel stretch for ノー."
+    },
+    {
+      "id": "Q093-R005",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 157
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 157
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 157
+        }
+      ],
+      "reason": "Kuna is the speaker of 理屈はそうだろーガ. The draft’s tripled final vowel borrows Holly’s defined sentence-tail device.",
+      "resolution": "Removed the tripled vowel from but; retained the colloquial clause and trailing ellipsis."
+    },
+    {
+      "id": "Q093-R006",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 305
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 305
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 305
+        }
+      ],
+      "reason": "Astrea is the supplied name of the sword, requiring roman proper-title formatting.",
+      "resolution": "Removed quotation marks around Astrea."
+    },
+    {
+      "id": "Q093-R007",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 325
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 325
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 325
+        }
+      ],
+      "reason": "それを攻略 refers to overcoming the threat of sheer numbers; capturing ground introduces a different tactical object.",
+      "resolution": "Replaced capturing ground with overcoming the enemy as sheer numbers become the primary threat."
+    },
+    {
+      "id": "Q093-R008",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 385
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 387
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 391
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 393
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 385
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 387
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 391
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 393
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 385
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 387
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 391
+        },
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 393
+        }
+      ],
+      "reason": "The repeated bracketed 光 is a provisional conceptual designation, governed by the output profile’s italics rule.",
+      "resolution": "Changed all six quoted occurrences of lights at these lines to italics, retaining the narrator’s uncertainty and comparison to eyes."
+    },
+    {
+      "id": "Q093-R009",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 399
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 399
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 399
+        }
+      ],
+      "reason": "吹き飛ぶ is an intransitive declaration; Blow away reads as an incomplete active imperative.",
+      "resolution": "Rendered the impending result as You will go flying, preserving the unemotional announcement."
+    },
+    {
+      "id": "Q093-R010",
+      "status": "resolved",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 407
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/draft.md",
+          "line": 407
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 407
+        }
+      ],
+      "reason": "蹴散らした supports being swept aside; the draft invents a bowling-pin comparison.",
+      "resolution": "Removed like pins and used being swept aside, preserving the explicit parallel with Heinkel’s treatment of the dolls."
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch093-repair --normalize",
+    "preliminary_attempt": "Initial replacement assertion failed before writing files; preliminary check consequently inspected draft.md and returned zero blocking errors.",
+    "repair_checks": [
+      {
+        "candidate": "reviewed.md",
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": []
+      },
+      {
+        "candidate": "reviewed.md",
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": []
+      }
+    ],
+    "final_check_basis": "Temporary reviewed.md contained final repair bytes; normalized bytes copied byte-for-byte to repair-stage1.md, then reviewed.md removed.",
+    "semantic_accuracy": "Not measured by mechanical checker; source comparison performed as recorded above.",
+    "draft_sha256_unchanged": true,
+    "source_sha256_unchanged": true,
+    "temporary_reviewed_removed": true,
+    "accept_run": false,
+    "commits_created": false,
+    "shared_references_modified": false,
+    "finals_or_receipts_modified": false
+  },
+  "next_step": "Separate fresh complete-source review required before acceptance."
+}

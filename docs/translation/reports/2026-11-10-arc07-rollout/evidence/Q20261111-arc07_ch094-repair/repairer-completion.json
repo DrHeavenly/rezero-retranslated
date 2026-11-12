@@ -1,0 +1,1019 @@
+{
+  "schema": 1,
+  "worker": "q094_repairer",
+  "disposition": "localized_repairs",
+  "identity": {
+    "role": "source repairer",
+    "configuration_basis": "Task-supplied session configuration: gpt-6.1-sol high; no independent provider telemetry observed.",
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "telemetry": null,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch094_jp.md",
+    "sha256": "bf924b39ad7379e51350c85c58d53ad4e1a5f855e71d0ec6c4c9c8ae8733e77e"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch094-repair/draft.md",
+    "sha256": "d1d8d5ea2da4abf814beca5d5eff6104cd05da4bb7d27353be46aceb29363fac"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch094-repair/repair-stage1.md",
+    "sha256": "350db4c85c45f49f4b37177664624743bcbbe90ec32d0b204b348ba0222fa677"
+  },
+  "coverage": {
+    "order": "Complete English first, then complete Japanese comparison.",
+    "english_first_read_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        687
+      ]
+    ],
+    "japanese_comparison_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        687
+      ]
+    ],
+    "english_total_lines": 687,
+    "source_total_lines": 687,
+    "source_nonempty_units": 344,
+    "source_body_paragraphs": 342,
+    "scene_breaks": 1,
+    "omitted_source_paragraphs": 0,
+    "omitted_comparison_ranges": [],
+    "assigned_context_reads": {
+      "profiles/02_revising.md": [
+        [
+          1,
+          7
+        ]
+      ],
+      "profiles/output.md": [
+        [
+          1,
+          7
+        ]
+      ],
+      "references.md": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          354
+        ]
+      ],
+      "run.json": [
+        [
+          1,
+          15
+        ]
+      ]
+    },
+    "read_note": "Initial combined context response truncated; all assigned context subsequently reread in bounded untruncated chunks. Chapter reads untruncated.",
+    "changed_passages_rechecked": true,
+    "changed_passage_recheck_lines": [
+      1,
+      9,
+      23,
+      71,
+      93,
+      97,
+      111,
+      113,
+      117,
+      127,
+      131,
+      171,
+      181,
+      187,
+      193,
+      201,
+      207,
+      233,
+      235,
+      237,
+      243,
+      247,
+      259,
+      267,
+      295,
+      303,
+      331,
+      357,
+      419,
+      427,
+      433,
+      437,
+      447,
+      455,
+      537,
+      551,
+      593,
+      615,
+      641,
+      653,
+      687
+    ],
+    "compared_source_body_paragraphs": 342,
+    "output_body_paragraphs": 342,
+    "isolated_unpunctuated_wordless_beats": 10,
+    "wordless_recheck_lines": [
+      57,
+      89,
+      255,
+      431,
+      523,
+      553,
+      567,
+      583,
+      625,
+      645,
+      187,
+      243
+    ],
+    "wordless_dash_counts_preserved": true,
+    "source_coverage_omissions": 0
+  },
+  "findings": [
+    {
+      "id": "Q094-R001",
+      "category": "output_format",
+      "reason": "Remove enclosing quotation marks to follow the assigned H1 format.",
+      "source_lines": [
+        1,
+        1
+      ],
+      "input_lines": [
+        1,
+        1
+      ],
+      "output_lines": [
+        1,
+        1
+      ],
+      "resolution": "repaired",
+      "before": "# Chapter 94 — “Resolution for Whose Sake”",
+      "after": "# Chapter 94 — Resolution for Whose Sake"
+    },
+    {
+      "id": "Q094-R002",
+      "category": "address",
+      "reason": "Use supplied シュー → Shu clipped address.",
+      "source_lines": [
+        23,
+        23
+      ],
+      "input_lines": [
+        23,
+        23
+      ],
+      "output_lines": [
+        23,
+        23
+      ],
+      "resolution": "repaired",
+      "before": "“Uu understands how Schu feels. Should Uu and the others go out after all?”",
+      "after": "“Uu understands how Shu feels. Should Uu and the others go out after all?”"
+    },
+    {
+      "id": "Q094-R003",
+      "category": "source_accuracy",
+      "reason": "Attach the energy-conservation restriction to Beatrice; the input dangling opening attaches it to Otto.",
+      "source_lines": [
+        71,
+        71
+      ],
+      "input_lines": [
+        71,
+        71
+      ],
+      "output_lines": [
+        71,
+        71
+      ],
+      "resolution": "repaired",
+      "before": "Forced to stand by on the grounds of conserving energy, he might have warned her so that Beatrice would not feel dejected by the helplessness of having no role, yet it had also been an unsettling remark from someone failing to watch his own footing.",
+      "after": "Otto might have warned her so that Beatrice, forced to stand by on the grounds of conserving energy, would not feel dejected by the helplessness of having no role, yet it had also been an unsettling remark from someone failing to watch his own footing."
+    },
+    {
+      "id": "Q094-R004",
+      "category": "source_accuracy",
+      "reason": "Preserve スバルたち as an open group instead of inserting Rem’s name.",
+      "source_lines": [
+        97,
+        97
+      ],
+      "input_lines": [
+        97,
+        97
+      ],
+      "output_lines": [
+        97,
+        97
+      ],
+      "resolution": "repaired",
+      "before": "“Emilia and the others are working hard for the sake of Subaru and Rem, I suppose.”",
+      "after": "“Emilia and the others are working hard for the sake of Subaru and the others, I suppose.”"
+    },
+    {
+      "id": "Q094-R005",
+      "category": "source_accuracy",
+      "reason": "Make 頂点が開けば intelligible as an opening at the apex, preserving the unspecified apex.",
+      "source_lines": [
+        181,
+        181
+      ],
+      "input_lines": [
+        181,
+        181
+      ],
+      "output_lines": [
+        181,
+        181
+      ],
+      "resolution": "repaired",
+      "before": "“Currently, we are devoting our forces to breaking through the ramparts, yet once an apex opens, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”",
+      "after": "“Currently, we are devoting our forces to breaking through the ramparts, yet once an opening is made at the apex, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”"
+    },
+    {
+      "id": "Q094-R006",
+      "category": "source_accuracy",
+      "reason": "Restore a complete clause for the causal 祖国です故に instead of a stranded because-clause.",
+      "source_lines": [
+        193,
+        193
+      ],
+      "input_lines": [
+        193,
+        193
+      ],
+      "output_lines": [
+        193,
+        193
+      ],
+      "resolution": "repaired",
+      "before": "“Yes, it is troublesome. However, because this is our homeland.”",
+      "after": "“Yes, it is troublesome. However, this is our homeland, after all.”"
+    },
+    {
+      "id": "Q094-R007",
+      "category": "terminology",
+      "reason": "Use the Arc 7 二将 rank Second General rather than the Arc 9 historical Second-Class terminology.",
+      "source_lines": [
+        207,
+        207
+      ],
+      "input_lines": [
+        207,
+        207
+      ],
+      "output_lines": [
+        207,
+        207
+      ],
+      "resolution": "repaired",
+      "before": "“As you surmise, I too shall sally forth. Even though our side overwhelms them in numbers, we are at a disadvantage in the number of ‘Generals’ of Second-Class rank and below, so we must move the situation forward.”",
+      "after": "“As you surmise, I too shall sally forth. Even though our side overwhelms them in numbers, we are at a disadvantage in the number of Generals of Second General rank and below, so we must move the situation forward.”"
+    },
+    {
+      "id": "Q094-R008",
+      "category": "address",
+      "reason": "Preserve Utakata’s ズー clipped address as Zu instead of changing its vowel to Zi.",
+      "source_lines": [
+        171,
+        171
+      ],
+      "input_lines": [
+        171,
+        171
+      ],
+      "output_lines": [
+        171,
+        171
+      ],
+      "resolution": "repaired",
+      "before": "“Zi! You came here even though you are busy! It is Uu and the others’ turn!”",
+      "after": "“Zu! You came here even though you are busy! It is Uu and the others’ turn!”"
+    },
+    {
+      "id": "Q094-R009",
+      "category": "address",
+      "reason": "Preserve Utakata’s ズー clipped address as Zu instead of changing its vowel to Zi.",
+      "source_lines": [
+        201,
+        201
+      ],
+      "input_lines": [
+        201,
+        201
+      ],
+      "output_lines": [
+        201,
+        201
+      ],
+      "resolution": "repaired",
+      "before": "“Zi?”",
+      "after": "“Zu?”"
+    },
+    {
+      "id": "Q094-R010",
+      "category": "address",
+      "reason": "Preserve Utakata’s ズー clipped address as Zu instead of changing its vowel to Zi.",
+      "source_lines": [
+        233,
+        233
+      ],
+      "input_lines": [
+        233,
+        233
+      ],
+      "output_lines": [
+        233,
+        233
+      ],
+      "resolution": "repaired",
+      "before": "“Give up. Zi has been like this from the start.”",
+      "after": "“Give up. Zu has been like this from the start.”"
+    },
+    {
+      "id": "Q094-R011",
+      "category": "address",
+      "reason": "Preserve Utakata’s ズー clipped address as Zu instead of changing its vowel to Zi.",
+      "source_lines": [
+        295,
+        295
+      ],
+      "input_lines": [
+        295,
+        295
+      ],
+      "output_lines": [
+        295,
+        295
+      ],
+      "resolution": "repaired",
+      "before": "Meeting that gaze, Utakata called out to him with a “Zi.”",
+      "after": "Meeting that gaze, Utakata called out to him with a “Zu.”"
+    },
+    {
+      "id": "Q094-R012",
+      "category": "address",
+      "reason": "Preserve Utakata’s ズー clipped address as Zu instead of changing its vowel to Zi.",
+      "source_lines": [
+        303,
+        303
+      ],
+      "input_lines": [
+        303,
+        303
+      ],
+      "output_lines": [
+        303,
+        303
+      ],
+      "resolution": "repaired",
+      "before": "“The blood of Shudraq is the blood of strong warriors. Be strong too, Zi.”",
+      "after": "“The blood of Shudraq is the blood of strong warriors. Be strong too, Zu.”"
+    },
+    {
+      "id": "Q094-R013",
+      "category": "voice",
+      "reason": "Restore Beatrice’s ゆ、 hesitation at the start of her admission.",
+      "source_lines": [
+        235,
+        235
+      ],
+      "input_lines": [
+        235,
+        235
+      ],
+      "output_lines": [
+        235,
+        235
+      ],
+      "resolution": "repaired",
+      "before": "“Thinking he was the sole sensible person around was a huge mistake on Betty’s part, I suppose…”",
+      "after": "“Th-thinking he was the sole sensible person around was a huge mistake on Betty’s part, I suppose…”"
+    },
+    {
+      "id": "Q094-R014",
+      "category": "source_accuracy",
+      "reason": "Restore the explicit winged blade and delete the invented correction to claws; the source has no self-correction.",
+      "source_lines": [
+        427,
+        427
+      ],
+      "input_lines": [
+        427,
+        427
+      ],
+      "output_lines": [
+        427,
+        427
+      ],
+      "resolution": "repaired",
+      "before": "Right onto her, Madelline—her eyes looking just like those of a dragon or a serpent—caught up and swung her winged blade high. Wait—no, her claws! She had raised her claws high, accelerating as they came plunging down aimed around Emilia’s waist.",
+      "after": "Right onto her, Madelline—her eyes looking just like those of a dragon or a serpent—caught up and swung her winged blade high. As it came plunging down, it accelerated toward Emilia’s waist."
+    },
+    {
+      "id": "Q094-R015",
+      "category": "source_accuracy",
+      "reason": "Restore explicit 飛翼刃 as the weapon Emilia escapes.",
+      "source_lines": [
+        433,
+        433
+      ],
+      "input_lines": [
+        433,
+        433
+      ],
+      "output_lines": [
+        433,
+        433
+      ],
+      "resolution": "repaired",
+      "before": "With a powerful tug on her arm, Emilia’s pulled-up body escaped the path of the strike.",
+      "after": "With a powerful tug on her arm, Emilia’s pulled-up body escaped the path of the winged blade."
+    },
+    {
+      "id": "Q094-R016",
+      "category": "source_accuracy",
+      "reason": "Restore explicit 飛翼刃 destroying the rescuing ice soldier.",
+      "source_lines": [
+        437,
+        437
+      ],
+      "input_lines": [
+        437,
+        437
+      ],
+      "output_lines": [
+        437,
+        437
+      ],
+      "resolution": "repaired",
+      "before": "Forcibly yanking Emilia up, the ice soldier hurled her away in one motion. In the field of vision of Emilia as her body flipped over and flew through the air, the ice soldier was swallowed up by the dodged attack and shattered—",
+      "after": "Forcibly yanking Emilia up, the ice soldier hurled her away in one motion. In the field of vision of Emilia as her body flipped over and flew through the air, the ice soldier was swallowed up by the winged-blade attack she had dodged and shattered—"
+    },
+    {
+      "id": "Q094-R017",
+      "category": "source_accuracy",
+      "reason": "Delete invented retrieval and alternative massive slab; the source simply has Madelline throw the winged blade.",
+      "source_lines": [
+        447,
+        447
+      ],
+      "input_lines": [
+        447,
+        447
+      ],
+      "output_lines": [
+        447,
+        447
+      ],
+      "resolution": "repaired",
+      "before": "With a flash of an angry bellow, the earth where the flushed-faced Madelline stomped her foot shattered, and from her braced hand, the winged blade she had retrieved—or the massive slab she hurled—flew forth with ferocious momentum.",
+      "after": "With a flash of an angry bellow, the earth where the flushed-faced Madelline stomped her foot shattered, and from her braced hand, the winged blade flew forth with ferocious momentum."
+    },
+    {
+      "id": "Q094-R018",
+      "category": "source_accuracy",
+      "reason": "Render 縦に並ぶ as a line in depth between projectile and Emilia rather than a vertical stack.",
+      "source_lines": [
+        455,
+        455
+      ],
+      "input_lines": [
+        455,
+        455
+      ],
+      "output_lines": [
+        455,
+        455
+      ],
+      "resolution": "repaired",
+      "before": "Lining up in a straight vertical row, they wedged themselves between the flying disc and the flying Emilia, all of them confronting the winged blade with the ice weapons in their hands.",
+      "after": "Lining up in single file, they wedged themselves between the flying disc and the flying Emilia, all of them confronting the winged blade with the ice weapons in their hands."
+    },
+    {
+      "id": "Q094-R019",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        419,
+        419
+      ],
+      "input_lines": [
+        419,
+        419
+      ],
+      "output_lines": [
+        419,
+        419
+      ],
+      "resolution": "repaired",
+      "before": "“Don’t underestimate a dragon!!”",
+      "after": "“Don’t underestimate this dragon!!”"
+    },
+    {
+      "id": "Q094-R020",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        537,
+        537
+      ],
+      "input_lines": [
+        537,
+        537
+      ],
+      "output_lines": [
+        537,
+        537
+      ],
+      "resolution": "repaired",
+      "before": "“—Why do you think a dragon would quit, mind?”",
+      "after": "“—Why do you think this dragon would quit, mind?”"
+    },
+    {
+      "id": "Q094-R021",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        551,
+        551
+      ],
+      "input_lines": [
+        551,
+        551
+      ],
+      "output_lines": [
+        551,
+        551
+      ],
+      "resolution": "repaired",
+      "before": "“Talking with you humans makes a dragon’s head go crazy, mind. You, that healer, and that old geezer—every last one of you does nothing but get in a dragon’s way…!”",
+      "after": "“Talking with you humans makes this dragon’s head go crazy, mind. You, that healer, and that old geezer—every last one of you does nothing but get in this dragon’s way…!”"
+    },
+    {
+      "id": "Q094-R022",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        593,
+        593
+      ],
+      "input_lines": [
+        593,
+        593
+      ],
+      "output_lines": [
+        593,
+        593
+      ],
+      "resolution": "repaired",
+      "before": "“Why do you defy me, then? Defying a dragon, you don’t stand a chance of winning, mind.”",
+      "after": "“Why do you defy me, then? Defying this dragon, you don’t stand a chance of winning, mind.”"
+    },
+    {
+      "id": "Q094-R023",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        641,
+        641
+      ],
+      "input_lines": [
+        641,
+        641
+      ],
+      "output_lines": [
+        641,
+        641
+      ],
+      "resolution": "repaired",
+      "before": "“The name of the man who was supposed to become a dragon’s husband.—He is the entirety of a dragon’s reason for fighting, mind.”",
+      "after": "“The name of the man who was supposed to become this dragon’s husband.—He is the entirety of this dragon’s reason for fighting, mind.”"
+    },
+    {
+      "id": "Q094-R024",
+      "category": "voice",
+      "reason": "Preserve Madelline’s marked 竜 self-reference as this dragon under the supplied character rule.",
+      "source_lines": [
+        653,
+        653
+      ],
+      "input_lines": [
+        653,
+        653
+      ],
+      "output_lines": [
+        653,
+        653
+      ],
+      "resolution": "repaired",
+      "before": "“—To kill the man who killed Balleroy. That is a dragon’s cherished wish.”",
+      "after": "“—To kill the man who killed Balleroy. That is this dragon’s cherished wish.”"
+    },
+    {
+      "id": "Q094-R025",
+      "category": "output_format",
+      "reason": "Render Witch designation as a roman proper title.",
+      "source_lines": [
+        9,
+        9
+      ],
+      "input_lines": [
+        9,
+        9
+      ],
+      "output_lines": [
+        9,
+        9
+      ],
+      "resolution": "repaired",
+      "before": "Four hundred years ago in the distant past, during the age of the “Witches” when the fires of war never ceased, it had been no rare thing for nations to clash against one another, and for multitudes of human beings to cross weapons and rob each other of their lives.",
+      "after": "Four hundred years ago in the distant past, during the age of the Witches when the fires of war never ceased, it had been no rare thing for nations to clash against one another, and for multitudes of human beings to cross weapons and rob each other of their lives."
+    },
+    {
+      "id": "Q094-R026",
+      "category": "output_format",
+      "reason": "Use italics for conceptual 『暴食』 and 『名前』.",
+      "source_lines": [
+        113,
+        113
+      ],
+      "input_lines": [
+        113,
+        113
+      ],
+      "output_lines": [
+        113,
+        113
+      ],
+      "resolution": "repaired",
+      "before": "So far as Beatrice knew, for “Gluttony” to wield their Authority, they ought to need to call the target’s “name” and devour it, yet in the first place, no sound carrying proper meaning had ever been uttered from Louis’s mouth.",
+      "after": "So far as Beatrice knew, for *Gluttony* to wield their Authority, they ought to need to call the target’s *name* and devour it, yet in the first place, no sound carrying proper meaning had ever been uttered from Louis’s mouth."
+    },
+    {
+      "id": "Q094-R027",
+      "category": "output_format",
+      "reason": "Use italics for conceptual 『暴食』.",
+      "source_lines": [
+        131,
+        131
+      ],
+      "input_lines": [
+        131,
+        131
+      ],
+      "output_lines": [
+        131,
+        131
+      ],
+      "resolution": "repaired",
+      "before": "To the Emilia camp, and above all to Subaru, the greatest victim of “Gluttony” was none other than Rem. Watching Subaru suffer over that girl who continued to sleep on and on, Beatrice had endlessly regretted the days before she contracted with him, when she had been indifferent to everything around her.",
+      "after": "To the Emilia camp, and above all to Subaru, the greatest victim of *Gluttony* was none other than Rem. Watching Subaru suffer over that girl who continued to sleep on and on, Beatrice had endlessly regretted the days before she contracted with him, when she had been indifferent to everything around her."
+    },
+    {
+      "id": "Q094-R028",
+      "category": "output_format",
+      "reason": "Render supplied rank title 将 in roman type.",
+      "source_lines": [
+        247,
+        247
+      ],
+      "input_lines": [
+        247,
+        247
+      ],
+      "output_lines": [
+        247,
+        247
+      ],
+      "resolution": "repaired",
+      "before": "Originally, Zikr had been a “General” on the Empire’s side as a Second General. Now that he had defected, it was only natural that blame would fall upon his family as well.",
+      "after": "Originally, Zikr had been a General on the Empire’s side as a Second General. Now that he had defected, it was only natural that blame would fall upon his family as well."
+    },
+    {
+      "id": "Q094-R029",
+      "category": "output_format",
+      "reason": "Preserve emphasized 臆病者 as an italic conceptual label.",
+      "source_lines": [
+        267,
+        267
+      ],
+      "input_lines": [
+        267,
+        267
+      ],
+      "output_lines": [
+        267,
+        267
+      ],
+      "resolution": "repaired",
+      "before": "“Since I am a ‘Coward’ in the end, just how far I can hold my own is a dubious matter. Therefore, could I ask a favor of you, Miss Beatrice?”",
+      "after": "“Since I am a *coward* in the end, just how far I can hold my own is a dubious matter. Therefore, could I ask a favor of you, Miss Beatrice?”"
+    },
+    {
+      "id": "Q094-R030",
+      "category": "output_format",
+      "reason": "Render settled proper title Examinations in roman type.",
+      "source_lines": [
+        357,
+        357
+      ],
+      "input_lines": [
+        357,
+        357
+      ],
+      "output_lines": [
+        357,
+        357
+      ],
+      "resolution": "repaired",
+      "before": "—Fighting alongside seven ice soldiers was a desperate tactic Emilia had come up with when taking Volcanica’s “Examinations” at the Pleiades Watchtower.",
+      "after": "—Fighting alongside seven ice soldiers was a desperate tactic Emilia had come up with when taking Volcanica’s Examinations at the Pleiades Watchtower."
+    },
+    {
+      "id": "Q094-R031",
+      "category": "output_format",
+      "reason": "Use italics for conceptual 『じゃあじ』.",
+      "source_lines": [
+        615,
+        615
+      ],
+      "input_lines": [
+        615,
+        615
+      ],
+      "output_lines": [
+        615,
+        615
+      ],
+      "resolution": "repaired",
+      "before": "Saying so, Emilia touched the shoulder of the ice soldier right beside her—the one modeled after Subaru. She thought it had turned out quite well. She had managed to recreate his hairstyle and his “tracksuit” pretty skillfully, too.",
+      "after": "Saying so, Emilia touched the shoulder of the ice soldier right beside her—the one modeled after Subaru. She thought it had turned out quite well. She had managed to recreate his hairstyle and his *tracksuit* pretty skillfully, too."
+    },
+    {
+      "id": "Q094-R032",
+      "category": "output_format",
+      "reason": "Render supplied epithet 雲龍 in roman Title Case.",
+      "source_lines": [
+        687,
+        687
+      ],
+      "input_lines": [
+        687,
+        687
+      ],
+      "output_lines": [
+        687,
+        687
+      ],
+      "resolution": "repaired",
+      "before": "Beating both white wings, a colossal frame clad in clouds across its massive body—the “Cloud Dragon” Mezoreia, summoned by Madelline Eschart, descended into the sky above the imperial capital.",
+      "after": "Beating both white wings, a colossal frame clad in clouds across its massive body—the Cloud Dragon Mezoreia, summoned by Madelline Eschart, descended into the sky above the imperial capital."
+    },
+    {
+      "id": "Q094-R033",
+      "category": "output_format",
+      "reason": "Render source-bracketed Gluttony as an italic conceptual term, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        93,
+        93
+      ],
+      "input_lines": [
+        93,
+        93
+      ],
+      "output_lines": [
+        93,
+        93
+      ],
+      "resolution": "repaired",
+      "before": "She looked simply like a child reacting hypersensitively to the changes around her—making one nearly slip into regarding her as an ordinary child, just like the other carefree fools who did not know the threat of “Gluttony.”",
+      "after": "She looked simply like a child reacting hypersensitively to the changes around her—making one nearly slip into regarding her as an ordinary child, just like the other carefree fools who did not know the threat of *Gluttony*."
+    },
+    {
+      "id": "Q094-R034",
+      "category": "output_format",
+      "reason": "Render source-bracketed name as an italic conceptual term, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        111,
+        111
+      ],
+      "input_lines": [
+        111,
+        111
+      ],
+      "output_lines": [
+        111,
+        111
+      ],
+      "resolution": "repaired",
+      "before": "For an instant, Beatrice stiffened her body at the danger of being touched by Louis’s hand, yet no perilous atmosphere could be felt from Louis herself, nor did she show any sign of stripping away Beatrice’s “name.”",
+      "after": "For an instant, Beatrice stiffened her body at the danger of being touched by Louis’s hand, yet no perilous atmosphere could be felt from Louis herself, nor did she show any sign of stripping away Beatrice’s *name*."
+    },
+    {
+      "id": "Q094-R035",
+      "category": "output_format",
+      "reason": "Render source-bracketed name as an italic conceptual term, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        117,
+        117
+      ],
+      "input_lines": [
+        117,
+        117
+      ],
+      "output_lines": [
+        117,
+        117
+      ],
+      "resolution": "repaired",
+      "before": "If Louis showed the slightest sign of eating Beatrice’s “name,” then at that moment—",
+      "after": "If Louis showed the slightest sign of eating Beatrice’s *name*, then at that moment—"
+    },
+    {
+      "id": "Q094-R036",
+      "category": "output_format",
+      "reason": "Render source-bracketed Gluttony as an italic conceptual term, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        127,
+        127
+      ],
+      "input_lines": [
+        127,
+        127
+      ],
+      "output_lines": [
+        127,
+        127
+      ],
+      "resolution": "repaired",
+      "before": "Not only Louis, but the Sin Archbishops of “Gluttony.”—Everything and anything that made Subaru and the others suffer.",
+      "after": "Not only Louis, but the Sin Archbishops of *Gluttony*.—Everything and anything that made Subaru and the others suffer."
+    },
+    {
+      "id": "Q094-R037",
+      "category": "output_format",
+      "reason": "Render source-bracketed Coward as an italic conceptual term, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        237,
+        237
+      ],
+      "input_lines": [
+        237,
+        237
+      ],
+      "output_lines": [
+        237,
+        237
+      ],
+      "resolution": "repaired",
+      "before": "There had been signs. For some reason he was called a “Coward,” and far from trying to argue back, he actually acted proud of it. She had simply kept her mouth shut because she had no reason to get deeply involved with him.",
+      "after": "There had been signs. For some reason he was called a *coward*, and far from trying to argue back, he actually acted proud of it. She had simply kept her mouth shut because she had no reason to get deeply involved with him."
+    },
+    {
+      "id": "Q094-R038",
+      "category": "output_format",
+      "reason": "Render source-bracketed General as a roman proper title, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        259,
+        259
+      ],
+      "input_lines": [
+        259,
+        259
+      ],
+      "output_lines": [
+        259,
+        259
+      ],
+      "resolution": "repaired",
+      "before": "While that might suffice for a common foot soldier—and the terrifying thing about the Vollachian Empire was that the majority of its warriors held that mindset—a “General,” and Zikr all the more so, must have been different.",
+      "after": "While that might suffice for a common foot soldier—and the terrifying thing about the Vollachian Empire was that the majority of its warriors held that mindset—a General, and Zikr all the more so, must have been different."
+    },
+    {
+      "id": "Q094-R039",
+      "category": "output_format",
+      "reason": "Render source-bracketed Witch as a roman proper title, placing sentence punctuation outside the designation.",
+      "source_lines": [
+        331,
+        331
+      ],
+      "input_lines": [
+        331,
+        331
+      ],
+      "output_lines": [
+        331,
+        331
+      ],
+      "resolution": "repaired",
+      "before": "However, visitors had frequently come to her mother’s manor, and every last one of them had sought the knowledge and cooperation of the “Witch.” All of them harboring a fierce wish to turn a dire situation for the better.",
+      "after": "However, visitors had frequently come to her mother’s manor, and every last one of them had sought the knowledge and cooperation of the Witch. All of them harboring a fierce wish to turn a dire situation for the better."
+    },
+    {
+      "id": "Q094-R040",
+      "category": "output_format",
+      "reason": "Restore both source dashes in the punctuation-bearing wordless opening beat.",
+      "source_lines": [
+        187,
+        187
+      ],
+      "input_lines": [
+        187,
+        187
+      ],
+      "output_lines": [
+        187,
+        187
+      ],
+      "resolution": "repaired",
+      "before": "“—. What a troublesome national character, in fact.”",
+      "after": "“——. What a troublesome national character, in fact.”"
+    },
+    {
+      "id": "Q094-R041",
+      "category": "output_format",
+      "reason": "Restore both source dashes in the punctuation-bearing wordless opening beat.",
+      "source_lines": [
+        243,
+        243
+      ],
+      "input_lines": [
+        243,
+        243
+      ],
+      "output_lines": [
+        243,
+        243
+      ],
+      "resolution": "repaired",
+      "before": "“—. Do you have a family, in fact?”",
+      "after": "“——. Do you have a family, in fact?”"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q094-P001",
+      "source_lines": [
+        171,
+        303
+      ],
+      "proposal": "Record Utakata’s ズー → Zu for Zikr as an additional clipped address, by the same convention as Shu/Pu.",
+      "shared_files_edited": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch094-repair --normalize",
+    "candidate": "reviewed.md",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "normalization_changed_bytes": false,
+    "normalized_bytes_synchronized_to": "repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "draft_hash_unchanged": true,
+    "source_hash_matches_run": true,
+    "reference_hash_matches_run": true,
+    "read_profile_hashes_match_run": true,
+    "line_and_paragraph_alignment_verified": true,
+    "findings_count": 41,
+    "telemetry": null,
+    "attempt_notes": [
+      "Initial in-memory edit construction aborted on no-change assertion before output write; subsequent copy failed, and check selected draft.md (0 blocking errors; baseline hash unchanged).",
+      "Initial repaired candidate and subsequent formatting revisions each passed normalize/check with 0 blocking errors.",
+      "Coverage verification corrected an erroneous expected beat count (actual 10 unpunctuated beats), then found two source dash-count mismatches at 187 and 243. Both repaired and rechecked against source; final normalized candidate passed."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "decisions": [
+    {
+      "id": "Q094-P001",
+      "decision": "approved_scoped",
+      "term": "Utakata: ズー → Zu for Zikr in chapter 94",
+      "basis": "Repairer and independent full-source reviewer agree; repeated clipped address follows established Shu/Pu convention.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

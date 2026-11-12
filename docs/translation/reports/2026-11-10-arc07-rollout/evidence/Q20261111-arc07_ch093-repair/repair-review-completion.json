@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "worker_id": "q093_review",
+  "role": "fresh_independent_complete_bilingual_reviewer",
+  "disposition": "saved_repair_sufficient_after_localized_review_corrections",
+  "fresh_translation_required": false,
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model": "gpt-6.1-sol",
+    "actual_reasoning_effort": "high",
+    "basis": "Model and effort disclosed by the active session runtime instructions, consistent with the assignment; no independent backend telemetry observed.",
+    "telemetry": null,
+    "delegates_used": false,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null,
+    "original_attestations_verified": false
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+    "sha256": "51bd2a334bb0e0ce98e223497d88a243218482e0249f6f93fb87f882e83686ac"
+  },
+  "input": {
+    "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+    "sha256": "648e2b3ac374e49579248ea1900900ec34867be061b2f1252ee867cc18c8825b"
+  },
+  "output": {
+    "path": "translations/work/Q20261111-arc07_ch093-repair/reviewed.md",
+    "sha256": "8b1cdc7fc38649e9bb55cc96f43f05f7aed7b1650855575a9d47d525538abbd6"
+  },
+  "assigned_context": [
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/references.md",
+      "sha256": "d77171de008064f515fe6def26aa6a70e0f5df467b2a3155bdf07dee923debb1"
+    },
+    {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/run.json",
+      "sha256": "ed7abe882b990defc488d3e0f24be070b6d3f771e8ab94754135bb655e436bbf"
+    }
+  ],
+  "coverage": {
+    "reading_order": [
+      "Complete assigned English candidate first",
+      "Complete Japanese, with every paragraph compared against the complete English candidate",
+      "Repairer completion read only after independent full comparison",
+      "Localized correction and normalization",
+      "Changed-source-passage recheck and complete final English reading"
+    ],
+    "english_initial_read_ranges": [
+      [
+        1,
+        210
+      ],
+      [
+        211,
+        419
+      ]
+    ],
+    "japanese_complete_read_and_comparison_ranges": [
+      [
+        1,
+        145
+      ],
+      [
+        146,
+        285
+      ],
+      [
+        286,
+        419
+      ]
+    ],
+    "final_english_read_ranges": [
+      [
+        1,
+        210
+      ],
+      [
+        211,
+        419
+      ]
+    ],
+    "changed_passage_source_recheck_ranges": [
+      [
+        69,
+        77
+      ],
+      [
+        363,
+        373
+      ],
+      [
+        409,
+        419
+      ]
+    ],
+    "source_units": {
+      "lines": 419,
+      "nonempty_blocks": 210,
+      "body_paragraphs": 208,
+      "headings": 1,
+      "scene_breaks": 1
+    },
+    "input_units": {
+      "lines": 419,
+      "nonempty_blocks": 210,
+      "body_paragraphs": 208,
+      "headings": 1,
+      "scene_breaks": 1
+    },
+    "output_units": {
+      "lines": 419,
+      "nonempty_blocks": 210,
+      "body_paragraphs": 208,
+      "headings": 1,
+      "scene_breaks": 1
+    },
+    "source_paragraphs_compared": 208,
+    "omitted_source_paragraphs": 0,
+    "uncompared_source_ranges": [],
+    "unread_input_ranges": [],
+    "unread_output_ranges": [],
+    "truncated_reads": false,
+    "wordless_beat_lines": [
+      91,
+      193,
+      323,
+      359,
+      415
+    ],
+    "source_and_output_wordless_dash_counts": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "changed_lines": [
+      71,
+      369,
+      411
+    ],
+    "targeted_glossary_lookups": [
+      {
+        "paths": [
+          "glossary/arc_7.md",
+          "GLOSSARY.md"
+        ],
+        "query": "捌|Eighth|Eight|Nine Divine|Moguro",
+        "purpose": "Check whether an existing canonical rank rendering governs line 411; only the Nine Divine Generals group term matched."
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q093-RV001",
+      "status": "resolved",
+      "reason": "The source uses an unidentified figure and opponent until the identification at line 75; her supplies gender ahead of that reveal.",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 71
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 71
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/reviewed.md",
+          "line": 71
+        }
+      ],
+      "resolution": "Changed her to singular them, retaining the unidentified figure."
+    },
+    {
+      "id": "Q093-RV002",
+      "status": "resolved",
+      "reason": "手も足も出ない expresses inability to oppose the threat. Could not lift a finger can suggest failure to help or inaction rather than complete powerlessness.",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 369
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 369
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/reviewed.md",
+          "line": 369
+        }
+      ],
+      "resolution": "Rendered the inability as utterly powerless."
+    },
+    {
+      "id": "Q093-RV003",
+      "status": "resolved",
+      "reason": "九神将の『捌』 identifies the individual rank Eight; Eight of the Nine Divine Generals can instead denote eight members of the group.",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch093_jp.md",
+          "line": 411
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/repair-stage1.md",
+          "line": 411
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261111-arc07_ch093-repair/reviewed.md",
+          "line": 411
+        }
+      ],
+      "resolution": "Added Number before Eight to make the individual rank explicit without changing the numeral."
+    }
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "repairer_reconciliation": {
+    "artifact": {
+      "path": "translations/work/Q20261111-arc07_ch093-repair/repairer-completion.json",
+      "sha256": "b076665db0296d0eca4e3c13473e06c9f266c1cf1e0ec2891da1ac27e3e4b476"
+    },
+    "read_after_independent_complete_comparison": true,
+    "basis": "Reviewed the saved repair and source directly; did not inspect original draft prose or independently reconstruct its revision history.",
+    "items": [
+      {
+        "repairer_finding_id": "Q093-R001",
+        "review_result": "Proper-title formatting retained; rank wording further disambiguated by Q093-RV003."
+      },
+      {
+        "repairer_finding_id": "Q093-R002",
+        "review_result": "Steel-folk conceptual italics and species distinction retained."
+      },
+      {
+        "repairer_finding_id": "Q093-R003",
+        "review_result": "Mighty sword retained; source does not require a broad blade."
+      },
+      {
+        "repairer_finding_id": "Q093-R004",
+        "review_result": "Eerie lexical echo and Holly tail stretch retained."
+      },
+      {
+        "repairer_finding_id": "Q093-R005",
+        "review_result": "Kuna line retained without Holly tail device."
+      },
+      {
+        "repairer_finding_id": "Q093-R006",
+        "review_result": "Astrea name formatting retained."
+      },
+      {
+        "repairer_finding_id": "Q093-R007",
+        "review_result": "Overcoming the enemy retained in the sheer-numbers context."
+      },
+      {
+        "repairer_finding_id": "Q093-R008",
+        "review_result": "Provisional lights designation, uncertainty and conceptual italics retained."
+      },
+      {
+        "repairer_finding_id": "Q093-R009",
+        "review_result": "Intransitive impending-result announcement retained."
+      },
+      {
+        "repairer_finding_id": "Q093-R010",
+        "review_result": "Swept-aside parallel retained without invented comparison."
+      }
+    ]
+  },
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch093-repair --normalize",
+    "candidate": "reviewed.md",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "checks": [],
+    "normalization_changed_candidate": false,
+    "final_sha256": "8b1cdc7fc38649e9bb55cc96f43f05f7aed7b1650855575a9d47d525538abbd6",
+    "changed_passages_rechecked_against_source": true,
+    "complete_final_english_read": true,
+    "semantic_accuracy": "Not measured by the mechanical command; full bilingual comparison performed as recorded.",
+    "limitations": [
+      "Identity basis is session runtime disclosure, not independently observed backend telemetry.",
+      "No claim to original writer or reviewer identity or historical review completeness."
+    ],
+    "preservation": {
+      "source_hash_matches_run": true,
+      "input_hash_matches_repairer_output": true,
+      "draft_modified_by_reviewer": false,
+      "frozen_profiles_or_references_modified_by_reviewer": false,
+      "accepted_files_or_receipts_modified_by_reviewer": false,
+      "glossary_edits": false,
+      "accept_run": false,
+      "commit_created": false,
+      "rollout_docs_modified": false
+    }
+  }
+}

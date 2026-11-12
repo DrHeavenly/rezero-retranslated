@@ -152,7 +152,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **魂婚術 → Soul Marriage Art** — retain the 術 component; bare 魂婚 remains **Soul Marriage**. Follow the source's conceptual brackets for italics.
 - **飛竜繰り → Flying Dragon Tamer** — the role in ch. 56B; follow the source's conceptual brackets for italics. For the technique in ch. 82, use lowercase **flying dragon taming**, italicized where conceptually bracketed; 技術 / 秘術 / 術 distinguish that sense from the practitioner role (Q082-P001, settled 2026-11-11).
 - **狐人 → foxkin** — lowercase species noun. Retain the interrupted **Fox… / Kin?** echo when the source splits 狐 / 人 in ch. 56B.
-- Utakata's **シュー / プー → Shu / Pu** — clipped addresses for Schult / Priscilla in ch. 56B.
+- Utakata's **シュー / プー → Shu / Pu** — clipped addresses for Schult / Priscilla in ch. 56B. Her **ズー → Zu** is the clipped address for Zikr in ch. 94 (Q094-P001); keep this mapping scoped to Utakata's address.
 - Madelline's self-reference **竜 → this dragon** — preserve the marked self-reference where the source uses it; the existing source-marked っちゃ → **…, mind** rule also applies.
 - Flop's ch. 56B addresses **お姫くん / 執事くん / 赤毛さん / 毬頭くん → Princess-kun / butler-kun / Redhead-san / ball-head-kun** — retain each source honorific distinction.
 
