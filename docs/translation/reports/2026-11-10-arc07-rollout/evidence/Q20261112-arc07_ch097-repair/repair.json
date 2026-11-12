@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "scope": "requested-saved-repairs",
+  "agent": "thread:delegated-task:command%3Amcp%3Abaedcd2e-8013-4b9c-810a-b252d5725218%3Adelegate-task%3Ad9091a60-6cb7-4ea3-9a8b-3a90e424817b",
+  "logical_agent": "q097_repairer",
+  "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
+  "finding_ids": [
+    "Q097-R001",
+    "Q097-R002",
+    "Q097-R003",
+    "Q097-R004",
+    "Q097-R005",
+    "Q097-R006",
+    "Q097-R007",
+    "Q097-R008",
+    "Q097-R009",
+    "Q097-R010",
+    "Q097-R011",
+    "Q097-R012",
+    "Q097-R013",
+    "Q097-R014",
+    "Q097-R015",
+    "Q097-V001",
+    "Q097-V002"
+  ],
+  "finding_evidence": [
+    "repairer-completion.json",
+    "repair-review-completion.json",
+    "reference-decisions.json"
+  ],
+  "source_sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
+  "reference_sha256": "5e89356807b19b622a7ad51f3239408b7229924a29c3c26de5901e97b03f700a",
+  "baseline_sha256": "7aee1723ed3e40f1338d7e836a3fc4ae468e7aaa8c22d17f1076dc47314d044f",
+  "output_sha256": "5a2f7af7ae2b5879835b98777ebbbf5a34d1cc05f1084f876198f22e918668e6",
+  "unresolved_material_issues": 0,
+  "actual_review_scope": "Complete-source repair followed by separate fresh complete bilingual review of the exact stage1 candidate and corrected final bytes; no original authorship invented.",
+  "independent_reviewer": "thread:delegated-task:command%3Amcp%3Abaedcd2e-8013-4b9c-810a-b252d5725218%3Adelegate-task%3A5208e103-0d04-4404-9a4a-0ba2e87ff2a1",
+  "logical_reviewer": "q097_review",
+  "dispatch_identity_basis": "Separate actual T3 child thread IDs from delegate_task metadata.",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "prepared_utc": "2026-11-12T19:51:44.641787+00:00"
+}

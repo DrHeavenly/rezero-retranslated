@@ -1,0 +1,18 @@
+{
+  "decisions": [
+    {
+      "ids": [
+        "Q096-P001",
+        "Q096-VP001"
+      ],
+      "decision": "approved",
+      "term": "魔晶砲 → Magic Crystal Cannon",
+      "basis": "Repairer and separate fresh complete-source reviewer independently support the existing candidate rendering; no conflicting canonical record found.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

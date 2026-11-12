@@ -1,0 +1,368 @@
+{
+  "schema": 1,
+  "worker": "q097_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "telemetry": null,
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch097_jp.md",
+    "sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch097-repair/draft.md",
+    "sha256": "7aee1723ed3e40f1338d7e836a3fc4ae468e7aaa8c22d17f1076dc47314d044f"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md",
+    "sha256": "2da3c6b16e08de0f701265d072c0aa81ffbecce5d90b311b3fbc73e32c32eeb4"
+  },
+  "frozen_hashes": {
+    "source": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch097-repair/references.md",
+      "sha256": "5e89356807b19b622a7ad51f3239408b7229924a29c3c26de5901e97b03f700a"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "expected_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "observed_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "expected_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "observed_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "expected_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "observed_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_json_sha256": "7139484b704e0c3246b66bb2860c48c4bbd42991362b4447eba3cac31c5c7ac3",
+    "all_match_run_metadata": true
+  },
+  "coverage": {
+    "reading_order": "Frozen revising/output profiles, references.md and run.json; complete English draft first, then complete Japanese source. No other chapter prose consulted.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch097-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          511
+        ]
+      ],
+      "total_lines": 511,
+      "body_paragraphs": 253,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          101,
+          257
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch097_jp.md",
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          511
+        ]
+      ],
+      "total_lines": 511,
+      "body_paragraphs": 253,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          101,
+          257
+        ]
+      }
+    },
+    "candidate": {
+      "total_lines": 511,
+      "body_paragraphs": 253,
+      "scene_divider_lines": [
+        101,
+        257
+      ],
+      "paragraph_positions_match_source": true
+    },
+    "wordless_beats": {
+      "definition": "Standalone quoted silent dash-only paragraphs; nonlexical questions and vocalizations enumerated separately below to make the counting scope explicit.",
+      "count_each_source_input_output": 2,
+      "lines": [
+        45,
+        109
+      ],
+      "dash_counts_each_source_input_output": [
+        4,
+        4
+      ],
+      "nonlexical_question_paragraphs": {
+        "count": 2,
+        "lines": [
+          239,
+          441
+        ],
+        "dash_counts": [
+          2,
+          2
+        ]
+      },
+      "caught_breath_paragraphs": {
+        "count": 2,
+        "lines": [
+          71,
+          495
+        ]
+      },
+      "other_vocalization_only_paragraphs": {
+        "count": 8,
+        "lines": [
+          277,
+          291,
+          317,
+          381,
+          451,
+          473,
+          493,
+          501
+        ],
+        "note": "L381 contains two quoted reactions in one source paragraph; retained together."
+      },
+      "all_nonlexical_only_body_paragraphs_total": 14,
+      "sentence_initial_pause_beats": {
+        "lines": [
+          429,
+          481
+        ],
+        "source_dash_counts": [
+          2,
+          2
+        ],
+        "input_dash_counts": [
+          1,
+          1
+        ],
+        "output_dash_counts": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "Q097-R001",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:17",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:17",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:17",
+      "before": "leading the counter-rebellion",
+      "after": "leading the rebellion",
+      "reason": "反乱を主導する identifies the false emperor as leading the rebellion; counter-rebellion reverses that alignment.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R002",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:49",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:49",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:49",
+      "before": "without inflicting a single casualty",
+      "after": "without causing any damage",
+      "reason": "一切の被害 excludes all damage, not only casualties.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R003",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:127",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:127",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:127",
+      "before": "refrain from deploying his own main forces",
+      "after": "refrain from deploying his own army",
+      "reason": "自分の軍 is his army; main forces adds an unsupported exception for other units.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R004",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:155",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:155",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:155",
+      "before": "this humble servant truly regrets it",
+      "after": "this servant truly regrets it",
+      "reason": "私奴 uses the frozen reference form this servant; retain the surrounding regret.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R005",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:213",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:213",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:213",
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "reason": "上級伯 uses the frozen High Countess rank, without imported palatine jurisdiction.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R006",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:215",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:215",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:215",
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "reason": "Same source rank and frozen reference choice.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R007",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:219",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:219",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:219",
+      "before": "the art of “Dragon-Handling.”",
+      "after": "the art of *flying dragon taming*.",
+      "reason": "『飛竜繰り』の術 names the technique, with the frozen lowercase italic rendering; Dragon-Handling loses the flying-dragon specificity.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R008",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:237",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:237",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:237",
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "reason": "Same source rank and frozen reference choice.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R009",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:247",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:247",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:247",
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "reason": "Same source rank and frozen reference choice.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R010",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:251",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:251",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:251",
+      "before": "Countess Palatine",
+      "after": "High Countess",
+      "reason": "Same source rank and frozen reference choice.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R011",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:329",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:329",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:329",
+      "before": "Lady Yorna",
+      "after": "Yorna-san",
+      "reason": "Subaru says ヨルナさん, distinct from Tanza’s ヨルナ様; preserve the address distinction.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R012",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:379",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:379",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:379",
+      "before": "my patience in my official capacity is not infinite",
+      "after": "this officer’s patience is not infinite",
+      "reason": "本職 uses the frozen military self-designation this officer.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R013",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:429",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:429",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:429",
+      "before": "“—.",
+      "after": "“——.",
+      "reason": "Preserve the source’s initial two-dash pause (――), rather than reducing it to one.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R014",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:469",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:469",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:469",
+      "before": "making the rock-solid unity of the contingent standing atop this hill visible to everyone around them as well.",
+      "after": "and the rock-solid unity of the contingent standing atop this hill would have been visible to those around them as well.",
+      "reason": "周囲にも見えただろう is conjectural, not an unqualified assertion that everyone saw it.",
+      "resolution": "corrected; rechecked against Japanese source"
+    },
+    {
+      "id": "Q097-R015",
+      "source_location": "raws_jp/arc_7/arc07_ch097_jp.md:481",
+      "input_location": "translations/work/Q20261112-arc07_ch097-repair/draft.md:481",
+      "output_location": "translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md:481",
+      "before": "“—.",
+      "after": "“——.",
+      "reason": "Preserve the source’s initial two-dash pause (――), rather than reducing it to one.",
+      "resolution": "corrected; rechecked against Japanese source"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch097-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied stage1 to temporary reviewed.md; ran normalize/check; copied checked bytes back to stage1; removed reviewed.md.",
+    "normalized_bytes_equal_intended_candidate": true,
+    "temporary_reviewed_removed": true
+  },
+  "verification": {
+    "draft_byte_identical": true,
+    "frozen_hashes_verified": true,
+    "source_recheck_lines_after_normalization": [
+      17,
+      49,
+      127,
+      155,
+      213,
+      215,
+      219,
+      237,
+      247,
+      251,
+      329,
+      379,
+      429,
+      469,
+      481
+    ],
+    "scope": "All 253 body paragraphs compared with Japanese after full English-first read; all 15 edited paragraphs reread in Japanese alongside normalized output. Divider positions and silent beats verified. Only source-supported local corrections applied; sound wording retained.",
+    "limitations": [
+      "The mechanical command does not measure semantic accuracy.",
+      "This repair pass is not the separate fresh review or acceptance; no reviewer/writer identity or attestation is asserted.",
+      "No runtime model telemetry is available; configuration records the requested model and effort."
+    ]
+  }
+}

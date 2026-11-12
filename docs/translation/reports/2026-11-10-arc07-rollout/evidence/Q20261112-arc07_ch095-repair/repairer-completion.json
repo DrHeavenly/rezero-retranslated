@@ -1,0 +1,1163 @@
+{
+  "schema": 1,
+  "worker": "q095_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "telemetry": null,
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch095_jp.md",
+    "sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch095-repair/draft.md",
+    "sha256": "f437f7c03df03689f560c898044729c1f74be82c4ffefd15c7bf93568e5e383a",
+    "immutable_original_sha256": "f437f7c03df03689f560c898044729c1f74be82c4ffefd15c7bf93568e5e383a",
+    "byte_identical_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md",
+    "sha256": "48f8cac7920ea9733f4fe3abd066f864693571d8399fb569ecd29d9a84d6a3fc"
+  },
+  "frozen": {
+    "run_path": "translations/work/Q20261112-arc07_ch095-repair/run.json",
+    "run_sha256": "f96031e2806821054be66f38fa6fb9f149c8042e11f3b923978a1917e0a3ecc2",
+    "source_sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111",
+    "reference_sha256": "958d8cdb88f84b1fcdaca716f32b7101ec06c65a91b02dbd9faddc7ec63c07b4",
+    "profile_sha256": {
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "unread_writer_profile_sha256_from_run": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "hashes_match_run": true
+  },
+  "coverage": {
+    "reading_order": "Complete English draft first, then complete Japanese source comparison; no other chapter prose consulted.",
+    "english_first": {
+      "ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          720
+        ],
+        [
+          721,
+          959
+        ]
+      ],
+      "total_lines": 959,
+      "body_paragraphs": 477,
+      "scene_dividers": 2,
+      "wordless_beats": 10
+    },
+    "japanese": {
+      "ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          720
+        ],
+        [
+          721,
+          959
+        ]
+      ],
+      "total_lines": 959,
+      "body_paragraphs": 477,
+      "nonempty_lines_including_title_and_dividers": 480,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        329,
+        605
+      ],
+      "wordless_beats": 10,
+      "wordless_beat_lines": [
+        39,
+        69,
+        91,
+        167,
+        215,
+        317,
+        351,
+        583,
+        843,
+        895
+      ],
+      "wordless_beat_source_dash_count_each": 4
+    },
+    "candidate": {
+      "total_lines": 959,
+      "body_paragraphs": 477,
+      "scene_dividers": 2,
+      "wordless_beats": 10,
+      "wordless_beat_output_em_dash_count_each": 4,
+      "paragraph_and_divider_line_alignment_verified": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q095-R001",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:23",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:23",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:23",
+      "before": "“Was the one who called it the ‘Flying Dragon General’? Damn it, I’ve gotta make her fall back right this second…!”",
+      "after": "“Was it the Flying Dragon General who called it? Damn it, I’ve gotta make her fall back right this second…!”",
+      "reason": "Restore the clear interrogative agency: Garfiel asks whether the Flying Dragon General summoned the Dragon.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:23"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:23"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:23"
+      ],
+      "final_output_passages": [
+        {
+          "line": 23,
+          "text": "“Was it the Flying Dragon General who called it? Damn it, I’ve gotta make her fall back right this second…!”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R002",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:51",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:51",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:51",
+      "before": "Ordinarily, a load heavy enough to shave away his lifespan ought to have been placed on his body",
+      "after": "Ordinarily, a load that could shave away his lifespan would have been placed on his body",
+      "reason": "寿命を削りかねない is a risk, not certainty or an obligation.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:51"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:51"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:51"
+      ],
+      "final_output_passages": [
+        {
+          "line": 51,
+          "text": "Ordinarily, a load that could shave away his lifespan would have been placed on his body, yet the events in the Watergate City had made Garfiel break out of his shell both physically and mentally."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R003",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:151",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:151",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:151",
+      "before": "was a check.",
+      "after": "was a deterrent attack.",
+      "reason": "牽制 here is the lethal attack that stops the advancing insurgents, not an inspection/check.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:151"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:151"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:151"
+      ],
+      "final_output_passages": [
+        {
+          "line": 151,
+          "text": "Instead, what was carried out using the time that could have gone to a follow-up attack was a deterrent attack."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R004",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:169",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:169",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:169",
+      "before": "Kakakakka!",
+      "after": "Ka-ka-kakka!",
+      "reason": "Apply frozen canonical Olbart laugh spelling.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:169"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:169"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:169"
+      ],
+      "final_output_passages": [
+        {
+          "line": 169,
+          "text": "“Ka-ka-kakka! Lookin’ at me with eyes that say you don’t like that one bit, youngster. You’re the one who smashed through the rampart too, ain’tcha? One nasty piece of work after another keeps poppin’ up—ain’t it a real headache for me?”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R005",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:337",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:337",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:337",
+      "before": "tremendous firepower capable of reducing them to corpses charred down to their very entrails came raining down.",
+      "after": "tremendous firepower came raining down, threatening to turn her into a corpse charred down to her very entrails just as it had them.",
+      "reason": "Restore the threatened outcome for Yorna, compared with the already burned rebels and vegetation.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:337"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:337"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:337"
+      ],
+      "final_output_passages": [
+        {
+          "line": 337,
+          "text": "The earth already turned to scorched ash, the insurgents and vegetation burned away by the exact same method—tremendous firepower came raining down, threatening to turn her into a corpse charred down to her very entrails just as it had them."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R006",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:379",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:379",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:379",
+      "before": "Chaosflame",
+      "after": "Chaos Flame",
+      "reason": "Apply frozen place spelling at all three occurrences.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:379",
+        "raws_jp/arc_7/arc07_ch095_jp.md:591",
+        "raws_jp/arc_7/arc07_ch095_jp.md:593"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:379",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:591",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:593"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:379",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:591",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:593"
+      ],
+      "final_output_passages": [
+        {
+          "line": 379,
+          "text": "Back then, however, the strongest man in Vollachia had been keeping a sharp watch behind Arakiya, and the stage had been Chaos Flame where Yorna herself could meet the enemy in peak condition, meaning the underlying premises had already differed in myriad ways."
+        },
+        {
+          "line": 591,
+          "text": "Had this been Chaos Flame, Yorna too might have had a chance of clashing with her head-on and whittling Arakiya down completely."
+        },
+        {
+          "line": 593,
+          "text": "However, this was not Chaos Flame, and Yorna’s strength could not be called complete either."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R007",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:393",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:393",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:393",
+      "before": "“Holding the seat of ‘Two’ ahead of Old Man Olbart—so this is what it meant.”",
+      "after": "“Holding the seat of the Two ahead of Old Man Olbart—so this is what it meant.”",
+      "reason": "Use the supplied canonical seat designation for 弐.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:393"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:393"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:393"
+      ],
+      "final_output_passages": [
+        {
+          "line": 393,
+          "text": "“Holding the seat of the Two ahead of Old Man Olbart—so this is what it meant.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R008",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:437",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:437",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:437",
+      "before": "Yorna’s “Soul Marriage Technique”",
+      "after": "Yorna’s *Soul Marriage Art*",
+      "reason": "Apply the frozen 魂婚術 term and conceptual bracket italics.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:437"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:437"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:437"
+      ],
+      "final_output_passages": [
+        {
+          "line": 437,
+          "text": "Yorna’s *Soul Marriage Art* acted upon inorganic matter as well."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R009",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:721",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:721",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:721",
+      "before": "“E-Emilia-nee-sama does not have a single malicious bone in her body!”",
+      "after": "“N-no malice exists in Emilia-nee-sama!”",
+      "reason": "Preserve 存在しない, explicitly contrasted with merely having no malice in the next paragraph.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:721"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:721"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:721"
+      ],
+      "final_output_passages": [
+        {
+          "line": 721,
+          "text": "“N-no malice exists in Emilia-nee-sama!”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R010",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:737",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:737",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:737",
+      "before": "a band of luminary-folk",
+      "after": "a band of light-folk",
+      "reason": "Use frozen 光人 designation; preserve distinct peoples.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:737"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:737"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:737"
+      ],
+      "final_output_passages": [
+        {
+          "line": 737,
+          "text": "“—At the fifth apex, Garfiel ought to handle things well. At the fourth apex, a band of light-folk is mounting a relentless assault. As instructed, the survivors of the blade-metal folk and the one-eyed folk have joined up with them there.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R011",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:737",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:737",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:737",
+      "before": "the Cyclops clan",
+      "after": "the one-eyed folk",
+      "reason": "Use frozen 単眼族 designation; preserve distinct peoples.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:737"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:737"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:737"
+      ],
+      "final_output_passages": [
+        {
+          "line": 737,
+          "text": "“—At the fifth apex, Garfiel ought to handle things well. At the fourth apex, a band of light-folk is mounting a relentless assault. As instructed, the survivors of the blade-metal folk and the one-eyed folk have joined up with them there.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R012",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:781",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:781",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:781",
+      "before": "Petra-cha… Miss Petra",
+      "after": "Petra-cha… Lady Petra",
+      "reason": "Retain the explicit shift to お嬢様 rather than treating it as plain Miss.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:781"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:781"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:781"
+      ],
+      "final_output_passages": [
+        {
+          "line": 781,
+          "text": "“I expect so. Especially since you and I, Petra-cha… Lady Petra, are on the side forced to take a firm stance toward Abel-san.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R013",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:801",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:801",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:801",
+      "before": "Miss Petra added",
+      "after": "Lady Petra added",
+      "reason": "Retain お嬢様 title consistently in the map handoff.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:801"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:801"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:801"
+      ],
+      "final_output_passages": [
+        {
+          "line": 801,
+          "text": "“Please make good use of this. While the handwriting is somewhat messy, the arrows and symbols Lady Petra added ought to make it clear at a glance.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R014",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:831",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:831",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:831",
+      "before": "—taking care to avoid the parts stained with blood—",
+      "after": "—quite apart from their being stained with blood—",
+      "reason": "別個で does not say he avoids bloodied areas; the cheek-slapping is separate from the blood on his face.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:831"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:831"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:831"
+      ],
+      "final_output_passages": [
+        {
+          "line": 831,
+          "text": "Feeling how she was taking care not to let the mood grow too grim like that, Otto slapped his own cheeks—quite apart from their being stained with blood—and regained his concentration."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R015",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:887",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:887",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:887",
+      "before": "“~~~Hk!”",
+      "after": "“Aah—!”",
+      "reason": "Render the nonlexical scream in English rather than leaving source-style tilde glyphs.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:887"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:887"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:887"
+      ],
+      "final_output_passages": [
+        {
+          "line": 887,
+          "text": "“Aah—!”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R016",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:919",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:919",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:919",
+      "before": "“—My bad, my bad, I meant to finish you off all at once with that just now.”",
+      "after": "“—Failed, failed. I meant to finish you off all at once with that just now.”",
+      "reason": "失敗失敗 acknowledges a failed attempt; My bad adds an apologetic idiom absent from the source.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:919"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:919"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:919"
+      ],
+      "final_output_passages": [
+        {
+          "line": 919,
+          "text": "“—Failed, failed. I meant to finish you off all at once with that just now.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R017",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:19",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:19",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:19",
+      "before": "“Nine Divine Generals”",
+      "after": "Nine Divine Generals",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        19,
+        695
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:19",
+        "raws_jp/arc_7/arc07_ch095_jp.md:695"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:19",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:695"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:19",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:695"
+      ],
+      "final_output_passages": [
+        {
+          "line": 19,
+          "text": "If she was fighting the enemy guarding one corner of the five rampart apexes, her opponent was either one of the Nine Divine Generals or an existence rivaling them, making them at minimum an opponent on par with Cufman."
+        },
+        {
+          "line": 695,
+          "text": "Guarding the first apex was First General Arakiya, an elite among the very top of the Nine Divine Generals; because her power using spirits had turned the entire area into a scorched wasteland, the living creatures whose *voices* Otto needed to listen to had been wiped out root and branch."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R018",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:43",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:43",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:43",
+      "before": "“insects”",
+      "after": "*insects*",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        43
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:43"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:43"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:43"
+      ],
+      "final_output_passages": [
+        {
+          "line": 43,
+          "text": "The grievous wounds he had suffered in his battle with Cufman—having his entire body hacked and carved up, having the insides of his body forced wide open, and setting his own body ablaze to kill the *insects* nesting within—even after all that, Garfiel was still going strong."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R019",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:163",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:163",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:163",
+      "before": "“General”",
+      "after": "General",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        163
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:163"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:163"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:163"
+      ],
+      "final_output_passages": [
+        {
+          "line": 163,
+          "text": "As warriors, they too ought to have possessed commensurate skill in order to challenge the imperial capital. Even if they fell far short of a General like Cufman—"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R020",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:243",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:243",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:243",
+      "before": "‘General’",
+      "after": "General",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        243
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:243"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:243"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:243"
+      ],
+      "final_output_passages": [
+        {
+          "line": 243,
+          "text": "“I’m sayin’ your attitude pisses me off! Is that any way to talk about someone on the same side as you, and a fellow General at that!? Huh!?”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R021",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:353",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:353",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:353",
+      "before": "“Yang Sword”",
+      "after": "Yang Sword",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        353,
+        479
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:353",
+        "raws_jp/arc_7/arc07_ch095_jp.md:479"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:353",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:479"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:353",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:479"
+      ],
+      "final_output_passages": [
+        {
+          "line": 353,
+          "text": "From below to above, from the earth to the sky, the Yang Sword swung its tip upward, intercepting the tremendous conflagration plummeting straight down upon them."
+        },
+        {
+          "line": 479,
+          "text": "In time with Yorna’s kick, Priscilla too swung the raised Yang Sword straight down from above. From above and below, Arakiya was sandwiched between the attacks of two generations of mother and daughter."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R022",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:575",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:575",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:575",
+      "before": "“Spirit Eater”",
+      "after": "Spirit Eater",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        575
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:575"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:575"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:575"
+      ],
+      "final_output_passages": [
+        {
+          "line": 575,
+          "text": "Said to reflect the nature of the spirits she devoured and house their power within her physical body, the Spirit Eater—while it was a rare power whose true mechanics were unknown, the expandability of its functions was eye-opening."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R023",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:377",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:377",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:377",
+      "before": "“rebellion”",
+      "after": "*rebellion*",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        377
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:377"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:377"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:377"
+      ],
+      "final_output_passages": [
+        {
+          "line": 377,
+          "text": "Once before, during the *rebellion* Yorna was said to have raised, they had crossed spears."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R024",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:643",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:643",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:643",
+      "before": "“Divine Protection of Wind Evasion”",
+      "after": "Divine Protection of Wind Evasion",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        643
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:643"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:643"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:643"
+      ],
+      "final_output_passages": [
+        {
+          "line": 643,
+          "text": "Though it was something even fellow holders of Divine Protections could not mutually understand, the way a Divine Protection placed a load on its user differed completely depending on its effect. For example, the Divine Protection of Wind Evasion possessed by earth dragons was, aside from the drastic gap between when it was active and when it was not, a type of nearly flawless, perfect Divine Protection."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R025",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:649",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:649",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:649",
+      "before": "“Divine Protection of Soul Language”",
+      "after": "Divine Protection of Soul Language",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        649,
+        709
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:649",
+        "raws_jp/arc_7/arc07_ch095_jp.md:709"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:649",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:709"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:649",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:709"
+      ],
+      "final_output_passages": [
+        {
+          "line": 649,
+          "text": "Viewed from that perspective, Otto’s Divine Protection of Soul Language concentrated the majority of its load squarely upon his brain."
+        },
+        {
+          "line": 709,
+          "text": "Just as Petra had said right now, Otto’s Divine Protection of Soul Language was strictly a Divine Protection that enabled him to comprehend *voices* that reached his ears and match languages with counterparts unable to converse with humans."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R026",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:701",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:701",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:701",
+      "before": "‘Divine Protection of Soul Language’",
+      "after": "Divine Protection of Soul Language",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        701
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:701"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:701"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:701"
+      ],
+      "final_output_passages": [
+        {
+          "line": 701,
+          "text": "“Even if they survive, creatures underground rarely converse with one another. Besides, as I mentioned to you before, Petra-chan, the Divine Protection of Soul Language…”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R027",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:619",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:619",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:619",
+      "before": "“voices”",
+      "after": "*voices*",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        619,
+        621,
+        651,
+        653,
+        673,
+        677,
+        695,
+        697,
+        709,
+        711,
+        715,
+        745,
+        929
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:619",
+        "raws_jp/arc_7/arc07_ch095_jp.md:621",
+        "raws_jp/arc_7/arc07_ch095_jp.md:651",
+        "raws_jp/arc_7/arc07_ch095_jp.md:653",
+        "raws_jp/arc_7/arc07_ch095_jp.md:673",
+        "raws_jp/arc_7/arc07_ch095_jp.md:677",
+        "raws_jp/arc_7/arc07_ch095_jp.md:695",
+        "raws_jp/arc_7/arc07_ch095_jp.md:697",
+        "raws_jp/arc_7/arc07_ch095_jp.md:709",
+        "raws_jp/arc_7/arc07_ch095_jp.md:711",
+        "raws_jp/arc_7/arc07_ch095_jp.md:715",
+        "raws_jp/arc_7/arc07_ch095_jp.md:745",
+        "raws_jp/arc_7/arc07_ch095_jp.md:929"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:619",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:621",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:651",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:653",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:673",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:677",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:695",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:697",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:709",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:711",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:715",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:745",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:929"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:619",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:621",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:651",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:653",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:673",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:677",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:695",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:697",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:709",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:711",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:715",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:745",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:929"
+      ],
+      "final_output_passages": [
+        {
+          "line": 619,
+          "text": "A loud voice sounded right beside him, and at the same time, a dry impact smashed the vortex of *voices* apart."
+        },
+        {
+          "line": 621,
+          "text": "Just as though a water tank brimming with water had been shattered and the water inside were spilling out, or as though grains of sand scooped up from a sandbox were trickling through the gaps between his fingers, the *voices* slipped away."
+        },
+        {
+          "line": 651,
+          "text": "Because his brain converted the *voices* of living creatures entering through his ears and output them as voices Otto could comprehend, it was only natural for the load to concentrate there."
+        },
+        {
+          "line": 653,
+          "text": "Picking up the *voices* of the portion he normally kept his channels closed to avoid taking in, and trying to grasp everything within earshot, was Otto’s current state."
+        },
+        {
+          "line": 673,
+          "text": "When he chased too deeply after the *voices* he could hear, he nearly lost sight of his own original starting position."
+        },
+        {
+          "line": 677,
+          "text": "Once he could no longer tell which *voice* was closest to him, in order to converse with anyone, Otto would have to keep his channels open forever.—And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for *voices* and lost his sanity."
+        },
+        {
+          "line": 695,
+          "text": "Guarding the first apex was First General Arakiya, an elite among the very top of the Nine Divine Generals; because her power using spirits had turned the entire area into a scorched wasteland, the living creatures whose *voices* Otto needed to listen to had been wiped out root and branch."
+        },
+        {
+          "line": 697,
+          "text": "Unless birds, small animals, or insects survived there, no matter how wide Otto opened his channels, there were simply no *voices* being uttered to pick up in the first place."
+        },
+        {
+          "line": 709,
+          "text": "Just as Petra had said right now, Otto’s Divine Protection of Soul Language was strictly a Divine Protection that enabled him to comprehend *voices* that reached his ears and match languages with counterparts unable to converse with humans."
+        },
+        {
+          "line": 711,
+          "text": "In other words, unless he was in a place where *voices* could actually be heard, there was no way for the Divine Protection to be displayed."
+        },
+        {
+          "line": 715,
+          "text": "By heightening the function of his hearing—his ability to listen—he was able to pick up *voices* across a wider range than usual."
+        },
+        {
+          "line": 745,
+          "text": "Organizing the distribution map of *voices* inside his head, he cross-checked it against the map Petra had spread out at her hands. Onto the map where numerous notes had already been written in, Otto added the information he had just obtained, and Petra supplemented it further by drawing in arrows and symbols."
+        },
+        {
+          "line": 929,
+          "text": "Just how had this man evaded Otto’s detection through *voices*?"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R028",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:675",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:675",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:675",
+      "before": "“voice”",
+      "after": "*voice*",
+      "reason": "Follow output profile: roman supplied titles, italic conceptual bracket emphasis. Source brackets checked in full comparison.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        675,
+        677
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:675",
+        "raws_jp/arc_7/arc07_ch095_jp.md:677"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:675",
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:677"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:675",
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:677"
+      ],
+      "final_output_passages": [
+        {
+          "line": 675,
+          "text": "Needless to say, the *voice* with which Otto was conversing with Petra as a matter of course was the correct answer, yet if he lost sight of that correct answer, Otto would likely lose human language itself."
+        },
+        {
+          "line": 677,
+          "text": "Once he could no longer tell which *voice* was closest to him, in order to converse with anyone, Otto would have to keep his channels open forever.—And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for *voices* and lost his sanity."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R029",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:1",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:1",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:1",
+      "before": "# Chapter 95 — “Besieged on All Apexes”",
+      "after": "# Chapter 95 — Besieged on All Apexes",
+      "reason": "Use the output-profile H1 form without added quotation marks.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:1"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:1"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:1"
+      ],
+      "final_output_passages": [
+        {
+          "line": 1,
+          "text": "# Chapter 95 — Besieged on All Apexes"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R030",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:365",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:365",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:365",
+      "before": "‘Spirit Eater.’",
+      "after": "Spirit Eater.",
+      "reason": "Remove quotation styling from supplied proper title even where punctuation was inside it.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:365"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:365"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:365"
+      ],
+      "final_output_passages": [
+        {
+          "line": 365,
+          "text": "“Do not underestimate her; that is the Spirit Eater.”"
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R031",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:645",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:645",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:645",
+      "before": "“Divine Protection of Earth Spirits,”",
+      "after": "Divine Protection of Earth Spirits,",
+      "reason": "Remove quotation styling from supplied proper title even where punctuation was inside it.",
+      "resolution": "corrected",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:645"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:645"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:645"
+      ],
+      "final_output_passages": [
+        {
+          "line": 645,
+          "text": "Garfiel’s Divine Protection of Earth Spirits, too, bestowed favorable effects while his feet were planted upon the earth, yet on the other hand, it was something that continually placed a high load on his physical body in order to maintain peak condition at all times."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    },
+    {
+      "id": "Q095-R032",
+      "source_location": "raws_jp/arc_7/arc07_ch095_jp.md:611",
+      "input_location": "translations/work/Q20261112-arc07_ch095-repair/draft.md:611",
+      "output_location": "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:611",
+      "before": "“voice,”",
+      "after": "*voice*,",
+      "reason": "Preserve source conceptual voice emphasis as italics, including adjacent punctuation.",
+      "resolution": "corrected",
+      "all_affected_lines": [
+        611
+      ],
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch095_jp.md:611"
+      ],
+      "input_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/draft.md:611"
+      ],
+      "output_locations": [
+        "translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md:611"
+      ],
+      "final_output_passages": [
+        {
+          "line": 611,
+          "text": "Gradually, gradually, the battle situation was shifting, moving, and tilting—and as he immersed himself in the task of opening wide the channels premised on being kept closed and picking up every last *voice*, Otto himself drifted in a fleeting sense of omnipotence, as though blending into one with the world."
+        }
+      ],
+      "source_recheck": "Compared final changed paragraph with same-numbered Japanese paragraph; no line-boundary shifts."
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch095-repair --normalize",
+      "candidate_selected": "reviewed.md (temporary exact stage1 copy)",
+      "runs": 2,
+      "exit_code_each": [
+        0,
+        0
+      ],
+      "result": {
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_sync": "Copied normalized reviewed.md bytes back to repair-stage1.md; removed reviewed.md."
+    }
+  ],
+  "verification_scope": {
+    "full_bilingual_comparison": true,
+    "changed_paragraphs_rechecked_against_source": true,
+    "changed_lines": 46,
+    "draft_sha256_verified_after_check": "f437f7c03df03689f560c898044729c1f74be82c4ffefd15c7bf93568e5e383a",
+    "temporary_reviewed_removed": true,
+    "acceptance_performed": false,
+    "commits_created": false
+  },
+  "limitations": [
+    "Source review is this repairer’s comparison; an independent fresh review of the exact candidate remains outstanding.",
+    "Mechanical command reported no blocking errors and an empty checks list; it does not measure semantic accuracy.",
+    "Only supplied review/output profiles, reference packet, run metadata, full draft and assigned raw were read; no targeted reference lookup was needed."
+  ]
+}

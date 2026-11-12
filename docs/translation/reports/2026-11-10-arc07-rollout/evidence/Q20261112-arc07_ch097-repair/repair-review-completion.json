@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "worker": "q097_review",
+  "role": "independent-full-source-reviewer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch097_jp.md",
+    "sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
+    "bytes": 32767,
+    "lines": 511,
+    "paragraph_blocks": 256
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md",
+    "sha256": "2da3c6b16e08de0f701265d072c0aa81ffbecce5d90b311b3fbc73e32c32eeb4",
+    "bytes": 33462,
+    "lines": 511,
+    "paragraph_blocks": 256
+  },
+  "output": {
+    "path": "./translations/work/Q20261112-arc07_ch097-repair/reviewed.md",
+    "sha256": "5a2f7af7ae2b5879835b98777ebbbf5a34d1cc05f1084f876198f22e918668e6",
+    "bytes": 33467,
+    "lines": 511,
+    "paragraph_blocks": 256
+  },
+  "expected_input_sha256": "2da3c6b16e08de0f701265d072c0aa81ffbecce5d90b311b3fbc73e32c32eeb4",
+  "input_hash_verified": true,
+  "frozen_references": {
+    "path": "./translations/work/Q20261112-arc07_ch097-repair/references.md",
+    "sha256": "5e89356807b19b622a7ad51f3239408b7229924a29c3c26de5901e97b03f700a",
+    "bytes": 33260,
+    "lines": 292,
+    "paragraph_blocks": 94
+  },
+  "frozen_profiles": {
+    "02_revising.md": {
+      "path": "./translations/work/Q20261112-arc07_ch097-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "bytes": 878,
+      "lines": 7,
+      "paragraph_blocks": 4
+    },
+    "output.md": {
+      "path": "./translations/work/Q20261112-arc07_ch097-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "bytes": 979,
+      "lines": 7,
+      "paragraph_blocks": 4
+    }
+  },
+  "run_manifest": {
+    "path": "./translations/work/Q20261112-arc07_ch097-repair/run.json",
+    "sha256": "7139484b704e0c3246b66bb2860c48c4bbd42991362b4447eba3cac31c5c7ac3",
+    "bytes": 719,
+    "lines": 15,
+    "paragraph_blocks": 1
+  },
+  "manifest_declared_profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "profile_hash_limitations": "01_translating.md was not read or independently hashed; its hash is recorded only as declared in the permitted run.json. Both read profile hashes and the reference hash match the manifest.",
+  "coverage": {
+    "order": "Complete English candidate first, then complete Japanese comparison, then changed-passage recheck.",
+    "english_first": {
+      "path": "./translations/work/Q20261112-arc07_ch097-repair/repair-stage1.md",
+      "read_ranges_in_order": [
+        [
+          1,
+          230
+        ],
+        [
+          231,
+          511
+        ]
+      ],
+      "total_lines": 511,
+      "total_paragraph_blocks": 256,
+      "covered_paragraph_blocks": [
+        1,
+        256
+      ],
+      "complete": true
+    },
+    "full_Japanese_comparison": {
+      "path": "./raws_jp/arc_7/arc07_ch097_jp.md",
+      "read_ranges_in_order": [
+        [
+          1,
+          340
+        ],
+        [
+          341,
+          511
+        ]
+      ],
+      "total_lines": 511,
+      "total_paragraph_blocks": 256,
+      "covered_paragraph_blocks": [
+        1,
+        256
+      ],
+      "body_paragraphs": 253,
+      "title_blocks": 1,
+      "scene_dividers": 2,
+      "complete": true
+    },
+    "inspection_dimensions": [
+      "omissions/additions",
+      "meaning",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph/divider/wordless-beat structure"
+    ],
+    "structure_result": "All 256 paragraph blocks align in order: one title, 253 body paragraphs, two scene dividers. Isolated wordless beats and their dash counts retained.",
+    "changed_passages_rechecked": [
+      [
+        63,
+        63
+      ],
+      [
+        357,
+        357
+      ]
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q097-V001",
+      "category": "mistranslation",
+      "source_lines": [
+        63,
+        63
+      ],
+      "input_lines": [
+        63,
+        63
+      ],
+      "output_lines": [
+        63,
+        63
+      ],
+      "source": "正しい判断よりも、速い判断",
+      "before": "a fast judgment rather than a perfect one",
+      "after": "a fast judgment rather than a correct one",
+      "reason": "正しい means correct, not perfect. The following sentence explicitly describes making that fast decision correct through subsequent action; the contrast must remain speed versus correctness.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q097-V002",
+      "category": "literary_device_semantic_reversal",
+      "source_lines": [
+        357,
+        357
+      ],
+      "input_lines": [
+        357,
+        357
+      ],
+      "output_lines": [
+        357,
+        357
+      ],
+      "source": "大人げないなんて幼い少女に言うべきでないのはわかっているが",
+      "before": "Though he knew calling a young girl childish was hardly the right word for it.",
+      "after": "Though he knew he could hardly accuse a young girl of failing to act like an adult.",
+      "reason": "The source jokes about the inappropriateness of demanding adult maturity of a young girl. The candidate instead questions whether childish is the right description, losing the adult/child opposition.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    }
+  ],
+  "finding_count": 2,
+  "reference_proposals": [],
+  "reference_proposal_count": 0,
+  "repairer_reference_proposals_review": {
+    "read_after_independent_comparison": true,
+    "field_inspected": "reference_proposals",
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "unresolved_issues": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch097-repair --normalize",
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "passing": true,
+    "checked_output_sha256": "5a2f7af7ae2b5879835b98777ebbbf5a34d1cc05f1084f876198f22e918668e6",
+    "final_diff_verified": "Only the two reported sentence corrections differ from the input; normalization introduced no additional differences."
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checking does not establish semantic accuracy; semantic conclusions are based on this complete-source bilingual review.",
+    "No independent provider-side usage or execution telemetry was available.",
+    "No targeted canonical lookup was needed. No writer/reviewer provenance artifacts were created."
+  ]
+}

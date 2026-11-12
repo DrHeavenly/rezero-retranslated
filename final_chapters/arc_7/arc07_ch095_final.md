@@ -1,4 +1,4 @@
-# Chapter 95 — “Besieged on All Apexes”
+# Chapter 95 — Besieged on All Apexes
 
 In that instant, everyone on the battlefield caught within their eyes the existence that had descended to the earth clad in white clouds.
 
@@ -16,11 +16,11 @@ In the distance, a colossal presence that created the illusion the sky itself ha
 
 Possessing a gate of absurd capacity and robbing heat from the world through mana usage utterly divorced from delicacy—without a doubt, that was the handiwork of Emilia fighting in earnest.
 
-If she was fighting the enemy guarding one corner of the five rampart apexes, her opponent was either one of the “Nine Divine Generals” or an existence rivaling them, making them at minimum an opponent on par with Cufman.
+If she was fighting the enemy guarding one corner of the five rampart apexes, her opponent was either one of the Nine Divine Generals or an existence rivaling them, making them at minimum an opponent on par with Cufman.
 
 When that alone made them more than enough of an enemy he did not want Emilia fighting, for the additional fighting strength appearing there to be a creature of myth was downright absurd.
 
-“Was the one who called it the ‘Flying Dragon General’? Damn it, I’ve gotta make her fall back right this second…!”
+“Was it the Flying Dragon General who called it? Damn it, I’ve gotta make her fall back right this second…!”
 
 Grinding his fangs, Garfiel resolved in his heart to trade places on the battlefield.
 
@@ -40,7 +40,7 @@ Much less when Garfiel was the martial officer of the Emilia camp, whose role wa
 
 Closing his eyes, Garfiel quietly checked his own condition.
 
-The grievous wounds he had suffered in his battle with Cufman—having his entire body hacked and carved up, having the insides of his body forced wide open, and setting his own body ablaze to kill the “insects” nesting within—even after all that, Garfiel was still going strong.
+The grievous wounds he had suffered in his battle with Cufman—having his entire body hacked and carved up, having the insides of his body forced wide open, and setting his own body ablaze to kill the *insects* nesting within—even after all that, Garfiel was still going strong.
 
 He was in good enough shape to boast that he was still going strong.
 
@@ -48,7 +48,7 @@ He was in good enough shape to boast that he was still going strong.
 
 Even now, drawing up power from the earth beneath the soles of his feet, the effect of the healing magic he was activating at full power was healing Garfiel’s physical body at ferocious speed, inside and out alike.
 
-Ordinarily, a load heavy enough to shave away his lifespan ought to have been placed on his body, yet the events in the Watergate City had made Garfiel break out of his shell both physically and mentally.
+Ordinarily, a load that could shave away his lifespan would have been placed on his body, yet the events in the Watergate City had made Garfiel break out of his shell both physically and mentally.
 
 Tearing through the invisible, thin membrane that had unmistakably been there before, Garfiel stood tall.
 
@@ -148,7 +148,7 @@ Clenching his back teeth against the numbness throughout his frame, Garfiel’s 
 
 Yet the feared follow-up attack did not come.
 
-Instead, what was carried out using the time that could have gone to a follow-up attack was a check.
+Instead, what was carried out using the time that could have gone to a follow-up attack was a deterrent attack.
 
 “Truth is, it’d be a real pain if they broke through the wall and got inside, y’see.”
 
@@ -160,13 +160,13 @@ Centaurs and beastkin alike, they had black-iron flying blades—throwing blades
 
 Even if he rushed over and cast healing magic on them, it would never make it in time. They were fatal wounds dealt in a split second.
 
-As warriors, they too ought to have possessed commensurate skill in order to challenge the imperial capital. Even if they fell far short of a “General” like Cufman—
+As warriors, they too ought to have possessed commensurate skill in order to challenge the imperial capital. Even if they fell far short of a General like Cufman—
 
 “Once you’re dead, you’re small fry, y’know. What’s bein’ a warrior got to do with anythin’?”
 
 “————”
 
-“Kakakakka! Lookin’ at me with eyes that say you don’t like that one bit, youngster. You’re the one who smashed through the rampart too, ain’tcha? One nasty piece of work after another keeps poppin’ up—ain’t it a real headache for me?”
+“Ka-ka-kakka! Lookin’ at me with eyes that say you don’t like that one bit, youngster. You’re the one who smashed through the rampart too, ain’tcha? One nasty piece of work after another keeps poppin’ up—ain’t it a real headache for me?”
 
 Laughing with his mouth wide open and speaking so as he traced his long white eyebrows with a finger was a petite shadow.
 
@@ -240,7 +240,7 @@ Cufman was an enemy. While that did not change, outside of Garfiel, who had trad
 
 “—? Well, sure, anyone can see that just by lookin’, y’know? I ain’t denyin’ that either. What’re you tryin’ to say, youngster?”
 
-“I’m sayin’ your attitude pisses me off! Is that any way to talk about someone on the same side as you, and a fellow ‘General’ at that!? Huh!?”
+“I’m sayin’ your attitude pisses me off! Is that any way to talk about someone on the same side as you, and a fellow General at that!? Huh!?”
 
 Opening his jaws wide, Garfiel barked as though ready to tear into him. At that ferocious growl, Olbart knitted his brows and tilted his head.
 
@@ -334,7 +334,7 @@ Witnessing that world dyed in red before her eyes, Yorna fell into that illusion
 
 Thinking that perhaps, if one incurred enough wrath, the world really might hurl fury of this magnitude against a tiny individual.
 
-The earth already turned to scorched ash, the insurgents and vegetation burned away by the exact same method—tremendous firepower capable of reducing them to corpses charred down to their very entrails came raining down.
+The earth already turned to scorched ash, the insurgents and vegetation burned away by the exact same method—tremendous firepower came raining down, threatening to turn her into a corpse charred down to her very entrails just as it had them.
 
 Against that, however, Yorna did not flinch by a hair.
 
@@ -350,7 +350,7 @@ Namely, when fulfilling its true reason for existing, the brilliance of that tre
 
 “————”
 
-From below to above, from the earth to the sky, the “Yang Sword” swung its tip upward, intercepting the tremendous conflagration plummeting straight down upon them.
+From below to above, from the earth to the sky, the Yang Sword swung its tip upward, intercepting the tremendous conflagration plummeting straight down upon them.
 
 In a split second, the mighty flames filling their vision vanished into thin air.—They were not cleaved apart. Quite literally, they vanished as though they had never existed at all.
 
@@ -362,7 +362,7 @@ Yet the proof of its realization was the scene before their eyes: the disappeara
 
 Against the sight of massive firepower—unleashed with commensurate power poured into it to crush their opening move—being wiped away by a single swing of a sword, even their opponent could not possibly remain composed—
 
-“Do not underestimate her; that is the ‘Spirit Eater.’”
+“Do not underestimate her; that is the Spirit Eater.”
 
 Unkind both as an explanation and as a warning, Priscilla left that single remark behind as her figure leaped to the right.
 
@@ -374,9 +374,9 @@ Witnessing a volume of water as though the entire contents of a well had been un
 
 This was not the first time Yorna had fought Arakiya.
 
-Once before, during the “rebellion” Yorna was said to have raised, they had crossed spears.
+Once before, during the *rebellion* Yorna was said to have raised, they had crossed spears.
 
-Back then, however, the strongest man in Vollachia had been keeping a sharp watch behind Arakiya, and the stage had been Chaosflame where Yorna herself could meet the enemy in peak condition, meaning the underlying premises had already differed in myriad ways.
+Back then, however, the strongest man in Vollachia had been keeping a sharp watch behind Arakiya, and the stage had been Chaos Flame where Yorna herself could meet the enemy in peak condition, meaning the underlying premises had already differed in myriad ways.
 
 Needless to say, while Yorna had been serious in terms of fighting, the honest truth was that she had not been serious in terms of killing each other.
 
@@ -390,7 +390,7 @@ From that, Yorna had assumed that Arakiya’s prowess was strictly something tha
 
 However, that perception had been both mistaken and naive.
 
-“Holding the seat of ‘Two’ ahead of Old Man Olbart—so this is what it meant.”
+“Holding the seat of the Two ahead of Old Man Olbart—so this is what it meant.”
 
 Letting those words spill out alongside a sigh, Yorna glanced briefly behind her—at the earth cleaved vertically all the way to the horizon by the pressure of the unleashed water.
 
@@ -434,7 +434,7 @@ Taking her *kiseru* away from her mouth, Yorna waved its tip as she tapped the g
 
 Thereupon, straight ahead of the advancing Priscilla, the slowly trembling earth peeled away, floating up into the air to serve as footholds supporting Priscilla’s advance.
 
-Yorna’s “Soul Marriage Technique” acted upon inorganic matter as well.
+Yorna’s *Soul Marriage Art* acted upon inorganic matter as well.
 
 However, its mechanism was such that commensurate emotional attachment and time spent together were proportional to the strength of its efficacy. For that reason, she had harbored anxiety.—Just how much could she love the earth where she had spent time with the man she loved?
 
@@ -476,7 +476,7 @@ The foot of Yorna kicking her long leg skyward—the thick sole of her footwear 
 
 “Trying to stand out more than me at your age, honestly.”
 
-In time with Yorna’s kick, Priscilla too swung the raised “Yang Sword” straight down from above. From above and below, Arakiya was sandwiched between the attacks of two generations of mother and daughter.
+In time with Yorna’s kick, Priscilla too swung the raised Yang Sword straight down from above. From above and below, Arakiya was sandwiched between the attacks of two generations of mother and daughter.
 
 Breath-matched coordination and two captivating strikes worthy of self-praise clashed together.—Yes, they clashed together.
 
@@ -572,7 +572,7 @@ Saying so, Priscilla slowly raised the tip of the Yang Sword.
 
 Following it with her gaze, what rose into view beyond the tip of the Yang Sword was Arakiya, slowly taking form again as the scattered white light gathered back together.
 
-Said to reflect the nature of the spirits she devoured and house their power within her physical body, the “Spirit Eater”—while it was a rare power whose true mechanics were unknown, the expandability of its functions was eye-opening.
+Said to reflect the nature of the spirits she devoured and house their power within her physical body, the Spirit Eater—while it was a rare power whose true mechanics were unknown, the expandability of its functions was eye-opening.
 
 Even now, by what principle had her physical body turned into light?—Thinking that far, Yorna realized it.
 
@@ -588,9 +588,9 @@ A confrontation between the wielder of the Yang Sword capable of reaching all th
 
 “I see, she has grown into a troublesome opponent indeed.”
 
-Had this been Chaosflame, Yorna too might have had a chance of clashing with her head-on and whittling Arakiya down completely.
+Had this been Chaos Flame, Yorna too might have had a chance of clashing with her head-on and whittling Arakiya down completely.
 
-However, this was not Chaosflame, and Yorna’s strength could not be called complete either.
+However, this was not Chaos Flame, and Yorna’s strength could not be called complete either.
 
 Therefore, the one holding the decisive blow was not Yorna, but—
 
@@ -608,7 +608,7 @@ If only existences that were scorched by Priscilla’s brilliance and still refu
 
 At first it was a premonition, before long it was received as an omen, and finally it arrived at conviction.
 
-Gradually, gradually, the battle situation was shifting, moving, and tilting—and as he immersed himself in the task of opening wide the channels premised on being kept closed and picking up every last “voice,” Otto himself drifted in a fleeting sense of omnipotence, as though blending into one with the world.
+Gradually, gradually, the battle situation was shifting, moving, and tilting—and as he immersed himself in the task of opening wide the channels premised on being kept closed and picking up every last *voice*, Otto himself drifted in a fleeting sense of omnipotence, as though blending into one with the world.
 
 Something that could only be found in such a state lay sunken deep within the vortex of an overwhelming volume of information. In order to pull it out, he himself needed to dive deeper and deeper still—
 
@@ -616,9 +616,9 @@ Something that could only be found in such a state lay sunken deep within the vo
 
 “—Hk!”
 
-A loud voice sounded right beside him, and at the same time, a dry impact smashed the vortex of “voices” apart.
+A loud voice sounded right beside him, and at the same time, a dry impact smashed the vortex of *voices* apart.
 
-Just as though a water tank brimming with water had been shattered and the water inside were spilling out, or as though grains of sand scooped up from a sandbox were trickling through the gaps between his fingers, the “voices” slipped away.
+Just as though a water tank brimming with water had been shattered and the water inside were spilling out, or as though grains of sand scooped up from a sandbox were trickling through the gaps between his fingers, the *voices* slipped away.
 
 While a part of him felt a lingering, wasteful regret over losing them—
 
@@ -640,17 +640,17 @@ Even if it was not quite as bad as when his legs had been carved up in Priestell
 
 “No, without your support, Petra-chan, things would probably be much worse. The exhaustion of the contents of my head… brain fatigue, I suppose you could call it. Because that part is quite heavy.”
 
-Though it was something even fellow holders of Divine Protections could not mutually understand, the way a Divine Protection placed a load on its user differed completely depending on its effect. For example, the “Divine Protection of Wind Evasion” possessed by earth dragons was, aside from the drastic gap between when it was active and when it was not, a type of nearly flawless, perfect Divine Protection.
+Though it was something even fellow holders of Divine Protections could not mutually understand, the way a Divine Protection placed a load on its user differed completely depending on its effect. For example, the Divine Protection of Wind Evasion possessed by earth dragons was, aside from the drastic gap between when it was active and when it was not, a type of nearly flawless, perfect Divine Protection.
 
-Garfiel’s “Divine Protection of Earth Spirits,” too, bestowed favorable effects while his feet were planted upon the earth, yet on the other hand, it was something that continually placed a high load on his physical body in order to maintain peak condition at all times.
+Garfiel’s Divine Protection of Earth Spirits, too, bestowed favorable effects while his feet were planted upon the earth, yet on the other hand, it was something that continually placed a high load on his physical body in order to maintain peak condition at all times.
 
 It just so happened that because Garfiel belonged to a physically robust race, it did not cause any harm, yet if an ordinary human were given it, they would likely need to periodically lift their feet off the ground to ease the burden.
 
-Viewed from that perspective, Otto’s “Divine Protection of Soul Language” concentrated the majority of its load squarely upon his brain.
+Viewed from that perspective, Otto’s Divine Protection of Soul Language concentrated the majority of its load squarely upon his brain.
 
-Because his brain converted the “voices” of living creatures entering through his ears and output them as voices Otto could comprehend, it was only natural for the load to concentrate there.
+Because his brain converted the *voices* of living creatures entering through his ears and output them as voices Otto could comprehend, it was only natural for the load to concentrate there.
 
-Picking up the “voices” of the portion he normally kept his channels closed to avoid taking in, and trying to grasp everything within earshot, was Otto’s current state.
+Picking up the *voices* of the portion he normally kept his channels closed to avoid taking in, and trying to grasp everything within earshot, was Otto’s current state.
 
 To that end, he was having Petra use her newly learned Yang magic to cast physical enhancement upon him—and one poured entirely into the functioning of his head, at that.
 
@@ -670,11 +670,11 @@ As Petra practiced swinging her open palm through the air with a *whoosh*, maint
 
 In fact, if Otto were placed in danger, having Petra pull him back was the best policy. When that happened, forcibly severing the channel’s connection by main force was the surest and fastest way.
 
-When he chased too deeply after the “voices” he could hear, he nearly lost sight of his own original starting position.
+When he chased too deeply after the *voices* he could hear, he nearly lost sight of his own original starting position.
 
-Needless to say, the “voice” with which Otto was conversing with Petra as a matter of course was the correct answer, yet if he lost sight of that correct answer, Otto would likely lose human language itself.
+Needless to say, the *voice* with which Otto was conversing with Petra as a matter of course was the correct answer, yet if he lost sight of that correct answer, Otto would likely lose human language itself.
 
-Once he could no longer tell which “voice” was closest to him, in order to converse with anyone, Otto would have to keep his channels open forever.—And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for “voices” and lost his sanity.
+Once he could no longer tell which *voice* was closest to him, in order to converse with anyone, Otto would have to keep his channels open forever.—And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for *voices* and lost his sanity.
 
 “If that happened, I suppose I too would join the ranks of those who lost their lives because of their own Divine Protection, just like so many past holders of this same Divine Protection…”
 
@@ -692,13 +692,13 @@ Still, one could also say that to the extent one was forced to walk a difficult 
 
 At Otto’s murmur as he kept the handkerchief pressed to his nose, Petra made a complicated face.
 
-Guarding the first apex was First General Arakiya, an elite among the very top of the “Nine Divine Generals”; because her power using spirits had turned the entire area into a scorched wasteland, the living creatures whose “voices” Otto needed to listen to had been wiped out root and branch.
+Guarding the first apex was First General Arakiya, an elite among the very top of the Nine Divine Generals; because her power using spirits had turned the entire area into a scorched wasteland, the living creatures whose *voices* Otto needed to listen to had been wiped out root and branch.
 
-Unless birds, small animals, or insects survived there, no matter how wide Otto opened his channels, there were simply no “voices” being uttered to pick up in the first place.
+Unless birds, small animals, or insects survived there, no matter how wide Otto opened his channels, there were simply no *voices* being uttered to pick up in the first place.
 
 “Even if it is a scorched wasteland, wouldn’t the creatures underground be fine?”
 
-“Even if they survive, creatures underground rarely converse with one another. Besides, as I mentioned to you before, Petra-chan, the ‘Divine Protection of Soul Language’…”
+“Even if they survive, creatures underground rarely converse with one another. Besides, as I mentioned to you before, Petra-chan, the Divine Protection of Soul Language…”
 
 “Only lets you understand what audible living creatures are saying; it does not make your ears themselves any sharper.”
 
@@ -706,19 +706,19 @@ Unless birds, small animals, or insects survived there, no matter how wide Otto 
 
 At the words of Petra as she leaned forward, Otto nodded weakly.
 
-Just as Petra had said right now, Otto’s “Divine Protection of Soul Language” was strictly a Divine Protection that enabled him to comprehend “voices” that reached his ears and match languages with counterparts unable to converse with humans.
+Just as Petra had said right now, Otto’s Divine Protection of Soul Language was strictly a Divine Protection that enabled him to comprehend *voices* that reached his ears and match languages with counterparts unable to converse with humans.
 
-In other words, unless he was in a place where “voices” could actually be heard, there was no way for the Divine Protection to be displayed.
+In other words, unless he was in a place where *voices* could actually be heard, there was no way for the Divine Protection to be displayed.
 
 That he was having his head enhanced by the effect of Petra’s Yang magic applied here as well.
 
-By heightening the function of his hearing—his ability to listen—he was able to pick up “voices” across a wider range than usual.
+By heightening the function of his hearing—his ability to listen—he was able to pick up *voices* across a wider range than usual.
 
 However—
 
 “Hope has vanished for the first and second apexes. Because the first was burned away by First General Arakiya, and Emilia-sama has frozen the entirety of the second solid.”
 
-“E-Emilia-nee-sama does not have a single malicious bone in her body!”
+“N-no malice exists in Emilia-nee-sama!”
 
 “I know that. Besides, even if Emilia-sama had not pulled that off, the response from the second apex was quite poor from the very start.—Likely because living creatures are terrified of the dragonkin.”
 
@@ -734,7 +734,7 @@ Emilia dropping the temperature of the entire zone to extreme cold felt like lit
 
 In any case—
 
-“—At the fifth apex, Garfiel ought to handle things well. At the fourth apex, a band of luminary-folk is mounting a relentless assault. As instructed, the survivors of the blade-metal folk and the Cyclops clan have joined up with them there.”
+“—At the fifth apex, Garfiel ought to handle things well. At the fourth apex, a band of light-folk is mounting a relentless assault. As instructed, the survivors of the blade-metal folk and the one-eyed folk have joined up with them there.”
 
 “At the third, the people of Shudraq are fighting the stone dolls together with the people who were there ahead of them. How were the paths outside the apexes that you mentioned you would probe?”
 
@@ -742,7 +742,7 @@ In any case—
 
 “Still, since that saves someone from having to go check it in person, we can make our next move all the faster.”
 
-Organizing the distribution map of “voices” inside his head, he cross-checked it against the map Petra had spread out at her hands. Onto the map where numerous notes had already been written in, Otto added the information he had just obtained, and Petra supplemented it further by drawing in arrows and symbols.
+Organizing the distribution map of *voices* inside his head, he cross-checked it against the map Petra had spread out at her hands. Onto the map where numerous notes had already been written in, Otto added the information he had just obtained, and Petra supplemented it further by drawing in arrows and symbols.
 
 Amid brain fatigue that made him feel a strange heaviness as though warm water were pooling inside his head, the presence of Petra drawing out the diagrams he could not share visually right alongside him was genuinely invaluable.
 
@@ -778,7 +778,7 @@ This, too, was an arrangement that likely never would have held together without
 
 “Even if we managed it without her, things definitely would have been much more awkward, wouldn’t they?”
 
-“I expect so. Especially since you and I, Petra-cha… Miss Petra, are on the side forced to take a firm stance toward Abel-san.”
+“I expect so. Especially since you and I, Petra-cha… Lady Petra, are on the side forced to take a firm stance toward Abel-san.”
 
 “—? Am I being praised? Yay!”
 
@@ -798,7 +798,7 @@ Medium without a shred of malice, and Petra with a teasing edge, had each phrase
 
 In any case, he handed over the map they had just finished marking up to the messengers, receiving a fresh map in exchange so as to keep pace with the battle situation shifting in real time.
 
-“Please make good use of this. While the handwriting is somewhat messy, the arrows and symbols Miss Petra added ought to make it clear at a glance.”
+“Please make good use of this. While the handwriting is somewhat messy, the arrows and symbols Lady Petra added ought to make it clear at a glance.”
 
 “Understood. Please exercise the utmost caution in your scouting as well, Sir Analyst.”
 
@@ -828,7 +828,7 @@ Therefore—
 
 When Otto raised his voice protesting the damage to his reputation, Petra stuck out her tongue to play it off.
 
-Feeling how she was taking care not to let the mood grow too grim like that, Otto slapped his own cheeks—taking care to avoid the parts stained with blood—and regained his concentration.
+Feeling how she was taking care not to let the mood grow too grim like that, Otto slapped his own cheeks—quite apart from their being stained with blood—and regained his concentration.
 
 Just how frightening and strapped for leeway had his face looked to both Petra and Garfiel? Part of him wanted to ask, and part of him really did not.
 
@@ -884,7 +884,7 @@ That much was the absolute most evasive action Otto could manage in that split s
 
 —Right above the heads of the falling Otto and Petra, and of Medium sitting flat on her backside, a mass of bright red burning flame tore past, scorching the atmosphere as it went.
 
-“~~~Hk!”
+“Aah—!”
 
 Following the cry when she had been pulled down, Petra’s slender throat raised a scream.
 
@@ -916,7 +916,7 @@ Catching his footing and looking behind him, he saw Medium gripping a machete fa
 
 And then—
 
-“—My bad, my bad, I meant to finish you off all at once with that just now.”
+“—Failed, failed. I meant to finish you off all at once with that just now.”
 
 Speaking so as he faced Medium—in the abnormal situation where a white Dragon had appeared upon the battlefield, the sole existence aside from Otto who had consciously ignored the Dragon’s presence grumbled thus.
 
@@ -926,13 +926,13 @@ A common soldier. If there was a problem, it was why that man was here.
 
 Even though Otto had narrowed his channels, he had not neglected his vigilance around them.
 
-Just how had this man evaded Otto’s detection through “voices”?
+Just how had this man evaded Otto’s detection through *voices*?
 
 Maintaining the absolute maximum vigilance possible, Otto shielded Petra behind him with his arm and lined up beside Medium to glare at the man.
 
 “Showing no mercy even to women and children, is it? Is that not terribly barbaric of you?”
 
-“While it’d be easy to answer ‘What’re women and children doing on a battlefield?’, saying that would make it way too unfair for the residents of the imperial capital caught in the crossfire. Besides, that’s a bit too convenient, ain’t it?”
+“While it’d be easy to answer ‘Being women or children makes no difference on a battlefield,’ saying that would make it way too unfair for the residents of the imperial capital caught in the crossfire. Besides, that’s a bit too convenient, ain’t it?”
 
 “Convenient?”
 

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "worker": "q095_review",
+  "role": "independent-full-source-reviewer",
+  "completed_utc": "2026-11-12T19:50:14.963939+00:00",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "Requested configuration and runtime declaration",
+    "telemetry": {
+      "actual_model_identifier": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "elapsed_seconds": null
+    },
+    "telemetry_note": "Per-worker measured model/token/effort telemetry is unavailable."
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch095_jp.md",
+    "sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111",
+    "bytes": 57917,
+    "total_lines": 959,
+    "nonempty_lines": 480
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch095-repair/repair-stage1.md",
+    "sha256": "48f8cac7920ea9733f4fe3abd066f864693571d8399fb569ecd29d9a84d6a3fc",
+    "bytes": 58402,
+    "total_lines": 959,
+    "nonempty_lines": 480
+  },
+  "final_output": {
+    "path": "./translations/work/Q20261112-arc07_ch095-repair/reviewed.md",
+    "sha256": "7227eebb76af04b33c1e4317b0db145633bd205e373069382b2603cc31ce71d5",
+    "bytes": 58410,
+    "total_lines": 959,
+    "nonempty_lines": 480
+  },
+  "expected_input_sha256": "48f8cac7920ea9733f4fe3abd066f864693571d8399fb569ecd29d9a84d6a3fc",
+  "input_hash_verified": true,
+  "provenance": {
+    "run_manifest": {
+      "path": "./translations/work/Q20261112-arc07_ch095-repair/run.json",
+      "sha256": "f96031e2806821054be66f38fa6fb9f149c8042e11f3b923978a1917e0a3ecc2",
+      "bytes": 719,
+      "total_lines": 15,
+      "nonempty_lines": 15
+    },
+    "references": {
+      "path": "./translations/work/Q20261112-arc07_ch095-repair/references.md",
+      "sha256": "958d8cdb88f84b1fcdaca716f32b7101ec06c65a91b02dbd9faddc7ec63c07b4",
+      "bytes": 35227,
+      "total_lines": 347,
+      "nonempty_lines": 234
+    },
+    "profiles": [
+      {
+        "path": "./translations/work/Q20261112-arc07_ch095-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "bytes": 878,
+        "total_lines": 7,
+        "nonempty_lines": 4
+      },
+      {
+        "path": "./translations/work/Q20261112-arc07_ch095-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "bytes": 979,
+        "total_lines": 7,
+        "nonempty_lines": 4
+      }
+    ],
+    "frozen_hashes_match_manifest": true,
+    "other_instruction_read": "./.claude/skills/revise-chapters/SKILL.md",
+    "canonical_lookups": []
+  },
+  "coverage": {
+    "english_first": true,
+    "english_read_before_any_japanese_prose": true,
+    "english_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        720
+      ],
+      [
+        721,
+        959
+      ]
+    ],
+    "japanese_comparison_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        720
+      ],
+      [
+        721,
+        959
+      ]
+    ],
+    "english_lines_read": 959,
+    "japanese_lines_compared": 959,
+    "english_nonempty_blocks": 480,
+    "japanese_nonempty_blocks": 480,
+    "body_paragraphs_compared": 477,
+    "titles_compared": 1,
+    "scene_dividers_compared": 2,
+    "wordless_beats_compared": 10,
+    "wordless_beat_source_lines": [
+      39,
+      69,
+      91,
+      167,
+      215,
+      317,
+      351,
+      583,
+      843,
+      895
+    ],
+    "changed_passage_recheck_ranges": [
+      [
+        931,
+        939
+      ]
+    ],
+    "entire_source_compared": true,
+    "inspection_dimensions": [
+      "omissions and additions",
+      "meaning and logical relations",
+      "speaker and agency",
+      "ambiguity and withheld identities",
+      "voice and literary devices",
+      "paragraph, divider, and isolated wordless-beat structure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q095-V001",
+      "category": "mistranslation",
+      "source_lines": [
+        935,
+        935
+      ],
+      "input_lines": [
+        935,
+        935
+      ],
+      "output_lines": [
+        935,
+        935
+      ],
+      "reason": "The reply dismisses the relevance of sex/age on a battlefield, then acknowledges that such a blanket dismissal unfairly includes the imperial capital’s civilians. The input instead asks why women and children are present, altering the stated argument. The following distinction between stranded civilians and people working on the battlefield confirms the intended logic.",
+      "before": "“While it’d be easy to answer ‘What’re women and children doing on a battlefield?’, saying that would make it way too unfair for the residents of the imperial capital caught in the crossfire. Besides, that’s a bit too convenient, ain’t it?”",
+      "after": "“While it’d be easy to answer ‘Being women or children makes no difference on a battlefield,’ saying that would make it way too unfair for the residents of the imperial capital caught in the crossfire. Besides, that’s a bit too convenient, ain’t it?”",
+      "resolution": "corrected",
+      "source_rechecked": true,
+      "recheck_source_lines": [
+        931,
+        939
+      ]
+    }
+  ],
+  "finding_count": 1,
+  "reference_proposals": [],
+  "reference_proposal_count": 0,
+  "unresolved": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch095-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "checked_output_sha256": "7227eebb76af04b33c1e4317b0db145633bd205e373069382b2603cc31ce71d5",
+    "supplemental_verification": {
+      "changed_lines": [
+        935
+      ],
+      "line_count_and_blank_line_structure_preserved": true,
+      "divider_lines": [
+        329,
+        605
+      ],
+      "all_isolated_four_dash_beats_preserved": true
+    }
+  },
+  "disposition": {
+    "repairs_suffice": true,
+    "fresh_translation_necessary": false,
+    "assessment": "Complete-source review found one localized argument correction; the repaired candidate is suitable for coordinator review and passes the requested mechanical check."
+  },
+  "limitations": [
+    "Review is a human-style bilingual model judgment, not a guarantee of perfect source accuracy.",
+    "The mechanical command does not measure semantic accuracy.",
+    "No original draft, prior repair findings, other chapter/history/evaluation prose, or writer/reviewer attestations were consulted. No writer identity is asserted. No acceptance or commits were performed."
+  ]
+}

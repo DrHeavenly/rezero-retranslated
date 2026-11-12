@@ -14,7 +14,7 @@ First and foremost, those who knew of the existence of this Magic Crystal Cannon
 
 Needless to say, those who knew were Abel, who had sat upon the Emperor’s throne, and Zikr Osman, who had been informed of the outline of the strategy. Along with Priscilla Barielle, for whom it was no wonder to know the information in advance, only an exceedingly limited number of personnel on the rebel army’s side knew of it.
 
-Things were largely similar on the imperial capital’s side as well. The false Emperor Vincent Vollachia leading the counter-rebellion, and Chancellor Berstetz Fondalfon serving beside him. And Moguro Hagane, who was the Crystal Palace itself—because it was a hidden trump card unknown even to the rest of the “Nine Divine Generals.”
+Things were largely similar on the imperial capital’s side as well. The false Emperor Vincent Vollachia leading the rebellion, and Chancellor Berstetz Fondalfon serving beside him. And Moguro Hagane, who was the Crystal Palace itself—because it was a hidden trump card unknown even to the rest of the “Nine Divine Generals.”
 
 And—
 
@@ -46,7 +46,7 @@ Therefore, the designs of both sides had overlapped, and the unleashed Magic Cry
 
 In a split second, a multitude across the battlefield witnessed a black light swallow up the unleashed white light.
 
-What had brought that about, where the overwhelming blow of the Magic Crystal Cannon had vanished to without inflicting a single casualty, and whether it was the deed of someone belonging to friend or foe—
+What had brought that about, where the overwhelming blow of the Magic Crystal Cannon had vanished to without causing any damage, and whether it was the deed of someone belonging to friend or foe—
 
 Countless thoughts flew back and forth through the resulting void, and everyone was left dumbfounded, stopping dead in their tracks.
 
@@ -60,7 +60,7 @@ Who, how, and to where—all of that remained unknown, yet—
 
 If they could face the next phase under better conditions than anticipated, nothing could be better.
 
-In most cases, what was needed upon a battlefield was a fast judgment rather than a perfect one. And updating the events brought about by that judgment to turn it into the right judgment.
+In most cases, what was needed upon a battlefield was a fast judgment rather than a correct one. And updating the events brought about by that judgment to turn it into the right judgment.
 
 Severing his gaze from the battlefield that the white light was supposed to have swept away, Abel issued that command. At Abel’s voice, the frozen soldiers in the command post widened their eyes and lowered their gazes.
 
@@ -124,7 +124,7 @@ The existence of the Magic Crystal Cannon was treated as a top secret known to o
 
 However, so long as the genuine Emperor, Vincent Vollachia, stood among the enemy, the secrecy of the Magic Crystal Cannon’s existence was already meaningless. Even so, the extraordinary destructive power and reason for existing of the Magic Crystal Cannon lay in the fact that even if one knew of its existence, there was simply no way to defend against it in the first place.
 
-Therefore, Berstetz’s conjecture regarding Vincent’s movements had been that he would either avoid a decisive battle at the imperial capital, or else refrain from deploying his own main forces into a situation where the Magic Crystal Cannon would be used.
+Therefore, Berstetz’s conjecture regarding Vincent’s movements had been that he would either avoid a decisive battle at the imperial capital, or else refrain from deploying his own army into a situation where the Magic Crystal Cannon would be used.
 
 Yet Vincent had joined this battlefield, and what was more, halfway through had seized command over the insurgents who had charged ahead, beginning to manipulate the situation. Likely, that must have been a desperate measure to deliberately push fighting forces he did not mind sacrificing straight into the Magic Crystal Cannon’s line of fire.
 
@@ -152,7 +152,7 @@ The skill of keeping his hole card face-down until the absolute last second—tr
 
 Above all else, he thought:—What a shame.
 
-“Your Excellency, this humble servant truly regrets it from the bottom of his heart.”
+“Your Excellency, this servant truly regrets it from the bottom of his heart.”
 
 Standing at the pinnacle of the Vollachian Empire where the strong were revered, Vincent’s posture of ruling the Empire through intellect rather than violence was a combination of boredom and terror.
 
@@ -210,13 +210,13 @@ Slowly reflecting in the field of vision of Berstetz as he murmured faintly was 
 
 Inhabiting the Vollachian Empire in large numbers, yet requiring closely guarded techniques and the talent of a handler to bring under command, the flying dragons—the high noble possessing one of the foremost striking powers in the Empire, who gathered the greatest number of those wings under her banner.
 
-In this decisive battle for the imperial capital, the Countess Palatine who had refused to participate on the grounds of holding down her own territory, and the existence who commanded the strongest flying dragon corps in the Empire—
+In this decisive battle for the imperial capital, the High Countess who had refused to participate on the grounds of holding down her own territory, and the existence who commanded the strongest flying dragon corps in the Empire—
 
-“—Countess Palatine Serina Dracroy, is it?”
+“—High Countess Serina Dracroy, is it?”
 
 Discovering among the flying dragon corps surging in from the far side of the sky a dragon-ship with sails as red as flame unfurled in the wind, Berstetz understood the menace of the reserve force the rebel army had prepared.
 
-In terms of commanding flying dragons, their own camp had Madelline Eschart, one of the “Nine Divine Generals.” Before her, as a dragonkin, every flying dragon obeyed her will.—Except, however, for flying dragons that had forged a bond with their handlers through the art of “Dragon-Handling.”
+In terms of commanding flying dragons, their own camp had Madelline Eschart, one of the “Nine Divine Generals.” Before her, as a dragonkin, every flying dragon obeyed her will.—Except, however, for flying dragons that had forged a bond with their handlers through the art of *flying dragon taming*.
 
 “Even so, that will only bring the struggle for air superiority to parity. No, now that she has summoned the ‘Cloud Dragon,’ even that premise changes.”
 
@@ -234,7 +234,7 @@ Needless to say, because behind Madelline’s summoning of Mezoreia lay the adja
 
 In both volume and quality, Berstetz judged that their own side held the advantage.
 
-While the judgment and decisiveness of Countess Palatine Serina Dracroy in shrewdly siding with the insurgents stirred something hot in his blood as a man of Vollachia, in order to prove that choice a blunder—
+While the judgment and decisiveness of High Countess Serina Dracroy in shrewdly siding with the insurgents stirred something hot in his blood as a man of Vollachia, in order to prove that choice a blunder—
 
 “——?”
 
@@ -244,11 +244,11 @@ While his eyes had been stolen entirely by the flying dragon corps slowly approa
 
 —Upon the western hills, when he looked closely, stood the figures of a newly deploying contingent.
 
-For an instant, he wondered if they were Countess Palatine Dracroy’s ground forces, yet Berstetz immediately revised his thought, realizing that did not appear to be the case.
+For an instant, he wondered if they were High Countess Dracroy’s ground forces, yet Berstetz immediately revised his thought, realizing that did not appear to be the case.
 
 The reason was simple: the banners that contingent was raising aloft.
 
-Neither the flying dragon with a scarred cheek that was Countess Palatine Dracroy’s family crest, nor the Vollachian Empire’s national crest of a wolf pierced by a sword—a completely different banner was being raised high.
+Neither the flying dragon with a scarred cheek that was High Countess Dracroy’s family crest, nor the Vollachian Empire’s national crest of a wolf pierced by a sword—a completely different banner was being raised high.
 
 Wondering briefly what was depicted upon it, Berstetz spoke.
 
@@ -326,7 +326,7 @@ Wearing her usual expressionless look that made her emotions hard to read, the k
 
 “Do we not lack the time to be taking things quite so leisurely?”
 
-“Sorry, sorry, my bad! …I get how you feel too, Tanza. Lady Yorna is probably somewhere out on this battlefield too, after all.”
+“Sorry, sorry, my bad! …I get how you feel too, Tanza. Yorna-san is probably somewhere out on this battlefield too, after all.”
 
 Pressed in a cold, hard tone of voice, Subaru acknowledged his fault and showed his understanding. Thereupon, Tanza lowered her rounded brows ever so slightly and murmured a quiet, “Yes.”
 
@@ -354,7 +354,7 @@ Squirming inside Subaru’s arms, Beatrice looked up at Tanza and declared so in
 
 Sandwiched between the two of them as a foul atmosphere suddenly erupted for some reason, Subaru’s voice cracked despite himself.
 
-It was an attitude uncharacteristic of Tanza, who was always composed and un-cute in the best sense. Though he knew calling a young girl childish was hardly the right word for it.
+It was an attitude uncharacteristic of Tanza, who was always composed and un-cute in the best sense. Though he knew he could hardly accuse a young girl of failing to act like an adult.
 
 “Tanza, Beatrice, don’t fight. We’re allies, allies. Okay?”
 
@@ -376,7 +376,7 @@ Angering her eyes, Beatrice grabbed him by the collar and shook his head back an
 
 Growing exasperated with an exchange that was not advancing a single step forward—
 
-“—Schwarz, my patience in my official capacity is not infinite, either. You ought to know that well.”
+“—Schwarz, this officer’s patience is not infinite, either. You ought to know that well.”
 
 “Myah!” “Whoa!”
 
@@ -426,7 +426,7 @@ The instant he did so, Subaru was struck for a moment by a dizzying sense of exh
 
 “Besides?”
 
-“—. This is strange, Subaru, in fact.”
+“——. This is strange, Subaru, in fact.”
 
 Clasping hands squarely face-to-face, warmth flowed from inside Subaru across into Beatrice. By feel alone, Subaru could tell that it was nothing bad, and rather something that led to relief.
 
@@ -466,7 +466,7 @@ Pulling himself together, when Subaru made his next request, the one who moved w
 
 And the multitude of comrades surrounding them followed suit after that motion.
 
-One after another, banners were raised high, making the rock-solid unity of the contingent standing atop this hill visible to everyone around them as well.
+One after another, banners were raised high, and the rock-solid unity of the contingent standing atop this hill would have been visible to those around them as well.
 
 “Louis, hop down off my back.”
 
@@ -478,7 +478,7 @@ Persuading Louis, who seemed reluctant to let go—perhaps traumatized by Subaru
 
 Even so, judging by how she refused to budge from his side, he did not seem to have earned much trust on that front.
 
-“—. Betty has no intention of leaving your side, in fact.”
+“——. Betty has no intention of leaving your side, in fact.”
 
 “Yeah, you stay right here with me.—Tanza, are we ready?”
 

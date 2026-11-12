@@ -1,3 +1,9 @@
+# Current progress — November 12, 2026
+
+User resumed the rollout. **47 of 116 main identities improved; 69 remain**: four fresh production translations and 43 saved repairs. Latest wave **095/096/097** passed separate fresh complete-source bilingual review, reference reconciliation and exact-byte mechanics, then was applied through `accept --replace --saved-repair` with original backups. Repairer findings: 32/21/15; further reviewer corrections: 1/0/2; unresolved: zero. **Magic Crystal Cannon** terminology is settled in glossary/arc_7.md. All 116 raw hashes and 47 completed final/backup hashes, publication predicates and mechanical checks verified. Next wave: **098/099/100**. Current authority: RESUME.md, state.json, chapter-inventory.json and checkpoint-validation.json.
+
+The following is the historical first-session report, retained as operating evidence; its counts and stopping status are superseded above.
+
 # Arc 7 quality rollout — session checkpoint
 
 Stopped at the user’s requested natural stopping point after completing the 057/057B wave. Read RESUME.md and state.json to continue. Monetary estimates are intentionally excluded from the operational plan.

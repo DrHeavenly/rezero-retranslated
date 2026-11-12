@@ -1,4 +1,4 @@
-# Chapter 96 — “Painted with Deep Love”
+# Chapter 96 — Drawing with Deep Love
 
 —One of the “Nine Divine Generals,” the “Steel-Folk” Moguro Hagane.
 
@@ -10,7 +10,7 @@ While their rarity as a species fell short of the dragonkin, steel-folk—who dr
 
 In a sense, they were existences even harder to make contact with than spirits, with whom one could converse so long as one possessed the aptitude—such were the steel-folk.
 
-For that reason, Moguro, who had climbed to the seat of a First General of the Empire and was even said to be easy to approach compared to the other problem-ridden “Nine Divine Generals,” was recognized as a heretic among the steel-folk.
+For that reason, Moguro, who had climbed to the seat of a First General of the Empire and was even said to be easy to approach compared to the other problem-ridden “Nine Divine Generals,” was recognized as an outlier among the steel-folk.
 
 In reality, however, that was not the case: Moguro was an existence that merely called itself a steel-folk by piggybacking on its own outward appearance and the racial trait of the steel-folk to avoid involvement with others.
 
@@ -24,7 +24,7 @@ And precisely because of that true identity of Moguro Hagane, Abel had regarded 
 
 Launched skyward by an impact that caught his entire body, his eyes had met those of an all-too-mighty existence.
 
-Convinced that a future in which he took a follow-up blow right on the chin and had his life scattered to the four winds was unavoidable, he had been certain that the terminal station of his fate had finally arrived.—Or so it was supposed to have been.
+Convinced that a future in which he took a follow-up blow and had his life scattered to the four winds was unavoidable, he had been certain that the terminal station of his fate had finally arrived.—Or so it was supposed to have been.
 
 “Kafh—!”
 
@@ -50,7 +50,7 @@ Once he had let all of that pass, he was disgusted with himself for having worri
 
 Feeling as though that split-second movement of his heart symbolized his own half-baked self just as it was.
 
-“What the hell is…”
+“What…”
 
 Piling up yet another reason to hate himself by his own hand, Heinkel shook off the bitter sentimentality.
 
@@ -118,7 +118,7 @@ Quite literally—yes, quite literally.
 
 Could there exist in this world any situation where the words “quite literally” were more fitting than this?
 
-Having risen up on the spot as though kneeling on one knee, the humanoid rampart was using peeled-up farmland and paved city streets as its own arms and torso, carrying out an unbelievable defensive action.
+Having risen on the spot into what looked like a kneeling posture, the humanoid rampart was using peeled-up farmland and paved city streets as its own arms and torso, carrying out an unbelievable defensive action.
 
 At the feet of the giant frame swarmed the stone dolls Heinkel had been so frantic to cut down, and the giant frame’s fists swung down over their heads looked as though an entire town were plummeting from the sky.
 
@@ -164,7 +164,7 @@ It was absurd. There was no way to call it anything but absurd. What else could 
 
 Just what else on earth was Heinkel supposed to say?
 
-“You’re all out of your minds… Every last one of you! Out of your damn minds!!”
+“You’re—you’re out of your minds… You lot! Every last one of you! Out of your damn minds!!”
 
 Before he knew it, Heinkel had lunged at his own sword sticking out of the earth, clinging to it as if for dear life.
 
@@ -230,7 +230,7 @@ It was not that he lamented that fact. Needless to say, Zikr too was a man of th
 
 Depending on the occasion, a part of him did yearn for a way of being like the “Nine Divine Generals,” swinging a sword on the front lines oneself and changing the tide of battle with a single swing.
 
-Yet just as no one could take the place of Zikr’s own standing, neither could Zikr dress that yearning up as his own reality.
+Yet just as no one could take the place of Zikr’s own standing, neither could Zikr make that yearning his own reality.
 
 Therefore—
 
@@ -244,7 +244,7 @@ Zikr simply fell in love all over again with his beloved mare as she ran so gall
 
 Paying no mind to Zikr’s unpracticed battlefield speech, that breathtaking run of Lady’s lit a fire in the hearts of many insurgents, drawing them to follow behind his charge.
 
-“Luminary-folk on the right wing! Blade-metal folk on the left wing! Each of you, move according to instructions! Everyone else, follow after me! We shall strike down the ‘Steel-Folk’ Moguro Hagane!”
+“Light-folk on the right wing! Blade-metal folk on the left wing! Each of you, move according to instructions! Everyone else, follow after me! We shall strike down the ‘Steel-Folk’ Moguro Hagane!”
 
 “Ooooohhh—!!”
 
@@ -290,7 +290,7 @@ Taken prisoner during the fall of the fortified city, he was a self-made swordsm
 
 “Couldn’t be better! Look right, look left, look straight ahead, it’s nothing but enemies! Things are finally getting fun!”
 
-“Indeed, truly splendid. You are a credit to the soldiers of the Empire. From here, I intend to have First General Moguro vacate the seat of ‘Eight’—will you follow me!?”
+“Indeed, truly splendid. You are a credit to the soldiers of the Empire. From here, I intend to have First General Moguro vacate the seat of ‘the Eight’—will you follow me!?”
 
 “If that’s an order! Hell, why don’t I clear a path for you while I’m at it!”
 
@@ -402,7 +402,7 @@ And—
 
 “—Impossible.”
 
-In the distance, beyond the giant frame of Moguro Hagane turned into a writhing rampart, lay the Crystal Palace in the innermost depths of his beloved imperial capital, the symbol of the Vollachian Empire’s authority.
+In the distance, beyond the giant frame of Moguro Hagane turned into a writhing rampart, lay the Crystal Palace in the innermost depths of the imperial capital he remembered fondly, the symbol of the Vollachian Empire’s authority.
 
 Atop the pinnacle of that beautiful palace lay the Magic Crystal Cannon—a weapon whose very nature as an armament was known to only a select few, and whose existence not even the “Generals” had known until hearing of it from Abel’s own mouth.
 
@@ -424,17 +424,17 @@ Because—
 
 ***
 
-“Betty knew it would turn out like this, in fact.”
+“I thought it would turn out like this, in fact.”
 
 Surrendering her body to freefall, her dress and long twin drills fluttering in the wind, Beatrice murmured.
 
-When she had faced Zikr as he came to the tent of Beatrice and the children seeking a blessing as a warrior, Beatrice had known by intuition that he intended to die.
+When she had faced Zikr as he came to the tent of Beatrice and the others seeking a blessing as a warrior, Beatrice had known by intuition that he intended to die.
 
 Four hundred years ago, in that age of unending war, there had been multitudes who wore those exact same eyes.
 
 Back then, it was not as though Beatrice had been able to reach out a hand to them. Some had not wished for a hand to be reached out to them, and in part she had simply not known how to reach one out.
 
-Even if she were to repeat that age all over again, Beatrice did not think she could have taken a better approach toward them.
+Probably, even if she were to repeat that age all over again, Beatrice did not think she could have taken a better approach toward them.
 
 Surely, she would taste that exact same sense of helplessness all over again and watch in silence as they marched off toward death.
 
@@ -452,19 +452,19 @@ It was an undeniable fact that the deeds she had committed without awareness had
 
 Yet even so, for this single moment alone, she thought:
 
-For this single moment alone, she would believe in a feeling of Natsuki Subaru’s other than mere “softness.”
+For this single moment alone, she would believe in a feeling of Natsuki Subaru’s other than mere *softness*.
 
 “————”
 
 Where Beatrice and the girl—Louis—were was high, high up in the sky, even higher than the ramparts.
 
-By whatever method, repeating short-range “leaps” through space, Louis had brought Beatrice all the way up to this place as though to prove where she stood.
+By whatever method, repeating short-range *teleportation*, Louis had brought Beatrice all the way up to this place as though to prove where she stood.
 
 Louis had proved where she stood first.
 
 If so, next it was up to Beatrice to answer that deed in kind.
 
-“Betty can already picture everyone’s angry faces, in fact.”
+“I can already picture everyone’s angry faces, in fact.”
 
 Angry, or worried, or probably angry after all.
 
@@ -482,7 +482,7 @@ And then—
 
 “—Al Shamak.”
 
-—A hole leading into another world, swallowing up even that world-reshaping light, opened wide and snapped shut.
+—A hole leading into another world, swallowing up even that world-reshaping light, opened and closed.
 
 ***
 
@@ -496,7 +496,7 @@ The descent of the “Cloud Dragon” Mezoreia and Emilia’s battle against Mad
 
 The mother and daughter pair of “Polychrome” Yorna and Priscilla were forced into a fierce battle against the “Spirit Eater” Arakiya, who had resolved to shake off everything for the sake of her objective; meanwhile, Otto and Petra, who aimed to dominate the battlefield and had in fact realized half of that goal, confronted murderous malice alongside Medium.
 
-Upon those battle situations, there was no direct impact.
+Upon those battle situations, there was no major impact.
 
 Simply, the possibility of those battle situations tilting drastically into disadvantage had been lost.
 
@@ -508,7 +508,7 @@ Tightly held within the arms of Louis as they tumbled through midair, the existe
 
 Quite literally, it was the sight of the girl’s form and figure gradually growing thin and translucent. As if to reject that, Louis hugged the girl—hugged Beatrice—tightly to her chest, yet it served no purpose.
 
-As though spilling away like water, Beatrice’s body was beginning to turn into light.
+As though spilling away, Beatrice’s body was beginning to turn into light.
 
 “Aah! Aah, aah-aah!”
 
@@ -562,13 +562,13 @@ A sigh like a wry smile sounded, and the girl was taken from her outstretched ar
 
 And right before the eyes of the kneeling Louis, Beatrice’s body was hugged tight.
 
-In the arms of the black-haired boy waiting at the destination she had reached—gently, preciously, and tightly.
+In the arms of the black-haired boy who was there when she arrived—gently, preciously, and tightly.
 
 Receiving that embrace visibly overflowing with affection, the eyelids framed by long eyelashes of the girl who had accomplished her monumental duty trembled, and her eyes slowly opened.
 
 And as those eyes in which her distinctive pattern floated blinked—
 
-“—You made Betty worry far too much, in fact.”
+“—You made me worry far too much, in fact.”
 
 “Yeah. I love you too.”
 

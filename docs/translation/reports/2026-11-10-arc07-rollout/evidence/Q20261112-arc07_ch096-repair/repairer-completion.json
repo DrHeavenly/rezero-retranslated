@@ -1,0 +1,788 @@
+{
+  "schema": 1,
+  "worker": "q096_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "configuration_basis": "requested configuration and supplied runtime description",
+    "telemetry": null,
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+    "sha256": "fbbabe01e615b82829f3772851d78ff85cbfaee98829c6b2429317fa9a59a5d4"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+    "sha256": "f82d16d9e75a7cab8b67961f3dd3ca51b6e7ca4f5083ef391e277f1e56099c83",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+    "sha256": "91fe8e0fc83bc5659e48b692ceb5bcfb9218437afa21be8b57b51781c20583c3"
+  },
+  "frozen": {
+    "run_path": "translations/work/Q20261112-arc07_ch096-repair/run.json",
+    "run_sha256": "07d93496b2c3bd6407e86b53974c5927e7ae961cbac45cdab506b558aef7f815",
+    "source_sha256": "fbbabe01e615b82829f3772851d78ff85cbfaee98829c6b2429317fa9a59a5d4",
+    "reference_path": "translations/work/Q20261112-arc07_ch096-repair/references.md",
+    "reference_sha256": "c7e98682e9a18dce2b51b7f95f865f936e34b7078b0ea494b4e297b4d6574739",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "verification": "Source, references, 02_revising.md and output.md hashes verified against run.json. 01_translating.md hash copied from frozen run metadata; that writer profile was not read."
+  },
+  "coverage": {
+    "reading_order": "Complete English input first; then complete Japanese comparison; then edited passages rechecked.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          420
+        ],
+        [
+          421,
+          581
+        ]
+      ],
+      "total_lines": 581,
+      "body_paragraphs_including_wordless_beats": 284,
+      "prose_or_spoken_body_paragraphs": 277,
+      "scene_dividers": 6,
+      "wordless_beats": 7
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          581
+        ]
+      ],
+      "total_lines": 581,
+      "body_paragraphs_including_wordless_beats": 284,
+      "prose_or_spoken_body_paragraphs": 277,
+      "scene_dividers": 6,
+      "scene_divider_lines": [
+        21,
+        213,
+        313,
+        389,
+        425,
+        487
+      ],
+      "wordless_beats": 7,
+      "wordless_beat_lines": [
+        23,
+        101,
+        125,
+        191,
+        367,
+        457,
+        549
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "output": {
+      "total_lines": 581,
+      "body_paragraphs_including_wordless_beats": 284,
+      "scene_dividers": 6,
+      "wordless_beats": 7,
+      "blank_line_and_paragraph_positions_match_source": true,
+      "wordless_beat_positions_and_dash_counts_match_source": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q096-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "source": "第七章９６　『深愛で描く』",
+      "before": "# Chapter 96 — “Painted with Deep Love”",
+      "after": "# Chapter 96 — Drawing with Deep Love",
+      "reason": "深愛で描く is active drawing; preserve its image-making motif.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "source": "　それ故に、帝国一将の座に上り詰め、あまつさえ問題の多い他の『九神将』と比べて接しやすいとすら言われるモグロは、鋼人の中の異端者と認知されている。",
+      "before": "For that reason, Moguro, who had climbed to the seat of a First General of the Empire and was even said to be easy to approach compared to the other problem-ridden “Nine Divine Generals,” was recognized as a heretic among the steel-folk.",
+      "after": "For that reason, Moguro, who had climbed to the seat of a First General of the Empire and was even said to be easy to approach compared to the other problem-ridden “Nine Divine Generals,” was recognized as an outlier among the steel-folk.",
+      "reason": "異端者 here means an atypical member, without a religious offense.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "source": "　そのまま、立て続けの一撃を喰らい、命を四散させる未来は避けられないと、ついに自分の運命の終着点の訪れを確信した。――はずだった。",
+      "before": "Convinced that a future in which he took a follow-up blow right on the chin and had his life scattered to the four winds was unavoidable, he had been certain that the terminal station of his fate had finally arrived.—Or so it was supposed to have been.",
+      "after": "Convinced that a future in which he took a follow-up blow and had his life scattered to the four winds was unavoidable, he had been certain that the terminal station of his fate had finally arrived.—Or so it was supposed to have been.",
+      "reason": "No anatomical hit location is specified.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "source": "「何が……」",
+      "before": "“What the hell is…”",
+      "after": "“What…”",
+      "reason": "何が…… is unfinished and has no added oath.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "source": "　その場に膝立ちするように起き上がった人型の城壁は、引き剥がされた農地を、舗装された街路を自らの腕や胴体として用い、信じ難い防衛行動を行っている。",
+      "before": "Having risen up on the spot as though kneeling on one knee, the humanoid rampart was using peeled-up farmland and paved city streets as its own arms and torso, carrying out an unbelievable defensive action.",
+      "after": "Having risen on the spot into what looked like a kneeling posture, the humanoid rampart was using peeled-up farmland and paved city streets as its own arms and torso, carrying out an unbelievable defensive action.",
+      "reason": "膝立ち does not specify a single knee.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          167,
+          167
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          167,
+          167
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          167,
+          167
+        ]
+      },
+      "source": "「どうか、どうかしてやがる……お前ら！　全員！　どうかしてんだよぉ！！」",
+      "before": "“You’re all out of your minds… Every last one of you! Out of your damn minds!!”",
+      "after": "“You’re—you’re out of your minds… You lot! Every last one of you! Out of your damn minds!!”",
+      "reason": "Restore the broken repeated opening and separate shouted addresses.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "source": "　しかし、誰もズィクルの立場に取って代わることができないように、ズィクルもまたその憧れを我が事として現実に装わせることはできないのだ。",
+      "before": "Yet just as no one could take the place of Zikr’s own standing, neither could Zikr dress that yearning up as his own reality.",
+      "after": "Yet just as no one could take the place of Zikr’s own standing, neither could Zikr make that yearning his own reality.",
+      "reason": "This concerns realizing the aspirational role, not cosmetically disguising a wish.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "source": "「右翼は光人！　左翼は刃金人！　各自、指示通りに動け！　あとのものは、この私に続け！　『鋼人』モグロ・ハガネを、我らが討つ！」",
+      "before": "“Luminary-folk on the right wing! Blade-metal folk on the left wing! Each of you, move according to instructions! Everyone else, follow after me! We shall strike down the ‘Steel-Folk’ Moguro Hagane!”",
+      "after": "“Light-folk on the right wing! Blade-metal folk on the left wing! Each of you, move according to instructions! Everyone else, follow after me! We shall strike down the ‘Steel-Folk’ Moguro Hagane!”",
+      "reason": "Apply the supplied settled rendering of 光人.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          293,
+          293
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          293,
+          293
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          293,
+          293
+        ]
+      },
+      "source": "「ああ、実に素晴らしいな。帝国兵の誉れだ。私はこれから、モグロ一将を『捌』の座からどいてもらうつもりだが、ついてくるかね！」",
+      "before": "“Indeed, truly splendid. You are a credit to the soldiers of the Empire. From here, I intend to have First General Moguro vacate the seat of ‘Eight’—will you follow me!?”",
+      "after": "“Indeed, truly splendid. You are a credit to the soldiers of the Empire. From here, I intend to have First General Moguro vacate the seat of ‘the Eight’—will you follow me!?”",
+      "reason": "Apply supplied imperial seat naming convention to 『捌』.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          405,
+          405
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          405,
+          405
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          405,
+          405
+        ]
+      },
+      "source": "　遠く、蠢く城壁と化したモグロ・ハガネの巨体の向こう、懐かしの帝都の最奥にあり、ヴォラキア帝国の権威の象徴である水晶宮。",
+      "before": "In the distance, beyond the giant frame of Moguro Hagane turned into a writhing rampart, lay the Crystal Palace in the innermost depths of his beloved imperial capital, the symbol of the Vollachian Empire’s authority.",
+      "after": "In the distance, beyond the giant frame of Moguro Hagane turned into a writhing rampart, lay the Crystal Palace in the innermost depths of the imperial capital he remembered fondly, the symbol of the Vollachian Empire’s authority.",
+      "reason": "懐かし expresses fond recollection.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          427,
+          427
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          427,
+          427
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          427,
+          427
+        ]
+      },
+      "source": "「こんなことだろうと思ったのよ」",
+      "before": "“Betty knew it would turn out like this, in fact.”",
+      "after": "“I thought it would turn out like this, in fact.”",
+      "reason": "と思った expresses a thought, not certainty; no Betty self-name occurs here.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          431,
+          431
+        ]
+      },
+      "source": "　戦士としての祝福を求め、ベアトリスたちの陣幕にやってきたズィクルと対峙したとき、ベアトリスは彼が死ぬつもりであることを直感した。",
+      "before": "When she had faced Zikr as he came to the tent of Beatrice and the children seeking a blessing as a warrior, Beatrice had known by intuition that he intended to die.",
+      "after": "When she had faced Zikr as he came to the tent of Beatrice and the others seeking a blessing as a warrior, Beatrice had known by intuition that he intended to die.",
+      "reason": "ベアトリスたち does not identify the others as children.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          437,
+          437
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          437,
+          437
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          437,
+          437
+        ]
+      },
+      "source": "　たぶん、もう一度、あの時代を繰り返したとしても、ベアトリスは彼らに対してもっといいアプローチができたとは考えられない。",
+      "before": "Even if she were to repeat that age all over again, Beatrice did not think she could have taken a better approach toward them.",
+      "after": "Probably, even if she were to repeat that age all over again, Beatrice did not think she could have taken a better approach toward them.",
+      "reason": "Restore explicit たぶん uncertainty.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          455,
+          455
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          455,
+          455
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          455,
+          455
+        ]
+      },
+      "source": "　この瞬間だけは、ナツキ・スバルの、『甘さ』以外の気持ちを信じることを。",
+      "before": "For this single moment alone, she would believe in a feeling of Natsuki Subaru’s other than mere “softness.”",
+      "after": "For this single moment alone, she would believe in a feeling of Natsuki Subaru’s other than mere *softness*.",
+      "reason": "Conceptual 『甘さ』 takes italics under the frozen output profile.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "source": "　如何なる方法でか短距離の『転移』を繰り返して、ルイは自らの立ち位置を証明するかの如く、ベアトリスをこの場所へと連れてきた。",
+      "before": "By whatever method, repeating short-range “leaps” through space, Louis had brought Beatrice all the way up to this place as though to prove where she stood.",
+      "after": "By whatever method, repeating short-range *teleportation*, Louis had brought Beatrice all the way up to this place as though to prove where she stood.",
+      "reason": "『転移』 explicitly names spatial transfer, distinct from later unbracketed 跳ぶ; apply conceptual italics.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "source": "「みんなの怒る顔が目に浮かぶのよ」",
+      "before": "“Betty can already picture everyone’s angry faces, in fact.”",
+      "after": "“I can already picture everyone’s angry faces, in fact.”",
+      "reason": "The source does not name Betty here; avoid adding a name-self-reference.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "source": "　――その、世界を変える光さえ呑み込む別世界への穴が、開かれ、閉じた。",
+      "before": "—A hole leading into another world, swallowing up even that world-reshaping light, opened wide and snapped shut.",
+      "after": "—A hole leading into another world, swallowing up even that world-reshaping light, opened and closed.",
+      "reason": "開かれ、閉じた specifies neither width nor a snapping closure.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "source": "　それらの戦況に、大きな影響はない。",
+      "before": "Upon those battle situations, there was no direct impact.",
+      "after": "Upon those battle situations, there was no major impact.",
+      "reason": "大きな concerns magnitude, not directness.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "source": "　まるでこぼれ落ちるように、ベアトリスの体は光へ変じようとしていた。",
+      "before": "As though spilling away like water, Beatrice’s body was beginning to turn into light.",
+      "after": "As though spilling away, Beatrice’s body was beginning to turn into light.",
+      "reason": "こぼれ落ちる has no additional water comparison.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "source": "　辿り着いた先にいた、黒髪の少年の腕で、優しく、大切に、ぎゅっと。",
+      "before": "In the arms of the black-haired boy waiting at the destination she had reached—gently, preciously, and tightly.",
+      "after": "In the arms of the black-haired boy who was there when she arrived—gently, preciously, and tightly.",
+      "reason": "いた establishes presence, not anticipation or waiting.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    },
+    {
+      "id": "Q096-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/draft.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch096-repair/repair-stage1.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "source": "「――心配、かけすぎなのよ」",
+      "before": "“—You made Betty worry far too much, in fact.”",
+      "after": "“—You made me worry far too much, in fact.”",
+      "reason": "The source has no Betty self-name here.",
+      "resolution": "corrected; source paragraph rechecked after candidate edits"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q096-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch096_jp.md",
+        "lines": [
+          333,
+          409
+        ]
+      },
+      "term": "魔晶砲",
+      "proposed_rendering": "Magic Crystal Cannon",
+      "status": "proposed for coordinator reconciliation; no shared file edited",
+      "reason": "Repeated named weapon in this chapter; retain the consistent existing English form as a shared terminology record. Targeted lookup returned no record for 魔晶砲."
+    }
+  ],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch096-repair --normalize",
+      "runs": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "results": [
+        {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        },
+        {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        }
+      ],
+      "candidate_selection": "Temporarily copied repair-stage1.md to reviewed.md for each run. Synchronized normalized bytes to stage1 and removed reviewed.md after each run.",
+      "normalization_changed_bytes": false
+    }
+  ],
+  "verification_scope": [
+    "Full English-first read and full Japanese paragraph comparison, including repetition, actors, withholding, names, voice, scene transitions and isolated beats.",
+    "All 21 edited lines rechecked against their Japanese paragraphs after editing; final article/posture byte corrections at L13/L121 rechecked after final mechanical check.",
+    "Independent structural assertions verified all nonblank-line positions, scene dividers, seven wordless beats and their four-dash lengths, and exactly the reported 21 changed lines.",
+    "Input draft SHA256 unchanged; source/reference/reviewer/output profile frozen hashes match run.json; temporary reviewed.md absent."
+  ],
+  "limitations": [
+    "Mechanical tool returned an empty checks list and explicitly did not measure semantic accuracy. Structural counts above came from separate assertions.",
+    "No independent fresh review performed by this repairer; candidate awaits the separately assigned reviewer.",
+    "Targeted canonical lookups found no records for ミーティア/metia/Meteor, 魔晶砲, or オーレリー. Existing Meteor and Jamal Aurelie forms were retained; the cannon terminology is proposed above. No historical prose was consulted."
+  ],
+  "acceptance_performed": false,
+  "commits_created": false
+}

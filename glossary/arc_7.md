@@ -201,3 +201,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **Dragonfriend Ceremony** (親竜儀) — ritual title in ch. 81, consistent with the Dragonfriend Kingdom.
 - **Natsumi Schwarz** (ナツミ・シュバルツ) — source-disclosed name in ch. 81; do not add an identity explanation.
 - **Tinoss** (ティノス) — retained project spelling for the name in Garfiel’s ch. 79 proverb. The kana do not uniquely determine the Latin spelling; do not invent an identity or explanation.
+
+## Quality rollout: ch 096 (settled 2026-11-12)
+
+- **魔晶砲 → Magic Crystal Cannon** — the palace weapon named in ch. 96. Retain the consistent project rendering, supported by the repairer and separate complete-source reviewer (Q096-P001 / Q096-VP001). Follow source naming scope; do not add an explanation of its workings.
