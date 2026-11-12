@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    {
+      "id": "Q107-P001",
+      "decision": "approve_scoped_evidence_note_resolve_rendering",
+      "glossary": null,
+      "basis": "Independent full-source reviewer Q107-V005 supports retaining exact unnamed plural English. Intended Japanese second referent remains unestablished; source-anomaly-decision.json records the distinction. Raw and original reports unchanged.",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    },
+    {
+      "id": "Q107-VP001",
+      "decision": "approve_scoped_evidence_note_resolve_rendering",
+      "glossary": null,
+      "basis": "Independent full-source reviewer Q107-V005 supports retaining exact unnamed plural English. Intended Japanese second referent remains unestablished; source-anomaly-decision.json records the distinction. Raw and original reports unchanged.",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

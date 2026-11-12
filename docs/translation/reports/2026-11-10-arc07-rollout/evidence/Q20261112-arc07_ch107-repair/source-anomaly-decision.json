@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch107",
+  "decision_utc": "2026-11-12T20:28:52.138851+00:00",
+  "source_location": "raws_jp/arc_7/arc07_ch107_jp.md:639",
+  "source_text": "　自分やチシャの立ち位置や行動は、そうした未来への布石なのかもしれないと。",
+  "repairer_proposal": "Q107-P001",
+  "repairer_unresolved_finding": "Q107-R052",
+  "independent_review_finding": "Q107-V005",
+  "independent_review_proposal": "Q107-VP001",
+  "decision": "Retain the exact unnamed plural sentence as a conservative contextual rendering; resolve the material English rendering decision without asserting a corrected source.",
+  "exact_retained_sentence": "Perhaps their positions and actions were stepping stones toward just such a future.",
+  "basis": "自分やチシャ literally names himself and Chisha in Chisha focalization. L633–637 recalls Cecilus’s foreshadowing explanation; L641 returns explicitly to Cecilus. The contextual pair is defensibly Chisha and Cecilus, but the supplied Japanese does not establish a corrected second name. The existing unnamed plural neither inserts セシルス into the source nor asserts an editorial emendation. Retain it as a conservative contextual rendering of their roles/actions as future stepping stones.",
+  "source_text_uncertainty_remaining": true,
+  "source_emendation_established": false,
+  "raw_modified": false,
+  "candidate_changed_during_coordinator_reconciliation": false,
+  "unresolved_material_issues": 0,
+  "original_repairer_report_unchanged": true,
+  "independent_review_report_unchanged": true
+}

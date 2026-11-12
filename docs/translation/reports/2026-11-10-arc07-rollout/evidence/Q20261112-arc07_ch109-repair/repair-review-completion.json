@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "worker": "q109_review",
+  "role": "independent-full-source-reviewer",
+  "completed_utc": "2026-11-12T20:24:54.759118+00:00",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "runtime_model": "gpt-6.1-sol",
+    "runtime_reasoning_effort": "high",
+    "basis": "Requested configuration matches the parent-provided runtime information.",
+    "provider_response_model_telemetry": null,
+    "provider_effort_telemetry": null,
+    "usage_telemetry": null
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch109_jp.md",
+    "sha256": "103e844b5583444d2b669df0a1821f9a3fa2398ca6f50eb88df229e2917a7139",
+    "bytes": 52333
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+    "sha256": "1678ba8b9127e48ec00166b72e3f31bb78034a7d8b3abb3a23c03cc0d1ccb869",
+    "bytes": 51070
+  },
+  "final_output": {
+    "path": "./translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+    "sha256": "16f0c3f28299072753f615b1d8e72551a553fa0b6f1bec122f806ee78f6faf60",
+    "bytes": 51045
+  },
+  "frozen_references": {
+    "path": "./translations/work/Q20261112-arc07_ch109-repair/references.md",
+    "sha256": "210577dc3204adb229bb9947b1f905155103fa78eefb5b57fb297782c391cf2b",
+    "bytes": 37565
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "./translations/work/Q20261112-arc07_ch109-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "bytes": 1488
+    },
+    "02_revising.md": {
+      "path": "./translations/work/Q20261112-arc07_ch109-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "bytes": 878
+    },
+    "output.md": {
+      "path": "./translations/work/Q20261112-arc07_ch109-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "bytes": 979
+    }
+  },
+  "run_manifest": {
+    "path": "./translations/work/Q20261112-arc07_ch109-repair/run.json",
+    "sha256": "e9d8141b3e50a723410c942ed67ffa02f7c89e153294f72e34d04102584cd8b8",
+    "bytes": 719
+  },
+  "frozen_hashes_match_manifest": true,
+  "coverage": {
+    "order": "Complete English candidate first, then full Japanese paragraph comparison; only afterward inspected repairer reference_proposals.",
+    "english_first": {
+      "path": "./translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          793
+        ]
+      ],
+      "lines_total": 793,
+      "nonblank_blocks_total": 397,
+      "body_paragraphs_total": 394,
+      "completed": true
+    },
+    "full_japanese_comparison": {
+      "path": "./raws_jp/arc_7/arc07_ch109_jp.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          793
+        ]
+      ],
+      "lines_total": 793,
+      "nonblank_blocks_total": 397,
+      "body_paragraphs_total": 394,
+      "body_paragraphs_compared": 394,
+      "title_compared": true,
+      "completed": true
+    },
+    "structure": {
+      "output_lines_total": 793,
+      "output_nonblank_blocks_total": 397,
+      "output_body_paragraphs_total": 394,
+      "source_and_output_scene_break_lines": [
+        253,
+        523
+      ],
+      "source_and_output_isolated_wordless_beat_lines": [
+        51,
+        145,
+        243,
+        375,
+        447,
+        541,
+        571,
+        641,
+        707,
+        771
+      ],
+      "wordless_dash_count_per_beat": 4,
+      "paragraph_alignment_preserved": true
+    },
+    "dimensions_inspected": [
+      "omissions and additions",
+      "mistranslation",
+      "speakers and agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraphs, dividers and wordless beats"
+    ],
+    "changed_source_passages_rechecked_lines": [
+      41,
+      91,
+      301,
+      351,
+      459,
+      521,
+      557,
+      755,
+      761
+    ],
+    "read_limitations": "The initial whole-candidate tool result was truncated. It was superseded by complete bounded reads of all English lines before the Japanese comparison. Bounded rereads also recovered the reference packet portion omitted by a combined-output limit. No coverage rests on truncated output."
+  },
+  "findings": [
+    {
+      "id": "Q109-V001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          41
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          41
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          41
+        ]
+      },
+      "before": "the monstrous old man grinned.",
+      "after": "the monstrous old man spoke.",
+      "reason": "The source introduces his following speech without asserting a grin.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          91
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          91
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          91
+        ]
+      },
+      "before": "beneath his long white brows",
+      "after": "beneath his long brows",
+      "reason": "The source specifies long brows here, not their color.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          301
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          301
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          301
+        ]
+      },
+      "before": "and arrive at the right answer.",
+      "after": "and try to arrive at the right answer.",
+      "reason": "導こうとする describes an effort to reach the answer, not guaranteed success.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          351
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          351
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          351
+        ]
+      },
+      "before": "with a soft *pff*.",
+      "after": "with a *pff*.",
+      "reason": "Retain the impact utterance without adding an unsupported description of its volume.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          459
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          459
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          459
+        ]
+      },
+      "before": "any ordinary person’s body taking it head-on",
+      "after": "any ordinary person’s body taking it",
+      "reason": "The source says even a graze should dismember an ordinary body; head-on adds an incompatible requirement.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          521
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          521
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          521
+        ]
+      },
+      "before": "every last one of the more than twenty figures",
+      "after": "every last one of the twenty or more figures",
+      "reason": "二十以上 includes twenty.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          557
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          557
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          557
+        ]
+      },
+      "before": "Chisha’s scheme… no, not just that.",
+      "after": "Chisha’s scheme… no, that is not it.",
+      "reason": "いや、そうではない replaces the initial question rather than expanding it.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          755
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          755
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          755
+        ]
+      },
+      "before": "kept glancing nervously upward lest debris from the ongoing clash between Moguro, the Cloud Dragon, and the resurrected Balleroy rain down on their heads.",
+      "after": "remained concerned about being caught in the aftereffects of the ongoing clash nearby between Moguro, the Cloud Dragon, and the resurrected Balleroy.",
+      "reason": "The source states concern about the battle’s aftereffects, without specifying glances, debris, or an upward gaze.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    },
+    {
+      "id": "Q109-V009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          761
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/repair-stage1.md",
+        "lines": [
+          761
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch109-repair/reviewed.md",
+        "lines": [
+          761
+        ]
+      },
+      "before": "well over half of the Vollachia Empire’s Nine Divine Generals",
+      "after": "over half of the Vollachia Empire’s Nine Divine Generals",
+      "reason": "過半数 specifies a majority without the added degree conveyed by well over.",
+      "resolution": "corrected; rechecked against the Japanese passage"
+    }
+  ],
+  "finding_count": 9,
+  "reference_proposals": [
+    {
+      "id": "Q109-VP001",
+      "term": "天命",
+      "proposed_rendering": "heavenly command",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch109_jp.md",
+        "lines": [
+          587,
+          589,
+          591,
+          619,
+          653,
+          655,
+          697
+        ]
+      },
+      "proposal": "Extend the frozen ch. 57 Stargazer terminology to the seven paragraphs in ch. 109.",
+      "basis": "The source repeatedly describes the command that Stargazers obey, fulfill and execute, matching the scoped reference meaning.",
+      "origin": "Source-supported endorsement after independent complete-source comparison and subsequent inspection of repairer reference_proposals.",
+      "status": "proposed for coordinator reconciliation; no shared references edited"
+    }
+  ],
+  "reference_proposal_count": 1,
+  "repairer_reference_proposal_dispositions": [
+    {
+      "repairer_id": "Q109-P001",
+      "disposition": "endorse",
+      "review_proposal_id": "Q109-VP001",
+      "reason": "All seven source occurrences support heavenly command in the same Stargazer command/fulfillment discussion. This is a scope extension, not a claim to have changed shared records."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch109-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_output_sha256": "16f0c3f28299072753f615b1d8e72551a553fa0b6f1bec122f806ee78f6faf60",
+    "final_bytes_hashed_after_normalization": true,
+    "side_effects": "The explicitly required checker automatically wrote checks.json in the run; no manual changes were made to that file."
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "This attests only to this independent review of repair-stage1.md; no writer/reviewer provenance or historical acceptance is asserted.",
+    "No external canonical lookup was used; retained proper-name spellings outside frozen records are source-compatible project-candidate spellings, not newly verified external canon.",
+    "The raw at line 203 has 下 in a tongue-like licking comparison; the candidate’s tongue rendering is retained as the context-supported reading of the apparent source typo.",
+    "Mechanical checking validates its stated properties and does not establish semantic accuracy.",
+    "No acceptance, commits, glossary edits, or writer.json/reviewer.json attestations were performed."
+  ]
+}

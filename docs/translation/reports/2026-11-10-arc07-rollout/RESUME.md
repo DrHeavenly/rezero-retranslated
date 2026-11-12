@@ -4,11 +4,11 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Resumed by user instruction on November 12, 2026. Waves 095–106 are complete with separate fresh reviews, reference reconciliation, checks and saved-repair application. Next wave: 107/108/109. See state.json for active task links and exact phases. checkpoint-validation.json records the latest completed-wave validation.**
+**Stopped at the user’s requested natural checkpoint after finishing 107/108/109 on November 12, 2026. No active workers; no later chapters started. Resume only on a later user instruction.**
 
-**56 of 116 main identities improved (48.3%); 60 remain.** Four fresh production translations: **042, 056B, 057, 086**. 52 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 102, 103, 104, 105, 106**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
+**59 of 116 main identities improved (50.9%); 57 remain.** Four fresh production translations: **042, 056B, 057, 086**. 55 saved repairs: **056, 057B, 058, 058B, 059, 059B, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 087, 088, 089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109**. All applied candidates have separate complete bilingual source review, passing exact-byte mechanical checks and original backups. Saved repairs preserve existing publication exceptions without manufacturing original writer provenance.
 
-Latest completed wave: **104/105/106**. Next wave: **107/108/109**, subject to source/baseline hash verification. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 56 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
+Latest completed wave: **107/108/109**. Next source on later resume: **110**, subject to source/baseline hash verification; then remaining earlier identities in exact inventory order. Extras and dialogue maps excluded. Exact run paths, identities, hashes, backups, phases and worker task links are in state.json and chapter-inventory.json. checkpoint-validation.json verifies all 59 completed final/backup hashes, publication status, mechanics and unchanged hashes of all 116 Japanese sources.
 
 The previous session completed 082–094 (086 was already complete) in four waves: 082/083/084, 085/087/088, 089/090/091, 092/093/094. Q082-P001 distinguishes technique “flying dragon taming” from practitioner role “Flying Dragon Tamer”; Q094-P001 scopes Utakata’s “Zu” to Zikr. Both glossary decisions already matched reviewed bytes; frozen packets remain unchanged. The 082 repairer finding-description limitation is preserved in coordinator-evidence-note.json; the separate full-source review verified the exact final candidate. The 089 reviewer records apparent source textual slips at line 335 and retains the contextual reading without changing the raw.
 
@@ -21,6 +21,10 @@ Wave 098–100: 11/33/19 repair findings, followed by separate complete-source r
 Wave 101–103: 11/6/31 repair findings and 3/14/5 further fresh-review corrections; zero unresolved issues. Q102-P001 / Q102-VP001 settled generic **青龍刀 → broadsword** for Al. Reviewed bytes already matched; frozen packets were not changed.
 
 Wave 104–106: repair/review finding counts [(34, 3), (18, 3), (35, 6)] respectively; zero unresolved issues. Retained project names and All-for-One Solidarity Power, and source-marked Mezoreia voice devices, are scoped in glossary/arc_7.md. No reviewed candidate or frozen packet changed during reconciliation.
+
+Wave 107–109: 156/46/79 repair findings; independent review recorded 4/3/9 further corrections plus a documented retention in 107. Q107-R052 / Q107-P001 was resolved as an English rendering decision by Q107-V005 and source-anomaly-decision.json: retain the exact unnamed plural sentence at L639. The apparent Japanese repeated name and intended second referent remain unestablished; raw and original reports are unchanged. This is not a source emendation. Q109-P001 / Q109-VP001 extends heavenly command to the chapter 109 Stargazer discussion. No reconciliation changed reviewed candidate bytes or frozen packets.
+
+This resumed session completed **095–109**, 15 saved repairs in five fully reviewed waves. All work is applied, with backups and archived evidence. No tool code changed. Remain stopped until the user resumes.
 
 ## Operating decisions
 

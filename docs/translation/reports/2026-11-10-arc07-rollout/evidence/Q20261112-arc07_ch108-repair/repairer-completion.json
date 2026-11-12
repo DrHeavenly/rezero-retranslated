@@ -1,0 +1,1557 @@
+{
+  "schema": 1,
+  "worker": "q108_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "requested configuration; consistent with provided runtime information",
+    "telemetry": null,
+    "tokens": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+    "sha256": "ec88e2f30779caa9dd7701fdb178d727efaa862f11c34694ac028c812c12be67"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+    "sha256": "3fe85cec7291bbc2665508c0bf3f2fc5125c093195f11d86909d518d79a97d04",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+    "sha256": "23f8fda8c26074302c5b31e7efd9907334691755142ecbf10f7bb79d43ff7c72"
+  },
+  "frozen_inputs": {
+    "source_sha256": "ec88e2f30779caa9dd7701fdb178d727efaa862f11c34694ac028c812c12be67",
+    "reference": {
+      "path": "translations/work/Q20261112-arc07_ch108-repair/references.md",
+      "sha256": "1205b4d9eb5d98a1c89a87b35e81b99cab63901d4c10b351f1c9821994999bfb",
+      "matches_run": true
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run": true
+      }
+    },
+    "writer_profile_recorded_in_run": {
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "verification": "Not read or independently hashed; writer profile outside assigned reading scope."
+    },
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch108-repair/run.json",
+      "sha256": "7622d524731446ecb5493da029d491104e10f873204ea6d3e78555f0985b4b03"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input",
+      "complete Japanese source comparison",
+      "changed passages rechecked after final byte edits"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          503
+        ]
+      ],
+      "total_lines": 503,
+      "body_paragraphs": 249,
+      "scene_dividers": 2,
+      "wordless_beats": 11
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+      "ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          503
+        ]
+      ],
+      "total_lines": 503,
+      "body_paragraphs": 249,
+      "body_paragraphs_excluding_wordless_beats": 238,
+      "scene_dividers": 2,
+      "scene_divider_lines": [
+        85,
+        423
+      ],
+      "wordless_beats": 11,
+      "wordless_beat_lines": [
+        5,
+        37,
+        95,
+        127,
+        139,
+        185,
+        271,
+        351,
+        391,
+        413,
+        475
+      ],
+      "dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "candidate": {
+      "total_lines": 503,
+      "body_paragraphs": 249,
+      "scene_dividers": 2,
+      "wordless_beats": 11,
+      "paragraph_and_blank_line_alignment_preserved": true,
+      "wordless_dash_counts_preserved": true
+    },
+    "final_changed_passage_rechecks": [
+      1,
+      7,
+      9,
+      13,
+      15,
+      29,
+      31,
+      43,
+      45,
+      55,
+      59,
+      65,
+      69,
+      109,
+      181,
+      193,
+      195,
+      197,
+      203,
+      209,
+      211,
+      223,
+      231,
+      247,
+      249,
+      251,
+      253,
+      277,
+      279,
+      293,
+      309,
+      323,
+      335,
+      341,
+      359,
+      411,
+      415,
+      419,
+      421,
+      445,
+      469,
+      471,
+      493,
+      499,
+      501,
+      503
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q108-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          1,
+          1
+        ],
+        "text": "第七章１０８　『来たる大災』"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "before": "# Chapter 108 — “The Coming Great Disaster”",
+      "after": "# Chapter 108 — The Coming Great Disaster",
+      "reason": "Remove decorative title quotation marks under the supplied numbered-chapter output format.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          7,
+          7
+        ],
+        "text": "　玉座を追われたヴィンセント・ヴォラキアはアベルを名乗り、東の大森林で『シュドラクの民』の協力を得ると、自ら反乱の先頭に立って帝国を乱した。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "before": "Driven from the throne, Vincent Vollachia had taken the name Abel, secured the cooperation of the “People of Shudraq” in the great eastern forest, and stood at the head of a rebellion himself to plunge the Empire into turmoil.",
+      "after": "Driven from the throne, Vincent Vollachia had taken the name Abel, secured the cooperation of the People of Shudraq in the great eastern forest, and stood at the head of a rebellion himself to plunge the Empire into turmoil.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          9,
+          9
+        ],
+        "text": "　先々を考えれば望ましいことではなかったが、わざわざ謀反めいた真似までして自分を帝都から追い払ったチシャの目論見だ。容易く掌を返せはしない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          9,
+          9
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          9,
+          9
+        ]
+      },
+      "before": "Thinking ahead to the future, it had hardly been desirable, yet it was a scheme by Chisha, who had gone so far as to stage something resembling high treason to drive him out of the imperial capital. He would not easily flip his hand and yield.",
+      "after": "Thinking ahead to the future, it had hardly been desirable, yet Chisha had gone so far as to stage something resembling high treason to drive him out of the imperial capital. Chisha could not easily reverse his position and yield.",
+      "reason": "Make the agent of the refusal to reverse course explicit: Chisha, whose scheme Abel must defeat.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          13,
+          13
+        ],
+        "text": "『星詠み』がもたらした避け難い最期、それはアベルにとってははるか昔から、ヴォラキアの皇子としての自覚を持った頃から覚悟していたことだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "before": "The inescapable end brought by the “Stargazer” was something Abel had been prepared for since long ago, ever since awakening to his station as a prince of Vollachia.",
+      "after": "The inescapable end brought by the Stargazer was something Abel had been prepared for since long ago, ever since awakening to his station as a prince of Vollachia.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          15,
+          15
+        ],
+        "text": "　天命と予告されたそのとき、帝国の玉座に就く当代のヴォラキア皇帝が死に、それを切っ掛けに滅びをもたらす『大災』が始まると。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "before": "At the foretold hour of fate, the reigning Emperor of Vollachia seated upon the throne of the Empire would die, and with that death as its trigger, the “Great Disaster” bringing ruin would begin.",
+      "after": "At the hour foretold by the heavenly command, the reigning Emperor of Vollachia seated upon the throne of the Empire would die, and with that death as its trigger, the Great Disaster bringing ruin would begin.",
+      "reason": "Preserve 天命 as heavenly command rather than generic fate; remove quotation marks from the named disaster.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          29,
+          29
+        ],
+        "text": "　強者が尊ばれるヴォラキア帝国において、誰もが信仰の対象とするだろう『九神将』の制度を復活したのも、その頂点に紛う事なき最強を置いたのも。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          29,
+          29
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          29,
+          29
+        ]
+      },
+      "before": "Reviving the system of the “Nine Divine Generals,” whom everyone would revere as objects of faith in a Vollachia Empire where the strong were honored, and placing the unmistakable strongest at their very pinnacle.",
+      "after": "Reviving the system of the Nine Divine Generals, whom everyone would revere as objects of faith in a Vollachia Empire where the strong were honored, and placing the unmistakable strongest at their very pinnacle.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          31,
+          31
+        ],
+        "text": "　無分別な乱行の横行する帝国の在り方を捻じ曲げ、秩序ある暴力への抵抗感を失わせるよう誘導したのも。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "before": "Bending the way of an Empire where senseless lawlessness ran rampant, and guiding its people to lose their resistance to ordered force.",
+      "after": "Bending the way of an Empire where senseless lawlessness ran rampant, and guiding its people to lose their resistance to ordered violence.",
+      "reason": "暴力 explicitly means violence, the unsettling object of the imperial reform; force softens this.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          43,
+          43
+        ],
+        "text": "　死に瀕し、色をなくしたときに得たと標榜していた『能』による現身は、その命が尽きても元の姿に戻ることはなかった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "before": "The living form wrought by the “ability” Chisha claimed to have acquired when he neared death and lost his color did not revert to its original appearance even after his life ran out.",
+      "after": "The living form wrought by the *Art* Chisha claimed to have acquired when he neared death and lost his color did not revert to its original appearance even after his life ran out.",
+      "reason": "Apply scoped reference designation for Chisha’s 『能』, the Art. Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          45,
+          45
+        ],
+        "text": "　もう二度と、あの姿を見ることも、減らず口が鼓膜を叩くこともない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "before": "Never again would he see that original form, nor hear that unyielding tongue strike his eardrums.",
+      "after": "Never again would he see that original form, nor hear that smart mouth strike his eardrums.",
+      "reason": "減らず口 is the irreverent/smart mouth Abel remembers, not an unyielding tongue.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          55,
+          55
+        ],
+        "text": "『大災』の予言と、その条件を知れば覆そうとするのは想像がついた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "before": "Abel had easily imagined that once Chisha learned of the prophecy of the “Great Disaster” and its condition, he would try to overturn it.",
+      "after": "Abel had easily imagined that once Chisha learned of the prophecy of the Great Disaster and its condition, he would try to overturn it.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          59,
+          59
+        ],
+        "text": "　こうして玉座の間で対面し、『大災』を避けて通る術はないと証明したはずだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "before": "By coming face-to-face in the throne room like this, he ought to have proven that there was no way to sidestep the “Great Disaster.”",
+      "after": "By coming face-to-face in the throne room like this, he ought to have proven that there was no way to sidestep the Great Disaster.",
+      "reason": "Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          65,
+          65
+        ],
+        "text": "　負けを認めて矛を下ろし、この無益な戦いに終止符を打って、自分の死を受け入れるために戻ったアベルへと玉座を返還し、滅びの『大災』へ抗うはずだった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "before": "He ought to have conceded defeat, lowered his spear, put an end to this pointless war, returned the throne to Abel who had come back to accept his own death, and stood against the “Great Disaster” of ruin.",
+      "after": "He ought to have conceded defeat, lowered his spear, put an end to this pointless war, returned the throne to Abel who had come back to accept his own death, and stood against the Great Disaster of ruin.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          69,
+          69
+        ],
+        "text": "　アベルの代わりにヴィンセント・ヴォラキアとして死んでも、『大災』がそれを認めなかったら、ただの犬死にで終わる馬鹿げた賭けだった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "before": "Even if he died as Vincent Vollachia in Abel’s place, if the “Great Disaster” did not recognize that death, it was an absurd gamble that would end as nothing more than a dog’s death.",
+      "after": "Even if he died as Vincent Vollachia in Abel’s place, if the Great Disaster did not recognize that death, it was an absurd gamble that would end as nothing more than a dog’s death.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          109,
+          109
+        ],
+        "text": "　水晶宮という『ミーティア』そのものであるモグロは、帝都ルプガナの城壁を自分の体として取り込み、戦場で激戦を繰り広げていたはずだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "before": "Being the “Meteor” of the Crystal Palace itself, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.",
+      "after": "Being the *Meteor* of the Crystal Palace itself, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          181,
+          181
+        ],
+        "text": "　その戦い方にも、求めた答えでも声でもなかったそれに覚えがあった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "before": "Both that style of fighting, and that voice which had been neither the answer nor the timbre he expected, rang a bell.",
+      "after": "Both that style of fighting and the words and voice he had heard—which were neither the answer nor the voice he had sought—rang a bell.",
+      "reason": "Preserve that Abel had sought a different voice (Chisha’s), not merely a different timbre or delivery from the same speaker.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          193,
+          193
+        ],
+        "text": "　まさしく、『極限飛行』とでもいうべきその技量は、帝国最強の飛竜乗りの独壇場。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "before": "Truly worthy of being called “Extreme Flight,” that level of skill was the exclusive domain of the Empire’s strongest dragon rider.",
+      "after": "Truly worthy of being called *Extreme Flight*, that level of skill was the exclusive domain of the Empire’s strongest dragon rider.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          195,
+          195
+        ],
+        "text": "　刹那、白い光が散り、衝撃とモグロの巨大が砕かれる音が響き渡り、ある種の壁抜きが頬を掠める。その痛みに表情を歪めず、アベルは見た。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          195,
+          195
+        ]
+      },
+      "before": "In a split second, white light scattered, the impact and the sound of Moguro’s massive frame cracking echoed out, and a stray shard grazed Abel’s cheek through the gap. Without letting the pain contort his expression, Abel saw him.",
+      "after": "In a split second, white light scattered, the impact and the sound of Moguro’s massive frame cracking echoed out, and a shot of sorts pierced that wall and grazed Abel’s cheek. Without letting the pain contort his expression, Abel saw him.",
+      "reason": "壁抜き denotes penetration through the shielding wall; a stray shard invents debris as the cause and loses the marksman’s penetration.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          197,
+          197
+        ],
+        "text": "　鬼面を被ったその黒瞳の視界を通り過ぎる飛竜乗り――その灰褐色の髪と、色を失った顔貌に走った罅割れ、そして闇夜のように黒い眼に浮かんだ金色の光。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "before": "Passing across the field of vision of the black eyes behind his *oni* mask was a dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.",
+      "after": "Passing across the field of vision of the black eyes behind his *oni mask* was a dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          203,
+          203
+        ],
+        "text": "「話しやせんよ、鬼面の御方」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          203,
+          203
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          203,
+          203
+        ]
+      },
+      "before": "“I ain’t talkin’, mister *oni*-mask.”",
+      "after": "“I won’t be tellin’ you, sir in the oni mask.”",
+      "reason": "Preserve Balleroy’s clipped but deferential 話しやせん / 御方 rather than the coarse “ain’t … mister.” 鬼面 here is unbracketed.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          209,
+          209
+        ],
+        "text": "『魔弾の射手』と呼ばれ、あらゆる飛竜乗りの頂点へと君臨した男。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          209,
+          209
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          209,
+          209
+        ]
+      },
+      "before": "Called the “Magic Bullet Marksman,” the man who had reigned at the pinnacle of all dragon riders.",
+      "after": "Called the Magic Bullet Marksman, the man who had reigned at the pinnacle of all dragon riders.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          211,
+          211
+        ],
+        "text": "　かつての『九神将』の『玖』であり、過去に帝国で起こった内乱の際に――、"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "before": "Formerly “Nine” of the “Nine Divine Generals,” who during an internal rebellion in the Empire’s past—",
+      "after": "Formerly the Nine of the Nine Divine Generals, who during an internal rebellion in the Empire’s past—",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          223,
+          223
+        ],
+        "text": "「速い。細かい」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "before": "“Fast. Nimble.”",
+      "after": "“Fast. Small.”",
+      "reason": "細かい describes the small target in the giant’s terse assessment; nimble merely duplicates fast.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          231,
+          231
+        ],
+        "text": "「風を纏わせているな……！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "before": "“Wrapping wind around himself, is he…!”",
+      "after": "“Wrapping wind around his dragon, is he…!”",
+      "reason": "纏わせる is causative and the immediately following source explains that the dragon, not the rider himself, is wrapped in wind.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          247,
+          247
+        ],
+        "text": "「『大災』――」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "before": "“The ‘Great Disaster’—”",
+      "after": "“The Great Disaster—”",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          249,
+          249
+        ],
+        "text": "　はっきりと、それとわかる被害が生じているわけではない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          249,
+          249
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          249,
+          249
+        ]
+      },
+      "before": "It was not as though visibly obvious widespread devastation had broken out yet.",
+      "after": "It was not as though damage clearly recognizable as such had appeared yet.",
+      "reason": "The source withholds identifiable Great Disaster damage; it does not assert an absence of widespread devastation.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          251,
+          251
+        ],
+        "text": "　しかし、ヴィンセント・ヴォラキアとしてチシャが命を散らした以上、その後に起こる人知を超えた出来事には『大災』との関連性を疑わざるを得ない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          251,
+          251
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          251,
+          251
+        ]
+      },
+      "before": "However, now that Chisha had scattered his life as Vincent Vollachia, any phenomenon beyond human comprehension occurring afterward had to be suspected of a connection to the “Great Disaster.”",
+      "after": "However, now that Chisha had scattered his life as Vincent Vollachia, any phenomenon beyond human comprehension occurring afterward had to be suspected of a connection to the Great Disaster.",
+      "reason": "Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          253,
+          253
+        ],
+        "text": "　だとしても、バルロイ・テメグリフが『大災』を担うのは腑に落ちなかった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "before": "Even so, the idea of Balleroy Temeglyph serving as the “Great Disaster” itself did not add up.",
+      "after": "Even so, the idea of Balleroy Temeglyph serving as the Great Disaster itself did not add up.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          277,
+          277
+        ],
+        "text": "　規格外と、モグロ・ハガネが『九神将』の一人であることを明かす光景。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "before": "A spectacle revealing the out-of-scale might that made Moguro Hagane one of the “Nine Divine Generals.”",
+      "after": "A spectacle revealing the out-of-scale might that made Moguro Hagane one of the Nine Divine Generals.",
+      "reason": "Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          279,
+          279
+        ],
+        "text": "　確かにバルロイもまた規格外の一人であるが、モグロも、他の『九神将』も条件は同じなのだ。それ故に、バルロイが『大災』を担うには能わない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          279,
+          279
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          279,
+          279
+        ]
+      },
+      "before": "While Balleroy was certainly an out-of-scale powerhouse himself, Moguro and the other “Nine Divine Generals” stood on the exact same footing. Therefore, Balleroy alone could not possibly embody the “Great Disaster.”",
+      "after": "While Balleroy was certainly an out-of-scale powerhouse himself, Moguro and the other Nine Divine Generals stood on the exact same footing. Therefore, Balleroy alone could not possibly embody the Great Disaster.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording. Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          293,
+          293
+        ],
+        "text": "「カリヨン！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          293,
+          293
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          293,
+          293
+        ]
+      },
+      "before": "“Carillon!”",
+      "after": "“Kariyon!”",
+      "reason": "Use frozen packet spelling for カリヨン rather than Carillon.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          309,
+          309
+        ],
+        "text": "　互いに『九神将』、バルロイの生前は実現のしなかった果たし合いが展開し、両者の渾身が空の上で交錯、雌雄を決しようと――、"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "before": "Both of them members of the “Nine Divine Generals,” a showdown that had never come to pass while Balleroy was alive unfolded, the full might of both warriors intersecting high in the sky to decide the victor—",
+      "after": "Both of them members of the Nine Divine Generals, a showdown that had never come to pass while Balleroy was alive unfolded, the full might of both warriors intersecting high in the sky to decide the victor—",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          323,
+          323
+        ],
+        "text": "　凄まじい回転をしながら、城に匹敵する長大さのモグロの腕が空を舞う。その被害の真下を悠々と抜けて、バルロイは散弾の雨から生還――否、壊れずに逃れた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          323,
+          323
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          323,
+          323
+        ]
+      },
+      "before": "Spinning violently, Moguro’s severed arm—as long and massive as a castle tower—tumbled through the sky. Gliding unhurriedly right beneath that wreckage, Balleroy survived the hail of shrapnel—no, escaped without breaking apart.",
+      "after": "Spinning violently, Moguro’s severed arm—as long and massive as a castle—tumbled through the sky. Gliding unhurriedly right beneath that wreckage, Balleroy survived the hail of shrapnel—no, escaped without breaking apart.",
+      "reason": "城 compares the arm with a castle, without specifying a tower.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          335,
+          335
+        ],
+        "text": "『お前！　竜の良人から離れろっちゃぁぁぁ――っ！！』"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "before": "*“You! Get away from the dragon’s darling—!!”*",
+      "after": "*“You! Get away from this dragon’s husband, miiind—!!”*",
+      "reason": "良人 is husband; preserve marked 竜 self-reference as this dragon and the extended っちゃ voice device as mind.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          341,
+          341
+        ],
+        "text": "「『雲龍』メゾレイア……今の中身は、マデリン・エッシャルトか！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          341,
+          341
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          341,
+          341
+        ]
+      },
+      "before": "“The ‘Cloud Dragon’ Mezoreia… and the one inside right now is Madelline Eschart!”",
+      "after": "“The Cloud Dragon Mezoreia… and the one inside right now is Madelline Eschart!”",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          359,
+          359
+        ],
+        "text": "　今すぐにでも、帝都の住人と、攻防戦へ加わる帝国兵と叛徒の避難誘導を――。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "before": "This very instant, evacuating the residents of the imperial capital, along with the Imperial soldiers and rebels engaged in the siege—",
+      "after": "This very instant, he had to organize the evacuation of the residents of the imperial capital, along with the Imperial soldiers and rebels engaged in the siege—",
+      "reason": "避難誘導 is directing evacuation; retain the urgent interrupted thought while supplying its missing action in English.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          411,
+          411
+        ],
+        "text": "「――さーあ、きましたよ、天命の時が！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          411,
+          411
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          411,
+          411
+        ]
+      },
+      "before": "“—Well now, it has arrived—the hour of fate!”",
+      "after": "“—Well now, it has arrived—the hour of the heavenly command!”",
+      "reason": "Retain the repeated 天命 term rather than replace the Stargazer’s command with generic fate.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          415,
+          415
+        ],
+        "text": "「閣下か、それとも閣下か。いずれにせよ、『大災』がやってきます。ぼくと一緒に、『大災』に抗おうじゃあーりませんか！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          415,
+          415
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          415,
+          415
+        ]
+      },
+      "before": "“Whether it was Your Excellency or Your Excellency, in either case, the ‘Great Disaster’ is coming! Shall we not stand against the ‘Great Disaster’ together, you and I?!”",
+      "after": "“Whether it was Your Excellency or Your Excellency, in either case, the Great Disaster is coming! Shall we not stand against the Great Disaster together, you and I?!”",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R038",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          419,
+          419
+        ],
+        "text": "　あまりにも場違いに明るい声と態度で両手を広げ、壊れてゆく街と、それを実現している巨大なモグロと『雲龍』の戦いを背後にしながら男――ウビルクは笑う。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          419,
+          419
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          419,
+          419
+        ]
+      },
+      "before": "Spreading both arms with a voice and demeanor far too bright and out of place, with the crumbling city and the battle between the colossal Moguro and the “Cloud Dragon” behind him, the man—Ubilluk—laughed.",
+      "after": "Spreading both arms with a voice and demeanor far too bright and out of place, with the crumbling city and the battle between the colossal Moguro and the Cloud Dragon behind him, the man—Ubilluk—laughed.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R039",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          421,
+          421
+        ],
+        "text": "『星詠み』の自らにもたらされた天命の、確かな実現の瞬間を祝福して。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          421,
+          421
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          421,
+          421
+        ]
+      },
+      "before": "Celebrating the unmistakable moment of realization of the fate handed down to him as a “Stargazer.”",
+      "after": "Celebrating the unmistakable moment of fulfillment of the heavenly command handed down to him as a Stargazer.",
+      "reason": "Retain the repeated 天命 term and unquoted proper role label.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R040",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          445,
+          445
+        ],
+        "text": "「『星詠み』の話では、あなたは私奴とは別のものを見ていたようですが」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          445,
+          445
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          445,
+          445
+        ]
+      },
+      "before": "“According to the ‘Stargazer,’ it seems you were looking at something altogether different from this humble one.”",
+      "after": "“According to the Stargazer, it seems you were looking at something altogether different from this servant.”",
+      "reason": "Apply the frozen 私奴 → this servant voice rule for Berstetz. Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R041",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          469,
+          469
+        ],
+        "text": "　気掛かりがあるとすれば、ベルステツとすれ違う形で水晶宮の外へ向かった『星詠み』――ウビルクが残した、奇妙な言葉だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          469,
+          469
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          469,
+          469
+        ]
+      },
+      "before": "If there was a cause for concern, it was the strange parting words left behind by the “Stargazer”—Ubilluk—who had passed by Berstetz on his way toward the outside of the Crystal Palace.",
+      "after": "If there was a cause for concern, it was the strange parting words left behind by the Stargazer—Ubilluk—who had passed by Berstetz on his way toward the outside of the Crystal Palace.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R042",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          471,
+          471
+        ],
+        "text": "「『大災』と、それがもたらす滅び……いったい、私奴の知らぬ何が帝国に？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "before": "“The ‘Great Disaster,’ and the ruin it brings… Just what unknown crisis is befalling the Empire beyond this humble one’s knowledge?”",
+      "after": "“The Great Disaster, and the ruin it brings… Just what unknown crisis is befalling the Empire beyond this servant’s knowledge?”",
+      "reason": "Apply the frozen 私奴 → this servant voice rule for Berstetz. Complete output-profile typography at punctuation boundaries; the Art is a bracketed conceptual term.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R043",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          493,
+          493
+        ],
+        "text": "『九神将』と謳われる一将たちも同格と言えるが、重要なのは宰相の立場にあるベルステツが、咎める言葉を発せない相手など国内にもほとんどいないという事実だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          493,
+          493
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          493,
+          493
+        ]
+      },
+      "before": "While the First Generals hailed as the “Nine Divine Generals” could be called equals in rank, the crucial fact was that there was virtually no one within the nation’s borders against whom Berstetz, standing as Chancellor, could not utter words of rebuke.",
+      "after": "While the First Generals hailed as the Nine Divine Generals could be called equals in rank, the crucial fact was that there was virtually no one within the nation’s borders against whom Berstetz, standing as Chancellor, could not utter words of rebuke.",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R044",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          499,
+          499
+        ],
+        "text": "「まだ生きてたなんてしぶといわぁ、ベルステツ。――ねぇ、『選帝の儀』はどっちが勝ったのぉ？　ヴィンセント兄様？　それともプリスカかしら？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "before": "“How tenacious of you to still be alive, Berstetz. —Say, which one won the ‘Imperial Selection Ceremony’? Brother Vincent? Or was it Priska, I wonder?”",
+      "after": "“How tenacious of you to still be alive, Berstetz. —Say, which one won the Imperial Selection Ceremony? Brother Vincent? Or was it Priska, I wonder?”",
+      "reason": "Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R045",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          501,
+          501
+        ],
+        "text": "　血の気の引いた美しい顔をひび割れさせ、そう言ったのはヴォラキアの皇族。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          501,
+          501
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          501,
+          501
+        ]
+      },
+      "before": "Cracking her pale, bloodless, beautiful face into a smile, the one who spoke those words was a royal of Vollachia.",
+      "after": "As cracks spread across her pale, beautiful face, the one who spoke those words was a royal of Vollachia.",
+      "reason": "ひび割れさせ describes actual cracks in her bloodless face, echoing the resurrected Balleroy; no smile is stated.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    },
+    {
+      "id": "Q108-R046",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch108_jp.md",
+        "lines": [
+          503,
+          503
+        ],
+        "text": "　かつて、ベルステツ・フォンダルフォンが仕えた主であり、『選帝の儀』で敗死したはずの皇女、ラミア・ゴドウィンが悠然と玉座で足を組んでいた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/draft.md",
+        "lines": [
+          503,
+          503
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch108-repair/repair-stage1.md",
+        "lines": [
+          503,
+          503
+        ]
+      },
+      "before": "The master whom Berstetz Fondalfon had once served, the imperial princess who had died in defeat during the “Imperial Selection Ceremony”—Lamia Godwin—sat leisurely with her legs crossed upon the throne.",
+      "after": "The master whom Berstetz Fondalfon had once served, the imperial princess who was supposed to have died in defeat during the Imperial Selection Ceremony—Lamia Godwin—sat leisurely with her legs crossed upon the throne.",
+      "reason": "Preserve はず: the princess was supposed to have died, in the context of her impossible reappearance. Apply output profile: proper titles in roman Title Case and bracketed conceptual terms in italics; preserve surrounding wording.",
+      "resolution": "corrected; final candidate passage rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_checks": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch108-repair --normalize",
+    "invocations": 2,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Temporarily copied stage1 to reviewed.md for each invocation, synchronized normalized reviewed bytes back to stage1, then removed reviewed.md. Neither invocation changed candidate bytes. Draft was never selected for normalization.",
+    "temporary_reviewed_removed": true
+  },
+  "verification_scope": {
+    "full_source_comparison": true,
+    "all_changed_passages_rechecked": true,
+    "frozen_read_inputs_unchanged": true,
+    "draft_byte_identical": true,
+    "no_acceptance_or_commit": true,
+    "limitations": [
+      "Mechanical checker reports no semantic accuracy measurement; source accuracy here is this repairer’s judgment pending the separate fresh review.",
+      "No original writer/reviewer identity or attestations were available or inferred.",
+      "No external canonical naming research was performed; Kariyon uses the frozen packet’s explicitly project-scoped spelling."
+    ]
+  },
+  "repair_scope_rationale": "The original covers the full source and its paragraph structure. Repairs are confined to individual wording/agency/voice/device errors and output-profile typography; sound surrounding prose is retained. No whole-chapter reconstruction or independent polishing pass was performed."
+}

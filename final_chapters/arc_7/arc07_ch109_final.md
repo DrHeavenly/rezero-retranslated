@@ -1,4 +1,4 @@
-# Chapter 109 — “Sword Wolves of the Empire”
+# Chapter 109 — Sword Wolves of the Empire
 
 An irritating memory came back to him.
 
@@ -38,13 +38,13 @@ In a split second, Roswaal knocked aside a thrown *kunai* with the *sai* gripped
 
 A heavy impact rang out as Garfiel’s punch was met by the edge of a sweeping foot.
 
-The one who had unleashed it was Olbart, having aborted an attack meant to crush Roswaal’s skull. Matching Garfiel’s fist with his leg strength, the monstrous old man grinned.
+The one who had unleashed it was Olbart, having aborted an attack meant to crush Roswaal’s skull. Matching Garfiel’s fist with his leg strength, the monstrous old man spoke.
 
 “Sheesh, you’re seriously turnin’ into a real pain in the neck, y’know. Ain’t a two-on-one playin’ dirty?”
 
 “Don’t go tryin’ to tear up the premise this late in the game, you pint-sized old geezer!”
 
-“Kakakakka! No harm in sayin’ it, since talk is free, right?”
+“Ka-ka-kakka! No harm in sayin’ it, since talk is free, right?”
 
 Drawing his foot back with the impact of the punch, Olbart used it as a springboard to leap backward. For an instant, Garfiel started to step forward to press the attack—
 
@@ -88,7 +88,7 @@ Beside the impatient Garfiel, however, Roswaal shrugged his shoulders.
 
 “—You really are an unpleasant brat, ain’tcha, pal.”
 
-As he spoke, a vexed gleam settled into Olbart’s eyes beneath his long white brows.
+As he spoke, a vexed gleam settled into Olbart’s eyes beneath his long brows.
 
 Seeing that and hearing Roswaal’s remark, Garfiel realized an obvious truth—just as he himself was frustrated by the fight dragging on, his opponent was getting frustrated too.
 
@@ -124,7 +124,7 @@ For the Garfiel from here on out to walk forward as someone who had shed his old
 
 Tilting his head and rolling the ankle of his raised foot, Olbart heaved a sigh.
 
-Yet in the bantering curses of the “Wicked Elder,” genuine hostility was now visible. —Yes, hostility. Olbart, who until now had viewed Garfiel as beneath him and aimed merely to eliminate an obstacle.
+Yet in the bantering curses of the Wicked Elder, genuine hostility was now visible. —Yes, hostility. Olbart, who until now had viewed Garfiel as beneath him and aimed merely to eliminate an obstacle.
 
 It was proof that he had finally acknowledged Garfiel as a true enemy.
 
@@ -148,7 +148,7 @@ He was the chief of the shinobi. The opening he had exposed was no larger than t
 
 As for what on earth had brought that lapse about—
 
-“—Wait, wait, wait! Pulling out halfway through like this is playing dirty, isn’t it, a total waste, isn’t it, completely failing to read the room, isn’t it?! Being worse at reading the room than me is saying something, you know?!”
+“—Wait, wait, wait! Pulling out halfway through like this is playing dirty, isn’t it, a total waste, isn’t it, completely failing to read the room, isn’t it! Being worse at reading the room than me is saying something, you know?!”
 
 Bellowing at the top of his lungs, a figure kicked up a cloud of dust as he sprinted across the battlefield.
 
@@ -168,13 +168,13 @@ Standing on one leg, Olbart still left that needle-eye opening exposed, his gaze
 
 And then—
 
-“Why, you little—Cheshi, you went and stole my color, didn’tcha?”
+“So, Cheshi, you went and drained my color, didn’tcha?”
 
 Across the monstrous old man’s cloudy eyes flashed surprise and doubt, which before long turned into comprehension and anger.
 
 Taking less than ten seconds in all, what train of thought inside Olbart had produced that rapid shift of emotion was anyone’s guess.
 
-However, if that was one of the few openings the “Wicked Elder” had ever exposed in his entire life, there was no way the ill-natured Roswaal would let it slip by.
+However, if that was one of the few openings the Wicked Elder had ever exposed in his entire life, there was no way the ill-natured Roswaal would let it slip by.
 
 “—Looking away in front of him as he is now shows a fatal lack of awareness of how the tide has turned.”
 
@@ -192,7 +192,7 @@ However—
 
 Irritating though Roswaal’s prompting was, Garfiel already had the countermeasure in sight.
 
-None other than Garfiel’s own “Divine Protection of Earth Spirits” was a blessing that drew mana up from the ground beneath the soles of his feet—put simply, something that connected him directly to the earth.
+None other than Garfiel’s own Divine Protection of Earth Spirits was a blessing that drew mana up from the ground beneath the soles of his feet—put simply, something that connected him directly to the earth.
 
 Even against an opponent burrowing beneath the soil, if he focused, he could trace their location—
 
@@ -224,15 +224,15 @@ Pulling away from Garfiel and Roswaal at breakneck speed, and then—
 
 “Garfiel, the old gentleman—”
 
-“Somethin’ weird and nasty as hell, like ‘The wind of Aihia rots the water’…”
+“Somethin’ weird and nasty as hell, like *The wind of Aihia rots the water*…”
 
 Staying on guard against Olbart, Roswaal was unable to share the sense of crisis Garfiel was feeling.
 
 If Roswaal could not sense it, then the cause of the anomaly was presumably not mana. It was an immense, overwhelming sensation welling up from right beneath Garfiel’s feet.
 
-—A sensation that Garfiel, housing the “Divine Protection of Earth Spirits,” had been the very first to notice.
+—A sensation that Garfiel, housing the Divine Protection of Earth Spirits, had been the very first to notice.
 
-“The dirt of the battlefield… no, the dirt of Vollachia itself is rampagin’?!”
+“The dirt of the battlefield… no, the dirt of Vollachia itself is rampagin’?”
 
 A gruesome scream from the vast, boundless earth was ringing in Garfiel’s ears.
 
@@ -252,19 +252,19 @@ And that was—
 
 ***
 
-—Lamia Godwin was one of the daughters of the seventy-sixth Emperor of the Vollachia Empire, “Drizen Vollachia,” and an imperial princess who had contended against Vincent Abellux and Priska Benedict in the “Imperial Selection Ceremony,” only to die in defeat.
+—Lamia Godwin was one of the daughters of the seventy-sixth Emperor of the Vollachia Empire, Drizen Vollachia, and an imperial princess who had contended against Vincent Abellux and Priska Benedict in the Imperial Selection Ceremony, only to die in defeat.
 
-In the “Imperial Selection Ceremony,” where brothers and sisters were forced to slaughter one another until only the last survivor remained, she had been the rival candidate who forged an alliance with her other brothers to bring down Vincent—viewed as the overwhelming favorite for the throne—wielding schemes and a web of traps to corner him more closely than anyone else.
+In the Imperial Selection Ceremony, where brothers and sisters were forced to slaughter one another until only the last survivor remained, she had been the rival candidate who forged an alliance with her other brothers to bring down Vincent—viewed as the overwhelming favorite for the throne—wielding schemes and a web of traps to corner him more closely than anyone else.
 
 Yet her plan had failed to overturn the initial predictions, her alliance had collapsed, and in the end she had fought a duel to the death against her sister Priska, whom she mutually despised, and lost her life.
 
-Among those who had been involved in the “Imperial Selection Ceremony,” it was still spoken of as legend that judging by her age and the measure of her vessel at the time, had it not been for Vincent, she would surely have been the one to claim the throne.
+Among those who had been involved in the Imperial Selection Ceremony, it was still spoken of as legend that judging by her age and the measure of her vessel at the time, had it not been for Vincent, she would surely have been the one to claim the throne.
 
-However, defeat was defeat. Before an irreversible reality, Lamia’s body had been burned to ash by the flames of the “Yang Sword.” That, too, ought to have been an irreversible reality.
+However, defeat was defeat. Before an irreversible reality, Lamia’s body had been burned to ash by the flames of the Yang Sword. That, too, ought to have been an irreversible reality.
 
 And yet—
 
-“Your Highness Lamia, why…”
+“Your Excellency Lamia, why…”
 
 Ordinarily narrow enough to look closed, Berstetz’s eyes opened wide enough for the gray color of his irises to be seen, baring his astonishment at the figure before him.
 
@@ -272,9 +272,9 @@ Within the trembling Berstetz’s field of vision, seated upon the throne with t
 
 Save for the fact that her pale, bloodless white face was spiderwebbed with cracks, and her once-beautiful crimson eyes had transformed into an eerie pitch-black darkness in which golden light floated.
 
-“Berstetz, did you not hear my question, I wonder? Who won the ‘Imperial Selection Ceremony’? Brother Vincent? Priska? Surely you are not going to tell me it was Brother Palladio, yes? Having anyone other than those two contend after I fell would be a nightmare, after all.”
+“Berstetz, did you not hear my question, I wooonder? Who won the Imperial Selection Ceremony? Brother Vincent? Priska? Surely you are not going to tell me it was Brother Palladio, yes? Having anyone other than those two contend after I fell would be a nightmare, after aaall.”
 
-“—After Your Highness fell, the one who claimed the throne was His Excellency Vincent Abellux. Down to the present day, he has reigned for nine years.”
+“—After Your Excellency fell, the one who claimed the throne was His Excellency Vincent Abellux. Down to the present day, he has reigned for nine years.”
 
 “Yet he died. Is that the answer lying fallen at your feet?”
 
@@ -282,11 +282,11 @@ Cutting off Berstetz’s words, Lamia rested her chin in her hand and looked dow
 
 Strictly speaking, by Berstetz’s reckoning the fallen Vincent was not the real Vincent, but Chisha Gold in disguise—though in either case, the point stood.
 
-“Pardon my boldness, Your Highness Lamia, but there is something I wish to ask.”
+“Pardon my boldness, Your Excellency Lamia, but there is something I wish to ask.”
 
 “What is it, I wonder, Berstetz? You were my loyal confidant, were you nooot? If there is something you want to ask, I shall answer it for youuu.”
 
-“Why have you returned? If I may add, that throne is one upon which none save the Emperor of Vollachia is permitted to sit. —Your Highness does not possess that qualification.”
+“Why have you returned? If I may add, that throne is one upon which none save the Emperor of Vollachia is permitted to sit. —Your Excellency does not possess that qualification.”
 
 Fully aware that it was disrespectful and would incur her displeasure, Berstetz declared it flatly.
 
@@ -294,21 +294,21 @@ There had been days when he served her and poured his whole soul into propping h
 
 —Deep within his chest, an unbearable revulsion and fury boiled up.
 
-“Please make a wise judgment, Your Highness. We were defeated.”
+“Please make a wise judgment, Your Excellency. We were defeated.”
 
 Pressing a hand to his chest in reverent deference, Berstetz offered counsel to Lamia just as he once had.
 
-Still young in years, yet beautiful and sagacious, the Lamia of old had possessed the suppleness of mind to lend an ear to Berstetz’s counsel, take it seriously, weigh and digest it, and arrive at the right answer.
+Still young in years, yet beautiful and sagacious, the Lamia of old had possessed the suppleness of mind to lend an ear to Berstetz’s counsel, take it seriously, weigh and digest it, and try to arrive at the right answer.
 
 That virtue of Lamia’s, like a cunning poisonous flower—
 
-“It is an illness, is it not, Berstetz? No matter how deeply you love and devote yourself to it, this country will never once answer your devotion.”
+“You are siiick, Berstetz. No matter how deeply you love and devote yourself to it, this country will never once answer your devotion.”
 
 Tilting her head, her expression frozen and unchanging, Lamia gave her reply—and upon hearing it, Berstetz moved at once.
 
 Pointing the hand that had been pressed to his chest straight at Lamia, the ring fitted upon his finger gleamed bewitchingly.
 
-It was a “Meteor” granted to Berstetz as proof of his office as Chancellor.
+It was a Meteor granted to Berstetz as proof of his office as Chancellor.
 
 “Prepare yourself—!”
 
@@ -318,7 +318,7 @@ Discharging stored mana as magic, it was a device of the same make as one Vincen
 
 Sitting unguarded upon the throne, Lamia was about to be swallowed whole by the fireball—
 
-“How foolish of youuu. Using fire against a royal of Vollachia is out of the question, is it nooot?”
+“How foolish of youuu. Fire is out of the question against a royal of Vollachia. Fire, of all things.”
 
 The very next instant, blinding crimson light illuminated the throne room, cleaving the fireball diagonally in two. Carrying its momentum straight past Lamia and past the throne alike, the split fireball crashed into the wall where the national banner hung, sending up sheets of flame.
 
@@ -328,7 +328,7 @@ In the hand of Lamia, who had risen from the throne, gleamed a treasured sword s
 
 Impossible to mistake, it was the supreme treasure boasted by the Vollachia Empire—
 
-“—The ‘Yang Sword’ Vollachia.”
+“—The Yang Sword Vollachia.”
 
 “For a royal of Vollachia, holding it is only natural, is it nooot?”
 
@@ -348,7 +348,7 @@ At the exact instant his own mind caught up to the realization that the flash of
 
 “Nuuuuuun!!”
 
-The great doors of the throne room were smashed open from the outside, and something came hurtling in from beyond with ferocious momentum. With unflagging speed, it collided head-on with Lamia as she swung her blade down at Berstetz, sending the princess’s slender frame flying with a soft *pff*.
+The great doors of the throne room were smashed open from the outside, and something came hurtling in from beyond with ferocious momentum. With unflagging speed, it collided head-on with Lamia as she swung her blade down at Berstetz, sending the princess’s slender frame flying with a *pff*.
 
 “Wha…”
 
@@ -374,17 +374,17 @@ His bare upper body was clad in armor of tempered muscle, and despite having bee
 
 “————”
 
-“In the first place! Do not underestimate us! Do not underestimate the officers and men of the Empire! Whatever hardships and tribulations may come, we shall join our strength and pulverize this ‘Great Disaster’ together!!”
+“In the first place! Do not underestimate us! Do not underestimate the officers and men of the Empire! Whatever hardships and tribulations may come, we shall join our strength and pulverize this Great Disaster together!!”
 
 Declaring that at ear-splitting volume was the giant, Goz Ralphon.
 
-One of the Empire’s “Nine Divine Generals” holding the rank of “Five,” because of his fierce loyalty and poor timing he had been the second biggest victim after Vincent of the scheme spun by Berstetz and Chisha.
+One of the Empire’s Nine Divine Generals holding the rank of Five, because of his fierce loyalty and poor timing he had been the second biggest victim after Vincent of the scheme spun by Berstetz and Chisha.
 
 Then again, seeing as his interference had helped Vincent escape from the imperial capital, Berstetz had had no room to go easy on him for the sake of their objective either.
 
 Pouring one’s whole soul into one’s objective, with one side winning and the other losing, was the way of the world and the way of the Empire. Consequently, Berstetz felt zero remorse toward him on that score.
 
-“How are you here… You ought to have been chained in the cellar beneath this humble one’s mansion.”
+“How are you here… You ought to have been chained in the cellar beneath this servant’s mansion.”
 
 “I was rescued by a brave young woman! A possessor of a strong heart… Keeping her confined in that mansion alongside me was the end of your luck! She is a woman of whom the Vollachia Empire should be proud!”
 
@@ -400,13 +400,13 @@ Now that the collapse of his plan had come to light, he had no intention of fixa
 
 What worried him behind the truth of Goz’s appearance here was—
 
-“First General Goz, do you already know of the ‘Great Disaster’ as well?”
+“First General Goz, do you already know of the Great Disaster as well?”
 
 “I have not heard the fine details! However, I was told the part that it will occur at the cost of His Excellency’s life! Including that matter, I must hear an explanation from First General Chisha… yet taking top priority over all else is His Excellency’s person! Where have you villains taken His Excellency…”
 
 Answering at unnecessarily booming volume, Goz stated his course of action to Berstetz.
 
-Inwardly, Berstetz both admired and resented how thoroughly Chisha had kept the matter of the “Great Disaster” hidden from him when even Goz had heard of it—yet that thought went no further.
+Inwardly, Berstetz both admired and resented how thoroughly Chisha had kept the matter of the Great Disaster hidden from him when even Goz had heard of it—yet that thought went no further.
 
 Mid-sentence, Goz noticed something and widened his eyes.
 
@@ -432,17 +432,17 @@ At Berstetz shouting at a volume he himself rarely ever used, Goz widened his ey
 
 “This is… First General Chisha…? Impossible! If so, then what on earth happened here?!”
 
-“This humble one does not know the full particulars either. Only that First General Chisha passed away wearing His Excellency’s form, and that an unprecedented crisis… something likely connected to the ‘Great Disaster’…”
+“This servant does not know the full particulars either. Only that First General Chisha passed away wearing His Excellency’s form, and that an unprecedented crisis… something likely connected to the Great Disaster…”
 
 Calming the emotionally volatile Goz down, Berstetz sorted through his own thoughts as well.
 
 Yes—in all likelihood, both this death as the Emperor and the rebellion staged in league with Berstetz were all part of a scheme spun by Chisha Gold.
 
-And none of it was unrelated to the phenomenon of the “Great Disaster” that had cropped up time and again.
+And none of it was unrelated to the phenomenon of the Great Disaster that had cropped up time and again.
 
-If there was anyone present who knew the particulars of that “Great Disaster”—
+If there was anyone present who knew the particulars of that Great Disaster—
 
-“—My, how terribly rough right out of the gate. Being treated like this is a first for me, both since I was born and since I died.”
+“—My, how terribly rooough right out of the gate. Being treated like this is a first for me, both since I was born and since I diiied.”
 
 “————”
 
@@ -454,13 +454,13 @@ Let it be said first that he had not forgotten her existence.
 
 While he had been caught up in that noisy exchange with Goz afterward, the reason Berstetz had not mentioned her was that the power behind that thrown battleaxe had clearly been more than enough to take a life.
 
-Beloved by countless officers and men, Goz Ralphon was a “General” second only to Chisha Gold when it came to commanding large armies, yet compared to Chisha, his personal combat prowess was also extraordinary.
+Beloved by countless officers and men, Goz Ralphon was a General second only to Chisha Gold when it came to commanding large armies, yet compared to Chisha, his personal combat prowess was also extraordinary.
 
-When that very Goz unleashed an attack intending to strike an opponent down, any ordinary person’s body taking it head-on ought to have been blown to pieces by a single graze.
+When that very Goz unleashed an attack intending to strike an opponent down, any ordinary person’s body taking it ought to have been blown to pieces by a single graze.
 
 Yet Lamia had not ended up that way. —No, strictly speaking, she *had*.
 
-“Well, with this body… it seems I do not feel pain or anything, which certainly saved me back there.”
+“Well, with this body… it seems I do not feel pain or anything, which certainly saved me back theeere.”
 
 As she spoke, the risen Lamia tilted her head while slowly piecing back together her right half, which had shattered like porcelain.
 
@@ -470,37 +470,37 @@ This was no mere case of someone who ought to have died coming back to life and 
 
 “Chancellor Berstetz, unless my eyes deceive me, that personage is…”
 
-“—Her Highness Lamia Godwin. Who passed away nine years ago during the ‘Imperial Selection Ceremony.’”
+“—Her Excellency Lamia Godwin. Who passed away nine years ago during the Imperial Selection Ceremony.”
 
-“Why is Her Highness the Imperial Princess, who ought to have died in the ‘Imperial Selection Ceremony,’ in such a state?! What is more, I just attacked Her Highness Lamia myself?! Do not tell me His Excellency the Emperor kept his younger sister alive?!”
+“Why is Her Excellency the Imperial Princess, who ought to have died in the Imperial Selection Ceremony, in such a state?! What is more, I just attacked Her Excellency Lamia myself?! Do not tell me His Excellency the Emperor kept his younger sister alive?!”
 
-“That is impossible. His Excellency Emperor Vincent Vollachia is a man wholly stranger to such sentimentality. That uncanny form is a matter belonging to Her Highness Lamia’s side.”
+“That is impossible. His Excellency Emperor Vincent Vollachia is a man wholly stranger to such sentimentality. That uncanny form is a matter belonging to Her Excellency Lamia’s side.”
 
 Correcting Goz’s reflexive jump to conclusions, Berstetz stared squarely at Lamia as she continued restoring her flesh and passed judgment.
 
 If possible, he would have liked to draw out the conversation with Lamia to extract information, however—
 
-“Because the one who slammed the window for negotiation shut was none other than this humble one.”
+“Because the one who slammed the window for negotiation shut was none other than this servant.”
 
-“Yes, quite right. Even though I intended to have a nice, proper chat with you, what ever got into youuu?”
+“Yes, quite riiight. Even though I intended to have a nice, proooper chat with you, what ever got into youuu?”
 
-“Who can say—perhaps having my allies betray me in the final grand gamble of my life drove me to desperation. Even this humble one is surprised to discover he had such a side to himself.”
+“Who can say—perhaps having my allies betray me in the final grand gamble of my life drove me to desperation. Even this servant is surprised to discover he had such a side to himself.”
 
-“Is this the time for such banter!! Your Highness Lamia! Under the reign of His Excellency Emperor Vincent Vollachia, I am a First General by the name of Goz Ralphon! Will you submit quietly to binds?!”
+“Is this the time for such banter!! Your Excellency Lamia! Under the reign of His Excellency Emperor Vincent Vollachia, I am a First General by the name of Goz Ralphon! Will you submit quietly to binds?!”
 
 Having launched a preemptive strike first, asking to talk things over now would hardly be heeded.
 
 Toward Lamia, who readily affirmed as much, Goz took a massive stride forward this time. Even after letting go of his battleaxe, he still possessed those two arms as thick as tree trunks.
 
-Even with the power of the “Yang Sword” and the physical reinforcement accompanying it, Lamia’s personal skill ought to have been no match for stopping Goz.
+Even with the power of the Yang Sword and the physical reinforcement accompanying it, Lamia’s personal skill ought to have been no match for stopping Goz.
 
 And Lamia herself could hardly be blind to that gap in strength between them, yet—
 
-“No thank youuu. Waking up only to have my freedom taken away again would be unbearable.”
+“No thank youuu. Waking up only to have my freedom taken away again would be unbeaaarable.”
 
 “Then by force…”
 
-“—Besides, you see?”
+“—Besides, you seee?”
 
 Right as Goz moved to take another massive step forward upon seeing she would not listen:
 
@@ -518,11 +518,11 @@ Because every single one of those risen figures was a face they recognized—
 
 “—Because watching you people cling to an Empire that is going to end anyway makes me feel nothing but pity for youuu.”
 
-All around Lamia as she raised the “Yang Sword” with those words, every last one of the more than twenty figures stretching their hands toward the air in the exact same gesture drew forth crimson-gleaming treasured swords—members of the imperial family who possessed the qualification not to be burned by the blade.
+All around Lamia as she raised the Yang Sword with those words, every last one of the twenty or more figures stretching their hands toward the air in the exact same gesture drew forth crimson-gleaming treasured swords—members of the imperial family who possessed the qualification not to be burned by the blade.
 
 ***
 
-—Right beside the Crystal Palace, the clash between “Eight,” Moguro Hagane, and the new and old “Nines,” Madelline Eschart and Balleroy Temeglyph, raged on with unabated ferocity.
+—Right beside the Crystal Palace, the clash between Eight, Moguro Hagane, and the new and old Nines, Madelline Eschart and Balleroy Temeglyph, raged on with unabated ferocity.
 
 Unfolding at point-blank range, that out-of-scale battle was a collision between a colossal humanoid city wall and a cloud-wrapped dragon, joined by the Empire’s strongest dragon rider in a fierce struggle that would go down in Imperial history.
 
@@ -532,11 +532,11 @@ Truly, the imperial capital Lupugana—no, the Sacred Vollachia Empire—was bei
 
 Despite that dire situation—
 
-“Whether it was Your Excellency or Your Excellency, in either case, the ‘Great Disaster’ is coming! Shall we not stand against the ‘Great Disaster’ together, you and I?!”
+“Whether it was Your Excellency or Your Excellency, in either case, the Great Disaster is coming! Shaaall we not stand against the Great Disaster together, you and I?!”
 
-Spreading both arms with a beaming grin and not sparing a single glance for the crumbling streetscape of the imperial capital, the figure of the “Stargazer” went beyond out-of-place into something straight out of a nightmare, casually trampling over the comprehension of ordinary mortals.
+Spreading both arms with a beaming grin and not sparing a single glance for the crumbling streetscape of the imperial capital, the figure of the Stargazer went beyond out-of-place into something straight out of a nightmare, casually trampling over the comprehension of ordinary mortals.
 
-Alas, how tragic: the one forced to face that “Stargazer’s” unhinged smile was the man whose station in this Empire least permitted him to be an ordinary mortal.
+Alas, how tragic: the one forced to face that Stargazer’s unhinged smile was the man whose station in this Empire least permitted him to be an ordinary mortal.
 
 “————”
 
@@ -554,9 +554,9 @@ The instant he reached that conclusion, Abel’s outstretching hand seized the c
 
 Nose to nose at point-blank range, Abel glared fiercely into Ubilluk’s eyes.
 
-“Chisha’s scheme… no, not just that. How much did you know about whose death would bring about the arrival of the ‘Great Disaster’?! You told me it was *my* death—”
+“Chisha’s scheme… no, that is not it. How much did you know about whose death would bring about the arrival of the Great Disaster?! You told me it was *my* death—”
 
-“Yes, what I said was this: —That the death of Vincent Vollachia would mark the beginning of the ‘Great Disaster’ bringing ruin upon the Empire.”
+“Yes, myself, I said this: —That the death of Vincent Vollachia would mark the beginning of the Great Disaster bringing ruin upon the Empire.”
 
 Glared at from close enough to feel his breath, Ubilluk’s composed demeanor still did not crumble. In all likelihood, this was not even composure. It could be called something altogether different and more gruesome—anticipation, or elation.
 
@@ -576,7 +576,7 @@ However—
 
 That was not the purpose for which he had kept Chisha Gold by his side all these years.
 
-He had figured that when the “Great Disaster” one day arrived, in place of a dead Emperor who could no longer be present on the scene, someone possessing the ability to manage all the affairs of the Empire would be needed.
+He had figured that when the Great Disaster one day arrived, in place of a powerless Emperor who could no longer be present on the scene, someone possessing the ability to manage all the affairs of the Empire would be needed.
 
 Someone who would cooperate with a worthy successor to the throne after his death and protect the Empire from ruin.
 
@@ -584,21 +584,21 @@ Someone who would cooperate with a worthy successor to the throne after his deat
 
 “Pardon?”
 
-“As a ‘Stargazer,’ you hold no interest in anything save the fulfillment and execution of fate. That being the case, if you wanted to make certain the ‘Great Disaster’ occurred, you ought to have used *my* life. Why did you choose to ride along on Chisha’s uncertain gamble? It makes no sense.”
+“As a Stargazer, you hold no interest in anything save the fulfillment and execution of the heavenly command. That being the case, if you wanted to make certain the Great Disaster occurred, you ought to have used *my* life. Why did you choose to ride along on Chisha’s uncertain gamble? It makes no sense.”
 
-A “Stargazer” was a puppet of fate borrowing human form.
+A Stargazer was a puppet of the heavenly command borrowing human form.
 
-No matter how likable an appearance or sympathetically supportive an attitude they put on, all that lay inside them was an obsession with fate and a fanatical drive to see it fulfilled.
+No matter how likable an appearance or sympathetically supportive an attitude they put on, all that lay inside them was an obsession with the heavenly command and a fanatical drive to see it fulfilled.
 
 His order of priorities ought to have been crystal clear. Why, then, had he lent a hand to Chisha’s scheme?
 
 “Why? Answer me.”
 
-“Hmm, I have a feeling Your Excellency will be rather angry with me if I say this…”
+“Hmm, myself, I have a feeling Your Excellency will be rather angry with me if I say this…”
 
 “Speak.”
 
-“Well, whether it was Your Excellency in person or First General Chisha, either one was fine by me, really. If it triggered the calamity, great; if it did not, too bad. Had the ‘Great Disaster’ failed to occur even after First General Chisha died wearing Your Excellency’s form, then at thaaat point we could just use Your Excellency in person… or so I figured.”
+“Well, whether it was Your Excellency in person or First General Chisha, myself, I was fine with either, really. If it triggered the calamity, great; if it did not, too bad. Had the Great Disaster failed to occur even after First General Chisha died wearing Your Excellency’s form, then at thaaat point we could just use Your Excellency in person… or so I figured.”
 
 “—Then this situation is just as you hoped, is it?”
 
@@ -612,11 +612,11 @@ Every last one of them was a face he had never seen in the Crystal Palace before
 
 “Though there are harrrdly enough of us to be called a faction, you know?”
 
-Shrugging his shoulders, Ubilluk circled around and spread both hands in front of his fellows. Numbering roughly a dozen men and women of all ages gathered together, they were surely “Stargazers” just like him.
+Shrugging his shoulders, Ubilluk circled around and spread both hands in front of his fellows. Numbering roughly a dozen men and women of all ages gathered together, they were surely Stargazers just like him.
 
-Whittle them down, and more simply appeared to take their place. Because there was no telling how the pawns of the Spectators were chosen, he had left many of those whose existence he had identified alone under surveillance, and yet—
+Whittle them down, and more simply appeared to take their place. Because there was no telling how the pawns of the Spectators were chosen, he had left many of those whose existence he had identified alone, and yet—
 
-“Just as I told you, we move in accordance with fate. What will Your Excellency do?”
+“Just as I told you, we move in accordance with the heavenly command. What will Your Excellency do?”
 
 “I shall—”
 
@@ -630,33 +630,33 @@ The resurrection of Balleroy Temeglyph, who ought to have been dead, along with 
 
 The worst possibility derived from that fact was that the phenomenon was not limited to the two of them alone.
 
-“The chaos in the imperial capital and the crisis of the Empire—events overturning the very laws of nature are the unmistakable manifestation of the ‘Great Disaster.’”
+“The chaos in the imperial capital and the crisis of the Empire—events overturning the very laws of nature are the unmistakable manifestation of the Great Disaster.”
 
 Beside Abel, who shielded his face from the swirling dust, Ubilluk jerked his chin toward the sky.
 
 As the resurrected dead and the dragon rampaged overhead, portending an expansion of devastation that would surely not end with them alone, he continued,
 
-“The Kingdom’s ‘Witch,’ the City-States’ ‘Night Weeping,’ the Holy Kingdom’s ‘Collapse.’ And the Empire’s ‘Great Disaster’… The hour of the four great calamities that destroy the world is upon us. At this very instant.”
+“The Kingdom’s Witch, the City-States’ Night Weeping, the Holy Kingdom’s Collapse. And the Empire’s Great Disaster… The hour of the four calamities that destroy the world draws closer. Even at this very instant.”
 
 “————”
 
 “Ah, and one more thing, Your Excellency—this is just my personal opinion, mind you.”
 
-As though remembering something he had forgotten to mention, Ubilluk clapped his hands together with theatrical flair. Then the “Stargazer” pointed overhead toward Moguro’s battle—no, not at the battle.
+As though remembering something he had forgotten to mention, Ubilluk clapped his hands together with theatrical flair. Then the Stargazer pointed overhead toward Moguro’s battle—no, not at the battle.
 
 What Ubilluk pointed at was not the clash in the sky, but the Crystal Palace trembling from the aftershocks of the fierce fighting—and specifically, the throne room with the gaping hole torn in its wall.
 
-“You asked why I cooperated with First General Chisha’s scheme, yes? When I said either outcome was fine by me, I meant it, buuut… I figured our odds of surviving afterward were higher with Your Excellency alive.”
+“You asked why I cooperated with First General Chisha’s scheme, yeees? When I said either outcome was fine by me, I meant it, but… I figured the odds were higher with Your Excellency.”
 
 Saying that with shameless nonchalance and a laugh, Ubilluk lowered the hand pointing at the Crystal Palace and, in one smooth motion, pointed that same finger straight at Abel.
 
-“I place top priority on the fulfillment of fate. My objective is for the ‘Great Disaster’ to occur, and to halt the ruin that it brings about. —My order of priorities has never wavered.”
+“Myself, I place top priority on the fulfillment of the heavenly command. My objective is for the Great Disaster to occur, and to haaalt the ruin that it brings about. —My order of priorities has never wavered.”
 
-A “Stargazer” was a living doll obsessed with the fulfillment and execution of fate, a prisoner to that sole purpose.
+A Stargazer was a living doll obsessed with the fulfillment and execution of the heavenly command, a prisoner to that sole purpose.
 
 That recognition did not change. And without changing that recognition in the slightest, Ubilluk presented the reason for his actions, the basis for his choice, and the future he sought.
 
-That in order to save the Vollachia Empire from the “Great Disaster,” he had prioritized keeping Abel alive.
+That in order to save the Vollachia Empire from the Great Disaster, he had prioritized keeping Abel alive.
 
 “—Chisha Gold, you…”
 
@@ -680,11 +680,11 @@ Throwing off the tangled cloth from underneath, two figures emerged into view: a
 
 Both were familiar faces, and people Abel had never expected to run into here.
 
-“Well, well, if it isn’t First General Goz. And Chancellor Berstetz, safe and sound as well.”
+“Weeell, well, if it isn’t First General Goz. And Chancellor Berstetz, safe and sound as well.”
 
 “And you, whom I thought had fled, are still lingering right here…”
 
-“You villain! You are the ‘Stargazer’ who whispered needless schemes into the ears of First General Chisha and Chancellor Berstetz, are you not?! Because of you, His Excellency… His Excellencyyyyy… hk!!”
+“You villain! You are the Stargazer who whispered needless schemes into the ears of First General Chisha and Chancellor Berstetz, are you not?! Because of you, His Excellency… His Excellencyyyyy… hk!!”
 
 Having apparently leapt straight down from the gaping hole in the Crystal Palace overhead, the giant—Goz Ralphon—closed in on Ubilluk while still carrying Chancellor Berstetz under one arm.
 
@@ -694,7 +694,7 @@ And just how deeply had Berstetz been in on Chisha’s true plan?
 
 “The chaos in the imperial capital and everything else! Is all of it the work of your skulking in the shadows?! Apologize with your life!”
 
-“Whoa, whoa, waaait a second, please! I haven’t done anything on a grand scale like that, and I had zero to do with what happened to you, First General Goz! Because look, in terms of fate, what happens to First General Goz isn’t really a big enough deal to worry about…”
+“Whoa, whoa, waaait a second, please! Myself, I haven’t done anything on a grand scale like that, and I had zero to do with what happened to you, First General Goz! Because look, in terms of the heavenly command, what happens to First General Goz isn’t really a big enough deal to worry about…”
 
 “Curse you, you bastard!”
 
@@ -716,9 +716,9 @@ Sliding on the soles of his *zori* and shading his eyes with one hand as he peer
 
 “…There is no mistaking it—it is First General Cecilus!”
 
-Having been gazing up at the clash between Moguro and the “Cloud Dragon,” the boy looked back and spouted those words with an unmistakable, one-of-a-kind lack of personal boundaries.
+Having been gazing up at the clash between Moguro and the Cloud Dragon, the boy looked back and spouted those words with an unmistakable, one-of-a-kind lack of personal boundaries.
 
-Standing there was unmistakably the strongest existence among the “Nine Divine Generals,” the “One” who stood at the martial pinnacle of the Vollachia Empire—Cecilus Segmunt, in a young child’s form.
+Standing there was unmistakably the strongest existence among the Nine Divine Generals, the One who stood at the martial pinnacle of the Vollachia Empire—Cecilus Segmunt, in a young child’s form.
 
 He looked right around the exact age he had been when Abel first picked Cecilus up and welcomed him into his service as a subordinate. Afterward, his mental age aside, his outward frame had certainly grown up.
 
@@ -750,15 +750,15 @@ As for why Olbart, chief of the shinobi, had done such a thing:
 
 “Ahahahaha, what a wonderfully selfish thing to say! I don’t dislike it, though—in fact, I love it!”
 
-At the old man curling his lip in displeasure, the young Cecilus—barely a head taller than him—laughed brightly.
+At the old man curling his lip in displeasure, the young Cecilus—barely taller than him—laughed brightly.
 
-Meanwhile, the “Stargazer” Ubilluk was still being shaken down by Goz, while Berstetz, pinned under Goz’s thick arm without his freedom, kept glancing nervously upward lest debris from the ongoing clash between Moguro, the “Cloud Dragon,” and the resurrected Balleroy rain down on their heads.
+Meanwhile, the Stargazer Ubilluk was still being shaken down by Goz, while Berstetz, pinned under Goz’s thick arm without his freedom, remained concerned about being caught in the aftereffects of the ongoing clash nearby between Moguro, the Cloud Dragon, and the resurrected Balleroy.
 
 “…What is this?”
 
 One after another, people were converging upon this exact spot.
 
-Before he knew it, well over half of the Vollachia Empire’s “Nine Divine Generals” had gathered right here.
+Before he knew it, over half of the Vollachia Empire’s Nine Divine Generals had gathered right here.
 
 Was this, too, Chisha’s doing?
 
@@ -766,7 +766,7 @@ Trained so that whatever Vincent Vollachia could do, he could do as well, just h
 
 Staking his own life to keep Abel alive, what had he envisioned beyond that—
 
-*“—I am terribly sorry, but I am afraid I cannot do that.”*
+“—I am terribly sorry, but I am afraid I cannot do that, I should say.”
 
 “————”
 
@@ -778,13 +778,13 @@ If so, then Chisha had not thrown away his life for Vincent Abellux’s sake.
 
 Nor, of course, for the sake of Abel or Vincent Vollachia. Rather than any such wordplay, what Chisha had thrown away his life for was—
 
-“—Hear me! From this moment forth, the ‘Great Disaster’ comes! Henceforth, obey my commands!”
+“—Hear me! From this moment forth, the Great Disaster comes! Henceforth, obey my commands!”
 
 Grinding his back teeth, Abel raised his face, leapt atop a pile of rubble, and spun around. Sweeping his gaze across all the faces gathered there at once, he declared it in a voice meant for every last one of them to hear.
 
 At Abel’s declaration, those who had each been acting on their own whims turned their eyes toward him.
 
-For a split second, what flashed across the eyes of the “Nine Divine Generals”—save for Ubilluk’s group and Berstetz, who already knew the circumstances—was a flicker of doubt: *Just who is this man?*
+For a split second, what flashed across the eyes of the Nine Divine Generals—save for Ubilluk’s group and Berstetz, who already knew the circumstances—was a flicker of doubt: *Just who is this man?*
 
 Receiving their gazes, Abel reached up to his *oni* mask and gripped its cheek. Tearing away the mask Chisha had placed over his face in that final instant, he laid bare his true face.
 

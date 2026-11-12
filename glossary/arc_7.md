@@ -223,3 +223,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **カグリコン → Kagrikon**, **シャスケ → Shasuke**, **ライゾウ → Raizou** — retain the source-compatible project spellings from ch. 105, supported by separate complete-source review. Shasuke and Raizou are named as brothers there; supply no further identities. No external canonical Latin spellings are claimed.
 - **一致団結パワー → All-for-One Solidarity Power** — retain this project label for the solidarity-dependent enhancement in ch. 105, with source-governed conceptual italics. “All-for-One” is an idiomatic expansion within this English label, not a separate Japanese term or an official English name.
 - **Mezoreia / メゾレイア in ch. 106:** marked **竜** self-reference → **this dragon**; source-marked **っちゃ** → **…, mind**. The source explicitly attributes these utterances to Mezoreia; preserve those devices without inferring a further speaker identity or extending them to unmarked speech.
+
+## Quality rollout: ch 109 (settled 2026-11-12)
+
+- **天命 → heavenly command** also applies to the ch. 109 Stargazer discussion of commands obeyed, fulfilled and executed, extending the settled ch. 57 scope. The repairer and separate complete-source reviewer support this use (Q109-P001 / Q109-VP001); other contexts remain source-governed.

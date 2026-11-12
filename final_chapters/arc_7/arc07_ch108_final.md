@@ -1,18 +1,18 @@
-# Chapter 108 — “The Coming Great Disaster”
+# Chapter 108 — The Coming Great Disaster
 
 —The final action of Chisha Gold, disguised as the false Emperor, lay beyond all comprehension.
 
 “————”
 
-Driven from the throne, Vincent Vollachia had taken the name Abel, secured the cooperation of the “People of Shudraq” in the great eastern forest, and stood at the head of a rebellion himself to plunge the Empire into turmoil.
+Driven from the throne, Vincent Vollachia had taken the name Abel, secured the cooperation of the People of Shudraq in the great eastern forest, and stood at the head of a rebellion himself to plunge the Empire into turmoil.
 
-Thinking ahead to the future, it had hardly been desirable, yet it was a scheme by Chisha, who had gone so far as to stage something resembling high treason to drive him out of the imperial capital. He would not easily flip his hand and yield.
+Thinking ahead to the future, it had hardly been desirable, yet Chisha had gone so far as to stage something resembling high treason to drive him out of the imperial capital. Chisha could not easily reverse his position and yield.
 
 Therefore, Abel had played his moves to force Chisha to accept that both his actions and his expectations were futile.
 
-The inescapable end brought by the “Stargazer” was something Abel had been prepared for since long ago, ever since awakening to his station as a prince of Vollachia.
+The inescapable end brought by the Stargazer was something Abel had been prepared for since long ago, ever since awakening to his station as a prince of Vollachia.
 
-At the foretold hour of fate, the reigning Emperor of Vollachia seated upon the throne of the Empire would die, and with that death as its trigger, the “Great Disaster” bringing ruin would begin.
+At the hour foretold by the heavenly command, the reigning Emperor of Vollachia seated upon the throne of the Empire would die, and with that death as its trigger, the Great Disaster bringing ruin would begin.
 
 He had not been named directly.
 
@@ -26,9 +26,9 @@ Pouring in every last ounce of ability and potential he possessed, Vincent Abell
 
 That had been the plan upon which Vincent Vollachia—upon which Abel—had staked his entire life.
 
-Reviving the system of the “Nine Divine Generals,” whom everyone would revere as objects of faith in a Vollachia Empire where the strong were honored, and placing the unmistakable strongest at their very pinnacle.
+Reviving the system of the Nine Divine Generals, whom everyone would revere as objects of faith in a Vollachia Empire where the strong were honored, and placing the unmistakable strongest at their very pinnacle.
 
-Bending the way of an Empire where senseless lawlessness ran rampant, and guiding its people to lose their resistance to ordered force.
+Bending the way of an Empire where senseless lawlessness ran rampant, and guiding its people to lose their resistance to ordered violence.
 
 Leaving behind every possible avenue for maintaining the Vollachia Empire after he was gone.
 
@@ -40,9 +40,9 @@ Collapsed helplessly face-down, the body continued spilling vast quantities of b
 
 Black hair and black eyes—that face, which had felt burning anger at its own lack of strength and knowledge every time he looked in a mirror, drained of all color as its unseeing expression steeped in blood.
 
-The living form wrought by the “ability” Chisha claimed to have acquired when he neared death and lost his color did not revert to its original appearance even after his life ran out.
+The living form wrought by the *Art* Chisha claimed to have acquired when he neared death and lost his color did not revert to its original appearance even after his life ran out.
 
-Never again would he see that original form, nor hear that unyielding tongue strike his eardrums.
+Never again would he see that original form, nor hear that smart mouth strike his eardrums.
 
 Never again.
 
@@ -52,25 +52,25 @@ A question that ought never to be asked slipped from his lips.
 
 The one who could have answered that question would never open his mouth again. Even so, the lips that had always avoided doing what they knew to be meaningless let those words slip.
 
-Abel had easily imagined that once Chisha learned of the prophecy of the “Great Disaster” and its condition, he would try to overturn it.
+Abel had easily imagined that once Chisha learned of the prophecy of the Great Disaster and its condition, he would try to overturn it.
 
 Abel had searched for a way beforehand, told him there was no move to play, and believed he had made him accept it. And when Chisha staged a rebellion because he still refused to accept it, Abel had thrust the reality before him that even that was futile.
 
-By coming face-to-face in the throne room like this, he ought to have proven that there was no way to sidestep the “Great Disaster.”
+By coming face-to-face in the throne room like this, he ought to have proven that there was no way to sidestep the Great Disaster.
 
 He had trained Chisha in order to entrust the Empire to him after his own death. Molding him into an existence who thought the exact same way he did and reached the exact same conclusions, so that he could serve as Vincent Vollachia’s proxy.
 
 Therefore, if he was Vincent Vollachia, he ought to have conceded defeat gracefully.
 
-He ought to have conceded defeat, lowered his spear, put an end to this pointless war, returned the throne to Abel who had come back to accept his own death, and stood against the “Great Disaster” of ruin.
+He ought to have conceded defeat, lowered his spear, put an end to this pointless war, returned the throne to Abel who had come back to accept his own death, and stood against the Great Disaster of ruin.
 
 It had not turned out that way. It had been an absurd gamble.
 
-Even if he died as Vincent Vollachia in Abel’s place, if the “Great Disaster” did not recognize that death, it was an absurd gamble that would end as nothing more than a dog’s death.
+Even if he died as Vincent Vollachia in Abel’s place, if the Great Disaster did not recognize that death, it was an absurd gamble that would end as nothing more than a dog’s death.
 
 A death representing the ultimate extreme of the inefficiency Abel so despised.
 
-Even though Chisha Gold had known that better than anyone.
+Even though Chisha Gold should have known that.
 
 “Why?”
 
@@ -106,7 +106,7 @@ With a sound like bursting water, the white light shattered against the obstruct
 
 What had suddenly appeared like a wall right before Abel’s eyes was the right arm of Moguro Hagane, thrust straight into the throne room.
 
-Being the “Meteor” of the Crystal Palace itself, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.
+Being the *Meteor* of the Crystal Palace itself, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.
 
 However—
 
@@ -178,7 +178,7 @@ In other words, the enemy had not lined up numbers, but prepared a single master
 
 A powerhouse capable of creating the illusion of a whole troop attacking simultaneously from all directions—the memory of moments ago, when his thoughts had frozen from the numbness in his brain, resurfaced, and Abel raised his face.
 
-Both that style of fighting, and that voice which had been neither the answer nor the timbre he expected, rang a bell.
+Both that style of fighting and the words and voice he had heard—which were neither the answer nor the voice he had sought—rang a bell.
 
 And that was—
 
@@ -190,25 +190,25 @@ Across the sky Abel looked up at from inside that enclosed fist, an afterimage s
 
 Flight atop a flying dragon, and the acrobatic aerial maneuvers of the dragon rider handling it—no, there was no rider in the present Empire capable of gliding through midair at this speed.
 
-Truly worthy of being called “Extreme Flight,” that level of skill was the exclusive domain of the Empire’s strongest dragon rider.
+Truly worthy of being called *Extreme Flight*, that level of skill was the exclusive domain of the Empire’s strongest dragon rider.
 
-In a split second, white light scattered, the impact and the sound of Moguro’s massive frame cracking echoed out, and a stray shard grazed Abel’s cheek through the gap. Without letting the pain contort his expression, Abel saw him.
+In a split second, white light scattered, the impact and the sound of Moguro’s massive frame cracking echoed out, and a shot of sorts pierced that wall and grazed Abel’s cheek. Without letting the pain contort his expression, Abel saw him.
 
-Passing across the field of vision of the black eyes behind his *oni* mask was a dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.
+Passing across the field of vision of the black eyes behind his *oni mask* was a dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.
 
 Changed almost beyond recognition though his appearance was, Abel could never mistake him.
 
 “—Balleroy Temeglyph! Why are you alive?!”
 
-“I ain’t talkin’, mister *oni*-mask.”
+“I won’t be tellin’ you, sir in the oni mask.”
 
 Spun in a refined, handsome voice, the reply refused to give an answer while confirming his identity all the same.
 
 Vanishing from sight once more, the enemy cleaving the sky astride his flying dragon—Balleroy Temeglyph—was none other than the culprit who had sniped into the throne room through the wall of the Crystal Palace and shot through the false Emperor’s heart.
 
-Called the “Magic Bullet Marksman,” the man who had reigned at the pinnacle of all dragon riders.
+Called the Magic Bullet Marksman, the man who had reigned at the pinnacle of all dragon riders.
 
-Formerly “Nine” of the “Nine Divine Generals,” who during an internal rebellion in the Empire’s past—
+Formerly the Nine of the Nine Divine Generals, who during an internal rebellion in the Empire’s past—
 
 “Balleroy, dead. You, fake.”
 
@@ -220,7 +220,7 @@ Huge things were often assumed to be sluggish in their movements, yet that was a
 
 On top of having saved Abel from the magical sniping, he had blocked every single one of the enemy’s follow-up attacks thus far. Moguro’s movements were swift and unerring.
 
-“Fast. Nimble.”
+“Fast. Small.”
 
 Even with Moguro’s swiftness, however, pinning down Balleroy as he darted across the entire sky as his personal domain proved difficult.
 
@@ -228,7 +228,7 @@ Not only his speed, but a dragon rider’s ability to move omnidirectionally—u
 
 And on top of that, Balleroy was no ordinary dragon rider, but the very pinnacle of dragon riders.
 
-“Wrapping wind around himself, is he…!”
+“Wrapping wind around his dragon, is he…!”
 
 While Balleroy’s favored tactic was mobile sniping via magic, the strength of this man—a rare magic user in the Empire—was not limited to offense alone.
 
@@ -244,13 +244,13 @@ To kill a dragon rider, start with his flying dragon. The cause of Balleroy’s 
 
 Yet Balleroy had danced back into the fray—quite literally dancing across the sky alongside his beloved dragon.
 
-“The ‘Great Disaster’—”
+“The Great Disaster—”
 
-It was not as though visibly obvious widespread devastation had broken out yet.
+It was not as though damage clearly recognizable as such had appeared yet.
 
-However, now that Chisha had scattered his life as Vincent Vollachia, any phenomenon beyond human comprehension occurring afterward had to be suspected of a connection to the “Great Disaster.”
+However, now that Chisha had scattered his life as Vincent Vollachia, any phenomenon beyond human comprehension occurring afterward had to be suspected of a connection to the Great Disaster.
 
-Even so, the idea of Balleroy Temeglyph serving as the “Great Disaster” itself did not add up.
+Even so, the idea of Balleroy Temeglyph serving as the Great Disaster itself did not add up.
 
 Certainly, Balleroy stood at the pinnacle of dragon riders and had been one of the strongest powerhouses in the Empire.
 
@@ -274,9 +274,9 @@ Abel had witnessed a scene of part of a city being hurled through the air not lo
 
 Moguro’s feat, however, was pure brute force devoid of tricks, an unmistakable outrage of raw power.
 
-A spectacle revealing the out-of-scale might that made Moguro Hagane one of the “Nine Divine Generals.”
+A spectacle revealing the out-of-scale might that made Moguro Hagane one of the Nine Divine Generals.
 
-While Balleroy was certainly an out-of-scale powerhouse himself, Moguro and the other “Nine Divine Generals” stood on the exact same footing. Therefore, Balleroy alone could not possibly embody the “Great Disaster.”
+While Balleroy was certainly an out-of-scale powerhouse himself, Moguro and the other Nine Divine Generals stood on the exact same footing. Therefore, Balleroy alone could not possibly embody the Great Disaster.
 
 Of course, merely throwing a ripped-up chunk of city street would only end with the nimble Balleroy dodging it.
 
@@ -286,11 +286,11 @@ For that reason, Moguro took that thrown city block—a single colossal cannonba
 
 Slamming his left arm into it, he shattered it into countless pieces of grapeshot to block off the airborne Balleroy’s avenues of escape.
 
-Even the scattering pieces of shrapnel were each boulders and clumps of earth larger than a grown man. Sent flying by Moguro’s blow, a mere graze from any of them would be fatal to an ordinary person.
+Even the scattering pieces of shrapnel were each boulders and clumps of earth larger than a grown man. Sent flying by Moguro’s blow, a mere graze from any of them could be fatal to an ordinary person.
 
 Naturally, even for Balleroy, who had mastered the Flow Method, taking a hit would expose a fatal opening in midair. To avoid that:
 
-“Carillon!”
+“Kariyon!”
 
 A sharp voice cut through the howling gale, and the flying dragon darted as if threading its way through the raining hail of rock shrapnel.
 
@@ -306,7 +306,7 @@ Wrapping wind around his flying dragon, Balleroy accelerated, shattering obstruc
 
 Moguro rotated his drawn-back left arm, and a world-excavating blow swept across the sky of the imperial capital.
 
-Both of them members of the “Nine Divine Generals,” a showdown that had never come to pass while Balleroy was alive unfolded, the full might of both warriors intersecting high in the sky to decide the victor—
+Both of them members of the Nine Divine Generals, a showdown that had never come to pass while Balleroy was alive unfolded, the full might of both warriors intersecting high in the sky to decide the victor—
 
 —In that instant, faster than their intended collision, a deafening roar and shockwave blew the clouds of the imperial capital clean away.
 
@@ -320,7 +320,7 @@ Yet no matter how harsh the conditions grew for his slender frame, Abel never cl
 
 Moguro’s rotating left arm, which had been about to chew Balleroy to pieces, had taken a blindside hit right before unleashing its power, shattering at what would be the upper arm on a human body.
 
-Spinning violently, Moguro’s severed arm—as long and massive as a castle tower—tumbled through the sky. Gliding unhurriedly right beneath that wreckage, Balleroy survived the hail of shrapnel—no, escaped without breaking apart.
+Spinning violently, Moguro’s severed arm—as long and massive as a castle—tumbled through the sky. Gliding unhurriedly right beneath that wreckage, Balleroy survived the hail of shrapnel—no, escaped without breaking apart.
 
 And what had destroyed Moguro’s arm and rescued Balleroy from his predicament was—
 
@@ -332,13 +332,13 @@ To Abel as well, this interruption was unexpected. Yet it was something he ought
 
 If the opponent was Balleroy Temeglyph returned from death.
 
-*“You! Get away from the dragon’s darling—!!”*
+*“You! Get away from this dragon’s husband, miiind—!!”*
 
 Swiping dragon claws effortlessly tore through Moguro’s city-wall body, and a tail strike slammed home with a roar and demolished an entire section in a single blow, shaving away Moguro’s mass before their very eyes.
 
 With anticlimactic ease, yet that too was only natural. —The opponent was the strongest living creature in this world.
 
-“The ‘Cloud Dragon’ Mezoreia… and the one inside right now is Madelline Eschart!”
+“The Cloud Dragon Mezoreia… and the one inside right now is Madelline Eschart!”
 
 *“Aaaaaaaah—!”*
 
@@ -356,7 +356,7 @@ Looking over, behind the Crystal Palace—into the retaining wall of the reservo
 
 After a single beat, fissures spread outward from the point where the arm had pierced home, and reservoir water began seeping and pouring through the cracks. Gradually gathering momentum, it would before long collapse the entire retaining wall and surge into the imperial capital as a raging torrent.
 
-This very instant, evacuating the residents of the imperial capital, along with the Imperial soldiers and rebels engaged in the siege—
+This very instant, he had to organize the evacuation of the residents of the imperial capital, along with the Imperial soldiers and rebels engaged in the siege—
 
 “—Failure.”
 
@@ -408,17 +408,17 @@ Someone directly beneath the falling Abel had spread out layered sheets of cloth
 
 Digesting the fact that he had narrowly escaped death, Abel immediately rolled across the cloth and planted his feet on the ground at its edge. Dropping to one knee, he raised his face to see who had pulled it off—
 
-“—Well now, it has arrived—the hour of fate!”
+“—Well now, it has arrived—the hour of the heavenly command!”
 
 “————”
 
-“Whether it was Your Excellency or Your Excellency, in either case, the ‘Great Disaster’ is coming! Shall we not stand against the ‘Great Disaster’ together, you and I?!”
+“Whether it was Your Excellency or Your Excellency, in either case, the Great Disaster is coming! Shall we not stand against the Great Disaster together, you and I?!”
 
 Was the moment of his prophecy’s fulfillment truly that delightful to him?
 
-Spreading both arms with a voice and demeanor far too bright and out of place, with the crumbling city and the battle between the colossal Moguro and the “Cloud Dragon” behind him, the man—Ubilluk—laughed.
+Spreading both arms with a voice and demeanor far too bright and out of place, with the crumbling city and the battle between the colossal Moguro and the Cloud Dragon behind him, the man—Ubilluk—laughed.
 
-Celebrating the unmistakable moment of realization of the fate handed down to him as a “Stargazer.”
+Celebrating the unmistakable moment of fulfillment of the heavenly command handed down to him as a Stargazer.
 
 ***
 
@@ -434,7 +434,7 @@ Stepping closer, he saw a hole gaping through the chest of the face-down body; t
 
 Though no military officer, he could tell at a glance. Instant death. There could not even have been time to feel pain.
 
-“Considering what we have done, that might well be called a remarkably merciful end.”
+“Considering what you and this servant have done, that might well be called a remarkably merciful end.”
 
 From the moment he had raised the banner of revolt against Emperor Vincent Vollachia and staged a rebellion, Berstetz had been fully prepared never to die an easy death.
 
@@ -442,7 +442,7 @@ As his co-conspirator, Chisha too must have steeled himself with the exact same 
 
 Then again—
 
-“According to the ‘Stargazer,’ it seems you were looking at something altogether different from this humble one.”
+“According to the Stargazer, it seems you were looking at something altogether different from this servant.”
 
 It had been an unmistakable act of betrayal, yet Berstetz had no intention of blaming him for it.
 
@@ -466,9 +466,9 @@ Circumstantially, the idea that Moguro had killed Chisha made no sense.
 
 By station, Moguro ought to have been on the side of Chisha disguised as the Emperor; moreover, Chisha’s cause of death was a single strike piercing cleanly through his chest, and such a pinpoint attack ought to be impossible for Moguro’s massive frame.
 
-If there was a cause for concern, it was the strange parting words left behind by the “Stargazer”—Ubilluk—who had passed by Berstetz on his way toward the outside of the Crystal Palace.
+If there was a cause for concern, it was the strange parting words left behind by the Stargazer—Ubilluk—who had passed by Berstetz on his way toward the outside of the Crystal Palace.
 
-“The ‘Great Disaster,’ and the ruin it brings… Just what unknown crisis is befalling the Empire beyond this humble one’s knowledge?”
+“The Great Disaster, and the ruin it brings… Just what unknown crisis is befalling the Empire beyond this servant’s knowledge?”
 
 “—Oh myyy, were you not told? Then shall I be the one to tell youuu?”
 
@@ -490,14 +490,14 @@ Yet he could not do so. Partly because astonishment robbed him of his voice, yet
 
 Within this Vollachia Empire, the office of Chancellor held authority second only to the Emperor and the imperial family.
 
-While the First Generals hailed as the “Nine Divine Generals” could be called equals in rank, the crucial fact was that there was virtually no one within the nation’s borders against whom Berstetz, standing as Chancellor, could not utter words of rebuke.
+While the First Generals hailed as the Nine Divine Generals could be called equals in rank, the crucial fact was that there was virtually no one within the nation’s borders against whom Berstetz, standing as Chancellor, could not utter words of rebuke.
 
 And yet, Berstetz could not rebuke the figure before him.
 
 Because—
 
-“How tenacious of you to still be alive, Berstetz. —Say, which one won the ‘Imperial Selection Ceremony’? Brother Vincent? Or was it Priska, I wonder?”
+“How tenacious of you to still be alive, Berstetz. —Say, which one won the Imperial Selection Ceremony? Brother Vincent? Or was it Priska, I wonder?”
 
-Cracking her pale, bloodless, beautiful face into a smile, the one who spoke those words was a royal of Vollachia.
+As cracks spread across her pale, beautiful face, the one who spoke those words was a royal of Vollachia.
 
-The master whom Berstetz Fondalfon had once served, the imperial princess who had died in defeat during the “Imperial Selection Ceremony”—Lamia Godwin—sat leisurely with her legs crossed upon the throne.
+The master whom Berstetz Fondalfon had once served, the imperial princess who was supposed to have died in defeat during the Imperial Selection Ceremony—Lamia Godwin—sat leisurely with her legs crossed upon the throne.

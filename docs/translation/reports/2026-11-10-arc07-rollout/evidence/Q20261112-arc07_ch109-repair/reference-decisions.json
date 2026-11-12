@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    {
+      "id": "Q109-P001",
+      "decision": "approved_scope_extension",
+      "basis": "Repairer and separate complete-source reviewer support heavenly command in chapter 109 Stargazer command/fulfillment discussion, extending existing chapter 57 scope. Reviewed bytes already match.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    },
+    {
+      "id": "Q109-VP001",
+      "decision": "approved_scope_extension",
+      "basis": "Repairer and separate complete-source reviewer support heavenly command in chapter 109 Stargazer command/fulfillment discussion, extending existing chapter 57 scope. Reviewed bytes already match.",
+      "glossary": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true,
+      "candidate_changed": false,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}
