@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "worker": "q105_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "provider_reported_model": null,
+    "provider_reported_effort": null,
+    "telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch105_jp.md",
+    "sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch105-repair/draft.md",
+    "sha256": "be06592f58f504af5bf301259eeb5058b837db50eff22a17a4a3aae78c00128c",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md",
+    "sha256": "d6259f1cc47e71fe897e1c42f3d660c765d8168e4402519eed21774ac23e2486"
+  },
+  "frozen_hashes": {
+    "source_sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70",
+    "reference_sha256": "fba87c86ca2e3b62ec9bdb4d588c01348bfebd61eec1e74f9c631d9b53abfd2b",
+    "profile_sha256": {
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_metadata_sha256": "e709b3049c4632bd567c49bc642aedc69611ded7f2095f8437422d73e7f0bbdf",
+    "unread_writer_profile_sha256_from_run_metadata": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "verification": "Source, reference packet and both read profiles match run.json. Writer profile was not opened; its hash is metadata only."
+  },
+  "coverage": {
+    "read_order": "Complete English first, then complete Japanese comparison; all reads bounded with no truncation.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch105-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          380
+        ],
+        [
+          381,
+          571
+        ]
+      ],
+      "total_lines": 571,
+      "nonempty_blocks": 286,
+      "body_paragraphs": 283,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          257,
+          529
+        ]
+      },
+      "wordless_beats": {
+        "count": 3,
+        "locations": [
+          {
+            "line": 187,
+            "dash_count": 4
+          },
+          {
+            "line": 391,
+            "dash_count": 4
+          },
+          {
+            "line": 547,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch105_jp.md",
+      "ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          380
+        ],
+        [
+          381,
+          571
+        ]
+      ],
+      "total_lines": 571,
+      "nonempty_blocks": 286,
+      "body_paragraphs": 283,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          257,
+          529
+        ]
+      },
+      "wordless_beats": {
+        "count": 3,
+        "locations": [
+          {
+            "line": 187,
+            "dash_count": 4
+          },
+          {
+            "line": 391,
+            "dash_count": 4
+          },
+          {
+            "line": 547,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "total_lines": 571,
+      "nonempty_blocks": 286,
+      "body_paragraphs": 283,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          257,
+          529
+        ]
+      },
+      "wordless_beats": {
+        "count": 3,
+        "locations": [
+          {
+            "line": 187,
+            "dash_count": 4
+          },
+          {
+            "line": 391,
+            "dash_count": 4
+          },
+          {
+            "line": 547,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "changed_passage_recheck": {
+      "source_lines": [
+        1,
+        21,
+        25,
+        103,
+        125,
+        139,
+        155,
+        227,
+        241,
+        277,
+        299,
+        327,
+        343,
+        405,
+        489,
+        507,
+        517,
+        561
+      ],
+      "completed": true,
+      "normalization_changed_bytes": false
+    }
+  },
+  "findings": [
+    {
+      "id": "Q105-R001",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:1",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:1",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:1",
+      "before": "# Chapter 105 — “Chaos at the Apexes (Part 2)”",
+      "after": "# Chapter 105 — Chaos at the Apexes (Middle Part)",
+      "reason": "中編 is the middle installment; remove extraneous title quotation marks to follow the output heading profile.",
+      "resolution": "corrected"
+    },
+    {
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:21",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:21",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:21",
+      "before": "Keeping his gaze fixed straight ahead, his awareness was directed not at the unmistakable enemy before him, but at the man standing beside him—his personal “enemy.”",
+      "after": "Keeping his gaze fixed straight ahead, his awareness was directed not at the unmistakable enemy before him, but at the man standing beside him—his personal *enemy*.",
+      "reason": "Render the conceptual bracketed personal enemy as italics under the output profile.",
+      "resolution": "corrected",
+      "id": "Q105-R002"
+    },
+    {
+      "id": "Q105-R003",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:25",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:25",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:25",
+      "before": "“Talk about ‘Kagrikon shelving his own sins.’ Don’t you go preachin’ to me about what makes sense. You’re the one who pulled senseless crap way before I ever did.”",
+      "after": "“Talk about *Kagrikon shelving his own sins*. Don’t you go preachin’ to me about what makes sense. You’re the one who pulled senseless crap way before I ever did.”",
+      "reason": "Preserve the bracketed invented proverb as conceptual italics; retain its existing source-compatible spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R004",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:103",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:103",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:103",
+      "before": "“Kakakakka! Is that right, is that right! —Well then, can’t be helped, y’know.”",
+      "after": "“Ka-ka-kakka! Is that right, is that right! —Well then, can’t be helped, y’know.”",
+      "reason": "Apply the supplied canonical spelling for Olbart’s source-marked laugh.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R005",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:125",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:125",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:125",
+      "before": "Called a “*sai*,” it was an obscure weapon said to be used in the western nation of Kararagi, and it was the first time Garfiel had ever laid eyes on one.",
+      "after": "Called a *sai*, it was an obscure weapon said to be used in the western nation of Kararagi, and it was the first time Garfiel had ever laid eyes on one.",
+      "reason": "The weapon term is conceptual rather than a proper title; use italics without added quote marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R006",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:139",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:139",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:139",
+      "before": "Right before the mighty arm could slam home, however, Olbart twisted his body with eerily deft footwork, springing diagonally downward using only the tip of his toe hooked against Roswaal’s sai.",
+      "after": "Right before the mighty arm could slam home, however, Olbart twisted with eerily deft body movement, springing diagonally downward using only the tip of his toe hooked against Roswaal’s sai.",
+      "reason": "体捌き describes movement of the body, not specifically footwork during the airborne dodge.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R007",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:155",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:155",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:155",
+      "before": "“A throwing blade he tossed backhanded into your blind spot the instant he disengaged. It is a minor trick of putting spin on the blade to make it curve, yet shinobi are a treasure trove of techniques of this sort. Much less when the opponent stands at the very pinnacle of that path.”",
+      "after": "“A throwing blade he tossed backhanded into your blind spot the instant he disengaged. It is a minor trick of putting spin on the blade to make it curve, yet shinobi are a treasure trove of techniques of this sort. Especially when the opponent stands at the very pinnacle of that path.”",
+      "reason": "ましてや strengthens the warning; “much less” reverses its logical direction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R008",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:227",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:227",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:227",
+      "before": "“Kakakakka! Running away in the face of the enemy and abandoning a fight are the lowest kind of disgrace, worse than dying a dog’s death. Besides, y’know…”",
+      "after": "“Ka-ka-kakka! Running away in the face of the enemy and abandoning a fight are the lowest kind of disgrace, worse than dying a dog’s death. Besides, y’know…”",
+      "reason": "Apply the supplied canonical spelling for Olbart’s source-marked laugh.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R009",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:241",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:241",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:241",
+      "before": "“—Under your legs.”",
+      "after": "“—Between your legs.”",
+      "reason": "股下 locates the emerging attack between Garfiel’s legs, rather than vaguely underneath them.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R010",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:277",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:277",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:277",
+      "before": "Rocking atop the back of a bright red Gusteko steed—a Gale Horse—Subaru glared straight ahead in frustration.",
+      "after": "Rocking atop the back of a bright red Gale Horse, Subaru glared straight ahead in frustration.",
+      "reason": "疾風馬 supplies the mount type but no Gusteko origin; remove the unsupported geographical claim.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R011",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:299",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:299",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:299",
+      "before": "It robbed the opponents of their vision and shaved away their fighting strength—no, it went far beyond that. What the soldiers with clouds over their heads were robbed of was not their eyesight, but their very will and ability to fight.",
+      "after": "It robbed the opponents of their vision and shaved away their fighting strength—no, it went far beyond that. What the soldiers with clouds over their heads were robbed of was not their eyesight, but their very ability to fight.",
+      "reason": "戦う力そのもの does not separately state that the soldiers lose their will.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R012",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:327",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:327",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:327",
+      "before": "“In my official capacity, I do not make the decisions. I merely present the conceivable merits and demerits. —Entering the imperial capital and reaching the Crystal Palace will hasten the conclusion. Circling around to reinforce the other apexes will reduce casualties among friend and foe alike through our strength. That is all.”",
+      "after": "“This officer does not make the decisions. I merely present the conceivable merits and demerits. —Entering the imperial capital and reaching the Crystal Palace will hasten the conclusion. Circling around to reinforce the other apexes will reduce casualties among friend and foe alike through the strength of this officer and his comrades. That is all.”",
+      "reason": "Both 本職 occurrences are marked self-designations, governed by the frozen “this officer” reference; they are not an adverbial claim of official capacity.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R013",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:343",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:343",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:343",
+      "before": "“—In my official capacity, I understand.”",
+      "after": "“—This officer understands.”",
+      "reason": "Preserve 本職 as the marked military self-designation “this officer.”",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R014",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:405",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:405",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:405",
+      "before": "Even though she rarely showed much camaraderie, she was fully aware of herself as a member of the Pleiades Battalion. Otherwise, she could never have received the boost of their “All-for-One Solidarity Power.”",
+      "after": "Even though she rarely showed much camaraderie, she was fully aware of herself as a member of the Pleiades Battalion. Otherwise, she could never have received the boost of their *All-for-One Solidarity Power*.",
+      "reason": "Render the bracketed conceptual label in italics under the output profile; retain the established draft wording pending reference reconciliation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R015",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:489",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:489",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:489",
+      "before": "“In my official capacity, I merely fulfill my duty. You do the same.”",
+      "after": "“This officer merely fulfills his duty. You do the same.”",
+      "reason": "Preserve 本職 as the marked military self-designation “this officer.”",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R016",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:507",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:507",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:507",
+      "before": "Had the person in question heard that, he might have countered that he could hardly be held responsible for the construction of a city built hundreds of years ago, though that was beside the point.",
+      "after": "Had the person in question heard that, he might have countered that he could hardly be held responsible for the construction of a city built hundreds of years ago, though such an exchange was impossible.",
+      "reason": "それも無理な話 denies the feasibility of the imagined exchange, rather than dismissing it as irrelevant.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R017",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:517",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:517",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:517",
+      "before": "“Uah-uh! Ah-uh, aah, uuh!”",
+      "after": "“Uah-uh! Ah-uh, ah-ah, uuh!”",
+      "reason": "ああ is two short あ groups; the frozen compositional table yields ah-ah, whereas aah denotes the absent あー group.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q105-R018",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:561",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/draft.md:561",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:561",
+      "before": "Modeled after the “Oni Clan” created to slay the most terrifying existence in this world, that mask caused onlookers to avert their eyes in awe from the truth hidden behind it.",
+      "after": "Modeled after the *Oni Clan* created to slay the most terrifying existence in this world, that mask caused onlookers to avert their eyes in awe from the truth hidden behind it.",
+      "reason": "Preserve conceptual bracket formatting as italics rather than added quotation marks.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q105-P001",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch105_jp.md:25",
+        "raws_jp/arc_7/arc07_ch105_jp.md:87",
+        "raws_jp/arc_7/arc07_ch105_jp.md:91"
+      ],
+      "proposal": "Record カグリコン → Kagrikon; シャスケ → Shasuke; ライゾウ → Raizou as retained source-compatible spellings, with no externally verified Latin spelling claimed. Preserve that Shasuke and Raizou are named as brothers here; do not invent identities.",
+      "evidence": "The frozen packet has no entries for these names. Targeted references.py lookup returned no records. Candidate retains the input spellings.",
+      "blocking": false
+    },
+    {
+      "id": "Q105-P002",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch105_jp.md:405"
+      ],
+      "proposal": "Reconcile 一致団結パワー as All-for-One Solidarity Power, the retained draft rendering, for consistent recurrence; conceptual italics.",
+      "evidence": "The phrase names the battalion solidarity-based enhancement in this paragraph; no matching record was returned by the targeted lookup. No shared file was edited.",
+      "blocking": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch105-repair --normalize",
+    "invocations": 2,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "final_result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied stage1 to temporary reviewed.md for each check; synchronized final normalized bytes back to stage1; removed reviewed.md. Draft was never normalized.",
+    "normalization_changed_bytes": false
+  },
+  "verification_scope": {
+    "draft_byte_identical_to_precheck_baseline": true,
+    "source_and_read_frozen_files_unchanged": true,
+    "paragraph_and_scene_positions_preserved": true,
+    "wordless_beats_unchanged": true,
+    "all_edited_passages_rechecked_against_source": true,
+    "acceptance_performed": false,
+    "commits_created": false
+  },
+  "limitations": [
+    "This is the repairer’s complete-source comparison; the separate fresh review of these exact candidate bytes remains pending.",
+    "Mechanical check reports no semantic accuracy measurement.",
+    "Latin spellings proposed for unindexed names are retained source-compatible forms, not externally established canonical spellings.",
+    "No original writer/reviewer identity or writer/reviewer attestation was inferred."
+  ]
+}

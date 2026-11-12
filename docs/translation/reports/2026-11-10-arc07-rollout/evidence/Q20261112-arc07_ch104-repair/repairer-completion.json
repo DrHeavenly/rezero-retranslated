@@ -1,0 +1,644 @@
+{
+  "schema": 1,
+  "worker": "q104_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "telemetry": null,
+    "actual_token_usage": null,
+    "actual_cost": null
+  },
+  "artifacts": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch104_jp.md",
+      "sha256": "b1c586900c0f6b2c6d3f9b7a81c29d794d9686eaea7d8a89aa165b5bfc86963d"
+    },
+    "input": {
+      "path": "translations/work/Q20261112-arc07_ch104-repair/draft.md",
+      "sha256": "623a229be547cdb535d395c58e5e09cf8adf67f01d26311dffb4e1b43d986420"
+    },
+    "output": {
+      "path": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md",
+      "sha256": "7bab15dfacec6a957afc4649566c8a456caa502394bbe84cf329e5742a27ceaa"
+    }
+  },
+  "frozen_inputs": {
+    "source_sha256": "b1c586900c0f6b2c6d3f9b7a81c29d794d9686eaea7d8a89aa165b5bfc86963d",
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch104-repair/references.md",
+      "sha256": "7826276bd5e46840a6f9a0a652e2e389c60d0311b34fda37ff7bdc3c150b6eef",
+      "matches_run": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch104-repair/profiles/01_translating.md",
+        "declared_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "verified_sha256": null
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch104-repair/profiles/02_revising.md",
+        "declared_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "verified_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch104-repair/profiles/output.md",
+        "declared_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "verified_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch104-repair/run.json",
+      "sha256": "e4d0df6d519f6fbb5ead2fce6297d9d354a08f64ab91dcdc2c44ae7cf18a3e5c"
+    }
+  },
+  "coverage": {
+    "order": "Complete English first; complete Japanese comparison second; changed passages rechecked after candidate edits and normalization.",
+    "english_input": {
+      "read_ranges_inclusive": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          389
+        ]
+      ],
+      "all_lines_read": true,
+      "total_lines": 389,
+      "nonblank_lines": 195,
+      "body_paragraphs_including_wordless_beats": 193,
+      "body_paragraphs_excluding_wordless_beats": 188,
+      "scene_dividers": {
+        "count": 1,
+        "lines": [
+          185
+        ]
+      },
+      "wordless_beats": {
+        "count": 5,
+        "locations": [
+          {
+            "line": 71,
+            "dash_count": 4
+          },
+          {
+            "line": 87,
+            "dash_count": 4
+          },
+          {
+            "line": 117,
+            "dash_count": 4
+          },
+          {
+            "line": 163,
+            "dash_count": 4
+          },
+          {
+            "line": 211,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "japanese_source": {
+      "read_ranges_inclusive": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          389
+        ]
+      ],
+      "all_lines_compared": true,
+      "total_lines": 389,
+      "nonblank_lines": 195,
+      "body_paragraphs_including_wordless_beats": 193,
+      "body_paragraphs_excluding_wordless_beats": 188,
+      "scene_dividers": {
+        "count": 1,
+        "lines": [
+          185
+        ]
+      },
+      "wordless_beats": {
+        "count": 5,
+        "locations": [
+          {
+            "line": 71,
+            "dash_count": 4
+          },
+          {
+            "line": 87,
+            "dash_count": 4
+          },
+          {
+            "line": 117,
+            "dash_count": 4
+          },
+          {
+            "line": 163,
+            "dash_count": 4
+          },
+          {
+            "line": 211,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "total_lines": 389,
+      "nonblank_lines": 195,
+      "body_paragraphs_including_wordless_beats": 193,
+      "body_paragraphs_excluding_wordless_beats": 188,
+      "scene_dividers": {
+        "count": 1,
+        "lines": [
+          185
+        ]
+      },
+      "wordless_beats": {
+        "count": 5,
+        "locations": [
+          {
+            "line": 71,
+            "dash_count": 4
+          },
+          {
+            "line": 87,
+            "dash_count": 4
+          },
+          {
+            "line": 117,
+            "dash_count": 4
+          },
+          {
+            "line": 163,
+            "dash_count": 4
+          },
+          {
+            "line": 211,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "paragraph_mapping": "One source body paragraph per English body paragraph at identical line numbers; one scene divider at line 185; five four-dash wordless beats.",
+    "changed_passages_rechecked_against_source_lines": [
+      1,
+      3,
+      11,
+      17,
+      27,
+      29,
+      49,
+      57,
+      69,
+      75,
+      91,
+      97,
+      101,
+      103,
+      115,
+      121,
+      123,
+      145,
+      147,
+      157,
+      161,
+      189,
+      199,
+      209,
+      219,
+      221,
+      231,
+      237,
+      299,
+      311,
+      313,
+      353,
+      371
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q104-R001",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:1",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:1",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:1",
+      "before": "# Chapter 104 — “Chaos at the Apexes (Part 1)”",
+      "after": "# Chapter 104 — Chaos at the Apexes (Part 1)",
+      "reason": "Output profile requires the chapter title without the source title brackets rendered as quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R002",
+      "category": "voice",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:17",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:17",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:17",
+      "before": "“Oh my, no, no. That would be giving me far too much credit. I am reeeally not that grand an existence, I tell you.”",
+      "after": "“Oh my, no, no. That would be giving me far too much credit. Myself, I am reeeally not that grand an existence, I tell you.”",
+      "reason": "Restore the frozen reference’s marked carrier for Ubilluk’s ぼかぁ self-reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R003",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:29",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:29",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:29",
+      "before": "“Though it is an incorrigible nuisance.”",
+      "after": "“Regrettably, yes.”",
+      "reason": "度し難いことだがな concedes the acquaintance with distaste; the input fails to answer the question clearly.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R004",
+      "category": "reference",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:49",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:49",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:49",
+      "before": "With that fierce posture, the one who made the moniker of the “Scorching Lady” her own was Serina Dracroy—she stood here today precisely because she had burned away every last piece of insult and mockery ever flung her way.",
+      "after": "With that fierce posture, the one who made the moniker of the Scorching Lord her own was Serina Dracroy—she stood here today precisely because she had burned away every last piece of insult and mockery ever flung her way.",
+      "reason": "灼熱公 has the settled title Scorching Lord in the frozen packet.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R005",
+      "category": "voice",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:57",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:57",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:57",
+      "before": "“I reeeally do not wish for anything of the sort, you see. Having either of the two of you, or both of you, fall right here—and with me as the trigger, at that—would be waaay more than I could bear.”",
+      "after": "“Myself, I reeeally do not wish for anything of the sort, you see. Having either of the two of you, or both of you, fall right here—and with me as the trigger, at that—would be waaay more than I could bear.”",
+      "reason": "Restore the marked ぼかぁ self-reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R006",
+      "category": "voice",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:75",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:75",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:75",
+      "before": "“Necessary though it may be, watching from the sidelines made for a raaather fascinating and flavorful scene. Whoa, whoa, please do not make such a scary face. I am completely unarmed, you know.”",
+      "after": "“Necessary though it may be, watching from the sidelines made for a raaather fascinating and flavorful scene. Whoa, whoa, please do not make such a scary face. Myself, I am completely unarmed, you know.”",
+      "reason": "Restore the marked ぼかぁ self-reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R007",
+      "category": "voice",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:97",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:97",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:97",
+      "before": "“Oh, how cruel. You have deeply hurt my feelings. What do you think, sir?”",
+      "after": "“Oh, how cruel. Myself, I am deeply hurt. What do you think, sir?”",
+      "reason": "Restore the marked ぼかぁ self-reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R008",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:101",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:101",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:101",
+      "before": "Never changing toward anyone meant never knowing whose imperial wrath he might incur.",
+      "after": "Never changing toward anyone meant never knowing whose wrath he might incur.",
+      "reason": "誰の逆鱗 refers to anyone’s anger, not specifically imperial anger.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R009",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:103",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:103",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:103",
+      "before": "Stranger to tact or flexibility, Ubilluk had stepped on countless toes in this Vollachia Empire, provoking the anger of numerous people and at times having blades leveled at his throat.",
+      "after": "Stranger to tact or flexibility, Ubilluk had stepped on countless toes in this Vollachia Empire, provoking the anger of numerous people and at times having blades turned against him.",
+      "reason": "刃を向けられ supplies blades directed at him, not a particular bodily target.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R010",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:115",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:115",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:115",
+      "before": "Almost as if to declare that his life was placed under the protection of, and guaranteed by, the stars of which he spoke—the “Spectators” who mocked this entire world from above.",
+      "after": "Almost as if to declare that his life was placed under the protection of, and guaranteed by, the stars of which he spoke—the *Spectators* who mocked this entire world.",
+      "reason": "遍く specifies the extent of mockery, not a physical vantage point.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R011",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:147",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:147",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:147",
+      "before": "“—A painful truth to hear, is it nooot?”",
+      "after": "“—Words that sting, I suppooose?”",
+      "reason": "でーすかね expresses Ubilluk’s uncertainty about the reaction; the next lines explicitly deny his understanding.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R012",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:157",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:157",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:157",
+      "before": "“The time is near. That is why you came here on foot as well, no doubt.”",
+      "after": "“The time is near. That is why you came here as well, no doubt.”",
+      "reason": "足を運ぶ is the idiom for visiting, not an assertion that he walked.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R013",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:161",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:161",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:161",
+      "before": "“Spare me the drivel. I am not like you. Even if I make conjectures a second ahead, I do not hold blind conviction in them. —Though calling yours delusion might be more accurate.”",
+      "after": "“Spare me the drivel. I am not like you. Even if I make conjectures a second ahead, I do not claim certainty.—Though blind faith might be the more apt term for yours.”",
+      "reason": "確信 is certainty; 妄信 is blind faith, not delusion. Preserve Abel’s contrast between his inference and Ubilluk’s belief.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R014",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:189",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:189",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:189",
+      "before": "The fact that the thinly iced ground was slippery all over, that the temperature passing beyond cold into bitter subzero frost felt like it was slicing the skin, that the enemy was a formidable foe whose mere downward gaze froze one’s instincts—kicking aside every last one of those circumstances, he raced across the field at lightning speed.",
+      "after": "The fact that the thinly iced ground was slippery all over, that the temperature, past cold and approaching an extreme chill, felt like it was slicing the skin, that the enemy was a formidable foe whose mere downward gaze froze one’s instincts—kicking aside every last one of those circumstances, he raced across the field at lightning speed.",
+      "reason": "極寒に迫りつつある supplies an approaching extreme, without an explicit subzero measurement.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R015",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:219",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:219",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:219",
+      "before": "*“—Hk! The likes of you! Against a dragon! A match for a dragon!”*",
+      "after": "*“—Hk! The likes of you! This dragon’s! This dragon’s enemy!”*",
+      "reason": "竜の敵に is opposition/enmity, not a statement of equal fighting ability. Preserve the interrupted repeated 竜の and the packet’s dragon self-reference without adding a personal identity.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R016",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:231",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:231",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:231",
+      "before": "With a flurry of kicks so fast it looked as though he had sprouted half a dozen extra legs, he knocked Mezoreia crashing down to the ground below.",
+      "after": "With a flurry of kicks so fast it looked as though he had sprouted many extra legs, he knocked Mezoreia crashing down to the ground below.",
+      "reason": "何本も gives no count; remove the invented half-dozen.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R017",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:237",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:237",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:237",
+      "before": "Amid a tremendous roar and earth-shaking tremor, the snow-crusted ground was torn up and sent flying; buffeted by the freezing wind, Emilia braced herself to keep from being blown away by the sheer spectacle.",
+      "after": "Amid a tremendous roar and earth-shaking tremor, the snow-crusted ground was torn up and sent flying; buffeted by the freezing wind, Emilia struggled to keep from being overwhelmed by the sheer spectacle.",
+      "reason": "度肝を抜かれそうなのを堪える is resisting astonishment; the input adds a physical bracing action and wind-driven danger.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R018",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:299",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:299",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:299",
+      "before": "“Now this is quite a magnificent sight! Very nice, super cool! If I’m being honest, I only like holding suitably peerless famed swords or fiend swords in my hands, buuut…”",
+      "after": "“Now this is quite a magnificent sight! Very nice, super cool! If I’m being honest, I only like holding famed swords or fiend swords of a quality worthy of me in my hands, buuut…”",
+      "reason": "相応の優れた supplies appropriate excellence, not a claim of peerlessness.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R019",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:311",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:311",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:311",
+      "before": "“Rest assured! An inconvenience of that level can be compensated for with the Flow Method, so both I and the folks in the battalion are A-okay! Well, in my case getting caught up in the Boss’s thing throws off my rhythm, so I’m handling it raw, which makes it a fact that I’m extra special!”",
+      "after": "“Rest assured! An inconvenience of that level can be compensated for with the Flow Method, so both I and the folks in the battalion are A-okay! Well, in my case getting caught up in that thing of the Boss and the others throws off my rhythm, so I’m handling it raw, which makes it a fact that I’m extra special!”",
+      "reason": "ボスたち explicitly includes others; do not collapse it to the Boss alone.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R020",
+      "category": "source_accuracy",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:313",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:313",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:313",
+      "before": "“Spe-cial…”",
+      "after": "“Special…”",
+      "reason": "すぺしゃる is Emilia repeating the unfamiliar word; no syllabic break or stammer is marked.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R021",
+      "category": "voice",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:353",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:353",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:353",
+      "before": "*“Do not get cocky—!”*",
+      "after": "*“Do not get cocky, mind—!”*",
+      "reason": "Restore the source-marked っちゃ voice device specified by the reference packet without identifying the dragon’s speaker further.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R022",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:11",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:11",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:11",
+      "before": "Calling himself a “Stargazer” and accurately predicting one calamity after another befalling this Vollachia Empire, Ubilluk never let his own emotions waver in the slightest, no matter what events he foresaw.",
+      "after": "Calling himself a *Stargazer* and accurately predicting one calamity after another befalling this Vollachia Empire, Ubilluk never let his own emotions waver in the slightest, no matter what events he foresaw.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R023",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:27",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:27",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:27",
+      "before": "“That is a familiar face. That one is the ‘Stargazer’ who comes and goes from the Crystal Palace… one of the jesters His Excellency the Emperor keeps by his side, no doubt. Are you acquainted with him?”",
+      "after": "“That is a familiar face. That one is the *Stargazer* who comes and goes from the Crystal Palace… one of the jesters His Excellency the Emperor keeps by his side, no doubt. Are you acquainted with him?”",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R024",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:69",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:69",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:69",
+      "before": "“Pardon me, but I am speaking with this ‘Stargazer’ right now. Do not interrupt our conversation.”",
+      "after": "“Pardon me, but I am speaking with this *Stargazer* right now. Do not interrupt our conversation.”",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R025",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:91",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:91",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:91",
+      "before": "What filled her chest even more than anger was likely an inexplicable eeriness toward the entity known as Ubilluk—no, toward the creature known as a “Stargazer”—and a faint trace of unease.",
+      "after": "What filled her chest even more than anger was likely an inexplicable eeriness toward the entity known as Ubilluk—no, toward the creature known as a *Stargazer*—and a faint trace of unease.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R026",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:115",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:115",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:115",
+      "before": "Almost as if to declare that his life was placed under the protection of, and guaranteed by, the stars of which he spoke—the “Spectators” who mocked this entire world from above.",
+      "after": "Almost as if to declare that his life was placed under the protection of, and guaranteed by, the stars of which he spoke—the *Spectators* who mocked this entire world.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R027",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:121",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:121",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:121",
+      "before": "Abel’s personal thoughts regarding Ubilluk and other “Stargazers” were a trivial matter. What mattered was that Ubilluk had appeared before Abel’s eyes like this.",
+      "after": "Abel’s personal thoughts regarding Ubilluk and other *Stargazers* were a trivial matter. What mattered was that Ubilluk had appeared before Abel’s eyes like this.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R028",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:123",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:123",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:123",
+      "before": "The reason this jester, who tangled the “stars” into every conceivable situation, had appeared before Abel was—",
+      "after": "The reason this jester, who tangled the *stars* into every conceivable situation, had appeared before Abel was—",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R029",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:209",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:209",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:209",
+      "before": "Just as though she were witnessing the very “grand stage” that the boy had so proudly spoken of.",
+      "after": "Just as though she were witnessing the very *grand stage* that the boy had so proudly spoken of.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R030",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:221",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:221",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:221",
+      "before": "Flapping its wings in midair, the “Cloud Dragon” swung its claws and tail around wildly in every direction.",
+      "after": "Flapping its wings in midair, the Cloud Dragon swung its claws and tail around wildly in every direction.",
+      "reason": "Apply the output profile to source-bracketed titles (roman Title Case) and conceptual labels (italics).",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R031",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:199",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:199",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:199",
+      "before": "Leaving an afterimage behind as his smile blurred, in the very next instant the underside of his *zori* slammed into the side of the “Cloud Dragon’s” face.",
+      "after": "Leaving an afterimage behind as his smile blurred, in the very next instant the underside of his *zori* slammed into the side of the Cloud Dragon’s face.",
+      "reason": "Render the source-bracketed Cloud Dragon title in roman Title Case without quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R032",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:371",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:371",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:371",
+      "before": "Piercing scales with brisk, ringing notes and knocking the dragon left and right, the sword dance stole the “Cloud Dragon’s” eyes, stole its freedom, and stole its chance to counterattack.",
+      "after": "Piercing scales with brisk, ringing notes and knocking the dragon left and right, the sword dance stole the Cloud Dragon’s eyes, stole its freedom, and stole its chance to counterattack.",
+      "reason": "Render the source-bracketed Cloud Dragon title in roman Title Case without quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R033",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:3",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:3",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:3",
+      "before": "—At the sound of the “Great Disaster,” Abel narrowed his black eyes behind his *oni* mask.",
+      "after": "—At the sound of the Great Disaster, Abel narrowed his black eyes behind his *oni* mask.",
+      "reason": "Render the source-bracketed named Great Disaster in roman Title Case.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q104-R034",
+      "category": "output_profile",
+      "source_location": "raws_jp/arc_7/arc07_ch104_jp.md:145",
+      "input_location": "translations/work/Q20261112-arc07_ch104-repair/draft.md:145",
+      "output_location": "translations/work/Q20261112-arc07_ch104-repair/repair-stage1.md:145",
+      "before": "“You would not understand, ‘Stargazer.’ Not you, who have never once climbed onto the stage.”",
+      "after": "“You would not understand, *Stargazer*. Not you, who have never once climbed onto the stage.”",
+      "reason": "Render the source-bracketed conceptual Stargazer label in italics.",
+      "resolution": "corrected"
+    }
+  ],
+  "findings_evidence_note": "Before and after contain the complete immutable-input and final-output paragraph, respectively. Multiple findings on one paragraph share this evidence.",
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch104-repair --normalize",
+    "executions": 2,
+    "exit_code_each": [
+      0,
+      0
+    ],
+    "result_each": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "candidate_staging": "Copied repair-stage1.md bytes to temporary reviewed.md; checked with --normalize; synchronized resulting bytes back to repair-stage1.md; removed reviewed.md. Repeated after subsequent edits.",
+    "normalization_changed_bytes_each": [
+      false,
+      false
+    ]
+  },
+  "verification": {
+    "draft_byte_identical": true,
+    "draft_before_sha256": "623a229be547cdb535d395c58e5e09cf8adf67f01d26311dffb4e1b43d986420",
+    "draft_after_sha256": "623a229be547cdb535d395c58e5e09cf8adf67f01d26311dffb4e1b43d986420",
+    "frozen_read_inputs_unchanged": true,
+    "source_hash_matches_run": true,
+    "structure_matches": true,
+    "changed_body_paragraph_count": 32,
+    "changed_line_count": 33,
+    "temporary_reviewed_removed": true,
+    "scope": "Source comparison and local repair only; no acceptance, shared reference edits, final-file writes, commits, or worker identity attestations."
+  },
+  "limitations": [
+    "This is the source repairer’s comparison; the requested independent fresh review remains for a separate reviewer.",
+    "The mechanical command returned an empty checks list and does not measure semantic accuracy.",
+    "01_translating.md was not read under the assigned read scope; its profile hash above is declared by frozen run.json and not independently verified.",
+    "No runtime token, cost, or provider telemetry was available."
+  ]
+}

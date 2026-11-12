@@ -1,10 +1,10 @@
-# Chapter 106 — “Chaos at the Apexes (Part 3)”
+# Chapter 106 — Chaos at the Apexes (Final Part)
 
 When Berstetz Fondalfon noticed the anomaly and returned to the throne room, the doors to that most sacred chamber in the Crystal Palace were shut tight.
 
-Here, “shut” did not signify the mere opening and closing of a door.
+Here, *shut* did not signify the mere opening and closing of a door.
 
-In this case, “shut” literally meant the complete isolation of the doors from the outside world—an expression of the palace master’s intent never to allow any outsider to set foot inside.
+In this case, *shut* literally meant the complete isolation of the doors from the outside world—an expression of the palace master’s intent never to allow any outsider to set foot inside.
 
 However—
 
@@ -12,11 +12,11 @@ However—
 
 At the jester-like attitude of the gentle-featured man standing with both arms spread before the closed doors, Berstetz narrowed his thread-thin eyes to an even more extreme slit and halted in his tracks.
 
-The man standing there with a faint smile on his face was a kind of exception permitted to come and go from the Crystal Palace by virtue of his nature as a “Stargazer,” an unforeseen entity who had secured a position without declaring himself either friend or foe.
+The man standing there with a faint smile on his face was a kind of exception permitted to come and go from the Crystal Palace by virtue of his nature as a Stargazer, an unforeseen entity who had secured a position without declaring himself either friend or foe.
 
 “Ubilluk-dono, inside the throne room…”
 
-“I am not a mean-spirited person, so I shall tell you the truth. His Excellency the Emperor is inside. Both the real article and the impostor have come together, having themselves a nice, long face-to-face meeting, you see.”
+“Myself, I am not a mean-spirited person, so I shall tell you the truth. His Excellency the Emperor is inside. Both the real article and the impostor have come together, having themselves a nice, long face-to-face meeting, you see.”
 
 “…I find that difficult to comprehend.”
 
@@ -24,7 +24,7 @@ Though it was an answer he could have guessed, hearing it actually spoken aloud 
 
 Just as his words “difficult to comprehend” indicated, it was unmistakably a situation hard to accept at face value. At Berstetz’s reaction, Ubilluk tilted his head with a “Difficult to comprehend?”
 
-“What is so hard to accept? Is it the method by which I brought the real His Excellency here? If so, I was simply guided by the whispers of the stars…”
+“What is so hard to accept? Is it the method by which I brought the real His Excellency here? If so, myself, I was simply guided by the whispers of the stars…”
 
 “Even upon a battlefield, you can choose and walk a path where neither arrows nor projectiles fall. Even if soldiers are hacking at each other right beside you, you can tread through places untouched not only by their sword strokes, but even by a single spray of blood—was it not?”
 
@@ -42,11 +42,11 @@ And precisely because that power was useful, neither the real Vincent Vollachia 
 
 All of it was—
 
-“As a guide for preventing the ‘Great Disaster’ that will one day come.”
+“As a guide for preventing the Great Disaster that will one day come.”
 
 “Oh my, not out of appreciation for my charming personality?”
 
-“Anyone summoned up to the Crystal Palace out of appreciation for their humanity would begin and end with First General Goz. All others are there because their abilities have been recognized. This humble one is no exception.”
+“Anyone summoned up to the Crystal Palace out of appreciation for their humanity would begin and end with First General Goz. All others are there because their abilities have been recognized. This servant is no exception.”
 
 From the standpoint of running a state, personal attachment was nothing more than the buzzing of gnats to be ignored.
 
@@ -58,7 +58,7 @@ By that measure, Berstetz too was ultimately nothing more than a cog necessary a
 
 Whatever Ubilluk’s personal resolve might be, the role demanded of him ought not to deviate from that principle either.
 
-“Was it not precisely because you recognized that fact yourself that you overlooked the scheme between His Excellency currently seated upon the throne and this humble one?”
+“Was it not precisely because you recognized that fact yourself that you overlooked the scheme between His Excellency currently seated upon the throne and this servant?”
 
 “Could it be that you view my actions as a betrayal? Thaaat is a tough call. After all, in order to betray someone, you first have to be trusted by them. Did you trust me?”
 
@@ -70,19 +70,19 @@ Pressing a hand to his forehead, Ubilluk looked thoroughly amused even as he cla
 
 Until now, he had never found that particularly unpleasant, yet at this very moment, for the first time, he found it an eyesore.
 
-Now that the real Vincent Vollachia—whom he had written off as having relinquished his qualifications as Emperor upon being banished from the Crystal Palace—had been brought beyond these doors and dragged out onto a decisive stage.
+Now that the real Vincent Vollachia—whom he had written off as having relinquished his qualifications as Emperor upon being banished from the Crystal Palace—had been brought beyond these doors, dragging Berstetz into a decisive situation.
 
-“To answer one of your questions, Chancellor… I have not changed my stance, you know.”
+“To answer one of your questions, Chancellor… Myself, I have not changed my stance, you know.”
 
 “—Your stance, you say?”
 
 Berstetz pressed him as to whether he intended to claim to be friend or foe. Hearing that, Ubilluk clapped his hands together in front of his chest with a crisp pop of air.
 
-“Of course, as one who wishes to ward off the ‘Great Disaster’ and preserve the peace and survival of the Vollachia Empire.”
+“Of course, as one who wishes to ward off the Great Disaster and preserve the peace and survival of the Vollachia Empire.”
 
 “—And for that sake, you claim the confrontation beyond these doors is necessary.”
 
-“Yes, that is right, that is right. I am doing every last bit of it for that sake. —Every beat of this heart, every breath inflating and deflating my lungs, the flow of blood coursing up and down through my veins—everything.”
+“Yes, that is right, that is right. Myself, I am doing every last bit of it for that sake. —Every beat of this heart, every breath inflating and deflating my lungs, the flow of blood coursing up and down through my veins—everything.”
 
 “————”
 
@@ -104,7 +104,7 @@ And so—
 
 ***
 
-“A man light of both hip and tongue. A ‘Stargazer’ who entrusts his good faith to the sky is nothing to rely upon.”
+“A man quick to act and loose of tongue. A Stargazer who entrusts his good faith to the sky is nothing to rely upon.”
 
 “From the outset, I placed no expectations in that one’s loyalty. If one filled the ranks on the basis of loyalty alone, maintaining Vollachia down to the present day would have been impossible. Then again…”
 
@@ -114,7 +114,7 @@ And so—
 
 Treading the blood-red carpet with arms folded, Abel stared squarely at the man before his eyes and posed the question.
 
-By the time Abel had appeared in this chamber, whose hand he had borrowed to get here was beyond debate. Pushing his nature as a foreign element to the extreme and pouring his lifeblood into realizing the intentions of the “Spectators,” that man was peerless when it came to walking outside the game board.
+By the time Abel had appeared in this chamber, whose hand he had borrowed to get here was beyond debate. Pushing his nature as a foreign element to the extreme and pouring his lifeblood into realizing the intentions of the *spectator*, that man was peerless when it came to walking outside the game board.
 
 He was a kind of long-range piece. However, he was a piece that could not be pried from his post unless the right conditions were met.
 
@@ -140,7 +140,7 @@ A question that left no room for evasion and pierced straight to the core.
 
 “—Having joined hands with Berstetz and banished me, has your wish been fulfilled?”
 
-The question Abel spoke was the sort that would have driven anyone else who heard it into a fury.
+The question Abel spoke was the sort that would have driven some listeners into a fury.
 
 The banishment drama that had begun in a chamber of this Crystal Palace had already spread its shockwaves across the entire Empire, and even now, along the city walls ringing the imperial capital, Imperial soldiers and rebels were clashing and scattering their lives.
 
@@ -172,7 +172,7 @@ Murmuring those words, he closed both eyes. —Defying a lifelong habit since bi
 
 Abel never closed both eyes at the same time. Unless he kept one eye open at all times, it would be far too lacking in vigilance for an Emperor ruling an Empire where a single blink could cost him his life.
 
-For Abel, who through training and awareness kept one eye open and half his consciousness awake even while sleeping, the arrival of the darkness of closing both eyes at once was something he had not experienced in years.
+For Abel, who through training and awareness kept one eye open and half his consciousness awake even while sleeping, the arrival of the darkness of closing both eyes at once was something he had not experienced in far longer than a few years.
 
 Performing that act, and the very fact that he could perform it here, was what Abel made into his statement of intent.
 
@@ -190,7 +190,7 @@ The color of undisguised contempt toward the man wearing a face pretending to be
 
 Spoken to thus, the false Emperor warming the throne maintained his silence.
 
-Maintained it, indeed. Had what he protected with that silence been mere petty pride, there might still have been some salvation in it.
+Maintained it—guarded it, indeed. Had what he guarded with that silence been mere petty pride, there might still have been some salvation in it.
 
 “You drove me from the throne, disposed of Goz when he learned the truth, schemed to forestall and crush my measures after my escape, and even played a hand in the annihilation of the Demon City. The spreading sparks blazed across the entire land, and finally permitted boorish muddy boots to tread upon the imperial capital, the forbidden sanctuary untouched by the treasonous intent of rebels.”
 
@@ -198,7 +198,7 @@ Maintained it, indeed. Had what he protected with that silence been mere petty p
 
 “From the outset, had I not vacated the throne, the picture unfolding today never would have been drawn. As a result, the great conflagration you invited has scorched the Empire. However…”
 
-Cutting off his words there for a beat, Abel reached a hand up toward the *oni* mask covering his own face.
+Cutting off his words there for a beat, Abel reached a hand up toward the *oni mask* covering his own face.
 
 And then—
 
@@ -214,7 +214,7 @@ He was a sharp man. The intent behind Abel’s action and words must have been c
 
 Now that matters had come to this pass, he understood full well both his own disadvantage and the difficulty of bringing his plan to fruition. It was the moment when the surging tide of reason, against which no resistance could avail, washed away the schemes he had erected.
 
-So long as the obstacle they both stared down—the “Great Disaster” they both had to defy—was one and the same, that too stood to reason.
+So long as the obstacle they both stared down—the Great Disaster they both had to defy—was one and the same, that too stood to reason.
 
 Therefore—
 
@@ -242,7 +242,7 @@ The first time, he had been driven from the throne. And this second time—
 
 As if sliding into that one-beat opening, the false Emperor rose from the throne.
 
-Lifting his heavy frame, the difference in elevation that had already allowed him to look down from above widened ever so slightly once more. Yet that impression vanished in the blink of an eye, ceasing to matter at all.
+Rising at last, he widened ever so slightly the difference in elevation that had already allowed him to look down from above. Yet that impression vanished in the blink of an eye, ceasing to matter at all.
 
 Because—
 
@@ -278,7 +278,7 @@ Even so, she could not afford to be a cute little maiden who threw in the towel 
 
 “Fire—!!”
 
-Answering Ram’s stride as she glared at the horde, a line of brown-skinned shieldmaidens pushed the front line forward alongside her. Charging ahead fearless of the battlefield, the “People of Shudraq” readied their bows, nocked their arrows, and loosed a volley into the surging obstacle of stone blocks.
+Answering Ram’s stride as she glared at the horde, a line of brown-skinned shieldmaidens pushed the front line forward alongside her. Charging ahead fearless of the battlefield, the People of Shudraq readied their bows, nocked their arrows, and loosed a volley into the surging obstacle of stone blocks.
 
 Wrapping her own wind around each and every one of those arrows, Ram blew the problem apart by sheer force.
 
@@ -300,7 +300,7 @@ At once, the arrows that had fallen to the ground after destroying the stone dol
 
 Alternating incantations, rapid-fire casting of spells, and delicate manipulation of magic of the exact same school.
 
-In the Vollachia Empire, which had been left behind by the development of magic—and much less to the Shudraq, who held nothing but admiration and awe for honed martial prowess—the sheer abnormality of her feat went unrecognized.
+In the Vollachia Empire, which had been left behind by the development of magic, her abnormal skill went unrecognized—especially by the Shudraq, who held nothing but admiration and awe for honed martial prowess.
 
 Closing one’s eyes and threading a needle without using one’s hands. And threading ten or twenty needles with the exact same number of threads all at the same time, at that—it was a feat of divine skill.
 
@@ -308,19 +308,19 @@ Through Ram’s entry into the fray and the potency of her wind magic, the break
 
 Left behind thanks to Zikr Osman’s good faith and sentimentality, the female warriors ended up using their preserved strength to pulverize the fighting force meant to seal off the third apex.
 
-“Hah, how refreshing! Knocking the wind out of friend and foe alike!”
+“Ah, how refreshing! Taking friend and foe alike by surprise!”
 
 Racing across the battlefield as she shouted was Mizelda, gripping darkly gleaming daggers in her hands.
 
 Even with her lost leg replaced by a prosthetic, her unhesitating stride gave no hint of the missing limb. Sprinting across the very front line of the battlefield where allied arrows flew without mercy, swinging the blades gripped in both hands, Mizelda smashed the stone dolls apart like a storm, punching holes through their ranks.
 
-“Big Sister will dodge on her own! Do not stop your hands! Ride our fighting spirit upon Ram’s wind!”
+“Sister will dodge on her own! Do not stop your hands! Ride our fighting spirit upon Ram’s wind!”
 
 Wielding a bow herself and loosing three arrows in the time it took any other Shudraq to loose one, Taritta kept her eyes fixed on the back of her sister rampaging across the front line as she barked encouragement to her sisters-in-arms.
 
 Following her lead, as the arrows of the Shudraq dealt heavy blows to the horde of stone dolls, Zikr and his men—having picked back up the lives they had meant to throw away—charged in to break the enemy formation.
 
-“Outta the way, outta the way, outta the way! Don’t let a bunch of trash stone dolls tear up our battlefield!!”
+“Outta the way, outta the way, outta the way, outta the way! Quit tearin’ up the battlefield, you trash stone dolls!!”
 
 Barking a vulgar roar at the head of the charge was a man who wielded flowing, elegant swordsmanship completely at odds with his rough appearance. As the eyepatch-wearing man mowed down the stone dolls in clean sweeps, the battlefield was leveled in a single stroke.
 
@@ -330,7 +330,7 @@ However—
 
 “Scatter—!!”
 
-Astraddle the back of a Gale Horse with a beautiful coat, Zikr raised a shout, and the vanguard sprinting along the front line immediately dispersed. Right afterward, a “wall” plummeted from directly overhead into the center of where that group had been.
+Astraddle the back of a Gale Horse with a beautiful coat, Zikr raised a shout, and the vanguard sprinting along the front line immediately dispersed. Right afterward, a *wall* plummeted from directly overhead into the center of where that group had been.
 
 A thunderous roar and violent tremor engulfed the earth, a phenomenon that was without exaggeration like fighting a fortress itself—the threat of Moguro Hagane, fused with the city wall, did not wane no matter how many stone dolls they whittled down.
 
@@ -368,11 +368,11 @@ One was a cloud-wrapped dragon whose very existence stood isolated from ordinary
 
 The other was a blue-haired boy who looked and talked like a small child, yet darted across the battlefield with a style of fighting that put adults and even Emilia to shame.
 
-The clash between the “Cloud Dragon” Mezoreia and Cecilus Segmunt was already a passage straight out of legend.
+The clash between the Cloud Dragon Mezoreia and Cecilus Segmunt was already a passage straight out of legend.
 
 “Shwah!”
 
-Planting the soles of his completely ordinary *zori* against the wall of ice, Cecilus’s body sprinted through the air at an angle parallel to the ground.
+Planting the soles of his completely ordinary *zori* against the wall of ice, Cecilus sprinted through the air with his body parallel to the ground.
 
 Without holding on to anything, a person’s body would normally fall to the earth. Yet Cecilus ignored such common sense entirely, using the towering wall of ice as a foothold to close in on the dragon overhead.
 
@@ -382,7 +382,7 @@ Flapping its wings to open up distance, Mezoreia was toyed with by that mobility
 
 *“—Gyaaah!”*
 
-An un-dragon-like, agonized cry tore from the dragon, and a high-pitched ring announced to the surroundings the fate of the ice sword shattering against the dragon’s neck. Had the ice blade, hardened like iron, been shattered by the sheer toughness of the “Cloud Dragon’s” scales, or had the speed of Cecilus’s swing been the cause?
+An un-dragon-like, agonized cry tore from the dragon, and a high-pitched ring announced to the surroundings the fate of the ice sword shattering against the dragon’s neck. Had the ice blade, hardened like iron, been shattered by the sheer toughness of the Cloud Dragon’s scales, or had the speed of Cecilus’s swing been the cause?
 
 In either case, the shattered ice sword had finished its job, leaving Cecilus defenseless in midair—
 
@@ -400,7 +400,7 @@ Yanking out one after another of the countless ice weapons Emilia had created—
 
 From his back, his waist, and between his legs, the weapons he had scooped up while catching up to the skyward-fleeing Mezoreia were swung one after another by the airborne Cecilus’s hands, stripping away Mezoreia’s scales.
 
-Ice swords, axes, spears, and hammers raged furiously, their sheer intensity forcing the “Cloud Dragon” onto the defensive. Or rather, since it was failing to defend itself, even that phrasing might have been mistaken.
+Ice swords, axes, spears, and hammers raged furiously, their sheer intensity forcing the Cloud Dragon onto the defensive. Or rather, since it was failing to defend itself, even that phrasing might have been mistaken.
 
 “Amazing…”
 
@@ -422,7 +422,7 @@ If that Mezoreia were to die while she was fast asleep, into what kind of state 
 
 “Madelline, wake up! Come on, wake up!”
 
-They were in the middle of a war. Much less, Cecilus had saved Emilia’s life when she was in grave danger.
+They were in the middle of a war. What was more, Cecilus had saved Emilia’s life when she was in grave danger.
 
 She could not possibly say something so selfish to him as asking him to hold back, or begging him not to kill Mezoreia.
 
@@ -454,7 +454,7 @@ Just how unbearable a disgrace that would be, Emilia—who had neither wings nor
 
 Because she could never imagine Mezoreia keeping up on the ground with a Cecilus it could not even keep up with in the sky.
 
-*“—A dragon is!!”*
+*“—This dragon is!!”*
 
 In that instant, seeking to smash aside the humiliation looming before its eyes, Mezoreia’s low voice exploded.
 
@@ -522,7 +522,7 @@ In Emilia’s mind, things that flew through the sky came down to only three pos
 
 And then—
 
-*“—Impossible.”*
+*“—Impossible, mind.”*
 
 Murmuring that, Mezoreia flapped its wings.
 
@@ -552,13 +552,13 @@ In a dead straight line, Cecilus’s figure outpaced the dragon’s speed and cl
 
 No matter how fast Cecilus’s feet were or how far he could leap, once a dragon that had already been high in the sky pulled away, he could not erase that distance entirely.
 
-Alas, unable to catch up to the receding Mezoreia, Cecilus’s body lost its momentum at the very limit of his leap and flipped upside down in midair. Had the “Cloud Dragon” wheeled back around right then to target Cecilus, perhaps even he might have been in danger.
+Alas, unable to catch up to the receding Mezoreia, Cecilus’s body lost its momentum at the very limit of his leap and flipped upside down in midair. Had the Cloud Dragon wheeled back around right then to target Cecilus, perhaps even he might have been in danger.
 
 Yet Mezoreia did not turn back. Without looking back, it climbed higher and higher, cleaving the sky.
 
 And then—
 
-“—He’s heading inside the imperial capital?”
+“—Is it heading inside the imperial capital?”
 
 ***
 
@@ -588,9 +588,9 @@ He pictured the matters that required top priority at this exact instant and imm
 
 However—
 
-“This is not a board game. That right there is the reason you cannot be a warrior, no doubt.”
+“This is not a board game. That right there is the reason you cannot be a warrior, I should say.”
 
-Faster than he could choose from the countless options rising in his mind, the warrior disclosed a technique steeped not in the head, but in flesh and bloodline.
+Faster than he could choose from the countless options rising in his mind, the warrior disclosed a technique steeped not in the head, but in flesh and veins.
 
 Mercilessly twisting Abel’s arm and snatching what was gripped in his numbed hand, in the very next instant his field of vision was shut out for a single heartbeat.
 
@@ -604,9 +604,9 @@ That split-second thought was denied when his blocked vision returned immediatel
 
 “You bastard—”
 
-Moving faster than hand or foot, his lips glared into the black eyes before him and let slip a sound.
+His lips moved faster than hand or foot and let slip a sound as he glared into the black eyes before him.
 
-At those words from Abel, who had just had the stolen *oni* mask clapped back onto his face, the false Emperor before his eyes—no, Chisha Gold—twisted his lips upon a face that was not his own.
+At those words from Abel, who had just had the stolen *oni mask* clapped back onto his face, the false Emperor before his eyes—no, Chisha Gold—twisted his lips upon a face that was not his own.
 
 Recognizing with his own face that it was a deeply decadent smile, Abel widened his eyes.
 

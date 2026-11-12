@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "worker": "q105_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "requested configuration; runtime identifies the same model and effort"
+  },
+  "telemetry": {
+    "actual_model_identifier": null,
+    "actual_reasoning_effort": null,
+    "input_tokens": null,
+    "output_tokens": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch105_jp.md",
+    "sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70",
+    "bytes": 33337,
+    "lines": 571,
+    "nonempty_lines": 286,
+    "paragraph_blocks": 286,
+    "title_blocks": 1,
+    "scene_breaks": 2,
+    "body_paragraphs": 283
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md",
+    "sha256": "d6259f1cc47e71fe897e1c42f3d660c765d8168e4402519eed21774ac23e2486",
+    "bytes": 33183,
+    "lines": 571,
+    "nonempty_lines": 286,
+    "paragraph_blocks": 286,
+    "title_blocks": 1,
+    "scene_breaks": 2,
+    "body_paragraphs": 283
+  },
+  "final_output": {
+    "path": "translations/work/Q20261112-arc07_ch105-repair/reviewed.md",
+    "sha256": "de494cf76d98ba15117709aa8fa9f85015ff4c016844760eeeec4a22d13a7c14",
+    "bytes": 33209,
+    "lines": 571,
+    "nonempty_lines": 286,
+    "paragraph_blocks": 286,
+    "title_blocks": 1,
+    "scene_breaks": 2,
+    "body_paragraphs": 283
+  },
+  "frozen": {
+    "run_path": "translations/work/Q20261112-arc07_ch105-repair/run.json",
+    "run_sha256": "e709b3049c4632bd567c49bc642aedc69611ded7f2095f8437422d73e7f0bbdf",
+    "references_path": "translations/work/Q20261112-arc07_ch105-repair/references.md",
+    "reference_sha256": "fba87c86ca2e3b62ec9bdb4d588c01348bfebd61eec1e74f9c631d9b53abfd2b",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "profile_hash_verification": {
+      "02_revising.md": "independently hashed and matched manifest",
+      "output.md": "independently hashed and matched manifest",
+      "01_translating.md": "manifest-declared only; not read or independently hashed in reviewer role"
+    }
+  },
+  "coverage": {
+    "order": "complete English first, then complete Japanese comparison; repairer reference_proposals read only after independent comparison",
+    "english_read_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 200
+      },
+      {
+        "start_line": 201,
+        "end_line": 400
+      },
+      {
+        "start_line": 401,
+        "end_line": 571
+      }
+    ],
+    "japanese_comparison_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 200
+      },
+      {
+        "start_line": 201,
+        "end_line": 400
+      },
+      {
+        "start_line": 401,
+        "end_line": 571
+      }
+    ],
+    "english_total_lines": 571,
+    "japanese_total_lines": 571,
+    "english_total_nonempty_blocks": 286,
+    "japanese_total_nonempty_blocks": 286,
+    "body_paragraphs_compared": 283,
+    "title_blocks_compared": 1,
+    "scene_breaks_compared": 2,
+    "wordless_beats_compared": 3,
+    "changed_passage_recheck_lines": [
+      17,
+      167,
+      483
+    ],
+    "complete": true,
+    "dimensions": [
+      "omissions/additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph, divider, and wordless-beat structure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q105-V001",
+      "category": "register_device",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:17",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:17",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/reviewed.md:17",
+      "source": "「てめェの横で、蹲ってッなんてられッかよォ」",
+      "before": "“Like hell I can stay crouched down right next t’you!”",
+      "after": "“Like hell I can stay crouched down right next to ya!”",
+      "reason": "The frozen Garfiel reference excludes ornamental apostrophes outside its named forms. Replace t’you with the permitted colloquial ya while retaining the rough てめェ address and the same meaning.",
+      "resolution": "corrected; changed passage rechecked against Japanese",
+      "material_unresolved": false
+    },
+    {
+      "id": "Q105-V002",
+      "category": "meaning_distinction",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:167",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:167",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/reviewed.md:167",
+      "source": "「――ガーフィール、強さの種類を見誤らないことだ」",
+      "before": "“—Garfiel, do not mistake the nature of strength.”",
+      "after": "“—Garfiel, do not mistake one kind of strength for another.”",
+      "reason": "種類 explicitly distinguishes kinds of strength; nature of strength blurs the contrast that the following explanation develops between direct strength and techniques for avoiding that strength. Make the distinction explicit.",
+      "resolution": "corrected; changed passage rechecked against Japanese",
+      "material_unresolved": false
+    },
+    {
+      "id": "Q105-V003",
+      "category": "uncertainty",
+      "source_location": "raws_jp/arc_7/arc07_ch105_jp.md:483",
+      "input_location": "translations/work/Q20261112-arc07_ch105-repair/repair-stage1.md:483",
+      "output_location": "translations/work/Q20261112-arc07_ch105-repair/reviewed.md:483",
+      "source": "「そもそも、俺も二回も三回も連続じゃ耐えられなかったはずだし……グスタフさん！　ヒアイン！　ヴァイツ！」",
+      "before": "“In the first place, even I couldn’t stomach it two or three times in a row… Gustav-san! Hiain! Weitz!”",
+      "after": "“In the first place, I’m pretty sure even I couldn’t stomach it two or three times in a row… Gustav-san! Hiain! Weitz!”",
+      "reason": "はず marks Subaru’s tentative retrospective inference/recollection. The categorical couldn’t omitted that uncertainty; I’m pretty sure restores it without supplying additional memories.",
+      "resolution": "corrected; changed passage rechecked against Japanese",
+      "material_unresolved": false
+    }
+  ],
+  "finding_count": 3,
+  "reference_proposals": [
+    {
+      "id": "Q105-VP001",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch105_jp.md:25",
+        "raws_jp/arc_7/arc07_ch105_jp.md:87",
+        "raws_jp/arc_7/arc07_ch105_jp.md:91"
+      ],
+      "proposal": "Retain カグリコン → Kagrikon, シャスケ → Shasuke, ライゾウ → Raizou as source-compatible project spellings. Preserve the source statement that the latter two are brothers; add no identities.",
+      "evidence": "The Japanese supplies these names and the brother relationship. Independent targeted references.py lookup of these strings and 一致団結パワー returned no records.",
+      "status": "proposed_for_coordinator_reconciliation",
+      "uncertainty": "Kana do not establish unique canonical Latin spellings; no external canonical verification claimed.",
+      "blocking": false
+    },
+    {
+      "id": "Q105-VP002",
+      "source_locations": [
+        "raws_jp/arc_7/arc07_ch105_jp.md:405"
+      ],
+      "proposal": "Retain italic All-for-One Solidarity Power provisionally for this chapter’s 一致団結パワー, and reconcile a recurring shared label before future adoption.",
+      "evidence": "The paragraph identifies a solidarity-dependent enhancement received by members of the battalion. The English carries that meaning; All-for-One is an idiomatic expansion rather than a separately established source term. Independent targeted reference lookup returned no records.",
+      "status": "proposed_for_coordinator_reconciliation",
+      "uncertainty": "The frozen packet provides no settled shared English label. This review does not establish an official or prior-chapter rendering.",
+      "blocking": false
+    }
+  ],
+  "reference_proposal_count": 2,
+  "repairer_proposal_dispositions": [
+    {
+      "id": "Q105-P001",
+      "disposition": "supported_as_provisional_source_compatible_spellings",
+      "reviewer_proposal": "Q105-VP001",
+      "reason": "Japanese supports the names and brother relationship. Canonical Latin forms remain unverified."
+    },
+    {
+      "id": "Q105-P002",
+      "disposition": "supported_with_scope_limit",
+      "reviewer_proposal": "Q105-VP002",
+      "reason": "Current label conveys the solidarity enhancement, but is provisional; All-for-One expands the phrasing and no settled shared label was located."
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch105-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "verified_output_sha256": "de494cf76d98ba15117709aa8fa9f85015ff4c016844760eeeec4a22d13a7c14",
+    "independent_structure_verification": {
+      "line_and_nonempty_alignment": true,
+      "scene_break_lines": [
+        257,
+        529
+      ],
+      "four_dash_wordless_beat_lines": [
+        187,
+        391,
+        547
+      ],
+      "changed_lines_only": [
+        17,
+        167,
+        483
+      ]
+    }
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checker does not measure semantic accuracy; bilingual assessment is this reviewer’s judgment.",
+    "Unavailable execution/token telemetry is null; no invented writer/reviewer provenance or acceptance attestations.",
+    "Only repairer-completion.json reference_proposals was inspected after independent comparison. No original draft, prior findings, history, or evaluation prose was consulted.",
+    "01_translating.md hash is carried from frozen run.json, not independently read.",
+    "Reference proposals require coordinator reconciliation; no shared references were edited."
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "records": [
+    {
+      "id": "GLOSSARY.md:7",
+      "section": "Names — project decisions (KB governs plain spelling)",
+      "text": "- **Onii-san** — Meili's 「お兄さん」 for Subaru, never \"mister.\"",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:16",
+      "section": "Terminology",
+      "text": "- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:17",
+      "section": "Terminology",
+      "text": "- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:20",
+      "section": "Terminology",
+      "text": "- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never \"Forbidden Archive\"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Beatrice",
+        "Emilia"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:23",
+      "section": "Terminology",
+      "text": "- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "一将"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "GLOSSARY.md:30",
+      "section": "Voice notes",
+      "text": "- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked \"!\"s, \"gonna/wanna/dunno.\" Tics: \"Emilia-tan,\" \"*ultra cool*,\" \"Okay, rejected!\", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:31",
+      "section": "Voice notes",
+      "text": "- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **\"reaaally\"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → \"reaaally, reaaally\"); (3) あの opener → **\"Um,\"**; (4) へっちゃら → **\"A-okay\"**; (5) trailing …… → **\"…\"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token (\"so very\", \"truly\", \"ever so\"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "あの",
+        "もの"
+      ],
+      "matched_names": [
+        "Emilia"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:32",
+      "section": "Voice notes",
+      "text": "- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Beatrice"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:33",
+      "section": "Voice notes",
+      "text": "- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort \"hah\"; \"Barusu\" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:34",
+      "section": "Voice notes",
+      "text": "- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**\n\n  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is \"I.\" Calls Subaru **スバルくん → \"Subaru-kun\"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.\n\n  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him \"Subaru-kun.\"\n\n  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.\n  >\n  > **Devices:**\n  > 1. **No contractions anywhere in her dialogue** — \"I am not,\" \"do not,\" \"cannot,\" \"it is,\" \"there is.\"\n  > 2. ～てください → **\"please\" or \"kindly\" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** \"Answer me!\" is a breach; \"Please answer me!\" is the rendering.\n  > 3. ～てくれませんか／いただけませんか → a modal request: \"Could you…?\" / \"Could I ask you to…?\"\n  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**\"…, was it not.\" / \"…, do you not.\" / \"…, is it not.\"**) or \"you know\" — one per marked line, never stacked, never invented where the particle is absent.\n  > 5. あの／すみません openers → \"Um,\" / \"Excuse me,\"\n  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.\n  >\n  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "あの"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "GLOSSARY.md:54",
+      "section": "Voice notes",
+      "text": "- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The exact non-chōonpu scream in ch. 58 has a scoped exception in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "あー",
+        "うあ",
+        "うー",
+        "ルイ"
+      ],
+      "matched_names": [
+        "Louis"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:55",
+      "section": "Voice notes",
+      "text": "- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably (\"quiiiiiite,\" \"wooonder\"). Reproduce letter for letter; never summarize as \"he drawled.\"",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:56",
+      "section": "Voice notes",
+      "text": "- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; \"Emilia-sama.\" Leave every subclause intact.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:57",
+      "section": "Voice notes",
+      "text": "- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → \"Well now\", とと → \"Whoa there\", そうやね → \"Right, then\", わかってるわかってる → \"I know, I know\", 大丈夫大丈夫 → \"It's fine, it's fine\"; (3) sentence-final confirmation tag — \"…, isn't it?\" / \"…, wasn't it?\" / \"…, are you.\" for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → \"You holdin' up all right?\"); (5) contract every available auxiliary and negative — no uncontracted \"cannot / do not / we are / that is\" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → \"Aren't you the honest one.\"); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — \"y'are\", \"'tis\", \"aye\", \"lass\", \"reckon\", \"nowt\", \"innit\". **ウチ has no English carrier**: render \"I/we\" plainly and put the register elsewhere in the same line.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "いい",
+        "ええ",
+        "ない",
+        "なん",
+        "のに",
+        "やん"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "GLOSSARY.md:58",
+      "section": "Voice notes",
+      "text": "- **Frederica** — polite, formal maid register with dry understatement; \"Subaru-sama\"; \"Garf\" affectionately, \"my foolish younger brother\" when apologizing for him.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:59",
+      "section": "Voice notes",
+      "text": "- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **\"Onii-san\"**, お姉さん → **\"onee-san\"**, 名前＋お姉さん → **\"&lt;Name&gt;-onee-san\"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **\"Yes, yes.\"** Also \"Mama,\" \"bad animal-sans\" (the -san attached to the noun itself). **Excluded:** baby-talk respelling (\"widdle\", \"vewy\"); added \"!\"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "ねえ",
+        "のお"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "GLOSSARY.md:60",
+      "section": "Voice notes",
+      "text": "- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer (\"…, or what?\" / \"…, huh?\") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — \"aye\", \"lass\", \"laddie\", \"reckon\", \"nowt\", \"innit\", \"blimey\", \"wee\", \"bonnie\"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "かよ",
+        "ぐらい",
+        "じゃねぇ",
+        "っつ",
+        "ねぇ",
+        "やがっ"
+      ],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:62",
+      "section": "Voice notes",
+      "text": "- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read \"fourteen-year-old\", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, \"y'know,\" \"Subaru-sama\" even while scolding; “Garfiel nii-sama” for Garfiel.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:63",
+      "section": "Voice notes",
+      "text": "- **Shaula** — brash, flirtatious, ditzy; \"Master-sama\" for Subaru; \"I'm Maicching~\" verbatim, tilde kept. Don't normalize the silliness in grave scenes.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:65",
+      "section": "Voice notes",
+      "text": "- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia \"Lia.\"",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:66",
+      "section": "Voice notes",
+      "text": "- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "にゃ"
+      ],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:73",
+      "section": "Voice notes",
+      "text": "- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, \"boss\" for Subaru, liberal \"-san\"/\"-dono,\" the mispronunciation **\"ocyan\"** for *ocean* (never corrected), \"Mayonnaise is scary.\" Never make him sound sinister.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:74",
+      "section": "Voice notes",
+      "text": "- **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve \"Su-san\" and \"Ce-san\" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "GLOSSARY.md:80",
+      "section": "Special source choices",
+      "text": "- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.",
+      "file_sha256": "bcfd541db239ddfd81c1a07148565d5047c451d445c7aa888711d9a0dcbb7336",
+      "matched_terms": [
+        "アイ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:6",
+      "section": "Emilia Camp",
+      "text": "- **Natsuki Subaru** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:7",
+      "section": "Emilia Camp",
+      "text": "- **Emilia** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia"
+      ]
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:9",
+      "section": "Emilia Camp",
+      "text": "- **Beatrice** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Beatrice"
+      ]
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:12",
+      "section": "Emilia Camp",
+      "text": "- **Roswaal L. Mathers** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal"
+      ]
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:15",
+      "section": "Emilia Camp",
+      "text": "- **Garfiel Tinsel** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "REZERO_KNOWLEDGE_BASE.md:86",
+      "section": "Places",
+      "text": "- **Roswaal Manor / Mathers Domain** (canonical spelling)",
+      "file_sha256": "67f2e82401a59abbc186ad747b9450d74abbf76427585cf2268bbf875d06ad3d",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal"
+      ]
+    },
+    {
+      "id": "glossary/idiom_register.md:56",
+      "section": "Context-sensitive idioms",
+      "text": "| JP | liveness | approved English | banned literal renderings |\n| 手も足も出ない | dead | caught here by the Shudraq and unable to do a thing | with neither hand nor foot to move; neither hand nor foot comes out; could put out neither hands nor feet |",
+      "file_sha256": "e5de58b509e6a50666c3a54ab0b95fcb65571da5eee4f858e6bb8154a1e7cc52",
+      "matched_terms": [
+        "手も足も出ない"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/idiom_register.md:61",
+      "section": "Context-sensitive idioms",
+      "text": "| JP | liveness | approved English | banned literal renderings |\n| 口の減らない | dead | an Abel who always had a comeback | whose mouth never ran short; whose mouth never decreases; never short of mouth |",
+      "file_sha256": "e5de58b509e6a50666c3a54ab0b95fcb65571da5eee4f858e6bb8154a1e7cc52",
+      "matched_terms": [
+        "口の減らない"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/idiom_register.md:82",
+      "section": "Context-sensitive idioms",
+      "text": "| JP | liveness | approved English | banned literal renderings |\n| 空振り | dead | came up empty with four sets of merchants; struck out (only if a flat idiom is wanted) | swinging and missing; whiffed; swung at air; fanned on the pitch |",
+      "file_sha256": "e5de58b509e6a50666c3a54ab0b95fcb65571da5eee4f858e6bb8154a1e7cc52",
+      "matched_terms": [
+        "空振り"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:23",
+      "section": "Names",
+      "text": "- **Todd** (トッド) — imperial soldier. Voice: affable, chatty, contraction-heavy, folksy; お前さん → **\"pal\" every occurrence** (load-bearing for the name theme); courtesy with menace underneath, never raises his voice.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "お前さん"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:26",
+      "section": "Names",
+      "text": "- **Louis** (ルイ) — per KB \"Louis Arneb\"; she/her. Nonverbal in arc 7. **Spelling is governed by the closed compositional table in `GLOSSARY.md` § Voice notes** — that table is authoritative; this entry adds only the arc-local warnings below. Her うー → **\"Uuh\"** every time; あうー → **\"Auuh\"**; doubled 「うー、うー」 → **\"Uuh, uuh\"**. **Never romanize her うー as bare \"Uu\"** — that spelling is reserved for Utakata's self-reference (ウー), and the collision reads as the wrong character. *Pinned 2026-08-10 after ch. 13 (\"Uu—\"/\"Auu.\") and ch. 16 (\"Uu, uu?\"/\"Uu?\") drifted off the ch. 001/006/007/008/014/015 convention; all four corrected.*",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "うー",
+        "ルイ"
+      ],
+      "matched_names": [
+        "Louis"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:27",
+      "section": "Names",
+      "text": "- **Clind** (クリンド) — Roswaal-camp butler, Subaru's whip teacher; Subaru addresses him as \"Master\" (師匠). Voice: crisp formal register; where the raw appends a clipped one-word evaluative tag, preserve it as its own terminal sentence rather than adding tags to unmarked lines. Subaru's nickname for Frederica: \"Delica-san.\"",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:28",
+      "section": "Names",
+      "text": "- **Zikr** (ズィクル) — = Zikr Osman; 『将』 → \"General\"; 三将/二将/一将 → Third/Second/First General; 『九神将』 → **the Nine Divine Generals**.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "一将"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:31",
+      "section": "Names",
+      "text": "- **Rozchi** (ロズっち) — Subaru's nickname for Roswaal (ch. 7).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:32",
+      "section": "Names",
+      "text": "- **Su-bou / Gar-bou / Roz-bou** — Ryuzu's 〜坊 diminutives for Subaru/Garfiel/Roswaal, carried romanized by project convention.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel",
+        "Roswaal",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:34",
+      "section": "Names",
+      "text": "- Garfiel's 大将 for Subaru → **\"Cap'n\"**; オットー兄ィ → **\"Otto-nii\"**.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:37",
+      "section": "Names",
+      "text": "- **Flop O'Connell / Medium O'Connell** (フロップ／ミディアム) — traveling merchant siblings. \"Medium\" per the if_sasageru final, never \"Midium\". Flop's voice: theatrical-exuberant genteel merchant (\"if you please\" for たまえ, だとも emphatics, tic 「結構、結構」 → \"Splendid, splendid!\"). His addresses: 旦那くん → **\"husband-kun\"** every occurrence (the marriage misreading is content), 奥さん → \"the missus\", 姪っ子ちゃん → \"niece-chan\", 妹よ → \"sister of mine\", 村長くん → \"village-chief-kun\", クーナ嬢/ホーリィ嬢 → \"Miss Kuna/Miss Holly\". Medium's あんちゃん for her brother Flop → **\"an-chan\"** (project choice, settled over \"bro\"; corrected 2026-08-07 — verified at ch. 16/35/90 the referent is Flop, never Subaru; her address for Subaru is スバルちん → \"Subaru-chin\", 49 occurrences); ごめちごめち → \"Sorry-sorry!\"; her paired 蛮刀 → machetes.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "たまえ",
+        "だとも"
+      ],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:45",
+      "section": "Terminology",
+      "text": "- **Guiltywhip** (ギルティウィップ) — Subaru's whip, named for the Guiltylowe.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:47",
+      "section": "Terminology",
+      "text": "- **the Hunter** (『狩人』) — Subaru's coined label for his unseen killer (ch. 2).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:52",
+      "section": "Terminology",
+      "text": "- **武帝 → the Warrior Emperor**; **宰相 → Chancellor** (matches Azamuku final); 帝国流 → \"the imperial way\" (title 『帝国の流儀』 → *The Imperial Way*).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "帝国の流儀"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:56",
+      "section": "Terminology",
+      "text": "- **teke-teke** (テケテケ) — Subaru's urban-legend reference for Rem's arms-only crawl; lowercase, hyphenated.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:57",
+      "section": "Terminology",
+      "text": "- ***Natsuki Subaru × 2*** (『ナツキ・スバル×２』) — italic, conceptual 『』 (ch. 3).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "スバル",
+        "ナツキ"
+      ],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:61",
+      "section": "Terminology",
+      "text": "- Clind's terminal evaluative tags (ch. 4 renderings): お粗末→\"Shoddy.\" お節介→\"Meddlesome.\" 発奮→\"Motivating.\" 歓喜→\"Delight.\" 候補→\"Candidates.\" 万能→\"Omnipotent.\" 阻止→\"Prevented.\" 無意味→\"Meaningless.\" 警戒→\"Vigilance.\" 必要→\"Necessary.\" 理解→\"Understanding.\" 立派→\"Admirable.\" 必須→\"Essential.\" 待望→\"Long-awaited.\" 援護→\"Support.\" 一目散→\"Headlong.\" 唯一→\"Only.\" 稚拙→\"Clumsy.\" — reuse identical English if a tag recurs.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "候補",
+        "必要",
+        "援護",
+        "理解"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:62",
+      "section": "Terminology",
+      "text": "- **daddy finger / mommy finger** (お父さん指／お母さん指) — Subaru's finger-naming, ch. 4; lowercase.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:63",
+      "section": "Terminology",
+      "text": "- 「あべし！」／「おとばしらっ！」 → \"abeshi!\" / \"Otobashira!\" — Subaru's nonsense impact-cries, kept romanized (ch. 4 flashback).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:64",
+      "section": "Terminology",
+      "text": "- Petra's ガーフさん for Garfiel → **\"Garf-san\"** (ch. 5; coexists with her \"Garfiel nii-sama\" note).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:65",
+      "section": "Terminology",
+      "text": "- 無問題無問題 → **\"No problemo, no problemo\"** — Subaru's borrowed-catchphrase doubling, ch. 5.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:71",
+      "section": "Voice notes",
+      "text": "- **The masked man (Abel), pre-reveal** — archaic-imperious, zero contractions, \"Fool\"/\"you\" for 貴様; his one self-correction \"in this one's… in my hands\" (こちらの……俺の) is content.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "こちらの",
+        "貴様"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:78",
+      "section": "Wave: ch 006–010 (settled 2026-08-10)",
+      "text": "- 『孤立無援のデクー高地』 → *stranded-and-friendless on the Dekuu Heights* — Garfiel invented proverb, italic conceptual 『』; **Dekuu** own romanization (ch. 6 flashback).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:79",
+      "section": "Wave: ch 006–010 (settled 2026-08-10)",
+      "text": "- **Inabatake-kun** (稲畠くん) — Subaru's high-school classmate who brought him handouts (first appearance ch. 8; own romanization, no KB form).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:84",
+      "section": "Wave: ch 006–010 (settled 2026-08-10)",
+      "text": "- 「ちょこびっ！？」 → **\"Chokobi—?!\"** — Subaru's nonsense waking yelp, kept romanized per the abeshi/otobashira precedent (ch. 9).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:85",
+      "section": "Wave: ch 006–010 (settled 2026-08-10)",
+      "text": "- 『魔獣使い』 → ***Witchbeast-user*** — italic conceptual 『』; word matches the KB's \"Witchbeast-user\" for Meili (ch. 9, Subaru self-applied).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:96",
+      "section": "Wave: ch 011–015 (settled 2026-08-10)",
+      "text": "- 背負子 → **\"carrying frame\"** — Subaru's hand-built pack frame; one fixed noun for all its jobs (carrier, chair, trade good, thrown weapon, ch. 15–18). RECONCILED over ch. 14's \"pack-frame\"; ch. 14 l.481 aligns at revision.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:100",
+      "section": "Wave: ch 011–015 (settled 2026-08-10)",
+      "text": "- 悪運の強い男 → **\"a man with the devil's own luck\"** — Abel's repeated verdict on Subaru (ch. 12/13); identical at each site.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:103",
+      "section": "Wave: ch 011–015 (settled 2026-08-10)",
+      "text": "- **Lupugana** (帝都ルプガナ) — the imperial capital; matches the if_routes Azamuku form (first named ch. 12).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "帝都ルプガナ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:111",
+      "section": "Wave: ch 011–015 (settled 2026-08-10)",
+      "text": "- **Emiliase / Beatromin** (エミリアーゼ／ベアトロミン) — Subaru's matched vitamin-deficiency gag; \"Beatromin\" must match the if_routes glossary's settled form (ch. 15).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:115",
+      "section": "Wave: ch 011–015 revision proposals (settled 2026-08-10)",
+      "text": "- 帝都 → **\"the imperial capital\"** at every occurrence — never bare \"the capital\", which collides with the Lugunican 王都 → \"the Capital\" (ch. 14).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "帝都"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:117",
+      "section": "Wave: ch 011–015 revision proposals (settled 2026-08-10)",
+      "text": "- 神算鬼謀 → **\"uncanny generalship\"** — Subaru's epithet for Abel's strategy (ch. 14 L425); fixed rendering, expected to recur.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:125",
+      "section": "Wave: ch 016 (settled 2026-08-10)",
+      "text": "- **Vincent Vollachia** (ヴィンセント・ヴォラキア) — the Emperor's **public** name as spoken by commoners; **kept visibly distinct** from the private alias ヴィンセント・アベルクス (see § Names). Never collapse or cross-substitute the two forms — the distinction is load-bearing for a later resolution. 閣下 → **\"His Excellency\"**; 皇帝閣下 → **\"His Excellency the Emperor\"** (matches ch. 8 finals) (ch. 16 l.675/679/683).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "ヴォラキア",
+        "皇帝閣下",
+        "閣下"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:126",
+      "section": "Wave: ch 016 (settled 2026-08-10)",
+      "text": "- 『他力本願』 → ***Reliance on Others***; 百八の特技 → **\"one hundred and eight special skills\"** — Subaru's bracketed self-label plus the Buddhist-numbered joke; italic conceptual 『』, one fixed English for both halves at both sites (ch. 16 l.137/603). Settles reading-notes segment-3 conflict 15.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:130",
+      "section": "Wave: ch 016 (settled 2026-08-10)",
+      "text": "- **Kostuul** (コスツール) — the industrial city near the new Roswaal manor; own romanization, matching the arc05_ch001 and archived arc06_ch007 finals (ch. 16; KB proposal).",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:141",
+      "section": "Quality rollout: ch 086 (settled 2026-11-10)",
+      "text": "- **ゴージャスタイガー → Gorgeous Tiger** — Garfiel's self-introduced epithet in ch. 86.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:156",
+      "section": "Quality rollout: ch 056B (settled 2026-11-10)",
+      "text": "- Madelline's self-reference **竜 → this dragon** — preserve the marked self-reference where the source uses it; the existing source-marked っちゃ → **…, mind** rule also applies.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "っちゃ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:161",
+      "section": "Shared imperial names: Japanese lookup aliases",
+      "text": "- **カフマ → Cufman Iluluks / Cufman** — existing canonical spelling from glossary/if_routes.md; never Kafma. Do not supply the full name before the source does.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "カフマ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:162",
+      "section": "Shared imperial names: Japanese lookup aliases",
+      "text": "- **オルバルト → Olbart Dunkelken / Olbart** — existing canonical spelling and **Ka-ka-kakka!** laugh from glossary/if_routes.md; preserve source naming scope.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "オルバルト"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:164",
+      "section": "Shared imperial names: Japanese lookup aliases",
+      "text": "- **マデリン → Madelline Eschart / Madelline** — existing canonical spelling; source-marked っちゃ → **…, mind** from glossary/if_routes.md. Preserve source naming scope.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "っちゃ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:169",
+      "section": "Quality rollout: ch 057 (settled 2026-11-10)",
+      "text": "- **タンザ → Tanza** — project romanization, checked in the complete-source production review.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "タンザ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:171",
+      "section": "Quality rollout: ch 057 (settled 2026-11-10)",
+      "text": "- Al's **兄弟 → bro** when addressing/referring to Subaru in ch. 57 — colloquial register, not a claim of literal kinship.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "兄弟"
+      ],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:194",
+      "section": "Quality rollout: ch 062 (settled 2026-11-11)",
+      "text": "- **Gustav’s 本職 → this officer** — carry the source-marked military self-designation in Arc 7, matching the existing shared register in glossary/if_routes.md. His ordinary 私 and unmarked implicit first person remain ordinary first person; do not add the device where absent.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "本職"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:202",
+      "section": "Rollout reference reconciliation — chapters 079–081",
+      "text": "- **Natsumi Schwarz** (ナツミ・シュバルツ) — source-disclosed name in ch. 81; do not add an identity explanation.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "シュバルツ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:203",
+      "section": "Rollout reference reconciliation — chapters 079–081",
+      "text": "- **Tinoss** (ティノス) — retained project spelling for the name in Garfiel’s ch. 79 proverb. The kana do not uniquely determine the Latin spelling; do not invent an identity or explanation.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [],
+      "matched_names": [
+        "Garfiel"
+      ]
+    },
+    {
+      "id": "glossary/arc_7.md:213",
+      "section": "Quality rollout: ch 098–099 (settled 2026-11-12)",
+      "text": "- **ムルキア・ヴォラキア → Mulkia Vollachia**, **ヴィヴァ → Viva**, **グッダ・ディアルモ → Gudda Dialmo** — retained source-compatible project spellings in ch. 98, supported by separate complete-source review; no external canonical Latin spelling is claimed. Preserve the source’s naming scope.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "ヴォラキア"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/arc_7.md:215",
+      "section": "Quality rollout: ch 098–099 (settled 2026-11-12)",
+      "text": "- Ch. 98 roster spellings: **ヒアイン → Hiain**, **ヴァイツ → Weitz**, **イドラ → Idra**, **オーソン → Orson**, **ヌル → Null**, **レックス → Rex**, **ミルザック → Milzac**, **カシュー → Cashew**, **モイゾ → Moizo**, **ディロイ → Diloy**, **クリグキン → Krigkin**, **コドロー → Codrow**, **フェンメル → Fenmel**, **ジョズロ → Jozro**. Retain these source-compatible project forms, checked by the repairer and separate complete-source reviewer. **Idra** agrees with the existing global **Idra Missanga** record; do not supply that surname before the source does. Targeted shared-index search found no conflicting records for the other names; no external canonical spelling is claimed.",
+      "file_sha256": "3c3c2213278063224df2e64ea1feb9d1b2881a8e66855ddfe4982e435d03f080",
+      "matched_terms": [
+        "イドラ",
+        "ヒアイン",
+        "ヴァイツ"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/if_routes.md:6",
+      "section": "Names",
+      "text": "- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to \"Ferris.\"** Julius's dying 「ふぇ、りす……君は……」 → \"Fe… ris… you…\" (a character speaking a name, not the narration resolving the epithet).",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [
+        "君は"
+      ],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:13",
+      "section": "Names",
+      "text": "- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → \"You don't hear *numbskull* these days\"; the rendering has to be a word that reads as out of date.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Emilia",
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:14",
+      "section": "Names",
+      "text": "- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:21",
+      "section": "Names",
+      "text": "- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** (\"First General Chisha Gold\"), not bare \"General\".",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [
+        "一将"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/if_routes.md:25",
+      "section": "Names",
+      "text": "- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:29",
+      "section": "Withheld names — never resolve early",
+      "text": "- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [
+        "彼女"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/if_routes.md:30",
+      "section": "Withheld names — never resolve early",
+      "text": "- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:34",
+      "section": "Terminology",
+      "text": "- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the \"a word he does not know\" effect).",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Roswaal"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:35",
+      "section": "Terminology",
+      "text": "- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:36",
+      "section": "Terminology",
+      "text": "- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — \"the Art\" capped, \"mask\" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** (\"Invi-Pro\") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [
+        "一将",
+        "剣奴"
+      ],
+      "matched_names": []
+    },
+    {
+      "id": "glossary/if_routes.md:41",
+      "section": "Voice notes — IF variants",
+      "text": "- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; \"Right? Right?\"; \"Her Highness\" (raw 「殿下」); \"Subaru-sama.\" The repetition is the damage.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [],
+      "matched_names": [
+        "Subaru"
+      ]
+    },
+    {
+      "id": "glossary/if_routes.md:48",
+      "section": "Voice notes — IF variants",
+      "text": "- **Azamuku/Sasageru registers** — Vincent's imperial 余 → \"I\" in archaic formal diction; Chisha's 当方 → \"this one,\" ～次第 → \"such is the case,\" ～なぁ → \"I should say\"; Madelline's っちゃ → \"…, mind\"; Berstetz's 私奴 → \"this servant\"; Gustav's 本職 → \"this officer\"; Ubilluk's 「ぼかぁ」 → \"Myself, I…\"; Veig's 我輩 → \"we\" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's \"Ka-ka-kakka!\"; Rosalind's \"Impertinence. Impertinence.\"; Clind's source-marked one-word summarizing nouns stay separate terminal sentences (\"Request.\" \"Great debt.\"); Arakiya terse and fragmentary.",
+      "file_sha256": "f1ff33500b953e75c710bd350ad9ed348bb4f99f026953de57d794819025068e",
+      "matched_terms": [
+        "っちゃ",
+        "なぁ",
+        "本職"
+      ],
+      "matched_names": []
+    }
+  ],
+  "matched_names": [
+    "Beatrice",
+    "Emilia",
+    "Garfiel",
+    "Louis",
+    "Roswaal",
+    "Subaru"
+  ],
+  "selection": "lexical whole-record selection; targeted lookup required for missing facts"
+}
