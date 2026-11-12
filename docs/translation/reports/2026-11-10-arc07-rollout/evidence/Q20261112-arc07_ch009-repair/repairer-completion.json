@@ -1,0 +1,1110 @@
+{
+  "schema": 1,
+  "worker": "q009_repairer",
+  "disposition": "fresh_translation_required",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "telemetry": {
+    "actual_model": null,
+    "actual_reasoning_effort": null,
+    "token_usage": null,
+    "elapsed_time_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+    "sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+    "sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+    "sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca"
+  },
+  "frozen_hashes": {
+    "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+    "reference_sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json_sha256": "c974a8028b6b833d175d42d08dad3d5328e5a53ce999bb15f73b2476d3b99af1",
+    "matches_run_metadata": true
+  },
+  "coverage": {
+    "reading_order": "Complete English draft first, then complete Japanese source comparison.",
+    "english_first": {
+      "line_ranges": [
+        [
+          1,
+          901
+        ]
+      ],
+      "total_lines": 901,
+      "nonempty_lines": 451,
+      "source_aligned_body_paragraphs": 446,
+      "scene_dividers": {
+        "total": 4,
+        "lines": [
+          205,
+          519,
+          619,
+          853
+        ]
+      },
+      "wordless_beats": {
+        "total": 14,
+        "locations": [
+          {
+            "line": 43,
+            "dash_count": 4
+          },
+          {
+            "line": 69,
+            "dash_count": 4
+          },
+          {
+            "line": 85,
+            "dash_count": 4
+          },
+          {
+            "line": 107,
+            "dash_count": 4
+          },
+          {
+            "line": 131,
+            "dash_count": 4
+          },
+          {
+            "line": 147,
+            "dash_count": 4
+          },
+          {
+            "line": 161,
+            "dash_count": 4
+          },
+          {
+            "line": 361,
+            "dash_count": 4
+          },
+          {
+            "line": 411,
+            "dash_count": 4
+          },
+          {
+            "line": 437,
+            "dash_count": 4
+          },
+          {
+            "line": 465,
+            "dash_count": 4
+          },
+          {
+            "line": 529,
+            "dash_count": 4
+          },
+          {
+            "line": 627,
+            "dash_count": 4
+          },
+          {
+            "line": 799,
+            "dash_count": 4
+          }
+        ]
+      },
+      "body_paragraph_count_includes_wordless_beats": true
+    },
+    "japanese": {
+      "line_ranges": [
+        [
+          1,
+          901
+        ]
+      ],
+      "total_lines": 901,
+      "nonempty_lines": 451,
+      "source_aligned_body_paragraphs": 446,
+      "scene_dividers": {
+        "total": 4,
+        "lines": [
+          205,
+          519,
+          619,
+          853
+        ]
+      },
+      "wordless_beats": {
+        "total": 14,
+        "locations": [
+          {
+            "line": 43,
+            "dash_count": 4
+          },
+          {
+            "line": 69,
+            "dash_count": 4
+          },
+          {
+            "line": 85,
+            "dash_count": 4
+          },
+          {
+            "line": 107,
+            "dash_count": 4
+          },
+          {
+            "line": 131,
+            "dash_count": 4
+          },
+          {
+            "line": 147,
+            "dash_count": 4
+          },
+          {
+            "line": 161,
+            "dash_count": 4
+          },
+          {
+            "line": 361,
+            "dash_count": 4
+          },
+          {
+            "line": 411,
+            "dash_count": 4
+          },
+          {
+            "line": 437,
+            "dash_count": 4
+          },
+          {
+            "line": 465,
+            "dash_count": 4
+          },
+          {
+            "line": 529,
+            "dash_count": 4
+          },
+          {
+            "line": 627,
+            "dash_count": 4
+          },
+          {
+            "line": 799,
+            "dash_count": 4
+          }
+        ]
+      },
+      "body_paragraph_count_includes_wordless_beats": true
+    },
+    "candidate_structure": {
+      "line_ranges": [
+        [
+          1,
+          901
+        ]
+      ],
+      "total_lines": 901,
+      "nonempty_lines": 451,
+      "source_aligned_body_paragraphs": 446,
+      "scene_dividers": {
+        "total": 4,
+        "lines": [
+          205,
+          519,
+          619,
+          853
+        ]
+      },
+      "wordless_beats": {
+        "total": 14,
+        "locations": [
+          {
+            "line": 43,
+            "dash_count": 4
+          },
+          {
+            "line": 69,
+            "dash_count": 4
+          },
+          {
+            "line": 85,
+            "dash_count": 4
+          },
+          {
+            "line": 107,
+            "dash_count": 4
+          },
+          {
+            "line": 131,
+            "dash_count": 4
+          },
+          {
+            "line": 147,
+            "dash_count": 4
+          },
+          {
+            "line": 161,
+            "dash_count": 4
+          },
+          {
+            "line": 361,
+            "dash_count": 4
+          },
+          {
+            "line": 411,
+            "dash_count": 4
+          },
+          {
+            "line": 437,
+            "dash_count": 4
+          },
+          {
+            "line": 465,
+            "dash_count": 4
+          },
+          {
+            "line": 529,
+            "dash_count": 4
+          },
+          {
+            "line": 627,
+            "dash_count": 4
+          },
+          {
+            "line": 799,
+            "dash_count": 4
+          }
+        ]
+      },
+      "body_paragraph_count_includes_wordless_beats": true
+    },
+    "english_read_batches": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        700
+      ],
+      [
+        701,
+        901
+      ]
+    ],
+    "japanese_comparison_batches": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        690
+      ],
+      [
+        691,
+        901
+      ]
+    ],
+    "full_comparison_completed": true,
+    "changed_passage_recheck": {
+      "byte_edits": false,
+      "scope": "Normalization produced identical bytes; no changed passages to recheck. Finding source passages were reread against the input after the full comparison."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q009-R001",
+      "title": "Unsupported visual detail",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 45,
+        "line_end": 45,
+        "text": "　トッドに起こされ、連れ出されたテントの外では大きな森が火の手に包まれていた。それがスバルの失言を理由に起きたと知った直後、背中に矢を浴び、倒れた。矢を放ったのは幼く見える少女で、見る間に体から力が抜け、全身が痙攣して。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "before": "Shaken awake by Todd and led outside the tent, he had looked up to find the entire jungle engulfed in towering flames. Seconds after learning that his own careless words had sparked that inferno, he had taken an arrow in the back and collapsed. The archer had been a soot-smeared little girl, and within heartbeats the strength had drained from his limbs as violent convulsions seized him.",
+      "after": "Shaken awake by Todd and led outside the tent, he had looked up to find the entire jungle engulfed in towering flames. Seconds after learning that his own careless words had sparked that inferno, he had taken an arrow in the back and collapsed. The archer had been a soot-smeared little girl, and within heartbeats the strength had drained from his limbs as violent convulsions seized him.",
+      "reason": "The source identifies an apparently young archer, without soot on her. The English supplies soot-smeared and precise seconds/heartbeats. Preserve the actual description without invented visual or temporal detail.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R002",
+      "title": "Lost relationship qualification",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 115,
+        "line_end": 115,
+        "text": "　未知の土地で、嫌っていたとはいえ自分を知る男が死んでしまい、記憶喪失のレムがどれほどの不安と恐怖を味わったことか、想像するだけで胸が張り裂ける。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 115,
+        "line_end": 115
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 115,
+        "line_end": 115
+      },
+      "before": "Stranded in an unknown land with no memories, watching the only person who knew who she was die in agony right in front of her—just imagining the terror and helplessness Rem must have felt after he died made his chest feel ready to burst.",
+      "after": "Stranded in an unknown land with no memories, watching the only person who knew who she was die in agony right in front of her—just imagining the terror and helplessness Rem must have felt after he died made his chest feel ready to burst.",
+      "reason": "The source expressly says Rem disliked the man despite his knowing her. English omits that qualification and adds that he is the only person who knows her. Restore the dislike and remove the unsupported exclusivity.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R003",
+      "title": "Certainty and emblem drift",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 139,
+        "line_end": 139,
+        "text": "　剣に貫かれた狼をシンボルに、『剣狼』のみに生きる資格があると教える大国。トッドのようなメンタリティは、帝国では珍しいものではないのかもしれない。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 139,
+        "line_end": 139
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 139,
+        "line_end": 139
+      },
+      "before": "Beneath the banner of the Sword Wolf, only those with fangs sharp enough to survive were deemed worthy of life. Viewed through that lens, Todd’s mindset wasn’t even unusual for an imperial soldier—it was the norm.",
+      "after": "Beneath the banner of the Sword Wolf, only those with fangs sharp enough to survive were deemed worthy of life. Viewed through that lens, Todd’s mindset wasn’t even unusual for an imperial soldier—it was the norm.",
+      "reason": "かもしれない leaves open whether Todd’s mentality is common in the Empire. The English declares it the norm. It also substitutes a survival-fangs explanation for the source’s sword-pierced wolf emblem and Sword Wolf formulation.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R004",
+      "title": "Return by Death perspective",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 159,
+        "line_end": 159,
+        "text": "『死に戻り』によって、その世界線の出来事に干渉できなくなったとしても、その事実からは逃れられない。――スバルは、それを決して忘れないのだから。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 159,
+        "line_end": 159
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 159,
+        "line_end": 159
+      },
+      "before": "Even if Return by Death had rewound the world before the fire was lit, nothing could erase what his words had caused in that timeline.—Because Subaru himself would remember it for as long as he lived.",
+      "after": "Even if Return by Death had rewound the world before the fire was lit, nothing could erase what his words had caused in that timeline.—Because Subaru himself would remember it for as long as he lived.",
+      "reason": "The source concedes he can no longer intervene in events of that worldline; English replaces this with rewinding the world before the fire. Preserve the stated limit on intervening in the abandoned worldline.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R005",
+      "title": "Missing escape opponents",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 167,
+        "line_end": 167,
+        "text": "『死に戻り』のリスタート地点が変更され、草原でレムに昏倒されたあと、森の狩人と魔獣の猛攻から逃れ、帝国の陣地に拾われた直後へ舞い戻った。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 167,
+        "line_end": 167
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 167,
+        "line_end": 167
+      },
+      "before": "His checkpoint had updated past Rem choking him unconscious in the clearing and past their desperate plunge into the river, dropping him right at the start of their captivity in the imperial camp.",
+      "after": "His checkpoint had updated past Rem choking him unconscious in the clearing and past their desperate plunge into the river, dropping him right at the start of their captivity in the imperial camp.",
+      "reason": "The checkpoint recap explicitly includes escaping attacks by the forest hunter and witchbeast. English replaces that with the river plunge and drops both pursuers.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R006",
+      "title": "Changed intended relationship",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 169,
+        "line_end": 169,
+        "text": "　ここからトッドと、可能であればジャマルとも友好的な関係を築き、彼らを森の『シュドラクの民』と決裂させない形で交渉へ臨ませる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 169,
+        "line_end": 169
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 169,
+        "line_end": 169
+      },
+      "before": "From here, all he had to do was keep things civil with Todd—and keep his head down around Jamal—while steering the conversation so the imperials stuck to their original plan of negotiating with the People of Shudraq instead of burning the woods down.",
+      "after": "From here, all he had to do was keep things civil with Todd—and keep his head down around Jamal—while steering the conversation so the imperials stuck to their original plan of negotiating with the People of Shudraq instead of burning the woods down.",
+      "reason": "Subaru intends to form friendly relations with Todd and, if possible, Jamal. Keeping his head down around Jamal changes the stated plan. Restore the conditional attempt at friendship.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R007",
+      "title": "Lost repetition in dialogue",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 175,
+        "line_end": 175,
+        "text": "「――。いや、そう、だな。混乱はしてる。混乱はしてるんだが、ええと……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 175,
+        "line_end": 175
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 175,
+        "line_end": 175
+      },
+      "before": "“—. Oh, sorry—yeah, I hear you. My head’s still kinda spinning, is all. Just trying to sort out…”",
+      "after": "“—. Oh, sorry—yeah, I hear you. My head’s still kinda spinning, is all. Just trying to sort out…”",
+      "reason": "The raw repeats that Subaru is confused and trails off with hesitation. English substitutes apology, an affirmative answer and trying to sort things out. Retain the repeated confusion and unfinished thought.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R008",
+      "title": "Invented precise timing",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 217,
+        "line_end": 217,
+        "text": "　声にならない声に遅れて、数秒後に明確に痛みに引き出される絶叫が上がる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 217,
+        "line_end": 217
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 217,
+        "line_end": 217
+      },
+      "before": "Two seconds behind the soundless gasp, a raw, ear-splitting shriek of agony ripped out of his lungs.",
+      "after": "Two seconds behind the soundless gasp, a raw, ear-splitting shriek of agony ripped out of his lungs.",
+      "reason": "数秒後 means several seconds later; English specifies two seconds. Remove the unsupported exact interval.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R009",
+      "title": "Invented timing in Jamal dialogue",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 229,
+        "line_end": 229,
+        "text": "「トッド、話が違うじゃねえか！　貴族のナイフを持ってやがったから、こいつらには手を出すなって言ってたのはお前だっただろうが！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 229,
+        "line_end": 229
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 229,
+        "line_end": 229
+      },
+      "before": "“Todd, what the hell do you think you’re doing!? You’re the one who told me ten minutes ago not to rough ’em up because the kid was carrying a noble’s dagger!”",
+      "after": "“Todd, what the hell do you think you’re doing!? You’re the one who told me ten minutes ago not to rough ’em up because the kid was carrying a noble’s dagger!”",
+      "reason": "Jamal recalls Todd forbidding violence because of the noble’s knife, without a ten-minute interval. English adds ten minutes ago.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R010",
+      "title": "Broken narratorial self-interruption",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 301,
+        "line_end": 301,
+        "text": "　――過ぎないって、なんだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 301,
+        "line_end": 301
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 301,
+        "line_end": 301
+      },
+      "before": "—*What kind of monster operates like that!?*",
+      "after": "—*What kind of monster operates like that!?*",
+      "reason": "過ぎないって、なんだ challenges the preceding narration’s に過ぎない (merely/all he did). English replaces that lexical callback with a general monster accusation, losing the self-correction device.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R011",
+      "title": "Invented diagnostic specifics",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 305,
+        "line_end": 305,
+        "text": "「いや、それはない。寝たふりしてるんじゃないかはずっと見てた。どこかで意識が戻ったら、そういう生理的な反応をしたはずだ。もしも、寝たふりを俺が見落としたんだとしたら……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 305,
+        "line_end": 305
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 305,
+        "line_end": 305
+      },
+      "before": "“Nah, not a chance. I kept a close eye on him the whole time to make sure he wasn’t faking being out cold. When a guy comes to after nearly drowning, his breathing and pulse always give it away. And if he somehow fooled my eyes and faked being unconscious the whole way here…”",
+      "after": "“Nah, not a chance. I kept a close eye on him the whole time to make sure he wasn’t faking being out cold. When a guy comes to after nearly drowning, his breathing and pulse always give it away. And if he somehow fooled my eyes and faked being unconscious the whole way here…”",
+      "reason": "Todd refers generally to physiological signs of regaining consciousness. English specifies breathing and pulse always revealing it, adding an absolute diagnostic claim.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R012",
+      "title": "Altered persuasion process",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 319,
+        "line_end": 319,
+        "text": "　トッドは相手に寄り添い、理解を示し、その上で相手にとってもメリットのある魅力的な提案を差し出す。最初の勢いを殺され、頭の柔らかくなった相手はその差し出された提案を吟味し、ついつい味わいたくなってしまう。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 319,
+        "line_end": 319
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 319,
+        "line_end": 319
+      },
+      "before": "Todd always started by agreeing with the other person, validating how they felt, and then smoothly presenting his own conclusion as the most reasonable, mutually beneficial choice on the table. Disarmed by his agreeable tone, the listener ended up swallowing Todd’s premise hook, line, and sinker before they even realized they were being led.",
+      "after": "Todd always started by agreeing with the other person, validating how they felt, and then smoothly presenting his own conclusion as the most reasonable, mutually beneficial choice on the table. Disarmed by his agreeable tone, the listener ended up swallowing Todd’s premise hook, line, and sinker before they even realized they were being led.",
+      "reason": "The source listener considers the attractive proposal and is tempted to try it. English instead says the listener has already swallowed the premise unknowingly. Preserve the deliberation and temptation rather than asserting completed unknowing acceptance.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R013",
+      "title": "Unsupported outcome of injuries",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 329,
+        "line_end": 329,
+        "text": "「それとも、お前さんがやるか？　青い髪の嬢ちゃんに部下がやられて怒り狂ってたのを止めたし、憂さ晴らしする相手は必要だろう」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 329,
+        "line_end": 329
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 329,
+        "line_end": 329
+      },
+      "before": "“Or hey, you wanna do the honors, Jamal? I held you back earlier when you were itching to pay back that blue-haired girl for hospitalizing your men, so you’ve still got steam to blow off, right?”",
+      "after": "“Or hey, you wanna do the honors, Jamal? I held you back earlier when you were itching to pay back that blue-haired girl for hospitalizing your men, so you’ve still got steam to blow off, right?”",
+      "reason": "部下がやられて says Rem took out Jamal’s subordinates; it does not establish hospitalization. English invents hospitalizing your men.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R014",
+      "title": "Changed conditional and invented execution detail",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 349,
+        "line_end": 349,
+        "text": "　あと数秒ののち、ジャマルの暴力が再開され、手加減を無用とされた野蛮な攻撃によってスバルは殺されるか、半死半生の状態にされるだろう。もしもジャマルに良心が備わっていたとしても、トッドの方がスバルを生かしておかない。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 349,
+        "line_end": 349
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 349,
+        "line_end": 349
+      },
+      "before": "In another three seconds, Jamal’s boot would come crashing down with zero restraint, beating Subaru either to death or close enough that Todd would finish the job cleanly afterward.",
+      "after": "In another three seconds, Jamal’s boot would come crashing down with zero restraint, beating Subaru either to death or close enough that Todd would finish the job cleanly afterward.",
+      "reason": "The source says violence will resume in a few seconds and that even if Jamal had a conscience, Todd would not let Subaru live. English specifies three seconds, a boot attack, and Todd finishing the job cleanly afterward, losing the conscience conditional.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R015",
+      "title": "Lost explicit reunion objective",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 421,
+        "line_end": 421,
+        "text": "　エミリアやベアトリスたちの下へ帰り、ラムとレムを再会させるために。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 421,
+        "line_end": 421
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 421,
+        "line_end": 421
+      },
+      "before": "So he could bring Rem back to Emilia, Beatrice, and Ram waiting for them.",
+      "after": "So he could bring Rem back to Emilia, Beatrice, and Ram waiting for them.",
+      "reason": "The source specifically wants Ram and Rem reunited. English merely lists Ram with Emilia and Beatrice waiting for them. Retain the sisters’ reunion as an explicit purpose.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R016",
+      "title": "Invented characterization and chronology",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 457,
+        "line_end": 457,
+        "text": "　スバルは自分が『シュドラクの民』だと発言した上で、『シュドラクの民』を売る。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 457,
+        "line_end": 457
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 457,
+        "line_end": 457
+      },
+      "before": "Having just claimed to be a member of the proud warrior tribe of Shudraq, he was offering to betray their hidden village the instant steel touched his flesh.",
+      "after": "Having just claimed to be a member of the proud warrior tribe of Shudraq, he was offering to betray their hidden village the instant steel touched his flesh.",
+      "reason": "The source simply juxtaposes Subaru claiming membership with selling out the Shudraq. English introduces a proud warrior tribe and betrayal the instant steel touches him; neither is stated in this paragraph and the latter misrepresents the sequence.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R017",
+      "title": "Expanded plea and lost repetition",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 467,
+        "line_end": 467,
+        "text": "「頼む、何でもする。何なら、あいつらを誘き出してもいい。何でも、何でもだ！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 467,
+        "line_end": 467
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 467,
+        "line_end": 467
+      },
+      "before": "“Please—I’ll do anything you want! I’ll lead you straight to ’em, or lure ’em out into a trap, whatever you say! Anything, just don’t kill me!”",
+      "after": "“Please—I’ll do anything you want! I’ll lead you straight to ’em, or lure ’em out into a trap, whatever you say! Anything, just don’t kill me!”",
+      "reason": "The plea offers anything, including luring the tribe out, and repeats anything. English inserts leading them straight there, a trap, whatever you say, and an explicit do not kill me, replacing the repeated anything cadence.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R018",
+      "title": "Invented injury and restraint details",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 533,
+        "line_end": 533,
+        "text": "　川から引き上げられ、半端に乾いた衣服は重たく、さらには右肩の刺された傷も簡易的な応急手当しかされていない。左手の折れた指も手当ては望めず、足枷こそ外されたものの、手枷はスバルの自由を奪ったままだった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 533,
+        "line_end": 533
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 533,
+        "line_end": 533
+      },
+      "before": "His clothes were still damp and caked with mud from the river, the stab wound in his right shoulder had received only a hasty field dressing after the blade was yanked out, and the three broken fingers on his left hand remained un-splinted and swollen. While his ankles had been untied so he could walk, heavy iron manacles still locked his wrists together in front of him.",
+      "after": "His clothes were still damp and caked with mud from the river, the stab wound in his right shoulder had received only a hasty field dressing after the blade was yanked out, and the three broken fingers on his left hand remained un-splinted and swollen. While his ankles had been untied so he could walk, heavy iron manacles still locked his wrists together in front of him.",
+      "reason": "The source gives heavy partly dried clothes, basic shoulder first aid, untreated broken fingers, removed ankle restraints and retained hand restraints. English adds caked mud, blade yanked out, swelling, heavy iron and wrist position in front. Remove unsupported specifics while preserving the given condition.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R019",
+      "title": "Tentative progress made definite",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 539,
+        "line_end": 539,
+        "text": "『死に戻り』したことで、スバルとレムのわずかに歩み寄れたかもしれないと期待した関係もリセットされ、全てはやり直しだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 539,
+        "line_end": 539
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 539,
+        "line_end": 539
+      },
+      "before": "Because Return by Death had wiped away the quiet dinner they had shared in their tent and the small steps they had taken toward understanding each other, their relationship was right back at rock bottom.",
+      "after": "Because Return by Death had wiped away the quiet dinner they had shared in their tent and the small steps they had taken toward understanding each other, their relationship was right back at rock bottom.",
+      "reason": "かもしれないと期待した describes hope that they might have drawn a little closer. English makes small steps toward understanding accomplished fact and adds a quiet dinner in their tent. Restore the tentative viewpoint.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R020",
+      "title": "Changed purpose in Subaru’s cover story",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 557,
+        "line_end": 557,
+        "text": "「――。どっちも、あんたたちに接触する小道具として買ったんだ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 557,
+        "line_end": 557
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 557,
+        "line_end": 557
+      },
+      "before": "“—. I bought the pair of ’em as props to make my cover as a traveling outsider look convincing.”",
+      "after": "“—. I bought the pair of ’em as props to make my cover as a traveling outsider look convincing.”",
+      "reason": "The source says he bought the girls as props for contacting these soldiers. English replaces that purpose with making a traveling-outsider cover convincing. Preserve the stated contact purpose.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R021",
+      "title": "Unsupported escape plan detail",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 603,
+        "line_end": 603,
+        "text": "　もはや、トッドたちと友好関係を築いて、自分とレムを守ってもらおうという考えはスバルにはなかった。――彼らは、敵でも味方でも危険な存在だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 603,
+        "line_end": 603
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 603,
+        "line_end": 603
+      },
+      "before": "Any lingering hope from the last loop of befriending Todd and hitching a peaceful ride out on a supply wagon was dead and buried.—Whether they smiled at you as friends or pointed blades at you as enemies, the soldiers of this camp were lethal poison.",
+      "after": "Any lingering hope from the last loop of befriending Todd and hitching a peaceful ride out on a supply wagon was dead and buried.—Whether they smiled at you as friends or pointed blades at you as enemies, the soldiers of this camp were lethal poison.",
+      "reason": "The source abandons seeking Todd’s friendship and protection for himself and Rem. English inserts a supply-wagon escape and substitutes this for the protection objective.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R022",
+      "title": "Added dependence on carrying",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 643,
+        "line_end": 643,
+        "text": "「……いくらレムでもそれはないか。足の自由が利かないんだし」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 643,
+        "line_end": 643
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 643,
+        "line_end": 643
+      },
+      "before": "“…Well, with her legs the way they are, she couldn’t get far without me carrying her, at least.”",
+      "after": "“…Well, with her legs the way they are, she couldn’t get far without me carrying her, at least.”",
+      "reason": "Subaru says even Rem cannot do that because her legs do not work freely. English changes the line to how far she could get without him carrying her, adding a specific dependency not expressed.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R023",
+      "title": "Certainty drift and omitted worry",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 645,
+        "line_end": 645,
+        "text": "　あくまで、足が不調なせいで実行できないだけで、もしも体が万全だったらそれをやりかねないとは思う。思うが、それをされては大いに困るのだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 645,
+        "line_end": 645
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 645,
+        "line_end": 645
+      },
+      "before": "The only reason she wouldn’t pull that off was that her legs still refused to obey her; if her body were hale and whole, she would do it in a heartbeat.",
+      "after": "The only reason she wouldn’t pull that off was that her legs still refused to obey her; if her body were hale and whole, she would do it in a heartbeat.",
+      "reason": "The source thinks she might do this if healthy and repeats that thought before stressing how troublesome it would be. English asserts she would do it in a heartbeat and omits the reiterated thought and resulting worry.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R024",
+      "title": "Invented mechanism for ambush",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 709,
+        "line_end": 709,
+        "text": "「むしろ、こいつの機嫌を取らなきゃいけないのは俺たちだって忘れるなよ。こいつは命惜しさに俺たちのためになる情報を出す。代わりに俺たちは命を助ける。でなきゃ、集落についた途端に俺たちはシュドラクに一斉に襲われるぞ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "before": "“Remember who needs to keep whom cooperative right now, Jamal. This guy’s only giving us the route to his tribe because he thinks it’ll buy his life—and if he figures you’re gonna kill him anyway, what’s stopping him from shouting a warning the second we reach the village so the Shudraq pincushion the lot of us?”",
+      "after": "“Remember who needs to keep whom cooperative right now, Jamal. This guy’s only giving us the route to his tribe because he thinks it’ll buy his life—and if he figures you’re gonna kill him anyway, what’s stopping him from shouting a warning the second we reach the village so the Shudraq pincushion the lot of us?”",
+      "reason": "Todd says without the bargain the Shudraq will attack them together on arrival. English invents Subaru shouting a warning and their being pincushioned, while obscuring the explicit information-for-survival exchange.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R025",
+      "title": "Unsupported fatal outcome",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 745,
+        "line_end": 747,
+        "text": "　しかし、抜剣したと同時、即座に魔獣へ斬りかかったこと。\n\n　――これは、明確に勇み足であったと言える。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 745,
+        "line_end": 747
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 745,
+        "line_end": 747
+      },
+      "before": "Where the soldier made his fatal mistake, however, was in charging forward to slash at the creature the instant his sword cleared its sheath.",
+      "after": "Where the soldier made his fatal mistake, however, was in charging forward to slash at the creature the instant his sword cleared its sheath.",
+      "reason": "The source calls the immediate attack a rash move in the following paragraph; English calls it fatal, and the subsequent sentence says he signed his death warrant. The source does not establish this soldier’s death.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R026",
+      "title": "Changed spatial relation and invented timing",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 791,
+        "line_end": 791,
+        "text": "　直後、スバルの頭部のあった位置を薙いで、斧がすぐ脇の大木へ突き刺さる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 791,
+        "line_end": 791
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 791,
+        "line_end": 791
+      },
+      "before": "The exact instant he ducked, a thrown hand axe screamed through the empty air where his skull had been a tenth of a second earlier and buried its blade deep into the trunk of a tree ahead of him.",
+      "after": "The exact instant he ducked, a thrown hand axe screamed through the empty air where his skull had been a tenth of a second earlier and buried its blade deep into the trunk of a tree ahead of him.",
+      "reason": "The axe strikes a large tree immediately beside Subaru (すぐ脇), not a tree ahead. English also invents a tenth-of-a-second interval. Preserve the relative position and avoid exact timing.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R027",
+      "title": "Lost black-murderous-intent recurrence",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 811,
+        "line_end": 811,
+        "text": "　あの目は、執拗な執念に彩られたモノだ。――漆黒の、殺意だった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 811,
+        "line_end": 811
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 811,
+        "line_end": 811
+      },
+      "before": "What burned behind Todd’s calm eyes was a relentless, methodical determination to see Subaru dead.",
+      "after": "What burned behind Todd’s calm eyes was a relentless, methodical determination to see Subaru dead.",
+      "reason": "The source culminates in the repeated blackness motif: 漆黒の、殺意. English replaces this with methodical determination. Preserve the culminating black murderous intent and its connection to the preceding 漆黒の意思.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R028",
+      "title": "Invented number of strides",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 815,
+        "line_end": 815,
+        "text": "　そうして走るスバルの背を、何か硬い衝撃が貫く。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 815,
+        "line_end": 815
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 815,
+        "line_end": 815
+      },
+      "before": "Five strides into the brush, a sharp, heavy impact punched into Subaru’s upper back.",
+      "after": "Five strides into the brush, a sharp, heavy impact punched into Subaru’s upper back.",
+      "reason": "The source says an impact pierces Subaru’s back as he runs. English specifies five strides into the brush, an unsupported measure.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R029",
+      "title": "Invented diagnoses",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 869,
+        "line_end": 869,
+        "text": "　途端、右肩と背中、左手と足など、全身の至るところに激痛を覚える。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 869,
+        "line_end": 869
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 869,
+        "line_end": 869
+      },
+      "before": "Instantly, every wound across his battered body—his stabbed right shoulder, the knife cut in his upper back, the three broken fingers on his left hand, his bruised ribs, and his scraped legs—screamed in unison.",
+      "after": "Instantly, every wound across his battered body—his stabbed right shoulder, the knife cut in his upper back, the three broken fingers on his left hand, his bruised ribs, and his scraped legs—screamed in unison.",
+      "reason": "The source lists intense pain in right shoulder, back, left hand, feet/legs and elsewhere. English invents bruised ribs and scraped legs as identified injuries. Keep pain locations without inventing diagnoses.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    },
+    {
+      "id": "Q009-R030",
+      "title": "Reversed uncertainty in ending",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+        "line_start": 899,
+        "line_end": 899,
+        "text": "　目元しか見えない覆面姿なので、おそらく笑ったとしか言えないが、笑った。"
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/draft.md",
+        "line_start": 899,
+        "line_end": 899
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch009-repair/repair-stage1.md",
+        "line_start": 899,
+        "line_end": 899
+      },
+      "before": "Even with rags wrapped around the lower half of his face, the amusement in his dark eyes was unmistakable.",
+      "after": "Even with rags wrapped around the lower half of his face, the amusement in his dark eyes was unmistakable.",
+      "reason": "Because only his eyes are visible under the mask, the narrator can only say he probably smiled, while repeating smiled. English instead declares amusement unmistakable. Restore the qualification and repeated assertion rather than claiming certainty.",
+      "resolution": "unresolved_requires_fresh_translation",
+      "change_applied": false
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 30,
+  "assessment": "Distributed unsupported specificity, semantic shifts, altered uncertainty and lost literary callbacks occur throughout the narrative sections and the ending. Repair would require substantial chapter-wide revision. Stage1 preserves the immutable input for traceability and is not a repaired or review-ready translation. Request a fresh source-based translation; do not accept this artifact.",
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch009-repair --normalize",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "procedure": "Copied stage1 to temporary reviewed.md; ran normalize/check; synchronized resulting bytes to stage1; removed reviewed.md.",
+      "normalized_bytes_changed": false
+    }
+  ],
+  "verification": {
+    "draft_sha256_before": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+    "draft_sha256_after": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+    "draft_byte_identical": true,
+    "temporary_reviewed_removed": true,
+    "candidate_identical_to_input": true,
+    "scope": "Full bilingual comparison, structural totals and frozen hash verification; checker only validates its reported mechanical properties. No acceptance, commits, reference mutations or writer/reviewer attestations."
+  },
+  "limitations": [
+    "The 30 findings are representative actionable evidence for the rebuild disposition, not an exhaustive inventory of every expansion or drift. unresolved_count counts these recorded findings.",
+    "No semantic repairs were applied once chapter-wide rebuilding was found necessary. The mechanical pass does not make this retained input suitable for acceptance.",
+    "Only supplied frozen references were consulted; no later-chapter facts were imported. Runtime model/effort and usage telemetry are unavailable beyond the requested configuration."
+  ]
+}

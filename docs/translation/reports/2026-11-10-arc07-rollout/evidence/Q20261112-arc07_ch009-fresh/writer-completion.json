@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "worker": "q009_fresh_writer",
+  "dispatch_identity": {
+    "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+    "childRunId": "run:thread:thread%3Adelegated-task%3Acommand%253Amcp%253Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%253Adelegate-task%253Afff30a1a-e8c9-47b4-98de-f28a67667afc:ordinal:1",
+    "childNodeId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+    "providerInstanceId": "codex"
+  },
+  "configuration_provenance": {
+    "requested_model": "gpt-6.1-sol",
+    "configured_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "configured_effort": "high",
+    "effort_evidence": [
+      {
+        "id": "reasoningEffort",
+        "value": "high"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "executed_model_telemetry": null,
+    "runtime_system_model": "gpt-6.1-sol",
+    "runtime_system_effort": "high"
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+    "sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+    "lines": 901,
+    "nonblank_paragraphs_including_title_and_dividers": 451,
+    "body_units": 450,
+    "prose_or_dialogue_units_excluding_title_and_dividers": 446,
+    "dividers": 4
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch009-fresh/draft.md",
+    "sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+    "bytes": 46730,
+    "lines": 901,
+    "nonblank_paragraphs_including_title_and_dividers": 451,
+    "body_units": 450,
+    "dividers": 4
+  },
+  "frozen_inputs": {
+    "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch009-fresh/references.md",
+      "sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358"
+    },
+    "read_profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch009-fresh/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch009-fresh/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_json_sha256": "12992393c6713589e207c7eb99d71edd8d325d9d03c348531de8bc84c6ffc217"
+  },
+  "coverage": {
+    "full_source_read": {
+      "complete": true,
+      "line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          901
+        ]
+      ],
+      "total_lines": 901,
+      "total_body_units": 450
+    },
+    "source_to_english_self_comparison": {
+      "complete": true,
+      "source_line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          901
+        ]
+      ],
+      "english_line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          901
+        ]
+      ],
+      "total_source_lines": 901,
+      "total_english_lines": 901,
+      "total_body_units_each": 450
+    },
+    "continuous_english_read": {
+      "complete": true,
+      "line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          901
+        ]
+      ],
+      "total_lines": 901,
+      "total_body_units": 450
+    },
+    "final_local_change_recheck": {
+      "complete": true,
+      "source_and_output_lines": [
+        727,
+        801,
+        833
+      ],
+      "detail": "Question-only beat dash count and both prose repairs rechecked against source; final question-only beat read after repair."
+    },
+    "segmented": false
+  },
+  "mechanics": {
+    "attempts": [
+      {
+        "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch009-fresh --normalize",
+        "exit_code": 1,
+        "blocking_errors": 15,
+        "resolution": "Restored four dashes in all fifteen standalone wordless beats."
+      },
+      {
+        "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch009-fresh --normalize",
+        "exit_code": 1,
+        "blocking_errors": 1,
+        "resolution": "Restored two dashes in question-only beat at source/output line 727."
+      },
+      {
+        "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch009-fresh --normalize",
+        "exit_code": 0,
+        "blocking_errors": 0
+      }
+    ],
+    "final_result": {
+      "errors": [],
+      "source_body_units": 450,
+      "english_body_units": 450,
+      "source_dividers": 4,
+      "english_dividers": 4,
+      "schema": 1,
+      "checked_utc": "2026-11-12T22:03:19.232832+00:00",
+      "candidate": "draft.md",
+      "output_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "reference_sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "exact_final_bytes_checked": true
+  },
+  "writer_attestation": {
+    "command_argv": [
+      "python3",
+      "tools/translation.py",
+      "attest",
+      "translations/work/Q20261112-arc07_ch009-fresh",
+      "writer",
+      "--agent",
+      "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+      "--model",
+      "gpt-6.1-sol",
+      "--effort",
+      "high",
+      "--complete",
+      "--unresolved",
+      "0"
+    ],
+    "exit_code": 0,
+    "result": {
+      "role": "writer",
+      "recorded": true,
+      "unresolved_material_issues": 0
+    },
+    "record": {
+      "role": "writer",
+      "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-12T22:03:25.695647+00:00",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "reference_sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358",
+      "output_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+      "unresolved_material_issues": 0
+    }
+  },
+  "reference_proposals": [],
+  "reference_lookup_commands": [],
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "limitations": [
+    "Mechanical checks do not measure semantic accuracy. Separate fresh bilingual review remains pending.",
+    "Provider executed-model telemetry was unavailable (null); configured model and effort are supported by dispatch metadata and runtime instructions."
+  ],
+  "telemetry": {
+    "token_usage": null,
+    "elapsed_seconds": null,
+    "cost": null,
+    "executed_model": null
+  },
+  "disposition": "writer_complete_ready_for_fresh_bilingual_source_review"
+}

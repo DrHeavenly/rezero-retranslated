@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_utc": "2026-11-12T21:52:49.267012+00:00",
-  "status": "in-progress",
+  "updated_utc": "2026-11-12T22:09:00.396074+00:00",
+  "status": "checkpointed-at-user-request",
   "authorization": "User: Start this approach now; continue improvement and make work easily resumable. Session limit warning will come from user.",
   "scope": "Arc 7 main chapters and B variants, 116 identities; extras excluded.",
   "model": "gpt-6.1-sol",
@@ -3076,12 +3076,183 @@
       "reference_decisions": "translations/work/Q20261112-arc07_ch006-repair/reference-decisions.json",
       "repair_record": "translations/work/Q20261112-arc07_ch006-repair/repair-applied.json",
       "backup": "archive/superseded/Q20261112-arc07_ch006-repair"
+    },
+    {
+      "identity": "arc07_ch007",
+      "route": "repair",
+      "run": "translations/work/Q20261112-arc07_ch007-repair",
+      "source": "raws_jp/arc_7/arc07_ch007_jp.md",
+      "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
+      "baseline_final": "final_chapters/arc_7/arc07_ch007_final.md",
+      "baseline_sha256": "2acb82251c07ec9ed61588be62f621d88a09cefdfe4bd1e884f44b1458b746ca",
+      "source_characters": 14101,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aee7d1bff-82db-4ae6-ad2f-5637921cb524",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aee7d1bff-82db-4ae6-ad2f-5637921cb524",
+          "link": "[Arc 7 007 source repair](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aee7d1bff-82db-4ae6-ad2f-5637921cb524)",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json"
+        },
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aa6d2608f-8828-4b9e-b515-1be6f420f3d8",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aa6d2608f-8828-4b9e-b515-1be6f420f3d8",
+          "link": "[Arc 7 007 fresh source review](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aa6d2608f-8828-4b9e-b515-1be6f420f3d8)",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "81a123f541c65578986200facbb0e3db7d8187c103df8e669c219cb74d6d0936",
+      "phase1_extent": "localized",
+      "output_sha256": "b7b97ac54b4bb5578737efb857a431bf2d672315c09f8678bb06e2d7457dd753",
+      "reference_proposals_pending": 0,
+      "review_disposition": "repair_sufficient_retranslation_not_required",
+      "reference_decisions": "translations/work/Q20261112-arc07_ch007-repair/reference-decisions.json",
+      "repair_record": "translations/work/Q20261112-arc07_ch007-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261112-arc07_ch007-repair"
+    },
+    {
+      "identity": "arc07_ch008",
+      "route": "repair",
+      "run": "translations/work/Q20261112-arc07_ch008-repair",
+      "source": "raws_jp/arc_7/arc07_ch008_jp.md",
+      "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+      "baseline_final": "final_chapters/arc_7/arc07_ch008_final.md",
+      "baseline_sha256": "81c386f984791f6431322747a3b31ab0f9aa1215064774214335181282987bc0",
+      "source_characters": 24377,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A003c7a83-69bc-4ac1-b35e-d1a2d8d5eca9",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A003c7a83-69bc-4ac1-b35e-d1a2d8d5eca9",
+          "link": "[Arc 7 008 source repair](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A003c7a83-69bc-4ac1-b35e-d1a2d8d5eca9)",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json"
+        },
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aedf4839a-059d-4dcd-8a11-a7b693a52705",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aedf4839a-059d-4dcd-8a11-a7b693a52705",
+          "link": "[Arc 7 008 fresh source review](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Aedf4839a-059d-4dcd-8a11-a7b693a52705)",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "9e815beba7859f460e5ea41f80b565682b84b2605b4017547454d87fa6dc59ec",
+      "phase1_extent": "localized",
+      "output_sha256": "651358b482c89400f2b701d3eedc21e3c003044c8c73242e44b9deef1b5cc5ca",
+      "reference_proposals_pending": 0,
+      "review_disposition": "repair_sufficient_retranslation_not_required",
+      "reference_decisions": "translations/work/Q20261112-arc07_ch008-repair/reference-decisions.json",
+      "repair_record": "translations/work/Q20261112-arc07_ch008-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261112-arc07_ch008-repair"
+    },
+    {
+      "identity": "arc07_ch009",
+      "route": "repair",
+      "run": "translations/work/Q20261112-arc07_ch009-repair",
+      "source": "raws_jp/arc_7/arc07_ch009_jp.md",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "baseline_final": "final_chapters/arc_7/arc07_ch009_final.md",
+      "baseline_sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+      "source_characters": 19095,
+      "state": "route-rejected-fresh-translation-required",
+      "workers": [
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A35ffe663-b4f0-4bec-a26b-15645e27ec50",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A35ffe663-b4f0-4bec-a26b-15645e27ec50",
+          "link": "[Arc 7 009 source repair](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3A35ffe663-b4f0-4bec-a26b-15645e27ec50)",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json"
+        }
+      ],
+      "unresolved": 30,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "never_accept": true,
+      "route_decision": "Distributed defects across chapter; preserve unchanged candidate solely as rejected evidence. New isolated source-only writer required."
+    },
+    {
+      "identity": "arc07_ch009",
+      "route": "fresh",
+      "supersedes_attempt": "translations/work/Q20261112-arc07_ch009-repair",
+      "run": "translations/work/Q20261112-arc07_ch009-fresh",
+      "source": "raws_jp/arc_7/arc07_ch009_jp.md",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "baseline_final": "final_chapters/arc_7/arc07_ch009_final.md",
+      "baseline_sha256": "882a1557139275afa37d4dbc05fc78a2f1bfd0088b50c010d8549fedc1fec7ca",
+      "source_characters": 19095,
+      "state": "production-accepted",
+      "workers": [
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc",
+          "link": "[Arc 7 009 fresh source-only translation](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Afff30a1a-e8c9-47b4-98de-f28a67667afc)",
+          "role": "writer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "writer-completion.json"
+        },
+        {
+          "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+          "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+          "link": "[Arc 7 009 fresh translation source review](t3-thread://v2/24640ad2-5c8c-4690-bf1c-512cb222d3c6/thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395)",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "reviewer-completion.json"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "draft_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+      "output_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+      "reference_proposals_pending": 0,
+      "receipt": "final_chapters/arc_7/arc07_ch009_final.md.acceptance.json",
+      "backup": "archive/superseded/Q20261112-arc07_ch009-fresh",
+      "reference_decisions": "translations/work/Q20261112-arc07_ch009-fresh/reference-decisions.json"
     }
   ],
   "next_actions": [
-    "Next wave: 007/008/009, subject to source/baseline hash verification.",
-    "Use gpt-6.1-sol high source repairers and separate fresh complete-source reviewers; reconcile references before exact-byte acceptance.",
-    "Continue earlier main identities in inventory order unless user requests a stop."
+    "Resume only when user asks; verify branch/commit, hashes and active work from RESUME.md, state.json and checkpoint-validation.json.",
+    "Next wave on later resume: 010/011/012, subject to exact inventory/hash verification.",
+    "Continue gpt-6.1-sol high source repairers and separate fresh full-source reviewers; never accept rejected 009 or 042 repair artifacts."
   ],
   "resource_policy": "User manages monetary allowance and will warn when nearing session limit. Record actual available telemetry, but do not make dollar figures the durable rollout plan or assume automatic resets.",
   "completed_unique_chapters": [
@@ -3091,6 +3262,9 @@
     "arc07_ch004",
     "arc07_ch005",
     "arc07_ch006",
+    "arc07_ch007",
+    "arc07_ch008",
+    "arc07_ch009",
     "arc07_ch042",
     "arc07_ch056",
     "arc07_ch056b",
@@ -3161,14 +3335,19 @@
       "source_and_frozen_reference_provenance_reused_without_modification": true
     }
   ],
-  "session_instruction": "User resumed plan on November 12, 2026 after the 107–109 stopping checkpoint. Complete 110 with separate fresh full-source review, then continue remaining earlier identities in inventory order, preserving B variants. User manages allowance and warns near session limit.",
+  "session_instruction": "User requested a natural stopping point on November 12, 2026. Finished wave 007/008 saved repairs and fresh source-only 009, each with separate complete-source review and exact-byte acceptance. No active workers or later chapters started. Remain stopped until user resumes.",
   "completion_counts": {
-    "production_accepted_fresh_sources": 4,
-    "saved_source_repairs": 62,
-    "unique_sources_improved": 66,
-    "remaining_main_identities": 50
+    "production_accepted_fresh_sources": 5,
+    "saved_source_repairs": 64,
+    "unique_sources_improved": 69,
+    "remaining_main_identities": 47
   },
   "active_workers": [],
   "unresolved_material_issues": 0,
-  "background_dispatch_note": "Use T3 async source repairers and separate fresh reviewers, gpt-6.1-sol high. Completions wake coordinator; verify active work and do not duplicate tasks."
+  "background_dispatch_note": "No active delegates. On later resume use T3 async repairers and separate fresh reviewers; completions wake coordinator. Verify actual work before dispatching; never duplicate running tasks.",
+  "stop_after_current_wave": [
+    "arc07_ch007",
+    "arc07_ch008",
+    "arc07_ch009"
+  ]
 }

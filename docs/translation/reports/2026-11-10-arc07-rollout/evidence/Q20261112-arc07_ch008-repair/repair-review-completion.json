@@ -1,0 +1,1066 @@
+{
+  "schema": 1,
+  "worker": "q008_review",
+  "role": "independent-full-source-reviewer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": {
+    "actual_model": null,
+    "actual_effort": null,
+    "provider_run_id": null,
+    "token_usage": null
+  },
+  "completed_utc": "2026-11-12T22:03:17.239880+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch008_jp.md",
+    "sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch008-repair/repair-stage1.md",
+    "sha256": "9e815beba7859f460e5ea41f80b565682b84b2605b4017547454d87fa6dc59ec"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch008-repair/reviewed.md",
+    "sha256": "651358b482c89400f2b701d3eedc21e3c003044c8c73242e44b9deef1b5cc5ca"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261112-arc07_ch008-repair/references.md",
+    "sha256": "8cfa13cbee3e7d91468eb47f737c2a572e1e553cfd0d1a80cfd8c54990cbeddc"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261112-arc07_ch008-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261112-arc07_ch008-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261112-arc07_ch008-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261112-arc07_ch008-repair/run.json",
+    "sha256": "fb115fb2dfd856436deb02442582c47b658ccfbfbc287b838772ade2466befde"
+  },
+  "coverage": {
+    "order": "Complete English candidate read first; then complete Japanese source comparison; only afterward inspected repairer reference_proposals.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch008-repair/repair-stage1.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          900
+        ],
+        [
+          901,
+          1159
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "lines": 1159,
+        "heading_count": 1,
+        "body_units": 579,
+        "prose_paragraphs": 563,
+        "scene_dividers": 3,
+        "scene_divider_lines": [
+          117,
+          425,
+          843
+        ],
+        "wordless_beats": 13,
+        "wordless_beat_locations": [
+          {
+            "line": 159,
+            "dash_count": 4
+          },
+          {
+            "line": 295,
+            "dash_count": 4
+          },
+          {
+            "line": 457,
+            "dash_count": 4
+          },
+          {
+            "line": 561,
+            "dash_count": 4
+          },
+          {
+            "line": 635,
+            "dash_count": 4
+          },
+          {
+            "line": 785,
+            "dash_count": 4
+          },
+          {
+            "line": 803,
+            "dash_count": 4
+          },
+          {
+            "line": 949,
+            "dash_count": 4
+          },
+          {
+            "line": 991,
+            "dash_count": 4
+          },
+          {
+            "line": 1009,
+            "dash_count": 4
+          },
+          {
+            "line": 1071,
+            "dash_count": 4
+          },
+          {
+            "line": 1123,
+            "dash_count": 4
+          },
+          {
+            "line": 1133,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch008_jp.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          900
+        ],
+        [
+          901,
+          1159
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "lines": 1159,
+        "heading_count": 1,
+        "body_units": 579,
+        "prose_paragraphs": 563,
+        "scene_dividers": 3,
+        "scene_divider_lines": [
+          117,
+          425,
+          843
+        ],
+        "wordless_beats": 13,
+        "wordless_beat_locations": [
+          {
+            "line": 159,
+            "dash_count": 4
+          },
+          {
+            "line": 295,
+            "dash_count": 4
+          },
+          {
+            "line": 457,
+            "dash_count": 4
+          },
+          {
+            "line": 561,
+            "dash_count": 4
+          },
+          {
+            "line": 635,
+            "dash_count": 4
+          },
+          {
+            "line": 785,
+            "dash_count": 4
+          },
+          {
+            "line": 803,
+            "dash_count": 4
+          },
+          {
+            "line": 949,
+            "dash_count": 4
+          },
+          {
+            "line": 991,
+            "dash_count": 4
+          },
+          {
+            "line": 1009,
+            "dash_count": 4
+          },
+          {
+            "line": 1071,
+            "dash_count": 4
+          },
+          {
+            "line": 1123,
+            "dash_count": 4
+          },
+          {
+            "line": 1133,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "final_output_totals": {
+      "lines": 1159,
+      "heading_count": 1,
+      "body_units": 579,
+      "prose_paragraphs": 563,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        117,
+        425,
+        843
+      ],
+      "wordless_beats": 13,
+      "wordless_beat_locations": [
+        {
+          "line": 159,
+          "dash_count": 4
+        },
+        {
+          "line": 295,
+          "dash_count": 4
+        },
+        {
+          "line": 457,
+          "dash_count": 4
+        },
+        {
+          "line": 561,
+          "dash_count": 4
+        },
+        {
+          "line": 635,
+          "dash_count": 4
+        },
+        {
+          "line": 785,
+          "dash_count": 4
+        },
+        {
+          "line": 803,
+          "dash_count": 4
+        },
+        {
+          "line": 949,
+          "dash_count": 4
+        },
+        {
+          "line": 991,
+          "dash_count": 4
+        },
+        {
+          "line": 1009,
+          "dash_count": 4
+        },
+        {
+          "line": 1071,
+          "dash_count": 4
+        },
+        {
+          "line": 1123,
+          "dash_count": 4
+        },
+        {
+          "line": 1133,
+          "dash_count": 4
+        }
+      ]
+    },
+    "paragraph_alignment": "One source body unit to one English body unit, same line coordinates; prose paragraph totals exclude title, scene dividers and isolated wordless beats.",
+    "changed_passages_rechecked": true,
+    "rechecked_source_lines": [
+      135,
+      165,
+      379,
+      537,
+      621,
+      625,
+      659,
+      671,
+      705,
+      721,
+      727,
+      775,
+      801,
+      875,
+      895,
+      937,
+      963,
+      1003,
+      1015,
+      1053,
+      1063,
+      1065,
+      1081,
+      1099,
+      1117,
+      1119,
+      1143,
+      1153,
+      1155,
+      1157
+    ],
+    "scope": "All source paragraphs checked for omission/addition, meaning, speaker/agency, withheld identity, temporal knowledge, voice, literary devices and structure. No later identities supplied to masked man or final child."
+  },
+  "findings": [
+    {
+      "id": "Q008-V001",
+      "locations": {
+        "source_lines": [
+          135,
+          135
+        ],
+        "input_lines": [
+          135,
+          135
+        ],
+        "output_lines": [
+          135,
+          135
+        ],
+        "source_body_unit": 67
+      },
+      "source": "そもそも、このテントの備蓄品は昨日、スバルがえっちらおっちら片したばかり。それがこうまで荒れ放題となっている理由は一つだ。",
+      "before": "Especially considering Subaru had spent all of yesterday afternoon painstakingly sorting and stacking this exact tent from top to bottom. Which left only one explanation for why it looked like a tornado had hit it overnight:",
+      "after": "Especially considering Subaru had painstakingly sorted and stacked this exact tent just yesterday. Which left only one explanation for why it looked like a tornado had hit it overnight:",
+      "reason": "The source specifies yesterday, not an entire afternoon spent working; remove the invented duration.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V002",
+      "locations": {
+        "source_lines": [
+          165,
+          165
+        ],
+        "input_lines": [
+          165,
+          165
+        ],
+        "output_lines": [
+          165,
+          165
+        ],
+        "source_body_unit": 82
+      },
+      "source": "その点、『死に戻り』するたびに瘴気の濃度を増していくスバルは、こちらに好意的だった頃のレムから見ても異様だったようだが。",
+      "before": "Granted, because Subaru’s Miasma grew thicker every single time he Returned by Death, even the Rem who loved him had remarked on how unusually strong the scent was on him.",
+      "after": "Granted, because Subaru’s Miasma grew thicker every single time he Returned by Death, he had apparently seemed unusual even to the Rem who loved him.",
+      "reason": "異様だったようだ describes an inferred impression, not a remark Rem is said to have made; restore the uncertainty and avoid invented testimony.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V003",
+      "locations": {
+        "source_lines": [
+          379,
+          379
+        ],
+        "input_lines": [
+          379,
+          379
+        ],
+        "output_lines": [
+          379,
+          379
+        ],
+        "source_body_unit": 189
+      },
+      "source": "口元の血を拭い、スバルは自分の左手を見た。添え木が外れ、包帯が解けている。一時は治りかけたはずの指は、再び嫌な色に変色し始めていた。",
+      "before": "Wiping the blood from the corner of his mouth, Subaru looked down at his left hand. The wooden splint had been crushed askew and the bandages torn loose; the three fingers that had finally started knitting together were swelling an ugly purplish-black all over again.",
+      "after": "Wiping the blood from the corner of his mouth, Subaru looked down at his left hand. The wooden splint had come off and the bandages had come undone; the fingers that had finally started knitting together were beginning to turn an ugly color again.",
+      "reason": "添え木が外れ、包帯が解け specifies a detached splint and loosened bandages, not a crushed splint and torn bandages; the source does not specify swelling or purplish-black coloration here.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V004",
+      "locations": {
+        "source_lines": [
+          537,
+          537
+        ],
+        "input_lines": [
+          537,
+          537
+        ],
+        "output_lines": [
+          537,
+          537
+        ],
+        "source_body_unit": 268
+      },
+      "source": "「そういうことだ。だから、せいぜい俺に利用されてくれ。拾った甲斐がある」",
+      "before": "“You got it in one. So let me spoil you pals while you’re here—makes fishing you out of the river feel worthwhile.”",
+      "after": "“You got it in one. So let me make use of you while you’re here—makes fishing you out of the river feel worthwhile.”",
+      "reason": "利用されてくれ means allow him to use them. “Let me spoil you” reverses the agency and removes Todd’s pointed choice of words; retain Subaru’s charitable interpretation in the next paragraph.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V005",
+      "locations": {
+        "source_lines": [
+          621,
+          621
+        ],
+        "input_lines": [
+          621,
+          621
+        ],
+        "output_lines": [
+          621,
+          621
+        ],
+        "source_body_unit": 310
+      },
+      "source": "事情を話せないまでも、レムの仕掛けた罠についてぐらいは話しておかないと、無用な混乱が生まれかねない気が――、",
+      "before": "Even if he could not mention the masked man, maybe he ought to warn Todd about Rem’s pitfalls so his squad didn’t step into them—",
+      "after": "Even if he could not mention the masked man, maybe he ought to warn Todd about Rem’s traps to avoid needless confusion—",
+      "reason": "罠 is traps, not specifically pitfalls in this paragraph; preserve the source’s scope.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V006",
+      "locations": {
+        "source_lines": [
+          625,
+          625
+        ],
+        "input_lines": [
+          625,
+          625
+        ],
+        "output_lines": [
+          625,
+          625
+        ],
+        "source_body_unit": 312
+      },
+      "source": "しかし、そう考えるスバルの横で、水を飲んでいたトッドが目を見開いた。彼は口の端を伝う水を袖で拭い、驚いた目でスバルを見つめる。",
+      "before": "Right beside Subaru, Todd froze with his water cup halfway to his mouth. Wiping a trickle of water from his chin with his sleeve, Todd stared at Subaru with wide, unblinking eyes.",
+      "after": "Right beside Subaru, Todd widened his eyes as he drank his water. Wiping the water trickling from the corner of his mouth with his sleeve, he stared at Subaru in surprise.",
+      "reason": "The source has Todd drinking and water running from his mouth. A cup frozen halfway to his mouth contradicts that action.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V007",
+      "locations": {
+        "source_lines": [
+          659,
+          659
+        ],
+        "input_lines": [
+          659,
+          659
+        ],
+        "output_lines": [
+          659,
+          659
+        ],
+        "source_body_unit": 329
+      },
+      "source": "ガシガシと乱暴に自分の頭を掻いて、血相を変えたトッドがスバルたちに背を向ける。そのまま遠ざかりかけ、途中で彼は「あ」と何かに気付いた声を上げると、ぐるっと回ってスバルたちの方へ戻ってきて、",
+      "before": "Raking his fingers roughly through his orange hair, Todd turned his back on them, white-faced. He had taken three long strides away from the table when he stopped with a sharp “Oh, right!”, wheeled back around, and marched straight back to Subaru and Rem.",
+      "after": "Raking his fingers roughly through his orange hair, Todd turned his back on them, white-faced. He had started walking away when he stopped with an “Oh!”, wheeled back around, and returned to Subaru and Rem.",
+      "reason": "Remove the invented count of three long strides; the source leaves the distance unspecified.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V008",
+      "locations": {
+        "source_lines": [
+          671,
+          671
+        ],
+        "input_lines": [
+          671,
+          671
+        ],
+        "output_lines": [
+          671,
+          671
+        ],
+        "source_body_unit": 335
+      },
+      "source": "そう手を叩いて仲間を集め、どやどやと陣地を騒がしくしながら奥の天幕――おそらくは軍議などが行われる、重要なテントへと向かっていった。",
+      "before": "Rounding up the other unit leaders at a run, Todd led a noisy group of officers double-timing it toward the large command pavilion at the rear of the camp.",
+      "after": "Rounding up the other unit leaders, Todd led the noisy group toward a tent at the rear of the camp—probably an important tent where war councils and the like were held.",
+      "reason": "おそらく explicitly marks Subaru’s supposition about the tent; the candidate asserted a known command pavilion and added running/double-timing.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V009",
+      "locations": {
+        "source_lines": [
+          705,
+          705
+        ],
+        "input_lines": [
+          705,
+          705
+        ],
+        "output_lines": [
+          705,
+          705
+        ],
+        "source_body_unit": 352
+      },
+      "source": "強大な存在とはいえ、魔獣が一匹出ただけでトッドが血相を変えたのだ。その常識に照らし合わせれば、ルグニカが魔獣大国と呼ばれても不思議はない。",
+      "before": "For a veteran imperial soldier like Todd to turn white-faced at the report of a single ten-meter snake proved how rarely Witchbeasts appeared inside the Empire—and by comparison, why outsiders called Lugunica the great Witchbeast nation.",
+      "after": "Powerful though the creature was, Todd had gone white-faced at the report of a single Witchbeast. By those standards, it was no wonder Lugunica was called the great Witchbeast nation.",
+      "reason": "The paragraph reasons from Todd’s reaction; it does not claim that reaction proves ecological rarity, nor identify Todd as a veteran here.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V010",
+      "locations": {
+        "source_lines": [
+          721,
+          721
+        ],
+        "input_lines": [
+          721,
+          721
+        ],
+        "output_lines": [
+          721,
+          721
+        ],
+        "source_body_unit": 360
+      },
+      "source": "レムの物言いに苦笑しつつ、スバルはやれやれと首をひねった。片付けを忘れたトッドの分含め、四人分の食事を片付けると、嫌々ルイの体を抱き上げる。",
+      "before": "Smiling wryly at Rem’s phrasing, Subaru rolled his shoulders and stood up. After stacking the empty bowls from all four of them—including the tray Todd had abandoned in his rush—and dropping them off at the washbasin, he reluctantly scooped the sleeping Louis up into his right arm.",
+      "after": "Smiling wryly at Rem’s phrasing, Subaru tilted his head with a weary air. After clearing away the remains of all four meals, including Todd’s abandoned portion, he reluctantly scooped up the sleeping Louis.",
+      "reason": "首をひねった is a movement of his head/neck, not rolling his shoulders. Remove the unprovided washbasin and arm placement while retaining clearing the meals and lifting Louis.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V011",
+      "locations": {
+        "source_lines": [
+          727,
+          727
+        ],
+        "input_lines": [
+          727,
+          727
+        ],
+        "output_lines": [
+          727,
+          727
+        ],
+        "source_body_unit": 363
+      },
+      "source": "「どんな不格好を要求するんですか。あなたの手を借りる必要はありません。自分の面倒くらい、自分で……」",
+      "before": "“Just what sort of ridiculous spectacle are you asking me to make of myself? I have no need of your help. I can manage walking on my own…”",
+      "after": "“Just what sort of ridiculous spectacle are you asking me to make of myself? I have no need of your help. I can take care of myself…”",
+      "reason": "自分の面倒くらい is taking care of herself generally; it is not yet a claim that she can walk unaided. The cane-supported standing follows.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V012",
+      "locations": {
+        "source_lines": [
+          775,
+          775
+        ],
+        "input_lines": [
+          775,
+          775
+        ],
+        "output_lines": [
+          775,
+          775
+        ],
+        "source_body_unit": 387
+      },
+      "source": "「は？　なんでだよ。何の頼りもない俺たちを陣地に置いててくれて、意地の悪い怪人『靴食わせ』からも守ってくれてる。これに恩を感じないのはいくら何でも」",
+      "before": "“Wait, Todd-san!? Why not!? The guy talked his superiors into letting us stay here safely and keeps stepping in to save me from the Boot-Feeder! If you don’t feel grateful to Todd-san after all that, who could you possibly trust!?”",
+      "after": "“Huh? Why not? The guy lets us stay in this camp when we’ve got nobody else to turn to, and keeps protecting us from that nasty Boot-Feeder. If you don’t feel grateful after all that, that’s going a bit far!”",
+      "reason": "Restore the source’s objection about gratitude. The added question about whom Rem could possibly trust preempts her distinction between gratitude and trust.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V013",
+      "locations": {
+        "source_lines": [
+          875,
+          875
+        ],
+        "input_lines": [
+          875,
+          875
+        ],
+        "output_lines": [
+          875,
+          875
+        ],
+        "source_body_unit": 437
+      },
+      "source": "「ん……あー、もしかして、お前さんって呼ばれるの気にしてたのか？」",
+      "before": "“Huh…? Oh, wait—did it bug you that I kept calling you ‘pal’ without asking your name?”",
+      "after": "“Huh…? Oh, wait—did it bug you that I kept calling you ‘pal’?”",
+      "reason": "Todd asks whether the form of address bothered Subaru; he does not explicitly acknowledge failing to ask his name in this utterance.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V014",
+      "locations": {
+        "source_lines": [
+          895,
+          895
+        ],
+        "input_lines": [
+          895,
+          895
+        ],
+        "output_lines": [
+          895,
+          895
+        ],
+        "source_body_unit": 447
+      },
+      "source": "「さくっと作戦を切り上げることになったんだよ」",
+      "before": "“We’re wrapping up the whole operation here and pulling out fast!”",
+      "after": "“We’re wrapping up the operation fast!”",
+      "reason": "作戦を切り上げる announces ending the operation. Remove the added explicit withdrawal here; the withdrawal is stated later at source line 981.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V015",
+      "locations": {
+        "source_lines": [
+          937,
+          937
+        ],
+        "input_lines": [
+          937,
+          937
+        ],
+        "output_lines": [
+          937,
+          937
+        ],
+        "source_body_unit": 468
+      },
+      "source": "それは、朦々とすさまじい勢いで噴き上がる黒煙と、強烈な焦げ臭い香り。",
+      "before": "Billowing columns of pitch-black smoke roared skyward on a hot wind heavy with the stench of burning timber.",
+      "after": "Billowing columns of pitch-black smoke roared skyward, accompanied by an overpowering smell of burning.",
+      "reason": "The source specifies smoke and a strong burning smell, not a hot wind felt at their location.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V016",
+      "locations": {
+        "source_lines": [
+          963,
+          963
+        ],
+        "input_lines": [
+          963,
+          963
+        ],
+        "output_lines": [
+          963,
+          963
+        ],
+        "source_body_unit": 481
+      },
+      "source": "戦いになれば苦戦は必至、皇帝への臣従を誓わせるために交渉が望みだと。",
+      "before": "That an all-out fight would bleed both sides dry, and that their mission here was peaceful negotiation to secure the tribe’s fealty to the Emperor.",
+      "after": "That a fight would inevitably be a hard one, and that they hoped to negotiate the tribe’s fealty to the Emperor.",
+      "reason": "苦戦は必至 concerns inevitable difficulty in a fight, not a prediction that both sides would bleed dry; preserve the limited claim and the reported hope for negotiations.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V017",
+      "locations": {
+        "source_lines": [
+          1003,
+          1003
+        ],
+        "input_lines": [
+          1003,
+          1003
+        ],
+        "output_lines": [
+          1003,
+          1003
+        ],
+        "source_body_unit": 501
+      },
+      "source": "とっさにその細い体を手で支えると、触れた途端にレムの体が強張った。そして、スバルを見上げるレムの表情に恐怖と、拒絶感が溢れ出す。",
+      "before": "Catching her slender shoulders reflexively before she could fall, Subaru felt Rem’s entire body go rigid the instant his hands touched her. Looking up at him, Rem’s pale-blue eyes overflowed with raw horror and revulsion.",
+      "after": "Catching her slender body reflexively before she could fall, Subaru felt Rem’s entire body go rigid the instant his hands touched her. Looking up at him, Rem’s face overflowed with fear and rejection.",
+      "reason": "恐怖と拒絶感 means fear and rejection, not horror and revulsion; avoid intensifying this fragile trust response into disgust.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V018",
+      "locations": {
+        "source_lines": [
+          1015,
+          1015
+        ],
+        "input_lines": [
+          1015,
+          1015
+        ],
+        "output_lines": [
+          1015,
+          1015
+        ],
+        "source_body_unit": 507
+      },
+      "source": "彼女の言葉は本音なのだろう。スバルが狙って引き起こした事態ではないと、レムもわかってくれてはいる。しかし、それがもたらす慰めは些少だ。",
+      "before": "He knew she meant what she said: she understood that Subaru had never intended to set the forest ablaze when he mentioned the Witchbeast. Yet knowing it was an accident offered no comfort at all.",
+      "after": "Her words were probably sincere: Rem understood that Subaru had not deliberately brought this about. Yet the comfort that offered was slight.",
+      "reason": "本音なのだろう preserves Subaru’s inference rather than certain access to Rem’s mind. The comfort concerns lack of intent; the candidate shifted it toward the accidental outcome itself.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V019",
+      "locations": {
+        "source_lines": [
+          1053,
+          1053
+        ],
+        "input_lines": [
+          1053,
+          1053
+        ],
+        "output_lines": [
+          1053,
+          1053
+        ],
+        "source_body_unit": 526
+      },
+      "source": "先ほどの恐怖や拒絶感とは異なる、純粋な何故という驚愕。見開かれた青い瞳が見つめているのは、スバル――否、正確にはスバルではなく、",
+      "before": "Not the horror or revulsion of a moment ago, but pure, uncomprehending shock. Her wide blue eyes were fixed squarely on Subaru—no, not on Subaru’s face, but just past his shoulder.",
+      "after": "Not the fear or rejection of a moment ago, but pure, uncomprehending shock. Her wide blue eyes were fixed on Subaru—no, not precisely on Subaru, but—",
+      "reason": "Restore the same fear/rejection terms as line 1003 and the unfinished correction. The source leaves the object of her gaze to be identified in the following lines.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V020",
+      "locations": {
+        "source_lines": [
+          1063,
+          1063
+        ],
+        "input_lines": [
+          1063,
+          1063
+        ],
+        "output_lines": [
+          1063,
+          1063
+        ],
+        "source_body_unit": 531
+      },
+      "source": "それが、スバルの視界を掠めたものの正体だ。",
+      "before": "Feathered fletching at the tail of an arrow shaft.",
+      "after": "That was what had grazed the edge of Subaru’s vision.",
+      "reason": "The source explicitly identifies the thing previously glimpsed; a definition of fletching replaced that recognition beat.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V021",
+      "locations": {
+        "source_lines": [
+          1065,
+          1065
+        ],
+        "input_lines": [
+          1065,
+          1065
+        ],
+        "output_lines": [
+          1065,
+          1065
+        ],
+        "source_body_unit": 532
+      },
+      "source": "そして当然だが、矢羽根には矢本体が付属していて、それがスバルの背中で揺れているということは――、",
+      "before": "And the fact that the feathered tail of an arrow was jutting out from the center of Subaru’s back and swaying with his breathing meant—",
+      "after": "And of course, the fletching had an arrow attached to it. The fact that it was swaying in Subaru’s back meant—",
+      "reason": "Restore the source’s fletching-to-arrow reasoning and remove the invented explanation that his breathing caused the swaying.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V022",
+      "locations": {
+        "source_lines": [
+          1081,
+          1081
+        ],
+        "input_lines": [
+          1081,
+          1081
+        ],
+        "output_lines": [
+          1081,
+          1081
+        ],
+        "source_body_unit": 540
+      },
+      "source": "ぐるぐると思考が回り、レムの普通の悲鳴なんて初めて聞いたと、そんな益体もない場違いな感想が頭の中に溢れ、耳からこぼれ落ちていく。",
+      "before": "Through his spinning thoughts drifted the absurd, detached realization that in all the time he had known her, he had never once heard Rem scream like an ordinary girl.",
+      "after": "His thoughts spun round and round. The useless, out-of-place realization that he had never heard Rem give an ordinary scream before filled his head and spilled out through his ears.",
+      "reason": "Restore the source’s concrete literary device: the irrelevant thought overflows his head and spills through his ears. Avoid substituting a generic drifting thought.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V023",
+      "locations": {
+        "source_lines": [
+          1099,
+          1099
+        ],
+        "input_lines": [
+          1099,
+          1099
+        ],
+        "output_lines": [
+          1099,
+          1099
+        ],
+        "source_body_unit": 549
+      },
+      "source": "よく大河ドラマや時代劇を見るとき、あんな細い矢が刺さったくらいで死ぬとか動けなくなるなんて、根性が足りないとか思っていたじゃないか。",
+      "before": "Whenever he watched historical *taiga* dramas or period movies back home, hadn’t he always scoffed when guys dropped dead on the spot from a thin little arrow in the back?",
+      "after": "Whenever he watched historical taiga dramas or period dramas back home, hadn’t he always thought men who died or became unable to move from a thin little arrow lacked guts?",
+      "reason": "Restore both death and immobilization and the judgment of insufficient guts (根性が足りない); the source does not restrict this thought to instant deaths from back wounds. Taiga drama is roman per the frozen reference.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V024",
+      "locations": {
+        "source_lines": [
+          1119,
+          1119
+        ],
+        "input_lines": [
+          1119,
+          1119
+        ],
+        "output_lines": [
+          1119,
+          1119
+        ],
+        "source_body_unit": 559
+      },
+      "source": "意識が混迷を極め、スバルはブクブクと血泡を噴きながら呻き声を漏らす。そして、血走った目を見開いて、どうにかレムの顔を見ようとして、気付く。",
+      "before": "As his consciousness fragmented into chaos and bloody froth bubbled from his lips, Subaru forced his bloodshot eyes wide, trying to see Rem’s face one last time—and spotted something beyond her.",
+      "after": "As his consciousness fragmented into chaos and bloody froth bubbled from his lips, Subaru groaned. He forced his bloodshot eyes wide, trying somehow to see Rem’s face—and spotted something beyond her.",
+      "reason": "Restore the omitted groan and remove “one last time,” which adds finality not stated in the source’s effort to see her.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V025",
+      "locations": {
+        "source_lines": [
+          1143,
+          1143
+        ],
+        "input_lines": [
+          1143,
+          1143
+        ],
+        "output_lines": [
+          1143,
+          1143
+        ],
+        "source_body_unit": 571
+      },
+      "source": "「――ダメ！　待って！　待ってください。待って……」",
+      "before": "“—No! Wait! Please wait! Stay with me…”",
+      "after": "“—No! Wait! Please wait. Wait…”",
+      "reason": "Restore the repeated 待って and its progression through the polite request. “Stay with me” replaced the last repeated wait and broke its echo into lines 1147 and 1155.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V026",
+      "locations": {
+        "source_lines": [
+          1155,
+          1155
+        ],
+        "input_lines": [
+          1155,
+          1155
+        ],
+        "output_lines": [
+          1155,
+          1155
+        ],
+        "source_body_unit": 577
+      },
+      "source": "「待ってぇ……っ」",
+      "before": "“Wait… kh…”",
+      "after": "“Waaait… kh…”",
+      "reason": "Preserve the drawn-out 待ってぇ and final choking sound, rather than flattening it into an ordinary wait.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V027",
+      "locations": {
+        "source_lines": [
+          1157,
+          1157
+        ],
+        "input_lines": [
+          1157,
+          1157
+        ],
+        "output_lines": [
+          1157,
+          1157
+        ],
+        "source_body_unit": 578
+      },
+      "source": "無様で汚い、考えなしの愚か者が、闇の中へ落ちていく。",
+      "before": "Pathetic, filthy, and fatally thoughtless to the end, the fool sank into the pitch-black abyss.",
+      "after": "Pathetic, filthy, and thoughtless, the fool sank into the pitch-black abyss.",
+      "reason": "Remove the added “fatally” and “to the end.” The source’s verdict is 無様で汚い、考えなしの愚か者 without these additional qualifications.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q008-V028",
+      "locations": {
+        "source_lines": [
+          801,
+          801
+        ],
+        "input_lines": [
+          801,
+          801
+        ],
+        "output_lines": [
+          801,
+          801
+        ],
+        "source_body_unit": 400
+      },
+      "source": "「――ナツキ・スバルでしょう。知っていて呼ばないのと、最初から知ろうとしていないのとでは意味が違うと思います。ただ、それだけですよ」",
+      "before": "“—Your name is Natsuki Subaru, is it not. Knowing someone’s name and choosing not to use it is very different from never bothering to ask it in the first place. That is all I meant, you know.”",
+      "after": "“—Your name is Natsuki Subaru. Knowing someone’s name and choosing not to use it is very different from never bothering to ask it in the first place. That is all I meant, you know.”",
+      "reason": "The frozen Rem rule requires one tag or “you know” per marked line, never stacked. Remove the added first tag while retaining the final よ carrier and both complete clauses.",
+      "resolution": "corrected; rechecked against the Japanese and the frozen Rem voice rule"
+    },
+    {
+      "id": "Q008-V029",
+      "locations": {
+        "source_lines": [
+          1117,
+          1117
+        ],
+        "input_lines": [
+          1117,
+          1117
+        ],
+        "output_lines": [
+          1117,
+          1117
+        ],
+        "source_body_unit": 558
+      },
+      "source": "毒、毒が、毒を、誰が、どうして、矢が、狩人、森の、焼けて、燃えて燃えて、スバルが不用意に、魔獣を、トッド、燃えて、レム、レム、レム――。",
+      "before": "*Poison—poisoned—who—why—an arrow—the Hunter—from the forest—burning—burning—because I blabbed about the Witchbeast—Todd—fire—Rem, Rem, Rem—*",
+      "after": "*Poison—poison—poison—who—why—an arrow—the Hunter—in the forest—burned—burning, burning—Subaru carelessly—the Witchbeast—Todd—burning—Rem, Rem, Rem—*",
+      "reason": "Restore the threefold opening poison, the repeated burning, the source’s third-person Subaru self-reference, and the fragmented syntax. The candidate condensed the poison repetition and inserted an articulated causal explanation in place of the dying fragments.",
+      "resolution": "corrected; rechecked against Japanese, including repetitions and neighboring paragraphs"
+    },
+    {
+      "id": "Q008-V030",
+      "locations": {
+        "source_lines": [
+          1153,
+          1153
+        ],
+        "input_lines": [
+          1153,
+          1153
+        ],
+        "output_lines": [
+          1153,
+          1153
+        ],
+        "source_body_unit": 576
+      },
+      "source": "ブクブク、ブクブクと血泡を噴いて、痙攣して、白目を剥いて、失禁して嘔吐してグズグズに溶けた内臓を吐き出しながら、闇へ落ちる。",
+      "before": "Frothing dark blood from his mouth, convulsing violently, eyes rolling back in his head, wetting himself and vomiting up his liquefied insides, he plunged into the dark.",
+      "after": "Blowing bubbles upon bubbles of blood, convulsing violently, eyes rolling back in his head, wetting himself and vomiting up his liquefied insides, he plunged into the dark.",
+      "reason": "Restore the repeated bubbling in ブクブク、ブクブク rather than reducing it to one generic frothing action; retain the full physical sequence.",
+      "resolution": "corrected; rechecked against Japanese, including repetitions and neighboring paragraphs"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_disposition": {
+    "inspected_field_only": "reference_proposals",
+    "inspected_after_independent_comparison": true,
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch008-repair --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "result_path": "translations/work/Q20261112-arc07_ch008-repair/checks.json",
+    "result_sha256": "ee03ae87486907fc630b8976de4f729760181435626806feb7a3d081f674fee7",
+    "result": {
+      "errors": [],
+      "source_body_units": 579,
+      "english_body_units": 579,
+      "source_dividers": 3,
+      "english_dividers": 3,
+      "schema": 1,
+      "checked_utc": "2026-11-12T22:02:46.080022+00:00",
+      "candidate": "reviewed.md",
+      "output_sha256": "651358b482c89400f2b701d3eedc21e3c003044c8c73242e44b9deef1b5cc5ca",
+      "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
+      "reference_sha256": "8cfa13cbee3e7d91468eb47f737c2a572e1e553cfd0d1a80cfd8c54990cbeddc",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_bytes_match_checked_sha256": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checks do not measure semantic accuracy; source accuracy is the independent bilingual judgment recorded here.",
+    "Configured model and effort are recorded; unavailable execution telemetry is null.",
+    "No writer/reviewer provenance attestations were created; no acceptance or commits performed.",
+    "No targeted canonical lookup was needed. The frozen packet was read as scoped reference choices; later-chapter story facts were not imported."
+  ]
+}

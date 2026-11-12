@@ -1,0 +1,1059 @@
+{
+  "schema": 1,
+  "worker": "q007_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "Requested configuration matches runtime declaration.",
+    "unavailable_telemetry": null,
+    "provider_run_id": null,
+    "token_usage": null
+  },
+  "completed_utc": "2026-11-12T22:00:33.434951+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+    "sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+    "sha256": "81a123f541c65578986200facbb0e3db7d8187c103df8e669c219cb74d6d0936"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+    "sha256": "b7b97ac54b4bb5578737efb857a431bf2d672315c09f8678bb06e2d7457dd753"
+  },
+  "input_hash_requirement": {
+    "expected": "81a123f541c65578986200facbb0e3db7d8187c103df8e669c219cb74d6d0936",
+    "matched": true
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch007-repair/run.json",
+      "sha256": "b15db67b17a0a39249d20967b44448fbb3c3d1964451591e18604c1dd472f2b3"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch007-repair/references.md",
+      "sha256": "6c710552fccc69464efc3aedfd8ca8d3d50bc5affac4159f28569f2a5d55a0d7"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    }
+  },
+  "coverage": {
+    "order": [
+      "complete English candidate first",
+      "complete Japanese comparison",
+      "changed-passage Japanese recheck",
+      "repairer reference_proposals field only"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          230
+        ],
+        [
+          231,
+          460
+        ],
+        [
+          461,
+          677
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "line_total": 677,
+        "nonempty_total": 339,
+        "title_total": 1,
+        "prose_paragraph_total": 329,
+        "scene_divider_total": 3,
+        "scene_divider_lines": [
+          131,
+          357,
+          665
+        ],
+        "wordless_beat_total": 6,
+        "wordless_beats": [
+          {
+            "line": 195,
+            "dash_count": 4
+          },
+          {
+            "line": 239,
+            "dash_count": 4
+          },
+          {
+            "line": 431,
+            "dash_count": 4
+          },
+          {
+            "line": 515,
+            "dash_count": 4
+          },
+          {
+            "line": 525,
+            "dash_count": 4
+          },
+          {
+            "line": 667,
+            "dash_count": 4
+          }
+        ],
+        "count_definition": "Prose paragraphs include dialogue and narration; exclude title, dividers, and isolated wordless beats."
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          230
+        ],
+        [
+          231,
+          460
+        ],
+        [
+          461,
+          677
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "line_total": 677,
+        "nonempty_total": 339,
+        "title_total": 1,
+        "prose_paragraph_total": 329,
+        "scene_divider_total": 3,
+        "scene_divider_lines": [
+          131,
+          357,
+          665
+        ],
+        "wordless_beat_total": 6,
+        "wordless_beats": [
+          {
+            "line": 195,
+            "dash_count": 4
+          },
+          {
+            "line": 239,
+            "dash_count": 4
+          },
+          {
+            "line": 431,
+            "dash_count": 4
+          },
+          {
+            "line": 515,
+            "dash_count": 4
+          },
+          {
+            "line": 525,
+            "dash_count": 4
+          },
+          {
+            "line": 667,
+            "dash_count": 4
+          }
+        ],
+        "count_definition": "Prose paragraphs include dialogue and narration; exclude title, dividers, and isolated wordless beats."
+      },
+      "dimensions": [
+        "omissions and additions",
+        "mistranslation",
+        "speaker and agency",
+        "withheld identity and ambiguity",
+        "voice and literary devices",
+        "paragraphs, dividers, wordless beats",
+        "chapter knowledge horizon and temporal viewpoint"
+      ]
+    },
+    "changed_passage_recheck": {
+      "complete": true,
+      "source_and_output_line_ranges": [
+        [
+          127,
+          127
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          251,
+          251
+        ],
+        [
+          303,
+          303
+        ],
+        [
+          313,
+          313
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          585,
+          585
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          591,
+          591
+        ],
+        [
+          609,
+          609
+        ],
+        [
+          613,
+          613
+        ],
+        [
+          615,
+          615
+        ],
+        [
+          661,
+          661
+        ],
+        [
+          663,
+          663
+        ]
+      ],
+      "method": "Read each changed English paragraph alongside its complete Japanese source paragraph after writing reviewed.md."
+    },
+    "final_output_totals": {
+      "line_total": 677,
+      "nonempty_total": 339,
+      "title_total": 1,
+      "prose_paragraph_total": 329,
+      "scene_divider_total": 3,
+      "scene_divider_lines": [
+        131,
+        357,
+        665
+      ],
+      "wordless_beat_total": 6,
+      "wordless_beats": [
+        {
+          "line": 195,
+          "dash_count": 4
+        },
+        {
+          "line": 239,
+          "dash_count": 4
+        },
+        {
+          "line": 431,
+          "dash_count": 4
+        },
+        {
+          "line": 515,
+          "dash_count": 4
+        },
+        {
+          "line": 525,
+          "dash_count": 4
+        },
+        {
+          "line": 667,
+          "dash_count": 4
+        }
+      ],
+      "count_definition": "Prose paragraphs include dialogue and narration; exclude title, dividers, and isolated wordless beats."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q007-V001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          127,
+          127
+        ],
+        "paragraph_text": "　立てた人差し指にぐっと力を込めて、そう力説するスバルにロズワールが苦笑する。",
+        "body_unit_including_dividers_and_beats": 63
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          127,
+          127
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          127,
+          127
+        ]
+      },
+      "before": "As Subaru held up his cut index finger and declared his resolve with a clenched jaw, Roswaal chuckled wryly.",
+      "after": "As Subaru held up his cut index finger, tensed it, and declared his resolve, Roswaal chuckled wryly.",
+      "reason": "力を込めて applies to the raised index finger; the candidate substitutes a clenched jaw.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          135,
+          135
+        ],
+        "paragraph_text": "「ほれ、添え木でも噛んどけ。痛いぞ痛いぞー」",
+        "body_unit_including_dividers_and_beats": 67
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "before": "“Here, bite down on this splint if you need to, pal. Gonna hurt, gonna hurt—”",
+      "after": "“Here, bite down on this splint if you need to. Gonna hurt, gonna hurt—”",
+      "reason": "No お前さん address occurs here; remove the added address rather than multiplying the pinned source-specific tic.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          173,
+          173
+        ],
+        "paragraph_text": "「お？　これまた贅沢なことを言うもんだ。治癒魔法なんてそうお目にかかれるもんか」",
+        "body_unit_including_dividers_and_beats": 86
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "before": "“Oh? Listen to Mr. Highborn talking big. Healing magic isn’t something you just run across in the field, pal.”",
+      "after": "“Oh? That’s a pretty extravagant thing to say. Healing magic isn’t something you just run across.”",
+      "reason": "贅沢 comments on the extravagance of the wish, not explicitly his high birth; no pal address or in-the-field restriction occurs here.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          179,
+          179
+        ],
+        "paragraph_text": "　肩をすくめ、しんみりと語ったトッドにスバルは目を伏せる。",
+        "body_unit_including_dividers_and_beats": 89
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          179,
+          179
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          179,
+          179
+        ]
+      },
+      "before": "As Todd shrugged and spoke as if stating the obvious, Subaru lowered his gaze.",
+      "after": "As Todd shrugged and spoke soberly, Subaru lowered his gaze.",
+      "reason": "しんみり describes a sober mood, rather than stating the obvious.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          231,
+          231
+        ],
+        "paragraph_text": "「俺は治癒魔法なんて残酷なもん、身の回りになくてよかったと思うからさ」",
+        "body_unit_including_dividers_and_beats": 115
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "before": "“Personally, I’m just glad a cruel thing like healing magic isn’t anywhere near me, pal.”",
+      "after": "“Personally, I’m just glad a cruel thing like healing magic isn’t anywhere near me.”",
+      "reason": "No お前さん address occurs in this line.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          237,
+          237
+        ],
+        "paragraph_text": "「傷が治るってことは、死なないってことだ。負傷して引っ込められることもない。傷を治して、また延々と戦わされる。傷が癒えるってのはそういうことだ」",
+        "body_unit_including_dividers_and_beats": 118
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "before": "“Think about it, pal. Having your wounds healed on the spot means you don’t get to die—and you don’t get pulled off the front line when you’re hurt, either. They just patch your body back together and send you right back out to keep fighting until you drop. That’s what healing a soldier’s wounds really means.”",
+      "after": "“Think about it. Having your wounds healed means you don’t die—and you don’t get pulled off the front line when you’re hurt, either. They heal your wounds and make you fight on and on. That’s what having your wounds healed means.”",
+      "reason": "The source stresses endless forced fighting; until you drop adds an endpoint and weakens the preceding no-death claim.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          251,
+          251
+        ],
+        "paragraph_text": "「悪い悪い、脱線したな。そんな眉間に皺寄せさせるつもりはなかったんだ」",
+        "body_unit_including_dividers_and_beats": 125
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          251,
+          251
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          251,
+          251
+        ]
+      },
+      "before": "“My bad, my bad, didn’t mean to take a dark turn there, pal. Didn’t mean to put that deep crease between your brows.”",
+      "after": "“My bad, my bad, didn’t mean to take a dark turn there. Didn’t mean to put that deep crease between your brows.”",
+      "reason": "No お前さん address occurs in this line.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          303,
+          303
+        ],
+        "paragraph_text": "「あどば？　さて、どっちでも好きな方で受け取っておけよ」",
+        "body_unit_including_dividers_and_beats": 151
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          303,
+          303
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          303,
+          303
+        ]
+      },
+      "before": "“Ad-vuh? Beats me what word that is, pal, so apply it to whichever one you like.”",
+      "after": "“Ad-vuh? Beats me what word that is, so apply it to whichever one you like.”",
+      "reason": "No お前さん address occurs in this line; retain the established loanword-failure gag.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          313,
+          313
+        ],
+        "paragraph_text": "「よっぽどジャマルが腹に据えかねたみたいだな……わかったわかった、そんな真似はさせないさ。とりあえずはそうだな」",
+        "body_unit_including_dividers_and_beats": 156
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          313,
+          313
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          313,
+          313
+        ]
+      },
+      "before": "“Man, Jamal’s welcome really left a scar on you, huh… All right, all right, nobody’s gonna make you eat boot leather. Let’s see, for starters—”",
+      "after": "“Man, Jamal really got under your skin, huh… All right, all right, nobody’s gonna make you eat boot leather. Let’s see, for starters—”",
+      "reason": "腹に据えかねた describes anger/resentment toward Jamal, rather than an emotional scar.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          333,
+          333
+        ],
+        "paragraph_text": "「なあに、補給隊の竜車が出るまでに片付いてくれたらいいさ。ははは」",
+        "body_unit_including_dividers_and_beats": 166
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          333,
+          333
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          333,
+          333
+        ]
+      },
+      "before": "“Aw, long as you get ’em sorted out before the supply convoy’s dragon carriages roll out in a few days, we’re golden. Hahaha!”",
+      "after": "“Aw, long as you get ’em sorted out before the supply convoy’s dragon carriages roll out, we’re golden. Hahaha!”",
+      "reason": "The source sets the deadline at the convoy departure without specifying a number of days.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          375,
+          375
+        ],
+        "paragraph_text": "　スバルと打ち解けてからはかなり和らいでいたものの、記憶をなくした今はその気質がやや復活気味。それを反省しているのだと思う。",
+        "body_unit_including_dividers_and_beats": 187
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "before": "Once she had opened up to Subaru back at the mansion, that prickly side of her had softened considerably, yet losing her memories had brought her default wariness right back to the surface—and clearly she realized she had overdone it earlier.",
+      "after": "Once she had opened up to Subaru, that prickly side of her had softened considerably, yet losing her memories had brought some of that disposition back—and he thought she was reflecting on it.",
+      "reason": "やや復活気味 and と思う qualify the revival and Subaru’s inference; the candidate overstates both as clear facts.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          467,
+          467
+        ],
+        "paragraph_text": "「……早く受け取ってくれませんか。手が疲れます」",
+        "body_unit_including_dividers_and_beats": 233
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "before": "“…Would you please take it already? My arm is getting tired.”",
+      "after": "“…Could you please take it already? My arm is getting tired.”",
+      "reason": "受け取ってくれませんか is a modal request; preserve the scoped Rem register rule.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          507,
+          507
+        ],
+        "paragraph_text": "「あれ、俺、泣いてる？」",
+        "body_unit_including_dividers_and_beats": 253
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          507,
+          507
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          507,
+          507
+        ]
+      },
+      "before": "“Wait… why’m I crying?”",
+      "after": "“Wait… am I crying?”",
+      "reason": "The question asks whether he is crying, not why; retain his discovery before the following explanation.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          537,
+          537
+        ],
+        "paragraph_text": "　しばし、その気まずい音だけがしていたが――、",
+        "body_unit_including_dividers_and_beats": 268
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "before": "For several long moments, that awkward silence hung between them—until—",
+      "after": "For a while, only those awkward sounds could be heard—until—",
+      "reason": "The source explicitly says only those awkward sounds continued, not silence.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          571,
+          571
+        ],
+        "paragraph_text": "　しかし、彼女は出ていけとも、一緒に食べたくないとも言わないでくれた。ならば、スバルの方から別案を考える他にない。",
+        "body_unit_including_dividers_and_beats": 285
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "before": "Yet she had neither told him to get out of the tent nor refused to share a meal with him. And as long as she gave him that much room, Subaru would do whatever it took to meet her halfway.",
+      "after": "Yet she had neither told him to get out nor said she did not want to eat with him. Then Subaru had no choice but to think of another solution.",
+      "reason": "別案を考える calls for an alternative solution in response to her complaint, rather than general willingness to meet her halfway.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          585,
+          585
+        ],
+        "paragraph_text": "「レムは俺の体臭……この言い方だとかなり嫌だが、俺の臭いのことばっかり言うが、そいつだって似たような臭いがしてるだろ。それは無視するのかよ」",
+        "body_unit_including_dividers_and_beats": 292
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          585,
+          585
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          585,
+          585
+        ]
+      },
+      "before": "“Rem, you keep bringing up my body odor—which hurts plenty phrased like that, by the way—meaning the Witch’s scent on me. Well, that girl right there should be giving off the exact same stench! How come you’re giving her a free pass!?”",
+      "after": "“Rem, you keep bringing up my body odor—which hurts plenty phrased like that, by the way—my smell. Well, that girl right there should be giving off a similar stench! How come you’re giving her a free pass!?”",
+      "reason": "The spoken line says similar smell and does not explicitly name the Witch; preserve the transition to Subaru’s explanatory narration.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          587,
+          587
+        ],
+        "paragraph_text": "『死に戻り』を繰り替えすたび、その臭いの濃さを増していくという魔女の残り香。",
+        "body_unit_including_dividers_and_beats": 293
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "before": "Every time he Returned by Death, the Witch’s Lingering Scent clinging to his soul grew thicker.",
+      "after": "Every time he Returned by Death, the Witch’s Lingering Scent grew thicker.",
+      "reason": "Remove the unsupported claim that the scent clings to his soul; no attachment mechanism is supplied.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          591,
+          591
+        ],
+        "paragraph_text": "　魔女教相手に激昂するレムの反応を思い返せば、それが必定のはずで――、",
+        "body_unit_including_dividers_and_beats": 295
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          591,
+          591
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          591,
+          591
+        ]
+      },
+      "before": "And given how viscerally Rem reacted to the scent of the Witch Cult, there was no way she could tolerate having a Sin Archbishop resting right on her lap—",
+      "after": "Recalling how enraged Rem became when faced with the Witch Cult, that should have been a certainty—",
+      "reason": "The source bases his inference on Rem’s rage at cultists; the candidate substitutes a scent reaction and adds inability to tolerate the lap pillow.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          609,
+          609
+        ],
+        "paragraph_text": "　そもそも、そういったものを隠すという発想が魔女教徒にあると思えない。",
+        "body_unit_including_dividers_and_beats": 304
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          609,
+          609
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          609,
+          609
+        ]
+      },
+      "before": "And to begin with, he had never heard of a Witch Cultist bothering to hide their Miasma.",
+      "after": "And to begin with, he could not imagine Witch Cultists even thinking of hiding something like that.",
+      "reason": "思えない states Subaru’s incredulity about their mindset, not an evidentiary claim that he has never heard of such a case.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          613,
+          613
+        ],
+        "paragraph_text": "「もういいですか？　食べ終わったなら、この子も眠たいみたいなので、そろそろ寝る準備をしたいんですが……」",
+        "body_unit_including_dividers_and_beats": 306
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          613,
+          613
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          613,
+          613
+        ]
+      },
+      "before": "“Are you quite finished? Now that we have eaten, this child looks sleepy as well, so I would like to get ready for bed soon…”",
+      "after": "“Are you quite finished? If you have finished eating, this child looks sleepy as well, so I would like to get ready for bed soon…”",
+      "reason": "食べ終わったなら is conditional; preserve it rather than establishing that everyone has finished.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          615,
+          615
+        ],
+        "paragraph_text": "「あ、え、っと……あの、さっきの話は本当に？」",
+        "body_unit_including_dividers_and_beats": 307
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "before": "“Uh, w-wait a second… Are you 100 percent sure she doesn’t smell like Miasma at all?”",
+      "after": "“Uh, w-wait a second… Was what you said earlier really true?”",
+      "reason": "The source hesitantly asks for confirmation without a numerical certainty claim.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          661,
+          661
+        ],
+        "paragraph_text": "　多いが、一個ずつ、一個ずつ改善していこう。",
+        "body_unit_including_dividers_and_beats": 330
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          661,
+          661
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          661,
+          661
+        ]
+      },
+      "before": "Even so, he would tackle them one step at a time.",
+      "after": "Even so, he would work to improve them one at a time, one at a time.",
+      "reason": "Restore the repeated 一個ずつ device before the final analogy.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q007-V023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch007_jp.md",
+        "lines": [
+          663,
+          663
+        ],
+        "paragraph_text": "　この左手の指のように、一個ずつ、いい方向へ進めてゆけばいいのだと。",
+        "body_unit_including_dividers_and_beats": 331
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/repair-stage1.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch007-repair/reviewed.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "before": "Just like the mending fingers of his left hand, one piece at a time, things were moving in the right direction.",
+      "after": "Just like the fingers of his left hand, he could move things in the right direction, one at a time.",
+      "reason": "進めてゆけばいい expresses his intended approach, not established progress for all their problems.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_proposals_inspection": {
+    "path": "translations/work/Q20261112-arc07_ch007-repair/repairer-completion.json",
+    "field_read": "reference_proposals",
+    "timing": "after independent complete-source comparison",
+    "proposal_count": 0,
+    "other_fields_read": false
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch007-repair --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "result": {
+      "errors": [],
+      "source_body_units": 338,
+      "english_body_units": 338,
+      "source_dividers": 3,
+      "english_dividers": 3,
+      "schema": 1,
+      "checked_utc": "2026-11-12T21:59:57.409010+00:00",
+      "candidate": "reviewed.md",
+      "output_sha256": "b7b97ac54b4bb5578737efb857a431bf2d672315c09f8678bb06e2d7457dd753",
+      "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
+      "reference_sha256": "6c710552fccc69464efc3aedfd8ca8d3d50bc5affac4159f28569f2a5d55a0d7",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_bytes_match_checked_hash": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical validation does not measure semantic accuracy.",
+    "No unavailable provider telemetry, original-writer provenance, or acceptance attestation is asserted.",
+    "Later-chapter facts in the reference packet were not used to resolve this chapter’s withheld identities or Louis’s condition."
+  ]
+}

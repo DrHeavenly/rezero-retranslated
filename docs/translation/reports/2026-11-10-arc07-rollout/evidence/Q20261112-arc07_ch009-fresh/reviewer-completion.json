@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "worker": "q009_fresh_review",
+  "role": "reviewer",
+  "status": "complete",
+  "completed_utc": "2026-11-12T22:07:35.044050+00:00",
+  "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+  "dispatch_identity": {
+    "taskId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+    "childRunId": "run:thread:thread%3Adelegated-task%3Acommand%253Amcp%253Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%253Adelegate-task%253Adbb08f8b-39f2-4322-813b-cdeacc58e395:ordinal:1",
+    "childNodeId": "node:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395"
+  },
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "configuration_provenance": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "dispatch_model": "gpt-6.1-sol",
+    "dispatch_options": [
+      {
+        "id": "reasoningEffort",
+        "value": "high"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "runtime_model": "gpt-6.1-sol",
+    "runtime_effort": "high",
+    "executed_model_telemetry": null,
+    "provider": "codex",
+    "token_usage": null,
+    "elapsed_runtime_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch009_jp.md",
+    "sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch009-fresh/draft.md",
+    "sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch009-fresh/reviewed.md",
+    "sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9"
+  },
+  "input_sha256_verified_before_review": true,
+  "expected_input_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+  "frozen_hashes": {
+    "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+    "reference_sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358",
+    "read_profiles": {
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json_sha256": "12992393c6713589e207c7eb99d71edd8d325d9d03c348531de8bc84c6ffc217",
+    "matched_frozen_run_metadata": true
+  },
+  "coverage": {
+    "english_first": true,
+    "english_first_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        700
+      ],
+      [
+        701,
+        901
+      ]
+    ],
+    "english_first_complete_before_japanese_read": true,
+    "japanese_comparison_ranges": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        450
+      ],
+      [
+        451,
+        680
+      ],
+      [
+        681,
+        901
+      ]
+    ],
+    "japanese_lines_total": 901,
+    "input_lines_total": 901,
+    "output_lines_total": 901,
+    "all_japanese_paragraphs_compared": true,
+    "bounded_reads_untruncated": true,
+    "counting_definitions": {
+      "body_unit": "Each nonempty source line after the title; every body paragraph occupies one line, separated by a blank line. Includes dialogue, silent beats and scene dividers.",
+      "prose_paragraph": "Each non-divider, non-silent body unit, including standalone vocalizations and dialogue.",
+      "silent_beat": "A complete quoted unit containing only source dash characters, optionally a question mark; excludes any kana, including small tsu.",
+      "standalone_voiced_cry": "A whole quoted unit functioning as gasp, cry, pain sound, grunt, startled vowel, roar or nonsense waking yelp, without lexical speech. Excludes conversational acknowledgment/questions at 187, 369, 879 and tongue clicks at 63, 569. Includes startled questioning vowel at 733.",
+      "mixed_voiced_cry": "A dialogue paragraph combining a cough, choke, yelp or elongated alarm with lexical words. These are already counted in prose paragraphs and are a separate non-additive inventory."
+    },
+    "totals": {
+      "body_units": 450,
+      "prose_paragraphs_including_voiced_cries": 431,
+      "prose_paragraphs_excluding_standalone_voiced_cries": 413,
+      "dividers": 4,
+      "silent_beats": 15,
+      "standalone_voiced_cries": 18,
+      "mixed_voiced_cry_paragraphs": 6,
+      "tongue_click_paragraphs": 2,
+      "title": 1
+    },
+    "divider_source_input_output_lines": [
+      205,
+      519,
+      619,
+      853
+    ],
+    "silent_beat_inventory": [
+      {
+        "source_line": 43,
+        "input_line": 43,
+        "output_line": 43,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 69,
+        "input_line": 69,
+        "output_line": 69,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 85,
+        "input_line": 85,
+        "output_line": 85,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 107,
+        "input_line": 107,
+        "output_line": 107,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 131,
+        "input_line": 131,
+        "output_line": 131,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 147,
+        "input_line": 147,
+        "output_line": 147,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 161,
+        "input_line": 161,
+        "output_line": 161,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 361,
+        "input_line": 361,
+        "output_line": 361,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 411,
+        "input_line": 411,
+        "output_line": 411,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 437,
+        "input_line": 437,
+        "output_line": 437,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 465,
+        "input_line": 465,
+        "output_line": 465,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 529,
+        "input_line": 529,
+        "output_line": 529,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 627,
+        "input_line": 627,
+        "output_line": 627,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 727,
+        "input_line": 727,
+        "output_line": 727,
+        "source_dash_count": 2,
+        "output_dash_count": 2,
+        "question_mark": true
+      },
+      {
+        "source_line": 799,
+        "input_line": 799,
+        "output_line": 799,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      }
+    ],
+    "standalone_voiced_cry_source_input_output_lines": [
+      17,
+      35,
+      55,
+      207,
+      215,
+      241,
+      345,
+      499,
+      715,
+      733,
+      739,
+      749,
+      759,
+      793,
+      803,
+      813,
+      837,
+      857
+    ],
+    "mixed_voiced_cry_source_input_output_lines": [
+      31,
+      521,
+      543,
+      737,
+      771,
+      865
+    ],
+    "structure_result": "All 450 body units align at identical source/input/output line numbers. Four dividers preserved. Fourteen silent beats contain four dashes; the questioning beat at 727 contains two. No voiced glottal choke converted into silence. Chorus at 687 preserves doubled quotation marks."
+  },
+  "comparison_assessment": {
+    "meaning_and_logic": "No material source-supported corrections required after comparison of every paragraph. Agency, causal chains, the conditional accounts of possible traps and the deliberately contradictory correct-but-wrong decision at 755 are retained.",
+    "knowledge_horizon": "Subaru’s Shudraq claim remains an acknowledged bluff; his guesses at 401 are not made facts. Todd’s unnamed-life insinuation at 515 remains ambiguous. The final masked man remains unnamed; his apparent smile remains qualified at 899.",
+    "voices_and_devices": "Rem’s complete polite predicates are complete English clauses without contractions; 521 uses nasai, not a kudasai request. Todd retains pal for each source omaesan, his conversational register and menace. The masked speaker retains formal imperious diction without contractions. Repetitions, broken utterances, metaphor, italic conceptual terms, scene positions and nonsense waking cry remain intact."
+  },
+  "findings": [],
+  "findings_count": 0,
+  "edits_applied": 0,
+  "normalization_changed_bytes": false,
+  "changed_passage_recheck": {
+    "required": false,
+    "reason": "No prose or normalization changes; reviewed.md is byte-identical to the verified input."
+  },
+  "reference_proposals": [],
+  "writer_reference_proposals_read_after_full_comparison": [],
+  "reference_reconciliation": "No proposals from either worker; no shared reference edits.",
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "check": {
+    "command": [
+      "python3",
+      "tools/translation.py",
+      "check",
+      "translations/work/Q20261112-arc07_ch009-fresh",
+      "--normalize"
+    ],
+    "exit_code": 0,
+    "stdout": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "checks_path": "translations/work/Q20261112-arc07_ch009-fresh/checks.json",
+    "checked_output_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9"
+  },
+  "reviewer_attestation": {
+    "command": [
+      "python3",
+      "tools/translation.py",
+      "attest",
+      "translations/work/Q20261112-arc07_ch009-fresh",
+      "reviewer",
+      "--agent",
+      "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+      "--model",
+      "gpt-6.1-sol",
+      "--effort",
+      "high",
+      "--complete",
+      "--unresolved",
+      "0"
+    ],
+    "exit_code": 0,
+    "stdout": {
+      "role": "reviewer",
+      "recorded": true,
+      "unresolved_material_issues": 0
+    },
+    "stderr": "",
+    "record": {
+      "role": "reviewer",
+      "agent": "thread:delegated-task:command%3Amcp%3Aabca4a06-99aa-4c4b-9f0e-480e5a5c5724%3Adelegate-task%3Adbb08f8b-39f2-4322-813b-cdeacc58e395",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "scope": "complete-source-review",
+      "completed_utc": "2026-11-12T22:06:46.790287+00:00",
+      "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
+      "reference_sha256": "98711009c4c24bba8e7095ceae18b5bf0a27017e4dbe0a79b82834f221dc6358",
+      "output_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9",
+      "unresolved_material_issues": 0,
+      "draft_sha256": "4ff155972cc75f4dc33833bdd9503a4f1a4c344b436df34247435fead81e08f9"
+    },
+    "path": "translations/work/Q20261112-arc07_ch009-fresh/reviewer.json",
+    "writer_agent_distinct": true
+  },
+  "sufficiency_assessment": "Sufficient for complete independent bilingual production review of this exact source and draft under the supplied profiles; complete-source coverage, structural inventory and mechanical check support the recorded complete attestation. Acceptance remains the coordinator’s action.",
+  "limitations": [
+    "Semantic accuracy is a bilingual reviewer judgment; the mechanical checker explicitly does not measure it.",
+    "No external canonical lookup was needed. Executed-model telemetry and token/runtime counters were unavailable and are null.",
+    "One additional non-prose workflow instruction file, .claude/skills/revise-chapters/SKILL.md, was read at startup. No writer role profile, existing final, older draft, writer findings, repair report, other chapter, archive/evaluation prose or coordinator state was read."
+  ],
+  "scope": {
+    "writing": "reviewed.md and reviewer-completion.json; instrument-generated checks.json and reviewer.json; temporary attestation result within this run.",
+    "draft_unchanged": true,
+    "raw_unchanged": true,
+    "no_acceptance": true,
+    "no_commits": true,
+    "subagents_used": false,
+    "post_comparison_provenance_reads": [
+      "writer.json",
+      "writer-completion.json:reference_proposals only",
+      "reviewer-dispatch.json"
+    ]
+  }
+}
