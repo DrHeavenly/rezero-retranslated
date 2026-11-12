@@ -1,0 +1,757 @@
+{
+  "schema": 1,
+  "role": "q084_repairer",
+  "disposition": "repaired",
+  "fresh_translation_required": false,
+  "completed_utc": "2026-11-12T02:44:57.658254+00:00",
+  "identity_configuration": {
+    "agent": "q084_repairer",
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "basis": "User-specified configuration, corroborated by runtime instructions; no independent execution telemetry available or claimed.",
+    "delegates_used": false,
+    "original_writer_or_reviewer_attested": false
+  },
+  "run": {
+    "path": "./translations/work/Q20261111-arc07_ch084-repair/run.json",
+    "sha256": "be9c6965ef9fee50657b9b748659f17d3ec4bf77f70ce19685f868c6c7457444"
+  },
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+    "sha256": "8340e383334ec420145b47c5571a6b3bf72890ca48a42c3cf16b88d4b6412c9f"
+  },
+  "input": {
+    "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+    "sha256": "f2aa9a6c29affc44e8f782fd9fc80a412f0455ebfd6c2a3f6c37721f8b61a85b"
+  },
+  "output": {
+    "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+    "sha256": "05fa3438969c2c974ecf188680d48ae6aa1f0b3a007a4e18cbb7ca0e4ed7f292"
+  },
+  "read_supporting_files": [
+    {
+      "path": "./translations/work/Q20261111-arc07_ch084-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "./translations/work/Q20261111-arc07_ch084-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    {
+      "path": "./translations/work/Q20261111-arc07_ch084-repair/references.md",
+      "sha256": "1b41c7efcc73efbabbe4ac0449696fce071dd68db456502b2301d22a4fc60b89"
+    }
+  ],
+  "reading_and_coverage": {
+    "sequence": [
+      "Run metadata and permitted profiles/reference packet",
+      "Complete English draft, lines 1–505, in three bounded reads",
+      "Complete Japanese source, lines 1–505, in three bounded reads, compared against the already-read English",
+      "Rechecked all 18 repaired paragraphs against source and inspected complete candidate diff"
+    ],
+    "english_read_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        505
+      ]
+    ],
+    "japanese_read_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        505
+      ]
+    ],
+    "source_total_lines": 505,
+    "source_nonempty_units": 253,
+    "source_body_units_excluding_heading_and_scene_break": 251,
+    "compared_source_units": 253,
+    "omitted_units": [],
+    "additional_glossary_lookups": [],
+    "prohibited_prose_or_profiles_read": false,
+    "coverage_basis": "Direct complete bounded file reads; manual paragraph comparison. Mechanical check does not measure semantic accuracy."
+  },
+  "findings": [
+    {
+      "id": "Q084-R001",
+      "source_lines": [
+        25,
+        25
+      ],
+      "input_lines": [
+        25,
+        25
+      ],
+      "output_lines": [
+        25,
+        25
+      ],
+      "finding": "Restore hypothetical ruler behavior rather than assert that this ruler rejects all unpleasant counsel.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 25,
+          "end_line": 25
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 25,
+          "end_line": 25
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 25,
+          "end_line": 25
+        }
+      }
+    },
+    {
+      "id": "Q084-R002",
+      "source_lines": [
+        67,
+        67
+      ],
+      "input_lines": [
+        67,
+        67
+      ],
+      "output_lines": [
+        67,
+        67
+      ],
+      "finding": "Repair literal 顔色 rendering that confuses the object of currying favor.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 67,
+          "end_line": 67
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 67,
+          "end_line": 67
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 67,
+          "end_line": 67
+        }
+      }
+    },
+    {
+      "id": "Q084-R003",
+      "source_lines": [
+        91,
+        91
+      ],
+      "input_lines": [
+        91,
+        91
+      ],
+      "output_lines": [
+        91,
+        91
+      ],
+      "finding": "Remove supplied selfish-greed motive and restore rhetorical question.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 91,
+          "end_line": 91
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 91,
+          "end_line": 91
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 91,
+          "end_line": 91
+        }
+      }
+    },
+    {
+      "id": "Q084-R004",
+      "source_lines": [
+        163,
+        163
+      ],
+      "input_lines": [
+        163,
+        163
+      ],
+      "output_lines": [
+        163,
+        163
+      ],
+      "finding": "身近 concerns familiarity/closeness, not reality.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 163,
+          "end_line": 163
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 163,
+          "end_line": 163
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 163,
+          "end_line": 163
+        }
+      }
+    },
+    {
+      "id": "Q084-R005",
+      "source_lines": [
+        183,
+        183
+      ],
+      "input_lines": [
+        183,
+        183
+      ],
+      "output_lines": [
+        183,
+        183
+      ],
+      "finding": "Restore 帝国 rather than substituted throne.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 183,
+          "end_line": 183
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 183,
+          "end_line": 183
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 183,
+          "end_line": 183
+        }
+      }
+    },
+    {
+      "id": "Q084-R006",
+      "source_lines": [
+        287,
+        287
+      ],
+      "input_lines": [
+        287,
+        287
+      ],
+      "output_lines": [
+        287,
+        287
+      ],
+      "finding": "Retain conjectural であろう.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 287,
+          "end_line": 287
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 287,
+          "end_line": 287
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 287,
+          "end_line": 287
+        }
+      }
+    },
+    {
+      "id": "Q084-R007",
+      "source_lines": [
+        293,
+        293
+      ],
+      "input_lines": [
+        293,
+        293
+      ],
+      "output_lines": [
+        293,
+        293
+      ],
+      "finding": "Restore hearsay and remove unsupported installation in walls.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 293,
+          "end_line": 293
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 293,
+          "end_line": 293
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 293,
+          "end_line": 293
+        }
+      }
+    },
+    {
+      "id": "Q084-R008",
+      "source_lines": [
+        297,
+        297
+      ],
+      "input_lines": [
+        297,
+        297
+      ],
+      "output_lines": [
+        297,
+        297
+      ],
+      "finding": "Necessary stipend is not generous; source leaves gift referent implicit rather than specifying entire estate.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 297,
+          "end_line": 297
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 297,
+          "end_line": 297
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 297,
+          "end_line": 297
+        }
+      }
+    },
+    {
+      "id": "Q084-R009",
+      "source_lines": [
+        309,
+        309
+      ],
+      "input_lines": [
+        309,
+        309
+      ],
+      "output_lines": [
+        309,
+        309
+      ],
+      "finding": "Remove unsupported role/character metaphor; source concerns not changing a decision.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 309,
+          "end_line": 309
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 309,
+          "end_line": 309
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 309,
+          "end_line": 309
+        }
+      }
+    },
+    {
+      "id": "Q084-R010",
+      "source_lines": [
+        355,
+        355
+      ],
+      "input_lines": [
+        355,
+        355
+      ],
+      "output_lines": [
+        355,
+        355
+      ],
+      "finding": "Retain はず evidential qualification.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 355,
+          "end_line": 355
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 355,
+          "end_line": 355
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 355,
+          "end_line": 355
+        }
+      }
+    },
+    {
+      "id": "Q084-R011",
+      "source_lines": [
+        373,
+        373
+      ],
+      "input_lines": [
+        373,
+        373
+      ],
+      "output_lines": [
+        373,
+        373
+      ],
+      "finding": "Remove added grave intensifier.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 373,
+          "end_line": 373
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 373,
+          "end_line": 373
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 373,
+          "end_line": 373
+        }
+      }
+    },
+    {
+      "id": "Q084-R012",
+      "source_lines": [
+        385,
+        385
+      ],
+      "input_lines": [
+        385,
+        385
+      ],
+      "output_lines": [
+        385,
+        385
+      ],
+      "finding": "Clarify expectation of existence rather than valuing or trusting existence.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 385,
+          "end_line": 385
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 385,
+          "end_line": 385
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 385,
+          "end_line": 385
+        }
+      }
+    },
+    {
+      "id": "Q084-R013",
+      "source_lines": [
+        435,
+        435
+      ],
+      "input_lines": [
+        435,
+        435
+      ],
+      "output_lines": [
+        435,
+        435
+      ],
+      "finding": "Remove invented timing limit and virtual qualification; restore explicit only-upsets-calculations conclusion.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 435,
+          "end_line": 435
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 435,
+          "end_line": 435
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 435,
+          "end_line": 435
+        }
+      }
+    },
+    {
+      "id": "Q084-R014",
+      "source_lines": [
+        447,
+        447
+      ],
+      "input_lines": [
+        447,
+        447
+      ],
+      "output_lines": [
+        447,
+        447
+      ],
+      "finding": "破格 does not assert historical unprecedentedness.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 447,
+          "end_line": 447
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 447,
+          "end_line": 447
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 447,
+          "end_line": 447
+        }
+      }
+    },
+    {
+      "id": "Q084-R015",
+      "source_lines": [
+        451,
+        451
+      ],
+      "input_lines": [
+        451,
+        451
+      ],
+      "output_lines": [
+        451,
+        451
+      ],
+      "finding": "Remove added guaranteed crushing from 迎え撃つ.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 451,
+          "end_line": 451
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 451,
+          "end_line": 451
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 451,
+          "end_line": 451
+        }
+      }
+    },
+    {
+      "id": "Q084-R016",
+      "source_lines": [
+        473,
+        473
+      ],
+      "input_lines": [
+        473,
+        473
+      ],
+      "output_lines": [
+        473,
+        473
+      ],
+      "finding": "Remove invented bow.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 473,
+          "end_line": 473
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 473,
+          "end_line": 473
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 473,
+          "end_line": 473
+        }
+      }
+    },
+    {
+      "id": "Q084-R017",
+      "source_lines": [
+        485,
+        485
+      ],
+      "input_lines": [
+        485,
+        485
+      ],
+      "output_lines": [
+        485,
+        485
+      ],
+      "finding": "Remove unsupported near-death state and avoid inflating ridiculous to mad.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 485,
+          "end_line": 485
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 485,
+          "end_line": 485
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 485,
+          "end_line": 485
+        }
+      }
+    },
+    {
+      "id": "Q084-R018",
+      "source_lines": [
+        487,
+        487
+      ],
+      "input_lines": [
+        487,
+        487
+      ],
+      "output_lines": [
+        487,
+        487
+      ],
+      "finding": "Restore おそらく qualification.",
+      "status": "resolved",
+      "locations": {
+        "source": {
+          "path": "./raws_jp/arc_7/arc07_ch084_jp.md",
+          "start_line": 487,
+          "end_line": 487
+        },
+        "input": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/draft.md",
+          "start_line": 487,
+          "end_line": 487
+        },
+        "output": {
+          "path": "./translations/work/Q20261111-arc07_ch084-repair/repair-stage1.md",
+          "start_line": 487,
+          "end_line": 487
+        }
+      }
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch084-repair --normalize",
+    "candidate_used": "reviewed.md (temporary copy of repair-stage1.md)",
+    "runs": [
+      {
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": [],
+        "normalization_changed_bytes": false
+      },
+      {
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": [],
+        "normalization_changed_bytes": false,
+        "reason": "Recheck after punctuation correction at output line 473"
+      }
+    ],
+    "semantic_accuracy": "not measured by this command",
+    "normalized_bytes_synchronized_back": true,
+    "temporary_reviewed_removed": true,
+    "line_and_nonempty_unit_alignment_preserved": true,
+    "scene_break_line": 253,
+    "isolated_wordless_beat_lines": [
+      35,
+      75,
+      115,
+      195,
+      205,
+      231,
+      273,
+      285,
+      315,
+      365,
+      377,
+      395,
+      441,
+      495
+    ],
+    "isolated_wordless_dash_counts_preserved": true,
+    "draft_hash_verified_unchanged": true,
+    "source_and_frozen_reference_hashes_match_run_metadata": true
+  },
+  "completion_evidence": {
+    "changed_paragraphs": 18,
+    "manual_changed_paragraph_recheck_completed": true,
+    "candidate_ready_for_fresh_complete_source_review": true,
+    "accepted": false,
+    "committed": false,
+    "rollout_docs_edited": false,
+    "limitations": "This is the assigned repair pass. A separate fresh complete-source reviewer remains pending; no acceptance or independent semantic certification is claimed."
+  }
+}

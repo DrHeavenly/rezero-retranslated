@@ -1,4 +1,4 @@
-# Chapter 83 — “War and Battlefield”
+# Chapter 83 — War and Battlefield
 
 —Steadily, the fires of rebellion blazed wider and wider across the Vollachian Empire.
 
@@ -8,7 +8,7 @@ Across generations, the history of the Vollachian imperial family had built a gr
 
 In point of fact, although minor skirmishes had occurred during the Emperor’s reign, anything on the scale of a great upheaval had been avoided.
 
-For the first time since the founding of the nation, the citizens of the Empire were supposed to have been enjoying “peace.”
+For the first time since the founding of the nation, the citizens of the Empire were supposed to have been enjoying *peace*.
 
 And yet—,
 
@@ -32,9 +32,9 @@ At the very least, in front of the woman he treasured and the woman he needed to
 
 “—Todd, are you tired?”
 
-Suddenly, in the corner of Todd’s vision as he spread out the map, the face of a woman leaning sideways upside-down popped into view.
+Suddenly, in the corner of Todd’s vision as he spread out the map, the face of a woman leaning sideways popped into view.
 
-Honestly, she was bad for his heart. Right up until a second ago, she was supposed to have been sitting up on the roof of the carriage. Even Todd’s sharp senses hadn’t picked up on when she had slipped down beside the window.
+Honestly, she was bad for his heart. Right up until a second ago, she was supposed to have been sitting up on the roof of the carriage. Even Todd’s senses hadn’t picked up on when she had slipped down beside the window.
 
 Then again, superhuman monsters like her existed in countless numbers across this world. If you walked around terrified of everyone you couldn’t beat in a fair fight, this world would be a mighty hard place to live in.
 
@@ -50,7 +50,7 @@ Slipping in through the open window, Arakiya sat down on the carriage bench—no
 
 Although he had heard she had lived in the imperial capital for a fair number of years, she hadn’t picked up an ounce of city manners.
 
-Which was either because she lacked the capacity for that sort of breeding, or because the people around her had never bothered teaching her properly. A classic pitfall for powerhouses like her was being left to do whatever they pleased simply because they were strong.
+Which was either because she lacked education in that sort of thing, or because the people around her had never bothered teaching her properly. A classic pitfall for powerhouses like her was being left to do whatever they pleased simply because they were strong.
 
 In Vollachia, the strong took priority under every circumstance.
 
@@ -58,9 +58,9 @@ Because of that, even when the powerful Arakiya acted in an unsightly or rude ma
 
 “Except the famed ‘Blue Lightning’ is rumored to be an even bigger freak than Arakiya, after all.”
 
-Living in the Vollachian Empire gave one plenty of chances to hear rumors about the Empire’s strongest warrior, the “First.”
+Living in the Vollachian Empire gave one plenty of chances to hear rumors about the Empire’s strongest warrior, the One.
 
-While one would normally say *for better or worse*, every last rumor about the “First” was something considered nuts even by the standards of an Empire teeming with inhuman monsters. Hardly someone suited to educating Arakiya.
+While one would normally say *for better or worse*, every last rumor about the One was something considered bad even by the standards of an Empire teeming with inhuman monsters. Hardly someone suited to educating Arakiya.
 
 As a result, behavior like Arakiya’s had probably gone uncorrected her entire life.
 
@@ -102,7 +102,7 @@ Thinking about it like that made Todd chuckle wryly at himself.
 
 “If I’m tired at all, it’s just travel fatigue from being on the move nonstop. You’re a real hard worker, pal. Makes total sense why His Excellency the Emperor and the Chancellor value you so much.”
 
-“…Because I’m… needed.”
+“…Because… needed.”
 
 Worrying over the silent Todd, Arakiya voiced her concern a second time. When Todd flatly brushed her worry aside and turned the compliment back on her, Arakiya cast her eyes down.
 
@@ -134,7 +134,7 @@ While he hadn’t used any special code words or ciphers, by swapping meanings a
 
 Even if he accidentally dropped the map, Todd’s movements would never be given away by it. Better yet, on the off chance he was ever taken prisoner, the enemy might keep him alive in hopes of making him decode the map.
 
-A classic third backup plan that cost nothing to set up and kept a man from tripping to his death.
+A classic third backup plan that cost nothing to set up and kept a man from stumbling.
 
 “The meaningful markings are records of where battles broke out and how big they were. The meaningless markings are just decoys to throw people off. Though I’m not gonna explain which is which to you, pal.”
 
@@ -164,7 +164,7 @@ While Todd had no idea how far he could trust Arakiya’s common sense, even to 
 
 Still, just as Todd himself had said, whether the kid was real or not didn’t actually matter.
 
-“If they didn’t want it turning into a big deal, they should’ve stamped the rumor out while it was still a small brushfire. Falling behind the curve on that is what landed us in this nationwide free-for-all.”
+“If they didn’t want people thinking it mattered, they should’ve stamped the rumor out while it was still a small brushfire. Falling behind the curve on that is what landed us in this nationwide free-for-all.”
 
 “—. Is it connected? To the Gladiator Island.”
 
@@ -262,7 +262,7 @@ Unlike dealing with thick-headed rank-and-file grunts, a battlefield with a sens
 
 Told to do whatever she liked, Arakiya’s pupil wavered with a faint trace of uncertainty.
 
-Realizing right away that he had phrased it poorly, Todd corrected himself inwardly. Despite possessing the power to wreak unimaginable devastation, Arakiya didn’t actually enjoy fighting for its own sake.
+Realizing right away that he had phrased it poorly, Todd corrected himself inwardly. Despite possessing the power to wreak unimaginable devastation, Arakiya apparently didn’t actually enjoy fighting for its own sake.
 
 So telling her to do whatever she liked on a battlefield wasn’t the right prompt—,
 
@@ -286,15 +286,15 @@ That they were not the hunters here, but nothing more than the hunted.
 
 “————”
 
-Gripping a wooden branch like a child’s toy in one hand while turning both legs from the knees down into roaring jets of flame, Arakiya rose above the hill—higher, higher, high up into the lofty sky—raining fire down from the heavens.
+Gripping a wooden branch like a child’s toy in one hand while turning both legs from the knees down into flame, Arakiya rose above the hill—higher, higher, high up into the lofty sky—raining fire down from the heavens.
 
-A terrifying tactical weapon that repainted the very color of the world—no other description could do justice to the sight unfolding below.
+A terrifying tactical weapon that repainted the very color of the world—a fitting description for the sight unfolding below.
 
 Plunging straight down toward the earth, the flames incinerated the enemy in strict accordance with the condition Todd had set. And any imperial soldier who stopped in his tracks and got greedy watching the enemy burn had made a fatal miscalculation.
 
 Because the moment they stopped retreating, Arakiya’s flames could no longer tell them apart from the enemies to be burned.
 
-“Beat them, beat them, beat them! Beat the drums! Everyone pull back—hk!!”
+“Beat them, beat them, beat them! Beat the drums! Everyone pull back—!!”
 
 Witnessing the battlefield being repainted before his eyes, the “General” shouted at the top of his lungs.
 
@@ -310,7 +310,7 @@ As Todd watched the rebel army’s formation collapse and the devil of flame lic
 
 Looking back, an imperial soldier separate from the “General” directing the retreat was shouting with a desperate look on his soot-blackened face.
 
-When Todd frowned to ask what the commotion was about, his face lit red by the distant flames, the soldier cried,
+When Todd frowned to ask what the commotion was about, the soldier cried, his face lit red by the flames,
 
 “The enemy is begging to surrender! The battle is over!”
 
@@ -370,7 +370,7 @@ Even while feeling a twinge of pity for the guy, there was something Todd had to
 
 Peering closely into the face of the young man spouting such grand-sounding words, Todd cut in with that single phrase. At those words, confusion—and a terror far sharper than confusion—flashed across the man’s face.
 
-And that reaction gave Todd all the certainty he needed. —That his hunch wasn’t just a baseless accusation.
+And that reaction gave Todd all the certainty he needed. —That his accusation wasn’t groundless.
 
 “Kah.”
 
@@ -378,7 +378,7 @@ The next instant, Todd swung the axe hanging at his hip and split the frozen man
 
 With the axe buried in the crown of his head, the man let out a small groan, his eyes rolling back as he collapsed on the spot. As the soldier beside them stared wide-eyed at Todd cutting down an envoy without warning,
 
-“Superior Private! Acting on your own like that—”
+“Superior Private! Acting on your own like that…”
 
 “This guy lied to us. Their side doesn’t have any ‘Crown Prince’ with them. Even in surrendering, they picked the dumbest move possible. —We’re letting First General Arakiya finish the job as is.”
 
@@ -392,9 +392,9 @@ Scraping the bits of flesh and blood stuck to his axe blade off with a finger, T
 
 Traveling from region to region alongside Arakiya to crush the buds of rebellion like this, what stood in their way every single time was the specter of the “Crown Prince.”
 
-The illegitimate child of Vincent Vollachia, and the sole possibility capable of lending legitimacy to the rebellions breaking out across the Empire—just how many rebels out there were claiming to harbor that illegitimate child as they staged their uprisings?
+The illegitimate child of Vincent Vollachia, and the sole possibility capable of lending legitimacy to the rebellions breaking out across the Empire—just how many people out there were claiming to be that illegitimate child as they plotted rebellion?
 
-And what made handling them ten times worse was Chancellor Berstetz’s standing order to capture that “Crown Prince” alive if at all possible and bring him back to the imperial capital.
+And what made handling them worse still was Chancellor Berstetz’s standing order to capture that “Crown Prince” alive if at all possible and bring him back to the imperial capital.
 
 “Aah, honestly, what a joke. —Just when am I finally gonna get to go back to the imperial capital?”
 

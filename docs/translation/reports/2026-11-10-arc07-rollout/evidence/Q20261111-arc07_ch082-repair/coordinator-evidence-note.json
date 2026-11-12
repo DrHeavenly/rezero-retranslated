@@ -1,0 +1,6 @@
+{
+  "issue": "Independent reviewer notes some repairer finding descriptions reuse irrelevant technique boilerplate.",
+  "disposition": "Preserve original worker report; treat findings as edit identifiers, not independent semantic evidence. Acceptance relies on separate complete-source review of the exact final candidate, which reports no unresolved issues.",
+  "evidence": "repair-review-completion.json: repairer_findings_reconciliation",
+  "worker_reports_modified": false
+}

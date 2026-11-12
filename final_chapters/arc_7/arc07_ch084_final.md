@@ -22,7 +22,7 @@ That the Emperor’s unshakable rule, which had not wavered even before the trea
 
 A report that cracks were appearing in the foundational premise laid across the Empire.
 
-Against a ruler who brushed aside any unpleasant words, it was a report that could easily cost the speaker his head without mercy—and yet what anyone might naturally hesitate to voice rang out boldly across the throne room.
+Were the ruler someone who brushed aside every unpleasant word, such a report could cost the speaker his head without mercy. It would be no wonder if someone hesitated to voice it—yet it rang out boldly across the throne room.
 
 Lined up in rows were civil and military officials alike; regardless of the battlefields they stood upon, all who were gathered here in the Crystal Palace of the imperial capital—the inner citadel of the Vollachian Empire—were soldiers in their own right. And the sole reason even men of their caliber could not help hesitating was because being deemed a weakling soldier here led directly to death.
 
@@ -60,11 +60,11 @@ Despite that, both the distance to the throne and the irresistible presence of t
 
 Abruptly breaking the silence that had hung over the room, the Emperor’s lips spoke.
 
-Instantly, just when it seemed the tension filling the throne room might ease, instead of slackening, it grew heavier still, squeezing tight around the hearts of the assembled officers.
+Instantly, the tension filling the throne room seemed about to ease; instead of growing taut, however, it grew heavier, squeezing tight around the hearts of the assembled officers.
 
 Narrowing his slender dark eyes, Vincent gazed down at Berstetz, who maintained the vassal’s salute of palm pressed to fist before his chest,
 
-“Since when did the Emperor in my country begin currying favor with the expressions of the common rabble?”
+“Since when did the Emperor in my country begin watching the common rabble’s faces for approval?”
 
 “…I understand what Your Excellency means to say. However, it is a fact that unease over Your Excellency’s reign is rising in the rumors of the common folk. Should this be left unchecked, diseased, poisoned blood will circulate throughout the entire Empire.”
 
@@ -88,7 +88,7 @@ The very first one to rise up might at least be worthy of stepping onto the stag
 
 To fight, to conquer, and to seize with one’s own hands was the fundamental creed of the citizens of the Empire.
 
-*Let the people of the Empire be mighty*—far too many were twisting that noble ideal to suit their own selfish greed. Only by crushing them utterly could the ideal of *let the people of the Empire be mighty* be truly embodied.
+*Let the people of the Empire be mighty*—far too many were misconstruing that ideal and exploiting it as they pleased. Would crushing them utterly not be the true embodiment of *let the people of the Empire be mighty*?
 
 Against these rebellions, however, Vincent had stuck strictly to defensive holding actions by local garrisons, taking no aggressive countermeasures. Save for—,
 
@@ -158,9 +158,9 @@ And the Emperor who had demonstrated that track record had now spoken the words 
 
 ““—Never, sir!””
 
-“In that case, before straining your ears after rumors and letting your eyes wander, fulfill the duties assigned to you. I have no intention of draping the robes of office over anyone incapable of fulfilling what is required of them.”
+“In that case, before straining your ears after rumors and letting your eyes wander, fulfill the duties assigned to you. I have not draped the robes of office over anyone incapable of fulfilling what is required of them.”
 
-The Emperor’s words were cold and razor-sharp, which was precisely what made him feel so unmistakably real to the officers.
+The Emperor’s words were cold and razor-sharp, which was precisely what made him feel familiar to the officers.
 
 In Vincent’s gaze and voice lay a power that manipulated the heat of other men’s souls. Capable of turning either scorching hot or icy cold at will, at this moment that magnetism set the chests of the officers ablaze.
 
@@ -168,7 +168,7 @@ In Vincent’s gaze and voice lay a power that manipulated the heat of other men
 
 They hadn’t been given a concrete answer to that question. Even so, the clouds in the officers’ eyes had been swept clear away. —Because their Emperor had declared outright that his far-reaching strategy was already at work.
 
-With that assurance alone, the vast majority of imperial soldiers could march into battle believing in victory.
+With that assurance alone, many imperial soldiers could march into battle believing in victory.
 
 “Might I ask Your Excellency to share even a small glimpse of what lies within your chest with this servant and the officers?”
 
@@ -180,11 +180,11 @@ And the assembled officers backed Vincent’s reply wholeheartedly. Gone without
 
 On the contrary, they now felt anger and irritation at Berstetz’s persistence. Vincent had declared that he had a plan in motion. Surely that was more than enough.
 
-“You may feel dissatisfied. Nor do I intend to explain away everything solely through the majesty of the throne.”
+“You may feel dissatisfied. Nor do I intend to explain away everything solely through the majesty of the Empire.”
 
 Fixing his eyes on the silent Berstetz, Vincent continued speaking.
 
-At the Emperor’s tone as he reasoned with a man who refused to drop the matter, many of the officers inwardly shook their heads. They needed no further words from him. Even so, the Emperor went on:
+At the Emperor’s tone as he reasoned with an unconvinced man, many of the officers inwardly shook their heads. They needed no further words from him. Even so, the Emperor went on:
 
 “However, it is just as I stated. I have no intention of laying my designs bare. In exchange, I have one single phrase to offer the lot of you.”
 
@@ -284,17 +284,17 @@ Yes, not a shred of self-preservation. And that was the very quality that made t
 
 “————”
 
-“My answer does not change. I have no heir. The whole tale is nothing more than idle delusion.”
+“My answer does not change. I have no heir. The whole tale must be nothing more than idle delusion.”
 
 “As I have informed you before, nothing spoken inside this room leaks outside. Not even First General Olbart could eavesdrop upon us here. As you are well aware.”
 
-After letting a long pause hang in the air before Vincent answered, Berstetz replied thus.
+Berstetz replied thus to Vincent, who had taken a long pause before answering.
 
-Prepared inside Berstetz’s residence, the room called the “Tearoom” was a miniature fortress outfitted with every conceivable ward for the sole purpose of holding secret talks. Alongside barrier magic that was a rarity in Vollachia, inscrutable curses and “Meteors” had been built into its walls as well.
+Prepared inside Berstetz’s residence, the room called the “Tearoom” was a miniature fortress outfitted with every conceivable ward for the sole purpose of holding secret talks. Alongside barrier magic that was a rarity in Vollachia, inscrutable curses and “Meteors” were reportedly used as well.
 
 By all accounts, constructing this single “Tearoom” alone had cost enough gold to buy an entire city outright.
 
-“I receive a generous stipend for my office. After I pass away, I shall bequeath this estate to the crown, so I trust you will put it to good use.”
+“I receive the stipend I require. After I pass away, I shall offer it to the crown, so I trust you will put it to good use.”
 
 “Do you think a room bearing the name of a tearoom would suit the Crystal Palace?”
 
@@ -306,7 +306,7 @@ Told that to his face, Vincent closed one eye. Not to ponder his answer. His ans
 
 Even knowing that trick didn’t work on the old man sitting across from him, he never cut corners.
 
-Once he decided on a role, he had no intention of breaking character. Carefree old acquaintances of his had bluntly called that a lack of playfulness on his part, yet it was simply his nature.
+He had no intention of bending once he had made a decision. Carefree old acquaintances of his had bluntly called that a lack of playfulness on his part, yet it was simply his nature.
 
 “I have no reason to dance to your tune. You and I are merely partners in a common front bound by aligned interests. Do not mistake that.”
 
@@ -352,7 +352,7 @@ He wasn’t saying that out of wishful thinking, personal desire, or any pretens
 
 Real or fake aside, Vincent Vollachia had no child.
 
-To ensure not the slightest suspicion or one-in-a-million possibility of that ever arose, that man had been thorough to the extreme. To rule out any such doubt, he had surely never once shared a bedchamber with a woman in his life.
+To ensure not the slightest suspicion or one-in-a-million possibility of that ever arose, that man must have been thorough to the extreme. To rule out any such doubt, he had surely never once shared a bedchamber with a woman in his life.
 
 The iron will that kept him from ever closing both eyes in front of others forced him to carry that way of life all the way through.
 
@@ -370,7 +370,7 @@ A madness of obsession seemed to seep all the more clearly through the old man�
 
 Most people acted believing that what they were doing was right. Otherwise, they couldn’t bring out their full strength, nor could they affirm their own existence.
 
-Just how many human beings in this world could remain completely unswerving while knowing full well that they were committing a grave transgression? Unswerving, and bringing back results on this scale.
+Just how many human beings in this world could remain completely unswerving while knowing full well that they were committing a transgression? Unswerving, and bringing back results on this scale.
 
 And—,
 
@@ -382,7 +382,7 @@ And—,
 
 Leaving the pondering Vincent aside, Berstetz spoke in a flat voice.
 
-From the start, he probably hadn’t placed much stock in the existence of a “Crown Prince” anyway. It had simply been a nagging doubt he could set aside once he heard from the Emperor’s closest confidant that the possibility was zero.
+From the start, he probably hadn’t expected a “Crown Prince” to exist anyway. It had simply been a nagging doubt he could set aside once he heard from the Emperor’s closest confidant that the possibility was zero.
 
 And so, Berstetz’s interest and topic promptly moved on to the next item of business.
 
@@ -398,7 +398,7 @@ Resting his cheek on his hand in his chair, Vincent listened silently to Berstet
 
 In fact, Berstetz’s performance in the throne room earlier hadn’t been arranged between them beforehand. Considering the state of the Empire and Vincent’s position, however, it had been a masterstroke.
 
-With that display, the spearhead of the officers’ dissatisfaction and doubt had been deflected cleanly away. Even so, knowing the truth that the real Emperor’s throne sat empty, Berstetz himself wasn’t about to be satisfied by the bluff of a Vincent merely resting his rear on a vacant seat.
+With that display, the spearhead of the officers’ dissatisfaction and doubt had been deflected cleanly away. Even so, knowing the truth that the real Emperor’s throne sat empty, Berstetz himself wasn’t about to be satisfied by the majesty of a Vincent merely resting his rear on a vacant seat.
 
 “Ordinarily, this is a juncture that calls for the command capabilities of First General Chisha and First General Goz. Since neither of those two can easily be deployed right now, as the next best measure… ought we not recall First General Groovy?”
 
@@ -432,7 +432,7 @@ In all likelihood, the only person capable of understanding Cecilus was Cecilus 
 
 Though for Cecilus, who lived to stand upon the grandest stage, being sidelined like that was sure to earn his resentment.
 
-“Either way, there is virtually no chance of him returning in time. A troublesome piece that cannot be controlled and wrecks every calculation if used by the enemy is better left off the board. Doubtless the rebels view him the exact same way.”
+“Either way, there is no prospect of him returning. A piece that cannot be controlled and is troublesome if used by the enemy would only upset our calculations. Doubtless the rebels view him the exact same way.”
 
 “—. So long as he does not return to the board, this servant has no objection either. In that case, as our fighting strength to meet the insolent ‘Crown Prince’ falsely claiming to be Your Excellency’s child, the emboldened rebels, and First General Yorna—”
 
@@ -444,17 +444,17 @@ Though for Cecilus, who lived to stand upon the grandest stage, being sidelined 
 
 At the word *insufficient*, Berstetz shook his head with a “Perish the thought.”
 
-Even taking the list with a grain of salt, fielding five of the “Nine Divine Generals” together to meet an enemy force was an unprecedented concentration of power. And among the Second Generals beneath them, starting with Cufman Iluluks, there were not a few whose combat strength bordered on that of a First General.
+Even taking the list with a grain of salt, fielding five of the “Nine Divine Generals” together to meet an enemy force was an extraordinary concentration of power. And among the Second Generals beneath them, starting with Cufman Iluluks, there were not a few whose combat strength bordered on that of a First General.
 
 And therefore—,
 
-“—We shall meet the rebels and crush them here at the imperial capital of Lupugana.”
+“—We shall meet the rebels here at the imperial capital of Lupugana.”
 
 “Once the rebels gather in sufficient numbers, I suspect they will alter their way of fighting as well.”
 
 “Among a pack of opportunists who used the black-haired ‘Crown Prince’ to gather troops and hoisted banners of deceit? Each claiming their own nonexistent Crown Prince is the real one, they will never be able to march in step. Viewed in the short term, that rumor was a clever move to fan the flames of rebellion, yet viewed in the medium to long term, it only multiplies their internal fractures.”
 
-The vast majority of the rebels who had jumped at this chance to raise their voices had set up fake Crown Princes of their own as figureheads.
+Many of the rebels who had jumped at this chance to raise their voices had set up fake Crown Princes of their own as figureheads.
 
 Even if the rebel armies from every province marched on the imperial capital together, they would never be able to coordinate as a unified force. Still, a flaw that obvious wasn’t something the real Vincent Vollachia would ever fail to anticipate.
 
@@ -470,7 +470,7 @@ Thinking of it that way left a faint seed of unease behind. And speaking of unea
 
 At Vincent’s observation, Berstetz let out a rare “Huh?” of genuine bewilderment. Touching his fingers to his own cheeks as though pinching them, he seemed to realize what expression he was wearing for the very first time.
 
-Carefully probing the true nature of the faint elation seeping through his composure, he bowed,
+Carefully, he probed the true nature of the faint elation seeping through his composure.
 
 “My deepest apologies. For this servant to lose himself so—I apologize from the bottom of my heart.”
 
@@ -482,9 +482,9 @@ Carefully probing the true nature of the faint elation seeping through his compo
 
 “That a tableau of swirling war and bloodshed truly is the very essence of the Vollachian Empire.”
 
-Had anyone from outside the Empire heard that, they surely would have laughed it off as a mad thing for an old man on his last legs to say.
+Had anyone from outside the Empire heard that, they would have laughed it off as a ridiculous thing for an old man to say.
 
-Yet if one was a citizen of the Vollachian Empire, that sentiment was shared by nearly every man and woman, young and old alike—Berstetz was no exception to the rule.
+Yet among citizens of the Vollachian Empire, that sentiment was probably shared by nearly every man and woman, young and old alike—Berstetz was no exception to the rule.
 
 —Although, naturally, for someone holding an office as lofty as his to speak it aloud was rare indeed.
 

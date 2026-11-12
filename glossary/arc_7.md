@@ -150,7 +150,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **Schult** (シュルト), **Heinkel** (ハインケル), **Serina** (セリーナ; full name セリーナ・ドラクロイ → **Serina Dracroy**) — use the existing canonical **Serina Dracroy** in GLOSSARY.md; the initial ch. 56B proposal "Serena" was a missed canonical match and is superseded.
 - **飛翼刃 → winged blade** — a weapon-type term; follow the source's bracket distinction rather than treating every occurrence as a proper name.
 - **魂婚術 → Soul Marriage Art** — retain the 術 component; bare 魂婚 remains **Soul Marriage**. Follow the source's conceptual brackets for italics.
-- **飛竜繰り → Flying Dragon Tamer** — the role in ch. 56B; follow the source's conceptual brackets for italics.
+- **飛竜繰り → Flying Dragon Tamer** — the role in ch. 56B; follow the source's conceptual brackets for italics. For the technique in ch. 82, use lowercase **flying dragon taming**, italicized where conceptually bracketed; 技術 / 秘術 / 術 distinguish that sense from the practitioner role (Q082-P001, settled 2026-11-11).
 - **狐人 → foxkin** — lowercase species noun. Retain the interrupted **Fox… / Kin?** echo when the source splits 狐 / 人 in ch. 56B.
 - Utakata's **シュー / プー → Shu / Pu** — clipped addresses for Schult / Priscilla in ch. 56B.
 - Madelline's self-reference **竜 → this dragon** — preserve the marked self-reference where the source uses it; the existing source-marked っちゃ → **…, mind** rule also applies.

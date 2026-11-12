@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "role": "complete_bilingual_source_reviewer",
+  "worker_id": "q083_review",
+  "run_id": "Q20261111-arc07_ch083-repair",
+  "completed_utc": "2026-11-12T02:46:44.383736+00:00",
+  "identity": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "configuration_basis": "User assignment and session runtime instructions agree. Actual model/reasoning telemetry was not available or observed.",
+    "actual_telemetry_available": false,
+    "delegates_used": false,
+    "original_writer_or_reviewer_attestation": false,
+    "attestation_scope": "Only the independent review and checks performed in this session; no attestation for prior saved prose."
+  },
+  "files": {
+    "source": {
+      "path": "./raws_jp/arc_7/arc07_ch083_jp.md",
+      "sha256": "a034299014fdf0506c20bdf99b15abdc5766359965bc75fb823e76cf2ffd212d"
+    },
+    "input": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/repair-stage1.md",
+      "sha256": "d6eedbf03fbdddf8cace2cc7378157a0b7da9b07c7190ee662f25e5b880f2bc2"
+    },
+    "output": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/reviewed.md",
+      "sha256": "b3cbb0c8a8ceb36329adfa66252bfc1fae54c3547873ddc35d5f2148a12378bc"
+    },
+    "metadata": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/run.json",
+      "sha256": "dcf24f4184a3343c7894b4c34a00fd50c55fcea69662ef11410351279b5770e9"
+    },
+    "review_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output_profile": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "references": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/references.md",
+      "sha256": "69f9cb64a85a7e872be4e915fd0757e833fb2fc8278a2ef712e03252aaeebb5c"
+    },
+    "repairer_completion": {
+      "path": "./translations/work/Q20261111-arc07_ch083-repair/repairer-completion.json",
+      "sha256": "c31bf6d0d26cae8584b93a5c27c27d80cb97c7baa9435936d92e5a2918542748"
+    }
+  },
+  "reading_and_coverage": {
+    "english_candidate_read_first": true,
+    "english_candidate_complete": true,
+    "english_candidate_read_ranges": [
+      [
+        1,
+        441
+      ]
+    ],
+    "japanese_complete": true,
+    "japanese_read_ranges": [
+      [
+        1,
+        441
+      ]
+    ],
+    "source_comparison_ranges": [
+      [
+        1,
+        441
+      ]
+    ],
+    "source_line_count": 441,
+    "input_line_count": 441,
+    "output_line_count": 441,
+    "source_nonblank_units_including_heading": 221,
+    "body_paragraph_count_including_wordless_beats": 220,
+    "compared_body_paragraphs": 220,
+    "heading_compared": true,
+    "omitted_lines": [],
+    "omitted_units": [],
+    "references_read_ranges": [
+      [
+        1,
+        126
+      ]
+    ],
+    "targeted_glossary_lookups": [],
+    "final_english_read_complete": true,
+    "final_english_read_ranges": [
+      [
+        1,
+        441
+      ]
+    ],
+    "changed_source_recheck_lines": [
+      11,
+      37,
+      53
+    ],
+    "method": "Read all English input first, then read all assigned Japanese and compare each corresponding paragraph. Read only the authorized profiles, scoped references and run metadata before comparison; consulted repairer-completion.json only afterward. Rechecked changes against Japanese and read the entire final English after normalization."
+  },
+  "findings": [
+    {
+      "id": "Q083-REV-001",
+      "category": "output_profile",
+      "status": "resolved",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch083_jp.md",
+        "line_start": 11,
+        "line_end": 11
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/repair-stage1.md",
+        "line_start": 11,
+        "line_end": 11
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/reviewed.md",
+        "line_start": 11,
+        "line_end": 11
+      },
+      "reason": "The source brackets a conceptual term; apply the supplied output profile’s italic treatment rather than quotation marks.",
+      "resolution": "Rendered the conceptual term in italics.",
+      "source_rechecked": true
+    },
+    {
+      "id": "Q083-REV-002",
+      "category": "unsupported_characterization",
+      "status": "resolved",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch083_jp.md",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/repair-stage1.md",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/reviewed.md",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "reason": "The source states only that Todd could not perceive the movement; it does not characterize his senses as sharp.",
+      "resolution": "Removed the unsupported adjective.",
+      "source_rechecked": true
+    },
+    {
+      "id": "Q083-REV-003",
+      "category": "meaning_drift",
+      "status": "resolved",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch083_jp.md",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/repair-stage1.md",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261111-arc07_ch083-repair/reviewed.md",
+        "line_start": 53,
+        "line_end": 53
+      },
+      "reason": "Lack of education in manners does not assert an incapacity to acquire it. The input adds an innate limitation absent from the source.",
+      "resolution": "Restored lack of education without judging learning capacity.",
+      "source_rechecked": true
+    }
+  ],
+  "unresolved_count": 0,
+  "reference_proposals": [],
+  "repairer_reconciliation": {
+    "read_after_independent_comparison": true,
+    "finding_ids_reconciled": [
+      "Q083-R001",
+      "Q083-R002",
+      "Q083-R003",
+      "Q083-R004",
+      "Q083-R005",
+      "Q083-R006",
+      "Q083-R007",
+      "Q083-R008",
+      "Q083-R009",
+      "Q083-R010",
+      "Q083-R011",
+      "Q083-R012",
+      "Q083-R013",
+      "Q083-R014",
+      "Q083-R015",
+      "Q083-R016"
+    ],
+    "all_repairs_retained": true,
+    "objections": [],
+    "basis": "Independently compared the complete stage-one candidate to the source before reading the repair report; subsequently confirmed the listed repairs against those readings. Did not read draft.md prose."
+  },
+  "mechanics": {
+    "command": "python3 tools/translation.py check translations/work/Q20261111-arc07_ch083-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalized_bytes_changed": false,
+    "final_sha256": "b3cbb0c8a8ceb36329adfa66252bfc1fae54c3547873ddc35d5f2148a12378bc",
+    "changed_lines": [
+      11,
+      37,
+      53
+    ],
+    "blank_line_positions_preserved": true,
+    "isolated_wordless_beats_preserved": true,
+    "wordless_beat_source_lines": [
+      85,
+      157,
+      183,
+      209,
+      273,
+      287,
+      413,
+      421
+    ],
+    "protected_file_hashes_unchanged": {
+      "raws_jp/arc_7/arc07_ch083_jp.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/repair-stage1.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/draft.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/references.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/profiles/02_revising.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/profiles/output.md": true,
+      "translations/work/Q20261111-arc07_ch083-repair/run.json": true,
+      "translations/work/Q20261111-arc07_ch083-repair/repairer-completion.json": true
+    }
+  },
+  "disposition": "repair_sufficient",
+  "fresh_translation_required": false,
+  "completion_evidence": {
+    "review_complete": true,
+    "accepted": false,
+    "accept_command_run": false,
+    "glossary_edits": false,
+    "rollout_doc_edits": false,
+    "commit_created": false,
+    "limitations": "Mechanical checks do not measure semantic accuracy; source accuracy is the reviewer’s complete bilingual comparison judgment."
+  }
+}

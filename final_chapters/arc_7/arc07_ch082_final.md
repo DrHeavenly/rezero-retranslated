@@ -1,4 +1,4 @@
-# Chapter 82 — “The Rebel Side’s Designs”
+# Chapter 82 — The Rebel Side’s Designs
 
 “—Ultimately, by seizing me in person, you can seal off the movements of the Dracroy domain, is it? You really have welcomed a fine wife, haven’t you, Roswaal.”
 
@@ -8,7 +8,7 @@ At Serina’s remarkably unflappable remark given the position she had been plac
 
 It had been two days ago that they visited Serina’s territory of the Dracroy domain and asked for her assistance in their search across the Vollachian Empire—to locate and secure the missing Subaru and Rem.
 
-Holding the rank of High Countess, Serina had wide-ranging connections throughout the Empire. By giving her the description of “a boy with black hair and black eyes who stands out whether he wants to or not,” they had held high hopes she would turn up reliable intelligence.
+Holding the rank of High Countess, Serina had wide-ranging connections throughout the Empire. By giving her the description of *a boy with black hair and black eyes who stands out whether he wants to or not*, they had held high hopes she would turn up reliable intelligence.
 
 No matter where he had been sent flying to, it was impossible to imagine Subaru sitting quietly on his hands, which only raised their expectations further.
 
@@ -26,15 +26,15 @@ It was an SOS signal sent out by Natsuki Subaru—flung into the Empire and stra
 
 In letting them know *I am right here*, Subaru’s resourcefulness deserved nothing but praise for once. Yes, there had been no fault whatsoever in Subaru’s action itself.
 
-If there was a problem, it lay with “which side” that signal fire of an SOS had risen from.
+If there was a problem, it lay in the *side* from which that signal fire of an SOS had risen.
 
 And because of where it had risen, Ram had resorted to a drastic measure that could be called both a surprise attack and an outrage.
 
-Resulting in the current tableau of Serina forced to sit on her sofa with Ram’s wand pointed squarely at her throat. Even so, Roswaal couldn’t simply write this off as Ram acting rashly.
+Resulting in the current tableau of Serina forced to sit on her sofa with Ram’s wand pointed at her. Even so, Roswaal couldn’t simply write this off as Ram acting rashly.
 
 Because—,
 
-“—So the ‘black-haired maiden’ siding with the rebellion, Natsumi Schwarz, is the person the two of you are searching for.”
+“—So the *black-haired maiden* siding with the rebellion, Natsumi Schwarz, is the person the two of you are searching for.”
 
 “Strictly speaking, to Ram, that one is merely a bonus.”
 
@@ -70,9 +70,9 @@ The instant the conversation grew inconvenient for her, she shamelessly changed 
 
 Closing one eye at Ram’s brazen conversational pivot, Roswaal turned to face Serina anew.
 
-Just moments ago, Roswaal and Ram had been summoned to her office, where they had heard the rumor of the “black-haired maiden” straight from Serina’s own lips.
+Just moments ago, Roswaal and Ram had been summoned to her office, where they had heard the rumor of the *black-haired maiden* straight from Serina’s own lips.
 
-Because they had given her the physical descriptions of Subaru and Rem as the people they were searching for, from Serina’s perspective she had probably brought it up as a passing curiosity that happened to match the “black hair” part. To Roswaal and Ram, however, that name carried a meaning they couldn’t possibly let pass.
+Because they had given her the physical descriptions of Subaru and Rem as the people they were searching for, from Serina’s perspective she had probably brought it up as a passing curiosity that happened to match the *black hair* part. To Roswaal and Ram, however, that name carried a meaning they couldn’t possibly let pass.
 
 And it had been immediately after Serina declared, “In response to the incident in the fortified city, as a High Countess I too must make my stance clear in some form,” that Ram had moved to subdue her.
 
@@ -96,21 +96,21 @@ Besides, while Ram’s move had certainly been hasty, at the same time it could 
 
 After all, had Ram not pinned Serina down right here—,
 
-“Your prized ‘Flying Dragon Squadron’ would burn the rebels to ashes in the blink of an eye.”
+“Your prized Flying Dragon Squadron would burn the rebels to ashes in the blink of an eye.”
 
 “————”
 
 At Roswaal’s words, Serina Dracroy narrowed her eyes slightly.
 
-The “Flying Dragon Squadron” commanded by Countess Dracroy—an elite aerial strike force at the very pinnacle of the Empire, taming the flying dragons native to Vollachia and wheeling through the skies at will.
+The Flying Dragon Squadron commanded by Countess Dracroy—an elite aerial strike force at the very pinnacle of the Empire, taming the flying dragons native to Vollachia and wheeling through the skies at will.
 
-On any battlefield, flying dragon riders who possessed the art of “flying dragon handling” to tame beasts that ordinarily refused to submit to humans wielded overwhelming destructive power. As someone who flew through the sky himself and possessed the power to shut down almost any opponent from above, Roswaal knew full well: —Air superiority was the ultimate trump card that decided the course of a battle.
+On any battlefield, flying dragon riders who possessed the art of *flying dragon taming* to tame beasts that ordinarily refused to submit to humans wielded overwhelming destructive power. As someone who flew through the sky himself and possessed the power to shut down almost any opponent from above, Roswaal knew full well: —Air superiority was the ultimate trump card that decided the course of a battle.
 
-Because of that, in the Vollachian Empire, the more skilled flying dragon riders a noble house possessed, the greater its military renown.
+Because of that, in the Vollachian Empire, the more skilled flying dragon riders a noble house possessed, the more readily it achieved results in battle.
 
-House Dracroy had excelled in that field since before the previous generation, and under Serina Dracroy’s leadership, it was said to field the strongest “Flying Dragon Squadron” in the land.
+House Dracroy had excelled in that field since before the previous generation, and under Serina Dracroy’s leadership, it was said to field the strongest Flying Dragon Squadron in the land.
 
-If she mobilized her “Flying Dragon Squadron” in earnest, most rebellions wouldn’t stand a ghost of a chance.
+If she mobilized her Flying Dragon Squadron in earnest, most rebellions wouldn’t stand a ghost of a chance.
 
 “Having unexpectedly found that the person you’re searching for is with the rebel army, the two of you can’t afford to let me mobilize my troops, is it? Even so, you can’t just stand here glaring at me for all eternity, can you? How do you plan to make me comply?”
 
@@ -140,11 +140,11 @@ Resting her cheek on one hand, Serina eyed Roswaal probingly.
 
 Since the odds were high that Rem was also with the rebel army Subaru had evidently joined, Ram’s split-second decision was understandable. Scolding her for it now was pointless when time couldn’t be turned back.
 
-If they truly wanted to, they had the means to dispose of Serina right here and slip out of her domain amid the ensuing chaos.
+If they truly wanted to, they had the means to harm Serina right here and slip out of her domain amid the ensuing chaos.
 
 Doing so, however, would be a foolish move that threw away their original goal and made needless enemies. Even in an Empire where might made right, her soldiers weren’t foolish enough to rejoice at having their lord cut down by a cowardly sneak attack.
 
-While crippling the strength of Countess Dracroy and her “Flying Dragon Squadron” might be a welcome gift to the rebel army, whether that benefit was worth the head of an old friend was dubious even to Roswaal.
+While crippling the strength of Countess Dracroy and her Flying Dragon Squadron might be a welcome gift to the rebel army, whether that benefit was worth the head of an old friend was dubious even to Roswaal.
 
 Of course, if a sacrifice were strictly necessary to fulfill his dearest wish, Roswaal wouldn’t hesitate to take even Serina’s life.
 
@@ -164,15 +164,15 @@ Flickering across her pupils were surprise, exasperation, and a fair share of cu
 
 Building on that opening, Roswaal moved in to press his case.
 
-“You call that settling things amicably, yet that only applies inside this room. What lies beyond your invitation is treason and civil war. When my domain is securely guaranteed by His Excellency the Emperor, stirring up trouble for no reason brings me zero benefit—”
+“You call that settling things amicably, yet that only applies inside this room. What lies beyond your invitation is civil war. When my domain is securely guaranteed by His Excellency the Emperor, stirring up trouble for no reason brings me zero benefit—”
 
-“—Earlier, you said you had no dissatisfaction with His Excellency the Emperor. Is that truly so?”
+“—You have no dissatisfaction with His Excellency the Emperor. Is that truly so?”
 
 Cutting across Serina as she logically laid out the security of her current position, Roswaal peered straight into her eyes.
 
 As a High Countess of the Empire, bold and openhearted though she seemed on the surface, she was a master of political poker when it counted. Which was precisely why he needed to look her dead in the eye for this part of the talk.
 
-‘When you’re talking with someone, look properly at the face of the person you’re talking to!’
+“When you’re talking with someone, look properly at the face of the person you’re talking to!”
 
 Out of nowhere, those words flashed across Roswaal’s mind.
 
@@ -188,13 +188,13 @@ While he figured she had made an exception for welcoming guests compared to her 
 
 Leaving concerns over Serina’s liver aside, Roswaal unveiled the fruits of his eavesdropping. The quiet grievance smoldering within this Dracroy domain—,
 
-“—I heard that the attempted assassination the year before last, the incident in which one of the ‘Nine Divine Generals’ was rumored to be complicit, has cast a very long shadow here.”
+“—I heard that the attempted assassination the year before last, the incident in which one of the Nine Divine Generals was rumored to be complicit, has cast a very long shadow here.”
 
 “————”
 
-“And I also heard that the perpetrator of that incident, the ‘Nine Divine General’ who lost his life, was a flying dragon rider… and a man who formerly served under your command, at that. His name was…”
+“And I also heard that the perpetrator of that incident, the Nine Divine General who lost his life, was a flying dragon rider… and a man who formerly served under your command, at that. His name was…”
 
-“—Ballroy Temeglyph.”
+“—Balleroy Temeglyph.”
 
 Speaking that name in a low, quiet voice, Serina cut Roswaal off.
 
@@ -224,19 +224,19 @@ Up at the sky where flying dragons beat their wings and soared freely through th
 
 When Roswaal shrugged his shoulders, Serina gave a terse “Is that so.”
 
-The name she had spoken—Ballroy Temeglyph—belonged to a former member of the “Nine Divine Generals,” and the perpetrator of the attempted assassination of the Emperor in the imperial capital the year before last.
+The name she had spoken—Balleroy Temeglyph—belonged to a former member of the Nine Divine Generals, and the perpetrator of the attempted assassination of the Emperor in the imperial capital the year before last.
 
-Originally a retainer whom Serina had prized highly here in the Dracroy domain, thanks to his extraordinary ability and peerless skill as a flying dragon rider, he had risen through the ranks to become a First General.
+Apparently, he had been a promising retainer whom Serina prized highly here in the Dracroy domain, rising through the ranks to become a First General thanks to his extraordinary ability and peerless skill as a flying dragon rider.
 
-Naturally, when Ballroy turned his blade against the Emperor, the standing of Serina—who had backed and recommended him—had suffered badly as well.
+Naturally, when Balleroy turned his blade against the Emperor, the standing of Serina—who had backed and recommended him—had suffered badly as well.
 
 Although she hadn’t been stripped of her title as High Countess, she had fallen out of favor with the imperial capital, the expectations once placed upon her Flying Dragon Squadron had vanished, and she had been given no opportunity to clear her name.
 
-And the final insult added to injury was the person who had been appointed to the “Nine Divine Generals” in Ballroy’s place—,
+And the final insult added to injury was the person who had been appointed to the Nine Divine Generals in Balleroy’s place—,
 
-“—Appointing the ‘Flying Dragon General,’ Madelline Eschart, is a choice that practically screams spite, doesn’t iiiiiit.”
+“—Appointing the Flying Dragon General, Madelline Eschart, is a choice that practically screams spite, doesn’t iiiiiit.”
 
-“Someone with zero military service recommended straight to First General by the Chancellor—and her true identity, surprise of surprises, is apparently a dragonkin. Next to a dragonkin who commands flying dragons at will without needing the secret art of ‘flying dragon handling,’ flying dragon riders who painstakingly raise and train their mounts one by one must look like a roundabout waste of time.”
+“Someone with zero military service recommended straight to First General by the Chancellor—and her true identity, surprise of surprises, is apparently a dragonkin. Next to a dragonkin who commands flying dragons at will without needing the secret art of *flying dragon taming*, flying dragon riders who painstakingly train new riders must look like a roundabout waste of time.”
 
 “That certainly leaves you in an unenviable position as the commander of the Flying Dragon Squadron, Serina-sama.”
 
@@ -246,17 +246,17 @@ And the final insult added to injury was the person who had been appointed to th
 
 “Though from what I hear, that dragonkin girl crushes even that advantage beneath sheer overwhelming numbers.”
 
-Not even Roswaal knew the full particulars of the Vollachian secret art of “flying dragon handling”—the technique used to tame ferocious flying dragons that naturally refused to submit to humans. He had heard, however, that breaking in a single flying dragon required a talented rider to tend to it around the clock.
+Not even Roswaal knew the full particulars of the Vollachian secret art of *flying dragon taming*—the technique used to tame ferocious flying dragons that naturally refused to submit to humans. He had heard, however, that breaking in a single flying dragon required a talented rider to tend to it around the clock.
 
 In other words, a flying dragon rider always had to pair one human rider with one flying dragon.
 
-By contrast, the existence of the “Flying Dragon General,” who could bend countless flying dragons to her will without spending a shred of time training them, was the natural enemy of Serina and her prized Flying Dragon Squadron—a massive thorn in her side.
+By contrast, the existence of the Flying Dragon General, who could bend countless flying dragons to her will without spending a shred of time training them, was the natural enemy of Serina and her prized Flying Dragon Squadron—a massive thorn in her side.
 
-“Ballroy was my trusted confidant for many long years. When a man like that defies His Excellency and points a spear at him, it’s only natural that blame falls on my shoulders too. However—”
+“Balleroy was my trusted confidant for many long years. When a man like that defies His Excellency and points a spear at him, it’s only natural that blame falls on my shoulders too. However—”
 
 “Whether you are content to swallow that humiliation lying down is another matter entirely, is it not?”
 
-“—. Every word out of your mouth really knows how to tickle the bottom of my gut.”
+“—. You really do know how to stir me up with every word.”
 
 “You honor me.”
 
@@ -284,7 +284,7 @@ Seeking to smooth over the crisis sparked by Ram’s impulsive move, he had trie
 
 There had never been any need to steer her toward joining the rebellion.
 
-Even the rise of the rebel army accompanied by the “black-haired maiden” was nothing more than a convenient trigger for her. Serina had already chosen her side from the outset, and in her own way, she had simply been trying to show consideration for Roswaal and Ram.
+Even the rise of the rebel army accompanied by the *black-haired maiden* was nothing more than a convenient trigger for her. Serina had already chosen her side from the outset, and in her own way, she had simply been trying to show consideration for Roswaal and Ram.
 
 Consideration to avoid dragging an old friend who had come looking for missing people into a civil war while he knew nothing about it.
 
@@ -310,7 +310,7 @@ Now that their stances aligned, Roswaal and Ram had no reason to harm Serina. Se
 
 “How shamelessly brazen…”
 
-Whether she had intended to link up with this current rebellion from the start or had been planning to launch an uprising of her own on a separate track, Roswaal couldn’t say for sure. Either way, Serina had already resolved to defy the throne.
+Whether she had intended to link up with this current rebellion from the start or had been planning to take some other action on a separate track, Roswaal couldn’t say for sure. Either way, Serina had already resolved to defy the throne.
 
 Whether that stemmed from anger over the Emperor’s cold treatment of her house, or was tied to the fact that her trusted confidant had lost his life, he couldn’t tell either.
 
@@ -324,7 +324,7 @@ If there was one thing that was certain—,
 
 Chuckling to herself, Serina looked as though she had an ace up her sleeve that Roswaal didn’t know about.
 
-At the same time, while Roswaal didn’t know just how much power he could bring to bear in this unfamiliar land, he too had a prime suspect in mind for a singularity guaranteed to turn everything upside down if left unchecked.
+At the same time, Roswaal too had someone in mind: a singularity guaranteed to turn everything upside down if left unchecked, though how much power that person could bring to bear in this unfamiliar land remained unknown.
 
 Where that boy was concerned, no matter how dire a predicament he fell into, he would find a way to break through it. The only question was whom he met amid that predicament, how many people he wished to save, and how far the ripples of that wish spread.
 
@@ -342,7 +342,7 @@ Even setting his pact with Roswaal aside, Subaru would surely flail as far as hi
 
 In that case, all Roswaal needed to do was move so as to reduce the number of attempts the boy had to make.
 
-Simply making sure Subaru never noticed that things had taken a shape Subaru himself wouldn’t wish for.
+Simply making sure Subaru never noticed that things had taken an unwanted shape.
 
 “Now then, thanks to Ram putting my life in danger, all the awkwardness between us has been cleared right up! Let’s forget about work for the rest of the day and crack open some celebratory liquor, shall we?”
 
@@ -350,13 +350,13 @@ Simply making sure Subaru never noticed that things had taken a shape Subaru him
 
 “We both need to foster stronger solidarity toward our shared goal now. So we drink together and deepen our bonds. Considering the opponent we’re going up against, nothing could be more natural.”
 
-With a face that had completely forgotten the outrage of two minutes ago, Serina casually invited Ram for a drink.
+With a face that had completely forgotten the outrage of moments ago, Serina casually invited Ram for a drink.
 
 Faced with the larger-than-life nerve of Serina, who looked bright and refreshed now that she had laid her cards on the table and no longer needed to hide anything from them, even Ram looked uncharacteristically bewildered for once.
 
 Still, Roswaal didn’t think Serina was pulling a shallow trick to lull them into dropping their guard so she could slit their throats in their sleep.
 
-Because doing something like that would trade Roswaal’s freedom in the Empire for jeopardizing both the fighting strength Serina needed to achieve her goal and her own life along with it.
+Because doing something like that would cost Roswaal his freedom in the Empire while jeopardizing both the fighting strength Serina needed to achieve her goal and her own life along with it.
 
 “So then, do you intend to wait for the fire to rise? Or become the fire yourself?”
 
@@ -366,7 +366,7 @@ Because doing something like that would trade Roswaal’s freedom in the Empire 
 
 “Right? Mine isn’t, either.”
 
-Although the two of them were surely picturing two different “fires,” their impressions of their respective suspects seemed remarkably similar.
+Although the two of them were surely picturing two different *fires*, their impressions of their respective suspects seemed remarkably similar.
 
 Keeping that fact in mind, Roswaal thoughtfully folded his arms. Beside him, Serina strolled over to her display cabinet without a care in the world and began picking out a bottle to uncork.
 
@@ -388,9 +388,9 @@ Searching for missing people across a vast Empire demanded a certain cold-bloode
 
 “—Yes.”
 
-Chewing back a faint trace of hesitation, Ram nodded earnestly.
+With some uncertainty and hesitation in her response, Ram nodded earnestly.
 
-—And several days later, what Serina Dracroy had called the “fire” rose up in earnest.
+—And several days later, what Serina Dracroy had called the *fire* rose up in earnest.
 
 Holding up the child of Emperor Vincent Vollachia as its figurehead, the momentum of the rebel army blazed across the entire Empire at once, spreading like wildfire to rebel factions in every region.
 
