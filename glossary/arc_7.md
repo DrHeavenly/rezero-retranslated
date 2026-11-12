@@ -227,3 +227,8 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 109 (settled 2026-11-12)
 
 - **天命 → heavenly command** also applies to the ch. 109 Stargazer discussion of commands obeyed, fulfilled and executed, extending the settled ch. 57 scope. The repairer and separate complete-source reviewer support this use (Q109-P001 / Q109-VP001); other contexts remain source-governed.
+
+## Quality rollout: ch 110 (settled 2026-11-12)
+
+- Utakata’s **フレー → Fre** — clipped address for Frederica in ch. 110 (Q110-P001 / Q110-VP001). Preserve Utakata’s clipped form rather than expanding it.
+- **天命 → heavenly command** also applies to the ch. 110 Stargazer proclamation (Q110-VP002), extending the settled ch. 57/109 scope. Preserve the source’s withholding about the unnamed bearer.

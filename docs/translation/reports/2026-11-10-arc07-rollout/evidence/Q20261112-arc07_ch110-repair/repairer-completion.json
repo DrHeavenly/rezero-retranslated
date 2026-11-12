@@ -1,0 +1,2231 @@
+{
+  "schema": 1,
+  "worker": "q110_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "reported_runtime_model": "gpt-6.1-sol",
+    "reported_runtime_effort": "high",
+    "provider_response_id": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+    "sha256": "d2e81a066ce10572b0b4ad426d27c30007f2637bab679975f368db798f6b6be3"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+    "sha256": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+    "sha256": "349bbc328d635673d8600c201744371bdee7699da60f177eec56352db462a016"
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch110-repair/run.json",
+      "sha256": "34b11a2f0b66ab79926a9e489534c9ca35b8d71877d9bbc68156491ca86b8d11"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch110-repair/references.md",
+      "sha256": "5e6c6dc9f197f4b2c51c762750e8e327710a47a378b9421fd609ba43a2a1e528"
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "declared_writer_profile_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "writer_profile_read": false,
+    "source_matches_run": true,
+    "references_match_run": true,
+    "read_profiles_match_run": true
+  },
+  "coverage": {
+    "order": "Complete English first, then complete Japanese comparison, then recheck changed passages against Japanese after candidate edits.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          480
+        ],
+        [
+          481,
+          800
+        ],
+        [
+          801,
+          1100
+        ],
+        [
+          1101,
+          1255
+        ]
+      ],
+      "total_lines": 1255,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+      "ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          520
+        ],
+        [
+          521,
+          780
+        ],
+        [
+          781,
+          1040
+        ],
+        [
+          1041,
+          1255
+        ]
+      ],
+      "total_lines": 1255,
+      "complete": true
+    },
+    "source_body_paragraphs": 622,
+    "source_prose_paragraphs_excluding_wordless_beats": 608,
+    "input_body_paragraphs": 622,
+    "output_body_paragraphs": 622,
+    "scene_dividers": {
+      "source_total": 5,
+      "input_total": 5,
+      "output_total": 5,
+      "lines": [
+        149,
+        469,
+        819,
+        1149,
+        1225
+      ]
+    },
+    "wordless_beats": {
+      "source_total": 14,
+      "input_total": 14,
+      "output_total": 14,
+      "lines": [
+        37,
+        113,
+        289,
+        319,
+        335,
+        347,
+        601,
+        727,
+        763,
+        943,
+        959,
+        999,
+        1017,
+        1103
+      ],
+      "dash_count_each": 4,
+      "dash_counts_preserved": true
+    },
+    "output_total_lines": 1255,
+    "changed_body_paragraphs": 71,
+    "changed_passage_recheck": {
+      "complete": true,
+      "source_ranges": [
+        [
+          1,
+          469
+        ],
+        [
+          471,
+          959
+        ],
+        [
+          961,
+          1255
+        ]
+      ],
+      "scope": "Every edited paragraph read beside its Japanese source; final typography additions and reverted passages rechecked separately. No segmentation of chapter identity."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q110-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "before": "# Chapter 110 — “Benediction”",
+      "after": "# Chapter 110 — Benediction",
+      "reason": "Use the required unquoted numbered-chapter H1 format.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "before": "Outstripping the wind, the beautiful golden-furred panther woman continued fulfilling her role as messenger at the “second” fastest speed among all those sprinting across this battlefield.",
+      "after": "Outstripping the wind, the beautiful golden-furred panther woman continued fulfilling her role as messenger at the *second* fastest speed among all those sprinting across this battlefield.",
+      "reason": "Apply output-profile typography: “second” → *second*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "before": "Listening to Frederica’s appeal and falling into thought was the striking beauty Serina Dracroy—the Imperial Countess Palatine who had brought the flying dragon squadron reinforcements and joined their side.",
+      "after": "Listening to Frederica’s appeal and falling into thought was the striking beauty Serina Dracroy—the Imperial High Countess who had brought the flying dragon squadron reinforcements and joined their side.",
+      "reason": "上級伯 is the frozen High Countess rank; palatine jurisdiction is not supplied.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "before": "As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a “General” of the Vollachia Empire was permitted to wear, the person who had so graciously placed it over her was unfamiliar with the meaning behind such attire.",
+      "after": "As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a General of the Vollachia Empire was permitted to wear, the person who had so graciously placed it over her was unfamiliar with the meaning behind such attire.",
+      "reason": "Apply output-profile typography: “General” → General.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          73,
+          73
+        ]
+      },
+      "before": "“Galling though it is, it also matches the parting words left behind by the man who vanished with the ‘Stargazer.’ Claiming to entrust me with a major role that none other than I could fulfill was a thoroughly selfish argument, to be sure. Almost as though—”",
+      "after": "“Galling though it is, it also matches the parting words left behind by the man who vanished with the Stargazer. Claiming to entrust me with a major role that none other than I could fulfill was a thoroughly selfish argument, to be sure. Almost as though—”",
+      "reason": "Render the source-bracketed title Stargazer in roman type without added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "before": "Cutting off her words there, Serina’s long, narrow eyes filled with indignation anew. Known for her fierce posture, the “Scorching Lady” motioned toward the battlefield with her shapely chin.",
+      "after": "Cutting off her words there, Serina’s long, narrow eyes filled with indignation anew. Known for her fierce posture, the Scorching Lord motioned toward the battlefield with her shapely chin.",
+      "reason": "灼熱公 has the settled epithet Scorching Lord. Apply output-profile typography: “Scorching Lord” → Scorching Lord.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "before": "Wearing a look that suggested she had an inkling regarding the “Steel-Folk” Moguro Hagane’s sudden move, Serina frowned.",
+      "after": "Wearing a look that suggested she had an inkling regarding the steel-folk Moguro Hagane’s sudden move, Serina frowned.",
+      "reason": "鋼人 is the settled lowercase steel-folk term. Apply output-profile typography: “steel-folk” → steel-folk.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "before": "—With high-pitched clangs, the Blue Dragon Sword, the axe, and the machete clashed in midair, scattering showers of sparks.",
+      "after": "—With high-pitched clangs, the broadsword, the axe, and the machete clashed in midair, scattering showers of sparks.",
+      "reason": "青龍刀 denotes Al’s generic broadsword, not a named Blue Dragon Sword.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "before": "Swinging the axe in his hands, the man aimed for Al’s thick neck. When the one-armed swordsman met the blow with his Blue Dragon Sword, the soldier spun his body straight into a second and third heavy strike in rapid succession.",
+      "after": "Swinging the axe in his hands, the man aimed for Al’s thick neck. When the one-armed swordsman met the blow with his broadsword, the soldier spun his body straight into a second and third heavy strike in rapid succession.",
+      "reason": "青龍刀 denotes Al’s generic broadsword, not a named Blue Dragon Sword.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "before": "Gesturing with the Blue Dragon Sword in his hand toward the blazing surroundings, he complained,",
+      "after": "Gesturing with the broadsword in his hand toward the blazing surroundings, he complained,",
+      "reason": "青龍刀 denotes Al’s generic broadsword, not a named Blue Dragon Sword.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "before": "Blending into the roaring flames and billowing black smoke, that Imperial soldier had disappeared from sight. Had he used the fire as a smokescreen to flee, or was he planning to wait outside while they slowly burned to death?",
+      "after": "Blending into the roaring flames and billowing black smoke, that Imperial soldier had disappeared from sight. Had he used the fire as a smokescreen to flee, or was he planning to wait while they slowly burned to death?",
+      "reason": "The source speculates about waiting for their deaths but does not locate the soldier outside the ring; he attacks from within it.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "before": "Sweeping his helmet-covered gaze around, Al searched for the man who had vanished into the flames. All the while, he held his Blue Dragon Sword pressed against the side of his own neck, straining his eyes for the Imperial soldier in a bizarre stance.",
+      "after": "Sweeping his helmet-covered gaze around, Al searched for the man who had vanished into the flames. All the while, he held his broadsword pressed against the side of his own neck, straining his eyes for the Imperial soldier in a bizarre stance.",
+      "reason": "青龍刀 denotes Al’s generic broadsword, not a named Blue Dragon Sword.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "before": "Using the back of Al, who had dropped onto all fours beyond the flames, as a springboard, Medium had leapt high into the air.",
+      "after": "Using the back of Al, who had crouched down beyond the flames, as a springboard, Medium had leapt high into the air.",
+      "reason": "腰を落とした specifies lowering his stance, not placing all four limbs on the ground.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          417,
+          417
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          417,
+          417
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          417,
+          417
+        ]
+      },
+      "before": "Borrowing the hand of Al, who had sheathed his Blue Dragon Sword, to be pulled to his feet, Otto gestured toward Petra. Even so, Petra could hardly puff out her chest and claim all the credit for herself.",
+      "after": "Borrowing the hand of Al, who had sheathed his broadsword, to be pulled to his feet, Otto gestured toward Petra. Even so, Petra could hardly puff out her chest and claim all the credit for herself.",
+      "reason": "青龍刀 denotes Al’s generic broadsword, not a named Blue Dragon Sword.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          423,
+          423
+        ]
+      },
+      "before": "“Through Otto-san’s ‘channels,’ you listened to the voices of the little ones beneath the soil… right?”",
+      "after": "“Through Otto-san’s *channels*, you listened to the voices of the little ones beneath the soil… right?”",
+      "reason": "Render the source-bracketed conceptual label channels in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "before": "Originally, Otto using the “Divine Protection of Soul Language” to grasp intelligence across the entire battlefield had been the reason they were targeted by the enemy. By some unknown method, that Imperial soldier had evaded Otto’s Divine Protection—which grasped the big picture by listening to the voices of animals and insects—and appeared before them.",
+      "after": "Originally, Otto using the Divine Protection of Soul Language to grasp intelligence across the entire battlefield had been the reason they were targeted by the enemy. By some unknown method, that Imperial soldier had evaded Otto’s Divine Protection—which grasped the big picture by listening to the voices of animals and insects—and appeared before them.",
+      "reason": "Apply output-profile typography: “Divine Protection of Soul Language” → Divine Protection of Soul Language.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          467,
+          467
+        ]
+      },
+      "before": "By a strange coincidence, at the exact same hour his sworn younger brother had sensed it through the “Divine Protection of Earth Spirits,” Otto Suwen had obtained the exact same intelligence through the “Divine Protection of Soul Language” and given it voice.",
+      "after": "By a strange coincidence, at the exact same hour the one he treated as a younger brother had sensed it through the Divine Protection of Earth Spirits, Otto Suwen had obtained the exact same intelligence through the Divine Protection of Soul Language and given it voice.",
+      "reason": "弟分 describes their relationship without asserting an oath. Apply output-profile typography: “Divine Protection of Soul Language” → Divine Protection of Soul Language. Render the source-bracketed title Divine Protection of Earth Spirits in roman type without added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          471,
+          471
+        ]
+      },
+      "before": "“—They say something called the ‘Great Disaster’ that imperils the Vollachia Empire is upon us! As a First General of this Empire! As a ‘General’ who has survived in living disgrace! No matter what it takes! Unless I prove myself of service to His Excellency the Emperor, I could never rest even in death!!”",
+      "after": "“—They say something called the Great Disaster that imperils the Vollachia Empire is upon us! As a First General of this Empire! As a General who has survived in living disgrace! No matter what it takes! Unless I prove myself of service to His Excellency the Emperor, I could never rest even in death!!”",
+      "reason": "Apply output-profile typography: ‘Great Disaster’ → Great Disaster. Render the source-bracketed title General in roman type without added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          511,
+          511
+        ]
+      },
+      "before": "In practice, the only real “Nine Divine Generals” Rem had witnessed firsthand until now were Arakiya and Madelline in the walled city of Guaral.",
+      "after": "In practice, the only real Nine Divine Generals Rem had witnessed firsthand until now were Arakiya and Madelline in the walled city of Guaral.",
+      "reason": "Apply output-profile typography: “Nine Divine Generals” → Nine Divine Generals.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          515,
+          515
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          515,
+          515
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          515,
+          515
+        ]
+      },
+      "before": "Even when factoring in his lack of weapons and armor and his physical depletion, which ought to have placed him at a disadvantage right now.",
+      "after": "Though his lack of weapons and equipment, and his exhaustion, might put him at a disadvantage right now.",
+      "reason": "Preserve the tentative concession 彼の方が不利かもしれない rather than asserting equal presence even after factoring those disadvantages in.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          523,
+          523
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          523,
+          523
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          523,
+          523
+        ]
+      },
+      "before": "Why he had been kept chained in the cellar of the mansion rather than executed remained a mystery, however.",
+      "after": "Why he had been kept chained in the cellar of the mansion remained a mystery, however.",
+      "reason": "The source only says the reason for his confinement is unknown; it does not raise execution as the alternative.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          555,
+          555
+        ]
+      },
+      "before": "“The ‘Great Disaster’…”",
+      "after": "“The Great Disaster…”",
+      "reason": "Apply output-profile typography: ‘Great Disaster’ → Great Disaster.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          631,
+          631
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          631,
+          631
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          631,
+          631
+        ]
+      },
+      "before": "“Umm, Flop-san, what is that mirror for?”",
+      "after": "“Um, Flop-san, what is that mirror for?”",
+      "reason": "Apply the frozen あの opener spelling in Rem’s dialogue.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          643,
+          643
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          643,
+          643
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          643,
+          643
+        ]
+      },
+      "before": "“Let us see. I would like to stop the idle chatter and discuss what is necessary.”",
+      "after": "“Let us see, shall we? I would like to stop the idle chatter and discuss what is necessary.”",
+      "reason": "Carry Rem’s source-marked ね with a single tag.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "before": "“I know the gist of it. Before heading out to battle, little Madelline came by to say hello, you see.”",
+      "after": "“I know the gist of it. Before heading out to battle, Madelline-kun came by to say hello, you see.”",
+      "reason": "マデリンくん is Flop’s honorific address, not a diminutive adjective.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          681,
+          681
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          681,
+          681
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          681,
+          681
+        ]
+      },
+      "before": "This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than *“something terrible might happen,”* it fell short of hard proof to force a move.",
+      "after": "This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than “something might happen,” it fell short of hard proof to force a move.",
+      "reason": "The quoted wording is 何かが起こるかもしれない; terrible is not in that deliberately nonspecific quotation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          713,
+          713
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          713,
+          713
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          713,
+          713
+        ]
+      },
+      "before": "Closing one eye in a wink, Flop gave an answer that left Rem blinking in puzzlement.",
+      "after": "Closing one eye in a wink, Flop gave an answer that left Rem taken aback.",
+      "reason": "鼻白む marks being taken aback, not a supplied blinking gesture.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          751,
+          751
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          751,
+          751
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          751,
+          751
+        ]
+      },
+      "before": "This mansion had an annex on the grounds, and inside that building were held captives other than Rem’s group—namely, multiple individuals who had claimed to be the “black-haired Crown Prince,” the secret illegitimate child of the Emperor of Vollachia.",
+      "after": "This mansion had an annex on the grounds, and inside that building were held captives other than Rem’s group—namely, multiple individuals who had claimed to be the *black-haired Crown Prince*, the secret illegitimate child of the Emperor of Vollachia.",
+      "reason": "Apply output-profile typography: “black-haired Crown Prince,” → *black-haired Crown Prince*,.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          767,
+          767
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          767,
+          767
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          767,
+          767
+        ]
+      },
+      "before": "However, in a situation where an unknown threat called the “Great Disaster” was closing in, for Rem and the others to flee the mansion to escape it while leaving those captives locked inside the annex weighed heavily on her conscience.",
+      "after": "However, in a situation where an unknown threat called the Great Disaster was closing in, for Rem and the others to flee the mansion to escape it while leaving those captives locked inside the annex weighed heavily on her conscience.",
+      "reason": "Apply output-profile typography: “Great Disaster” → Great Disaster.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          779,
+          779
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          779,
+          779
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          779,
+          779
+        ]
+      },
+      "before": "“No, no, it is not weird at all. You are quite right.”",
+      "after": "“No, no, it is not weird at all. That is right, is it not?”",
+      "reason": "Carry Rem’s concluding そう、ですね with one tag.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          833,
+          833
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          833,
+          833
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          833,
+          833
+        ]
+      },
+      "before": "“They looked like an entirely different breed of creature wearing human form. I too felt an atmosphere that made it hard to believe talking things out would work. My old wounds are throbbing with a terrible premonition.”",
+      "after": "“They looked like an entirely different breed of creature wearing human form. I too felt an atmosphere that made it hard to believe talking things out would work. My wounds are throbbing with a terrible premonition.”",
+      "reason": "傷 refers to Flop’s still-healing injuries; old adds an unsupported temporal distinction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          841,
+          841
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          841,
+          841
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          841,
+          841
+        ]
+      },
+      "before": "“Could that be… the ‘Great Disaster’…?”",
+      "after": "“Could that be… the Great Disaster…?”",
+      "reason": "Apply output-profile typography: ‘Great Disaster’ → Great Disaster.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          843,
+          843
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          843,
+          843
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          843,
+          843
+        ]
+      },
+      "before": "Having heard only the word itself from Goz, she could only imagine the “Great Disaster” as something terribly bad; yet seeing those beings outside right after hearing that it was closing in made it impossible not to suspect a connection between the two.",
+      "after": "Having heard only the word itself from Goz, she could only imagine the Great Disaster as something terribly bad; yet seeing those beings outside right after hearing that it was closing in made it impossible not to suspect a connection between the two.",
+      "reason": "Apply output-profile typography: “Great Disaster” → Great Disaster.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          851,
+          851
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          851,
+          851
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          851,
+          851
+        ]
+      },
+      "before": "“Laughing it off might be premature. Those figures outside were dressed as Imperial soldiers, yet come to think of it, not just their faces and necks, even their armor was tattered and ruined. Perhaps the fatal wounds from when they were alive are still gaping open on them… What do you think?”",
+      "after": "“Laughing it off might be premature. Those figures outside were dressed as Imperial soldiers, yet come to think of it, perhaps not just their faces and necks but even their armor was tattered and ruined. Perhaps they still bear wounds from when they were alive… What do you think?”",
+      "reason": "Retain かもしれない uncertainty about the armor and remove the unsupported fatal/gaping characterization of 生前の傷.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          897,
+          897
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          897,
+          897
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          897,
+          897
+        ]
+      },
+      "before": "“Yes, quite right, missus. I was thinking the exact same thing. I do not know whether we will get along with the Crown Prince fellows locked in the annex, yet there is always the saying that the enemy of my enemy is my friend.”",
+      "after": "“Yes, quite right, missus. I was thinking the exact same thing. I do not know whether we will get along with the Crown Prince-kun fellows locked in the annex, yet there is always the saying that the enemy of my enemy is my friend.”",
+      "reason": "皇太子くんたち carries Flop’s marked -kun address, retained with the plural.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          931,
+          931
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          931,
+          931
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          931,
+          931
+        ]
+      },
+      "before": "“Just lock the door from the outside! If I stay quiet and hole up in here, they won’t know I’m here, right? Especially if we’re dealing with dead people or whatever, not pulling any clumsy moves and staying hidden might be way safer! N-not that I’m telling you two to go do something reckless, mind you!”",
+      "after": "“Just lock the door! If I stay quiet and hole up in here, they won’t know I’m here, right? Especially if we’re dealing with dead people or whatever, not pulling any clumsy moves and staying hidden might be way safer! N-not that I’m telling you two to go do something reckless, mind you!”",
+      "reason": "部屋に鍵かけて does not specify an outside lock; Kachua later unlocks the door herself.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          939,
+          939
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          939,
+          939
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          939,
+          939
+        ]
+      },
+      "before": "“Flop-san, please stay with Kachua-san…”",
+      "after": "“Flop-san, as for Kachua-san…”",
+      "reason": "The source leaves the request unfinished; do not settle what Rem is asking Flop to do or invent ください.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R038",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          961,
+          961
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          961,
+          961
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          961,
+          961
+        ]
+      },
+      "before": "Holding their breath and keeping low as they slipped out into the hallway, the two of them gauged the movements of the eerie “enemies” around them while working their way toward the path leading to the annex at the rear of the mansion.",
+      "after": "Holding their breath and keeping low as they slipped out into the hallway, the two of them gauged the movements of the eerie *enemies* around them while working their way toward the path leading to the annex at the rear of the mansion.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R039",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          983,
+          983
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          983,
+          983
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          983,
+          983
+        ]
+      },
+      "before": "Fortunately, the sensory functions of the bizarre-looking “enemies” seemed no different from those of ordinary humans; they did not track Rem and Flop down using any mysterious, incomprehensible perception.",
+      "after": "Fortunately, the sensory functions of the bizarre-looking *enemies* seemed no different from those of ordinary humans; they did not track Rem and Flop down using any mysterious, incomprehensible perception.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R040",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          991,
+          991
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          991,
+          991
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          991,
+          991
+        ]
+      },
+      "before": "Hiding in the shadow of the main building and peering toward the annex, they spotted three of the “enemies” in question loitering outside it. Since they were searching for something, it would have been unnatural for them *not* to check such a prominent building.",
+      "after": "Hiding in the shadow of the main building and peering toward the annex, they spotted three of the *enemies* in question loitering outside it. Since they were searching for something, it would have been unnatural for them *not* to check such a prominent building.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R041",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          993,
+          993
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          993,
+          993
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          993,
+          993
+        ]
+      },
+      "before": "The problem was what lay inside: if the “Crown Princes” were locked inside wooden cells within the annex, the instant the intruders broke down the door, the “enemies” would slaughter them in a one-sided massacre.",
+      "after": "The problem was what lay inside: if the *Crown Princes* were locked inside wooden cells within the annex, the instant the intruders broke down the door, the *enemies* would slaughter them in a one-sided massacre.",
+      "reason": "Apply output-profile typography: “Crown Princes” → *Crown Princes*. Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R042",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1015,
+          1015
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1015,
+          1015
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1015,
+          1015
+        ]
+      },
+      "before": "With the trio of “enemies” scheming to break down the great doors at the entrance to the annex between them, the pair circled around to the left and right.",
+      "after": "With the trio of *enemies* scheming to break down the great doors at the entrance to the annex between them, the pair circled around to the left and right.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R043",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1029,
+          1029
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1029,
+          1029
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1029,
+          1029
+        ]
+      },
+      "before": "Sliding out from the shadow of the building without warning, Flop called out brightly to the “enemies.”",
+      "after": "Sliding out from the shadow of the building without warning, Flop called out brightly to the *enemies*.",
+      "reason": "Apply output-profile typography: “enemies.” → *enemies*..",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R044",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1035,
+          1035
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1035,
+          1035
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1035,
+          1035
+        ]
+      },
+      "before": "Its attention stolen by Flop’s sudden appearance, one of the turning “enemies” spoke.",
+      "after": "Its attention stolen by Flop’s sudden appearance, one of the turning *enemies* spoke.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R045",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1047,
+          1047
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1047,
+          1047
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1047,
+          1047
+        ]
+      },
+      "before": "Drowning out the bleak reply of the “enemy,” Flop declared that at the top of his lungs. It was a crystal-clear signal meant to melt away the brief hesitation that had arisen in Rem’s heart and spur her into motion.",
+      "after": "Drowning out the bleak reply of the *enemy*, Flop declared that at the top of his lungs. It was a crystal-clear signal meant to melt away the brief hesitation that had arisen in Rem’s heart and spur her into motion.",
+      "reason": "Render the source-bracketed conceptual label enemy in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R046",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1055,
+          1055
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1055,
+          1055
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1055,
+          1055
+        ]
+      },
+      "before": "Winding up with the sword drawn from its scabbard, she slammed it with all her might into the back of the “enemy” facing away from her. A startled “Wha—?!” rang out, yet in a frantic daze she swung the sword a second time, and a third.",
+      "after": "Winding up with the sword drawn from its scabbard, she slammed it with all her might into the back of the *enemy* facing away from her. A startled “Wha—?!” rang out, yet in a frantic daze she swung the sword a second time, and a third.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R047",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1057,
+          1057
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1057,
+          1057
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1057,
+          1057
+        ]
+      },
+      "before": "Giving the “enemies” whose attention had been drawn by Flop zero room to turn around, she unleashed a raging flurry of blows. Because she had no idea how much force it took to render them unable to fight, she swung wildly with everything she had.",
+      "after": "Giving the *enemies* whose attention had been drawn by Flop zero room to turn around, she unleashed a raging flurry of blows. Because she had no idea how much force it took to render them unable to fight, she swung wildly with everything she had.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R048",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1069,
+          1069
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1069,
+          1069
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1069,
+          1069
+        ]
+      },
+      "before": "Searching for the “enemies” who had stood between him and herself a moment ago, she saw that at her feet lay what *had* been the felled “enemies,” shattered to pieces and strewn across the ground.",
+      "after": "Searching for the *enemies* who had stood between him and herself a moment ago, she saw that at her feet lay what *had* been the felled *enemies*, shattered to pieces and strewn across the ground.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*. Render the source-bracketed conceptual label enemies in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R049",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1075,
+          1075
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1075,
+          1075
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1075,
+          1075
+        ]
+      },
+      "before": "“…Are they… dead, I wonder?”",
+      "after": "“…Are they… dead, do you think?”",
+      "reason": "Preserve Rem’s polite でしょうか as a single question tag requesting the other speaker’s assessment.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R050",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1079,
+          1079
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1079,
+          1079
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1079,
+          1079
+        ]
+      },
+      "before": "Crouching down and pinching one of the scattered fragments of the “enemy” between his fingers, Flop answered.",
+      "after": "Crouching down and pinching one of the scattered fragments of the *enemy* between his fingers, Flop answered.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R051",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1085,
+          1085
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1085,
+          1085
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1085,
+          1085
+        ]
+      },
+      "before": "And so she realized with shame that she had harbored the selfish hope of defining the “enemies” she had struck down as non-living things in order to protect her own peace of mind.",
+      "after": "And so she realized with shame that she had harbored the selfish hope of defining the *enemies* she had struck down as non-living things in order to protect her own peace of mind.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R052",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1095,
+          1095
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1095,
+          1095
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1095,
+          1095
+        ]
+      },
+      "before": "Beneath her feet, the shattered fragments of the “enemies” were squirming unnaturally in a manner that had nothing to do with wind or tremors.",
+      "after": "Beneath her feet, the shattered fragments of the *enemies* were squirming unnaturally in a manner that had nothing to do with wind or tremors.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R053",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1099,
+          1099
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1099,
+          1099
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1099,
+          1099
+        ]
+      },
+      "before": "The instant a chill of revulsion ran down Rem’s spine, the voice of an “enemy” slipped in as if right on cue.",
+      "after": "The instant a chill of revulsion ran down Rem’s spine, the voice of an *enemy* slipped in as if right on cue.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R054",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1101,
+          1101
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1101,
+          1101
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1101,
+          1101
+        ]
+      },
+      "before": "Spinning around, she witnessed the resurrection of the “enemies” whom she and Flop had just struck down. Like time running in reverse, the shattered fragments of porcelain pulled themselves back together, displaying crack lines like stitched seams as they returned to their original forms.",
+      "after": "Spinning around, she witnessed the resurrection of the *enemies* whom she and Flop had just struck down. Like time running in reverse, the shattered fragments of porcelain pulled themselves back together, displaying crack lines like stitched seams as they returned to their original forms.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R055",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1111,
+          1111
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1111,
+          1111
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1111,
+          1111
+        ]
+      },
+      "before": "On the contrary, it caused her posture to crumble fatally right in front of the “enemies.”",
+      "after": "On the contrary, it caused her posture to crumble fatally right in front of the *enemies*.",
+      "reason": "Apply output-profile typography: “enemies.” → *enemies*..",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R056",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1119,
+          1119
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1119,
+          1119
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1119,
+          1119
+        ]
+      },
+      "before": "With a dull metallic flash, the “enemies” moved to bring the swords in their hands crashing down without mercy upon Rem and Flop—at that exact instant:",
+      "after": "With a dull metallic flash, the *enemies* moved to bring the swords in their hands crashing down without mercy upon Rem and Flop—at that exact instant:",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R057",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1127,
+          1127
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1127,
+          1127
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1127,
+          1127
+        ]
+      },
+      "before": "Directly in front of her, violet crystals striking home from behind pierced straight through the chests of the three “enemies” winding up with their swords. And the astonishment did not end there.",
+      "after": "Directly in front of her, violet crystals striking home from behind pierced straight through the chests of the three *enemies* winding up with their swords. And the astonishment did not end there.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R058",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1131,
+          1131
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1131,
+          1131
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1131,
+          1131
+        ]
+      },
+      "before": "No sooner had the impaled “enemies” let out a choked croak than in the very next instant, their entire bodies transformed into the exact same violet-blue crystal that had pierced their chests, shattering into fragments all over again.",
+      "after": "No sooner had the impaled *enemies* let out a choked croak than in the very next instant, their entire bodies transformed into the exact same violet-blue crystal that had pierced their chests, shattering into fragments all over again.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R059",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1133,
+          1133
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1133,
+          1133
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1133,
+          1133
+        ]
+      },
+      "before": "The one difference was that the “enemies” reduced to violet crystal shards showed zero sign of regenerating.",
+      "after": "The one difference was that the *enemies* reduced to violet crystal shards showed zero sign of regenerating.",
+      "reason": "Apply output-profile typography: “enemies” → *enemies*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R060",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1141,
+          1141
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1141,
+          1141
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1141,
+          1141
+        ]
+      },
+      "before": "Cradling a girl in a dress in his arms, the black-haired boy with the sharp, Sanpaku-like eyes closed one eye in a wink toward Rem and grinned from ear to ear.",
+      "after": "Cradling a girl in a dress in his arms, the black-haired boy with a fierce gaze closed one eye in a wink toward Rem and grinned from ear to ear.",
+      "reason": "目つきの悪い only describes an unfriendly-looking gaze here; sanpaku anatomy is not specified.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R061",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1159,
+          1159
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1159,
+          1159
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1159,
+          1159
+        ]
+      },
+      "before": "And yet, an “enemy” had noticed her presence inside, putting her through this mortally terrifying ordeal.",
+      "after": "And yet, an *enemy* had noticed her presence inside, putting her through this mortally terrifying ordeal.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R062",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1163,
+          1163
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1163,
+          1163
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1163,
+          1163
+        ]
+      },
+      "before": "The reason the “enemy” had come to this door was surely nothing more than stumbling across it by chance while searching for survivors. Drawing the short straw this quickly meant her luck truly was the absolute worst.",
+      "after": "The reason the *enemy* had come to this door was surely nothing more than stumbling across it by chance while searching for survivors. Drawing the short straw this quickly meant her luck truly was the absolute worst.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R063",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1199,
+          1199
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1199,
+          1199
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1199,
+          1199
+        ]
+      },
+      "before": "On the other side of the door, the movements of the “enemy” trying to force its way inside stopped dead. —No, to be precise, it was forced to abort its destruction of the door.",
+      "after": "On the other side of the door, the movements of the *enemy* trying to force its way inside stopped dead. —No, to be precise, it was forced to abort its destruction of the door.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R064",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1201,
+          1201
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1201,
+          1201
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1201,
+          1201
+        ]
+      },
+      "before": "Because the entire body of the “enemy” had been engulfed in crimson flames and set ablaze.",
+      "after": "Because the entire body of the *enemy* had been engulfed in crimson flames and set ablaze.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R065",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1207,
+          1207
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1207,
+          1207
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1207,
+          1207
+        ]
+      },
+      "before": "A voice completely different from the burning “enemy” reached Kachua’s ears from the far side of the door.",
+      "after": "A voice completely different from the burning *enemy* reached Kachua’s ears from the far side of the door.",
+      "reason": "Apply output-profile typography: “enemy” → *enemy*.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R066",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1213,
+          1213
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1213,
+          1213
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1213,
+          1213
+        ]
+      },
+      "before": "Beyond the flung-open door, kicking aside the charred remains of the incinerated “enemy,” stood a single man.",
+      "after": "Beyond the flung-open door, kicking aside the charred remains of the incinerated *enemy*, stood a single man.",
+      "reason": "Render the source-bracketed conceptual label enemy in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R067",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1237,
+          1237
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1237,
+          1237
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1237,
+          1237
+        ]
+      },
+      "before": "“—The ‘Great Disaster.’”",
+      "after": "“—The Great Disaster.”",
+      "reason": "Render the source-bracketed title Great Disaster in roman type without added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R068",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1239,
+          1239
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1239,
+          1239
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1239,
+          1239
+        ]
+      },
+      "before": "Yes—if not called a nightmare, it could only be called the “Great Disaster.”",
+      "after": "Yes—if not called a nightmare, it could only be called the Great Disaster.",
+      "reason": "Apply output-profile typography: “Great Disaster.” → Great Disaster..",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R069",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1241,
+          1241
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1241,
+          1241
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1241,
+          1241
+        ]
+      },
+      "before": "The “Stargazers” festering across the Vollachia Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a fate had been handed down from on high.",
+      "after": "The Stargazers festering across the Vollachia Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a heavenly command had come down.",
+      "reason": "天命 is the repeated Stargazer heavenly command, not an impersonal fate. Apply output-profile typography: “Stargazers” → Stargazers.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R070",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1243,
+          1243
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1243,
+          1243
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1243,
+          1243
+        ]
+      },
+      "before": "To the core existence that had triggered the phenomenon called the “Great Disaster,” that proclamation itself mattered not a whit.",
+      "after": "To the core existence that had triggered the phenomenon called the Great Disaster, that proclamation itself mattered not a whit.",
+      "reason": "Apply output-profile typography: “Great Disaster,” → Great Disaster,.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R071",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1249,
+          1249
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1249,
+          1249
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1249,
+          1249
+        ]
+      },
+      "before": "Dying and being killed, killing and slaughtering, piled up layer upon layer to form the land of corpses that was Vollachia.",
+      "after": "Dying and having others die, killing and killing again, piled up layer upon layer to form the land of corpses that was Vollachia.",
+      "reason": "死なれ is the passive of dying (others dying on someone), not being killed; retain the repetition in 殺して殺し.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q110-R072",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          1255,
+          1255
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/draft.md",
+        "lines": [
+          1255,
+          1255
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch110-repair/repair-stage1.md",
+        "lines": [
+          1255,
+          1255
+        ]
+      },
+      "before": "With those words, the bearer of the “Great Disaster,” the symbol of ruin, quietly, ever so quietly, offered itself a benediction.",
+      "after": "With those words, the bearer of the Great Disaster, the symbol of ruin, quietly, ever so quietly, offered itself a benediction.",
+      "reason": "Apply output-profile typography: “Great Disaster,” → Great Disaster,.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q110-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch110_jp.md",
+        "lines": [
+          61,
+          65
+        ]
+      },
+      "proposal": "Add Utakata’s clipped address フレー → Fre for Frederica, scoped to ch. 110.",
+      "evidence": "At L61 Utakata praises フレー immediately after Schult praises Frederica; L65 records Frederica reacting to Utakata. The draft already uses Fre, retained.",
+      "status": "proposed; no shared file edited"
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch110-repair --normalize",
+    "candidate_selected": "reviewed.md",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalization_changed_bytes": false,
+    "procedure": "Copied stage1 bytes to temporary reviewed.md, checked/normalized, synchronized reviewed.md bytes back to stage1, removed reviewed.md. Four invocations during candidate iteration; all returned zero blocking errors. Final invocation checked the exact delivered candidate.",
+    "temporary_reviewed_removed": true
+  },
+  "verification": {
+    "draft_byte_identical": true,
+    "draft_sha256_before": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794",
+    "draft_sha256_after": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794",
+    "source_reference_read_profiles_hashes_match_frozen_run": true,
+    "paragraph_blank_line_alignment": true,
+    "dividers_and_wordless_beats_preserved": true,
+    "acceptance_performed": false,
+    "commits_created": false,
+    "limitations": [
+      "The mechanical command reports no semantic accuracy measurement and returned an empty checks list. Source comparison and structure counts above are the repairer’s separate work.",
+      "Independent fresh review of this exact candidate remains for the coordinator. No original writer/reviewer identity or attestation is inferred.",
+      "An initial output containing combined reference/draft reads was truncated; all affected reference ranges and the complete English draft were subsequently read in smaller bounded chunks before Japanese comparison.",
+      "The 01_translating.md hash is copied from frozen run.json as declared metadata; that writer profile was not read."
+    ]
+  }
+}

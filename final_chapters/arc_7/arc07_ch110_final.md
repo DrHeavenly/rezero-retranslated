@@ -1,10 +1,10 @@
-# Chapter 110 — “Benediction”
+# Chapter 110 — Benediction
 
 Digging her beast claws hard into the ground, she launched her body forward with enough momentum to rip up the earth itself.
 
 Spinning their wits, wielding martial arts and magic, her comrades were dashing across the field to pull control of this battleground over to their side. Seeking to lend whatever aid she could, Frederica Baumann raced across the battlefield.
 
-Outstripping the wind, the beautiful golden-furred panther woman continued fulfilling her role as messenger at the “second” fastest speed among all those sprinting across this battlefield.
+Outstripping the wind, the beautiful golden-furred panther woman continued fulfilling her role as messenger at the *second* fastest speed among all those sprinting across this battlefield.
 
 Against regular Imperial soldiers who overwhelmingly surpassed them in quality, the fact that the rebels—who were, so to speak, a disorderly mob—had managed after a fashion to bring the battle to a stalemate owed much to the intelligence gathered by Otto Suwen, Abel who utilized that intelligence, and Frederica who could relay it so swiftly.
 
@@ -36,7 +36,7 @@ That was precisely why Frederica had dropped everything and rushed headlong back
 
 “————”
 
-Listening to Frederica’s appeal and falling into thought was the striking beauty Serina Dracroy—the Imperial Countess Palatine who had brought the flying dragon squadron reinforcements and joined their side.
+Listening to Frederica’s appeal and falling into thought was the striking beauty Serina Dracroy—the Imperial High Countess who had brought the flying dragon squadron reinforcements and joined their side.
 
 From what she had heard, this woman was the acquaintance to whom Roswaal had gone to request cooperation; being an acquaintance of Roswaal’s, she was presumably a formidable heroine with a difficult personality. However—and this too was a trait shared by all of Roswaal’s acquaintances—personality aside, her excellence in ability was beyond question.
 
@@ -44,7 +44,7 @@ That much was clear from the fact that she was currently entrusted with serving 
 
 “Frederica-sama! Here is something to drape over yourself!”
 
-As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a “General” of the Vollachia Empire was permitted to wear, the person who had so graciously placed it over her was unfamiliar with the meaning behind such attire.
+As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a General of the Vollachia Empire was permitted to wear, the person who had so graciously placed it over her was unfamiliar with the meaning behind such attire.
 
 Delighted by that pure goodwill, Frederica smiled.
 
@@ -70,7 +70,7 @@ Stroking the left side of her face, where a large white sword scar was carved de
 
 “Then…”
 
-“Galling though it is, it also matches the parting words left behind by the man who vanished with the ‘Stargazer.’ Claiming to entrust me with a major role that none other than I could fulfill was a thoroughly selfish argument, to be sure. Almost as though—”
+“Galling though it is, it also matches the parting words left behind by the man who vanished with the Stargazer. Claiming to entrust me with a major role that none other than I could fulfill was a thoroughly selfish argument, to be sure. Almost as though—”
 
 “Almost as though?”
 
@@ -86,7 +86,7 @@ Frederica had not heard the fine details from Serina regarding what sort of exch
 
 “—That the conclusion is near. However…”
 
-Cutting off her words there, Serina’s long, narrow eyes filled with indignation anew. Known for her fierce posture, the “Scorching Lady” motioned toward the battlefield with her shapely chin.
+Cutting off her words there, Serina’s long, narrow eyes filled with indignation anew. Known for her fierce posture, the Scorching Lord motioned toward the battlefield with her shapely chin.
 
 “He said that the conclusion will tilt toward neither the imperial capital nor the rebels, ending instead in an ambiguous muddle.”
 
@@ -140,7 +140,7 @@ When Serina jerked her chin once more, Frederica went “Eh?” as her gaze was 
 
 “More and more, it is unfolding just as that man said. —Though I still do not grasp the true meaning of your brother’s remark about Vollachia itself becoming our enemy.”
 
-Wearing a look that suggested she had an inkling regarding the “Steel-Folk” Moguro Hagane’s sudden move, Serina frowned.
+Wearing a look that suggested she had an inkling regarding the steel-folk Moguro Hagane’s sudden move, Serina frowned.
 
 And then—
 
@@ -148,7 +148,7 @@ And then—
 
 ***
 
-—With high-pitched clangs, the Blue Dragon Sword, the axe, and the machete clashed in midair, scattering showers of sparks.
+—With high-pitched clangs, the broadsword, the axe, and the machete clashed in midair, scattering showers of sparks.
 
 Steel swung without mercy to rob the opponent of life.
 
@@ -210,7 +210,7 @@ For an instant her shoulders jolted, yet the man had addressed his words not to 
 
 “Dah! Nuoh! Owaryaaah!”
 
-Swinging the axe in his hands, the man aimed for Al’s thick neck. When the one-armed swordsman met the blow with his Blue Dragon Sword, the soldier spun his body straight into a second and third heavy strike in rapid succession.
+Swinging the axe in his hands, the man aimed for Al’s thick neck. When the one-armed swordsman met the blow with his broadsword, the soldier spun his body straight into a second and third heavy strike in rapid succession.
 
 With eerily precarious, shaky handling, Al somehow managed to weather the barrage.
 
@@ -254,7 +254,7 @@ Sealing off their escape routes even if the shot missed had likely been the Impe
 
 At that quiet remark, so completely out of step with the situation, Al raised his voice with a “Huuuh?”
 
-Gesturing with the Blue Dragon Sword in his hand toward the blazing surroundings, he complained,
+Gesturing with the broadsword in his hand toward the blazing surroundings, he complained,
 
 “After pullin’ all this, what’re you even talkin’ about? Treasure our natural resources, man, our resources! Do you have any idea how hard plants work to make oxygen so humans can take deep breaths when they’re worn out like this…”
 
@@ -318,13 +318,13 @@ The cause of their reactions was that the figure of the Imperial soldier who had
 
 “————”
 
-Blending into the roaring flames and billowing black smoke, that Imperial soldier had disappeared from sight. Had he used the fire as a smokescreen to flee, or was he planning to wait outside while they slowly burned to death?
+Blending into the roaring flames and billowing black smoke, that Imperial soldier had disappeared from sight. Had he used the fire as a smokescreen to flee, or was he planning to wait while they slowly burned to death?
 
 “Tch…”
 
 “He’s totally gone! We’ve gotta get out of here before we burn up too!”
 
-Sweeping his helmet-covered gaze around, Al searched for the man who had vanished into the flames. All the while, he held his Blue Dragon Sword pressed against the side of his own neck, straining his eyes for the Imperial soldier in a bizarre stance.
+Sweeping his helmet-covered gaze around, Al searched for the man who had vanished into the flames. All the while, he held his broadsword pressed against the side of his own neck, straining his eyes for the Imperial soldier in a bizarre stance.
 
 Beside him, Medium darted her eyes around restlessly as well; growing impatient over the nowhere-to-be-found enemy, she urged them to escape the intensifying blaze.
 
@@ -362,7 +362,7 @@ Right into that opening, a figure spinning end over end through the air pounced.
 
 “Get ’im!”
 
-Using the back of Al, who had dropped onto all fours beyond the flames, as a springboard, Medium had leapt high into the air.
+Using the back of Al, who had crouched down beyond the flames, as a springboard, Medium had leapt high into the air.
 
 Spinning vertically in tight somersaults, Medium flashed the machete gripped tightly in both hands, slamming it down without mercy toward the off-balance Imperial soldier.
 
@@ -414,19 +414,19 @@ In any event—
 
 “The credit does not belong to me; it is thanks to Petra-chan.”
 
-Borrowing the hand of Al, who had sheathed his Blue Dragon Sword, to be pulled to his feet, Otto gestured toward Petra. Even so, Petra could hardly puff out her chest and claim all the credit for herself.
+Borrowing the hand of Al, who had sheathed his broadsword, to be pulled to his feet, Otto gestured toward Petra. Even so, Petra could hardly puff out her chest and claim all the credit for herself.
 
 “To begin with, since I was his primary target, I figured his final move would be aimed at me. What let me know the timing and direction of his attack was his footsteps.”
 
 “Footsteps?”
 
-“Through Otto-san’s ‘channels,’ you listened to the voices of the little ones beneath the soil… right?”
+“Through Otto-san’s *channels*, you listened to the voices of the little ones beneath the soil… right?”
 
 “Spot-on.”
 
 Delighted that her guess had hit the mark, Petra clapped her hands together in front of her chest at Otto’s nod.
 
-Originally, Otto using the “Divine Protection of Soul Language” to grasp intelligence across the entire battlefield had been the reason they were targeted by the enemy. By some unknown method, that Imperial soldier had evaded Otto’s Divine Protection—which grasped the big picture by listening to the voices of animals and insects—and appeared before them.
+Originally, Otto using the Divine Protection of Soul Language to grasp intelligence across the entire battlefield had been the reason they were targeted by the enemy. By some unknown method, that Imperial soldier had evaded Otto’s Divine Protection—which grasped the big picture by listening to the voices of animals and insects—and appeared before them.
 
 Catching an opponent like that could not be done using the exact same method as before.
 
@@ -460,21 +460,21 @@ As the group moved to break free before being engulfed by the fire—
 
 Just when they had cleared one hurdle, out came an ominous preface.
 
-Driven onward by the heat of the flames, Petra turned her eyes toward Otto at a remark she could not ignore; wearing a grim expression, Otto looked back—no, looked out across the entire battlefield.
+Driven onward by the heat of the flames, Petra turned her eyes toward Otto at a remark she could not ignore; wearing a grim expression, Otto gazed behind him—no, out across the entire battlefield.
 
 “From the sound of it, from an angle completely different from the dragon or the burning sky, there are signs that the entire battlefield is about to turn gravely dangerous. And right under our very noses, at that.”
 
-By a strange coincidence, at the exact same hour his sworn younger brother had sensed it through the “Divine Protection of Earth Spirits,” Otto Suwen had obtained the exact same intelligence through the “Divine Protection of Soul Language” and given it voice.
+By a strange coincidence, at the exact same hour the one he treated as a younger brother had sensed it through the Divine Protection of Earth Spirits, Otto Suwen had obtained the exact same intelligence through the Divine Protection of Soul Language and given it voice.
 
 ***
 
-“—They say something called the ‘Great Disaster’ that imperils the Vollachia Empire is upon us! As a First General of this Empire! As a ‘General’ who has survived in living disgrace! No matter what it takes! Unless I prove myself of service to His Excellency the Emperor, I could never rest even in death!!”
+“—They say something called the Great Disaster that imperils the Vollachia Empire is upon us! As a First General of this Empire! As a General who has survived in living disgrace! No matter what it takes! Unless I prove myself of service to His Excellency the Emperor, I could never rest even in death!!”
 
 Told that by the giant of a man who had been chained to the cellar wall—the figure who had given his name as Goz Ralphon—Rem understood that a problem beyond the civil war was shaking the imperial capital.
 
 Having been given meals only once every two days, Goz had been severely weakened, yet with Rem’s modest, stopgap healing magic he had made an astonishing recovery, regaining his full vigor.
 
-Though she suspected the greater part of that effect owed largely to the man’s own willpower and mindset.
+Though she suspected the greater part of that effect owed largely to the man’s own belief in the treatment.
 
 “Young woman, your treatment has saved me! Ordinarily I would invite you to my home and introduce you to my wife and children as my benefactor, yet right now I must rush to His Excellency’s side! I shall repay this debt without fail!!”
 
@@ -508,11 +508,11 @@ A slight numerical advantage did not even amount to a rounding error. It was an 
 
 “I had heard his name from Abel-san as one of the ‘Nine Divine Generals,’ yet…”
 
-In practice, the only real “Nine Divine Generals” Rem had witnessed firsthand until now were Arakiya and Madelline in the walled city of Guaral.
+In practice, the only real Nine Divine Generals Rem had witnessed firsthand until now were Arakiya and Madelline in the walled city of Guaral.
 
 Compared against either of those two, Goz’s presence did not yield an inch.
 
-Even when factoring in his lack of weapons and armor and his physical depletion, which ought to have placed him at a disadvantage right now.
+Though his lack of weapons and equipment, and his exhaustion, might put him at a disadvantage right now.
 
 “Well fought! That is what makes you true Sword Wolves of the Empire!!”
 
@@ -520,7 +520,7 @@ Thrusting a fist skyward in the middle of the battered, fallen soldiers, Goz bel
 
 Unless she was mistaken, she had heard that this man had sacrificed himself to help the true Emperor Abel escape, yet he was so brimming with energy that his recent imprisonment and exhaustion seemed like a lie.
 
-Why he had been kept chained in the cellar of the mansion rather than executed remained a mystery, however.
+Why he had been kept chained in the cellar of the mansion remained a mystery, however.
 
 “Once more, Chancellor Berstetz Fondalfon! I shall not let your schemes have their way! And the same goes for you, First General Chisha! Uooooooooh—!!”
 
@@ -552,7 +552,7 @@ At present, because Goz’s valor had—for better or worse—swept the mansion�
 
 However—
 
-“The ‘Great Disaster’…”
+“The Great Disaster…”
 
 That was the reason Goz had rushed off in such a hurry toward the Emperor in the Crystal Palace.
 
@@ -628,7 +628,7 @@ Just as she had told Kachua, if possible she would have preferred to let him res
 
 The instant she knocked on the door came a reply, followed immediately by the door swinging open. When Rem and Kachua widened their eyes at a reaction speed that meant he must have been standing right beside the door, sure enough, Flop—who had evidently been lying in wait by the doorframe—was gripping a hand mirror tightly in his hand.
 
-“Umm, Flop-san, what is that mirror for?”
+“Um, Flop-san, what is that mirror for?”
 
 “Well now, truth be told, I intended it as a makeshift weapon. There was an awfully loud voice out there a moment ago, right? With the whole city growing so noisy, I figured someone hostile might come barging in.”
 
@@ -640,7 +640,7 @@ Even so, using a hand mirror as a countermeasure was quite a stretch.
 
 “Unfortunately, this was just about the only thing in the room! Still, since I have never fought using a mirror before, for all I know I might have a hidden talent for it! What do you think, missus?”
 
-“Let us see. I would like to stop the idle chatter and discuss what is necessary.”
+“Let us see, shall we? I would like to stop the idle chatter and discuss what is necessary.”
 
 To the flat-eyed Kachua, Flop replied in his usual breezy cadence. While seeing him act like his usual self was genuinely reassuring, in a pressing situation like this she needed to set his banter aside.
 
@@ -660,7 +660,7 @@ Just as Rem had anticipated, Flop had the exact sort of personality Kachua was w
 
 “Flop-san, regarding the current situation in the imperial capital…”
 
-“I know the gist of it. Before heading out to battle, little Madelline came by to say hello, you see.”
+“I know the gist of it. Before heading out to battle, Madelline-kun came by to say hello, you see.”
 
 “…Madelline-san came by to say hello?”
 
@@ -678,7 +678,7 @@ Still, if he had heard directly from one of the “Nine Divine Generals,” Flop
 
 Hearing the concern Rem voiced in answer to Flop, Kachua turned pale and trembled.
 
-This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than *“something terrible might happen,”* it fell short of hard proof to force a move.
+This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than “something might happen,” it fell short of hard proof to force a move.
 
 “Even so, you believe we ought to leave this place, missus.”
 
@@ -710,7 +710,7 @@ Perhaps to keep Rem from feeling burdened, Flop balled a fist with a bright laug
 
 “From a Sword Wolf of the Empire who willingly took on the stigma of a traitor and, in my eyes, challenged a grand gamble.”
 
-Closing one eye in a wink, Flop gave an answer that left Rem blinking in puzzlement.
+Closing one eye in a wink, Flop gave an answer that left Rem taken aback.
 
 Although it did not sound like anyone Rem knew of, having Flop agree to come along with them was something to be grateful for.
 
@@ -748,7 +748,7 @@ Right as she steeled her resolve—
 
 Taken aback by Flop’s reminder, Rem pressed a hand to her forehead.
 
-This mansion had an annex on the grounds, and inside that building were held captives other than Rem’s group—namely, multiple individuals who had claimed to be the “black-haired Crown Prince,” the secret illegitimate child of the Emperor of Vollachia.
+This mansion had an annex on the grounds, and inside that building were held captives other than Rem’s group—namely, multiple individuals who had claimed to be the *black-haired Crown Prince*, the secret illegitimate child of the Emperor of Vollachia.
 
 Most of them had apparently been used as figureheads to manufacture a pretext for rebelling against the Emperor, yet to Berstetz—who had staged his coup over the issue of the Emperor’s lack of an heir—the matter could not be ignored, so those claimants had been taken prisoner to verify whether any of them might be genuine.
 
@@ -764,7 +764,7 @@ They knew neither whether those captives were good or bad people, nor how they m
 
 Consequently, her honest feeling was just as she had stated a moment ago.
 
-However, in a situation where an unknown threat called the “Great Disaster” was closing in, for Rem and the others to flee the mansion to escape it while leaving those captives locked inside the annex weighed heavily on her conscience.
+However, in a situation where an unknown threat called the Great Disaster was closing in, for Rem and the others to flee the mansion to escape it while leaving those captives locked inside the annex weighed heavily on her conscience.
 
 Even if saving everyone was difficult, she wanted to keep the loss of life as low as possible.
 
@@ -776,7 +776,7 @@ That was precisely why she had administered basic first aid even to the guards G
 
 “I-I don’t really know, okay?! I don’t know, and if they might be dangerous then I definitely don’t wanna get involved with them! But having you mope and agonize over it is a pain too! Is that weird to say?!”
 
-“No, no, it is not weird at all. You are quite right.”
+“No, no, it is not weird at all. That is right, is it not?”
 
 Unable to watch Rem agonize over the choice, Kachua had offered a compromise.
 
@@ -830,7 +830,7 @@ However—
 
 “Their atmosphere was altogether different from people who simply cannot be reasoned with. It was not that they were mad with rage, or overly worked up with excitement…”
 
-“They looked like an entirely different breed of creature wearing human form. I too felt an atmosphere that made it hard to believe talking things out would work. My old wounds are throbbing with a terrible premonition.”
+“They looked like an entirely different breed of creature wearing human form. I too felt an atmosphere that made it hard to believe talking things out would work. My wounds are throbbing with a terrible premonition.”
 
 Rem had no choice but to agree with Flop’s assessment.
 
@@ -838,9 +838,9 @@ Unlike the two who had looked outside, Kachua had not laid eyes on the intruders
 
 Having laid eyes upon beings who felt as though they operated on a completely different set of natural laws, a sudden thought struck Rem.
 
-“Could that be… the ‘Great Disaster’…?”
+“Could that be… the Great Disaster…?”
 
-Having heard only the word itself from Goz, she could only imagine the “Great Disaster” as something terribly bad; yet seeing those beings outside right after hearing that it was closing in made it impossible not to suspect a connection between the two.
+Having heard only the word itself from Goz, she could only imagine the Great Disaster as something terribly bad; yet seeing those beings outside right after hearing that it was closing in made it impossible not to suspect a connection between the two.
 
 Moreover, speaking from Rem’s intuition as a practitioner of healing magic:
 
@@ -848,7 +848,7 @@ Moreover, speaking from Rem’s intuition as a practitioner of healing magic:
 
 “Y-you’re not gonna say they’re dead people, are you?! Come on, talk about Hollows and stuff like that is just ridiculous…”
 
-“Laughing it off might be premature. Those figures outside were dressed as Imperial soldiers, yet come to think of it, not just their faces and necks, even their armor was tattered and ruined. Perhaps the fatal wounds from when they were alive are still gaping open on them… What do you think?”
+“Laughing it off might be premature. Those figures outside were dressed as Imperial soldiers, yet come to think of it, perhaps not just their faces and necks but even their armor was tattered and ruined. Perhaps they still bear wounds from when they were alive… What do you think?”
 
 “Don’t ask me ‘What do you think?’—how should I know?!”
 
@@ -894,7 +894,7 @@ Then, nodding quietly, she said,
 
 “Flop-san, the situation has changed. At this point, our only option is to open the annex.”
 
-“Yes, quite right, missus. I was thinking the exact same thing. I do not know whether we will get along with the Crown Prince fellows locked in the annex, yet there is always the saying that the enemy of my enemy is my friend.”
+“Yes, quite right, missus. I was thinking the exact same thing. I do not know whether we will get along with the Crown Prince-kun fellows locked in the annex, yet there is always the saying that the enemy of my enemy is my friend.”
 
 “Yes. If we share a common enemy, there is a chance we can join hands.”
 
@@ -928,7 +928,7 @@ So long as her legs were impaired, however, Kachua and her wheelchair were insep
 
 “By yourself… However, doing that…”
 
-“Just lock the door from the outside! If I stay quiet and hole up in here, they won’t know I’m here, right? Especially if we’re dealing with dead people or whatever, not pulling any clumsy moves and staying hidden might be way safer! N-not that I’m telling you two to go do something reckless, mind you!”
+“Just lock the door! If I stay quiet and hole up in here, they won’t know I’m here, right? Especially if we’re dealing with dead people or whatever, not pulling any clumsy moves and staying hidden might be way safer! N-not that I’m telling you two to go do something reckless, mind you!”
 
 Her high-pitched, rapid-fire speech was proof of just how frantic her heart was inside.
 
@@ -936,7 +936,7 @@ Even so, both Rem and Flop understood all too painfully well that Kachua had mus
 
 And that they must not brush aside those feelings, or that trust.
 
-“Flop-san, please stay with Kachua-san…”
+“Flop-san, as for Kachua-san…”
 
 “No, we ought to honor Miss Kachua’s brave spirit, missus. Our odds of success will be much higher if you and I tackle this together as a pair. Worst comes to worst, one of us can serve as a decoy for the other.”
 
@@ -958,7 +958,7 @@ Shouldering the awkward Kachua’s worry, she etched its weight into her chest s
 
 “————”
 
-Holding their breath and keeping low as they slipped out into the hallway, the two of them gauged the movements of the eerie “enemies” around them while working their way toward the path leading to the annex at the rear of the mansion.
+Holding their breath and keeping low as they slipped out into the hallway, the two of them gauged the movements of the eerie *enemies* around them while working their way toward the path leading to the annex at the rear of the mansion.
 
 Drifting on the breeze along the way was the scent of blood belonging to the slaughtered guards. Numbering roughly a dozen, the enemies who had killed them were stalking through the mansion with steady, unhesitating strides.
 
@@ -980,7 +980,7 @@ At the very least, she wanted to make up for it by contributing to freeing the c
 
 “—This does not look good.”
 
-Fortunately, the sensory functions of the bizarre-looking “enemies” seemed no different from those of ordinary humans; they did not track Rem and Flop down using any mysterious, incomprehensible perception.
+Fortunately, the sensory functions of the bizarre-looking *enemies* seemed no different from those of ordinary humans; they did not track Rem and Flop down using any mysterious, incomprehensible perception.
 
 Thanks to that, the pair managed to make it close to the annex without being spotted. Right there, however, a problem arose.
 
@@ -988,9 +988,9 @@ Thanks to that, the pair managed to make it close to the annex without being spo
 
 Seeing the exact same sight, Rem nodded wordlessly at Flop’s whisper.
 
-Hiding in the shadow of the main building and peering toward the annex, they spotted three of the “enemies” in question loitering outside it. Since they were searching for something, it would have been unnatural for them *not* to check such a prominent building.
+Hiding in the shadow of the main building and peering toward the annex, they spotted three of the *enemies* in question loitering outside it. Since they were searching for something, it would have been unnatural for them *not* to check such a prominent building.
 
-The problem was what lay inside: if the “Crown Princes” were locked inside wooden cells within the annex, the instant the intruders broke down the door, the “enemies” would slaughter them in a one-sided massacre.
+The problem was what lay inside: if the *Crown Princes* were locked inside cells within the annex, the instant the intruders broke down the door, the *enemies* would slaughter them in a one-sided massacre.
 
 There was no time to spare. Unless they acted this very instant, those captives’ lives would be taken.
 
@@ -1012,7 +1012,7 @@ And then—
 
 Nodding at that reassuring reply, Rem and Flop split into two directions.
 
-With the trio of “enemies” scheming to break down the great doors at the entrance to the annex between them, the pair circled around to the left and right.
+With the trio of *enemies* scheming to break down the great doors at the entrance to the annex between them, the pair circled around to the left and right.
 
 “————”
 
@@ -1026,13 +1026,13 @@ This was the moment of truth.
 
 “Well, well, hello there, gentlemen—doing well, are we? I am a traveling merchant with no wares to sell! At present, my sole objective is to make my face known to you!”
 
-Sliding out from the shadow of the building without warning, Flop called out brightly to the “enemies.”
+Sliding out from the shadow of the building without warning, Flop called out brightly to the *enemies*.
 
 Having had to draw their attention on the fly without any real rehearsal, Flop’s demeanor showed an almost absurd degree of nerve under pressure.
 
 “…What are you?”
 
-Its attention stolen by Flop’s sudden appearance, one of the turning “enemies” spoke.
+Its attention stolen by Flop’s sudden appearance, one of the turning *enemies* spoke.
 
 Cold and devoid of warmth though the voice was, there was unmistakable intelligence behind it, which came as quite a shock to Rem, who had assumed they were mindless beings incapable of speech.
 
@@ -1044,7 +1044,7 @@ However—
 
 “I see! —So there really is zero room for negotiation after all!”
 
-Drowning out the bleak reply of the “enemy,” Flop declared that at the top of his lungs. It was a crystal-clear signal meant to melt away the brief hesitation that had arisen in Rem’s heart and spur her into motion.
+Drowning out the bleak reply of the *enemy*, Flop declared that at the top of his lungs. It was a crystal-clear signal meant to melt away the brief hesitation that had arisen in Rem’s heart and spur her into motion.
 
 Having heard that much, Rem did not hesitate in her next move either.
 
@@ -1052,9 +1052,9 @@ Having heard that much, Rem did not hesitate in her next move either.
 
 The instant she resolved to strike and lunged forward, even knowing she ought to stay silent, a battle cry tore from her throat. Unless she rallied herself from within like that, she could not have carried through with what came next.
 
-Winding up with the sword drawn from its scabbard, she slammed it with all her might into the back of the “enemy” facing away from her. A startled “Wha—?!” rang out, yet in a frantic daze she swung the sword a second time, and a third.
+Winding up with the sword drawn from its scabbard, she slammed it with all her might into the back of the *enemy* facing away from her. A startled “Wha—?!” rang out, yet in a frantic daze she swung the sword a second time, and a third.
 
-Giving the “enemies” whose attention had been drawn by Flop zero room to turn around, she unleashed a raging flurry of blows. Because she had no idea how much force it took to render them unable to fight, she swung wildly with everything she had.
+Giving the *enemies* whose attention had been drawn by Flop zero room to turn around, she unleashed a raging flurry of blows. Because she had no idea how much force it took to render them unable to fight, she swung wildly with everything she had.
 
 She remembered a hard sensation rebounding against her hands, yet everything else was a blur.
 
@@ -1066,23 +1066,23 @@ Only—
 
 Called back to her senses by that earnest voice, Rem saw Flop standing in front of her.
 
-Searching for the “enemies” who had stood between him and herself a moment ago, she saw that at her feet lay what *had* been the felled “enemies,” shattered to pieces and strewn across the ground.
+Searching for the *enemies* who had stood between him and herself a moment ago, she saw that at her feet lay what *had* been the felled *enemies*, shattered to pieces and strewn across the ground.
 
 At a manner of falling completely different from anything she had expected, Rem went “Eh?” and widened her eyes.
 
 “To my eyes, it looked as though they shattered apart. In fact, looking at the remains lying here, they broke just like porcelain or glass.”
 
-“…Are they… dead, I wonder?”
+“…Are they… dead, do you think?”
 
 “At the very least, I think it is dubious whether they were even alive before shattering to pieces like this.”
 
-Crouching down and pinching one of the scattered fragments of the “enemy” between his fingers, Flop answered.
+Crouching down and pinching one of the scattered fragments of the *enemy* between his fingers, Flop answered.
 
 Hearing his reply, Rem realized what sort of answer she had been hoping for, and a bitter feeling filled her chest.
 
 Taking the life of a living creature was something Rem wished to avoid whenever possible.
 
-And so she realized with shame that she had harbored the selfish hope of defining the “enemies” she had struck down as non-living things in order to protect her own peace of mind.
+And so she realized with shame that she had harbored the selfish hope of defining the *enemies* she had struck down as non-living things in order to protect her own peace of mind.
 
 “Missus, their comrades will notice before long. Let us hurry and open the annex.”
 
@@ -1092,13 +1092,13 @@ Seeking at least to give meaning to what she had just done, she turned to break 
 
 “Eh?”
 
-Beneath her feet, the shattered fragments of the “enemies” were squirming unnaturally in a manner that had nothing to do with wind or tremors.
+Beneath her feet, the shattered fragments of the *enemies* were squirming unnaturally in a manner that had nothing to do with wind or tremors.
 
 “—We don’t die that easily. Because we’re already dead.”
 
-The instant a chill of revulsion ran down Rem’s spine, the voice of an “enemy” slipped in as if right on cue.
+The instant a chill of revulsion ran down Rem’s spine, the voice of an *enemy* slipped in as if right on cue.
 
-Spinning around, she witnessed the resurrection of the “enemies” whom she and Flop had just struck down. Like time running in reverse, the shattered fragments of porcelain pulled themselves back together, displaying crack lines like stitched seams as they returned to their original forms.
+Spinning around, she witnessed the resurrection of the *enemies* whom she and Flop had just struck down. Like time running in reverse, the shattered fragments of porcelain pulled themselves back together, displaying crack lines like stitched seams as they returned to their original forms.
 
 “————”
 
@@ -1108,7 +1108,7 @@ Instinctively hoping to at least shield Flop, Rem put strength into her legs to 
 
 Yet the turmoil in her heart affected the brace of her knees, and her imperfect legs refused to obey.
 
-On the contrary, it caused her posture to crumble fatally right in front of the “enemies.”
+On the contrary, it caused her posture to crumble fatally right in front of the *enemies*.
 
 She had to raise her sword. Faster than the opponent, and yet—
 
@@ -1116,7 +1116,7 @@ She would not make it in time.
 
 “—Hk.”
 
-With a dull metallic flash, the “enemies” moved to bring the swords in their hands crashing down without mercy upon Rem and Flop—at that exact instant:
+With a dull metallic flash, the *enemies* moved to bring the swords in their hands crashing down without mercy upon Rem and Flop—at that exact instant:
 
 “—El!”
 
@@ -1124,13 +1124,13 @@ With a dull metallic flash, the “enemies” moved to bring the swords in their
 
 Two high-pitched voices overlapped, spearheading the anomaly that erupted right before Rem’s eyes.
 
-Directly in front of her, violet crystals striking home from behind pierced straight through the chests of the three “enemies” winding up with their swords. And the astonishment did not end there.
+Directly in front of her, violet crystals striking home from behind pierced straight through the chests of the three *enemies* winding up with their swords. And the astonishment did not end there.
 
 “Kah—”
 
-No sooner had the impaled “enemies” let out a choked croak than in the very next instant, their entire bodies transformed into the exact same violet-blue crystal that had pierced their chests, shattering into fragments all over again.
+No sooner had the impaled *enemies* let out a choked croak than in the very next instant, their entire bodies transformed into the exact same violet-blue crystal that had pierced their chests, shattering into fragments all over again.
 
-The one difference was that the “enemies” reduced to violet crystal shards showed zero sign of regenerating.
+The one difference was that the *enemies* reduced to violet crystal shards showed zero sign of regenerating.
 
 And the one who had pulled off that feat to save Rem and Flop in the nick of time was—
 
@@ -1138,7 +1138,7 @@ And the one who had pulled off that feat to save Rem and Flop in the nick of tim
 
 With that bold declaration, a small shadow leapt down from atop a large horse that had just vaulted clean over the outer wall to storm the grounds of the mansion.
 
-Cradling a girl in a dress in his arms, the black-haired boy with the sharp, Sanpaku-like eyes closed one eye in a wink toward Rem and grinned from ear to ear.
+Cradling a girl in a dress in his arms, the black-haired boy with a fierce gaze closed one eye in a wink toward Rem and grinned from ear to ear.
 
 At that flashy entrance and declaration, Rem was left momentarily speechless, before finally speaking:
 
@@ -1156,11 +1156,11 @@ Backing her wheelchair into the deepest corner of the room, she clutched her wav
 
 Some time had passed since she had sent Rem and Flop off toward the annex and declared she would wait here alone. Trying to keep even her breathing as shallow as possible, Kachua had done her best to stay hidden.
 
-And yet, an “enemy” had noticed her presence inside, putting her through this mortally terrifying ordeal.
+And yet, an *enemy* had noticed her presence inside, putting her through this mortally terrifying ordeal.
 
 “Unlucky. I really am unlucky, always, always so unlucky… hk.”
 
-The reason the “enemy” had come to this door was surely nothing more than stumbling across it by chance while searching for survivors. Drawing the short straw this quickly meant her luck truly was the absolute worst.
+The reason the *enemy* had come to this door was surely nothing more than stumbling across it by chance while searching for survivors. Drawing the short straw this quickly meant her luck truly was the absolute worst.
 
 In all likelihood, Rem and Flop would not make it back in time. Nothing that convenient ever happened to her.
 
@@ -1196,21 +1196,21 @@ However—
 
 Right at the instant she thought the door was about to be smashed open:
 
-On the other side of the door, the movements of the “enemy” trying to force its way inside stopped dead. —No, to be precise, it was forced to abort its destruction of the door.
+On the other side of the door, the movements of the *enemy* trying to force its way inside stopped dead. —No, to be precise, it was forced to abort its destruction of the door.
 
-Because the entire body of the “enemy” had been engulfed in crimson flames and set ablaze.
+Because the entire body of the *enemy* had been engulfed in crimson flames and set ablaze.
 
 And then—
 
 “That was the last lesser spirit I had bullied into obeying me, too.”
 
-A voice completely different from the burning “enemy” reached Kachua’s ears from the far side of the door.
+A voice completely different from the burning *enemy* reached Kachua’s ears from the far side of the door.
 
 At the sound of that cursing voice, Kachua’s head snapped up as if sprung by a coil. Spinning the wheels of her wheelchair with both hands, she rolled straight up to the door herself.
 
 With trembling hands, she undid the lock on the door she had been so terrified of seeing opened moments ago, and pulled it wide.
 
-Beyond the flung-open door, kicking aside the charred remains of the incinerated “enemy,” stood a single man.
+Beyond the flung-open door, kicking aside the charred remains of the incinerated *enemy*, stood a single man.
 
 “Sorry to keep you waiting, Kachua. —We’re getting out of here.”
 
@@ -1234,22 +1234,22 @@ The very earth that forced the shedding of blood, revered the scattering of live
 
 If one did not call this a nightmare, what on earth could it be called?
 
-“—The ‘Great Disaster.’”
+“—The Great Disaster.”
 
-Yes—if not called a nightmare, it could only be called the “Great Disaster.”
+Yes—if not called a nightmare, it could only be called the Great Disaster.
 
-The “Stargazers” festering across the Vollachia Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a fate had been handed down from on high.
+The Stargazers festering across the Vollachia Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a heavenly command had come down.
 
-To the core existence that had triggered the phenomenon called the “Great Disaster,” that proclamation itself mattered not a whit.
+To the core existence that had triggered the phenomenon called the Great Disaster, that proclamation itself mattered not a whit.
 
 What mattered was that this calamity would invite the land of the Empire to ruin, and at the end of that ruin, fulfill a singular wish.
 
 Toward that end, every move that could be played, and every stratagem that could be exhausted, would be spent in full.
 
-Dying and being killed, killing and slaughtering, piled up layer upon layer to form the land of corpses that was Vollachia.
+Dying and having others die, killing and killing again, piled up layer upon layer to form the land of corpses that was Vollachia.
 
 If every drop of blood shed across that Vollachia served as the cornerstone of the plan, then all that remained:
 
 “All that remains is to carry the plan through to the very end. —Requires careful consideration.”
 
-With those words, the bearer of the “Great Disaster,” the symbol of ruin, quietly, ever so quietly, offered itself a benediction.
+With those words, the bearer of the Great Disaster, the symbol of ruin, quietly, ever so quietly, offered itself a benediction.

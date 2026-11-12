@@ -1287,7 +1287,13 @@
       "source_path": "raws_jp/arc_7/arc07_ch110_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch110_final.md",
       "source_sha256": "d2e81a066ce10572b0b4ad426d27c30007f2637bab679975f368db798f6b6be3",
-      "output_sha256": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794"
+      "output_sha256": "802d4ae9f1f3cdd3228b1267e544a6c4356a04e54bf40eb4c4a24f23c6b1603c",
+      "last_repair": {
+        "run": "translations/work/Q20261112-arc07_ch110-repair",
+        "baseline_sha256": "34500472077470a245ff2de9f5697c541f30958ec748580d9a80497bcdba3794",
+        "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
+        "applied_utc": "2026-11-12T21:38:20.536499+00:00"
+      }
     }
   ]
 }
