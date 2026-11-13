@@ -8,13 +8,13 @@ Richly shaded eyeshadow and carefully curled eyelashes. Using white powder to sm
 
 Putting together the right outfit had been quite the challenge, requiring plenty of flowing, layered silks to disguise a masculine bone structure while keeping the look suited to the southern climate.
 
-After all, this time the role was not a highborn noble lady, and rather something far more free-spirited and mobile—a traveling performer. Mannerisms aside, the outward silhouette needed to push feminine allure to the forefront to fit the concept.
+After all, this time the role was not a highborn noble lady, but someone in a far less settled, more footloose position—a traveling performer. Mannerisms aside, the outward silhouette needed to push femininity to the forefront to fit the concept.
 
 “Now, add the padding while gathering every last ounce of spare flesh on my torso up toward the chest…”
 
 Bringing every technique in her arsenal to bear, she called to mind the women she had met up to now.
 
-Starting with Emilia, there were Felt and the loathsome Elsa, her encounters with Ram and Rem, while setting Beatrice, Petra, and Meili to the side for obvious reasons. After that came Priscilla, Crusch, and Anastasia—and pausing here to press her hands together in silent reverence toward her spiritual master Ferris—she added Frederica and the Witches whose outward appearances, at least, were infuriatingly gorgeous. From every stunning girl and woman she had met across this other world, she gathered up the pure essence of *beauty* in her mind’s eye.
+Starting with Emilia, there were Felt and the loathsome Elsa, her encounters with Ram and Rem, while setting Beatrice, Petra, and Meili to the side for obvious reasons. After that came Priscilla, Crusch, and Anastasia—and pausing here to press her hands together in silent reverence toward her spiritual master Ferris—she added Frederica and the Witches whose outward appearances, at least, were infuriatingly gorgeous. From every stunning girl, woman, and being who looked like a beautiful girl she had met across this other world, she gathered up the pure essence of *beauty* in her mind’s eye.
 
 —What she pictured was always the most beautiful version of herself.
 
@@ -26,7 +26,7 @@ And so—
 
 “—This is who I am.”
 
-Stepping back from the mirror, she drew a slow, deep breath and turned toward the door.
+Stepping back from the mirror, she took several slow, deep breaths and turned around.
 
 Finishing the solitary battle she had waged alone inside the room, she pushed the door open. Waiting just beyond it with bated breath were the comrades upon whom the success or failure of this operation hinged.
 
@@ -36,7 +36,7 @@ As one, they turned their gazes toward the figure emerging through the doorway.
 
 Silence fell across the room as the air pulled taut.
 
-What emotion lay behind that silence, a sudden spike of stage fright refused to let her read. True, several of the tools she normally relied on for a flawless transformation had been missing here in the jungle; it was easy to fret over *if only I had this* or *if only I had that*.
+What emotion lay behind that silence, a sudden spike of anxiety refused to let her read. True, several cards had been missing from her hand for this contest; regrets over *if only I had this* or *if only I had that* were endless.
 
 Yet hadn’t she already resolved not to make excuses?
 
@@ -54,7 +54,7 @@ Looking forward, she saw that the sharp sound was nothing ominous at all. It was
 
 Starting to call out to the woman clapping before her, she caught herself just in time.
 
-Her voice was not yet in character. Lightly touching two fingers to her throat, she adjusted the resonance of her vocal cords by a hair. Once the gears clicked cleanly into place inside her chest, she offered a graceful smile:
+Her transformation was not yet complete. Lightly touching her throat, she let a little air vibrate there. Once the gears clicked cleanly into place within her, she offered a graceful smile:
 
 “Mizelda-san.”
 
@@ -92,7 +92,7 @@ Stopping her applause, Mizelda gave a deep, solemn nod. Stepping up beside Natsu
 
 As Mizelda softened the corners of her eyes in a warm smile, Natsumi smiled graciously back.
 
-Beholding that moving tableau, the other Shudraq women gathered in the square exchanged glances before bursting into a fresh wave of applause to celebrate Natsumi’s descent.
+Beholding that moving tableau, the other Shudraq women gathered there exchanged glances before bursting into a fresh wave of applause to celebrate Natsumi’s descent.
 
 Ringing out across the clearing, the applause showered Natsumi in acclaim.
 
@@ -124,13 +124,13 @@ Faced with Rem’s refusal to budge an inch even after seeing the finished maste
 
 “Besides?”
 
-“If I let myself get lazy just because I’m biologically male, the Goddess of Beauty will turn her back on—ow, ow, ow, ow!”
+“If I let myself get lazy just because I’m biologically male, the Goddess of Beauty will turn her back on—ow, ow, ow!”
 
 Right in the middle of explaining his artistic philosophy in dead earnest, Rem reached over and yanked hard on his ear.
 
 With tears springing to the corners of his eyes, Subaru scurried hastily out of arm’s reach and sidled up behind Mizelda, who had been watching the exchange with folded arms.
 
-“Big Sister Mizelda, Rem-san is being so mean to me…”
+“Big Sister Mizelda, Rem-san is frightening me…”
 
 “Mm, do not weep, Natsumi. …Strangely enough, even knowing it is Subaru underneath, you look genuinely cute. Taritta, take notes from her.”
 
@@ -138,9 +138,9 @@ With tears springing to the corners of his eyes, Subaru scurried hastily out of 
 
 As Mizelda patted Subaru’s wigged head and issued that unreasonable demand, Taritta widened her eyes in dismay.
 
-Even as Taritta protested, however, her own features looked remarkably softer than usual. And small wonder: Subaru had replaced the fierce white war-paint of the People of Shudraq she normally wore with natural, flattering makeup tailored to bring out her gentler side.
+Even as Taritta protested, however, her own features looked remarkably softer than usual. And small wonder: Subaru had adapted the heavy makeup she normally wore—practically the war paint of the People of Shudraq—to make her look cute.
 
-Where traditional Shudraq styling emphasized fierce, martial strength, what this mission called for was a glamorous, exotic allure that would turn men’s heads in the streets.
+Where traditional Shudraq styling emphasized fierce, martial strength, what this mission called for was a bewitching allure combining glamour and danger, enough to drive men wild.
 
 Once Subaru had set that direction for the troupe’s visual concept, doing Taritta and Kuna’s makeovers had been an absolute blast.
 
@@ -162,7 +162,7 @@ With a single thunderous bark, Rem blew that blooming garden of sisterly bonding
 
 Shrinking down in unison as if hit by a gust of arctic wind, Subaru and Taritta sat up straight under Rem’s icy pale-blue glare before Rem turned her eyes toward Kuna sitting near the edge of the room.
 
-Having had her own makeup done and her green-dyed hair tied up into twin tails, Kuna flinched in her seat.
+Having had her own makeup and hair done just like Taritta, Kuna shifted in her seat.
 
 “Wh-what’re you lookin’ at me for? For the record, I ain’t said a single word…”
 
@@ -172,13 +172,13 @@ Having had her own makeup done and her green-dyed hair tied up into twin tails, 
 
 Sporting cute twin tails that clashed hilariously with her deadpan, half-lidded stare, Kuna looked back and forth between Subaru and Taritta.
 
-Ignoring the rude implication that he was out of his mind—unlike Taritta, who looked genuinely wounded to be lumped into the crazy pile—Subaru waited calmly for Kuna’s verdict.
+The assessment was thoroughly unfair, but Subaru could afford to watch how things unfolded—unlike Taritta, who was shaking in shock at being called insane.
 
 Letting out a small sigh, Kuna shrugged:
 
 “…The main reason you thought this plan couldn’t work just walked out the door, didn’t it, Rem? Natsumi… or Subaru, whatever—passes without a hitch. Hell, he looks more like a girl right now than the Chieftain does.”
 
-“I think that is terribly rude to Mizelda-san, you know…”
+“I think that is terribly rude to Mizelda-san, though…”
 
 “…Point is, I don’t see any problem with the disguises on our end. All that’s left is seeing how the main event turned out—”
 
@@ -216,9 +216,9 @@ And standing before them was—
 
 “Who else would it be? Do not ask foolish questions. —No, if the change is drastic enough to prompt such a question, I suppose your astonishment serves as a useful gauge.”
 
-Answering a trembling-voiced Rem while clenching his slender, porcelain-white fingers was Abel—or rather, the figure born from cosmetics, a waist-length wig, and a dancer’s silks: *Bianca*.
+Answering a trembling-voiced Rem while clenching his slender, porcelain-white fingers was Abel—or rather, the figure born from cosmetics, a wig, and a dancer’s silks: Bianca.
 
-Long, glossy hair as black as a wet raven’s wing cascaded down her back, framing a breathtakingly chiseled face and long, narrow dark eyes in supreme harmony. Bared by the sheer dancer’s costume, her snow-white skin showed from her midriff down to the top of her thighs—never crossing into vulgarity, yet impossible to tear one’s eyes away from.
+Long, glossy hair as black as a wet raven’s wing framed a beautiful face with long, narrow eyes in supreme harmony. Her exposed skin was white; the amount she bared was not excessive, but it was bound to draw the eye. The dancer’s costume exposed her abdomen and her legs up to the top of her thighs.
 
 Standing there in the flesh was a dancing princess of peerless, unearthly beauty—the ultimate trump card upon which this entire bloodless surrender hinged.
 
@@ -228,7 +228,7 @@ Before Bianca’s sheer perfection, even Mizelda and the other Shudraq women wer
 
 Where Subaru’s transformation into Natsumi had stunned the room through the sheer gap between *before* and *after*, Abel’s transformation into Bianca stunned the room through the overwhelming magnitude of the finished beauty itself.
 
-The sheer silks and the prized Shudraq jewelry adorning her hair and wrists looked like mere supporting accents next to the natural majesty of the wearer.
+The dancer’s costume and the many Shudraq jewels adorning her long hair served merely as supporting accents to the wearer’s true beauty.
 
 Subaru recalled the warm smile with which Mizelda had lent them the tribe’s finest ornaments, calling them her most treasured pieces.
 
@@ -254,7 +254,7 @@ In Vollachia, where the succession apparently involved far more bloodshed than i
 
 To survive those harsh days, he had disguised his appearance and, at times, even his gender.
 
-Abel’s willingness to use even his own body as a pawn on the board seemed to have been forged across years of walking that razor’s edge from childhood on.
+Abel’s willingness to make sacrifices, even of himself, seemed to have been forged across years of experience from childhood, before he won the Emperor’s throne.
 
 And that childhood survival skill was paying dividends right here in the form of Bianca.
 
@@ -266,7 +266,7 @@ And that childhood survival skill was paying dividends right here in the form of
 
 “Do you know why a tiger is strong? A tiger is strong because it is strong.”
 
-Hit squarely over the head with the exact same tautology Garfiel loved to quote, Subaru reeled back a step.
+Struck by a theory he had heard from Garfiel as well, Subaru felt thoroughly beaten.
 
 *A tiger is strong because it is a tiger*—which translated here to *Abel is beautiful because he is Abel*. Pure, unadulterated violence of logic.
 
@@ -280,15 +280,15 @@ In short, an argument against which human effort had zero comeback.
 
 Standing just behind Abel, having entered the hall alongside him, Flora—Flop—widened his eyes in bewildered protest.
 
-Like Abel, Flop belonged to the blessed category of natural beauties who needed little more than a light touch-up to pass effortlessly as a stunning woman. In fact, unlike Subaru and Abel, who were both wearing wigs made from borrowed Shudraq hair, Flop was simply wearing his own natural golden locks combed out, making him the most low-maintenance beauty of the three.
+Like Abel, Flop belonged to the category of natural beauties whose own features needed only to be brought out for an excellent result. In fact, unlike Subaru and Abel, he had simply restyled his already long hair a little, making him the one who relied most on his natural assets.
 
 Standing side by side, Subaru was confident Natsumi held her own through sheer technique, and yet—
 
-“The sheer difference in labor costs between us is what stings… Stupid favorites of the gods…!”
+“The time and effort, the time and effort we put in is different… Divine favoritism…!”
 
 “You seem to be lamenting something on a grand philosophical scale, husband-kun—yet truly, your own transformation is nothing short of miraculous! I barely recognized you myself! At this point, you are no longer husband-kun—you are husband-san!”
 
-“…Hmph, flattering me now won’t get you off the hook that easily, you know.”
+“…Really, a compliment of that caliber no longer satisfies me.”
 
 “…Wait, was that supposed to be flattery just now? Went right over my head.”
 
@@ -296,13 +296,13 @@ Even dressed to the nines as Flora, Flop remained his usual sunny, unfiltered se
 
 The one whose performance would make or break the entire operation was Abel.
 
-“Flora and I can handle the musical instruments and the MC patter. Which means the centerpiece falls on your shoulders, Bianca…”
+“Flora and I can play instruments. Which means your role is…”
 
 “The dance, yes. You need not repeat the briefing; the entire plan is in my head, along with the weight of my role. Besides—”
 
 “Besides?”
 
-“Though I cannot match my late younger sister, I am no stranger to the art of dance myself.”
+“Though I cannot match my late younger sister, I am skilled at dance myself.”
 
 Even the haughty, triumphant smirk curving his painted lips looked devastatingly beautiful.
 
@@ -312,7 +312,7 @@ If that self-assessment was accurate, Subaru could look forward to his dancing t
 
 “—. Very well, then. Since you talk that big, I’ll look forward to seeing what you can do on stage. Just make sure you don’t end up having to swallow your own spit.”
 
-“Swallow my own spit… Hmph, an idiom meaning to have the spit one aimed at the heavens fall back into one’s own face, I take it. A roundabout phrasing, yet fair enough. I shall show you with my own feet.”
+“My own spit… Hmph, you mean having the clouds drop spit upon me. A roundabout phrasing, yet fair enough. I shall teach you.”
 
 “————”
 
@@ -334,7 +334,7 @@ At the slow reply from a deeply solemn-looking Rem, Subaru squawked in protest.
 
 Right beside Rem’s skirt, Louis peeked out and quickly ducked her head back behind Rem’s leg—evidently still unable to connect the black-haired lady with Subaru himself.
 
-Taking that reaction as the final stamp of approval on their disguises, the five-member troupe prepared to set out.
+For now, it was best to take that reaction as giving the operation a little momentum.
 
 ***
 
@@ -352,9 +352,9 @@ Of course, they would spare no effort to improve their chances, but good luck wa
 
 —Leaving the Buddheim Jungle behind once more, the party marched back toward the fortified city of Guaral.
 
-The five-woman infiltration team entering the city consisted of Subaru (Natsumi), Abel (Bianca), Flop (Flora), Taritta, and Kuna; while the remaining main force of the People of Shudraq led by Mizelda moved separately to take up concealed positions outside the city walls—keeping Rem, Louis, and Medium safely with them in the rear camp.
+The infiltration team consisted of Subaru (Natsumi), Abel (Bianca), Flop (Flora), Taritta, and Kuna; the rest of the People of Shudraq, led by Mizelda, would act as a separate force. Rem, Louis, and Medium would be with that force too.
 
-Should the infiltration go south inside the city, Mizelda’s force was set to launch a diversionary barrage against the outer ramparts to draw the garrison away and cover the team’s retreat. Though as insurance policies went, that was strictly a last-ditch contingency.
+Concealed some distance from the city, that force would need to attack the city walls as a diversion if necessary. Though as insurance policies went, that was strictly a contingency.
 
 It was insurance with little hope of working if the plan failed. If it did fail, the five of them would probably already be in grave danger.
 
@@ -364,19 +364,19 @@ In any event—
 
 Looking up from the head of the inspection line at the towering stone archway of Guaral’s main gate, Subaru murmured in Natsumi’s dulcet tones.
 
-Barely a week after smashing their way out through this exact gate in a runaway ox-cart, they were walking right back up to the front door. And naturally, thanks to their own breakout, security at the checkpoint had been tightened several notches higher than last time.
+They were approaching the same gate they had once forced their way through, even if some days had passed. And naturally, thanks to that incident, security at the checkpoint was higher than last time.
 
-On high alert against infiltrators, the gate guards were focusing their most thorough searches on dragon carriages, farrow carts, and cargo wagons large enough to conceal stowaways or weapons—turning crates upside down and prodding hay bales with bare steel while merchants groaned in dismay.
+On high alert against infiltrators returning, the gate guards were focusing their most thorough searches on dragon carriages, ox-carts, and other vehicles whose cargo could conceal people—turning loads upside down and carefully prodding hay with swords while merchants and travelers cried out at their goods being roughly handled.
 
-Watching the long line of wagons get torn apart, Subaru felt a twinge of sympathy for the honest merchants—though considering that this city was about to change hands in a few days, getting turned away at the gate might actually be a blessing in disguise for them.
+Subaru honestly felt very bad for them. Still, considering the turmoil that lay ahead in the city, perhaps turning back here would be the wiser choice.
 
 Of course, there was no way they could offer the merchants that advice—
 
 “—Next in line! Who are you lot?”
 
-A burly, bald-headed gate guard with a voice like grinding gravel beckoned the five of them forward to the inspection table.
+A stern man’s deep voice struck Subaru’s ears, interrupting his thoughts.
 
-Stepping gracefully to the front of the group, Subaru offered a practiced, deferential curtsy:
+Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The party approached, and Subaru bowed respectfully at its head:
 
 “We are a humble troupe of traveling performers, good sir. Having drifted down from the north, we have come to seek an audience in this fine city.”
 
@@ -386,7 +386,7 @@ Raising a bushy eyebrow in interest, the gate guard swept his gaze past Subaru a
 
 Flora, carrying a stringed instrument slung over her shoulder, gave a sunny wave; Taritta, carrying their travel packs, offered a quiet bow; and Kuna held a sun parasol open over the figure at the center of their formation—whose face remained hidden behind a sheer silk veil.
 
-Even at first glance, the guard’s eyes visibly softened at the sight of five striking women in stage attire.
+The guard seemed impressed by the striking air the group presented.
 
 “————”
 
@@ -396,7 +396,7 @@ Because Subaru recognized this particular bald guard—he was one of the very sa
 
 As acid tests for their disguises went, they could not have drawn a tougher judge right out of the gate.
 
-“Came down from the north, did you? Must’ve been a rough trip. Word is the territory of the Duke of Scorching Heat up north has gotten mighty noisy lately, with whole flocks of flying dragons darkening the skies.”
+“Came down from the north, did you? Must’ve been a rough trip. Word is the territory of the Scorching Lord up north has gotten mighty noisy lately, with whole flocks of flying dragons flying about.”
 
 “Oh yes, it was positively dreadful! Because of the unrest up north, we couldn’t stay there any longer… By comparison, a grand city protected by such magnificent walls as yours must be wonderfully safe and peaceful, is it not?”
 
@@ -432,9 +432,9 @@ And when an outside army detachment marched in, requisitioned city hall, and sta
 
 “Wait, really? Even a lovely lady like yourself…?”
 
-Seeing the guard’s sympathy hooked line and sinker, Subaru lowered her voice a fraction, cast her eyes down toward the dirt, and let her shoulders tremble delicately.
+Subaru’s emphatic nodding and loud agreement rapidly softened the guard’s attitude. Once he was showing considerable friendliness, Subaru murmured, “Yes,” lowering her voice a little, averting her gaze, and looking down.
 
-At that vulnerable gesture, the burly guard leaned further over the table in alarm: “M-miss?”
+At that suggestive gesture, the guard faltered: “M-miss?”
 
 “Are you alright there? If it’s a painful memory, you don’t have to force yourself to talk about it…”
 
@@ -442,11 +442,11 @@ At that vulnerable gesture, the burly guard leaned further over the table in ala
 
 “They did *what*…?”
 
-“They would trip us for sport while we carried loads, and at the worst of times, even threatened us with drawn blades…”
+“They would deliberately trip us, and at the worst of times, even threatened us with blades…”
 
 “Th-those dirty bastards…!”
 
-Listening to Subaru recount a 100-percent factual summary of his own experiences at the imperial camp through glistening eyelashes, the guard clenched his meaty fists in righteous indignation.
+Listening to Subaru tearfully recount the past, the guard clenched his fists in righteous indignation.
 
 Seeing the man’s ears turn red with anger on her behalf, Subaru murmured a soft, admiring “What a kindhearted gentleman you are.”
 
@@ -464,7 +464,7 @@ Blinking in surprise, the guard looked past Subaru at the four women lined up be
 
 “…Just what kind of performances does your troupe put on, miss?”
 
-“Traveling from land to land, we have mastered all manner of songs, melodies, and minor sleights of hand. Yet above all else…”
+“Of course, we have traveled from land to land and learned all manner of arts. I myself sing, play music, and dabble in a little sleight of hand. Yet…”
 
 “*…Gulp.*”
 
@@ -482,7 +482,7 @@ Small wonder the man forgot how to breathe.
 
 Much as Subaru had boasted that *beauty can be made*, standing next to the finished product of Bianca was a humbling reminder that true, once-in-a-century beauty was a cheat code handed down straight from heaven.
 
-All Subaru had done was frame the masterpiece and point it at the target.
+After all, Subaru had merely added one finishing touch to it.
 
 And even that finishing touch was enough to sharpen its fatal allure still further.
 
@@ -502,7 +502,7 @@ Then, looking away with a conscious effort to avoid being spellbound by that bea
 
 “My, how thoughtful of you to advise us! …Incidentally, good sir, when does your shift at the gate end today?”
 
-“M-me? I get relieved at sundown and grab dinner at a tavern down the street, usually…”
+“M-me? I get relieved at sundown, then have dinner…”
 
 “Then do tell me the name of that tavern before we go! If you bring your fellow guardsmen along tonight, we would love the chance to thank you properly for treating us so kindly today.”
 
@@ -524,7 +524,7 @@ That was what he murmured to himself.
 
 “My word, that was a masterclass back there, husband-san! Watching you work that guard made me half suspect you have an even greater talent for salesmanship than I do!”
 
-Once they were well clear of the gate plaza and walking down the avenue, Flora—Flop—beamed with admiration as he praised Subaru’s performance at the checkpoint.
+Some way past the gate, the party walked on carrying only their small loads. Among them, Flora—Flop—beamed with admiration as he praised Subaru’s performance at the checkpoint.
 
 Flop’s frank praise was sincere, and Subaru nodded in high spirits with a “Yes”:
 
@@ -538,7 +538,7 @@ Flop’s frank praise was sincere, and Subaru nodded in high spirits with a “Y
 
 For a brief beat, Flop widened his eyes at that answer before breaking into a warm, understanding smile: “I see, quite right indeed!”
 
-“Then let us bring this grand plan of ours to a swift success so we can set your waiting wife’s heart at ease as soon as possible!”
+“Then let us bring this grand plan of ours to a swift success so we can set the missus at ease as soon as possible!”
 
 “And we mustn’t keep Medium-san waiting and worrying outside the walls for too long either, Flora.”
 
@@ -590,7 +590,7 @@ Taritta’s eyes went wide as saucers and her mouth opened and closed soundlessl
 
 “My, how precious! Though you seem remarkably unfazed by the city yourself, Kuna.”
 
-“…I used to sneak out of the woods on my own plenty of times, and I didn’t grow up in the shadow of some larger-than-life older sister either. …Just got someone like a troublesome little sister to look after.”
+“…I used to sneak out of the woods pretty often, and I didn’t have some great, scary older sister either. …Just got someone like a troublesome little sister to look after.”
 
 Behind Kuna’s grumble, the face she was picturing was probably Holly’s.
 
@@ -604,9 +604,9 @@ With their unfamiliar clothes and a city whose nerves were frayed by the heavy m
 
 Which meant—
 
-“—An opportune moment.”
+“—Our chance.”
 
-“With so many curious eyes on us, you mean.”
+“With all those curious glances, you mean.”
 
 Beneath the shade of the parasol, a sharp sideways glance through Bianca’s veil pricked Subaru’s cheek for the bad pun.
 
@@ -636,13 +636,13 @@ Bright, resonant notes cascaded through the air, instantly drawing pedestrians t
 
 “Well now, look at the beauties in that lineup…”
 
-Drawn by Subaru’s lively patter and Flop’s skilled playing, townsfolk and off-duty guards alike gathered around in a widening semicircle, while shopkeepers poked their heads out of second-story windows.
+Drawn by Subaru’s patter and Flop’s music, people walking along the street stopped, while others poked their heads out of buildings to see the troupe.
 
 Subaru and Flop handled the main instruments, with Taritta and Kuna keeping rhythm on simple hand percussion, something like castanets.
 
 Even that was a welcome help, and Flop’s musical talent proved sharper than advertised, so the music posed no problem. Above all, their real trump card was waiting in the middle.
 
-“What we sing and dance for you now is a ballad of a distant, different world—a tale woven by men and women, dragons and oni, and beings beyond the reach of mortal words! Pray, good people of Guaral, savor it to your heart’s content!”
+“What we sing and dance for you now is a tale of a far, far distant, different world—a tale woven by people, dragons and oni, and strange beings no words can describe! Pray, good people, savor it to your heart’s content, all the way to the end!”
 
 As Subaru’s smiling, lively patter built anticipation across the square, Flop’s singing and playing beside her reached the first dramatic swell of the melody.
 
@@ -652,9 +652,9 @@ Right at the peak of the crescendo—
 
 “————”
 
-Letting her outer silk shawl slip from her shoulders, the raven-haired dancer glided forward into the center of the cobblestone circle.
+Letting her thin outer silk slip off, the raven-haired dancer glided forward into the street.
 
-Reaching up a slender white hand, she drew aside the sheer veil concealing her face—and the instant those chiseled features and piercing dark eyes were laid bare to the sunlight, a collective gasp rippled through the crowd as if every onlooker had been struck in the chest at once.
+She lifted the veil with her hand, revealing her face. The people who had been enchanted by the music turned their eyes toward her, and a shock like a blow swept through them.
 
 *Yes—that’s it.* That stunned, breathless silence was the exact reaction this entire plan was built to create.
 
@@ -686,7 +686,7 @@ Subaru’s staging tweaks had merely taken something already unassailable and ra
 
 “————”
 
-Spellbound by the turn of those long limbs and the sweep of that raven hair, the crowd forgot even to blink.
+Spellbound by the beautiful dance, the crowd forgot even to breathe.
 
 Beauty cried out to their instincts that they must not look away for even an instant. To put it grandly, they should know that this was what their eyes existed for.
 
@@ -694,7 +694,7 @@ Every movement of Abel’s body arrogantly thrust that thought upon every soul w
 
 *—Look upon me.*
 
-Watching the townsfolk and patrolling soldiers alike stand rooted to the dirt with their mouths hanging open, even Subaru—who had cooked up this scheme—felt a slight chill run down his spine at how terrifyingly potent Abel’s natural charisma was.
+Watching the spellbound, dazed crowd, even Subaru—who had cooked up this scheme—felt a touch of fear.
 
 If a pickpocket had worked this crowd right now, he could have emptied every purse in the plaza without a single victim noticing—except the pickpocket himself would have been too transfixed by the dance to move his hands.
 
@@ -722,13 +722,13 @@ The unbearably smug, *I-told-you-so* smirk curving Bianca’s painted lips left 
 
 ***
 
-The sensation their premiere performance caused on the main avenue cemented the troupe’s reputation across the fortified city of Guaral overnight.
+The sensation their premiere performance caused on the main avenue cemented the troupe’s reputation across the fortified city of Guaral.
 
-What had been intended as an opening demonstration snowballed by word of mouth faster than anyone could have hoped, making the rest of their street performances over the next few days effortless crowd-magnets.
+What had been intended as a kind of opening demonstration on the main avenue drew a far greater response than expected, making the troupe’s subsequent activities much easier.
 
 Even so—
 
-“We mustn’t let initial novelty make us complacent, everyone! At the end of the day, our musical act was thrown together in a matter of days… Right now, we’re coasting on the shock value of our visual trump card, so we must keep polishing our fundamentals!”
+“We mustn’t forget that the attention comes first and foremost from novelty! At the end of the day, our act was hastily learned… Right now, it’s only our surprise weapon that’s proving a hit.”
 
 “I see, I see! In other words, steady daily diligence is the key to lasting excellence—well said, husband-kun!”
 
@@ -738,7 +738,7 @@ Inside their rented room at a city inn, Subaru pumped a fist in Natsumi’s pers
 
 Having such an enthusiastic, responsive listener made it dangerously easy for Subaru to get carried away with his own pep talks.
 
-Then, turning away from his star pupil, Subaru leveled a pointing finger at the other two members of the troupe lounging on the beds:
+Still, Flop was not the one Subaru really needed to address.
 
 “Are the two of you listening over there?! No slacking off behind closed doors!”
 
@@ -754,13 +754,13 @@ The instant they stepped inside the privacy of their inn room after a day of str
 
 “…I won’t say we ain’t relaxing, except what the hell is *your* deal, Subaru…?”
 
-“‘My deal’? Whatever do you mean by that? Sentences without a clear subject are terribly unbecoming, Kuna.”
+“‘My deal’? Whatever do you mean by that? Conversations without a clear subject are terribly unsettling.”
 
-“Kuna and I simply cannot understand why Natsumi continues speaking and acting like a lady even inside the room when no outsiders are watching. Is there any need for that?”
+“Kuna and I simply cannot understand why Natsumi keeps disguising herself even when no one is watching. Is there any need for that?”
 
-“Acting…?”
+“Disguising myself…?”
 
-When Subaru tilted her head with a genuinely blank blink, both Taritta and Kuna recoiled half a foot in genuine alarm.
+When Subaru answered with genuine puzzlement, as though she had no idea what they meant, Taritta and Kuna looked startled.
 
 Letting out a light giggle with an “I’m only teasing!”, Subaru waved a hand:
 
@@ -776,9 +776,9 @@ Though Kuna pointedly glared at Subaru over Flop’s failure to drop the masculi
 
 Three days had now passed since they infiltrated Guaral. Across those three days, they had put on ten street performances around the city, drawing a more than respectable response.
 
-In fact, even without touching the reserve funds from selling Elgina’s horn, the coins showered into their instrument cases by appreciative townsfolk and soldiers were more than enough to cover their room and board at a respectable inn.
+They had not been short of money in the first place, thanks to selling Elgina’s horn. Still, the generous tips that came in at every performance gave them the sense they could live on those alone.
 
-“Still, it’s about time the fish we’re actually angling for took the bait.”
+“Still, it’s about time something else happened.”
 
 Tracing a slender finger along her chin, Subaru looked toward the next phase of the operation.
 
@@ -818,7 +818,7 @@ But Subaru had proposed it in earnest, and they had argued over how to improve i
 
 Which was precisely why—
 
-“Speaking of resting, Bianca—why don’t you get some actual sleep yourself? Come to think of it, I haven’t seen you lie down and sleep once since we entered the city.”
+“Bianca, why don’t you get some rest yourself? Come to think of it, I haven’t ever seen you asleep.”
 
 “Come now, Miss Natsumi, surely that cannot be… wait a second. Now that you mention it, I don’t remember ever seeing Miss Bianca asleep either!”
 
@@ -840,9 +840,9 @@ When Abel shot that frank question back with a furrowed brow, Subaru blinked.
 
 He could not follow what Abel meant. Surely Abel’s way of life was suffocating, and Subaru’s simply was not.
 
-“Having zero self-awareness is a pitiable condition in its own right. Regardless, I shall leave you to it.”
+“Having no self-awareness is a pitiable condition in its own right. Still, I shall forgive it. Carry on as you will.”
 
-“You don’t need to tell me—I plan on staying alive no matter what. What about you, though?”
+“You don’t need to tell me—I’ll carry on living. What about you, though…?”
 
 “To close both eyes at once is to surrender the power of life and death over oneself into the hands of others. I do not hold my own life so cheap as to permit that even for the span of a breath.”
 
@@ -872,19 +872,19 @@ Heavy, unhurried military boots came clomping loudly up the wooden stairs of the
 
 “Is this the room where the traveling troupe is staying?! Open up! Messengers from city hall!”
 
-“Ah, j-just a moment, please! We are not quite decent—”
+“Ah, j-just a moment, please!”
 
 “Hah, don’t make me laugh—like we’re waiting around! The imperial army’s knocking, ladies!”
 
 With a coarse bark of laughter, the door was shoved wide open from outside without waiting for them to unlatch it. Striding brazenly into the room came a burly officer in the crimson-and-black uniform of the Vollachian army.
 
-With twin longswords strapped in an X across his broad back, a black eyepatch over his right eye, and a wolfish grin plastered across his scarred face, it was a man Subaru knew all too well—Jamal.
+The man with two swords on his back, his face twisted in delight and openly displaying his violent impulses, was someone Subaru recognized—Jamal.
 
 “—Hk”
 
-“Don’t jump like that, sweetheart, I ain’t gonna bite your head off!”
+“Don’t jump like that, sweetheart, I ain’t gonna eat you alive!”
 
-Seeing Subaru’s shoulders stiffen on reflex, Jamal flashed a toothy grin. Sweeping his single eye across the room, he let out an appreciative “Hoh, hoh!” as his gaze landed on Taritta and Kuna—who had not had time to pull their outer stage dresses back on over their usual Shudraq attire.
+Seeing Subaru catch his breath and stiffen on reflex, Jamal bared his teeth. Sweeping his single eye across the room, a patch over his right one, he let out an uncouth “Hoh, hoh!” His gaze landed on Taritta and Kuna, who had reacted too late and were still practically in their underwear—a painful mistake.
 
 Standing in the hallway just behind Jamal were four armed imperial soldiers under his command. None of them said a word about his rough behavior.
 
@@ -898,11 +898,11 @@ Nodding to himself in thorough satisfaction as he looked the five women over, Ja
 
 When Subaru interrupted out of the mounting tension, Jamal’s meaty hand shot out with startling speed and wrapped around Subaru’s throat.
 
-He did not squeeze hard enough to crush her windpipe—it was merely a casual check to shut her up—yet the speed of the grab and the iron weight of his fingers drove home the immense gap in raw physical strength between them.
+The touch was meant to silence her rather than snap her neck—gentle by his standards. Even so, his speed and grip drove home the immense gap in strength between them.
 
 Crude and loudmouthed as Jamal was, his martial prowess was the genuine article.
 
-At least among the fighters Subaru had personally clashed with in the Empire so far, Jamal stood right at the top in raw close-quarters power. —Though *strongest* and *scariest* belonged to two very different men.
+For the moment, at least among the people Subaru had seen in the Empire, Jamal was probably the most skilled fighter. —Though being strong and being frightening were two different things.
 
 “Hah, you’ve got a nice, defiant glint in those sharp eyes of yours. Mean-looking eyes on a pretty face—right up my alley.”
 
@@ -910,7 +910,7 @@ At least among the fighters Subaru had personally clashed with in the Empire so 
 
 “And a feisty mouth on you, too. How about I have you sent to my quarters after tonight’s—”
 
-Leaning his scarred face in close, Jamal leered down at Subaru from inches away.
+Leaning his face in close, Jamal leered at Subaru.
 
 Even at point-blank range, he showed zero sign of recognizing Natsuki Subaru beneath Natsumi’s makeup—which was a triumph for the disguise, even if catching Jamal’s romantic interest was a nightmare of a different color.
 
@@ -920,17 +920,17 @@ Invitations like that had come before, and Subaru had always dodged them with a 
 
 “—Oh?”
 
-As the breeze from the open window sent a lock of Natsumi’s black hair tickling across Jamal’s cheek, the big man blinked and glanced past Subaru toward the window—where a lone figure stood in silence.
+As an unexpected strong gust blew into the room and sent Natsumi’s black hair tickling across Jamal’s cheek, he looked momentarily annoyed, then glanced toward the window and the figure standing there.
 
 With the raven-black wig and sheer veil back in place, standing with her arms lightly folded across her midriff was the dancing princess who had taken Guaral by storm. Catching sight of her full-on, Jamal actually let out a low whistle instead of freezing stiff.
 
-Where ninety-nine men out of a hundred lost the power of speech on the spot, keeping his wits enough to whistle showed just how thick Jamal’s nerve was.
+Where most people became too spellbound to move, keeping his wits enough to whistle showed remarkable nerve.
 
 “Hohoh, so *this* is the famous dancing princess everyone’s talking about. No wonder the brass ordered me to haul the lot of you in no matter what.”
 
 “Wait—!”
 
-Releasing Subaru’s throat with a careless shove, Jamal strode straight across the room toward Abel—and to Subaru’s horror, reached out a calloused hand to grab Abel’s chin and tilt the Emperor’s face up toward the light.
+With a breath of surprise and admiration, Jamal released Subaru and strode straight toward Abel—then, incredibly, gripped his face in one hand and turned it to face him.
 
 Ignorant of who stood before him though Jamal was, watching a field officer manhandle the bare chin of the Emperor of Vollachia nearly stopped Subaru’s heart on the spot.
 
@@ -944,7 +944,7 @@ Even with his chin gripped in Jamal’s hand, Abel gazed back in icy silence. Ob
 
 Then, still gripping Abel’s chin, Jamal turned back toward the room:
 
-“Rejoice, street performers! The whole lot of you are invited to perform at the banquet at city hall tonight! Second General Zikr Osman, the commander running this city, personally requested your presence!”
+“Rejoice, street performers! The whole lot of you are invited to perform at the banquet at city hall! Second General Zikr Osman, the commander running this city, personally requested your presence!”
 
 “Second General Zikr did…!”
 
@@ -960,9 +960,9 @@ Second General Zikr Osman had swallowed the bait hook, line, and sinker.
 
 “We—”
 
-“Why, we wouldn’t dream of turning it down! From the moment we arrived in Guaral, our fondest wish has been to deliver our humble song and dance to the brave soldiers of the imperial army! It is the greatest honor we could ask for!”
+“Why, of course! We have very much wanted to deliver our song and dance to the soldiers of the imperial army! This is exactly what we hoped for!”
 
-“Hah, now that’s the spirit! I like your style, blondie!”
+“Hah, now that’s the spirit! I like it!”
 
 Before Subaru could answer, Flora stepped smoothly forward and drowned out his reflexive response.
 
@@ -998,7 +998,7 @@ Still—
 
 “Flora…”
 
-“That grim look doesn’t suit you at all, Miss Natsumi! Neither blood nor tears become a lady’s face, remember?”
+“That is not like you, Miss Natsumi! Neither blood nor tears suit you.”
 
 “————”
 
@@ -1020,7 +1020,7 @@ Once this operation succeeded, one of the greatest shocks and regrets of his lif
 
 Which was precisely why—
 
-“Um, Miss Natsumi—I really don’t think you needed to sway your hips at him on the way out the door!”
+“No! I really don’t think you need to sway your hips on purpose, Miss Natsumi!”
 
 ***
 
@@ -1030,9 +1030,9 @@ Designed as a municipal administrative building in peacetime, it naturally had n
 
 Which meant—
 
-“—Once you get invited inside the building itself, you’re already past the outer shell.”
+“—Though we have managed to slip safely into their midst.”
 
-Mapping the corridors and stairwells inside his head as they were escorted up to the third-floor waiting room, Subaru permitted himself a quiet inward grin.
+Inside the building, Subaru pictured the layout in his head and allowed himself a quiet inward grin.
 
 Operation Kumaso Takeru was progressing better than expected. Their hope was that news of a troupe of beautiful performers would catch the attention of the General known as the *Woman-Lover*—ultimately winning them a banquet invitation and the chance to capture him.
 
@@ -1052,7 +1052,7 @@ Their movements had been restricted inside city hall as well, leaving them no ex
 
 And so—
 
-“Somehow, before the banquet starts tonight, we’ve gotta get a signal out to Mizelda-san’s team.”
+“We must find a way to contact the outside from within city hall.”
 
 Even if the operation succeeded, they would need to disarm the imperial troops inside the city; outside coordination was more than insurance against failure.
 
@@ -1078,7 +1078,7 @@ They had been ordered to stay in the waiting room, but surely no one could forbi
 
 He glanced at the window. Unfortunately, it was fitted with fixed iron bars, and the waiting room itself was on the third floor, so he could not casually slip outside.
 
-They probably were not being singled out for suspicion. The Empire simply had no intention of leaving anyone completely unguarded.
+They probably were not being singled out for suspicion. Still, the idea of leaving anyone entirely unguarded did not enter into it. Perhaps that was how the Empire’s way of doing things showed itself.
 
 At worst, he considered calling off tonight’s operation, but—
 
@@ -1096,7 +1096,7 @@ A disguise was only a disguise; there was no foolproof walkthrough for anything 
 
 So they had to finish this tonight, whatever it took.
 
-Worse still, if Jamal’s earlier remark was true, tomorrow night the rank-and-file soldiers would be invited to the party as well.
+Even if some miracle let them evade tonight’s invitation, if Jamal’s earlier remark was true, tomorrow would bring a banquet including ordinary soldiers rather than only Generals.
 
 And among the rank-and-file soldiers of this garrison lurked the one man in the world Subaru could never afford to cross paths with again.
 
@@ -1116,7 +1116,7 @@ Subaru knew there was evil that could not be allowed to live in this world. The 
 
 So if it were a Sin Archbishop, Subaru could wish for their death without hesitation.
 
-But this man was different. He was the object of Subaru’s terror, rather than evil.
+But this man was different. He was merely the object of Subaru’s terror, not evil.
 
 Besides, if he put it that way, what did that make Louis—the Sin Archbishop he kept letting off the hook as things slid along?
 
@@ -1136,21 +1136,21 @@ He also wanted to avoid arousing the suspicion of the sentry waiting outside to 
 
 Time to start over. If things became more urgent, perhaps Abel would meet him halfway a little.
 
-“Do forgive me for keeping you waiting, good sir. With our big performance before the General tonight, my nerves got the better of me.”
+“Do forgive me for keeping you waiting. My nerves got the better of me for a moment.”
 
-“Hm? Oh, think nothing of it, miss. Had a friend drop by to chat while I waited anyway.”
+“Hm? Oh, think nothing of it. Had someone to chat with while I waited anyway.”
 
-“A friend?”
+“Someone to chat with?”
 
 Following the sentry’s gesture down the corridor toward the soldier he had been chatting with—
 
 “—Well now, so *you’re* one of the dancers called in for tonight’s entertainment, pal?”
 
-—Standing three paces away in the corridor was the single face in this world Subaru dreaded most, and the blood froze solid in Subaru’s veins.
+—There was the face Subaru never wanted to see, and his heart froze.
 
 “*Ah, kuh…*”
 
-“Hmm? What’s the matter, pal? Looking at me like you just saw a ghost—hey now, I’m not gonna eat you alive.”
+“Hmm? What’s the matter? Looking so surprised—hey now, I’m not gonna eat you alive.”
 
 Seeing Subaru’s throat tremble on the spot, the young man chuckled and made a joke.
 
@@ -1166,7 +1166,7 @@ Because Subaru wanted to ask whether he really had no intention of eating him al
 
 “Man, that stings a guy’s pride too, you know…”
 
-Scratching his orange-haired head beneath his bandana as he bantered amiably with the corridor sentry was Todd.
+Scratching his head as he bantered amiably with the corridor sentry was Todd.
 
 The nightmare chatting in front of him was the object of his deepest vigilance and terror—the one who had brought him to the brink of wishing death on someone other than a Sin Archbishop.
 
@@ -1174,13 +1174,13 @@ The nightmare chatting in front of him was the object of his deepest vigilance a
 
 *Say something—say something natural right this second,* Subaru’s brain screamed at maximum RPM.
 
-Staying frozen in silence was suicide. Let even a single unnatural twitch show on his face, and Todd’s paranoia would zero in on it like a bloodhound.
+Silence was no good. He could not show even a scrap of anything suspicious. Todd would spot it at once and use it as a reason to attack.
 
 Todd did not need evidence or certainty. Suspicion alone would make him try to crush its source.
 
 And so—
 
-“Seriously though, what’s wrong, pal? Have you and I met somewhere before…?”
+“Seriously though, what’s wrong, pal? You and me, somewhere…?”
 
 “P-pray forgive my rudeness, sir… It is only that…”
 
@@ -1188,7 +1188,7 @@ And so—
 
 Merely having Todd repeat those two words in a quiet, conversational tone made Subaru’s heart feel ready to burst through his ribs.
 
-He had been about to use the standard excuse *I just felt a little dizzy*—and stopped himself a split second before the words left his tongue.
+He wanted to say *I just feel unwell* and end the conversation. But just before he said it, doubt arose: was that really the right answer?
 
 *I feel sick* was a standard excuse, but it was a lie. Subaru felt sure Todd would see through it.
 
@@ -1202,7 +1202,7 @@ He was not feeling sick. What was making it so hard to breathe right now was—
 
 “Frightened? Of me?”
 
-“Of you as well, sir. Though I hesitate to speak ill of an imperial officer… the gentleman who escorted us from our inn earlier was rather rough with us…”
+“Of you as well, sir. I would rather not say this, but… we were brought here rather roughly…”
 
 Subaru averted her eyes to keep Todd from looking into them.
 
@@ -1230,7 +1230,7 @@ As Subaru blinked wide-eyed at that sudden shift, Todd scratched his cheek with 
 
 “If you can find it in your heart to forgive him, I’d appreciate it. Hard as it is to believe, that guy’s gonna be my brother-in-law—his little sister looks nothing like him, total angel of a girl, and she’s my fiancée.”
 
-Listening to the ruthless nightmare of his loops chat fondly about his fiancée with a sheepish smile left Subaru’s brain spinning with cognitive dissonance.
+Each thing Todd said with that wry smile left Subaru bewildered.
 
 Todd did not appear to distrust Subaru’s words or behavior. If anything, he seemed to sympathize with and worry about the woman Jamal had harassed.
 
@@ -1248,9 +1248,9 @@ Stomping around the corner with heavy, irritable strides came Jamal himself. Cla
 
 “Found me already, huh…”
 
-“Don’t ‘found me’ me! A guy who just took an arrow through the ribs belongs flat on his back in the infirmary! Let me guess—you couldn’t trust the perimeter reports without checking the halls with your own two eyes, could you?!”
+“Don’t ‘found me’ me! A guy with a hole in his belly ought to be resting! Let me guess—you won’t trust anything unless you see it with your own two eyes?!”
 
-“Hey, hey, I trust you plenty, Jamal! For a guy with your face, you’re surprisingly thorough about patrol duty. Still, even when guys do their job earnestly, slip-ups happen, right?”
+“Hey, hey, I trust you. You’re surprisingly thorough, so you do your job properly. But even if people take their work seriously, the ones who mess up will still mess up, right?”
 
 “Which is the exact definition of not trusting us, you bastard…!”
 
@@ -1266,7 +1266,7 @@ Before Jamal’s reaching hand could land on Natsumi’s shoulder, none other th
 
 Catching Jamal by the wrist, Todd repeated “Knock it off” at his scowl:
 
-“Acting like a bandit every time you see a pretty girl is the whole reason she’s shaking in her boots right now, you idiot. Thanks to you, a young lady I literally just met looked at me like I was a monster—how’re you gonna make up for wounding my delicate heart?”
+“You’re scaring her with that attitude. A young lady I’d only just met was afraid of me, and it hurt. How’re you going to make that up to me?”
 
 “Your delicate heart, my ass! What’re you jumping in front of her for anyway… Wait, don’t tell me you’re making a move on her behind—!”
 
@@ -1286,7 +1286,7 @@ Either way—
 
 “Which is why working so hard to block the hidden passages is boring me to tears!”
 
-“Nothing boring about buying insurance, Jamal. —Because if those bastards try anything against this city, the hidden tunnels are 100 percent where they’re coming through.”
+“Boring has nothing to do with it. Insurance, insurance. —That’s definitely where they’ll come from.”
 
 Todd’s sharp words, delivered with a careless smile, clawed at Subaru’s chest.
 
@@ -1296,7 +1296,7 @@ So he really had seen through the hidden-passage plan. Subaru inwardly congratul
 
 “————”
 
-Had Subaru let a micro-second of relief show on his face when Todd turned his back?
+Had Todd seen through that moment of relaxation?
 
 At that casual over-the-shoulder question, Subaru’s heart slammed against his ribs hard enough to make his vision swim.
 
@@ -1304,11 +1304,11 @@ He had asked his name. Why? How come? Questions raged through Subaru’s mind.
 
 Of course someone might ask a name. —Except Todd would not. He ought to have no interest. That was why Rem had distrusted him from the beginning. With their relationship so bad this time, Subaru had never exchanged names with him either. Should he introduce himself? Should he not? What should he do?
 
-“Come on, don’t be shy—tell us your name.”
+“Please, tell me.”
 
 At the repeated request, Subaru caught his breath.
 
-Summoning every ounce of stage nerve in his body, Subaru curved Natsumi’s painted lips into a shy, graceful smile and dipped her head:
+Realizing he could not put off the answer, Subaru smiled, doing everything he could to appear calm:
 
 “—My name is Natsumi Schwarz, good sirs.”
 
@@ -1318,11 +1318,11 @@ There was no other option he could think of. All he could do was pray, beseech, 
 
 Rubbing his chin with a thoughtful “Hmm,” Todd nodded once—and then turned toward Jamal with a grin:
 
-“Natsumi Schwarz, she says! Good thing I asked her name for you, huh, Jamal?”
+“There you are, Jamal. Good thing you got her name, huh?”
 
-“Shut up and walk already, nobody asked you to play wingman!”
+“Shut up! Get moving already!”
 
-“Right, right, moving! …Oh, mind if I tag along on the outer wall check too?”
+“Right, right. …Oh, mind if I come outside too?”
 
 “You really don’t trust anybody but yourself, do you… Do whatever the hell you want!”
 
@@ -1330,9 +1330,9 @@ At Jamal’s angry shout, his face red, Todd shrugged and followed.
 
 Neither of them looked back again as they vanished from Subaru’s sight. They rounded the corner and disappeared. Disappeared. They had.
 
-“…D-did I really just survive that…?”
+“…R-really…?”
 
-“H-hey, miss, are you okay?! Your face just went white even through your powder!”
+“H-hey, are you okay?! Your color looks terrible!”
 
 Watching to see whether they would return, Subaru exhaled. It must have been desperate enough for the one remaining sentry to worry about his color.
 
@@ -1342,7 +1342,7 @@ He only managed to put up a front for the sentry and return with him to the wait
 
 “That took quite a while, Miss Natsumi! …Wait, are you alright?! Your color looks dreadful!”
 
-“Already heard that line from the guard outside, thanks… For now, I just survived a category-five hurricane out in the hallway. Which still leaves our biggest problem unsolved…”
+“We’ve already done that exchange… For now, I’ve made it through the storm. But the problem is still there…”
 
 Back in the waiting room, seeing Flop’s concerned face finally gave Subaru room to notice his racing heart and disordered breathing.
 
@@ -1354,13 +1354,13 @@ He could not let his guard down until the very end, but for now the storm ought 
 
 Still, the great wall of his original problem remained.
 
-“Unless we find a way to send the signal to Mizelda-san’s force outside the walls before the banquet starts, even if we capture the General tonight—”
+“Unless we contact the outside, even if the plan succeeds…”
 
 “Ah, if it is the signal you are worried about, rest easy, Natsumi. While you were out, Kuna and I already sent the signal to my Sister and the others outside the city.”
 
 “…Bwuh?”
 
-Told casually by Taritta that the impossible problem he had been agonizing over was already solved, Subaru’s jaw dropped.
+Told casually that the problem he had been carrying was already solved, Subaru’s eyes went wide.
 
 Taritta looked apologetic at that reaction, while Kuna looked as though it had nothing to do with her. Subaru demanded an explanation with his eyes.
 
@@ -1370,38 +1370,38 @@ Taritta looked apologetic at that reaction, while Kuna looked as though it had n
 
 Whipping his head around toward the corner of the room, Subaru stared at Abel.
 
-Sitting with his raven wig and veil in place, Abel narrowed his dark eyes and gave a slow shake of his head:
+Noticing his gaze, Abel narrowed his eyes and slowly shook his head:
 
-“Rather than telling you in advance and watching you act unnaturally in front of the guards, using you as an unwitting decoy to split the sentries was far more reliable. Evidently, you fulfilled your role adequately out in the hall. You have my commendation.”
+“Rather than telling you and having you act unnaturally, I simply used you as an unwitting decoy. Fortunately, you seem to have fulfilled your role adequately. You have my commendation.”
 
-“Keep your commendation to yourself, you bastard! Do you have any idea who I just bumped into out in that hallway thanks to you using me as live bait?!”
+“Oh, be quiet! Do you have any idea how frightened I was… how frightened…?!”
 
-“C-calm yourself, Miss Natsumi! Look, if you scowl like that, you’ll crease your foundation!”
+“C-calm yourself, Miss Natsumi! Look, you’re ruining that cute face!”
 
-“Shut up, Flora!”
+“Shut the hell up, if you please!”
 
 Lunging toward Abel to grab him, Subaru was restrained from behind in a full nelson by Flop.
 
-Only the cold awareness that punching Abel in the face right now would ruin Bianca’s makeup minutes before showtime stopped Subaru from kicking free.
+He truly wanted to punch that arrogant, bewitching face. But the operation depended on it, so Subaru had no choice but to calm down.
 
 Using his own gorgeous face as a hostage to make himself unpunchable was evil on a whole new level.
 
 “Mark my words, the second this mission is over, I’m punching you…!”
 
-“That you have the leisure to plan what you will do after the mission concludes is an encouraging sign. See that you play your instrument with that same vigor on stage.”
+“That you have the leisure to plan what you will do afterward is encouraging. Then I trust you will play without a single error.”
 
-“Flora! Break out the instruments—we’re running through the setlist one more time before curtain call!”
+“Flora! We’re rehearsing until it’s time!”
 
-“R-right away, Miss Natsumi!”
+“R-right, right!”
 
-Grinding his teeth at Abel’s unshakable composure, Subaru snatched up his instrument.
+Grinding his teeth in open anger, Subaru thought Abel had taken having an answer for everything to its absolute limit.
 
 With the signal outside already sent, all that remained was to wait for the appointed time.
 
-All that remained was the main stage itself—
+He had better—yes, he had better—
 
-“—If your dance fails to hook him after all this, I’ll never let you live it down, Bianca.”
+“—If the plan fails after all this, you will be in for it.”
 
-Even as he muttered that parting threat, after watching crowds fall into a trance for three days straight, Subaru already knew in his bones how the performance was going to end.
+Even as he muttered what sounded like a sore loser’s complaint, the past few days had convinced Subaru it would remain no more than that.
 
-Because short of a Sin Archbishop, no mortal man with eyes in his head stood a prayer of resisting the proud, peerless dancing princess sitting across the room.
+Frustrating as it was, he felt that nobody could fail to be captivated by this arrogant dancing princess—unless, perhaps, they were a Sin Archbishop.

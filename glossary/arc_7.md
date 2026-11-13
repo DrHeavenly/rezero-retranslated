@@ -156,6 +156,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **狐人 → foxkin** — lowercase species noun. Retain the interrupted **Fox… / Kin?** echo when the source splits 狐 / 人 in ch. 56B.
 - Utakata's **シュー / プー → Shu / Pu** — clipped addresses for Schult / Priscilla in ch. 56B. Her **ズー → Zu** is the clipped address for Zikr in ch. 94 (Q094-P001); keep this mapping scoped to Utakata's address.
 - Madelline's self-reference **竜 → this dragon** — preserve the marked self-reference where the source uses it; the existing source-marked っちゃ → **…, mind** rule also applies.
+- Flop’s **姪御くん → niece-kun** for Louis at ch. 22 L373 — distinct from **姪っ子ちゃん → niece-chan**. Preserve the source suffix; capitalize only at the beginning of an utterance (Q022-P001 / Q022-VP001, 2026-11-13 rollout).
 - Flop's ch. 56B addresses **お姫くん / 執事くん / 赤毛さん / 毬頭くん → Princess-kun / butler-kun / Redhead-san / ball-head-kun** — retain each source honorific distinction.
 
 ## Shared imperial names: Japanese lookup aliases

@@ -1,0 +1,3044 @@
+{
+  "schema": 1,
+  "kind": "source-repairer-completion",
+  "worker": "q024_repairer",
+  "actual_worker_identity": "/root/q024_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "configuration_basis": "Assigned repair task; inherited configuration reported by coordinator",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "token_usage": null,
+    "runtime_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+    "sha256": "aac555ce7bb811391d51d54c6b93a9d7a4e876aadb8d8b1719756cde5944986e"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+    "sha256": "b58fd083123eee8ad56f7201b1bbb4d3b8ef9129b93ebd78734b1d2b1e9f0243"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+    "sha256": "cc1eb2947003ba7e7420b6a7c06e39ee022b3a35f0cd38d4a9c9a598b8499cab"
+  },
+  "frozen_inputs": {
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch024-repair/references.md",
+      "sha256": "e3d6d15ef5670b401aa9f41a92917cdaa63884dd00c360bde7aa3b3ef600eb75"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261113-arc07_ch024-repair/run.json",
+      "sha256": "aae498f9f41507a9241624f1ac0dc357ffccc1a09d206e666d993a436b8d0205"
+    },
+    "hashes_match_frozen_run": true
+  },
+  "coverage": {
+    "reading_order": "Read the complete English input first; only then compared the complete Japanese source paragraph by paragraph.",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          900
+        ],
+        [
+          901,
+          1189
+        ]
+      ],
+      "covered_lines": 1189,
+      "total_lines": 1189,
+      "body_paragraphs_read": 590,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+      "line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          900
+        ],
+        [
+          901,
+          1189
+        ]
+      ],
+      "covered_lines": 1189,
+      "total_lines": 1189,
+      "body_paragraphs_compared": 590,
+      "total_body_paragraphs": 590,
+      "complete": true
+    },
+    "paragraph_definition": "Every nonblank source block after the title, excluding scene dividers; includes dialogue and isolated wordless beats.",
+    "scene_dividers": {
+      "source_total": 4,
+      "compared_total": 4,
+      "output_total": 4,
+      "source_lines": [
+        183,
+        391,
+        549,
+        921
+      ],
+      "output_lines": [
+        183,
+        391,
+        549,
+        921
+      ]
+    },
+    "wordless_beats": {
+      "source_total": 15,
+      "compared_total": 15,
+      "output_total": 15,
+      "locations": [
+        {
+          "source_line": 5,
+          "output_line": 5,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 49,
+          "output_line": 49,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 135,
+          "output_line": 135,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 161,
+          "output_line": 161,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 165,
+          "output_line": 165,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 205,
+          "output_line": 205,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 313,
+          "output_line": 313,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 337,
+          "output_line": 337,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 517,
+          "output_line": 517,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 581,
+          "output_line": 581,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 593,
+          "output_line": 593,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 639,
+          "output_line": 639,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 917,
+          "output_line": 917,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 997,
+          "output_line": 997,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "source_line": 1013,
+          "output_line": 1013,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        }
+      ]
+    },
+    "output_lines": 1189,
+    "output_body_paragraphs": 590,
+    "changed_body_paragraphs": 99,
+    "verbatim_retained_body_paragraphs": 491,
+    "changed_passage_recheck": {
+      "line_ranges": [
+        [
+          23,
+          23
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          213,
+          213
+        ],
+        [
+          215,
+          215
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          267,
+          267
+        ],
+        [
+          281,
+          281
+        ],
+        [
+          285,
+          285
+        ],
+        [
+          293,
+          293
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          323,
+          323
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          379,
+          379
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          387,
+          387
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          435,
+          435
+        ],
+        [
+          437,
+          437
+        ],
+        [
+          449,
+          449
+        ],
+        [
+          479,
+          479
+        ],
+        [
+          491,
+          491
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          511,
+          511
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          577,
+          577
+        ],
+        [
+          579,
+          579
+        ],
+        [
+          583,
+          583
+        ],
+        [
+          591,
+          591
+        ],
+        [
+          603,
+          603
+        ],
+        [
+          605,
+          605
+        ],
+        [
+          607,
+          607
+        ],
+        [
+          611,
+          611
+        ],
+        [
+          635,
+          635
+        ],
+        [
+          637,
+          637
+        ],
+        [
+          649,
+          649
+        ],
+        [
+          709,
+          709
+        ],
+        [
+          729,
+          729
+        ],
+        [
+          789,
+          789
+        ],
+        [
+          791,
+          791
+        ],
+        [
+          797,
+          797
+        ],
+        [
+          807,
+          807
+        ],
+        [
+          817,
+          817
+        ],
+        [
+          833,
+          833
+        ],
+        [
+          859,
+          859
+        ],
+        [
+          861,
+          861
+        ],
+        [
+          869,
+          869
+        ],
+        [
+          907,
+          907
+        ],
+        [
+          919,
+          919
+        ],
+        [
+          933,
+          933
+        ],
+        [
+          935,
+          935
+        ],
+        [
+          1003,
+          1003
+        ],
+        [
+          1011,
+          1011
+        ],
+        [
+          1103,
+          1103
+        ],
+        [
+          1107,
+          1107
+        ],
+        [
+          1109,
+          1109
+        ],
+        [
+          1111,
+          1111
+        ],
+        [
+          1131,
+          1131
+        ],
+        [
+          1133,
+          1133
+        ],
+        [
+          1145,
+          1145
+        ]
+      ],
+      "covered_changed_paragraphs": 99,
+      "total_changed_paragraphs": 99,
+      "complete": true,
+      "method": "Displayed every changed Japanese paragraph beside the candidate English; rechecked later byte edits in source context. Normalization made no byte changes."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q024-R001",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 23,
+        "line_end": 23,
+        "body_paragraph": 11,
+        "text": "好奇と好色の目を浴びながら検査をパスし、スバルたちは宴の間へ案内される。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 23,
+        "line_end": 23
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 23,
+        "line_end": 23
+      },
+      "before": "Passing the inspection under a barrage of curious and appreciative stares from the guards, the five of them were ushered toward the grand banquet hall.",
+      "after": "Passing the inspection under the guards’ curious and lecherous stares, the five of them were ushered toward the banquet hall.",
+      "reason": "Restore lecherous rather than merely appreciative scrutiny.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R002",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 35,
+        "line_end": 35,
+        "body_paragraph": 17,
+        "text": "極度の緊張が、彼女の全身を強く強く支配している。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 35,
+        "line_end": 35
+      },
+      "before": "Crushing, overwhelming stage fright—and battle tension—had seized her entire body in a vise.",
+      "after": "Extreme tension had seized her entire body in a vise.",
+      "reason": "Remove the added distinction between stage fright and battle tension; raw specifies extreme tension.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R003",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 37,
+        "line_end": 37,
+        "body_paragraph": 18,
+        "text": "住み慣れた集落を離れ、族長たる姉をも頼れない状況、ほとんど丸腰の状態で敵陣の真っ只中へ乗り込むという作戦も、彼女に強いストレスを強いたのかもしれない。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 37,
+        "line_end": 37
+      },
+      "before": "Separated from her familiar jungle home, unable to lean on her older sister the chieftain, and marching virtually unarmed into the heart of an enemy stronghold—the cumulative stress might have pushed the shy warrior to the brink of freezing up.",
+      "after": "Separated from her familiar village, unable to lean on her older sister the chieftain, and marching virtually unarmed into the heart of an enemy stronghold—the cumulative stress might have been weighing heavily on her.",
+      "reason": "Restore village/settlement and remove the unsupported personality label.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R004",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 61,
+        "line_end": 61,
+        "body_paragraph": 30,
+        "text": "持つものは、持たざるものの懸命な努力を一瞬で抜き去る。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 61,
+        "line_end": 61
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 61,
+        "line_end": 61
+      },
+      "before": "Those who possess innate majesty eclipse the frantic efforts of the have-nots in a single breath.",
+      "after": "Those who have eclipse the frantic efforts of those who have not in a single breath.",
+      "reason": "Keep the broad have/have-not contrast rather than narrowing the gift to innate majesty.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R005",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 65,
+        "line_end": 65,
+        "body_paragraph": 32,
+        "text": "「もう、腹も立ちませんけれど」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 65,
+        "line_end": 65
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 65,
+        "line_end": 65
+      },
+      "before": "“At this point, I don’t even have the energy to get mad about it.”",
+      "after": "“At this point, I do not even get angry anymore.”",
+      "reason": "Lack of anger is not lack of energy to become angry; retain the polite persona.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R006",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 75,
+        "line_end": 75,
+        "body_paragraph": 37,
+        "text": "宴の準備が為された大広間、スバルたちを迎えたのは三十人近い屈強な男たち。今日の宴席には一般兵は立ち入れないとの話だったから、この場にいるのはいわゆる将校や士官といった立場のものたちなのだろう。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 75,
+        "line_end": 75
+      },
+      "before": "Inside the grand banquet hall on the top floor of city hall, waiting to receive Subaru’s troupe were nearly thirty battle-hardened men. Since rank-and-file soldiers were barred from tonight’s gathering, the men seated around the long tables were presumably officers of one sort or another.",
+      "after": "Inside the grand banquet hall, waiting to receive Subaru’s troupe were nearly thirty battle-hardened men. Since rank-and-file soldiers were barred from tonight’s gathering, the men seated there were presumably officers of one sort or another.",
+      "reason": "Remove the unsupported top-floor specification from this paragraph.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R007",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 77,
+        "line_end": 77,
+        "body_paragraph": 38,
+        "text": "そんな『将』たちが揃う中、声をかけてきたのは一番奥の椅子に座った男だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 77,
+        "line_end": 77
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 77,
+        "line_end": 77
+      },
+      "before": "And calling out to them from the seat of honor at the far head of the room was the commander presiding over them all.",
+      "after": "And calling out to them from the chair at the far end, amid that gathering of Generals, was one man.",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R008",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 87,
+        "line_end": 87,
+        "body_paragraph": 43,
+        "text": "帝国の二将の地位を与る人物だけに、どのような屈強な武人なのかと思っていたのだが、その姿はスバルの想像を一枚も二枚も裏切るものだった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 87,
+        "line_end": 87
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 87,
+        "line_end": 87
+      },
+      "before": "Given that he held the exalted rank of Second General in the martial Vollachian Empire, Subaru had pictured a towering, scar-faced mountain of muscle—only for the man in the chair to betray those expectations twice over.",
+      "after": "Given that he held the rank of Second General in the Empire, Subaru had wondered what sort of formidable warrior he would be—only for the man to betray those expectations twice over.",
+      "reason": "Remove invented scar and muscle details from Subaru’s expectation.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R009",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 95,
+        "line_end": 95,
+        "body_paragraph": 47,
+        "text": "言葉にするなら、アフロと表現するのが一番適切だろう髪型、それが小柄な男の頭の上にあるだけで、何となくマスコット的な愛嬌を発しているように思える。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 95,
+        "line_end": 95
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 95,
+        "line_end": 95
+      },
+      "before": "Put into a single word, it was a massive, spherical afro—and sitting atop such a compact, round-featured man, it gave him an almost mascot-like, approachable charm.",
+      "after": "Put into a single word, it was an afro—and sitting atop such a small man, it gave him an almost mascot-like, approachable charm.",
+      "reason": "Remove invented round facial features.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R010",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 101,
+        "line_end": 101,
+        "body_paragraph": 50,
+        "text": "「――はい。お招きに与り、至極光栄に思っておりますわ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 101,
+        "line_end": 101
+      },
+      "before": "“—Yes, Your Excellency. We count it the highest honor to have been summoned before your august presence tonight.”",
+      "after": "“—Yes. We count it the highest honor to have been invited.”",
+      "reason": "Remove added Excellency address and august-presence claim.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R011",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 105,
+        "line_end": 105,
+        "body_paragraph": 52,
+        "text": "それにフロップやタリッタ、クーナは続いたが、最後尾に立ったアベルは続かない。一瞬、ズィクルの眼差しが細められ、『将』の中にも不穏な空気が広がる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 105,
+        "line_end": 105
+      },
+      "before": "Beside her, Flora, Taritta, and Kuna dropped to a knee in unison—whereas Abel, standing at the center rear of the formation, remained standing upright. In an instant, Zikr’s eyes narrowed by a fraction, and a ripple of bristling hostility ran through the seated officers.",
+      "after": "Beside her, Flop, Taritta, and Kuna dropped to a knee in unison—whereas Abel, standing at the rear of the formation, remained standing upright. In an instant, Zikr’s eyes narrowed by a fraction, and a ripple of bristling hostility ran through the Generals.",
+      "reason": "Restore Flop, rear position, and the explicit General rank term.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R012",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 107,
+        "line_end": 107,
+        "body_paragraph": 53,
+        "text": "案の定、足下に酒杯を置いた兵の一人が立ち上がり、アベルを睨む。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 107,
+        "line_end": 107
+      },
+      "before": "Right on cue, one of the officers nearest the front set his goblet down with a clatter and rose halfway to his feet, glaring at Abel:",
+      "after": "Right on cue, one of the soldiers set his goblet at his feet and stood, glaring at Abel:",
+      "reason": "Restore goblet at his feet and standing up, without invented table-clatter or partial rise.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R013",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 109,
+        "line_end": 109,
+        "body_paragraph": 54,
+        "text": "「何故、跪かない？　二将の前だとわかって……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 109,
+        "line_end": 109
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 109,
+        "line_end": 109
+      },
+      "before": "“You there—why do you not kneel?! Knowing you stand before a Second General of the Empire—”",
+      "after": "“Why do you not kneel? You know you stand before a Second General…”",
+      "reason": "Preserve the interrupted question rather than completing and amplifying it.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R014",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 121,
+        "line_end": 121,
+        "body_paragraph": 60,
+        "text": "「……寛大さに感謝を。ですが、ご安心くださいまし」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 121,
+        "line_end": 121
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 121,
+        "line_end": 121
+      },
+      "before": "“…We thank Your Excellency from the bottom of our hearts for your magnanimity. And pray rest assured—it shall.”",
+      "after": "“…We thank you for your magnanimity. But pray rest assured.”",
+      "reason": "Remove added Excellency address and the completed assurance absent from the trailing source line.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R015",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 131,
+        "line_end": 131,
+        "body_paragraph": 65,
+        "text": "大仰すぎるぐらい大仰な前口上、それがハッタリではないことを証明するように、ゆっくりとアベルの顔を隠したヴェールが持ち上がる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 131,
+        "line_end": 131
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 131,
+        "line_end": 131
+      },
+      "before": "And to prove that not a single syllable of that florid build-up was empty bluster, the sheer silk veil concealing Bianca’s face was slowly drawn aside.",
+      "after": "And to prove that not a single syllable of that florid build-up was empty bluster, the veil concealing Abel’s face was slowly drawn aside.",
+      "reason": "Preserve source naming and remove added costume-material detail.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R016",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 133,
+        "line_end": 133,
+        "body_paragraph": 66,
+        "text": "やがて露わになる舞姫の顔《かんばせ》を目の当たりにして、それまで噂の舞姫の高慢さに呆れていた一同が、一斉に息を呑むのがわかった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 133,
+        "line_end": 133
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 133,
+        "line_end": 133
+      },
+      "before": "The instant those chiseled, alabaster features and piercing dark eyes were laid bare to the chandeliers of the banquet hall, every single officer who had been scowling at the dancer’s insolence three seconds ago sucked in his breath at once.",
+      "after": "The instant the dancing princess’s face was laid bare, everyone who had been exasperated by her arrogance sucked in his breath at once.",
+      "reason": "Remove invented facial descriptors, chandeliers and three-second interval.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R017",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 141,
+        "line_end": 141,
+        "body_paragraph": 70,
+        "text": "文字通り、呼吸を忘れ、声をなくしたような状態だった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 141,
+        "line_end": 141
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 141,
+        "line_end": 141
+      },
+      "before": "Literally forgetting how to breathe, the general sat frozen like a man struck by lightning.",
+      "after": "Literally forgetting how to breathe, the general seemed to have lost his voice as well.",
+      "reason": "Restore loss of voice as well as breath; remove invented lightning simile.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R018",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 147,
+        "line_end": 147,
+        "body_paragraph": 73,
+        "text": "それを受け、ズィクルが首を縦に振れば、スバルはフロップと視線を交わす。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 147,
+        "line_end": 147
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 147,
+        "line_end": 147
+      },
+      "before": "When a dazed Zikr gave a slow, mechanical nod of his afro-crowned head, Subaru and Flop locked eyes across the stage.",
+      "after": "When Zikr nodded, Subaru and Flop locked eyes.",
+      "reason": "Remove added mechanical/dazed manner of the nod.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R019",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 163,
+        "line_end": 163,
+        "body_paragraph": 81,
+        "text": "舞の流麗さを余所に、その美貌で他者を魅了する舞姫とあっては、異世界の歌と舞なんて飛び道具も必要なかったのかもしれないが。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 163,
+        "line_end": 163
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 163,
+        "line_end": 163
+      },
+      "before": "Though with a dancing princess whose sheer visual magnetism stole the soul out of every man in the room regardless of the grace of her dance, the choreography was practically gilding the lily.",
+      "after": "Though with a dancing princess whose beauty captivated others regardless of the grace of her dance, perhaps even the surprise of otherworldly song and dance had been unnecessary.",
+      "reason": "Restore uncertainty about whether the otherworldly performance was needed.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R020",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 171,
+        "line_end": 171,
+        "body_paragraph": 85,
+        "text": "舞姫の踊りに目を奪われ、喉を焼かれ、魂が渇いたように酒を求める。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 171,
+        "line_end": 171
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 171,
+        "line_end": 171
+      },
+      "before": "With their eyes riveted to Bianca’s spinning figure and their throats burning, the officers sought liquor as though their very souls were parched.",
+      "after": "With their eyes riveted to the dancing princess’s figure and their throats burning, the officers sought liquor as though their very souls were parched.",
+      "reason": "Preserve the source’s dancing-princess designation rather than substituting Bianca.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R021",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 181,
+        "line_end": 181,
+        "body_paragraph": 90,
+        "text": "故に、抜き放たれた剣の先端を首に向けられ、舞姫の口から疑いようのない男の声が聞こえても、『女好き』ズィクル・オスマンは陶酔から抜けられない目をしていた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 181,
+        "line_end": 181
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 181,
+        "line_end": 181
+      },
+      "before": "Which was why, even after the bare blade he had just handed over was drawn in a blinding flash and pressed cold against his carotid artery—and even after an unmistakably masculine baritone rang out from the painted lips of the dancing princess—Zikr Osman the *Woman-Lover* still stared up at her with eyes half-drowned in enchantment.",
+      "after": "Which was why, even after the drawn sword’s point was directed at his neck—and even after an unmistakably masculine voice rang out from the dancing princess’s lips—Zikr Osman the *Woman-Lover* still stared with eyes drowned in enchantment.",
+      "reason": "Restore a sword point directed at the neck rather than steel already pressed to an artery; remove invented baritone.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R022",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 185,
+        "line_end": 185,
+        "body_paragraph": 91,
+        "text": "――やった、とスバルは内心で勝利の確信に声を上げていた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 185,
+        "line_end": 185
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 185,
+        "line_end": 185
+      },
+      "before": "*—Bullseye!* Subaru shouted in silent triumph inside her chest.",
+      "after": "*—We did it!* Subaru shouted inwardly, certain of victory.",
+      "reason": "Restore the simple triumph cry rather than a different idiom.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R023",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 187,
+        "line_end": 187,
+        "body_paragraph": 92,
+        "text": "アベルの手にした剣は、ズィクルの喉笛を容易く貫ける位置にある。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 187,
+        "line_end": 187
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 187,
+        "line_end": 187
+      },
+      "before": "The point of the sword in Abel’s steady hand rested a fraction of an inch from Zikr’s jugular.",
+      "after": "The sword in Abel’s hand was positioned to pierce Zikr’s throat with ease.",
+      "reason": "Remove invented distance and restore the ability to pierce the throat.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R024",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 189,
+        "line_end": 189,
+        "body_paragraph": 93,
+        "text": "のけ反り、その首を晒したズィクルに反撃の目はない。間違いなく、敵の指揮官を押さえることに成功したと、そう言える。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 189,
+        "line_end": 189
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 189,
+        "line_end": 189
+      },
+      "before": "Pinned back against his chair with bare steel at his throat, Zikr had zero room to duck or counterattack. In a single bloodless stroke, they had captured the supreme commander of the Guaral garrison alive.",
+      "after": "Leaning back with his throat exposed, Zikr had no opening to counterattack. There was no doubt they had succeeded in securing the enemy commander.",
+      "reason": "Remove invented pinned chair posture and restore the source’s assessment of capturing the commander.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R025",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 213,
+        "line_end": 213,
+        "body_paragraph": 105,
+        "text": "迷い、疑念、その類の光だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 213,
+        "line_end": 213
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 213,
+        "line_end": 213
+      },
+      "before": "It was a look of uncertainty, of doubt.",
+      "after": "Uncertainty, doubt—that was the light in his eyes.",
+      "reason": "Keep the short doubt beat and the image of a light in his eyes.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R026",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 215,
+        "line_end": 215,
+        "body_paragraph": 106,
+        "text": "「踊り子、お前……いや、あなたは……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 215,
+        "line_end": 215
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 215,
+        "line_end": 215
+      },
+      "before": "“Dancer, you… no, could it be that you are…”",
+      "after": "“Dancer, you… no, might you be…”",
+      "reason": "Carry the shift to more deferential address through a modal question without supplying a title or identity.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R027",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 217,
+        "line_end": 217,
+        "body_paragraph": 107,
+        "text": "畏れ多いものを目にしたように、ズィクルの瞳に迷いが顕在化する。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 217,
+        "line_end": 217
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 217,
+        "line_end": 217
+      },
+      "before": "As if beholding an existence he could scarcely believe stood before him, Zikr’s lips trembled around the words—",
+      "after": "As if beholding someone he could scarcely dare address, Zikr’s uncertainty became plain in his eyes.",
+      "reason": "Restore the eyes/visible uncertainty and awed reaction rather than invented trembling lips.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R028",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 221,
+        "line_end": 221,
+        "body_paragraph": 109,
+        "text": "「――っ！　おのれ、賊めらが！　勝手なことを……！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 221,
+        "line_end": 221
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 221,
+        "line_end": 221
+      },
+      "before": "“—Hk! You treacherous curs! Unhand the General at once—!”",
+      "after": "“—Hk! You treacherous curs! How dare you…!”",
+      "reason": "Preserve the unfinished protest rather than inventing an order to release Zikr.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R029",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 223,
+        "line_end": 223,
+        "body_paragraph": 110,
+        "text": "呆けた『将』の中、我に返ったものがとっさにアベルへ飛びかかろうとする。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 223,
+        "line_end": 223
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 223,
+        "line_end": 223
+      },
+      "before": "Snapping out of their drunken stupor at the sight of steel at their commander’s throat, three senior officers nearest the dais lunged forward to tackle Abel from behind.",
+      "after": "Some of the stunned Generals came to their senses and tried to spring at Abel.",
+      "reason": "Remove invented count, location and tackle action; carry 『将』.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R030",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 225,
+        "line_end": 225,
+        "body_paragraph": 111,
+        "text": "だが、彼らがアベルの背に手を伸ばすよりも、その腕や足が投げられたナイフに貫通される方が早い。――刃を投じたのは、身をひねったクーナだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 225,
+        "line_end": 225
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 225,
+        "line_end": 225
+      },
+      "before": "Faster than their hands could reach Abel’s back, however, silver flashes streaked across the room and buried themselves deep into the lunging officers’ forearms and thighs—throwing knives whipped from the side of the stage by a twisting Kuna.",
+      "after": "Faster than their hands could reach Abel’s back, however, thrown knives pierced their arms and legs—the blades whipped out by a twisting Kuna.",
+      "reason": "Remove unsupported precise wound sites and depth while retaining the thrown-knife interception.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R031",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 227,
+        "line_end": 227,
+        "body_paragraph": 112,
+        "text": "「悪いんだガ、族長からアベルの顔は守れって言われてんダ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 227,
+        "line_end": 227
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 227,
+        "line_end": 227
+      },
+      "before": "“…Sorry ’bout that, boys, but the Chieftain gave us strict orders not to let anyone put a scratch on Abel’s pretty face.”",
+      "after": "“…Sorry ’bout that, but the Chieftain told us to protect Abel’s face.”",
+      "reason": "Remove invented strictness, pretty-face qualification and boys address.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R032",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 229,
+        "line_end": 229,
+        "body_paragraph": 113,
+        "text": "タンバリン似の楽器を手に参戦した彼女は、アベルの舞の最中に食事からナイフだけをこっそりとかき集めていた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 229,
+        "line_end": 229
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 229,
+        "line_end": 229
+      },
+      "before": "While rattling her tambourine during the dance, Kuna had unobtrusively palmed half a dozen steak knives off the banquet tables along the edge of the floor.",
+      "after": "While holding her tambourine-like instrument, Kuna had unobtrusively collected the dining knives during Abel’s dance.",
+      "reason": "Restore tambourine-like instrument rather than identifying it as a tambourine; remove invented knife count and type.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R033",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 231,
+        "line_end": 231,
+        "body_paragraph": 114,
+        "text": "そして、刃に手足を射抜かれ、倒れる兵の姿に『将』たちが二の足を踏む。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 231,
+        "line_end": 231
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 231,
+        "line_end": 231
+      },
+      "before": "As the officers crashed to the carpet clutching their skewered limbs, the rest of the room hesitated.",
+      "after": "As the soldiers crashed down with their limbs pierced, the Generals hesitated.",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R034",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 267,
+        "line_end": 267,
+        "body_paragraph": 132,
+        "text": "凄まじい衝撃に射抜かれ、苦鳴を上げた男がひっくり返る。しかし、その手に握られた大剣は勢いを殺せず、回転しながらアベルの背へ向かった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 267,
+        "line_end": 267
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 267,
+        "line_end": 267
+      },
+      "before": "Spun halfway around by the bone-crushing impact of the shot, the bearded giant crashed heavily onto his side—yet the heavy broadsword flying from his numbed fingers kept hurtling forward on pure momentum, spinning end over end straight toward the back of Abel’s head.",
+      "after": "Struck by the tremendous impact, the man cried out and toppled over—yet the heavy sword in his hand kept hurtling forward on pure momentum, spinning toward Abel’s back.",
+      "reason": "Remove invented bone injury and numbness; retain the fall and sword momentum.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R035",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 281,
+        "line_end": 281,
+        "body_paragraph": 139,
+        "text": "舞姫の長い髪は一転、そこには本来の己の黒髪だけを頂いたアベルの姿がある。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 281,
+        "line_end": 281
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 281,
+        "line_end": 281
+      },
+      "before": "Gone were the waist-length tresses of the dancing princess—leaving the man standing in dancer’s silks with his own short, glossy black hair and uncovered face exposed to every eye in the hall.",
+      "after": "Gone were the dancing princess’s long tresses—leaving Abel standing there with only his own black hair.",
+      "reason": "Remove unsupported hair length and gloss details, retaining the contrast with the wig.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R036",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 285,
+        "line_end": 285,
+        "body_paragraph": 141,
+        "text": "「二将！　此奴らを今すぐに……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 285,
+        "line_end": 285
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 285,
+        "line_end": 285
+      },
+      "before": "“Second General! Cut these rebels down at once—!”",
+      "after": "“Second General! These wretches must be dealt with at once…”",
+      "reason": "Preserve the unfinished appeal rather than completing a kill order.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R037",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 293,
+        "line_end": 293,
+        "body_paragraph": 145,
+        "text": "しかし、ズィクルはそれを部下にさせない。自身も押さえられ、部下の『将』たちも身動きを封じられた今、大勢は決したと理解している。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 293,
+        "line_end": 293
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 293,
+        "line_end": 293
+      },
+      "before": "Zikr, however, forbade his men to do so. With his own person captured and his officers also pinned down, he understood that the outcome was settled.",
+      "after": "Zikr, however, forbade his men to do so. With his own person captured and his Generals also pinned down, he understood that the outcome was settled.",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R038",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 305,
+        "line_end": 305,
+        "body_paragraph": 151,
+        "text": "それはこちらの姦計にかかり、自分の身柄を押さえられたとき以上の屈辱、それを味わった人間の顔だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 305,
+        "line_end": 305
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 305,
+        "line_end": 305
+      },
+      "before": "Clearly, being called *that* stung the man ten times deeper than having a sword pressed to his throat.",
+      "after": "His face showed a humiliation greater even than when he had fallen into their trap and been taken captive.",
+      "reason": "Remove the invented tenfold measure and restore humiliation comparison.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R039",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 323,
+        "line_end": 323,
+        "body_paragraph": 160,
+        "text": "「巧みで堅実な用兵により、目立った戦果は少ないが、味方の被害も少ない策略家。指揮官として優秀だが、積極性に欠ける。故に『臆病者』」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 323,
+        "line_end": 323
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 323,
+        "line_end": 323
+      },
+      "before": "“A commander whose methodical, textbook troop handling yields few flashy triumphs, yet consistently brings his men home with minimal losses. Capable at the helm, yet lacking in initiative—and therefore mocked by hotheads as a *Coward*.”",
+      "after": "“A tactician whose skillful, steady troop handling yields few flashy triumphs, yet keeps his own losses low. An excellent commander, yet lacking in initiative. Hence, a *Coward*.”",
+      "reason": "Restore skilled, steady tactics rather than textbook methods, and remove invented hotheads.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R040",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 357,
+        "line_end": 357,
+        "body_paragraph": 177,
+        "text": "「――武装を、解除いたします。部下にも、厳命を」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 357,
+        "line_end": 357
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 357,
+        "line_end": 357
+      },
+      "before": "“—We shall… lay down our arms at once. I shall issue strict orders to the entire garrison to surrender without resistance.”",
+      "after": "“—We shall… lay down our arms. I shall give my men strict orders to do the same.”",
+      "reason": "Restore disarmament order rather than adding garrison-wide unconditional surrender wording.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R041",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 363,
+        "line_end": 363,
+        "body_paragraph": 180,
+        "text": "その格好は踊り子のそれにも拘らず、威厳に溢れた首肯に誰も逆らえない。指揮官であるズィクルの降伏に、帝国兵たちも次々と武器を取り落とした。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 363,
+        "line_end": 363
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 363,
+        "line_end": 363
+      },
+      "before": "Even with Abel still dressed in Bianca’s silks, such absolute imperial majesty radiated from that nod that not a single officer in the room dared utter a peep of protest as they unbuckled their sword belts and let their weapons clatter to the floor.",
+      "after": "Even with Abel still dressed as a dancer, such majesty radiated from that nod that no one could defy it. Following their commander Zikr’s surrender, the imperial soldiers dropped their weapons one after another.",
+      "reason": "Remove invented unbuckling and preserve actual dropping of weapons.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R042",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 377,
+        "line_end": 377,
+        "body_paragraph": 187,
+        "text": "敵を投げナイフで牽制したクーナと、巨漢を射抜いたタリッタ。その巨漢を殺させず、『無血開城』の成立を死守したフロップと、武装解除をさせたアベル。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 377,
+        "line_end": 377
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 377,
+        "line_end": 377
+      },
+      "before": "Kuna had pinned the lunging officers with throwing knives; Taritta had shot the charging giant off his feet; Flop had shouted to keep the shot non-lethal and preserve their bloodless surrender; and Abel had captured Zikr and talked him into surrendering the entire city.",
+      "after": "Kuna had held the enemy back with throwing knives; Taritta had shot the giant; Flop had prevented the giant’s death and safeguarded their *bloodless surrender*; and Abel had made the enemy disarm.",
+      "reason": "Restore Abel’s actual disarmament contribution without adding an entire-city surrender at this point.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R043",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 379,
+        "line_end": 379,
+        "body_paragraph": 188,
+        "text": "確かに、巨漢が跳ねたときに尻餅をついたスバルだけ、何もしていなかった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 379,
+        "line_end": 379
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 379,
+        "line_end": 379
+      },
+      "before": "Meanwhile, Subaru had indeed fallen flat on her backside when the giant charged and watched the whole five-second skirmish from the floor.",
+      "after": "Meanwhile, Subaru had indeed fallen flat on her backside when the giant leaped and had done nothing.",
+      "reason": "Remove invented five-second duration.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R044",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 383,
+        "line_end": 383,
+        "body_paragraph": 190,
+        "text": "「わ、わかりましたわよ！　ええ、ええ、ごめんあそばせ！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 383,
+        "line_end": 383
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 383,
+        "line_end": 383
+      },
+      "before": "“I-I’m going, I’m going! Honestly, slave driver!”",
+      "after": "“I-I understand! Yes, yes, do excuse me!”",
+      "reason": "Restore the feminine polite exasperation and remove the invented slave-driver insult.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R045",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 385,
+        "line_end": 385,
+        "body_paragraph": 191,
+        "text": "言いながら、スバルはバルコニーへ向かい、そこから身軽に屋上へ這い上がる。都市庁舎の屋上、夜のグァラルを見渡すことができて、何とも壮観だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 385,
+        "line_end": 385
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 385,
+        "line_end": 385
+      },
+      "before": "Hiking up her dancer’s skirts, Subaru dashed out onto the third-floor balcony, scrambled nimbly up the exterior stonework onto the flat roof of city hall, and looked out across the night skyline of Guaral.",
+      "after": "With that, Subaru headed for the balcony and scrambled nimbly up onto the roof. From the roof of city hall, the nighttime view over Guaral was magnificent.",
+      "reason": "Remove invented third-floor number, skirts and stonework; restore the splendid view.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R046",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 387,
+        "line_end": 387,
+        "body_paragraph": 192,
+        "text": "そして、冷たい風を浴びながら、スバルは壁の松明を回収し、都市庁舎の屋上に掲げられていた帝国の旗――剣狼の旗に火を付け、燃え上がらせる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 387,
+        "line_end": 387
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 387,
+        "line_end": 387
+      },
+      "before": "Snatching a burning torch from a rooftop sconce against the cold night wind, Subaru touched the flame directly to the massive imperial banner—the standard of the Sword Wolf—flying from the central flagpole atop city hall.",
+      "after": "Bracing against the cold wind, Subaru took a torch from the wall and set fire to the imperial banner—the Sword Wolf flag—flying above city hall.",
+      "reason": "Remove invented central flagpole and banner size.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R047",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 393,
+        "line_end": 393,
+        "body_paragraph": 194,
+        "text": "最初にその異変に気付いたのは、都市庁舎を気にしていたジャマルだった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 393,
+        "line_end": 393
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 393,
+        "line_end": 393
+      },
+      "before": "The first of the two men on patrol in the lower city to spot the anomaly was Jamal, whose thoughts had been wandering back toward the performers at city hall all evening.",
+      "after": "The first to spot the anomaly was Jamal, whose attention had been wandering back toward city hall.",
+      "reason": "Remove invented lower-city patrol location and all-evening duration.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R048",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 395,
+        "line_end": 395,
+        "body_paragraph": 195,
+        "text": "ちらちらと、建物の中に残してきた相手を気にする素振りを見せていたジャマル。そのわかりやすい態度に辟易としながら、トッドは市内の見回りを続けていた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 395,
+        "line_end": 395
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 395,
+        "line_end": 395
+      },
+      "before": "Rolling his eyes at how transparently Jamal kept glancing back toward headquarters, Todd had been methodically inspecting the residential alleys along the inner wall.",
+      "after": "Jamal kept glancing back, plainly preoccupied with the person they had left inside. Exasperated by that transparent behavior, Todd continued his patrol through the city.",
+      "reason": "Restore Jamal’s preoccupation with the person left inside and general city patrol, without inventing an inner-wall route.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R049",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 399,
+        "line_end": 399,
+        "body_paragraph": 197,
+        "text": "「手を引く、ってことはありえない。となると、必ず都市を落としにくる。抜け道を使って、一気に都市庁舎を占拠するか、街に火を放つ……ん～、他の手段もあるか？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 399,
+        "line_end": 399
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 399,
+        "line_end": 399
+      },
+      "before": "“Zero chance a guy like that just packs up and walks away after what happened at the gate. Which means he’s 100 percent coming back to take a swing at this city—either sneaking a strike team through a tunnel to hit city hall, or setting fire to the districts to sow chaos… Or is there some other angle I’m missing?”",
+      "after": "“No way he’s pulling out. Which means he’s definitely coming to take this city—either through a tunnel to seize city hall in one go, or by setting fire to the city… Hmm, are there other possibilities?”",
+      "reason": "Remove added gate-event explanation, percentage, strike team and unconfirmed sown-chaos motive.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R050",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 407,
+        "line_end": 407,
+        "body_paragraph": 201,
+        "text": "一見、それが不得意そうに見えるのに得意だから、恐ろしい。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 407,
+        "line_end": 407
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 407,
+        "line_end": 407
+      },
+      "before": "What made that bastard so terrifying was how harmless and panicky he looked on the surface right up until the second his trap snapped shut on your neck.",
+      "after": "What made him terrifying was that he was good at it despite looking as though he would be poor at it.",
+      "reason": "Restore the discrepancy between apparent inability and actual skill without inventing a trap closing on the neck.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R051",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 413,
+        "line_end": 413,
+        "body_paragraph": 204,
+        "text": "「どいつもこいつも、粗忽で大雑把な奴ばっかりだからなぁ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 413,
+        "line_end": 413
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 413,
+        "line_end": 413
+      },
+      "before": "“Because leave it to the rest of these slobs, and they’ll miss half the holes in the wall…”",
+      "after": "“Every last one of them’s careless and sloppy…”",
+      "reason": "Restore the complaint about carelessness without inventing a quantified failure to plug holes.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R052",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 419,
+        "line_end": 419,
+        "body_paragraph": 207,
+        "text": "どうしてみんな、自分が馬鹿であることを疑わずに生きられるのかがわからない。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 419,
+        "line_end": 419
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 419,
+        "line_end": 419
+      },
+      "before": "He could not understand how everyone could live without ever questioning their own stupidity.",
+      "after": "He could not understand how everyone could go through life without ever wondering whether they were idiots.",
+      "reason": "Clarify that Todd expects others to suspect their own foolishness, rather than question whether their foolishness is real.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R053",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 425,
+        "line_end": 425,
+        "body_paragraph": 210,
+        "text": "そんなことを考えながら、次の民家へ乗り込もうとしていたトッドは、不意に背後でジャマルの上げた間抜けな声に足を止めた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 425,
+        "line_end": 425
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 425,
+        "line_end": 425
+      },
+      "before": "Just as Todd stepped toward the cellar door of the next house on their list, Jamal let out a dopey grunt behind him and stopped dead in the middle of the street.",
+      "after": "Just as Todd was about to enter the next house, Jamal’s dopey grunt behind him brought him to a halt.",
+      "reason": "Restore Todd, rather than Jamal, as the one stopped by Jamal’s voice; remove invented cellar door.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R054",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 429,
+        "line_end": 429,
+        "body_paragraph": 212,
+        "text": "何事かと、トッドは眉を顰めた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 429,
+        "line_end": 429
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 429,
+        "line_end": 429
+      },
+      "before": "Knitting his brows, Todd stepped back out into the lane beside him.",
+      "after": "Wondering what was happening, Todd knitted his brows.",
+      "reason": "Remove invented stepping out into the lane.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R055",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 435,
+        "line_end": 435,
+        "body_paragraph": 215,
+        "text": "あった、と言おうとして、ジャマルに並んだトッドも同じ方を見る。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 435,
+        "line_end": 435
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 435,
+        "line_end": 435
+      },
+      "before": "Lifting his gaze toward the towering silhouette of city hall rising above the central plaza, Todd’s voice died in his throat.",
+      "after": "About to finish the question, Todd stepped alongside Jamal and looked in the same direction.",
+      "reason": "Remove invented tower/plaza geography and retain Todd joining Jamal and looking.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R056",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 437,
+        "line_end": 437,
+        "body_paragraph": 216,
+        "text": "都市庁舎では今頃、招いた踊り子たちに余興をさせて、『将』の慰労を兼ねた酒宴が開かれているはずだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 437,
+        "line_end": 437
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 437,
+        "line_end": 437
+      },
+      "before": "Up on the top floor of city hall tonight, Second General Zikr and the senior staff officers were supposed to be enjoying a private banquet with that troupe of traveling dancers.",
+      "after": "At city hall, the invited dancers were supposed to be entertaining a banquet held to give the Generals a chance to unwind.",
+      "reason": "Remove top-floor invention and carry 『将』 as Generals.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R057",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 449,
+        "line_end": 449,
+        "body_paragraph": 222,
+        "text": "そして、その燃える旗のすぐ傍らには、都市庁舎内で見かけた女の姿がある。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 449,
+        "line_end": 449
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 449,
+        "line_end": 449
+      },
+      "before": "And standing right beside the blazing banner at the edge of the rooftop parapet, illuminated clearly by the leaping flames, was the silhouette of a woman Todd had spoken to face-to-face less than two hours ago.",
+      "after": "And standing right beside the blazing banner was the woman Todd had seen inside city hall.",
+      "reason": "Remove invented two-hour interval and parapet position.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R058",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 479,
+        "line_end": 479,
+        "body_paragraph": 237,
+        "text": "「ありえないと、思ってた。正面から、潜り抜けようとするなんて」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 479,
+        "line_end": 479
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 479,
+        "line_end": 479
+      },
+      "before": "“I wrote the front gate off completely… Never dreamed anyone would have the nerve to walk straight through the main checkpoint in broad daylight after a breakout like that!”",
+      "after": "“I thought it was impossible. That anyone would try to come straight through the front.”",
+      "reason": "Remove invented daylight/checkpoint/breakout specifics and restore the staggered speech.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R059",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 491,
+        "line_end": 491,
+        "body_paragraph": 243,
+        "text": "「……ヤバい」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 491,
+        "line_end": 491
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 491,
+        "line_end": 491
+      },
+      "before": "“…That guy’s a monster.”",
+      "after": "“…This is bad.”",
+      "reason": "Restore vague alarm rather than supplying a monster label.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R060",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 497,
+        "line_end": 497,
+        "body_paragraph": 246,
+        "text": "トッドは身震いする自分がいることに驚かされる。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 497,
+        "line_end": 497
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 497,
+        "line_end": 497
+      },
+      "before": "To his own astonishment, Todd realized his fingers were trembling slightly at his sides.",
+      "after": "To his own astonishment, Todd realized he was shuddering.",
+      "reason": "Restore Todd himself shuddering rather than only his fingers.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R061",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 511,
+        "line_end": 511,
+        "body_paragraph": 253,
+        "text": "おそらく、今頃はズィクルを含め、宴に参加した『将』は全員殺されているだろう。のこのこと飛び出していっても、返り討ちに遭うのが関の山だ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 511,
+        "line_end": 511
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 511,
+        "line_end": 511
+      },
+      "before": "By now, Zikr and every officer at the banquet were probably dead. If they blundered over there, the most they could expect was to be cut down themselves.",
+      "after": "By now, Zikr and every General at the banquet were probably dead. If they blundered over there, the most they could expect was to be cut down themselves.",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R062",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 513,
+        "line_end": 513,
+        "body_paragraph": 254,
+        "text": "「てめえ、怖気づいたか？　それでも帝国軍人か、あぁ！？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 513,
+        "line_end": 513
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 513,
+        "line_end": 513
+      },
+      "before": "“So what—you’re telling me to turn tail and run?! And you call yourself an imperial soldier?!”",
+      "after": "“You bastard, you lost your nerve? And you call yourself an imperial soldier?!”",
+      "reason": "Restore the accusation of losing nerve rather than inventing an explicit refusal to run.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R063",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 535,
+        "line_end": 535,
+        "body_paragraph": 265,
+        "text": "「ぐ、ぐ……また、また生き恥を晒せってのかよ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 535,
+        "line_end": 535
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 535,
+        "line_end": 535
+      },
+      "before": "“Guh, *kh*… You’re telling me to crawl away with my tail between my legs a second time?!”",
+      "after": "“Guh, guh… You’re telling me to go on living in shame again, again?!”",
+      "reason": "Restore repeated living-in-disgrace protest without inventing a counted second escape.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R064",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 537,
+        "line_end": 537,
+        "body_paragraph": 266,
+        "text": "「生きてれば恥をすすぐ機会もあるさ。けど、死んだらそれまでだよ。ってわけだから、俺はいく。勝算のない戦いは乗れない」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 537,
+        "line_end": 537
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 537,
+        "line_end": 537
+      },
+      "before": "“Long as you stay alive, you get another shot at wiping the disgrace clean later. Die here, and you stay a loser forever. Anyway, I’m going—I don’t bet on fights with zero odds of winning.”",
+      "after": "“Long as you stay alive, you get another shot at wiping the disgrace clean. But if you die, that’s it. Anyway, I’m going—I don’t bet on fights with zero odds of winning.”",
+      "reason": "Restore death as the end of opportunity, without adding permanent-loser judgment.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R065",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 577,
+        "line_end": 577,
+        "body_paragraph": 285,
+        "text": "「でも、これだけの人数……やはり、正面対決は厳しかったですわね」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 577,
+        "line_end": 577
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 577,
+        "line_end": 577
+      },
+      "before": "“Still, looking at all these soldiers packed in here… if we’d fought them head-on, it really would’ve been a bloodbath.”",
+      "after": "“Still, so many of them… a head-on fight really would have been difficult.”",
+      "reason": "Restore polite female persona and the difficulty of direct combat without adding a bloodbath claim.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R066",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 579,
+        "line_end": 579,
+        "body_paragraph": 286,
+        "text": "「たとえ敵が多かろうト、シュドラクの誇りは挫けなイ。……とはいエ、単純な数は覆し得ないものダ。だガ、お前とアベルはそれを覆してみせタ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 579,
+        "line_end": 579
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 579,
+        "line_end": 579
+      },
+      "before": "“Even had the enemy outnumbered us ten to one, the pride of Shudraq would never have faltered. …Even so, raw numbers are a wall that martial valor alone cannot easily overturn. Yet you and Abel overturned it without losing a single sister.”",
+      "after": "“However many enemies there are, the pride of Shudraq will never falter. …Even so, sheer numbers cannot simply be overturned. Yet you and Abel overturned them.”",
+      "reason": "Remove invented ten-to-one ratio and sister-loss statement.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R067",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 583,
+        "line_end": 583,
+        "body_paragraph": 288,
+        "text": "「誇レ、ナツミ。お前は智によって勇を示しタ。我らではできなかったことダ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 583,
+        "line_end": 583
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 583,
+        "line_end": 583
+      },
+      "before": "“Stand proud, Natsumi! Through wit and cunning, you have demonstrated true valor—a victory we could never have won by our bows alone!”",
+      "after": "“Stand proud, Natsumi! Through wit, you have demonstrated true valor—something we could never have done!”",
+      "reason": "Remove added bows-only explanation while keeping the intellect/valor contrast.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R068",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 591,
+        "line_end": 591,
+        "body_paragraph": 292,
+        "text": "「あのまま、功労者のクーナが息絶えなければよろしいですけれど……と」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 591,
+        "line_end": 591
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 591,
+        "line_end": 591
+      },
+      "before": "“As long as Holly doesn’t accidentally snap our MVP Kuna’s spine in half before the night’s over… whoops.”",
+      "after": "“I do hope our MVP Kuna does not die like that… oh.”",
+      "reason": "Restore the polite persona and remove the invented mechanism and time limit of Kuna’s possible death.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R069",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 603,
+        "line_end": 603,
+        "body_paragraph": 298,
+        "text": "じっと、すぐ間近から見上げられ、スバルは思わず後ろに下がった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 603,
+        "line_end": 603
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 603,
+        "line_end": 603
+      },
+      "before": "Under that steady, point-blank gaze from her pale-blue eyes, Subaru reflexively took half a step back.",
+      "after": "Under that steady, point-blank upward gaze, Subaru reflexively stepped back.",
+      "reason": "Restore Rem looking upward at close range and remove unsupported measured half-step.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R070",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 605,
+        "line_end": 605,
+        "body_paragraph": 299,
+        "text": "木製の杖をついているレムは、その薄青の瞳でスバルのことを上から下まで眺める。その視線に居心地の悪さを味わいつつ、スバルは小さく咳払いして、"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 605,
+        "line_end": 605
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 605,
+        "line_end": 605
+      },
+      "before": "Leaning on her wooden cane after entering the city alongside Mizelda’s rear group, Rem slowly looked Natsumi up and down from head to toe. Squirming slightly under that silent inspection, Subaru cleared her throat:",
+      "after": "Leaning on her wooden cane, Rem slowly looked Subaru up and down with her pale-blue eyes. Squirming under that silent inspection, Subaru cleared her throat:",
+      "reason": "Remove inserted account of Rem’s arrival, absent here.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R071",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 607,
+        "line_end": 607,
+        "body_paragraph": 300,
+        "text": "「ど、どうしましたの？　わたくし、何ともなくってですわよ？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 607,
+        "line_end": 607
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 607,
+        "line_end": 607
+      },
+      "before": "“Wh-what is it, Rem? As you can see, I’m completely in one piece—not a scratch on me!”",
+      "after": "“Wh-what is it? As you can see, I am quite all right.”",
+      "reason": "Restore the polite female persona and remove an added Rem address.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R072",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 611,
+        "line_end": 611,
+        "body_paragraph": 302,
+        "text": "「信用がないですわね……でも、わたくしも痛みに強い方ではありませんから、ちょっとしたケガでもすぐに申告しますわよ。ホントホント」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 611,
+        "line_end": 611
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 611,
+        "line_end": 611
+      },
+      "before": "“Zero trust in what I say, huh… Look, I’m a total wimp when it comes to physical pain, so if I’d gotten even a papercut tonight, I’d already be whining your ear off about it! Cross my heart!”",
+      "after": "“You have so little trust in me… But I am not especially good with pain either, so I will report even a slight injury at once. Really, really.”",
+      "reason": "Restore the promise to report injury rather than exaggerated weakness and whining; preserve persona.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R073",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 635,
+        "line_end": 635,
+        "body_paragraph": 314,
+        "text": "「だから、心配しました。当然でしょう。どれだけふざけた作戦だったとしても、あなたにそれをさせたのは私です。なのに、私が心配しない？　いったい、私のことをどれだけ薄情な人間だと思っているんですか」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 635,
+        "line_end": 635
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 635,
+        "line_end": 635
+      },
+      "before": "“I said that I was worried about you. That is natural, is it not. No matter how absurd the plan was, the one who asked you to undertake it in the first place was me. If I did not even worry about you after asking that of you, just how coldhearted a human being do you take me for?”",
+      "after": "“I said that I was worried about you. That is natural, is it not. No matter how absurd the plan was, the one who asked you to undertake it was me. Yet I would not worry about you? Just how coldhearted a human being do you take me for?”",
+      "reason": "Retain the marked tag and restore a complete polite clause for the worry question.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R074",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 637,
+        "line_end": 637,
+        "body_paragraph": 315,
+        "text": "「い、いえいえいえ、そうではないんですのよ。レムが薄情だなんて思っていません！　レムは愛情深くて、ちょっと思い込みが激しくて、親しくなる前は余所余所しいところもありますけれど、そのギャップもたまらない魅力で……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 637,
+        "line_end": 637
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 637,
+        "line_end": 637
+      },
+      "before": "“N-no, no, no, I’d never think you’re coldhearted, Rem! I know better than anyone that Rem is warm, deeply devoted, maybe a little prone to jumping the gun once she sets her mind on something, and a bit frosty before she warms up to someone—which only makes that gap irresistibly charming—”",
+      "after": "“N-no, no, no, that is not what I mean. I would never think you are coldhearted, Rem! Rem is deeply affectionate, a little prone to jumping to conclusions, and rather distant before she warms up to someone—but that gap is irresistibly charming…”",
+      "reason": "Remove invented know-better-than-anyone claim and restore polite persona.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R075",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 649,
+        "line_end": 649,
+        "body_paragraph": 321,
+        "text": "「ただ、言動はどうあれ、あなたはどうにかしてみせました。本当に、この都市を落としてみせた。それも、死人を出さないでです」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 649,
+        "line_end": 649
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 649,
+        "line_end": 649
+      },
+      "before": "“Still, your manner of speaking aside… you truly found a way to pull it off. Just as you promised, you brought this entire fortified city down—and you did it without letting a single person die.”",
+      "after": "“Still, your manner of speaking aside… you found a way to pull it off. You really brought this city down. And you did it without letting a single person die.”",
+      "reason": "Remove added promise attribution and keep her complete formal clauses.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R076",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 709,
+        "line_end": 709,
+        "body_paragraph": 351,
+        "text": "「ミディアムさんも、フロップさんのことを心配していましたから。……それで、あなたはいつまでその格好でいるつもりなんですか？　一生？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "before": "“Medium-san was worried sick about Flop-san outside the walls as well, you see. …Incidentally, how much longer do you intend to remain dressed in that outfit? For the rest of your life?”",
+      "after": "“Medium-san was worried about Flop-san as well. …Incidentally, how much longer do you intend to remain dressed in that outfit? For the rest of your life?”",
+      "reason": "Remove unsupported outside-walls location and the added see tag from unmarked dialogue.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R077",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 729,
+        "line_end": 729,
+        "body_paragraph": 361,
+        "text": "白い目を向けてくるレムに指差され、スバルはすごすごとそちらに足を向ける。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 729,
+        "line_end": 729
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 729,
+        "line_end": 729
+      },
+      "before": "Sent off by Rem’s flat stare, Subaru hiked up her skirts one more time and walked toward the closed doors of the commander’s private office at the rear of the hall.",
+      "after": "Following Rem’s pointing finger and scornful stare, Subaru headed meekly in that direction.",
+      "reason": "Restore Rem’s pointing gesture and Subaru’s subdued departure rather than invented skirt adjustment and precise office-door position.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R078",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 789,
+        "line_end": 789,
+        "body_paragraph": 391,
+        "text": "「大層、素晴らしきものでございました。ですが、それだけではございません」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 789,
+        "line_end": 789
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 789,
+        "line_end": 789
+      },
+      "before": "“Your dance was a vision I shall carry to my grave, Your Excellency! Yet even more than that—”",
+      "after": "“It was a truly splendid sight, Your Excellency. Yet that is not all.”",
+      "reason": "Remove invented lifetime-vow praise.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R079",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 791,
+        "line_end": 791,
+        "body_paragraph": 392,
+        "text": "微笑みすらせず、冷たい冗談を口にしたアベルにズィクルの熱は強い。彼は床に両の拳を押し付け、その表情に強い強い歓喜を宿しながら、"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 791,
+        "line_end": 791
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 791,
+        "line_end": 791
+      },
+      "before": "Abel made his cold joke without even smiling, yet Zikr’s fervor remained strong. Pressing both fists hard against the carpet, Zikr lifted a face shining with almost tearful devotion:",
+      "after": "Abel made his cold joke without even smiling, yet Zikr’s fervor remained strong. Pressing both fists against the floor, Zikr’s face shone with intense joy:",
+      "reason": "Remove invented near tears and carpet material.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R080",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 797,
+        "line_end": 797,
+        "body_paragraph": 395,
+        "text": "「断じて否！　それ故に、本心から光栄なのでございます！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 797,
+        "line_end": 797
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 797,
+        "line_end": 797
+      },
+      "before": "“Never, Your Excellency! Which is why this humble servant counts today the highest honor of his life!”",
+      "after": "“Never, Your Excellency! Which is why I am honored from the bottom of my heart!”",
+      "reason": "Restore sincere honor without inventing highest honor of his life.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R081",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 807,
+        "line_end": 807,
+        "body_paragraph": 400,
+        "text": "ましてや、この都市を任されるのが別の『将』であった可能性も含めれば、アベルはそれがどんな相手だろうと、この結果を引き出したと確信できた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 807,
+        "line_end": 807
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 807,
+        "line_end": 807
+      },
+      "before": "Considering that another general might have been assigned this city, Subaru felt certain Abel could have drawn out this same outcome regardless of who it was.",
+      "after": "Considering that another General might have been assigned this city, Subaru felt certain Abel could have drawn out this same outcome regardless of who it was.",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R082",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 817,
+        "line_end": 817,
+        "body_paragraph": 405,
+        "text": "「ズィクル・オスマンが従うのであれば、その下の『将』もこちらにつこう。城郭都市と合わせて、ようやくマシな戦力を集めたと言えるな」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 817,
+        "line_end": 817
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 817,
+        "line_end": 817
+      },
+      "before": "“With Zikr Osman’s submission, the officers under his command should join us as well. Combined with the walls of Guaral, we finally have a proper foothold and a core army.”",
+      "after": "“With Zikr Osman’s submission, the Generals under his command should join us as well. Combined with the walls of Guaral, we finally have a proper foothold and a core army.”",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R083",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 833,
+        "line_end": 833,
+        "body_paragraph": 413,
+        "text": "と、ズィクルの一言に反応したアベルの呟きに、部屋の空気が震えたからだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 833,
+        "line_end": 833
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 833,
+        "line_end": 833
+      },
+      "before": "At those words from Zikr, Abel’s eyes narrowed sharply, the air in the office dropping ten degrees in an instant.",
+      "after": "For at Abel’s murmured response to Zikr’s words, the air in the room seemed to tremble.",
+      "reason": "Remove invented temperature drop and narrowed eyes; preserve atmosphere reacting to his murmur.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R084",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 859,
+        "line_end": 859,
+        "body_paragraph": 426,
+        "text": "「村長くん、何があったんだい？　君が血相を変えるなんて珍しいじゃないか」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 859,
+        "line_end": 859
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 859,
+        "line_end": 859
+      },
+      "before": "“Village-chief-kun, whatever happened? Seeing you turn pale like that is rare indeed!”",
+      "after": "“Village-chief-kun, whatever happened? Seeing you look so alarmed is rare indeed!”",
+      "reason": "Render blood-color idiom as an alarmed look rather than literally becoming pale.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R085",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 861,
+        "line_end": 861,
+        "body_paragraph": 427,
+        "text": "「今は貴様の戯言に付き合っている暇はない、商人。すぐにでも態勢を整える必要がある。ズィクル・オスマン、『将』たちを説得せよ。ミゼルダ、貴様らは……」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 861,
+        "line_end": 861
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 861,
+        "line_end": 861
+      },
+      "before": "“I have no time for your prattle right now, merchant! We must put ourselves in order at once. Zikr Osman, persuade your officers! Mizelda, you and your people—”",
+      "after": "“I have no time for your prattle right now, merchant! We must put ourselves in order at once. Zikr Osman, persuade your Generals! Mizelda, you and your people—”",
+      "reason": "Carry the source rank term 『将』 as General.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R086",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 869,
+        "line_end": 869,
+        "body_paragraph": 431,
+        "text": "「わ、わ、わ、どったのどったの！？　ルイちゃん、なんかあった！？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 869,
+        "line_end": 869
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 869,
+        "line_end": 869
+      },
+      "before": "“Ow, ow, ow, what’s wrong, what’s wrong?! Louis-chan, what happened?!”",
+      "after": "“W-w-whoa, what’s wrong, what’s wrong?! Louis-chan, what happened?!”",
+      "reason": "Restore surprised repeated exclamations instead of invented pain cries.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R087",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 907,
+        "line_end": 907,
+        "body_paragraph": 450,
+        "text": "「――それだと、わたし、殺せない」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 907,
+        "line_end": 907
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 907,
+        "line_end": 907
+      },
+      "before": "“—Shots like that… won’t kill me, you know.”",
+      "after": "“—That… won’t kill me.”",
+      "reason": "Remove added tag and restore clipped, fragmentary Arakiya voice.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R088",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 919,
+        "line_end": 919,
+        "body_paragraph": 456,
+        "text": "――瞬く間に、ミゼルダの全身が凄まじい炎に呑まれ、燃え上がったのだ。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 919,
+        "line_end": 919
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 919,
+        "line_end": 919
+      },
+      "before": "—In the blink of an eye, without a single visible projectile crossing the room, Mizelda’s entire body erupted into a roaring pillar of crimson flame.",
+      "after": "—In the blink of an eye, Mizelda’s entire body was engulfed in fierce flames and blazed up.",
+      "reason": "Remove the unsupported assertion that no projectile crossed the room.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R089",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 933,
+        "line_end": 933,
+        "body_paragraph": 462,
+        "text": "直後、クーナに呼ばれ、ホーリィが慌てて大量の水が入った水瓶に飛びつく。ホーリィはそれを自慢の怪力で持ち上げ、燃えるミゼルダの足下に力一杯投げつけた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 933,
+        "line_end": 933
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 933,
+        "line_end": 933
+      },
+      "before": "Reacting to Kuna’s frantic scream before anyone else could move, Holly lunged across the floor, hoisted an enormous decorative water urn filled with water in both arms, and hurled the entire vessel straight at Mizelda’s feet.",
+      "after": "Reacting to Kuna’s frantic call, Holly rushed to a water urn holding an enormous amount of water, lifted it with her tremendous strength, and hurled it straight at the burning Mizelda’s feet.",
+      "reason": "Remove invented decorative character and floor lunge; retain Holly’s stated strength.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R090",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 935,
+        "line_end": 935,
+        "body_paragraph": 463,
+        "text": "割れた水瓶から溢れる水がミゼルダを呑み込み、燃えた彼女が床に倒れ込む。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 935,
+        "line_end": 935
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 935,
+        "line_end": 935
+      },
+      "before": "Shattering on impact, the deluge of water doused the flames consuming Mizelda as the badly burned chieftain collapsed smoking onto the flooded floorboards.",
+      "after": "Water poured from the shattered urn and engulfed Mizelda, and the burned chieftain collapsed onto the floor.",
+      "reason": "Remove invented smoking, floorboard material and burn-severity assessment.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R091",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1003,
+        "line_end": 1003,
+        "body_paragraph": 497,
+        "text": "「やっと、この手に掴んだ勝利を邪魔されてたまるか――！」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1003,
+        "line_end": 1003
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1003,
+        "line_end": 1003
+      },
+      "before": "“Like hell we’re letting you ruin the bloodless victory we just fought so hard to win—!”",
+      "after": "“Like hell we’re letting you ruin the victory we finally won—!”",
+      "reason": "Remove the added bloodless qualifier from Subaru’s shout.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R092",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1011,
+        "line_end": 1011,
+        "body_paragraph": 501,
+        "text": "次の瞬間、大広間の全体が捻じ曲がるような凄まじい風が吹いて、スバルも、シュドラクも、拘束された帝国兵も、全員が一緒くたに掻き混ぜられた。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1011,
+        "line_end": 1011
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1011,
+        "line_end": 1011
+      },
+      "before": "The next instant, a localized tornado erupted *inside* the banquet hall—tearing people, objects, Shudraq warriors, bound imperial soldiers, and Subaru alike off their feet and churning the entire room inside a meat grinder of howling wind.",
+      "after": "The next instant, a tremendous wind seemed to twist the entire banquet hall out of shape, churning Subaru, the Shudraq, and the bound imperial soldiers together.",
+      "reason": "Do not identify the tornado before Subaru’s later inference; remove invented meat-grinder imagery.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R093",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1103,
+        "line_end": 1103,
+        "body_paragraph": 547,
+        "text": "そして、へし折れた柱の根本で膝をつくレムに、アラキアが振り返る。それからレムを見た彼女は、ふとその目を丸く見開いて、"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1103,
+        "line_end": 1103
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1103,
+        "line_end": 1103
+      },
+      "before": "Turning her single eye toward the base of the broken pillar where Rem knelt panting, Arakiya blinked in mild surprise:",
+      "after": "Arakiya turned toward Rem, kneeling at the base of the broken pillar. Then, seeing her, Arakiya’s eye suddenly widened:",
+      "reason": "Remove invented panting and restore the turn before recognition.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R094",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1107,
+        "line_end": 1107,
+        "body_paragraph": 549,
+        "text": "「あなたは……っ」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1107,
+        "line_end": 1107
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1107,
+        "line_end": 1107
+      },
+      "before": "“You are…!”",
+      "after": "“You… Hk.”",
+      "reason": "Carry the final glottal choke rather than replacing it with an exclamation.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R095",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1109,
+        "line_end": 1109,
+        "body_paragraph": 550,
+        "text": "「……邪魔、しないで。仲間は傷付けたくないから」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1109,
+        "line_end": 1109
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1109,
+        "line_end": 1109
+      },
+      "before": "“…Please don’t get in my way. Because I don’t want to hurt one of my own.”",
+      "after": "“…Please don’t get in my way. I don’t want to hurt an ally.”",
+      "reason": "Restore ally/comrade sense without implying shared race or species.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R096",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1111,
+        "line_end": 1111,
+        "body_paragraph": 551,
+        "text": "「仲間……？」"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1111,
+        "line_end": 1111
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1111,
+        "line_end": 1111
+      },
+      "before": "“One of your own…?”",
+      "after": "“An ally…?”",
+      "reason": "Keep Rem’s exact echo of the revised ally term.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R097",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1131,
+        "line_end": 1131,
+        "body_paragraph": 561,
+        "text": "だが、その可愛げのある仕草と裏腹に、アラキアの行動は苛烈でシンプルだ。ゆっくりと枝が持ち上げられ、次元の異なる現象がレムの存在を打ち砕く。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1131,
+        "line_end": 1131
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1131,
+        "line_end": 1131
+      },
+      "before": "Yet her action was as brutal and simple as her gesture was endearing. Slowly, she raised her branch, ready to shatter Rem’s existence with a phenomenon on an entirely different scale.",
+      "after": "Yet her action was as brutal and simple as her gesture was endearing. Slowly, she raised her branch, and a phenomenon on an entirely different scale would shatter Rem’s existence.",
+      "reason": "Preserve the immediate destruction assertion rather than adding a preparation hedge.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R098",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1133,
+        "line_end": 1133,
+        "body_paragraph": 562,
+        "text": "――そんなこと、ナツキ・スバルに許容できるはずがなかった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1133,
+        "line_end": 1133
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1133,
+        "line_end": 1133
+      },
+      "before": "—And that was the one sight in this world Natsuki Subaru could never stand by and watch happen.",
+      "after": "—That was something Natsuki Subaru could never accept.",
+      "reason": "Remove the invented exclusive ranking of the sight.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q024-R099",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch024_jp.md",
+        "line_start": 1145,
+        "line_end": 1145,
+        "body_paragraph": 568,
+        "text": "死んでも、よかった。レムを守れるなら、死んでもよかった。"
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/draft.md",
+        "line_start": 1145,
+        "line_end": 1145
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch024-repair/repair-stage1.md",
+        "line_start": 1145,
+        "line_end": 1145
+      },
+      "before": "Dying was fine. If it kept Rem alive, dying right here was fine by him.",
+      "after": "Dying was fine. If he could protect Rem, dying was fine by him.",
+      "reason": "Restore protecting Rem rather than asserting a guarantee of her survival.",
+      "resolution": "corrected; final changed passage rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "disposition_reason": "Paragraph-local repairs remove unsupported specifics, correct agency and local meaning, restore interruptions and address/register cues, and apply the frozen General terminology. The narrative, chapter sequence, paragraph structure and most original prose remain; no chapter reconstruction was required.",
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch024-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "runs": 2,
+    "rerun_reason": "One additional source-supported local clarity repair at line 419 after the first clean check.",
+    "candidate_selection": "Temporarily copied repair-stage1.md to reviewed.md; checked and normalized the latter; copied its exact resulting bytes back to repair-stage1.md; removed reviewed.md.",
+    "normalization_changed_bytes": false,
+    "normalized_candidate_sha256": "cc1eb2947003ba7e7420b6a7c06e39ee022b3a35f0cd38d4a9c9a598b8499cab",
+    "temporary_reviewed_removed": true
+  },
+  "verification": {
+    "draft_byte_identical": true,
+    "source_and_frozen_reference_profile_hashes_verified": true,
+    "paragraph_blank_line_topology_matches_source": true,
+    "scene_divider_positions_verified": true,
+    "wordless_beat_positions_and_dash_counts_verified": true,
+    "full_source_comparison_by_this_worker": true,
+    "separate_fresh_review_completed": false,
+    "acceptance_performed": false,
+    "commits_performed": false,
+    "shared_reference_edits": false
+  },
+  "limitations": [
+    "Mechanical checks did not measure semantic accuracy. A separate fresh reviewer has not yet reviewed this candidate.",
+    "Configured model and effort are recorded from the assigned task; runtime/model/token telemetry is unavailable.",
+    "No targeted canonical-reference lookup was needed beyond the frozen packet. No original writer or reviewer identities are asserted."
+  ]
+}

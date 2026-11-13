@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch022",
+  "decided_utc": "2026-11-13T19:08:36.348270+00:00",
+  "decisions": [
+    {
+      "proposals": [
+        "Q022-P001",
+        "Q022-VP001"
+      ],
+      "disposition": "adopted-source-scoped",
+      "canonical": "Flop 姪御くん → niece-kun; 姪っ子ちゃん → niece-chan remains distinct",
+      "basis": "Repairer and separate independent reviewer confirm exact くん suffix at ch022 L373; no conflicting shared record.",
+      "shared_file": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "4b03aaa8cb8f986c6cb61693b14b0ef55bc9eca264fa5a6a18101e175f0cd4b4",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false,
+  "wave_occurrence_check": {
+    "arc07_ch022": {
+      "source_units": [
+        186
+      ],
+      "all_match_reviewed_form": true
+    },
+    "arc07_ch023": {
+      "source_units": []
+    },
+    "arc07_ch024": {
+      "source_units": []
+    }
+  }
+}

@@ -1,0 +1,2977 @@
+{
+  "schema": 1,
+  "worker": "q023_repairer",
+  "actual_worker_identity": "/root/q023_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "unavailable_telemetry": {
+    "actual_model": null,
+    "actual_reasoning_effort": null,
+    "tokens": null,
+    "runtime_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+    "sha256": "c99d9464ad81da1940c293c03c6cae926111da933a97463980a40835a4bca999"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+    "sha256": "9084ad1b352139b9e20a04599561755b6430941f47ab6ee075f6a1eb8c95a1c2"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+    "sha256": "c49bf7b2b8fb2648f0b8d43ad63ff8f7283a2415b06c39177bb01ced616321eb"
+  },
+  "frozen": {
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch023-repair/run.json",
+      "sha256": "e2d11346d27b0ddddb846c7ea7a37416eb8329d057323cc398674fd9d20a59d9"
+    },
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch023-repair/references.md",
+      "sha256": "7e4367f04eef0d28feb0dcbdbd9df7cdd0aeb89c70e647c48a29740ac3b5d7a1"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "hashes_match_frozen_run": true
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+      "completed_before_source_read": true,
+      "line_ranges": [
+        [
+          1,
+          350
+        ],
+        [
+          351,
+          700
+        ],
+        [
+          701,
+          1050
+        ],
+        [
+          1051,
+          1407
+        ]
+      ],
+      "lines_read": 1407,
+      "total_lines": 1407,
+      "body_paragraphs_read": 699,
+      "total_body_paragraphs": 699,
+      "scene_dividers_read": 4,
+      "isolated_wordless_beats_read": 21
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+      "line_ranges": [
+        [
+          1,
+          280
+        ],
+        [
+          281,
+          560
+        ],
+        [
+          561,
+          840
+        ],
+        [
+          841,
+          1120
+        ],
+        [
+          1121,
+          1407
+        ]
+      ],
+      "lines_compared": 1407,
+      "total_lines": 1407,
+      "body_paragraphs_compared": 699,
+      "total_body_paragraphs": 699,
+      "scene_dividers_compared": 4,
+      "isolated_wordless_beats_compared": 21
+    },
+    "structure": {
+      "one_h1": true,
+      "source_total_lines": 1407,
+      "input_total_lines": 1407,
+      "output_total_lines": 1407,
+      "source_body_paragraphs": 699,
+      "input_body_paragraphs": 699,
+      "output_body_paragraphs": 699,
+      "scene_divider_lines": [
+        107,
+        339,
+        723,
+        1025
+      ],
+      "scene_dividers": 4,
+      "isolated_wordless_beat_lines": [
+        3,
+        35,
+        195,
+        225,
+        317,
+        391,
+        479,
+        491,
+        537,
+        599,
+        653,
+        673,
+        687,
+        701,
+        849,
+        939,
+        981,
+        1003,
+        1011,
+        1103,
+        1297
+      ],
+      "isolated_wordless_beats": 21,
+      "isolated_wordless_dash_count_each": 4,
+      "mixed_pause_reply": {
+        "line": 329,
+        "source_and_output_dash_runs": [
+          2,
+          4,
+          8,
+          10
+        ]
+      },
+      "body_counts_include_isolated_wordless_beats": true
+    },
+    "repair_scope": {
+      "changed_body_paragraphs": 125,
+      "exactly_unchanged_body_paragraphs": 574,
+      "paragraphs_added_or_removed": 0,
+      "reconstruction_required": false,
+      "basis": "The draft follows the complete chapter and retains sound prose throughout. Corrections address discrete source discrepancies within existing paragraphs; no chapter reconstruction or independent polishing pass was performed."
+    },
+    "changed_passage_recheck": {
+      "all_changed_source_lines": [
+        11,
+        17,
+        29,
+        39,
+        57,
+        95,
+        127,
+        133,
+        141,
+        143,
+        165,
+        175,
+        181,
+        219,
+        221,
+        231,
+        257,
+        269,
+        283,
+        287,
+        291,
+        299,
+        305,
+        315,
+        337,
+        355,
+        357,
+        367,
+        369,
+        371,
+        377,
+        379,
+        389,
+        399,
+        435,
+        437,
+        445,
+        449,
+        467,
+        485,
+        505,
+        527,
+        541,
+        593,
+        607,
+        609,
+        639,
+        645,
+        655,
+        657,
+        689,
+        697,
+        725,
+        727,
+        731,
+        741,
+        757,
+        759,
+        761,
+        763,
+        779,
+        781,
+        821,
+        843,
+        845,
+        875,
+        881,
+        887,
+        901,
+        905,
+        913,
+        923,
+        927,
+        933,
+        947,
+        963,
+        965,
+        1001,
+        1023,
+        1033,
+        1035,
+        1055,
+        1081,
+        1099,
+        1119,
+        1139,
+        1141,
+        1143,
+        1149,
+        1153,
+        1169,
+        1177,
+        1183,
+        1191,
+        1205,
+        1233,
+        1251,
+        1253,
+        1269,
+        1289,
+        1299,
+        1307,
+        1311,
+        1321,
+        1323,
+        1325,
+        1333,
+        1335,
+        1345,
+        1357,
+        1363,
+        1373,
+        1375,
+        1377,
+        1379,
+        1381,
+        1385,
+        1391,
+        1393,
+        1395,
+        1397,
+        1401,
+        1403,
+        1405,
+        1407
+      ],
+      "completed": true,
+      "additional_adjusted_lines_rechecked": [
+        221,
+        527,
+        541,
+        881,
+        1183,
+        1401
+      ],
+      "normalization_changed_bytes": false
+    }
+  },
+  "findings": [
+    {
+      "id": "Q023-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 11,
+        "body_paragraph": 5
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 11
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 11
+      },
+      "before": "After all, this time the role was not a highborn noble lady, and rather something far more free-spirited and mobile—a traveling performer. Mannerisms aside, the outward silhouette needed to push feminine allure to the forefront to fit the concept.",
+      "after": "After all, this time the role was not a highborn noble lady, but someone in a far less settled, more footloose position—a traveling performer. Mannerisms aside, the outward silhouette needed to push femininity to the forefront to fit the concept.",
+      "reason": "足場の緩いふわふわした立ち位置 is an unsettled social position, not physical mobility.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 17,
+        "body_paragraph": 8
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 17
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 17
+      },
+      "before": "Starting with Emilia, there were Felt and the loathsome Elsa, her encounters with Ram and Rem, while setting Beatrice, Petra, and Meili to the side for obvious reasons. After that came Priscilla, Crusch, and Anastasia—and pausing here to press her hands together in silent reverence toward her spiritual master Ferris—she added Frederica and the Witches whose outward appearances, at least, were infuriatingly gorgeous. From every stunning girl and woman she had met across this other world, she gathered up the pure essence of *beauty* in her mind’s eye.",
+      "after": "Starting with Emilia, there were Felt and the loathsome Elsa, her encounters with Ram and Rem, while setting Beatrice, Petra, and Meili to the side for obvious reasons. After that came Priscilla, Crusch, and Anastasia—and pausing here to press her hands together in silent reverence toward her spiritual master Ferris—she added Frederica and the Witches whose outward appearances, at least, were infuriatingly gorgeous. From every stunning girl, woman, and being who looked like a beautiful girl she had met across this other world, she gathered up the pure essence of *beauty* in her mind’s eye.",
+      "reason": "美少女風の存在 includes beings resembling beautiful girls, not only girls and women.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 29,
+        "body_paragraph": 14
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 29
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 29
+      },
+      "before": "Stepping back from the mirror, she drew a slow, deep breath and turned toward the door.",
+      "after": "Stepping back from the mirror, she took several slow, deep breaths and turned around.",
+      "reason": "深呼吸を重ねる repeats the breaths; source does not yet specify turning toward the door.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 39,
+        "body_paragraph": 19
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 39
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 39
+      },
+      "before": "What emotion lay behind that silence, a sudden spike of stage fright refused to let her read. True, several of the tools she normally relied on for a flawless transformation had been missing here in the jungle; it was easy to fret over *if only I had this* or *if only I had that*.",
+      "after": "What emotion lay behind that silence, a sudden spike of anxiety refused to let her read. True, several cards had been missing from her hand for this contest; regrets over *if only I had this* or *if only I had that* were endless.",
+      "reason": "Retains the source card metaphor and regret without inventing habitual tools or perfection.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 57,
+        "body_paragraph": 28
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 57
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 57
+      },
+      "before": "Her voice was not yet in character. Lightly touching two fingers to her throat, she adjusted the resonance of her vocal cords by a hair. Once the gears clicked cleanly into place inside her chest, she offered a graceful smile:",
+      "after": "Her transformation was not yet complete. Lightly touching her throat, she let a little air vibrate there. Once the gears clicked cleanly into place within her, she offered a graceful smile:",
+      "reason": "Source specifies a hand at the throat and a small vibration of air, not two fingers adjusting vocal-cord resonance.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 95,
+        "body_paragraph": 47
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 95
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 95
+      },
+      "before": "Beholding that moving tableau, the other Shudraq women gathered in the square exchanged glances before bursting into a fresh wave of applause to celebrate Natsumi’s descent.",
+      "after": "Beholding that moving tableau, the other Shudraq women gathered there exchanged glances before bursting into a fresh wave of applause to celebrate Natsumi’s descent.",
+      "reason": "その場 gives no square or clearing; removes invented location.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 127,
+        "body_paragraph": 62
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 127
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 127
+      },
+      "before": "“If I let myself get lazy just because I’m biologically male, the Goddess of Beauty will turn her back on—ow, ow, ow, ow!”",
+      "after": "“If I let myself get lazy just because I’m biologically male, the Goddess of Beauty will turn her back on—ow, ow, ow!”",
+      "reason": "Preserves the threefold 痛い repetition.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 133,
+        "body_paragraph": 65
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 133
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 133
+      },
+      "before": "“Big Sister Mizelda, Rem-san is being so mean to me…”",
+      "after": "“Big Sister Mizelda, Rem-san is frightening me…”",
+      "reason": "怖い describes fear, not merely being treated meanly.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 141,
+        "body_paragraph": 69
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 141
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 141
+      },
+      "before": "Even as Taritta protested, however, her own features looked remarkably softer than usual. And small wonder: Subaru had replaced the fierce white war-paint of the People of Shudraq she normally wore with natural, flattering makeup tailored to bring out her gentler side.",
+      "after": "Even as Taritta protested, however, her own features looked remarkably softer than usual. And small wonder: Subaru had adapted the heavy makeup she normally wore—practically the war paint of the People of Shudraq—to make her look cute.",
+      "reason": "No white pigment or natural-makeup style is specified; preserves adaptation rather than replacement.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 143,
+        "body_paragraph": 70
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 143
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 143
+      },
+      "before": "Where traditional Shudraq styling emphasized fierce, martial strength, what this mission called for was a glamorous, exotic allure that would turn men’s heads in the streets.",
+      "after": "Where traditional Shudraq styling emphasized fierce, martial strength, what this mission called for was a bewitching allure combining glamour and danger, enough to drive men wild.",
+      "reason": "Restores 危うさ and 男を狂わせる, rather than substituting exotic street appeal.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 165,
+        "body_paragraph": 81
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 165
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 165
+      },
+      "before": "Having had her own makeup done and her green-dyed hair tied up into twin tails, Kuna flinched in her seat.",
+      "after": "Having had her own makeup and hair done just like Taritta, Kuna shifted in her seat.",
+      "reason": "No green dye is specified, and twin tails are introduced in the following source paragraph.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 175,
+        "body_paragraph": 86
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 175
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 175
+      },
+      "before": "Ignoring the rude implication that he was out of his mind—unlike Taritta, who looked genuinely wounded to be lumped into the crazy pile—Subaru waited calmly for Kuna’s verdict.",
+      "after": "The assessment was thoroughly unfair, but Subaru could afford to watch how things unfolded—unlike Taritta, who was shaking in shock at being called insane.",
+      "reason": "Restores Taritta’s explicit shaking rather than reducing it to looking wounded.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 181,
+        "body_paragraph": 89
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 181
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 181
+      },
+      "before": "“I think that is terribly rude to Mizelda-san, you know…”",
+      "after": "“I think that is terribly rude to Mizelda-san, though…”",
+      "reason": "Rem’s source line has no final ね／よ／でしょう warranting an added you-know tag.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 219,
+        "body_paragraph": 108
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 219
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 219
+      },
+      "before": "Answering a trembling-voiced Rem while clenching his slender, porcelain-white fingers was Abel—or rather, the figure born from cosmetics, a waist-length wig, and a dancer’s silks: *Bianca*.",
+      "after": "Answering a trembling-voiced Rem while clenching his slender, porcelain-white fingers was Abel—or rather, the figure born from cosmetics, a wig, and a dancer’s silks: Bianca.",
+      "reason": "Removes invented wig length and conceptual italics from an ordinary disclosed name.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 221,
+        "body_paragraph": 109
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 221
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 221
+      },
+      "before": "Long, glossy hair as black as a wet raven’s wing cascaded down her back, framing a breathtakingly chiseled face and long, narrow dark eyes in supreme harmony. Bared by the sheer dancer’s costume, her snow-white skin showed from her midriff down to the top of her thighs—never crossing into vulgarity, yet impossible to tear one’s eyes away from.",
+      "after": "Long, glossy hair as black as a wet raven’s wing framed a beautiful face with long, narrow eyes in supreme harmony. Her exposed skin was white; the amount she bared was not excessive, but it was bound to draw the eye. The dancer’s costume exposed her abdomen and her legs up to the top of her thighs.",
+      "reason": "腹部と足の根本 describes exposed abdomen and upper legs, not necessarily an uninterrupted strip of bare skin between them.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 231,
+        "body_paragraph": 114
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 231
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 231
+      },
+      "before": "The sheer silks and the prized Shudraq jewelry adorning her hair and wrists looked like mere supporting accents next to the natural majesty of the wearer.",
+      "after": "The dancer’s costume and the many Shudraq jewels adorning her long hair served merely as supporting accents to the wearer’s true beauty.",
+      "reason": "Source gives the costume and long hair with ornaments; no wrist ornaments are specified.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 257,
+        "body_paragraph": 127
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 257
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 257
+      },
+      "before": "Abel’s willingness to use even his own body as a pawn on the board seemed to have been forged across years of walking that razor’s edge from childhood on.",
+      "after": "Abel’s willingness to make sacrifices, even of himself, seemed to have been forged across years of experience from childhood, before he won the Emperor’s throne.",
+      "reason": "己自身を含めた犠牲を厭わぬ姿勢 is willingness to sacrifice, including oneself, not only using one’s body as a pawn.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 269,
+        "body_paragraph": 133
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 269
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 269
+      },
+      "before": "Hit squarely over the head with the exact same tautology Garfiel loved to quote, Subaru reeled back a step.",
+      "after": "Struck by a theory he had heard from Garfiel as well, Subaru felt thoroughly beaten.",
+      "reason": "Source reports having heard the theory before, not Garfiel’s favorite quotation or a physical step backward.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 283,
+        "body_paragraph": 140
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 283
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 283
+      },
+      "before": "Like Abel, Flop belonged to the blessed category of natural beauties who needed little more than a light touch-up to pass effortlessly as a stunning woman. In fact, unlike Subaru and Abel, who were both wearing wigs made from borrowed Shudraq hair, Flop was simply wearing his own natural golden locks combed out, making him the most low-maintenance beauty of the three.",
+      "after": "Like Abel, Flop belonged to the category of natural beauties whose own features needed only to be brought out for an excellent result. In fact, unlike Subaru and Abel, he had simply restyled his already long hair a little, making him the one who relied most on his natural assets.",
+      "reason": "Removes unsupported golden hair and claim about both men’s wig construction while retaining the source contrast.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 287,
+        "body_paragraph": 142
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 287
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 287
+      },
+      "before": "“The sheer difference in labor costs between us is what stings… Stupid favorites of the gods…!”",
+      "after": "“The time and effort, the time and effort we put in is different… Divine favoritism…!”",
+      "reason": "Restores the repeated 手間暇 and the complaint about effort rather than labor costs.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 291,
+        "body_paragraph": 144
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 291
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 291
+      },
+      "before": "“…Hmph, flattering me now won’t get you off the hook that easily, you know.”",
+      "after": "“…Really, a compliment of that caliber no longer satisfies me.”",
+      "reason": "Source says the compliment is insufficient, not that Flop needs to escape blame.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 299,
+        "body_paragraph": 148
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 299
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 299
+      },
+      "before": "“Flora and I can handle the musical instruments and the MC patter. Which means the centerpiece falls on your shoulders, Bianca…”",
+      "after": "“Flora and I can play instruments. Which means your role is…”",
+      "reason": "Source only assigns instruments here; no MC duty or direct Bianca address in this line.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 305,
+        "body_paragraph": 151
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 305
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 305
+      },
+      "before": "“Though I cannot match my late younger sister, I am no stranger to the art of dance myself.”",
+      "after": "“Though I cannot match my late younger sister, I am skilled at dance myself.”",
+      "reason": "得意 asserts skill, not merely familiarity.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 315,
+        "body_paragraph": 156
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 315
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 315
+      },
+      "before": "“Swallow my own spit… Hmph, an idiom meaning to have the spit one aimed at the heavens fall back into one’s own face, I take it. A roundabout phrasing, yet fair enough. I shall show you with my own feet.”",
+      "after": "“My own spit… Hmph, you mean having the clouds drop spit upon me. A roundabout phrasing, yet fair enough. I shall teach you.”",
+      "reason": "Preserves Abel’s cloud-spit interpretation of 雲に唾を落とされる rather than replacing it with the standard spit-at-heaven proverb.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 337,
+        "body_paragraph": 167
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 337
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 337
+      },
+      "before": "Taking that reaction as the final stamp of approval on their disguises, the five-member troupe prepared to set out.",
+      "after": "For now, it was best to take that reaction as giving the operation a little momentum.",
+      "reason": "Source reflects on the reaction’s encouragement; it does not narrate departure preparations here.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 355,
+        "body_paragraph": 175
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 355
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 355
+      },
+      "before": "The five-woman infiltration team entering the city consisted of Subaru (Natsumi), Abel (Bianca), Flop (Flora), Taritta, and Kuna; while the remaining main force of the People of Shudraq led by Mizelda moved separately to take up concealed positions outside the city walls—keeping Rem, Louis, and Medium safely with them in the rear camp.",
+      "after": "The infiltration team consisted of Subaru (Natsumi), Abel (Bianca), Flop (Flora), Taritta, and Kuna; the rest of the People of Shudraq, led by Mizelda, would act as a separate force. Rem, Louis, and Medium would be with that force too.",
+      "reason": "Restores group allocation without inventing a rear camp or guaranteeing anyone’s safety.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 357,
+        "body_paragraph": 176
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 357
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 357
+      },
+      "before": "Should the infiltration go south inside the city, Mizelda’s force was set to launch a diversionary barrage against the outer ramparts to draw the garrison away and cover the team’s retreat. Though as insurance policies went, that was strictly a last-ditch contingency.",
+      "after": "Concealed some distance from the city, that force would need to attack the city walls as a diversion if necessary. Though as insurance policies went, that was strictly a contingency.",
+      "reason": "Source does not limit the diversion to infiltration failure or explicitly assign it to cover a retreat.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 367,
+        "body_paragraph": 181
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 367
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 367
+      },
+      "before": "Barely a week after smashing their way out through this exact gate in a runaway ox-cart, they were walking right back up to the front door. And naturally, thanks to their own breakout, security at the checkpoint had been tightened several notches higher than last time.",
+      "after": "They were approaching the same gate they had once forced their way through, even if some days had passed. And naturally, thanks to that incident, security at the checkpoint was higher than last time.",
+      "reason": "日数を開けた gives no one-week interval; removes unsupported precision.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 369,
+        "body_paragraph": 182
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 369
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 369
+      },
+      "before": "On high alert against infiltrators, the gate guards were focusing their most thorough searches on dragon carriages, farrow carts, and cargo wagons large enough to conceal stowaways or weapons—turning crates upside down and prodding hay bales with bare steel while merchants groaned in dismay.",
+      "after": "On high alert against infiltrators returning, the gate guards were focusing their most thorough searches on dragon carriages, ox-carts, and other vehicles whose cargo could conceal people—turning loads upside down and carefully prodding hay with swords while merchants and travelers cried out at their goods being roughly handled.",
+      "reason": "Source searches for hidden people, not weapons, and includes travelers as well as merchants.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 371,
+        "body_paragraph": 183
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 371
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 371
+      },
+      "before": "Watching the long line of wagons get torn apart, Subaru felt a twinge of sympathy for the honest merchants—though considering that this city was about to change hands in a few days, getting turned away at the gate might actually be a blessing in disguise for them.",
+      "after": "Subaru honestly felt very bad for them. Still, considering the turmoil that lay ahead in the city, perhaps turning back here would be the wiser choice.",
+      "reason": "Removes assertion that the city will change hands within a few days and restores the substantial guilt.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 377,
+        "body_paragraph": 186
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 377
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 377
+      },
+      "before": "A burly, bald-headed gate guard with a voice like grinding gravel beckoned the five of them forward to the inspection table.",
+      "after": "A stern man’s deep voice struck Subaru’s ears, interrupting his thoughts.",
+      "reason": "Restores the source paragraph’s auditory interruption; appearance and beckoning belong to the next paragraph.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 379,
+        "body_paragraph": 187
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 379
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 379
+      },
+      "before": "Stepping gracefully to the front of the group, Subaru offered a practiced, deferential curtsy:",
+      "after": "Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The party approached, and Subaru bowed respectfully at its head:",
+      "reason": "Restores appearance, beckoning, and bow without inventing an inspection table or curtsy.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 389,
+        "body_paragraph": 192
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 389
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 389
+      },
+      "before": "Even at first glance, the guard’s eyes visibly softened at the sight of five striking women in stage attire.",
+      "after": "The guard seemed impressed by the striking air the group presented.",
+      "reason": "Source records admiration for the group’s atmosphere, not an already softened gaze.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 399,
+        "body_paragraph": 197
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 399
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 399
+      },
+      "before": "“Came down from the north, did you? Must’ve been a rough trip. Word is the territory of the Duke of Scorching Heat up north has gotten mighty noisy lately, with whole flocks of flying dragons darkening the skies.”",
+      "after": "“Came down from the north, did you? Must’ve been a rough trip. Word is the territory of the Scorching Lord up north has gotten mighty noisy lately, with whole flocks of flying dragons flying about.”",
+      "reason": "Applies scoped settled 灼熱公 title and removes invented darkened skies.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 435,
+        "body_paragraph": 215
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 435
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 435
+      },
+      "before": "Seeing the guard’s sympathy hooked line and sinker, Subaru lowered her voice a fraction, cast her eyes down toward the dirt, and let her shoulders tremble delicately.",
+      "after": "Subaru’s emphatic nodding and loud agreement rapidly softened the guard’s attitude. Once he was showing considerable friendliness, Subaru murmured, “Yes,” lowering her voice a little, averting her gaze, and looking down.",
+      "reason": "Restores the loud agreement followed by quietness; source has no trembling shoulders.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 437,
+        "body_paragraph": 216
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 437
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 437
+      },
+      "before": "At that vulnerable gesture, the burly guard leaned further over the table in alarm: “M-miss?”",
+      "after": "At that suggestive gesture, the guard faltered: “M-miss?”",
+      "reason": "Removes invented table and further leaning.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 445,
+        "body_paragraph": 220
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 445
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 445
+      },
+      "before": "“They would trip us for sport while we carried loads, and at the worst of times, even threatened us with drawn blades…”",
+      "after": "“They would deliberately trip us, and at the worst of times, even threatened us with blades…”",
+      "reason": "No load carrying is specified in this source passage.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R038",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 449,
+        "body_paragraph": 222
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 449
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 449
+      },
+      "before": "Listening to Subaru recount a 100-percent factual summary of his own experiences at the imperial camp through glistening eyelashes, the guard clenched his meaty fists in righteous indignation.",
+      "after": "Listening to Subaru tearfully recount the past, the guard clenched his fists in righteous indignation.",
+      "reason": "Removes unsupported narrator certification of a 100-percent factual account.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R039",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 467,
+        "body_paragraph": 231
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 467
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 467
+      },
+      "before": "“Traveling from land to land, we have mastered all manner of songs, melodies, and minor sleights of hand. Yet above all else…”",
+      "after": "“Of course, we have traveled from land to land and learned all manner of arts. I myself sing, play music, and dabble in a little sleight of hand. Yet…”",
+      "reason": "Restores the distinction between the troupe’s broad skills and Subaru’s own song, music, and magic tricks.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R040",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 485,
+        "body_paragraph": 240
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 485
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 485
+      },
+      "before": "All Subaru had done was frame the masterpiece and point it at the target.",
+      "after": "After all, Subaru had merely added one finishing touch to it.",
+      "reason": "Removes the added frame-and-target metaphor.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R041",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 505,
+        "body_paragraph": 250
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 505
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 505
+      },
+      "before": "“M-me? I get relieved at sundown and grab dinner at a tavern down the street, usually…”",
+      "after": "“M-me? I get relieved at sundown, then have dinner…”",
+      "reason": "No usual tavern down the street is supplied; Subaru asks which establishment next.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R042",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 527,
+        "body_paragraph": 261
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 527
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 527
+      },
+      "before": "Once they were well clear of the gate plaza and walking down the avenue, Flora—Flop—beamed with admiration as he praised Subaru’s performance at the checkpoint.",
+      "after": "Some way past the gate, the party walked on carrying only their small loads. Among them, Flora—Flop—beamed with admiration as he praised Subaru’s performance at the checkpoint.",
+      "reason": "Restores the party’s small luggage, omitted from the input paragraph.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R043",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 541,
+        "body_paragraph": 268
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 541
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 541
+      },
+      "before": "“Then let us bring this grand plan of ours to a swift success so we can set your waiting wife’s heart at ease as soon as possible!”",
+      "after": "“Then let us bring this grand plan of ours to a swift success so we can set the missus at ease as soon as possible!”",
+      "reason": "Applies the scoped Flop address 奥さん → the missus and removes the added waiting-wife wording.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R044",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 593,
+        "body_paragraph": 294
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 593
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 593
+      },
+      "before": "“…I used to sneak out of the woods on my own plenty of times, and I didn’t grow up in the shadow of some larger-than-life older sister either. …Just got someone like a troublesome little sister to look after.”",
+      "after": "“…I used to sneak out of the woods pretty often, and I didn’t have some great, scary older sister either. …Just got someone like a troublesome little sister to look after.”",
+      "reason": "Restores おっかない alongside 立派 in the older-sister contrast.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R045",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 607,
+        "body_paragraph": 301
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 607
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 607
+      },
+      "before": "“—An opportune moment.”",
+      "after": "“—Our chance.”",
+      "reason": "Together with the next line, supplies a sound-link carrier for 好機／好奇 instead of dropping the pun.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R046",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 609,
+        "body_paragraph": 302
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 609
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 609
+      },
+      "before": "“With so many curious eyes on us, you mean.”",
+      "after": "“With all those curious glances, you mean.”",
+      "reason": "Chance/glances gives Subaru a conspicuous weak sound pun on the shared attention, preserving the joke that prompts Abel’s glare.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R047",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 639,
+        "body_paragraph": 317
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 639
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 639
+      },
+      "before": "Drawn by Subaru’s lively patter and Flop’s skilled playing, townsfolk and off-duty guards alike gathered around in a widening semicircle, while shopkeepers poked their heads out of second-story windows.",
+      "after": "Drawn by Subaru’s patter and Flop’s music, people walking along the street stopped, while others poked their heads out of buildings to see the troupe.",
+      "reason": "No off-duty guards, semicircle, shopkeeper identity, or second-floor windows are specified.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R048",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 645,
+        "body_paragraph": 320
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 645
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 645
+      },
+      "before": "“What we sing and dance for you now is a ballad of a distant, different world—a tale woven by men and women, dragons and oni, and beings beyond the reach of mortal words! Pray, good people of Guaral, savor it to your heart’s content!”",
+      "after": "“What we sing and dance for you now is a tale of a far, far distant, different world—a tale woven by people, dragons and oni, and strange beings no words can describe! Pray, good people, savor it to your heart’s content, all the way to the end!”",
+      "reason": "Restores doubled distance and 最後まで; avoids narrowing 人と人 to men and women or adding mortal versus nonmortal words.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R049",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 655,
+        "body_paragraph": 325
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 655
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 655
+      },
+      "before": "Letting her outer silk shawl slip from her shoulders, the raven-haired dancer glided forward into the center of the cobblestone circle.",
+      "after": "Letting her thin outer silk slip off, the raven-haired dancer glided forward into the street.",
+      "reason": "No cobblestone circle is given.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R050",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 657,
+        "body_paragraph": 326
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 657
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 657
+      },
+      "before": "Reaching up a slender white hand, she drew aside the sheer veil concealing her face—and the instant those chiseled features and piercing dark eyes were laid bare to the sunlight, a collective gasp rippled through the crowd as if every onlooker had been struck in the chest at once.",
+      "after": "She lifted the veil with her hand, revealing her face. The people who had been enchanted by the music turned their eyes toward her, and a shock like a blow swept through them.",
+      "reason": "Restores the turn from music to dancer without adding sunlight or an audible collective gasp.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R051",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 689,
+        "body_paragraph": 342
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 689
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 689
+      },
+      "before": "Spellbound by the turn of those long limbs and the sweep of that raven hair, the crowd forgot even to blink.",
+      "after": "Spellbound by the beautiful dance, the crowd forgot even to breathe.",
+      "reason": "呼吸を忘れる is forgetting to breathe, not blink.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R052",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 697,
+        "body_paragraph": 346
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 697
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 697
+      },
+      "before": "Watching the townsfolk and patrolling soldiers alike stand rooted to the dirt with their mouths hanging open, even Subaru—who had cooked up this scheme—felt a slight chill run down his spine at how terrifyingly potent Abel’s natural charisma was.",
+      "after": "Watching the spellbound, dazed crowd, even Subaru—who had cooked up this scheme—felt a touch of fear.",
+      "reason": "Removes unsupported patrolling soldiers, dirt, and open mouths while retaining the planner’s fear.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R053",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 725,
+        "body_paragraph": 359
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 725
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 725
+      },
+      "before": "The sensation their premiere performance caused on the main avenue cemented the troupe’s reputation across the fortified city of Guaral overnight.",
+      "after": "The sensation their premiere performance caused on the main avenue cemented the troupe’s reputation across the fortified city of Guaral.",
+      "reason": "Source gives decisive reputation-building but no overnight interval.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R054",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 727,
+        "body_paragraph": 360
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 727
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 727
+      },
+      "before": "What had been intended as an opening demonstration snowballed by word of mouth faster than anyone could have hoped, making the rest of their street performances over the next few days effortless crowd-magnets.",
+      "after": "What had been intended as a kind of opening demonstration on the main avenue drew a far greater response than expected, making the troupe’s subsequent activities much easier.",
+      "reason": "No word-of-mouth mechanism or effortless crowds is asserted in this source paragraph.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R055",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 731,
+        "body_paragraph": 362
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 731
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 731
+      },
+      "before": "“We mustn’t let initial novelty make us complacent, everyone! At the end of the day, our musical act was thrown together in a matter of days… Right now, we’re coasting on the shock value of our visual trump card, so we must keep polishing our fundamentals!”",
+      "after": "“We mustn’t forget that the attention comes first and foremost from novelty! At the end of the day, our act was hastily learned… Right now, it’s only our surprise weapon that’s proving a hit.”",
+      "reason": "Removes added instruction and exact preparation interval; leaves Flop to infer the need for practice in the next line.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R056",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 741,
+        "body_paragraph": 367
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 741
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 741
+      },
+      "before": "Then, turning away from his star pupil, Subaru leveled a pointing finger at the other two members of the troupe lounging on the beds:",
+      "after": "Still, Flop was not the one Subaru really needed to address.",
+      "reason": "Source does not put Taritta and Kuna on beds; restores the paragraph’s actual point.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R057",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 757,
+        "body_paragraph": 375
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 757
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 757
+      },
+      "before": "“‘My deal’? Whatever do you mean by that? Sentences without a clear subject are terribly unbecoming, Kuna.”",
+      "after": "“‘My deal’? Whatever do you mean by that? Conversations without a clear subject are terribly unsettling.”",
+      "reason": "気持ち悪い is discomfort, not a breach of etiquette.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R058",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 759,
+        "body_paragraph": 376
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 759
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 759
+      },
+      "before": "“Kuna and I simply cannot understand why Natsumi continues speaking and acting like a lady even inside the room when no outsiders are watching. Is there any need for that?”",
+      "after": "“Kuna and I simply cannot understand why Natsumi keeps disguising herself even when no one is watching. Is there any need for that?”",
+      "reason": "Restores 自分を偽る and its self-deception/disguise ambiguity rather than restricting it to feminine speech.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R059",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 761,
+        "body_paragraph": 377
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 761
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 761
+      },
+      "before": "“Acting…?”",
+      "after": "“Disguising myself…?”",
+      "reason": "Restores the repeated expression 自分を偽る from the preceding line.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R060",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 763,
+        "body_paragraph": 378
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 763
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 763
+      },
+      "before": "When Subaru tilted her head with a genuinely blank blink, both Taritta and Kuna recoiled half a foot in genuine alarm.",
+      "after": "When Subaru answered with genuine puzzlement, as though she had no idea what they meant, Taritta and Kuna looked startled.",
+      "reason": "No half-foot physical recoil is specified; restores the disconcerting lack of recognition.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R061",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 779,
+        "body_paragraph": 386
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 779
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 779
+      },
+      "before": "In fact, even without touching the reserve funds from selling Elgina’s horn, the coins showered into their instrument cases by appreciative townsfolk and soldiers were more than enough to cover their room and board at a respectable inn.",
+      "after": "They had not been short of money in the first place, thanks to selling Elgina’s horn. Still, the generous tips that came in at every performance gave them the sense they could live on those alone.",
+      "reason": "Restores tentative 手応え instead of asserting tips definitively pay respectable-inn room and board; no instrument cases are specified.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R062",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 781,
+        "body_paragraph": 387
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 781
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 781
+      },
+      "before": "“Still, it’s about time the fish we’re actually angling for took the bait.”",
+      "after": "“Still, it’s about time something else happened.”",
+      "reason": "Source wants the next development without introducing a new fishing metaphor here.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R063",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 821,
+        "body_paragraph": 407
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 821
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 821
+      },
+      "before": "“Speaking of resting, Bianca—why don’t you get some actual sleep yourself? Come to think of it, I haven’t seen you lie down and sleep once since we entered the city.”",
+      "after": "“Bianca, why don’t you get some rest yourself? Come to think of it, I haven’t ever seen you asleep.”",
+      "reason": "Source does not restrict Subaru’s observation to the three days since entering the city.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R064",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 843,
+        "body_paragraph": 418
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 843
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 843
+      },
+      "before": "“Having zero self-awareness is a pitiable condition in its own right. Regardless, I shall leave you to it.”",
+      "after": "“Having no self-awareness is a pitiable condition in its own right. Still, I shall forgive it. Carry on as you will.”",
+      "reason": "Restores 許そう and 続けよ, on which Subaru’s following continue-living response plays.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R065",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 845,
+        "body_paragraph": 419
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 845
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 845
+      },
+      "before": "“You don’t need to tell me—I plan on staying alive no matter what. What about you, though?”",
+      "after": "“You don’t need to tell me—I’ll carry on living. What about you, though…?”",
+      "reason": "Keeps the continue/carry-on echo and restores the unfinished question.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R066",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 875,
+        "body_paragraph": 434
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 875
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 875
+      },
+      "before": "“Ah, j-just a moment, please! We are not quite decent—”",
+      "after": "“Ah, j-just a moment, please!”",
+      "reason": "Removes the unspoken explanation that they are not decent.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R067",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 881,
+        "body_paragraph": 437
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 881
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 881
+      },
+      "before": "With twin longswords strapped in an X across his broad back, a black eyepatch over his right eye, and a wolfish grin plastered across his scarred face, it was a man Subaru knew all too well—Jamal.",
+      "after": "The man with two swords on his back, his face twisted in delight and openly displaying his violent impulses, was someone Subaru recognized—Jamal.",
+      "reason": "Source gives no longsword type, X configuration, or facial scars in this description.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R068",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 887,
+        "body_paragraph": 440
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 887
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 887
+      },
+      "before": "Seeing Subaru’s shoulders stiffen on reflex, Jamal flashed a toothy grin. Sweeping his single eye across the room, he let out an appreciative “Hoh, hoh!” as his gaze landed on Taritta and Kuna—who had not had time to pull their outer stage dresses back on over their usual Shudraq attire.",
+      "after": "Seeing Subaru catch his breath and stiffen on reflex, Jamal bared his teeth. Sweeping his single eye across the room, a patch over his right one, he let out an uncouth “Hoh, hoh!” His gaze landed on Taritta and Kuna, who had reacted too late and were still practically in their underwear—a painful mistake.",
+      "reason": "Restores right-eye patch in its source paragraph and Subaru’s assessment of the exposed Shudraq women.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R069",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 901,
+        "body_paragraph": 447
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 901
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 901
+      },
+      "before": "He did not squeeze hard enough to crush her windpipe—it was merely a casual check to shut her up—yet the speed of the grab and the iron weight of his fingers drove home the immense gap in raw physical strength between them.",
+      "after": "The touch was meant to silence her rather than snap her neck—gentle by his standards. Even so, his speed and grip drove home the immense gap in strength between them.",
+      "reason": "Source contrasts silencing with breaking the neck, not crushing a windpipe.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R070",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 905,
+        "body_paragraph": 449
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 905
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 905
+      },
+      "before": "At least among the fighters Subaru had personally clashed with in the Empire so far, Jamal stood right at the top in raw close-quarters power. —Though *strongest* and *scariest* belonged to two very different men.",
+      "after": "For the moment, at least among the people Subaru had seen in the Empire, Jamal was probably the most skilled fighter. —Though being strong and being frightening were two different things.",
+      "reason": "Source assesses people Subaru has seen, not solely opponents he has fought or close-quarters power, and retains probable qualification.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R071",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 913,
+        "body_paragraph": 453
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 913
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 913
+      },
+      "before": "Leaning his scarred face in close, Jamal leered down at Subaru from inches away.",
+      "after": "Leaning his face in close, Jamal leered at Subaru.",
+      "reason": "Removes unsupported facial scars.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R072",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 923,
+        "body_paragraph": 458
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 923
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 923
+      },
+      "before": "As the breeze from the open window sent a lock of Natsumi’s black hair tickling across Jamal’s cheek, the big man blinked and glanced past Subaru toward the window—where a lone figure stood in silence.",
+      "after": "As an unexpected strong gust blew into the room and sent Natsumi’s black hair tickling across Jamal’s cheek, he looked momentarily annoyed, then glanced toward the window and the figure standing there.",
+      "reason": "Restores the strong wind and Jamal’s brief annoyance instead of a neutral blink.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R073",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 927,
+        "body_paragraph": 460
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 927
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 927
+      },
+      "before": "Where ninety-nine men out of a hundred lost the power of speech on the spot, keeping his wits enough to whistle showed just how thick Jamal’s nerve was.",
+      "after": "Where most people became too spellbound to move, keeping his wits enough to whistle showed remarkable nerve.",
+      "reason": "Removes invented ninety-nine-out-of-a-hundred quantification.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R074",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 933,
+        "body_paragraph": 463
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 933
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 933
+      },
+      "before": "Releasing Subaru’s throat with a careless shove, Jamal strode straight across the room toward Abel—and to Subaru’s horror, reached out a calloused hand to grab Abel’s chin and tilt the Emperor’s face up toward the light.",
+      "after": "With a breath of surprise and admiration, Jamal released Subaru and strode straight toward Abel—then, incredibly, gripped his face in one hand and turned it to face him.",
+      "reason": "Restores turning Abel to face Jamal, not upward toward light; source has no shove.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R075",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 947,
+        "body_paragraph": 470
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 947
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 947
+      },
+      "before": "“Rejoice, street performers! The whole lot of you are invited to perform at the banquet at city hall tonight! Second General Zikr Osman, the commander running this city, personally requested your presence!”",
+      "after": "“Rejoice, street performers! The whole lot of you are invited to perform at the banquet at city hall! Second General Zikr Osman, the commander running this city, personally requested your presence!”",
+      "reason": "Preserves staged disclosure: this invitation does not yet specify tonight.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R076",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 963,
+        "body_paragraph": 478
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 963
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 963
+      },
+      "before": "“Why, we wouldn’t dream of turning it down! From the moment we arrived in Guaral, our fondest wish has been to deliver our humble song and dance to the brave soldiers of the imperial army! It is the greatest honor we could ask for!”",
+      "after": "“Why, of course! We have very much wanted to deliver our song and dance to the soldiers of the imperial army! This is exactly what we hoped for!”",
+      "reason": "Removes invented brave-soldier flattery and arrival-time condition.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R077",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 965,
+        "body_paragraph": 479
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 965
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 965
+      },
+      "before": "“Hah, now that’s the spirit! I like your style, blondie!”",
+      "after": "“Hah, now that’s the spirit! I like it!”",
+      "reason": "Jamal does not address Flop as blondie in the source.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R078",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1001,
+        "body_paragraph": 497
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1001
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1001
+      },
+      "before": "“That grim look doesn’t suit you at all, Miss Natsumi! Neither blood nor tears become a lady’s face, remember?”",
+      "after": "“That is not like you, Miss Natsumi! Neither blood nor tears suit you.”",
+      "reason": "Restores the remark’s personal scope instead of making a general rule about a lady’s face.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R079",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1023,
+        "body_paragraph": 508
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1023
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1023
+      },
+      "before": "“Um, Miss Natsumi—I really don’t think you needed to sway your hips at him on the way out the door!”",
+      "after": "“No! I really don’t think you need to sway your hips on purpose, Miss Natsumi!”",
+      "reason": "Source has no departure through the door; restores the explicit protest and deliberate hip movement.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R080",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1033,
+        "body_paragraph": 512
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1033
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1033
+      },
+      "before": "“—Once you get invited inside the building itself, you’re already past the outer shell.”",
+      "after": "“—Though we have managed to slip safely into their midst.”",
+      "reason": "Restores first-person achievement and the adversary’s bosom image rather than a general rule about an outer shell.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R081",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1035,
+        "body_paragraph": 513
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1035
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1035
+      },
+      "before": "Mapping the corridors and stairwells inside his head as they were escorted up to the third-floor waiting room, Subaru permitted himself a quiet inward grin.",
+      "after": "Inside the building, Subaru pictured the layout in his head and allowed himself a quiet inward grin.",
+      "reason": "No escort to a third-floor waiting room occurs in this source paragraph; the floor is disclosed later.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R082",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1055,
+        "body_paragraph": 523
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1055
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1055
+      },
+      "before": "“Somehow, before the banquet starts tonight, we’ve gotta get a signal out to Mizelda-san’s team.”",
+      "after": "“We must find a way to contact the outside from within city hall.”",
+      "reason": "Restores Natsumi’s composed speech and the source’s stated immediate task rather than adding colloquial gotta.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R083",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1081,
+        "body_paragraph": 536
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1081
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1081
+      },
+      "before": "They probably were not being singled out for suspicion. The Empire simply had no intention of leaving anyone completely unguarded.",
+      "after": "They probably were not being singled out for suspicion. Still, the idea of leaving anyone entirely unguarded did not enter into it. Perhaps that was how the Empire’s way of doing things showed itself.",
+      "reason": "Restores the concluding observation about 帝国主義 rather than dropping it.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R084",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1099,
+        "body_paragraph": 545
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1099
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1099
+      },
+      "before": "Worse still, if Jamal’s earlier remark was true, tomorrow night the rank-and-file soldiers would be invited to the party as well.",
+      "after": "Even if some miracle let them evade tonight’s invitation, if Jamal’s earlier remark was true, tomorrow would bring a banquet including ordinary soldiers rather than only Generals.",
+      "reason": "Restores the conditional miracle of evading tonight before the next obstacle.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R085",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1119,
+        "body_paragraph": 555
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1119
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1119
+      },
+      "before": "But this man was different. He was the object of Subaru’s terror, rather than evil.",
+      "after": "But this man was different. He was merely the object of Subaru’s terror, not evil.",
+      "reason": "Restores Subaru’s explicit judgment 邪悪ではない rather than leaving the distinction equivocal.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R086",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1139,
+        "body_paragraph": 565
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1139
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1139
+      },
+      "before": "“Do forgive me for keeping you waiting, good sir. With our big performance before the General tonight, my nerves got the better of me.”",
+      "after": "“Do forgive me for keeping you waiting. My nerves got the better of me for a moment.”",
+      "reason": "No explanation about a performance before the General is actually spoken here.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R087",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1141,
+        "body_paragraph": 566
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1141
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1141
+      },
+      "before": "“Hm? Oh, think nothing of it, miss. Had a friend drop by to chat while I waited anyway.”",
+      "after": "“Hm? Oh, think nothing of it. Had someone to chat with while I waited anyway.”",
+      "reason": "話し相手 is a conversation partner, not necessarily an established friend.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R088",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1143,
+        "body_paragraph": 567
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1143
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1143
+      },
+      "before": "“A friend?”",
+      "after": "“Someone to chat with?”",
+      "reason": "Keeps the repeated 話し相手 rather than inventing a friend relationship.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R089",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1149,
+        "body_paragraph": 570
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1149
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1149
+      },
+      "before": "—Standing three paces away in the corridor was the single face in this world Subaru dreaded most, and the blood froze solid in Subaru’s veins.",
+      "after": "—There was the face Subaru never wanted to see, and his heart froze.",
+      "reason": "Removes invented three-pace distance and restores the frozen heart image.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R090",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1153,
+        "body_paragraph": 572
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1153
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1153
+      },
+      "before": "“Hmm? What’s the matter, pal? Looking at me like you just saw a ghost—hey now, I’m not gonna eat you alive.”",
+      "after": "“Hmm? What’s the matter? Looking so surprised—hey now, I’m not gonna eat you alive.”",
+      "reason": "Source has no pal token or ghost comparison at this site.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R091",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1169,
+        "body_paragraph": 580
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1169
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1169
+      },
+      "before": "Scratching his orange-haired head beneath his bandana as he bantered amiably with the corridor sentry was Todd.",
+      "after": "Scratching his head as he bantered amiably with the corridor sentry was Todd.",
+      "reason": "No hair-color or bandana detail is supplied in this source paragraph.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R092",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1177,
+        "body_paragraph": 584
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1177
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1177
+      },
+      "before": "Staying frozen in silence was suicide. Let even a single unnatural twitch show on his face, and Todd’s paranoia would zero in on it like a bloodhound.",
+      "after": "Silence was no good. He could not show even a scrap of anything suspicious. Todd would spot it at once and use it as a reason to attack.",
+      "reason": "Restores explicit attack and removes added suicide and bloodhound imagery.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R093",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1183,
+        "body_paragraph": 587
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1183
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1183
+      },
+      "before": "“Seriously though, what’s wrong, pal? Have you and I met somewhere before…?”",
+      "after": "“Seriously though, what’s wrong, pal? You and me, somewhere…?”",
+      "reason": "Preserves Todd’s unfinished inquiry instead of completing the conjecture that they have met.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R094",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1191,
+        "body_paragraph": 591
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1191
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1191
+      },
+      "before": "He had been about to use the standard excuse *I just felt a little dizzy*—and stopped himself a split second before the words left his tongue.",
+      "after": "He wanted to say *I just feel unwell* and end the conversation. But just before he said it, doubt arose: was that really the right answer?",
+      "reason": "Restores desire to close the exchange, the exact excuse, and uncertainty before speaking.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R095",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1205,
+        "body_paragraph": 598
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1205
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1205
+      },
+      "before": "“Of you as well, sir. Though I hesitate to speak ill of an imperial officer… the gentleman who escorted us from our inn earlier was rather rough with us…”",
+      "after": "“Of you as well, sir. I would rather not say this, but… we were brought here rather roughly…”",
+      "reason": "Removes an invented explicit accusation about an imperial officer and the inn before Todd asks who brought them.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R096",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1233,
+        "body_paragraph": 612
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1233
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1233
+      },
+      "before": "Listening to the ruthless nightmare of his loops chat fondly about his fiancée with a sheepish smile left Subaru’s brain spinning with cognitive dissonance.",
+      "after": "Each thing Todd said with that wry smile left Subaru bewildered.",
+      "reason": "Removes invented loop-specific wording and clinical cognitive-dissonance label.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R097",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1251,
+        "body_paragraph": 621
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1251
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1251
+      },
+      "before": "“Don’t ‘found me’ me! A guy who just took an arrow through the ribs belongs flat on his back in the infirmary! Let me guess—you couldn’t trust the perimeter reports without checking the halls with your own two eyes, could you?!”",
+      "after": "“Don’t ‘found me’ me! A guy with a hole in his belly ought to be resting! Let me guess—you won’t trust anything unless you see it with your own two eyes?!”",
+      "reason": "腹 is belly, not ribs; source gives no infirmary or perimeter reports.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R098",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1253,
+        "body_paragraph": 622
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1253
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1253
+      },
+      "before": "“Hey, hey, I trust you plenty, Jamal! For a guy with your face, you’re surprisingly thorough about patrol duty. Still, even when guys do their job earnestly, slip-ups happen, right?”",
+      "after": "“Hey, hey, I trust you. You’re surprisingly thorough, so you do your job properly. But even if people take their work seriously, the ones who mess up will still mess up, right?”",
+      "reason": "Restores Todd’s distinction between diligence and the fallibility of particular people rather than a generic slip-ups-happen maxim.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R099",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1269,
+        "body_paragraph": 630
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1269
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1269
+      },
+      "before": "“Acting like a bandit every time you see a pretty girl is the whole reason she’s shaking in her boots right now, you idiot. Thanks to you, a young lady I literally just met looked at me like I was a monster—how’re you gonna make up for wounding my delicate heart?”",
+      "after": "“You’re scaring her with that attitude. A young lady I’d only just met was afraid of me, and it hurt. How’re you going to make that up to me?”",
+      "reason": "Removes invented bandit/monster images, idiotic address, and delicate-heart embellishment; retains Todd’s mild grievance.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R100",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1289,
+        "body_paragraph": 640
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1289
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1289
+      },
+      "before": "“Nothing boring about buying insurance, Jamal. —Because if those bastards try anything against this city, the hidden tunnels are 100 percent where they’re coming through.”",
+      "after": "“Boring has nothing to do with it. Insurance, insurance. —That’s definitely where they’ll come from.”",
+      "reason": "Restores repeated 保険 and unqualified certainty instead of adding an if-they-try condition.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R101",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1299,
+        "body_paragraph": 645
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1299
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1299
+      },
+      "before": "Had Subaru let a micro-second of relief show on his face when Todd turned his back?",
+      "after": "Had Todd seen through that moment of relaxation?",
+      "reason": "Restores the question about being detected rather than asserting a facial micro-expression.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R102",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1307,
+        "body_paragraph": 649
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1307
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1307
+      },
+      "before": "“Come on, don’t be shy—tell us your name.”",
+      "after": "“Please, tell me.”",
+      "reason": "Source requests an answer without interpreting Subaru as shy.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R103",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1311,
+        "body_paragraph": 651
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1311
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1311
+      },
+      "before": "Summoning every ounce of stage nerve in his body, Subaru curved Natsumi’s painted lips into a shy, graceful smile and dipped her head:",
+      "after": "Realizing he could not put off the answer, Subaru smiled, doing everything he could to appear calm:",
+      "reason": "Restores inability to delay, not an invented shy smile or bow.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R104",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1321,
+        "body_paragraph": 656
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1321
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1321
+      },
+      "before": "“Natsumi Schwarz, she says! Good thing I asked her name for you, huh, Jamal?”",
+      "after": "“There you are, Jamal. Good thing you got her name, huh?”",
+      "reason": "Source does not repeat Natsumi’s full name in Todd’s reply.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R105",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1323,
+        "body_paragraph": 657
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1323
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1323
+      },
+      "before": "“Shut up and walk already, nobody asked you to play wingman!”",
+      "after": "“Shut up! Get moving already!”",
+      "reason": "Removes the invented wingman comment.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R106",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1325,
+        "body_paragraph": 658
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1325
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1325
+      },
+      "before": "“Right, right, moving! …Oh, mind if I tag along on the outer wall check too?”",
+      "after": "“Right, right. …Oh, mind if I come outside too?”",
+      "reason": "Source asks to go outside, not explicitly to check the outer wall.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R107",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1333,
+        "body_paragraph": 662
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1333
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1333
+      },
+      "before": "“…D-did I really just survive that…?”",
+      "after": "“…R-really…?”",
+      "reason": "Restores the short questioning beat, whose immediate context is whether the men are truly gone.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R108",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1335,
+        "body_paragraph": 663
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1335
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1335
+      },
+      "before": "“H-hey, miss, are you okay?! Your face just went white even through your powder!”",
+      "after": "“H-hey, are you okay?! Your color looks terrible!”",
+      "reason": "Source does not assert turning white through powder.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R109",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1345,
+        "body_paragraph": 668
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1345
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1345
+      },
+      "before": "“Already heard that line from the guard outside, thanks… For now, I just survived a category-five hurricane out in the hallway. Which still leaves our biggest problem unsolved…”",
+      "after": "“We’ve already done that exchange… For now, I’ve made it through the storm. But the problem is still there…”",
+      "reason": "Removes added category-five hurricane and named guard while retaining the source storm image and restrained reply.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R110",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1357,
+        "body_paragraph": 674
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1357
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1357
+      },
+      "before": "“Unless we find a way to send the signal to Mizelda-san’s force outside the walls before the banquet starts, even if we capture the General tonight—”",
+      "after": "“Unless we contact the outside, even if the plan succeeds…”",
+      "reason": "Restores the unfinished, general concern rather than adding a complete detailed tactical explanation.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R111",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1363,
+        "body_paragraph": 677
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1363
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1363
+      },
+      "before": "Told casually by Taritta that the impossible problem he had been agonizing over was already solved, Subaru’s jaw dropped.",
+      "after": "Told casually that the problem he had been carrying was already solved, Subaru’s eyes went wide.",
+      "reason": "Restores eye-widening rather than an invented dropped jaw.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R112",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1373,
+        "body_paragraph": 682
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1373
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1373
+      },
+      "before": "Sitting with his raven wig and veil in place, Abel narrowed his dark eyes and gave a slow shake of his head:",
+      "after": "Noticing his gaze, Abel narrowed his eyes and slowly shook his head:",
+      "reason": "Restores the response to Subaru’s look; removes unmentioned costume detail.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R113",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1375,
+        "body_paragraph": 683
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1375
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1375
+      },
+      "before": "“Rather than telling you in advance and watching you act unnaturally in front of the guards, using you as an unwitting decoy to split the sentries was far more reliable. Evidently, you fulfilled your role adequately out in the hall. You have my commendation.”",
+      "after": "“Rather than telling you and having you act unnaturally, I simply used you as an unwitting decoy. Fortunately, you seem to have fulfilled your role adequately. You have my commendation.”",
+      "reason": "Retains Abel’s stated strategy without adding an explicit reliability comparison or narrated split-sentry assignment.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R114",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1377,
+        "body_paragraph": 684
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1377
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1377
+      },
+      "before": "“Keep your commendation to yourself, you bastard! Do you have any idea who I just bumped into out in that hallway thanks to you using me as live bait?!”",
+      "after": "“Oh, be quiet! Do you have any idea how frightened I was… how frightened…?!”",
+      "reason": "Subaru does not disclose encountering a specific person; restores the repetition and Natsumi speech instead of an invented bastard address.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R115",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1379,
+        "body_paragraph": 685
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1379
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1379
+      },
+      "before": "“C-calm yourself, Miss Natsumi! Look, if you scowl like that, you’ll crease your foundation!”",
+      "after": "“C-calm yourself, Miss Natsumi! Look, you’re ruining that cute face!”",
+      "reason": "Source refers to the cute face being spoiled, not creases in foundation.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R116",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1381,
+        "body_paragraph": 686
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1381
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1381
+      },
+      "before": "“Shut up, Flora!”",
+      "after": "“Shut the hell up, if you please!”",
+      "reason": "Carries the marked collision of rough うるせぇ with feminine-polite ですわ instead of deleting the latter or inventing Flora’s name.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R117",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1385,
+        "body_paragraph": 688
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1385
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1385
+      },
+      "before": "Only the cold awareness that punching Abel in the face right now would ruin Bianca’s makeup minutes before showtime stopped Subaru from kicking free.",
+      "after": "He truly wanted to punch that arrogant, bewitching face. But the operation depended on it, so Subaru had no choice but to calm down.",
+      "reason": "Source’s restraint is the plan’s reliance on Abel’s face, not merely makeup minutes before showtime or a stopped kick.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R118",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1391,
+        "body_paragraph": 691
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1391
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1391
+      },
+      "before": "“That you have the leisure to plan what you will do after the mission concludes is an encouraging sign. See that you play your instrument with that same vigor on stage.”",
+      "after": "“That you have the leisure to plan what you will do afterward is encouraging. Then I trust you will play without a single error.”",
+      "reason": "Restores 落ち度なく, flawless execution, rather than playing with vigor.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R119",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1393,
+        "body_paragraph": 692
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1393
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1393
+      },
+      "before": "“Flora! Break out the instruments—we’re running through the setlist one more time before curtain call!”",
+      "after": "“Flora! We’re rehearsing until it’s time!”",
+      "reason": "Source says review until the time, not one more setlist run or a curtain call.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R120",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1395,
+        "body_paragraph": 693
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1395
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1395
+      },
+      "before": "“R-right away, Miss Natsumi!”",
+      "after": "“R-right, right!”",
+      "reason": "Restores Flop’s doubled agreement.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R121",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1397,
+        "body_paragraph": 694
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1397
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1397
+      },
+      "before": "Grinding his teeth at Abel’s unshakable composure, Subaru snatched up his instrument.",
+      "after": "Grinding his teeth in open anger, Subaru thought Abel had taken having an answer for everything to its absolute limit.",
+      "reason": "Restores the specific complaint ああ言えばこう言う; no instrument-grabbing action is specified.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R122",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1401,
+        "body_paragraph": 696
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1401
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1401
+      },
+      "before": "All that remained was the main stage itself—",
+      "after": "He had better—yes, he had better—",
+      "reason": "Restores the repeated threatening せいぜい transition rather than substituting a main-stage summary.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R123",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1403,
+        "body_paragraph": 697
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1403
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1403
+      },
+      "before": "“—If your dance fails to hook him after all this, I’ll never let you live it down, Bianca.”",
+      "after": "“—If the plan fails after all this, you will be in for it.”",
+      "reason": "Restores the broader plan condition and threat rather than a dance-specific hook or named address.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R124",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1405,
+        "body_paragraph": 698
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1405
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1405
+      },
+      "before": "Even as he muttered that parting threat, after watching crowds fall into a trance for three days straight, Subaru already knew in his bones how the performance was going to end.",
+      "after": "Even as he muttered what sounded like a sore loser’s complaint, the past few days had convinced Subaru it would remain no more than that.",
+      "reason": "Restores the repeated 負け惜しみ thought rather than simply forecasting the performance result.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    },
+    {
+      "id": "Q023-R125",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+        "line": 1407,
+        "body_paragraph": 699
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/draft.md",
+        "line": 1407
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+        "line": 1407
+      },
+      "before": "Because short of a Sin Archbishop, no mortal man with eyes in his head stood a prayer of resisting the proud, peerless dancing princess sitting across the room.",
+      "after": "Frustrating as it was, he felt that nobody could fail to be captivated by this arrogant dancing princess—unless, perhaps, they were a Sin Archbishop.",
+      "reason": "Restores the frustrating, qualified thought rather than limiting it to mortal men with eyes or inventing a sitting location.",
+      "resolution": "corrected in repair-stage1.md",
+      "status": "resolved"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch023-repair --normalize",
+      "pass": 1,
+      "exit_code": 0,
+      "selected_candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command",
+      "scope": "Stage1 temporary reviewed.md before final address correction at line 541; normalization made no byte changes."
+    },
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch023-repair --normalize",
+      "pass": 2,
+      "exit_code": 0,
+      "selected_candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command",
+      "checked_sha256": "c49bf7b2b8fb2648f0b8d43ad63ff8f7283a2415b06c39177bb01ced616321eb",
+      "scope": "Exact final candidate bytes copied to reviewed.md, checked, synchronized back unchanged, and temporary reviewed.md removed."
+    }
+  ],
+  "verification": {
+    "draft_byte_identical": true,
+    "draft_verified_sha256": "9084ad1b352139b9e20a04599561755b6430941f47ab6ee075f6a1eb8c95a1c2",
+    "source_unchanged": true,
+    "references_and_profiles_match_run": true,
+    "temporary_reviewed_removed": true,
+    "mechanical_scope": "Tool check validates its stated mechanical properties only. Separate line/paragraph/divider/wordless-dash alignment was verified directly. Source accuracy was compared manually across the complete chapter and each changed passage was rechecked.",
+    "independent_review_completed": false,
+    "acceptance_performed": false,
+    "commits_performed": false
+  },
+  "limitations": [
+    "This is a repairer source comparison, not the separate fresh bilingual review.",
+    "The 好機／好奇 homophone joke at source lines 607–609 is carried by the English chance/glances sound link; it does not reproduce Japanese homophony exactly.",
+    "No external canonical-name research was performed; source and the frozen scoped references governed naming."
+  ]
+}

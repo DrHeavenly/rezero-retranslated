@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "worker": "q023_review",
+  "actual_identity": "/root/q023_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "configuration_basis": "Parent task stated inherited gpt-6.1-sol high; actual runtime model/effort telemetry is unavailable.",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch023_jp.md",
+    "sha256": "c99d9464ad81da1940c293c03c6cae926111da933a97463980a40835a4bca999"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/repair-stage1.md",
+    "sha256": "c49bf7b2b8fb2648f0b8d43ad63ff8f7283a2415b06c39177bb01ced616321eb"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/reviewed.md",
+    "sha256": "cff2aead95acebb2cbd14a66999e7d0e6fff06340dafc8e00a7536a576d10c88"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/references.md",
+    "sha256": "7e4367f04eef0d28feb0dcbdbd9df7cdd0aeb89c70e647c48a29740ac3b5d7a1"
+  },
+  "frozen_profiles": {
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch023-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch023-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261113-arc07_ch023-repair/run.json",
+    "sha256": "e2d11346d27b0ddddb846c7ea7a37416eb8329d057323cc398674fd9d20a59d9"
+  },
+  "coverage": {
+    "reading_order": "Complete English input first, then complete Japanese comparison. Original draft and prior repair findings were not read. Only the repairer reference_proposals field was read after independent comparison; it was empty.",
+    "english_first": {
+      "complete": true,
+      "bounded_line_ranges": [
+        [
+          1,
+          235
+        ],
+        [
+          236,
+          470
+        ],
+        [
+          471,
+          705
+        ],
+        [
+          706,
+          940
+        ],
+        [
+          941,
+          1175
+        ],
+        [
+          1176,
+          1407
+        ]
+      ],
+      "line_count": 1407
+    },
+    "japanese_comparison": {
+      "complete": true,
+      "bounded_line_ranges": [
+        [
+          1,
+          235
+        ],
+        [
+          236,
+          470
+        ],
+        [
+          471,
+          705
+        ],
+        [
+          706,
+          940
+        ],
+        [
+          941,
+          1175
+        ],
+        [
+          1176,
+          1407
+        ]
+      ],
+      "line_count": 1407
+    },
+    "actual_totals": {
+      "source_lines": 1407,
+      "input_lines": 1407,
+      "output_lines": 1407,
+      "title_blocks": 1,
+      "body_blocks_including_dividers": 703,
+      "body_paragraphs_excluding_dividers_including_wordless_beats": 699,
+      "prose_paragraphs_excluding_wordless_beats_and_dividers": 678,
+      "scene_dividers": 4,
+      "isolated_wordless_beats": 21
+    },
+    "scene_divider_lines": [
+      107,
+      339,
+      723,
+      1025
+    ],
+    "wordless_beats": [
+      {
+        "line": 3,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 35,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 195,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 225,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 317,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 391,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 479,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 491,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 537,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 599,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 653,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 673,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 687,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 701,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 849,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 939,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 981,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 1003,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 1011,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 1103,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "line": 1297,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      }
+    ],
+    "embedded_pause_sequence": {
+      "line": 329,
+      "source_dash_counts": [
+        2,
+        4,
+        8,
+        10
+      ],
+      "output_dash_counts": [
+        2,
+        4,
+        8,
+        10
+      ],
+      "preserved": true
+    },
+    "inspection_dimensions": [
+      "omissions and additions",
+      "meaning and uncertainty",
+      "speaker and agency",
+      "knowledge horizon and withheld identities",
+      "voice and literary devices",
+      "paragraph, scene-divider, and wordless-beat structure"
+    ],
+    "changed_passage_recheck": {
+      "source_and_output_ranges": [
+        [
+          879,
+          889
+        ],
+        [
+          1151,
+          1163
+        ]
+      ],
+      "complete": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q023-V001",
+      "category": "broken repeated-image device",
+      "source_lines": [
+        885,
+        1153,
+        1157,
+        1159
+      ],
+      "input_lines": [
+        885,
+        1153,
+        1157,
+        1159
+      ],
+      "before": "“Don’t jump like that, sweetheart, I ain’t gonna bite your head off!”",
+      "after": "“Don’t jump like that, sweetheart, I ain’t gonna eat you alive!”",
+      "reason": "Jamal and Todd both say 取って喰いやしねえよ／取って喰いやしないぞ. The narration explicitly recalls Jamal’s earlier wording and then dwells on the eating threat under Todd’s identical expression. Restored the same eat-you-alive image at Jamal’s first occurrence while retaining his register.",
+      "resolution": "corrected; changed passage and the later echo rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch023-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "normalized_output_sha256": "cff2aead95acebb2cbd14a66999e7d0e6fff06340dafc8e00a7536a576d10c88"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Independent semantic review is a human-style bilingual assessment, not a mechanical guarantee. Runtime model and reasoning-effort telemetry were not exposed; configured values are reported from the task instruction. No canonical lookup was needed or performed."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "agent": "/root/q024_review",
+  "role": "independent-full-source-reviewer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "status": "running",
+  "completion": "repair-review-completion.json",
+  "dispatched_utc": "2026-11-13T19:01:06.793156+00:00",
+  "input_sha256": "cc1eb2947003ba7e7420b6a7c06e39ee022b3a35f0cd38d4a9c9a598b8499cab",
+  "task_file": "review-task.txt"
+}
