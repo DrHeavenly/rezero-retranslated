@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_utc": "2026-11-13T19:09:24.216486+00:00",
-  "status": "active-between-waves",
+  "updated_utc": "2026-11-13T19:17:52.071348+00:00",
+  "status": "checkpointed-review-pending",
   "authorization": "User: Start this approach now; continue improvement and make work easily resumable. Session limit warning will come from user.",
   "scope": "Arc 7 main chapters and B variants, 116 identities; extras excluded.",
   "model": "gpt-6.1-sol",
@@ -3963,12 +3963,132 @@
       "reference_decisions": "translations/work/Q20261113-arc07_ch024-repair/reference-decisions.json",
       "backup": "archive/superseded/Q20261113-arc07_ch024-repair",
       "repair_record": "translations/work/Q20261113-arc07_ch024-repair/repair-applied.json"
+    },
+    {
+      "identity": "arc07_ch025",
+      "route": "repair",
+      "run": "translations/work/Q20261113-arc07_ch025-repair",
+      "source": "raws_jp/arc_7/arc07_ch025_jp.md",
+      "source_sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb",
+      "baseline_final": "final_chapters/arc_7/arc07_ch025_final.md",
+      "baseline_sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda",
+      "source_characters": 11346,
+      "state": "review-interrupted",
+      "workers": [
+        {
+          "agent": "/root/q025_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override."
+        },
+        {
+          "agent": "/root/q025_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "interrupted",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
+          "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        }
+      ],
+      "unresolved": null,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "edb2755582ccdf1ac3c3d0e46efcaff7e5b19ab8127ec9ed5f6e0c7a3ad37010",
+      "phase1_extent": "localized_repairs"
+    },
+    {
+      "identity": "arc07_ch026",
+      "route": "repair",
+      "run": "translations/work/Q20261113-arc07_ch026-repair",
+      "source": "raws_jp/arc_7/arc07_ch026_jp.md",
+      "source_sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
+      "baseline_final": "final_chapters/arc_7/arc07_ch026_final.md",
+      "baseline_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+      "source_characters": 13846,
+      "state": "review-interrupted",
+      "workers": [
+        {
+          "agent": "/root/q026_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override."
+        },
+        {
+          "agent": "/root/q026_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "interrupted",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
+          "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        }
+      ],
+      "unresolved": null,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "bdaff594517975632abe19d2fd50bbcae3ae198703f2d11ce1ca3c0f29e63108",
+      "phase1_extent": "localized_repairs"
+    },
+    {
+      "identity": "arc07_ch027",
+      "route": "repair",
+      "run": "translations/work/Q20261113-arc07_ch027-repair",
+      "source": "raws_jp/arc_7/arc07_ch027_jp.md",
+      "source_sha256": "a00cd13f1da8550ddc6bd8c510083210ecc250d73f817cb219dfc90f40dece95",
+      "baseline_final": "final_chapters/arc_7/arc07_ch027_final.md",
+      "baseline_sha256": "608150fff1b37246bd268989683ead04716a91ef7588387ba4fa9165bbd382a0",
+      "source_characters": 13212,
+      "state": "review-interrupted",
+      "workers": [
+        {
+          "agent": "/root/q027_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override."
+        },
+        {
+          "agent": "/root/q027_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "interrupted",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
+          "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        }
+      ],
+      "unresolved": null,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "6444c915bb58b589a335acad13f38ae68cc68dd3da107af87d415cad74925bc3",
+      "phase1_extent": "localized_repairs"
     }
   ],
   "next_actions": [
-    "Continue 025–027 with fresh repairers, then separate fresh complete-source reviewers.",
-    "Reconcile all wave proposals and check exact reviewed hashes before acceptance.",
-    "Never accept rejected 009/019/042 repair runs. Continue main identities only; no extras/dialogue maps."
+    "Dispatch new fresh gpt-6.1-sol high complete-source reviewers for 025/026/027 using each run's existing review-task.txt (verify repair-stage1.md hash = stage1_sha256 first).",
+    "Reconcile all wave proposals and check exact reviewed hashes before acceptance. Continue remaining main identities.",
+    "Never accept rejected 009/019/042 repairs. No extras/dialogue maps."
   ],
   "resource_policy": "User manages monetary allowance and will warn when nearing session limit. Record actual available telemetry, but do not make dollar figures the durable rollout plan or assume automatic resets.",
   "completed_unique_chapters": [
@@ -4066,7 +4186,7 @@
       "source_and_frozen_reference_provenance_reused_without_modification": true
     }
   ],
-  "session_instruction": "User: Read handoff and resume plan. The prior stop is lifted. Continue remaining Arc 7 main identities with gpt-6.1-sol high repairers/source-only writers and separate fresh complete-source reviewers. The old 70% target remains superseded; no new stop request. User will warn near the session limit.",
+  "session_instruction": "User (Nov 13, Claude session): checkpoint now; leave reviews for gpt-6.1-sol on next resume. Prior instruction otherwise stands: continue remaining Arc 7 main identities with gpt-6.1-sol high workers and separate fresh complete-source reviewers.",
   "completion_counts": {
     "production_accepted_fresh_sources": 6,
     "saved_source_repairs": 78,
@@ -4075,7 +4195,7 @@
   },
   "active_workers": [],
   "unresolved_material_issues": 0,
-  "background_dispatch_note": "022–024 applied with separate complete-source reviews and original backups. Next 025–027 not yet prepared.",
+  "background_dispatch_note": "No active workers. 025/026/027 repairs complete; their reviewers were interrupted by the Codex usage limit.",
   "finish_line": {
     "rounded_percent": 70,
     "target_completed_identities": 81,
