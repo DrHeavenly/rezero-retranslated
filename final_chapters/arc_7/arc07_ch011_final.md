@@ -42,13 +42,13 @@ It was Mizelda, being tugged along by that young girl, together with her band—
 
 “I heard from Utakata. That you two said you will undergo the Rite of Blood and Life.”
 
-Resting a hand atop the head of the girl clinging to her leg—whom she had called Utakata—red-dyed Mizelda bored a deadly serious gaze into Subaru and Abel.
+Resting a hand atop the head of the girl clinging to her leg—whom she had called Utakata—red-haired Mizelda bored a deadly serious gaze into Subaru and Abel.
 
 It was a look clad in a sharpness rivaling the fierce aura she had given off earlier when Subaru had trampled upon their pride as warriors.
 
 “Where on earth did you learn of the Rite of Blood and Life? That is a ritual passed down solely among us of Shudraq.”
 
-“Do not make me laugh, young chieftain of Shudraq. Do you genuinely believe that in this day and age, your oral traditions remain unknown to any outsider? Where two humans gather, secrets leak. You would do well to cease wishing for the pipe dream that your unity is an impenetrable monolith.”
+“Do not make me laugh, young chieftain of Shudraq. Do you genuinely believe that in this day and age, your oral traditions remain unknown to any outsider? Where two humans gather, secrets leak. You would do well to cease clinging to the fantasy that your unity is a solid, unbroken front.”
 
 “————”
 
@@ -56,7 +56,7 @@ It was a look clad in a sharpness rivaling the fierce aura she had given off ear
 
 Mizelda’s gaze grew sterner still, while Abel’s rhetoric only gained heat in reply.
 
-Seeing the expressions of not only Mizelda, and the other People of Shudraq around her as well, stiffen at his high-handed manner of speaking, Subaru swallowed hard inwardly.
+Seeing the expressions of not only Mizelda but also the other People of Shudraq around her stiffen at his high-handed manner of speaking, Subaru swallowed hard inwardly.
 
 As things stood, Subaru was the only one here who had no idea what this Rite of Blood and Life Abel spoke of actually entailed, leaving him completely behind in the conversation. Still, two things were certain: it was a vital ritual to Mizelda and her people, and Abel’s disdain for their feelings was doing him no favors.
 
@@ -256,7 +256,7 @@ On top of that, every single Shudraq woman around them was far more capable than
 
 “Bet he’s charmed by Ho. Ho’s the prettiest in the village.”
 
-“Wahya~, you’re makin’ me bluush~.”
+“Wahya~, you’re makin’ me bluuush~.”
 
 Noticing Subaru’s probing glances, the woman beside him and Utakata were chatting away like that.
 
@@ -336,7 +336,7 @@ Neither Mizelda nor Taritta raised a word against Utakata’s action. Which mean
 
 And at that exact same moment—
 
-“Well then, give it your best shoooot~!”
+“Well then, give it your best shooot~!”
 
 “Are you serious…”
 
@@ -368,7 +368,7 @@ Set with a black gemstone, the ring carried both an air of high quality and a st
 
 “—Here it comes.”
 
-Leaving behind a Subaru who could not keep up with how fast things were moving, Abel drew his sword. Pulled along by the narrowing of the man’s eyes, Subaru hurriedly took up his whip in his left hand—or rather, tried to ready himself.
+Leaving behind a Subaru who could not keep up with how fast things were moving, Abel drew his sword. Pulled along by the narrowing of the man’s eyes, Subaru hurriedly took up his whip.
 
 And just as their makeshift preparations were barely in place—
 
@@ -382,7 +382,7 @@ The giant snake witchbeast he had already run into twice inside this Buddheim Ju
 
 “Don’t tell me… Elgina…?”
 
-“————Kkh!!”
+“————Hkk!!”
 
 Catching his breath, Subaru murmured that tentative confirmation.
 
@@ -398,7 +398,7 @@ If so, the wall Subaru and Abel had to break through here and now was—
 
 From the top of the cliff, down toward Subaru and Abel facing the witchbeast below, Mizelda’s spirited voice rang out, followed by the high, ringing cheers of “Waaah—!” from the other Shudraq women.
 
-Watched over by cries that were equal parts cheering and jeering, the giant snake coiled itself to strike—
+As the onlookers shouted what could have been cheers or encouragement, the giant snake coiled itself to strike—
 
 “—Here it comes, Natsuki Subaru!”
 
@@ -408,7 +408,7 @@ With a surge of momentum that drowned out Subaru’s lament, the giant snake lun
 
 ***
 
-—The witchbeast inhabiting the Buddheim Jungle, *Elgina*.
+—The witchbeast inhabiting the Buddheim Jungle, Elgina.
 
 According to Abel, *el* meant “great” or “large,” which meant the word for snake probably lay in the *gina* part.
 
@@ -508,13 +508,13 @@ Using the smokescreen the witchbeast itself had conveniently kicked up, they wou
 
 Just as Subaru reached that same conclusion, a sudden sense of wrongness prickled at him.
 
-The source of that unease was the witchbeast *Elgina*.
+The source of that unease was the witchbeast Elgina.
 
 A witchbeast in the shape of a giant snake—matching an anaconda in sheer scale, yet far more dangerous given how actively it hunted humans.
 
 And if their opponent was a snake-type witchbeast, and its biology closely mirrored that of an actual snake—
 
-“—Kh!”
+“—Hk”
 
 In the instant that chill ran down his spine, Subaru unconsciously pressed his lips to the ring. Then he thrust the ring overhead, pointing it straight into the cloud of dust Abel was glaring through.
 
@@ -534,7 +534,7 @@ The human technology applying this principle was called thermography, whereas sn
 
 And damningly enough, this giant snake appeared to be equipped with pit organs as well.
 
-“————Kkh!”
+“————Hkk”
 
 Having crept silently closer only to be intercepted the instant it lunged, the giant snake shrieked at the firepower scorching its snout and jerked its head back—whereupon Abel slashed at it without missing a beat.
 
@@ -544,7 +544,7 @@ Seizing the golden opportunity, Abel’s sword strike—a thrust, packing the hi
 
 With a grunt from Abel, the impact repelled his right arm backward.
 
-Having driven the tip only shallowly into a scale, the blade was blocked from penetrating any deeper. His footing had hardly been ideal, yet there was no doubt it had been a strike with everything he had behind it.
+Having driven the tip only shallowly into a scale, the blade was blocked from penetrating any deeper. His stance had hardly been ideal, yet there was no doubt it had been a strike with everything he had behind it.
 
 And it had failed to pierce through.
 
@@ -586,7 +586,7 @@ Mizelda, Taritta, that gentle yellow-haired woman, and even Utakata—without a 
 
 To a Subaru frozen stiff under the icy gazes of the Shudraq, Abel spoke evenly.
 
-It was the stark difference in how life and death were viewed—something he had been made to feel time and again ever since being flung to Vollachia, from the imperial encampment all the way to here. —These women could share a laugh with someone one moment, and trade lives with them a second later.
+It was the stark difference in how life and death were viewed—something he had been made to feel time and again ever since being flung to Vollachia, from the imperial encampment all the way to here. —These women could share a laugh with someone one moment, and fight them to the death a second later.
 
 Looking at Utakata made it clear that this view of life and death was ingrained in them from childhood.
 
@@ -616,7 +616,7 @@ In that case, the only option left was to target the weak point shared by all wi
 
 “Shady? The only one standing here is a noble masked man.”
 
-Trading barbs with the ever-unyielding Abel, Subaru drew a deep breath in and let it out.
+Trading barbs with Abel, who always had a comeback, Subaru drew a deep breath in and let it out.
 
 With their win condition shared, what they had to do was set in stone.
 
@@ -628,7 +628,7 @@ The proof of the warrior did not suit him, nor did he have any desire for it, ye
 
 —Thinking of Rem, whom he had left behind at the imperial soldiers’ encampment, Subaru kicked hard off the ground.
 
-“————Kkh!”
+“————Hkk”
 
 Smashing through the cloud of dust, the giant snake lunged forward with its maw wide open.
 
@@ -646,13 +646,13 @@ His master Clind had drilled the technique into him so that he could handle it a
 
 The tip of the whip was aimed not at the snake’s scales, of course, and instead high above the snake’s head at a thick branch of the overhanging jungle canopy. Wrapping the whip tight around it, Subaru’s body yanked upward with a surge of momentum.
 
-“—Kh!”
+“—Hk!”
 
 Chasing after Subaru as he vaulted into the air, the jaws of the lunging snake snapped upward right beneath him.
 
 Had he not tucked his knees to his chest on pure reflex, Subaru’s legs would have been caught in those closing fangs and ripped clean off from the thighs down.
 
-“—Kh, Sister! That man is fleeing!!”
+“—Hk, Sister! That man is fleeing!!”
 
 “No—”
 
@@ -666,7 +666,7 @@ In the sight of Mizelda as she shouted in applause, Subaru swung round and round
 
 Tracing a circular orbit like a spinning aerial ride at an amusement park, Subaru aimed the ring—now on his right hand—at the rim of the cliff.
 
-“Goooooooaa!!”
+“Gooooooooh—!!”
 
 It sounded less like an incantation and more like a battle cry.
 
@@ -680,7 +680,7 @@ Pouring from Subaru’s right hand as he roared, the flames caught on the vines 
 
 Seeing the ravine go up in flames, the Shudraq women watching over the battlefield broke into a commotion.
 
-Utakata and the yellow-haired girl clutched each other, while Taritta urgently sought her older sister’s permission to shoot Subaru down. Yet Mizelda, her eyes gleaming, paid her sister’s plea no heed.
+Utakata and the yellow-haired girl clutched each other, while Taritta urgently sought her older sister’s permission to shoot Subaru down. Yet Mizelda, her eyes gleaming, did not even notice her sister’s plea.
 
 She simply clenched her fists tight, her gaze riveted to the spectacle below.
 
@@ -706,7 +706,7 @@ Above all, fire scattered on such a grand scale meant—
 
 Wrapping himself in his Concealment cloak, Abel caused the giant snake to lose track of his lunging figure entirely.
 
-“————Kkh!!”
+“————Hkk!!”
 
 Sensing the mortal danger closing in, the giant snake’s eyes flared with ferocity. Yet overhead hung the presence of Subaru trailing thick miasma, its heat-sensing was blinded by the surrounding flames, and Abel’s figure had vanished from sight.
 
@@ -720,7 +720,7 @@ In that instant, leaping down from the cliffside, Abel descended upon the head o
 
 His raised sword traced a silver arc, flashing straight toward the twisted horn crowning the snake’s head. Driving diagonally into the center of the horn, poised to cleave it in two in a single stroke—
 
-“————Kkh!”
+“————Hkk”
 
 It was a hair’s breadth away from severing the horn and robbing the witchbeast of its sense of self.
 
@@ -730,9 +730,9 @@ Bellowing in agony, the giant snake wrenched its head sideways in a desperate la
 
 “Gah—!”
 
-Thrown off course by the wrenching head, Abel’s blade stalled halfway through the horn. And before he could pour fresh strength into his arms to drive the cut home, the sweeping tail caught Abel squarely in the side.
+Thrown off course by the wrenching head, Abel’s blade stalled halfway through the horn. And before he could pour fresh strength into his arms to drive the cut home, the sweeping tail caught Abel.
 
-Tossed by the bone-crushing impact, Abel’s slender frame was blasted sideways through the air. Unable even to break his fall, Abel tumbled across the flame-ringed ravine floor, coughing blood from his throat.
+Tossed by the violent impact, Abel’s slender frame was blasted sideways through the air. Unable even to break his fall, Abel tumbled across the flame-ringed ravine floor, coughing blood from his throat.
 
 “*Kahf*… kuh, a blunder…! I cannot pull it off like that fool after all…”
 
@@ -744,7 +744,7 @@ Its cavernous maw yawned wide, poised to swallow Abel whole in true giant-snake 
 
 Seeing that unfold right before his eyes left no time to think.
 
-“I Return by—”
+“I’ve been using *Return by Death*—”
 
 Blurting out those words was something he had not done in a very long time.
 
@@ -772,7 +772,7 @@ And when it finally receded—
 
 “Look at meeee—!!”
 
-“————Kkh!!”
+“————Hkk!!”
 
 The instant color, sound, scent, and touch rushed back into the world, Subaru bellowed with everything he had.
 
@@ -836,7 +836,7 @@ He just wanted to let go of consciousness right this second. Pain, heat, thirst,
 
 Fierce, burning words were jammed forcibly into his ears as his body was hauled upright. Even though he could no longer tell whether his head or his feet were pointing up, he was yanked upward all the same.
 
-His legs would not hold him. He was probably only being propped up by his upper body.
+He could not get his body upright. Probably only his upper body had been raised.
 
 “Hear me, People of Shudraq! It is as you see! We have fulfilled the Rite of Blood and Life and raised the proof of the warrior! That being so, as our kin, you have a duty to perform!”
 

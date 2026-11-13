@@ -70,7 +70,7 @@ All things considered, he had spent his life in another world in places with a f
 
 Though he dearly wished he could have appreciated that fact in slightly better accommodations—
 
-“—Kh!”
+“—Hk.”
 
 As he sorted through the jumbled mess inside his head piece by piece, a bolt of realization struck Subaru out of nowhere like lightning.
 
@@ -98,7 +98,7 @@ It was a girl with neatly cropped short blue hair, narrowing her lovely eyes ste
 
 “R-Rem…?”
 
-“—. Answering ‘yes’ to that is not something I feel inclined to do. Because I still have not acknowledged that I am this person called Rem whom you speak of.”
+“——. Answering ‘yes’ to that is not something I feel inclined to do. Because I still have not acknowledged that I am this person called Rem whom you speak of.”
 
 At her stiff, deliberately frost-laced manner of speaking, Subaru quietly widened his eyes.
 
@@ -152,7 +152,7 @@ All he had done was worry about Rem the way anyone would.
 
 “Awareness, uh, well…”
 
-“I see, you have none, do you not. —Just as I thought, I cannot trust you.”
+“I see, you have none, do you. —Just as I thought, I cannot trust you.”
 
 Looked straight in the eye and handed a flat declaration of rejection, Subaru swallowed hard.
 
@@ -182,7 +182,7 @@ The ugly black markings that had surfaced across Subaru’s right arm—an after
 
 —Those black markings had healed the mangled ruin of his right arm.
 
-It was a memory straight out of a nightmare, yet evidently it had been neither a dream nor a hallucination. Or rather, nightmarish though it was, it had happened in waking reality.
+It was a memory straight out of a nightmare, yet evidently it had been neither a dream nor a nightmare. Or rather, a nightmare it was, but it had happened in waking reality.
 
 His ruined right arm had been restored, and Rem was sitting right beside his bed.
 
@@ -216,7 +216,7 @@ Not for Louis’s safety, but rather for the damage that might be unleashed by l
 
 “I’m gonna ask straight out: what happened to her… to Louis?”
 
-“—. What a bitter face you are making, is it not. Why do you try to keep that child at arm’s length?”
+“——. What a bitter face you are making, is it not. Why do you try to keep that child at arm’s length?”
 
 “There’s a reason for that which is really hard to explain—and even if I did, you probably wouldn’t believe me anyway.”
 
@@ -246,7 +246,7 @@ She was curled up on Subaru’s left side, sharing the exact same bed and wrappe
 
 The true identity of that warm, sticky wetness plastered across Subaru’s face and chest the moment he woke up was—
 
-“————Kh!!”
+“————Hk!!”
 
 A soundless scream tore from Subaru’s throat.
 
@@ -272,7 +272,7 @@ Her unadorned words struck a chord in his chest, stirring a quiet emotion in Sub
 
 To a moved Subaru, Mizelda narrowed her eyes with a “By the way.”
 
-“A pity you already have companions. Rem and Louis—care to add one more to their number?”
+“A pity you already have partners. Rem and Louis—care to add one more to their number?”
 
 “Mizelda-san!”
 
@@ -338,7 +338,7 @@ And so, to break through this impasse—
 
 “Mizelda-san, I need to talk. —And I think I’ve gotta talk things out with *him*, too.”
 
-“…True enough. Good timing. He is with Taritta and the others in the assembly hall right now.”
+“…True enough. Good timing. He should be with Taritta and the others in the assembly hall right now.”
 
 Hearing Subaru’s words, Mizelda nodded and gave a jerk of her chin.
 
@@ -376,7 +376,7 @@ Saying that, Subaru pointed a finger straight at the face of the insolently spok
 
 Fitted over the man’s face where Subaru’s finger pointed was what looked like an *oni mask* painted in red and white. Granted, since the Oni clan existed as an actual race in this world, it was probably not literally meant to be an oni mask.
 
-Still, the man was wearing a carved mask modeled after the fearsome visage of some terrifying creature.
+Still, the man was wearing a mask modeled after the visage of something terrifying.
 
 At Subaru’s remark, the man replied with a bored “Ah.”
 
@@ -396,7 +396,7 @@ However—
 
 “Y-yes… however…”
 
-“When I say leave it, leave it. Are any further words required?”
+“When I say it is all right, it is all right. Are any further words required?”
 
 Checked by none other than the man himself, Taritta shook her head and backed down.
 
@@ -412,13 +412,13 @@ What methods he had used to bring that about, Subaru could not begin to imagine.
 
 Standing squarely before him and looking down at the seated man, Subaru spoke that name. How the man’s expression shifted upon hearing it remained unseen behind the mask.
 
-Yet the air inside the assembly hall tightened perceptibly, creating the illusion that the temperature in the room had dropped several degrees.
+Yet the air inside the assembly hall tightened perceptibly, creating the illusion that the temperature in the room had dropped.
 
 It was a crushing pressure that nearly made his breath catch, yet Subaru braced himself and stood his ground through sheer grit.
 
 And then—
 
-“The first time I pardoned because your head was clouded, however do not make me repeat myself. Know, therefore, that there will be no third time. You would do well to refrain from speaking my true name so lightly.”
+“The first time I pardoned because your head was clouded, however do not make me repeat myself. Know, therefore, that there will be no third time. You would do well to refrain from speaking my name so lightly.”
 
 “…And if I say I refuse?”
 
@@ -432,7 +432,7 @@ Judging by the weight of his voice and his bearing, there was no lie in the man�
 
 “Then care to try making me say it a third time?”
 
-“—. No, I’ll pass on that. I didn’t come here just to trade threats. —Abel.”
+“——. No, I’ll pass on that. I didn’t come here just to trade threats. —Abel.”
 
 Knowing there was no point in being stubborn over a name, Subaru backed down first.
 
@@ -452,7 +452,7 @@ Standing right behind him was Rem, watching the two men’s standoff with a flat
 
 “U-um, Rem-san? What’s with that look…”
 
-“Nothing at all? Only that despite nearly dying and sleeping for three whole days, you seemed eager to put on a petty display of stubbornness instead of taking care of your body. Perhaps it would be best if you simply keeled over and died in a ditch as you are?”
+“No? It is just that despite nearly dying and sleeping for three whole days, you seemed eager to put on a petty display of stubbornness instead of taking care of your body. Perhaps it would be best if you simply keeled over and died in a ditch as you are?”
 
 “I’m sorry, my bad, I won’t do it again!”
 
@@ -468,7 +468,7 @@ And if so, the one who had cast it had to be—
 
 “Abel…”
 
-Reading Subaru’s inner thoughts from the way his breath caught, Abel gave a light shrug of his shoulders and turned his masked face toward Mizelda.
+Apparently reading Subaru’s inner thoughts from the way his breath caught, Abel gave a light shrug of his shoulders and turned his masked face toward Mizelda.
 
 “Mizelda, have everyone withdraw. Leave only me and this man.”
 
@@ -492,11 +492,11 @@ Seeing that even the reason for his hesitation was transparent to the man, Subar
 
 Even so, Abel was right. He did not want Rem to hear the conversation that was about to follow.
 
-“Rem, could you step outside with everyone else for a bit? I don’t know if it’ll be quick… except I promise I won’t make it take too long.”
+“Rem, could you step outside with everyone else for a bit? I don’t know if it’ll be quick… but I don’t intend to take too long.”
 
 “When you phrase it like that, it sounds as though I am the one being unreasonable here.”
 
-“I didn’t mean it like that at all… Um, would you mind waiting outside?”
+“I didn’t mean it like that at all… Then, would you mind waiting outside?”
 
 “…And if I say I refuse, what will you do?”
 
@@ -510,11 +510,11 @@ If it were up to him, he wanted to grant whatever Rem wished or wanted to do.
 
 Even so—
 
-“—. ————. This isn’t something I want you to hear, I think.”
+“——. ————. This isn’t something I want you to hear, I think.”
 
 “I could force my way into staying right here, you know.”
 
-“If you do that… it’d be playing dirty, except I’d just run away on foot.”
+“If you do that… if you do, it’d be playing dirty, but I’d just run away on foot.”
 
 At the pace Rem could manage with a cane, she could never catch up if Subaru broke into a run.
 
@@ -524,9 +524,9 @@ That was the one and only area where the current Subaru clearly had the edge ove
 
 Right in front of the agonizing Subaru, Louis gave a soft grunt and tugged on Rem’s arm. Evidently, she was trying to lead Rem out of the assembly hall.
 
-Looking down at Louis, Rem let out a small sigh that bordered on a faint smile.
+Looking down at Louis, Rem gave a faint smile.
 
-“I am sorry for making you worry, truly. I merely felt a sudden urge to say something spiteful to this foul-smelling person, is all.”
+“I am sorry. I have made you worry, have I not. I merely wanted to say something a little spiteful to this foul-smelling person.”
 
 “Auuh.”
 
@@ -538,7 +538,7 @@ True to the words she had spoken to Louis, Rem backed down with a simple “Well
 
 Watching her departing back as she left without a backward glance, Subaru scratched his cheek.
 
-Whether Rem genuinely had zero interest in staying, or had said that out of consideration to give him space, he could not quite tell.
+Whether Rem genuinely had no interest in Subaru, or had said that out of consideration for him, he could not quite tell.
 
 Though naturally, he would be much happier if it were the latter.
 
@@ -556,11 +556,11 @@ With the crackling bonfire between them, the two men faced each other across the
 
 “Hah. Now that is a question none save you could possibly answer. What answer do you want from me? Would you be satisfied to hear that all of it was an *utakata* dream—foam on the water—and that matters proceeded in peace?”
 
-“Since there’s a kid named Utakata right outside, using that word gets pretty confusing…”
+“There was a kid named Utakata, so using that word gets pretty confusing…”
 
-Among the People of Shudraq, there was a young girl whose name was indeed Utakata.
+Among the People of Shudraq, there was a young girl, and he was fairly sure her name was Utakata.
 
-While the pun on foam on the water was distracting, that was hardly the thrust of Abel’s point. —No, Subaru knew full well what the point was, and had fled into that weak joke to avoid facing it.
+It was confusing alongside *utakata* the word, but that was hardly the thrust of Abel’s point. —No, Subaru knew full well what the point was, and had fled into that weak joke to avoid facing it.
 
 And Abel was not about to let Subaru’s evasiveness slide.
 
@@ -570,9 +570,9 @@ And Abel was not about to let Subaru’s evasiveness slide.
 
 “Of course it did. The imperial camp deployed outside Buddheim was utterly annihilated by the strength of the Shudraq. What you beheld was no illusion.”
 
-—Hearing from Abel’s own mouth once more that it had been waking reality, a leaden weight sank deep into Subaru’s chest.
+—Once more, he heard from Abel’s own mouth that it had been waking reality.
 
-Biting his lip hard, he used the sharp sting of pain to halt his consciousness from going white.
+At that, a leaden weight sank deep into Subaru’s chest. Biting his lip hard, he used the sharp sting of pain to halt his consciousness from going white.
 
 Convenient escapism like that was something Natsuki Subaru could not be permitted.
 
@@ -584,7 +584,7 @@ Convenient escapism like that was something Natsuki Subaru could not be permitte
 
 “I took command, and the Shudraq wiped out the encampment. Moreover, our side suffered zero casualties.”
 
-“—. So what, you’re bragging about how amazing your command skills are?”
+“——. So what, you’re bragging about how amazing your command skills are?”
 
 “No, not so. —This was your achievement.”
 
@@ -594,7 +594,7 @@ It was the last thing he had expected to hear. Not only the fact that Abel was c
 
 Wondering what on earth the man was talking about—
 
-“Do you not understand? The reason I and the Shudraq achieved a bloodless victory on our side is that we were able to know the enemy’s camp layout in minute detail. Drawn out from none other than your own mouth.”
+“Do you not understand? The reason I and the Shudraq achieved a bloodless victory on our side is that we were able to know the enemy’s disposition in minute detail. Drawn out from none other than your own mouth.”
 
 “—What?”
 
@@ -602,7 +602,7 @@ Resting his chin on his hand atop his raised knee, Abel spoke words that brought
 
 Far from unexpected, it felt like being blindsided from completely outside his field of vision. Unable to process what he was hearing, Subaru opened and closed his mouth wordlessly several times—
 
-“Once the layout, deployments, and approximate numbers of the enemy are known, the certainty of a plan to storm their camp rises dramatically. And in fact, our side triumphed without a single loss. That was your contribution. And I granted you your reward.”
+“Once the layout, deployments, and approximate numbers of the enemy are known, the certainty of a plan to storm their camp rises. And in fact, our side triumphed without a single loss. That was your contribution. And I granted you your reward.”
 
 “Re… ward…”
 
@@ -624,7 +624,7 @@ Horrified, Subaru clapped both hands over his face, his voice trembling.
 
 True, Subaru had held a rough grasp of the layout inside the field camp. In a previous loop, he had spent several days working as an errand boy inside that very camp.
 
-He had known what was kept where, and roughly how many soldiers were stationed there. Because he knew where the weapons and supplies were stored, it was obvious what an overwhelming advantage a preemptive strike crushing those points would bring.
+He had known what was kept where, and roughly how many soldiers were stationed there. Because he knew where the weapons and tools were stored, it was obvious what an overwhelming advantage a preemptive strike crushing those points would bring.
 
 He understood how it worked—except what did understanding that change?
 
@@ -656,9 +656,9 @@ In point of fact, even if he had survived the Rite of Blood and Life in much bet
 
 He would have relayed their deployments and numbers as material for devising a way to save Rem.
 
-“Except in that case, I would’ve been part of the strategy meeting! If a plan was gonna get a ton of people killed, I would’ve opposed it no matter what! That’s why—”
+“Except in that case, I would’ve been part of the strategy meeting! If a plan was gonna get anyone killed, I would’ve opposed it no matter what! That’s why—”
 
-“And you think you could have persuaded us? Possessing no means of your own save dying, could you have persuaded strangers you barely knew, discovered a superior method, and rescued your woman amicably without a single life lost?”
+“And you think you could have persuaded us? Could you have persuaded those who had no means but killing and knew no other, discovered a superior method, and rescued your woman amicably without a single life lost?”
 
 “That’s…”
 
@@ -678,11 +678,11 @@ Even Subaru himself knew that deep down.
 
 “…Even so, I didn’t want to give up.”
 
-“In exchange for your refusal to give up, someone other than you dies. That someone may be a stranger with neither tie nor connection to you. Or it may be someone who is like the other half of your own soul. To halt your steps and indulge in foolish hand-wringing is to permit the latter.”
+“In exchange for your refusal to give up, someone other than you dies. That someone may be a stranger with neither tie nor connection to you. Or it may be someone who is like the other half of your own soul. To halt your steps and indulge in foolish hand-wringing is to permit that.”
 
 To a teeth-clenching Subaru cursing an unforgivable reality, Abel pressed the blade home.
 
-In exchange for that ruthlessness, Abel had indeed pulled the desired result into his grasp. Yet by what right did he get to choose which lives were cast onto the scales in exchange?
+In exchange for that ruthlessness, Abel may indeed have pulled the desired result into his grasp. Yet by what right did he get to choose which lives were lost in exchange?
 
 “Who the hell do you think you are? Acting like you’re some kind of god…”
 
@@ -694,7 +694,7 @@ In exchange for that ruthlessness, Abel had indeed pulled the desired result int
 
 Pressing a hand to his own chest with regal majesty, Abel made that declaration.
 
-Behind the mask, his hidden expression could not be seen. Yet the bare face of Abel that Subaru had glimpsed just once rose vividly in his mind’s eye—wearing a fearless smile, his dark eyes burning bright.
+Behind the mask, his hidden expression could not be seen. Yet the bare face of Abel that Subaru had glimpsed just once rose vividly in his mind’s eye—wearing a fearless smile, his eyes burning bright.
 
 At the word *Emperor*, Subaru forgot even to draw a breath.
 

@@ -1,0 +1,19 @@
+{
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q015-P001",
+        "Q015-VP001",
+        "Q015-VP002"
+      ],
+      "decision": "adopt",
+      "shared_reference": "glossary/arc_7.md",
+      "resolution": "Correct ch. 15 count to 39 ノー tokens across 26 marked lines, zero ノ～. Keep 同胞 → kin scoped; distinct 同志 → comrade at L575.",
+      "evidence": "Separate complete-source reviewer independently confirmed the assigned Japanese.",
+      "candidate_change_required": false,
+      "candidate_already_matches": true,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

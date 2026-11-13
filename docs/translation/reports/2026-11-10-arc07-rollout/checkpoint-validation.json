@@ -1,16 +1,35 @@
 {
-  "checked_utc": "2026-11-12T22:10:07.084368+00:00",
+  "checked_utc": "2026-11-13T03:57:13.928121+00:00",
   "all_116_raw_source_hashes_unchanged": true,
   "current_completed_finals_match_recorded_hashes": true,
   "production_acceptance_predicates_pass": true,
   "saved_repairs_match_existing_publication_exceptions": true,
   "all_completed_backups_match_baseline_hashes": true,
   "all_completed_final_mechanical_checks_pass": true,
-  "completed_count": 69,
+  "completed_count": 75,
   "production_accepted_fresh_sources": 5,
-  "saved_source_repairs": 64,
-  "active_workers": 0,
-  "stopped_at_user_request": true,
+  "saved_source_repairs": 70,
+  "active_workers": 2,
+  "stopped_at_user_request": false,
+  "finish_line": {
+    "rounded_percent": 70,
+    "target_completed_identities": 81,
+    "starting_completed_identities": 69,
+    "planned_identities": [
+      "arc07_ch010",
+      "arc07_ch011",
+      "arc07_ch012",
+      "arc07_ch013",
+      "arc07_ch014",
+      "arc07_ch015",
+      "arc07_ch016",
+      "arc07_ch017",
+      "arc07_ch018",
+      "arc07_ch019",
+      "arc07_ch020",
+      "arc07_ch021"
+    ]
+  },
   "semantic_review_scope": "Separate complete bilingual source review recorded for each; attestations record coverage, not proof of infallibility.",
   "current_runs": {
     "arc07_ch056": "translations/work/Q20261110-arc07_ch056-repair",
@@ -81,7 +100,16 @@
     "arc07_ch006": "translations/work/Q20261112-arc07_ch006-repair",
     "arc07_ch007": "translations/work/Q20261112-arc07_ch007-repair",
     "arc07_ch008": "translations/work/Q20261112-arc07_ch008-repair",
-    "arc07_ch009": "translations/work/Q20261112-arc07_ch009-fresh"
+    "arc07_ch009": "translations/work/Q20261112-arc07_ch009-fresh",
+    "arc07_ch010": "translations/work/Q20261112-arc07_ch010-repair",
+    "arc07_ch011": "translations/work/Q20261112-arc07_ch011-repair",
+    "arc07_ch012": "translations/work/Q20261112-arc07_ch012-repair",
+    "arc07_ch013": "translations/work/Q20261112-arc07_ch013-repair",
+    "arc07_ch014": "translations/work/Q20261112-arc07_ch014-repair",
+    "arc07_ch015": "translations/work/Q20261112-arc07_ch015-repair"
   },
-  "telemetry": null
+  "telemetry": {
+    "tokens": null,
+    "note": "Unavailable telemetry is null, not zero."
+  }
 }

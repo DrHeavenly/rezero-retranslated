@@ -1,0 +1,411 @@
+{
+  "schema": 1,
+  "worker": "q011_review",
+  "role": "independent-full-source-reviewer",
+  "completed_utc": "2026-11-13T03:34:22.966252+00:00",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "requested configuration; matches session runtime declaration",
+    "provider_verified_model": null,
+    "provider_verified_effort": null,
+    "token_usage": null,
+    "latency_ms": null,
+    "telemetry_note": "No separate provider telemetry was available; no writer or previous reviewer provenance is asserted."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+    "sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+    "sha256": "6603d65ab2f4299be3d89cb6b5899cdb2931ca00e9b2eb0129fbee6df0d8f89e"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch011-repair/reviewed.md",
+    "sha256": "5d8ffa1fd5666bb6dfda4a4b14758ac4bf4fc9b38b57d23151a41cb0e29e3095"
+  },
+  "frozen": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/run.json",
+      "sha256": "4532838e1acc5dafe10b43d67a5fb7dfcbbf0a75e01bf870dcef5c2d42a6a6fe"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/references.md",
+      "sha256": "bbc07a8f2f7f9ca1430e780f2f922c1799e41b8cb18004ccf46466c469212211"
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "01_translating.md": {
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "basis": "run.json manifest only; writer profile was not read or independently verified"
+    }
+  },
+  "coverage": {
+    "order": [
+      "complete_English_candidate_first",
+      "complete_Japanese_source_comparison",
+      "changed_passage_Japanese_recheck",
+      "repairer_reference_proposals_only"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          887
+        ]
+      ],
+      "covered_line_count": 887,
+      "complete_before_first_Japanese_read": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          660
+        ],
+        [
+          661,
+          887
+        ]
+      ],
+      "covered_line_count": 887,
+      "prose_paragraph_range": [
+        1,
+        432
+      ],
+      "all_source_units_compared": true
+    },
+    "totals": {
+      "source": {
+        "physical_lines": 887,
+        "blank_lines": 443,
+        "nonempty_blocks": 444,
+        "title_blocks": 1,
+        "body_units": 443,
+        "prose_paragraphs_excluding_wordless_beats": 432,
+        "wordless_beats": 8,
+        "scene_dividers": 3
+      },
+      "input": {
+        "physical_lines": 887,
+        "blank_lines": 443,
+        "nonempty_blocks": 444,
+        "title_blocks": 1,
+        "body_units": 443,
+        "prose_paragraphs_excluding_wordless_beats": 432,
+        "wordless_beats": 8,
+        "scene_dividers": 3
+      },
+      "output": {
+        "physical_lines": 887,
+        "blank_lines": 443,
+        "nonempty_blocks": 444,
+        "title_blocks": 1,
+        "body_units": 443,
+        "prose_paragraphs_excluding_wordless_beats": 432,
+        "wordless_beats": 8,
+        "scene_dividers": 3
+      }
+    },
+    "paragraph_definition": "Each nonblank source block other than the title, a scene divider or a pure quoted wordless dash beat is one prose paragraph; dialogue and voiced cries count as prose. All nonblank blocks are isolated single-line paragraphs in these files.",
+    "scene_dividers": {
+      "source_lines": [
+        181,
+        409,
+        527
+      ],
+      "input_lines": [
+        181,
+        409,
+        527
+      ],
+      "output_lines": [
+        181,
+        409,
+        527
+      ],
+      "output_form": "***"
+    },
+    "wordless_beats": {
+      "source_lines": [
+        53,
+        169,
+        577,
+        697,
+        801,
+        813,
+        867,
+        877
+      ],
+      "input_lines": [
+        53,
+        169,
+        577,
+        697,
+        801,
+        813,
+        867,
+        877
+      ],
+      "output_lines": [
+        53,
+        169,
+        577,
+        697,
+        801,
+        813,
+        867,
+        877
+      ],
+      "source_dash_count_each": 4,
+      "output_dash_count_each": 4,
+      "quoted_voiced_Hkk_cries_are_not_wordless_beats": true
+    },
+    "changed_passage_recheck_ranges": [
+      [
+        59,
+        59
+      ],
+      [
+        619,
+        619
+      ],
+      [
+        667,
+        673
+      ]
+    ],
+    "dimensions_reviewed": [
+      "omissions and additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "early-chapter knowledge horizon and temporal viewpoint",
+      "voice and literary devices",
+      "paragraph alignment, scene dividers and wordless beats"
+    ],
+    "independence": "No draft.md, prior repair findings, other chapter prose, history, archive, evaluation or benchmark prose was consulted. Only the reference_proposals field of repairer-completion.json was inspected, after complete independent comparison. No canonical lookup was needed."
+  },
+  "findings": [
+    {
+      "id": "Q011-V001",
+      "category": "translation-caused English confusion",
+      "locations": {
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            59,
+            59
+          ],
+          "prose_paragraph": 28
+        },
+        "input": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+          "lines": [
+            59,
+            59
+          ]
+        },
+        "output": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/reviewed.md",
+          "lines": [
+            59,
+            59
+          ]
+        }
+      },
+      "source_excerpt": "その高圧的な物言いに、ミゼルダだけでなく、彼女の周りのシュドラクの民の表情も強張っていくのが見られ、スバルは内心で大きく唾を呑み込んだ。",
+      "before": "Seeing the expressions of not only Mizelda, and the other People of Shudraq around her as well, stiffen at his high-handed manner of speaking, Subaru swallowed hard inwardly.",
+      "after": "Seeing the expressions of not only Mizelda but also the other People of Shudraq around her stiffen at his high-handed manner of speaking, Subaru swallowed hard inwardly.",
+      "reason": "The malformed “not only …, and … as well” construction obscures the coordinated subjects. Japanese ミゼルダだけでなく…表情も explicitly includes both Mizelda and the Shudraq around her; repair only that construction.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "recheck_source_lines": [
+        59,
+        59
+      ],
+      "unresolved": false
+    },
+    {
+      "id": "Q011-V002",
+      "category": "idiom / character voice",
+      "locations": {
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            619,
+            619
+          ],
+          "prose_paragraph": 303
+        },
+        "input": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+          "lines": [
+            619,
+            619
+          ]
+        },
+        "output": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/reviewed.md",
+          "lines": [
+            619,
+            619
+          ]
+        }
+      },
+      "source_excerpt": "口の減らないアベルとやり取りし、スバルは深々と息を吸って、吐いた。",
+      "before": "Trading barbs with the ever-unyielding Abel, Subaru drew a deep breath in and let it out.",
+      "after": "Trading barbs with Abel, who always had a comeback, Subaru drew a deep breath in and let it out.",
+      "reason": "口の減らない describes someone who always has a verbal comeback, rather than general unyieldingness. Restore the verbal sense supported by the exchange and the scoped idiom reference.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "recheck_source_lines": [
+        619,
+        619
+      ],
+      "unresolved": false
+    },
+    {
+      "id": "Q011-V003",
+      "category": "vocalization / literary device",
+      "locations": {
+        "source": {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            669,
+            669
+          ],
+          "prose_paragraph": 328
+        },
+        "input": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+          "lines": [
+            669,
+            669
+          ]
+        },
+        "output": {
+          "path": "translations/work/Q20261112-arc07_ch011-repair/reviewed.md",
+          "lines": [
+            669,
+            669
+          ]
+        }
+      },
+      "source_excerpt": "「ごおおぉぉぉぉ――！！」",
+      "before": "“Goooooooaa!!”",
+      "after": "“Gooooooooh—!!”",
+      "reason": "The raw is an elongated ごお… roar, without the final ア of ゴーア, followed immediately by “more a battle cry than an incantation.” Remove the added completed spell-name ending and retain the shout and trailing dash.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "recheck_source_lines": [
+        667,
+        673
+      ],
+      "unresolved": false
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q011-VP001",
+      "reference_location": "references.md:157–158 (glossary/arc_7.md:25); retain source-governed application of :226–227 (glossary/arc_7.md:71)",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            7,
+            7
+          ],
+          "excerpt": "スバルの疑問の上辺にだけ答えて、アベルがじろりとこちらを睨む。"
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            81,
+            81
+          ],
+          "excerpt": "「でも、アベルの言う通り、俺もミゼルダさんたちに話を聞いてもらわなくちゃ困る。さっきの話の繰り返しになっちまうが、何度でも言わせてもらう。最悪、俺は俺の大事なモノを守るために、せめて出してもらわなきゃ困るんだよ」"
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "lines": [
+            177,
+            177
+          ],
+          "excerpt": "「アベルとナツキ・スバル、お前たち二人ヲ、エルギーナの下へ連れてゆク。見事、『血命の儀』を遂げられるカ、証明してみヨ！」"
+        }
+      ],
+      "proposal": "Narrow the pre-reveal naming warning so that it does not ban bare Abel where the assigned Japanese already says アベル. Keep any full alias or other identity withheld unless supplied by the local source.",
+      "reason": "Chapter 11 itself explicitly supplies アベル in narration and direct speech. The packet’s blanket “never name the masked man early” is too broad if applied to that bare name. No later chapter is needed to establish this conflict.",
+      "status": "proposed_for_coordinator_reconciliation_shared_files_unchanged",
+      "blocking": false,
+      "repairer_proposal_disposition": {
+        "repairer_proposal_id": "Q011-P001",
+        "disposition": "supported",
+        "reason": "Independently confirmed from the complete assigned chapter before reading the repairer’s reference_proposals field. Its proposed distinction agrees with the actual local uses at lines 7, 81 and 177."
+      }
+    }
+  ],
+  "finding_count": 3,
+  "reference_proposal_count": 1,
+  "repairer_reference_proposals_reviewed_count": 1,
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch011-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "exact_passing_output": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/reviewed.md",
+      "sha256": "5d8ffa1fd5666bb6dfda4a4b14758ac4bf4fc9b38b57d23151a41cb0e29e3095"
+    },
+    "normalization_changed_reviewed_bytes": false,
+    "additional_local_assertions": {
+      "input_hash_matches_required": true,
+      "source_hash_matches_run": true,
+      "only_changed_lines": [
+        59,
+        619,
+        669
+      ],
+      "linewise_nonblank_structure_matches_source": true,
+      "scene_divider_positions_match": true,
+      "wordless_beat_positions_and_dash_counts_match": true
+    }
+  },
+  "limitations": [
+    "Mechanical checks do not establish semantic accuracy; semantic assessment is the independent complete-source comparison recorded here.",
+    "The supplied reference packet contains later-chapter information. No later identity or event was imported into chapter prose.",
+    "The writer profile hash is reported from the frozen manifest only, because that profile was outside this reviewer’s reading scope.",
+    "The nonblocking shared-reference wording proposal awaits coordinator reconciliation; no glossary or shared reference file was edited."
+  ],
+  "disposition": "repair_sufficient_retranslation_not_required"
+}

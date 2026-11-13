@@ -1,0 +1,892 @@
+{
+  "schema": 1,
+  "worker": "q011_repairer",
+  "role": "source_repairer",
+  "completed_utc": "2026-11-13T03:30:21.291476+00:00",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+    "sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+    "sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+    "sha256": "6603d65ab2f4299be3d89cb6b5899cdb2931ca00e9b2eb0129fbee6df0d8f89e"
+  },
+  "frozen_inputs": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+      "sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
+      "matches_run_metadata": true
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/references.md",
+      "sha256": "bbc07a8f2f7f9ca1430e780f2f922c1799e41b8cb18004ccf46466c469212211",
+      "matches_run_metadata": true
+    },
+    "profiles": [
+      {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run_metadata": true
+      },
+      {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run_metadata": true
+      }
+    ],
+    "unread_writer_profile": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/profiles/01_translating.md",
+      "sha256_declared_by_run": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "independently_verified": false,
+      "reason": "Writer profile not opened under the assigned reviewer-only reading scope."
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/run.json",
+      "sha256": "4532838e1acc5dafe10b43d67a5fb7dfcbbf0a75e01bf870dcef5c2d42a6a6fe"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "Complete English input first",
+      "Complete Japanese source comparison second",
+      "Changed candidate passages rechecked against Japanese after edits"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+      "complete": true,
+      "ranges": [
+        {
+          "line_start": 1,
+          "line_end": 225
+        },
+        {
+          "line_start": 226,
+          "line_end": 450
+        },
+        {
+          "line_start": 451,
+          "line_end": 675
+        },
+        {
+          "line_start": 676,
+          "line_end": 887
+        }
+      ],
+      "total_lines": 887,
+      "nonempty_lines": 444,
+      "h1_count": 1,
+      "body_paragraphs_including_wordless_beats": 440,
+      "body_paragraphs_excluding_wordless_beats": 432,
+      "scene_dividers": 3,
+      "wordless_beats": 8
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+      "complete": true,
+      "ranges": [
+        {
+          "line_start": 1,
+          "line_end": 225
+        },
+        {
+          "line_start": 226,
+          "line_end": 450
+        },
+        {
+          "line_start": 451,
+          "line_end": 675
+        },
+        {
+          "line_start": 676,
+          "line_end": 887
+        }
+      ],
+      "total_lines": 887,
+      "nonempty_lines": 444,
+      "source_title_count": 1,
+      "source_body_paragraphs": 440,
+      "source_body_paragraphs_excluding_wordless_beats": 432,
+      "scene_dividers": {
+        "total": 3,
+        "lines": [
+          181,
+          409,
+          527
+        ]
+      },
+      "wordless_beats": {
+        "total": 8,
+        "locations": [
+          {
+            "line": 53,
+            "dash_count": 4
+          },
+          {
+            "line": 169,
+            "dash_count": 4
+          },
+          {
+            "line": 577,
+            "dash_count": 4
+          },
+          {
+            "line": 697,
+            "dash_count": 4
+          },
+          {
+            "line": 801,
+            "dash_count": 4
+          },
+          {
+            "line": 813,
+            "dash_count": 4
+          },
+          {
+            "line": 867,
+            "dash_count": 4
+          },
+          {
+            "line": 877,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "candidate_structure": {
+      "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+      "total_lines": 887,
+      "nonempty_lines": 444,
+      "h1_count": 1,
+      "body_paragraphs_including_wordless_beats": 440,
+      "body_paragraphs_excluding_wordless_beats": 432,
+      "scene_dividers": {
+        "total": 3,
+        "lines": [
+          181,
+          409,
+          527
+        ]
+      },
+      "wordless_beats": {
+        "total": 8,
+        "locations": [
+          {
+            "line": 53,
+            "dash_count": 4
+          },
+          {
+            "line": 169,
+            "dash_count": 4
+          },
+          {
+            "line": 577,
+            "dash_count": 4
+          },
+          {
+            "line": 697,
+            "dash_count": 4
+          },
+          {
+            "line": 801,
+            "dash_count": 4
+          },
+          {
+            "line": 813,
+            "dash_count": 4
+          },
+          {
+            "line": 867,
+            "dash_count": 4
+          },
+          {
+            "line": 877,
+            "dash_count": 4
+          }
+        ]
+      },
+      "blank_line_positions_match_source": true,
+      "changed_lines": [
+        45,
+        51,
+        259,
+        339,
+        371,
+        385,
+        401,
+        411,
+        511,
+        517,
+        537,
+        547,
+        589,
+        631,
+        649,
+        655,
+        683,
+        709,
+        723,
+        733,
+        735,
+        747,
+        775,
+        839
+      ]
+    },
+    "changed_passage_source_recheck": {
+      "complete": true,
+      "finding_ids": [
+        "Q011-R001",
+        "Q011-R002",
+        "Q011-R003",
+        "Q011-R004",
+        "Q011-R005",
+        "Q011-R006",
+        "Q011-R007",
+        "Q011-R008",
+        "Q011-R009",
+        "Q011-R010",
+        "Q011-R011",
+        "Q011-R012",
+        "Q011-R013",
+        "Q011-R014",
+        "Q011-R015",
+        "Q011-R016",
+        "Q011-R017",
+        "Q011-R018",
+        "Q011-R019",
+        "Q011-R020",
+        "Q011-R021",
+        "Q011-R022",
+        "Q011-R023",
+        "Q011-R024"
+      ],
+      "normalization_changed_bytes": false
+    }
+  },
+  "findings": [
+    {
+      "id": "Q011-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 45,
+        "line_end": 45
+      },
+      "before": "Resting a hand atop the head of the girl clinging to her leg—whom she had called Utakata—red-dyed Mizelda bored a deadly serious gaze into Subaru and Abel.",
+      "after": "Resting a hand atop the head of the girl clinging to her leg—whom she had called Utakata—red-haired Mizelda bored a deadly serious gaze into Subaru and Abel.",
+      "reason": "髪を赤く染めた modifies Mizelda’s hair; the original leaves the object of the red dye unclear.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 51,
+        "line_end": 51
+      },
+      "before": "“Do not make me laugh, young chieftain of Shudraq. Do you genuinely believe that in this day and age, your oral traditions remain unknown to any outsider? Where two humans gather, secrets leak. You would do well to cease wishing for the pipe dream that your unity is an impenetrable monolith.”",
+      "after": "“Do not make me laugh, young chieftain of Shudraq. Do you genuinely believe that in this day and age, your oral traditions remain unknown to any outsider? Where two humans gather, secrets leak. You would do well to cease clinging to the fantasy that your unity is a solid, unbroken front.”",
+      "reason": "一枚岩 describes unity, not a literal monolith; this follows the scoped idiom record while retaining the rebuke.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 259,
+        "line_end": 259
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 259,
+        "line_end": 259
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 259,
+        "line_end": 259
+      },
+      "before": "“Wahya~, you’re makin’ me bluush~.”",
+      "after": "“Wahya~, you’re makin’ me bluuush~.”",
+      "reason": "The sentence-final ノ～ token requires a three-vowel stretch plus tilde; the original has only two u letters.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 339,
+        "line_end": 339
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 339,
+        "line_end": 339
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 339,
+        "line_end": 339
+      },
+      "before": "“Well then, give it your best shoooot~!”",
+      "after": "“Well then, give it your best shooot~!”",
+      "reason": "The sentence-final ノ～ token requires three vowel letters; the original has four o letters.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 371,
+        "line_end": 371
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 371,
+        "line_end": 371
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 371,
+        "line_end": 371
+      },
+      "before": "Leaving behind a Subaru who could not keep up with how fast things were moving, Abel drew his sword. Pulled along by the narrowing of the man’s eyes, Subaru hurriedly took up his whip in his left hand—or rather, tried to ready himself.",
+      "after": "Leaving behind a Subaru who could not keep up with how fast things were moving, Abel drew his sword. Pulled along by the narrowing of the man’s eyes, Subaru hurriedly took up his whip.",
+      "reason": "鞭を手に取る states that Subaru takes the whip; this paragraph does not specify his left hand or retract the completed action into an attempt.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 385,
+        "line_end": 385
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 385,
+        "line_end": 385
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 385,
+        "line_end": 385
+      },
+      "before": "“————Kkh!!”",
+      "after": "“————Hkk!!”",
+      "reason": "The scoped Witchbeast shriek mapping for ――――ッッ！！ is ————Hkk!!; retain four dashes and both exclamation marks.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 401,
+        "line_end": 401
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 401,
+        "line_end": 401
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 401,
+        "line_end": 401
+      },
+      "before": "Watched over by cries that were equal parts cheering and jeering, the giant snake coiled itself to strike—",
+      "after": "As the onlookers shouted what could have been cheers or encouragement, the giant snake coiled itself to strike—",
+      "reason": "歓声とも声援ともつかない leaves the cries between cheers and encouragement; it does not introduce jeering or assert equal proportions.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 411,
+        "line_end": 411
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 411,
+        "line_end": 411
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 411,
+        "line_end": 411
+      },
+      "before": "—The witchbeast inhabiting the Buddheim Jungle, *Elgina*.",
+      "after": "—The witchbeast inhabiting the Buddheim Jungle, Elgina.",
+      "reason": "『エルギーナ』 is the Witchbeast’s proper name, so the output profile calls for roman type rather than conceptual italics.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 511,
+        "line_end": 511
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 511,
+        "line_end": 511
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 511,
+        "line_end": 511
+      },
+      "before": "The source of that unease was the witchbeast *Elgina*.",
+      "after": "The source of that unease was the witchbeast Elgina.",
+      "reason": "The second bracketed proper-name occurrence takes roman type under the output profile.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 517,
+        "line_end": 517
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 517,
+        "line_end": 517
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 517,
+        "line_end": 517
+      },
+      "before": "“—Kh!”",
+      "after": "“—Hk”",
+      "reason": "The isolated voiced glottal ――っ takes Hk under the scoped record; the source has no exclamation mark here.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 537,
+        "line_end": 537
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 537,
+        "line_end": 537
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 537,
+        "line_end": 537
+      },
+      "before": "“————Kkh!”",
+      "after": "“————Hkk”",
+      "reason": "Preserve the fixed voiced shriek spelling and four dashes; this raw occurrence has no exclamation mark.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 547,
+        "line_end": 547
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 547,
+        "line_end": 547
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 547,
+        "line_end": 547
+      },
+      "before": "Having driven the tip only shallowly into a scale, the blade was blocked from penetrating any deeper. His footing had hardly been ideal, yet there was no doubt it had been a strike with everything he had behind it.",
+      "after": "Having driven the tip only shallowly into a scale, the blade was blocked from penetrating any deeper. His stance had hardly been ideal, yet there was no doubt it had been a strike with everything he had behind it.",
+      "reason": "体勢 refers to Abel’s bodily position or stance, not specifically the ground under his feet.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 589,
+        "line_end": 589
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 589,
+        "line_end": 589
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 589,
+        "line_end": 589
+      },
+      "before": "It was the stark difference in how life and death were viewed—something he had been made to feel time and again ever since being flung to Vollachia, from the imperial encampment all the way to here. —These women could share a laugh with someone one moment, and trade lives with them a second later.",
+      "after": "It was the stark difference in how life and death were viewed—something he had been made to feel time and again ever since being flung to Vollachia, from the imperial encampment all the way to here. —These women could share a laugh with someone one moment, and fight them to the death a second later.",
+      "reason": "殺し合い explicitly means fighting to kill one another; “trade lives” obscures the violence in Subaru’s observation.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 631,
+        "line_end": 631
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 631,
+        "line_end": 631
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 631,
+        "line_end": 631
+      },
+      "before": "“————Kkh!”",
+      "after": "“————Hkk”",
+      "reason": "Restore the fixed voiced shriek spelling; the source has four dashes and no exclamation mark at this occurrence.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 649,
+        "line_end": 649
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 649,
+        "line_end": 649
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 649,
+        "line_end": 649
+      },
+      "before": "“—Kh!”",
+      "after": "“—Hk!”",
+      "reason": "The isolated ――っ！ uses the scoped Hk spelling, retaining its exclamation mark.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 655,
+        "line_end": 655
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 655,
+        "line_end": 655
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 655,
+        "line_end": 655
+      },
+      "before": "“—Kh, Sister! That man is fleeing!!”",
+      "after": "“—Hk, Sister! That man is fleeing!!”",
+      "reason": "The line-opening ――っ is a voiced glottal choke and uses the scoped Hk spelling.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 683,
+        "line_end": 683
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 683,
+        "line_end": 683
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 683,
+        "line_end": 683
+      },
+      "before": "Utakata and the yellow-haired girl clutched each other, while Taritta urgently sought her older sister’s permission to shoot Subaru down. Yet Mizelda, her eyes gleaming, paid her sister’s plea no heed.",
+      "after": "Utakata and the yellow-haired girl clutched each other, while Taritta urgently sought her older sister’s permission to shoot Subaru down. Yet Mizelda, her eyes gleaming, did not even notice her sister’s plea.",
+      "reason": "気付いていない says Mizelda does not notice the appeal; the original can imply a conscious decision to ignore it.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 709,
+        "line_end": 709
+      },
+      "before": "“————Kkh!!”",
+      "after": "“————Hkk!!”",
+      "reason": "Restore the fixed voiced shriek spelling with four dashes and both source exclamation marks.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 723,
+        "line_end": 723
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 723,
+        "line_end": 723
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 723,
+        "line_end": 723
+      },
+      "before": "“————Kkh!”",
+      "after": "“————Hkk”",
+      "reason": "Restore the fixed voiced shriek spelling; this source occurrence has no exclamation mark.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 733,
+        "line_end": 733
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 733,
+        "line_end": 733
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 733,
+        "line_end": 733
+      },
+      "before": "Thrown off course by the wrenching head, Abel’s blade stalled halfway through the horn. And before he could pour fresh strength into his arms to drive the cut home, the sweeping tail caught Abel squarely in the side.",
+      "after": "Thrown off course by the wrenching head, Abel’s blade stalled halfway through the horn. And before he could pour fresh strength into his arms to drive the cut home, the sweeping tail caught Abel.",
+      "reason": "The source says the sweeping tail catches Abel, without specifying which part of his body it strikes.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 735,
+        "line_end": 735
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 735,
+        "line_end": 735
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 735,
+        "line_end": 735
+      },
+      "before": "Tossed by the bone-crushing impact, Abel’s slender frame was blasted sideways through the air. Unable even to break his fall, Abel tumbled across the flame-ringed ravine floor, coughing blood from his throat.",
+      "after": "Tossed by the violent impact, Abel’s slender frame was blasted sideways through the air. Unable even to break his fall, Abel tumbled across the flame-ringed ravine floor, coughing blood from his throat.",
+      "reason": "衝撃に揉まれ describes the force of the impact; it does not establish that Abel’s bones are crushed.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 747,
+        "line_end": 747
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 747,
+        "line_end": 747
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 747,
+        "line_end": 747
+      },
+      "before": "“I Return by—”",
+      "after": "“I’ve been using *Return by Death*—”",
+      "reason": "The raw speaks the complete term 死に戻り before breaking off at して; the original cuts off the term before “Death,” changing the confession’s content.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 775,
+        "line_end": 775
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 775,
+        "line_end": 775
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 775,
+        "line_end": 775
+      },
+      "before": "“————Kkh!!”",
+      "after": "“————Hkk!!”",
+      "reason": "Restore the fixed voiced shriek spelling with four dashes and both source exclamation marks.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    },
+    {
+      "id": "Q011-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+        "line_start": 839,
+        "line_end": 839
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/draft.md",
+        "line_start": 839,
+        "line_end": 839
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch011-repair/repair-stage1.md",
+        "line_start": 839,
+        "line_end": 839
+      },
+      "before": "His legs would not hold him. He was probably only being propped up by his upper body.",
+      "after": "He could not get his body upright. Probably only his upper body had been raised.",
+      "reason": "体は持ち上がらない／上半身だけ何とか起こしたような状態 does not establish that he is standing with failed leg support. Retain the uncertain impression that only his upper body has been raised.",
+      "resolution": "corrected_in_candidate",
+      "verification": "Changed normalized candidate passage re-read against the Japanese at the recorded source line after byte edits; normalization made no byte changes."
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q011-P001",
+      "reference_location": "references.md: glossary/arc_7.md:25 and glossary/arc_7.md:71",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "line": 7
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "line": 81
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch011_jp.md",
+          "line": 177
+        }
+      ],
+      "proposal": "Clarify that the warning against naming the masked man early concerns supplying his full alias or other unrevealed identity; retain bare Abel wherever the assigned raw itself says アベル.",
+      "reason": "The packet’s broad phrase “never name the masked man early” can be read as banning Abel in ch. 11, but ch. 11 already uses アベル in narration and dialogue. The candidate preserves those actual source occurrences and adds no full alias or later identity.",
+      "status": "proposed_only_shared_files_unchanged",
+      "blocking": false
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch011-repair --normalize",
+    "exit_code": 0,
+    "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+    "stderr": "",
+    "normalization_changed_bytes": false,
+    "candidate_sha256_before": "6603d65ab2f4299be3d89cb6b5899cdb2931ca00e9b2eb0129fbee6df0d8f89e",
+    "candidate_sha256_after": "6603d65ab2f4299be3d89cb6b5899cdb2931ca00e9b2eb0129fbee6df0d8f89e",
+    "parsed_result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "selection_method": "Copied repair-stage1.md to temporary reviewed.md; command selected reviewed.md. Copied the checked bytes back to repair-stage1.md and removed reviewed.md.",
+    "temporary_reviewed_removed": true,
+    "scope": "Mechanical validation only; command explicitly reports semantic accuracy not measured."
+  },
+  "verification_scope": {
+    "immutable_draft_sha256_before": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+    "immutable_draft_sha256_after": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+    "draft_byte_identical": true,
+    "complete_input_and_source_read": true,
+    "all_changed_lines_reported": true,
+    "final_candidate_checked_sha256": "6603d65ab2f4299be3d89cb6b5899cdb2931ca00e9b2eb0129fbee6df0d8f89e",
+    "source_structure_alignment_verified": true,
+    "shared_references_edited": false,
+    "acceptance_performed": false,
+    "commits_performed": false,
+    "independent_fresh_review_performed_by_this_worker": false,
+    "limitations": [
+      "This is a source repair pass by one worker. A separate fresh reviewer has not yet reviewed these candidate bytes.",
+      "Mechanical success does not establish semantic accuracy; the semantic evidence is the full source comparison and changed-passage recheck described here.",
+      "The configured model and effort are reported from the task/runtime configuration; token, cost, provider-call and other execution telemetry were unavailable.",
+      "Only the assigned source and frozen reviewer/output profiles/reference packet/run metadata were consulted for chapter meaning. No other chapter, historical translation, evaluation prose or external canon was read.",
+      "The full-alias reveal timing in the packet was not independently checked against another chapter; proposal Q011-P001 relies only on bare Abel occurrences in this assigned source."
+    ]
+  }
+}

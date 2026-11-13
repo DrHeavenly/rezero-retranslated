@@ -1,6 +1,6 @@
 # Chapter 10 — The People of Shudraq
 
-Turned toward that insolent, arrogant smile—even through the cloth of the mask—Subaru quietly drew in his breath.
+Faced with that insolent, arrogant smile—even through the cloth of the mask—Subaru quietly caught his breath.
 
 There could be no mistake: this insolent man was the very same one who had pointed Subaru the way and handed over that knife back when he had been separated from Rem in the grasslands. Because of the mask, he could not be entirely certain, yet the voice and the bearing were both familiar. That the man knew Subaru’s name was proof enough of it.
 
@@ -104,7 +104,7 @@ In all likelihood, Todd had figured out that it was Subaru who had drawn the wit
 
 Subaru had tried to emphasize how thin his connection to Rem and the child was, hoping to leave the impression that nothing about him could be pried out of them, yet—
 
-“If he doesn’t have proof, he wouldn’t hesitate to torture her just to make sure.”
+“If he doesn’t have proof, he might just try torturing her to make sure.”
 
 That kind of terror was inherent to the Vollachian Empire, starting with Todd himself.
 
@@ -132,7 +132,7 @@ Absorbed in trading barbs with the masked man, Subaru felt a different kind of g
 
 Turning his head, he saw two gleams of light peering in through the gaps in the wooden bars from outside the cage. As they slowly came into focus, he realized they were a pair of green eyes.
 
-When Subaru’s gaze met hers, the owner of those eyes blinked rapidly.
+When Subaru’s gaze turned toward them, the owner of those eyes blinked rapidly.
 
 “—Ah, noticed Uu.”
 
@@ -140,9 +140,9 @@ When Subaru’s gaze met hers, the owner of those eyes blinked rapidly.
 
 “Gotta tell Mi.”
 
-Saying that, the owner of the eyes slipped smoothly back from the bars. In a panic, Subaru called out, “Wait!” to stop her, unable to make it in time.
+Saying that, the owner of the eyes slipped smoothly back from the bars. In a panic, Subaru called out, “Wait!” to stop them, unable to make it in time.
 
-By the time Subaru lunged against the bars, she had already glided away from the spot and broken into a run without sparing him a backward glance.
+By the time Subaru lunged against the bars, the onlooker had already glided away from the spot and broken into a run without sparing him a backward glance.
 
 “Who was that just now…?”
 
@@ -158,7 +158,7 @@ She was a young girl of around ten or so, with brown skin.
 
 The white cloth wrapped around her body in an outfit that left plenty of skin exposed for ease of movement was no doubt attire adapted to a land with this sort of subtropical climate.
 
-Her hair, cut close to a bob, had a distinctive coloring where only the tips were dyed pink. Near the roots, her hair was black, matching Todd’s explanation that the People of Shudraq were black-haired.
+Her hair, cut close to a bob, had a distinctive coloring where only the tips were pink—probably dyed, Subaru supposed. Near the roots, her hair was black, matching Todd’s explanation that the People of Shudraq were black-haired.
 
 Yet what dealt Subaru an even greater shock about the girl’s appearance was not anything unusual in her features, and rather the fact that this was not the first time he had laid eyes on her.
 
@@ -312,11 +312,11 @@ For women who honed their skills for that purpose and constantly strove to heigh
 
 “We know the soldiers of Vollachia have come. There is an ancient pact between them and us. It will not become a conflict.”
 
-“—Kh, no, wait! I don’t know anything about that pact, except those guys are dead serious about—”
+“—Hk, no, wait! I don’t know anything about that pact, but those guys are dead serious about coming after you…”
 
 “Enough of your prattle!”
 
-“—Kh!”
+“—Hk!”
 
 As Subaru pressed forward, an impact through the wooden bars knocked him flat on his back. Mizelda, having slammed her fist into the bars, had indignation blazing in her eyes.
 
@@ -348,9 +348,9 @@ Even now, they showed no sign of wanting to leave the forest. They simply lived 
 
 And yet—
 
-“Neither Natsuki Subaru nor Abel speaks the truth. That does not reach us.”
+“Neither Natsuki Subaru nor Abel speaks the truth. That will not persuade us.”
 
-“—Kh, wait, don’t tell me—”
+“—Hk, wait, don’t tell me—”
 
 “————”
 
@@ -478,7 +478,7 @@ If so—
 
 “—It’s the same as if I killed both the People of Shudraq and Abel myself.”
 
-He did not want to let his own life, or Rem, or Abel, or the People of Shudraq die.
+He did not want to lose his own life, or let Rem, Abel, or the People of Shudraq die.
 
 That was precisely why Subaru had to stand up right here and find a way to break through this deadlock.
 
@@ -538,7 +538,7 @@ To the grimacing Subaru, Abel continued with a “However.” And as Subaru rais
 
 Those words carried a weight wholly distinct from someone speaking of *death* in jest.
 
-Abel meant it in dead earnest: if Subaru’s words proved false, he would atone with *death*. This was neither a game nor idle banter, and rather a moment where true resolve was being tested.
+Abel meant it in dead earnest: if Subaru acted wrongly, he would atone with *death*. This was neither a game nor idle banter, and rather a moment where true resolve was being tested.
 
 Sensing that, Subaru naturally straightened his spine.
 
@@ -592,7 +592,7 @@ A power distinct from mere brawn or swordsmanship dwelt within Abel.
 
 “In that case, matters will move quickly. —You there, girl.”
 
-“Ukyan?!”
+“Eek—?!”
 
 Leaving Subaru drenched in sweat over his narrow escape, Abel abruptly called out to someone. Immediately reacting to the tone of his voice, a tiny shriek rose from the shadows.
 
@@ -606,7 +606,7 @@ The girl with the pink-dyed hair tips tried to scramble away in a panic under th
 
 Checked before she could bolt by Abel’s words, the girl let out a small groan. Then, wearing an awkward expression, she trudged sheepishly over toward the cage.
 
-Trembling her lips hesitantly with an “Uu, Uu…”, she spoke.
+Her lips trembling hesitantly, she began, “Uu is… Uu is…”
 
 “Mi said don’t listen to what men say. Still, Uu is curious. Curious about you.”
 
@@ -624,7 +624,7 @@ Why meddle when you have nothing to do with us?
 
 Thinking for a second that he was being called out for nosiness, Subaru held his breath. However, there was no such edge to the girl’s words. She was purely asking out of genuine wonder.
 
-Why Subaru had been so desperate not only for himself, and for the People of Shudraq as well.
+Why Subaru had been so desperate for the People of Shudraq as well as for himself.
 
 Subaru himself did not know the full answer to that, yet—
 

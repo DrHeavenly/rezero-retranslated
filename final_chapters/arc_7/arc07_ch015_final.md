@@ -1,10 +1,10 @@
 # Chapter 15 — What One Wants to Protect
 
-“—Kh!”
+“—Hk!”
 
 The instant a heavy *thud* rang out, a herd of animals kicked off the earth all at once in the distance.
 
-Grazing in the shade of a small copse of trees partway across the plains had been animals closely resembling deer. Named *black stags* for their proudly branching antlers and dark coats, they were a common enough species in this other world, inhabiting the Kingdom of Lugunica as well.
+Grazing in the shade of a small copse of trees partway across the plains had been animals closely resembling deer. Named “black stags” for their proudly branching antlers and dark coats, they were a common enough species in this other world, inhabiting the Kingdom of Lugunica as well.
 
 And where the rest of the herd had bolted and scattered at the sound and impact, left behind on the grass lay a single felled black stag.
 
@@ -28,13 +28,13 @@ Seeing that, Kuna pursed her lips.
 
 “…Nothin’ at all, jeez! Bleedin’ it out! Let’s get it done quick.”
 
-“Ah, waaait up for meee!”
+“Ah, wait up for meee!”
 
 Behind Kuna as she stomped off toward the kill, Holly hurriedly moved to follow. Before she did, however, Holly halted her steps with an “Oh” and spun around to face back.
 
 At the end of Holly’s gaze stood the figures of their traveling companions—
 
-“Since we’re at iiit, let’s take a little breather heeere. That good with you too, Subaruuu?”
+“Since we’re at it, let’s take a little breather heeere. That good with you too, Subaruuu?”
 
 “…Y-yeah, I’m totally fine to keep going, except sure, sounds good.”
 
@@ -44,7 +44,7 @@ Looking at him, Holly gave a cheerful “Greeeat” and trotted off after Kuna�
 
 Behind the utterly spent Subaru, Rem—riding in the carrying frame—let out a small breath.
 
-“…Stubborn fool.”
+“…So stubborn.”
 
 So she murmured quietly enough that it did not reach Subaru’s ears.
 
@@ -58,7 +58,7 @@ Rem listened to him with an unimpressed stare, while Louis looked on with a spac
 
 “That makes no sense at all. In the first place, what does having siblings have to do with endurance?”
 
-“Okay, that part’s a classic comedy bit from back home, except I genuinely feel like there’s a real correlation between grit and birth order. You know how people say the eldest gets raised strictly by their parents while the youngest gets spoiled rotten?”
+“Okay, that part’s a classic comedy bit from back home, except I genuinely feel like there’s a real correlation between grit and whether you have siblings. You know how people say the eldest gets raised strictly by their parents while the youngest gets spoiled rotten?”
 
 “Even if you ask me whether I know, I do not. And if someone is an only child, that rule does not apply at all, does it.”
 
@@ -116,7 +116,7 @@ Frankly speaking, he had been convinced that the single biggest hurdle to leavin
 
 And yet Rem had gone along with Subaru’s plan without a fight, cooperating every step of the way. —Rather than believing in a miracle, he had half wondered what sort of calamity this sudden cooperation was an omen for.
 
-Up to this point, however, Rem had remained cooperative, never making unreasonable demands from atop the carrying frame to give Subaru a hard time. On the contrary, she had even chided Louis whenever the girl fidgeted and threatened to throw off his balance, actively trying to lighten Subaru’s load.
+Up to this point, however, Rem had remained cooperative, never making unreasonable demands from atop the carrying frame to give Subaru a hard time. On the contrary, she had even chided Louis whenever the girl fidgeted about and got in the way of their march, actively trying to lighten Subaru’s load.
 
 “————”
 
@@ -146,7 +146,7 @@ Combing her fingers through Louis’s hair, she knitted her brows in thought. Af
 
 “About you. …What kind of person you are, I cannot understand in the slightest. Because what I sense from you and what I see with my eyes do not match.”
 
-Pressing her lips firmly together, Rem’s gaze took on a cool intensity.
+Pressing her lips firmly together, Rem’s gaze took on a cold heat.
 
 Rather than pushing him further away, that look meant she was taking him seriously. In trying to take the measure of Natsuki Subaru, her eyes had grown earnest.
 
@@ -188,7 +188,7 @@ As Subaru nodded to himself with a hand on his chin, he could practically hear t
 
 And just as Subaru and Rem were trading those words—
 
-“Sorry to keep you waitiiing. Finished breaking down the black stag nice and cleaaan.”
+“Sorry to keep you waitiiing. Finished butchering the black stag nice and cleaaan.”
 
 Wearing a beaming smile, Holly came strolling back to camp.
 
@@ -196,7 +196,7 @@ She looked thoroughly pleased with herself as she carried the butchered cuts of 
 
 “…Why’d I gotta be the one doin’ the whole damn thing…”
 
-“Becaaause Kuna’s way better at it than meee. If all this good meat got ruined, I’d stay hungry no matter how much I aaate.”
+“Because Kuna’s way better at it than meee. If all this good meat got ruined, I’d stay hungry no matter how much I aaate.”
 
 “…How does that even work?! If you eat it, pack what you ate into your belly and keep it there, you airhead!”
 
@@ -204,13 +204,13 @@ Kuna barked at the carefree Holly, who simply laughed it off without a care in t
 
 Then Holly turned her eyes toward the pile of dry branches Subaru had gathered.
 
-“Oh, you gathered a nice big pile for uuus. Mighty impressive of yooou.”
+“Oh, you gathered a nice big pile for uuus. Impressive, impressiiive.”
 
 “Since I can’t hunt, let me pull my weight with this much at least. …Mind if I study how you light the fire?”
 
-“Studyyy? Never heard that word befooore.”
+“Study? Never heard that word befooore.”
 
-“…Means he wants you to teach him how, jeez…”
+“…Means he wants you to teach him how…”
 
 Tilting her head in confusion, Holly brightened with an “Is that sooo” once Kuna translated for her.
 
@@ -230,7 +230,7 @@ Repeating that same motion right over a bundle of dry twigs—
 
 “Nicely dooone! Now whenever meat shows up, you can roast it and eat whenever you waaant!”
 
-“…When she says ‘meat shows up,’ she means live animals before they’re butchered, so don’t take her word for it, would you.”
+“…When she says ‘meat shows up,’ she means live animals before they’re butchered, so don’t take her word for it.”
 
 Basking in a modest sense of accomplishment, Subaru received polar-opposite commentary from Holly and Kuna.
 
@@ -238,11 +238,11 @@ Taking both remarks to heart, Subaru watched the cuts of black stag venison sizz
 
 “Back when we spotted the herd of stags, Holly’s quick-draw was unreal. By the time I even noticed them, the arrow was already flying.”
 
-“That’s all thanks to Kuna spotting the herd for meee. Let us get our hands on fresh meat right awaaay.”
+“That’s all thanks to Kuna spotting the herd for meee. That let us get our hands on fresh meat right awaaay.”
 
 “…All I did was say there’s a herd over there. …Quick-draw aside, anyone in Shudraq can shoot a bow that much.”
 
-“Except for Kuna, y’knooow.”
+“Except for Kunaaa.”
 
 “Guh!”
 
@@ -266,7 +266,7 @@ After all, Subaru had once lost his life to a poisoned arrow loosed by Utakata h
 
 In terms of raw draw weight, Utakata’s childlike strength probably could not kill Subaru outright, yet once poison was smeared on the arrowhead, lack of muscle ceased to be much of a handicap when it came to lethality.
 
-Though for hunting game meant to be eaten, poison was obviously out of the question.
+Though poison probably would not be too welcome when it came to hunting game.
 
 “And come to think of it…”
 
@@ -284,11 +284,11 @@ Still, hearing what they had just said about how every Shudraq warrior handled a
 
 At that point in time, Subaru and Rem had been suspicious outsiders trespassing in their forest.
 
-Finding Subaru shouting at the top of his lungs as he searched for Rem, a Shudraq sentry could hardly be blamed for judging him a dangerous threat and moving to eliminate him. And the same went for that clash involving the witchbeast afterward.
+Finding Subaru shouting at the top of his lungs as he searched for Rem, whoever it was could hardly be blamed for judging him a dangerous threat and moving to eliminate him. And the same went for that clash involving the witchbeast afterward.
 
-In the first place, the Hunter had protected Subaru and Rem from the witchbeast first. —So there was scant reason to label whoever it had been an unconditional enemy.
+In the first place, the Hunter had protected Subaru and Rem from the witchbeast. —So there was scant reason to label whoever it had been an unconditional enemy.
 
-“Holly-san and Kuna-san get along very well, do you not.”
+“Holly-san, Kuna-san, you two get along very well, do you not.”
 
 While Subaru was turning that over in his head, the conversation between Rem and the Shudraq pair was in full swing.
 
@@ -298,11 +298,11 @@ Though when told they got along well, Holly was the only one who laughed, wherea
 
 “What’s with that reaction and that face? Neither of those is something a pretty girl oughta be making.”
 
-“…Just reminded me how long I’ve been stuck with her, is all. She’s been makin’ my life hard nonstop since day one…”
+“…Just reminded me how long I’ve been stuck with her. She’s been makin’ my life hard nonstop since day one…”
 
 “Ahahaha, Kuna’s a born worrieeer.”
 
-“And! Whose! Fault! Is! That!”
+“Whose. Fault. Is. That!”
 
 Boiling over, Kuna lunged at Holly and shook her shoulders back and forth with all her might. Yet the size difference between the two was immense; weighing nearly twice as much as the wiry Kuna, Holly did not budge an inch.
 
@@ -348,9 +348,9 @@ Hearing Subaru’s words, Rem’s round eyes opened wider still.
 
 Even after the words left his mouth, Subaru wondered for a second if he should have held back, before immediately telling himself that saying it had been the right call.
 
-Rem had only just told him she wanted to wait until she could trust him; if she berated him for breaking his word before the ink was even dry, he would have had no excuse.
+He had only just said he would wait until Rem could trust him; if she berated him when the words were barely out of his mouth, he would have had no excuse.
 
-Yet not only had Rem’s loneliness been palpable—Subaru himself had reached his limit watching it.
+Yet not only had Rem’s anxiety been palpable—Subaru himself had reached his limit.
 
 At the very least, telling her that Ram existed had to be alright.
 
@@ -368,7 +368,7 @@ However—
 
 “…I cannot feel anything.”
 
-“I… see. …Guess it’s tough when you can’t picture her face yet, huh.”
+“I… see. …Guess it’s tough when you can’t picture her yet, huh.”
 
 Slowly shaking her head from side to side, Rem reported that the synesthesia had failed to connect.
 
@@ -398,7 +398,7 @@ When Rem offered a brave smile, Louis beamed back happily at the sight.
 
 Watching the warm, tender atmosphere between the two of them, Subaru ground his back teeth at having been beaten to the punch and having his role stolen right out from under him.
 
-“Damn it… you really are my natural enemy after all, aren’t you…!”
+“Damn it… you really are my enemy after all, aren’t you…!”
 
 “Again, why must you jump to that conclusion? Do you not think you are being rather childish?”
 
@@ -426,19 +426,19 @@ Faced with a sight on a completely different scale from what he had pictured upo
 
 “Pretty grim, heavily fortified vibe for a town… what, are they expecting Titans to attack?”
 
-“…The Giant clan? Heard they nearly died out ages ago, would you.”
+“…The Giant clan? Heard they nearly died out ages ago.”
 
-“Wait, really? Does that mean the old man I know back home might be one of the last of the Giant clan…?”
+“Wait, really? Does that mean the old man I know back home might be the last of the Giant clan…?”
 
 When Kuna answered his joke in dead earnest, Subaru let out that idle musing.
 
-Learning that Old Man Rom, the sole member of the Giant clan Subaru knew, belonged to such a rare bloodline came as a genuine surprise. Still, he had heard from Rem before that the Oni clan was also dwindling in numbers, which meant the struggle for survival among demi-human races in this world was evidently a harsh one.
+Learning that Old Man Rom, the sole member of the Giant clan Subaru knew, belonged to such a rare bloodline came as a genuine surprise. Still, he had heard from Rem before that the Oni clan was also dwindling in numbers, which meant the struggle for survival among races could be pretty harsh in this world too.
 
-“Come to think of it, I’ve never bumped into another elf besides Emilia-tan and her family either, so elves might be super rare too.”
+“Come to think of it, I’ve never bumped into anyone connected with elves besides Emilia-tan either, so elves might be super rare too.”
 
 As a classic fantasy trope, long-lived races having low birth rates in exchange for their long lifespans—leaving their populations small—was a familiar story.
 
-On top of that, because of the deep-rooted terror of the Witch of Envy in this world, half-elves were reviled and shunned. Naturally, pure-blooded elves—the very soil from which half-elves were born—likely bore the weight of that same prejudice as well.
+On top of that, because of the deep-rooted terror of the Witch of Envy in this world, half-elves were reviled and shunned. Naturally, pure-blooded elves—the very soil from which half-elves were born—could bear the weight of that same prejudice as well.
 
 “Thinking about Emilia-tan when Emilia-tan isn’t here. Damn, I haven’t been able to see Beako for days either—my Emiliase and Beatromin deficiency is hitting critical levels.”
 
@@ -458,7 +458,7 @@ Throughout the four-day journey, Subaru had carried Rem in the frame the entire 
 
 “At this point, when it comes to carrying Rem on my back, nobody in the world can hold a candle to me.”
 
-“Please do not compete for first place in something so ignominious. Also, Holly-san and Kuna-san have stopped.”
+“Please do not compete for first place in something so ignominious. Also, Holly-san and the others…”
 
 Because they were positioned back-to-back, what Rem pointed out lay behind Subaru. Turning around at her words, Subaru saw Holly and Kuna standing side by side.
 
@@ -468,7 +468,7 @@ Beside Kuna, who was languidly scratching her head, Holly took a step forward to
 
 “Ah… you two aren’t coming into town?”
 
-“…Ain’t no reason for us to go inside. Our job was seein’ you lot safely here, is all.”
+“…Ain’t no reason for us to go inside. Our job was seein’ you lot safely here.”
 
 “Right. …You two really saved our skins out there.”
 
@@ -480,11 +480,11 @@ Holly, whose hunting skill and sunny disposition had lightened the entire journe
 
 Kuna, whose earnest willingness to answer his questions and unexpected breadth of knowledge had proven so reliable.
 
-Parting ways with the two of them here meant that from now on, it would truly be a journey of three—Subaru, Rem, and Louis.
+Parting ways with the two of them here meant that from now on, it would truly be a journey with Rem—no, a journey of three with Rem and Louis.
 
 Both at the imperial encampment and at the Shudraq settlement, there had always been others around; from here on out, they were on their own.
 
-“…Tch, quit makin’ such a pathetic face, would you.”
+“…Tch, quit makin’ such a pathetic face.”
 
 “Sorry. Pathetic face… whoa?!”
 
@@ -510,7 +510,7 @@ Inside lay—
 
 “Is this… a horn?”
 
-Resting in Subaru’s arms was a gleaming white mass thick enough to fill both hands. Rem’s murmur upon seeing it told Subaru what it was as well—a horn, and specifically, the horn of a witchbeast.
+Resting in Subaru’s arms was a white mass large enough to fill them. Rem’s murmur upon seeing it told Subaru what it was as well—a horn, and specifically, the horn of a witchbeast.
 
 He had seen it before. Twice, in fact—and most clearly during the Rite of Blood and Life.
 
@@ -520,7 +520,7 @@ He had seen it before. Twice, in fact—and most clearly during the Rite of Bloo
 
 “…Thing’s worth a fortune. A horn that size’ll fetch a hefty price in town.”
 
-“—Kh!”
+“—Hk!”
 
 Told it would fetch a high price, Subaru’s breath caught at the thoughtfulness behind their gift.
 
@@ -552,27 +552,27 @@ Along a road that would birth untold life and death—
 
 “————”
 
-“…Fight to protect what you wanna protect, jeez. It’s the exact same for us.”
+“…Fight to protect what you wanna protect. It’s the exact same for us.”
 
 Just as impulsive words rose to the tip of Subaru’s tongue, Kuna cut them off sharply.
 
 Keeping her usual languid slouch, she fixed Subaru with an annoyed glare.
 
-Full of complaints and perpetually irritated by Holly’s antics as Kuna was, never once had she shown the slightest inclination to leave the Shudraq or abandon Holly.
+Full of complaints and perpetually irritated by Holly’s antics as Kuna was, never once had she shown the slightest inclination to leave the Shudraq or any sign of disliking Holly.
 
 As a daughter of the Shudraq, she took fighting alongside Abel as a matter of course.
 
-—Proof that what she herself wanted to protect was already set in stone.
+—That was probably proof that *what she wanted to protect* was already set in stone.
 
 “…Don’t go dawdlin’ around here. My eyes are sharp as hell. If you start pullin’ anything stupid, I’ll spot you right away.”
 
-“And if Kuna spots you and tells meee, I’ll shoot an arrow right over and go kabooom!”
+“And if Kuna spots you and tells me, I’ll shoot an arrow right over and go kabooom!”
 
 “…Yeah, that’s plenty scary.”
 
 Hearing the two of them say that, Subaru understood that he was being gently pushed away for his own good.
 
-Were he to act on impulse here, he would be trampling on the kindness of these two—no, of all the People of Shudraq. He could never do something like that to the women who had called him their kin.
+Were he to act on impulse here, he would be trampling on the kindness of these two—no, of all the People of Shudraq. He could never do something like that to the women who had called him their comrade.
 
 “I’ll put this to grateful use for our journey home. Thank you both for everything!”
 
@@ -586,7 +586,7 @@ In answer, Holly and Kuna—each in her own distinct way—gave him a firm nod.
 
 “I think that’s going a little too faaar.”
 
-Having stepped out of the carrying frame so that she could at least see them off on her own two feet, Rem bade a reluctant farewell to the pair.
+Out of the carrying frame so that she could at least say goodbye, Rem bade a reluctant farewell to the pair.
 
 Surprisingly enough, Louis too seemed reluctant to part with Holly and Kuna. She had grown particularly attached to the unreserved Holly, clinging tight to Holly’s belly for a good while and refusing to let go.
 
@@ -606,7 +606,7 @@ Tucked back inside its cloth wrapping, the witchbeast horn had been entrusted to
 
 At Rem’s remark from behind his back, Subaru answered with a bitter taste in his mouth.
 
-Louis Arneb, Sin Archbishop of Gluttony, had devoured every sort of life imaginable in her quest to find the optimal life for herself—an explorer if you put it charitably, an omnivorous parasite if you did not.
+Louis Arneb, Sin Archbishop of Gluttony, had devoured every sort of life imaginable in her quest to find the optimal life for herself—an explorer if you put it charitably, an omnivore if you did not.
 
 Seeing her act a little well-behaved here and now was not going to change Subaru’s verdict on her.
 

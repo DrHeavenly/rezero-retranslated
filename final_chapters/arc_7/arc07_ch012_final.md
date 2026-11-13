@@ -68,7 +68,7 @@ He felt the presence of a crowd—of a great many human beings.
 
 He felt something hot—a burning fervor radiating from a great many people.
 
-Feeling all of it swell strangely, unmistakably, with himself at its center—
+Feeling all of it swell so strangely, with himself at its center—
 
 “—Then let us begin, Shudraq! From this spot, we raise the signal fire of our counterattack!!”
 
@@ -120,7 +120,7 @@ A coming-of-age ritual passed down among the Shudraq to prove oneself a full-fle
 
 Their opponent in that ritual had been Elgina, the giant snake witchbeast inhabiting the Buddheim Jungle.
 
-At the risk of their lives, Subaru and Abel had somehow managed to challenge the giant snake and break its horn—
+At the risk of their lives, Subaru and Abel had somehow attempted to break the giant snake’s horn—
 
 “…No good. Maybe because I was so out of my head at the time, I can’t remember the second half at all. If I survived, does that mean Abel pulled something off at the end…?”
 
@@ -258,7 +258,7 @@ Why it had happened here and now—
 
 “…No point puzzling over what I can’t figure out. Besides, none of my wounds outside of my right hand have healed a single bit.”
 
-Across Subaru’s aching body, the broken fingers on his left hand were still broken just as he had checked a moment ago, and the stab wound near his shoulder blade on his back, an unfamiliar burn along the side of his neck, and countless bruises all over remained completely unhealed.
+Across Subaru’s aching body, the broken fingers on his left hand were still broken just as he had checked a moment ago, and the wound near his shoulder blade on his back, an unfamiliar burn along the side of his neck, and countless bruises all over remained completely unhealed.
 
 In dead earnest, only the injury to his right hand had been regenerated—raising the distinct possibility that because the black markings had resided on his right arm, only his right arm had been restored.
 
@@ -374,7 +374,7 @@ How many had died down there?
 
 “Why do you stand there gaping, Natsuki Subaru? This is the fruit of battle achieved by your kin, born of what you wished for and the intelligence you brought back. If you do not laugh in triumph at this, at what will you laugh?”
 
-Looking down upon the field camp turned into a slaughterhouse, Subaru felt his consciousness reel. And on top of that, Abel—shoving the reality of it squarely in his face—flatly declared that Subaru himself had wished for this carnage.
+Looking down upon the field camp turned into a battlefield, Subaru felt his consciousness reel. And on top of that, Abel—shoving the reality of it squarely in his face—flatly declared that Subaru himself had wished for this carnage.
 
 Unable to stomach that, Subaru lunged upright and seized Abel by the collar.
 
@@ -420,13 +420,13 @@ Even after coming to another world, Natsuki Subaru’s moral compass remained th
 
 He could not accept the ways and common sense of the battlefield as normal.
 
-“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. Bearing all things upon my back, I advance toward the richer path.—A hero cannot do that.”
+“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. I bear all things upon my back and lead them toward prosperity.—A hero cannot do that.”
 
 “Wh-what the hell… what is it you’re trying to do…?”
 
 Strength draining from his fingers, Subaru sank back to his knees on the spot, unable to comprehend Abel.
 
-This was the man who had challenged the Rite of Blood and Life beside him and helped snatch victory from it. Their conversational tempo meshed surprisingly well, and their chemistry was hardly bad. Yet Subaru had no idea what went on inside his head.
+This was the man who had challenged the Rite of Blood and Life beside him and presumably helped snatch victory from it. Their conversational tempo meshed surprisingly well, and their chemistry was hardly bad. Yet Subaru had no idea what went on inside his head.
 
 And how could he?—How could anyone come to understand someone who would not even show his own face?
 
@@ -476,7 +476,7 @@ Saying that to a dumbfounded Subaru, Abel twisted the corner of his mouth upward
 
 Only a beat later did Subaru realize that it was a fiercely ruthless, almost feral smile.
 
-Before he could grasp what that name signified—
+With Subaru still unaware of what that name signified—
 
 “—Abel! Subaru!”
 
@@ -484,7 +484,7 @@ Before he could grasp what that name signified—
 
 What snapped Subaru out of his paralysis was a sharp voice calling out to them.
 
-Turning his head reflexively toward it, he saw a figure striding their way while waving an arm. It was the red-haired warrior woman, Mizelda, Chieftain of Shudraq.
+Turning his head reflexively toward it, he saw a figure striding their way while waving an arm. It was the warrior woman with her hair dyed red, Mizelda, Chieftain of Shudraq.
 
 Softening her bellicose expression into an approachable grin, Mizelda spoke.
 
@@ -508,7 +508,7 @@ Still, what she did next immediately made clear that her difference in worldview
 
 When Mizelda looked back over her shoulder and called out, a cheerful, unhurried voice answered.
 
-Lumbering steadily toward them was the yellow-haired woman who had carried that enormous boulder with effortless ease—the girl called Holly.
+Lumbering steadily toward them was the woman with her hair dyed yellow who had carried that enormous boulder with effortless ease—the girl called Holly.
 
 And cradled under the arm of the beaming Holly was—
 
@@ -654,7 +654,7 @@ Following Mizelda’s lead, Holly, Utakata, and the other People of Shudraq—th
 
 It was the requiem sending off a warrior who had fought to the very end and fulfilled his pride—
 
-“Please, wait. Something like this… because I still do not know what this person…”
+“Please, wait. This… but I… this man…”
 
 Sent off by the requiem, Subaru was slowly letting go of his life. Looking down at Subaru’s peaceful face, Rem shook her head desperately from side to side.
 
@@ -720,9 +720,9 @@ What sort of power this warmth held, Rem herself did not know. Only that the bre
 
 For Rem right now, that alone was enough.
 
-“…Right now, I still do not understand what you are to me. Even so—”
+“…Right now, I still do not understand what you are. Even so—”
 
-Pausing there and hesitating over the words that followed, Rem closed her eyes.
+Pausing after “Even so,” and hesitating over the words that followed, Rem closed her eyes.
 
 Because when he had told her that he wanted her to be happy, those words had sounded like no lie.
 
@@ -748,7 +748,7 @@ Leaving the fingers Rem had broken untouched, the man had covered himself in blo
 
 Had all of this been the fruit of cold calculation, it would have been worthy of being called uncanny generalship; yet the man gave off not the slightest air or presence of a master schemer.
 
-Indeed, there was not a single shred in him of the “hero” spoken of in rumors.
+Indeed, there was not a single shred in him of the *hero* spoken of in rumors.
 
 “I had intended my words as a parting gift to a dying man… yet if he survives, that is well enough in its own right.”
 

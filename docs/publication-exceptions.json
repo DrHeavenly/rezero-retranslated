@@ -117,72 +117,72 @@
       "source_path": "raws_jp/arc_7/arc07_ch010_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch010_final.md",
       "source_sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185",
-      "output_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
+      "output_sha256": "4f35377abbf2a1b016bbefebc6abd562bc4fb2522b6fb0bd5ea0feeae7c78d45",
       "last_repair": {
-        "run": "translations/work/arc07_ch010-repair-20261015",
-        "baseline_sha256": "3dba88b910ee39c0dcc1285c99cd5a2eb95a3d791cfb015bfb1daf961a58b5e8",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.499259+00:00"
+        "run": "translations/work/Q20261112-arc07_ch010-repair",
+        "baseline_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:35:33.813663+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch011_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch011_final.md",
       "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
-      "output_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+      "output_sha256": "5d8ffa1fd5666bb6dfda4a4b14758ac4bf4fc9b38b57d23151a41cb0e29e3095",
       "last_repair": {
-        "run": "translations/work/arc07_ch011-repair-20261015",
-        "baseline_sha256": "8688af709a046bdf36d218bf45c40dbe74017e470377126f3663fa91cbef6f1c",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.505920+00:00"
+        "run": "translations/work/Q20261112-arc07_ch011-repair",
+        "baseline_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:35:33.921213+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch012_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch012_final.md",
       "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
-      "output_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
+      "output_sha256": "0e3577ec12d335ba5ad1b66ea432064c1e750b410c14d2109ac6d4172f06c58b",
       "last_repair": {
-        "run": "translations/work/arc07_ch012-repair-20261015",
-        "baseline_sha256": "7db59fe3e4b1528e9a3b125996627f2f11fb8e5435c85391af1e5cc79e519d77",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.512632+00:00"
+        "run": "translations/work/Q20261112-arc07_ch012-repair",
+        "baseline_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:35:34.020465+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch013_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch013_final.md",
       "source_sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba",
-      "output_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
+      "output_sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab",
       "last_repair": {
-        "run": "translations/work/arc07_ch013-repair-20261015",
-        "baseline_sha256": "01a0af2f24a88016c5f4fccbd597e2171e292652374e3d9885988e5c9b6be501",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.518270+00:00"
+        "run": "translations/work/Q20261112-arc07_ch013-repair",
+        "baseline_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:46:38.022103+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch014_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch014_final.md",
       "source_sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab",
-      "output_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
+      "output_sha256": "cb1e581062904442d68031a92ab35559d432e89353d70f5d29d2a76aea8a92ed",
       "last_repair": {
-        "run": "translations/work/arc07_ch014-repair-20261015",
-        "baseline_sha256": "d5dcf71bf8434cf84fc03e1a9c5ef72ea96e7bf04ae58305f84eea76096df99a",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.523836+00:00"
+        "run": "translations/work/Q20261112-arc07_ch014-repair",
+        "baseline_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:46:38.129341+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch015_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch015_final.md",
       "source_sha256": "aa7a7fbfeb55a6d087a49686da955d5db4d88ddd6c5ab213a97a34e735a4c84d",
-      "output_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+      "output_sha256": "80cea92d2316d1410968bd32a714a5117b0a3957803aeae3fee6d9aa4262bcce",
       "last_repair": {
-        "run": "translations/work/arc07_ch015-repair-20261015",
-        "baseline_sha256": "4f7761bf413126a46c0c2254dd44323947e7884b07d2c3c58f600f3d371f271d",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.528931+00:00"
+        "run": "translations/work/Q20261112-arc07_ch015-repair",
+        "baseline_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+        "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
+        "applied_utc": "2026-11-13T03:46:38.235896+00:00"
       }
     },
     {

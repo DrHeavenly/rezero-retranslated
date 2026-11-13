@@ -1,0 +1,2118 @@
+{
+  "schema": 1,
+  "worker": "q015_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+    "sha256": "aa7a7fbfeb55a6d087a49686da955d5db4d88ddd6c5ab213a97a34e735a4c84d"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+    "sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+    "sha256": "78a60a58b852c9915d0f59b355f425f8ce93da9df2caf420395df27b9ca959c8"
+  },
+  "frozen_inputs": {
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch015-repair/run.json",
+      "sha256": "e35b446cd0bc249510c1ad212df2c87e0246da36ff34e9d63462760c289b77b3"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch015-repair/references.md",
+      "sha256": "55090be6db1622f56d97ff4476459208053599ffbb962105d84fa68cc6f89bc4"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "matches_run_source_reference_and_profile_hashes": true,
+    "note": "01_translating.md was hashed for frozen-input verification only; its prose was not read."
+  },
+  "coverage": {
+    "read_order": [
+      "complete English input first",
+      "complete Japanese source comparison",
+      "all changed passages rechecked against Japanese after edits"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          310
+        ],
+        [
+          311,
+          470
+        ],
+        [
+          471,
+          625
+        ]
+      ],
+      "lines_read": 625,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+      "line_ranges": [
+        [
+          1,
+          155
+        ],
+        [
+          156,
+          315
+        ],
+        [
+          316,
+          475
+        ],
+        [
+          476,
+          625
+        ]
+      ],
+      "lines_compared": 625,
+      "complete": true
+    },
+    "source_totals": {
+      "total_lines": 625,
+      "nonempty_lines": 313,
+      "title_lines": 1,
+      "source_body_paragraphs_including_wordless_beats": 310,
+      "body_paragraphs_excluding_wordless_beats": 304,
+      "scene_divider_count": 2,
+      "scene_divider_lines": [
+        51,
+        417
+      ],
+      "wordless_beat_count": 6,
+      "wordless_beats": [
+        {
+          "line": 73,
+          "dash_count": 4
+        },
+        {
+          "line": 121,
+          "dash_count": 4
+        },
+        {
+          "line": 159,
+          "dash_count": 4
+        },
+        {
+          "line": 343,
+          "dash_count": 4
+        },
+        {
+          "line": 541,
+          "dash_count": 4
+        },
+        {
+          "line": 553,
+          "dash_count": 4
+        }
+      ]
+    },
+    "input_totals": {
+      "total_lines": 625,
+      "nonempty_lines": 313,
+      "title_lines": 1,
+      "source_body_paragraphs_including_wordless_beats": 310,
+      "body_paragraphs_excluding_wordless_beats": 304,
+      "scene_divider_count": 2,
+      "scene_divider_lines": [
+        51,
+        417
+      ],
+      "wordless_beat_count": 6,
+      "wordless_beats": [
+        {
+          "line": 73,
+          "dash_count": 4
+        },
+        {
+          "line": 121,
+          "dash_count": 4
+        },
+        {
+          "line": 159,
+          "dash_count": 4
+        },
+        {
+          "line": 343,
+          "dash_count": 4
+        },
+        {
+          "line": 541,
+          "dash_count": 4
+        },
+        {
+          "line": 553,
+          "dash_count": 4
+        }
+      ]
+    },
+    "output_totals": {
+      "total_lines": 625,
+      "nonempty_lines": 313,
+      "title_lines": 1,
+      "source_body_paragraphs_including_wordless_beats": 310,
+      "body_paragraphs_excluding_wordless_beats": 304,
+      "scene_divider_count": 2,
+      "scene_divider_lines": [
+        51,
+        417
+      ],
+      "wordless_beat_count": 6,
+      "wordless_beats": [
+        {
+          "line": 73,
+          "dash_count": 4
+        },
+        {
+          "line": 121,
+          "dash_count": 4
+        },
+        {
+          "line": 159,
+          "dash_count": 4
+        },
+        {
+          "line": 343,
+          "dash_count": 4
+        },
+        {
+          "line": 541,
+          "dash_count": 4
+        },
+        {
+          "line": 553,
+          "dash_count": 4
+        }
+      ]
+    },
+    "paragraph_count_definition": "Each nonempty body line is one source paragraph; the 310 body paragraphs include 6 standalone wordless beats. The other 304 include narration and spoken utterances. Title and 2 scene dividers are separate.",
+    "one_to_one_body_and_blank_line_positions": true,
+    "changed_passages_rechecked": {
+      "line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          213,
+          213
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          245,
+          245
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          287,
+          287
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          301,
+          301
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          353,
+          353
+        ],
+        [
+          371,
+          371
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          435,
+          435
+        ],
+        [
+          437,
+          437
+        ],
+        [
+          441,
+          441
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          471,
+          471
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          487,
+          487
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          565,
+          565
+        ],
+        [
+          569,
+          569
+        ],
+        [
+          589,
+          589
+        ],
+        [
+          609,
+          609
+        ]
+      ],
+      "total_body_paragraphs": 40,
+      "complete": true
+    },
+    "holly_tail_audit": {
+      "source_no_long_vowel_tokens": 39,
+      "source_no_wave_tokens": 0,
+      "marked_line_count": 26,
+      "english_carriers": 39,
+      "per_marked_line": [
+        {
+          "line": 17,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 21,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 31,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 37,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 43,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 191,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 199,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 207,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 211,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 215,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 221,
+          "source_tokens": 3,
+          "english_stretch_count": 3
+        },
+        {
+          "line": 231,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 241,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 245,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 257,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 303,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 311,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 315,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 411,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 467,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 499,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 519,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 535,
+          "source_tokens": 2,
+          "english_stretch_count": 2
+        },
+        {
+          "line": 569,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 587,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        },
+        {
+          "line": 595,
+          "source_tokens": 1,
+          "english_stretch_count": 1
+        }
+      ]
+    },
+    "additional_production_chapters_or_historical_prose_read": false,
+    "targeted_reference_lookups": []
+  },
+  "findings": [
+    {
+      "id": "Q015-R001",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          3,
+          3
+        ],
+        "text": "「――ッ！」",
+        "body_paragraph_ordinal": 1
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          3,
+          3
+        ],
+        "body_paragraph_ordinal": 1
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          3,
+          3
+        ],
+        "body_paragraph_ordinal": 1
+      },
+      "before": "“—Kh!”",
+      "after": "“—Hk!”",
+      "reason": "The voiced glottal choke ッ uses the frozen Hk spelling; Kh reverses it.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R002",
+      "category": "reference_application",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          7,
+          7
+        ],
+        "text": "　平原の途中で見かけた小さな森、その木陰で草を食んでいたのは鹿とよく似た動物だ。雄々しく発達した角と黒い体毛から『黒鹿』と呼ばれており、それ自体はルグニカ王国にも生息している異世界ではメジャーな動物と言える。",
+        "body_paragraph_ordinal": 3
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          7,
+          7
+        ],
+        "body_paragraph_ordinal": 3
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          7,
+          7
+        ],
+        "body_paragraph_ordinal": 3
+      },
+      "before": "Grazing in the shade of a small copse of trees partway across the plains had been animals closely resembling deer. Named *black stags* for their proudly branching antlers and dark coats, they were a common enough species in this other world, inhabiting the Kingdom of Lugunica as well.",
+      "after": "Grazing in the shade of a small copse of trees partway across the plains had been animals closely resembling deer. Named “black stags” for their proudly branching antlers and dark coats, they were a common enough species in this other world, inhabiting the Kingdom of Lugunica as well.",
+      "reason": "The scoped species record requires quotation at the naming site, rather than treating the species name as an italic conceptual term.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R003",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          31,
+          31
+        ],
+        "text": "「あ、待ってほしーノー！」",
+        "body_paragraph_ordinal": 15
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          31,
+          31
+        ],
+        "body_paragraph_ordinal": 15
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          31,
+          31
+        ],
+        "body_paragraph_ordinal": 15
+      },
+      "before": "“Ah, waaait up for meee!”",
+      "after": "“Ah, wait up for meee!”",
+      "reason": "There is one ノー token. Remove the extra waaait stretch while retaining the final-word meee carrier.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R004",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          37,
+          37
+        ],
+        "text": "「せっかくだかラ、ちょっと休憩していくノー。スバルもそれでいいノー？」",
+        "body_paragraph_ordinal": 18
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          37,
+          37
+        ],
+        "body_paragraph_ordinal": 18
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          37,
+          37
+        ],
+        "body_paragraph_ordinal": 18
+      },
+      "before": "“Since we’re at iiit, let’s take a little breather heeere. That good with you too, Subaruuu?”",
+      "after": "“Since we’re at it, let’s take a little breather heeere. That good with you too, Subaruuu?”",
+      "reason": "The two ノー tokens already have final-word carriers heeere and Subaruuu; iiit is an unsupported third stretch.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R005",
+      "category": "added_meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          47,
+          47
+        ],
+        "text": "「……意地っ張り」",
+        "body_paragraph_ordinal": 23
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          47,
+          47
+        ],
+        "body_paragraph_ordinal": 23
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          47,
+          47
+        ],
+        "body_paragraph_ordinal": 23
+      },
+      "before": "“…Stubborn fool.”",
+      "after": "“…So stubborn.”",
+      "reason": "意地っ張り identifies stubbornness without adding the insult fool. The Japanese is itself a fragment.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R006",
+      "category": "literary_device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          149,
+          149
+        ],
+        "text": "　きゅっと唇を引き結び、レムの視線が冷たい熱を帯びる。",
+        "body_paragraph_ordinal": 73
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          149,
+          149
+        ],
+        "body_paragraph_ordinal": 73
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          149,
+          149
+        ],
+        "body_paragraph_ordinal": 73
+      },
+      "before": "Pressing her lips firmly together, Rem’s gaze took on a cool intensity.",
+      "after": "Pressing her lips firmly together, Rem’s gaze took on a cold heat.",
+      "reason": "冷たい熱 deliberately juxtaposes cold and heat; cool intensity smooths away that oxymoron.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R007",
+      "category": "reference_application",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          191,
+          191
+        ],
+        "text": "「お待たせしたノー。いい感じに黒鹿の解体が終わったノー」",
+        "body_paragraph_ordinal": 94
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          191,
+          191
+        ],
+        "body_paragraph_ordinal": 94
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          191,
+          191
+        ],
+        "body_paragraph_ordinal": 94
+      },
+      "before": "“Sorry to keep you waitiiing. Finished breaking down the black stag nice and cleaaan.”",
+      "after": "“Sorry to keep you waitiiing. Finished butchering the black stag nice and cleaaan.”",
+      "reason": "Apply the scoped 解体 hunting term butchering. The original breaking down is less specific about the work performed.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R008",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          199,
+          199
+        ],
+        "text": "「だっテ、クーナがやった方が上手にできるノー。せっかくのお肉が台無しになったラ、私、食べても食べてもお腹が空いちゃうノー」",
+        "body_paragraph_ordinal": 98
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          199,
+          199
+        ],
+        "body_paragraph_ordinal": 98
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          199,
+          199
+        ],
+        "body_paragraph_ordinal": 98
+      },
+      "before": "“Becaaause Kuna’s way better at it than meee. If all this good meat got ruined, I’d stay hungry no matter how much I aaate.”",
+      "after": "“Because Kuna’s way better at it than meee. If all this good meat got ruined, I’d stay hungry no matter how much I aaate.”",
+      "reason": "Two ノー tokens have two final-word stretches; Becaaause adds a third unsupported stretch.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R009",
+      "category": "literary_device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          207,
+          207
+        ],
+        "text": "「お、ちゃんと集めてくれてるノー。感心感心なノー」",
+        "body_paragraph_ordinal": 102
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          207,
+          207
+        ],
+        "body_paragraph_ordinal": 102
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          207,
+          207
+        ],
+        "body_paragraph_ordinal": 102
+      },
+      "before": "“Oh, you gathered a nice big pile for uuus. Mighty impressive of yooou.”",
+      "after": "“Oh, you gathered a nice big pile for uuus. Impressive, impressiiive.”",
+      "reason": "Restore the repeated 感心感心 rather than replacing it with a single intensified evaluation. Both ノー carriers remain, on uuus and impressiiive.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R010",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          211,
+          211
+        ],
+        "text": "「ベンキョー？　聞いたことない言葉なノー」",
+        "body_paragraph_ordinal": 104
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ],
+        "body_paragraph_ordinal": 104
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ],
+        "body_paragraph_ordinal": 104
+      },
+      "before": "“Studyyy? Never heard that word befooore.”",
+      "after": "“Study? Never heard that word befooore.”",
+      "reason": "The line has one ノー token, carried on befooore. Studyyy adds a second device without a corresponding tail token.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R011",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          213,
+          213
+        ],
+        "text": "「教えてもらうって意味だロ……」",
+        "body_paragraph_ordinal": 105
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          213,
+          213
+        ],
+        "body_paragraph_ordinal": 105
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ],
+        "body_paragraph_ordinal": 105
+      },
+      "before": "“…Means he wants you to teach him how, jeez…”",
+      "after": "“…Means he wants you to teach him how…”",
+      "reason": "The source ends だロ, not シ; the frozen Kuna rule does not license a jeez tag at this site.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R012",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          233,
+          233
+        ],
+        "text": "「こいつの言ってる肉っテ、肉になる前の動物のことだから真に受けんなヨ」",
+        "body_paragraph_ordinal": 115
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          233,
+          233
+        ],
+        "body_paragraph_ordinal": 115
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          233,
+          233
+        ],
+        "body_paragraph_ordinal": 115
+      },
+      "before": "“…When she says ‘meat shows up,’ she means live animals before they’re butchered, so don’t take her word for it, would you.”",
+      "after": "“…When she says ‘meat shows up,’ she means live animals before they’re butchered, so don’t take her word for it.”",
+      "reason": "The source warning ends なヨ, not シ. Remove the extra would you tag while retaining the rough negative imperative.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R013",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          245,
+          245
+        ],
+        "text": "「クーナ以外は、なノー」",
+        "body_paragraph_ordinal": 121
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          245,
+          245
+        ],
+        "body_paragraph_ordinal": 121
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          245,
+          245
+        ],
+        "body_paragraph_ordinal": 121
+      },
+      "before": "“Except for Kuna, y’knooow.”",
+      "after": "“Except for Kunaaa.”",
+      "reason": "Remove the explicitly excluded lexical tail y’know and place the sole ノー stretch on the last stretchable word.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R014",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          269,
+          269
+        ],
+        "text": "　狩猟し、獲物を獲るという観点で毒はあまり歓迎されないだろうが。",
+        "body_paragraph_ordinal": 133
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          269,
+          269
+        ],
+        "body_paragraph_ordinal": 133
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          269,
+          269
+        ],
+        "body_paragraph_ordinal": 133
+      },
+      "before": "Though for hunting game meant to be eaten, poison was obviously out of the question.",
+      "after": "Though poison probably would not be too welcome when it came to hunting game.",
+      "reason": "あまり歓迎されないだろう is a tentative judgment that poison would not be very welcome, not an absolute prohibition. The Japanese does not explicitly restrict this sentence to game intended for eating.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R015",
+      "category": "withheld_identity",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          287,
+          287
+        ],
+        "text": "　大きい声を出してレムを探していたスバルを、怪しい害敵と判断して排除しようとしても無理ないのかもしれない。その後の、魔獣を交えた一戦でも同じこと。",
+        "body_paragraph_ordinal": 142
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          287,
+          287
+        ],
+        "body_paragraph_ordinal": 142
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          287,
+          287
+        ],
+        "body_paragraph_ordinal": 142
+      },
+      "before": "Finding Subaru shouting at the top of his lungs as he searched for Rem, a Shudraq sentry could hardly be blamed for judging him a dangerous threat and moving to eliminate him. And the same went for that clash involving the witchbeast afterward.",
+      "after": "Finding Subaru shouting at the top of his lungs as he searched for Rem, whoever it was could hardly be blamed for judging him a dangerous threat and moving to eliminate him. And the same went for that clash involving the witchbeast afterward.",
+      "reason": "The Japanese supplies no sentry role. Keep the unidentified attacker indefinite rather than presenting a Shudraq sentry as established identity.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R016",
+      "category": "english_confusion",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          291,
+          291
+        ],
+        "text": "「ホーリィさんとクーナさんは仲がよろしいんですね」",
+        "body_paragraph_ordinal": 144
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          291,
+          291
+        ],
+        "body_paragraph_ordinal": 144
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          291,
+          291
+        ],
+        "body_paragraph_ordinal": 144
+      },
+      "before": "“Holly-san and Kuna-san get along very well, do you not.”",
+      "after": "“Holly-san, Kuna-san, you two get along very well, do you not.”",
+      "reason": "The direct-address tag must agree with its subject. Preserve the source names, polite register, and single ね carrier.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R017",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          301,
+          301
+        ],
+        "text": "「腐れ縁なのを思い出させられただけだゾ。アタイは苦労させられっ放しダ……」",
+        "body_paragraph_ordinal": 149
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          301,
+          301
+        ],
+        "body_paragraph_ordinal": 149
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          301,
+          301
+        ],
+        "body_paragraph_ordinal": 149
+      },
+      "before": "“…Just reminded me how long I’ve been stuck with her, is all. She’s been makin’ my life hard nonstop since day one…”",
+      "after": "“…Just reminded me how long I’ve been stuck with her. She’s been makin’ my life hard nonstop since day one…”",
+      "reason": "The source has no final シ at this site; remove the additional is all tag.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R018",
+      "category": "literary_device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          305,
+          305
+        ],
+        "text": "「だ・れ・の・せ・い・ダ！」",
+        "body_paragraph_ordinal": 151
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          305,
+          305
+        ],
+        "body_paragraph_ordinal": 151
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          305,
+          305
+        ],
+        "body_paragraph_ordinal": 151
+      },
+      "before": "“And! Whose! Fault! Is! That!”",
+      "after": "“Whose. Fault. Is. That!”",
+      "reason": "Preserve the deliberate ・-separated delivery with period-spaced English words rather than adding And and making every word a separate exclamation.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R019",
+      "category": "agency",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          351,
+          351
+        ],
+        "text": "　レムが、スバルを信頼できるのを待つと言ったばかりで、舌の先も乾かぬうちにと罵倒されても仕方のない行動だった。",
+        "body_paragraph_ordinal": 174
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          351,
+          351
+        ],
+        "body_paragraph_ordinal": 174
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          351,
+          351
+        ],
+        "body_paragraph_ordinal": 174
+      },
+      "before": "Rem had only just told him she wanted to wait until she could trust him; if she berated him for breaking his word before the ink was even dry, he would have had no excuse.",
+      "after": "He had only just said he would wait until Rem could trust him; if she berated him when the words were barely out of his mouth, he would have had no excuse.",
+      "reason": "Restore Subaru as the person who had said he would wait (his line at 179), and retain the immediate spoken-word timing of 舌の先も乾かぬうちに rather than an ink/written-promise image.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R020",
+      "category": "meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          353,
+          353
+        ],
+        "text": "　でも、レムの不安はもちろん、スバルの方も限界だったのだ。",
+        "body_paragraph_ordinal": 175
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          353,
+          353
+        ],
+        "body_paragraph_ordinal": 175
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          353,
+          353
+        ],
+        "body_paragraph_ordinal": 175
+      },
+      "before": "Yet not only had Rem’s loneliness been palpable—Subaru himself had reached his limit watching it.",
+      "after": "Yet not only had Rem’s anxiety been palpable—Subaru himself had reached his limit.",
+      "reason": "不安 is Rem’s anxiety or unease. Loneliness narrows the reason beyond the source wording.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R021",
+      "category": "added_meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          371,
+          371
+        ],
+        "text": "「そう、か。……やっぱり、イメージできないとキツイのかな」",
+        "body_paragraph_ordinal": 184
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          371,
+          371
+        ],
+        "body_paragraph_ordinal": 184
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          371,
+          371
+        ],
+        "body_paragraph_ordinal": 184
+      },
+      "before": "“I… see. …Guess it’s tough when you can’t picture her face yet, huh.”",
+      "after": "“I… see. …Guess it’s tough when you can’t picture her yet, huh.”",
+      "reason": "イメージできない leaves what she cannot picture broad. The added face narrows the imagined connection to a particular visual detail.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R022",
+      "category": "added_meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          401,
+          401
+        ],
+        "text": "「クソ……やっぱり、お前は俺の敵ってことか……！」",
+        "body_paragraph_ordinal": 199
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          401,
+          401
+        ],
+        "body_paragraph_ordinal": 199
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          401,
+          401
+        ],
+        "body_paragraph_ordinal": 199
+      },
+      "before": "“Damn it… you really are my natural enemy after all, aren’t you…!”",
+      "after": "“Damn it… you really are my enemy after all, aren’t you…!”",
+      "reason": "敵 says enemy; natural enemy adds a stronger, specialized claim not made in this line.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R023",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          429,
+          429
+        ],
+        "text": "「巨人族？　それなラ、もうずいぶん前に滅びかけたって聞いてるゾ」",
+        "body_paragraph_ordinal": 212
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          429,
+          429
+        ],
+        "body_paragraph_ordinal": 212
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          429,
+          429
+        ],
+        "body_paragraph_ordinal": 212
+      },
+      "before": "“…The Giant clan? Heard they nearly died out ages ago, would you.”",
+      "after": "“…The Giant clan? Heard they nearly died out ages ago.”",
+      "reason": "The source ends ゾ rather than シ, so remove the appended would you tag.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R024",
+      "category": "meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          431,
+          431
+        ],
+        "text": "「そうなの？　じゃあ、俺が知ってるジジイって最後の巨人族なのかな……」",
+        "body_paragraph_ordinal": 213
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          431,
+          431
+        ],
+        "body_paragraph_ordinal": 213
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          431,
+          431
+        ],
+        "body_paragraph_ordinal": 213
+      },
+      "before": "“Wait, really? Does that mean the old man I know back home might be one of the last of the Giant clan…?”",
+      "after": "“Wait, really? Does that mean the old man I know back home might be the last of the Giant clan…?”",
+      "reason": "最後の巨人族 speculates that he is the last, not merely one of the last. Keep the speculation while restoring its actual content.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R025",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          435,
+          435
+        ],
+        "text": "　スバルの知る唯一の巨人族であるロム爺が、まさかそんな希少な立場だったとは驚きだ。とはいえ、鬼族もかなり数が少ないという話はレムから聞いていたので、こちらの世界でも種族の生存競争はなかなか厳しいものがあるのかもしれない。",
+        "body_paragraph_ordinal": 215
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          435,
+          435
+        ],
+        "body_paragraph_ordinal": 215
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          435,
+          435
+        ],
+        "body_paragraph_ordinal": 215
+      },
+      "before": "Learning that Old Man Rom, the sole member of the Giant clan Subaru knew, belonged to such a rare bloodline came as a genuine surprise. Still, he had heard from Rem before that the Oni clan was also dwindling in numbers, which meant the struggle for survival among demi-human races in this world was evidently a harsh one.",
+      "after": "Learning that Old Man Rom, the sole member of the Giant clan Subaru knew, belonged to such a rare bloodline came as a genuine surprise. Still, he had heard from Rem before that the Oni clan was also dwindling in numbers, which meant the struggle for survival among races could be pretty harsh in this world too.",
+      "reason": "かもしれない marks speculation, and こちらの世界でも retains a comparison with his own world. Evidently stated a firmer conclusion and omitted too.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R026",
+      "category": "knowledge_scope",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          437,
+          437
+        ],
+        "text": "「落ち着いて考えると、エミリアたん以外のエルフ関係者とも出くわしたことないし、エルフもだいぶ少なかったりするのかもしれねぇな」",
+        "body_paragraph_ordinal": 216
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          437,
+          437
+        ],
+        "body_paragraph_ordinal": 216
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          437,
+          437
+        ],
+        "body_paragraph_ordinal": 216
+      },
+      "before": "“Come to think of it, I’ve never bumped into another elf besides Emilia-tan and her family either, so elves might be super rare too.”",
+      "after": "“Come to think of it, I’ve never bumped into anyone connected with elves besides Emilia-tan either, so elves might be super rare too.”",
+      "reason": "エミリアたん以外のエルフ関係者 does not say Subaru has met Emilia’s family. Remove that unsupported knowledge and retain the broader people-connected-with-elves wording.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R027",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          441,
+          441
+        ],
+        "text": "　それに加え、この世界には『嫉妬の魔女』への恐怖があるため、ハーフエルフが忌み嫌われている実情がある。当然、ハーフエルフが生まれる土壌である純血のエルフにも、そうした因習が圧し掛かっている可能性は考えられた。",
+        "body_paragraph_ordinal": 218
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          441,
+          441
+        ],
+        "body_paragraph_ordinal": 218
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          441,
+          441
+        ],
+        "body_paragraph_ordinal": 218
+      },
+      "before": "On top of that, because of the deep-rooted terror of the Witch of Envy in this world, half-elves were reviled and shunned. Naturally, pure-blooded elves—the very soil from which half-elves were born—likely bore the weight of that same prejudice as well.",
+      "after": "On top of that, because of the deep-rooted terror of the Witch of Envy in this world, half-elves were reviled and shunned. Naturally, pure-blooded elves—the very soil from which half-elves were born—could bear the weight of that same prejudice as well.",
+      "reason": "可能性は考えられた considers a possibility; likely assigns a stronger probability. Retain the soil metaphor.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R028",
+      "category": "structure",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          461,
+          461
+        ],
+        "text": "「そんな不名誉なことで競わないでください。あと、ホーリィさんたちが」",
+        "body_paragraph_ordinal": 228
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          461,
+          461
+        ],
+        "body_paragraph_ordinal": 228
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          461,
+          461
+        ],
+        "body_paragraph_ordinal": 228
+      },
+      "before": "“Please do not compete for first place in something so ignominious. Also, Holly-san and Kuna-san have stopped.”",
+      "after": "“Please do not compete for first place in something so ignominious. Also, Holly-san and the others…”",
+      "reason": "あと、ホーリィさんたちが trails off without a predicate. Restore that incomplete notice rather than supplying have stopped and naming Kuna within it. The first polite clause remains complete.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R029",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          471,
+          471
+        ],
+        "text": "「入る意味がないだロ。アタイたちの役目ハ、アンタたちを送り届けることダ」",
+        "body_paragraph_ordinal": 233
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          471,
+          471
+        ],
+        "body_paragraph_ordinal": 233
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          471,
+          471
+        ],
+        "body_paragraph_ordinal": 233
+      },
+      "before": "“…Ain’t no reason for us to go inside. Our job was seein’ you lot safely here, is all.”",
+      "after": "“…Ain’t no reason for us to go inside. Our job was seein’ you lot safely here.”",
+      "reason": "The source ends ダ, not シ. Remove the extra is all tag without changing her explanation.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R030",
+      "category": "literary_device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          483,
+          483
+        ],
+        "text": "　二人と別れ、スバルは今度こそ、レムと――否、レムとルイの三人旅となる。",
+        "body_paragraph_ordinal": 239
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          483,
+          483
+        ],
+        "body_paragraph_ordinal": 239
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          483,
+          483
+        ],
+        "body_paragraph_ordinal": 239
+      },
+      "before": "Parting ways with the two of them here meant that from now on, it would truly be a journey of three—Subaru, Rem, and Louis.",
+      "after": "Parting ways with the two of them here meant that from now on, it would truly be a journey with Rem—no, a journey of three with Rem and Louis.",
+      "reason": "Restore the explicit self-correction レムと――否、レムとルイ, which shows Subaru initially leaving Louis out of his mental party.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R031",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          487,
+          487
+        ],
+        "text": "「……ったク、情けない面すんなヨ」",
+        "body_paragraph_ordinal": 241
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          487,
+          487
+        ],
+        "body_paragraph_ordinal": 241
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          487,
+          487
+        ],
+        "body_paragraph_ordinal": 241
+      },
+      "before": "“…Tch, quit makin’ such a pathetic face, would you.”",
+      "after": "“…Tch, quit makin’ such a pathetic face.”",
+      "reason": "The source imperative ends ヨ, not シ. Remove the unsupported would you tail.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R032",
+      "category": "meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          513,
+          513
+        ],
+        "text": "　スバルの腕の中、一抱えほどもある大きさの白い塊。それを見たレムの呟きが、スバルにもそれが角――それも、魔獣の角だと正体を教えた。",
+        "body_paragraph_ordinal": 254
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          513,
+          513
+        ],
+        "body_paragraph_ordinal": 254
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          513,
+          513
+        ],
+        "body_paragraph_ordinal": 254
+      },
+      "before": "Resting in Subaru’s arms was a gleaming white mass thick enough to fill both hands. Rem’s murmur upon seeing it told Subaru what it was as well—a horn, and specifically, the horn of a witchbeast.",
+      "after": "Resting in Subaru’s arms was a white mass large enough to fill them. Rem’s murmur upon seeing it told Subaru what it was as well—a horn, and specifically, the horn of a witchbeast.",
+      "reason": "一抱えほどもある describes an armful, not an object merely filling both hands. Gleaming is also not stated. Restore the scale of the heavy gift.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R033",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          523,
+          523
+        ],
+        "text": "「――っ！」",
+        "body_paragraph_ordinal": 259
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          523,
+          523
+        ],
+        "body_paragraph_ordinal": 259
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          523,
+          523
+        ],
+        "body_paragraph_ordinal": 259
+      },
+      "before": "“—Kh!”",
+      "after": "“—Hk!”",
+      "reason": "The small っ is a voiced choke, using the frozen Hk spelling rather than Kh.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R034",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          555,
+          555
+        ],
+        "text": "「守りてーもんを守るために戦えヨ。アタイたちモ、おんなじダ」",
+        "body_paragraph_ordinal": 275
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          555,
+          555
+        ],
+        "body_paragraph_ordinal": 275
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          555,
+          555
+        ],
+        "body_paragraph_ordinal": 275
+      },
+      "before": "“…Fight to protect what you wanna protect, jeez. It’s the exact same for us.”",
+      "after": "“…Fight to protect what you wanna protect. It’s the exact same for us.”",
+      "reason": "This important instruction has no シ marker. Remove the inserted jeez while retaining its rough wanna register.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R035",
+      "category": "meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          561,
+          561
+        ],
+        "text": "　不満が多く、ホーリィに対していつも苛立っているクーナ。だが、彼女は一度だって、シュドラクから離れたり、ホーリィを嫌う素振りを見せなかった。",
+        "body_paragraph_ordinal": 278
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          561,
+          561
+        ],
+        "body_paragraph_ordinal": 278
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          561,
+          561
+        ],
+        "body_paragraph_ordinal": 278
+      },
+      "before": "Full of complaints and perpetually irritated by Holly’s antics as Kuna was, never once had she shown the slightest inclination to leave the Shudraq or abandon Holly.",
+      "after": "Full of complaints and perpetually irritated by Holly’s antics as Kuna was, never once had she shown the slightest inclination to leave the Shudraq or any sign of disliking Holly.",
+      "reason": "ホーリィを嫌う素振り means showing dislike for Holly, not abandoning her. Preserve the contrast between overt irritation and underlying affection.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R036",
+      "category": "uncertainty_and_device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          565,
+          565
+        ],
+        "text": "　――それは、彼女の言う『守りたいもの』が定まっている証なのだろう。",
+        "body_paragraph_ordinal": 280
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          565,
+          565
+        ],
+        "body_paragraph_ordinal": 280
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          565,
+          565
+        ],
+        "body_paragraph_ordinal": 280
+      },
+      "before": "—Proof that what she herself wanted to protect was already set in stone.",
+      "after": "—That was probably proof that *what she wanted to protect* was already set in stone.",
+      "reason": "Restore the narrator’s だろう qualification and the conceptual emphasis on 『守りたいもの』, which echoes the chapter’s central phrase.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R037",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          569,
+          569
+        ],
+        "text": "「それでクーナが教えてくれたラ、私が弓矢でドカーンってやっちゃうノー！」",
+        "body_paragraph_ordinal": 282
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          569,
+          569
+        ],
+        "body_paragraph_ordinal": 282
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          569,
+          569
+        ],
+        "body_paragraph_ordinal": 282
+      },
+      "before": "“And if Kuna spots you and tells meee, I’ll shoot an arrow right over and go kabooom!”",
+      "after": "“And if Kuna spots you and tells me, I’ll shoot an arrow right over and go kabooom!”",
+      "reason": "One ノー has its final-word carrier in kabooom; meee was an unsupported second stretch.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R038",
+      "category": "added_meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          589,
+          589
+        ],
+        "text": "　せめて挨拶だけはと、背負子から降りたレムが二人との別れを名残惜しむ。",
+        "body_paragraph_ordinal": 292
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          589,
+          589
+        ],
+        "body_paragraph_ordinal": 292
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          589,
+          589
+        ],
+        "body_paragraph_ordinal": 292
+      },
+      "before": "Having stepped out of the carrying frame so that she could at least see them off on her own two feet, Rem bade a reluctant farewell to the pair.",
+      "after": "Out of the carrying frame so that she could at least say goodbye, Rem bade a reluctant farewell to the pair.",
+      "reason": "The source says Rem got down from the frame to make her farewell. It does not say she stood on her own two feet; that addition asserts unsupported mobility.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R039",
+      "category": "added_meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          609,
+          609
+        ],
+        "text": "『暴食』の大罪司教たるルイ・アルネブは、あらゆる人生を貪り、自分に最適な人生を探そうとしていた、よく言えば探究者、悪く言えば雑食だった。",
+        "body_paragraph_ordinal": 302
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          609,
+          609
+        ],
+        "body_paragraph_ordinal": 302
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          609,
+          609
+        ],
+        "body_paragraph_ordinal": 302
+      },
+      "before": "Louis Arneb, Sin Archbishop of Gluttony, had devoured every sort of life imaginable in her quest to find the optimal life for herself—an explorer if you put it charitably, an omnivorous parasite if you did not.",
+      "after": "Louis Arneb, Sin Archbishop of Gluttony, had devoured every sort of life imaginable in her quest to find the optimal life for herself—an explorer if you put it charitably, an omnivore if you did not.",
+      "reason": "雑食 supplies the omnivore contrast. Parasite adds a separate accusation beyond the source’s metaphor, even though Subaru remains hostile.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    },
+    {
+      "id": "Q015-R040",
+      "category": "english_confusion",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "lines": [
+          241,
+          241
+        ],
+        "text": "「クーナが群れを見つけてくれたおかげなノー。おかげで新鮮な肉にありつけたノー」",
+        "body_paragraph_ordinal": 119
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/draft.md",
+        "lines": [
+          241,
+          241
+        ],
+        "body_paragraph_ordinal": 119
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/repair-stage1.md",
+        "lines": [
+          241,
+          241
+        ],
+        "body_paragraph_ordinal": 119
+      },
+      "before": "“That’s all thanks to Kuna spotting the herd for meee. Let us get our hands on fresh meat right awaaay.”",
+      "after": "“That’s all thanks to Kuna spotting the herd for meee. That let us get our hands on fresh meat right awaaay.”",
+      "reason": "おかげで describes the resulting successful acquisition of meat. Beginning the English sentence with Let us can instead read as an invitation; That let us makes the retrospective cause explicit.",
+      "resolution": "corrected; pending exact-candidate independent review",
+      "status": "resolved",
+      "rechecked_against_japanese_after_edit": true
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q015-P001",
+      "kind": "reference_count_correction",
+      "reference_location": {
+        "path": "translations/work/Q20261112-arc07_ch015-repair/references.md",
+        "lines": [
+          290,
+          291
+        ],
+        "upstream_record": "glossary/arc_7.md:114"
+      },
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch015_jp.md",
+        "ranges": [
+          [
+            17,
+            17
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            31,
+            31
+          ],
+          [
+            37,
+            37
+          ],
+          [
+            43,
+            43
+          ],
+          [
+            191,
+            191
+          ],
+          [
+            199,
+            199
+          ],
+          [
+            207,
+            207
+          ],
+          [
+            211,
+            211
+          ],
+          [
+            215,
+            215
+          ],
+          [
+            221,
+            221
+          ],
+          [
+            231,
+            231
+          ],
+          [
+            241,
+            241
+          ],
+          [
+            245,
+            245
+          ],
+          [
+            257,
+            257
+          ],
+          [
+            303,
+            303
+          ],
+          [
+            311,
+            311
+          ],
+          [
+            315,
+            315
+          ],
+          [
+            411,
+            411
+          ],
+          [
+            467,
+            467
+          ],
+          [
+            499,
+            499
+          ],
+          [
+            519,
+            519
+          ],
+          [
+            535,
+            535
+          ],
+          [
+            569,
+            569
+          ],
+          [
+            587,
+            587
+          ],
+          [
+            595,
+            595
+          ]
+        ]
+      },
+      "before": "Ch. 15 uses ノー exclusively (26×, 0 ノ～).",
+      "proposed": "Ch. 15 has 39 ノー tokens across 26 marked lines (including two inline quoted fragments), and 0 ノ～ tokens. Count individual tokens for the 1:1 English carrier rule.",
+      "reason": "The frozen packet conflates marked lines with tokens. Multiple sentences on a line can each carry ノー. Actual counts are obtained from the complete assigned Japanese file.",
+      "shared_files_edited": false,
+      "status": "proposed_for_coordinator_reconciliation",
+      "blocks_candidate": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_verification": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch015-repair --normalize",
+    "runs": [
+      {
+        "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch015-repair --normalize",
+        "exit_code": 0,
+        "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+        "stderr": "",
+        "candidate_before_normalize_sha256": "4d2e3721f95aba1c7a7c2bbcbfbac0ffd3e5979678116a91505fdbb538d0110c",
+        "candidate_after_normalize_sha256": "4d2e3721f95aba1c7a7c2bbcbfbac0ffd3e5979678116a91505fdbb538d0110c",
+        "draft_before_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+        "draft_after_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+        "parsed_result": {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        }
+      },
+      {
+        "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch015-repair --normalize",
+        "exit_code": 0,
+        "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+        "stderr": "",
+        "candidate_before_normalize_sha256": "78a60a58b852c9915d0f59b355f425f8ce93da9df2caf420395df27b9ca959c8",
+        "candidate_after_normalize_sha256": "78a60a58b852c9915d0f59b355f425f8ce93da9df2caf420395df27b9ca959c8",
+        "draft_before_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+        "draft_after_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+        "parsed_result": {
+          "candidate": "reviewed.md",
+          "blocking_errors": 0,
+          "checks": [],
+          "semantic_accuracy": "not measured by this command"
+        }
+      }
+    ],
+    "final_candidate_passed": true,
+    "final_blocking_errors": 0,
+    "temporary_candidate_procedure": "Copied stage1 bytes to reviewed.md, ran --normalize check, copied reviewed.md bytes back to stage1, then removed reviewed.md. Repeated after the final source recheck edits.",
+    "final_normalization_changed_bytes": false,
+    "temporary_reviewed_removed": true,
+    "verification_scope": "The command reports zero blocking errors and an empty checks list; it explicitly does not measure semantic accuracy. Separate full bilingual comparison and changed-passage rechecks are recorded above."
+  },
+  "integrity_verification": {
+    "draft_initial_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+    "draft_final_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
+    "draft_byte_identical": true,
+    "unchanged_body_paragraphs": 270,
+    "changed_body_paragraphs": 40,
+    "all_other_lines_identical_to_input": true,
+    "frozen_source_references_profiles_and_run_metadata_unchanged": true,
+    "candidate_sha256_after_final_check": "78a60a58b852c9915d0f59b355f425f8ce93da9df2caf420395df27b9ca959c8"
+  },
+  "disposition_basis": "The complete draft preserves source coverage and its broad scene, speaker, and action structure. Forty individual body lines required bounded corrections, including voice markers, causal English, qualifiers, unsupported details, and lost devices. The other 270 body lines are retained exactly. No chapter reconstruction or separate preference-polishing pass was performed.",
+  "limitations": [
+    "This is the source repairer’s comparison, not the separate fresh review or an acceptance attestation. The exact candidate hash is supplied for the next reviewer.",
+    "Provider token counts, timings, and per-run model telemetry were not available; telemetry is null.",
+    "The reference packet includes later-chapter records. No later-chapter prose was consulted, and such records were not used to resolve the Hunter or to add later knowledge. The unsupported Emilia-family mention in the input was removed.",
+    "The mechanical checker does not measure semantic accuracy; its empty checks list is not treated as independent bilingual validation."
+  ],
+  "acceptance_performed": false,
+  "commits_created": false
+}

@@ -1,0 +1,18 @@
+{
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q014-P001",
+        "Q014-VP001"
+      ],
+      "decision": "adopt",
+      "shared_reference": "glossary/arc_7.md",
+      "resolution": "Preserve source-supplied narrative full-name repetitions; spoken warning does not ban narration.",
+      "evidence": "Separate complete-source reviewer independently confirmed the assigned Japanese.",
+      "candidate_change_required": false,
+      "candidate_already_matches": true,
+      "frozen_packet_unchanged": true
+    }
+  ],
+  "pending": 0
+}

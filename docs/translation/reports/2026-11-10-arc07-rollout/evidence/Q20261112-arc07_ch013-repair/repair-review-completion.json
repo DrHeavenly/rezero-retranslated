@@ -1,0 +1,596 @@
+{
+  "schema": 1,
+  "worker": "q013_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "configuration_basis": "Requested configuration matches the session runtime information.",
+    "telemetry": {
+      "provider_run_id": null,
+      "actual_model_telemetry": null,
+      "actual_effort_telemetry": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null
+    }
+  },
+  "completed_utc": "2026-11-13T03:45:14.382825+00:00",
+  "source": {
+    "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+    "sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba"
+  },
+  "input": {
+    "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+    "sha256": "2dbff1fe3e0ded8cfdf2602b541efb83298954d9baaf24d261ae30a757226acd"
+  },
+  "output": {
+    "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+    "sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab"
+  },
+  "input_sha256_matched_required_value": true,
+  "frozen_inputs": {
+    "run": {
+      "path": "./translations/work/Q20261112-arc07_ch013-repair/run.json",
+      "sha256": "1bcacfdd2c10b66a74faa460713643eefeabb364960b19898af434f9d8e0ea20"
+    },
+    "references": {
+      "path": "./translations/work/Q20261112-arc07_ch013-repair/references.md",
+      "sha256": "b38dcdfa0687dc0cfeb5e7927d07a8c7cb2c858ddb0553e5dc55eed4e6718c59"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "all_recorded_hashes_match_run_json": true,
+    "01_translating_profile_hashed_only_not_read_as_prose": true
+  },
+  "coverage": {
+    "reading_order": "Complete English candidate first, followed by full Japanese comparison. No source prose was read before completion of the English-first read.",
+    "english_first": {
+      "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          540
+        ],
+        [
+          541,
+          709
+        ]
+      ],
+      "all_lines_read": true,
+      "complete_before_Japanese_read": true,
+      "totals": {
+        "physical_lines": 709,
+        "blank_lines": 354,
+        "nonblank_blocks_including_heading": 355,
+        "heading_count": 1,
+        "heading_line": 1,
+        "body_units_including_dividers_and_wordless_beats": 354,
+        "prose_paragraphs_including_dialogue_excluding_dividers_and_standalone_wordless_beats": 344,
+        "narrative_prose_paragraphs": 201,
+        "quoted_dialogue_paragraphs_excluding_standalone_wordless_beats": 143,
+        "scene_divider_count": 3,
+        "scene_divider_lines": [
+          31,
+          253,
+          363
+        ],
+        "standalone_wordless_beat_count": 7,
+        "standalone_wordless_beats": [
+          {
+            "line": 109,
+            "dash_count": 4
+          },
+          {
+            "line": 191,
+            "dash_count": 4
+          },
+          {
+            "line": 329,
+            "dash_count": 4
+          },
+          {
+            "line": 369,
+            "dash_count": 4
+          },
+          {
+            "line": 411,
+            "dash_count": 4
+          },
+          {
+            "line": 691,
+            "dash_count": 4
+          },
+          {
+            "line": 707,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "Japanese_full_source_comparison": {
+      "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          540
+        ],
+        [
+          541,
+          709
+        ]
+      ],
+      "assigned_line_range": [
+        1,
+        709
+      ],
+      "all_assigned_lines_read_and_compared": true,
+      "paragraph_alignment": "Every nonblank source body unit at lines 3, 5, …, 709 compared with the corresponding English line; heading and intervening blank lines also checked.",
+      "totals": {
+        "physical_lines": 709,
+        "blank_lines": 354,
+        "nonblank_blocks_including_heading": 355,
+        "heading_count": 1,
+        "heading_line": 1,
+        "body_units_including_dividers_and_wordless_beats": 354,
+        "prose_paragraphs_including_dialogue_excluding_dividers_and_standalone_wordless_beats": 344,
+        "narrative_prose_paragraphs": 201,
+        "quoted_dialogue_paragraphs_excluding_standalone_wordless_beats": 143,
+        "scene_divider_count": 3,
+        "scene_divider_lines": [
+          31,
+          253,
+          363
+        ],
+        "standalone_wordless_beat_count": 7,
+        "standalone_wordless_beats": [
+          {
+            "line": 109,
+            "dash_count": 4
+          },
+          {
+            "line": 191,
+            "dash_count": 4
+          },
+          {
+            "line": 329,
+            "dash_count": 4
+          },
+          {
+            "line": 369,
+            "dash_count": 4
+          },
+          {
+            "line": 411,
+            "dash_count": 4
+          },
+          {
+            "line": 691,
+            "dash_count": 4
+          },
+          {
+            "line": 707,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "final_output_totals": {
+      "physical_lines": 709,
+      "blank_lines": 354,
+      "nonblank_blocks_including_heading": 355,
+      "heading_count": 1,
+      "heading_line": 1,
+      "body_units_including_dividers_and_wordless_beats": 354,
+      "prose_paragraphs_including_dialogue_excluding_dividers_and_standalone_wordless_beats": 344,
+      "narrative_prose_paragraphs": 201,
+      "quoted_dialogue_paragraphs_excluding_standalone_wordless_beats": 143,
+      "scene_divider_count": 3,
+      "scene_divider_lines": [
+        31,
+        253,
+        363
+      ],
+      "standalone_wordless_beat_count": 7,
+      "standalone_wordless_beats": [
+        {
+          "line": 109,
+          "dash_count": 4
+        },
+        {
+          "line": 191,
+          "dash_count": 4
+        },
+        {
+          "line": 329,
+          "dash_count": 4
+        },
+        {
+          "line": 369,
+          "dash_count": 4
+        },
+        {
+          "line": 411,
+          "dash_count": 4
+        },
+        {
+          "line": 691,
+          "dash_count": 4
+        },
+        {
+          "line": 707,
+          "dash_count": 4
+        }
+      ]
+    },
+    "structure": {
+      "one_to_one_prose_paragraph_alignment": true,
+      "scene_divider_positions_preserved": true,
+      "standalone_wordless_beats_and_dash_counts_preserved": true,
+      "speech_initial_silent_pause_lines_and_dash_counts": [
+        {
+          "line": 101,
+          "dash_counts": [
+            2
+          ]
+        },
+        {
+          "line": 219,
+          "dash_counts": [
+            2
+          ]
+        },
+        {
+          "line": 435,
+          "dash_counts": [
+            2
+          ]
+        },
+        {
+          "line": 513,
+          "dash_counts": [
+            2,
+            4
+          ]
+        },
+        {
+          "line": 587,
+          "dash_counts": [
+            2
+          ]
+        }
+      ],
+      "voiced_glottal_beats_not_counted_as_standalone_wordless_beats": [
+        73,
+        249
+      ]
+    },
+    "changed_passage_Japanese_and_output_rechecks": [
+      [
+        151,
+        157
+      ],
+      [
+        375,
+        379
+      ],
+      [
+        413,
+        417
+      ],
+      [
+        625,
+        629
+      ],
+      [
+        681,
+        687
+      ],
+      [
+        695,
+        699
+      ]
+    ],
+    "review_dimensions": [
+      "omissions and additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identities and ambiguity",
+      "temporal viewpoint and chapter knowledge horizon",
+      "voice and literary devices",
+      "paragraphs, dividers and wordless beats"
+    ],
+    "permitted_context_read": {
+      "review_profile_line_range": [
+        1,
+        7
+      ],
+      "output_profile_line_range": [
+        1,
+        7
+      ],
+      "run_json_line_range": [
+        1,
+        15
+      ],
+      "reference_packet_bounded_untruncated_ranges": [
+        [
+          1,
+          155
+        ],
+        [
+          156,
+          230
+        ],
+        [
+          231,
+          305
+        ]
+      ],
+      "note": "An initially truncated combined reference response was superseded by bounded complete rereads of lines 156–230 and 231–305. English and Japanese chapter read ranges were untruncated."
+    },
+    "independence": {
+      "original_draft_read": false,
+      "prior_repair_findings_read": false,
+      "other_chapter_history_eval_or_benchmark_prose_read": false,
+      "repairer_completion_access": "Only reference_proposals was printed and inspected, after completing independent full-source comparison.",
+      "targeted_canonical_lookup_used": false,
+      "subagents_used": false
+    }
+  },
+  "findings": [
+    {
+      "id": "Q013-V001",
+      "category": "translation-caused English confusion / register",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 155,
+        "body_unit_including_dividers_and_wordless_beats": 77
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 155
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 155
+      },
+      "source_excerpt": "「なるほど、ないんですね。――やっぱり、あなたを信用はできません」",
+      "before": "“I see, you have none, do you not. —Just as I thought, I cannot trust you.”",
+      "after": "“I see, you have none, do you. —Just as I thought, I cannot trust you.”",
+      "reason": "ないんですね confirms the absence of awareness. The original negative-polarity statement followed by “do you not” malformed that confirmation. Use the corresponding positive tag while retaining Rem’s complete formal clause and source-marked tag.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    },
+    {
+      "id": "Q013-V002",
+      "category": "unsupported specificity / ambiguity",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 379,
+        "body_unit_including_dividers_and_wordless_beats": 189
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 379
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 379
+      },
+      "source_excerpt": "ただ、何か恐ろしげなモノの形相を模した面、それを男が被っていたのだ。",
+      "before": "Still, the man was wearing a carved mask modeled after the fearsome visage of some terrifying creature.",
+      "after": "Still, the man was wearing a mask modeled after the visage of something terrifying.",
+      "reason": "何か恐ろしげなモノ leaves the frightening referent unspecified and supplies no carving method or material. Remove “carved” and the narrowing of モノ to a creature; retain the modeled visage and the preceding oni-mask disclaimer.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    },
+    {
+      "id": "Q013-V003",
+      "category": "unsupported addition",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 415,
+        "body_unit_including_dividers_and_wordless_beats": 207
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 415
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 415
+      },
+      "source_excerpt": "だが、微かに集会場の空気が引き締まり、体感する温度が下がった錯覚があった。",
+      "before": "Yet the air inside the assembly hall tightened perceptibly, creating the illusion that the temperature in the room had dropped several degrees.",
+      "after": "Yet the air inside the assembly hall tightened perceptibly, creating the illusion that the temperature in the room had dropped.",
+      "reason": "体感する温度が下がった錯覚 describes an illusion of a temperature drop without any degree count. Remove the invented “several degrees” while retaining the subjective illusion.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    },
+    {
+      "id": "Q013-V004",
+      "category": "lexical mistranslation",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 627,
+        "body_unit_including_dividers_and_wordless_beats": 313
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 627
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 627
+      },
+      "source_excerpt": "どこに何があり、どのぐらいの人数がいたのか知っていた。武器や道具の在処もわかっていたから、先制攻撃でそこを潰せば圧倒的有利になるのもわかる。",
+      "before": "He had known what was kept where, and roughly how many soldiers were stationed there. Because he knew where the weapons and supplies were stored, it was obvious what an overwhelming advantage a preemptive strike crushing those points would bring.",
+      "after": "He had known what was kept where, and roughly how many soldiers were stationed there. Because he knew where the weapons and tools were stored, it was obvious what an overwhelming advantage a preemptive strike crushing those points would bring.",
+      "reason": "武器や道具 identifies weapons and tools. “Supplies” changes the second category; restore tools in the inventory knowledge that gives the attackers their advantage.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    },
+    {
+      "id": "Q013-V005",
+      "category": "added literary device",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 685,
+        "body_unit_including_dividers_and_wordless_beats": 342
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 685
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 685
+      },
+      "source_excerpt": "その苛烈さと引き換えに、アベルは結果を引き寄せたのかもしれない。だが、代わりに失われる命を選別する権利が、いったいどうして彼にあるというのか。",
+      "before": "In exchange for that ruthlessness, Abel may indeed have pulled the desired result into his grasp. Yet by what right did he get to choose which lives were cast onto the scales in exchange?",
+      "after": "In exchange for that ruthlessness, Abel may indeed have pulled the desired result into his grasp. Yet by what right did he get to choose which lives were lost in exchange?",
+      "reason": "代わりに失われる命を選別する権利 questions the right to select which lives are lost in exchange. It does not introduce scales. Remove that added image and state the source’s life-selection question directly.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    },
+    {
+      "id": "Q013-V006",
+      "category": "unsupported physical detail",
+      "severity": "minor",
+      "source_location": {
+        "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+        "line": 697,
+        "body_unit_including_dividers_and_wordless_beats": 348
+      },
+      "input_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/repair-stage1.md",
+        "line": 697
+      },
+      "output_location": {
+        "path": "./translations/work/Q20261112-arc07_ch013-repair/reviewed.md",
+        "line": 697
+      },
+      "source_excerpt": "仮面の向こう、隠された表情は見えない。しかし、一度だけ見たアベルの素顔、それが大胆不敵な笑みを浮かべ、瞳を爛々と燃やしているのが目に浮かんだ。",
+      "before": "Behind the mask, his hidden expression could not be seen. Yet the bare face of Abel that Subaru had glimpsed just once rose vividly in his mind’s eye—wearing a fearless smile, his dark eyes burning bright.",
+      "after": "Behind the mask, his hidden expression could not be seen. Yet the bare face of Abel that Subaru had glimpsed just once rose vividly in his mind’s eye—wearing a fearless smile, his eyes burning bright.",
+      "reason": "瞳を爛々と燃やしている supplies the burning brightness of the eyes, not their color. Remove “dark” without changing the imagined fearless smile, single prior glimpse, or concealed present expression.",
+      "resolution": "corrected_in_reviewed_md_and_rechecked_against_Japanese",
+      "unresolved": false
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q013-VP001",
+      "status": "proposed_for_coordinator_reconciliation",
+      "target": "glossary/arc_7.md:99 as frozen in references.md lines 225–226",
+      "source_locations": [
+        {
+          "path": "./raws_jp/arc_7/arc07_ch013_jp.md",
+          "lines": [
+            421,
+            435,
+            439,
+            703
+          ]
+        }
+      ],
+      "current": "From ch. 13 L421 speaking the name is punishable; dialogue and narration use Abel from L439 onward.",
+      "proposed": "At L421 the man warns Subaru against lightly speaking his disclosed full name, with no third warning. Subaru uses Abel at L435 and narration follows at L439. Narration explicitly repeats Vincent Abellux at L703; retain that source repetition. The spoken warning is not a blanket prohibition on narrative full-name use.",
+      "reason": "The assigned source itself supplies ヴィンセント・アベルクス at L703. Enforcing the frozen absolute claim would delete source-supported naming. No later public name or further identity information is needed.",
+      "related_repairer_proposal": "Q013-P001",
+      "shared_reference_files_edited": false,
+      "unresolved_translation_issue": false
+    }
+  ],
+  "repairer_reference_proposal_dispositions": [
+    {
+      "repairer_proposal_id": "Q013-P001",
+      "disposition": "endorsed",
+      "reviewer_proposal_id": "Q013-VP001",
+      "reason": "Independently verified against L421, L435, L439 and L703. The proposed exception accurately distinguishes Subaru’s spoken address from explicit narrative naming; retained L703 as supplied by this chapter.",
+      "glossary_change_applied": false
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved_issues": [],
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch013-repair --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "normalization_changed_final_bytes": false,
+    "checked_output_sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab",
+    "result_file": {
+      "path": "./translations/work/Q20261112-arc07_ch013-repair/checks.json",
+      "sha256": "2669831633e8d52fd3051c73e304dcf9ec301f199f895cb41a4eed6c1019295d"
+    },
+    "actual_result": {
+      "errors": [],
+      "source_body_units": 354,
+      "english_body_units": 354,
+      "source_dividers": 3,
+      "english_dividers": 3,
+      "schema": 1,
+      "checked_utc": "2026-11-13T03:43:46.239705+00:00",
+      "candidate": "reviewed.md",
+      "output_sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab",
+      "source_sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba",
+      "reference_sha256": "b38dcdfa0687dc0cfeb5e7927d07a8c7cb2c858ddb0553e5dc55eed4e6718c59",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "limitation": "The mechanical command does not measure semantic accuracy; bilingual coverage and corrections are separately reported above."
+  },
+  "counts": {
+    "findings": 6,
+    "resolved_findings": 6,
+    "reviewer_reference_proposals": 1,
+    "repairer_reference_proposals_dispositioned": 1,
+    "unresolved": 0
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Review applies only to the supplied Arc 7 main chapter 013 source and the hash-verified repair-stage1 candidate.",
+    "The frozen packet contains later material; no later identities or facts were imported into this earlier chapter.",
+    "Shared-reference reconciliation remains a coordinator action; no glossary was edited. The chapter text itself has no unresolved issue.",
+    "Unavailable model-run and token telemetry is null. No writer/reviewer provenance attestations, acceptance or commits were created."
+  ]
+}
