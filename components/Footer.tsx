@@ -10,7 +10,6 @@ export default function Footer() {
           <ul>
             <li><Link href="/">Library</Link></li>
             <li><Link href="/if">IF routes</Link></li>
-            <li><Link href="/compare">Comparisons</Link></li>
             <li><Link href="/about">About</Link></li>
             <li><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">The Japanese original<span className="sr-only"> (opens in a new tab)</span></a></li>
           </ul>
